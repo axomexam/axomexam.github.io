@@ -1,0 +1,1848 @@
+[
+ {
+  "q": 0,
+  "stem": "If M < N and N ≤ O, which conclusion is definitely true?",
+  "chain": [
+   [
+    "M",
+    "<",
+    "N"
+   ],
+   [
+    "N",
+    "≤",
+    "O"
+   ]
+  ],
+  "answer": "M < O",
+  "options": [
+   "M < O",
+   "M ≥ O",
+   "M = O",
+   "M > O"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 1,
+  "stem": "Given A > B and B ≥ C and C > D, which of these must be true?",
+  "chain": [
+   [
+    "A",
+    ">",
+    "B"
+   ],
+   [
+    "B",
+    "≥",
+    "C"
+   ],
+   [
+    "C",
+    ">",
+    "D"
+   ]
+  ],
+  "answer": "A > D",
+  "options": [
+   "A = D",
+   "A > D",
+   "A ≤ D",
+   "A < D"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 2,
+  "stem": "From J ≥ K and K > L and L ≥ M, which relation necessarily holds?",
+  "chain": [
+   [
+    "J",
+    "≥",
+    "K"
+   ],
+   [
+    "K",
+    ">",
+    "L"
+   ],
+   [
+    "L",
+    "≥",
+    "M"
+   ]
+  ],
+  "answer": "J > M",
+  "options": [
+   "J ≤ M",
+   "J < M",
+   "J > M",
+   "J = M"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 3,
+  "stem": "When X ≤ Y and Y = Z, which statement is certainly wrong?",
+  "chain": [
+   [
+    "X",
+    "≤",
+    "Y"
+   ],
+   [
+    "Y",
+    "=",
+    "Z"
+   ]
+  ],
+  "answer": "X > Z",
+  "options": [
+   "X ≥ Z",
+   "X < Z",
+   "X > Z",
+   "X ≤ Z"
+  ],
+  "verdicts": [
+   "open",
+   "open",
+   "impossible",
+   "forced"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 4,
+  "stem": "If J ≥ K and K > L, which conclusion follows for sure?",
+  "chain": [
+   [
+    "J",
+    "≥",
+    "K"
+   ],
+   [
+    "K",
+    ">",
+    "L"
+   ]
+  ],
+  "answer": "J > L",
+  "options": [
+   "J = L",
+   "J < L",
+   "J ≤ L",
+   "J > L"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 5,
+  "stem": "Given A = B and B > C and C = D, which conclusion is definitely true?",
+  "chain": [
+   [
+    "A",
+    "=",
+    "B"
+   ],
+   [
+    "B",
+    ">",
+    "C"
+   ],
+   [
+    "C",
+    "=",
+    "D"
+   ]
+  ],
+  "answer": "A > D",
+  "options": [
+   "A > D",
+   "A ≤ D",
+   "A = D",
+   "A < D"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 6,
+  "stem": "From A > B and B > C and C > D, which of these must be true?",
+  "chain": [
+   [
+    "A",
+    ">",
+    "B"
+   ],
+   [
+    "B",
+    ">",
+    "C"
+   ],
+   [
+    "C",
+    ">",
+    "D"
+   ]
+  ],
+  "answer": "A > D",
+  "options": [
+   "A ≤ D",
+   "A > D",
+   "A < D",
+   "A = D"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 7,
+  "stem": "When J ≤ K and K = L and L = M, which statement is certainly wrong?",
+  "chain": [
+   [
+    "J",
+    "≤",
+    "K"
+   ],
+   [
+    "K",
+    "=",
+    "L"
+   ],
+   [
+    "L",
+    "=",
+    "M"
+   ]
+  ],
+  "answer": "J > M",
+  "options": [
+   "J = M",
+   "J ≤ M",
+   "J < M",
+   "J > M"
+  ],
+  "verdicts": [
+   "open",
+   "forced",
+   "open",
+   "impossible"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 8,
+  "stem": "If K < L and L < M, which statement can be concluded for certain?",
+  "chain": [
+   [
+    "K",
+    "<",
+    "L"
+   ],
+   [
+    "L",
+    "<",
+    "M"
+   ]
+  ],
+  "answer": "K < M",
+  "options": [
+   "K > M",
+   "K = M",
+   "K < M",
+   "K ≥ M"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 9,
+  "stem": "Given L > M and M ≥ N, which conclusion follows for sure?",
+  "chain": [
+   [
+    "L",
+    ">",
+    "M"
+   ],
+   [
+    "M",
+    "≥",
+    "N"
+   ]
+  ],
+  "answer": "L > N",
+  "options": [
+   "L ≤ N",
+   "L < N",
+   "L = N",
+   "L > N"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 10,
+  "stem": "From W ≤ X and X < Y and Y ≤ Z, which conclusion is definitely true?",
+  "chain": [
+   [
+    "W",
+    "≤",
+    "X"
+   ],
+   [
+    "X",
+    "<",
+    "Y"
+   ],
+   [
+    "Y",
+    "≤",
+    "Z"
+   ]
+  ],
+  "answer": "W < Z",
+  "options": [
+   "W < Z",
+   "W = Z",
+   "W ≥ Z",
+   "W > Z"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 11,
+  "stem": "When M ≤ N and N = O, which statement is certainly wrong?",
+  "chain": [
+   [
+    "M",
+    "≤",
+    "N"
+   ],
+   [
+    "N",
+    "=",
+    "O"
+   ]
+  ],
+  "answer": "M > O",
+  "options": [
+   "M > O",
+   "M = O",
+   "M < O",
+   "M ≥ O"
+  ],
+  "verdicts": [
+   "impossible",
+   "open",
+   "open",
+   "open"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 12,
+  "stem": "If A = B and B ≥ C and C = D, which relation necessarily holds?",
+  "chain": [
+   [
+    "A",
+    "=",
+    "B"
+   ],
+   [
+    "B",
+    "≥",
+    "C"
+   ],
+   [
+    "C",
+    "=",
+    "D"
+   ]
+  ],
+  "answer": "A ≥ D",
+  "options": [
+   "A < D",
+   "A ≥ D",
+   "A = D",
+   "A ≤ D"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "open",
+   "open"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 13,
+  "stem": "Given K = L and L > M, which statement can be concluded for certain?",
+  "chain": [
+   [
+    "K",
+    "=",
+    "L"
+   ],
+   [
+    "L",
+    ">",
+    "M"
+   ]
+  ],
+  "answer": "K > M",
+  "options": [
+   "K = M",
+   "K < M",
+   "K > M",
+   "K ≤ M"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 14,
+  "stem": "From W ≤ X and X < Y and Y < Z, which conclusion follows for sure?",
+  "chain": [
+   [
+    "W",
+    "≤",
+    "X"
+   ],
+   [
+    "X",
+    "<",
+    "Y"
+   ],
+   [
+    "Y",
+    "<",
+    "Z"
+   ]
+  ],
+  "answer": "W < Z",
+  "options": [
+   "W ≥ Z",
+   "W = Z",
+   "W > Z",
+   "W < Z"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 15,
+  "stem": "When P ≤ Q and Q ≤ R, which statement is certainly wrong?",
+  "chain": [
+   [
+    "P",
+    "≤",
+    "Q"
+   ],
+   [
+    "Q",
+    "≤",
+    "R"
+   ]
+  ],
+  "answer": "P > R",
+  "options": [
+   "P ≤ R",
+   "P > R",
+   "P = R",
+   "P < R"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "open",
+   "open"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 16,
+  "stem": "If A < B and B = C and C ≤ D, which of these must be true?",
+  "chain": [
+   [
+    "A",
+    "<",
+    "B"
+   ],
+   [
+    "B",
+    "=",
+    "C"
+   ],
+   [
+    "C",
+    "≤",
+    "D"
+   ]
+  ],
+  "answer": "A < D",
+  "options": [
+   "A < D",
+   "A = D",
+   "A > D",
+   "A ≥ D"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 17,
+  "stem": "Given J = K and K > L and L = M, which relation necessarily holds?",
+  "chain": [
+   [
+    "J",
+    "=",
+    "K"
+   ],
+   [
+    "K",
+    ">",
+    "L"
+   ],
+   [
+    "L",
+    "=",
+    "M"
+   ]
+  ],
+  "answer": "J > M",
+  "options": [
+   "J = M",
+   "J > M",
+   "J < M",
+   "J ≤ M"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 18,
+  "stem": "From W = X and X > Y and Y > Z, which statement can be concluded for certain?",
+  "chain": [
+   [
+    "W",
+    "=",
+    "X"
+   ],
+   [
+    "X",
+    ">",
+    "Y"
+   ],
+   [
+    "Y",
+    ">",
+    "Z"
+   ]
+  ],
+  "answer": "W > Z",
+  "options": [
+   "W = Z",
+   "W < Z",
+   "W > Z",
+   "W ≤ Z"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 19,
+  "stem": "When J = K and K ≤ L, which statement is certainly wrong?",
+  "chain": [
+   [
+    "J",
+    "=",
+    "K"
+   ],
+   [
+    "K",
+    "≤",
+    "L"
+   ]
+  ],
+  "answer": "J > L",
+  "options": [
+   "J ≥ L",
+   "J < L",
+   "J > L",
+   "J = L"
+  ],
+  "verdicts": [
+   "open",
+   "open",
+   "impossible",
+   "open"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 20,
+  "stem": "If P < Q and Q = R, which conclusion is definitely true?",
+  "chain": [
+   [
+    "P",
+    "<",
+    "Q"
+   ],
+   [
+    "Q",
+    "=",
+    "R"
+   ]
+  ],
+  "answer": "P < R",
+  "options": [
+   "P ≥ R",
+   "P = R",
+   "P > R",
+   "P < R"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 21,
+  "stem": "Given P > Q and Q > R and R = S, which of these must be true?",
+  "chain": [
+   [
+    "P",
+    ">",
+    "Q"
+   ],
+   [
+    "Q",
+    ">",
+    "R"
+   ],
+   [
+    "R",
+    "=",
+    "S"
+   ]
+  ],
+  "answer": "P > S",
+  "options": [
+   "P > S",
+   "P < S",
+   "P ≤ S",
+   "P = S"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 22,
+  "stem": "From J < K and K ≤ L and L = M, which relation necessarily holds?",
+  "chain": [
+   [
+    "J",
+    "<",
+    "K"
+   ],
+   [
+    "K",
+    "≤",
+    "L"
+   ],
+   [
+    "L",
+    "=",
+    "M"
+   ]
+  ],
+  "answer": "J < M",
+  "options": [
+   "J > M",
+   "J < M",
+   "J ≥ M",
+   "J = M"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 23,
+  "stem": "When A = B and B ≤ C and C = D, which statement is certainly wrong?",
+  "chain": [
+   [
+    "A",
+    "=",
+    "B"
+   ],
+   [
+    "B",
+    "≤",
+    "C"
+   ],
+   [
+    "C",
+    "=",
+    "D"
+   ]
+  ],
+  "answer": "A > D",
+  "options": [
+   "A < D",
+   "A ≥ D",
+   "A ≤ D",
+   "A > D"
+  ],
+  "verdicts": [
+   "open",
+   "open",
+   "forced",
+   "impossible"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 24,
+  "stem": "If A > B and B = C and C ≥ D, which conclusion follows for sure?",
+  "chain": [
+   [
+    "A",
+    ">",
+    "B"
+   ],
+   [
+    "B",
+    "=",
+    "C"
+   ],
+   [
+    "C",
+    "≥",
+    "D"
+   ]
+  ],
+  "answer": "A > D",
+  "options": [
+   "A < D",
+   "A ≤ D",
+   "A > D",
+   "A = D"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 25,
+  "stem": "Given W = X and X = Y and Y < Z, which conclusion is definitely true?",
+  "chain": [
+   [
+    "W",
+    "=",
+    "X"
+   ],
+   [
+    "X",
+    "=",
+    "Y"
+   ],
+   [
+    "Y",
+    "<",
+    "Z"
+   ]
+  ],
+  "answer": "W < Z",
+  "options": [
+   "W = Z",
+   "W > Z",
+   "W ≥ Z",
+   "W < Z"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 26,
+  "stem": "From P ≤ Q and Q < R and R = S, which of these must be true?",
+  "chain": [
+   [
+    "P",
+    "≤",
+    "Q"
+   ],
+   [
+    "Q",
+    "<",
+    "R"
+   ],
+   [
+    "R",
+    "=",
+    "S"
+   ]
+  ],
+  "answer": "P < S",
+  "options": [
+   "P < S",
+   "P ≥ S",
+   "P = S",
+   "P > S"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 27,
+  "stem": "When P = Q and Q ≤ R, which statement is certainly wrong?",
+  "chain": [
+   [
+    "P",
+    "=",
+    "Q"
+   ],
+   [
+    "Q",
+    "≤",
+    "R"
+   ]
+  ],
+  "answer": "P > R",
+  "options": [
+   "P > R",
+   "P = R",
+   "P ≥ R",
+   "P ≤ R"
+  ],
+  "verdicts": [
+   "impossible",
+   "open",
+   "open",
+   "forced"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 28,
+  "stem": "If A ≥ B and B > C and C > D, which statement can be concluded for certain?",
+  "chain": [
+   [
+    "A",
+    "≥",
+    "B"
+   ],
+   [
+    "B",
+    ">",
+    "C"
+   ],
+   [
+    "C",
+    ">",
+    "D"
+   ]
+  ],
+  "answer": "A > D",
+  "options": [
+   "A = D",
+   "A > D",
+   "A < D",
+   "A ≤ D"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 29,
+  "stem": "Given J = K and K ≥ L and L ≥ M, which conclusion follows for sure?",
+  "chain": [
+   [
+    "J",
+    "=",
+    "K"
+   ],
+   [
+    "K",
+    "≥",
+    "L"
+   ],
+   [
+    "L",
+    "≥",
+    "M"
+   ]
+  ],
+  "answer": "J ≥ M",
+  "options": [
+   "J > M",
+   "J < M",
+   "J ≥ M",
+   "J = M"
+  ],
+  "verdicts": [
+   "open",
+   "impossible",
+   "forced",
+   "open"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 30,
+  "stem": "From W = X and X ≤ Y and Y = Z, which conclusion is definitely true?",
+  "chain": [
+   [
+    "W",
+    "=",
+    "X"
+   ],
+   [
+    "X",
+    "≤",
+    "Y"
+   ],
+   [
+    "Y",
+    "=",
+    "Z"
+   ]
+  ],
+  "answer": "W ≤ Z",
+  "options": [
+   "W = Z",
+   "W ≥ Z",
+   "W < Z",
+   "W ≤ Z"
+  ],
+  "verdicts": [
+   "open",
+   "open",
+   "open",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 31,
+  "stem": "When J = K and K ≤ L and L ≤ M, which statement is certainly wrong?",
+  "chain": [
+   [
+    "J",
+    "=",
+    "K"
+   ],
+   [
+    "K",
+    "≤",
+    "L"
+   ],
+   [
+    "L",
+    "≤",
+    "M"
+   ]
+  ],
+  "answer": "J > M",
+  "options": [
+   "J = M",
+   "J > M",
+   "J ≤ M",
+   "J ≥ M"
+  ],
+  "verdicts": [
+   "open",
+   "impossible",
+   "forced",
+   "open"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 32,
+  "stem": "If P = Q and Q ≥ R, which relation necessarily holds?",
+  "chain": [
+   [
+    "P",
+    "=",
+    "Q"
+   ],
+   [
+    "Q",
+    "≥",
+    "R"
+   ]
+  ],
+  "answer": "P ≥ R",
+  "options": [
+   "P ≥ R",
+   "P = R",
+   "P > R",
+   "P ≤ R"
+  ],
+  "verdicts": [
+   "forced",
+   "open",
+   "open",
+   "open"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 33,
+  "stem": "Given W = X and X = Y and Y > Z, which statement can be concluded for certain?",
+  "chain": [
+   [
+    "W",
+    "=",
+    "X"
+   ],
+   [
+    "X",
+    "=",
+    "Y"
+   ],
+   [
+    "Y",
+    ">",
+    "Z"
+   ]
+  ],
+  "answer": "W > Z",
+  "options": [
+   "W = Z",
+   "W > Z",
+   "W ≤ Z",
+   "W < Z"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 34,
+  "stem": "From P ≤ Q and Q < R and R < S, which conclusion follows for sure?",
+  "chain": [
+   [
+    "P",
+    "≤",
+    "Q"
+   ],
+   [
+    "Q",
+    "<",
+    "R"
+   ],
+   [
+    "R",
+    "<",
+    "S"
+   ]
+  ],
+  "answer": "P < S",
+  "options": [
+   "P ≥ S",
+   "P > S",
+   "P < S",
+   "P = S"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 35,
+  "stem": "When T = U and U ≥ V, which statement is certainly wrong?",
+  "chain": [
+   [
+    "T",
+    "=",
+    "U"
+   ],
+   [
+    "U",
+    "≥",
+    "V"
+   ]
+  ],
+  "answer": "T < V",
+  "options": [
+   "T > V",
+   "T = V",
+   "T < V",
+   "T ≥ V"
+  ],
+  "verdicts": [
+   "open",
+   "open",
+   "impossible",
+   "forced"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 36,
+  "stem": "If X ≥ Y and Y > Z, which of these must be true?",
+  "chain": [
+   [
+    "X",
+    "≥",
+    "Y"
+   ],
+   [
+    "Y",
+    ">",
+    "Z"
+   ]
+  ],
+  "answer": "X > Z",
+  "options": [
+   "X ≤ Z",
+   "X = Z",
+   "X < Z",
+   "X > Z"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 37,
+  "stem": "Given T < U and U < V, which relation necessarily holds?",
+  "chain": [
+   [
+    "T",
+    "<",
+    "U"
+   ],
+   [
+    "U",
+    "<",
+    "V"
+   ]
+  ],
+  "answer": "T < V",
+  "options": [
+   "T < V",
+   "T > V",
+   "T ≥ V",
+   "T = V"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 38,
+  "stem": "From A ≥ B and B ≥ C and C > D, which statement can be concluded for certain?",
+  "chain": [
+   [
+    "A",
+    "≥",
+    "B"
+   ],
+   [
+    "B",
+    "≥",
+    "C"
+   ],
+   [
+    "C",
+    ">",
+    "D"
+   ]
+  ],
+  "answer": "A > D",
+  "options": [
+   "A = D",
+   "A > D",
+   "A ≤ D",
+   "A < D"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 39,
+  "stem": "When J = K and K ≥ L and L = M, which statement is certainly wrong?",
+  "chain": [
+   [
+    "J",
+    "=",
+    "K"
+   ],
+   [
+    "K",
+    "≥",
+    "L"
+   ],
+   [
+    "L",
+    "=",
+    "M"
+   ]
+  ],
+  "answer": "J < M",
+  "options": [
+   "J > M",
+   "J ≥ M",
+   "J = M",
+   "J < M"
+  ],
+  "verdicts": [
+   "open",
+   "forced",
+   "open",
+   "impossible"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 40,
+  "stem": "If P = Q and Q ≤ R and R = S, which conclusion is definitely true?",
+  "chain": [
+   [
+    "P",
+    "=",
+    "Q"
+   ],
+   [
+    "Q",
+    "≤",
+    "R"
+   ],
+   [
+    "R",
+    "=",
+    "S"
+   ]
+  ],
+  "answer": "P ≤ S",
+  "options": [
+   "P ≥ S",
+   "P < S",
+   "P ≤ S",
+   "P > S"
+  ],
+  "verdicts": [
+   "open",
+   "open",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 41,
+  "stem": "Given P ≥ Q and Q > R, which of these must be true?",
+  "chain": [
+   [
+    "P",
+    "≥",
+    "Q"
+   ],
+   [
+    "Q",
+    ">",
+    "R"
+   ]
+  ],
+  "answer": "P > R",
+  "options": [
+   "P = R",
+   "P < R",
+   "P ≤ R",
+   "P > R"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 42,
+  "stem": "From M ≤ N and N ≤ O, which relation necessarily holds?",
+  "chain": [
+   [
+    "M",
+    "≤",
+    "N"
+   ],
+   [
+    "N",
+    "≤",
+    "O"
+   ]
+  ],
+  "answer": "M ≤ O",
+  "options": [
+   "M ≤ O",
+   "M < O",
+   "M > O",
+   "M = O"
+  ],
+  "verdicts": [
+   "forced",
+   "open",
+   "impossible",
+   "open"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 43,
+  "stem": "When P ≥ Q and Q ≥ R and R ≥ S, which statement is certainly wrong?",
+  "chain": [
+   [
+    "P",
+    "≥",
+    "Q"
+   ],
+   [
+    "Q",
+    "≥",
+    "R"
+   ],
+   [
+    "R",
+    "≥",
+    "S"
+   ]
+  ],
+  "answer": "P < S",
+  "options": [
+   "P < S",
+   "P > S",
+   "P = S",
+   "P ≤ S"
+  ],
+  "verdicts": [
+   "impossible",
+   "open",
+   "open",
+   "open"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 44,
+  "stem": "If M > N and N = O, which conclusion follows for sure?",
+  "chain": [
+   [
+    "M",
+    ">",
+    "N"
+   ],
+   [
+    "N",
+    "=",
+    "O"
+   ]
+  ],
+  "answer": "M > O",
+  "options": [
+   "M ≤ O",
+   "M > O",
+   "M = O",
+   "M < O"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 45,
+  "stem": "Given J > K and K > L and L = M, which conclusion is definitely true?",
+  "chain": [
+   [
+    "J",
+    ">",
+    "K"
+   ],
+   [
+    "K",
+    ">",
+    "L"
+   ],
+   [
+    "L",
+    "=",
+    "M"
+   ]
+  ],
+  "answer": "J > M",
+  "options": [
+   "J < M",
+   "J = M",
+   "J > M",
+   "J ≤ M"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 46,
+  "stem": "From A ≤ B and B < C and C = D, which of these must be true?",
+  "chain": [
+   [
+    "A",
+    "≤",
+    "B"
+   ],
+   [
+    "B",
+    "<",
+    "C"
+   ],
+   [
+    "C",
+    "=",
+    "D"
+   ]
+  ],
+  "answer": "A < D",
+  "options": [
+   "A > D",
+   "A = D",
+   "A ≥ D",
+   "A < D"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 47,
+  "stem": "When A ≥ B and B = C, which statement is certainly wrong?",
+  "chain": [
+   [
+    "A",
+    "≥",
+    "B"
+   ],
+   [
+    "B",
+    "=",
+    "C"
+   ]
+  ],
+  "answer": "A < C",
+  "options": [
+   "A = C",
+   "A < C",
+   "A ≥ C",
+   "A > C"
+  ],
+  "verdicts": [
+   "open",
+   "impossible",
+   "forced",
+   "open"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 48,
+  "stem": "If P < Q and Q < R and R = S, which statement can be concluded for certain?",
+  "chain": [
+   [
+    "P",
+    "<",
+    "Q"
+   ],
+   [
+    "Q",
+    "<",
+    "R"
+   ],
+   [
+    "R",
+    "=",
+    "S"
+   ]
+  ],
+  "answer": "P < S",
+  "options": [
+   "P < S",
+   "P ≥ S",
+   "P > S",
+   "P = S"
+  ],
+  "verdicts": [
+   "forced",
+   "impossible",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 49,
+  "stem": "Given J > K and K > L, which conclusion follows for sure?",
+  "chain": [
+   [
+    "J",
+    ">",
+    "K"
+   ],
+   [
+    "K",
+    ">",
+    "L"
+   ]
+  ],
+  "answer": "J > L",
+  "options": [
+   "J < L",
+   "J > L",
+   "J ≤ L",
+   "J = L"
+  ],
+  "verdicts": [
+   "impossible",
+   "forced",
+   "impossible",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 50,
+  "stem": "From P ≤ Q and Q < R, which conclusion is definitely true?",
+  "chain": [
+   [
+    "P",
+    "≤",
+    "Q"
+   ],
+   [
+    "Q",
+    "<",
+    "R"
+   ]
+  ],
+  "answer": "P < R",
+  "options": [
+   "P ≥ R",
+   "P = R",
+   "P < R",
+   "P > R"
+  ],
+  "verdicts": [
+   "impossible",
+   "impossible",
+   "forced",
+   "impossible"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 51,
+  "stem": "When X ≥ Y and Y ≥ Z, which statement is certainly wrong?",
+  "chain": [
+   [
+    "X",
+    "≥",
+    "Y"
+   ],
+   [
+    "Y",
+    "≥",
+    "Z"
+   ]
+  ],
+  "answer": "X < Z",
+  "options": [
+   "X ≤ Z",
+   "X = Z",
+   "X < Z",
+   "X ≥ Z"
+  ],
+  "verdicts": [
+   "open",
+   "open",
+   "impossible",
+   "forced"
+  ],
+  "asked": "impossible",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 52,
+  "stem": "If A ≥ B and B = C, which relation necessarily holds?",
+  "chain": [
+   [
+    "A",
+    "≥",
+    "B"
+   ],
+   [
+    "B",
+    "=",
+    "C"
+   ]
+  ],
+  "answer": "A ≥ C",
+  "options": [
+   "A > C",
+   "A ≤ C",
+   "A < C",
+   "A ≥ C"
+  ],
+  "verdicts": [
+   "open",
+   "open",
+   "impossible",
+   "forced"
+  ],
+  "asked": "forced",
+  "decided_by": "enumeration over integer assignments 0-6",
+  "verdict": "confirmed"
+ }
+]

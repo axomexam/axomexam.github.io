@@ -1,0 +1,42 @@
+{
+ "batch": 878,
+ "file": "data/exams/rrb-ntpc/reasoning/non-verbal-reasoning/cube-dice/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the rrb-ntpc net-of-a-cube bank. Each net is folded square by square (right/down/normal frame per square, opposite faces are the antiparallel normals) and the asked face is read off the fold; all 70 keys agree. The defects were 25 repeated puzzles, one-line explanations and Assamese explanations that were short stubs of the English.",
+ "summary": {
+  "scanned": 70,
+  "confirmed_on_article": 70,
+  "no_article_found": 0,
+  "explanations_rebuilt": 70,
+  "duplicate_facts_repaired": 25,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 42,
+  "explanation_rewrites": 70,
+  "total_corrections": 168,
+  "already_correct": 70,
+  "gate": "audit_file PASS 70/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A16 B17 C15 D22",
+  "removal": "70->70 questions, no question removed",
+  "answer_types": "options are drawn digits; the key sits on the number the fold gives",
+  "verifier": "audit/cubedice.py net fold: 70 keys recomputed, 0 disagreements"
+ },
+ "defects": [
+  {
+   "type": "duplicate_fact",
+   "rows": 25,
+   "detail": "25 rows asked the same face about a net whose six numbers paired up the same way as another row, only the drawing moved; 13 were re-asked about a different face of their own net, the rest were redrawn with a pairing no other row uses, and the last three were built to order on the cross shape so every one of the 70 rows is now a distinct puzzle"
+  },
+  {
+   "type": "explanation_stub",
+   "rows": 70,
+   "detail": "explanations were one-liners and the Assamese ones were short stubs of the English; each row now states the three opposite pairs its own net folds into, in both languages"
+  }
+ ],
+ "notes": [
+  "crosscheck.py crashed on this bank because its options are SVG digits with no text; the tool now reads the number out of the picture instead of assuming option text exists.",
+  "Only 15 ways exist to pair six numbers into three opposite pairs, so a bank of 70 net questions must vary the asked face as well as the pairing to stay distinct."
+ ]
+}

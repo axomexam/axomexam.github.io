@@ -1,0 +1,52 @@
+{
+ "batch": 882,
+ "file": "data/exams/adre-grade-4/logical-reasoning/non-verbal-reasoning/cubes-dice/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-4 cubes-dice bank. All 40 keys recomputed and all 40 agree, so no key moved. The defects were repetition and explanation quality: thirteen dice rows asked the opposite question although a die has only six such facts, so seven of them repeated a fact already tested, and every explanation was a one-line stub.",
+ "summary": {
+  "scanned": 40,
+  "confirmed_on_article": 40,
+  "no_article_found": 0,
+  "explanations_rebuilt": 40,
+  "duplicate_facts_repaired": 8,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 40,
+  "total_corrections": 59,
+  "already_correct": 40,
+  "gate": "audit_file PASS 40/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A11 B9 C10 D10, longest run 4",
+  "removal": "40->40 questions, no question removed",
+  "answer_types": "options are drawn digits inside their own small SVG",
+  "verifier": "audit/check_882.py: 40 keys recomputed, 0 disagreements"
+ },
+ "defects": [
+  {
+   "type": "duplicate_fact",
+   "rows": 7,
+   "detail": "rows 6-12 asked \"which number is opposite N\" for a face already asked in rows 0-5; a die has only six opposite facts, so those seven now ask what the drawing itself shows (the sum of a position, a number drawn beside a named face, the number missing from both views)"
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 1,
+   "detail": "the last net row asked 4 opposite 3, the same fact as a dice-view row; it now asks 1 opposite 2 on a net whose pairing is used nowhere else"
+  },
+  {
+   "type": "explanation_stub",
+   "rows": 40,
+   "detail": "all 40 explanations were a single short line (\"Number of cubes with exactly two faces painted = 12.\"); each now derives its answer from its own drawing, net, formula or count, in both languages"
+  },
+  {
+   "type": "position_bias",
+   "rows": 3,
+   "detail": "the key sat at D only 7 times out of 40; three option orders were rotated to reach 11/9/10/10"
+  }
+ ],
+ "notes": [
+  "Counting-cube figures draw every cube with a left face (#cbd5e1) and a right face (#e2e8f0), and stacked cubes lose only the top face, so the number of left faces is the number of cubes.",
+  "These dice draw pips with radius 4.6, larger than the 2.4 used in other banks; the view reader had filtered pips by radius < 4 and read every face as empty."
+ ]
+}

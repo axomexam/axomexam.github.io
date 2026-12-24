@@ -7,10 +7,6 @@
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "an",
         "as": "an"
       },
@@ -21,9 +17,13 @@
       {
         "en": "no article",
         "as": "প্ৰবন্ধ নাই"
+      },
+      {
+        "en": "a",
+        "as": "a"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "'Honest' begins with a vowel sound, so 'an' is used.",
       "as": "'honest' ৰ উচ্চাৰণ স্বৰবৰ্ণৰ ধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়।"
@@ -37,23 +37,23 @@
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
+        "en": "The",
+        "as": "The"
       },
       {
         "en": "An",
         "as": "An"
       },
       {
-        "en": "The",
-        "as": "The"
-      },
-      {
         "en": "No article",
         "as": "প্ৰবন্ধ নাই"
+      },
+      {
+        "en": "A",
+        "as": "A"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "'The' is used before the names of rivers.",
       "as": "নদীৰ নামৰ আগত 'The' ব্যৱহাৰ হয়।"
@@ -67,6 +67,10 @@
     },
     "options": [
       {
+        "en": "the",
+        "as": "the"
+      },
+      {
         "en": "a",
         "as": "a"
       },
@@ -75,15 +79,11 @@
         "as": "an"
       },
       {
-        "en": "the",
-        "as": "the"
-      },
-      {
         "en": "no article",
         "as": "প্ৰবন্ধ নাই"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "'Unique' begins with the consonant sound 'yu', so 'a' is used.",
       "as": "'unique' ৰ উচ্চাৰণ 'yu' ব্যঞ্জন ধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' ব্যৱহাৰ হয়।"
@@ -97,20 +97,20 @@
     },
     "options": [
       {
-        "en": "childs",
-        "as": "childs"
+        "en": "childrens",
+        "as": "childrens"
       },
       {
-        "en": "childes",
-        "as": "childes"
+        "en": "childs",
+        "as": "childs"
       },
       {
         "en": "children",
         "as": "children"
       },
       {
-        "en": "childrens",
-        "as": "childrens"
+        "en": "childes",
+        "as": "childes"
       }
     ],
     "correct": 2,
@@ -127,23 +127,23 @@
     },
     "options": [
       {
-        "en": "oxes",
-        "as": "oxes"
+        "en": "ox",
+        "as": "ox"
       },
       {
-        "en": "oxen",
-        "as": "oxen"
+        "en": "oxes",
+        "as": "oxes"
       },
       {
         "en": "oxs",
         "as": "oxs"
       },
       {
-        "en": "ox",
-        "as": "ox"
+        "en": "oxen",
+        "as": "oxen"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "The plural of 'ox' is 'oxen'.",
       "as": "'ox' ৰ বহুবচন হৈছে 'oxen'।"
@@ -157,23 +157,23 @@
     },
     "options": [
       {
-        "en": "strongly",
-        "as": "strongly"
+        "en": "strength",
+        "as": "strength"
       },
       {
         "en": "strengthen",
         "as": "strengthen"
       },
       {
-        "en": "strength",
-        "as": "strength"
-      },
-      {
         "en": "stronger",
         "as": "stronger"
+      },
+      {
+        "en": "strongly",
+        "as": "strongly"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "The abstract noun of 'strong' is 'strength'.",
       "as": "'strong' ৰ ভাৱবাচক বিশেষ্য হৈছে 'strength'।"
@@ -191,19 +191,19 @@
         "as": "flock"
       },
       {
+        "en": "pack",
+        "as": "pack"
+      },
+      {
         "en": "herd",
         "as": "herd"
       },
       {
         "en": "swarm",
         "as": "swarm"
-      },
-      {
-        "en": "pack",
-        "as": "pack"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "'Herd' is the collective noun used for a group of cattle.",
       "as": "গৰুৰ গোটৰ বাবে ব্যৱহৃত collective noun হৈছে 'herd'।"
@@ -221,19 +221,19 @@
         "as": "which"
       },
       {
-        "en": "whom",
-        "as": "whom"
-      },
-      {
         "en": "who",
         "as": "who"
+      },
+      {
+        "en": "whom",
+        "as": "whom"
       },
       {
         "en": "whose",
         "as": "whose"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "'Who' is used as the subject relative pronoun for a person.",
       "as": "ব্যক্তিৰ বাবে কৰ্তা হিচাপে relative pronoun 'who' ব্যৱহাৰ হয়।"
@@ -251,19 +251,19 @@
         "as": "who"
       },
       {
-        "en": "whom",
-        "as": "whom"
-      },
-      {
         "en": "which",
         "as": "which"
       },
       {
         "en": "what",
         "as": "what"
+      },
+      {
+        "en": "whom",
+        "as": "whom"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "'Whom' is used as the object of a verb or preposition.",
       "as": "ক্ৰিয়া বা পূৰ্বসৰ্গৰ object হিচাপে 'whom' ব্যৱহাৰ হয়।"
@@ -277,10 +277,6 @@
     },
     "options": [
       {
-        "en": "him",
-        "as": "him"
-      },
-      {
         "en": "his",
         "as": "his"
       },
@@ -291,9 +287,13 @@
       {
         "en": "he",
         "as": "he"
+      },
+      {
+        "en": "him",
+        "as": "him"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "'Himself' is the reflexive pronoun used here.",
       "as": "ইয়াত reflexive pronoun হিচাপে 'himself' ব্যৱহাৰ হৈছে।"
@@ -307,23 +307,23 @@
     },
     "options": [
       {
-        "en": "Adjective",
-        "as": "বিশেষণ"
-      },
-      {
-        "en": "Adverb",
-        "as": "ক্ৰিয়া বিশেষণ"
+        "en": "Verb",
+        "as": "ক্ৰিয়া"
       },
       {
         "en": "Noun",
         "as": "বিশেষ্য"
       },
       {
-        "en": "Verb",
-        "as": "ক্ৰিয়া"
+        "en": "Adverb",
+        "as": "ক্ৰিয়া বিশেষণ"
+      },
+      {
+        "en": "Adjective",
+        "as": "বিশেষণ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "'Quickly' describes how an action is done, so it is an adverb.",
       "as": "'quickly' য়ে কাৰ্য কেনেকৈ কৰা হয় বৰ্ণনা কৰে, সেয়ে ই adverb।"
@@ -341,19 +341,19 @@
         "as": "বিশেষ্য"
       },
       {
-        "en": "Adverb",
-        "as": "ক্ৰিয়া বিশেষণ"
-      },
-      {
         "en": "Verb",
         "as": "ক্ৰিয়া"
       },
       {
         "en": "Adjective",
         "as": "বিশেষণ"
+      },
+      {
+        "en": "Adverb",
+        "as": "ক্ৰিয়া বিশেষণ"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "'Brave' describes the noun 'boy', so it is an adjective.",
       "as": "'brave' য়ে 'boy' noun ৰ বৰ্ণনা কৰে, সেয়ে ই adjective।"
@@ -367,6 +367,10 @@
     },
     "options": [
       {
+        "en": "Collective noun",
+        "as": "সমষ্টিবাচক বিশেষ্য"
+      },
+      {
         "en": "Plural countable noun",
         "as": "বহুবচন গণনীয় বিশেষ্য"
       },
@@ -377,13 +381,9 @@
       {
         "en": "Proper noun",
         "as": "বিশেষ নাম"
-      },
-      {
-        "en": "Collective noun",
-        "as": "সমষ্টিবাচক বিশেষ্য"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "'News' looks plural but is an uncountable noun.",
       "as": "'news' ৰূপত বহুবচন যেন লাগিলেও ই uncountable noun।"
@@ -397,20 +397,20 @@
     },
     "options": [
       {
-        "en": "The news are true.",
-        "as": "The news are true."
+        "en": "The news were true.",
+        "as": "The news were true."
       },
       {
         "en": "The news is true.",
         "as": "The news is true."
       },
       {
-        "en": "The news were true.",
-        "as": "The news were true."
-      },
-      {
         "en": "The news have true.",
         "as": "The news have true."
+      },
+      {
+        "en": "The news are true.",
+        "as": "The news are true."
       }
     ],
     "correct": 1,
@@ -457,23 +457,23 @@
     },
     "options": [
       {
-        "en": "much",
-        "as": "much"
+        "en": "many",
+        "as": "many"
       },
       {
         "en": "little",
         "as": "little"
       },
       {
-        "en": "many",
-        "as": "many"
-      },
-      {
         "en": "a little",
         "as": "a little"
+      },
+      {
+        "en": "much",
+        "as": "much"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "'Many' is used with countable plural nouns.",
       "as": "গণনাযোগ্য বহুবচন noun ৰ সৈতে 'many' ব্যৱহাৰ হয়।"
@@ -487,23 +487,23 @@
     },
     "options": [
       {
-        "en": "Almost none",
-        "as": "প্ৰায় একো নাই"
-      },
-      {
         "en": "Some, but not many",
         "as": "কিছুমান, কিন্তু বেছি নহয়"
       },
       {
-        "en": "A large number",
-        "as": "বহুত"
+        "en": "Almost none",
+        "as": "প্ৰায় একো নাই"
       },
       {
         "en": "None at all",
         "as": "একেবাৰে নাই"
+      },
+      {
+        "en": "A large number",
+        "as": "বহুত"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "'A few' means some, but not many.",
       "as": "'a few' মানে অলপ, কিন্তু বেছি নহয়।"
@@ -547,20 +547,20 @@
     },
     "options": [
       {
-        "en": "beautifuller",
-        "as": "beautifuller"
+        "en": "most beautiful",
+        "as": "most beautiful"
       },
       {
         "en": "more beautiful",
         "as": "more beautiful"
       },
       {
-        "en": "most beautiful",
-        "as": "most beautiful"
-      },
-      {
         "en": "beautifuler",
         "as": "beautifuler"
+      },
+      {
+        "en": "beautifuller",
+        "as": "beautifuller"
       }
     ],
     "correct": 1,
@@ -577,23 +577,23 @@
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
+        "en": "the",
+        "as": "the"
       },
       {
         "en": "an",
         "as": "an"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "no article",
         "as": "প্ৰবন্ধ নাই"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "'The' is used before a superlative degree.",
       "as": "superlative degree ৰ আগত 'the' ব্যৱহাৰ হয়।"
@@ -607,6 +607,10 @@
     },
     "options": [
       {
+        "en": "Relative pronoun",
+        "as": "সম্বন্ধবাচক সৰ্বনাম"
+      },
+      {
         "en": "Personal pronoun",
         "as": "ব্যক্তিবাচক সৰ্বনাম"
       },
@@ -615,15 +619,11 @@
         "as": "নিৰ্দেশক বিশেষণ"
       },
       {
-        "en": "Relative pronoun",
-        "as": "সম্বন্ধবাচক সৰ্বনাম"
-      },
-      {
         "en": "Interrogative pronoun",
         "as": "প্ৰশ্নবাচক সৰ্বনাম"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "'This' points to a noun, so it acts as a demonstrative adjective.",
       "as": "'this' য়ে এটা noun লৈ ইংগিত কৰে, সেয়ে ই demonstrative adjective।"
@@ -637,20 +637,20 @@
     },
     "options": [
       {
-        "en": "This book is my.",
-        "as": "This book is my."
+        "en": "This book is me.",
+        "as": "This book is me."
       },
       {
         "en": "This book is mine.",
         "as": "This book is mine."
       },
       {
-        "en": "This book is I.",
-        "as": "This book is I."
+        "en": "This book is my.",
+        "as": "This book is my."
       },
       {
-        "en": "This book is me.",
-        "as": "This book is me."
+        "en": "This book is I.",
+        "as": "This book is I."
       }
     ],
     "correct": 1,
@@ -697,16 +697,16 @@
     },
     "options": [
       {
-        "en": "heroin",
-        "as": "heroin"
+        "en": "heroess",
+        "as": "heroess"
       },
       {
         "en": "heroine",
         "as": "heroine"
       },
       {
-        "en": "heroess",
-        "as": "heroess"
+        "en": "heroin",
+        "as": "heroin"
       },
       {
         "en": "hera",
@@ -727,23 +727,23 @@
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
         "as": "প্ৰবন্ধ নাই"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "a",
+        "as": "a"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "'The' is used before an adjective to refer to a whole class of people.",
       "as": "adjective ৰ আগত 'the' ব্যৱহাৰ কৰি এটা শ্ৰেণীৰ লোকক বুজোৱা হয়।"
@@ -757,23 +757,23 @@
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
         "as": "প্ৰবন্ধ নাই"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "a",
+        "as": "a"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "'European' begins with the consonant sound 'yu', so 'a' is used.",
       "as": "'European' ৰ উচ্চাৰণ 'yu' ব্যঞ্জন ধ্বনিৰে আৰম্ভ হয়; সেয়ে 'a' ব্যৱহাৰ হয়।"
@@ -787,12 +787,12 @@
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
         "en": "An",
         "as": "An"
+      },
+      {
+        "en": "A",
+        "as": "A"
       },
       {
         "en": "The",
@@ -821,19 +821,19 @@
         "as": "phenomenons"
       },
       {
+        "en": "phenomenon",
+        "as": "phenomenon"
+      },
+      {
         "en": "phenomena",
         "as": "phenomena"
       },
       {
         "en": "phenomenas",
         "as": "phenomenas"
-      },
-      {
-        "en": "phenomenon",
-        "as": "phenomenon"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "The plural of 'phenomenon' is 'phenomena'.",
       "as": "'phenomenon' ৰ বহুবচন হৈছে 'phenomena'।"
@@ -851,16 +851,16 @@
         "as": "deer"
       },
       {
-        "en": "deers",
-        "as": "deers"
-      },
-      {
         "en": "deeres",
         "as": "deeres"
       },
       {
         "en": "deeren",
         "as": "deeren"
+      },
+      {
+        "en": "deers",
+        "as": "deers"
       }
     ],
     "correct": 0,
@@ -877,20 +877,20 @@
     },
     "options": [
       {
-        "en": "bravely",
-        "as": "bravely"
+        "en": "brave",
+        "as": "brave"
       },
       {
-        "en": "braveness",
-        "as": "braveness"
+        "en": "bravely",
+        "as": "bravely"
       },
       {
         "en": "bravery",
         "as": "bravery"
       },
       {
-        "en": "brave",
-        "as": "brave"
+        "en": "braveness",
+        "as": "braveness"
       }
     ],
     "correct": 2,
@@ -907,23 +907,23 @@
     },
     "options": [
       {
-        "en": "flock",
-        "as": "flock"
-      },
-      {
-        "en": "herd",
-        "as": "herd"
-      },
-      {
         "en": "swarm",
         "as": "swarm"
       },
       {
+        "en": "flock",
+        "as": "flock"
+      },
+      {
         "en": "fleet",
         "as": "fleet"
+      },
+      {
+        "en": "herd",
+        "as": "herd"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "'Fleet' is the collective noun used for a group of ships.",
       "as": "জাহাজৰ গোটৰ বাবে ব্যৱহৃত collective noun হৈছে 'fleet'।"
@@ -937,23 +937,23 @@
     },
     "options": [
       {
-        "en": "Who",
-        "as": "Who"
-      },
-      {
-        "en": "Whom",
-        "as": "Whom"
-      },
-      {
         "en": "Whose",
         "as": "Whose"
       },
       {
+        "en": "Who",
+        "as": "Who"
+      },
+      {
         "en": "Which",
         "as": "Which"
+      },
+      {
+        "en": "Whom",
+        "as": "Whom"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "'Whom' is used as the object of the verb 'give'.",
       "as": "'give' ক্ৰিয়াৰ object হিচাপে 'whom' ব্যৱহাৰ হয়।"
@@ -967,12 +967,12 @@
     },
     "options": [
       {
-        "en": "who",
-        "as": "who"
-      },
-      {
         "en": "whom",
         "as": "whom"
+      },
+      {
+        "en": "who",
+        "as": "who"
       },
       {
         "en": "which",
@@ -997,23 +997,23 @@
     },
     "options": [
       {
-        "en": "themselves",
-        "as": "themselves"
-      },
-      {
         "en": "theirselves",
         "as": "theirselves"
       },
       {
-        "en": "themself",
-        "as": "themself"
+        "en": "themselves",
+        "as": "themselves"
       },
       {
         "en": "their",
         "as": "their"
+      },
+      {
+        "en": "themself",
+        "as": "themself"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The correct reflexive pronoun for 'the children' is 'themselves'.",
       "as": "'the children' ৰ বাবে শুদ্ধ reflexive pronoun হৈছে 'themselves'।"
@@ -1027,8 +1027,8 @@
     },
     "options": [
       {
-        "en": "I",
-        "as": "I"
+        "en": "myself",
+        "as": "myself"
       },
       {
         "en": "me",
@@ -1039,11 +1039,11 @@
         "as": "mine"
       },
       {
-        "en": "myself",
-        "as": "myself"
+        "en": "I",
+        "as": "I"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The subject pronoun 'I' is used because it is part of the subject of the sentence.",
       "as": "বাক্যৰ কৰ্তাৰ অংশ হোৱাৰ বাবে subject pronoun 'I' ব্যৱহাৰ হয়।"
@@ -1057,23 +1057,23 @@
     },
     "options": [
       {
-        "en": "most",
-        "as": "most"
-      },
-      {
         "en": "much",
         "as": "much"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "most",
+        "as": "most"
       },
       {
         "en": "more",
         "as": "more"
+      },
+      {
+        "en": "many",
+        "as": "many"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "The comparative degree of 'many' is 'more'.",
       "as": "'many' ৰ তুলনামূলক ডিগ্ৰী হৈছে 'more'।"
@@ -1087,8 +1087,8 @@
     },
     "options": [
       {
-        "en": "wellest",
-        "as": "wellest"
+        "en": "best",
+        "as": "best"
       },
       {
         "en": "better",
@@ -1099,11 +1099,11 @@
         "as": "most well"
       },
       {
-        "en": "best",
-        "as": "best"
+        "en": "wellest",
+        "as": "wellest"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "The superlative degree of 'well' is 'best'.",
       "as": "'well' ৰ সৰ্বোচ্চ ডিগ্ৰী হৈছে 'best'।"
@@ -1117,16 +1117,16 @@
     },
     "options": [
       {
-        "en": "than",
-        "as": "than"
+        "en": "with",
+        "as": "with"
       },
       {
         "en": "to",
         "as": "to"
       },
       {
-        "en": "with",
-        "as": "with"
+        "en": "than",
+        "as": "than"
       },
       {
         "en": "from",
@@ -1151,16 +1151,16 @@
         "as": "at"
       },
       {
-        "en": "in",
-        "as": "in"
+        "en": "on",
+        "as": "on"
       },
       {
         "en": "until",
         "as": "until"
       },
       {
-        "en": "on",
-        "as": "on"
+        "en": "in",
+        "as": "in"
       }
     ],
     "correct": 2,
@@ -1177,23 +1177,23 @@
     },
     "options": [
       {
-        "en": "or",
-        "as": "or"
-      },
-      {
-        "en": "and",
-        "as": "and"
-      },
-      {
         "en": "nor",
         "as": "nor"
       },
       {
         "en": "but",
         "as": "but"
+      },
+      {
+        "en": "and",
+        "as": "and"
+      },
+      {
+        "en": "or",
+        "as": "or"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "The correlative conjunction pair is 'neither...nor'.",
       "as": "correlative conjunction ৰ যোৰ হৈছে 'neither...nor'।"
@@ -1237,6 +1237,10 @@
     },
     "options": [
       {
+        "en": "met",
+        "as": "met"
+      },
+      {
         "en": "meet",
         "as": "meet"
       },
@@ -1245,15 +1249,11 @@
         "as": "have met"
       },
       {
-        "en": "met",
-        "as": "met"
-      },
-      {
         "en": "had met",
         "as": "had met"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "'Yesterday' refers to past time, so the simple past 'met' is used.",
       "as": "'yesterday' এ অতীত সময় বুজায়; সেয়ে simple past 'met' ব্যৱহাৰ হয়।"
@@ -1275,12 +1275,12 @@
         "as": "was watching"
       },
       {
-        "en": "watches",
-        "as": "watches"
-      },
-      {
         "en": "has watched",
         "as": "has watched"
+      },
+      {
+        "en": "watches",
+        "as": "watches"
       }
     ],
     "correct": 1,
@@ -1327,23 +1327,23 @@
     },
     "options": [
       {
-        "en": "She asked where I was going.",
-        "as": "She asked where I was going."
+        "en": "She said where I was going.",
+        "as": "She said where I was going."
       },
       {
         "en": "She asked where was I going.",
         "as": "She asked where was I going."
       },
       {
-        "en": "She said where I was going.",
-        "as": "She said where I was going."
+        "en": "She asked where I was going.",
+        "as": "She asked where I was going."
       },
       {
         "en": "She asked where I am going.",
         "as": "She asked where I am going."
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "A wh-question in indirect speech uses statement word order: 'where I was going'.",
       "as": "পৰোক্ষ উক্তিত wh-question এ statement ৰ word order লয়: 'where I was going'।"
@@ -1361,19 +1361,19 @@
         "as": "Should"
       },
       {
+        "en": "Could",
+        "as": "Could"
+      },
+      {
         "en": "Must",
         "as": "Must"
       },
       {
         "en": "May",
         "as": "May"
-      },
-      {
-        "en": "Could",
-        "as": "Could"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "'Could' is used to make a polite request.",
       "as": "ভদ্ৰভাৱে অনুৰোধ কৰিবলৈ 'could' ব্যৱহাৰ হয়।"
@@ -1387,10 +1387,6 @@
     },
     "options": [
       {
-        "en": "hasn't he",
-        "as": "hasn't he"
-      },
-      {
         "en": "haven't they",
         "as": "haven't they"
       },
@@ -1401,9 +1397,13 @@
       {
         "en": "have they",
         "as": "have they"
+      },
+      {
+        "en": "hasn't he",
+        "as": "hasn't he"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "'Everyone' is treated as plural in a question tag, so 'haven't they' is used.",
       "as": "question tag ত 'everyone' ক plural হিচাপে ধৰা হয়; সেয়ে 'haven't they' ব্যৱহাৰ হয়।"
@@ -1417,12 +1417,12 @@
     },
     "options": [
       {
-        "en": "will",
-        "as": "will"
-      },
-      {
         "en": "would",
         "as": "would"
+      },
+      {
+        "en": "will",
+        "as": "will"
       },
       {
         "en": "can",
@@ -1433,7 +1433,7 @@
         "as": "shall"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "The second conditional uses 'would' plus the base verb in the main clause.",
       "as": "second conditional ত main clause ত 'would' আৰু verb ৰ base form ব্যৱহাৰ হয়।"
@@ -1451,16 +1451,16 @@
         "as": "She don't knows the answer."
       },
       {
-        "en": "She doesn't knows the answer.",
-        "as": "She doesn't knows the answer."
+        "en": "She not know the answer.",
+        "as": "She not know the answer."
       },
       {
         "en": "She doesn't know the answer.",
         "as": "She doesn't know the answer."
       },
       {
-        "en": "She not know the answer.",
-        "as": "She not know the answer."
+        "en": "She doesn't knows the answer.",
+        "as": "She doesn't knows the answer."
       }
     ],
     "correct": 2,
@@ -1477,23 +1477,23 @@
     },
     "options": [
       {
-        "en": "go",
-        "as": "go"
-      },
-      {
         "en": "goes",
         "as": "goes"
       },
       {
-        "en": "going",
-        "as": "going"
+        "en": "go",
+        "as": "go"
       },
       {
         "en": "gone",
         "as": "gone"
+      },
+      {
+        "en": "going",
+        "as": "going"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "With a third-person singular subject in the simple present, 'goes' is used.",
       "as": "simple present ত third-person singular subject ৰ সৈতে 'goes' ব্যৱহাৰ হয়।"
@@ -1507,23 +1507,23 @@
     },
     "options": [
       {
-        "en": "is",
-        "as": "is"
+        "en": "are",
+        "as": "are"
       },
       {
         "en": "was",
         "as": "was"
       },
       {
-        "en": "are",
-        "as": "are"
-      },
-      {
         "en": "were",
         "as": "were"
+      },
+      {
+        "en": "is",
+        "as": "is"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "'They' takes the plural verb 'are' in the present continuous.",
       "as": "present continuous ত 'they' ৰ সৈতে plural verb 'are' লগে।"
@@ -1541,19 +1541,19 @@
         "as": "write"
       },
       {
-        "en": "writes",
-        "as": "writes"
+        "en": "wrote",
+        "as": "wrote"
       },
       {
         "en": "written",
         "as": "written"
       },
       {
-        "en": "wrote",
-        "as": "wrote"
+        "en": "writes",
+        "as": "writes"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "'Yesterday' shows past time, so 'wrote' is used.",
       "as": "'yesterday' এ অতীত কাল বুজায়, সেয়ে 'wrote' ব্যৱহাৰ হয়।"
@@ -1567,23 +1567,23 @@
     },
     "options": [
       {
-        "en": "read",
-        "as": "read"
-      },
-      {
-        "en": "have been reading",
-        "as": "have been reading"
-      },
-      {
         "en": "am read",
         "as": "am read"
       },
       {
         "en": "was reading",
         "as": "was reading"
+      },
+      {
+        "en": "read",
+        "as": "read"
+      },
+      {
+        "en": "have been reading",
+        "as": "have been reading"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "'Have been reading' shows an action continuing for two hours.",
       "as": "'have been reading' য়ে দুই ঘণ্টাৰ পৰা চলি থকা কাৰ্য দেখুৱায়।"
@@ -1597,23 +1597,23 @@
     },
     "options": [
       {
-        "en": "went",
-        "as": "went"
+        "en": "gone",
+        "as": "gone"
       },
       {
         "en": "goed",
         "as": "goed"
       },
       {
-        "en": "gone",
-        "as": "gone"
-      },
-      {
         "en": "going",
         "as": "going"
+      },
+      {
+        "en": "went",
+        "as": "went"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "The past participle of 'go' is 'gone'.",
       "as": "'go' ৰ past participle হৈছে 'gone'।"
@@ -1627,23 +1627,23 @@
     },
     "options": [
       {
-        "en": "will complete",
-        "as": "will complete"
-      },
-      {
-        "en": "will have completed",
-        "as": "will have completed"
+        "en": "completes",
+        "as": "completes"
       },
       {
         "en": "completed",
         "as": "completed"
       },
       {
-        "en": "completes",
-        "as": "completes"
+        "en": "will complete",
+        "as": "will complete"
+      },
+      {
+        "en": "will have completed",
+        "as": "will have completed"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "'Will have completed' is future perfect, used with 'by next year'.",
       "as": "'by next year' ৰ সৈতে future perfect 'will have completed' ব্যৱহাৰ হয়।"
@@ -1657,23 +1657,23 @@
     },
     "options": [
       {
-        "en": "am",
-        "as": "am"
+        "en": "were",
+        "as": "were"
       },
       {
         "en": "was",
         "as": "was"
       },
       {
-        "en": "were",
-        "as": "were"
+        "en": "am",
+        "as": "am"
       },
       {
         "en": "will be",
         "as": "will be"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "In a second conditional, 'were' is used with 'I'.",
       "as": "দ্বিতীয় conditional ত 'I' ৰ সৈতে 'were' ব্যৱহাৰ হয়।"
@@ -1695,12 +1695,12 @@
         "as": "কৰ্মবাচ্য"
       },
       {
-        "en": "Direct speech",
-        "as": "প্ৰত্যক্ষ উক্তি"
-      },
-      {
         "en": "Interrogative",
         "as": "প্ৰশ্নবোধক"
+      },
+      {
+        "en": "Direct speech",
+        "as": "প্ৰত্যক্ষ উক্তি"
       }
     ],
     "correct": 1,
@@ -1721,16 +1721,16 @@
         "as": "A song is sung by her."
       },
       {
-        "en": "A song was sung by her.",
-        "as": "A song was sung by her."
+        "en": "A song has sung by her.",
+        "as": "A song has sung by her."
       },
       {
         "en": "A song is sang by her.",
         "as": "A song is sang by her."
       },
       {
-        "en": "A song has sung by her.",
-        "as": "A song has sung by her."
+        "en": "A song was sung by her.",
+        "as": "A song was sung by her."
       }
     ],
     "correct": 0,
@@ -1747,20 +1747,20 @@
     },
     "options": [
       {
-        "en": "He said that he is busy.",
-        "as": "He said that he is busy."
+        "en": "He said that he has been busy.",
+        "as": "He said that he has been busy."
       },
       {
         "en": "He said that he was busy.",
         "as": "He said that he was busy."
       },
       {
-        "en": "He said that I was busy.",
-        "as": "He said that I was busy."
+        "en": "He said that he is busy.",
+        "as": "He said that he is busy."
       },
       {
-        "en": "He said that he has been busy.",
-        "as": "He said that he has been busy."
+        "en": "He said that I was busy.",
+        "as": "He said that I was busy."
       }
     ],
     "correct": 1,
@@ -1777,23 +1777,23 @@
     },
     "options": [
       {
-        "en": "She asked me if I was coming.",
-        "as": "She asked me if I was coming."
-      },
-      {
-        "en": "She told me that I was coming.",
-        "as": "She told me that I was coming."
-      },
-      {
         "en": "She asked me that I am coming.",
         "as": "She asked me that I am coming."
       },
       {
+        "en": "She asked me if I was coming.",
+        "as": "She asked me if I was coming."
+      },
+      {
         "en": "She said me if I am coming.",
         "as": "She said me if I am coming."
+      },
+      {
+        "en": "She told me that I was coming.",
+        "as": "She told me that I was coming."
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "A yes/no question becomes an 'if' clause in indirect speech.",
       "as": "yes/no প্ৰশ্ন indirect speech ত 'if' clause লৈ পৰিণত হয়।"
@@ -1815,15 +1815,15 @@
         "as": "The teacher told not make a noise."
       },
       {
-        "en": "The teacher forbade them to make a noise.",
-        "as": "The teacher forbade them to make a noise."
-      },
-      {
         "en": "The teacher asked that they do not make a noise.",
         "as": "The teacher asked that they do not make a noise."
+      },
+      {
+        "en": "The teacher forbade them to make a noise.",
+        "as": "The teacher forbade them to make a noise."
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "A negative command becomes 'forbade ... to' in indirect speech.",
       "as": "নিষেধাত্মক আদেশ indirect speech ত 'forbade ... to' লৈ পৰিণত হয়।"
@@ -1841,16 +1841,16 @@
         "as": "is"
       },
       {
-        "en": "was",
-        "as": "was"
+        "en": "has",
+        "as": "has"
       },
       {
         "en": "are",
         "as": "are"
       },
       {
-        "en": "has",
-        "as": "has"
+        "en": "was",
+        "as": "was"
       }
     ],
     "correct": 2,
@@ -1867,23 +1867,23 @@
     },
     "options": [
       {
-        "en": "are",
-        "as": "are"
+        "en": "is",
+        "as": "is"
       },
       {
-        "en": "were",
-        "as": "were"
+        "en": "are",
+        "as": "are"
       },
       {
         "en": "have",
         "as": "have"
       },
       {
-        "en": "is",
-        "as": "is"
+        "en": "were",
+        "as": "were"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "The subject is 'quality' (singular), so 'is' is used.",
       "as": "subject হৈছে 'quality' (singular), সেয়ে 'is' ব্যৱহাৰ হয়।"
@@ -1897,23 +1897,23 @@
     },
     "options": [
       {
-        "en": "were",
-        "as": "were"
-      },
-      {
         "en": "are",
         "as": "are"
       },
       {
-        "en": "was",
-        "as": "was"
+        "en": "were",
+        "as": "were"
       },
       {
         "en": "have",
         "as": "have"
+      },
+      {
+        "en": "was",
+        "as": "was"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "'Each' is singular, so it takes the singular verb 'was'.",
       "as": "'each' singular, সেয়ে ই singular verb 'was' লয়।"
@@ -1927,23 +1927,23 @@
     },
     "options": [
       {
-        "en": "meet",
-        "as": "meet"
-      },
-      {
-        "en": "meeting",
-        "as": "meeting"
+        "en": "meets",
+        "as": "meets"
       },
       {
         "en": "met",
         "as": "met"
       },
       {
-        "en": "meets",
-        "as": "meets"
+        "en": "meet",
+        "as": "meet"
+      },
+      {
+        "en": "meeting",
+        "as": "meeting"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "The preposition 'to' is followed by a gerund 'meeting'.",
       "as": "preposition 'to' ৰ পিছত gerund 'meeting' আহে।"
@@ -1957,23 +1957,23 @@
     },
     "options": [
       {
-        "en": "get up",
-        "as": "get up"
+        "en": "gets up",
+        "as": "gets up"
       },
       {
         "en": "got up",
         "as": "got up"
       },
       {
-        "en": "getting up",
-        "as": "getting up"
+        "en": "get up",
+        "as": "get up"
       },
       {
-        "en": "gets up",
-        "as": "gets up"
+        "en": "getting up",
+        "as": "getting up"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "'Used to' is followed by a gerund 'getting up'.",
       "as": "'used to' ৰ পিছত gerund 'getting up' আহে।"
@@ -1991,19 +1991,19 @@
         "as": "open"
       },
       {
-        "en": "to open",
-        "as": "to open"
+        "en": "opening",
+        "as": "opening"
       },
       {
         "en": "opened",
         "as": "opened"
       },
       {
-        "en": "opening",
-        "as": "opening"
+        "en": "to open",
+        "as": "to open"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "'Would you mind' is followed by a gerund 'opening'.",
       "as": "'would you mind' ৰ পিছত gerund 'opening' আহে।"
@@ -2017,23 +2017,23 @@
     },
     "options": [
       {
-        "en": "want",
-        "as": "want"
-      },
-      {
-        "en": "to go",
-        "as": "to go"
-      },
-      {
         "en": "I",
         "as": "I"
       },
       {
+        "en": "want",
+        "as": "want"
+      },
+      {
         "en": "go",
         "as": "go"
+      },
+      {
+        "en": "to go",
+        "as": "to go"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "'To go' is the infinitive in the sentence.",
       "as": "বাক্যটোত 'to go' হৈছে infinitive।"
@@ -2055,15 +2055,15 @@
         "as": "good"
       },
       {
-        "en": "exercise",
-        "as": "exercise"
-      },
-      {
         "en": "Swimming",
         "as": "Swimming"
+      },
+      {
+        "en": "exercise",
+        "as": "exercise"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "'Swimming' acts as a noun here, so it is a gerund.",
       "as": "'Swimming' ইয়াত noun হিচাপে কাম কৰে, সেয়ে ই gerund।"
@@ -2077,23 +2077,23 @@
     },
     "options": [
       {
-        "en": "has",
-        "as": "has"
-      },
-      {
-        "en": "had",
-        "as": "had"
-      },
-      {
         "en": "have",
         "as": "have"
       },
       {
         "en": "was",
         "as": "was"
+      },
+      {
+        "en": "has",
+        "as": "has"
+      },
+      {
+        "en": "had",
+        "as": "had"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "'Had finished' is past perfect, showing an action completed earlier.",
       "as": "'had finished' past perfect, যি আগতে সম্পন্ন হোৱা কাৰ্য দেখুৱায়।"
@@ -2137,23 +2137,23 @@
     },
     "options": [
       {
-        "en": "Assertive",
-        "as": "নিৰ্দেশাত্মক"
-      },
-      {
         "en": "Interrogative",
         "as": "প্ৰশ্নবোধক"
       },
       {
-        "en": "Optative",
-        "as": "ইচ্ছাসূচক"
-      },
-      {
         "en": "Exclamatory",
         "as": "বিস্ময়সূচক"
+      },
+      {
+        "en": "Assertive",
+        "as": "নিৰ্দেশাত্মক"
+      },
+      {
+        "en": "Optative",
+        "as": "ইচ্ছাসূচক"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "'May you live long!' expresses a wish, so it is optative.",
       "as": "'May you live long!' এ ইচ্ছা প্ৰকাশ কৰে, সেয়ে ই optative।"
@@ -2167,23 +2167,23 @@
     },
     "options": [
       {
-        "en": "Assertive",
-        "as": "নিৰ্দেশাত্মক"
-      },
-      {
-        "en": "Imperative",
-        "as": "আদেশাত্মক"
-      },
-      {
         "en": "Interrogative",
         "as": "প্ৰশ্নবোধক"
       },
       {
+        "en": "Assertive",
+        "as": "নিৰ্দেশাত্মক"
+      },
+      {
         "en": "Exclamatory",
         "as": "বিস্ময়সূচক"
+      },
+      {
+        "en": "Imperative",
+        "as": "আদেশাত্মক"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "'What a beautiful flower!' expresses strong feeling, so it is exclamatory.",
       "as": "'What a beautiful flower!' য়ে তীব্ৰ অনুভূতি প্ৰকাশ কৰে, সেয়ে ই exclamatory।"
@@ -2197,20 +2197,20 @@
     },
     "options": [
       {
-        "en": "on",
-        "as": "on"
+        "en": "in",
+        "as": "in"
       },
       {
         "en": "of",
         "as": "of"
       },
       {
-        "en": "in",
-        "as": "in"
-      },
-      {
         "en": "at",
         "as": "at"
+      },
+      {
+        "en": "on",
+        "as": "on"
       }
     ],
     "correct": 1,
@@ -2227,23 +2227,23 @@
     },
     "options": [
       {
-        "en": "in",
-        "as": "in"
-      },
-      {
-        "en": "on",
-        "as": "on"
+        "en": "with",
+        "as": "with"
       },
       {
         "en": "at",
         "as": "at"
       },
       {
-        "en": "with",
-        "as": "with"
+        "en": "in",
+        "as": "in"
+      },
+      {
+        "en": "on",
+        "as": "on"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "'Good at' is the correct phrase to show skill.",
       "as": "দক্ষতা দেখুৱাবলৈ শুদ্ধ phrase হৈছে 'good at'।"
@@ -2257,23 +2257,23 @@
     },
     "options": [
       {
-        "en": "in",
-        "as": "in"
-      },
-      {
         "en": "at",
         "as": "at"
       },
       {
-        "en": "on",
-        "as": "on"
+        "en": "in",
+        "as": "in"
       },
       {
         "en": "into",
         "as": "into"
+      },
+      {
+        "en": "on",
+        "as": "on"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "'On' is used for something resting on a surface.",
       "as": "কোনো বস্তু পৃষ্ঠৰ ওপৰত থকা বুজাবলৈ 'on' ব্যৱহাৰ হয়।"
@@ -2291,19 +2291,19 @@
         "as": "from"
       },
       {
-        "en": "of",
-        "as": "of"
+        "en": "with",
+        "as": "with"
       },
       {
         "en": "by",
         "as": "by"
       },
       {
-        "en": "with",
-        "as": "with"
+        "en": "of",
+        "as": "of"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "'Die of' is used for a disease such as cholera.",
       "as": "কলেৰাৰ দৰে ৰোগৰ ক্ষেত্ৰত 'die of' ব্যৱহাৰ হয়।"
@@ -2317,10 +2317,6 @@
     },
     "options": [
       {
-        "en": "than",
-        "as": "than"
-      },
-      {
         "en": "from",
         "as": "from"
       },
@@ -2331,9 +2327,13 @@
       {
         "en": "over",
         "as": "over"
+      },
+      {
+        "en": "than",
+        "as": "than"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "'Prefer' is followed by 'to' when comparing two things.",
       "as": "দুটা বস্তু তুলনা কৰোঁতে 'prefer' ৰ পিছত 'to' আহে।"
@@ -2351,19 +2351,19 @@
         "as": "for"
       },
       {
-        "en": "on",
-        "as": "on"
+        "en": "to",
+        "as": "to"
       },
       {
         "en": "at",
         "as": "at"
       },
       {
-        "en": "to",
-        "as": "to"
+        "en": "on",
+        "as": "on"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "'Congratulate ... on' is the correct preposition.",
       "as": "'congratulate ... on' হৈছে শুদ্ধ preposition।"
@@ -2377,23 +2377,23 @@
     },
     "options": [
       {
-        "en": "from",
-        "as": "from"
+        "en": "of",
+        "as": "of"
       },
       {
         "en": "with",
         "as": "with"
       },
       {
-        "en": "of",
-        "as": "of"
-      },
-      {
         "en": "by",
         "as": "by"
+      },
+      {
+        "en": "from",
+        "as": "from"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "'Afraid of' is the correct prepositional phrase.",
       "as": "'afraid of' হৈছে শুদ্ধ prepositional phrase।"

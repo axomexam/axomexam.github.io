@@ -1,0 +1,47 @@
+{
+ "batch": 879,
+ "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/cubes-dice/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the assam-police cubes-dice bank. Keys recomputed from the drawing: painted cubes by formula, colour-painted cubes by the corner/edge/face split, dice questions by reading the views (pips, letters and face fills), nets by folding. All 100 agree. The defects were repeated questions, explanations copied between rows, and net figures printing colour names in capitals while the options used ordinary case.",
+ "summary": {
+  "scanned": 100,
+  "confirmed_on_article": 100,
+  "no_article_found": 0,
+  "explanations_rebuilt": 100,
+  "duplicate_facts_repaired": 8,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 11,
+  "explanation_rewrites": 100,
+  "total_corrections": 127,
+  "already_correct": 100,
+  "gate": "audit_file PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A26 B23 C28 D23",
+  "removal": "100->100 questions, no question removed",
+  "answer_types": "options are drawn numbers, letters or colour names; the key is the face the fold or the views give",
+  "verifier": "audit/check_879.py: 100 keys recomputed, 0 disagreements"
+ },
+ "defects": [
+  {
+   "type": "duplicate_fact",
+   "rows": 8,
+   "detail": "two dice rows showed the same two views and asked the same face, three colour-painted rows used the same side length for the same question, and three more dice rows repeated the same target-and-answer pair; the dice rows were redrawn with a fresh pair of views (new renderer audit/drawdice.py) and the colour rows renumbered, leaving 100 rows and no repeated puzzle"
+  },
+  {
+   "type": "explanation_stub",
+   "rows": 100,
+   "detail": "explanations were copied between rows that had different drawings; every row now states what its own views show, or its own formula, in both languages"
+  },
+  {
+   "type": "figure_text_mismatch",
+   "rows": 36,
+   "detail": "net squares printed BLUE, RED, YELLOW in capitals while the options read Blue, Red, Yellow; the figure labels now match the options"
+  }
+ ],
+ "notes": [
+  "A dice question of the form \"which face is opposite X\" is decided by the pair (target, answer), so a bank can hold at most 30 distinct such questions per label type (6 faces × 5 answers).",
+  "Face colours are carried in the polygon fill (#dc2626 red, #16a34a green, #2563eb blue, #facc15 yellow, #f97316 orange, #7c3aed purple), not in text, so the reader maps fills to names."
+ ]
+}

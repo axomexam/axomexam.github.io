@@ -1,0 +1,66 @@
+{
+ "batch": 865,
+ "file": "data/exams/assam-police/elementary-mathematics/percentage/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a percentage bank. Every key was recomputed and all 28 were right, so the wrong-answer line is 0. What the batch repaired: 28 one-line tautologies (one of them wrote the variable as a multiplication sign, \"40% of × = 300\"), five Assamese explanations that carried Assamese numerals where the site uses Latin digits, and a key position spread of B12 A8 C7 D1.",
+ "summary": {
+  "scanned": 28,
+  "confirmed_on_article": 28,
+  "no_article_found": 0,
+  "explanations_rebuilt": 28,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 28,
+  "explanation_rewrites": 28,
+  "total_corrections": 56,
+  "already_correct": 28,
+  "gate": "audit_file PASS 28/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A7 B8 C6 D7, PASS",
+  "removal": "28->28 questions, 112->112 options",
+  "answer_types": "numeric options, key spread over all four letters",
+  "verifier": "all 28 keys recomputed from the stems; 0 disagreements"
+ },
+ "defects": [
+  {
+   "q": "all 28",
+   "type": "explanation_stub",
+   "rows": 28,
+   "was": "\"3/5 × 100 = 60%. So 3/5 = 60%.\" - the answer restated, no reasoning",
+   "now": "each explanation states the rule, shows the arithmetic step by step and checks the result"
+  },
+  {
+   "q": "12, 13, 22",
+   "type": "garbled_text",
+   "rows": 3,
+   "was": "the variable x was written as a multiplication sign: \"40% of × = 300, so × = 750\"",
+   "now": "the working uses words and numbers only"
+  },
+  {
+   "q": "0, 1, 3, 19, 26",
+   "type": "language_digits",
+   "rows": 5,
+   "was": "Assamese explanations used Assamese numerals while the rest of the site uses Latin digits",
+   "now": "Latin digits throughout, as the language gate requires"
+  },
+  {
+   "q": "all 28",
+   "type": "position_skew",
+   "rows": 28,
+   "was": "B12 A8 C7 D1 - the last letter almost unused",
+   "now": "A7 B8 C6 D7"
+  },
+  {
+   "q": "17",
+   "type": "year_like_figure",
+   "rows": 1,
+   "was": "the marked price 1200 read as a year against the answer 1080",
+   "now": "the item is marked at 800 and sells for 720, so no figure reads as a year"
+  }
+ ],
+ "notes": [
+  "The keys of this bank were sound; the work was the explanations. It adds 0 to the wrong-answer counter."
+ ]
+}

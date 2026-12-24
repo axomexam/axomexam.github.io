@@ -1,0 +1,461 @@
+[
+ {
+  "q": 0,
+  "statement": "Some heavy things are metals. Some metals are iron things.",
+  "conclusion1": "Some heavy things are iron things.",
+  "conclusion2": "No heavy thing is an iron thing.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 1,
+  "statement": "All cats are pets. All pets are mammals.",
+  "conclusion1": "All cats are mammals.",
+  "conclusion2": "All mammals are cats.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 2,
+  "statement": "Some cups are containers. All containers are steel things.",
+  "conclusion1": "Some cups are steel things.",
+  "conclusion2": "Some steel things are containers.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 3,
+  "statement": "Some doctors are clever people. Some clever people are students.",
+  "conclusion1": "Some doctors are students.",
+  "conclusion2": "No doctor is a student.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 4,
+  "statement": "All athletes are fit people. All fit people are runners.",
+  "conclusion1": "All athletes are runners.",
+  "conclusion2": "All runners are athletes.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 5,
+  "statement": "All judges are lawyers. Some lawyers are rich people.",
+  "conclusion1": "Some judges are rich people.",
+  "conclusion2": "Some rich people are lawyers.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 6,
+  "statement": "All metals are heavy things. Some metals are iron things.",
+  "conclusion1": "Some iron things are heavy things.",
+  "conclusion2": "Some heavy things are iron things.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 7,
+  "statement": "All sparrows are birds. All birds are animals.",
+  "conclusion1": "All sparrows are animals.",
+  "conclusion2": "All animals are sparrows.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 8,
+  "statement": "Some teachers are not readers. All teachers are books.",
+  "conclusion1": "Some books are not readers.",
+  "conclusion2": "All books are teachers.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 9,
+  "statement": "All containers are cups. Some containers are steel things.",
+  "conclusion1": "Some steel things are cups.",
+  "conclusion2": "Some cups are steel things.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 10,
+  "statement": "Some heavy things are not metals. All heavy things are iron things.",
+  "conclusion1": "Some iron things are not metals.",
+  "conclusion2": "All iron things are heavy things.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 11,
+  "statement": "All cats are pets. Some cats are mammals.",
+  "conclusion1": "Some mammals are cats.",
+  "conclusion2": "Some mammals are pets.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 12,
+  "statement": "No stone is a plant. All trees are stones.",
+  "conclusion1": "No tree is a plant.",
+  "conclusion2": "Some plants are trees.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 13,
+  "statement": "All lamps are sources of light. Some lamps are bright things.",
+  "conclusion1": "Some bright things are lamps.",
+  "conclusion2": "Some bright things are sources of light.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 14,
+  "statement": "All sparrows are birds. Some birds are animals.",
+  "conclusion1": "Some sparrows are animals.",
+  "conclusion2": "Some animals are birds.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 15,
+  "statement": "No pen is a pencil. Some wooden things are pencils.",
+  "conclusion1": "Some pens are wooden things.",
+  "conclusion2": "Some pencils are wooden things.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 16,
+  "statement": "Some honest people are graduates. All graduates are trained people.",
+  "conclusion1": "Some honest people are trained people.",
+  "conclusion2": "Some trained people are graduates.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 17,
+  "statement": "All athletes are fit people. Some runners are fit people.",
+  "conclusion1": "Some athletes are runners.",
+  "conclusion2": "All runners are athletes.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 18,
+  "statement": "No pen is a pencil. All pencils are wooden things.",
+  "conclusion1": "Some pens are wooden things.",
+  "conclusion2": "Some wooden things are not pens.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 19,
+  "statement": "All doctors are clever people. All clever people are students.",
+  "conclusion1": "All doctors are students.",
+  "conclusion2": "All students are doctors.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 20,
+  "statement": "Some sparrows are birds. All birds are animals.",
+  "conclusion1": "Some sparrows are animals.",
+  "conclusion2": "Some animals are birds.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 21,
+  "statement": "All windows are glass things. Some fragile things are glass things.",
+  "conclusion1": "Some windows are fragile things.",
+  "conclusion2": "All fragile things are windows.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 22,
+  "statement": "All cups are containers. Some cups are steel things.",
+  "conclusion1": "Some steel things are cups.",
+  "conclusion2": "Some steel things are containers.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 23,
+  "statement": "Some cats are pets. All pets are mammals.",
+  "conclusion1": "Some cats are mammals.",
+  "conclusion2": "Some mammals are pets.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 24,
+  "statement": "Some athletes are fit people. Some fit people are runners.",
+  "conclusion1": "Some athletes are runners.",
+  "conclusion2": "No athlete is a runner.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 25,
+  "statement": "No stone is a plant. Some trees are plants.",
+  "conclusion1": "Some stones are trees.",
+  "conclusion2": "Some plants are trees.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 26,
+  "statement": "All students are honest people. Some honest people are graduates.",
+  "conclusion1": "Some students are graduates.",
+  "conclusion2": "Some graduates are honest people.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 27,
+  "statement": "All fit people are athletes. Some fit people are runners.",
+  "conclusion1": "Some runners are athletes.",
+  "conclusion2": "Some athletes are runners.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 28,
+  "statement": "No stone is a plant. All plants are trees.",
+  "conclusion1": "Some stones are trees.",
+  "conclusion2": "Some trees are not stones.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 29,
+  "statement": "No pen is a pencil. All wooden things are pens.",
+  "conclusion1": "No wooden thing is a pencil.",
+  "conclusion2": "Some pencils are wooden things.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 30,
+  "statement": "Some flowers are not plants. All flowers are fruits.",
+  "conclusion1": "Some fruits are not plants.",
+  "conclusion2": "All fruits are flowers.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 31,
+  "statement": "All sparrows are birds. All animals are birds.",
+  "conclusion1": "All animals are sparrows.",
+  "conclusion2": "All birds are animals.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 32,
+  "statement": "All teachers are readers. Some readers are books.",
+  "conclusion1": "Some teachers are books.",
+  "conclusion2": "Some books are readers.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 33,
+  "statement": "All lamps are sources of light. Some sources of light are bright things.",
+  "conclusion1": "Some lamps are bright things.",
+  "conclusion2": "Some bright things are sources of light.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 34,
+  "statement": "No pen is a pencil. Some wooden things are pens.",
+  "conclusion1": "Some wooden things are not pencils.",
+  "conclusion2": "Some wooden things are pencils.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 35,
+  "statement": "All rivers are water bodies. Some water bodies are seas.",
+  "conclusion1": "Some rivers are seas.",
+  "conclusion2": "Some seas are water bodies.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 36,
+  "statement": "Some students are not honest people. All students are graduates.",
+  "conclusion1": "Some graduates are not honest people.",
+  "conclusion2": "All graduates are students.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 37,
+  "statement": "All clocks are machines. Some clocks are costly things.",
+  "conclusion1": "Some costly things are clocks.",
+  "conclusion2": "Some costly things are machines.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 38,
+  "statement": "All teachers are readers. All books are readers.",
+  "conclusion1": "All books are teachers.",
+  "conclusion2": "All readers are books.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 39,
+  "statement": "All birds are animals. Some animals are pets.",
+  "conclusion1": "Some birds are pets.",
+  "conclusion2": "Some pets are animals.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 40,
+  "statement": "All clocks are machines. Some machines are costly things.",
+  "conclusion1": "Some clocks are costly things.",
+  "conclusion2": "Some costly things are machines.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 41,
+  "statement": "No stone is a plant. Some trees are stones.",
+  "conclusion1": "Some trees are not plants.",
+  "conclusion2": "Some trees are plants.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 42,
+  "statement": "All roses are flowers. All plants are flowers.",
+  "conclusion1": "All plants are roses.",
+  "conclusion2": "All flowers are plants.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 43,
+  "statement": "All heavy things are metals. Some metals are iron things.",
+  "conclusion1": "Some heavy things are iron things.",
+  "conclusion2": "Some iron things are metals.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 44,
+  "statement": "All engineers are trained people. Some trained people are problem solvers.",
+  "conclusion1": "Some engineers are problem solvers.",
+  "conclusion2": "Some problem solvers are trained people.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 45,
+  "statement": "All athletes are fit people. Some fit people are runners.",
+  "conclusion1": "Some athletes are runners.",
+  "conclusion2": "Some runners are fit people.",
+  "computed": "FT",
+  "answer": "Only conclusion II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 46,
+  "statement": "All flowers are plants. Some fruits are plants.",
+  "conclusion1": "Some flowers are fruits.",
+  "conclusion2": "All fruits are flowers.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 47,
+  "statement": "All cups are containers. All containers are steel things.",
+  "conclusion1": "All cups are steel things.",
+  "conclusion2": "All steel things are cups.",
+  "computed": "TF",
+  "answer": "Only conclusion I follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 48,
+  "statement": "Some athletes are fit people. All fit people are runners.",
+  "conclusion1": "Some athletes are runners.",
+  "conclusion2": "Some runners are fit people.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 49,
+  "statement": "All mangoes are fruits. All trees are fruits.",
+  "conclusion1": "All trees are mangoes.",
+  "conclusion2": "All fruits are trees.",
+  "computed": "FF",
+  "answer": "Neither I nor II follows",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 50,
+  "statement": "All machines are clocks. Some machines are costly things.",
+  "conclusion1": "Some costly things are clocks.",
+  "conclusion2": "Some clocks are costly things.",
+  "computed": "TT",
+  "answer": "Both I and II follow",
+  "verdict": "confirmed"
+ }
+]

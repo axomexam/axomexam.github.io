@@ -11,12 +11,12 @@
         "as": "বায়ু"
       },
       {
-        "en": "Water",
-        "as": "পানী"
-      },
-      {
         "en": "Iron",
         "as": "লো"
+      },
+      {
+        "en": "Water",
+        "as": "পানী"
       },
       {
         "en": "Vacuum",
@@ -45,15 +45,15 @@
         "as": "নিউটন"
       },
       {
-        "en": "Hertz",
-        "as": "হাৰ্টজ"
-      },
-      {
         "en": "Pascal",
         "as": "পাস্কেল"
+      },
+      {
+        "en": "Hertz",
+        "as": "হাৰ্টজ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "Frequency is the number of vibrations per second, measured in hertz (Hz); 1 Hz = 1 cycle per second.",
       "as": "কম্পাংক হৈছে প্ৰতি ছেকেণ্ডত হোৱা কম্পনৰ সংখ্যা, ইয়াৰ একক হাৰ্টজ (Hz); 1 Hz = প্ৰতি ছেকেণ্ডত 1 কম্পন।"
@@ -67,6 +67,10 @@
     },
     "options": [
       {
+        "en": "Watt",
+        "as": "ৱাট"
+      },
+      {
         "en": "Hertz",
         "as": "হাৰ্টজ"
       },
@@ -75,15 +79,11 @@
         "as": "ডেচিবেল"
       },
       {
-        "en": "Watt",
-        "as": "ৱাট"
-      },
-      {
         "en": "Ohm",
         "as": "ওম"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Frequency is the number of oscillations per second, and its SI unit is the hertz (Hz). One hertz equals one cycle per second.",
       "as": "কম্পাংক হ'ল প্ৰতি ছেকেণ্ডত হোৱা কম্পনৰ সংখ্যা, ইয়াৰ SI একক হাৰ্টজ (Hz)। এক হাৰ্টজ = প্ৰতি ছেকেণ্ডত এটা চক্ৰ।"
@@ -97,20 +97,20 @@
     },
     "options": [
       {
-        "en": "Violet",
-        "as": "বেঙুনীয়া"
+        "en": "Blue",
+        "as": "নীলা"
       },
       {
         "en": "Red",
         "as": "ৰঙা"
       },
       {
-        "en": "Blue",
-        "as": "নীলা"
-      },
-      {
         "en": "Green",
         "as": "সেউজীয়া"
+      },
+      {
+        "en": "Violet",
+        "as": "বেঙুনীয়া"
       }
     ],
     "correct": 1,
@@ -157,12 +157,12 @@
     },
     "options": [
       {
-        "en": "Gases",
-        "as": "গেছ"
-      },
-      {
         "en": "Solids",
         "as": "কঠিন পদাৰ্থ"
+      },
+      {
+        "en": "Gases",
+        "as": "গেছ"
       },
       {
         "en": "Liquids",
@@ -173,7 +173,7 @@
         "as": "শূন্যস্থান"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "The speed of sound depends on the elasticity and density of the medium. It is maximum in solids, less in liquids and least in gases; sound cannot travel in vacuum.",
       "as": "শব্দৰ বেগ মাধ্যমৰ স্থিতিস্থাপকতা আৰু ঘনত্বৰ ওপৰত নিৰ্ভৰ কৰে। কঠিনত সৰ্বাধিক, তৰলত কম আৰু গেছত আটাইতকৈ কম; শূন্যস্থানত শব্দ চলিব নোৱাৰে।"
@@ -191,16 +191,16 @@
         "as": "শব্দৰ প্ৰতিসৰণ"
       },
       {
-        "en": "Diffraction of sound",
-        "as": "শব্দৰ অপৱৰ্তন"
+        "en": "Interference of light",
+        "as": "পোহৰৰ ব্যতিচাৰ"
       },
       {
         "en": "Reflection of sound",
         "as": "শব্দৰ প্ৰতিফলন"
       },
       {
-        "en": "Interference of light",
-        "as": "পোহৰৰ ব্যতিচাৰ"
+        "en": "Diffraction of sound",
+        "as": "শব্দৰ অপৱৰ্তন"
       }
     ],
     "correct": 2,
@@ -217,16 +217,16 @@
     },
     "options": [
       {
-        "en": "Hertz",
-        "as": "হাৰ্টজ"
-      },
-      {
         "en": "Newton",
         "as": "নিউটন"
       },
       {
         "en": "Watt",
         "as": "ৱাট"
+      },
+      {
+        "en": "Hertz",
+        "as": "হাৰ্টজ"
       },
       {
         "en": "Decibel",
@@ -247,6 +247,10 @@
     },
     "options": [
       {
+        "en": "Between 20 Hz and 20 kHz only",
+        "as": "কেৱল 20 হাৰ্টজৰ পৰা 20 কিলোহাৰ্টজলৈ"
+      },
+      {
         "en": "More than 20,000 Hz",
         "as": "20,000 হাৰ্টজতকৈ বেছি"
       },
@@ -257,13 +261,9 @@
       {
         "en": "Exactly 20 Hz",
         "as": "ঠিক 20 হাৰ্টজ"
-      },
-      {
-        "en": "Between 20 Hz and 20 kHz only",
-        "as": "কেৱল 20 হাৰ্টজৰ পৰা 20 কিলোহাৰ্টজলৈ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Ultrasound is sound of frequency greater than 20,000 Hz (20 kHz), which is above the upper limit of human hearing, used in sonography and SONAR.",
       "as": "আল্ট্ৰাচাউণ্ড হ'ল 20,000 হাৰ্টজতকৈ বেছি কম্পাংকৰ শব্দ, যি মানুহৰ শ্ৰৱণ সীমাৰ ওপৰত; ইয়াক চন'গ্ৰাফী আৰু ছ'নাৰত ব্যৱহাৰ কৰা হয়।"
@@ -281,19 +281,19 @@
         "as": "2ৰ পৰা 20 হাৰ্টজ"
       },
       {
-        "en": "20 Hz to 20,000 Hz",
-        "as": "20ৰ পৰা 20,000 হাৰ্টজ"
-      },
-      {
         "en": "20 kHz to 2 MHz",
         "as": "20 কিলোহাৰ্টজৰ পৰা 2 মেগাহাৰ্টজ"
       },
       {
         "en": "Only above 20 kHz",
         "as": "কেৱল 20 কিলোহাৰ্টজৰ ওপৰত"
+      },
+      {
+        "en": "20 Hz to 20,000 Hz",
+        "as": "20ৰ পৰা 20,000 হাৰ্টজ"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "The normal human audible range is approximately 20 Hz to 20,000 Hz (20 kHz); below this is infrasound and above is ultrasound.",
       "as": "মানুহৰ শ্ৰৱণ পৰিসৰ প্ৰায় 20 হাৰ্টজৰ পৰা 20,000 হাৰ্টজলৈ; ইয়াৰ তলত ইনফ্ৰাচাউণ্ড আৰু ওপৰত আল্ট্ৰাচাউণ্ড।"
@@ -307,23 +307,23 @@
     },
     "options": [
       {
-        "en": "Metre",
-        "as": "মিটাৰ"
-      },
-      {
-        "en": "Hertz",
-        "as": "হাৰ্টজ"
+        "en": "Newton",
+        "as": "নিউটন"
       },
       {
         "en": "Second",
         "as": "ছেকেণ্ড"
       },
       {
-        "en": "Newton",
-        "as": "নিউটন"
+        "en": "Metre",
+        "as": "মিটাৰ"
+      },
+      {
+        "en": "Hertz",
+        "as": "হাৰ্টজ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Wavelength is the distance between two consecutive crests or troughs of a wave, so its SI unit is the metre (m).",
       "as": "তৰংগদৈৰ্ঘ্য হৈছে এটা তৰংগৰ দুটা ক্ৰমিক শিখৰ বা খাদৰ মাজৰ দূৰত্ব; সেয়ে ইয়াৰ SI একক মিটাৰ (m)।"
@@ -337,12 +337,12 @@
     },
     "options": [
       {
-        "en": "v = f / λ",
-        "as": "v = f / λ"
-      },
-      {
         "en": "v = f λ",
         "as": "v = f λ"
+      },
+      {
+        "en": "v = f / λ",
+        "as": "v = f / λ"
       },
       {
         "en": "v = λ / f",
@@ -353,7 +353,7 @@
         "as": "v = f + λ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "The speed of a wave equals its frequency multiplied by its wavelength: v = f λ.",
       "as": "তৰংগৰ বেগ = কম্পাংক × তৰংগদৈৰ্ঘ্য, অৰ্থাৎ v = f λ।"
@@ -367,23 +367,23 @@
     },
     "options": [
       {
-        "en": "50 Hz",
-        "as": "50 হাৰ্টজ"
-      },
-      {
-        "en": "60 Hz",
-        "as": "60 হাৰ্টজ"
-      },
-      {
         "en": "100 Hz",
         "as": "100 হাৰ্টজ"
       },
       {
         "en": "220 Hz",
         "as": "220 হাৰ্টজ"
+      },
+      {
+        "en": "60 Hz",
+        "as": "60 হাৰ্টজ"
+      },
+      {
+        "en": "50 Hz",
+        "as": "50 হাৰ্টজ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The alternating current supplied for domestic use in India has a frequency of 50 Hz, i.e. it reverses direction 100 times per second. Hence '50 Hz' is correct.",
       "as": "ভাৰতত ঘৰুৱা ব্যৱহাৰৰ পৰিবৰ্তী প্ৰবাহৰ কম্পাংক 50 হাৰ্টজ, অৰ্থাৎ ই ছেকেণ্ডত 100 বাৰ দিশ সলনি কৰে। সেয়ে '50 হাৰ্টজ' শুদ্ধ।"
@@ -398,23 +398,23 @@
     },
     "options": [
       {
-        "en": "longitudinal waves",
-        "as": "অনুদৈৰ্ঘ্য তৰংগ"
-      },
-      {
         "en": "transverse waves",
         "as": "অনুপ্ৰস্থ তৰংগ"
       },
       {
-        "en": "electromagnetic waves",
-        "as": "বিদ্যুৎ-চুম্বকীয় তৰংগ"
+        "en": "longitudinal waves",
+        "as": "অনুদৈৰ্ঘ্য তৰংগ"
       },
       {
         "en": "stationary waves only",
         "as": "কেৱল স্থিৰ তৰংগ"
+      },
+      {
+        "en": "electromagnetic waves",
+        "as": "বিদ্যুৎ-চুম্বকীয় তৰংগ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Air particles vibrate back and forth along the direction the sound travels, which makes it longitudinal. Light is transverse.",
       "as": "বায়ুৰ কণিকা শব্দ যোৱা দিশৰে আগুৱাই-পিছুৱাই কম্পিত হয়, সেয়ে ই অনুদৈৰ্ঘ্য। পোহৰ অনুপ্ৰস্থ।"
@@ -429,23 +429,23 @@
     },
     "options": [
       {
-        "en": "340 metres per second",
-        "as": "340 মিটাৰ প্ৰতি ছেকেণ্ড"
-      },
-      {
         "en": "3 times ten to the eight metres per second",
         "as": "3 গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"
+      },
+      {
+        "en": "34 metres per second",
+        "as": "34 মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
         "en": "1500 metres per second",
         "as": "1500 মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
-        "en": "34 metres per second",
-        "as": "34 মিটাৰ প্ৰতি ছেকেণ্ড"
+        "en": "340 metres per second",
+        "as": "340 মিটাৰ প্ৰতি ছেকেণ্ড"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Sound travels about three hundred and forty metres each second in air, which is why thunder follows lightning after a delay.",
       "as": "বায়ুত শব্দই প্ৰতি ছেকেণ্ডত প্ৰায় তিনি শ চল্লিছ মিটাৰ যায়, সেয়ে বজ্ৰপাতৰ পিছত মেঘগৰ্জন পলমকৈ শুনা যায়।"
@@ -460,23 +460,23 @@
     },
     "options": [
       {
-        "en": "frequency",
-        "as": "কম্পনাংক"
+        "en": "quality only",
+        "as": "কেৱল গুণ"
       },
       {
-        "en": "amplitude",
-        "as": "বিস্তাৰ"
+        "en": "frequency",
+        "as": "কম্পনাংক"
       },
       {
         "en": "speed",
         "as": "গতি"
       },
       {
-        "en": "quality only",
-        "as": "কেৱল গুণ"
+        "en": "amplitude",
+        "as": "বিস্তাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "A higher frequency gives a higher pitch, which is why a woman's voice sounds shriller than a man's. Amplitude controls loudness instead.",
       "as": "বেছি কম্পনাংকই বেছি তীক্ষ্ণতা দিয়ে, সেয়ে মহিলাৰ মাত мужাৰতকৈ চৰ্চৰ শুনা যায়। বিস্তাৰে উচ্চতা নিয়ন্ত্ৰণ কৰে।"
@@ -553,23 +553,23 @@
     },
     "options": [
       {
-        "en": "17 metres",
-        "as": "17 মিটাৰ"
+        "en": "170 metres",
+        "as": "170 মিটাৰ"
       },
       {
         "en": "1.7 metres",
         "as": "1.7 মিটাৰ"
       },
       {
-        "en": "170 metres",
-        "as": "170 মিটাৰ"
+        "en": "17 metres",
+        "as": "17 মিটাৰ"
       },
       {
         "en": "34 metres",
         "as": "34 মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Sound must travel to the wall and back in a tenth of a second, which at three hundred and forty metres per second means about seventeen metres each way.",
       "as": "শব্দই বেৰলৈ গৈ এক দশমাংশ ছেকেণ্ডত ঘূৰি আহিব লাগে, যি তিনি শ চল্লিছ মিটাৰ প্ৰতি ছেকেণ্ডত প্ৰায় সোতৰ মিটাৰ দূৰত্ব।"
@@ -584,23 +584,23 @@
     },
     "options": [
       {
-        "en": "above 20,000 hertz",
-        "as": "20,000 হাৰ্টজৰ ওপৰত"
+        "en": "exactly 20,000 hertz",
+        "as": "ঠিক 20,000 হাৰ্টজ"
       },
       {
-        "en": "below 20 hertz",
-        "as": "20 হাৰ্টজৰ তলত"
+        "en": "above 20,000 hertz",
+        "as": "20,000 হাৰ্টজৰ ওপৰত"
       },
       {
         "en": "between 20 and 20,000 hertz",
         "as": "20 আৰু 20,000 হাৰ্টজৰ মাজত"
       },
       {
-        "en": "exactly 20,000 hertz",
-        "as": "ঠিক 20,000 হাৰ্টজ"
+        "en": "below 20 hertz",
+        "as": "20 হাৰ্টজৰ তলত"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The human ear stops at about twenty thousand hertz, so anything higher is ultrasonic and only bats and dolphins hear it.",
       "as": "মানুহৰ কাণ প্ৰায় বিছ হাজাৰ হাৰ্টজত ৰয়, সেয়ে তাতকৈ ওপৰৰ সকলো অতিশ্ৰৱ্য আৰু কেবল বাদুলী আৰু ডলফিনে শুনে।"
@@ -650,16 +650,16 @@
         "as": "ইস্পাত"
       },
       {
+        "en": "vacuum",
+        "as": "শূন্য"
+      },
+      {
         "en": "water",
         "as": "পানী"
       },
       {
         "en": "air",
         "as": "বায়ু"
-      },
-      {
-        "en": "vacuum",
-        "as": "শূন্য"
       }
     ],
     "correct": 0,
@@ -677,23 +677,23 @@
     },
     "options": [
       {
-        "en": "speed equals frequency times wavelength",
-        "as": "গতি = কম্পনাংক গুণ তৰংগ দৈৰ্ঘ্য"
+        "en": "speed equals wavelength divided by frequency",
+        "as": "গতি = তৰংগ দৈৰ্ঘ্য ভাগ কম্পনাংক"
       },
       {
         "en": "speed equals frequency divided by wavelength",
         "as": "গতি = কম্পনাংক ভাগ তৰংগ দৈৰ্ঘ্য"
       },
       {
-        "en": "speed equals wavelength divided by frequency",
-        "as": "গতি = তৰংগ দৈৰ্ঘ্য ভাগ কম্পনাংক"
+        "en": "speed equals frequency times wavelength",
+        "as": "গতি = কম্পনাংক গুণ তৰংগ দৈৰ্ঘ্য"
       },
       {
         "en": "speed equals frequency plus wavelength",
         "as": "গতি = কম্পনাংক যোগ তৰংগ দৈৰ্ঘ্য"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "In one second the wave advances by one wavelength for each cycle completed, so speed is frequency times wavelength.",
       "as": "এক ছেকেণ্ডত প্ৰতিটো চক্ৰৰ বাবে তৰংগই এক তৰংগ দৈৰ্ঘ্য আগবাঢ়ে, সেয়ে গতি = কম্পনাংক গুণ তৰংগ দৈৰ্ঘ্য।"
@@ -712,16 +712,16 @@
         "as": "340 মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
+        "en": "29.4 metres per second",
+        "as": "29.4 মিটাৰ প্ৰতি ছেকেণ্ড"
+      },
+      {
         "en": "34 metres per second",
         "as": "34 মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
         "en": "3400 metres per second",
         "as": "3400 মিটাৰ প্ৰতি ছেকেণ্ড"
-      },
-      {
-        "en": "29.4 metres per second",
-        "as": "29.4 মিটাৰ প্ৰতি ছেকেণ্ড"
       }
     ],
     "correct": 0,
@@ -739,23 +739,23 @@
     },
     "options": [
       {
-        "en": "overtones present",
-        "as": "থকা অভিস্বৰবোৰৰ"
+        "en": "speed",
+        "as": "গতিৰ"
       },
       {
         "en": "frequency only",
         "as": "কেৱল কম্পনাংকৰ"
       },
       {
-        "en": "amplitude only",
-        "as": "কেৱল বিস্তাৰৰ"
+        "en": "overtones present",
+        "as": "থকা অভিস্বৰবোৰৰ"
       },
       {
-        "en": "speed",
-        "as": "গতিৰ"
+        "en": "amplitude only",
+        "as": "কেৱল বিস্তাৰৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Two notes of the same pitch and loudness still sound different on a violin and a flute because of the mixture of overtones they carry.",
       "as": "একেই তীক্ষ্ণতা আৰু উচ্চতাৰ দুটা সুৰ বেহেলাত আৰু বাঁহীত বেলেগ শুনা যায় কাৰণ অভিস্বৰৰ মিশ্ৰণ বেলেগ।"
@@ -770,23 +770,23 @@
     },
     "options": [
       {
-        "en": "send sound in a particular direction with greater loudness",
-        "as": "নিৰ্দিষ্ট দিশত বেছি উচ্চ শব্দ পঠিয়াবলৈ"
+        "en": "change sound into light",
+        "as": "শব্দ পোহৰলৈ সলনি কৰিবলৈ"
       },
       {
         "en": "increase the frequency of sound",
         "as": "শব্দৰ কম্পনাংক বঢ়াবলৈ"
       },
       {
-        "en": "reduce the speed of sound",
-        "as": "শব্দৰ গতি কমাবলৈ"
+        "en": "send sound in a particular direction with greater loudness",
+        "as": "নিৰ্দিষ্ট দিশত বেছি উচ্চ শব্দ পঠিয়াবলৈ"
       },
       {
-        "en": "change sound into light",
-        "as": "শব্দ পোহৰলৈ সলনি কৰিবলৈ"
+        "en": "reduce the speed of sound",
+        "as": "শব্দৰ গতি কমাবলৈ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The conical shape stops the sound spreading in all directions, so more energy goes forward and it sounds louder.",
       "as": "শংকু আকৃতিয়ে শব্দ সকলো দিশলৈ বিয়পাৰ পৰা ৰোধ কৰে, সেয়ে বেছি শক্তি আগলৈ যায় আৰু বেছি উচ্চ শুনা যায়।"
@@ -801,23 +801,23 @@
     },
     "options": [
       {
-        "en": "there is no atmosphere to carry the vibrations",
-        "as": "কম্পন কঢ়িয়াবলৈ বায়ুমণ্ডল নাই"
-      },
-      {
-        "en": "the Moon is too far away",
-        "as": "চন্দ্ৰ বহু দূৰত"
+        "en": "the Moon is too cold",
+        "as": "চন্দ্ৰ অতি ঠাণ্ডা"
       },
       {
         "en": "gravity is too weak there",
         "as": "তাত মহাকৰ্ষণ অতি দুৰ্বল"
       },
       {
-        "en": "the Moon is too cold",
-        "as": "চন্দ্ৰ অতি ঠাণ্ডা"
+        "en": "the Moon is too far away",
+        "as": "চন্দ্ৰ বহু দূৰত"
+      },
+      {
+        "en": "there is no atmosphere to carry the vibrations",
+        "as": "কম্পন কঢ়িয়াবলৈ বায়ুমণ্ডল নাই"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Sound needs a material medium, and the Moon has essentially no air, so vibrations have nothing to pass through.",
       "as": "শব্দলৈ পদাৰ্থ মাধ্যম লাগে, আৰু চন্দ্ৰত প্ৰায় বায়ু নাই, সেয়ে কম্পনেৰে যোৱাৰ একো নাই।"
@@ -840,12 +840,12 @@
         "as": "20 হাৰ্টজ"
       },
       {
-        "en": "0.02 Hz",
-        "as": "0.02 হাৰ্টজ"
-      },
-      {
         "en": "200 Hz",
         "as": "200 হাৰ্টজ"
+      },
+      {
+        "en": "0.02 Hz",
+        "as": "0.02 হাৰ্টজ"
       }
     ],
     "correct": 0,
@@ -863,6 +863,10 @@
     },
     "options": [
       {
+        "en": "magnetism",
+        "as": "চুম্বকত্বৰ"
+      },
+      {
         "en": "light",
         "as": "পোহৰৰ"
       },
@@ -873,13 +877,9 @@
       {
         "en": "electric current",
         "as": "বৈদ্যুতিক প্ৰবাহৰ"
-      },
-      {
-        "en": "magnetism",
-        "as": "চুম্বকত্বৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The angle of incidence equals the angle of reflection for sound just as for light, which is why a curved shell can focus sound.",
       "as": "শব্দৰ বাবেও আপতন কোণ প্ৰতিফলন কোণৰ সমান, যেনে পোহৰৰ, সেয়ে বেঁকা শাঁখে শব্দ কেন্দ্ৰীভূত কৰিব পাৰে।"
@@ -894,12 +894,12 @@
     },
     "options": [
       {
-        "en": "infrasonic",
-        "as": "অতিশ্ৰৱ্যৰ তলৰ"
-      },
-      {
         "en": "ultrasonic",
         "as": "অতিশ্ৰৱ্য"
+      },
+      {
+        "en": "infrasonic",
+        "as": "অতিশ্ৰৱ্যৰ তলৰ"
       },
       {
         "en": "audible",
@@ -910,7 +910,7 @@
         "as": "শব্দোত্তৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Below twenty hertz the ear cannot follow the vibration, so the sound is infrasonic. Supersonic refers to speed, not frequency.",
       "as": "বিছ হাৰ্টজৰ তলত কাণে কম্পন অনুসৰণ কৰিব নোৱাৰে, সেয়ে শব্দ অতিশ্ৰৱ্যৰ তলৰ। শব্দোত্তৰে গতি বুজায়, কম্পনাংক নহয়।"

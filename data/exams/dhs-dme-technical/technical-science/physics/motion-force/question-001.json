@@ -7,6 +7,10 @@
     },
     "options": [
       {
+        "en": "Watt",
+        "as": "ৱাট"
+      },
+      {
         "en": "Newton",
         "as": "নিউটন"
       },
@@ -15,15 +19,11 @@
         "as": "জুল"
       },
       {
-        "en": "Watt",
-        "as": "ৱাট"
-      },
-      {
         "en": "Pascal",
         "as": "পাস্কেল"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The SI unit of force is the newton (N). From Newton's second law, F = ma, so 1 N = 1 kg·m/s².",
       "as": "বলৰ SI একক নিউটন (N)। নিউটনৰ দ্বিতীয় সূত্ৰ F = ma অনুসৰি 1 নিউটন = 1 কি.গ্ৰা.·মি./ছে.²।"
@@ -67,23 +67,23 @@
     },
     "options": [
       {
-        "en": "Zero",
-        "as": "শূন্য"
-      },
-      {
-        "en": "g (acceleration due to gravity)",
-        "as": "g (অভিকৰ্ষজ ত্বাৰণ)"
-      },
-      {
         "en": "Increasing mass",
         "as": "বৃদ্ধি পোৱা ভৰ"
       },
       {
         "en": "Constant velocity always",
         "as": "সদায় স্থিৰ বেগ"
+      },
+      {
+        "en": "Zero",
+        "as": "শূন্য"
+      },
+      {
+        "en": "g (acceleration due to gravity)",
+        "as": "g (অভিকৰ্ষজ ত্বাৰণ)"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "Ignoring air resistance, a freely falling body is acted upon only by gravity, so its acceleration is g, the acceleration due to gravity.",
       "as": "বায়ুৰ ৰোধ উপেক্ষা কৰিলে মুক্ত পতনশীল বস্তুৰ ওপৰত কেৱল মাধ্যাকৰ্ষণ বল ক্ৰিয়া কৰে, সেয়ে ইয়াৰ ত্বৰণ g (অভিকৰ্ষজ ত্বৰণ)।"
@@ -97,23 +97,23 @@
     },
     "options": [
       {
-        "en": "F = ma",
-        "as": "F = ma"
-      },
-      {
-        "en": "F = mv",
-        "as": "F = mv"
-      },
-      {
         "en": "F = m/a",
         "as": "F = m/a"
       },
       {
         "en": "F = a/m",
         "as": "F = a/m"
+      },
+      {
+        "en": "F = ma",
+        "as": "F = ma"
+      },
+      {
+        "en": "F = mv",
+        "as": "F = mv"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Newton's second law states that the net force on a body equals the rate of change of its momentum, giving F = ma for constant mass. Hence the correct expression is F = ma.",
       "as": "নিউটনৰ দ্বিতীয় সূত্ৰ অনুসৰি বস্তু এটাৰ ওপৰত প্ৰযুক্ত মুঠ বল তাৰ ভৰবেগৰ পৰিৱৰ্তনৰ হাৰৰ সমান, স্থিৰ ভৰৰ বাবে F = ma। সেয়ে শুদ্ধ ৰাশি F = ma।"
@@ -135,12 +135,12 @@
         "as": "ভৰবেগ"
       },
       {
-        "en": "Power",
-        "as": "ক্ষমতা"
-      },
-      {
         "en": "Pressure",
         "as": "চাপ"
+      },
+      {
+        "en": "Power",
+        "as": "ক্ষমতা"
       }
     ],
     "correct": 1,
@@ -157,8 +157,8 @@
     },
     "options": [
       {
-        "en": "F = ma",
-        "as": "F = ma"
+        "en": "Mass is conserved",
+        "as": "ভৰ সংৰক্ষিত"
       },
       {
         "en": "Every action has an equal and opposite reaction",
@@ -169,8 +169,8 @@
         "as": "শক্তি সংৰক্ষিত"
       },
       {
-        "en": "Mass is conserved",
-        "as": "ভৰ সংৰক্ষিত"
+        "en": "F = ma",
+        "as": "F = ma"
       }
     ],
     "correct": 1,
@@ -187,8 +187,8 @@
     },
     "options": [
       {
-        "en": "0°",
-        "as": "0°"
+        "en": "45°",
+        "as": "45°"
       },
       {
         "en": "90°",
@@ -199,8 +199,8 @@
         "as": "180°"
       },
       {
-        "en": "45°",
-        "as": "45°"
+        "en": "0°",
+        "as": "0°"
       }
     ],
     "correct": 1,
@@ -225,15 +225,15 @@
         "as": "কেৱল বিস্তাৰ"
       },
       {
-        "en": "Length and g",
-        "as": "দৈৰ্ঘ্য আৰু g"
-      },
-      {
         "en": "Colour of bob",
         "as": "ববৰ ৰং"
+      },
+      {
+        "en": "Length and g",
+        "as": "দৈৰ্ঘ্য আৰু g"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "The time period of a simple pendulum is T = 2π√(L/g), so it depends only on the length L and the acceleration due to gravity g; the mass of the bob and (for small oscillations) the amplitude do not affect it.",
       "as": "সৰল দোলকৰ দোলনকাল T = 2π√(L/g); সেয়ে ই কেৱল দৈৰ্ঘ্য L আৰু মহাকৰ্ষণজনিত ত্বৰণ g-ৰ ওপৰত নিৰ্ভৰ কৰে। ববৰ ভৰ আৰু (সৰু বিস্তাৰৰ ক্ষেত্ৰত) বিস্তাৰে ইয়াক প্ৰভাৱিত নকৰে।"
@@ -247,23 +247,23 @@
     },
     "options": [
       {
-        "en": "Decreases",
-        "as": "হ্ৰাস হয়"
-      },
-      {
-        "en": "Remains same",
-        "as": "একে থাকে"
+        "en": "Increases",
+        "as": "বৃদ্ধি হয়"
       },
       {
         "en": "Becomes zero",
         "as": "শূন্য হয়"
       },
       {
-        "en": "Increases",
-        "as": "বৃদ্ধি হয়"
+        "en": "Remains same",
+        "as": "একে থাকে"
+      },
+      {
+        "en": "Decreases",
+        "as": "হ্ৰাস হয়"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "Since T = 2π√(L/g), the time period is directly proportional to the square root of the length (T ∝ √L). Increasing the length therefore increases the time period.",
       "as": "যিহেতু T = 2π√(L/g), দোলনকাল দৈৰ্ঘ্যৰ বৰ্গমূলৰ সমানুপাতিক (T ∝ √L)। সেয়ে দৈৰ্ঘ্য বৃদ্ধি কৰিলে দোলনকাল বৃদ্ধি পায়।"
@@ -277,10 +277,6 @@
     },
     "options": [
       {
-        "en": "Circular",
-        "as": "বৃত্তাকাৰ"
-      },
-      {
         "en": "Along a straight line in one direction",
         "as": "একে দিশত সৰলৰেখাত"
       },
@@ -291,9 +287,13 @@
       {
         "en": "Oscillatory",
         "as": "দোলনশীল"
+      },
+      {
+        "en": "Circular",
+        "as": "বৃত্তাকাৰ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "For motion along a straight line in one direction, distance and displacement have the same magnitude, so they are equal.",
       "as": "একে দিশত সৰলৰেখাত গতি কৰিলে দূৰত্ব আৰু সৰণৰ মান একে হয়, সেয়ে দুয়োটা সমান।"
@@ -337,23 +337,23 @@
     },
     "options": [
       {
-        "en": "Displacement",
-        "as": "সরণ"
-      },
-      {
         "en": "Acceleration",
         "as": "ত্বাৰণ"
+      },
+      {
+        "en": "Mass",
+        "as": "ভৰ"
       },
       {
         "en": "Force",
         "as": "বল"
       },
       {
-        "en": "Mass",
-        "as": "ভৰ"
+        "en": "Displacement",
+        "as": "সরণ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The area under a velocity-time graph equals velocity × time, which represents displacement.",
       "as": "বেগ-সময় গ্ৰাফৰ তলৰ ক্ষেত্ৰফল = বেগ × সময়, যি সৰণ বুজায়।"
@@ -367,23 +367,23 @@
     },
     "options": [
       {
-        "en": "Magnetic force",
-        "as": "চুম্বকীয় বল"
+        "en": "Gravitational force",
+        "as": "মহাকৰ্ষণ বল"
       },
       {
         "en": "Frictional force",
         "as": "ঘৰ্ষণ বল"
       },
       {
-        "en": "Nuclear force",
-        "as": "নিউক্লীয় বল"
+        "en": "Magnetic force",
+        "as": "চুম্বকীয় বল"
       },
       {
-        "en": "Gravitational force",
-        "as": "মহাকৰ্ষণ বল"
+        "en": "Nuclear force",
+        "as": "নিউক্লীয় বল"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "The gravitational force of the Earth attracts objects towards its centre, which causes them to fall. Hence 'Gravitational force' is correct.",
       "as": "পৃথিৱীৰ মহাকৰ্ষণ বলে বস্তুবোৰক ইয়াৰ কেন্দ্ৰৰ ফালে আকৰ্ষণ কৰে, যাৰ ফলত বস্তু তললৈ পৰে। সেয়ে 'মহাকৰ্ষণ বল' শুদ্ধ।"
@@ -397,23 +397,23 @@
     },
     "options": [
       {
-        "en": "Using lubricants",
-        "as": "লুব্ৰিকেণ্ট ব্যৱহাৰ কৰি"
-      },
-      {
-        "en": "Making surfaces more rough",
-        "as": "পৃষ্ঠ অধিক খহটা কৰি"
-      },
-      {
         "en": "Increasing load always",
         "as": "সদায় ভাৰ বৃদ্ধি কৰি"
       },
       {
         "en": "Removing wheels",
         "as": "চকা আঁতৰাই"
+      },
+      {
+        "en": "Making surfaces more rough",
+        "as": "পৃষ্ঠ অধিক খহটা কৰি"
+      },
+      {
+        "en": "Using lubricants",
+        "as": "লুব্ৰিকেণ্ট ব্যৱহাৰ কৰি"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Lubricants form a thin layer between surfaces, reducing interlocking of irregularities and hence friction. Hence 'Using lubricants' is correct.",
       "as": "লুব্ৰিকেণ্টে পৃষ্ঠৰ মাজত পাতল আৱৰণ সৃষ্টি কৰি অসমতাৰ অংগুৰি মিলন কমায় আৰু ঘৰ্ষণ হ্ৰাস কৰে। সেয়ে 'লুব্ৰিকেণ্ট ব্যৱহাৰ কৰি' শুদ্ধ।"
@@ -431,19 +431,19 @@
         "as": "দ্ৰুতি"
       },
       {
-        "en": "Mass",
-        "as": "ভৰ"
-      },
-      {
         "en": "Colour",
         "as": "ৰং"
+      },
+      {
+        "en": "Mass",
+        "as": "ভৰ"
       },
       {
         "en": "Temperature",
         "as": "উষ্ণতা"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "Inertia is the inability of a body to change by itself its state of rest or uniform motion, and it is directly proportional to the mass of the body. Hence 'Mass' is correct.",
       "as": "জড়তা হৈছে বস্তু এটাই নিজে নিজে নিজৰ বিশ্ৰাম বা সুষম গতিৰ অৱস্থা সলনি কৰিব নোৱাৰা ধৰ্ম, আৰু ই বস্তুৰ ভৰৰ সমানুপাতিক। সেয়ে 'ভৰ' শুদ্ধ।"
@@ -461,16 +461,16 @@
         "as": "সৰ্বাধিক"
       },
       {
-        "en": "Infinite",
-        "as": "অসীম"
+        "en": "Equal to mass",
+        "as": "ভৰৰ সমান"
       },
       {
         "en": "Zero",
         "as": "শূন্য"
       },
       {
-        "en": "Equal to mass",
-        "as": "ভৰৰ সমান"
+        "en": "Infinite",
+        "as": "অসীম"
       }
     ],
     "correct": 2,
@@ -488,23 +488,23 @@
     },
     "options": [
       {
-        "en": "acceleration",
-        "as": "ত্বৰণ"
-      },
-      {
         "en": "momentum",
         "as": "ভৰবেগ"
       },
       {
-        "en": "displacement",
-        "as": "সৰণ"
-      },
-      {
         "en": "inertia",
         "as": "জড়তা"
+      },
+      {
+        "en": "acceleration",
+        "as": "ত্বৰণ"
+      },
+      {
+        "en": "displacement",
+        "as": "সৰণ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Acceleration is velocity change per unit time, so a car going from rest to twenty metres per second in four seconds has an acceleration of five.",
       "as": "ত্বৰণ প্ৰতি একক সময়ত বেগৰ পৰিৱৰ্তন, সেয়ে চাৰি ছেকেণ্ডত শূন্যৰপৰা বিছ মিটাৰ প্ৰতি ছেকেণ্ডলৈ যোৱা গাড়ীৰ ত্বৰণ পাঁচ।"
@@ -519,8 +519,8 @@
     },
     "options": [
       {
-        "en": "changing velocity",
-        "as": "পৰিৱৰ্তনশীল বেগ"
+        "en": "no force on it",
+        "as": "তাৰ ওপৰত বল নাই"
       },
       {
         "en": "zero acceleration",
@@ -531,11 +531,11 @@
         "as": "স্থিৰ বেগ"
       },
       {
-        "en": "no force on it",
-        "as": "তাৰ ওপৰত বল নাই"
+        "en": "changing velocity",
+        "as": "পৰিৱৰ্তনশীল বেগ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The direction changes all the time, so the velocity changes even though the speed does not, which means there is a centripetal acceleration.",
       "as": "দিশ সদায় সলনি হয়, সেয়ে দ্ৰুতি নসলনিও বেগ সলনি হয়, যাৰ অৰ্থ কেন্দ্ৰমুখী ত্বৰণ আছে।"
@@ -550,23 +550,23 @@
     },
     "options": [
       {
-        "en": "metre per second squared",
-        "as": "মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"
+        "en": "kilogram",
+        "as": "কিলোগ্ৰাম"
       },
       {
         "en": "metre per second",
         "as": "মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
-        "en": "newton",
-        "as": "নিউটন"
+        "en": "metre per second squared",
+        "as": "মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"
       },
       {
-        "en": "kilogram",
-        "as": "কিলোগ্ৰাম"
+        "en": "newton",
+        "as": "নিউটন"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Acceleration is velocity divided by time, so its unit is metres per second divided by second, that is metres per second squared.",
       "as": "ত্বৰণ বেগ ভাগ সময়, সেয়ে একক মিটাৰ প্ৰতি ছেকেণ্ড ভাগ ছেকেণ্ড, অৰ্থাৎ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ।"
@@ -581,12 +581,12 @@
     },
     "options": [
       {
-        "en": "equal distances in equal intervals of time",
-        "as": "সমান সময় অন্তৰালত সমান দূৰত্ব"
-      },
-      {
         "en": "increasing distances in equal intervals",
         "as": "সমান অন্তৰালত বঢ়ি থকা দূৰত্ব"
+      },
+      {
+        "en": "equal distances in equal intervals of time",
+        "as": "সমান সময় অন্তৰালত সমান দূৰত্ব"
       },
       {
         "en": "any distance in any time",
@@ -597,7 +597,7 @@
         "as": "একেবাৰে দূৰত্ব নাই"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Uniform motion means the speed stays the same, so each second covers the same distance. A body at rest is a special case with zero speed.",
       "as": "সুষম গতি মানে দ্ৰুতি একেই থকা, সেয়ে প্ৰতি ছেকেণ্ডত একেই দূৰত্ব যায়। স্থিৰ বস্তু শূন্য দ্ৰুতিৰ বিশেষ ক্ষেত্ৰ।"
@@ -643,10 +643,6 @@
     },
     "options": [
       {
-        "en": "6 kilogram metre per second",
-        "as": "6 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
-      },
-      {
         "en": "1.5 kilogram metre per second",
         "as": "1.5 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
       },
@@ -657,9 +653,13 @@
       {
         "en": "0.67 kilogram metre per second",
         "as": "0.67 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
+      },
+      {
+        "en": "6 kilogram metre per second",
+        "as": "6 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Momentum is mass times velocity, so two times three gives six. Dividing instead would give the wrong 0.67.",
       "as": "ভৰবেগ ভৰ গুণ বেগ, সেয়ে দুই গুণ তিনি = ছয়। ভাগ কৰিলে ভুলকৈ 0.67 হয়।"
@@ -705,10 +705,6 @@
     },
     "options": [
       {
-        "en": "friction",
-        "as": "ঘৰ্ষণ"
-      },
-      {
         "en": "gravity",
         "as": "মহাকৰ্ষণ"
       },
@@ -717,11 +713,15 @@
         "as": "চুম্বকীয় বল"
       },
       {
+        "en": "friction",
+        "as": "ঘৰ্ষণ"
+      },
+      {
         "en": "electric force",
         "as": "বৈদ্যুতিক বল"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Friction needs the surfaces to touch, so it is a contact force. Gravity and the electric and magnetic forces act across empty space.",
       "as": "ঘৰ্ষণলৈ পৃষ্ঠ স্পৰ্শ কৰিব লাগে, সেয়ে ই স্পৰ্শ বল। মহাকৰ্ষণ আৰু বৈদ্যুতিক তথা চুম্বকীয় বলে খালী ঠাইৰ মাজেৰে ক্ৰিয়া কৰে।"
@@ -736,6 +736,10 @@
     },
     "options": [
       {
+        "en": "friction",
+        "as": "ঘৰ্ষণ"
+      },
+      {
         "en": "inertia",
         "as": "জড়তা"
       },
@@ -746,13 +750,9 @@
       {
         "en": "impulse",
         "as": "আৱেগ"
-      },
-      {
-        "en": "friction",
-        "as": "ঘৰ্ষণ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Inertia grows with mass, which is why a loaded truck is harder to start and harder to stop than an empty one.",
       "as": "জড়তা ভৰৰ সৈতে বাঢ়ে, সেয়ে ভৰা ট্ৰাকে খালী ট্ৰাকতকৈ আৰম্ভ কৰিবলৈ আৰু থমাবলৈ কঠিন।"
@@ -771,16 +771,16 @@
         "as": "শূন্য"
       },
       {
+        "en": "infinite",
+        "as": "অসীম"
+      },
+      {
         "en": "5 kilogram metre per second",
         "as": "5 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
         "en": "49 kilogram metre per second",
         "as": "49 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
-      },
-      {
-        "en": "infinite",
-        "as": "অসীম"
       }
     ],
     "correct": 0,
@@ -798,23 +798,23 @@
     },
     "options": [
       {
-        "en": "friction",
-        "as": "ঘৰ্ষণ"
-      },
-      {
-        "en": "tension",
-        "as": "টান"
-      },
-      {
         "en": "normal reaction",
         "as": "অভিলম্ব প্ৰতিক্ৰিয়া"
       },
       {
+        "en": "friction",
+        "as": "ঘৰ্ষণ"
+      },
+      {
         "en": "weight",
         "as": "ওজন"
+      },
+      {
+        "en": "tension",
+        "as": "টান"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Friction acts along the surfaces and always opposes sliding. Normal reaction is perpendicular and tension acts along a string.",
       "as": "ঘৰ্ষণে পৃষ্ঠৰে ক্ৰিয়া কৰি সদায় সৰ্কা বিৰুদ্ধ কৰে। অভিলম্ব প্ৰতিক্ৰিয়া লম্ব আৰু টানে ৰছাৰে ক্ৰিয়া কৰে।"
@@ -829,23 +829,23 @@
     },
     "options": [
       {
-        "en": "rolling friction",
-        "as": "গুৰি ঘৰ্ষণ"
-      },
-      {
-        "en": "no friction at all",
-        "as": "একেবাৰে ঘৰ্ষণ নাই"
+        "en": "inertia",
+        "as": "জড়তা"
       },
       {
         "en": "magnetic force",
         "as": "চুম্বকীয় বল"
       },
       {
-        "en": "inertia",
-        "as": "জড়তা"
+        "en": "rolling friction",
+        "as": "গুৰি ঘৰ্ষণ"
+      },
+      {
+        "en": "no friction at all",
+        "as": "একেবাৰে ঘৰ্ষণ নাই"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Rolling contact has much less resistance than sliding, so the bearing lets the shaft turn freely. Some friction always remains.",
       "as": "গুৰি স্পৰ্শৰ প্ৰতিৰোধ সৰ্কাতকৈ বহু কম, সেয়ে বেয়াৰিঙে দণ্ডক মুক্তভাৱে ঘূৰিব দিয়ে। কিছুমান ঘৰ্ষণ সদায় থাকি যায়।"
@@ -860,6 +860,10 @@
     },
     "options": [
       {
+        "en": "the law of gravitation",
+        "as": "মহাকৰ্ষণ সূত্ৰ"
+      },
+      {
         "en": "Newton's first law",
         "as": "নিউটনৰ প্ৰথম সূত্ৰ"
       },
@@ -870,13 +874,9 @@
       {
         "en": "Newton's third law",
         "as": "নিউটনৰ তৃতীয় সূত্ৰ"
-      },
-      {
-        "en": "the law of gravitation",
-        "as": "মহাকৰ্ষণ সূত্ৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The first law defines inertia and explains why passengers jerk forward when a bus stops suddenly. The second law gives the quantitative relation.",
       "as": "প্ৰথম সূত্ৰে জড়তা নিৰ্ণয় কৰে আৰু বাছে হঠাত ৰখিলে যাত্ৰীয়ে কিয় আগলৈ দলি পৰে তাক বুজায়। দ্বিতীয় সূত্ৰে পৰিমাণগত সম্পৰ্ক দিয়ে।"
@@ -891,23 +891,23 @@
     },
     "options": [
       {
-        "en": "20 metres",
-        "as": "20 মিটাৰ"
-      },
-      {
         "en": "40 metres",
         "as": "40 মিটাৰ"
+      },
+      {
+        "en": "200 metres",
+        "as": "200 মিটাৰ"
       },
       {
         "en": "10 metres",
         "as": "10 মিটাৰ"
       },
       {
-        "en": "200 metres",
-        "as": "200 মিটাৰ"
+        "en": "20 metres",
+        "as": "20 মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Height is velocity squared divided by twice g, so four hundred divided by nineteen point six gives about twenty metres. Forty would be the case if g were five.",
       "as": "উচ্চতা বেগৰ বৰ্গ ভাগ দুই গুণ g, সেয়ে চাৰি শ ভাগ উনৈছ দশমিক ছয় = প্ৰায় বিছ মিটাৰ। g পাঁচ হ'লে চল্লিছ হ'ল হেতেন।"
@@ -953,23 +953,23 @@
     },
     "options": [
       {
-        "en": "drag",
-        "as": "ড্ৰেগ"
+        "en": "weight",
+        "as": "ওজন"
       },
       {
         "en": "tension",
         "as": "ৰছাৰ টান"
       },
       {
-        "en": "weight",
-        "as": "ওজন"
+        "en": "drag",
+        "as": "ড্ৰেগ"
       },
       {
         "en": "normal reaction",
         "as": "অভিলম্ব প্ৰতিক্ৰিয়া"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Drag grows with speed and with the area facing the flow, which is why a parachute slows a fall. Tension needs a string.",
       "as": "ড্ৰেগে বেগ আৰু প্ৰৱাহৰ মুখ কৰা কালিৰ সৈতে বাঢ়ে, সেয়ে পেৰাছুটে পতন ধীৰ কৰে। টানলৈ ৰছা লাগে।"

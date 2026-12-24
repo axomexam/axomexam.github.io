@@ -6,12 +6,24 @@
       "as": "বিবৃতি: সকলো পেন কিতাপ। সকলো কিতাপ কাগজ। সিদ্ধান্ত: I. সকলো পেন কাগজ। II. কিছুমান কাগজ পেন। কোনটো সিদ্ধান্ত সঠিক?"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "Pens are a subset of books and books a subset of papers, so all pens are papers and some papers are pens; both follow.",
       "as": "পেন কিতাপৰ উপসংহতি আৰু কিতাপ কাগজৰ উপসংহতি, গতিকে সকলো পেন কাগজ আৰু কিছুমান কাগজ পেন; দুয়োটাই সঠিক।"
@@ -24,12 +36,24 @@
       "as": "বিবৃতি: সকলো মেকুৰী প্ৰাণী। সকলো প্ৰাণী জীৱ। সিদ্ধান্ত: I. সকলো মেকুৰী জীৱ। II. কিছুমান জীৱ মেকুৰী।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "Cats are inside animals which are inside living things, so both conclusions follow.",
       "as": "মেকুৰী প্ৰাণীৰ ভিতৰত আৰু প্ৰাণী জীৱৰ ভিতৰত, গতিকে দুয়োটা সিদ্ধান্ত সঠিক।"
@@ -42,12 +66,24 @@
       "as": "বিবৃতি: সকলো গোলাপ ফুল। কোনো ফুল শিল নহয়। সিদ্ধান্ত: I. কোনো গোলাপ শিল নহয়। II. কিছুমান শিল গোলাপ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Roses being flowers and no flower being a stone means no rose is a stone; conclusion II is opposite, so only I follows.",
       "as": "গোলাপ ফুল আৰু কোনো ফুল শিল নহয়, গতিকে কোনো গোলাপ শিল নহয়; সিদ্ধান্ত II ওলোটা, গতিকে কেৱল I সঠিক।"
@@ -60,12 +96,24 @@
       "as": "বিবৃতি: সকলো কুকুৰ স্তন্যপায়ী। কিছুমান স্তন্যপায়ী পোহনীয়া। সিদ্ধান্ত: I. কিছুমান কুকুৰ পোহনীয়া। II. কিছুমান পোহনীয়া কুকুৰ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "The pets among mammals need not be dogs, so neither conclusion definitely follows.",
       "as": "স্তন্যপায়ীসকলৰ মাজৰ পোহনীয়া কুকুৰ নহ'বও পাৰে, গতিকে কোনো সিদ্ধান্ত নিশ্চিতভাৱে সঠিক নহয়।"
@@ -78,12 +126,24 @@
       "as": "বিবৃতি: কিছুমান ল'ৰা খেলুৱৈ। সকলো খেলুৱৈ সবল। সিদ্ধান্ত: I. কিছুমান ল'ৰা সবল। II. সকলো সবল খেলুৱৈ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The boys who are players are strong, so some boys are strong; but all strong need not be players.",
       "as": "যিসকল ল'ৰা খেলুৱৈ তেওঁলোক সবল, গতিকে কিছুমান ল'ৰা সবল; কিন্তু সকলো সবল খেলুৱৈ নহ'বও পাৰে।"
@@ -96,12 +156,24 @@
       "as": "বিবৃতি: সকলো কিতাপ কাগজ। কিছুমান কাগজ পুৰণি। সিদ্ধান্ত: I. কিছুমান কিতাপ পুৰণি। II. সকলো কাগজ কিতাপ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "The old papers need not be books, and a part cannot be reversed to all, so neither follows.",
       "as": "পুৰণি কাগজ কিতাপ নহ'বও পাৰে, আৰু অংশক সকলে নধৰে, গতিকে কোনোটোৱেই নহয়।"
@@ -114,12 +186,24 @@
       "as": "বিবৃতি: কোনো মানুহ চৰাই নহয়। সকলো চৰাই উৰিব পাৰে। সিদ্ধান্ত: I. কোনো মানুহ উৰিব নোৱাৰে। II. কিছুমান চৰাই মানুহ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "Man and bird are disjoint, so II is false; flying is not restricted to birds, so I is not definite.",
       "as": "মানুহ আৰু চৰাই সম্পূৰ্ণ পৃথক, গতিকে II অসত্য; উৰা কেৱল চৰাইলৈ সীমাবদ্ধ নহয়, গতিকে I নিশ্চিত নহয়।"
@@ -132,12 +216,24 @@
       "as": "বিবৃতি: সকলো আপেল ফল। সকলো ফল মিঠা। সিদ্ধান্ত: I. সকলো আপেল মিঠা। II. কিছুমান মিঠা বস্তু আপেল।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "Apples are inside fruits which are inside sweet things, so both conclusions follow.",
       "as": "আপেল ফলৰ ভিতৰত আৰু ফল মিঠাৰ ভিতৰত, গতিকে দুয়োটা সিদ্ধান্ত সঠিক।"
@@ -150,12 +246,24 @@
       "as": "বিবৃতি: কিছুমান পেন ৰঙা। সকলো ৰঙা বস্তু দামী। সিদ্ধান্ত: I. কিছুমান পেন দামী। II. সকলো দামী বস্তু পেন।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The red pens are costly, so some pens are costly; but all costly things need not be pens.",
       "as": "ৰঙা পেনবোৰ দামী, গতিকে কিছুমান পেন দামী; কিন্তু সকলো দামী বস্তু পেন নহ'বও পাৰে।"
@@ -168,10 +276,22 @@
       "as": "বিবৃতি: সকলো শিক্ষক স্নাতক। কিছুমান স্নাতক ধনী। সিদ্ধান্ত: I. কিছুমান শিক্ষক ধনী। II. কিছুমান ধনী স্নাতক।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
     "correct": 1,
     "explanation": {
@@ -186,12 +306,24 @@
       "as": "বিবৃতি: সকলো দুৱাৰ খিৰিকী। সকলো খিৰিকী বেৰ। সিদ্ধান্ত: I. সকলো দুৱাৰ বেৰ। II. কিছুমান বেৰ দুৱাৰ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "Doors are inside windows which are inside walls, so both conclusions follow.",
       "as": "দুৱাৰ খিৰিকীৰ ভিতৰত আৰু খিৰিকী বেৰৰ ভিতৰত, গতিকে দুয়োটা সিদ্ধান্ত সঠিক।"
@@ -204,12 +336,24 @@
       "as": "বিবৃতি: কোনো মেকুৰী কুকুৰ নহয়। কিছুমান কুকুৰ পোহনীয়া। সিদ্ধান্ত: I. কিছুমান পোহনীয়া মেকুৰী নহয়। II. কোনো পোহনীয়া মেকুৰী নহয়।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Those pets that are dogs are not cats, so some pets are not cats; but not every pet is a dog, so II is not definite.",
       "as": "যিবোৰ পোহনীয়া কুকুৰ সেইবোৰ মেকুৰী নহয়, গতিকে কিছুমান পোহনীয়া মেকুৰী নহয়; কিন্তু প্ৰতিটো পোহনীয়া কুকুৰ নহয়, গতিকে II নিশ্চিত নহয়।"
@@ -222,10 +366,22 @@
       "as": "বিবৃতি: সকলো বৰ্গ আয়ত। সকলো আয়ত আকৃতি। সিদ্ধান্ত: I. সকলো বৰ্গ আকৃতি। II. কিছুমান আকৃতি বৰ্গ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      }
     ],
     "correct": 2,
     "explanation": {
@@ -240,10 +396,22 @@
       "as": "বিবৃতি: কিছুমান কিতাপ উপন্যাস। কিছুমান উপন্যাস ডাঠ। সিদ্ধান্ত: I. কিছুমান কিতাপ ডাঠ। II. কিছুমান ডাঠ কিতাপ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
     "correct": 3,
     "explanation": {
@@ -258,12 +426,24 @@
       "as": "বিবৃতি: সকলো ফুল ধুনীয়া। কিছুমান ধুনীয়া বস্তু দামী। সিদ্ধান্ত: I. কিছুমান ফুল দামী। II. কিছুমান দামী বস্তু ফুল।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "The costly beautiful things need not be flowers, so neither conclusion is definite.",
       "as": "দামী ধুনীয়া বস্তুবোৰ ফুল নহ'বও পাৰে, গতিকে কোনো সিদ্ধান্ত নিশ্চিত নহয়।"
@@ -276,12 +456,24 @@
       "as": "বিবৃতি: সকলো চাবি ধাতু। কোনো ধাতু কাঠ নহয়। সিদ্ধান্ত: I. কোনো চাবি কাঠ নহয়। II. কিছুমান কাঠ চাবি।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Keys are metals and no metal is wood, so no key is wood; II is the opposite, so only I follows.",
       "as": "চাবি ধাতু আৰু কোনো ধাতু কাঠ নহয়, গতিকে কোনো চাবি কাঠ নহয়; II ওলোটা, গতিকে কেৱল I সঠিক।"
@@ -294,12 +486,24 @@
       "as": "বিবৃতি: সকলো ছাত্ৰ বুদ্ধিমান। সকলো বুদ্ধিমান পৰিশ্ৰমী। সিদ্ধান্ত: I. সকলো ছাত্ৰ পৰিশ্ৰমী। II. কিছুমান পৰিশ্ৰমী ছাত্ৰ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "Students are inside intelligent which are inside hardworking, so both conclusions follow.",
       "as": "ছাত্ৰ বুদ্ধিমানৰ ভিতৰত আৰু বুদ্ধিমান পৰিশ্ৰমীৰ ভিতৰত, গতিকে দুয়োটা সিদ্ধান্ত সঠিক।"
@@ -312,12 +516,24 @@
       "as": "বিবৃতি: কিছুমান মেজ চকী। কোনো চকী বেঞ্চ নহয়। সিদ্ধান্ত: I. কিছুমান মেজ বেঞ্চ নহয়। II. কোনো মেজ বেঞ্চ নহয়।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The tables that are chairs are not benches, so some tables are not benches; but other tables could be benches.",
       "as": "যিবোৰ মেজ চকী সেইবোৰ বেঞ্চ নহয়, গতিকে কিছুমান মেজ বেঞ্চ নহয়; কিন্তু অন্য মেজ বেঞ্চ হ'ব পাৰে।"
@@ -330,12 +546,24 @@
       "as": "বিবৃতি: সকলো ডাক্তৰ শিক্ষিত। কিছুমান শিক্ষিত বিখ্যাত। সিদ্ধান্ত: I. কিছুমান ডাক্তৰ বিখ্যাত। II. সকলো বিখ্যাত ডাক্তৰ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "The famous educated people need not be doctors, so neither conclusion is definite.",
       "as": "বিখ্যাত শিক্ষিত লোক ডাক্তৰ নহ'বও পাৰে, গতিকে কোনো সিদ্ধান্ত নিশ্চিত নহয়।"
@@ -348,12 +576,24 @@
       "as": "বিবৃতি: সকলো আম ফল। কিছুমান ফল হালধীয়া। সিদ্ধান্ত: I. কিছুমান আম হালধীয়া। II. কিছুমান হালধীয়া বস্তু ফল।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "Some fruits are yellow directly gives some yellow things are fruits; mangoes need not be the yellow fruits.",
       "as": "কিছুমান ফল হালধীয়া মানেই কিছুমান হালধীয়া বস্তু ফল; আম হালধীয়া ফল নহ'বও পাৰে।"
@@ -366,10 +606,22 @@
       "as": "বিবৃতি: কোনো পেন পেঞ্চিল নহয়। সকলো পেঞ্চিল সঁজুলি। সিদ্ধান্ত: I. কিছুমান সঁজুলি পেন নহয়। II. সকলো সঁজুলি পেঞ্চিল।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      }
     ],
     "correct": 0,
     "explanation": {
@@ -384,10 +636,22 @@
       "as": "বিবৃতি: সকলো চৰাইৰ ডেউকা আছে। সকলো ঘৰচিৰিকা চৰাই। সিদ্ধান্ত: I. সকলো ঘৰচিৰিকাৰ ডেউকা আছে। II. কিছুমান চৰাই ঘৰচিৰিকা।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
     "correct": 2,
     "explanation": {
@@ -402,10 +666,22 @@
       "as": "বিবৃতি: কিছুমান মানুহ সৎ। সকলো সৎ সন্মানিত। সিদ্ধান্ত: I. কিছুমান মানুহ সন্মানিত। II. কিছুমান সন্মানিত মানুহ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      }
     ],
     "correct": 2,
     "explanation": {
@@ -420,10 +696,22 @@
       "as": "বিবৃতি: সকলো নদী জলাশয়। কিছুমান জলাশয় প্ৰদূষিত। সিদ্ধান্ত: I. কিছুমান নদী প্ৰদূষিত। II. কিছুমান প্ৰদূষিত নদী।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
     "correct": 3,
     "explanation": {
@@ -438,12 +726,24 @@
       "as": "বিবৃতি: সকলো মুদ্ৰা ঘূৰণীয়া। সকলো ঘূৰণীয়া বস্তু গড়ি যায়। সিদ্ধান্ত: I. সকলো মুদ্ৰা গড়ি যায়। II. কিছুমান গড়ি যোৱা বস্তু মুদ্ৰা।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "Coins are inside round things which all roll, so both conclusions follow.",
       "as": "মুদ্ৰা ঘূৰণীয়া বস্তুৰ ভিতৰত আৰু সেইবোৰ গড়ি যায়, গতিকে দুয়োটা সিদ্ধান্ত সঠিক।"
@@ -456,12 +756,24 @@
       "as": "বিবৃতি: কিছুমান গছ ওখ। সকলো ওখ বস্তু সেউজীয়া। সিদ্ধান্ত: I. কিছুমান গছ সেউজীয়া। II. সকলো সেউজীয়া বস্তু গছ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The tall trees are green, so some trees are green; but all green things need not be trees.",
       "as": "ওখ গছবোৰ সেউজীয়া, গতিকে কিছুমান গছ সেউজীয়া; কিন্তু সকলো সেউজীয়া বস্তু গছ নহ'বও পাৰে।"
@@ -474,10 +786,22 @@
       "as": "বিবৃতি: কোনো মানুহ অমৰ নহয়। সকলো দেৱতা অমৰ। সিদ্ধান্ত: I. কোনো মানুহ দেৱতা নহয়। II. কিছুমান দেৱতা মানুহ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
     "correct": 0,
     "explanation": {
@@ -492,12 +816,24 @@
       "as": "বিবৃতি: সকলো চকী আচবাব। কিছুমান আচবাব দামী। সিদ্ধান্ত: I. কিছুমান চকী দামী। II. কিছুমান দামী আচবাব।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "Some furniture are expensive directly gives some expensive are furniture; the expensive furniture need not be chairs.",
       "as": "কিছুমান আচবাব দামী মানেই কিছুমান দামী আচবাব; দামী আচবাব চকী নহ'বও পাৰে।"
@@ -510,12 +846,24 @@
       "as": "বিবৃতি: সকলো ধাতু ভাল পৰিবাহী। কিছুমান ভাল পৰিবাহী তাম। সিদ্ধান্ত: I. কিছুমান ধাতু তাম। II. সকলো তাম ভাল পৰিবাহী।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "The copper conductors need not be metals, and 'some' cannot be generalised to 'all'; neither follows.",
       "as": "তাম পৰিবাহী ধাতু নহ'বও পাৰে, আৰু 'কিছুমান'ক 'সকলো' কৰিব নোৱাৰি; কোনোটোৱেই নহয়।"
@@ -528,10 +876,22 @@
       "as": "বিবৃতি: সকলো পিতৃ-মাতৃ যত্নশীল। সকলো যত্নশীল মৰমিয়াল। সিদ্ধান্ত: I. সকলো পিতৃ-মাতৃ মৰমিয়াল। II. সকলো মৰমিয়াল পিতৃ-মাতৃ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
     "correct": 0,
     "explanation": {
@@ -546,10 +906,22 @@
       "as": "বিবৃতি: কিছুমান ফুল ৰঙা। সকলো ৰঙা বস্তু আকৰ্ষণীয়। সিদ্ধান্ত: I. কিছুমান ফুল আকৰ্ষণীয়। II. কিছুমান আকৰ্ষণীয় বস্তু ফুল।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
     "correct": 2,
     "explanation": {
@@ -564,12 +936,24 @@
       "as": "বিবৃতি: কোনো ছাত্ৰ অলস নহয়। কিছুমান অলস বুদ্ধিমান। সিদ্ধান্ত: I. কিছুমান বুদ্ধিমান ছাত্ৰ নহয়। II. কোনো বুদ্ধিমান ছাত্ৰ নহয়।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The intelligent who are lazy are not students, so some intelligent are not students; but other intelligent people may be students.",
       "as": "যিসকল বুদ্ধিমান অলস তেওঁলোক ছাত্ৰ নহয়, গতিকে কিছুমান বুদ্ধিমান ছাত্ৰ নহয়; কিন্তু অন্য বুদ্ধিমান ছাত্ৰ হ'ব পাৰে।"
@@ -582,12 +966,24 @@
       "as": "বিবৃতি: সকলো ঘড়ী সময় দেখুৱায়। সকলো হাতঘড়ী ঘড়ী। সিদ্ধান্ত: I. সকলো হাতঘড়ী সময় দেখুৱায়। II. কিছুমান ঘড়ী হাতঘড়ী।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "Watches are inside clocks which all show time, so both conclusions follow.",
       "as": "হাতঘড়ী ঘড়ীৰ ভিতৰত আৰু সকলো ঘড়ী সময় দেখুৱায়, গতিকে দুয়োটা সিদ্ধান্ত সঠিক।"
@@ -600,12 +996,24 @@
       "as": "বিবৃতি: সকলো ৰাজনীতিবিদ নেতা। কিছুমান নেতা সৎ। সিদ্ধান্ত: I. কিছুমান ৰাজনীতিবিদ সৎ। II. কিছুমান সৎ নেতা।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "Some leaders are honest directly gives some honest are leaders; the honest leaders need not be politicians.",
       "as": "কিছুমান নেতা সৎ মানেই কিছুমান সৎ নেতা; সৎ নেতাসকল ৰাজনীতিবিদ নহ'বও পাৰে।"
@@ -618,12 +1026,24 @@
       "as": "বিবৃতি: সকলো কাপ সঁজুলি। কোনো সঁজুলি খেলনা নহয়। সিদ্ধান্ত: I. কোনো কাপ খেলনা নহয়। II. কিছুমান খেলনা কাপ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Cups are utensils and no utensil is a toy, so no cup is a toy; II is the opposite.",
       "as": "কাপ সঁজুলি আৰু কোনো সঁজুলি খেলনা নহয়, গতিকে কোনো কাপ খেলনা নহয়; II ওলোটা।"
@@ -636,10 +1056,22 @@
       "as": "বিবৃতি: সকলো গোলাপ ফুল। কিছুমান গোলাপ ৰঙা। সিদ্ধান্ত: I. কিছুমান ফুল ৰঙা। II. সকলো ৰঙা বস্তু গোলাপ।"
     },
     "options": [
-      { "en": "Only I follows", "as": "কেৱল I সঠিক" },
-      { "en": "Only II follows", "as": "কেৱল II সঠিক" },
-      { "en": "Both I and II follow", "as": "I আৰু II দুয়োটাই সঠিক" },
-      { "en": "Neither follows", "as": "কোনোটোৱেই নহয়" }
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সঠিক"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সঠিক"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সঠিক"
+      }
     ],
     "correct": 0,
     "explanation": {

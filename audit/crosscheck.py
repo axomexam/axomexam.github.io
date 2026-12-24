@@ -46,7 +46,13 @@ def options(q):
     o = q['options']
     if isinstance(o, dict):
         return o['en'], o['as']
-    return [x['en'] for x in o], [x['as'] for x in o]
+    # figure-only options (a digit drawn inside an SVG) carry no text, so read the number out of the picture
+    def text_of(x):
+        if 'en' in x:
+            return x['en']
+        m = re.search(r'>([^<>]{1,20})</text>', x.get('fig', '') or '')
+        return m.group(1).strip() if m else ''
+    return [text_of(x) for x in o], [text_of(x) for x in o]
 
 
 def stem(q):
@@ -82,8 +88,13 @@ def check_file(path):
         # Options are compared case-sensitively: in punctuation and capitalisation
         # questions the case is the point, so folding it creates false duplicates.
         exact = [re.sub(r'\s+', ' ', o).strip() for o in en]
-        image_options = all('fig' in o for o in q.get('options', [])) and all(not x for x in exact)
-        if len(en) != len(set(exact)) and not image_options:
+        if all('fig' in o for o in q.get('options', [])):
+            # a figure option is identified by its picture: two mirror-image letters share the glyph
+            # but not the drawing, so comparing the glyph alone would call them identical
+            pics = [re.sub(r'\s+', ' ', o['fig']).strip() for o in q['options']]
+            if len(pics) != len(set(pics)):
+                out.append(('F', i, 'two options draw the same picture'))
+        elif len(en) != len(set(exact)):
             out.append(('F', i, 'two options are word-for-word identical'))
         if (NEG.search(s) or NEG_LOWER.search(s)) and not NEG_ANS.search(str(a)):
             out.append(('E', i, f'negative stem, answer reads positive: {a}'))

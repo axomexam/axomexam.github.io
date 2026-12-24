@@ -1,0 +1,52 @@
+{
+ "batch": 867,
+ "file": "data/exams/dhs-dme-grade-4/general-knowledge/geography/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a geography bank. Every key was checked and all 25 were right, so the wrong-answer line is 0. Repaired: a complete position leak (all 25 keys on option A), 24 explanations that only restated the answer, and two Assamese explanations that carried Latin plant names and a state name in Latin script.",
+ "summary": {
+  "scanned": 25,
+  "confirmed_on_article": 25,
+  "no_article_found": 0,
+  "explanations_rebuilt": 25,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 25,
+  "explanation_rewrites": 24,
+  "total_corrections": 49,
+  "already_correct": 25,
+  "gate": "audit_file PASS 25/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A7 B6 C6 D6, PASS",
+  "removal": "25->25 questions, 100->100 options",
+  "answer_types": "one correct option per item, key now spread over all four letters",
+  "verifier": "all 25 keys checked against the standard fact; 0 disagreements"
+ },
+ "defects": [
+  {
+   "q": "all 25",
+   "type": "position_skew",
+   "rows": 25,
+   "was": "every one of the 25 keys sat on option A",
+   "now": "A7 B6 C6 D6, and the option text of each row is unchanged"
+  },
+  {
+   "q": "all 25",
+   "type": "explanation_stub",
+   "rows": 24,
+   "was": "\"Rice requires high temperature and heavy rainfall to grow well.\" - the answer restated",
+   "now": "each explanation gives the fact behind the key, says why the other three options fail, and adds a second detail that fixes the fact in memory"
+  },
+  {
+   "q": "1, 15",
+   "type": "language_script",
+   "rows": 2,
+   "was": "Assamese explanations carried Latin plant names (Som, Soalu, Antheraea assamensis) and the Latin state name Bongaigaon",
+   "now": "all Assamese text is in Assamese script"
+  }
+ ],
+ "notes": [
+  "The keys of this bank were sound; the work was the explanations and the all-A position leak. It adds 0 to the wrong-answer counter."
+ ]
+}

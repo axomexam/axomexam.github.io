@@ -66,5 +66,6 @@
   "**The owner asked why the deep check kept getting skipped.** The answer was structural: the tests lived in my notes, not in a program. `audit/vocab_check.py` now runs all ten in one command and exits non-zero when a hard test fires, so a batch cannot pass without them.",
   "**Two of the four defects are the same species as before** - an option that also answers the stem. In one-word substitution the ambiguity comes from near-synonym pairs (recluse/hermit, nursery/greenhouse), which is exactly what T1 detects.",
   "**Two rule-A violations were found by the tool, not by reading**: 'king' inside 'kingdom' and 'prison' inside 'prisoners'."
- ]
+ ],
+ "superseded_by": "audit/ledger-one-word-substitution-783.json"
 }

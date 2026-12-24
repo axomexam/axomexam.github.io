@@ -7,10 +7,6 @@
     },
     "options": [
       {
-        "en": "8.9 m/s²",
-        "as": "8.9 মি/ছে²"
-      },
-      {
         "en": "9.8 m/s²",
         "as": "9.8 মি/ছে²"
       },
@@ -19,11 +15,15 @@
         "as": "10.8 মি/ছে²"
       },
       {
+        "en": "8.9 m/s²",
+        "as": "8.9 মি/ছে²"
+      },
+      {
         "en": "6.7 m/s²",
         "as": "6.7 মি/ছে²"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "The acceleration due to gravity near the Earth's surface is approximately 9.8 m/s².",
       "as": "পৃথিৱীৰ পৃষ্ঠৰ ওচৰত অভিকৰ্ষজ ত্বৰণৰ মান প্ৰায় 9.8 মি/ছে.²।"
@@ -37,10 +37,6 @@
     },
     "options": [
       {
-        "en": "8 km/s",
-        "as": "8 কিমি/ছে"
-      },
-      {
         "en": "9.8 km/s",
         "as": "9.8 কিমি/ছে"
       },
@@ -49,11 +45,15 @@
         "as": "11.2 কিমি/ছে"
       },
       {
+        "en": "8 km/s",
+        "as": "8 কিমি/ছে"
+      },
+      {
         "en": "3 × 10^8 km/s",
         "as": "3 × 10^8 কিমি/ছে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "The escape velocity from the Earth's surface is about 11.2 km/s, the minimum speed needed to escape Earth's gravitational field.",
       "as": "পৃথিৱীৰ পৃষ্ঠৰ পৰা পলায়ন বেগ প্ৰায় 11.2 কিমি/ছে.; পৃথিৱীৰ মহাকৰ্ষণ ক্ষেত্ৰ এৰি যোৱাৰ বাবে প্ৰয়োজনীয় ন্যূনতম বেগ ইয়েই।"
@@ -67,23 +67,23 @@
     },
     "options": [
       {
-        "en": "The equator",
-        "as": "বিষুৱৰেখা"
-      },
-      {
-        "en": "The poles",
-        "as": "মেৰু"
+        "en": "On the Moon",
+        "as": "চন্দ্ৰত"
       },
       {
         "en": "The centre of Earth",
         "as": "পৃথিৱীৰ কেন্দ্ৰ"
       },
       {
-        "en": "On the Moon",
-        "as": "চন্দ্ৰত"
+        "en": "The equator",
+        "as": "বিষুৱৰেখা"
+      },
+      {
+        "en": "The poles",
+        "as": "মেৰু"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "Weight W = mg, and g is maximum at the poles because Earth is flattened at the poles and the polar radius is least. Thus weight is maximum at the poles.",
       "as": "ওজন W = mg, আৰু মেৰুত g সৰ্বাধিক কাৰণ পৃথিৱী মেৰুত চেপেটা আৰু মেৰুৰ ব্যাসাৰ্ধ সৰ্বনিম্ন। সেয়ে ওজন মেৰুত সৰ্বাধিক হয়।"
@@ -97,10 +97,6 @@
     },
     "options": [
       {
-        "en": "Sea level",
-        "as": "সাগৰ পৃষ্ঠ"
-      },
-      {
         "en": "Poles",
         "as": "মেৰু"
       },
@@ -109,11 +105,15 @@
         "as": "পৃথিৱীৰ কেন্দ্ৰ"
       },
       {
+        "en": "Sea level",
+        "as": "সাগৰ পৃষ্ঠ"
+      },
+      {
         "en": "Mount Everest",
         "as": "মাউণ্ট এভাৰেষ্ট"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "At the centre of the Earth the mass of the outer shell exerts no net gravitational force, so the effective value of g is zero there. Hence g is zero at the centre.",
       "as": "পৃথিৱীৰ কেন্দ্ৰত বাহিৰৰ আৱৰণৰ ভৰে মুঠ মহাকৰ্ষণ বল নিদিয়ে, সেয়ে তাত g-ৰ কাৰ্যকৰী মান শূন্য। সেয়ে পৃথিৱীৰ কেন্দ্ৰত g শূন্য।"
@@ -127,23 +127,23 @@
     },
     "options": [
       {
-        "en": "F = G m1 m2 / r²",
-        "as": "F = G m1 m2 / r²"
-      },
-      {
         "en": "F = m a",
         "as": "F = m a"
+      },
+      {
+        "en": "F = mv",
+        "as": "F = mv"
       },
       {
         "en": "F = k q1 q2 / r² only for gravity",
         "as": "কেৱল মহাকৰ্ষণৰ বাবে F = k q1 q2 / r²"
       },
       {
-        "en": "F = mv",
-        "as": "F = mv"
+        "en": "F = G m1 m2 / r²",
+        "as": "F = G m1 m2 / r²"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Newton's universal law of gravitation states that every particle attracts every other particle with a force F = G m1 m2 / r², where G is the gravitational constant and r is the distance between the two masses.",
       "as": "নিউটনৰ সাৰ্বজনীন মহাকৰ্ষণ সূত্ৰ অনুসৰি দুটা বস্তুৰ মাজৰ আকৰ্ষণ বল F = G m1 m2 / r², য'ত G মহাকৰ্ষণ ধ্ৰুৱক আৰু r হৈছে দুয়োটা ভৰৰ মাজৰ দূৰত্ব।"
@@ -157,20 +157,20 @@
     },
     "options": [
       {
-        "en": "Einstein",
-        "as": "আইনষ্টাইন"
+        "en": "Kepler",
+        "as": "কেপলাৰ"
       },
       {
         "en": "Isaac Newton",
         "as": "আইজাক নিউটন"
       },
       {
-        "en": "Galileo",
-        "as": "গেলিলিঅ’"
+        "en": "Einstein",
+        "as": "আইনষ্টাইন"
       },
       {
-        "en": "Kepler",
-        "as": "কেপলাৰ"
+        "en": "Galileo",
+        "as": "গেলিলিঅ’"
       }
     ],
     "correct": 1,
@@ -187,23 +187,23 @@
     },
     "options": [
       {
-        "en": "Aryabhata",
-        "as": "আৰ্যভট্ট"
-      },
-      {
-        "en": "INSAT-1A",
-        "as": "ইনচেট-1এ"
+        "en": "Chandrayaan-1",
+        "as": "চন্দ্ৰযান-1"
       },
       {
         "en": "Rohini",
         "as": "ৰোহিনী"
       },
       {
-        "en": "Chandrayaan-1",
-        "as": "চন্দ্ৰযান-1"
+        "en": "INSAT-1A",
+        "as": "ইনচেট-1এ"
+      },
+      {
+        "en": "Aryabhata",
+        "as": "আৰ্যভট্ট"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Aryabhata, launched on 19 April 1975, was India's first satellite. Hence 'Aryabhata' is correct.",
       "as": "19 এপ্ৰিল 1975 চনত উৎক্ষেপিত আৰ্যভট্ট ভাৰতৰ প্ৰথম উপগ্ৰহ আছিল। সেয়ে 'আৰ্যভট্ট' শুদ্ধ।"
@@ -217,10 +217,6 @@
     },
     "options": [
       {
-        "en": "12 hours",
-        "as": "12 ঘণ্টা"
-      },
-      {
         "en": "1 hour",
         "as": "1 ঘণ্টা"
       },
@@ -229,11 +225,15 @@
         "as": "24 ঘণ্টা"
       },
       {
+        "en": "12 hours",
+        "as": "12 ঘণ্টা"
+      },
+      {
         "en": "365 days",
         "as": "365 দিন"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "A geostationary satellite revolves around the Earth once in 24 hours in the equatorial plane, so it appears stationary over one point. Hence '24 hours' is correct.",
       "as": "ভূস্থিৰ উপগ্ৰহে বিষুৱৰীয় সমতলত 24 ঘণ্টাত এবাৰ পৃথিৱীক প্ৰদক্ষিণ কৰে, সেয়ে ই এটা বিন্দুৰ ওপৰত স্থিৰ দেখা যায়। সেয়ে '24 ঘণ্টা' শুদ্ধ।"
@@ -248,23 +248,23 @@
     },
     "options": [
       {
-        "en": "the product of their masses",
-        "as": "তেওঁলোকৰ ভৰৰ গুণফলৰ"
-      },
-      {
         "en": "the sum of their masses",
         "as": "তেওঁলোকৰ ভৰৰ যোগফলৰ"
       },
       {
-        "en": "the difference of their masses",
-        "as": "তেওঁলোকৰ ভৰৰ পাৰ্থক্যৰ"
-      },
-      {
         "en": "the square of the distance",
         "as": "দূৰত্বৰ বৰ্গৰ"
+      },
+      {
+        "en": "the product of their masses",
+        "as": "তেওঁলোকৰ ভৰৰ গুণফলৰ"
+      },
+      {
+        "en": "the difference of their masses",
+        "as": "তেওঁলোকৰ ভৰৰ পাৰ্থক্যৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The force grows with the product of the two masses and falls with the square of the distance between them, which is the inverse square law.",
       "as": "বলে দুয়ো ভৰৰ গুণফলৰ সৈতে বাঢ়ে আৰু দূৰত্বৰ বৰ্গৰ সৈতে কমে, যি বৰ্গ-ব্যস্তানুপাত সূত্ৰ।"
@@ -279,23 +279,23 @@
     },
     "options": [
       {
-        "en": "one sixth of that on the Earth",
-        "as": "পৃথিৱীৰ ছয় ভাগৰ এক ভাগ"
-      },
-      {
         "en": "equal to that on the Earth",
         "as": "পৃথিৱীৰ সমান"
       },
       {
-        "en": "six times that on the Earth",
-        "as": "পৃথিৱীৰ ছয় গুণ"
-      },
-      {
         "en": "zero",
         "as": "শূন্য"
+      },
+      {
+        "en": "one sixth of that on the Earth",
+        "as": "পৃথিৱীৰ ছয় ভাগৰ এক ভাগ"
+      },
+      {
+        "en": "six times that on the Earth",
+        "as": "পৃথিৱীৰ ছয় গুণ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The Moon has much less mass and a smaller radius, so g there is about 1.6 against 9.8 on the Earth, roughly one sixth.",
       "as": "চন্দ্ৰৰ ভৰ বহু কম আৰু ব্যাসাৰ্ধ সৰু, সেয়ে তাত g প্ৰায় 1.6 আৰু পৃথিৱীত 9.8, প্ৰায় ছয় ভাগৰ এক ভাগ।"
@@ -314,16 +314,16 @@
         "as": "ভৰ"
       },
       {
-        "en": "weight",
-        "as": "ওজন"
-      },
-      {
         "en": "acceleration due to gravity",
         "as": "মহাকৰ্ষণজনিত ত্বৰণ"
       },
       {
         "en": "falling speed",
         "as": "পতনৰ গতি"
+      },
+      {
+        "en": "weight",
+        "as": "ওজন"
       }
     ],
     "correct": 0,
@@ -341,8 +341,8 @@
     },
     "options": [
       {
-        "en": "11.2 kilometres per second",
-        "as": "11.2 কিলোমিটাৰ প্ৰতি ছেকেণ্ড"
+        "en": "3 times ten to the eight metres per second",
+        "as": "3 গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
         "en": "9.8 metres per second",
@@ -353,11 +353,11 @@
         "as": "7.9 মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
-        "en": "3 times ten to the eight metres per second",
-        "as": "3 গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"
+        "en": "11.2 kilometres per second",
+        "as": "11.2 কিলোমিটাৰ প্ৰতি ছেকেণ্ড"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "A body must be given about eleven point two kilometres per second to break free of the Earth's gravity. That is far beyond any ordinary speed.",
       "as": "বস্তু এটাই পৃথিৱীৰ মহাকৰ্ষণ এৰিবলৈ প্ৰায় এঘাৰ দশমিক দুই কিলোমিটাৰ প্ৰতি ছেকেণ্ড বেগ পাব লাগে। যি সাধাৰণ গতিৰ বহু ওপৰত।"
@@ -372,23 +372,23 @@
     },
     "options": [
       {
-        "en": "completes one orbit in twenty-four hours",
-        "as": "চৌৱিছ ঘণ্টাত এটা কক্ষপথ পূৰ্ণ কৰে"
-      },
-      {
-        "en": "moves faster than the Earth turns",
-        "as": "পৃথিৱী ঘূৰাতকৈ দ্ৰুত চলে"
-      },
-      {
         "en": "stays exactly above the poles",
         "as": "ঠিক মেৰুৰ ওপৰত থাকে"
       },
       {
         "en": "has no mass",
         "as": "ভৰ নাই"
+      },
+      {
+        "en": "completes one orbit in twenty-four hours",
+        "as": "চৌৱিছ ঘণ্টাত এটা কক্ষপথ পূৰ্ণ কৰে"
+      },
+      {
+        "en": "moves faster than the Earth turns",
+        "as": "পৃথিৱী ঘূৰাতকৈ দ্ৰুত চলে"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Its period matches the Earth's rotation, so it stays over the same point of the equator. A satellite over the poles cannot be geostationary.",
       "as": "তাৰ কাল পৃথিৱীৰ ঘূৰ্ণনৰ সৈতে মিলে, সেয়ে ই বিষুৱৰেখাৰ একেই বিন্দুৰ ওপৰত থাকে। মেৰুৰ ওপৰৰ উপগ্ৰহ ভূ-স্থিৰ হ'ব নোৱাৰে।"
@@ -411,12 +411,12 @@
         "as": "কেন্দ্ৰ সংযোগী ৰেখাৰ লম্বভাৱে"
       },
       {
-        "en": "only upwards",
-        "as": "কেৱল ওপৰলৈ"
-      },
-      {
         "en": "only along the surface",
         "as": "কেৱল পৃষ্ঠৰে"
+      },
+      {
+        "en": "only upwards",
+        "as": "কেৱল ওপৰলৈ"
       }
     ],
     "correct": 0,
@@ -434,6 +434,10 @@
     },
     "options": [
       {
+        "en": "double",
+        "as": "দুগুণ"
+      },
+      {
         "en": "one fourth",
         "as": "চাৰি ভাগৰ এক ভাগ"
       },
@@ -442,15 +446,11 @@
         "as": "আধা"
       },
       {
-        "en": "double",
-        "as": "দুগুণ"
-      },
-      {
         "en": "four times",
         "as": "চাৰিগুণ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Force varies as the inverse square of distance, so doubling the distance cuts it to one fourth. Halving the distance would make it four times.",
       "as": "বল দূৰত্বৰ বৰ্গৰ ব্যস্তানুপাতে থাকে, সেয়ে দূৰত্ব দুগুণ কৰিলে চাৰি ভাগৰ এক ভাগ হয়। আধা কৰিলে চাৰিগুণ হ'ব।"
@@ -469,12 +469,12 @@
         "as": "শূন্য"
       },
       {
-        "en": "maximum",
-        "as": "সৰ্বোচ্চ"
-      },
-      {
         "en": "equal to its mass",
         "as": "তাৰ ভৰৰ সমান"
+      },
+      {
+        "en": "maximum",
+        "as": "সৰ্বোচ্চ"
       },
       {
         "en": "infinite",
@@ -496,10 +496,6 @@
     },
     "options": [
       {
-        "en": "gravitational force",
-        "as": "মহাকৰ্ষণ বল"
-      },
-      {
         "en": "centrifugal force only",
         "as": "কেৱল কেন্দ্ৰবিমুখী বল"
       },
@@ -508,11 +504,15 @@
         "as": "চুম্বকীয় বল"
       },
       {
+        "en": "gravitational force",
+        "as": "মহাকৰ্ষণ বল"
+      },
+      {
         "en": "electric force",
         "as": "বৈদ্যুতিক বল"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The Sun's gravity provides the centripetal pull that bends each planet's path into an orbit. Magnetism is far too weak over these distances.",
       "as": "সূৰ্যৰ মহাকৰ্ষণে কেন্দ্ৰমুখী টান দিয়ে যি প্ৰতিটো গ্ৰহৰ পথ কক্ষপথলৈ বেঁকা কৰে। এই দূৰত্বত চুম্বকত্ব বহু দুৰ্বল।"
@@ -527,23 +527,23 @@
     },
     "options": [
       {
-        "en": "the mass of the falling body",
-        "as": "পতনশীল বস্তুৰ ভৰৰ"
+        "en": "the radius of the Earth",
+        "as": "পৃথিৱীৰ ব্যাসাৰ্ধৰ"
       },
       {
         "en": "the mass of the Earth",
         "as": "পৃথিৱীৰ ভৰৰ"
       },
       {
-        "en": "the radius of the Earth",
-        "as": "পৃথিৱীৰ ব্যাসাৰ্ধৰ"
+        "en": "the mass of the falling body",
+        "as": "পতনশীল বস্তুৰ ভৰৰ"
       },
       {
         "en": "the gravitational constant",
         "as": "মহাকৰ্ষণ ধ্ৰুৱকৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "All bodies fall with the same acceleration because the greater force on a heavier body is exactly offset by its greater inertia. This is why a feather and a coin fall alike in vacuum.",
       "as": "সকলো বস্তু একেই ত্বৰণেৰে পৰে কাৰণ গধুৰ বস্তুৰ ওপৰত বেছি বল তাৰ বেছি জড়তাই ঠিক পূৰণ কৰে। সেয়ে শূন্যত পাখি আৰু মুদ্ৰা একেই পৰে।"
@@ -558,23 +558,23 @@
     },
     "options": [
       {
-        "en": "6.67 times ten to the power minus eleven",
-        "as": "6.67 গুণ দহৰ ঘাত মাইনাছ এঘাৰ"
-      },
-      {
-        "en": "9.8",
-        "as": "9.8"
-      },
-      {
         "en": "6.02 times ten to the power twenty-three",
         "as": "6.02 গুণ দহৰ ঘাত তেইছ"
       },
       {
         "en": "3 times ten to the power eight",
         "as": "3 গুণ দহৰ ঘাত আঠ"
+      },
+      {
+        "en": "6.67 times ten to the power minus eleven",
+        "as": "6.67 গুণ দহৰ ঘাত মাইনাছ এঘাৰ"
+      },
+      {
+        "en": "9.8",
+        "as": "9.8"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "G is about six point six seven times ten to the power minus eleven in SI units, measured by Cavendish. The value 9.8 is g, not G.",
       "as": "G প্ৰায় ছয় দশমিক ছয় সাত গুণ দহৰ ঘাত মাইনাছ এঘাৰ SI এককত, কেভেণ্ডিছে জুখিছিল। 9.8 হ'ল g, G নহয়।"
@@ -589,6 +589,10 @@
     },
     "options": [
       {
+        "en": "980 newton",
+        "as": "980 নিউটন"
+      },
+      {
         "en": "98 newton",
         "as": "98 নিউটন"
       },
@@ -599,13 +603,9 @@
       {
         "en": "9.8 newton",
         "as": "9.8 নিউটন"
-      },
-      {
-        "en": "980 newton",
-        "as": "980 নিউটন"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Weight is mass times g, so ten times nine point eight gives ninety-eight newton. Ten newton would be the weight of about one kilogram.",
       "as": "ওজন ভৰ গুণ g, সেয়ে দহ গুণ ন দশমিক আঠ = আঠানব্বৈ নিউটন। দহ নিউটন প্ৰায় এক কিলোগ্ৰামৰ ওজন।"
@@ -628,12 +628,12 @@
         "as": "নিখুঁত বৃত্ত যিৰ কেন্দ্ৰত সূৰ্য"
       },
       {
-        "en": "a straight line",
-        "as": "সৰল ৰেখা"
-      },
-      {
         "en": "a parabola always",
         "as": "সদায় পেৰাব'লা"
+      },
+      {
+        "en": "a straight line",
+        "as": "সৰল ৰেখা"
       }
     ],
     "correct": 0,
@@ -651,10 +651,6 @@
     },
     "options": [
       {
-        "en": "84 minutes",
-        "as": "84 মিনিট"
-      },
-      {
         "en": "24 hours",
         "as": "24 ঘণ্টা"
       },
@@ -665,9 +661,13 @@
       {
         "en": "365 days",
         "as": "365 দিন"
+      },
+      {
+        "en": "84 minutes",
+        "as": "84 মিনিট"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "A low orbit satellite circles the Earth in roughly eighty-four minutes. Twenty-four hours is the period of a geostationary orbit, far higher up.",
       "as": "নিম্ন কক্ষপথৰ উপগ্ৰহই প্ৰায় চৌৰাশি মিনিটত পৃথিৱী প্ৰদক্ষিণ কৰে। চৌৱিছ ঘণ্টা ভূ-স্থিৰ কক্ষপথৰ কাল, যি বহু ওপৰত।"
@@ -682,23 +682,23 @@
     },
     "options": [
       {
-        "en": "vector quantity measured in newton",
-        "as": "সদিশ ৰাশি যি নিউটনত জোখা হয়"
-      },
-      {
-        "en": "scalar quantity measured in kilogram",
-        "as": "অদিশ ৰাশি যি কিলোগ্ৰামত জোখা হয়"
-      },
-      {
         "en": "scalar quantity measured in newton",
         "as": "অদিশ ৰাশি যি নিউটনত জোখা হয়"
       },
       {
         "en": "vector quantity measured in kilogram",
         "as": "সদিশ ৰাশি যি কিলোগ্ৰামত জোখা হয়"
+      },
+      {
+        "en": "scalar quantity measured in kilogram",
+        "as": "অদিশ ৰাশি যি কিলোগ্ৰামত জোখা হয়"
+      },
+      {
+        "en": "vector quantity measured in newton",
+        "as": "সদিশ ৰাশি যি নিউটনত জোখা হয়"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Weight is a force, so it has direction and is measured in newton. Mass is a scalar measured in kilogram.",
       "as": "ওজন এটা বল, সেয়ে ইয়াৰ দিশ আছে আৰু নিউটনত জোখা হয়। ভৰ অদিশ ৰাশি আৰু কিলোগ্ৰামত জোখা হয়।"
@@ -713,8 +713,8 @@
     },
     "options": [
       {
-        "en": "gravitational attraction",
-        "as": "মহাকৰ্ষণ আকৰ্ষণেৰে"
+        "en": "rotation of the Earth",
+        "as": "পৃথিৱীৰ ঘূৰ্ণনেৰে"
       },
       {
         "en": "magnetic force",
@@ -725,11 +725,11 @@
         "as": "বায়ুৰ চাপেৰে"
       },
       {
-        "en": "rotation of the Earth",
-        "as": "পৃথিৱীৰ ঘূৰ্ণনেৰে"
+        "en": "gravitational attraction",
+        "as": "মহাকৰ্ষণ আকৰ্ষণেৰে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Each gas molecule is pulled towards the Earth's centre, so the atmosphere stays bound to the planet instead of drifting into space.",
       "as": "প্ৰতিটো গেছৰ অণু পৃথিৱীৰ কেন্দ্ৰলৈ টানি হয়, সেয়ে বায়ুমণ্ডল মহাকাশলৈ নগৈ গ্ৰহতেই বন্ধা থাকে।"
@@ -748,16 +748,16 @@
         "as": "নিউটনৰ তৃতীয় সূত্ৰৰপৰা"
       },
       {
-        "en": "Newton's first law",
-        "as": "নিউটনৰ প্ৰথম সূত্ৰৰপৰা"
-      },
-      {
         "en": "the law of conservation of energy",
         "as": "শক্তি সংৰক্ষণ সূত্ৰৰপৰা"
       },
       {
         "en": "Pascal's law",
         "as": "পাস্কেলৰ সূত্ৰৰপৰা"
+      },
+      {
+        "en": "Newton's first law",
+        "as": "নিউটনৰ প্ৰথম সূত্ৰৰপৰা"
       }
     ],
     "correct": 0,
@@ -779,16 +779,16 @@
         "as": "পৃথিৱীৰ পৃষ্ঠৰ ওপৰলৈ"
       },
       {
-        "en": "towards the Earth's centre only",
-        "as": "কেৱল পৃথিৱীৰ কেন্দ্ৰলৈ"
+        "en": "towards the poles",
+        "as": "মেৰুলৈ"
       },
       {
         "en": "along the equator",
         "as": "বিষুৱৰেখাৰে"
       },
       {
-        "en": "towards the poles",
-        "as": "মেৰুলৈ"
+        "en": "towards the Earth's centre only",
+        "as": "কেৱল পৃথিৱীৰ কেন্দ্ৰলৈ"
       }
     ],
     "correct": 0,
@@ -806,23 +806,23 @@
     },
     "options": [
       {
-        "en": "the spacecraft and astronaut fall together at the same rate",
-        "as": "মহাকাশযান আৰু মহাকাশচাৰী একেই হাৰত পৰে"
-      },
-      {
-        "en": "there is no gravity in space",
-        "as": "মহাকাশত মহাকৰ্ষণ নাই"
-      },
-      {
         "en": "gravity is balanced by magnetism",
         "as": "মহাকৰ্ষণ চুম্বকত্বই ভাৰসাম্য কৰে"
       },
       {
         "en": "the astronaut has no mass",
         "as": "মহাকাশচাৰীৰ ভৰ নাই"
+      },
+      {
+        "en": "the spacecraft and astronaut fall together at the same rate",
+        "as": "মহাকাশযান আৰু মহাকাশচাৰী একেই হাৰত পৰে"
+      },
+      {
+        "en": "there is no gravity in space",
+        "as": "মহাকাশত মহাকৰ্ষণ নাই"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Both are in free fall around the Earth, so nothing presses them together and the normal reaction is zero. Gravity is still acting strongly.",
       "as": "দুয়োটা পৃথিৱীৰ চাৰিওফালে মুক্ত পতনত, সেয়ে একোৱে হেঁচা নিদিয়ে আৰু অভিলম্ব প্ৰতিক্ৰিয়া শূন্য। মহাকৰ্ষণ তথাপিও বৰকৈ ক্ৰিয়া কৰি আছে।"
@@ -837,23 +837,23 @@
     },
     "options": [
       {
-        "en": "inertia",
-        "as": "জড়তাৰ"
+        "en": "density",
+        "as": "ঘনত্বৰ"
       },
       {
-        "en": "weight",
-        "as": "ওজনৰ"
+        "en": "inertia",
+        "as": "জড়তাৰ"
       },
       {
         "en": "volume",
         "as": "আয়তনৰ"
       },
       {
-        "en": "density",
-        "as": "ঘনত্বৰ"
+        "en": "weight",
+        "as": "ওজনৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Mass tells how strongly a body resists a change in its state of motion, which is inertia. Weight depends on g and is a force.",
       "as": "ভৰে বস্তুৱে গতিৰ অৱস্থা সলনি কৰাৰ প্ৰতিৰোধ কিমান বেছি দেখুৱায়, যি জড়তা। ওজন g ৰ ওপৰত নিৰ্ভৰ কৰা বল।"
@@ -868,12 +868,12 @@
     },
     "options": [
       {
-        "en": "6.67 times ten to the power minus eleven newton",
-        "as": "6.67 গুণ দহৰ ঘাত মাইনাছ এঘাৰ নিউটন"
-      },
-      {
         "en": "9.8 newton",
         "as": "9.8 নিউটন"
+      },
+      {
+        "en": "6.67 times ten to the power minus eleven newton",
+        "as": "6.67 গুণ দহৰ ঘাত মাইনাছ এঘাৰ নিউটন"
       },
       {
         "en": "1 newton",
@@ -884,7 +884,7 @@
         "as": "6.67 নিউটন"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Substituting both masses as one kilogram and distance as one metre gives G itself, which is tiny. That is why we do not notice the pull between everyday objects.",
       "as": "দুয়ো ভৰ এক কিলোগ্ৰাম আৰু দূৰত্ব এক মিটাৰ দিলে G নিজেই পোৱা যায়, যি অতি সৰু। সেয়ে দৈনন্দিন বস্তুৰ মাজৰ টান আমি নুবুজোঁ।"

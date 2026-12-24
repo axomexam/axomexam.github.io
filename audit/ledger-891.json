@@ -1,0 +1,53 @@
+{
+ "batch": 891,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/rule-detection/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 rule-detection bank. Built audit/rules.py, which turns each of the four sentences into a test on the panel readings (dots, sides, size, count, shading, arrow angle and length) and passes a row only when exactly one sentence is true of the drawn strip. The rebuilt bank verifies 69 of 69.",
+ "summary": {
+  "scanned": 69,
+  "confirmed_on_article": 69,
+  "no_article_found": 0,
+  "explanations_rebuilt": 69,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 3,
+  "removed": 0,
+  "factual_wrong": 16,
+  "structural_fixes": 69,
+  "explanation_rewrites": 69,
+  "total_corrections": 138,
+  "already_correct": 0,
+  "gate": "audit_file PASS 69/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A18 B19 C13 D19, longest run 3",
+  "removal": "69->69 questions, no question removed",
+  "answer_types": "options are four stated rules",
+  "verifier": "audit/rules.py: 69 of 69 rows have exactly one sentence true of the panels"
+ },
+ "defects": [
+  {
+   "type": "key_contradicts_panels",
+   "rows": 16,
+   "detail": "the keyed sentence did not describe the drawn strip — several of those strips were blank or had lost the dots of the fourth panel, so no rule could be read from them at all"
+  },
+  {
+   "type": "blank_strip",
+   "rows": 4,
+   "detail": "all four panels drew the same empty figure, leaving the question unanswerable"
+  },
+  {
+   "type": "several_true",
+   "rows": 3,
+   "detail": "two sentences were both true of the panels, e.g. \"the arrow turns 180 degrees\" and \"the arrow alternates between two directions\" describe the same 270, 90, 270, 90 strip"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 45,
+   "detail": "24 sentences covered 69 rows and named neither the strip nor the numbers; each row now states its own reading and answer letter in both languages"
+  }
+ ],
+ "notes": [
+  "A rule question can be checked without knowing the subject: turn each option into a test and demand exactly one true one.",
+  "Two rules can both be true of one strip. \"Turns 180 degrees\" and \"alternates between two directions\" say the same thing about a four-panel strip, so such a distractor must not be paired with that rule."
+ ],
+ "final_state": "69 distinct strips, 69 distinct explanations in both languages, exactly one true sentence per row"
+}

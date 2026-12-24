@@ -395,7 +395,9 @@ def main():
     total = len(qs)
     print(f'{path}')
     print(f'  questions            : {total}')
-    print(f'  clean                : {total - len(failing) - len(advice)}')
+    # A question can carry both a hard failure and an advisory note, so the two
+    # sets must be unioned; subtracting their sizes separately gave negative counts.
+    print(f'  clean                : {total - len(set(failing) | set(advice))}')
     print(f'  failing              : {len(failing)}')
     if advice:
         print(f'  advisory only        : {len(advice)}')

@@ -1,0 +1,76 @@
+# Deep scan — batch 878 (rrb-ntpc cube-dice, 70 questions)
+
+Every question is a net of a cube: the drawing is folded square by square and the face opposite the asked number is read off the fold (audit/cubedice.py). All 70 keys agree with their own net, so no key was moved; what the bank did carry was 25 questions that repeated another row's puzzle.
+
+| # | net | key | fold on this net | rejected options | verdict |
+|---|---|---|---|---|---|
+| 0 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 1 | fold pairs 1-2, 3-4, 5-6, so 2 faces 1 | 2, 6, 4 | confirmed |
+| 1 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 3 | fold pairs 1-2, 3-4, 5-6, so 4 faces 3 | 4, 5, 1 | confirmed |
+| 2 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 2 | fold pairs 1-2, 3-5, 4-6, so 1 faces 2 | 6, 1, 3 | confirmed |
+| 3 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 5 | fold pairs 1-2, 3-5, 4-6, so 3 faces 5 | 3, 2, 4 | confirmed |
+| 4 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 1 | fold pairs 1-2, 3-6, 4-5, so 2 faces 1 | 3, 4, 2 | confirmed |
+| 5 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 6 | fold pairs 1-2, 3-6, 4-5, so 3 faces 6 | 2, 3, 5 | confirmed |
+| 6 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 3 | fold pairs 1-2, 3-6, 4-5, so 6 faces 3 | 2, 1, 6 | confirmed |
+| 7 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 4 | fold pairs 1-3, 2-4, 5-6, so 2 faces 4 | 6, 1, 5 | confirmed |
+| 8 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 6 | fold pairs 1-3, 2-6, 4-5, so 2 faces 6 | 4, 2, 1 | confirmed |
+| 9 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 4 | fold pairs 1-3, 2-6, 4-5, so 5 faces 4 | 2, 6, 5 | confirmed |
+| 10 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 2 | fold pairs 1-3, 2-6, 4-5, so 6 faces 2 | 1, 5, 4 | confirmed |
+| 11 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 2 | fold pairs 1-4, 2-3, 5-6, so 3 faces 2 | 1, 5, 4 | confirmed |
+| 12 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 5 | fold pairs 1-4, 2-5, 3-6, so 2 faces 5 | 2, 3, 1 | confirmed |
+| 13 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 5 | fold pairs 1-4, 2-6, 3-5, so 3 faces 5 | 4, 6, 2 | confirmed |
+| 14 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 2 | fold pairs 1-5, 2-3, 4-6, so 3 faces 2 | 1, 3, 4 | confirmed |
+| 15 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 6 | fold pairs 1-5, 2-3, 4-6, so 4 faces 6 | 5, 2, 1 | confirmed |
+| 16 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 4 | fold pairs 1-5, 2-4, 3-6, so 2 faces 4 | 3, 2, 5 | confirmed |
+| 17 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 5 | fold pairs 1-5, 2-6, 3-4, so 1 faces 5 | 2, 6, 4 | confirmed |
+| 18 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 4 | fold pairs 1-6, 2-4, 3-5, so 2 faces 4 | 1, 3, 6 | confirmed |
+| 19 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 2 | fold pairs 1-6, 2-4, 3-5, so 4 faces 2 | 4, 3, 6 | confirmed |
+| 20 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 6 | fold pairs 1-6, 2-5, 3-4, so 1 faces 6 | 3, 4, 2 | confirmed |
+| 21 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 5 | fold pairs 1-6, 2-5, 3-4, so 2 faces 5 | 3, 4, 1 | confirmed |
+| 22 | net at (6,6) (6,52) (6,98) (52,52) (98,52) (144,52) | 1 | fold pairs 1-6, 2-3, 4-5, so 6 faces 1 | 4, 2, 6 | confirmed |
+| 23 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 1 | fold pairs 1-5, 2-6, 3-4, so 5 faces 1 | 5, 2, 6 | confirmed |
+| 24 | net at (6,6) (52,6) (52,52) (52,98) (52,144) (98,6) | 3 | fold pairs 1-6, 2-3, 4-5, so 2 faces 3 | 5, 1, 4 | confirmed |
+| 25 | net at (6,144) (52,6) (52,52) (52,98) (52,144) (98,6) | 3 | fold pairs 1-3, 2-5, 4-6, so 1 faces 3 | 5, 1, 4 | confirmed |
+| 26 | net at (6,6) (52,6) (52,52) (52,98) (52,144) (98,144) | 6 | fold pairs 1-5, 2-4, 3-6, so 3 faces 6 | 1, 3, 4 | confirmed |
+| 27 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 6 | fold pairs 1-2, 3-4, 5-6, so 5 faces 6 | 4, 2, 3 | confirmed |
+| 28 | net at (6,6) (6,52) (52,52) (52,98) (98,52) (144,52) | 2 | fold pairs 1-2, 3-6, 4-5, so 1 faces 2 | 6, 3, 5 | confirmed |
+| 29 | net at (6,98) (6,144) (52,6) (52,52) (52,98) (98,98) | 3 | fold pairs 1-4, 2-3, 5-6, so 2 faces 3 | 4, 6, 2 | confirmed |
+| 30 | net at (6,6) (52,6) (52,52) (52,98) (98,98) (98,144) | 5 | fold pairs 1-3, 2-4, 5-6, so 6 faces 5 | 6, 2, 3 | confirmed |
+| 31 | net at (6,6) (6,52) (6,98) (52,52) (98,52) (144,52) | 5 | fold pairs 1-2, 3-4, 5-6, so 6 faces 5 | 1, 2, 4 | confirmed |
+| 32 | net at (6,6) (6,52) (6,98) (52,98) (52,144) (52,190) | 3 | fold pairs 1-2, 3-5, 4-6, so 5 faces 3 | 1, 5, 2 | confirmed |
+| 33 | net at (6,6) (52,6) (52,52) (52,98) (52,144) (98,144) | 3 | fold pairs 1-6, 2-4, 3-5, so 5 faces 3 | 2, 5, 1 | confirmed |
+| 34 | net at (6,6) (52,6) (52,52) (52,98) (52,144) (98,52) | 2 | fold pairs 1-3, 2-4, 5-6, so 4 faces 2 | 4, 6, 1 | confirmed |
+| 35 | net at (6,52) (6,98) (52,52) (98,52) (144,6) (144,52) | 5 | fold pairs 1-4, 2-3, 5-6, so 6 faces 5 | 6, 1, 3 | confirmed |
+| 36 | net at (6,52) (52,52) (52,98) (52,144) (98,6) (98,52) | 4 | fold pairs 1-2, 3-6, 4-5, so 5 faces 4 | 1, 3, 6 | confirmed |
+| 37 | net at (6,6) (6,52) (52,52) (52,98) (52,144) (98,52) | 3 | fold pairs 1-4, 2-6, 3-5, so 5 faces 3 | 1, 4, 6 | confirmed |
+| 38 | net at (6,98) (52,6) (52,52) (52,98) (52,144) (98,98) | 5 | fold pairs 1-3, 2-5, 4-6, so 2 faces 5 | 3, 6, 1 | confirmed |
+| 39 | net at (6,52) (52,52) (98,52) (98,98) (144,6) (144,52 | 3 | fold pairs 1-6, 2-5, 3-4, so 4 faces 3 | 6, 5, 1 | confirmed |
+| 40 | net at (6,52) (52,52) (52,98) (98,6) (98,52) (144,6) | 1 | fold pairs 1-5, 2-4, 3-6, so 5 faces 1 | 4, 3, 6 | confirmed |
+| 41 | net at (6,6) (6,52) (52,52) (52,98) (98,52) (144,52) | 3 | fold pairs 1-3, 2-4, 5-6, so 1 faces 3 | 6, 2, 5 | confirmed |
+| 42 | net at (6,52) (52,52) (52,98) (98,52) (144,6) (144,52 | 2 | fold pairs 1-3, 2-5, 4-6, so 5 faces 2 | 3, 5, 6 | confirmed |
+| 43 | net at (6,52) (52,6) (52,52) (98,52) (98,98) (144,52) | 2 | fold pairs 1-6, 2-5, 3-4, so 5 faces 2 | 5, 6, 3 | confirmed |
+| 44 | net at (6,6) (52,6) (52,52) (98,52) (98,98) (144,52) | 6 | fold pairs 1-4, 2-6, 3-5, so 2 faces 6 | 4, 1, 3 | confirmed |
+| 45 | net at (6,98) (52,52) (52,98) (98,52) (144,6) (144,52 | 2 | fold pairs 1-4, 2-5, 3-6, so 5 faces 2 | 5, 1, 4 | confirmed |
+| 46 | net at (6,98) (52,52) (52,98) (98,6) (98,52) (144,52) | 5 | fold pairs 1-5, 2-4, 3-6, so 1 faces 5 | 2, 4, 1 | confirmed |
+| 47 | net at (6,52) (52,6) (52,52) (52,98) (52,144) (98,98) | 1 | fold pairs 1-6, 2-4, 3-5, so 6 faces 1 | 4, 3, 5 | confirmed |
+| 48 | net at (6,144) (52,6) (52,52) (52,98) (52,144) (98,52 | 6 | fold pairs 1-4, 2-5, 3-6, so 3 faces 6 | 3, 5, 2 | confirmed |
+| 49 | net at (6,52) (52,6) (52,52) (52,98) (52,144) (98,52) | 3 | fold pairs 1-5, 2-3, 4-6, so 2 faces 3 | 4, 6, 2 | confirmed |
+| 50 | net at (6,98) (52,52) (52,98) (98,52) (144,6) (144,52 | 1 | fold pairs 1-4, 2-6, 3-5, so 4 faces 1 | 6, 3, 4 | confirmed |
+| 51 | net at (6,52) (6,98) (52,52) (98,6) (98,52) (144,6) | 1 | fold pairs 1-2, 3-5, 4-6, so 2 faces 1 | 2, 3, 5 | confirmed |
+| 52 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 5 | fold pairs 1-2, 3-6, 4-5, so 4 faces 5 | 3, 1, 2 | confirmed |
+| 53 | net at (6,52) (6,98) (52,52) (98,6) (98,52) (144,52) | 3 | fold pairs 1-3, 2-6, 4-5, so 1 faces 3 | 2, 5, 1 | confirmed |
+| 54 | net at (6,98) (52,6) (52,52) (52,98) (52,144) (98,52) | 6 | fold pairs 1-3, 2-5, 4-6, so 4 faces 6 | 3, 5, 1 | confirmed |
+| 55 | net at (6,6) (52,6) (52,52) (52,98) (98,52) (144,52) | 3 | fold pairs 1-5, 2-4, 3-6, so 6 faces 3 | 6, 1, 4 | confirmed |
+| 56 | net at (6,6) (6,52) (52,52) (52,98) (98,98) (98,144) | 3 | fold pairs 1-5, 2-6, 3-4, so 4 faces 3 | 1, 4, 6 | confirmed |
+| 57 | net at (6,52) (52,52) (98,52) (144,6) (144,52) (144,9 | 2 | fold pairs 1-6, 2-3, 4-5, so 3 faces 2 | 1, 4, 6 | confirmed |
+| 58 | net at (6,6) (52,6) (98,6) (98,52) (144,52) (190,52) | 1 | fold pairs 1-6, 2-5, 3-4, so 6 faces 1 | 3, 6, 5 | confirmed |
+| 59 | net at (6,6) (6,52) (52,52) (98,52) (98,98) (144,98) | 2 | fold pairs 1-2, 3-4, 5-6, so 1 faces 2 | 6, 1, 4 | confirmed |
+| 60 | net at (6,6) (52,6) (52,52) (98,52) (144,52) (144,98) | 4 | fold pairs 1-2, 3-5, 4-6, so 6 faces 4 | 1, 2, 6 | confirmed |
+| 61 | net at (6,52) (52,52) (98,6) (98,52) (144,52) (144,98 | 6 | fold pairs 1-2, 3-5, 4-6, so 4 faces 6 | 5, 2, 4 | confirmed |
+| 62 | net at (6,52) (52,6) (52,52) (98,52) (144,52) (144,98 | 2 | fold pairs 1-5, 2-4, 3-6, so 4 faces 2 | 3, 5, 6 | confirmed |
+| 63 | net at (6,6) (6,52) (52,52) (98,52) (144,52) (144,98) | 2 | fold pairs 1-5, 2-6, 3-4, so 6 faces 2 | 5, 6, 3 | confirmed |
+| 64 | net at (6,52) (52,52) (98,6) (98,52) (144,52) (144,98 | 5 | fold pairs 1-5, 2-3, 4-6, so 1 faces 5 | 4, 1, 3 | confirmed |
+| 65 | net at (6,98) (52,6) (52,52) (52,98) (52,144) (98,98) | 4 | fold pairs 1-2, 3-4, 5-6, so 3 faces 4 | 1, 3, 5 | confirmed |
+| 66 | net at (6,52) (52,6) (52,52) (52,98) (98,52) (144,52) | 1 | fold pairs 1-3, 2-4, 5-6, so 3 faces 1 | 3, 2, 5 | confirmed |
+| 67 | net at (6,144) (52,6) (52,52) (52,98) (52,144) (98,98 | 6 | fold pairs 1-5, 2-6, 3-4, so 2 faces 6 | 3, 4, 1 | confirmed |
+| 68 | net at (6,98) (52,6) (52,52) (52,98) (52,144) (98,52) | 4 | fold pairs 1-6, 2-5, 3-4, so 3 faces 4 | 3, 6, 2 | confirmed |
+| 69 | net at (6,6) (52,6) (52,52) (52,98) (52,144) (98,52) | 3 | fold pairs 1-4, 2-5, 3-6, so 6 faces 3 | 6, 2, 5 | confirmed |

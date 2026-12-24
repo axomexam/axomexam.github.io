@@ -1,0 +1,1279 @@
+[
+ {
+  "q": 0,
+  "stem": "In a row facing north the order from left to right is C, E, D, A, B. How many people sit between D and B?",
+  "order": [
+   "C",
+   "E",
+   "D",
+   "A",
+   "B"
+  ],
+  "circular": false,
+  "answer": "1",
+  "solved": "1",
+  "reasoning": "D is at seat 3 and B at 5, leaving 1 between",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 1,
+  "stem": "A row facing north is arranged, from left to right, as G, A, D, B, C, F, E. How many people sit between G and C?",
+  "order": [
+   "G",
+   "A",
+   "D",
+   "B",
+   "C",
+   "F",
+   "E"
+  ],
+  "circular": false,
+  "answer": "3",
+  "solved": "3",
+  "reasoning": "G is at seat 1 and C at 5, leaving 3 between",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 2,
+  "stem": "Standing in a line and facing north, the group reads E, C, B, D, A from left to right. Who is at the extreme right end?",
+  "order": [
+   "E",
+   "C",
+   "B",
+   "D",
+   "A"
+  ],
+  "circular": false,
+  "answer": "A",
+  "solved": "A",
+  "reasoning": "A is last in the list, so it holds the right end",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 3,
+  "stem": "Facing north in a single row, the people stand in the order C, A, E, B, D, F from left to right. Who sits between B and F?",
+  "order": [
+   "C",
+   "A",
+   "E",
+   "B",
+   "D",
+   "F"
+  ],
+  "circular": false,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "B and F are two seats apart, so the middle seat is D",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 4,
+  "stem": "The left to right order of a north-facing row is D, F, C, A, B, E. Who is third from the left?",
+  "order": [
+   "D",
+   "F",
+   "C",
+   "A",
+   "B",
+   "E"
+  ],
+  "circular": false,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "counting in from the left puts seat 3 on C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 5,
+  "stem": "In a row facing north the order from left to right is B, A, D, C, F, E. How many people sit between A and C?",
+  "order": [
+   "B",
+   "A",
+   "D",
+   "C",
+   "F",
+   "E"
+  ],
+  "circular": false,
+  "answer": "1",
+  "solved": "1",
+  "reasoning": "A is at seat 2 and C at 4, leaving 1 between",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 6,
+  "stem": "A row facing north is arranged, from left to right, as G, C, D, B, A, E, F. Who is immediately to the left of A?",
+  "order": [
+   "G",
+   "C",
+   "D",
+   "B",
+   "A",
+   "E",
+   "F"
+  ],
+  "circular": false,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "A is at seat 5 and 1 seat left is seat 4, B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 7,
+  "stem": "Standing in a line and facing north, the group reads F, E, B, A, G, C, D from left to right. Who is second from the left?",
+  "order": [
+   "F",
+   "E",
+   "B",
+   "A",
+   "G",
+   "C",
+   "D"
+  ],
+  "circular": false,
+  "answer": "E",
+  "solved": "E",
+  "reasoning": "counting in from the left puts seat 2 on E",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 8,
+  "stem": "Facing north in a single row, the people stand in the order F, C, B, A, E, G, D from left to right. Who is at the extreme right end?",
+  "order": [
+   "F",
+   "C",
+   "B",
+   "A",
+   "E",
+   "G",
+   "D"
+  ],
+  "circular": false,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "D is last in the list, so it holds the right end",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 9,
+  "stem": "The left to right order of a north-facing row is F, G, B, D, A, C, E. Who is at the extreme left end?",
+  "order": [
+   "F",
+   "G",
+   "B",
+   "D",
+   "A",
+   "C",
+   "E"
+  ],
+  "circular": false,
+  "answer": "F",
+  "solved": "F",
+  "reasoning": "F is first in the list, so it holds the left end",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 10,
+  "stem": "In a row facing north the order from left to right is D, C, F, A, B, E. Which place does B occupy from the left?",
+  "order": [
+   "D",
+   "C",
+   "F",
+   "A",
+   "B",
+   "E"
+  ],
+  "circular": false,
+  "answer": "5",
+  "solved": "5",
+  "reasoning": "B is the fifth name in the list",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 11,
+  "stem": "A row facing north is arranged, from left to right, as B, A, C, E, D. Who is immediately to the right of C?",
+  "order": [
+   "B",
+   "A",
+   "C",
+   "E",
+   "D"
+  ],
+  "circular": false,
+  "answer": "E",
+  "solved": "E",
+  "reasoning": "C is at seat 3 and 1 seat right is seat 4, E",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 12,
+  "stem": "Standing in a line and facing north, the group reads F, C, D, A, B, E from left to right. Who sits between F and D?",
+  "order": [
+   "F",
+   "C",
+   "D",
+   "A",
+   "B",
+   "E"
+  ],
+  "circular": false,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "F and D are two seats apart, so the middle seat is C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 13,
+  "stem": "Facing north in a single row, the people stand in the order A, F, C, E, B, D from left to right. Who is second from the right?",
+  "order": [
+   "A",
+   "F",
+   "C",
+   "E",
+   "B",
+   "D"
+  ],
+  "circular": false,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "counting in from the right puts seat 2 on B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 14,
+  "stem": "The left to right order of a north-facing row is C, E, D, B, A. Who is third from the left?",
+  "order": [
+   "C",
+   "E",
+   "D",
+   "B",
+   "A"
+  ],
+  "circular": false,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "counting in from the left puts seat 3 on D",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 15,
+  "stem": "In a row facing north the order from left to right is F, B, C, E, A, D. Who is at the extreme right end?",
+  "order": [
+   "F",
+   "B",
+   "C",
+   "E",
+   "A",
+   "D"
+  ],
+  "circular": false,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "D is last in the list, so it holds the right end",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 16,
+  "stem": "A row facing north is arranged, from left to right, as C, A, E, F, B, D. How many people sit between C and F?",
+  "order": [
+   "C",
+   "A",
+   "E",
+   "F",
+   "B",
+   "D"
+  ],
+  "circular": false,
+  "answer": "2",
+  "solved": "2",
+  "reasoning": "C is at seat 1 and F at 4, leaving 2 between",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 17,
+  "stem": "Standing in a line and facing north, the group reads E, B, A, D, C from left to right. Who is second from the left?",
+  "order": [
+   "E",
+   "B",
+   "A",
+   "D",
+   "C"
+  ],
+  "circular": false,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "counting in from the left puts seat 2 on B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 18,
+  "stem": "Facing north in a single row, the people stand in the order A, C, B, G, E, D, F from left to right. Who is immediately to the left of C?",
+  "order": [
+   "A",
+   "C",
+   "B",
+   "G",
+   "E",
+   "D",
+   "F"
+  ],
+  "circular": false,
+  "answer": "A",
+  "solved": "A",
+  "reasoning": "C is at seat 2 and 1 seat left is seat 1, A",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 19,
+  "stem": "The left to right order of a north-facing row is A, G, E, B, F, C, D. Who sits between B and C?",
+  "order": [
+   "A",
+   "G",
+   "E",
+   "B",
+   "F",
+   "C",
+   "D"
+  ],
+  "circular": false,
+  "answer": "F",
+  "solved": "F",
+  "reasoning": "B and C are two seats apart, so the middle seat is F",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 20,
+  "stem": "In a row facing north the order from left to right is B, A, C, E, D. Who is immediately to the left of A?",
+  "order": [
+   "B",
+   "A",
+   "C",
+   "E",
+   "D"
+  ],
+  "circular": false,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "A is at seat 2 and 1 seat left is seat 1, B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 21,
+  "stem": "A row facing north is arranged, from left to right, as E, D, A, G, C, F, B. How many people sit between G and B?",
+  "order": [
+   "E",
+   "D",
+   "A",
+   "G",
+   "C",
+   "F",
+   "B"
+  ],
+  "circular": false,
+  "answer": "2",
+  "solved": "2",
+  "reasoning": "G is at seat 4 and B at 7, leaving 2 between",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 22,
+  "stem": "Standing in a line and facing north, the group reads E, A, B, C, D from left to right. Who is second from the right?",
+  "order": [
+   "E",
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "circular": false,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "counting in from the right puts seat 2 on C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 23,
+  "stem": "Facing north in a single row, the people stand in the order B, C, E, A, D, F, G from left to right. Who is immediately to the right of C?",
+  "order": [
+   "B",
+   "C",
+   "E",
+   "A",
+   "D",
+   "F",
+   "G"
+  ],
+  "circular": false,
+  "answer": "E",
+  "solved": "E",
+  "reasoning": "C is at seat 2 and 1 seat right is seat 3, E",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 24,
+  "stem": "The left to right order of a north-facing row is D, E, A, C, B. Who is immediately to the left of C?",
+  "order": [
+   "D",
+   "E",
+   "A",
+   "C",
+   "B"
+  ],
+  "circular": false,
+  "answer": "A",
+  "solved": "A",
+  "reasoning": "C is at seat 4 and 1 seat left is seat 3, A",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 25,
+  "stem": "In a row facing north the order from left to right is E, A, B, C, F, D. Who is second to the left of F?",
+  "order": [
+   "E",
+   "A",
+   "B",
+   "C",
+   "F",
+   "D"
+  ],
+  "circular": false,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "F is at seat 5 and 2 seats left is seat 3, B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 26,
+  "stem": "A row facing north is arranged, from left to right, as C, D, F, A, E, B. Who sits between D and A?",
+  "order": [
+   "C",
+   "D",
+   "F",
+   "A",
+   "E",
+   "B"
+  ],
+  "circular": false,
+  "answer": "F",
+  "solved": "F",
+  "reasoning": "D and A are two seats apart, so the middle seat is F",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 27,
+  "stem": "Standing in a line and facing north, the group reads F, D, A, B, E, C from left to right. Who is second to the left of B?",
+  "order": [
+   "F",
+   "D",
+   "A",
+   "B",
+   "E",
+   "C"
+  ],
+  "circular": false,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "B is at seat 4 and 2 seats left is seat 2, D",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 28,
+  "stem": "Facing north in a single row, the people stand in the order A, C, G, E, D, B, F from left to right. Who is immediately to the left of G?",
+  "order": [
+   "A",
+   "C",
+   "G",
+   "E",
+   "D",
+   "B",
+   "F"
+  ],
+  "circular": false,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "G is at seat 3 and 1 seat left is seat 2, C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 29,
+  "stem": "The left to right order of a north-facing row is A, C, B, E, D. How many people sit between C and D?",
+  "order": [
+   "A",
+   "C",
+   "B",
+   "E",
+   "D"
+  ],
+  "circular": false,
+  "answer": "2",
+  "solved": "2",
+  "reasoning": "C is at seat 2 and D at 5, leaving 2 between",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 30,
+  "stem": "In a row facing north the order from left to right is C, G, A, E, B, F, D. Which place does A occupy from the left?",
+  "order": [
+   "C",
+   "G",
+   "A",
+   "E",
+   "B",
+   "F",
+   "D"
+  ],
+  "circular": false,
+  "answer": "3",
+  "solved": "3",
+  "reasoning": "A is the third name in the list",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 31,
+  "stem": "A row facing north is arranged, from left to right, as B, G, A, C, D, F, E. Who is at the extreme left end?",
+  "order": [
+   "B",
+   "G",
+   "A",
+   "C",
+   "D",
+   "F",
+   "E"
+  ],
+  "circular": false,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "B is first in the list, so it holds the left end",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 32,
+  "stem": "Standing in a line and facing north, the group reads D, C, E, A, B from left to right. Who is second from the left?",
+  "order": [
+   "D",
+   "C",
+   "E",
+   "A",
+   "B"
+  ],
+  "circular": false,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "counting in from the left puts seat 2 on C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 33,
+  "stem": "Facing north in a single row, the people stand in the order B, D, A, C, E from left to right. Who is second to the left of C?",
+  "order": [
+   "B",
+   "D",
+   "A",
+   "C",
+   "E"
+  ],
+  "circular": false,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "C is at seat 4 and 2 seats left is seat 2, D",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 34,
+  "stem": "The left to right order of a north-facing row is D, E, C, B, A. Who is third from the left?",
+  "order": [
+   "D",
+   "E",
+   "C",
+   "B",
+   "A"
+  ],
+  "circular": false,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "counting in from the left puts seat 3 on C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 35,
+  "stem": "In a row facing north the order from left to right is D, F, A, G, E, C, B. Who is at the extreme right end?",
+  "order": [
+   "D",
+   "F",
+   "A",
+   "G",
+   "E",
+   "C",
+   "B"
+  ],
+  "circular": false,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "B is last in the list, so it holds the right end",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 36,
+  "stem": "A row facing north is arranged, from left to right, as B, C, F, D, E, A. Who is immediately to the right of B?",
+  "order": [
+   "B",
+   "C",
+   "F",
+   "D",
+   "E",
+   "A"
+  ],
+  "circular": false,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "B is at seat 1 and 1 seat right is seat 2, C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 37,
+  "stem": "Standing in a line and facing north, the group reads D, F, B, E, C, A, G from left to right. Which place does C occupy from the left?",
+  "order": [
+   "D",
+   "F",
+   "B",
+   "E",
+   "C",
+   "A",
+   "G"
+  ],
+  "circular": false,
+  "answer": "5",
+  "solved": "5",
+  "reasoning": "C is the fifth name in the list",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 38,
+  "stem": "Facing north in a single row, the people stand in the order A, C, D, F, G, E, B from left to right. Who is third from the right?",
+  "order": [
+   "A",
+   "C",
+   "D",
+   "F",
+   "G",
+   "E",
+   "B"
+  ],
+  "circular": false,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "counting in from the right puts seat 3 on G",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 39,
+  "stem": "The left to right order of a north-facing row is E, C, F, A, G, B, D. Who is immediately to the right of A?",
+  "order": [
+   "E",
+   "C",
+   "F",
+   "A",
+   "G",
+   "B",
+   "D"
+  ],
+  "circular": false,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "A is at seat 4 and 1 seat right is seat 5, G",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 40,
+  "stem": "In a row facing north the order from left to right is A, F, E, B, C, D. Who is third from the right?",
+  "order": [
+   "A",
+   "F",
+   "E",
+   "B",
+   "C",
+   "D"
+  ],
+  "circular": false,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "counting in from the right puts seat 3 on B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 41,
+  "stem": "Eight friends sit around a circular table facing the centre, in clockwise order B, H, C, G, A, D, E, F. Who is immediately to the left of A?",
+  "order": [
+   "B",
+   "H",
+   "C",
+   "G",
+   "A",
+   "D",
+   "E",
+   "F"
+  ],
+  "circular": true,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "A is at seat 5; facing the centre, left is clockwise, so 1 seat lands on D",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 42,
+  "stem": "Around a circular table facing the centre sit six friends, clockwise in the order C, E, D, A, B, F. Who is second to the left of D?",
+  "order": [
+   "C",
+   "E",
+   "D",
+   "A",
+   "B",
+   "F"
+  ],
+  "circular": true,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "D is at seat 3; facing the centre, left is clockwise, so 2 seats lands on B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 43,
+  "stem": "Six friends are seated at a round table, all facing the centre; going clockwise the order is B, C, E, D, F, A. Who is second to the right of E?",
+  "order": [
+   "B",
+   "C",
+   "E",
+   "D",
+   "F",
+   "A"
+  ],
+  "circular": true,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "E is at seat 3; facing the centre, right is anticlockwise, so 2 seats lands on B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 44,
+  "stem": "At a circular table facing the centre, eight friends are placed clockwise as H, E, F, A, D, G, C, B. Who is immediately to the right of B?",
+  "order": [
+   "H",
+   "E",
+   "F",
+   "A",
+   "D",
+   "G",
+   "C",
+   "B"
+  ],
+  "circular": true,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "B is at seat 8; facing the centre, right is anticlockwise, so 1 seat lands on C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 45,
+  "stem": "Six friends sit around a circular table facing the centre, in clockwise order D, F, E, A, C, B. Who is third to the left of C?",
+  "order": [
+   "D",
+   "F",
+   "E",
+   "A",
+   "C",
+   "B"
+  ],
+  "circular": true,
+  "answer": "F",
+  "solved": "F",
+  "reasoning": "C is at seat 5; facing the centre, left is clockwise, so 3 seats lands on F",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 46,
+  "stem": "Around a circular table facing the centre sit six friends, clockwise in the order B, C, A, D, E, F. Who is second to the right of A?",
+  "order": [
+   "B",
+   "C",
+   "A",
+   "D",
+   "E",
+   "F"
+  ],
+  "circular": true,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "A is at seat 3; facing the centre, right is anticlockwise, so 2 seats lands on B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 47,
+  "stem": "Six friends are seated at a round table, all facing the centre; going clockwise the order is F, D, C, E, A, B. Who sits opposite E?",
+  "order": [
+   "F",
+   "D",
+   "C",
+   "E",
+   "A",
+   "B"
+  ],
+  "circular": true,
+  "answer": "F",
+  "solved": "F",
+  "reasoning": "E is at seat 4 and the opposite seat is 7",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 48,
+  "stem": "At a circular table facing the centre, six friends are placed clockwise as F, A, D, B, C, E. Who is third to the left of D?",
+  "order": [
+   "F",
+   "A",
+   "D",
+   "B",
+   "C",
+   "E"
+  ],
+  "circular": true,
+  "answer": "E",
+  "solved": "E",
+  "reasoning": "D is at seat 3; facing the centre, left is clockwise, so 3 seats lands on E",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 49,
+  "stem": "Eight friends sit around a circular table facing the centre, in clockwise order A, D, E, H, B, C, F, G. Who is second to the right of D?",
+  "order": [
+   "A",
+   "D",
+   "E",
+   "H",
+   "B",
+   "C",
+   "F",
+   "G"
+  ],
+  "circular": true,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "D is at seat 2; facing the centre, right is anticlockwise, so 2 seats lands on G",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 50,
+  "stem": "Around a circular table facing the centre sit eight friends, clockwise in the order E, G, A, B, F, C, D, H. Who sits opposite G?",
+  "order": [
+   "E",
+   "G",
+   "A",
+   "B",
+   "F",
+   "C",
+   "D",
+   "H"
+  ],
+  "circular": true,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "G is at seat 2 and the opposite seat is 6",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 51,
+  "stem": "Six friends are seated at a round table, all facing the centre; going clockwise the order is A, F, C, E, B, D. Who is second to the left of F?",
+  "order": [
+   "A",
+   "F",
+   "C",
+   "E",
+   "B",
+   "D"
+  ],
+  "circular": true,
+  "answer": "E",
+  "solved": "E",
+  "reasoning": "F is at seat 2; facing the centre, left is clockwise, so 2 seats lands on E",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 52,
+  "stem": "At a circular table facing the centre, six friends are placed clockwise as B, F, D, E, A, C. Who is immediately to the left of E?",
+  "order": [
+   "B",
+   "F",
+   "D",
+   "E",
+   "A",
+   "C"
+  ],
+  "circular": true,
+  "answer": "A",
+  "solved": "A",
+  "reasoning": "E is at seat 4; facing the centre, left is clockwise, so 1 seat lands on A",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 53,
+  "stem": "Eight friends sit around a circular table facing the centre, in clockwise order F, B, D, A, H, G, E, C. Who is second to the right of C?",
+  "order": [
+   "F",
+   "B",
+   "D",
+   "A",
+   "H",
+   "G",
+   "E",
+   "C"
+  ],
+  "circular": true,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "C is at seat 8; facing the centre, right is anticlockwise, so 2 seats lands on G",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 54,
+  "stem": "Around a circular table facing the centre sit eight friends, clockwise in the order C, E, D, H, A, F, G, B. Who is third to the left of G?",
+  "order": [
+   "C",
+   "E",
+   "D",
+   "H",
+   "A",
+   "F",
+   "G",
+   "B"
+  ],
+  "circular": true,
+  "answer": "E",
+  "solved": "E",
+  "reasoning": "G is at seat 7; facing the centre, left is clockwise, so 3 seats lands on E",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 55,
+  "stem": "Six friends are seated at a round table, all facing the centre; going clockwise the order is D, E, B, A, F, C. Who is third to the left of C?",
+  "order": [
+   "D",
+   "E",
+   "B",
+   "A",
+   "F",
+   "C"
+  ],
+  "circular": true,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "C is at seat 6; facing the centre, left is clockwise, so 3 seats lands on B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 56,
+  "stem": "At a circular table facing the centre, eight friends are placed clockwise as E, F, B, C, A, G, D, H. Who is immediately to the right of C?",
+  "order": [
+   "E",
+   "F",
+   "B",
+   "C",
+   "A",
+   "G",
+   "D",
+   "H"
+  ],
+  "circular": true,
+  "answer": "B",
+  "solved": "B",
+  "reasoning": "C is at seat 4; facing the centre, right is anticlockwise, so 1 seat lands on B",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 57,
+  "stem": "Eight friends sit around a circular table facing the centre, in clockwise order B, G, F, H, E, A, D, C. Who sits opposite A?",
+  "order": [
+   "B",
+   "G",
+   "F",
+   "H",
+   "E",
+   "A",
+   "D",
+   "C"
+  ],
+  "circular": true,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "A is at seat 6 and the opposite seat is 10",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 58,
+  "stem": "Around a circular table facing the centre sit six friends, clockwise in the order B, C, A, F, E, D. Who is second to the right of E?",
+  "order": [
+   "B",
+   "C",
+   "A",
+   "F",
+   "E",
+   "D"
+  ],
+  "circular": true,
+  "answer": "A",
+  "solved": "A",
+  "reasoning": "E is at seat 5; facing the centre, right is anticlockwise, so 2 seats lands on A",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 59,
+  "stem": "Eight friends are seated at a round table, all facing the centre; going clockwise the order is D, B, H, C, G, E, A, F. Who sits opposite D?",
+  "order": [
+   "D",
+   "B",
+   "H",
+   "C",
+   "G",
+   "E",
+   "A",
+   "F"
+  ],
+  "circular": true,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "D is at seat 1 and the opposite seat is 5",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 60,
+  "stem": "At a circular table facing the centre, eight friends are placed clockwise as F, A, G, H, C, E, B, D. Who is second to the left of D?",
+  "order": [
+   "F",
+   "A",
+   "G",
+   "H",
+   "C",
+   "E",
+   "B",
+   "D"
+  ],
+  "circular": true,
+  "answer": "A",
+  "solved": "A",
+  "reasoning": "D is at seat 8; facing the centre, left is clockwise, so 2 seats lands on A",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 61,
+  "stem": "Eight friends sit around a circular table facing the centre, in clockwise order A, B, C, F, G, H, E, D. Who is second to the left of C?",
+  "order": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "G",
+   "H",
+   "E",
+   "D"
+  ],
+  "circular": true,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "C is at seat 3; facing the centre, left is clockwise, so 2 seats lands on G",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 62,
+  "stem": "Around a circular table facing the centre sit six friends, clockwise in the order D, B, E, C, F, A. Who is second to the left of F?",
+  "order": [
+   "D",
+   "B",
+   "E",
+   "C",
+   "F",
+   "A"
+  ],
+  "circular": true,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "F is at seat 5; facing the centre, left is clockwise, so 2 seats lands on D",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 63,
+  "stem": "Eight friends are seated at a round table, all facing the centre; going clockwise the order is A, H, C, B, F, E, D, G. Who is second to the right of H?",
+  "order": [
+   "A",
+   "H",
+   "C",
+   "B",
+   "F",
+   "E",
+   "D",
+   "G"
+  ],
+  "circular": true,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "H is at seat 2; facing the centre, right is anticlockwise, so 2 seats lands on G",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 64,
+  "stem": "At a circular table facing the centre, six friends are placed clockwise as F, B, E, C, D, A. Who sits opposite F?",
+  "order": [
+   "F",
+   "B",
+   "E",
+   "C",
+   "D",
+   "A"
+  ],
+  "circular": true,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "F is at seat 1 and the opposite seat is 4",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 65,
+  "stem": "Eight friends sit around a circular table facing the centre, in clockwise order E, G, A, D, H, B, F, C. Who sits opposite D?",
+  "order": [
+   "E",
+   "G",
+   "A",
+   "D",
+   "H",
+   "B",
+   "F",
+   "C"
+  ],
+  "circular": true,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "D is at seat 4 and the opposite seat is 8",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 66,
+  "stem": "Around a circular table facing the centre sit six friends, clockwise in the order E, F, B, A, D, C. Who is immediately to the left of E?",
+  "order": [
+   "E",
+   "F",
+   "B",
+   "A",
+   "D",
+   "C"
+  ],
+  "circular": true,
+  "answer": "F",
+  "solved": "F",
+  "reasoning": "E is at seat 1; facing the centre, left is clockwise, so 1 seat lands on F",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 67,
+  "stem": "Eight friends are seated at a round table, all facing the centre; going clockwise the order is D, F, C, B, A, E, G, H. Who sits opposite B?",
+  "order": [
+   "D",
+   "F",
+   "C",
+   "B",
+   "A",
+   "E",
+   "G",
+   "H"
+  ],
+  "circular": true,
+  "answer": "H",
+  "solved": "H",
+  "reasoning": "B is at seat 4 and the opposite seat is 8",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 68,
+  "stem": "At a circular table facing the centre, eight friends are placed clockwise as A, F, E, C, B, D, H, G. Who is immediately to the right of A?",
+  "order": [
+   "A",
+   "F",
+   "E",
+   "C",
+   "B",
+   "D",
+   "H",
+   "G"
+  ],
+  "circular": true,
+  "answer": "G",
+  "solved": "G",
+  "reasoning": "A is at seat 1; facing the centre, right is anticlockwise, so 1 seat lands on G",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 69,
+  "stem": "Six friends sit around a circular table facing the centre, in clockwise order B, A, F, E, C, D. Who is second to the right of A?",
+  "order": [
+   "B",
+   "A",
+   "F",
+   "E",
+   "C",
+   "D"
+  ],
+  "circular": true,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "A is at seat 2; facing the centre, right is anticlockwise, so 2 seats lands on D",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 70,
+  "stem": "Around a circular table facing the centre sit six friends, clockwise in the order B, A, C, F, E, D. Who is third to the left of D?",
+  "order": [
+   "B",
+   "A",
+   "C",
+   "F",
+   "E",
+   "D"
+  ],
+  "circular": true,
+  "answer": "C",
+  "solved": "C",
+  "reasoning": "D is at seat 6; facing the centre, left is clockwise, so 3 seats lands on C",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 71,
+  "stem": "Eight friends are seated at a round table, all facing the centre; going clockwise the order is A, E, F, G, D, H, B, C. Who is third to the left of C?",
+  "order": [
+   "A",
+   "E",
+   "F",
+   "G",
+   "D",
+   "H",
+   "B",
+   "C"
+  ],
+  "circular": true,
+  "answer": "F",
+  "solved": "F",
+  "reasoning": "C is at seat 8; facing the centre, left is clockwise, so 3 seats lands on F",
+  "verdict": "confirmed"
+ },
+ {
+  "q": 72,
+  "stem": "At a circular table facing the centre, six friends are placed clockwise as B, E, D, F, C, A. Who is second to the left of B?",
+  "order": [
+   "B",
+   "E",
+   "D",
+   "F",
+   "C",
+   "A"
+  ],
+  "circular": true,
+  "answer": "D",
+  "solved": "D",
+  "reasoning": "B is at seat 1; facing the centre, left is clockwise, so 2 seats lands on D",
+  "verdict": "confirmed"
+ }
+]

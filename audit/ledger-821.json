@@ -31,5 +31,6 @@
   "**The duplicate was the second spelling variant of one idiom**, which is how duplicates hide in this bank: tea cup against teacup.",
   "**A partial append was caught and re-done**: the first write crashed halfway, rows 130-209 were removed and re-appended from a keyed map so no half-batch could sit in the file.",
   "**Rows left: 134** (210-343)."
- ]
+ ],
+ "superseded_by": "audit/ledger-822.json"
 }

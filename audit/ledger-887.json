@@ -1,0 +1,58 @@
+{
+ "batch": 887,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/figure-series/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 figure-series bank. Built audit/figseries.py, which reads the panels, continues every feature that changes by its own step and requires exactly one option to match. The rebuilt bank verifies 65 of 65.",
+ "summary": {
+  "scanned": 65,
+  "confirmed_on_article": 65,
+  "no_article_found": 0,
+  "explanations_rebuilt": 65,
+  "duplicate_facts_repaired": 8,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 10,
+  "structural_fixes": 65,
+  "explanation_rewrites": 65,
+  "total_corrections": 130,
+  "already_correct": 55,
+  "gate": "audit_file PASS 65/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A16 B20 C12 D17, longest run 3",
+  "removal": "65->65 questions, no question removed",
+  "answer_types": "options are four drawn figures",
+  "verifier": "audit/figseries.py: 65 of 65 rows have exactly one option that continues the series"
+ },
+ "defects": [
+  {
+   "type": "blank_panel",
+   "rows": 7,
+   "detail": "a panel of the series was drawn empty, so the stated rule had nothing to follow and the question could not be answered"
+  },
+  {
+   "type": "key_contradicts_series",
+   "rows": 3,
+   "detail": "the keyed figure did not continue the series — a 3, 5, 7 run was answered with an eight-sided figure, and the explanation repeated the same wrong count"
+  },
+  {
+   "type": "series_does_not_repeat",
+   "rows": 1,
+   "detail": "the marker moved by steps that are not constant, so no rule could be read off the panels"
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 8,
+   "detail": "another row posed the same series with the same shapes and numbers"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 23,
+   "detail": "one sentence covered every row of a family and named neither the shape nor the numbers; each row now states its own step, counts and answer letter in both languages"
+  }
+ ],
+ "notes": [
+  "A marker that walks the corners needs a clockwise ring index (north-east, south-east, south-west, north-west); with a row/column index the step is not constant and the rule looks unreadable.",
+  "A rotation distractor of base + 180 degrees can land on the correct angle when the step divides 180, so the wrong angles must be chosen against the angles already used."
+ ],
+ "final_state": "65 distinct series, 65 distinct explanations in both languages, four distinct options per row and exactly one that continues the series"
+}

@@ -1,0 +1,52 @@
+{
+ "batch": 864,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/statement-course-of-action/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit. All 53 Assamese stems were the English text and all 53 keys were \"Only course of action I follows\", because course II was always an extreme step (close the crossing, ban the service, punish the victims). The keys were right but the pattern taught nothing, so the bank is rebuilt with both courses written for a planned answer type.",
+ "summary": {
+  "scanned": 53,
+  "confirmed_on_article": 53,
+  "no_article_found": 0,
+  "explanations_rebuilt": 53,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 53,
+  "explanation_rewrites": 53,
+  "total_corrections": 106,
+  "already_correct": 53,
+  "gate": "audit_file PASS 53/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A13 B14 C13 D13, PASS; every answer type at every letter",
+  "removal": "53->53 questions, 212->212 options",
+  "answer_types": "both 14, only I 13, only II 13, neither 13",
+  "verdicts": "each course marked sensible or not, and the key follows from the two marks"
+ },
+ "defects": [
+  {
+   "q": "all 53",
+   "type": "bilingual_parity",
+   "rows": 53,
+   "was": "the Assamese field repeated the English problem and courses",
+   "now": "problem and both courses are written in Assamese"
+  },
+  {
+   "q": "all 53",
+   "type": "template_monotony",
+   "rows": 53,
+   "was": "every key was \"Only course of action I follows\"; the second course was always an extreme step such as \"close the crossing permanently\"",
+   "now": "both 14, only I 13, only II 13, neither 13, and each type sits at every letter"
+  },
+  {
+   "q": "all 53",
+   "type": "explanation_stub",
+   "rows": 53,
+   "was": "one line per row, usually only \"the second course is too extreme\"",
+   "now": "each explanation names the problem, says why each course passes or fails the two tests, states the test itself and names the answer"
+  }
+ ],
+ "notes": [
+  "No wrong key was found in this bank: every original \"only I\" was correct. The defect was monotony and the missing Assamese, so this batch adds 0 to the wrong-answer counter."
+ ]
+}

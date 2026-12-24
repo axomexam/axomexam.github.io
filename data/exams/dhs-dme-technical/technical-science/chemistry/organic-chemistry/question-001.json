@@ -7,10 +7,6 @@
     },
     "options": [
       {
-        "en": "CH4",
-        "as": "CH4"
-      },
-      {
         "en": "C2H6",
         "as": "C2H6"
       },
@@ -21,9 +17,13 @@
       {
         "en": "C3H8",
         "as": "C3H8"
+      },
+      {
+        "en": "CH4",
+        "as": "CH4"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The chemical formula of methane is CH4.",
       "as": "মিথেনৰ ৰাসায়নিক সংকেত CH4।"
@@ -41,19 +41,19 @@
         "as": "অজৈৱ ৰসায়ন"
       },
       {
-        "en": "Organic chemistry",
-        "as": "জৈৱ ৰসায়ন"
-      },
-      {
         "en": "Physical chemistry",
         "as": "ভৌতিক ৰসায়ন"
       },
       {
         "en": "Analytical chemistry",
         "as": "বিশ্লেষণী ৰসায়ন"
+      },
+      {
+        "en": "Organic chemistry",
+        "as": "জৈৱ ৰসায়ন"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "Organic chemistry is the branch of chemistry that deals with carbon compounds.",
       "as": "জৈৱ ৰসায়ন হ'ল ৰসায়নৰ সেই শাখা যি কাৰ্বনৰ যৌগসমূহৰ বিষয়ে আলোচনা কৰে।"
@@ -67,10 +67,6 @@
     },
     "options": [
       {
-        "en": "Catenation",
-        "as": "শৃংখলাবদ্ধতা"
-      },
-      {
         "en": "Isomerism",
         "as": "আইছ’মেৰিজিম"
       },
@@ -79,11 +75,15 @@
         "as": "বহুৰূপতা"
       },
       {
+        "en": "Catenation",
+        "as": "শৃংখলাবদ্ধতা"
+      },
+      {
         "en": "Polymerisation",
         "as": "পলিমাৰীকৰণ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Catenation is the self-linking of carbon atoms to form long chains.",
       "as": "শৃংখলাবদ্ধতা হ'ল দীঘল শৃংখল গঠন কৰিবলৈ কাৰ্বন পৰমাণুৰ আত্ম-সংযোগ।"
@@ -127,10 +127,6 @@
     },
     "options": [
       {
-        "en": "Ethene",
-        "as": "ইথিন"
-      },
-      {
         "en": "Methane",
         "as": "মিথেন"
       },
@@ -139,11 +135,15 @@
         "as": "ইথেন"
       },
       {
+        "en": "Ethene",
+        "as": "ইথিন"
+      },
+      {
         "en": "Propane",
         "as": "প্ৰ’পেন"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Ethene is an unsaturated hydrocarbon because it contains a double bond.",
       "as": "ইথিন এটা অসম্পৃক্ত হাইড্ৰকাৰ্বন কাৰণ ইয়াত এটা দ্বৈত বান্ধোন থাকে।"
@@ -165,15 +165,15 @@
         "as": "CnH2n-2"
       },
       {
-        "en": "CnH2n+2",
-        "as": "CnH2n+2"
-      },
-      {
         "en": "CnHn",
         "as": "CnHn"
+      },
+      {
+        "en": "CnH2n+2",
+        "as": "CnH2n+2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "Alkanes have the general formula CnH2n+2.",
       "as": "এলকেনৰ সাধাৰণ সংকেত CnH2n+2।"
@@ -187,23 +187,23 @@
     },
     "options": [
       {
-        "en": "CnH2n+2",
-        "as": "CnH2n+2"
-      },
-      {
         "en": "CnH2n",
         "as": "CnH2n"
       },
       {
-        "en": "CnH2n-2",
-        "as": "CnH2n-2"
+        "en": "CnH2n+2",
+        "as": "CnH2n+2"
       },
       {
         "en": "CnHn",
         "as": "CnHn"
+      },
+      {
+        "en": "CnH2n-2",
+        "as": "CnH2n-2"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "Alkenes have the general formula CnH2n.",
       "as": "এলকিনৰ সাধাৰণ সংকেত CnH2n।"
@@ -217,16 +217,16 @@
     },
     "options": [
       {
+        "en": "Pentane",
+        "as": "পেণ্টেন"
+      },
+      {
         "en": "Propane",
         "as": "প্ৰ’পেন"
       },
       {
         "en": "Butane",
         "as": "বিউটেন"
-      },
-      {
-        "en": "Pentane",
-        "as": "পেণ্টেন"
       },
       {
         "en": "Ethane",
@@ -277,23 +277,23 @@
     },
     "options": [
       {
-        "en": "CO2",
-        "as": "CO2"
+        "en": "C2O",
+        "as": "C2O"
       },
       {
         "en": "CO",
         "as": "CO"
       },
       {
-        "en": "C2O",
-        "as": "C2O"
+        "en": "CO2",
+        "as": "CO2"
       },
       {
         "en": "C2O2",
         "as": "C2O2"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The chemical formula of carbon dioxide is CO2.",
       "as": "কাৰ্বন ডাইঅক্সাইডৰ ৰাসায়নিক সংকেত CO2।"
@@ -307,6 +307,10 @@
     },
     "options": [
       {
+        "en": "Hydrogenation",
+        "as": "হাইড্ৰজেনেচন"
+      },
+      {
         "en": "Oxidation",
         "as": "জারণ"
       },
@@ -315,15 +319,11 @@
         "as": "পলিমাৰাইজেচন"
       },
       {
-        "en": "Hydrogenation",
-        "as": "হাইড্ৰজেনেচন"
-      },
-      {
         "en": "Saponification",
         "as": "চাবোনীকৰণ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "Addition of hydrogen to an unsaturated compound is called hydrogenation.",
       "as": "অসংপৃক্ত যৌগত হাইড্ৰজেন যোগ কৰা প্ৰক্ৰিয়াক হাইড্ৰজেনেচন বোলে।"
@@ -367,23 +367,23 @@
     },
     "options": [
       {
-        "en": "Table sugar",
-        "as": "টেবুল চেনী"
+        "en": "Starch",
+        "as": "ষ্টাৰ্চ"
       },
       {
-        "en": "Milk sugar",
-        "as": "গাখীৰৰ চেনী"
+        "en": "Table sugar",
+        "as": "টেবুল চেনী"
       },
       {
         "en": "Fruit sugar",
         "as": "ফলৰ চেনী"
       },
       {
-        "en": "Starch",
-        "as": "ষ্টাৰ্চ"
+        "en": "Milk sugar",
+        "as": "গাখীৰৰ চেনী"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Sucrose is commonly known as table sugar.",
       "as": "চুক্ৰোজক সাধাৰণতে টেবুল চেনী বোলে।"
@@ -397,23 +397,23 @@
     },
     "options": [
       {
-        "en": "Glucose",
-        "as": "গ্লুকোজ"
-      },
-      {
         "en": "Amino acids",
         "as": "এমিনো এচিড"
       },
       {
-        "en": "Fatty acids",
-        "as": "ফেটি এচিড"
+        "en": "Glucose",
+        "as": "গ্লুকোজ"
       },
       {
         "en": "Nucleotides",
         "as": "নিউক্লিঅটাইড"
+      },
+      {
+        "en": "Fatty acids",
+        "as": "ফেটি এচিড"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "Proteins are polymers of amino acids.",
       "as": "প্ৰ’টিন এমিনো এচিডৰ পলিমাৰ।"
@@ -427,20 +427,20 @@
     },
     "options": [
       {
-        "en": "CH3OH",
-        "as": "CH3OH"
-      },
-      {
         "en": "CH3COOH",
         "as": "CH3COOH"
+      },
+      {
+        "en": "C6H6",
+        "as": "C6H6"
       },
       {
         "en": "C2H5OH",
         "as": "C2H5OH"
       },
       {
-        "en": "C6H6",
-        "as": "C6H6"
+        "en": "CH3OH",
+        "as": "CH3OH"
       }
     ],
     "correct": 2,
@@ -457,8 +457,8 @@
     },
     "options": [
       {
-        "en": "Grain alcohol",
-        "as": "শস্য এলকহল"
+        "en": "Formalin",
+        "as": "ফৰ্মেলিন"
       },
       {
         "en": "Wood alcohol",
@@ -469,8 +469,8 @@
         "as": "ভিনেগাৰ"
       },
       {
-        "en": "Formalin",
-        "as": "ফৰ্মেলিন"
+        "en": "Grain alcohol",
+        "as": "শস্য এলকহল"
       }
     ],
     "correct": 1,
@@ -487,23 +487,23 @@
     },
     "options": [
       {
-        "en": "Ethanol",
-        "as": "ইথানল"
+        "en": "Formaldehyde",
+        "as": "ফৰ্মেলডিহাইড"
       },
       {
-        "en": "Acetic acid",
-        "as": "এচিটিক এচিড"
+        "en": "Ethanol",
+        "as": "ইথানল"
       },
       {
         "en": "Acetone",
         "as": "এচিটোন"
       },
       {
-        "en": "Formaldehyde",
-        "as": "ফৰ্মেলডিহাইড"
+        "en": "Acetic acid",
+        "as": "এচিটিক এচিড"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "Formalin is an aqueous solution of formaldehyde.",
       "as": "ফৰ্মেলিন হৈছে ফৰ্মেলডিহাইডৰ জলীয় দ্ৰৱ।"
@@ -517,12 +517,12 @@
     },
     "options": [
       {
-        "en": "C6H6",
-        "as": "C6H6"
-      },
-      {
         "en": "C6H12",
         "as": "C6H12"
+      },
+      {
+        "en": "C6H6",
+        "as": "C6H6"
       },
       {
         "en": "C6H14",
@@ -533,7 +533,7 @@
         "as": "C2H2"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Benzene has the formula C6H6.",
       "as": "বেঞ্জিনৰ সংকেত C6H6।"
@@ -548,23 +548,23 @@
     },
     "options": [
       {
-        "en": "sp",
-        "as": "sp"
+        "en": "sp3d",
+        "as": "sp3d"
       },
       {
-        "en": "sp2",
-        "as": "sp2"
+        "en": "sp",
+        "as": "sp"
       },
       {
         "en": "sp3",
         "as": "sp3"
       },
       {
-        "en": "sp3d",
-        "as": "sp3d"
+        "en": "sp2",
+        "as": "sp2"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Ethyne has a triple bond and each carbon uses two hybrid orbitals, so the hybridisation is sp. Ethene is sp2 and ethane sp3.",
       "as": "ইথাইনত তিনি বন্ধন আৰু প্ৰতিটো কাৰ্বনে দুটা সংকৰ অৰ্বিটেল ব্যৱহাৰ কৰে, সেয়ে সংকৰণ sp। ইথিন sp2 আৰু ইথেন sp3।"
@@ -610,23 +610,23 @@
     },
     "options": [
       {
-        "en": "formaldehyde",
-        "as": "ফৰ্মেলডিহাইড"
-      },
-      {
-        "en": "acetone",
-        "as": "এচিটোন"
-      },
-      {
         "en": "ethanol",
         "as": "ইথানল"
       },
       {
+        "en": "formaldehyde",
+        "as": "ফৰ্মেলডিহাইড"
+      },
+      {
         "en": "benzene",
         "as": "বেঞ্জিন"
+      },
+      {
+        "en": "acetone",
+        "as": "এচিটোন"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Formaldehyde carries the CHO group, which is the aldehyde function. Acetone is a ketone, ethanol an alcohol and benzene an aromatic hydrocarbon.",
       "as": "ফৰ্মেলডিহাইডত CHO গোট থাকে, যি এলডিহাইড কাৰ্যকৰী গোট। এচিটোন কিটোন, ইথানল এলকহল আৰু বেঞ্জিন সুগন্ধি হাইড্ৰকাৰ্বন।"
@@ -645,12 +645,12 @@
         "as": "নিৰ্জলীকৰণ"
       },
       {
-        "en": "hydration",
-        "as": "জলীকৰণ"
-      },
-      {
         "en": "hydrogenation",
         "as": "হাইড্ৰজিনীকৰণ"
+      },
+      {
+        "en": "hydration",
+        "as": "জলীকৰণ"
       },
       {
         "en": "oxidation",
@@ -672,6 +672,10 @@
     },
     "options": [
       {
+        "en": "methane",
+        "as": "মিথেন"
+      },
+      {
         "en": "ethanoic acid",
         "as": "ইথানইক এচিড"
       },
@@ -680,15 +684,11 @@
         "as": "ইথিন"
       },
       {
-        "en": "methane",
-        "as": "মিথেন"
-      },
-      {
         "en": "ethyl ethanoate",
         "as": "ইথাইল ইথানয়েট"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Strong oxidation carries ethanol past ethanal to ethanoic acid. A mild oxidising agent stops at the aldehyde stage.",
       "as": "প্ৰবল জাৰণে ইথানলক ইথানেলৰ পাৰ হৈ ইথানইক এচিডলৈ লৈ যায়। দুৰ্বল জাৰকে এলডিহাইড স্তৰত ৰখায়।"
@@ -703,23 +703,23 @@
     },
     "options": [
       {
-        "en": "functional isomers",
-        "as": "কাৰ্যকৰী সমাণু"
+        "en": "position isomers",
+        "as": "স্থান সমাণু"
       },
       {
         "en": "chain isomers",
         "as": "শৃংখল সমাণু"
       },
       {
-        "en": "position isomers",
-        "as": "স্থান সমাণু"
+        "en": "functional isomers",
+        "as": "কাৰ্যকৰী সমাণু"
       },
       {
         "en": "geometric isomers",
         "as": "জ্যামিতিক সমাণু"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Ethanol and dimethyl ether share the formula C2H6O but hold different functional groups, so they are functional isomers.",
       "as": "ইথানল আৰু ডাইমিথাইল ইথাৰৰ সূত্ৰ C2H6O একেই কিন্তু কাৰ্যকৰী গোট বেলেগ, সেয়ে তেওঁলোক কাৰ্যকৰী সমাণু।"
@@ -734,23 +734,23 @@
     },
     "options": [
       {
-        "en": "hydrogen",
-        "as": "হাইড্ৰজেন"
-      },
-      {
-        "en": "oxygen",
-        "as": "অক্সিজেন"
-      },
-      {
         "en": "carbon dioxide",
         "as": "কাৰ্বন ডাইঅক্সাইড"
       },
       {
         "en": "ethane",
         "as": "ইথেন"
+      },
+      {
+        "en": "hydrogen",
+        "as": "হাইড্ৰজেন"
+      },
+      {
+        "en": "oxygen",
+        "as": "অক্সিজেন"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Sodium displaces the hydrogen of the hydroxyl group, giving sodium ethoxide and hydrogen gas, which burns with a pop.",
       "as": "ছডিয়ামে হাইড্ৰক্সিল গোটৰ হাইড্ৰজেন আঁতৰাই ছডিয়াম ইথক্সাইড আৰু হাইড্ৰজেন গেছ দিয়ে, যি পপ শব্দেৰে জ্বলে।"
@@ -769,16 +769,16 @@
         "as": "ইথানইক এচিড"
       },
       {
-        "en": "formic acid",
-        "as": "ফৰ্মিক এচিড"
+        "en": "butanoic acid",
+        "as": "বিউটানইক এচিড"
       },
       {
         "en": "propanoic acid",
         "as": "প্ৰপানইক এচিড"
       },
       {
-        "en": "butanoic acid",
-        "as": "বিউটানইক এচিড"
+        "en": "formic acid",
+        "as": "ফৰ্মিক এচিড"
       }
     ],
     "correct": 0,
@@ -796,23 +796,23 @@
     },
     "options": [
       {
-        "en": "ethene",
-        "as": "ইথিন"
-      },
-      {
-        "en": "ethane",
-        "as": "ইথেন"
-      },
-      {
         "en": "methane",
         "as": "মিথেন"
       },
       {
         "en": "propane",
         "as": "প্ৰপেন"
+      },
+      {
+        "en": "ethane",
+        "as": "ইথেন"
+      },
+      {
+        "en": "ethene",
+        "as": "ইথিন"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The double bond of ethene adds bromine, so the orange colour disappears. Saturated alkanes do not react this way.",
       "as": "ইথিনৰ দ্বৈত বন্ধনে ব্ৰমিন যোগ কৰে, সেয়ে কমলা ৰং নাইকিয়া হয়। সম্পৃক্ত এলকেনে এইদৰে বিক্ৰিয়া নকৰে।"
@@ -827,23 +827,23 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Butane has a straight chain and a branched form, so two isomers. Propane has only one structure.",
       "as": "বিউটেনৰ এটা সৰল শৃংখল আৰু এটা শাখাযুক্ত ৰূপ, সেয়ে দুটা সমাণু। প্ৰপেনৰ কেবল এটা গঠন।"
@@ -858,6 +858,10 @@
     },
     "options": [
       {
+        "en": "long chain alcohol",
+        "as": "দীঘল শৃংখল এলকহল"
+      },
+      {
         "en": "sodium salt of a fatty acid",
         "as": "চৰ্বি অ্যাসিডৰ ছডিয়াম লৱণ"
       },
@@ -868,13 +872,9 @@
       {
         "en": "ester of glycerol",
         "as": "গ্লিচেৰলৰ এষ্টাৰ"
-      },
-      {
-        "en": "long chain alcohol",
-        "as": "দীঘল শৃংখল এলকহল"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Soap is the sodium or potassium salt of a long chain fatty acid, made by boiling fat with alkali. Glycerol esters are the fats themselves.",
       "as": "চাবোন দীঘল শৃংখল চৰ্বি অ্যাসিডৰ ছডিয়াম বা পটাছিয়াম লৱণ, যি চৰ্বি ক্ষাৰকৰ সৈতে উতলাই বনোৱা হয়। গ্লিচেৰল এষ্টাৰ নিজেই চৰ্বি।"
@@ -889,8 +889,8 @@
     },
     "options": [
       {
-        "en": "propanone",
-        "as": "প্ৰপান'ন"
+        "en": "ethanol",
+        "as": "ইথানল"
       },
       {
         "en": "ethanal",
@@ -901,11 +901,11 @@
         "as": "মিথানইক এচিড"
       },
       {
-        "en": "ethanol",
-        "as": "ইথানল"
+        "en": "propanone",
+        "as": "প্ৰপান'ন"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Propanone, the acetone of nail polish remover, has a carbonyl group between two carbons. Ethanal is an aldehyde.",
       "as": "প্ৰপান'ন, নখ পৰিষ্কাৰকৰ এচিটোন, ত দুটা কাৰ্বনৰ মাজত কাৰ্বনিল গোট থাকে। ইথানেল এলডিহাইড।"

@@ -1,0 +1,461 @@
+{
+ "batch": 868,
+ "file": "27 banks across data/exams (list in \"files\")",
+ "date": "2026-12-24",
+ "mode": "Site-wide sweep for answer position leaks, the defect that does the most damage on this site: where one letter holds most of the keys, a candidate who always ticks that letter scores near full marks without reading the question. Every bank with half or more of its keys on one letter was repaired by moving the correct option of each row to a balanced slot; the option objects were moved whole, so no answer text changed. Two banks had every one of their 30 keys on option A.",
+ "summary": {
+  "scanned": 0,
+  "confirmed_on_article": 1020,
+  "no_article_found": 0,
+  "explanations_rebuilt": 0,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1020,
+  "explanation_rewrites": 0,
+  "total_corrections": 1020,
+  "already_correct": 1020,
+  "gate": "answer_positions PASS on all 27 banks after the fix",
+  "crosscheck": "not applicable - no option text was edited",
+  "positions": "worst bank now 27 per cent on one letter, down from 100",
+  "removal": "1020 rows, no question removed",
+  "answer_types": "unchanged; only the slot of each key moved",
+  "verifier": "every keyed option text and every option set compared with a backup copy of data/ before writing: 0 mismatches over 1,020 rows"
+ },
+ "defects": [
+  {
+   "q": "all 27 banks",
+   "type": "position_leak",
+   "rows": 1020,
+   "was": "27 banks put half or more of their keys on one letter; two physics banks had all 30 keys on A, and indian-history-national-movement had 69 of 70 on A",
+   "now": "each bank is balanced within one of a quarter, and the worst single-letter share is 27 per cent"
+  }
+ ],
+ "notes": [
+  "This sweep scans no new file, so it adds 0 to the wrong-answer counter; it repairs 1,020 rows of position damage. A wrong key costs one mark, a position leak costs the whole paper."
+ ],
+ "files": [
+  {
+   "file": "data/exams/assam-police-si/general-knowledge-science-current-affairs/indian-history-national-movement/question-001.json",
+   "rows": 70,
+   "before": {
+    "A": 69,
+    "B": 1
+   },
+   "after": {
+    "B": 18,
+    "A": 18,
+    "D": 17,
+    "C": 17
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-grade-4/basic-mathematics/arithmetic/question-001.json",
+   "rows": 80,
+   "before": {
+    "B": 30,
+    "D": 1,
+    "A": 41,
+    "C": 8
+   },
+   "after": {
+    "D": 20,
+    "C": 20,
+    "A": 20,
+    "B": 20
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/general-knowledge/geography/question-001.json",
+   "rows": 80,
+   "before": {
+    "D": 15,
+    "C": 12,
+    "B": 12,
+    "A": 41
+   },
+   "after": {
+    "D": 20,
+    "C": 20,
+    "A": 20,
+    "B": 20
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/acids-bases-salts/question-001.json",
+   "rows": 31,
+   "before": {
+    "A": 21,
+    "B": 3,
+    "C": 5,
+    "D": 2
+   },
+   "after": {
+    "C": 8,
+    "A": 8,
+    "D": 7,
+    "B": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/atomic-structure/question-001.json",
+   "rows": 30,
+   "before": {
+    "C": 4,
+    "B": 3,
+    "D": 3,
+    "A": 20
+   },
+   "after": {
+    "A": 8,
+    "D": 7,
+    "C": 7,
+    "B": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/chemical-bonding/question-001.json",
+   "rows": 30,
+   "before": {
+    "D": 1,
+    "A": 29
+   },
+   "after": {
+    "C": 7,
+    "B": 8,
+    "A": 8,
+    "D": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/chemical-reactions/question-001.json",
+   "rows": 30,
+   "before": {
+    "C": 4,
+    "D": 3,
+    "A": 20,
+    "B": 3
+   },
+   "after": {
+    "B": 8,
+    "A": 8,
+    "C": 7,
+    "D": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/everyday-chemistry/question-001.json",
+   "rows": 30,
+   "before": {
+    "C": 3,
+    "D": 2,
+    "A": 23,
+    "B": 2
+   },
+   "after": {
+    "B": 8,
+    "C": 7,
+    "D": 7,
+    "A": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/fuels-combustion/question-001.json",
+   "rows": 30,
+   "before": {
+    "B": 4,
+    "D": 2,
+    "C": 4,
+    "A": 20
+   },
+   "after": {
+    "D": 7,
+    "B": 8,
+    "C": 7,
+    "A": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/general-chemistry/question-001.json",
+   "rows": 40,
+   "before": {
+    "A": 24,
+    "D": 9,
+    "C": 3,
+    "B": 4
+   },
+   "after": {
+    "C": 10,
+    "B": 10,
+    "D": 10,
+    "A": 10
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/metals-nonmetals/question-001.json",
+   "rows": 37,
+   "before": {
+    "A": 27,
+    "B": 4,
+    "C": 3,
+    "D": 3
+   },
+   "after": {
+    "A": 10,
+    "B": 9,
+    "D": 9,
+    "C": 9
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/organic-chemistry/question-001.json",
+   "rows": 30,
+   "before": {
+    "A": 19,
+    "B": 4,
+    "C": 4,
+    "D": 3
+   },
+   "after": {
+    "D": 7,
+    "C": 7,
+    "A": 8,
+    "B": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/periodic-table/question-001.json",
+   "rows": 30,
+   "before": {
+    "A": 24,
+    "B": 2,
+    "C": 2,
+    "D": 2
+   },
+   "after": {
+    "C": 7,
+    "D": 7,
+    "A": 8,
+    "B": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/polymers-materials/question-001.json",
+   "rows": 30,
+   "before": {
+    "B": 3,
+    "D": 1,
+    "C": 1,
+    "A": 25
+   },
+   "after": {
+    "A": 8,
+    "B": 8,
+    "D": 7,
+    "C": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/chemistry/water-solutions/question-001.json",
+   "rows": 30,
+   "before": {
+    "B": 2,
+    "C": 2,
+    "D": 2,
+    "A": 24
+   },
+   "after": {
+    "A": 8,
+    "C": 7,
+    "D": 7,
+    "B": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/general-physics/question-001.json",
+   "rows": 30,
+   "before": {
+    "C": 2,
+    "D": 5,
+    "A": 22,
+    "B": 1
+   },
+   "after": {
+    "B": 8,
+    "D": 7,
+    "C": 7,
+    "A": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/gravitation/question-001.json",
+   "rows": 30,
+   "before": {
+    "B": 3,
+    "C": 3,
+    "A": 24
+   },
+   "after": {
+    "A": 8,
+    "B": 8,
+    "D": 7,
+    "C": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/heat-thermodynamics/question-001.json",
+   "rows": 30,
+   "before": {
+    "C": 2,
+    "D": 3,
+    "B": 2,
+    "A": 23
+   },
+   "after": {
+    "C": 7,
+    "A": 8,
+    "B": 8,
+    "D": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/light-optics/question-001.json",
+   "rows": 30,
+   "before": {
+    "C": 5,
+    "A": 20,
+    "B": 3,
+    "D": 2
+   },
+   "after": {
+    "B": 8,
+    "A": 8,
+    "C": 7,
+    "D": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/modern-nuclear-physics/question-001.json",
+   "rows": 30,
+   "before": {
+    "A": 22,
+    "B": 4,
+    "C": 2,
+    "D": 2
+   },
+   "after": {
+    "C": 7,
+    "A": 8,
+    "B": 8,
+    "D": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/motion-force/question-001.json",
+   "rows": 32,
+   "before": {
+    "A": 21,
+    "B": 6,
+    "C": 2,
+    "D": 3
+   },
+   "after": {
+    "B": 8,
+    "A": 8,
+    "D": 8,
+    "C": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/pressure-fluids/question-001.json",
+   "rows": 30,
+   "before": {
+    "C": 2,
+    "A": 26,
+    "B": 1,
+    "D": 1
+   },
+   "after": {
+    "C": 7,
+    "B": 8,
+    "A": 8,
+    "D": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/simple-machines/question-001.json",
+   "rows": 30,
+   "before": {
+    "A": 30
+   },
+   "after": {
+    "B": 8,
+    "D": 7,
+    "A": 8,
+    "C": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/sound-waves/question-001.json",
+   "rows": 30,
+   "before": {
+    "D": 2,
+    "C": 3,
+    "A": 21,
+    "B": 4
+   },
+   "after": {
+    "D": 7,
+    "B": 8,
+    "C": 7,
+    "A": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/units-measurement/question-001.json",
+   "rows": 30,
+   "before": {
+    "A": 30
+   },
+   "after": {
+    "A": 8,
+    "B": 8,
+    "D": 7,
+    "C": 7
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/technical-science/physics/work-energy-power/question-001.json",
+   "rows": 30,
+   "before": {
+    "B": 1,
+    "A": 23,
+    "C": 3,
+    "D": 3
+   },
+   "after": {
+    "C": 7,
+    "A": 8,
+    "D": 7,
+    "B": 8
+   }
+  },
+  {
+   "file": "data/exams/dhs-dme/elementary-mathematics/arithmetic/question-001.json",
+   "rows": 80,
+   "before": {
+    "C": 13,
+    "A": 42,
+    "B": 18,
+    "D": 7
+   },
+   "after": {
+    "B": 20,
+    "C": 20,
+    "D": 20,
+    "A": 20
+   }
+  }
+ ]
+}

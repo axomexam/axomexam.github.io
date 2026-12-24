@@ -1,0 +1,52 @@
+{
+ "batch": 880,
+ "file": "data/exams/assam-police-combo/logical-reasoning/non-verbal-reasoning/cubes-dice/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the assam-police-combo cubes-dice bank. All 120 keys recomputed from the drawing or the stem and all 120 agree, so no key moved. The defects were untranslated option text, one-line explanations that often only restated the answer, two dice rows and a run of seven answers at one option position.",
+ "summary": {
+  "scanned": 120,
+  "confirmed_on_article": 120,
+  "no_article_found": 0,
+  "explanations_rebuilt": 120,
+  "duplicate_facts_repaired": 2,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 120,
+  "total_corrections": 169,
+  "already_correct": 120,
+  "gate": "audit_file PASS 120/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A30 B27 C32 D31, longest run 3",
+  "removal": "120->120 questions, no question removed",
+  "answer_types": "options carry drawn numbers, letters or colour names with their Assamese text",
+  "verifier": "audit/check_880.py: 120 keys recomputed, 0 disagreements"
+ },
+ "defects": [
+  {
+   "type": "untranslated_option",
+   "rows": 16,
+   "detail": "156 option texts had the English copied into the Assamese field (Red stayed Red, 6 stayed 6); they now read ৰঙা, সংখ্যা 6 and আখৰ E in the house style"
+  },
+  {
+   "type": "explanation_stub",
+   "rows": 120,
+   "detail": "explanations were one line and several simply repeated the keyed number (the solid facts ended \"so the count is 6\"); each row now derives its answer from its own drawing, formula or definition, in both languages"
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 2,
+   "detail": "two dice rows showed the same two views and asked the same face; both were redrawn with a target-and-answer pair no other row uses"
+  },
+  {
+   "type": "position_run",
+   "rows": 7,
+   "detail": "seven answers in a row sat at the same option position; the option order was rotated until the longest run was 3"
+  }
+ ],
+ "notes": [
+  "This bank nests one <svg> per cube inside the figure, with the faces drawn in a scaled group; the view reader now splits such figures per nested block instead of clustering by absolute x.",
+  "A \"how many small cubes are formed\" question must key on the side in cm, not on the \"cut into 1 cm cubes\" number, or three different questions look identical."
+ ]
+}
