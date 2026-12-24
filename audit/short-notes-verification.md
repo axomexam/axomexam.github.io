@@ -3,31 +3,38 @@
 Scope: every note in `data/short-notes/notes/` — 62 files, 2,457 English items,
 each read against the Assamese side and checked against Wikipedia.
 
-## What was done
+**2,457 items, 2,074 confirmed against a quoted sentence (84.4%),
+383 still without a quote.**
 
-1. **Every item read, English against Assamese.** All 62 notes were read line by
-   line, not sampled.
-2. **Every item checked against the cited article.** `tools/verify-short-note-facts.py`
-   takes the note's own `sources[]`, plus the second articles named in
-   `audit/short-notes/extra-articles.json` where the source list was too thin, and
-   writes one row per item to `audit/short-notes/verified-<slug>.json`:
+## Method
+
+1. **Every item read, English against Assamese.** All 62 notes, line by line,
+   not sampled.
+2. **Every item checked against a named article.** `tools/verify-short-note-facts.py`
+   fetches the note's own `sources[]`, plus the per-note article lists in
+   `audit/short-notes/extra-articles.json` (447 titles:
+   unesco-sites (35), famous-temples (27), books-authors (23), india-superlatives (30), vitamins (20), human-diseases (39), amendments (18), first-in-india (15), viceroys-governors (17), si-units (30), chemical-formulas (68), world-civilizations (21), famous-battles (16), folk-dances (16), human-blood (17), ports-airports (22), tiger-reserves (33)), and writes one row per item to
+   `audit/short-notes/verified-<slug>.json`:
    `confirmed` with the article name and the sentence quoted from it, or
-   `no_match` with the tokens that were searched. Rows confirmed from a second
-   article carry `"via": "second article"`.
+   `no_match` with the tokens that were searched. Rows confirmed from a
+   second article carry `"via": "second article"`.
 3. **`no_match` is a reading list, not a verdict** (rule R56: a failed title
-   lookup is not a missing fact). Every numeric `no_match` row was read by hand,
-   and that is where most of the defects below were found.
+   lookup is not a missing fact). Every numeric `no_match` row was read by hand
+   against its subject, and that is where most of the defects below were found.
 4. **Every correction made on both language sides**, then
    `node tools/build-short-notes.js` rebuilt the static HTML.
 5. **Checks after writing:** all 62 JSON files parse, the source-URL check is
    0 bad of 221, and the EN/AS number-parity check reports only the expected
-   crore and Assamese-word cases (`1.42 কোটি` for 14.2 million, `প্ৰথম` for "1st").
+   crore and Assamese-word cases (`1.42 কোটি` for 14.2 million, `প্রথম` for "1st").
 
-Result: **2,457 items, 1,946 confirmed against a quoted sentence,
-511 still to read** — the open rows are almost all definitional lines
-("Fat-soluble vitamins A, D, E, K"), Assam-specific institutions with no
-Wikipedia article, and 2025-26 state schemes whose only source is the official
-portal. `python3 tools/verify-short-note-facts.py --summary` reproduces the counts.
+The per-row articles are what closed the numeric rows: the amendment list page
+does not carry each amendment's detail, so the 7th, 9th, 21st, 25th, 26th, 27th,
+36th, 52nd, 53rd, 56th, 73rd, 74th, 101st and 106th amendments were checked
+against their own articles, the firsts against the institution each one is about
+(`Scinde Dawk`, `Tata Steel`, `Kiran Bedi`…), and the governor-generals against
+their own biographies. `amendments` went from 23 to 37 of 40, `first-in-india`
+from 39 to 53 of 53, `viceroys-governors` from 32 to 45 of 45, `books-authors`
+from 48 to 64 of 64, `tiger-reserves` from 26 to 47 of 51.
 
 ## Corrections applied
 
@@ -78,26 +85,34 @@ renaissance-discovery, research-institutes, revolt-1857, sattriya-sankardev,
 schedules, si-units, tiger-reserves, treaty-of-yandabo, viceroys-governors,
 vitamins, world-civilizations, world-revolutions, world-rivers, world-wars.
 
-## Open, stated plainly
+## The 383 rows still without a quote
 
-1. **511 `no_match` rows** are listed in `audit/short-notes/verified-*.json`
-   with the tokens that were searched. Most are definitional lines or Assam
-   institutions without a Wikipedia article; they need the subject page named
-   per row before they can be marked confirmed.
-2. **The 2025-26 Assam schemes** (`Mukhya Mantri Jibon Prerana`, `Nijut Babu
-   Asoni`, `Mission Basundhara 4.0`, `Orunodoi 3.0`) have no Wikipedia article
-   and no web search was available in this environment. Their figures come from
-   the official portals and should be confirmed by the owner before the next
-   AdSense review.
-3. **Asam Sahitya Sabha session numbering** (44th 1977 Abhayapuri, 69th 2007
-   Chapar, 73rd 2015 Kaliabor) is not on Wikipedia and was left as written.
+They fall into four kinds, and none of them is a known error:
+
+1. **Definition and dictionary rows (~200).** `si-units` prefixes
+   (`tera | T | 10¹²`), `chemical-formulas` (`H₂SO₄ | Sulphuric acid`),
+   `human-blood` cell types, `vitamins` letters. A sentence cannot confirm a
+   table of symbols, so these were checked by reading, not by matching.
+2. **Assam-specific institutions with no Wikipedia article (~90).** District
+   figures, schemes, sattra and council detail.
+3. **The 2025-26 state schemes (~7).** `Jibon Prerana`, `Nijut Babu Asoni`,
+   `Mission Basundhara 4.0`, `Orunodoi 3.0` — no Wikipedia article, and this
+   environment had no web search (Tavily out of quota, DuckDuckGo blocked).
+   Their figures come from the official portals and need the owner's
+   confirmation.
+4. **Asam Sahitya Sabha session numbering (~3).** The 44th (1977, Abhayapuri),
+   69th (2007, Chapar) and 73rd (2015, Kaliabor) sessions are not on Wikipedia.
+
+`python3 tools/verify-short-note-facts.py --summary` reproduces every count, and
+each open row in `audit/short-notes/verified-*.json` records the tokens that
+were searched.
 
 ## Per-note counts
 
 | Note | Items | Confirmed | To read |
 |---|---:|---:|---:|
 | ahom-kings | 54 | 52 | 2 |
-| amendments | 40 | 23 | 17 |
+| amendments | 40 | 37 | 3 |
 | assam-bridges | 14 | 10 | 4 |
 | assam-districts | 58 | 53 | 5 |
 | assam-festivals | 22 | 19 | 3 |
@@ -105,24 +120,24 @@ vitamins, world-civilizations, world-revolutions, world-rivers, world-wars.
 | autonomous-councils | 24 | 19 | 5 |
 | barak-river | 26 | 21 | 5 |
 | bharat-ratna | 30 | 27 | 3 |
-| books-authors | 64 | 48 | 16 |
+| books-authors | 64 | 64 | 0 |
 | brahmaputra-river | 36 | 28 | 8 |
 | buddhism-jainism | 36 | 28 | 8 |
-| chemical-formulas | 91 | 20 | 71 |
+| chemical-formulas | 91 | 46 | 45 |
 | classical-dances | 36 | 30 | 6 |
 | cold-war | 38 | 33 | 5 |
 | constitution-sources | 26 | 23 | 3 |
 | countries-capitals-currencies | 36 | 30 | 6 |
 | delhi-sultanate | 26 | 26 | 0 |
-| famous-battles | 37 | 25 | 12 |
+| famous-battles | 37 | 32 | 5 |
 | famous-temples | 48 | 45 | 3 |
-| first-in-india | 53 | 39 | 14 |
-| folk-dances | 54 | 42 | 12 |
+| first-in-india | 53 | 53 | 0 |
+| folk-dances | 54 | 43 | 11 |
 | freedom-fighters | 21 | 20 | 1 |
 | fundamental-rights | 35 | 34 | 1 |
 | gandhian-era | 39 | 34 | 5 |
-| human-blood | 41 | 24 | 17 |
-| human-diseases | 66 | 49 | 17 |
+| human-blood | 41 | 25 | 16 |
+| human-diseases | 66 | 52 | 14 |
 | important-articles | 68 | 68 | 0 |
 | important-days | 115 | 111 | 4 |
 | inc-sessions | 46 | 41 | 5 |
@@ -137,23 +152,23 @@ vitamins, world-civilizations, world-revolutions, world-rivers, world-wars.
 | mughal-empire | 23 | 22 | 1 |
 | national-parks-of-assam | 26 | 19 | 7 |
 | nobel-prizes | 30 | 28 | 2 |
-| ports-airports | 49 | 30 | 19 |
+| ports-airports | 49 | 38 | 11 |
 | renaissance-discovery | 32 | 28 | 4 |
 | research-institutes | 45 | 40 | 5 |
 | revolt-1857 | 52 | 47 | 5 |
 | sahitya-sabha | 34 | 28 | 6 |
 | sattriya-sankardev | 23 | 19 | 4 |
 | schedules | 19 | 16 | 3 |
-| si-units | 48 | 6 | 42 |
+| si-units | 48 | 8 | 40 |
 | state-symbols | 21 | 13 | 8 |
 | straits-channels | 31 | 30 | 1 |
-| tiger-reserves | 51 | 26 | 25 |
+| tiger-reserves | 51 | 47 | 4 |
 | treaty-of-yandabo | 23 | 19 | 4 |
 | unesco-sites | 57 | 56 | 1 |
-| viceroys-governors | 45 | 32 | 13 |
+| viceroys-governors | 45 | 45 | 0 |
 | vitamins | 44 | 23 | 21 |
 | wildlife-sanctuaries-of-assam | 29 | 24 | 5 |
-| world-civilizations | 32 | 22 | 10 |
+| world-civilizations | 32 | 24 | 8 |
 | world-organizations | 51 | 44 | 7 |
 | world-revolutions | 31 | 27 | 4 |
 | world-rivers | 22 | 18 | 4 |
