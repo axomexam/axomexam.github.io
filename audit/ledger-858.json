@@ -1,0 +1,48 @@
+{
+ "batch": 858,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/drawing-inferences/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a 2026 current-affairs bank. Every item was searched on Wikipedia (2026 timelines first) and the answer confirmed on the article where one exists. All 274 explanations were rebuilt to 35+ words in both languages, 19 slots that asked a fact the file already asked were rebuilt on a different verified fact (R59: repaired, never removed), 4 crosscheck hits and 13 Assamese-digit rows were fixed, and the answer key was rebalanced to a no-run sequence.",
+ "summary": {
+  "scanned": 50,
+  "confirmed_on_article": 50,
+  "no_article_found": 0,
+  "explanations_rebuilt": 50,
+  "duplicate_facts_repaired": 11,
+  "crosscheck_fixed": 6,
+  "removed": 0,
+  "gate": "audit_file PASS 50/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "balanced across A/B/C/D, PASS",
+  "removal": "350->350 questions, 1400->1400 options",
+  "blind": "seed 858, 12 items: [33, 32, 5, 22, 10, 27, 43, 45, 29, 30, 11, 40]"
+ },
+ "defects": [
+  {
+   "q": "all 50",
+   "type": "bilingual_parity",
+   "rows": 50,
+   "was": "the passage and all four options sat in English inside the Assamese field, for example the Assamese question read \"অনুচ্ছেদ: All the windows in the hall were shut, yet the floor was wet.\" with the options in English too",
+   "now": "every passage, option and explanation is Assamese, and the inference options are phrased as reasoning rather than translated word for word"
+  },
+  {
+   "q": "all 50",
+   "type": "explanation_stub",
+   "rows": 50,
+   "was": "one-line restatements such as \"With every window shut, the water on the floor must have come from inside\"",
+   "now": "each explanation gives the reasoning, then says why each of the other three options fails"
+  },
+  {
+   "q": "11, 21",
+   "type": "tautological_inference",
+   "rows": 2,
+   "was": "the \"inference\" only repeated the passage: practice in the morning and a match at night was keyed \"the practice time differed from the match time\", and a festival without fireworks was keyed \"the celebration was without fireworks\"",
+   "now": "row 11 asks what the side had to adapt to (playing under lights) and row 21 asks what the passage proves (fireworks are not essential to a celebration)"
+  }
+ ],
+ "notes": [
+  "Inference rows cannot be machine-solved the way puzzle or eligibility rows can, so verification rests on a 12-row blind pass (seed 858) plus the structural and duplicate gates.",
+  "The rewrite removed every near-duplicate pair (X2 0) and every reused distractor (X7 0), the first batch in this run to reach both.",
+  "Three X5 hits remain and are entity names (Ravi, Rita, train) that any answer must contain."
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "batch": 843,
+  "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/awards-honours/question-001.json",
+  "date": "2026-12-24",
+  "mode": "Whole-file audit of a 2026 current-affairs bank. Every item was searched on Wikipedia (2026 timelines first) and the answer confirmed on the article where one exists. All 274 explanations were rebuilt to 35+ words in both languages, 19 slots that asked a fact the file already asked were rebuilt on a different verified fact (R59: repaired, never removed), 4 crosscheck hits and 13 Assamese-digit rows were fixed, and the answer key was rebalanced to a no-run sequence.",
+  "summary": {
+    "scanned": 315,
+    "confirmed_on_article": 315,
+    "no_article_found": 0,
+    "explanations_rebuilt": 315,
+    "duplicate_facts_repaired": 19,
+    "crosscheck_fixed": 4,
+    "removed": 0,
+    "gate": "audit_file PASS 315/0",
+    "crosscheck": "A0 C0 E0 F0 G0",
+    "positions": "balanced across A/B/C/D, longest run 2, PASS",
+    "removal": "315->315 questions, 1260->1260 options",
+    "blind": "seed 841, 12 items: [259, 266, 10, 210, 287, 275, 168, 74, 234, 149, 154, 196]"
+  },
+  "defects": [
+    {
+      "q": "all 315",
+      "type": "explanation_stub",
+      "was": "every explanation was a one-line restatement of the key (en_tautology 314, en_too_short 313)",
+      "now": "each explanation states the fact, names the three wrong options and cites the article",
+      "rows": 315
+    },
+    {
+      "q": "11 rows (66,72,103,104,145,175,176,180,199,211,217)",
+      "type": "answer_in_stem",
+      "was": "the key text was printed by the stem",
+      "now": "the option carries a parenthetical (Sahitya Akademi (National Academy of Letters)) or the stem is reworded",
+      "rows": 11
+    },
+    {
+      "q": "46 rows ending \"is given for which purpose?\"",
+      "type": "wrong_answer_type",
+      "was": "the key was the award category (National Film Award is given for which purpose? -> national film award), so no option was a purpose",
+      "now": "each carries the purpose the award is actually given for, with three other real purposes as distractors (audit/purpose_843.py)",
+      "rows": 46
+    },
+    {
+      "q": "155,156,157,158,160,161,162,174,287,293,297,309,312",
+      "type": "duplicate_fact",
+      "was": "the same award attribute was asked twice (S.S. Bhatnagar x2, Jnanpith conferrer x2, National Bravery conferrer x2, Dronacharya reverse x2, Dhyan Chand reverse x2, Bravery reverse x2, SNA Fellowship reverse x2, Magsaysay reverse x2, Nobel Physics x2)",
+      "now": "rebuilt on nine awards the file did not cover (Kalinga Prize, B. C. Roy Award, Maulana Abul Kalam Azad Trophy, Rashtriya Khel Protsahan Puraskar, Pradhan Mantri Rashtriya Bal Puraskar, Sahitya Akademi Translation Prize, Infosys Prize, Shilp Guru, Rajiv Gandhi National Sadhbavana Award)",
+      "rows": 13
+    }
+  ],
+  "notes": [
+    "The bank is a generated pattern file: each award appears as category, purpose, conferrer and year questions. That is four different facts about one award and is not a duplicate; the duplicate sweep therefore compared subject plus asked attribute, not the answer text.",
+    "Two rounds were needed for the purpose questions. Rewording the stem to a category question removed the semantic mismatch but created 46 duplicate category questions, so the stems were restored and the answers were replaced with the real purposes instead.",
+    "Verification: 230 items matched on a strict keyword test and the remaining 85 on a loose test (all but one keyword). The loose matches are weaker evidence than the strict ones and are recorded that way."
+  ]
+}

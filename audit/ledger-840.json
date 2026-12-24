@@ -1,0 +1,107 @@
+{
+ "batch": 840,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/assam-history-culture/assamese-literature/question-001.json",
+ "slug": "general-knowledge-assam-gk-assam-history-culture-assamese-literature-question-001",
+ "date": "2026-12-24",
+ "schema": "list of 280, q.en/q.as, four options {en,as}, correct index",
+ "mode": "One file, one audit, no chunks (owner rule 24 December 2026). Wrong keys first, then every question checked against en/as Wikipedia, then explanations rebuilt at 35 words in each language, then structural repair. Duplicates were repaired in place under R59: nothing removed, the count stayed 280, and 81 slots were rebuilt on new sourced facts.",
+ "summary": {
+  "scanned": 280,
+  "wrong_key": 15,
+  "unsourced_claim": 16,
+  "structural": 81,
+  "duplicate_fact": 216,
+  "defects_total": 112,
+  "total_corrections": 117,
+  "explanation_rewrites": 280,
+  "removed": 0,
+  "rebalanced": 280,
+  "blind_reaudit": "12 of 12 match: random.seed(840), 12 of the 280 sampled, options reshuffled and renumbered, key hidden, each answered from knowledge, then compared. Honest note: most of these facts had been read during this batch, so the figure measures recall.",
+  "gate": "audit_file 278 clean / 0 failing / 2 advisory; scan_quality checked on the 280 rows",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A79 B66 C66 D69",
+   "after": "A70 B70 C70 D70"
+  },
+  "removal": "280->280 questions, 1120->1120 options",
+  "parity": "every stem, option and explanation change carries Assamese"
+ },
+ "wrong_keys": [
+  [
+   12,
+   "Rudra Kandali",
+   "Kaviratna Saraswati"
+  ],
+  [
+   108,
+   "Rajanikanta Bordoloi",
+   "Lakshminath Bezbaroa"
+  ],
+  [
+   256,
+   "Rajanikanta Bordoloi",
+   "Lakshminath Bezbaroa"
+  ],
+  [
+   110,
+   "Padmanath Gohain Baruah",
+   "Lakshminath Bezbaroa"
+  ],
+  [
+   217,
+   "Padmanath Gohain Baruah",
+   "Lakshminath Bezbaroa"
+  ],
+  [
+   118,
+   "Mahim Bora",
+   "Homen Borgohain"
+  ],
+  [
+   241,
+   "Mahim Bora",
+   "Homen Borgohain"
+  ],
+  [
+   124,
+   "Nilmani Phookan",
+   "Nabakanta Barua"
+  ],
+  [
+   154,
+   "Madhava Kandali",
+   "Madhavdev"
+  ],
+  [
+   155,
+   "Madhava Kandali",
+   "Sankardeva"
+  ],
+  [
+   206,
+   "Nathan Brown",
+   "Miles Bronson"
+  ],
+  [
+   250,
+   "Nalini Bala Devi",
+   "Nilmani Phookan"
+  ],
+  [
+   229,
+   "false Jnanpith premise",
+   "1981 Sahitya Akademi for Kabita"
+  ],
+  [
+   269,
+   "mixed Belimar and Sadhani",
+   "Jaymati Kunwari and Chakradhwaj Singha"
+  ],
+  [
+   247,
+   "Sahitya Akademi for Ashanta Electron",
+   "Ramdhenu competition"
+  ]
+ ],
+ "open": "none"
+}

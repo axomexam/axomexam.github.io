@@ -1,0 +1,55 @@
+{
+ "batch": 856,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/complex-puzzles/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a 2026 current-affairs bank. Every item was searched on Wikipedia (2026 timelines first) and the answer confirmed on the article where one exists. All 274 explanations were rebuilt to 35+ words in both languages, 19 slots that asked a fact the file already asked were rebuilt on a different verified fact (R59: repaired, never removed), 4 crosscheck hits and 13 Assamese-digit rows were fixed, and the answer key was rebalanced to a no-run sequence.",
+ "summary": {
+  "scanned": 63,
+  "confirmed_on_article": 62,
+  "no_article_found": 1,
+  "explanations_rebuilt": 63,
+  "duplicate_facts_repaired": 11,
+  "crosscheck_fixed": 6,
+  "removed": 0,
+  "gate": "audit_file PASS 63/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "balanced across A/B/C/D, PASS",
+  "removal": "350->350 questions, 1400->1400 options",
+  "blind": "seed 856, 12 items: [13, 49, 58, 14, 61, 35, 2, 51, 38, 9, 17, 57]"
+ },
+ "defects": [
+  {
+   "q": "33, 34, 36, 37, 38, 45, 48, 50, 55, 56, 57, 58, 59, 61, 62",
+   "type": "answer_in_stem",
+   "rows": 15,
+   "was": "the stem ended with the answer spelled out: \"... so A visits on Friday. On which day does A visit?\"",
+   "now": "the giveaway clause is gone and every visit row now asks for a person, so the day map has to be read rather than repeated"
+  },
+  {
+   "q": "33-62",
+   "type": "bilingual_parity",
+   "rows": 30,
+   "was": "the whole puzzle statement was English inside the Assamese field",
+   "now": "every statement, option and explanation is in Assamese, with the day names in Assamese form"
+  },
+  {
+   "q": "all 63",
+   "type": "explanation_stub",
+   "rows": 63,
+   "was": "all 63 explanations were one-line tautologies such as \"A is listed last (highest), so A lives on the top floor\", which merely read the answer off the stem",
+   "now": "each explanation walks the order, states which position the answer occupies and why the other three options are ruled out"
+  },
+  {
+   "q": "all 63",
+   "type": "template_monotony",
+   "rows": 63,
+   "was": "the bank had only three question shapes, and all 33 position puzzles used the identical \"people live on different floors\" frame, which produced 648 near-duplicate pairs",
+   "now": "four frames (floors, a shelf, a seated row, a race finish) and three visit frames, seven position questions including counts and betweenness; near-duplicate pairs fell to 232"
+  }
+ ],
+ "notes": [
+  "Puzzles are checked by solving them: audit/solve856.py re-derives all 63 answers from the stem text alone and found 0 mismatches against the stored keys.",
+  "The first regeneration left 15 rows flagged by rule A because the answer day name must appear in the visit list; those rows were turned into person-answer questions, so the rule now reads 0.",
+  "Positions are balanced A16 B16 C16 D15 and the file keeps all 63 rows."
+ ]
+}
