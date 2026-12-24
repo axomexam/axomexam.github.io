@@ -1,0 +1,48 @@
+{
+ "batch": 886,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/figure-matrix/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 figure-matrix bank. Built audit/figmatrix.py, which reads the eight drawn cells, fits a rule for every feature that varies, predicts the bottom-right cell and checks that exactly one option matches it. The rebuilt bank verifies 66 of 66.",
+ "summary": {
+  "scanned": 66,
+  "confirmed_on_article": 66,
+  "no_article_found": 0,
+  "explanations_rebuilt": 66,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 66,
+  "explanation_rewrites": 66,
+  "total_corrections": 198,
+  "already_correct": 41,
+  "gate": "audit_file PASS 66/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A17 B20 C12 D17, longest run 3",
+  "removal": "66->66 questions, no question removed",
+  "answer_types": "options are four drawn figures",
+  "verifier": "audit/figmatrix.py: 66 of 66 rows have exactly one option that follows the rule"
+ },
+ "defects": [
+  {
+   "type": "empty_matrix",
+   "rows": 3,
+   "detail": "eight blank cells and four blank options: the explanation described a rule the figure did not show at all, so the question could not be answered"
+  },
+  {
+   "type": "duplicate_option",
+   "rows": 22,
+   "detail": "the same figure appeared two or three times among the options, so more than one option answered the rule"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 66,
+   "detail": "one sentence covered every row of a family and named neither the shape nor the numbers; each row now states its own rule, shape, counts and answer letter in both languages"
+  }
+ ],
+ "notes": [
+  "Cells and option tiles are drawn at different scales (0.92 against 1.1), so sizes must be compared after dividing out the tile scale, and a circle radius must follow its transform.",
+  "Orientation is only readable on a shape with a unique farthest vertex; a chevron or a regular polygon flips which vertex is farthest, so the turn is invisible to a checker."
+ ],
+ "final_state": "66 distinct matrices, 66 distinct explanations in both languages, four distinct options per row and exactly one that follows the rule"
+}

@@ -1,0 +1,2399 @@
+[
+ {
+  "shape": 7,
+  "terms": [
+   [
+    "heavy thing",
+    "heavy things",
+    "গধুৰ বস্তু"
+   ],
+   [
+    "metal",
+    "metals",
+    "ধাতু"
+   ],
+   [
+    "iron thing",
+    "iron things",
+    "লোৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "some",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "no",
+    0,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 0,
+  "terms": [
+   [
+    "cat",
+    "cats",
+    "মেকুৰী"
+   ],
+   [
+    "pet",
+    "pets",
+    "পোহনীয়া জন্তু"
+   ],
+   [
+    "mammal",
+    "mammals",
+    "স্তন্যপায়ী"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    0,
+    2
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 5,
+  "terms": [
+   [
+    "cup",
+    "cups",
+    "কাপ"
+   ],
+   [
+    "container",
+    "containers",
+    "পাত্ৰ"
+   ],
+   [
+    "steel thing",
+    "steel things",
+    "ইস্পাতৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "some",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 7,
+  "terms": [
+   [
+    "doctor",
+    "doctors",
+    "চিকিৎসক"
+   ],
+   [
+    "clever person",
+    "clever people",
+    "বুদ্ধিমান লোক"
+   ],
+   [
+    "student",
+    "students",
+    "শিক্ষাৰ্থী"
+   ]
+  ],
+  "prem": [
+   [
+    "some",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "no",
+    0,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 0,
+  "terms": [
+   [
+    "athlete",
+    "athletes",
+    "ক্ৰীড়াবিদ"
+   ],
+   [
+    "fit person",
+    "fit people",
+    "সুস্থ-সবল লোক"
+   ],
+   [
+    "runner",
+    "runners",
+    "দৌৰবিদ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    0,
+    2
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "judge",
+    "judges",
+    "বিচাৰক"
+   ],
+   [
+    "lawyer",
+    "lawyers",
+    "অধিবক্তা"
+   ],
+   [
+    "rich person",
+    "rich people",
+    "ধনী লোক"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 13,
+  "terms": [
+   [
+    "heavy thing",
+    "heavy things",
+    "গধুৰ বস্তু"
+   ],
+   [
+    "metal",
+    "metals",
+    "ধাতু"
+   ],
+   [
+    "iron thing",
+    "iron things",
+    "লোৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    1,
+    0
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    2,
+    0
+   ],
+   [
+    "some",
+    0,
+    2
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 0,
+  "terms": [
+   [
+    "sparrow",
+    "sparrows",
+    "চৰাই"
+   ],
+   [
+    "bird",
+    "birds",
+    "পক্ষী"
+   ],
+   [
+    "animal",
+    "animals",
+    "জন্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    0,
+    2
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 11,
+  "terms": [
+   [
+    "teacher",
+    "teachers",
+    "শিক্ষক"
+   ],
+   [
+    "reader",
+    "readers",
+    "পাঠক"
+   ],
+   [
+    "book",
+    "books",
+    "কিতাপ"
+   ]
+  ],
+  "prem": [
+   [
+    "somenot",
+    0,
+    1
+   ],
+   [
+    "all",
+    0,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "somenot",
+    2,
+    1
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 13,
+  "terms": [
+   [
+    "cup",
+    "cups",
+    "কাপ"
+   ],
+   [
+    "container",
+    "containers",
+    "পাত্ৰ"
+   ],
+   [
+    "steel thing",
+    "steel things",
+    "ইস্পাতৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    1,
+    0
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    2,
+    0
+   ],
+   [
+    "some",
+    0,
+    2
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 11,
+  "terms": [
+   [
+    "heavy thing",
+    "heavy things",
+    "গধুৰ বস্তু"
+   ],
+   [
+    "metal",
+    "metals",
+    "ধাতু"
+   ],
+   [
+    "iron thing",
+    "iron things",
+    "লোৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "somenot",
+    0,
+    1
+   ],
+   [
+    "all",
+    0,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "somenot",
+    2,
+    1
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 1,
+  "terms": [
+   [
+    "cat",
+    "cats",
+    "মেকুৰী"
+   ],
+   [
+    "pet",
+    "pets",
+    "পোহনীয়া জন্তু"
+   ],
+   [
+    "mammal",
+    "mammals",
+    "স্তন্যপায়ী"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    0,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    2,
+    0
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 3,
+  "terms": [
+   [
+    "stone",
+    "stones",
+    "শিল"
+   ],
+   [
+    "plant",
+    "plants",
+    "উদ্ভিদ"
+   ],
+   [
+    "tree",
+    "trees",
+    "গছ"
+   ]
+  ],
+  "prem": [
+   [
+    "no",
+    0,
+    1
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "cons": [
+   [
+    "no",
+    2,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 1,
+  "terms": [
+   [
+    "lamp",
+    "lamps",
+    "চাকি"
+   ],
+   [
+    "source of light",
+    "sources of light",
+    "পোহৰৰ উৎস"
+   ],
+   [
+    "bright thing",
+    "bright things",
+    "উজ্জ্বল বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    0,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    2,
+    0
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "sparrow",
+    "sparrows",
+    "চৰাই"
+   ],
+   [
+    "bird",
+    "birds",
+    "পক্ষী"
+   ],
+   [
+    "animal",
+    "animals",
+    "জন্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 12,
+  "terms": [
+   [
+    "pen",
+    "pens",
+    "কলম"
+   ],
+   [
+    "pencil",
+    "pencils",
+    "পেঞ্চিল"
+   ],
+   [
+    "wooden thing",
+    "wooden things",
+    "কাঠৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "no",
+    0,
+    1
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 5,
+  "terms": [
+   [
+    "honest person",
+    "honest people",
+    "সৎ লোক"
+   ],
+   [
+    "graduate",
+    "graduates",
+    "স্নাতক"
+   ],
+   [
+    "trained person",
+    "trained people",
+    "প্ৰশিক্ষিত লোক"
+   ]
+  ],
+  "prem": [
+   [
+    "some",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 4,
+  "terms": [
+   [
+    "athlete",
+    "athletes",
+    "ক্ৰীড়াবিদ"
+   ],
+   [
+    "fit person",
+    "fit people",
+    "সুস্থ-সবল লোক"
+   ],
+   [
+    "runner",
+    "runners",
+    "দৌৰবিদ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 10,
+  "terms": [
+   [
+    "pen",
+    "pens",
+    "কলম"
+   ],
+   [
+    "pencil",
+    "pencils",
+    "পেঞ্চিল"
+   ],
+   [
+    "wooden thing",
+    "wooden things",
+    "কাঠৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "no",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "somenot",
+    2,
+    0
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 0,
+  "terms": [
+   [
+    "doctor",
+    "doctors",
+    "চিকিৎসক"
+   ],
+   [
+    "clever person",
+    "clever people",
+    "বুদ্ধিমান লোক"
+   ],
+   [
+    "student",
+    "students",
+    "শিক্ষাৰ্থী"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    0,
+    2
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 5,
+  "terms": [
+   [
+    "sparrow",
+    "sparrows",
+    "চৰাই"
+   ],
+   [
+    "bird",
+    "birds",
+    "পক্ষী"
+   ],
+   [
+    "animal",
+    "animals",
+    "জন্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "some",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 4,
+  "terms": [
+   [
+    "window",
+    "windows",
+    "খিৰিকী"
+   ],
+   [
+    "glass thing",
+    "glass things",
+    "কাচৰ বস্তু"
+   ],
+   [
+    "fragile thing",
+    "fragile things",
+    "ভঙা সহজ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 1,
+  "terms": [
+   [
+    "cup",
+    "cups",
+    "কাপ"
+   ],
+   [
+    "container",
+    "containers",
+    "পাত্ৰ"
+   ],
+   [
+    "steel thing",
+    "steel things",
+    "ইস্পাতৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    0,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    2,
+    0
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 5,
+  "terms": [
+   [
+    "cat",
+    "cats",
+    "মেকুৰী"
+   ],
+   [
+    "pet",
+    "pets",
+    "পোহনীয়া জন্তু"
+   ],
+   [
+    "mammal",
+    "mammals",
+    "স্তন্যপায়ী"
+   ]
+  ],
+  "prem": [
+   [
+    "some",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 7,
+  "terms": [
+   [
+    "athlete",
+    "athletes",
+    "ক্ৰীড়াবিদ"
+   ],
+   [
+    "fit person",
+    "fit people",
+    "সুস্থ-সবল লোক"
+   ],
+   [
+    "runner",
+    "runners",
+    "দৌৰবিদ"
+   ]
+  ],
+  "prem": [
+   [
+    "some",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "no",
+    0,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 12,
+  "terms": [
+   [
+    "stone",
+    "stones",
+    "শিল"
+   ],
+   [
+    "plant",
+    "plants",
+    "উদ্ভিদ"
+   ],
+   [
+    "tree",
+    "trees",
+    "গছ"
+   ]
+  ],
+  "prem": [
+   [
+    "no",
+    0,
+    1
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "student",
+    "students",
+    "শিক্ষাৰ্থী"
+   ],
+   [
+    "honest person",
+    "honest people",
+    "সৎ লোক"
+   ],
+   [
+    "graduate",
+    "graduates",
+    "স্নাতক"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 13,
+  "terms": [
+   [
+    "athlete",
+    "athletes",
+    "ক্ৰীড়াবিদ"
+   ],
+   [
+    "fit person",
+    "fit people",
+    "সুস্থ-সবল লোক"
+   ],
+   [
+    "runner",
+    "runners",
+    "দৌৰবিদ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    1,
+    0
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    2,
+    0
+   ],
+   [
+    "some",
+    0,
+    2
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 10,
+  "terms": [
+   [
+    "stone",
+    "stones",
+    "শিল"
+   ],
+   [
+    "plant",
+    "plants",
+    "উদ্ভিদ"
+   ],
+   [
+    "tree",
+    "trees",
+    "গছ"
+   ]
+  ],
+  "prem": [
+   [
+    "no",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "somenot",
+    2,
+    0
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 3,
+  "terms": [
+   [
+    "pen",
+    "pens",
+    "কলম"
+   ],
+   [
+    "pencil",
+    "pencils",
+    "পেঞ্চিল"
+   ],
+   [
+    "wooden thing",
+    "wooden things",
+    "কাঠৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "no",
+    0,
+    1
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "cons": [
+   [
+    "no",
+    2,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 11,
+  "terms": [
+   [
+    "flower",
+    "flowers",
+    "ফুল"
+   ],
+   [
+    "plant",
+    "plants",
+    "উদ্ভিদ"
+   ],
+   [
+    "fruit",
+    "fruits",
+    "ফল"
+   ]
+  ],
+  "prem": [
+   [
+    "somenot",
+    0,
+    1
+   ],
+   [
+    "all",
+    0,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "somenot",
+    2,
+    1
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 6,
+  "terms": [
+   [
+    "sparrow",
+    "sparrows",
+    "চৰাই"
+   ],
+   [
+    "bird",
+    "birds",
+    "পক্ষী"
+   ],
+   [
+    "animal",
+    "animals",
+    "জন্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    2,
+    0
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "teacher",
+    "teachers",
+    "শিক্ষক"
+   ],
+   [
+    "reader",
+    "readers",
+    "পাঠক"
+   ],
+   [
+    "book",
+    "books",
+    "কিতাপ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "lamp",
+    "lamps",
+    "চাকি"
+   ],
+   [
+    "source of light",
+    "sources of light",
+    "পোহৰৰ উৎস"
+   ],
+   [
+    "bright thing",
+    "bright things",
+    "উজ্জ্বল বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 8,
+  "terms": [
+   [
+    "pen",
+    "pens",
+    "কলম"
+   ],
+   [
+    "pencil",
+    "pencils",
+    "পেঞ্চিল"
+   ],
+   [
+    "wooden thing",
+    "wooden things",
+    "কাঠৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "no",
+    0,
+    1
+   ],
+   [
+    "some",
+    2,
+    0
+   ]
+  ],
+  "cons": [
+   [
+    "somenot",
+    2,
+    1
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "river",
+    "rivers",
+    "নদী"
+   ],
+   [
+    "water body",
+    "water bodies",
+    "জলাশয়"
+   ],
+   [
+    "sea",
+    "seas",
+    "সাগৰ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 11,
+  "terms": [
+   [
+    "student",
+    "students",
+    "শিক্ষাৰ্থী"
+   ],
+   [
+    "honest person",
+    "honest people",
+    "সৎ লোক"
+   ],
+   [
+    "graduate",
+    "graduates",
+    "স্নাতক"
+   ]
+  ],
+  "prem": [
+   [
+    "somenot",
+    0,
+    1
+   ],
+   [
+    "all",
+    0,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "somenot",
+    2,
+    1
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 1,
+  "terms": [
+   [
+    "clock",
+    "clocks",
+    "ঘড়ী"
+   ],
+   [
+    "machine",
+    "machines",
+    "যন্ত্ৰ"
+   ],
+   [
+    "costly thing",
+    "costly things",
+    "দামী বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    0,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    2,
+    0
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 6,
+  "terms": [
+   [
+    "teacher",
+    "teachers",
+    "শিক্ষক"
+   ],
+   [
+    "reader",
+    "readers",
+    "পাঠক"
+   ],
+   [
+    "book",
+    "books",
+    "কিতাপ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    2,
+    0
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "bird",
+    "birds",
+    "পক্ষী"
+   ],
+   [
+    "animal",
+    "animals",
+    "জন্তু"
+   ],
+   [
+    "pet",
+    "pets",
+    "পোহনীয়া জন্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "clock",
+    "clocks",
+    "ঘড়ী"
+   ],
+   [
+    "machine",
+    "machines",
+    "যন্ত্ৰ"
+   ],
+   [
+    "costly thing",
+    "costly things",
+    "দামী বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 8,
+  "terms": [
+   [
+    "stone",
+    "stones",
+    "শিল"
+   ],
+   [
+    "plant",
+    "plants",
+    "উদ্ভিদ"
+   ],
+   [
+    "tree",
+    "trees",
+    "গছ"
+   ]
+  ],
+  "prem": [
+   [
+    "no",
+    0,
+    1
+   ],
+   [
+    "some",
+    2,
+    0
+   ]
+  ],
+  "cons": [
+   [
+    "somenot",
+    2,
+    1
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 6,
+  "terms": [
+   [
+    "rose",
+    "roses",
+    "গোলাপ"
+   ],
+   [
+    "flower",
+    "flowers",
+    "ফুল"
+   ],
+   [
+    "plant",
+    "plants",
+    "উদ্ভিদ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    2,
+    0
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "heavy thing",
+    "heavy things",
+    "গধুৰ বস্তু"
+   ],
+   [
+    "metal",
+    "metals",
+    "ধাতু"
+   ],
+   [
+    "iron thing",
+    "iron things",
+    "লোৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "engineer",
+    "engineers",
+    "অভিযন্তা"
+   ],
+   [
+    "trained person",
+    "trained people",
+    "প্ৰশিক্ষিত লোক"
+   ],
+   [
+    "problem solver",
+    "problem solvers",
+    "সমস্যা সমাধানকাৰী"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 9,
+  "terms": [
+   [
+    "athlete",
+    "athletes",
+    "ক্ৰীড়াবিদ"
+   ],
+   [
+    "fit person",
+    "fit people",
+    "সুস্থ-সবল লোক"
+   ],
+   [
+    "runner",
+    "runners",
+    "দৌৰবিদ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": false,
+  "f2": true,
+  "kind": "onlyII"
+ },
+ {
+  "shape": 4,
+  "terms": [
+   [
+    "flower",
+    "flowers",
+    "ফুল"
+   ],
+   [
+    "plant",
+    "plants",
+    "উদ্ভিদ"
+   ],
+   [
+    "fruit",
+    "fruits",
+    "ফল"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 0,
+  "terms": [
+   [
+    "cup",
+    "cups",
+    "কাপ"
+   ],
+   [
+    "container",
+    "containers",
+    "পাত্ৰ"
+   ],
+   [
+    "steel thing",
+    "steel things",
+    "ইস্পাতৰ বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    0,
+    2
+   ],
+   [
+    "all",
+    2,
+    0
+   ]
+  ],
+  "f1": true,
+  "f2": false,
+  "kind": "onlyI"
+ },
+ {
+  "shape": 5,
+  "terms": [
+   [
+    "athlete",
+    "athletes",
+    "ক্ৰীড়াবিদ"
+   ],
+   [
+    "fit person",
+    "fit people",
+    "সুস্থ-সবল লোক"
+   ],
+   [
+    "runner",
+    "runners",
+    "দৌৰবিদ"
+   ]
+  ],
+  "prem": [
+   [
+    "some",
+    0,
+    1
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    0,
+    2
+   ],
+   [
+    "some",
+    2,
+    1
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ },
+ {
+  "shape": 6,
+  "terms": [
+   [
+    "mango",
+    "mangoes",
+    "আম"
+   ],
+   [
+    "fruit",
+    "fruits",
+    "ফল"
+   ],
+   [
+    "tree",
+    "trees",
+    "গছ"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    0,
+    1
+   ],
+   [
+    "all",
+    2,
+    1
+   ]
+  ],
+  "cons": [
+   [
+    "all",
+    2,
+    0
+   ],
+   [
+    "all",
+    1,
+    2
+   ]
+  ],
+  "f1": false,
+  "f2": false,
+  "kind": "neither"
+ },
+ {
+  "shape": 13,
+  "terms": [
+   [
+    "clock",
+    "clocks",
+    "ঘড়ী"
+   ],
+   [
+    "machine",
+    "machines",
+    "যন্ত্ৰ"
+   ],
+   [
+    "costly thing",
+    "costly things",
+    "দামী বস্তু"
+   ]
+  ],
+  "prem": [
+   [
+    "all",
+    1,
+    0
+   ],
+   [
+    "some",
+    1,
+    2
+   ]
+  ],
+  "cons": [
+   [
+    "some",
+    2,
+    0
+   ],
+   [
+    "some",
+    0,
+    2
+   ]
+  ],
+  "f1": true,
+  "f2": true,
+  "kind": "both"
+ }
+]

@@ -36,14 +36,17 @@ def load_ledgers():
         except (OSError, ValueError) as exc:
             broken.append((path, str(exc)))
             continue
-        target = entry.get('file')
-        if not target:
-            broken.append((path, 'no "file" key'))
+        if entry.get('superseded_by') or entry.get('scope') == 'batch':
             continue
-        if target in done:
-            dupes.append((target, done[target]['_ledger'], path))
-        entry['_ledger'] = path
-        done[target] = entry
+        targets = [entry['file']] if entry.get('file') else list(entry.get('files') or [])
+        if not targets:
+            broken.append((path, 'no "file" or "files" key'))
+            continue
+        for target in targets:
+            if target in done:
+                dupes.append((target, done[target]['_ledger'], path))
+            entry['_ledger'] = path
+            done[target] = entry
     return done, dupes, broken
 
 
@@ -84,7 +87,8 @@ def survey():
         if entry is None:
             pending.append((path, total))
             continue
-        recorded = entry.get('summary', {}).get('scanned', entry.get('questions'))
+        per_file = entry.get('per_file') or {}
+        recorded = per_file.get(path, entry.get('summary', {}).get('scanned', entry.get('questions')))
         stale = recorded is not None and recorded != total
         audited.append((path, total, entry, stale))
     missing = [(p, e) for p, e in done.items() if not os.path.exists(p)]

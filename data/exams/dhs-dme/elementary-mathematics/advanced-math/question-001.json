@@ -11,16 +11,16 @@
         "as": "7"
       },
       {
-        "en": "9",
-        "as": "9"
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "5",
         "as": "5"
       },
       {
-        "en": "11",
-        "as": "11"
+        "en": "9",
+        "as": "9"
       }
     ],
     "correct": 0,
@@ -37,23 +37,23 @@
     },
     "options": [
       {
-        "en": "1 and 6",
-        "as": "1 আৰু 6"
-      },
-      {
         "en": "2 and 3",
         "as": "2 আৰু 3"
+      },
+      {
+        "en": "5 and 1",
+        "as": "5 আৰু 1"
       },
       {
         "en": "−2 and −3",
         "as": "−2 আৰু −3"
       },
       {
-        "en": "5 and 1",
-        "as": "5 আৰু 1"
+        "en": "1 and 6",
+        "as": "1 আৰু 6"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "x² − 5x + 6 = (x − 2)(x − 3), so the roots are 2 and 3.",
       "as": "x² − 5x + 6 = (x − 2)(x − 3), গতিকে মূল দুটা 2 আৰু 3।"
@@ -71,19 +71,19 @@
         "as": "0"
       },
       {
-        "en": "abc",
-        "as": "abc"
-      },
-      {
         "en": "3abc",
         "as": "3abc"
+      },
+      {
+        "en": "abc",
+        "as": "abc"
       },
       {
         "en": "2abc",
         "as": "2abc"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "Using a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca); since a + b + c = 0, we get a³ + b³ + c³ = 3abc.",
       "as": "a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca) সূত্ৰ ব্যৱহাৰ কৰি, a + b + c = 0 হোৱাত a³ + b³ + c³ = 3abc।"
@@ -97,6 +97,10 @@
     },
     "options": [
       {
+        "en": "x² − 10x + 7 = 0",
+        "as": "x² − 10x + 7 = 0"
+      },
+      {
         "en": "x² − 7x + 10 = 0",
         "as": "x² − 7x + 10 = 0"
       },
@@ -107,13 +111,9 @@
       {
         "en": "x² − 7x − 10 = 0",
         "as": "x² − 7x − 10 = 0"
-      },
-      {
-        "en": "x² − 10x + 7 = 0",
-        "as": "x² − 10x + 7 = 0"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Sum of roots = 7 and product = 10, so the equation is x² − 7x + 10 = 0.",
       "as": "মূলৰ যোগফল 7 আৰু গুণফল 10, গতিকে সমীকৰণ x² − 7x + 10 = 0।"
@@ -157,23 +157,23 @@
     },
     "options": [
       {
-        "en": "2ab",
-        "as": "2ab"
-      },
-      {
-        "en": "4ab",
-        "as": "4ab"
-      },
-      {
         "en": "a² − b²",
         "as": "a² − b²"
       },
       {
         "en": "0",
         "as": "0"
+      },
+      {
+        "en": "4ab",
+        "as": "4ab"
+      },
+      {
+        "en": "2ab",
+        "as": "2ab"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "(a + b)² − (a − b)² = 4ab.",
       "as": "(a + b)² − (a − b)² = 4ab।"
@@ -187,6 +187,10 @@
     },
     "options": [
       {
+        "en": "7",
+        "as": "7"
+      },
+      {
         "en": "12",
         "as": "12"
       },
@@ -197,13 +201,9 @@
       {
         "en": "−7",
         "as": "−7"
-      },
-      {
-        "en": "7",
-        "as": "7"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "For x² − 7x + 12 = 0, the sum of roots α + β = −(−7)/1 = 7.",
       "as": "x² − 7x + 12 = 0 ৰ বাবে মূলৰ যোগফল α + β = 7।"
@@ -217,6 +217,10 @@
     },
     "options": [
       {
+        "en": "2",
+        "as": "2"
+      },
+      {
         "en": "−2",
         "as": "−2"
       },
@@ -225,15 +229,11 @@
         "as": "0"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "−1",
         "as": "−1"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "By the remainder theorem, put x = 1: 1 − 2 + 3 − 4 = −2.",
       "as": "ভাগশেষ উপপাদ্য অনুসৰি x = 1 বহুৱাই: 1 − 2 + 3 − 4 = −2।"
@@ -247,23 +247,23 @@
     },
     "options": [
       {
-        "en": "2√3",
-        "as": "2√3"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "√3",
+        "as": "√3"
       },
       {
         "en": "2",
         "as": "2"
       },
       {
-        "en": "√3",
-        "as": "√3"
+        "en": "2√3",
+        "as": "2√3"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "Since x = 2 + √3, 1/x = 2 − √3, so x + 1/x = 4.",
       "as": "x = 2 + √3 হোৱাত 1/x = 2 − √3, গতিকে x + 1/x = 4।"
@@ -277,10 +277,6 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "1",
         "as": "1"
       },
@@ -289,11 +285,15 @@
         "as": "3"
       },
       {
+        "en": "2",
+        "as": "2"
+      },
+      {
         "en": "5",
         "as": "5"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "The degree is the highest power of x, which is 3.",
       "as": "বহুপদটোৰ ঘাত x ৰ সৰ্বোচ্চ ঘাত, অৰ্থাৎ 3।"
@@ -311,12 +311,12 @@
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "16",
         "as": "16"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "0",
@@ -345,12 +345,12 @@
         "as": "12"
       },
       {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "10",
         "as": "10"
+      },
+      {
+        "en": "16",
+        "as": "16"
       }
     ],
     "correct": 1,
@@ -367,10 +367,6 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "6",
         "as": "6"
       },
@@ -379,11 +375,15 @@
         "as": "5"
       },
       {
+        "en": "4",
+        "as": "4"
+      },
+      {
         "en": "8",
         "as": "8"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "32 = 2⁵, so x = 5.",
       "as": "32 = 2⁵, গতিকে x = 5।"
@@ -397,6 +397,10 @@
     },
     "options": [
       {
+        "en": "42",
+        "as": "42"
+      },
+      {
         "en": "58",
         "as": "58"
       },
@@ -405,15 +409,11 @@
         "as": "100"
       },
       {
-        "en": "42",
-        "as": "42"
-      },
-      {
         "en": "79",
         "as": "79"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "x² + y² = (x + y)² − 2xy = 100 − 42 = 58.",
       "as": "x² + y² = (x + y)² − 2xy = 100 − 42 = 58।"
@@ -427,6 +427,10 @@
     },
     "options": [
       {
+        "en": "(x − 3)²",
+        "as": "(x − 3)²"
+      },
+      {
         "en": "(x − 9)(x + 1)",
         "as": "(x − 9)(x + 1)"
       },
@@ -435,15 +439,11 @@
         "as": "(x − 3)(x + 3)"
       },
       {
-        "en": "(x − 3)²",
-        "as": "(x − 3)²"
-      },
-      {
         "en": "(x + 9)(x − 1)",
         "as": "(x + 9)(x − 1)"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "Using a² − b² = (a − b)(a + b), x² − 9 = (x − 3)(x + 3).",
       "as": "a² − b² = (a − b)(a + b) সূত্ৰৰপৰা x² − 9 = (x − 3)(x + 3)।"
@@ -457,23 +457,23 @@
     },
     "options": [
       {
-        "en": "a³ + b³",
-        "as": "a³ + b³"
+        "en": "a³ − b³ + 3ab(a − b)",
+        "as": "a³ − b³ + 3ab(a − b)"
       },
       {
         "en": "a³ + b³ + 3ab",
         "as": "a³ + b³ + 3ab"
       },
       {
-        "en": "a³ + b³ + 3ab(a + b)",
-        "as": "a³ + b³ + 3ab(a + b)"
+        "en": "a³ + b³",
+        "as": "a³ + b³"
       },
       {
-        "en": "a³ − b³ + 3ab(a − b)",
-        "as": "a³ − b³ + 3ab(a − b)"
+        "en": "a³ + b³ + 3ab(a + b)",
+        "as": "a³ + b³ + 3ab(a + b)"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "(a + b)³ = a³ + b³ + 3ab(a + b).",
       "as": "(a + b)³ = a³ + b³ + 3ab(a + b)।"
@@ -487,23 +487,23 @@
     },
     "options": [
       {
-        "en": "6",
-        "as": "6"
+        "en": "14",
+        "as": "14"
       },
       {
         "en": "−8",
         "as": "−8"
       },
       {
-        "en": "14",
-        "as": "14"
-      },
-      {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "6",
+        "as": "6"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "Product of roots = c/a = k/1 = k, so k = 8.",
       "as": "মূলৰ গুণফল = k/1 = k, গতিকে k = 8।"
@@ -517,23 +517,23 @@
     },
     "options": [
       {
-        "en": "Circle",
-        "as": "বৃত্ত"
-      },
-      {
         "en": "Straight line",
         "as": "সৰলৰেখা"
       },
       {
-        "en": "Parabola",
-        "as": "পৰাবৃত্ত"
+        "en": "Circle",
+        "as": "বৃত্ত"
       },
       {
         "en": "Point",
         "as": "বিন্দু"
+      },
+      {
+        "en": "Parabola",
+        "as": "পৰাবৃত্ত"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "The graph of a linear equation in two variables is always a straight line.",
       "as": "দুটা চলকৰ ৰৈখিক সমীকৰণৰ লেখ সদায় এডাল সৰলৰেখা।"
@@ -551,19 +551,19 @@
         "as": "27"
       },
       {
+        "en": "63",
+        "as": "63"
+      },
+      {
         "en": "117",
         "as": "117"
       },
       {
         "en": "90",
         "as": "90"
-      },
-      {
-        "en": "63",
-        "as": "63"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "x³ − y³ = (x − y)³ + 3xy(x − y) = 27 + 3 × 10 × 3 = 117.",
       "as": "x³ − y³ = (x − y)³ + 3xy(x − y) = 27 + 3 × 10 × 3 = 117।"
@@ -577,23 +577,23 @@
     },
     "options": [
       {
-        "en": "8",
-        "as": "8"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "−4",
         "as": "−4"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "2x − 8 = 0 gives x = 4.",
       "as": "2x − 8 = 0 ৰপৰা x = 4।"
@@ -607,23 +607,23 @@
     },
     "options": [
       {
-        "en": "17 : 24",
-        "as": "17 : 24"
-      },
-      {
-        "en": "3 : 4",
-        "as": "3 : 4"
-      },
-      {
         "en": "5 : 7",
         "as": "5 : 7"
       },
       {
         "en": "8 : 9",
         "as": "8 : 9"
+      },
+      {
+        "en": "3 : 4",
+        "as": "3 : 4"
+      },
+      {
+        "en": "17 : 24",
+        "as": "17 : 24"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Put a = 3, b = 4: (3a + 2b) : (4a + 3b) = (9 + 8) : (12 + 12) = 17 : 24.",
       "as": "a = 3, b = 4 বহুৱাই: (3a + 2b) : (4a + 3b) = (9 + 8) : (12 + 12) = 17 : 24।"
@@ -637,23 +637,23 @@
     },
     "options": [
       {
-        "en": "Real and equal",
-        "as": "বাস্তৱ আৰু সমান"
-      },
-      {
-        "en": "Real and unequal",
-        "as": "বাস্তৱ আৰু অসমান"
+        "en": "Rational and equal",
+        "as": "পৰিমেয় আৰু সমান"
       },
       {
         "en": "Not real",
         "as": "বাস্তৱ নহয়"
       },
       {
-        "en": "Rational and equal",
-        "as": "পৰিমেয় আৰু সমান"
+        "en": "Real and unequal",
+        "as": "বাস্তৱ আৰু অসমান"
+      },
+      {
+        "en": "Real and equal",
+        "as": "বাস্তৱ আৰু সমান"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "D = 4² − 4(1)(5) = −4 < 0, so the roots are not real.",
       "as": "D = 4² − 4(1)(5) = −4 < 0, গতিকে মূলবোৰ অবাস্তৱ।"
@@ -667,16 +667,16 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "2",
         "as": "2"
       },
       {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "3",
@@ -697,6 +697,10 @@
     },
     "options": [
       {
+        "en": "x² − 8x + 16",
+        "as": "x² − 8x + 16"
+      },
+      {
         "en": "x² − 16",
         "as": "x² − 16"
       },
@@ -705,15 +709,11 @@
         "as": "x² + 16"
       },
       {
-        "en": "x² − 8x + 16",
-        "as": "x² − 8x + 16"
-      },
-      {
         "en": "x² − 8",
         "as": "x² − 8"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "(x + 4)(x − 4) = x² − 16.",
       "as": "(x + 4)(x − 4) = x² − 16।"
@@ -731,19 +731,19 @@
         "as": "x² + 5x + 6 = 0"
       },
       {
-        "en": "x² − 5x + 6 = 0",
-        "as": "x² − 5x + 6 = 0"
-      },
-      {
         "en": "x² − 5x − 6 = 0",
         "as": "x² − 5x − 6 = 0"
+      },
+      {
+        "en": "x² − 5x + 6 = 0",
+        "as": "x² − 5x + 6 = 0"
       },
       {
         "en": "x² + 6x + 5 = 0",
         "as": "x² + 6x + 5 = 0"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "The equation is x² − (sum)x + product = 0, i.e. x² − 5x + 6 = 0.",
       "as": "সমীকৰণ x² − (যোগফল)x + গুণফল = 0, অৰ্থাৎ x² − 5x + 6 = 0।"
@@ -761,16 +761,16 @@
         "as": "5"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "25",
         "as": "25"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "7",
+        "as": "7"
       }
     ],
     "correct": 0,
@@ -787,12 +787,12 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "1/2",
         "as": "1/2"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
@@ -803,7 +803,7 @@
         "as": "−2"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Slope = (6 − 2)/(3 − 1) = 4/2 = 2.",
       "as": "ঢাল = (6 − 2)/(3 − 1) = 4/2 = 2।"
@@ -821,16 +821,16 @@
         "as": "(4, 6)"
       },
       {
-        "en": "(8, 12)",
-        "as": "(8, 12)"
-      },
-      {
         "en": "(2, 2)",
         "as": "(2, 2)"
       },
       {
         "en": "(3, 3)",
         "as": "(3, 3)"
+      },
+      {
+        "en": "(8, 12)",
+        "as": "(8, 12)"
       }
     ],
     "correct": 0,
@@ -847,23 +847,23 @@
     },
     "options": [
       {
-        "en": "y = 0",
-        "as": "y = 0"
-      },
-      {
-        "en": "x = 0",
-        "as": "x = 0"
+        "en": "y = 1",
+        "as": "y = 1"
       },
       {
         "en": "x = y",
         "as": "x = y"
       },
       {
-        "en": "y = 1",
-        "as": "y = 1"
+        "en": "y = 0",
+        "as": "y = 0"
+      },
+      {
+        "en": "x = 0",
+        "as": "x = 0"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Every point on the x-axis has y = 0.",
       "as": "x-অক্ষৰ প্ৰতিটো বিন্দুৰ y = 0।"
@@ -877,23 +877,23 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "7",
         "as": "7"
       },
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "12",
+        "as": "12"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "d = √(3² + 4²) = 5.",
       "as": "d = √(3² + 4²) = 5।"
@@ -915,12 +915,12 @@
         "as": "3"
       },
       {
-        "en": "−2",
-        "as": "−2"
-      },
-      {
         "en": "1/2",
         "as": "1/2"
+      },
+      {
+        "en": "−2",
+        "as": "−2"
       }
     ],
     "correct": 0,
@@ -941,16 +941,16 @@
         "as": "2"
       },
       {
-        "en": "10",
-        "as": "10"
+        "en": "100",
+        "as": "100"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "100",
-        "as": "100"
+        "en": "10",
+        "as": "10"
       }
     ],
     "correct": 0,
@@ -971,16 +971,16 @@
         "as": "3"
       },
       {
+        "en": "8",
+        "as": "8"
+      },
+      {
         "en": "2",
         "as": "2"
       },
       {
         "en": "4",
         "as": "4"
-      },
-      {
-        "en": "8",
-        "as": "8"
       }
     ],
     "correct": 0,
@@ -997,23 +997,23 @@
     },
     "options": [
       {
-        "en": "2x",
-        "as": "2x"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "x",
-        "as": "x"
+        "en": "2x",
+        "as": "2x"
       },
       {
         "en": "x²",
         "as": "x²"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "x",
+        "as": "x"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "d/dx (x²) = 2x.",
       "as": "d/dx (x²) = 2x।"
@@ -1027,23 +1027,23 @@
     },
     "options": [
       {
-        "en": "cos x",
-        "as": "cos x"
-      },
-      {
-        "en": "−cos x",
-        "as": "−cos x"
-      },
-      {
         "en": "sin x",
         "as": "sin x"
       },
       {
         "en": "−sin x",
         "as": "−sin x"
+      },
+      {
+        "en": "cos x",
+        "as": "cos x"
+      },
+      {
+        "en": "−cos x",
+        "as": "−cos x"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "d/dx (sin x) = cos x.",
       "as": "d/dx (sin x) = cos x।"
@@ -1057,10 +1057,6 @@
     },
     "options": [
       {
-        "en": "x²/2 + C",
-        "as": "x²/2 + C"
-      },
-      {
         "en": "x² + C",
         "as": "x² + C"
       },
@@ -1071,9 +1067,13 @@
       {
         "en": "x + C",
         "as": "x + C"
+      },
+      {
+        "en": "x²/2 + C",
+        "as": "x²/2 + C"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "∫ x dx = x²/2 + C.",
       "as": "∫ x dx = x²/2 + C।"
@@ -1091,12 +1091,12 @@
         "as": "x + C"
       },
       {
-        "en": "1 + C",
-        "as": "1 + C"
-      },
-      {
         "en": "x² + C",
         "as": "x² + C"
+      },
+      {
+        "en": "1 + C",
+        "as": "1 + C"
       },
       {
         "en": "C",
@@ -1117,23 +1117,23 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "Does not exist",
         "as": "অস্তিত্ব নাই"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "0",
+        "as": "0"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "(x² − 1)/(x − 1) = x + 1 for x ≠ 1, so the limit is 2.",
       "as": "x ≠ 1 ৰ বাবে (x² − 1)/(x − 1) = x + 1, গতিকে সীমা 2।"
@@ -1147,10 +1147,6 @@
     },
     "options": [
       {
-        "en": "eˣ",
-        "as": "eˣ"
-      },
-      {
         "en": "x eˣ",
         "as": "x eˣ"
       },
@@ -1159,11 +1155,15 @@
         "as": "eˣ/x"
       },
       {
+        "en": "eˣ",
+        "as": "eˣ"
+      },
+      {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "d/dx (eˣ) = eˣ.",
       "as": "d/dx (eˣ) = eˣ।"
@@ -1177,23 +1177,23 @@
     },
     "options": [
       {
-        "en": "log(ab)",
-        "as": "log(ab)"
-      },
-      {
-        "en": "log(a + b)",
-        "as": "log(a + b)"
+        "en": "log a × log b",
+        "as": "log a × log b"
       },
       {
         "en": "log(a/b)",
         "as": "log(a/b)"
       },
       {
-        "en": "log a × log b",
-        "as": "log a × log b"
+        "en": "log(a + b)",
+        "as": "log(a + b)"
+      },
+      {
+        "en": "log(ab)",
+        "as": "log(ab)"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "By the product rule, log a + log b = log(ab).",
       "as": "গুণন নিয়ম অনুসৰি log a + log b = log(ab)।"
@@ -1207,23 +1207,23 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
+        "en": "∞",
+        "as": "∞"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "∞",
-        "as": "∞"
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "−1",
         "as": "−1"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "log 1 = 0 for any base.",
       "as": "যিকোনো ভিত্তিৰ বাবে log 1 = 0।"
@@ -1237,8 +1237,8 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
+        "en": "undefined",
+        "as": "অনিৰ্ধাৰিত"
       },
       {
         "en": "1",
@@ -1249,11 +1249,11 @@
         "as": "ধ্ৰুৱকটো নিজেই"
       },
       {
-        "en": "undefined",
-        "as": "অনিৰ্ধাৰিত"
+        "en": "0",
+        "as": "0"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The derivative of any constant is 0.",
       "as": "যিকোনো ধ্ৰুৱকৰ অৱকলজ 0।"
@@ -1267,10 +1267,6 @@
     },
     "options": [
       {
-        "en": "3/2",
-        "as": "3/2"
-      },
-      {
         "en": "1/2",
         "as": "1/2"
       },
@@ -1281,9 +1277,13 @@
       {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "3/2",
+        "as": "3/2"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "∫₁² x dx = [x²/2]₁² = 4/2 − 1/2 = 3/2.",
       "as": "∫₁² x dx = [x²/2]₁² = 4/2 − 1/2 = 3/2।"
@@ -1305,12 +1305,12 @@
         "as": "2/3"
       },
       {
-        "en": "3/2",
-        "as": "3/2"
-      },
-      {
         "en": "−3/2",
         "as": "−3/2"
+      },
+      {
+        "en": "3/2",
+        "as": "3/2"
       }
     ],
     "correct": 0,
@@ -1327,6 +1327,10 @@
     },
     "options": [
       {
+        "en": "7",
+        "as": "7"
+      },
+      {
         "en": "6",
         "as": "6"
       },
@@ -1335,15 +1339,11 @@
         "as": "12"
       },
       {
-        "en": "7",
-        "as": "7"
-      },
-      {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Area = (1/2) × base × height = (1/2) × 4 × 3 = 6.",
       "as": "কালি = (1/2) × ভূমি × উচ্চতা = (1/2) × 4 × 3 = 6।"
@@ -1357,6 +1357,10 @@
     },
     "options": [
       {
+        "en": "ln x",
+        "as": "ln x"
+      },
+      {
         "en": "1/x",
         "as": "1/x"
       },
@@ -1365,15 +1369,11 @@
         "as": "x"
       },
       {
-        "en": "ln x",
-        "as": "ln x"
-      },
-      {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "d/dx (ln x) = 1/x.",
       "as": "d/dx (ln x) = 1/x।"
@@ -1391,16 +1391,16 @@
         "as": "0"
       },
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "a",
         "as": "a"
       },
       {
         "en": "∞",
         "as": "∞"
+      },
+      {
+        "en": "1",
+        "as": "1"
       }
     ],
     "correct": 0,
@@ -1417,23 +1417,23 @@
     },
     "options": [
       {
-        "en": "y = 2x + 3",
-        "as": "y = 2x + 3"
-      },
-      {
-        "en": "y = 3x + 2",
-        "as": "y = 3x + 2"
+        "en": "y = −2x + 3",
+        "as": "y = −2x + 3"
       },
       {
         "en": "y = 2x − 3",
         "as": "y = 2x − 3"
       },
       {
-        "en": "y = −2x + 3",
-        "as": "y = −2x + 3"
+        "en": "y = 3x + 2",
+        "as": "y = 3x + 2"
+      },
+      {
+        "en": "y = 2x + 3",
+        "as": "y = 2x + 3"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Using y = mx + c with m = 2, c = 3, we get y = 2x + 3.",
       "as": "y = mx + c ৰ সূত্ৰত m = 2, c = 3 বহুৱাই y = 2x + 3 পোৱা যায়।"
@@ -1455,12 +1455,12 @@
         "as": "−sin x + C"
       },
       {
-        "en": "cos x + C",
-        "as": "cos x + C"
-      },
-      {
         "en": "−cos x + C",
         "as": "−cos x + C"
+      },
+      {
+        "en": "cos x + C",
+        "as": "cos x + C"
       }
     ],
     "correct": 0,
@@ -1477,8 +1477,8 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
+        "en": "undefined",
+        "as": "অনিৰ্ধাৰিত"
       },
       {
         "en": "1",
@@ -1489,11 +1489,11 @@
         "as": "∞"
       },
       {
-        "en": "undefined",
-        "as": "অনিৰ্ধাৰিত"
+        "en": "0",
+        "as": "0"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "As x grows large, 1/x approaches 0.",
       "as": "x ডাঙৰ হোৱাৰ লগে লগে 1/x শূন্যৰ ফালে আগবাঢ়ে।"
@@ -1507,23 +1507,23 @@
     },
     "options": [
       {
-        "en": "90°",
-        "as": "90°"
-      },
-      {
-        "en": "180°",
-        "as": "180°"
-      },
-      {
         "en": "270°",
         "as": "270°"
       },
       {
+        "en": "90°",
+        "as": "90°"
+      },
+      {
         "en": "360°",
         "as": "360°"
+      },
+      {
+        "en": "180°",
+        "as": "180°"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "The sum of the interior angles of a triangle is 180°.",
       "as": "ত্ৰিভুজৰ অন্তঃকোণসমূহৰ যোগফল 180°।"
@@ -1537,23 +1537,23 @@
     },
     "options": [
       {
-        "en": "Altitude",
-        "as": "উচ্চতা"
+        "en": "Median",
+        "as": "মধ্যমা"
       },
       {
         "en": "Base",
         "as": "ভূমি"
       },
       {
-        "en": "Hypotenuse",
-        "as": "অতিভুজ"
+        "en": "Altitude",
+        "as": "উচ্চতা"
       },
       {
-        "en": "Median",
-        "as": "মধ্যমা"
+        "en": "Hypotenuse",
+        "as": "অতিভুজ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "In a right-angled triangle, the side opposite the right angle is the hypotenuse.",
       "as": "সমকোণী ত্ৰিভুজত সমকোণৰ বিপৰীত বাহুক কৰ্ণ (hypotenuse) বোলে।"
@@ -1567,23 +1567,23 @@
     },
     "options": [
       {
-        "en": "Equilateral triangle",
-        "as": "সমবাহু ত্ৰিভুজ"
-      },
-      {
         "en": "Obtuse-angled triangle",
         "as": "স্থূলকোণী ত্ৰিভুজ"
       },
       {
-        "en": "Right-angled triangle",
-        "as": "সমকোণী ত্ৰিভুজ"
+        "en": "Equilateral triangle",
+        "as": "সমবাহু ত্ৰিভুজ"
       },
       {
         "en": "Isosceles triangle",
         "as": "সমদ্বিবাহু ত্ৰিভুজ"
+      },
+      {
+        "en": "Right-angled triangle",
+        "as": "সমকোণী ত্ৰিভুজ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "3² + 4² = 9 + 16 = 25 = 5², so by the converse of the Pythagoras theorem it is a right-angled triangle.",
       "as": "3² + 4² = 9 + 16 = 25 = 5², গতিকে পাইথাগোৰাছ উপপাদ্যৰ বিপৰীতৰপৰা ই সমকোণী ত্ৰিভুজ।"
@@ -1597,12 +1597,12 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "4",
@@ -1627,23 +1627,23 @@
     },
     "options": [
       {
-        "en": "108°",
-        "as": "108°"
+        "en": "150°",
+        "as": "150°"
       },
       {
-        "en": "120°",
-        "as": "120°"
+        "en": "108°",
+        "as": "108°"
       },
       {
         "en": "135°",
         "as": "135°"
       },
       {
-        "en": "150°",
-        "as": "150°"
+        "en": "120°",
+        "as": "120°"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "Each interior angle of a regular polygon = (n − 2) × 180°/n = (6 − 2) × 180°/6 = 120°.",
       "as": "সুষম বহুভুজৰ প্ৰতিটো অন্তঃকোণ = (n − 2) × 180°/n = (6 − 2) × 180°/6 = 120°।"
@@ -1657,20 +1657,20 @@
     },
     "options": [
       {
-        "en": "60°",
-        "as": "60°"
+        "en": "180°",
+        "as": "180°"
       },
       {
-        "en": "45°",
-        "as": "45°"
+        "en": "60°",
+        "as": "60°"
       },
       {
         "en": "90°",
         "as": "90°"
       },
       {
-        "en": "180°",
-        "as": "180°"
+        "en": "45°",
+        "as": "45°"
       }
     ],
     "correct": 2,
@@ -1687,23 +1687,23 @@
     },
     "options": [
       {
-        "en": "90°",
-        "as": "90°"
-      },
-      {
-        "en": "180°",
-        "as": "180°"
-      },
-      {
         "en": "360°",
         "as": "360°"
       },
       {
         "en": "270°",
         "as": "270°"
+      },
+      {
+        "en": "180°",
+        "as": "180°"
+      },
+      {
+        "en": "90°",
+        "as": "90°"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Two complementary angles add up to 90°.",
       "as": "দুটা পৰিপূৰক কোণৰ যোগফল 90°।"
@@ -1717,20 +1717,20 @@
     },
     "options": [
       {
-        "en": "40°",
-        "as": "40°"
+        "en": "80°",
+        "as": "80°"
       },
       {
         "en": "60°",
         "as": "60°"
       },
       {
-        "en": "80°",
-        "as": "80°"
-      },
-      {
         "en": "70°",
         "as": "70°"
+      },
+      {
+        "en": "40°",
+        "as": "40°"
       }
     ],
     "correct": 1,
@@ -1747,23 +1747,23 @@
     },
     "options": [
       {
-        "en": "Are equal",
-        "as": "সমান"
-      },
-      {
-        "en": "Bisect each other at right angles",
-        "as": "ইজনে সিজনক সমকোণত সমদ্বিখণ্ডিত কৰে"
-      },
-      {
         "en": "Are parallel",
         "as": "সমান্তৰাল"
       },
       {
         "en": "Are unequal and do not bisect",
         "as": "অসমান আৰু সমদ্বিখণ্ডিত নহয়"
+      },
+      {
+        "en": "Are equal",
+        "as": "সমান"
+      },
+      {
+        "en": "Bisect each other at right angles",
+        "as": "ইজনে সিজনক সমকোণত সমদ্বিখণ্ডিত কৰে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "The diagonals of a rhombus bisect each other at right angles.",
       "as": "ৰম্বাছৰ কৰ্ণ দুডালে পৰস্পৰক সমকোণত দ্বিখণ্ডিত কৰে।"
@@ -1777,23 +1777,23 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "Infinite",
         "as": "অসীম"
       },
       {
         "en": "100",
         "as": "100"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "An infinite number of radii can be drawn in a circle.",
       "as": "বৃত্তত অসীম সংখ্যক ব্যাসাৰ্ধ আঁকিব পাৰি।"
@@ -1807,23 +1807,23 @@
     },
     "options": [
       {
-        "en": "Centre",
-        "as": "কেন্দ্ৰ"
-      },
-      {
         "en": "Point of contact",
         "as": "স্পৰ্শ বিন্দু"
       },
       {
-        "en": "Chord",
-        "as": "জ্যা"
+        "en": "Centre",
+        "as": "কেন্দ্ৰ"
       },
       {
         "en": "Diameter",
         "as": "ব্যাস"
+      },
+      {
+        "en": "Chord",
+        "as": "জ্যা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "A tangent is perpendicular to the radius at the point of contact.",
       "as": "স্পৰ্শক স্পৰ্শবিন্দুত ব্যাসাৰ্ধৰ লম্ব।"
@@ -1837,6 +1837,10 @@
     },
     "options": [
       {
+        "en": "Right-angled triangles only",
+        "as": "কেৱল সমকোণী ত্ৰিভুজত"
+      },
+      {
         "en": "All triangles",
         "as": "সকলো ত্ৰিভুজত"
       },
@@ -1845,15 +1849,11 @@
         "as": "কেৱল সমবাহু ত্ৰিভুজত"
       },
       {
-        "en": "Right-angled triangles only",
-        "as": "কেৱল সমকোণী ত্ৰিভুজত"
-      },
-      {
         "en": "Isosceles triangles only",
         "as": "কেৱল সমদ্বিবাহু ত্ৰিভুজত"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "The Pythagoras theorem applies only to right-angled triangles.",
       "as": "পাইথাগোৰাছ উপপাদ্য কেৱল সমকোণী ত্ৰিভুজত প্ৰযোজ্য।"
@@ -1871,19 +1871,19 @@
         "as": "8 ছেমি"
       },
       {
-        "en": "12 cm",
-        "as": "12 ছেমি"
+        "en": "9 cm",
+        "as": "9 ছেমি"
       },
       {
         "en": "10 cm",
         "as": "10 ছেমি"
       },
       {
-        "en": "9 cm",
-        "as": "9 ছেমি"
+        "en": "12 cm",
+        "as": "12 ছেমি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "Other side = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.",
       "as": "অন্য বাহু = √(13² − 5²) = √(169 − 25) = √144 = 12 ছে.মি.।"
@@ -1897,23 +1897,23 @@
     },
     "options": [
       {
-        "en": "90°",
-        "as": "90°"
-      },
-      {
-        "en": "270°",
-        "as": "270°"
+        "en": "360°",
+        "as": "360°"
       },
       {
         "en": "180°",
         "as": "180°"
       },
       {
-        "en": "360°",
-        "as": "360°"
+        "en": "270°",
+        "as": "270°"
+      },
+      {
+        "en": "90°",
+        "as": "90°"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "The sum of opposite angles of a cyclic quadrilateral is 180°.",
       "as": "চক্ৰীয় চতুৰ্ভুজৰ বিপৰীত কোণসমূহৰ যোগফল 180°।"
@@ -1927,16 +1927,16 @@
     },
     "options": [
       {
-        "en": "1 : 1",
-        "as": "1 : 1"
+        "en": "3 : 1",
+        "as": "3 : 1"
       },
       {
         "en": "2 : 1",
         "as": "2 : 1"
       },
       {
-        "en": "3 : 1",
-        "as": "3 : 1"
+        "en": "1 : 1",
+        "as": "1 : 1"
       },
       {
         "en": "3 : 2",
@@ -1957,23 +1957,23 @@
     },
     "options": [
       {
-        "en": "Equal",
-        "as": "সমান"
-      },
-      {
-        "en": "Proportional",
-        "as": "সমানুপাতিক"
-      },
-      {
         "en": "Perpendicular",
         "as": "লম্ব"
       },
       {
+        "en": "Equal",
+        "as": "সমান"
+      },
+      {
         "en": "Parallel always",
         "as": "সদায় সমান্তৰাল"
+      },
+      {
+        "en": "Proportional",
+        "as": "সমানুপাতিক"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "In similar triangles, corresponding sides are proportional.",
       "as": "সদৃশ ত্ৰিভুজত অনুৰূপ বাহুবোৰ সমানুপাতিক।"
@@ -1987,23 +1987,23 @@
     },
     "options": [
       {
-        "en": "All interior angles",
-        "as": "সকলো অন্তঃকোণৰ যোগফলৰ"
-      },
-      {
-        "en": "The two opposite interior angles",
-        "as": "দুটা বিপৰীত অন্তঃকোণৰ যোগফলৰ"
-      },
-      {
         "en": "The adjacent interior angle",
         "as": "সংলগ্ন অন্তঃকোণৰ"
       },
       {
         "en": "Half of the opposite angle",
         "as": "বিপৰীত কোণৰ আধাৰ"
+      },
+      {
+        "en": "The two opposite interior angles",
+        "as": "দুটা বিপৰীত অন্তঃকোণৰ যোগফলৰ"
+      },
+      {
+        "en": "All interior angles",
+        "as": "সকলো অন্তঃকোণৰ যোগফলৰ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "An exterior angle of a triangle equals the sum of the two opposite interior angles.",
       "as": "ত্ৰিভুজৰ বাহ্যিক কোণ ইয়াৰ দুটা বিপৰীত অন্তঃকোণৰ যোগফলৰ সমান।"
@@ -2017,6 +2017,10 @@
     },
     "options": [
       {
+        "en": "Arc",
+        "as": "চাপ"
+      },
+      {
         "en": "Radius",
         "as": "ব্যাসাৰ্ধ"
       },
@@ -2027,13 +2031,9 @@
       {
         "en": "Diameter",
         "as": "ব্যাস"
-      },
-      {
-        "en": "Arc",
-        "as": "চাপ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "The longest chord of a circle is its diameter.",
       "as": "বৃত্তৰ আটাইতকৈ দীঘল জ্যা হৈছে ব্যাস।"
@@ -2051,19 +2051,19 @@
         "as": "ব্যাসাৰ্ধৰ যোগফল"
       },
       {
+        "en": "Zero",
+        "as": "শূন্য"
+      },
+      {
         "en": "Difference of radii",
         "as": "ব্যাসাৰ্ধৰ পাৰ্থক্য"
       },
       {
         "en": "Product of radii",
         "as": "ব্যাসাৰ্ধৰ গুণফল"
-      },
-      {
-        "en": "Zero",
-        "as": "শূন্য"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "If two circles touch internally, the distance between their centres equals the difference of their radii.",
       "as": "দুটা বৃত্ত অন্তঃস্পৰ্শী হ'লে তেওঁলোকৰ কেন্দ্ৰৰ দূৰত্ব ব্যাসাৰ্ধ দুটাৰ অন্তৰৰ সমান।"
@@ -2081,19 +2081,19 @@
         "as": "15"
       },
       {
+        "en": "12",
+        "as": "12"
+      },
+      {
         "en": "20",
         "as": "20"
       },
       {
         "en": "10",
         "as": "10"
-      },
-      {
-        "en": "12",
-        "as": "12"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "Number of triangles = ⁶C₃ = 6!/(3! × 3!) = 20.",
       "as": "ত্ৰিভুজৰ সংখ্যা = ⁶C₃ = 6!/(3! × 3!) = 20।"
@@ -2111,16 +2111,16 @@
         "as": "3√3 ছেমি"
       },
       {
-        "en": "6√3 cm",
-        "as": "6√3 ছেমি"
+        "en": "4√3 cm",
+        "as": "4√3 ছেমি"
       },
       {
         "en": "2√3 cm",
         "as": "2√3 ছেমি"
       },
       {
-        "en": "4√3 cm",
-        "as": "4√3 ছেমি"
+        "en": "6√3 cm",
+        "as": "6√3 ছেমি"
       }
     ],
     "correct": 0,
@@ -2137,20 +2137,20 @@
     },
     "options": [
       {
-        "en": "16 cm²",
-        "as": "16 ছেমি²"
+        "en": "30 cm²",
+        "as": "30 ছেমি²"
       },
       {
-        "en": "32 cm²",
-        "as": "32 ছেমি²"
+        "en": "16 cm²",
+        "as": "16 ছেমি²"
       },
       {
         "en": "60 cm²",
         "as": "60 ছেমি²"
       },
       {
-        "en": "30 cm²",
-        "as": "30 ছেমি²"
+        "en": "32 cm²",
+        "as": "32 ছেমি²"
       }
     ],
     "correct": 2,
@@ -2171,19 +2171,19 @@
         "as": "48 ছেমি²"
       },
       {
+        "en": "36 cm²",
+        "as": "36 ছেমি²"
+      },
+      {
         "en": "24 cm²",
         "as": "24 ছেমি²"
       },
       {
         "en": "14 cm²",
         "as": "14 ছেমি²"
-      },
-      {
-        "en": "36 cm²",
-        "as": "36 ছেমি²"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "Area of a rhombus = ½ × d₁ × d₂ = ½ × 8 × 6 = 24 cm².",
       "as": "ৰম্বাছৰ কালি = ½ × d₁ × d₂ = ½ × 8 × 6 = 24 ছে.মি.²।"
@@ -2197,20 +2197,20 @@
     },
     "options": [
       {
-        "en": "90°",
-        "as": "90°"
+        "en": "360°",
+        "as": "360°"
       },
       {
         "en": "180°",
         "as": "180°"
       },
       {
-        "en": "360°",
-        "as": "360°"
-      },
-      {
         "en": "45°",
         "as": "45°"
+      },
+      {
+        "en": "90°",
+        "as": "90°"
       }
     ],
     "correct": 1,
@@ -2231,19 +2231,19 @@
         "as": "কেন্দ্ৰক"
       },
       {
-        "en": "Incentre",
-        "as": "অন্তঃকেন্দ্ৰ"
+        "en": "Orthocentre",
+        "as": "লম্বকেন্দ্ৰ"
       },
       {
         "en": "Circumcentre",
         "as": "পৰিবৃত্ত কেন্দ্ৰ"
       },
       {
-        "en": "Orthocentre",
-        "as": "লম্বকেন্দ্ৰ"
+        "en": "Incentre",
+        "as": "অন্তঃকেন্দ্ৰ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "The point of intersection of the altitudes of a triangle is called the orthocentre.",
       "as": "ত্ৰিভুজৰ উচ্চতাসমূহৰ ছেদবিন্দুক লম্বকেন্দ্ৰ (orthocentre) বোলে।"
@@ -2257,16 +2257,16 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
+        "en": "1/2",
+        "as": "1/2"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "1/2",
-        "as": "1/2"
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "√3/2",
@@ -2287,12 +2287,12 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "1/2",
         "as": "1/2"
+      },
+      {
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "1",
@@ -2317,23 +2317,23 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
-        "en": "√3",
-        "as": "√3"
-      },
-      {
         "en": "1/√3",
         "as": "1/√3"
       },
       {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "√3",
+        "as": "√3"
+      },
+      {
+        "en": "0",
+        "as": "0"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "tan 45° = 1.",
       "as": "tan 45° = 1।"
@@ -2347,10 +2347,6 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "1",
         "as": "1"
       },
@@ -2361,9 +2357,13 @@
       {
         "en": "sin 2θ",
         "as": "sin 2θ"
+      },
+      {
+        "en": "0",
+        "as": "0"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "sin²θ + cos²θ = 1, the fundamental trigonometric identity.",
       "as": "sin²θ + cos²θ = 1, এয়া মূল ত্ৰিকোণমিতিক অভেদ।"
@@ -2377,23 +2377,23 @@
     },
     "options": [
       {
-        "en": "1/2",
-        "as": "1/2"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "√3/2",
         "as": "√3/2"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "1/2",
+        "as": "1/2"
       },
       {
         "en": "0",
         "as": "0"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "sin 30° = 1/2.",
       "as": "sin 30° = 1/2।"

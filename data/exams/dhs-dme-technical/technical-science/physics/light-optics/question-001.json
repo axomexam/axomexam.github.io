@@ -11,19 +11,19 @@
         "as": "3 × 10^6 মি/ছে"
       },
       {
-        "en": "3 × 10^5 m/s",
-        "as": "3 × 10^5 মি/ছে"
-      },
-      {
         "en": "3 × 10^8 m/s",
         "as": "3 × 10^8 মি/ছে"
       },
       {
         "en": "3 × 10^3 m/s",
         "as": "3 × 10^3 মি/ছে"
+      },
+      {
+        "en": "3 × 10^5 m/s",
+        "as": "3 × 10^5 মি/ছে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "Light travels in vacuum at approximately 3 × 10^8 m/s, a fundamental constant denoted by c.",
       "as": "শূন্যত পোহৰৰ বেগ প্ৰায় 3 × 10^8 মি/ছে.; ইয়াক c ৰে সূচোৱা হয়।"
@@ -67,23 +67,23 @@
     },
     "options": [
       {
-        "en": "Red, yellow, blue",
-        "as": "ৰঙা, হালধীয়া, নীলা"
-      },
-      {
         "en": "Red, green, blue",
         "as": "ৰঙা, সেউজীয়া, নীলা"
+      },
+      {
+        "en": "Red, green, yellow",
+        "as": "ৰঙা, সেউজীয়া, হালধীয়া"
       },
       {
         "en": "Cyan, magenta, yellow",
         "as": "চিয়ান, মেজেণ্টা, হালধীয়া"
       },
       {
-        "en": "Red, green, yellow",
-        "as": "ৰঙা, সেউজীয়া, হালধীয়া"
+        "en": "Red, yellow, blue",
+        "as": "ৰঙা, হালধীয়া, নীলা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "The primary additive colours of light are red, green and blue; their combination produces white light.",
       "as": "পোহৰৰ মুখ্য যোজক ৰং হৈছে ৰঙা, সেউজীয়া আৰু নীলা; এই তিনিওটা মিলি বগা পোহৰ সৃষ্টি কৰে।"
@@ -101,16 +101,16 @@
         "as": "শব্দ"
       },
       {
-        "en": "Current electricity",
-        "as": "প্ৰৱাহী বিদ্যুৎ"
+        "en": "Magnetism",
+        "as": "চুম্বকত্ব"
       },
       {
         "en": "Static electricity",
         "as": "স্থিতি বিদ্যুৎ"
       },
       {
-        "en": "Magnetism",
-        "as": "চুম্বকত্ব"
+        "en": "Current electricity",
+        "as": "প্ৰৱাহী বিদ্যুৎ"
       }
     ],
     "correct": 2,
@@ -131,12 +131,12 @@
         "as": "অভিসৰী লেন্স"
       },
       {
-        "en": "Plane lens",
-        "as": "সমতল লেন্স"
-      },
-      {
         "en": "Cylindrical lens",
         "as": "চিলিণ্ড্ৰীয় লেন্স"
+      },
+      {
+        "en": "Plane lens",
+        "as": "সমতল লেন্স"
       },
       {
         "en": "Diverging lens",
@@ -157,23 +157,23 @@
     },
     "options": [
       {
-        "en": "Virtual and erect",
-        "as": "অবাস্তৱ আৰু সৰল"
-      },
-      {
-        "en": "Real and inverted",
-        "as": "বাস্তৱ আৰু ওলোটা"
+        "en": "Virtual and inverted",
+        "as": "অবাস্তৱ আৰু ওলোটা"
       },
       {
         "en": "Real and erect",
         "as": "বাস্তৱ আৰু সৰল"
       },
       {
-        "en": "Virtual and inverted",
-        "as": "অবাস্তৱ আৰু ওলোটা"
+        "en": "Real and inverted",
+        "as": "বাস্তৱ আৰু ওলোটা"
+      },
+      {
+        "en": "Virtual and erect",
+        "as": "অবাস্তৱ আৰু সৰল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "A plane mirror always forms a virtual, erect image of the same size as the object, located as far behind the mirror as the object is in front.",
       "as": "সমতল দৰ্পণে সদায় বস্তুৰ সমান আকাৰৰ এক অবাস্তৱ আৰু সৰল প্ৰতিবিম্ব গঠন কৰে, যি দৰ্পণৰ পিছফালে বস্তুৰ সমান দূৰত্বত থাকে।"
@@ -187,20 +187,20 @@
     },
     "options": [
       {
-        "en": "Only reflection of light",
-        "as": "কেৱল পোহৰৰ প্ৰতিফলন"
-      },
-      {
         "en": "Only diffraction",
         "as": "কেৱল অপৱৰ্তন"
+      },
+      {
+        "en": "Interference of sound",
+        "as": "শব্দৰ ব্যতিচাৰ"
       },
       {
         "en": "Dispersion, refraction and reflection of light",
         "as": "পোহৰৰ বৰ্ণবিক্ষেপণ, প্ৰতিসৰণ আৰু প্ৰতিফলন"
       },
       {
-        "en": "Interference of sound",
-        "as": "শব্দৰ ব্যতিচাৰ"
+        "en": "Only reflection of light",
+        "as": "কেৱল পোহৰৰ প্ৰতিফলন"
       }
     ],
     "correct": 2,
@@ -217,23 +217,23 @@
     },
     "options": [
       {
-        "en": "Convex lens",
-        "as": "উত্তল লেন্স"
-      },
-      {
         "en": "Cylindrical lens only",
         "as": "কেৱল চিলিণ্ড্ৰীয় লেন্স"
       },
       {
-        "en": "Plane glass",
-        "as": "সমতল কাচ"
-      },
-      {
         "en": "Concave lens",
         "as": "অৱতল লেন্স"
+      },
+      {
+        "en": "Convex lens",
+        "as": "উত্তল লেন্স"
+      },
+      {
+        "en": "Plane glass",
+        "as": "সমতল কাচ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "In myopia (short-sightedness) the image forms in front of the retina, so the eye cannot see distant objects clearly; it is corrected using a concave (diverging) lens.",
       "as": "মায়োপিয়াত প্ৰতিবিম্ব ৰেটিনাৰ আগত গঠিত হয়, সেয়ে দূৰৰ বস্তু স্পষ্ট দেখা নাযায়; অৱতল (অপসাৰক) লেন্সেৰে ইয়াক শুধৰোৱা হয়।"
@@ -247,23 +247,23 @@
     },
     "options": [
       {
-        "en": "Convex lens",
-        "as": "উত্তল লেন্স"
-      },
-      {
-        "en": "Concave lens",
-        "as": "অৱতল লেন্স"
-      },
-      {
         "en": "Convex mirror",
         "as": "উত্তল দৰ্পণ"
       },
       {
         "en": "Concave mirror",
         "as": "অৱতল দৰ্পণ"
+      },
+      {
+        "en": "Convex lens",
+        "as": "উত্তল লেন্স"
+      },
+      {
+        "en": "Concave lens",
+        "as": "অৱতল লেন্স"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "In hypermetropia (long-sightedness) the image forms behind the retina; it is corrected by a convex (converging) lens that brings the image forward onto the retina.",
       "as": "হাইপাৰমেট্ৰপিয়াত প্ৰতিবিম্ব ৰেটিনাৰ পিছত গঠিত হয়; উত্তল (অভিসাৰক) লেন্সেৰে প্ৰতিবিম্ব আগলৈ আনি ইয়াক শুধৰোৱা হয়।"
@@ -281,19 +281,19 @@
         "as": "ৱাট"
       },
       {
-        "en": "Dioptre",
-        "as": "ডাইঅপ্টৰ"
-      },
-      {
         "en": "Hertz",
         "as": "হাৰ্টজ"
+      },
+      {
+        "en": "Dioptre",
+        "as": "ডাইঅপ্টৰ"
       },
       {
         "en": "Lux",
         "as": "লাক্স"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "The power of a lens is the reciprocal of its focal length in metres, P = 1/f, and its SI unit is the dioptre (D).",
       "as": "লেন্সৰ ক্ষমতা ইয়াৰ ফ'কাছ দৈৰ্ঘ্যৰ (মিটাৰত) প্ৰতিক্ৰম, P = 1/f; ইয়াৰ SI একক ডাইঅপ্টৰ (D)।"
@@ -307,23 +307,23 @@
     },
     "options": [
       {
-        "en": "Time",
-        "as": "সময়"
-      },
-      {
         "en": "Speed",
         "as": "বেগ"
       },
       {
-        "en": "Distance",
-        "as": "দূৰত্ব"
+        "en": "Time",
+        "as": "সময়"
       },
       {
         "en": "Mass",
         "as": "ভৰ"
+      },
+      {
+        "en": "Distance",
+        "as": "দূৰত্ব"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "A light year is the distance travelled by light in vacuum in one year, about 9.46 × 10^15 metres, so it is a unit of distance.",
       "as": "আলোকবৰ্ষ হৈছে শূন্যত এক বছৰত পোহৰে অতিক্ৰম কৰা দূৰত্ব, প্ৰায় 9.46 × 10^15 মিটাৰ; সেয়ে ই দূৰত্বৰ একক।"
@@ -337,10 +337,6 @@
     },
     "options": [
       {
-        "en": "Rarer to denser medium",
-        "as": "পাতলৰ পৰা ঘন মাধ্যমলৈ"
-      },
-      {
         "en": "Denser to rarer medium beyond critical angle",
         "as": "ঘনৰ পৰা পাতল মাধ্যমলৈ ক্ৰিটিকেল কোণৰ বাহিৰত"
       },
@@ -351,9 +347,13 @@
       {
         "en": "Only in metals",
         "as": "কেৱল ধাতুত"
+      },
+      {
+        "en": "Rarer to denser medium",
+        "as": "পাতলৰ পৰা ঘন মাধ্যমলৈ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "Total internal reflection occurs when light travels from a denser medium to a rarer medium and the angle of incidence exceeds the critical angle.",
       "as": "সম্পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন তেতিয়া হয় যেতিয়া পোহৰ ঘন মাধ্যমৰ পৰা পাতল মাধ্যমলৈ যায় আৰু আপতন কোণে ক্ৰিটিকেল কোণ অতিক্ৰম কৰে।"
@@ -367,23 +367,23 @@
     },
     "options": [
       {
-        "en": "Diffraction",
-        "as": "অপৱৰ্তন"
+        "en": "Total internal reflection",
+        "as": "সম্পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন"
       },
       {
         "en": "Interference",
         "as": "ব্যতিচাৰ"
       },
       {
-        "en": "Total internal reflection",
-        "as": "সম্পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন"
-      },
-      {
         "en": "Polarisation only",
         "as": "কেৱল মেৰুকৰণ"
+      },
+      {
+        "en": "Diffraction",
+        "as": "অপৱৰ্তন"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "Optical fibres transmit light signals by repeated total internal reflection along the length of the fibre.",
       "as": "অপটিকেল ফাইবাৰে আঁহৰ দীঘজুৰি বাৰম্বাৰ সম্পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলনৰ জৰিয়তে পোহৰ সংকেত প্ৰেৰণ কৰে।"
@@ -429,23 +429,23 @@
     },
     "options": [
       {
-        "en": "converging lens",
-        "as": "অভিসাৰী লেন্স"
+        "en": "plane mirror",
+        "as": "সমতল দাপোণ"
       },
       {
         "en": "diverging lens",
         "as": "অপসাৰী লেন্স"
       },
       {
-        "en": "plane mirror",
-        "as": "সমতল দাপোণ"
+        "en": "converging lens",
+        "as": "অভিসাৰী লেন্স"
       },
       {
         "en": "prism",
         "as": "প্ৰিজম"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "A convex lens is thicker in the middle and bends parallel rays to a focus, so it converges. A concave lens diverges them.",
       "as": "উত্তল লেন্স মাজত ডাঙৰ আৰু সমান্তৰাল ৰশ্মি ফ'কাছত বেঁকা কৰে, সেয়ে ই অভিসাৰী। অৱতল লেন্সে সেইবোৰ অপসাৰিত কৰে।"
@@ -460,23 +460,23 @@
     },
     "options": [
       {
-        "en": "real, inverted and diminished",
-        "as": "সৎ, ওলোটা আৰু সৰু"
-      },
-      {
-        "en": "virtual, erect and magnified",
-        "as": "অসৎ, সোজা আৰু ডাঙৰ"
-      },
-      {
         "en": "real, erect and magnified",
         "as": "সৎ, সোজা আৰু ডাঙৰ"
       },
       {
+        "en": "real, inverted and diminished",
+        "as": "সৎ, ওলোটা আৰু সৰু"
+      },
+      {
         "en": "virtual, inverted and same size",
         "as": "অসৎ, ওলোটা আৰু সমান আকাৰ"
+      },
+      {
+        "en": "virtual, erect and magnified",
+        "as": "অসৎ, সোজা আৰু ডাঙৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Beyond twice the focal length a convex lens gives a real image on the other side that is inverted and smaller. Inside the focus the image is virtual and magnified.",
       "as": "ফ'কাছ দৈৰ্ঘ্যৰ দুগুণতকৈ দূৰত উত্তল লেন্সে আনফালে সৎ, ওলোটা আৰু সৰু প্ৰতিবিম্ব দিয়ে। ফ'কাছৰ ভিতৰত প্ৰতিবিম্ব অসৎ আৰু ডাঙৰ।"
@@ -491,23 +491,23 @@
     },
     "options": [
       {
-        "en": "a magnified erect image when the face is within the focus",
-        "as": "মুখ ফ'কাছৰ ভিতৰত থাকিলে ডাঙৰ সোজা প্ৰতিবিম্ব"
+        "en": "no image at all",
+        "as": "একেবাৰে প্ৰতিবিম্ব নহয়"
       },
       {
-        "en": "a diminished erect image always",
-        "as": "সদায় সৰু সোজা প্ৰতিবিম্ব"
+        "en": "a magnified erect image when the face is within the focus",
+        "as": "মুখ ফ'কাছৰ ভিতৰত থাকিলে ডাঙৰ সোজা প্ৰতিবিম্ব"
       },
       {
         "en": "a real inverted image always",
         "as": "সদায় সৎ ওলোটা প্ৰতিবিম্ব"
       },
       {
-        "en": "no image at all",
-        "as": "একেবাৰে প্ৰতিবিম্ব নহয়"
+        "en": "a diminished erect image always",
+        "as": "সদায় সৰু সোজা প্ৰতিবিম্ব"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "With the face closer than the focal length the concave mirror gives a virtual, erect and enlarged image, which suits shaving.",
       "as": "মুখ ফ'কাছ দৈৰ্ঘ্যতকৈ ওচৰত থাকিলে অৱতল দাপোণে অসৎ, সোজা আৰু ডাঙৰ প্ৰতিবিম্ব দিয়ে, যি সখা কৰাৰ বাবে উপযুক্ত।"
@@ -522,12 +522,12 @@
     },
     "options": [
       {
-        "en": "4 dioptre",
-        "as": "4 ডাইঅ'প্টাৰ"
-      },
-      {
         "en": "0.25 dioptre",
         "as": "0.25 ডাইঅ'প্টাৰ"
+      },
+      {
+        "en": "4 dioptre",
+        "as": "4 ডাইঅ'প্টাৰ"
       },
       {
         "en": "25 dioptre",
@@ -538,7 +538,7 @@
         "as": "0.04 ডাইঅ'প্টাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Power is one divided by the focal length in metres, so one divided by zero point two five gives four dioptre.",
       "as": "ক্ষমতা = এক ভাগ মিটাৰত ফ'কাছ দৈৰ্ঘ্য, সেয়ে এক ভাগ 0.25 = চাৰি ডাইঅ'প্টাৰ।"
@@ -553,12 +553,12 @@
     },
     "options": [
       {
-        "en": "a denser medium to a rarer medium",
-        "as": "ঘনতৰ মাধ্যমৰপৰা লঘুতৰ মাধ্যমলৈ"
-      },
-      {
         "en": "a rarer medium to a denser medium",
         "as": "লঘুতৰ মাধ্যমৰপৰা ঘনতৰ মাধ্যমলৈ"
+      },
+      {
+        "en": "a denser medium to a rarer medium",
+        "as": "ঘনতৰ মাধ্যমৰপৰা লঘুতৰ মাধ্যমলৈ"
       },
       {
         "en": "vacuum to glass",
@@ -569,7 +569,7 @@
         "as": "বায়ুৰপৰা পানীলৈ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The ray must be travelling in the denser medium and strike the boundary beyond the critical angle, otherwise it refracts out.",
       "as": "ৰশ্মি ঘনতৰ মাধ্যমত চলি সংকট কোণতকৈ বেছি কোণত সীমাত পৰিব লাগে, নহ'লে প্ৰতিসৰিত হৈ ওলাই যায়।"
@@ -588,16 +588,16 @@
         "as": "পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন"
       },
       {
+        "en": "absorption",
+        "as": "শোষণ"
+      },
+      {
         "en": "refraction only",
         "as": "কেৱল প্ৰতিসৰণ"
       },
       {
         "en": "dispersion",
         "as": "বিচ্ছুৰণ"
-      },
-      {
-        "en": "absorption",
-        "as": "শোষণ"
       }
     ],
     "correct": 0,
@@ -619,12 +619,12 @@
         "as": "বিচ্ছুৰণ"
       },
       {
-        "en": "reflection",
-        "as": "প্ৰতিফলন"
-      },
-      {
         "en": "diffraction",
         "as": "অপসৰণ"
+      },
+      {
+        "en": "reflection",
+        "as": "প্ৰতিফলন"
       },
       {
         "en": "polarisation",
@@ -646,6 +646,10 @@
     },
     "options": [
       {
+        "en": "virtual and diminished",
+        "as": "অসৎ আৰু সৰু"
+      },
+      {
         "en": "virtual, erect and laterally inverted",
         "as": "অসৎ, সোজা আৰু পাৰ্শ্বীয়ভাৱে ওলোটা"
       },
@@ -656,13 +660,9 @@
       {
         "en": "real and magnified",
         "as": "সৎ আৰু ডাঙৰ"
-      },
-      {
-        "en": "virtual and diminished",
-        "as": "অসৎ আৰু সৰু"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The rays only appear to come from behind the mirror, so the image is virtual, upright, the same size, and left and right are swapped.",
       "as": "ৰশ্মিবোৰ দাপোণৰ পিছৰপৰা অহা যেন লাগে, সেয়ে প্ৰতিবিম্ব অসৎ, সোজা, একেই আকাৰ, আৰু বাওঁ-সোঁ সলনি হয়।"
@@ -677,23 +677,23 @@
     },
     "options": [
       {
-        "en": "the speed of light in the medium",
-        "as": "মাধ্যমত পোহৰৰ গতিৰ"
-      },
-      {
         "en": "the speed of sound in the medium",
         "as": "মাধ্যমত শব্দৰ গতিৰ"
       },
       {
-        "en": "the wavelength in vacuum",
-        "as": "শূন্যত তৰংগ দৈৰ্ঘ্যৰ"
+        "en": "the speed of light in the medium",
+        "as": "মাধ্যমত পোহৰৰ গতিৰ"
       },
       {
         "en": "the frequency of light",
         "as": "পোহৰৰ কম্পনাংকৰ"
+      },
+      {
+        "en": "the wavelength in vacuum",
+        "as": "শূন্যত তৰংগ দৈৰ্ঘ্যৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Light slows in a denser medium, so the refractive index is greater than one. A vacuum has a refractive index of exactly one.",
       "as": "ঘনতৰ মাধ্যমত পোহৰ লেহেম হয়, সেয়ে প্ৰতিসৰণাংক একৰ ওপৰত। শূন্যৰ প্ৰতিসৰণাংক ঠিক এক।"
@@ -708,23 +708,23 @@
     },
     "options": [
       {
-        "en": "distant objects clearly",
-        "as": "দূৰৰ বস্তু স্পষ্টকৈ"
-      },
-      {
         "en": "near objects clearly",
         "as": "ওচৰৰ বস্তু স্পষ্টকৈ"
+      },
+      {
+        "en": "colours correctly",
+        "as": "ৰং সঠিকভাৱে"
       },
       {
         "en": "any object at all",
         "as": "একেবাৰে কোনো বস্তু"
       },
       {
-        "en": "colours correctly",
-        "as": "ৰং সঠিকভাৱে"
+        "en": "distant objects clearly",
+        "as": "দূৰৰ বস্তু স্পষ্টকৈ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "A myopic eye focuses distant rays in front of the retina, so far objects blur while near vision stays fine. A concave lens corrects it.",
       "as": "মায়'পিক চকুৱে দূৰৰ ৰশ্মি ৰেটিনাৰ আগতে কেন্দ্ৰীভূত কৰে, সেয়ে দূৰৰ বস্তু অস্পষ্ট কিন্তু ওচৰৰ দৃষ্টি ঠিক। অৱতল লেন্সে শুধৰায়।"
@@ -770,23 +770,23 @@
     },
     "options": [
       {
-        "en": "dispersion and internal reflection in water droplets",
-        "as": "জলকণাত বিচ্ছুৰণ আৰু আভ্যন্তৰীণ প্ৰতিফলন"
+        "en": "absorption by dust",
+        "as": "ধূলিয়ে শোষণ"
       },
       {
         "en": "reflection from clouds",
         "as": "মেঘৰপৰা প্ৰতিফলন"
       },
       {
-        "en": "refraction in air only",
-        "as": "কেৱল বায়ুত প্ৰতিসৰণ"
+        "en": "dispersion and internal reflection in water droplets",
+        "as": "জলকণাত বিচ্ছুৰণ আৰু আভ্যন্তৰীণ প্ৰতিফলন"
       },
       {
-        "en": "absorption by dust",
-        "as": "ধূলিয়ে শোষণ"
+        "en": "refraction in air only",
+        "as": "কেৱল বায়ুত প্ৰতিসৰণ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Sunlight entering a raindrop is refracted, reflected inside and refracted again on leaving, which spreads the colours into an arc.",
       "as": "বৰষুণৰ টোপালত সোমোৱা সূৰ্যৰ পোহৰ প্ৰতিসৰিত, ভিতৰত প্ৰতিফলিত আৰু ওলাওঁতে পুনৰ প্ৰতিসৰিত হয়, যিয়ে ৰংবোৰ বাপি চাপ গঢ়ে।"
@@ -801,23 +801,23 @@
     },
     "options": [
       {
-        "en": "reflects",
-        "as": "প্ৰতিফলিত কৰে"
-      },
-      {
         "en": "absorbs",
         "as": "শোষে"
+      },
+      {
+        "en": "refracts",
+        "as": "প্ৰতিসৰিত কৰে"
       },
       {
         "en": "emits always",
         "as": "সদায় নিঃসৰণ কৰে"
       },
       {
-        "en": "refracts",
-        "as": "প্ৰতিসৰিত কৰে"
+        "en": "reflects",
+        "as": "প্ৰতিফলিত কৰে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "A red object reflects red and absorbs the rest, so only red reaches the eye. In green light it appears black because there is no red to reflect.",
       "as": "ৰঙা বস্তুৱে ৰঙা প্ৰতিফলিত কৰি বাকীবোৰ শোষে, সেয়ে কেবল ৰঙা চকুলৈ যায়। সেউজীয়া পোহৰত ই ক'লা দেখা যায় কাৰণ প্ৰতিফলিত কৰিবলৈ ৰঙা নাই।"
@@ -832,23 +832,23 @@
     },
     "options": [
       {
-        "en": "20 cm",
-        "as": "20 ছেন্টিমিটাৰ"
-      },
-      {
-        "en": "10 cm",
-        "as": "10 ছেন্টিমিটাৰ"
+        "en": "40 cm",
+        "as": "40 ছেন্টিমিটাৰ"
       },
       {
         "en": "5 cm",
         "as": "5 ছেন্টিমিটাৰ"
       },
       {
-        "en": "40 cm",
-        "as": "40 ছেন্টিমিটাৰ"
+        "en": "20 cm",
+        "as": "20 ছেন্টিমিটাৰ"
+      },
+      {
+        "en": "10 cm",
+        "as": "10 ছেন্টিমিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The radius of curvature is twice the focal length for a spherical mirror, so ten gives twenty centimetre. Five would be the half, not double.",
       "as": "গোলাকাৰ দাপোণৰ বক্ৰতা ব্যাসাৰ্ধ ফ'কাছ দৈৰ্ঘ্যৰ দুগুণ, সেয়ে দহৰপৰা বিছ ছেন্টিমিটাৰ। পাঁচ আধা হ'ল হেতেন, দুগুণ নহয়।"
@@ -863,23 +863,23 @@
     },
     "options": [
       {
-        "en": "violet",
-        "as": "বেঙুনীয়া"
-      },
-      {
-        "en": "red",
-        "as": "ৰঙা"
-      },
-      {
         "en": "yellow",
         "as": "হালধীয়া"
       },
       {
         "en": "green",
         "as": "সেউজীয়া"
+      },
+      {
+        "en": "red",
+        "as": "ৰঙা"
+      },
+      {
+        "en": "violet",
+        "as": "বেঙুনীয়া"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Violet has the shortest wavelength and the highest refractive index, so it bends most. Red bends least.",
       "as": "বেঙুনীয়াৰ তৰংগ দৈৰ্ঘ্য আটাই কম আৰু প্ৰতিসৰণাংক আটাই বেছি, সেয়ে ই আটাই বেছি বেঁকা হয়। ৰঙা আটাই কম।"
@@ -894,23 +894,23 @@
     },
     "options": [
       {
-        "en": "convex lens",
-        "as": "উত্তল লেন্স"
-      },
-      {
         "en": "concave lens",
         "as": "অৱতল লেন্স"
+      },
+      {
+        "en": "convex mirror",
+        "as": "উত্তল দাপোণ"
       },
       {
         "en": "plane mirror",
         "as": "সমতল দাপোণ"
       },
       {
-        "en": "convex mirror",
-        "as": "উত্তল দাপোণ"
+        "en": "convex lens",
+        "as": "উত্তল লেন্স"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Holding a convex lens closer than its focal length gives an enlarged virtual image, which is how a magnifying glass works.",
       "as": "উত্তল লেন্স ফ'কাছ দৈৰ্ঘ্যতকৈ ওচৰত ধৰিলে ডাঙৰ অসৎ প্ৰতিবিম্ব দিয়ে, সেয়ে বৰ্দ্ধিত কাচ কাম কৰে।"

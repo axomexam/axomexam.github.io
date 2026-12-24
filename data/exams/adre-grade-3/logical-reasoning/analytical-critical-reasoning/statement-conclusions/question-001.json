@@ -2,81 +2,81 @@
   {
     "id": "statement-conclusions-001",
     "q": {
-      "en": "Statement: All roses are flowers. All flowers are plants.\nConclusions: I. All roses are plants. II. All plants are roses.",
-      "as": "বিবৃতি: All roses are flowers. All flowers are plants.\nসিদ্ধান্ত: I. All roses are plants. II. All plants are roses."
+      "en": "Statement: Some heavy things are metals. Some metals are iron things.\nConclusions: I. Some heavy things are iron things. II. No heavy thing is an iron thing.",
+      "as": "বিবৃতি: কিছু গধুৰ বস্তু ধাতু। কিছু ধাতু লোৰ বস্তু।\nসিদ্ধান্ত: I. কিছু গধুৰ বস্তু লোৰ বস্তু। II. কোনো গধুৰ বস্তু লোৰ বস্তু নহয়।"
     },
     "options": [
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Roses are inside flowers and flowers inside plants, so I follows; II reverses the relation.",
-      "as": "গোলাপ ফুলৰ ভিতৰত আৰু ফুল উদ্ভিদৰ ভিতৰত, গতিকে I ওলায়; II সম্পৰ্ক ওলোটাই।"
+      "en": "Premise one says Some heavy things are metals, and premise two says Some metals are iron things. Conclusion I: the metals that are heavy things and the metals that are iron things may be two different things. Conclusion II: the same gap means no exclusion between heavy things and iron things is proved. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: কিছু গধুৰ বস্তু ধাতু, দ্বিতীয় ভিত্তি: কিছু ধাতু লোৰ বস্তু. সিদ্ধান্ত I: যিবোৰ ধাতু গধুৰ বস্তু আৰু যিবোৰ ধাতু লোৰ বস্তু, সেইবোৰ সুকীয়া হ'ব পাৰে। সিদ্ধান্ত II: সেই একেই ব্যৱধানৰ অৰ্থ গধুৰ বস্তু আৰু লোৰ বস্তুৰ মাজত বাদ প্ৰমাণিত নহয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-002",
     "q": {
-      "en": "Statement: All men are mortal. Socrates is a man.\nConclusions: I. Socrates is mortal. II. All mortals are men.",
-      "as": "বিবৃতি: All men are mortal. Socrates is a man.\nসিদ্ধান্ত: I. Socrates is mortal. II. All mortals are men."
+      "en": "Statement: All cats are pets. All pets are mammals.\nConclusions: I. All cats are mammals. II. All mammals are cats.",
+      "as": "বিবৃতি: সকলো মেকুৰী পোহনীয়া জন্তু। সকলো পোহনীয়া জন্তু স্তন্যপায়ী।\nসিদ্ধান্ত: I. সকলো মেকুৰী স্তন্যপায়ী। II. সকলো স্তন্যপায়ী মেকুৰী।"
     },
     "options": [
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Socrates is a man and all men are mortal, so I follows; II reverses the relation.",
-      "as": "চক্ৰেটিছ মানুহ আৰু সকলো মানুহ মৰণশীল, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "Premise one says All cats are pets, and premise two says All pets are mammals. Conclusion I: all cats lie inside pets and pets lie inside mammals, so all cats are mammals. Conclusion II: nothing says that every mammal is a pet or an cat, so the chain cannot be read backwards. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো মেকুৰী পোহনীয়া জন্তু, দ্বিতীয় ভিত্তি: সকলো পোহনীয়া জন্তু স্তন্যপায়ী. সিদ্ধান্ত I: সকলো মেকুৰী পোহনীয়া জন্তুৰ ভিতৰত আৰু পোহনীয়া জন্তু স্তন্যপায়ীৰ ভিতৰত, গতিকে সকলো মেকুৰী স্তন্যপায়ী। সিদ্ধান্ত II: স্তন্যপায়ীৰ প্ৰতিটো পোহনীয়া জন্তু বা মেকুৰী বুলি ক'তো নাই, গতিকে শৃংখলাটো ওলোটাই পঢ়িব নোৱাৰি। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-003",
     "q": {
-      "en": "Statement: Some cats are black. Some black things are dogs.\nConclusions: I. Some cats are dogs. II. Some dogs are black.",
-      "as": "বিবৃতি: Some cats are black. Some black things are dogs.\nসিদ্ধান্ত: I. Some cats are dogs. II. Some dogs are black."
+      "en": "Statement: Some cups are containers. All containers are steel things.\nConclusions: I. Some cups are steel things. II. Some steel things are containers.",
+      "as": "বিবৃতি: কিছু কাপ পাত্ৰ। সকলো পাত্ৰ ইস্পাতৰ বস্তু।\nসিদ্ধান্ত: I. কিছু কাপ ইস্পাতৰ বস্তু। II. কিছু ইস্পাতৰ বস্তু পাত্ৰ।"
     },
     "options": [
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
         "en": "Only conclusion I follows",
@@ -85,55 +85,47 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The overlap of cats and dogs is not certain, but some black things are dogs means II.",
-      "as": "মেকুৰী আৰু কুকুৰৰ ওপৰাওপৰ নিশ্চিত নহয়, কিন্তু কিছুমান ক’লা বস্তু কুকুৰ, গতিকে II ওলায়।"
+      "en": "Premise one says Some cups are containers, and premise two says All containers are steel things. Conclusion I: the cups that are containers are also steel things, so some cups are steel things. Conclusion II: those same containers are steel things, so some steel things are containers. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: কিছু কাপ পাত্ৰ, দ্বিতীয় ভিত্তি: সকলো পাত্ৰ ইস্পাতৰ বস্তু. সিদ্ধান্ত I: যিবোৰ কাপ পাত্ৰ, সেইবোৰ ইস্পাতৰ বস্তুও, গতিকে কিছু কাপ ইস্পাতৰ বস্তু। সিদ্ধান্ত II: সেই একেই পাত্ৰবোৰ ইস্পাতৰ বস্তু, গতিকে কিছু ইস্পাতৰ বস্তু পাত্ৰ। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-004",
     "q": {
-      "en": "Statement: No man is perfect. All kings are men.\nConclusions: I. No king is perfect. II. All perfect beings are kings.",
-      "as": "বিবৃতি: No man is perfect. All kings are men.\nসিদ্ধান্ত: I. No king is perfect. II. All perfect beings are kings."
+      "en": "Statement: Some doctors are clever people. Some clever people are students.\nConclusions: I. Some doctors are students. II. No doctor is a student.",
+      "as": "বিবৃতি: কিছু চিকিৎসক বুদ্ধিমান লোক। কিছু বুদ্ধিমান লোক শিক্ষাৰ্থী।\nসিদ্ধান্ত: I. কিছু চিকিৎসক শিক্ষাৰ্থী। II. কোনো চিকিৎসক শিক্ষাৰ্থী নহয়।"
     },
     "options": [
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
-      {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Kings are men and no man is perfect, so I follows; II does not.",
-      "as": "ৰজাসকল মানুহ আৰু কোনো মানুহ নিখুঁত নহয়, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says Some doctors are clever people, and premise two says Some clever people are students. Conclusion I: the clever people that are doctors and the clever people that are students may be two different things. Conclusion II: the same gap means no exclusion between doctors and students is proved. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: কিছু চিকিৎসক বুদ্ধিমান লোক, দ্বিতীয় ভিত্তি: কিছু বুদ্ধিমান লোক শিক্ষাৰ্থী. সিদ্ধান্ত I: যিবোৰ বুদ্ধিমান লোক চিকিৎসক আৰু যিবোৰ বুদ্ধিমান লোক শিক্ষাৰ্থী, সেইবোৰ সুকীয়া হ'ব পাৰে। সিদ্ধান্ত II: সেই একেই ব্যৱধানৰ অৰ্থ চিকিৎসক আৰু শিক্ষাৰ্থীৰ মাজত বাদ প্ৰমাণিত নহয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-005",
     "q": {
-      "en": "Statement: Some pens are books. All books are papers.\nConclusions: I. Some pens are papers. II. All papers are pens.",
-      "as": "বিবৃতি: Some pens are books. All books are papers.\nসিদ্ধান্ত: I. Some pens are papers. II. All papers are pens."
+      "en": "Statement: All athletes are fit people. All fit people are runners.\nConclusions: I. All athletes are runners. II. All runners are athletes.",
+      "as": "বিবৃতি: সকলো ক্ৰীড়াবিদ সুস্থ-সবল লোক। সকলো সুস্থ-সবল লোক দৌৰবিদ।\nসিদ্ধান্ত: I. সকলো ক্ৰীড়াবিদ দৌৰবিদ। II. সকলো দৌৰবিদ ক্ৰীড়াবিদ।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
@@ -141,81 +133,93 @@
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The pens that are books are also papers, so I follows; II does not.",
-      "as": "যিবোৰ কলম কিতাপ সেয়া কাগজো, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All athletes are fit people, and premise two says All fit people are runners. Conclusion I: all athletes lie inside fit people and fit people lie inside runners, so all athletes are runners. Conclusion II: nothing says that every runner is a fit person or an athlete, so the chain cannot be read backwards. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো ক্ৰীড়াবিদ সুস্থ-সবল লোক, দ্বিতীয় ভিত্তি: সকলো সুস্থ-সবল লোক দৌৰবিদ. সিদ্ধান্ত I: সকলো ক্ৰীড়াবিদ সুস্থ-সবল লোকৰ ভিতৰত আৰু সুস্থ-সবল লোক দৌৰবিদৰ ভিতৰত, গতিকে সকলো ক্ৰীড়াবিদ দৌৰবিদ। সিদ্ধান্ত II: দৌৰবিদৰ প্ৰতিটো সুস্থ-সবল লোক বা ক্ৰীড়াবিদ বুলি ক'তো নাই, গতিকে শৃংখলাটো ওলোটাই পঢ়িব নোৱাৰি। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-006",
     "q": {
-      "en": "Statement: All students are honest. Some honest people are rich.\nConclusions: I. Some students are rich. II. All honest people are students.",
-      "as": "বিবৃতি: All students are honest. Some honest people are rich.\nসিদ্ধান্ত: I. Some students are rich. II. All honest people are students."
+      "en": "Statement: All judges are lawyers. Some lawyers are rich people.\nConclusions: I. Some judges are rich people. II. Some rich people are lawyers.",
+      "as": "বিবৃতি: সকলো বিচাৰক অধিবক্তা। কিছু অধিবক্তা ধনী লোক।\nসিদ্ধান্ত: I. কিছু বিচাৰক ধনী লোক। II. কিছু ধনী লোক অধিবক্তা।"
     },
     "options": [
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The rich honest people need not be students, so neither conclusion follows.",
-      "as": "ধনী সৎ লোকসকল ছাত্ৰ নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says All judges are lawyers, and premise two says Some lawyers are rich people. Conclusion I: the lawyers that are rich people may all lie outside judges. Conclusion II: 'some lawyers are rich people' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো বিচাৰক অধিবক্তা, দ্বিতীয় ভিত্তি: কিছু অধিবক্তা ধনী লোক. সিদ্ধান্ত I: যিবোৰ অধিবক্তা ধনী লোক, সেইবোৰ আটাইবোৰ বিচাৰকৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু অধিবক্তা ধনী লোক' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-007",
     "q": {
-      "en": "Statement: Some doctors are women. All women are mothers.\nConclusions: I. Some doctors are mothers. II. All mothers are doctors.",
-      "as": "বিবৃতি: Some doctors are women. All women are mothers.\nসিদ্ধান্ত: I. Some doctors are mothers. II. All mothers are doctors."
+      "en": "Statement: All metals are heavy things. Some metals are iron things.\nConclusions: I. Some iron things are heavy things. II. Some heavy things are iron things.",
+      "as": "বিবৃতি: সকলো ধাতু গধুৰ বস্তু। কিছু ধাতু লোৰ বস্তু।\nসিদ্ধান্ত: I. কিছু লোৰ বস্তু গধুৰ বস্তু। II. কিছু গধুৰ বস্তু লোৰ বস্তু।"
     },
     "options": [
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The women who are doctors are also mothers, so I follows; II does not.",
-      "as": "যিবোৰ মহিলা ডাক্তৰ সেয়া মাকো, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All metals are heavy things, and premise two says Some metals are iron things. Conclusion I: all metals are heavy things, and some metals are iron things, so those iron things are heavy things as well. Conclusion II: the same iron things are heavy things, which is what the second conclusion says. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: সকলো ধাতু গধুৰ বস্তু, দ্বিতীয় ভিত্তি: কিছু ধাতু লোৰ বস্তু. সিদ্ধান্ত I: সকলো ধাতু গধুৰ বস্তু, আৰু কিছু ধাতু লোৰ বস্তু, গতিকে সেই লোৰ বস্তুবোৰো গধুৰ বস্তু। সিদ্ধান্ত II: সেই একেই লোৰ বস্তুবোৰ গধুৰ বস্তু, দ্বিতীয় সিদ্ধান্তই যি কয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-008",
     "q": {
-      "en": "Statement: All squares are rectangles. All rectangles are quadrilaterals.\nConclusions: I. All squares are quadrilaterals. II. All quadrilaterals are squares.",
-      "as": "বিবৃতি: All squares are rectangles. All rectangles are quadrilaterals.\nসিদ্ধান্ত: I. All squares are quadrilaterals. II. All quadrilaterals are squares."
+      "en": "Statement: All sparrows are birds. All birds are animals.\nConclusions: I. All sparrows are animals. II. All animals are sparrows.",
+      "as": "বিবৃতি: সকলো চৰাই পক্ষী। সকলো পক্ষী জন্তু।\nসিদ্ধান্ত: I. সকলো চৰাই জন্তু। II. সকলো জন্তু চৰাই।"
     },
     "options": [
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
@@ -225,25 +229,21 @@
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Squares lie inside rectangles inside quadrilaterals, so I follows; II does not.",
-      "as": "বৰ্গ আয়তক্ষেত্ৰৰ ভিতৰত আৰু আয়তক্ষেত্ৰ চতুৰ্ভুজৰ ভিতৰত, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All sparrows are birds, and premise two says All birds are animals. Conclusion I: all sparrows lie inside birds and birds lie inside animals, so all sparrows are animals. Conclusion II: nothing says that every animal is a bird or an sparrow, so the chain cannot be read backwards. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো চৰাই পক্ষী, দ্বিতীয় ভিত্তি: সকলো পক্ষী জন্তু. সিদ্ধান্ত I: সকলো চৰাই পক্ষীৰ ভিতৰত আৰু পক্ষী জন্তুৰ ভিতৰত, গতিকে সকলো চৰাই জন্তু। সিদ্ধান্ত II: জন্তুৰ প্ৰতিটো পক্ষী বা চৰাই বুলি ক'তো নাই, গতিকে শৃংখলাটো ওলোটাই পঢ়িব নোৱাৰি। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-009",
     "q": {
-      "en": "Statement: No fish is a bird. Some birds are parrots.\nConclusions: I. Some parrots are not fish. II. No parrot is a fish.",
-      "as": "বিবৃতি: No fish is a bird. Some birds are parrots.\nসিদ্ধান্ত: I. Some parrots are not fish. II. No parrot is a fish."
+      "en": "Statement: Some teachers are not readers. All teachers are books.\nConclusions: I. Some books are not readers. II. All books are teachers.",
+      "as": "বিবৃতি: কিছু শিক্ষক পাঠক নহয়। সকলো শিক্ষক কিতাপ।\nসিদ্ধান্ত: I. কিছু কিতাপ পাঠক নহয়। II. সকলো কিতাপ শিক্ষক।"
     },
     "options": [
       {
@@ -251,35 +251,31 @@
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Parrots are birds and no bird is a fish, so I follows; II overstates it.",
-      "as": "ভাটৌ চৰাই আৰু কোনো চৰাই মাছ নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "Premise one says Some teachers are not readers, and premise two says All teachers are books. Conclusion I: the teachers that are not readers are books, so some books are not readers. Conclusion II: 'some teachers are not readers' says nothing about the books outside teachers. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: কিছু শিক্ষক পাঠক নহয়, দ্বিতীয় ভিত্তি: সকলো শিক্ষক কিতাপ. সিদ্ধান্ত I: যিবোৰ শিক্ষক পাঠক নহয়, সেইবোৰ কিতাপ, গতিকে কিছু কিতাপ পাঠক নহয়। সিদ্ধান্ত II: 'কিছু শিক্ষক পাঠক নহয়'য়ে শিক্ষকৰ বাহিৰৰ কিতাপৰ বিষয়ে একো নকয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-010",
     "q": {
-      "en": "Statement: All metals conduct electricity. Copper is a metal.\nConclusions: I. Copper conducts electricity. II. All conductors are metals.",
-      "as": "বিবৃতি: All metals conduct electricity. Copper is a metal.\nসিদ্ধান্ত: I. Copper conducts electricity. II. All conductors are metals."
+      "en": "Statement: All containers are cups. Some containers are steel things.\nConclusions: I. Some steel things are cups. II. Some cups are steel things.",
+      "as": "বিবৃতি: সকলো পাত্ৰ কাপ। কিছু পাত্ৰ ইস্পাতৰ বস্তু।\nসিদ্ধান্ত: I. কিছু ইস্পাতৰ বস্তু কাপ। II. কিছু কাপ ইস্পাতৰ বস্তু।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
@@ -289,116 +285,124 @@
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Copper is a metal and all metals conduct, so I follows; II reverses the relation.",
-      "as": "তাম এটা ধাতু আৰু সকলো ধাতু পৰিবাহী, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "Premise one says All containers are cups, and premise two says Some containers are steel things. Conclusion I: all containers are cups, and some containers are steel things, so those steel things are cups as well. Conclusion II: the same steel things are cups, which is what the second conclusion says. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: সকলো পাত্ৰ কাপ, দ্বিতীয় ভিত্তি: কিছু পাত্ৰ ইস্পাতৰ বস্তু. সিদ্ধান্ত I: সকলো পাত্ৰ কাপ, আৰু কিছু পাত্ৰ ইস্পাতৰ বস্তু, গতিকে সেই ইস্পাতৰ বস্তুবোৰো কাপ। সিদ্ধান্ত II: সেই একেই ইস্পাতৰ বস্তুবোৰ কাপ, দ্বিতীয় সিদ্ধান্তই যি কয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-011",
     "q": {
-      "en": "Statement: Some books are novels. All novels are stories.\nConclusions: I. Some books are stories. II. All stories are books.",
-      "as": "বিবৃতি: Some books are novels. All novels are stories.\nসিদ্ধান্ত: I. Some books are stories. II. All stories are books."
+      "en": "Statement: Some heavy things are not metals. All heavy things are iron things.\nConclusions: I. Some iron things are not metals. II. All iron things are heavy things.",
+      "as": "বিবৃতি: কিছু গধুৰ বস্তু ধাতু নহয়। সকলো গধুৰ বস্তু লোৰ বস্তু।\nসিদ্ধান্ত: I. কিছু লোৰ বস্তু ধাতু নহয়। II. সকলো লোৰ বস্তু গধুৰ বস্তু।"
     },
     "options": [
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The books that are novels are also stories, so I follows; II does not.",
-      "as": "যিবোৰ কিতাপ উপন্যাস সেয়া কাহিনীও, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says Some heavy things are not metals, and premise two says All heavy things are iron things. Conclusion I: the heavy things that are not metals are iron things, so some iron things are not metals. Conclusion II: 'some heavy things are not metals' says nothing about the iron things outside heavy things. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: কিছু গধুৰ বস্তু ধাতু নহয়, দ্বিতীয় ভিত্তি: সকলো গধুৰ বস্তু লোৰ বস্তু. সিদ্ধান্ত I: যিবোৰ গধুৰ বস্তু ধাতু নহয়, সেইবোৰ লোৰ বস্তু, গতিকে কিছু লোৰ বস্তু ধাতু নহয়। সিদ্ধান্ত II: 'কিছু গধুৰ বস্তু ধাতু নহয়'য়ে গধুৰ বস্তুৰ বাহিৰৰ লোৰ বস্তুৰ বিষয়ে একো নকয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-012",
     "q": {
-      "en": "Statement: All teachers are graduates. Some graduates are researchers.\nConclusions: I. Some teachers are researchers. II. All graduates are teachers.",
-      "as": "বিবৃতি: All teachers are graduates. Some graduates are researchers.\nসিদ্ধান্ত: I. Some teachers are researchers. II. All graduates are teachers."
+      "en": "Statement: All cats are pets. Some cats are mammals.\nConclusions: I. Some mammals are cats. II. Some mammals are pets.",
+      "as": "বিবৃতি: সকলো মেকুৰী পোহনীয়া জন্তু। কিছু মেকুৰী স্তন্যপায়ী।\nসিদ্ধান্ত: I. কিছু স্তন্যপায়ী মেকুৰী। II. কিছু স্তন্যপায়ী পোহনীয়া জন্তু।"
     },
     "options": [
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The researchers need not be teachers, so neither conclusion follows.",
-      "as": "গৱেষকসকল শিক্ষক নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says All cats are pets, and premise two says Some cats are mammals. Conclusion I: the mammals that are cats are also pets, so some mammals are cats. Conclusion II: those same mammals are pets as well, so some mammals are pets. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: সকলো মেকুৰী পোহনীয়া জন্তু, দ্বিতীয় ভিত্তি: কিছু মেকুৰী স্তন্যপায়ী. সিদ্ধান্ত I: যিবোৰ স্তন্যপায়ী মেকুৰী, সেইবোৰ পোহনীয়া জন্তুও, গতিকে কিছু স্তন্যপায়ী মেকুৰী। সিদ্ধান্ত II: সেই একেই স্তন্যপায়ীবোৰ পোহনীয়া জন্তুও, গতিকে কিছু স্তন্যপায়ী পোহনীয়া জন্তু। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-013",
     "q": {
-      "en": "Statement: No cow is a dog. Some dogs are pets.\nConclusions: I. Some pets are not cows. II. No pet is a cow.",
-      "as": "বিবৃতি: No cow is a dog. Some dogs are pets.\nসিদ্ধান্ত: I. Some pets are not cows. II. No pet is a cow."
+      "en": "Statement: No stone is a plant. All trees are stones.\nConclusions: I. No tree is a plant. II. Some plants are trees.",
+      "as": "বিবৃতি: কোনো শিল উদ্ভিদ নহয়। সকলো গছ শিল।\nসিদ্ধান্ত: I. কোনো গছ উদ্ভিদ নহয়। II. কিছু উদ্ভিদ গছ।"
     },
     "options": [
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
-      {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A pet that is a dog is not a cow, so I follows; II overstates it.",
-      "as": "কুকুৰ যি পোহনীয়া জন্তু সেয়া গৰু নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "Premise one says No stone is a plant, and premise two says All trees are stones. Conclusion I: all trees are stones and none of the stones is a plant, so none of the trees is a plant. Conclusion II: the premises never say that any plant exists, let alone that one of them is a tree. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: কোনো শিল উদ্ভিদ নহয়, দ্বিতীয় ভিত্তি: সকলো গছ শিল. সিদ্ধান্ত I: সকলো গছ শিল আৰু কোনো শিল উদ্ভিদ নহয়, গতিকে কোনো গছও উদ্ভিদ নহয়। সিদ্ধান্ত II: কোনো উদ্ভিদ আছে বুলিয়েই ভিত্তিয়ে নকয়, তাৰ এটা গছ হোৱাৰ কথা তো দূৰৈৰ। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-014",
     "q": {
-      "en": "Statement: All cars are vehicles. All vehicles have wheels.\nConclusions: I. All cars have wheels. II. All vehicles are cars.",
-      "as": "বিবৃতি: All cars are vehicles. All vehicles have wheels.\nসিদ্ধান্ত: I. All cars have wheels. II. All vehicles are cars."
+      "en": "Statement: All lamps are sources of light. Some lamps are bright things.\nConclusions: I. Some bright things are lamps. II. Some bright things are sources of light.",
+      "as": "বিবৃতি: সকলো চাকি পোহৰৰ উৎস। কিছু চাকি উজ্জ্বল বস্তু।\nসিদ্ধান্ত: I. কিছু উজ্জ্বল বস্তু চাকি। II. কিছু উজ্জ্বল বস্তু পোহৰৰ উৎস।"
     },
     "options": [
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
         "en": "Neither I nor II follows",
@@ -407,93 +411,81 @@
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
-      {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Cars are vehicles and vehicles have wheels, so I follows; II does not.",
-      "as": "গাড়ী বাহন আৰু বাহনৰ চকা থাকে, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All lamps are sources of light, and premise two says Some lamps are bright things. Conclusion I: the bright things that are lamps are also sources of light, so some bright things are lamps. Conclusion II: those same bright things are sources of light as well, so some bright things are sources of light. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: সকলো চাকি পোহৰৰ উৎস, দ্বিতীয় ভিত্তি: কিছু চাকি উজ্জ্বল বস্তু. সিদ্ধান্ত I: যিবোৰ উজ্জ্বল বস্তু চাকি, সেইবোৰ পোহৰৰ উৎসও, গতিকে কিছু উজ্জ্বল বস্তু চাকি। সিদ্ধান্ত II: সেই একেই উজ্জ্বল বস্তুবোৰ পোহৰৰ উৎসও, গতিকে কিছু উজ্জ্বল বস্তু পোহৰৰ উৎস। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-015",
     "q": {
-      "en": "Statement: Some mangoes are sweet. All sweet things are liked.\nConclusions: I. Some mangoes are liked. II. All liked things are sweet.",
-      "as": "বিবৃতি: Some mangoes are sweet. All sweet things are liked.\nসিদ্ধান্ত: I. Some mangoes are liked. II. All liked things are sweet."
+      "en": "Statement: All sparrows are birds. Some birds are animals.\nConclusions: I. Some sparrows are animals. II. Some animals are birds.",
+      "as": "বিবৃতি: সকলো চৰাই পক্ষী। কিছু পক্ষী জন্তু।\nসিদ্ধান্ত: I. কিছু চৰাই জন্তু। II. কিছু জন্তু পক্ষী।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The mangoes that are sweet are liked, so I follows; II does not.",
-      "as": "যিবোৰ আম মিঠা সেয়া পছন্দৰ, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All sparrows are birds, and premise two says Some birds are animals. Conclusion I: the birds that are animals may all lie outside sparrows. Conclusion II: 'some birds are animals' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো চৰাই পক্ষী, দ্বিতীয় ভিত্তি: কিছু পক্ষী জন্তু. সিদ্ধান্ত I: যিবোৰ পক্ষী জন্তু, সেইবোৰ আটাইবোৰ চৰাইৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু পক্ষী জন্তু' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-016",
     "q": {
-      "en": "Statement: All poets are dreamers. Some dreamers are rich.\nConclusions: I. Some poets are rich. II. All dreamers are poets.",
-      "as": "বিবৃতি: All poets are dreamers. Some dreamers are rich.\nসিদ্ধান্ত: I. Some poets are rich. II. All dreamers are poets."
+      "en": "Statement: No pen is a pencil. Some wooden things are pencils.\nConclusions: I. Some pens are wooden things. II. Some pencils are wooden things.",
+      "as": "বিবৃতি: কোনো কলম পেঞ্চিল নহয়। কিছু কাঠৰ বস্তু পেঞ্চিল।\nসিদ্ধান্ত: I. কিছু কলম কাঠৰ বস্তু। II. কিছু পেঞ্চিল কাঠৰ বস্তু।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Rich dreamers need not be poets, so neither conclusion follows.",
-      "as": "ধনী সপোনদৰ্শীসকল কবি নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says No pen is a pencil, and premise two says Some wooden things are pencils. Conclusion I: none of the pens is a pencil, and the wooden things we are told about are pencils, so those wooden things are certainly not pens. Conclusion II: 'some wooden things are pencils' is the same statement as 'some pencils are wooden things'. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: কোনো কলম পেঞ্চিল নহয়, দ্বিতীয় ভিত্তি: কিছু কাঠৰ বস্তু পেঞ্চিল. সিদ্ধান্ত I: কোনো কলম পেঞ্চিল নহয়, আৰু যিবোৰ কাঠৰ বস্তুৰ কথা কোৱা হৈছে সেইবোৰ পেঞ্চিল, গতিকে সেই কাঠৰ বস্তুবোৰ নিশ্চিতভাৱে কলম নহয়। সিদ্ধান্ত II: 'কিছু কাঠৰ বস্তু পেঞ্চিল' আৰু 'কিছু পেঞ্চিল কাঠৰ বস্তু' একেই কথা। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-017",
     "q": {
-      "en": "Statement: No tree is a stone. All stones are heavy.\nConclusions: I. No tree is heavy. II. Some heavy things are stones.",
-      "as": "বিবৃতি: No tree is a stone. All stones are heavy.\nসিদ্ধান্ত: I. No tree is heavy. II. Some heavy things are stones."
+      "en": "Statement: Some honest people are graduates. All graduates are trained people.\nConclusions: I. Some honest people are trained people. II. Some trained people are graduates.",
+      "as": "বিবৃতি: কিছু সৎ লোক স্নাতক। সকলো স্নাতক প্ৰশিক্ষিত লোক।\nসিদ্ধান্ত: I. কিছু সৎ লোক প্ৰশিক্ষিত লোক। II. কিছু প্ৰশিক্ষিত লোক স্নাতক।"
     },
     "options": [
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
@@ -501,19 +493,27 @@
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Stones are heavy, so some heavy things are stones; trees may still be heavy.",
-      "as": "শিল গধুৰ, গতিকে কিছুমান গধুৰ বস্তু শিল; গছো গধুৰ হ'ব পাৰে।"
+      "en": "Premise one says Some honest people are graduates, and premise two says All graduates are trained people. Conclusion I: the honest people that are graduates are also trained people, so some honest people are trained people. Conclusion II: those same graduates are trained people, so some trained people are graduates. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: কিছু সৎ লোক স্নাতক, দ্বিতীয় ভিত্তি: সকলো স্নাতক প্ৰশিক্ষিত লোক. সিদ্ধান্ত I: যিবোৰ সৎ লোক স্নাতক, সেইবোৰ প্ৰশিক্ষিত লোকও, গতিকে কিছু সৎ লোক প্ৰশিক্ষিত লোক। সিদ্ধান্ত II: সেই একেই স্নাতকবোৰ প্ৰশিক্ষিত লোক, গতিকে কিছু প্ৰশিক্ষিত লোক স্নাতক। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-018",
     "q": {
-      "en": "Statement: All doctors are educated. All educated are respected.\nConclusions: I. All doctors are respected. II. All respected are doctors.",
-      "as": "বিবৃতি: All doctors are educated. All educated are respected.\nসিদ্ধান্ত: I. All doctors are respected. II. All respected are doctors."
+      "en": "Statement: All athletes are fit people. Some runners are fit people.\nConclusions: I. Some athletes are runners. II. All runners are athletes.",
+      "as": "বিবৃতি: সকলো ক্ৰীড়াবিদ সুস্থ-সবল লোক। কিছু দৌৰবিদ সুস্থ-সবল লোক।\nসিদ্ধান্ত: I. কিছু ক্ৰীড়াবিদ দৌৰবিদ। II. সকলো দৌৰবিদ ক্ৰীড়াবিদ।"
     },
     "options": [
       {
@@ -533,49 +533,53 @@
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Doctors are educated and educated are respected, so I follows; II does not.",
-      "as": "ডাক্তৰ শিক্ষিত আৰু শিক্ষিত সন্মানিত, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All athletes are fit people, and premise two says Some runners are fit people. Conclusion I: the runners that are fit people need not be among the athletes; they can sit inside fit people but outside athletes. Conclusion II: 'some runners are fit people' does not make every runner an athlete. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো ক্ৰীড়াবিদ সুস্থ-সবল লোক, দ্বিতীয় ভিত্তি: কিছু দৌৰবিদ সুস্থ-সবল লোক. সিদ্ধান্ত I: যিবোৰ দৌৰবিদ সুস্থ-সবল লোক, সেইবোৰ ক্ৰীড়াবিদৰ ভিতৰত নাথাকিবও পাৰে; সুস্থ-সবল লোকৰ ভিতৰত কিন্তু ক্ৰীড়াবিদৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু দৌৰবিদ সুস্থ-সবল লোক'য়ে প্ৰতিটো দৌৰবিদক ক্ৰীড়াবিদ নকৰে। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-019",
     "q": {
-      "en": "Statement: Some birds cannot fly. All penguins are birds.\nConclusions: I. All penguins cannot fly. II. Some penguins may not fly.",
-      "as": "বিবৃতি: Some birds cannot fly. All penguins are birds.\nসিদ্ধান্ত: I. All penguins cannot fly. II. Some penguins may not fly."
+      "en": "Statement: No pen is a pencil. All pencils are wooden things.\nConclusions: I. Some pens are wooden things. II. Some wooden things are not pens.",
+      "as": "বিবৃতি: কোনো কলম পেঞ্চিল নহয়। সকলো পেঞ্চিল কাঠৰ বস্তু।\nসিদ্ধান্ত: I. কিছু কলম কাঠৰ বস্তু। II. কিছু কাঠৰ বস্তু কলম নহয়।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "We only know that some birds cannot fly, so only the possibility in II is safe.",
-      "as": "আমি কেৱল জানোঁ কিছুমান চৰাই উৰিব নোৱাৰে, গতিকে II ৰ সম্ভাৱনাহে নিৰাপদ।"
+      "en": "Premise one says No pen is a pencil, and premise two says All pencils are wooden things. Conclusion I: none of the pens is a pencil, so none of them can be a wooden thing either. Conclusion II: the wooden things that are pencils are certainly not pens, but nothing shows that any wooden thing exists. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: কোনো কলম পেঞ্চিল নহয়, দ্বিতীয় ভিত্তি: সকলো পেঞ্চিল কাঠৰ বস্তু. সিদ্ধান্ত I: কোনো কলম পেঞ্চিল নহয়, গতিকে তাৰ এটাও কাঠৰ বস্তু হ'ব নোৱাৰে। সিদ্ধান্ত II: যিবোৰ কাঠৰ বস্তু পেঞ্চিল, সেইবোৰ নিশ্চিতভাৱে কলম নহয়, কিন্তু কোনো কাঠৰ বস্তু আছে বুলি নেদেখুৱায়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-020",
     "q": {
-      "en": "Statement: All gold is metal. No metal is cheap.\nConclusions: I. No gold is cheap. II. All cheap things are gold.",
-      "as": "বিবৃতি: All gold is metal. No metal is cheap.\nসিদ্ধান্ত: I. No gold is cheap. II. All cheap things are gold."
+      "en": "Statement: All doctors are clever people. All clever people are students.\nConclusions: I. All doctors are students. II. All students are doctors.",
+      "as": "বিবৃতি: সকলো চিকিৎসক বুদ্ধিমান লোক। সকলো বুদ্ধিমান লোক শিক্ষাৰ্থী।\nসিদ্ধান্ত: I. সকলো চিকিৎসক শিক্ষাৰ্থী। II. সকলো শিক্ষাৰ্থী চিকিৎসক।"
     },
     "options": [
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
@@ -585,35 +589,23 @@
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Gold is metal and no metal is cheap, so I follows; II does not.",
-      "as": "সোণ ধাতু আৰু কোনো ধাতু সস্তা নহয়, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All doctors are clever people, and premise two says All clever people are students. Conclusion I: all doctors lie inside clever people and clever people lie inside students, so all doctors are students. Conclusion II: nothing says that every student is a clever person or an doctor, so the chain cannot be read backwards. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো চিকিৎসক বুদ্ধিমান লোক, দ্বিতীয় ভিত্তি: সকলো বুদ্ধিমান লোক শিক্ষাৰ্থী. সিদ্ধান্ত I: সকলো চিকিৎসক বুদ্ধিমান লোকৰ ভিতৰত আৰু বুদ্ধিমান লোক শিক্ষাৰ্থীৰ ভিতৰত, গতিকে সকলো চিকিৎসক শিক্ষাৰ্থী। সিদ্ধান্ত II: শিক্ষাৰ্থীৰ প্ৰতিটো বুদ্ধিমান লোক বা চিকিৎসক বুলি ক'তো নাই, গতিকে শৃংখলাটো ওলোটাই পঢ়িব নোৱাৰি। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-021",
     "q": {
-      "en": "Statement: Some students play chess. All chess players are patient.\nConclusions: I. Some students are patient. II. All patient people play chess.",
-      "as": "বিবৃতি: Some students play chess. All chess players are patient.\nসিদ্ধান্ত: I. Some students are patient. II. All patient people play chess."
+      "en": "Statement: Some sparrows are birds. All birds are animals.\nConclusions: I. Some sparrows are animals. II. Some animals are birds.",
+      "as": "বিবৃতি: কিছু চৰাই পক্ষী। সকলো পক্ষী জন্তু।\nসিদ্ধান্ত: I. কিছু চৰাই জন্তু। II. কিছু জন্তু পক্ষী।"
     },
     "options": [
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
@@ -621,19 +613,27 @@
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The students who play chess are patient, so I follows; II does not.",
-      "as": "যিবোৰ ছাত্ৰ দবা খেলে সেয়া ধৈৰ্যশীল, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says Some sparrows are birds, and premise two says All birds are animals. Conclusion I: the sparrows that are birds are also animals, so some sparrows are animals. Conclusion II: those same birds are animals, so some animals are birds. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: কিছু চৰাই পক্ষী, দ্বিতীয় ভিত্তি: সকলো পক্ষী জন্তু. সিদ্ধান্ত I: যিবোৰ চৰাই পক্ষী, সেইবোৰ জন্তুও, গতিকে কিছু চৰাই জন্তু। সিদ্ধান্ত II: সেই একেই পক্ষীবোৰ জন্তু, গতিকে কিছু জন্তু পক্ষী। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-022",
     "q": {
-      "en": "Statement: No reptile is a mammal. All snakes are reptiles.\nConclusions: I. No snake is a mammal. II. All mammals are snakes.",
-      "as": "বিবৃতি: No reptile is a mammal. All snakes are reptiles.\nসিদ্ধান্ত: I. No snake is a mammal. II. All mammals are snakes."
+      "en": "Statement: All windows are glass things. Some fragile things are glass things.\nConclusions: I. Some windows are fragile things. II. All fragile things are windows.",
+      "as": "বিবৃতি: সকলো খিৰিকী কাচৰ বস্তু। কিছু ভঙা সহজ বস্তু কাচৰ বস্তু।\nসিদ্ধান্ত: I. কিছু খিৰিকী ভঙা সহজ বস্তু। II. সকলো ভঙা সহজ বস্তু খিৰিকী।"
     },
     "options": [
       {
@@ -653,23 +653,19 @@
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Snakes are reptiles and no reptile is a mammal, so I follows; II does not.",
-      "as": "সাপ সৰীসৃপ আৰু কোনো সৰীসৃপ স্তন্যপায়ী নহয়, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All windows are glass things, and premise two says Some fragile things are glass things. Conclusion I: the fragile things that are glass things need not be among the windows; they can sit inside glass things but outside windows. Conclusion II: 'some fragile things are glass things' does not make every fragile thing an window. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো খিৰিকী কাচৰ বস্তু, দ্বিতীয় ভিত্তি: কিছু ভঙা সহজ বস্তু কাচৰ বস্তু. সিদ্ধান্ত I: যিবোৰ ভঙা সহজ বস্তু কাচৰ বস্তু, সেইবোৰ খিৰিকীৰ ভিতৰত নাথাকিবও পাৰে; কাচৰ বস্তুৰ ভিতৰত কিন্তু খিৰিকীৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু ভঙা সহজ বস্তু কাচৰ বস্তু'য়ে প্ৰতিটো ভঙা সহজ বস্তুক খিৰিকী নকৰে। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-023",
     "q": {
-      "en": "Statement: All singers are artists. Some artists are dancers.\nConclusions: I. Some singers are dancers. II. Some dancers are artists.",
-      "as": "বিবৃতি: All singers are artists. Some artists are dancers.\nসিদ্ধান্ত: I. Some singers are dancers. II. Some dancers are artists."
+      "en": "Statement: All cups are containers. Some cups are steel things.\nConclusions: I. Some steel things are cups. II. Some steel things are containers.",
+      "as": "বিবৃতি: সকলো কাপ পাত্ৰ। কিছু কাপ ইস্পাতৰ বস্তু।\nসিদ্ধান্ত: I. কিছু ইস্পাতৰ বস্তু কাপ। II. কিছু ইস্পাতৰ বস্তু পাত্ৰ।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
@@ -681,55 +677,55 @@
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Dancers who are artists are certain, but they need not be singers.",
-      "as": "নৃত্যশিল্পী যি শিল্পী সেয়া নিশ্চিত, কিন্তু তেওঁলোক গায়ক নহ'বও পাৰে।"
+      "en": "Premise one says All cups are containers, and premise two says Some cups are steel things. Conclusion I: the steel things that are cups are also containers, so some steel things are cups. Conclusion II: those same steel things are containers as well, so some steel things are containers. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: সকলো কাপ পাত্ৰ, দ্বিতীয় ভিত্তি: কিছু কাপ ইস্পাতৰ বস্তু. সিদ্ধান্ত I: যিবোৰ ইস্পাতৰ বস্তু কাপ, সেইবোৰ পাত্ৰও, গতিকে কিছু ইস্পাতৰ বস্তু কাপ। সিদ্ধান্ত II: সেই একেই ইস্পাতৰ বস্তুবোৰ পাত্ৰও, গতিকে কিছু ইস্পাতৰ বস্তু পাত্ৰ। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-024",
     "q": {
-      "en": "Statement: All lakes are water bodies. Some water bodies are salty.\nConclusions: I. Some lakes are salty. II. All salty things are lakes.",
-      "as": "বিবৃতি: All lakes are water bodies. Some water bodies are salty.\nসিদ্ধান্ত: I. Some lakes are salty. II. All salty things are lakes."
+      "en": "Statement: Some cats are pets. All pets are mammals.\nConclusions: I. Some cats are mammals. II. Some mammals are pets.",
+      "as": "বিবৃতি: কিছু মেকুৰী পোহনীয়া জন্তু। সকলো পোহনীয়া জন্তু স্তন্যপায়ী।\nসিদ্ধান্ত: I. কিছু মেকুৰী স্তন্যপায়ী। II. কিছু স্তন্যপায়ী পোহনীয়া জন্তু।"
     },
     "options": [
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Salty water bodies need not be lakes, so neither conclusion follows.",
-      "as": "নিমখীয়া জলাশয় বিল নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says Some cats are pets, and premise two says All pets are mammals. Conclusion I: the cats that are pets are also mammals, so some cats are mammals. Conclusion II: those same pets are mammals, so some mammals are pets. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: কিছু মেকুৰী পোহনীয়া জন্তু, দ্বিতীয় ভিত্তি: সকলো পোহনীয়া জন্তু স্তন্যপায়ী. সিদ্ধান্ত I: যিবোৰ মেকুৰী পোহনীয়া জন্তু, সেইবোৰ স্তন্যপায়ীও, গতিকে কিছু মেকুৰী স্তন্যপায়ী। সিদ্ধান্ত II: সেই একেই পোহনীয়া জন্তুবোৰ স্তন্যপায়ী, গতিকে কিছু স্তন্যপায়ী পোহনীয়া জন্তু। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-025",
     "q": {
-      "en": "Statement: Every rose has thorns. This flower has thorns.\nConclusions: I. This flower is a rose. II. Some roses have thorns.",
-      "as": "বিবৃতি: Every rose has thorns. This flower has thorns.\nসিদ্ধান্ত: I. This flower is a rose. II. Some roses have thorns."
+      "en": "Statement: Some athletes are fit people. Some fit people are runners.\nConclusions: I. Some athletes are runners. II. No athlete is a runner.",
+      "as": "বিবৃতি: কিছু ক্ৰীড়াবিদ সুস্থ-সবল লোক। কিছু সুস্থ-সবল লোক দৌৰবিদ।\nসিদ্ধান্ত: I. কিছু ক্ৰীড়াবিদ দৌৰবিদ। II. কোনো ক্ৰীড়াবিদ দৌৰবিদ নহয়।"
     },
     "options": [
-      {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
@@ -741,28 +737,28 @@
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Having thorns does not make it a rose, but II is directly given.",
-      "as": "কাঁইট থাকিলেই গোলাপ নহয়, কিন্তু II পোনপটীয়াকৈ দিয়া আছে।"
+      "en": "Premise one says Some athletes are fit people, and premise two says Some fit people are runners. Conclusion I: the fit people that are athletes and the fit people that are runners may be two different things. Conclusion II: the same gap means no exclusion between athletes and runners is proved. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: কিছু ক্ৰীড়াবিদ সুস্থ-সবল লোক, দ্বিতীয় ভিত্তি: কিছু সুস্থ-সবল লোক দৌৰবিদ. সিদ্ধান্ত I: যিবোৰ সুস্থ-সবল লোক ক্ৰীড়াবিদ আৰু যিবোৰ সুস্থ-সবল লোক দৌৰবিদ, সেইবোৰ সুকীয়া হ'ব পাৰে। সিদ্ধান্ত II: সেই একেই ব্যৱধানৰ অৰ্থ ক্ৰীড়াবিদ আৰু দৌৰবিদৰ মাজত বাদ প্ৰমাণিত নহয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-026",
     "q": {
-      "en": "Statement: All honest men are respected. Some respected men are wealthy.\nConclusions: I. Some honest men are wealthy. II. All wealthy men are honest.",
-      "as": "বিবৃতি: All honest men are respected. Some respected men are wealthy.\nসিদ্ধান্ত: I. Some honest men are wealthy. II. All wealthy men are honest."
+      "en": "Statement: No stone is a plant. Some trees are plants.\nConclusions: I. Some stones are trees. II. Some plants are trees.",
+      "as": "বিবৃতি: কোনো শিল উদ্ভিদ নহয়। কিছু গছ উদ্ভিদ।\nসিদ্ধান্ত: I. কিছু শিল গছ। II. কিছু উদ্ভিদ গছ।"
     },
     "options": [
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
         "en": "Only conclusion II follows",
@@ -771,19 +767,23 @@
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Wealthy respected men need not be honest, so neither conclusion follows.",
-      "as": "ধনী সন্মানিত লোকসকল সৎ নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says No stone is a plant, and premise two says Some trees are plants. Conclusion I: none of the stones is a plant, and the trees we are told about are plants, so those trees are certainly not stones. Conclusion II: 'some trees are plants' is the same statement as 'some plants are trees'. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: কোনো শিল উদ্ভিদ নহয়, দ্বিতীয় ভিত্তি: কিছু গছ উদ্ভিদ. সিদ্ধান্ত I: কোনো শিল উদ্ভিদ নহয়, আৰু যিবোৰ গছৰ কথা কোৱা হৈছে সেইবোৰ উদ্ভিদ, গতিকে সেই গছবোৰ নিশ্চিতভাৱে শিল নহয়। সিদ্ধান্ত II: 'কিছু গছ উদ্ভিদ' আৰু 'কিছু উদ্ভিদ গছ' একেই কথা। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-027",
     "q": {
-      "en": "Statement: No student is lazy. Some lazy people are clever.\nConclusions: I. Some clever people are not students. II. No clever person is a student.",
-      "as": "বিবৃতি: No student is lazy. Some lazy people are clever.\nসিদ্ধান্ত: I. Some clever people are not students. II. No clever person is a student."
+      "en": "Statement: All students are honest people. Some honest people are graduates.\nConclusions: I. Some students are graduates. II. Some graduates are honest people.",
+      "as": "বিবৃতি: সকলো শিক্ষাৰ্থী সৎ লোক। কিছু সৎ লোক স্নাতক।\nসিদ্ধান্ত: I. কিছু শিক্ষাৰ্থী স্নাতক। II. কিছু স্নাতক সৎ লোক।"
     },
     "options": [
       {
@@ -791,91 +791,95 @@
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "A clever lazy person is not a student, so I follows; II overstates it.",
-      "as": "চতুৰ অলস ব্যক্তি ছাত্ৰ নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "Premise one says All students are honest people, and premise two says Some honest people are graduates. Conclusion I: the honest people that are graduates may all lie outside students. Conclusion II: 'some honest people are graduates' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো শিক্ষাৰ্থী সৎ লোক, দ্বিতীয় ভিত্তি: কিছু সৎ লোক স্নাতক. সিদ্ধান্ত I: যিবোৰ সৎ লোক স্নাতক, সেইবোৰ আটাইবোৰ শিক্ষাৰ্থীৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু সৎ লোক স্নাতক' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-028",
     "q": {
-      "en": "Statement: All chairs are furniture. All furniture is costly.\nConclusions: I. All chairs are costly. II. All costly things are chairs.",
-      "as": "বিবৃতি: All chairs are furniture. All furniture is costly.\nসিদ্ধান্ত: I. All chairs are costly. II. All costly things are chairs."
+      "en": "Statement: All fit people are athletes. Some fit people are runners.\nConclusions: I. Some runners are athletes. II. Some athletes are runners.",
+      "as": "বিবৃতি: সকলো সুস্থ-সবল লোক ক্ৰীড়াবিদ। কিছু সুস্থ-সবল লোক দৌৰবিদ।\nসিদ্ধান্ত: I. কিছু দৌৰবিদ ক্ৰীড়াবিদ। II. কিছু ক্ৰীড়াবিদ দৌৰবিদ।"
     },
     "options": [
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Chairs are furniture and furniture is costly, so I follows; II does not.",
-      "as": "চকী আচবাব আৰু আচবাব দামী, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All fit people are athletes, and premise two says Some fit people are runners. Conclusion I: all fit people are athletes, and some fit people are runners, so those runners are athletes as well. Conclusion II: the same runners are athletes, which is what the second conclusion says. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: সকলো সুস্থ-সবল লোক ক্ৰীড়াবিদ, দ্বিতীয় ভিত্তি: কিছু সুস্থ-সবল লোক দৌৰবিদ. সিদ্ধান্ত I: সকলো সুস্থ-সবল লোক ক্ৰীড়াবিদ, আৰু কিছু সুস্থ-সবল লোক দৌৰবিদ, গতিকে সেই দৌৰবিদবোৰো ক্ৰীড়াবিদ। সিদ্ধান্ত II: সেই একেই দৌৰবিদবোৰ ক্ৰীড়াবিদ, দ্বিতীয় সিদ্ধান্তই যি কয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-029",
     "q": {
-      "en": "Statement: Some rivers are long. All long things are tiring to cross.\nConclusions: I. Some rivers are tiring to cross. II. All tiring things are rivers.",
-      "as": "বিবৃতি: Some rivers are long. All long things are tiring to cross.\nসিদ্ধান্ত: I. Some rivers are tiring to cross. II. All tiring things are rivers."
+      "en": "Statement: No stone is a plant. All plants are trees.\nConclusions: I. Some stones are trees. II. Some trees are not stones.",
+      "as": "বিবৃতি: কোনো শিল উদ্ভিদ নহয়। সকলো উদ্ভিদ গছ।\nসিদ্ধান্ত: I. কিছু শিল গছ। II. কিছু গছ শিল নহয়।"
     },
     "options": [
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The rivers that are long are tiring to cross, so I follows; II does not.",
-      "as": "যিবোৰ নদী দীঘল সেয়া পাৰ হ'বলৈ কষ্টকৰ, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says No stone is a plant, and premise two says All plants are trees. Conclusion I: none of the stones is a plant, so none of them can be a tree either. Conclusion II: the trees that are plants are certainly not stones, but nothing shows that any tree exists. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: কোনো শিল উদ্ভিদ নহয়, দ্বিতীয় ভিত্তি: সকলো উদ্ভিদ গছ. সিদ্ধান্ত I: কোনো শিল উদ্ভিদ নহয়, গতিকে তাৰ এটাও গছ হ'ব নোৱাৰে। সিদ্ধান্ত II: যিবোৰ গছ উদ্ভিদ, সেইবোৰ নিশ্চিতভাৱে শিল নহয়, কিন্তু কোনো গছ আছে বুলি নেদেখুৱায়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-030",
     "q": {
-      "en": "Statement: No bird is a fish. Some fish are colourful.\nConclusions: I. Some colourful things are not birds. II. No colourful thing is a bird.",
-      "as": "বিবৃতি: No bird is a fish. Some fish are colourful.\nসিদ্ধান্ত: I. Some colourful things are not birds. II. No colourful thing is a bird."
+      "en": "Statement: No pen is a pencil. All wooden things are pens.\nConclusions: I. No wooden thing is a pencil. II. Some pencils are wooden things.",
+      "as": "বিবৃতি: কোনো কলম পেঞ্চিল নহয়। সকলো কাঠৰ বস্তু কলম।\nসিদ্ধান্ত: I. কোনো কাঠৰ বস্তু পেঞ্চিল নহয়। II. কিছু পেঞ্চিল কাঠৰ বস্তু।"
     },
     "options": [
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+      },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
@@ -885,27 +889,27 @@
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
-      {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A colourful fish is not a bird, so I follows; II overstates it.",
-      "as": "ৰঙীন মাছ চৰাই নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "Premise one says No pen is a pencil, and premise two says All wooden things are pens. Conclusion I: all wooden things are pens and none of the pens is a pencil, so none of the wooden things is a pencil. Conclusion II: the premises never say that any pencil exists, let alone that one of them is a wooden thing. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: কোনো কলম পেঞ্চিল নহয়, দ্বিতীয় ভিত্তি: সকলো কাঠৰ বস্তু কলম. সিদ্ধান্ত I: সকলো কাঠৰ বস্তু কলম আৰু কোনো কলম পেঞ্চিল নহয়, গতিকে কোনো কাঠৰ বস্তুও পেঞ্চিল নহয়। সিদ্ধান্ত II: কোনো পেঞ্চিল আছে বুলিয়েই ভিত্তিয়ে নকয়, তাৰ এটা কাঠৰ বস্তু হোৱাৰ কথা তো দূৰৈৰ। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-031",
     "q": {
-      "en": "Statement: All engineers are graduates. All graduates are literate.\nConclusions: I. All engineers are literate. II. All literate people are engineers.",
-      "as": "বিবৃতি: All engineers are graduates. All graduates are literate.\nসিদ্ধান্ত: I. All engineers are literate. II. All literate people are engineers."
+      "en": "Statement: Some flowers are not plants. All flowers are fruits.\nConclusions: I. Some fruits are not plants. II. All fruits are flowers.",
+      "as": "বিবৃতি: কিছু ফুল উদ্ভিদ নহয়। সকলো ফুল ফল।\nসিদ্ধান্ত: I. কিছু ফল উদ্ভিদ নহয়। II. সকলো ফল ফুল।"
     },
     "options": [
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
@@ -917,25 +921,25 @@
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Engineers are graduates and graduates are literate, so I follows; II does not.",
-      "as": "ইঞ্জিনিয়াৰ স্নাতক আৰু স্নাতক সাক্ষৰ, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says Some flowers are not plants, and premise two says All flowers are fruits. Conclusion I: the flowers that are not plants are fruits, so some fruits are not plants. Conclusion II: 'some flowers are not plants' says nothing about the fruits outside flowers. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: কিছু ফুল উদ্ভিদ নহয়, দ্বিতীয় ভিত্তি: সকলো ফুল ফল. সিদ্ধান্ত I: যিবোৰ ফুল উদ্ভিদ নহয়, সেইবোৰ ফল, গতিকে কিছু ফল উদ্ভিদ নহয়। সিদ্ধান্ত II: 'কিছু ফুল উদ্ভিদ নহয়'য়ে ফুলৰ বাহিৰৰ ফলৰ বিষয়ে একো নকয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-032",
     "q": {
-      "en": "Statement: Some teachers are strict. All strict people are feared.\nConclusions: I. Some teachers are feared. II. All feared people are teachers.",
-      "as": "বিবৃতি: Some teachers are strict. All strict people are feared.\nসিদ্ধান্ত: I. Some teachers are feared. II. All feared people are teachers."
+      "en": "Statement: All sparrows are birds. All animals are birds.\nConclusions: I. All animals are sparrows. II. All birds are animals.",
+      "as": "বিবৃতি: সকলো চৰাই পক্ষী। সকলো জন্তু পক্ষী।\nসিদ্ধান্ত: I. সকলো জন্তু চৰাই। II. সকলো পক্ষী জন্তু।"
     },
     "options": [
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
@@ -947,23 +951,19 @@
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The teachers who are strict are feared, so I follows; II does not.",
-      "as": "যিবোৰ শিক্ষক কঠোৰ সেয়া ভয়ৰ পাত্র, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All sparrows are birds, and premise two says All animals are birds. Conclusion I: both sparrows and animals sit inside birds, which does not put animals inside sparrows. Conclusion II: nothing says that every bird is an animal. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো চৰাই পক্ষী, দ্বিতীয় ভিত্তি: সকলো জন্তু পক্ষী. সিদ্ধান্ত I: চৰাই আৰু জন্তু দুয়োটা পক্ষীৰ ভিতৰত, ইয়াৰ পৰা জন্তু চৰাইৰ ভিতৰত নপৰে। সিদ্ধান্ত II: প্ৰতিটো পক্ষী জন্তু বুলি ক'তো নাই। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-033",
     "q": {
-      "en": "Statement: All planets revolve. Earth is a planet.\nConclusions: I. Earth revolves. II. All revolving things are planets.",
-      "as": "বিবৃতি: All planets revolve. Earth is a planet.\nসিদ্ধান্ত: I. Earth revolves. II. All revolving things are planets."
+      "en": "Statement: All teachers are readers. Some readers are books.\nConclusions: I. Some teachers are books. II. Some books are readers.",
+      "as": "বিবৃতি: সকলো শিক্ষক পাঠক। কিছু পাঠক কিতাপ।\nসিদ্ধান্ত: I. কিছু শিক্ষক কিতাপ। II. কিছু কিতাপ পাঠক।"
     },
     "options": [
       {
@@ -971,35 +971,31 @@
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Earth is a planet and all planets revolve, so I follows; II does not.",
-      "as": "পৃথিৱী এটা গ্ৰহ আৰু সকলো গ্ৰহ ঘূৰে, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All teachers are readers, and premise two says Some readers are books. Conclusion I: the readers that are books may all lie outside teachers. Conclusion II: 'some readers are books' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো শিক্ষক পাঠক, দ্বিতীয় ভিত্তি: কিছু পাঠক কিতাপ. সিদ্ধান্ত I: যিবোৰ পাঠক কিতাপ, সেইবোৰ আটাইবোৰ শিক্ষকৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু পাঠক কিতাপ' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-034",
     "q": {
-      "en": "Statement: No pen is a pencil. All pencils are wooden.\nConclusions: I. No pen is wooden. II. Some wooden things are pencils.",
-      "as": "বিবৃতি: No pen is a pencil. All pencils are wooden.\nসিদ্ধান্ত: I. No pen is wooden. II. Some wooden things are pencils."
+      "en": "Statement: All lamps are sources of light. Some sources of light are bright things.\nConclusions: I. Some lamps are bright things. II. Some bright things are sources of light.",
+      "as": "বিবৃতি: সকলো চাকি পোহৰৰ উৎস। কিছু পোহৰৰ উৎস উজ্জ্বল বস্তু।\nসিদ্ধান্ত: I. কিছু চাকি উজ্জ্বল বস্তু। II. কিছু উজ্জ্বল বস্তু পোহৰৰ উৎস।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
@@ -1009,51 +1005,55 @@
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Pencils are wooden, so II follows; pens may also be wooden.",
-      "as": "পেঞ্চিল কাঠৰ, গতিকে II ওলায়; কলমো কাঠৰ হ'ব পাৰে।"
+      "en": "Premise one says All lamps are sources of light, and premise two says Some sources of light are bright things. Conclusion I: the sources of light that are bright things may all lie outside lamps. Conclusion II: 'some sources of light are bright things' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো চাকি পোহৰৰ উৎস, দ্বিতীয় ভিত্তি: কিছু পোহৰৰ উৎস উজ্জ্বল বস্তু. সিদ্ধান্ত I: যিবোৰ পোহৰৰ উৎস উজ্জ্বল বস্তু, সেইবোৰ আটাইবোৰ চাকিৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু পোহৰৰ উৎস উজ্জ্বল বস্তু' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-035",
     "q": {
-      "en": "Statement: All athletes are fit. Some fit people are doctors.\nConclusions: I. Some athletes are doctors. II. All doctors are athletes.",
-      "as": "বিবৃতি: All athletes are fit. Some fit people are doctors.\nসিদ্ধান্ত: I. Some athletes are doctors. II. All doctors are athletes."
+      "en": "Statement: No pen is a pencil. Some wooden things are pens.\nConclusions: I. Some wooden things are not pencils. II. Some wooden things are pencils.",
+      "as": "বিবৃতি: কোনো কলম পেঞ্চিল নহয়। কিছু কাঠৰ বস্তু কলম।\nসিদ্ধান্ত: I. কিছু কাঠৰ বস্তু পেঞ্চিল নহয়। II. কিছু কাঠৰ বস্তু পেঞ্চিল।"
     },
     "options": [
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Fit doctors need not be athletes, so neither conclusion follows.",
-      "as": "ফিট ডাক্তৰসকল খেলুৱৈ নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says No pen is a pencil, and premise two says Some wooden things are pens. Conclusion I: those wooden things are pens, and none of the pens is a pencil, so those wooden things are not pencils. Conclusion II: the premises give no wooden thing that is also a pencil. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: কোনো কলম পেঞ্চিল নহয়, দ্বিতীয় ভিত্তি: কিছু কাঠৰ বস্তু কলম. সিদ্ধান্ত I: সেই কাঠৰ বস্তুবোৰ কলম, আৰু কোনো কলম পেঞ্চিল নহয়, গতিকে সেইবোৰ পেঞ্চিল নহয়। সিদ্ধান্ত II: ভিত্তিয়ে পেঞ্চিলও হোৱা কোনো কাঠৰ বস্তু নিদিয়ে। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-036",
     "q": {
-      "en": "Statement: Every triangle has three sides. This shape has three sides.\nConclusions: I. This shape is a triangle. II. Some triangles have three sides.",
-      "as": "বিবৃতি: Every triangle has three sides. This shape has three sides.\nসিদ্ধান্ত: I. This shape is a triangle. II. Some triangles have three sides."
+      "en": "Statement: All rivers are water bodies. Some water bodies are seas.\nConclusions: I. Some rivers are seas. II. Some seas are water bodies.",
+      "as": "বিবৃতি: সকলো নদী জলাশয়। কিছু জলাশয় সাগৰ।\nসিদ্ধান্ত: I. কিছু নদী সাগৰ। II. কিছু সাগৰ জলাশয়।"
     },
     "options": [
       {
@@ -1061,29 +1061,29 @@
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Three sides does not prove it is a triangle, but II is directly given.",
-      "as": "তিনিটা বাহু থাকিলেই ত্ৰিভুজ নহয়, কিন্তু II পোনপটীয়াকৈ দিয়া আছে।"
+      "en": "Premise one says All rivers are water bodies, and premise two says Some water bodies are seas. Conclusion I: the water bodies that are seas may all lie outside rivers. Conclusion II: 'some water bodies are seas' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো নদী জলাশয়, দ্বিতীয় ভিত্তি: কিছু জলাশয় সাগৰ. সিদ্ধান্ত I: যিবোৰ জলাশয় সাগৰ, সেইবোৰ আটাইবোৰ নদীৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু জলাশয় সাগৰ' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-037",
     "q": {
-      "en": "Statement: All doors are wooden. Some wooden things are costly.\nConclusions: I. Some doors are costly. II. All costly things are doors.",
-      "as": "বিবৃতি: All doors are wooden. Some wooden things are costly.\nসিদ্ধান্ত: I. Some doors are costly. II. All costly things are doors."
+      "en": "Statement: Some students are not honest people. All students are graduates.\nConclusions: I. Some graduates are not honest people. II. All graduates are students.",
+      "as": "বিবৃতি: কিছু শিক্ষাৰ্থী সৎ লোক নহয়। সকলো শিক্ষাৰ্থী স্নাতক।\nসিদ্ধান্ত: I. কিছু স্নাতক সৎ লোক নহয়। II. সকলো স্নাতক শিক্ষাৰ্থী।"
     },
     "options": [
       {
@@ -1103,19 +1103,23 @@
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Costly wooden things need not be doors, so neither conclusion follows.",
-      "as": "দামী কাঠৰ বস্তু দুৱাৰ নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says Some students are not honest people, and premise two says All students are graduates. Conclusion I: the students that are not honest people are graduates, so some graduates are not honest people. Conclusion II: 'some students are not honest people' says nothing about the graduates outside students. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: কিছু শিক্ষাৰ্থী সৎ লোক নহয়, দ্বিতীয় ভিত্তি: সকলো শিক্ষাৰ্থী স্নাতক. সিদ্ধান্ত I: যিবোৰ শিক্ষাৰ্থী সৎ লোক নহয়, সেইবোৰ স্নাতক, গতিকে কিছু স্নাতক সৎ লোক নহয়। সিদ্ধান্ত II: 'কিছু শিক্ষাৰ্থী সৎ লোক নহয়'য়ে শিক্ষাৰ্থীৰ বাহিৰৰ স্নাতকৰ বিষয়ে একো নকয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-038",
     "q": {
-      "en": "Statement: All judges are lawyers. Some lawyers are rich.\nConclusions: I. Some judges are rich. II. All rich persons are lawyers.",
-      "as": "বিবৃতি: All judges are lawyers. Some lawyers are rich.\nসিদ্ধান্ত: I. Some judges are rich. II. All rich persons are lawyers."
+      "en": "Statement: All clocks are machines. Some clocks are costly things.\nConclusions: I. Some costly things are clocks. II. Some costly things are machines.",
+      "as": "বিবৃতি: সকলো ঘড়ী যন্ত্ৰ। কিছু ঘড়ী দামী বস্তু।\nসিদ্ধান্ত: I. কিছু দামী বস্তু ঘড়ী। II. কিছু দামী বস্তু যন্ত্ৰ।"
     },
     "options": [
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
@@ -1125,35 +1129,23 @@
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Rich lawyers need not be judges, so neither conclusion follows.",
-      "as": "ধনী অধিবক্তা বিচাৰক নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says All clocks are machines, and premise two says Some clocks are costly things. Conclusion I: the costly things that are clocks are also machines, so some costly things are clocks. Conclusion II: those same costly things are machines as well, so some costly things are machines. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: সকলো ঘড়ী যন্ত্ৰ, দ্বিতীয় ভিত্তি: কিছু ঘড়ী দামী বস্তু. সিদ্ধান্ত I: যিবোৰ দামী বস্তু ঘড়ী, সেইবোৰ যন্ত্ৰও, গতিকে কিছু দামী বস্তু ঘড়ী। সিদ্ধান্ত II: সেই একেই দামী বস্তুবোৰ যন্ত্ৰও, গতিকে কিছু দামী বস্তু যন্ত্ৰ। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-039",
     "q": {
-      "en": "Statement: No insect is a mammal. A bee is an insect.\nConclusions: I. A bee is not a mammal. II. All mammals are bees.",
-      "as": "বিবৃতি: No insect is a mammal. A bee is an insect.\nসিদ্ধান্ত: I. A bee is not a mammal. II. All mammals are bees."
+      "en": "Statement: All teachers are readers. All books are readers.\nConclusions: I. All books are teachers. II. All readers are books.",
+      "as": "বিবৃতি: সকলো শিক্ষক পাঠক। সকলো কিতাপ পাঠক।\nসিদ্ধান্ত: I. সকলো কিতাপ শিক্ষক। II. সকলো পাঠক কিতাপ।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
@@ -1161,21 +1153,33 @@
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A bee is an insect and no insect is a mammal, so I follows; II does not.",
-      "as": "মৌমাখি এটা পতংগ আৰু কোনো পতংগ স্তন্যপায়ী নহয়, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All teachers are readers, and premise two says All books are readers. Conclusion I: both teachers and books sit inside readers, which does not put books inside teachers. Conclusion II: nothing says that every reader is a book. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো শিক্ষক পাঠক, দ্বিতীয় ভিত্তি: সকলো কিতাপ পাঠক. সিদ্ধান্ত I: শিক্ষক আৰু কিতাপ দুয়োটা পাঠকৰ ভিতৰত, ইয়াৰ পৰা কিতাপ শিক্ষকৰ ভিতৰত নপৰে। সিদ্ধান্ত II: প্ৰতিটো পাঠক কিতাপ বুলি ক'তো নাই। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-040",
     "q": {
-      "en": "Statement: All rivers flow. Some flowing things are wide.\nConclusions: I. Some rivers are wide. II. All wide things are rivers.",
-      "as": "বিবৃতি: All rivers flow. Some flowing things are wide.\nসিদ্ধান্ত: I. Some rivers are wide. II. All wide things are rivers."
+      "en": "Statement: All birds are animals. Some animals are pets.\nConclusions: I. Some birds are pets. II. Some pets are animals.",
+      "as": "বিবৃতি: সকলো পক্ষী জন্তু। কিছু জন্তু পোহনীয়া জন্তু।\nসিদ্ধান্ত: I. কিছু পক্ষী পোহনীয়া জন্তু। II. কিছু পোহনীয়া জন্তু জন্তু।"
     },
     "options": [
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
@@ -1185,30 +1189,30 @@
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Wide flowing things need not be rivers, so neither conclusion follows.",
-      "as": "প্ৰশস্ত প্ৰবাহিত বস্তু নদী নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says All birds are animals, and premise two says Some animals are pets. Conclusion I: the animals that are pets may all lie outside birds. Conclusion II: 'some animals are pets' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো পক্ষী জন্তু, দ্বিতীয় ভিত্তি: কিছু জন্তু পোহনীয়া জন্তু. সিদ্ধান্ত I: যিবোৰ জন্তু পোহনীয়া জন্তু, সেইবোৰ আটাইবোৰ পক্ষীৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু জন্তু পোহনীয়া জন্তু' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-041",
     "q": {
-      "en": "Statement: All cups are containers. All containers hold things.\nConclusions: I. All cups hold things. II. All things that hold are cups.",
-      "as": "বিবৃতি: All cups are containers. All containers hold things.\nসিদ্ধান্ত: I. All cups hold things. II. All things that hold are cups."
+      "en": "Statement: All clocks are machines. Some machines are costly things.\nConclusions: I. Some clocks are costly things. II. Some costly things are machines.",
+      "as": "বিবৃতি: সকলো ঘড়ী যন্ত্ৰ। কিছু যন্ত্ৰ দামী বস্তু।\nসিদ্ধান্ত: I. কিছু ঘড়ী দামী বস্তু। II. কিছু দামী বস্তু যন্ত্ৰ।"
     },
     "options": [
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
         "en": "Neither I nor II follows",
@@ -1217,62 +1221,54 @@
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Cups are containers and containers hold, so I follows; II does not.",
-      "as": "কাপ পাত্ৰ আৰু পাত্ৰে ধৰি ৰাখে, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All clocks are machines, and premise two says Some machines are costly things. Conclusion I: the machines that are costly things may all lie outside clocks. Conclusion II: 'some machines are costly things' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো ঘড়ী যন্ত্ৰ, দ্বিতীয় ভিত্তি: কিছু যন্ত্ৰ দামী বস্তু. সিদ্ধান্ত I: যিবোৰ যন্ত্ৰ দামী বস্তু, সেইবোৰ আটাইবোৰ ঘড়ীৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু যন্ত্ৰ দামী বস্তু' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-042",
     "q": {
-      "en": "Statement: Some pens are red. All red things are bright.\nConclusions: I. Some pens are bright. II. All bright things are pens.",
-      "as": "বিবৃতি: Some pens are red. All red things are bright.\nসিদ্ধান্ত: I. Some pens are bright. II. All bright things are pens."
+      "en": "Statement: No stone is a plant. Some trees are stones.\nConclusions: I. Some trees are not plants. II. Some trees are plants.",
+      "as": "বিবৃতি: কোনো শিল উদ্ভিদ নহয়। কিছু গছ শিল।\nসিদ্ধান্ত: I. কিছু গছ উদ্ভিদ নহয়। II. কিছু গছ উদ্ভিদ।"
     },
     "options": [
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The pens that are red are bright, so I follows; II does not.",
-      "as": "যিবোৰ কলম ৰঙা সেয়া উজ্জ্বল, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says No stone is a plant, and premise two says Some trees are stones. Conclusion I: those trees are stones, and none of the stones is a plant, so those trees are not plants. Conclusion II: the premises give no tree that is also a plant. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: কোনো শিল উদ্ভিদ নহয়, দ্বিতীয় ভিত্তি: কিছু গছ শিল. সিদ্ধান্ত I: সেই গছবোৰ শিল, আৰু কোনো শিল উদ্ভিদ নহয়, গতিকে সেইবোৰ উদ্ভিদ নহয়। সিদ্ধান্ত II: ভিত্তিয়ে উদ্ভিদও হোৱা কোনো গছ নিদিয়ে। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-043",
     "q": {
-      "en": "Statement: No student is dishonest. Some dishonest people are clever.\nConclusions: I. Some clever people are not students. II. No clever person is a student.",
-      "as": "বিবৃতি: No student is dishonest. Some dishonest people are clever.\nসিদ্ধান্ত: I. Some clever people are not students. II. No clever person is a student."
+      "en": "Statement: All roses are flowers. All plants are flowers.\nConclusions: I. All plants are roses. II. All flowers are plants.",
+      "as": "বিবৃতি: সকলো গোলাপ ফুল। সকলো উদ্ভিদ ফুল।\nসিদ্ধান্ত: I. সকলো উদ্ভিদ গোলাপ। II. সকলো ফুল উদ্ভিদ।"
     },
     "options": [
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
         "en": "Only conclusion II follows",
@@ -1281,29 +1277,25 @@
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "A clever dishonest person is not a student, so I follows; II overstates it.",
-      "as": "চতুৰ অসৎ ব্যক্তি ছাত্ৰ নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "Premise one says All roses are flowers, and premise two says All plants are flowers. Conclusion I: both roses and plants sit inside flowers, which does not put plants inside roses. Conclusion II: nothing says that every flower is a plant. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো গোলাপ ফুল, দ্বিতীয় ভিত্তি: সকলো উদ্ভিদ ফুল. সিদ্ধান্ত I: গোলাপ আৰু উদ্ভিদ দুয়োটা ফুলৰ ভিতৰত, ইয়াৰ পৰা উদ্ভিদ গোলাপৰ ভিতৰত নপৰে। সিদ্ধান্ত II: প্ৰতিটো ফুল উদ্ভিদ বুলি ক'তো নাই। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-044",
     "q": {
-      "en": "Statement: All lamps give light. Some lamps are costly.\nConclusions: I. Some costly things give light. II. All things that give light are lamps.",
-      "as": "বিবৃতি: All lamps give light. Some lamps are costly.\nসিদ্ধান্ত: I. Some costly things give light. II. All things that give light are lamps."
+      "en": "Statement: All heavy things are metals. Some metals are iron things.\nConclusions: I. Some heavy things are iron things. II. Some iron things are metals.",
+      "as": "বিবৃতি: সকলো গধুৰ বস্তু ধাতু। কিছু ধাতু লোৰ বস্তু।\nসিদ্ধান্ত: I. কিছু গধুৰ বস্তু লোৰ বস্তু। II. কিছু লোৰ বস্তু ধাতু।"
     },
     "options": [
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
-      },
-      {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
@@ -1311,29 +1303,29 @@
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Costly lamps give light, so I follows; II does not.",
-      "as": "দামী চাকিয়ে পোহৰ দিয়ে, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All heavy things are metals, and premise two says Some metals are iron things. Conclusion I: the metals that are iron things may all lie outside heavy things. Conclusion II: 'some metals are iron things' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো গধুৰ বস্তু ধাতু, দ্বিতীয় ভিত্তি: কিছু ধাতু লোৰ বস্তু. সিদ্ধান্ত I: যিবোৰ ধাতু লোৰ বস্তু, সেইবোৰ আটাইবোৰ গধুৰ বস্তুৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু ধাতু লোৰ বস্তু' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-045",
     "q": {
-      "en": "Statement: All flowers need water. Some plants are flowers.\nConclusions: I. Some plants need water. II. All plants are flowers.",
-      "as": "বিবৃতি: All flowers need water. Some plants are flowers.\nসিদ্ধান্ত: I. Some plants need water. II. All plants are flowers."
+      "en": "Statement: All engineers are trained people. Some trained people are problem solvers.\nConclusions: I. Some engineers are problem solvers. II. Some problem solvers are trained people.",
+      "as": "বিবৃতি: সকলো অভিযন্তা প্ৰশিক্ষিত লোক। কিছু প্ৰশিক্ষিত লোক সমস্যা সমাধানকাৰী।\nসিদ্ধান্ত: I. কিছু অভিযন্তা সমস্যা সমাধানকাৰী। II. কিছু সমস্যা সমাধানকাৰী প্ৰশিক্ষিত লোক।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
-      {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
@@ -1341,55 +1333,59 @@
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The plants that are flowers need water, so I follows; II does not.",
-      "as": "যিবোৰ গছ ফুল সেয়া পানী লাগে, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All engineers are trained people, and premise two says Some trained people are problem solvers. Conclusion I: the trained people that are problem solvers may all lie outside engineers. Conclusion II: 'some trained people are problem solvers' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো অভিযন্তা প্ৰশিক্ষিত লোক, দ্বিতীয় ভিত্তি: কিছু প্ৰশিক্ষিত লোক সমস্যা সমাধানকাৰী. সিদ্ধান্ত I: যিবোৰ প্ৰশিক্ষিত লোক সমস্যা সমাধানকাৰী, সেইবোৰ আটাইবোৰ অভিযন্তাৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু প্ৰশিক্ষিত লোক সমস্যা সমাধানকাৰী' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-046",
     "q": {
-      "en": "Statement: Every citizen has rights. Some citizens pay tax.\nConclusions: I. Some people who pay tax have rights. II. All who pay tax are citizens.",
-      "as": "বিবৃতি: Every citizen has rights. Some citizens pay tax.\nসিদ্ধান্ত: I. Some people who pay tax have rights. II. All who pay tax are citizens."
+      "en": "Statement: All athletes are fit people. Some fit people are runners.\nConclusions: I. Some athletes are runners. II. Some runners are fit people.",
+      "as": "বিবৃতি: সকলো ক্ৰীড়াবিদ সুস্থ-সবল লোক। কিছু সুস্থ-সবল লোক দৌৰবিদ।\nসিদ্ধান্ত: I. কিছু ক্ৰীড়াবিদ দৌৰবিদ। II. কিছু দৌৰবিদ সুস্থ-সবল লোক।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Tax-paying citizens have rights, so I follows; II does not.",
-      "as": "কৰ দিয়া নাগৰিকৰ অধিকাৰ আছে, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All athletes are fit people, and premise two says Some fit people are runners. Conclusion I: the fit people that are runners may all lie outside athletes. Conclusion II: 'some fit people are runners' is the same statement read from the other side. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো ক্ৰীড়াবিদ সুস্থ-সবল লোক, দ্বিতীয় ভিত্তি: কিছু সুস্থ-সবল লোক দৌৰবিদ. সিদ্ধান্ত I: যিবোৰ সুস্থ-সবল লোক দৌৰবিদ, সেইবোৰ আটাইবোৰ ক্ৰীড়াবিদৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু সুস্থ-সবল লোক দৌৰবিদ' সেই একেই কথা আনফালৰ পৰা পঢ়া। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত II ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-047",
     "q": {
-      "en": "Statement: All metals are hard. Some hard things are costly.\nConclusions: I. Some metals are costly. II. All costly things are metals.",
-      "as": "বিবৃতি: All metals are hard. Some hard things are costly.\nসিদ্ধান্ত: I. Some metals are costly. II. All costly things are metals."
+      "en": "Statement: All flowers are plants. Some fruits are plants.\nConclusions: I. Some flowers are fruits. II. All fruits are flowers.",
+      "as": "বিবৃতি: সকলো ফুল উদ্ভিদ। কিছু ফল উদ্ভিদ।\nসিদ্ধান্ত: I. কিছু ফুল ফল। II. সকলো ফল ফুল।"
     },
     "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
-      },
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
@@ -1399,53 +1395,61 @@
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+      },
+      {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Costly hard things need not be metals, so neither conclusion follows.",
-      "as": "দামী কঠিন বস্তু ধাতু নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says All flowers are plants, and premise two says Some fruits are plants. Conclusion I: the fruits that are plants need not be among the flowers; they can sit inside plants but outside flowers. Conclusion II: 'some fruits are plants' does not make every fruit an flower. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো ফুল উদ্ভিদ, দ্বিতীয় ভিত্তি: কিছু ফল উদ্ভিদ. সিদ্ধান্ত I: যিবোৰ ফল উদ্ভিদ, সেইবোৰ ফুলৰ ভিতৰত নাথাকিবও পাৰে; উদ্ভিদৰ ভিতৰত কিন্তু ফুলৰ বাহিৰত থাকিব পাৰে। সিদ্ধান্ত II: 'কিছু ফল উদ্ভিদ'য়ে প্ৰতিটো ফলক ফুল নকৰে। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-048",
     "q": {
-      "en": "Statement: No tiger is a herbivore. Some herbivores are large.\nConclusions: I. Some large animals are not tigers. II. No large animal is a tiger.",
-      "as": "বিবৃতি: No tiger is a herbivore. Some herbivores are large.\nসিদ্ধান্ত: I. Some large animals are not tigers. II. No large animal is a tiger."
+      "en": "Statement: All cups are containers. All containers are steel things.\nConclusions: I. All cups are steel things. II. All steel things are cups.",
+      "as": "বিবৃতি: সকলো কাপ পাত্ৰ। সকলো পাত্ৰ ইস্পাতৰ বস্তু।\nসিদ্ধান্ত: I. সকলো কাপ ইস্পাতৰ বস্তু। II. সকলো ইস্পাতৰ বস্তু কাপ।"
     },
     "options": [
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Neither I nor II follows",
+        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
         "en": "Only conclusion I follows",
         "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A large herbivore is not a tiger, so I follows; II overstates it.",
-      "as": "ডাঙৰ তৃণভোজী জন্তু বাঘ নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "Premise one says All cups are containers, and premise two says All containers are steel things. Conclusion I: all cups lie inside containers and containers lie inside steel things, so all cups are steel things. Conclusion II: nothing says that every steel thing is a container or an cup, so the chain cannot be read backwards. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Only conclusion I follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো কাপ পাত্ৰ, দ্বিতীয় ভিত্তি: সকলো পাত্ৰ ইস্পাতৰ বস্তু. সিদ্ধান্ত I: সকলো কাপ পাত্ৰৰ ভিতৰত আৰু পাত্ৰ ইস্পাতৰ বস্তুৰ ভিতৰত, গতিকে সকলো কাপ ইস্পাতৰ বস্তু। সিদ্ধান্ত II: ইস্পাতৰ বস্তুৰ প্ৰতিটো পাত্ৰ বা কাপ বুলি ক'তো নাই, গতিকে শৃংখলাটো ওলোটাই পঢ়িব নোৱাৰি। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"কেৱল সিদ্ধান্ত I ওলায়\"।"
     }
   },
   {
     "id": "statement-conclusions-049",
     "q": {
-      "en": "Statement: All clocks show time. Some clocks are digital.\nConclusions: I. Some digital things show time. II. All things that show time are clocks.",
-      "as": "বিবৃতি: All clocks show time. Some clocks are digital.\nসিদ্ধান্ত: I. Some digital things show time. II. All things that show time are clocks."
+      "en": "Statement: Some athletes are fit people. All fit people are runners.\nConclusions: I. Some athletes are runners. II. Some runners are fit people.",
+      "as": "বিবৃতি: কিছু ক্ৰীড়াবিদ সুস্থ-সবল লোক। সকলো সুস্থ-সবল লোক দৌৰবিদ।\nসিদ্ধান্ত: I. কিছু ক্ৰীড়াবিদ দৌৰবিদ। II. কিছু দৌৰবিদ সুস্থ-সবল লোক।"
     },
     "options": [
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+      },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
@@ -1455,34 +1459,26 @@
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
       },
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
-      },
-      {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Digital clocks show time, so I follows; II does not.",
-      "as": "ডিজিটেল ঘড়ীয়ে সময় দেখুৱায়, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says Some athletes are fit people, and premise two says All fit people are runners. Conclusion I: the athletes that are fit people are also runners, so some athletes are runners. Conclusion II: those same fit people are runners, so some runners are fit people. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: কিছু ক্ৰীড়াবিদ সুস্থ-সবল লোক, দ্বিতীয় ভিত্তি: সকলো সুস্থ-সবল লোক দৌৰবিদ. সিদ্ধান্ত I: যিবোৰ ক্ৰীড়াবিদ সুস্থ-সবল লোক, সেইবোৰ দৌৰবিদও, গতিকে কিছু ক্ৰীড়াবিদ দৌৰবিদ। সিদ্ধান্ত II: সেই একেই সুস্থ-সবল লোকবোৰ দৌৰবিদ, গতিকে কিছু দৌৰবিদ সুস্থ-সবল লোক। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   },
   {
     "id": "statement-conclusions-050",
     "q": {
-      "en": "Statement: Some villages have schools. All schools have teachers.\nConclusions: I. Some villages have teachers. II. All villages have teachers.",
-      "as": "বিবৃতি: Some villages have schools. All schools have teachers.\nসিদ্ধান্ত: I. Some villages have teachers. II. All villages have teachers."
+      "en": "Statement: All mangoes are fruits. All trees are fruits.\nConclusions: I. All trees are mangoes. II. All fruits are trees.",
+      "as": "বিবৃতি: সকলো আম ফল। সকলো গছ ফল।\nসিদ্ধান্ত: I. সকলো গছ আম। II. সকলো ফল গছ।"
     },
     "options": [
       {
         "en": "Only conclusion II follows",
         "as": "কেৱল সিদ্ধান্ত II ওলায়"
-      },
-      {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
         "en": "Both I and II follow",
@@ -1491,42 +1487,46 @@
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The villages with schools have teachers, so I follows; II does not.",
-      "as": "বিদ্যালয় থকা গাঁৱত শিক্ষক আছে, গতিকে I ওলায়; II নোলায়।"
+      "en": "Premise one says All mangoes are fruits, and premise two says All trees are fruits. Conclusion I: both mangoes and trees sit inside fruits, which does not put trees inside mangoes. Conclusion II: nothing says that every fruit is a tree. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Neither I nor II follows\".",
+      "as": "প্ৰথম ভিত্তি: সকলো আম ফল, দ্বিতীয় ভিত্তি: সকলো গছ ফল. সিদ্ধান্ত I: আম আৰু গছ দুয়োটা ফলৰ ভিতৰত, ইয়াৰ পৰা গছ আমৰ ভিতৰত নপৰে। সিদ্ধান্ত II: প্ৰতিটো ফল গছ বুলি ক'তো নাই। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়\"।"
     }
   },
   {
     "id": "statement-conclusions-051",
     "q": {
-      "en": "Statement: All windows are made of glass. Some glass things break easily.\nConclusions: I. Some windows break easily. II. All things that break easily are windows.",
-      "as": "বিবৃতি: All windows are made of glass. Some glass things break easily.\nসিদ্ধান্ত: I. Some windows break easily. II. All things that break easily are windows."
+      "en": "Statement: All machines are clocks. Some machines are costly things.\nConclusions: I. Some costly things are clocks. II. Some clocks are costly things.",
+      "as": "বিবৃতি: সকলো যন্ত্ৰ ঘড়ী। কিছু যন্ত্ৰ দামী বস্তু।\nসিদ্ধান্ত: I. কিছু দামী বস্তু ঘড়ী। II. কিছু ঘড়ী দামী বস্তু।"
     },
     "options": [
       {
-        "en": "Only conclusion I follows",
-        "as": "কেৱল সিদ্ধান্ত I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II কোনোটোৱেই গ্ৰহণযোগ্য নহয়"
       },
       {
-        "en": "Only conclusion II follows",
-        "as": "কেৱল সিদ্ধান্ত II ওলায়"
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়োটা গ্ৰহণযোগ্য"
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Breakable glass things need not be windows, so neither follows.",
-      "as": "ভঙা-সৰা কাচৰ বস্তু খিৰিকী নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "Premise one says All machines are clocks, and premise two says Some machines are costly things. Conclusion I: all machines are clocks, and some machines are costly things, so those costly things are clocks as well. Conclusion II: the same costly things are clocks, which is what the second conclusion says. Nothing here assumes that a group is non-empty, so a conclusion that needs an example is not taken as following. So the answer is \"Both I and II follow\".",
+      "as": "প্ৰথম ভিত্তি: সকলো যন্ত্ৰ ঘড়ী, দ্বিতীয় ভিত্তি: কিছু যন্ত্ৰ দামী বস্তু. সিদ্ধান্ত I: সকলো যন্ত্ৰ ঘড়ী, আৰু কিছু যন্ত্ৰ দামী বস্তু, গতিকে সেই দামী বস্তুবোৰো ঘড়ী। সিদ্ধান্ত II: সেই একেই দামী বস্তুবোৰ ঘড়ী, দ্বিতীয় সিদ্ধান্তই যি কয়। ইয়াত কোনো সমষ্টি ৰিক্ত নহয় বুলি ধৰি লোৱা নাই, গতিকে উদাহৰণ বিচৰা সিদ্ধান্ত গ্ৰহণযোগ্য বুলি লোৱা নহয়। গতিকে উত্তৰটো \"I আৰু II দুয়োটা গ্ৰহণযোগ্য\"।"
     }
   }
 ]

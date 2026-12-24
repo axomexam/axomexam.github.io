@@ -1,0 +1,53 @@
+{
+ "batch": 890,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/pattern-completion/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 pattern-completion bank. Built audit/pattern.py on the series reader: the four 100-unit panels are reduced to the features a solver follows, every changing feature is carried on by its step or alternation, and exactly one option may match. The rebuilt bank verifies 57 of 57.",
+ "summary": {
+  "scanned": 57,
+  "confirmed_on_article": 57,
+  "no_article_found": 0,
+  "explanations_rebuilt": 57,
+  "duplicate_facts_repaired": 2,
+  "crosscheck_fixed": 17,
+  "removed": 0,
+  "factual_wrong": 9,
+  "structural_fixes": 57,
+  "explanation_rewrites": 57,
+  "total_corrections": 114,
+  "already_correct": 0,
+  "gate": "audit_file PASS 57/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A12 B19 C10 D16, longest run 3",
+  "removal": "57->57 questions, no question removed",
+  "answer_types": "options are four drawn figures",
+  "verifier": "audit/pattern.py: 57 of 57 rows have exactly one option that completes the pattern"
+ },
+ "defects": [
+  {
+   "type": "invisible_rule",
+   "rows": 8,
+   "detail": "all four panels drew the same figure, so the stated rule — one more square, a 45-degree turn — could not be seen and the question had no answer"
+  },
+  {
+   "type": "several_correct",
+   "rows": 17,
+   "detail": "two or three options carried the same features, so more than one completed the pattern"
+  },
+  {
+   "type": "key_contradicts_pattern",
+   "rows": 1,
+   "detail": "the keyed option did not continue the pattern the panels showed"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 21,
+   "detail": "36 sentences covered 57 rows and none named the shapes or the numbers of its own figure; each row now states its own rule, counts and answer letter in both languages"
+  }
+ ],
+ "notes": [
+  "A strip of four panels is the same problem as a series: read each panel, continue every changing feature, then demand one match.",
+  "An alternation is a rule as much as a step: counts and dot numbers that go 1, 2, 1, 2 must be carried on as an alternation, not treated as unreadable."
+ ],
+ "final_state": "57 distinct strips, 57 distinct explanations in both languages, four different options per row and exactly one that completes the pattern"
+}

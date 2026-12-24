@@ -1,0 +1,46 @@
+{
+ "batch": 875,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/counting-figures/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a counting-figure bank. Triangles, squares, straight lines and a grid question. Every key was recomputed from the drawn line work instead of trusted. Wrong keys were moved to the count the lines really make, option sets were rebuilt around the true number, figures that could not support the question (bare crosses, grids of 30 by 25 cells, missing figures, flat cube outlines) were redrawn, and every explanation was rewritten as the actual count.",
+ "summary": {
+  "scanned": 92,
+  "confirmed_on_article": 92,
+  "no_article_found": 0,
+  "explanations_rebuilt": 91,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 9,
+  "structural_fixes": 50,
+  "explanation_rewrites": 91,
+  "total_corrections": 150,
+  "already_correct": 83,
+  "gate": "audit_file PASS 92/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - answers spread over the four letters",
+  "removal": "92->92 questions, no question removed",
+  "answer_types": "numeric options; the key sits on the option holding the true count",
+  "verifier": "audit/figcount.py recomputes every figure: 0 mismatches after the repair"
+ },
+ "defects": [
+  {
+   "rows": 9,
+   "detail": "the key named a count the drawn lines do not make; moved to the true count and the options rebuilt around it",
+   "type": "wrong_key"
+  },
+  {
+   "rows": 50,
+   "detail": "figure redrawn or rescaled: bare cross, 30x25 grid cells, missing figure, flat cube outline, or a repeat of another row",
+   "type": "figure_rebuilt"
+  },
+  {
+   "rows": 91,
+   "detail": "explanation replaced by the count the figure actually yields",
+   "type": "explanation_stub"
+  }
+ ],
+ "notes": [
+  "Counts are the ground truth in this bank, so the key follows the drawing."
+ ]
+}

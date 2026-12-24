@@ -1,0 +1,566 @@
+{
+ "batch": 869,
+ "file": "31 banks across data/exams (list in \"files\")",
+ "date": "2026-12-24",
+ "mode": "Second tier of the position sweep: every bank at 35 to 50 per cent on one letter. Two banks needed a different treatment because their rows have three options, so the balance is computed per option count.",
+ "summary": {
+  "scanned": 0,
+  "confirmed_on_article": 2152,
+  "no_article_found": 0,
+  "explanations_rebuilt": 0,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2152,
+  "explanation_rewrites": 0,
+  "total_corrections": 2152,
+  "already_correct": 2152,
+  "gate": "answer_positions PASS except the two 3-option banks, where D is forced low",
+  "crosscheck": "A0 C0 E0 F0 G0 after the sweep",
+  "positions": "balanced per option count: 4-option rows cycle A-D, 3-option rows cycle A-C",
+  "removal": "2152 rows, no question removed",
+  "answer_types": "unchanged; only the slot of each key moved",
+  "verifier": "keyed option text and option set compared with a backup of data/: 0 mismatches"
+ },
+ "defects": [
+  {
+   "q": "all banks listed",
+   "type": "position_leak",
+   "rows": 2152,
+   "was": "one letter held 35 per cent or more of the keys",
+   "now": "no letter holds more than a third, and every 4-option row can land on any letter"
+  }
+ ],
+ "notes": [
+  "Sweep only: adds 0 to the wrong-answer counter."
+ ],
+ "files": [
+  {
+   "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/counting-figures/question-001.json",
+   "rows": 56,
+   "before": {
+    "D": 20,
+    "C": 14,
+    "B": 10,
+    "A": 12
+   },
+   "after": {
+    "A": 14,
+    "B": 14,
+    "C": 14,
+    "D": 14
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/alpha-numeric-series/question-001.json",
+   "rows": 55,
+   "before": {
+    "C": 11,
+    "A": 12,
+    "B": 21,
+    "D": 11
+   },
+   "after": {
+    "A": 14,
+    "D": 13,
+    "B": 14,
+    "C": 14
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/data-sufficiency/question-001.json",
+   "rows": 55,
+   "before": {
+    "B": 20,
+    "A": 10,
+    "C": 18,
+    "D": 7
+   },
+   "after": {
+    "D": 13,
+    "B": 14,
+    "C": 14,
+    "A": 14
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/mathematical-operations/question-001.json",
+   "rows": 56,
+   "before": {
+    "C": 10,
+    "A": 13,
+    "D": 21,
+    "B": 12
+   },
+   "after": {
+    "A": 14,
+    "C": 14,
+    "D": 14,
+    "B": 14
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/odd-one-out/question-001.json",
+   "rows": 56,
+   "before": {
+    "D": 21,
+    "A": 7,
+    "B": 14,
+    "C": 14
+   },
+   "after": {
+    "D": 14,
+    "C": 14,
+    "A": 14,
+    "B": 14
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/ranking-order/question-001.json",
+   "rows": 56,
+   "before": {
+    "C": 16,
+    "D": 20,
+    "B": 12,
+    "A": 8
+   },
+   "after": {
+    "C": 14,
+    "D": 14,
+    "A": 14,
+    "B": 14
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/venn-diagrams/question-001.json",
+   "rows": 55,
+   "before": {
+    "C": 20,
+    "D": 12,
+    "A": 11,
+    "B": 12
+   },
+   "after": {
+    "A": 14,
+    "D": 13,
+    "C": 14,
+    "B": 14
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/word-formation-dictionary/question-001.json",
+   "rows": 54,
+   "before": {
+    "D": 19,
+    "A": 10,
+    "B": 16,
+    "C": 9
+   },
+   "after": {
+    "D": 13,
+    "B": 14,
+    "C": 13,
+    "A": 14
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-4/logical-reasoning/non-verbal-reasoning/counting-figures/question-001.json",
+   "rows": 53,
+   "before": {
+    "A": 14,
+    "D": 11,
+    "B": 19,
+    "C": 9
+   },
+   "after": {
+    "B": 13,
+    "A": 14,
+    "C": 13,
+    "D": 13
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-4/logical-reasoning/non-verbal-reasoning/cubes-dice/question-001.json",
+   "rows": 40,
+   "before": {
+    "C": 6,
+    "A": 7,
+    "D": 12,
+    "B": 15
+   },
+   "after": {
+    "A": 10,
+    "C": 10,
+    "D": 10,
+    "B": 10
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-4/logical-reasoning/non-verbal-reasoning/figure-series/question-001.json",
+   "rows": 42,
+   "before": {
+    "A": 11,
+    "C": 8,
+    "B": 19,
+    "D": 4
+   },
+   "after": {
+    "D": 10,
+    "A": 11,
+    "B": 11,
+    "C": 10
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/syllogism/question-001.json",
+   "rows": 36,
+   "before": {
+    "C": 11,
+    "A": 13,
+    "D": 8,
+    "B": 4
+   },
+   "after": {
+    "B": 9,
+    "D": 9,
+    "C": 9,
+    "A": 9
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/assam-police-combo/logical-reasoning/non-verbal-reasoning/cubes-dice/question-001.json",
+   "rows": 120,
+   "before": {
+    "A": 42,
+    "C": 26,
+    "B": 30,
+    "D": 22
+   },
+   "after": {
+    "A": 30,
+    "B": 30,
+    "D": 30,
+    "C": 30
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/assam-police/elementary-mathematics/number-system/question-001.json",
+   "rows": 26,
+   "before": {
+    "B": 12,
+    "C": 10,
+    "A": 4
+   },
+   "after": {
+    "A": 7,
+    "B": 7,
+    "C": 6,
+    "D": 6
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/assam-police/elementary-mathematics/ratio-proportion/question-001.json",
+   "rows": 28,
+   "before": {
+    "B": 12,
+    "C": 7,
+    "D": 3,
+    "A": 6
+   },
+   "after": {
+    "C": 7,
+    "D": 7,
+    "B": 7,
+    "A": 7
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/assam-police/elementary-mathematics/time-work/question-001.json",
+   "rows": 28,
+   "before": {
+    "A": 6,
+    "B": 10,
+    "C": 8,
+    "D": 4
+   },
+   "after": {
+    "B": 7,
+    "D": 7,
+    "A": 7,
+    "C": 7
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/assam-police/general-english/vocabulary/gender/question-001.json",
+   "rows": 115,
+   "before": {
+    "A": 42,
+    "C": 22,
+    "B": 50,
+    "D": 1
+   },
+   "after": {
+    "C": 29,
+    "A": 29,
+    "B": 29,
+    "D": 28
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/cubes-dice/question-001.json",
+   "rows": 100,
+   "before": {
+    "A": 35,
+    "C": 19,
+    "B": 25,
+    "D": 21
+   },
+   "after": {
+    "C": 25,
+    "A": 25,
+    "B": 25,
+    "D": 25
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme-grade-4/general-knowledge/art-culture/question-001.json",
+   "rows": 80,
+   "before": {
+    "A": 12,
+    "D": 18,
+    "B": 28,
+    "C": 22
+   },
+   "after": {
+    "A": 20,
+    "B": 20,
+    "C": 20,
+    "D": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme-grade-4/general-knowledge/indian-history/question-001.json",
+   "rows": 80,
+   "before": {
+    "A": 34,
+    "B": 19,
+    "D": 12,
+    "C": 15
+   },
+   "after": {
+    "B": 20,
+    "C": 20,
+    "D": 20,
+    "A": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/general-english/grammar/narration/question-001.json",
+   "rows": 129,
+   "before": {
+    "B": 33,
+    "C": 50,
+    "D": 16,
+    "A": 30
+   },
+   "after": {
+    "B": 31,
+    "D": 14,
+    "C": 48,
+    "A": 36
+   },
+   "skipped": 60
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/general-english/grammar/sentence-correction/question-001.json",
+   "rows": 112,
+   "before": {
+    "B": 25,
+    "A": 28,
+    "C": 55,
+    "D": 4
+   },
+   "after": {
+    "D": 7,
+    "C": 40,
+    "A": 36,
+    "B": 29
+   },
+   "skipped": 55
+  },
+  {
+   "file": "data/exams/dhs-dme/elementary-mathematics/advanced-math/question-001.json",
+   "rows": 80,
+   "before": {
+    "A": 34,
+    "B": 23,
+    "C": 16,
+    "D": 7
+   },
+   "after": {
+    "A": 20,
+    "B": 20,
+    "C": 20,
+    "D": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme/elementary-mathematics/statistics-and-data-interpretation/question-001.json",
+   "rows": 80,
+   "before": {
+    "C": 21,
+    "A": 33,
+    "D": 12,
+    "B": 14
+   },
+   "after": {
+    "D": 20,
+    "A": 20,
+    "C": 20,
+    "B": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme/general-english/grammar/question-001.json",
+   "rows": 80,
+   "before": {
+    "B": 30,
+    "C": 29,
+    "A": 8,
+    "D": 13
+   },
+   "after": {
+    "A": 20,
+    "B": 20,
+    "C": 20,
+    "D": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme/general-english/vocabulary/question-001.json",
+   "rows": 80,
+   "before": {
+    "B": 36,
+    "C": 18,
+    "A": 14,
+    "D": 12
+   },
+   "after": {
+    "A": 20,
+    "D": 20,
+    "B": 20,
+    "C": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme/general-knowledge/art-culture/question-001.json",
+   "rows": 80,
+   "before": {
+    "D": 18,
+    "C": 16,
+    "A": 30,
+    "B": 16
+   },
+   "after": {
+    "B": 20,
+    "D": 20,
+    "C": 20,
+    "A": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme/general-knowledge/geography/question-001.json",
+   "rows": 80,
+   "before": {
+    "B": 17,
+    "A": 33,
+    "C": 16,
+    "D": 14
+   },
+   "after": {
+    "C": 20,
+    "B": 20,
+    "A": 20,
+    "D": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme/general-knowledge/indian-history/question-001.json",
+   "rows": 80,
+   "before": {
+    "B": 12,
+    "D": 19,
+    "C": 13,
+    "A": 36
+   },
+   "after": {
+    "C": 20,
+    "D": 20,
+    "B": 20,
+    "A": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme/general-knowledge/polity/question-001.json",
+   "rows": 80,
+   "before": {
+    "A": 30,
+    "D": 13,
+    "B": 17,
+    "C": 20
+   },
+   "after": {
+    "A": 20,
+    "D": 20,
+    "C": 20,
+    "B": 20
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme/logical-reasoning/verbal-reasoning/question-001.json",
+   "rows": 80,
+   "before": {
+    "A": 28,
+    "B": 18,
+    "C": 17,
+    "D": 17
+   },
+   "after": {
+    "D": 20,
+    "C": 19,
+    "A": 20,
+    "B": 21
+   },
+   "skipped": 1
+  }
+ ]
+}

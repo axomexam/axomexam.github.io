@@ -9,25 +9,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       },
       {
-        "option": "D",
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
+      },
+      {
+        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "There are 2 triangles in the figure.",
-      "as": "চিত্ৰটোত 2 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 1, 1 - the total is 2.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 1, 1 - মুঠ 2 টা।"
     }
   },
   {
@@ -57,8 +57,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 3 triangles in the figure.",
-      "as": "চিত্ৰটোত 3 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 1, 1, 1 - the total is 3.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 1, 1, 1 - মুঠ 3 টা।"
     }
   },
   {
@@ -75,11 +75,11 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
       },
       {
         "option": "D",
@@ -88,8 +88,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 4 triangles in the figure.",
-      "as": "চিত্ৰটোত 4 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 1, 1, 1, 1 - the total is 4.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 1, 1, 1, 1 - মুঠ 4 টা।"
     }
   },
   {
@@ -106,21 +106,21 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
       },
       {
-        "option": "D",
+        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "There are 3 triangles in the figure.",
-      "as": "চিত্ৰটোত 3 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 2, 1 - the total is 3.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 2, 1 - মুঠ 3 টা।"
     }
   },
   {
@@ -150,8 +150,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 6 triangles in the figure.",
-      "as": "চিত্ৰটোত 6 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 2, 1, 2, 1 - the total is 6.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 2, 1, 2, 1 - মুঠ 6 টা।"
     }
   },
   {
@@ -172,17 +172,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">18</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">13</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">13</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">18</text></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 9 triangles in the figure.",
-      "as": "চিত্ৰটোত 9 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 2, 1, 2, 1, 2, 1 - the total is 9.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 2, 1, 2, 1, 2, 1 - মুঠ 9 টা।"
     }
   },
   {
@@ -195,7 +195,7 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
       },
       {
         "option": "B",
@@ -203,17 +203,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">12</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">12</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 6 triangles in the figure.",
-      "as": "চিত্ৰটোত 6 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 3, 2, 1 - the total is 6.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 3, 2, 1 - মুঠ 6 টা।"
     }
   },
   {
@@ -226,11 +226,11 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">14</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">14</text></svg>"
       },
       {
         "option": "C",
@@ -243,8 +243,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 10 triangles in the figure.",
-      "as": "চিত্ৰটোত 10 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 3, 2, 1 - the total is 10.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 3, 2, 1 - মুঠ 10 টা।"
     }
   },
   {
@@ -274,8 +274,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 12 triangles in the figure.",
-      "as": "চিত্ৰটোত 12 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 3, 2, 1, 3, 2, 1 - the total is 12.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 3, 2, 1, 3, 2, 1 - মুঠ 12 টা।"
     }
   },
   {
@@ -288,11 +288,11 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">88</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">44</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">44</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">46</text></svg>"
       },
       {
         "option": "C",
@@ -300,13 +300,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">46</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">88</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "There are 44 triangles in the figure.",
-      "as": "চিত্ৰটোত 44 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 16, 16, 8, 4 - the total is 44.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 16, 16, 8, 4 - মুঠ 44 টা।"
     }
   },
   {
@@ -319,25 +319,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
       },
       {
-        "option": "D",
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
+      },
+      {
+        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">12</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "There are 8 triangles in the figure.",
-      "as": "চিত্ৰটোত 8 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 6, 2 - the total is 8.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 6, 2 - মুঠ 8 টা।"
     }
   },
   {
@@ -350,7 +350,7 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
       },
       {
         "option": "B",
@@ -358,17 +358,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "There are 8 triangles in the figure.",
-      "as": "চিত্ৰটোত 8 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 4 - the total is 8.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 4 - মুঠ 8 টা।"
     }
   },
   {
@@ -381,7 +381,7 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       },
       {
         "option": "B",
@@ -389,17 +389,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "There are 3 triangles in the figure.",
-      "as": "চিত্ৰটোত 3 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 2, 1 - the total is 3.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 2, 1 - মুঠ 3 টা।"
     }
   },
   {
@@ -416,21 +416,21 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">32</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">20</text></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">19</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">32</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">20</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">19</text></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 16 triangles in the figure.",
-      "as": "চিত্ৰটোত 16 টা ত্ৰিভুজ আছে।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 6, 3, 6, 1 - the total is 16.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 6, 3, 6, 1 - মুঠ 16 টা।"
     }
   },
   {
@@ -443,25 +443,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">10</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">9</text></svg>"
       },
       {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+      },
+      {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">10</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "There are 5 squares in the figure.",
-      "as": "চিত্ৰটোত 5 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 2 columns and 2 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 2 = 4; side 2: 1 × 1 = 1. The total is 5.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 2 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 2 = 4; side 2: 1 × 1 = 1। মুঠ 5 টা।"
     }
   },
   {
@@ -474,25 +474,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">18</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">14</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">13</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">15</text></svg>"
       },
       {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">18</text></svg>"
+      },
+      {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">14</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">13</text></svg>"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "There are 14 squares in the figure.",
-      "as": "চিত্ৰটোত 14 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 3 columns and 3 rows of unit squares, so every square side is a whole number of cells. side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1. The total is 14.",
+      "as": "চিত্ৰখন 3 স্তম্ভ আৰু 3 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1। মুঠ 14 টা।"
     }
   },
   {
@@ -505,25 +505,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">33</text></svg>"
-      },
-      {
-        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">32</text></svg>"
       },
       {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">33</text></svg>"
+      },
+      {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">34</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">30</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">30</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">34</text></svg>"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "There are 30 squares in the figure.",
-      "as": "চিত্ৰটোত 30 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 4 columns and 4 rows of unit squares, so every square side is a whole number of cells. side 1: 4 × 4 = 16; side 2: 3 × 3 = 9; side 3: 2 × 2 = 4; side 4: 1 × 1 = 1. The total is 30.",
+      "as": "চিত্ৰখন 4 স্তম্ভ আৰু 4 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 4 × 4 = 16; side 2: 3 × 3 = 9; side 3: 2 × 2 = 4; side 4: 1 × 1 = 1। মুঠ 30 টা।"
     }
   },
   {
@@ -536,25 +536,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">12</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">13</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">10</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
       },
       {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">12</text></svg>"
+      },
+      {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">13</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">10</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "There are 10 squares in the figure.",
-      "as": "চিত্ৰটোত 10 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 2 columns and 2 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 2 = 4; side 2: 1 × 1 = 1. The total is 10.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 2 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 2 = 4; side 2: 1 × 1 = 1। মুঠ 10 টা।"
     }
   },
   {
@@ -567,7 +567,7 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">31</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">62</text></svg>"
       },
       {
         "option": "B",
@@ -579,13 +579,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">62</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">31</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "There are 31 squares in the figure.",
-      "as": "চিত্ৰটোত 31 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 3 columns and 3 rows of unit squares, so every square side is a whole number of cells. side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1. The total is 31.",
+      "as": "চিত্ৰখন 3 স্তম্ভ আৰু 3 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1। মুঠ 31 টা।"
     }
   },
   {
@@ -598,25 +598,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
-      },
-      {
-        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
       },
       {
-        "option": "C",
+        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
       },
       {
-        "option": "D",
+        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "There are 2 squares in the figure.",
-      "as": "চিত্ৰটোত 2 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 2 columns and 2 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 2 = 4; side 2: 1 × 1 = 1. The total is 2.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 2 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 2 = 4; side 2: 1 × 1 = 1। মুঠ 2 টা।"
     }
   },
   {
@@ -629,7 +629,7 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">9</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
       },
       {
         "option": "B",
@@ -637,17 +637,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">9</text></svg>"
       },
       {
         "option": "D",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "There are 9 rectangles in the figure.",
-      "as": "চিত্ৰটোত 9 টা আয়ত আছে।"
+      "en": "The figure has 3 vertical and 3 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(3,2) = 3 × 3 = 9.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 3 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(3,2) = 9।"
     }
   },
   {
@@ -660,11 +660,11 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">19</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">36</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">36</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">19</text></svg>"
       },
       {
         "option": "C",
@@ -677,8 +677,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 18 rectangles in the figure.",
-      "as": "চিত্ৰটোত 18 টা আয়ত আছে।"
+      "en": "The figure has 4 vertical and 3 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(4,2) × C(3,2) = 6 × 3 = 18.",
+      "as": "চিত্ৰখনত 4 টা উলম্ব আৰু 3 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(4,2) × C(3,2) = 18।"
     }
   },
   {
@@ -691,15 +691,15 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">39</text></svg>"
-      },
-      {
-        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">35</text></svg>"
       },
       {
-        "option": "C",
+        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">38</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">39</text></svg>"
       },
       {
         "option": "D",
@@ -708,8 +708,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 36 rectangles in the figure.",
-      "as": "চিত্ৰটোত 36 টা আয়ত আছে।"
+      "en": "The figure has 4 vertical and 4 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(4,2) × C(4,2) = 6 × 6 = 36.",
+      "as": "চিত্ৰখনত 4 টা উলম্ব আৰু 4 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(4,2) × C(4,2) = 36।"
     }
   },
   {
@@ -722,25 +722,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">61</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">120</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">60</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">61</text></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">120</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">60</text></svg>"
       },
       {
         "option": "D",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">63</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "There are 60 rectangles in the figure.",
-      "as": "চিত্ৰটোত 60 টা আয়ত আছে।"
+      "en": "The figure has 5 vertical and 4 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(5,2) × C(4,2) = 10 × 6 = 60.",
+      "as": "চিত্ৰখনত 5 টা উলম্ব আৰু 4 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(5,2) × C(4,2) = 60।"
     }
   },
   {
@@ -753,25 +753,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">100</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">200</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">103</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">50</text></svg>"
       },
       {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">103</text></svg>"
+      },
+      {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">200</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">100</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "There are 100 rectangles in the figure.",
-      "as": "চিত্ৰটোত 100 টা আয়ত আছে।"
+      "en": "The figure has 5 vertical and 5 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(5,2) × C(5,2) = 10 × 10 = 100.",
+      "as": "চিত্ৰখনত 5 টা উলম্ব আৰু 5 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(5,2) × C(5,2) = 100।"
     }
   },
   {
@@ -784,25 +784,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">30</text></svg>"
-      },
-      {
-        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">33</text></svg>"
       },
       {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">15</text></svg>"
+      },
+      {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">31</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">30</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">15</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">31</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "There are 30 rectangles in the figure.",
-      "as": "চিত্ৰটোত 30 টা আয়ত আছে।"
+      "en": "The figure has 5 vertical and 3 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(5,2) × C(3,2) = 10 × 3 = 30.",
+      "as": "চিত্ৰখনত 5 টা উলম্ব আৰু 3 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(5,2) × C(3,2) = 30।"
     }
   },
   {
@@ -815,7 +815,7 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
       },
       {
         "option": "B",
@@ -823,17 +823,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 5 straight lines in the figure.",
-      "as": "চিত্ৰটোত 5 টা সৰলৰেখা আছে।"
+      "en": "The drawing has 5 line pieces, but pieces that lie on the same straight line count as one, so the figure has 5 straight lines.",
+      "as": "চিত্ৰখনত 5 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 5 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -846,11 +846,11 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">10</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">10</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
       },
       {
         "option": "C",
@@ -861,10 +861,10 @@
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "There are 5 straight lines in the figure.",
-      "as": "চিত্ৰটোত 5 টা সৰলৰেখা আছে।"
+      "en": "The drawing has 5 line pieces, but pieces that lie on the same straight line count as one, so the figure has 5 straight lines.",
+      "as": "চিত্ৰখনত 5 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 5 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -877,7 +877,7 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
       },
       {
         "option": "B",
@@ -889,13 +889,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "There are 4 straight lines in the figure.",
-      "as": "চিত্ৰটোত 4 টা সৰলৰেখা আছে।"
+      "en": "The drawing has 4 line pieces, but pieces that lie on the same straight line count as one, so the figure has 4 straight lines.",
+      "as": "চিত্ৰখনত 4 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 4 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -908,7 +908,7 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       },
       {
         "option": "B",
@@ -920,13 +920,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "There are 6 straight lines in the figure.",
-      "as": "চিত্ৰটোত 6 টা সৰলৰেখা আছে।"
+      "en": "The drawing has 6 line pieces, but pieces that lie on the same straight line count as one, so the figure has 6 straight lines.",
+      "as": "চিত্ৰখনত 6 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 6 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -939,11 +939,197 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
       },
       {
         "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The drawing has 3 line pieces, but pieces that lie on the same straight line count as one, so the figure has 3 straight lines.",
+      "as": "চিত্ৰখনত 3 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 3 টা সৰল ৰেখা আছে।"
+    }
+  },
+  {
+    "id": "counting-figure-032",
+    "q": {
+      "en": "How many circles are there in the figure?",
+      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><circle cx=\"33.57\" cy=\"70.0\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"85.0\" cy=\"70.0\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"136.43\" cy=\"70.0\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+    "options": [
+      {
+        "option": "A",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
+      },
+      {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each circle in the figure is a separate closed curve, and there are 3 of them. Counting them one by one gives 3.",
+      "as": "চিত্ৰখনৰ প্ৰতিটো বৃত্ত এটা সুকীয়া বন্ধ ৰেখা, আৰু এনে 3 টা আছে। এটা এটাকৈ গণনা কৰিলে 3 টা পোৱা যায়।"
+    }
+  },
+  {
+    "id": "counting-figure-033",
+    "q": {
+      "en": "How many circles are there in the figure?",
+      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><circle cx=\"33.57\" cy=\"44.29\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"85.0\" cy=\"44.29\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"136.43\" cy=\"44.29\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"33.57\" cy=\"95.71\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+    "options": [
+      {
+        "option": "A",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+      },
+      {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each circle in the figure is a separate closed curve, and there are 4 of them. Counting them one by one gives 4.",
+      "as": "চিত্ৰখনৰ প্ৰতিটো বৃত্ত এটা সুকীয়া বন্ধ ৰেখা, আৰু এনে 4 টা আছে। এটা এটাকৈ গণনা কৰিলে 4 টা পোৱা যায়।"
+    }
+  },
+  {
+    "id": "counting-figure-034",
+    "q": {
+      "en": "How many circles are there in the figure?",
+      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><circle cx=\"33.57\" cy=\"44.29\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"85.0\" cy=\"44.29\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"136.43\" cy=\"44.29\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"33.57\" cy=\"95.71\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"85.0\" cy=\"95.71\" r=\"21.43\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+    "options": [
+      {
+        "option": "A",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+      },
+      {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each circle in the figure is a separate closed curve, and there are 5 of them. Counting them one by one gives 5.",
+      "as": "চিত্ৰখনৰ প্ৰতিটো বৃত্ত এটা সুকীয়া বন্ধ ৰেখা, আৰু এনে 5 টা আছে। এটা এটাকৈ গণনা কৰিলে 5 টা পোৱা যায়।"
+    }
+  },
+  {
+    "id": "counting-figure-035",
+    "q": {
+      "en": "How many circles are there in the figure?",
+      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><circle cx=\"56.2\" cy=\"70.0\" r=\"24.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"113.8\" cy=\"70.0\" r=\"24.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+    "options": [
+      {
+        "option": "A",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
+      },
+      {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each circle in the figure is a separate closed curve, and there are 2 of them. Counting them one by one gives 2.",
+      "as": "চিত্ৰখনৰ প্ৰতিটো বৃত্ত এটা সুকীয়া বন্ধ ৰেখা, আৰু এনে 2 টা আছে। এটা এটাকৈ গণনা কৰিলে 2 টা পোৱা যায়।"
+    }
+  },
+  {
+    "id": "counting-figure-036",
+    "q": {
+      "en": "How many circles are there in the figure?",
+      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><circle cx=\"36.21\" cy=\"67.00\" r=\"19.29\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"82.50\" cy=\"67.00\" r=\"19.29\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"128.79\" cy=\"67.00\" r=\"19.29\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+    "options": [
+      {
+        "option": "A",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+      },
+      {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each circle in the figure is a separate closed curve, and there are 3 of them. Counting them one by one gives 3.",
+      "as": "চিত্ৰখনৰ প্ৰতিটো বৃত্ত এটা সুকীয়া বন্ধ ৰেখা, আৰু এনে 3 টা আছে। এটা এটাকৈ গণনা কৰিলে 3 টা পোৱা যায়।"
+    }
+  },
+  {
+    "id": "counting-figure-037",
+    "q": {
+      "en": "How many circles are there in the figure?",
+      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><circle cx=\"38.04\" cy=\"65.98\" r=\"18.13\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"81.55\" cy=\"65.98\" r=\"18.13\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"125.06\" cy=\"65.98\" r=\"18.13\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+    "options": [
+      {
+        "option": "A",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+      },
+      {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
       },
       {
         "option": "C",
@@ -956,194 +1142,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 3 straight lines in the figure.",
-      "as": "চিত্ৰটোত 3 টা সৰলৰেখা আছে।"
-    }
-  },
-  {
-    "id": "counting-figure-032",
-    "q": {
-      "en": "How many circles are there in the figure?",
-      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"100\" cy=\"80\" r=\"20\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"100\" cy=\"80\" r=\"40\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"100\" cy=\"80\" r=\"60\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>",
-    "options": [
-      {
-        "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
-      },
-      {
-        "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
-      },
-      {
-        "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "There are 3 circles in the figure.",
-      "as": "চিত্ৰটোত 3 টা বৃত্ত আছে।"
-    }
-  },
-  {
-    "id": "counting-figure-033",
-    "q": {
-      "en": "How many circles are there in the figure?",
-      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"100\" cy=\"80\" r=\"15\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"100\" cy=\"80\" r=\"32\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"100\" cy=\"80\" r=\"49\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"100\" cy=\"80\" r=\"66\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>",
-    "options": [
-      {
-        "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
-      },
-      {
-        "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
-      },
-      {
-        "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "There are 4 circles in the figure.",
-      "as": "চিত্ৰটোত 4 টা বৃত্ত আছে।"
-    }
-  },
-  {
-    "id": "counting-figure-034",
-    "q": {
-      "en": "How many circles are there in the figure?",
-      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"100\" cy=\"40\" r=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"60\" cy=\"80\" r=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"140\" cy=\"80\" r=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"80\" cy=\"118\" r=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"120\" cy=\"118\" r=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>",
-    "options": [
-      {
-        "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
-      },
-      {
-        "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
-      },
-      {
-        "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "There are 5 circles in the figure.",
-      "as": "চিত্ৰটোত 5 টা বৃত্ত আছে।"
-    }
-  },
-  {
-    "id": "counting-figure-035",
-    "q": {
-      "en": "How many circles are there in the figure?",
-      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"72\" cy=\"80\" r=\"45\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"128\" cy=\"80\" r=\"45\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>",
-    "options": [
-      {
-        "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
-      },
-      {
-        "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
-      },
-      {
-        "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "There are 2 circles in the figure.",
-      "as": "চিত্ৰটোত 2 টা বৃত্ত আছে।"
-    }
-  },
-  {
-    "id": "counting-figure-036",
-    "q": {
-      "en": "How many circles are there in the figure?",
-      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"100\" cy=\"80\" r=\"60\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"78\" cy=\"70\" r=\"18\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"124\" cy=\"96\" r=\"18\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>",
-    "options": [
-      {
-        "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
-      },
-      {
-        "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
-      },
-      {
-        "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "There are 3 circles in the figure.",
-      "as": "চিত্ৰটোত 3 টা বৃত্ত আছে।"
-    }
-  },
-  {
-    "id": "counting-figure-037",
-    "q": {
-      "en": "How many circles are there in the figure?",
-      "as": "চিত্ৰটোত কিমান বৃত্ত আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"52\" cy=\"80\" r=\"28\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"100\" cy=\"80\" r=\"28\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"148\" cy=\"80\" r=\"28\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>",
-    "options": [
-      {
-        "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
-      },
-      {
-        "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
-      },
-      {
-        "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "There are 3 circles in the figure.",
-      "as": "চিত্ৰটোত 3 টা বৃত্ত আছে।"
+      "en": "Each circle in the figure is a separate closed curve, and there are 3 of them. Counting them one by one gives 3.",
+      "as": "চিত্ৰখনৰ প্ৰতিটো বৃত্ত এটা সুকীয়া বন্ধ ৰেখা, আৰু এনে 3 টা আছে। এটা এটাকৈ গণনা কৰিলে 3 টা পোৱা যায়।"
     }
   },
   {
@@ -1156,25 +1156,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
       },
       {
-        "option": "D",
+        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The figure is divided into 4 parts.",
-      "as": "চিত্ৰটো 4 টা ভাগত বিভক্ত।"
+      "en": "The lines run right across the figure, so it is a grid of 2 columns and 2 rows of pieces. Counting the pieces row by row gives 2 × 2 = 4.",
+      "as": "ৰেখাবোৰ চিত্ৰখনৰ মাজেৰে গৈছে, গতিকে ই 2 স্তম্ভ আৰু 2 শাৰীৰ জাল। শাৰী শাৰীকৈ গণনা কৰিলে 2 × 2 = 4 টা টুকুৰা পোৱা যায়।"
     }
   },
   {
@@ -1187,25 +1187,25 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
-      },
-      {
-        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
       },
       {
-        "option": "C",
+        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
       },
       {
-        "option": "D",
+        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">9</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The figure is divided into 9 parts.",
-      "as": "চিত্ৰটো 9 টা ভাগত বিভক্ত।"
+      "en": "The lines run right across the figure, so it is a grid of 3 columns and 3 rows of pieces. Counting the pieces row by row gives 3 × 3 = 9.",
+      "as": "ৰেখাবোৰ চিত্ৰখনৰ মাজেৰে গৈছে, গতিকে ই 3 স্তম্ভ আৰু 3 শাৰীৰ জাল। শাৰী শাৰীকৈ গণনা কৰিলে 3 × 3 = 9 টা টুকুৰা পোৱা যায়।"
     }
   },
   {
@@ -1218,11 +1218,11 @@
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>"
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
       },
       {
         "option": "C",
@@ -1230,13 +1230,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The figure is divided into 3 parts.",
-      "as": "চিত্ৰটো 3 টা ভাগত বিভক্ত।"
+      "en": "The lines meet at 5 points and cut the figure into separate closed pieces. Counting each piece once, the figure is divided into 3 parts.",
+      "as": "ৰেখাবোৰে 5 টা বিন্দুত লগ লাগি চিত্ৰখনক সুকীয়া বন্ধ টুকুৰাত ভাগ কৰিছে। প্ৰতিটো টুকুৰা এটাবাৰকৈ গণিলে চিত্ৰখন 3 ভাগত বিভক্ত।"
     }
   },
   {
@@ -1253,21 +1253,21 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The figure is divided into 4 parts.",
-      "as": "চিত্ৰটো 4 টা ভাগত বিভক্ত।"
+      "en": "The lines meet at 4 points and cut the figure into separate closed pieces. Counting each piece once, the figure is divided into 4 parts.",
+      "as": "ৰেখাবোৰে 4 টা বিন্দুত লগ লাগি চিত্ৰখনক সুকীয়া বন্ধ টুকুৰাত ভাগ কৰিছে। প্ৰতিটো টুকুৰা এটাবাৰকৈ গণিলে চিত্ৰখন 4 ভাগত বিভক্ত।"
     }
   },
   {
@@ -1284,7 +1284,7 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">16</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">20</text></svg>"
       },
       {
         "option": "C",
@@ -1292,13 +1292,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">20</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">16</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The figure is divided into 16 parts.",
-      "as": "চিত্ৰটো 16 টা ভাগত বিভক্ত।"
+      "en": "The lines meet at 9 points and cut the figure into separate closed pieces. Counting each piece once, the figure is divided into 16 parts.",
+      "as": "ৰেখাবোৰে 9 টা বিন্দুত লগ লাগি চিত্ৰখনক সুকীয়া বন্ধ টুকুৰাত ভাগ কৰিছে। প্ৰতিটো টুকুৰা এটাবাৰকৈ গণিলে চিত্ৰখন 16 ভাগত বিভক্ত।"
     }
   },
   {
@@ -1307,29 +1307,29 @@
       "en": "Into how many parts is the figure divided?",
       "as": "চিত্ৰটো কিমান ভাগত বিভক্ত হৈছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"100\" cy=\"80\" r=\"60\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"40.00\" y1=\"80.00\" x2=\"160.00\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"100.00\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"57.00\" y1=\"37.00\" x2=\"143.00\" y2=\"123.00\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85\" y1=\"20\" x2=\"20\" y2=\"120\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"20\" x2=\"150\" y2=\"120\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"120\" x2=\"150\" y2=\"120\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"20\" x2=\"85\" y2=\"120\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"120\" x2=\"117.5\" y2=\"70\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"120\" x2=\"52.5\" y2=\"70\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">10</text></svg>"
-      },
-      {
-        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       },
       {
-        "option": "C",
+        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
       },
       {
-        "option": "D",
+        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">10</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The figure is divided into 6 parts.",
-      "as": "চিত্ৰটো 6 টা ভাগত বিভক্ত।"
+      "en": "The lines meet at 6 points and cut the figure into separate closed pieces. Counting each piece once, the figure is divided into 6 parts.",
+      "as": "ৰেখাবোৰে 6 টা বিন্দুত লগ লাগি চিত্ৰখনক সুকীয়া বন্ধ টুকুৰাত ভাগ কৰিছে। প্ৰতিটো টুকুৰা এটাবাৰকৈ গণিলে চিত্ৰখন 6 ভাগত বিভক্ত।"
     }
   },
   {
@@ -1338,29 +1338,29 @@
       "en": "How many cubes are there in the figure?",
       "as": "চিত্ৰটোত কিমান ঘনক আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.36\" y1=\"40.00\" x2=\"134.64\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"30.72\" y1=\"60.00\" x2=\"100.00\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.64\" y1=\"40.00\" x2=\"65.36\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"169.28\" y1=\"60.00\" x2=\"100.00\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"100.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.36\" y1=\"120.00\" x2=\"65.36\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"30.72\" y1=\"140.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"100.00\" x2=\"30.72\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"60.00\" x2=\"30.72\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"100.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.64\" y1=\"120.00\" x2=\"134.64\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"169.28\" y1=\"140.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"100.00\" x2=\"169.28\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"60.00\" x2=\"169.28\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85.0\" y1=\"51.2\" x2=\"104.5\" y2=\"62.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.5\" y1=\"62.5\" x2=\"85.0\" y2=\"73.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"73.8\" x2=\"65.5\" y2=\"62.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.5\" y1=\"62.5\" x2=\"85.0\" y2=\"51.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"28.8\" x2=\"104.5\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.5\" y1=\"40.0\" x2=\"85.0\" y2=\"51.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"51.2\" x2=\"65.5\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.5\" y1=\"40.0\" x2=\"85.0\" y2=\"28.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"51.2\" x2=\"85.0\" y2=\"28.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.5\" y1=\"62.5\" x2=\"104.5\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"73.8\" x2=\"85.0\" y2=\"51.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.5\" y1=\"62.5\" x2=\"65.5\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"94.7\" y1=\"56.9\" x2=\"94.7\" y2=\"34.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"94.7\" y1=\"34.4\" x2=\"75.3\" y2=\"45.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"75.3\" y1=\"56.9\" x2=\"75.3\" y2=\"34.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"75.3\" y1=\"34.4\" x2=\"94.7\" y2=\"45.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"104.5\" y2=\"51.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"65.5\" y2=\"51.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
-      },
-      {
-        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
       },
       {
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">11</text></svg>"
+      },
+      {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">12</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">9</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">9</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">12</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The figure is made of 8 unit cubes.",
-      "as": "চিত্ৰটোত 8 টা একক ঘনক আছে।"
+      "en": "The figure is a single stack 2 cubes long, 2 wide and 2 high, and the lines on its three visible faces mark every unit cube. The block holds 2 × 2 × 2 = 8 cubes, counting the cubes that are hidden inside.",
+      "as": "চিত্ৰখন 2 টা দীঘল, 2 টা বহল আৰু 2 টা ওখ একাষৰীয়া স্তূপ; তাৰ তিনিওটা দেখা পৃষ্ঠৰ ৰেখাই প্ৰতিটো একক ঘনক দেখুৱায়। ভিতৰত লুকাই থকা ঘনকবোৰ ধৰি মুঠ 2 × 2 × 2 = 8 টা ঘনক।"
     }
   },
   {
@@ -1369,7 +1369,7 @@
       "en": "How many cubes are there in the figure?",
       "as": "চিত্ৰটোত কিমান ঘনক আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"76.91\" y1=\"33.33\" x2=\"146.19\" y2=\"73.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"53.81\" y1=\"46.67\" x2=\"123.09\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"30.72\" y1=\"60.00\" x2=\"100.00\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"123.09\" y1=\"33.33\" x2=\"53.81\" y2=\"73.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"146.19\" y1=\"46.67\" x2=\"76.91\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"169.28\" y1=\"60.00\" x2=\"100.00\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"100.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"76.91\" y1=\"113.33\" x2=\"76.91\" y2=\"33.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"53.81\" y1=\"126.67\" x2=\"53.81\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"30.72\" y1=\"140.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"100.00\" x2=\"30.72\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"73.33\" x2=\"30.72\" y2=\"113.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"46.67\" x2=\"30.72\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"100.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"123.09\" y1=\"113.33\" x2=\"123.09\" y2=\"33.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"146.19\" y1=\"126.67\" x2=\"146.19\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"169.28\" y1=\"140.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"100.00\" x2=\"169.28\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"73.33\" x2=\"169.28\" y2=\"113.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"46.67\" x2=\"169.28\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"20.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85.0\" y1=\"51.2\" x2=\"104.5\" y2=\"62.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.5\" y1=\"62.5\" x2=\"85.0\" y2=\"73.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"73.8\" x2=\"65.5\" y2=\"62.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.5\" y1=\"62.5\" x2=\"85.0\" y2=\"51.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"28.8\" x2=\"104.5\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.5\" y1=\"40.0\" x2=\"85.0\" y2=\"51.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"51.2\" x2=\"65.5\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.5\" y1=\"40.0\" x2=\"85.0\" y2=\"28.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"51.2\" x2=\"85.0\" y2=\"28.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.5\" y1=\"62.5\" x2=\"104.5\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"73.8\" x2=\"85.0\" y2=\"51.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.5\" y1=\"62.5\" x2=\"65.5\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.5\" y1=\"55.0\" x2=\"91.5\" y2=\"32.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.5\" y1=\"32.5\" x2=\"72.0\" y2=\"43.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"58.8\" x2=\"98.0\" y2=\"36.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"36.2\" x2=\"78.5\" y2=\"47.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"78.5\" y1=\"55.0\" x2=\"78.5\" y2=\"32.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"78.5\" y1=\"32.5\" x2=\"98.0\" y2=\"43.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"72.0\" y1=\"58.8\" x2=\"72.0\" y2=\"36.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"72.0\" y1=\"36.2\" x2=\"91.5\" y2=\"47.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"43.8\" x2=\"104.5\" y2=\"55.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"43.8\" x2=\"65.5\" y2=\"55.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"36.2\" x2=\"104.5\" y2=\"47.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"36.2\" x2=\"65.5\" y2=\"47.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -1390,8 +1390,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The figure is made of 27 unit cubes.",
-      "as": "চিত্ৰটোত 27 টা একক ঘনক আছে।"
+      "en": "The figure is a single stack 3 cubes long, 3 wide and 3 high, and the lines on its three visible faces mark every unit cube. The block holds 3 × 3 × 3 = 27 cubes, counting the cubes that are hidden inside.",
+      "as": "চিত্ৰখন 3 টা দীঘল, 3 টা বহল আৰু 3 টা ওখ একাষৰীয়া স্তূপ; তাৰ তিনিওটা দেখা পৃষ্ঠৰ ৰেখাই প্ৰতিটো একক ঘনক দেখুৱায়। ভিতৰত লুকাই থকা ঘনকবোৰ ধৰি মুঠ 3 × 3 × 3 = 27 টা ঘনক।"
     }
   },
   {
@@ -1400,29 +1400,29 @@
       "en": "How many cubes are there in the figure?",
       "as": "চিত্ৰটোত কিমান ঘনক আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"82.68\" y1=\"20.00\" x2=\"151.96\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"48.04\" y1=\"40.00\" x2=\"117.32\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"20.00\" x2=\"48.04\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"117.32\" y1=\"40.00\" x2=\"82.68\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"151.96\" y1=\"60.00\" x2=\"117.32\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"100.00\" x2=\"82.68\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"48.04\" y1=\"120.00\" x2=\"48.04\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"100.00\" x2=\"48.04\" y2=\"120.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"60.00\" x2=\"48.04\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"20.00\" x2=\"48.04\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"100.00\" x2=\"82.68\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"117.32\" y1=\"120.00\" x2=\"117.32\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"151.96\" y1=\"140.00\" x2=\"151.96\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"100.00\" x2=\"151.96\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"60.00\" x2=\"151.96\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"20.00\" x2=\"151.96\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85.0\" y1=\"46.4\" x2=\"129.5\" y2=\"72.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"129.5\" y1=\"72.1\" x2=\"118.4\" y2=\"78.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"118.4\" y1=\"78.6\" x2=\"73.9\" y2=\"52.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.9\" y1=\"52.9\" x2=\"85.0\" y2=\"46.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"33.6\" x2=\"129.5\" y2=\"59.3\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"129.5\" y1=\"59.3\" x2=\"118.4\" y2=\"65.7\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"118.4\" y1=\"65.7\" x2=\"73.9\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.9\" y1=\"40.0\" x2=\"85.0\" y2=\"33.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"46.4\" x2=\"85.0\" y2=\"33.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"129.5\" y1=\"72.1\" x2=\"129.5\" y2=\"59.3\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"118.4\" y1=\"78.6\" x2=\"118.4\" y2=\"65.7\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.9\" y1=\"52.9\" x2=\"73.9\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"96.1\" y1=\"52.9\" x2=\"96.1\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"96.1\" y1=\"40.0\" x2=\"85.0\" y2=\"46.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"107.3\" y1=\"59.3\" x2=\"107.3\" y2=\"46.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"107.3\" y1=\"46.4\" x2=\"96.1\" y2=\"52.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"118.4\" y1=\"65.7\" x2=\"118.4\" y2=\"52.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"118.4\" y1=\"52.9\" x2=\"107.3\" y2=\"59.3\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
       },
       {
-        "option": "D",
+        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The figure is made of 4 unit cubes.",
-      "as": "চিত্ৰটোত 4 টা একক ঘনক আছে।"
+      "en": "The figure is a single stack 4 cubes long, 1 wide and 1 high, and the lines on its three visible faces mark every unit cube. The block holds 4 × 1 × 1 = 4 cubes, counting the cubes that are hidden inside.",
+      "as": "চিত্ৰখন 4 টা দীঘল, 1 টা বহল আৰু 1 টা ওখ একাষৰীয়া স্তূপ; তাৰ তিনিওটা দেখা পৃষ্ঠৰ ৰেখাই প্ৰতিটো একক ঘনক দেখুৱায়। ভিতৰত লুকাই থকা ঘনকবোৰ ধৰি মুঠ 4 × 1 × 1 = 4 টা ঘনক।"
     }
   },
   {
@@ -1431,7 +1431,7 @@
       "en": "How many cubes are there in the figure?",
       "as": "চিত্ৰটোত কিমান ঘনক আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"88.45\" y1=\"20.00\" x2=\"157.74\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.36\" y1=\"33.33\" x2=\"134.64\" y2=\"73.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"42.26\" y1=\"46.67\" x2=\"111.55\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"20.00\" x2=\"42.26\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"33.33\" x2=\"65.36\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.64\" y1=\"46.67\" x2=\"88.45\" y2=\"73.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"157.74\" y1=\"60.00\" x2=\"111.55\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"100.00\" x2=\"88.45\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.36\" y1=\"113.33\" x2=\"65.36\" y2=\"33.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"42.26\" y1=\"126.67\" x2=\"42.26\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"100.00\" x2=\"42.26\" y2=\"126.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"73.33\" x2=\"42.26\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"46.67\" x2=\"42.26\" y2=\"73.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"20.00\" x2=\"42.26\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"100.00\" x2=\"88.45\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"113.33\" x2=\"111.55\" y2=\"33.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.64\" y1=\"126.67\" x2=\"134.64\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"157.74\" y1=\"140.00\" x2=\"157.74\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"100.00\" x2=\"157.74\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"73.33\" x2=\"157.74\" y2=\"113.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"46.67\" x2=\"157.74\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"20.00\" x2=\"157.74\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85.0\" y1=\"52.3\" x2=\"99.2\" y2=\"60.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"99.2\" y1=\"60.5\" x2=\"77.9\" y2=\"72.7\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"77.9\" y1=\"72.7\" x2=\"63.7\" y2=\"64.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"63.7\" y1=\"64.5\" x2=\"85.0\" y2=\"52.3\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"27.7\" x2=\"99.2\" y2=\"35.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"99.2\" y1=\"35.9\" x2=\"77.9\" y2=\"48.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"77.9\" y1=\"48.2\" x2=\"63.7\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"63.7\" y1=\"40.0\" x2=\"85.0\" y2=\"27.7\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"52.3\" x2=\"85.0\" y2=\"27.7\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"99.2\" y1=\"60.5\" x2=\"99.2\" y2=\"35.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"77.9\" y1=\"72.7\" x2=\"77.9\" y2=\"48.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"63.7\" y1=\"64.5\" x2=\"63.7\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"92.1\" y1=\"56.4\" x2=\"92.1\" y2=\"31.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"92.1\" y1=\"31.8\" x2=\"70.8\" y2=\"44.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"77.9\" y1=\"56.4\" x2=\"77.9\" y2=\"31.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"77.9\" y1=\"31.8\" x2=\"92.1\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.8\" y1=\"60.5\" x2=\"70.8\" y2=\"35.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.8\" y1=\"35.9\" x2=\"85.0\" y2=\"44.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"44.1\" x2=\"99.2\" y2=\"52.3\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"44.1\" x2=\"63.7\" y2=\"56.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"35.9\" x2=\"99.2\" y2=\"44.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"35.9\" x2=\"63.7\" y2=\"48.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -1443,17 +1443,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">9</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">17</text></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">17</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">9</text></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The figure is made of 18 unit cubes.",
-      "as": "চিত্ৰটোত 18 টা একক ঘনক আছে।"
+      "en": "The figure is a single stack 2 cubes long, 3 wide and 3 high, and the lines on its three visible faces mark every unit cube. The block holds 2 × 3 × 3 = 18 cubes, counting the cubes that are hidden inside.",
+      "as": "চিত্ৰখন 2 টা দীঘল, 3 টা বহল আৰু 3 টা ওখ একাষৰীয়া স্তূপ; তাৰ তিনিওটা দেখা পৃষ্ঠৰ ৰেখাই প্ৰতিটো একক ঘনক দেখুৱায়। ভিতৰত লুকাই থকা ঘনকবোৰ ধৰি মুঠ 2 × 3 × 3 = 18 টা ঘনক।"
     }
   },
   {
@@ -1462,29 +1462,29 @@
       "en": "How many cubes are there in the figure?",
       "as": "চিত্ৰটোত কিমান ঘনক আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"74.02\" y1=\"20.00\" x2=\"177.94\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"48.04\" y1=\"35.00\" x2=\"151.96\" y2=\"95.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"22.06\" y1=\"50.00\" x2=\"125.98\" y2=\"110.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"20.00\" x2=\"22.06\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"35.00\" x2=\"48.04\" y2=\"65.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"125.98\" y1=\"50.00\" x2=\"74.02\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"151.96\" y1=\"65.00\" x2=\"100.00\" y2=\"95.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"177.94\" y1=\"80.00\" x2=\"125.98\" y2=\"110.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"80.00\" x2=\"74.02\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"48.04\" y1=\"95.00\" x2=\"48.04\" y2=\"35.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"22.06\" y1=\"110.00\" x2=\"22.06\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"80.00\" x2=\"22.06\" y2=\"110.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"50.00\" x2=\"22.06\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"20.00\" x2=\"22.06\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"80.00\" x2=\"74.02\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"95.00\" x2=\"100.00\" y2=\"35.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"125.98\" y1=\"110.00\" x2=\"125.98\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"151.96\" y1=\"125.00\" x2=\"151.96\" y2=\"65.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"177.94\" y1=\"140.00\" x2=\"177.94\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"80.00\" x2=\"177.94\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"50.00\" x2=\"177.94\" y2=\"110.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"74.02\" y1=\"20.00\" x2=\"177.94\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85.0\" y1=\"55.0\" x2=\"98.0\" y2=\"62.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"62.5\" x2=\"85.0\" y2=\"70.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"70.0\" x2=\"72.0\" y2=\"62.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"72.0\" y1=\"62.5\" x2=\"85.0\" y2=\"55.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"25.0\" x2=\"98.0\" y2=\"32.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"32.5\" x2=\"85.0\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"72.0\" y2=\"32.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"72.0\" y1=\"32.5\" x2=\"85.0\" y2=\"25.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"55.0\" x2=\"85.0\" y2=\"25.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"62.5\" x2=\"98.0\" y2=\"32.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"70.0\" x2=\"85.0\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"72.0\" y1=\"62.5\" x2=\"72.0\" y2=\"32.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.5\" y1=\"58.8\" x2=\"91.5\" y2=\"28.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.5\" y1=\"28.8\" x2=\"78.5\" y2=\"36.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"78.5\" y1=\"58.8\" x2=\"78.5\" y2=\"28.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"78.5\" y1=\"28.8\" x2=\"91.5\" y2=\"36.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"47.5\" x2=\"98.0\" y2=\"55.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"47.5\" x2=\"72.0\" y2=\"55.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"98.0\" y2=\"47.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"72.0\" y2=\"47.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"32.5\" x2=\"98.0\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"32.5\" x2=\"72.0\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">20</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">16</text></svg>"
       },
       {
-        "option": "D",
+        "option": "B",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">14</text></svg>"
+      },
+      {
+        "option": "C",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">20</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The figure is made of 16 unit cubes.",
-      "as": "চিত্ৰটোত 16 টা একক ঘনক আছে।"
+      "en": "The figure is a single stack 2 cubes long, 2 wide and 4 high, and the lines on its three visible faces mark every unit cube. The block holds 2 × 2 × 4 = 16 cubes, counting the cubes that are hidden inside.",
+      "as": "চিত্ৰখন 2 টা দীঘল, 2 টা বহল আৰু 4 টা ওখ একাষৰীয়া স্তূপ; তাৰ তিনিওটা দেখা পৃষ্ঠৰ ৰেখাই প্ৰতিটো একক ঘনক দেখুৱায়। ভিতৰত লুকাই থকা ঘনকবোৰ ধৰি মুঠ 2 × 2 × 4 = 16 টা ঘনক।"
     }
   },
   {
@@ -1493,7 +1493,7 @@
       "en": "How many cubes are there in the figure?",
       "as": "চিত্ৰটোত কিমান ঘনক আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"111.43\" y1=\"27.21\" x2=\"180.00\" y2=\"66.80\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.57\" y1=\"40.41\" x2=\"157.14\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.71\" y1=\"53.61\" x2=\"134.29\" y2=\"93.20\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"42.86\" y1=\"66.80\" x2=\"111.43\" y2=\"106.39\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"20.00\" y1=\"80.00\" x2=\"88.57\" y2=\"119.59\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"27.21\" x2=\"20.00\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.29\" y1=\"40.41\" x2=\"42.86\" y2=\"93.20\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"157.14\" y1=\"53.61\" x2=\"65.71\" y2=\"106.39\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"180.00\" y1=\"66.80\" x2=\"88.57\" y2=\"119.59\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"80.00\" x2=\"111.43\" y2=\"27.21\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.57\" y1=\"93.20\" x2=\"88.57\" y2=\"40.41\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.71\" y1=\"106.39\" x2=\"65.71\" y2=\"53.61\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"42.86\" y1=\"119.59\" x2=\"42.86\" y2=\"66.80\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"20.00\" y1=\"132.79\" x2=\"20.00\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"80.00\" x2=\"20.00\" y2=\"132.79\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"53.61\" x2=\"20.00\" y2=\"106.39\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"27.21\" x2=\"20.00\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"80.00\" x2=\"111.43\" y2=\"27.21\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.29\" y1=\"93.20\" x2=\"134.29\" y2=\"40.41\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"157.14\" y1=\"106.39\" x2=\"157.14\" y2=\"53.61\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"180.00\" y1=\"119.59\" x2=\"180.00\" y2=\"66.80\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"80.00\" x2=\"180.00\" y2=\"119.59\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"53.61\" x2=\"180.00\" y2=\"93.20\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.43\" y1=\"27.21\" x2=\"180.00\" y2=\"66.80\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85.0\" y1=\"53.8\" x2=\"97.0\" y2=\"60.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"60.8\" x2=\"79.0\" y2=\"71.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"71.2\" x2=\"67.0\" y2=\"64.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"64.2\" x2=\"85.0\" y2=\"53.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"26.2\" x2=\"97.0\" y2=\"33.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"33.1\" x2=\"79.0\" y2=\"43.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"43.5\" x2=\"67.0\" y2=\"36.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"36.5\" x2=\"85.0\" y2=\"26.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"53.8\" x2=\"85.0\" y2=\"26.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"60.8\" x2=\"97.0\" y2=\"33.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"71.2\" x2=\"79.0\" y2=\"43.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"64.2\" x2=\"67.0\" y2=\"36.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.0\" y1=\"57.3\" x2=\"91.0\" y2=\"29.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.0\" y1=\"29.6\" x2=\"73.0\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"57.3\" x2=\"79.0\" y2=\"29.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"29.6\" x2=\"91.0\" y2=\"36.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.0\" y1=\"60.8\" x2=\"73.0\" y2=\"33.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.0\" y1=\"33.1\" x2=\"85.0\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"46.9\" x2=\"97.0\" y2=\"53.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"46.9\" x2=\"67.0\" y2=\"57.3\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"97.0\" y2=\"46.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"67.0\" y2=\"50.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"33.1\" x2=\"97.0\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"33.1\" x2=\"67.0\" y2=\"43.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -1501,21 +1501,21 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">26</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">24</text></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">24</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">26</text></svg>"
       },
       {
         "option": "D",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">48</text></svg>"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The figure is made of 24 unit cubes.",
-      "as": "চিত্ৰটোত 24 টা একক ঘনক আছে।"
+      "en": "The figure is a single stack 2 cubes long, 3 wide and 4 high, and the lines on its three visible faces mark every unit cube. The block holds 2 × 3 × 4 = 24 cubes, counting the cubes that are hidden inside.",
+      "as": "চিত্ৰখন 2 টা দীঘল, 3 টা বহল আৰু 4 টা ওখ একাষৰীয়া স্তূপ; তাৰ তিনিওটা দেখা পৃষ্ঠৰ ৰেখাই প্ৰতিটো একক ঘনক দেখুৱায়। ভিতৰত লুকাই থকা ঘনকবোৰ ধৰি মুঠ 2 × 3 × 4 = 24 টা ঘনক।"
     }
   },
   {
@@ -1524,11 +1524,11 @@
       "en": "How many cubes are there in the figure?",
       "as": "চিত্ৰটোত কিমান ঘনক আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"82.68\" y1=\"20.00\" x2=\"151.96\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.36\" y1=\"30.00\" x2=\"134.64\" y2=\"70.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"48.04\" y1=\"40.00\" x2=\"117.32\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"20.00\" x2=\"48.04\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"30.00\" x2=\"65.36\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"117.32\" y1=\"40.00\" x2=\"82.68\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.64\" y1=\"50.00\" x2=\"100.00\" y2=\"70.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"151.96\" y1=\"60.00\" x2=\"117.32\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"100.00\" x2=\"82.68\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.36\" y1=\"110.00\" x2=\"65.36\" y2=\"30.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"48.04\" y1=\"120.00\" x2=\"48.04\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"100.00\" x2=\"48.04\" y2=\"120.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"80.00\" x2=\"48.04\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"60.00\" x2=\"48.04\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"40.00\" x2=\"48.04\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"20.00\" x2=\"48.04\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"100.00\" x2=\"82.68\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"100.00\" y1=\"110.00\" x2=\"100.00\" y2=\"30.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"117.32\" y1=\"120.00\" x2=\"117.32\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.64\" y1=\"130.00\" x2=\"134.64\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"151.96\" y1=\"140.00\" x2=\"151.96\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"100.00\" x2=\"151.96\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"80.00\" x2=\"151.96\" y2=\"120.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"60.00\" x2=\"151.96\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"40.00\" x2=\"151.96\" y2=\"80.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"82.68\" y1=\"20.00\" x2=\"151.96\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85.0\" y1=\"52.9\" x2=\"96.1\" y2=\"59.3\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"96.1\" y1=\"59.3\" x2=\"73.9\" y2=\"72.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.9\" y1=\"72.1\" x2=\"62.7\" y2=\"65.7\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"62.7\" y1=\"65.7\" x2=\"85.0\" y2=\"52.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"27.1\" x2=\"96.1\" y2=\"33.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"96.1\" y1=\"33.6\" x2=\"73.9\" y2=\"46.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.9\" y1=\"46.4\" x2=\"62.7\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"62.7\" y1=\"40.0\" x2=\"85.0\" y2=\"27.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"52.9\" x2=\"85.0\" y2=\"27.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"96.1\" y1=\"59.3\" x2=\"96.1\" y2=\"33.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.9\" y1=\"72.1\" x2=\"73.9\" y2=\"46.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"62.7\" y1=\"65.7\" x2=\"62.7\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.6\" y1=\"56.1\" x2=\"90.6\" y2=\"30.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.6\" y1=\"30.4\" x2=\"68.3\" y2=\"43.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"79.4\" y1=\"56.1\" x2=\"79.4\" y2=\"30.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"79.4\" y1=\"30.4\" x2=\"90.6\" y2=\"36.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.9\" y1=\"59.3\" x2=\"73.9\" y2=\"33.6\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"73.9\" y1=\"33.6\" x2=\"85.0\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"68.3\" y1=\"62.5\" x2=\"68.3\" y2=\"36.8\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"68.3\" y1=\"36.8\" x2=\"79.4\" y2=\"43.2\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"46.4\" x2=\"96.1\" y2=\"52.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"46.4\" x2=\"62.7\" y2=\"59.3\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"96.1\" y2=\"46.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"40.0\" x2=\"62.7\" y2=\"52.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"33.6\" x2=\"96.1\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"33.6\" x2=\"62.7\" y2=\"46.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">36</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">31</text></svg>"
       },
       {
         "option": "B",
@@ -1536,7 +1536,7 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">31</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">36</text></svg>"
       },
       {
         "option": "D",
@@ -1545,8 +1545,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The figure is made of 32 unit cubes.",
-      "as": "চিত্ৰটোত 32 টা একক ঘনক আছে।"
+      "en": "The figure is a single stack 2 cubes long, 4 wide and 4 high, and the lines on its three visible faces mark every unit cube. The block holds 2 × 4 × 4 = 32 cubes, counting the cubes that are hidden inside.",
+      "as": "চিত্ৰখন 2 টা দীঘল, 4 টা বহল আৰু 4 টা ওখ একাষৰীয়া স্তূপ; তাৰ তিনিওটা দেখা পৃষ্ঠৰ ৰেখাই প্ৰতিটো একক ঘনক দেখুৱায়। ভিতৰত লুকাই থকা ঘনকবোৰ ধৰি মুঠ 2 × 4 × 4 = 32 টা ঘনক।"
     }
   },
   {
@@ -1555,29 +1555,29 @@
       "en": "How many cubes are there in the figure?",
       "as": "চিত্ৰটোত কিমান ঘনক আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"111.55\" y1=\"20.00\" x2=\"157.74\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"33.33\" x2=\"134.64\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.36\" y1=\"46.67\" x2=\"111.55\" y2=\"73.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"42.26\" y1=\"60.00\" x2=\"88.45\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"20.00\" x2=\"42.26\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.64\" y1=\"33.33\" x2=\"65.36\" y2=\"73.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"157.74\" y1=\"46.67\" x2=\"88.45\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"100.00\" x2=\"111.55\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"88.45\" y1=\"113.33\" x2=\"88.45\" y2=\"33.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"65.36\" y1=\"126.67\" x2=\"65.36\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"42.26\" y1=\"140.00\" x2=\"42.26\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"100.00\" x2=\"42.26\" y2=\"140.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"73.33\" x2=\"42.26\" y2=\"113.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"46.67\" x2=\"42.26\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"20.00\" x2=\"42.26\" y2=\"60.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"100.00\" x2=\"111.55\" y2=\"20.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"134.64\" y1=\"113.33\" x2=\"134.64\" y2=\"33.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"157.74\" y1=\"126.67\" x2=\"157.74\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"100.00\" x2=\"157.74\" y2=\"126.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"73.33\" x2=\"157.74\" y2=\"100.00\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"46.67\" x2=\"157.74\" y2=\"73.33\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><line x1=\"111.55\" y1=\"20.00\" x2=\"157.74\" y2=\"46.67\" stroke=\"#334155\" stroke-width=\"2.0\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"82.50\" y1=\"51.07\" x2=\"95.28\" y2=\"58.45\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.28\" y1=\"58.45\" x2=\"76.11\" y2=\"69.43\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"76.11\" y1=\"69.43\" x2=\"63.33\" y2=\"62.05\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"63.33\" y1=\"62.05\" x2=\"82.50\" y2=\"51.07\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82.50\" y1=\"28.93\" x2=\"95.28\" y2=\"36.31\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.28\" y1=\"36.31\" x2=\"76.11\" y2=\"47.38\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"76.11\" y1=\"47.38\" x2=\"63.33\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"63.33\" y1=\"40.00\" x2=\"82.50\" y2=\"28.93\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82.50\" y1=\"51.07\" x2=\"82.50\" y2=\"28.93\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.28\" y1=\"58.45\" x2=\"95.28\" y2=\"36.31\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"76.11\" y1=\"69.43\" x2=\"76.11\" y2=\"47.38\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"63.33\" y1=\"62.05\" x2=\"63.33\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"88.89\" y1=\"54.76\" x2=\"88.89\" y2=\"32.62\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"88.89\" y1=\"32.62\" x2=\"69.72\" y2=\"43.69\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"76.11\" y1=\"54.76\" x2=\"76.11\" y2=\"32.62\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"76.11\" y1=\"32.62\" x2=\"88.89\" y2=\"40.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"69.72\" y1=\"58.45\" x2=\"69.72\" y2=\"36.31\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"69.72\" y1=\"36.31\" x2=\"82.50\" y2=\"43.69\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82.50\" y1=\"43.69\" x2=\"95.28\" y2=\"51.07\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82.50\" y1=\"43.69\" x2=\"63.33\" y2=\"54.76\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82.50\" y1=\"36.31\" x2=\"95.28\" y2=\"43.69\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82.50\" y1=\"36.31\" x2=\"63.33\" y2=\"47.38\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">21</text></svg>"
-      },
-      {
-        "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">18</text></svg>"
-      },
-      {
-        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">19</text></svg>"
       },
       {
-        "option": "D",
+        "option": "B",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">21</text></svg>"
+      },
+      {
+        "option": "C",
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">22</text></svg>"
+      },
+      {
+        "option": "D",
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">18</text></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The figure is made of 18 unit cubes.",
-      "as": "চিত্ৰটোত 18 টা একক ঘনক আছে।"
+      "en": "The figure is a single stack 2 cubes long, 3 wide and 3 high, and the lines on its three visible faces mark every unit cube. The block holds 2 × 3 × 3 = 18 cubes, counting the cubes that are hidden inside.",
+      "as": "চিত্ৰখন 2 টা দীঘল, 3 টা বহল আৰু 3 টা ওখ একাষৰীয়া স্তূপ; তাৰ তিনিওটা দেখা পৃষ্ঠৰ ৰেখাই প্ৰতিটো একক ঘনক দেখুৱায়। ভিতৰত লুকাই থকা ঘনকবোৰ ধৰি মুঠ 2 × 3 × 3 = 18 টা ঘনক।"
     }
   },
   {
@@ -1607,8 +1607,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 54 triangles and squares in total in the figure.",
-      "as": "চিত্ৰটোত মুঠ 54 টা ত্ৰিভুজ আৰু বৰ্গ আছে।"
+      "en": "Count the two shapes separately and add them. The drawn lines close 44 triangles and 10 squares, and 44 + 10 = 54, which is the total asked for.",
+      "as": "দুয়োটা আকৃতি সুকীয়াকৈ গণি যোগ কৰা হয়। অঁকা ৰেখাই 44 টা ত্ৰিভুজ আৰু 10 টা বৰ্গ বন্ধ কৰে, আৰু 44 + 10 = 54, যি মুঠ সংখ্যা।"
     }
   },
   {
@@ -1625,7 +1625,7 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
       },
       {
         "option": "C",
@@ -1633,13 +1633,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">8</text></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">7</text></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 9 triangles and squares in total in the figure.",
-      "as": "চিত্ৰটোত মুঠ 9 টা ত্ৰিভুজ আৰু বৰ্গ আছে।"
+      "en": "Count the two shapes separately and add them. The drawn lines close 8 triangles and 1 squares, and 8 + 1 = 9, which is the total asked for.",
+      "as": "দুয়োটা আকৃতি সুকীয়াকৈ গণি যোগ কৰা হয়। অঁকা ৰেখাই 8 টা ত্ৰিভুজ আৰু 1 টা বৰ্গ বন্ধ কৰে, আৰু 8 + 1 = 9, যি মুঠ সংখ্যা।"
     }
   }
 ]

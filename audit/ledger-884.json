@@ -1,0 +1,53 @@
+{
+ "batch": 884,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/figure-analogy/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 figure-analogy bank. Built audit/figanalogy.py, which reads the three panels, reduces each to its drawn geometry (vertices, line ends, fills, circle radii, shape count), works out the change from A to B and applies it to C. Every row was then redrawn around an asymmetric shape, because the bank's base shapes are symmetric and a mirror image of an equilateral triangle or a circle is indistinguishable from a rotation, which left several options satisfying the stated rule.",
+ "summary": {
+  "scanned": 68,
+  "confirmed_on_article": 68,
+  "no_article_found": 0,
+  "explanations_rebuilt": 68,
+  "duplicate_facts_repaired": 30,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 68,
+  "explanation_rewrites": 68,
+  "total_corrections": 253,
+  "already_correct": 66,
+  "gate": "audit_file PASS 68/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A16 B19 C14 D19, longest run 5",
+  "removal": "68->68 questions, no question removed",
+  "answer_types": "options are drawn shapes only, no option text",
+  "verifier": "audit/figanalogy.py: 68 of 68 rows have exactly one option that follows the rule"
+ },
+ "defects": [
+  {
+   "type": "ambiguous_option",
+   "rows": 42,
+   "detail": "the base shapes were symmetric (equilateral triangle, regular polygon, circle), so a mirror image and a rotation of the same figure are the same picture and two or more options satisfied the rule; every row is now built on an asymmetric shape and each distractor is the same shape put through a different change"
+  },
+  {
+   "type": "wrong_key",
+   "rows": 2,
+   "detail": "two rows keyed an option that did not follow the rule stated in their own explanation"
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 30,
+   "detail": "thirty rows drew exactly the same figure as another row with the same options; each row now carries its own tilt and size, so all 68 figures and all 68 explanations are distinct"
+  },
+  {
+   "type": "explanation_stub",
+   "rows": 68,
+   "detail": "explanations named the rule but never the panel they applied it to; each now states the change from A to B, the tilt of panel C and the letter it lands on, in both languages"
+  }
+ ],
+ "notes": [
+  "A symmetric base shape makes \"mirror\" and \"turn\" the same answer; an analogy bank needs an asymmetric figure or the question has several correct options.",
+  "Panel order is A top left, B top right, C bottom left; bucketing primitives by the outermost translate (not the accumulated one) is what keeps a doubled panel in one piece."
+ ],
+ "final_state": "68 distinct figures, 68 distinct explanations, one rule-following option per row"
+}

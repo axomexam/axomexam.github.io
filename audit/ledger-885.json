@@ -1,0 +1,53 @@
+{
+ "batch": 885,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/figure-classification/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 figure-classification bank. Built audit/figclass.py, which reads the four panels of each question and decides the odd one from the drawing (kind, count, fill, stroke, sides, size) without trusting the key. All 164 keys agree with the drawing.",
+ "summary": {
+  "scanned": 164,
+  "confirmed_on_article": 164,
+  "no_article_found": 0,
+  "explanations_rebuilt": 164,
+  "duplicate_facts_repaired": 2,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 12,
+  "structural_fixes": 2,
+  "explanation_rewrites": 164,
+  "total_corrections": 166,
+  "already_correct": 152,
+  "gate": "audit_file PASS 164/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A30 B38 C55 D41, longest run 4",
+  "removal": "164->164 questions, no question removed",
+  "answer_types": "options are the figure numbers 1-4",
+  "verifier": "audit/figclass.py: 164 of 164 rows have exactly one panel that differs"
+ },
+ "defects": [
+  {
+   "type": "explanation_names_wrong_figure",
+   "rows": 12,
+   "detail": "twelve explanations named a figure that is not the keyed one; the key matched the drawing, so the sentence was rewritten around the panel it actually points at"
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 2,
+   "detail": "rows that repeated another row's puzzle — same shapes, paint, size, odd position and option letter — were redrawn on a different base shape with one common size"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 164,
+   "detail": "one sentence was reused for every row of a family (the shading sentence alone covered 48 rows); each row now names its own shapes, paint, size and figure numbers in both languages"
+  },
+  {
+   "type": "ambiguous_paint",
+   "rows": 48,
+   "detail": "the shading rows drew the \"unshaded\" figure with fill=\"none\" and the same stroke as the shaded ones, so fill and stroke have to be read apart before the difference is visible"
+  }
+ ],
+ "notes": [
+  "A panel signature needs fill AND stroke: fill=\"none\" with a dark stroke is an unshaded outline, not a dark shape.",
+  "rect and polygon with four sides are the same square to a solver — compare side count before comparing element names, or the \"odd\" panel is only a markup difference."
+ ],
+ "final_state": "164 distinct figures, 164 distinct explanations in both languages, one odd panel per row"
+}

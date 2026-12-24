@@ -1,0 +1,49 @@
+{
+ "batch": 888,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/mirror-water-image/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 mirror / water image bank. Built audit/mirror.py, which reads the flip a picture has actually had from its transform matrix and requires exactly one option to carry the flip the stem asks for over the same figure. The rebuilt bank verifies 60 of 60.",
+ "summary": {
+  "scanned": 60,
+  "confirmed_on_article": 60,
+  "no_article_found": 0,
+  "explanations_rebuilt": 60,
+  "duplicate_facts_repaired": 26,
+  "crosscheck_fixed": 10,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 60,
+  "explanation_rewrites": 60,
+  "total_corrections": 120,
+  "already_correct": 0,
+  "gate": "audit_file PASS 60/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A13 B20 C10 D17, longest run 3",
+  "removal": "60->60 questions, no question removed",
+  "answer_types": "options are four drawn figures",
+  "verifier": "audit/mirror.py: 60 of 60 rows have exactly one option carrying the asked flip"
+ },
+ "defects": [
+  {
+   "type": "collapsed_options",
+   "rows": 10,
+   "detail": "the letter S looks the same after half a turn, so the \"unchanged\" and \"turned\" options drew the same picture and the four options collapsed into three"
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 26,
+   "detail": "another row drew exactly the same figure with the same letter or shape"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 23,
+   "detail": "one sentence covered every row of a family; each row now names its own glyph or shape, the flip asked for and the answer letter in both languages"
+  }
+ ],
+ "notes": [
+  "The flip is read from the matrix, not the picture: a glyph drawn as text carries the same letters in every option, so only the transform tells a mirror from a water image.",
+  "audit/crosscheck.py rule F now compares the picture for figure options; comparing the glyph alone called four flips of one letter \"word-for-word identical\".",
+  "A glyph is only usable when it changes under all three transformations: S, Z, N and H collapse two of the four options."
+ ],
+ "final_state": "60 distinct figures, 60 distinct explanations in both languages, four different pictures per row, no collapsed options (0 rows with a repeated picture)"
+}

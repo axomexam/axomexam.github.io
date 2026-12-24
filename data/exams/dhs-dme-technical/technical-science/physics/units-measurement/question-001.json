@@ -11,16 +11,16 @@
         "as": "ভল্ট"
       },
       {
+        "en": "Coulomb",
+        "as": "কুলম"
+      },
+      {
         "en": "Ampere",
         "as": "এম্পিয়াৰ"
       },
       {
         "en": "Ohm",
         "as": "ওম"
-      },
-      {
-        "en": "Coulomb",
-        "as": "কুলম"
       }
     ],
     "correct": 0,
@@ -38,6 +38,10 @@
     },
     "options": [
       {
+        "en": "watt",
+        "as": "ৱাট"
+      },
+      {
         "en": "volt",
         "as": "ভল্ট"
       },
@@ -48,13 +52,9 @@
       {
         "en": "ohm",
         "as": "ওম"
-      },
-      {
-        "en": "watt",
-        "as": "ৱাট"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Potential difference is measured in volts, named after Volta. Ampere is current, ohm is resistance and watt is power.",
       "as": "বিভৱ পাৰ্থক্য ভল্টত জোখা হয়, ভল্টাৰ নামেৰে। এম্পিয়াৰ প্ৰবাহ, ওম ৰোধ আৰু ৱাট ক্ষমতা।"
@@ -73,16 +73,16 @@
         "as": "কিলোগ্ৰাম"
       },
       {
-        "en": "newton",
-        "as": "নিউটন"
+        "en": "pascal",
+        "as": "পাস্কেল"
       },
       {
         "en": "joule",
         "as": "জুল"
       },
       {
-        "en": "pascal",
-        "as": "পাস্কেল"
+        "en": "newton",
+        "as": "নিউটন"
       }
     ],
     "correct": 0,
@@ -100,23 +100,23 @@
     },
     "options": [
       {
-        "en": "pascal",
-        "as": "পাস্কেল"
+        "en": "joule",
+        "as": "জুল"
       },
       {
         "en": "newton",
         "as": "নিউটন"
       },
       {
-        "en": "joule",
-        "as": "জুল"
-      },
-      {
         "en": "watt",
         "as": "ৱাট"
+      },
+      {
+        "en": "pascal",
+        "as": "পাস্কেল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "One pascal is one newton of force acting on one square metre. Newton alone measures force, not force per unit area.",
       "as": "এক পাস্কেল মানে এক বৰ্গমিটাৰত এক নিউটন বল। অকলৈ নিউটনে বল জোখে, একক কালিত বল নহয়।"
@@ -131,6 +131,10 @@
     },
     "options": [
       {
+        "en": "MLT",
+        "as": "MLT"
+      },
+      {
         "en": "MLT to the power minus two",
         "as": "MLT ঘাত মাইনাছ দুই"
       },
@@ -141,13 +145,9 @@
       {
         "en": "ML squared T minus two",
         "as": "ML বৰ্গ T মাইনাছ দুই"
-      },
-      {
-        "en": "MLT",
-        "as": "MLT"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Force is mass times acceleration, and acceleration is length per time squared, so the dimension is M L T to the power minus two.",
       "as": "বল ভৰ গুণ ত্বৰণ, আৰু ত্বৰণ দীঘ ভাগ সময়ৰ বৰ্গ, সেয়ে মাত্ৰা M L T ঘাত মাইনাছ দুই।"
@@ -162,10 +162,6 @@
     },
     "options": [
       {
-        "en": "1000 metres",
-        "as": "1000 মিটাৰ"
-      },
-      {
         "en": "100 metres",
         "as": "100 মিটাৰ"
       },
@@ -176,9 +172,13 @@
       {
         "en": "10 metres",
         "as": "10 মিটাৰ"
+      },
+      {
+        "en": "1000 metres",
+        "as": "1000 মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The prefix kilo means a thousand, so one kilometre is one thousand metres. One hundred would be a hectometre.",
       "as": "কিলো উপসৰ্গই হাজাৰ বুজায়, সেয়ে এক কিলোমিটাৰ এক হাজাৰ মিটাৰ। এশ হ'লে হেক্টোমিটাৰ।"
@@ -193,6 +193,10 @@
     },
     "options": [
       {
+        "en": "astronomical unit",
+        "as": "জ্যোতিৰ্বৈজ্ঞানিক একক"
+      },
+      {
         "en": "angstrom",
         "as": "অ্যাংষ্ট্ৰম"
       },
@@ -203,13 +207,9 @@
       {
         "en": "parsec",
         "as": "পাৰ্ছেক"
-      },
-      {
-        "en": "astronomical unit",
-        "as": "জ্যোতিৰ্বৈজ্ঞানিক একক"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "One angstrom is ten to the power minus ten metres, about the size of an atom. Light year and parsec measure huge distances.",
       "as": "এক অ্যাংষ্ট্ৰম দহৰ ঘাত মাইনাছ দহ মিটাৰ, প্ৰায় পৰমাণুৰ আকাৰ। আলোক বৰ্ষ আৰু পাৰ্ছেকে বিশাল দূৰত্ব জোখে।"
@@ -228,16 +228,16 @@
         "as": "দূৰত্ব"
       },
       {
-        "en": "time",
-        "as": "সময়"
+        "en": "speed",
+        "as": "গতি"
       },
       {
         "en": "brightness",
         "as": "উজ্জ্বলতা"
       },
       {
-        "en": "speed",
-        "as": "গতি"
+        "en": "time",
+        "as": "সময়"
       }
     ],
     "correct": 0,
@@ -255,23 +255,23 @@
     },
     "options": [
       {
-        "en": "7",
-        "as": "7"
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "9",
-        "as": "9"
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "12",
         "as": "12"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "There are seven base units: metre, kilogram, second, ampere, kelvin, mole and candela. Every other unit is derived from these.",
       "as": "সাতটা মূল একক: মিটাৰ, কিলোগ্ৰাম, ছেকেণ্ড, এম্পিয়াৰ, কেলভিন, মৌল আৰু কেন্দেলা। বাকী সকলো একক ইহঁতৰপৰা উৎপন্ন।"
@@ -286,23 +286,23 @@
     },
     "options": [
       {
-        "en": "screw gauge",
-        "as": "স্ক্ৰু গজ"
-      },
-      {
         "en": "metre scale",
         "as": "মিটাৰ স্কেল"
+      },
+      {
+        "en": "vernier caliper only",
+        "as": "কেৱল ভাৰ্নিয়াৰ কেলিপাৰ"
       },
       {
         "en": "measuring tape",
         "as": "জোখা ফিতা"
       },
       {
-        "en": "vernier caliper only",
-        "as": "কেৱল ভাৰ্নিয়াৰ কেলিপাৰ"
+        "en": "screw gauge",
+        "as": "স্ক্ৰু গজ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "A screw gauge reads to a hundredth of a millimetre, which suits thin wire. A metre scale is far too coarse for this.",
       "as": "স্ক্ৰু গজে মিলিমিটাৰৰ এশ ভাগৰ এক ভাগ পঢ়ে, যি পাতল তাঁৰৰ বাবে উপযুক্ত। মিটাৰ স্কেল ইয়াৰ বাবে অতি স্থূল।"
@@ -317,6 +317,10 @@
     },
     "options": [
       {
+        "en": "0.1 millimetre",
+        "as": "0.1 মিলিমিটাৰ"
+      },
+      {
         "en": "1 millimetre",
         "as": "1 মিলিমিটাৰ"
       },
@@ -327,13 +331,9 @@
       {
         "en": "1 metre",
         "as": "1 মিটাৰ"
-      },
-      {
-        "en": "0.1 millimetre",
-        "as": "0.1 মিলিমিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The smallest division on a metre scale is one millimetre, so that is its least count. A screw gauge reaches a hundredth of a millimetre.",
       "as": "মিটাৰ স্কেলৰ আটাই সৰু ভাগ এক মিলিমিটাৰ, সেয়ে সেয়াই ন্যূনতম গণনা। স্ক্ৰু গজে মিলিমিটাৰৰ এশ ভাগৰ এক ভাগ পায়।"
@@ -348,12 +348,12 @@
     },
     "options": [
       {
-        "en": "magnitude only",
-        "as": "কেৱল পৰিমাণ"
-      },
-      {
         "en": "direction only",
         "as": "কেৱল দিশ"
+      },
+      {
+        "en": "magnitude only",
+        "as": "কেৱল পৰিমাণ"
       },
       {
         "en": "both magnitude and direction",
@@ -364,7 +364,7 @@
         "as": "পৰিমাণ বা দিশ একো নহয়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Scalars such as mass, time and temperature are fully described by size alone. Vectors need a direction as well.",
       "as": "ভৰ, সময় আৰু উষ্ণতাৰ দৰে অদিশ ৰাশি কেবল পৰিমাণেৰে সম্পূৰ্ণ বৰ্ণনা হয়। সদিশ ৰাশিলৈ দিশও লাগে।"
@@ -379,23 +379,23 @@
     },
     "options": [
       {
-        "en": "displacement",
-        "as": "সৰণ"
+        "en": "mass",
+        "as": "ভৰ"
       },
       {
         "en": "distance",
         "as": "দূৰত্ব"
       },
       {
-        "en": "speed",
-        "as": "দ্ৰুতি"
+        "en": "displacement",
+        "as": "সৰণ"
       },
       {
-        "en": "mass",
-        "as": "ভৰ"
+        "en": "speed",
+        "as": "দ্ৰুতি"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Displacement has both size and direction, so it is a vector. Distance, speed and mass have size only.",
       "as": "সৰণত পৰিমাণ আৰু দিশ দুয়োটা, সেয়ে সদিশ। দূৰত্ব, দ্ৰুতি আৰু ভৰত কেবল পৰিমাণ।"
@@ -410,23 +410,23 @@
     },
     "options": [
       {
-        "en": "ten to the power minus nine metre",
-        "as": "দহৰ ঘাত মাইনাছ ন মিটাৰ"
+        "en": "ten to the power minus twelve metre",
+        "as": "দহৰ ঘাত মাইনাছ বাৰ মিটাৰ"
       },
       {
-        "en": "ten to the power minus six metre",
-        "as": "দহৰ ঘাত মাইনাছ ছয় মিটাৰ"
+        "en": "ten to the power minus nine metre",
+        "as": "দহৰ ঘাত মাইনাছ ন মিটাৰ"
       },
       {
         "en": "ten to the power minus three metre",
         "as": "দহৰ ঘাত মাইনাছ তিনি মিটাৰ"
       },
       {
-        "en": "ten to the power minus twelve metre",
-        "as": "দহৰ ঘাত মাইনাছ বাৰ মিটাৰ"
+        "en": "ten to the power minus six metre",
+        "as": "দহৰ ঘাত মাইনাছ ছয় মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The prefix nano means one thousand millionth, so a nanometre is ten to the power minus nine metres. Micro is minus six.",
       "as": "নেনো উপসৰ্গই এশ কোটিৰ এক ভাগ বুজায়, সেয়ে নেনোমিটাৰ দহৰ ঘাত মাইনাছ ন মিটাৰ। মাইক্ৰ' মাইনাছ ছয়।"
@@ -445,16 +445,16 @@
         "as": "কেলভিন"
       },
       {
-        "en": "celsius",
-        "as": "ছেলছিয়াছ"
+        "en": "joule",
+        "as": "জুল"
       },
       {
         "en": "fahrenheit",
         "as": "ফাৰেনহাইট"
       },
       {
-        "en": "joule",
-        "as": "জুল"
+        "en": "celsius",
+        "as": "ছেলছিয়াছ"
       }
     ],
     "correct": 0,
@@ -480,12 +480,12 @@
         "as": "373 কেলভিন"
       },
       {
-        "en": "100 kelvin",
-        "as": "100 কেলভিন"
-      },
-      {
         "en": "0 kelvin",
         "as": "0 কেলভিন"
+      },
+      {
+        "en": "100 kelvin",
+        "as": "100 কেলভিন"
       }
     ],
     "correct": 0,
@@ -503,23 +503,23 @@
     },
     "options": [
       {
-        "en": "watt",
-        "as": "ৱাট"
+        "en": "newton",
+        "as": "নিউটন"
       },
       {
         "en": "joule",
         "as": "জুল"
       },
       {
-        "en": "newton",
-        "as": "নিউটন"
-      },
-      {
         "en": "coulomb",
         "as": "কুলম্ব"
+      },
+      {
+        "en": "watt",
+        "as": "ৱাট"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "One watt is one joule of energy per second. Joule measures energy and newton measures force.",
       "as": "এক ৱাট মানে প্ৰতি ছেকেণ্ডত এক জুল শক্তি। জুলে শক্তি আৰু নিউটনে বল জোখে।"
@@ -534,23 +534,23 @@
     },
     "options": [
       {
-        "en": "screw gauge",
-        "as": "স্ক্ৰু গজ"
-      },
-      {
-        "en": "barometer",
-        "as": "বেৰ'মিটাৰ"
-      },
-      {
         "en": "hydrometer",
         "as": "হাইড্ৰ'মিটাৰ"
       },
       {
+        "en": "screw gauge",
+        "as": "স্ক্ৰু গজ"
+      },
+      {
         "en": "hygrometer",
         "as": "হাইগ্ৰ'মিটাৰ"
+      },
+      {
+        "en": "barometer",
+        "as": "বেৰ'মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "A screw gauge measures small thicknesses to a hundredth of a millimetre. Barometer measures pressure and hydrometer relative density.",
       "as": "স্ক্ৰু গজে সৰু বেধ মিলিমিটাৰৰ এশ ভাগৰ এক ভাগলৈ জোখে। বেৰ'মিটাৰে চাপ আৰু হাইড্ৰ'মিটাৰে আপেক্ষিক ঘনত্ব।"
@@ -569,16 +569,16 @@
         "as": "দহৰ ঘাত মাইনাছ ছয়"
       },
       {
+        "en": "ten to the power six",
+        "as": "দহৰ ঘাত ছয়"
+      },
+      {
         "en": "ten to the power minus three",
         "as": "দহৰ ঘাত মাইনাছ তিনি"
       },
       {
         "en": "ten to the power minus nine",
         "as": "দহৰ ঘাত মাইনাছ ন"
-      },
-      {
-        "en": "ten to the power six",
-        "as": "দহৰ ঘাত ছয়"
       }
     ],
     "correct": 0,
@@ -627,23 +627,23 @@
     },
     "options": [
       {
-        "en": "newton",
-        "as": "নিউটন"
-      },
-      {
-        "en": "metre",
-        "as": "মিটাৰ"
-      },
-      {
         "en": "kilogram",
         "as": "কিলোগ্ৰাম"
       },
       {
         "en": "second",
         "as": "ছেকেণ্ড"
+      },
+      {
+        "en": "metre",
+        "as": "মিটাৰ"
+      },
+      {
+        "en": "newton",
+        "as": "নিউটন"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The newton is built from kilogram, metre and second, so it is derived. Metre, kilogram and second are base units.",
       "as": "নিউটন কিলোগ্ৰাম, মিটাৰ আৰু ছেকেণ্ডৰপৰা গঠিত, সেয়ে উৎপন্ন। মিটাৰ, কিলোগ্ৰাম আৰু ছেকেণ্ড মূল একক।"
@@ -658,23 +658,23 @@
     },
     "options": [
       {
-        "en": "parallax error",
-        "as": "পেৰালাক্স ত্ৰুটি"
-      },
-      {
         "en": "zero error",
         "as": "শূন্য ত্ৰুটি"
       },
       {
-        "en": "random error",
-        "as": "আকস্মিক ত্ৰুটি"
-      },
-      {
         "en": "systematic error",
         "as": "ব্যৱস্থাগত ত্ৰুটি"
+      },
+      {
+        "en": "parallax error",
+        "as": "পেৰালাক্স ত্ৰুটি"
+      },
+      {
+        "en": "random error",
+        "as": "আকস্মিক ত্ৰুটি"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Parallax error arises when the eye is not directly in line with the mark, so the reading appears shifted. Zero error is a fault of the instrument itself.",
       "as": "চকু দাগৰ সোজা ৰেখাত নাথাকিলে পেৰালাক্স ত্ৰুটি হয়, সেয়ে পঢ়া সৰকা দেখা যায়। শূন্য ত্ৰুটি যন্ত্ৰৰ নিজৰ ত্ৰুটি।"
@@ -689,23 +689,23 @@
     },
     "options": [
       {
-        "en": "coulomb",
-        "as": "কুলম্ব"
-      },
-      {
-        "en": "volt",
-        "as": "ভল্ট"
-      },
-      {
         "en": "ampere",
         "as": "এম্পিয়াৰ"
       },
       {
         "en": "ohm",
         "as": "ওম"
+      },
+      {
+        "en": "coulomb",
+        "as": "কুলম্ব"
+      },
+      {
+        "en": "volt",
+        "as": "ভল্ট"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Charge is measured in coulombs, and one coulomb is one ampere flowing for one second. Ampere is the rate of flow, not the amount.",
       "as": "আধান কুলম্বত জোখা হয়, আৰু এক কুলম্ব মানে এক এম্পিয়াৰ এক ছেকেণ্ড চলা। এম্পিয়াৰ প্ৰবাহৰ হাৰ, পৰিমাণ নহয়।"
@@ -720,23 +720,23 @@
     },
     "options": [
       {
-        "en": "one thousandth of a millimetre",
-        "as": "মিলিমিটাৰৰ এক হাজাৰ ভাগৰ এক ভাগ"
-      },
-      {
-        "en": "one thousandth of a metre",
-        "as": "মিটাৰৰ এক হাজাৰ ভাগৰ এক ভাগ"
-      },
-      {
         "en": "one hundredth of a millimetre",
         "as": "মিলিমিটাৰৰ এক এশ ভাগৰ এক ভাগ"
       },
       {
         "en": "one millionth of a metre",
         "as": "মিটাৰৰ দহ লাখ ভাগৰ এক ভাগ"
+      },
+      {
+        "en": "one thousandth of a millimetre",
+        "as": "মিলিমিটাৰৰ এক হাজাৰ ভাগৰ এক ভাগ"
+      },
+      {
+        "en": "one thousandth of a metre",
+        "as": "মিটাৰৰ এক হাজাৰ ভাগৰ এক ভাগ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "A micron is a micrometre, ten to the power minus six metres, which is a thousandth of a millimetre. A millimetre is a thousandth of a metre.",
       "as": "মাইক্ৰ'ন মানে মাইক্ৰ'মিটাৰ, দহৰ ঘাত মাইনাছ ছয় মিটাৰ, যি মিলিমিটাৰৰ এক হাজাৰ ভাগৰ এক ভাগ। মিলিমিটাৰ মিটাৰৰ এক হাজাৰ ভাগ।"
@@ -751,23 +751,23 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "2",
         "as": "2"
       },
       {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Trailing zeros after a decimal point are significant, so all three digits count. Writing only 5 would give one figure.",
       "as": "দশমিক বিন্দুৰ পিছৰ শেষৰ শূন্যবোৰ উল্লেখযোগ্য, সেয়ে তিনিওটা অংক গণা হয়। কেবল 5 লিখিলে এক অংক হ'ব।"
@@ -782,23 +782,23 @@
     },
     "options": [
       {
-        "en": "energy",
-        "as": "শক্তি"
-      },
-      {
-        "en": "force",
-        "as": "বল"
+        "en": "pressure",
+        "as": "চাপ"
       },
       {
         "en": "power",
         "as": "ক্ষমতা"
       },
       {
-        "en": "pressure",
-        "as": "চাপ"
+        "en": "energy",
+        "as": "শক্তি"
+      },
+      {
+        "en": "force",
+        "as": "বল"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Both work and energy are measured in joules because energy is the capacity to do work. Power is joules per second.",
       "as": "কাম আৰু শক্তি দুয়োটা জুলত জোখা হয় কাৰণ শক্তি কাম কৰাৰ সামৰ্থ্য। ক্ষমতা জুল প্ৰতি ছেকেণ্ড।"
@@ -813,10 +813,6 @@
     },
     "options": [
       {
-        "en": "zero acceleration",
-        "as": "শূন্য ত্বৰণ"
-      },
-      {
         "en": "increasing acceleration",
         "as": "বাঢ়ি থকা ত্বৰণ"
       },
@@ -825,11 +821,15 @@
         "as": "স্থিৰ অশূন্য ত্বৰণ"
       },
       {
+        "en": "zero acceleration",
+        "as": "শূন্য ত্বৰণ"
+      },
+      {
         "en": "negative velocity only",
         "as": "কেৱল ঋণাত্মক বেগ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Uniform velocity means the speed and direction do not change, so the rate of change of velocity is zero and acceleration is zero.",
       "as": "সুষম বেগ মানে দ্ৰুতি আৰু দিশ নসলায়, সেয়ে বেগৰ পৰিৱৰ্তনৰ হাৰ শূন্য আৰু ত্বৰণ শূন্য।"
@@ -844,23 +844,23 @@
     },
     "options": [
       {
-        "en": "kilogram metre per second",
-        "as": "কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
+        "en": "kilogram metre squared",
+        "as": "কিলোগ্ৰাম মিটাৰ বৰ্গ"
       },
       {
-        "en": "newton second per metre",
-        "as": "নিউটন ছেকেণ্ড প্ৰতি মিটাৰ"
+        "en": "kilogram metre per second",
+        "as": "কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
         "en": "joule second",
         "as": "জুল ছেকেণ্ড"
       },
       {
-        "en": "kilogram metre squared",
-        "as": "কিলোগ্ৰাম মিটাৰ বৰ্গ"
+        "en": "newton second per metre",
+        "as": "নিউটন ছেকেণ্ড প্ৰতি মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Momentum is mass times velocity, so its unit is kilogram metre per second. Newton second is the same unit for impulse.",
       "as": "ভৰবেগ ভৰ গুণ বেগ, সেয়ে একক কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড। নিউটন ছেকেণ্ড আৱেগৰ একেই একক।"
@@ -879,16 +879,16 @@
         "as": "ষ্টপ ৱাচ"
       },
       {
-        "en": "wall clock",
-        "as": "বেৰৰ ঘড়ী"
+        "en": "sundial",
+        "as": "সূৰ্য ঘড়ী"
       },
       {
         "en": "sand clock",
         "as": "বালি ঘড়ী"
       },
       {
-        "en": "sundial",
-        "as": "সূৰ্য ঘড়ী"
+        "en": "wall clock",
+        "as": "বেৰৰ ঘড়ী"
       }
     ],
     "correct": 0,
@@ -906,10 +906,6 @@
     },
     "options": [
       {
-        "en": "101300",
-        "as": "101300"
-      },
-      {
         "en": "1013",
         "as": "1013"
       },
@@ -920,9 +916,13 @@
       {
         "en": "1013000",
         "as": "1013000"
+      },
+      {
+        "en": "101300",
+        "as": "101300"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Standard atmospheric pressure is about one hundred and one thousand three hundred pascal, that is 1.013 times ten to the five.",
       "as": "প্ৰামাণ্য বায়ুমণ্ডলীয় চাপ প্ৰায় এক লাখ এক হাজাৰ তিনি শ পাস্কেল, অৰ্থাৎ 1.013 গুণ দহৰ ঘাত পাঁচ।"

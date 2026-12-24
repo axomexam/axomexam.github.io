@@ -10,29 +10,34 @@ cost a session. `audit/RULES.md` stays the authority on content; this file is th
 **A batch is one file.** A file is finished when every condition in section 7 is true. Nothing else counts as progress.
 
 - Never open a second file while one is open.
-- A big file is worked in **chunks of 30 questions inside the same batch**, each chunk gated before the next starts.
-- A chunk is not a batch. Reporting "30 of 280 done" is a status, never a completion.
-- Never write "complete" in a commit, ledger or report unless section 7 passes in full.
+- **No chunks (owner's rule, 24 December 2026).** The 30-question chunk protocol is withdrawn. A file is taken once and
+  audited in one pass, however many questions it holds and however long it takes.
+- Never write "complete" in a commit, ledger or report unless section 7 passes in full. There is no "30 of 280 done": a file is
+  complete or it is open.
 
 ## 2. The five phases of one batch
 
 | phase | what happens | gate before moving on |
 |---|---|---|
-| 0. Pre-flight | read the file, count questions, run the duplicate scan, note the gate's current failures | file loads, schema known |
+| 0. Pre-flight | read the file whole, count questions, run the duplicate scan, note the gate's current failures | file loads, schema known |
 | 1. Scan | every question solved on its own: key derived, every option compared, stem checked for rule A/E, counts and dates checked | a scan row exists for every question |
 | 2. Fix | wrong keys, structural defects, duplicate facts, explanations — in English **and** Assamese | `audit_file.py --check` clean |
 | 3. Source | every item carries a Wikipedia passage, or is named as an open item | `verify_quotes.py` 0 MISS, `verified_coverage.py` PASS |
 | 4. Close | positions, blind re-audit, ledger, verified file, deep scan, report, AGENTS counts, commit | all gates PASS |
 
-## 3. Chunk protocol (only for files over ~60 questions)
+## 3. No chunks — the order of work inside the one audit (owner's rule, 24 December 2026)
 
-1. Chunk 1 = Q0–29, chunk 2 = Q30–59, and so on.
-2. Each chunk: solve 30 questions → fix keys/stems/duplicates → write 30 explanations EN+AS → attach quotes → run
-   `audit_file.py --check` + `crosscheck.py`.
-3. The chunk gate may fail on the chunks not yet touched (`EXPL.en_too_short` from Q30 on). That is expected; the chunk's own
-   30 must be clean.
-4. After the last chunk, run the full gate set once more, then close the batch.
-5. Record the chunk number in the verified file (`"chunk": n`) so the next session knows where it stands.
+The chunk protocol is withdrawn. The file is audited end to end in one pass, and inside that pass the order is:
+
+1. **Wrong answers first.** Derive every key independently and correct the wrong ones before any prose is touched.
+2. **Verify every question and answer on Wikipedia** — `audit/wp.py`, `audit/wsearch.py`, `as.wikipedia.org` when the English
+   page has no coverage. One row per question in `audit/verified-<stem>.json`; a claim with no page is an open logic entry, never
+   a manufactured quote.
+3. **Rewrite weak explanations at 35 words minimum, English and Assamese.** Tautology, stub, one-line answer and template text are
+   all defects.
+4. **Fix structural defects in the same pass** — answer in the stem, negative stem, duplicate option text, second true option,
+   duplicate fact inside the file, missing Assamese gloss, answer positions.
+5. Run the file-level gate set once, over the whole file, then close the batch.
 
 ## 4. Content conditions (per question)
 
@@ -81,7 +86,8 @@ python3 audit/dup_answers.py                       # whole site
 
 ## 6. Language and explanation conditions
 
-- English explanation ≥ 90 characters; Assamese ≥ 70 and ≥ 0.5 × English.
+- English explanation **≥ 35 words** and Assamese **≥ 35 words** (owner's rule, 24 December 2026); the 90/70-character gate is
+  only a floor. Check with `python3 audit/exp_length.py <file>`.
 - **Tautology rule:** if the explanation contains the answer's core text and is under 100 characters, it fails. Name the
   answer *and* say something else about it.
 - Explain the answer, then reject the wrong options **by name** (not "the others are wrong").

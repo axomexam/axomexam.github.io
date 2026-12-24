@@ -1,0 +1,47 @@
+{
+ "batch": 871,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/counting-figures/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a counting-figure bank. All 56 keys were right - the triangle and rectangle keys agree with an independent count of the drawn lines, and each square key equals the square grid formula - but the 16 square figures were drawn with 30 by 25 cells, so the picture contained no square at all while the key asked for 5, 14, 55 or 91. Those 16 figures are redrawn with true square cells, and all 56 explanations, which only restated the number, are replaced with the count.",
+ "summary": {
+  "scanned": 56,
+  "confirmed_on_article": 56,
+  "no_article_found": 0,
+  "explanations_rebuilt": 56,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 16,
+  "explanation_rewrites": 56,
+  "total_corrections": 72,
+  "already_correct": 56,
+  "gate": "audit_file PASS 56/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A14 B14 C14 D14, PASS",
+  "removal": "56->56 questions, 224->224 options",
+  "answer_types": "numeric options, key already spread over all four letters",
+  "verifier": "audit/figcount.py recounts every figure from its SVG: 56 of 56 keys confirmed after the redraw, 0 mismatches",
+  "kinds": "triangles 26, squares 16, rectangles 14"
+ },
+ "defects": [
+  {
+   "q": "26-41",
+   "type": "broken_figure",
+   "rows": 16,
+   "was": "the square figures drew cells 30 wide and 25 high, so the drawn figure held no square and the key (5, 14, 55, 91) could not be reached from the picture",
+   "now": "each grid is redrawn with true square cells, centred in the frame, and the recount gives exactly the keyed number",
+   "severity": "severe - the question is unanswerable as printed"
+  },
+  {
+   "q": "all 56",
+   "type": "explanation_stub",
+   "rows": 56,
+   "was": "\"The figure has 3 triangles in all.\" - the keyed number restated with no counting method",
+   "now": "triangles: the base is cut into parts and a triangle is fixed by two base points, counted by width; squares: the size ladder from one cell upward; rectangles: two vertical and two horizontal lines fix each rectangle"
+  }
+ ],
+ "notes": [
+  "The keys of this bank were sound; one group of figures was not. It adds 0 to the wrong-answer counter, but it repairs 16 questions that no candidate could have answered from the picture."
+ ]
+}

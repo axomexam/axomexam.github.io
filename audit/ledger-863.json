@@ -1,0 +1,67 @@
+{
+ "batch": 863,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/statement-conclusions/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a statement-conclusion bank. All 51 Assamese stems carried the English text, 50 explanations were one-line notes, the keys fell 33/11/7 over three answer types with \"Both\" never used, and rows 16, 24 and 33 keyed a conclusion that only follows if the subject of \"All A are B\" is assumed to exist. The bank is rebuilt with three terms per row so every answer can be computed.",
+ "summary": {
+  "scanned": 51,
+  "confirmed_on_article": 51,
+  "no_article_found": 0,
+  "explanations_rebuilt": 51,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 51,
+  "explanation_rewrites": 50,
+  "total_corrections": 104,
+  "already_correct": 0,
+  "gate": "audit_file PASS 51/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A13 B13 C13 D12, PASS; every answer type at every letter",
+  "removal": "51->51 questions, 204->204 options",
+  "answer_types": "both 13, only I 13, only II 13, neither 12",
+  "solver": "audit/solve863.py: 51 rows, 0 problems (exact Venn model, no existential import)"
+ },
+ "defects": [
+  {
+   "q": "16, 24, 33",
+   "type": "wrong_key",
+   "rows": 3,
+   "was": "the key made \"Some heavy things are stones\" follow from \"All stones are heavy\", \"Some roses have thorns\" from \"Every rose has thorns\", and \"Some wooden things are pencils\" from \"All pencils are wooden\" - each needs the subject to exist, which the premises do not say",
+   "now": "the bank states the no-existence rule in every explanation and no key relies on it"
+  },
+  {
+   "q": "all 51",
+   "type": "bilingual_parity",
+   "rows": 51,
+   "was": "the Assamese field repeated the English statements and conclusions",
+   "now": "every statement and conclusion is written in Assamese with the I./II. labels kept"
+  },
+  {
+   "q": "all 51",
+   "type": "explanation_stub",
+   "rows": 50,
+   "was": "\"Roses are inside flowers and flowers inside plants, so I follows; II reverses the relation\"",
+   "now": "each explanation restates both premises, gives the reason each conclusion does or does not follow, states the no-existence convention and names the answer"
+  },
+  {
+   "q": "all 51",
+   "type": "template_monotony",
+   "rows": 51,
+   "was": "the keys were 33 \"only I\", 11 \"neither\", 7 \"only II\" and never \"both\", so one pattern covered two thirds of the bank",
+   "now": "both 13, only I 13, only II 13, neither 12, and each type sits at every letter"
+  },
+  {
+   "q": "all 51",
+   "type": "position_skew",
+   "rows": 51,
+   "was": "nothing in the old file forced a spread, and the first rebuild fixed the letter to the type",
+   "now": "the key position rotates per answer type from a different starting letter"
+  }
+ ],
+ "notes": [
+  "The bank is now checkable, which the old one was not: the premises are canonical, so solve863 computes the answer instead of judging it.",
+  "The no-existence convention is stated in every explanation because that is exactly where the old three wrong keys came from."
+ ]
+}

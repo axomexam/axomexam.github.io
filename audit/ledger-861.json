@@ -1,0 +1,75 @@
+{
+ "batch": 861,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/statement-arguments/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a statement-arguments bank. The Assamese column carried the English statements and arguments on all 53 rows, the explanations were one-line notes below the length floor, and 47 of 53 keys were \"Only argument I is strong\" because the second argument was always a personal opinion. The bank was rebuilt from a curated table with all four answer types in play.",
+ "summary": {
+  "scanned": 53,
+  "confirmed_on_article": 53,
+  "no_article_found": 0,
+  "explanations_rebuilt": 53,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 53,
+  "explanation_rewrites": 52,
+  "total_corrections": 108,
+  "already_correct": 0,
+  "gate": "audit_file PASS 53/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A13 B14 C13 D13, PASS; every answer type spread over all four letters",
+  "removal": "53->53 questions, 212->212 options",
+  "answer_types": "both 14, only I 13, only II 13, neither 13",
+  "blind": "seed 3861, 12 items, judged from the stems alone: 12 of 12 agreed"
+ },
+ "defects": [
+  {
+   "q": "all 53",
+   "type": "bilingual_parity",
+   "rows": 53,
+   "was": "the Assamese field repeated the English statement and arguments word for word, for example \"বিবৃতি: Should mobile phones be banned in classrooms?\"",
+   "now": "every statement and both arguments are written in Assamese, with the I./II. labels kept"
+  },
+  {
+   "q": "all 53",
+   "type": "explanation_stub",
+   "rows": 52,
+   "was": "\"Distraction is directly about learning; cost is irrelevant to classroom use\" - a note, not an explanation, and under the length floor in both languages",
+   "now": "each explanation states the test, gives the reason argument I is strong or weak, gives the reason argument II is strong or weak, and names the answer"
+  },
+  {
+   "q": "all 53",
+   "type": "template_monotony",
+   "rows": 47,
+   "was": "argument II was always a personal opinion (\"because I like the sound\", \"because my cousin drives well\"), so 47 rows keyed \"Only argument I is strong\" and the bank taught one pattern",
+   "now": "the four answer types appear 14, 13, 13 and 13 times, and argument II is sometimes the strong side (\"younger drivers are involved in more road accidents\")"
+  },
+  {
+   "q": "29, 30, 39",
+   "type": "wrong_key",
+   "rows": 3,
+   "was": "a substantive second argument was marked weak: the health harm of horns against \"horns warn of danger\", safety of under-tens against \"they can learn new things\", holiday rest against \"keeps them in touch with studies\"",
+   "now": "row 29 keys both strong, row 30 keys only argument II, and row 39 is rebuilt so the second argument carries the public reason"
+  },
+  {
+   "q": "all 53",
+   "type": "position_skew",
+   "rows": 53,
+   "was": "the first rebuild cycled the key position with the row index, so \"Both I and II are strong\" was always option A, \"Neither\" always D and \"Only I\" always B",
+   "now": "each answer type starts at a different letter and rotates, so every type appears at every position (4/4/3/3 per type)"
+  },
+  {
+   "q": "48",
+   "type": "assamese_digits",
+   "rows": 1,
+   "was": "the Assamese statement wrote the size as \"৫০ মাইক্ৰন\"",
+   "now": "written as \"50 মাইক্ৰন\" so the figure matches the English stem"
+  }
+ ],
+ "notes": [
+  "Argument strength cannot be computed, so the check is a 12-row blind pass (seed 3861) judged from the stems alone, which agreed with every key, plus the structural gates.",
+  "The strength rule is stated in every explanation rather than left implicit, because a reader who does not know the rule cannot see why a personal opinion is weak.",
+  "X2 is 0 and X1 is 0: no two statements repeat a topic and none of these statements appears in another file of the run."
+ ]
+}

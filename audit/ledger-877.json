@@ -1,0 +1,52 @@
+{
+ "batch": 877,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/cube-dice/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the dhs-dme-technical cube-and-dice bank. Four question families, each with its own check: standard die (7 − n), two views of one die (elimination over 1..6), painted cube cut into unit cubes (8 corners, 12(n−2) edges, 6(n−2)² faces, (n−2)³ hidden, n³−(n−2)³ painted), and cube nets folded square by square so the opposite face follows from the fold. 123 keys agree with the arithmetic and the other ten were checked by hand. One question was broken and rewritten, and all 133 explanations were rebuilt as the actual derivation.",
+ "summary": {
+  "scanned": 133,
+  "confirmed_on_article": 133,
+  "no_article_found": 0,
+  "explanations_rebuilt": 133,
+  "duplicate_facts_repaired": 10,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 1,
+  "explanation_rewrites": 133,
+  "total_corrections": 145,
+  "already_correct": 128,
+  "gate": "audit_file PASS 133/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A33 B35 C33 D32",
+  "removal": "133->133 questions, no question removed",
+  "answer_types": "numeric options; the key sits on the number the arithmetic gives",
+  "verifier": "audit/cubedice.py: 123 keys recomputed, 0 disagreements"
+ },
+ "defects": [
+  {
+   "type": "wrong_answer_type",
+   "rows": 1,
+   "detail": "\"If a dice shows 4 on top and 2 in front, which cannot be on the bottom if 4 opposite 3?\" had a whole sentence as option B and asked what its own premise answered; rewritten as \"A die shows 1 on its top face and 3 on its front face. Which number is on the bottom face?\" with key 6."
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 10,
+   "detail": "eight net questions repeated another row's net and target, and two dice rows repeated a top/bottom pair that all six numbers already cover; the nets were redrawn until layout, opposite pairs and asked number were all new, and the two dice rows became net questions"
+  },
+  {
+   "type": "answer_in_stem",
+   "rows": 1,
+   "detail": "\"Odd one: Cube, Sphere, Cylinder, Triangle\" printed the answer in the stem; reworded to \"Three of these are three-dimensional solids and one is a flat plane figure.\""
+  },
+  {
+   "type": "explanation_stub",
+   "rows": 133,
+   "detail": "every explanation rebuilt as the derivation that produces the number (7 − n, elimination over 1..6, the painted-cube counts, or the net fold)"
+  }
+ ],
+ "notes": [
+  "Nets are folded with a right/down/normal frame per square; opposite faces are the antiparallel normals.",
+  "The five \"at least one face painted\" rows first looked wrong because the checker read them as \"one face painted\"; the checker was fixed, not the keys."
+ ]
+}

@@ -2,73 +2,77 @@
   {
     "id": "statement-assumptions-001",
     "q": {
-      "en": "Statement: The school has decided to hold extra classes on Sundays for weak students.\nAssumptions: I. Weak students need extra help. II. Sunday is a holiday for the school.",
-      "as": "বিবৃতি: The school has decided to hold extra classes on Sundays for weak students.\nঅনুমান: I. Weak students need extra help. II. Sunday is a holiday for the school."
+      "en": "Statement: The school has decided to hold extra classes on Sundays for weak students.\nAssumptions: I. Weak students need extra help. II. No student will object to studying on Sunday.",
+      "as": "বিবৃতি: বিদ্যালয়ে দুৰ্বল শিক্ষাৰ্থীৰ বাবে দেওবাৰে অতিৰিক্ত শ্ৰেণী ল'বলৈ সিদ্ধান্ত লৈছে।\nঅনুমান: I. দুৰ্বল শিক্ষাৰ্থীৰ অতিৰিক্ত সহায়ৰ প্ৰয়োজন। II. দেওবাৰে পঢ়িবলৈ কোনো শিক্ষাৰ্থীয়ে আপত্তি নকৰিব।"
     },
     "options": [
-      {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The decision to help weak students assumes they need extra help; whether Sunday is a holiday is not assumed.",
-      "as": "দুৰ্বল ছাত্ৰক সহায় কৰাৰ সিদ্ধান্তত তেওঁলোকৰ অতিৰিক্ত সহায়ৰ প্ৰয়োজন বুলি ধৰা হয়; দেওবাৰ বন্ধৰ কথা ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because the decision has no purpose unless some students need the extra help. Assumption II is not implicit because whether anyone objects is a hope, not something the school must take for granted. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ কিছু শিক্ষাৰ্থীৰ অতিৰিক্ত সহায়ৰ প্ৰয়োজন নহ'লে সিদ্ধান্তটোৰ কোনো উদ্দেশ্য নাই। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ কোনেও আপত্তি নকৰিব বুলি ভৰসা এটা আশা, বিদ্যালয়ে ধৰি ল'বলগীয়া কথা নহয়। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-002",
     "q": {
-      "en": "Statement: The company has started a free bus service for its employees.\nAssumptions: I. Employees need transport to reach the office. II. All employees own cars.",
-      "as": "বিবৃতি: The company has started a free bus service for its employees.\nঅনুমান: I. Employees need transport to reach the office. II. All employees own cars."
+      "en": "Statement: The company has started a free bus service for its employees.\nAssumptions: I. All employees live far from the office. II. Employees need transport to reach the office.",
+      "as": "বিবৃতি: কোম্পানীয়ে নিজৰ কৰ্মচাৰীৰ বাবে বিনামূলীয়া বাছ সেৱা আৰম্ভ কৰিছে।\nঅনুমান: I. আটাইবোৰ কৰ্মচাৰী কাৰ্যালয়ৰ পৰা বহু দূৰত থাকে। II. কৰ্মচাৰীয়ে কাৰ্যালয় পাবলৈ পৰিবহণৰ প্ৰয়োজন।"
     },
     "options": [
-      {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "A bus service makes sense only if employees need transport; it does not assume they own cars.",
-      "as": "বাছ সেৱা তেতিয়াহে অৰ্থপূৰ্ণ যদি কৰ্মচাৰীৰ পৰিবহণৰ প্ৰয়োজন; তেওঁলোকৰ গাড়ী আছে বুলি ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because the service does not need every employee to live far away. Assumption II is implicit because a bus service makes sense only if the staff need a way to get to work. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ সেৱাটোৰ বাবে প্ৰতিজন কৰ্মচাৰী দূৰত থকা প্ৰয়োজন নাই। অনুমান II অন্তৰ্নিহিত কাৰণ কৰ্মচাৰীক কামলৈ অহাৰ পথৰ প্ৰয়োজন নহ'লে বাছ সেৱাৰ অৰ্থ নাই। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-003",
     "q": {
-      "en": "Statement: Please use the lift instead of the stairs during the fire drill.\nAssumptions: I. The lift is working during the drill. II. The stairs may be unsafe or crowded.",
-      "as": "বিবৃতি: Please use the lift instead of the stairs during the fire drill.\nঅনুমান: I. The lift is working during the drill. II. The stairs may be unsafe or crowded."
+      "en": "Statement: The government has decided to build a new bridge across the river.\nAssumptions: I. The present bridge cannot carry the traffic. II. The new bridge will be the longest in the state.",
+      "as": "বিবৃতি: চৰকাৰে নদীৰ ওপৰত নতুন দলং নিৰ্মাণ কৰাৰ সিদ্ধান্ত লৈছে।\nঅনুমান: I. বৰ্তমানৰ দলঙে যান-জঁট বহন কৰিব নোৱাৰে। II. নতুন দলংখন ৰাজ্যৰ আটাইতকৈ দীঘল হ'ব।"
     },
     "options": [
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Assumption I is implicit",
@@ -77,23 +81,19 @@
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Advising the lift implies the stairs are less suitable; a fire drill normally stops the lift, so I is not assumed.",
-      "as": "লিফট ব্যৱহাৰৰ পৰামৰ্শই সিঁড়ি কম উপযুক্ত বুলি বুজায়; অগ্নি মহৰাত লিফট বন্ধ থাকে, গতিকে I ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a second bridge is built because the existing crossing is not enough. Assumption II is not implicit because the length of the bridge is a separate claim the decision does not rest on. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ বৰ্তমানৰ পাৰ হোৱাৰ পথ পৰ্যাপ্ত নহ'লেহে দ্বিতীয় দলং নিৰ্মাণ কৰা হয়। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ দলঙৰ দীঘ এটা পৃথক দাবী, সিদ্ধান্তই তাৰ ওপৰত নিৰ্ভৰ নকৰে। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-004",
     "q": {
-      "en": "Statement: The government has banned the sale of loose cigarettes.\nAssumptions: I. Loose cigarettes are harmful. II. Packed cigarettes are safe.",
-      "as": "বিবৃতি: The government has banned the sale of loose cigarettes.\nঅনুমান: I. Loose cigarettes are harmful. II. Packed cigarettes are safe."
+      "en": "Statement: The hospital has introduced a token system for outpatients.\nAssumptions: I. Outpatients had to wait a long time without a queue system. II. Every patient can read numbers.",
+      "as": "বিবৃতি: চিকিৎসালয়ে বাহিৰৰ ৰোগীৰ বাবে টোকেন প্ৰথা আৰম্ভ কৰিছে।\nঅনুমান: I. শাৰী প্ৰথা নথকাকৈ বাহিৰৰ ৰোগীয়ে বহু সময় অপেক্ষা কৰিবলগীয়া হৈছিল। II. প্ৰতিজন ৰোগীয়ে সংখ্যা পঢ়িব জানে।"
     },
     "options": [
       {
@@ -115,54 +115,50 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A ban assumes harm from loose cigarettes; it does not declare packed ones safe.",
-      "as": "নিষিদ্ধাই ঢিলা চিগাৰেটৰ ক্ষতিকাৰকতা ধৰি লয়; ই পেকেট চিগাৰেট নিৰাপদ বুলি নকয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a token system is introduced to replace a disorderly or long wait. Assumption II is not implicit because the system works with spoken calls too, so literacy is not taken for granted. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ অসুশৃংখল বা দীঘলীয়া অপেক্ষাৰ ঠাইত টোকেন প্ৰথা আৰম্ভ কৰা হয়। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ মুখেৰেও মতা হয়, সেয়ে সাক্ষৰতা ধৰি লোৱা নহয়। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-005",
     "q": {
-      "en": "Statement: Advertisement: Buy this soap for a fair complexion.\nAssumptions: I. People want a fair complexion. II. This soap makes everyone fair.",
-      "as": "বিবৃতি: Advertisement: Buy this soap for a fair complexion.\nঅনুমান: I. People want a fair complexion. II. This soap makes everyone fair."
+      "en": "Statement: The bank has decided to keep all its branches open on Saturdays.\nAssumptions: I. Customers want to visit branches on Saturdays. II. Customers will never use online banking.",
+      "as": "বিবৃতি: বেংকে শনিবাৰে নিজৰ আটাইবোৰ শাখা খোলা ৰখাৰ সিদ্ধান্ত লৈছে।\nঅনুমান: I. গ্ৰাহকে শনিবাৰে শাখালৈ আহিব বিচাৰে। II. গ্ৰাহকে কেতিয়াও অনলাইন বেংকিং ব্যৱহাৰ নকৰিব।"
     },
     "options": [
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The advertisement targets a wish for fair skin; it does not guarantee the result for everyone.",
-      "as": "বিজ্ঞাপনে উজ্জ্বল ৰঙৰ ইচ্ছাক লক্ষ্য কৰে; ই সৰ্বাৰ বাবে ফলাফলৰ নিশ্চয়তা নিদিয়ে।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because keeping branches open on a holiday costs money and is done only for demand. Assumption II is not implicit because a preference for branch visits does not rule out online banking. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ বন্ধৰ দিনা শাখা খোলা ৰখাটো খৰচৰ কাম, সেয়া চাহিদা থাকিলেহে কৰা হয়। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ শাখালৈ অহাৰ পছন্দই অনলাইন বেংকিং অস্বীকাৰ নকৰে। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-006",
     "q": {
-      "en": "Statement: Do not drink water from this well; it is contaminated.\nAssumptions: I. Contaminated water is unsafe to drink. II. The well can never be cleaned.",
-      "as": "বিবৃতি: Do not drink water from this well; it is contaminated.\nঅনুমান: I. Contaminated water is unsafe to drink. II. The well can never be cleaned."
+      "en": "Statement: The municipality has banned plastic carry bags in its markets.\nAssumptions: I. Plastic bags cause harm that a ban can reduce. II. Shopkeepers will stop trading.",
+      "as": "বিবৃতি: পৌৰসভাই নিজৰ বজাৰবোৰত প্লাষ্টিকৰ মোনা নিষিদ্ধ কৰিছে।\nঅনুমান: I. প্লাষ্টিকৰ মোনাই ক্ষতি কৰে যি নিষেধাজ্ঞাৰে কমাব পাৰি। II. দোকানীয়ে ব্যৱসায় বন্ধ কৰি দিব।"
     },
     "options": [
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption I is implicit",
@@ -171,79 +167,83 @@
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The warning assumes contaminated water is unsafe; it says nothing about cleaning the well.",
-      "as": "সতৰ্কবাণীয়ে দূষিত পানী অসুৰক্ষিত বুলি ধৰি লয়; ই কুঁৱা পৰিষ্কাৰৰ কথা নকয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a ban is imposed because the bags are harmful and the harm can be cut. Assumption II is not implicit because that traders will shut down is an extreme prediction, not a premise. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ মোনাবোৰ ক্ষতিকাৰক আৰু ক্ষতি কমাব পাৰি বাবেই নিষেধাজ্ঞা জাৰি কৰা হয়। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ দোকানীয়ে ব্যৱসায় বন্ধ কৰিব বুলি কোৱাটো অতিশয়োক্তি, পূৰ্বধাৰণা নহয়। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-007",
     "q": {
-      "en": "Statement: The manager asked the staff to attend the meeting at 10 a.m. sharp.\nAssumptions: I. The staff can reach the venue by 10 a.m. II. The meeting will finish by 10 a.m.",
-      "as": "বিবৃতি: The manager asked the staff to attend the meeting at 10 a.m. sharp.\nঅনুমান: I. The staff can reach the venue by 10 a.m. II. The meeting will finish by 10 a.m."
+      "en": "Statement: The state will provide free bicycles to girl students in rural schools.\nAssumptions: I. Distance to school keeps some girl students away. II. Girls cannot walk at all.",
+      "as": "বিবৃতি: ৰাজ্যই গ্ৰাম্য বিদ্যালয়ৰ ছাত্ৰীসকলক বিনামূলীয়া চাইকেল দিব।\nঅনুমান: I. বিদ্যালয়ৰ দূৰত্বই কিছু ছাত্ৰীক আঁতৰাই ৰাখে। II. ছোৱালীয়ে খোজ কাঢ়িবই নোৱাৰে।"
     },
     "options": [
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
-      {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Fixing a time assumes the staff can be present then; it does not say when the meeting ends.",
-      "as": "সময় নিৰ্ধাৰণে কৰ্মচাৰীয়ে সেই সময়ত উপস্থিত থাকিব পাৰিব বুলি ধৰি লয়; ই শেষৰ সময় নকয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because the scheme answers a travel problem that must exist for the cycle to help. Assumption II is not implicit because the claim is exaggerated; the scheme helps even those who can walk. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ চাইকেলে সহায় কৰিবলৈ হ'লে যাতায়াতৰ সমস্যা থকা ধৰি ল'ব লাগে। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ দাবীটো অতিশয়োক্ত; খোজ কাঢ়িব পৰাসকলকো আঁচনিখনে সহায় কৰে। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-008",
     "q": {
-      "en": "Statement: Apply sunscreen before going out in the sun.\nAssumptions: I. Sun exposure can harm the skin. II. Sunscreen is expensive.",
-      "as": "বিবৃতি: Apply sunscreen before going out in the sun.\nঅনুমান: I. Sun exposure can harm the skin. II. Sunscreen is expensive."
+      "en": "Statement: The college has decided to start an evening course for working people.\nAssumptions: I. Some people who want to study are free only in the evening. II. All working people can afford the fee.",
+      "as": "বিবৃতি: মহাবিদ্যালয়ে কৰ্মৰত লোকৰ বাবে সন্ধিয়াৰ পাঠ্যক্ৰম আৰম্ভ কৰাৰ সিদ্ধান্ত লৈছে।\nঅনুমান: I. পঢ়িব বিচৰা কিছুমান লোকে কেৱল সন্ধিয়াহে সময় পায়। II. আটাই কৰ্মৰত লোকে মাচুল দিব পাৰে।"
     },
     "options": [
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The advice assumes sun exposure may harm the skin; cost is not assumed.",
-      "as": "পৰামৰ্শই ৰ'দে ছালৰ ক্ষতি কৰিব পাৰে বুলি ধৰি লয়; দামৰ কথা ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because an evening course exists because daytime study is impossible for them. Assumption II is not implicit because the fee is a separate matter and the course does not assume everyone can pay. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ দিনত পঢ়া সম্ভৱ নহ'লেহে সন্ধিয়াৰ পাঠ্যক্ৰমৰ প্ৰয়োজন হয়। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ মাচুল পৃথক কথা, পাঠ্যক্ৰমে সকলোৱে দিব পাৰে বুলি ধৰি লোৱা নাই। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-009",
     "q": {
-      "en": "Statement: The library has extended its opening hours till 9 p.m. during exams.\nAssumptions: I. Students study late during exams. II. All students live near the library.",
-      "as": "বিবৃতি: The library has extended its opening hours till 9 p.m. during exams.\nঅনুমান: I. Students study late during exams. II. All students live near the library."
+      "en": "Statement: The railway will run special trains during the festival.\nAssumptions: I. More people travel during the festival. II. No one travels by bus during the festival.",
+      "as": "বিবৃতি: উৎসৱৰ সময়ত ৰে'লৱে বিশেষ ৰে'ল চলাব।\nঅনুমান: I. উৎসৱৰ সময়ত অধিক লোকে যাত্ৰা কৰে। II. উৎসৱত কোনেও বাছেৰে যাত্ৰা নকৰে।"
     },
     "options": [
       {
@@ -255,30 +255,30 @@
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Extending hours assumes late study during exams; residence is not assumed.",
-      "as": "সময় বঢ়োৱাই পৰীক্ষাৰ সময়ত দেৰিলৈকে পঢ়া ধৰি লয়; বাসস্থান ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because special trains are run because the festival raises the number of travellers. Assumption II is not implicit because the claim about buses is extreme and the railway does not need it. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ উৎসৱত যাত্ৰী বাঢ়ে বাবেই বিশেষ ৰে'ল চলোৱা হয়। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ বাছৰ বিষয়ে দাবীটো অতিশয়োক্ত, ৰে'লৱেৰ তাৰ প্ৰয়োজন নাই। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-010",
     "q": {
-      "en": "Statement: Keep medicines out of the reach of children.\nAssumptions: I. Children may eat medicines by mistake. II. Medicines are always sweet.",
-      "as": "বিবৃতি: Keep medicines out of the reach of children.\nঅনুমান: I. Children may eat medicines by mistake. II. Medicines are always sweet."
+      "en": "Statement: The company has arranged a day's fire-safety training for its staff.\nAssumptions: I. The staff may have to deal with a fire emergency. II. The office building will catch fire this year.",
+      "as": "বিবৃতি: কোম্পানীয়ে কৰ্মচাৰীৰ বাবে এদিনীয়া অগ্নি-সুৰক্ষা প্ৰশিক্ষণৰ ব্যৱস্থা কৰিছে।\nঅনুমান: I. কৰ্মচাৰীয়ে অগ্নি দুৰ্ঘটনাৰ সন্মুখীন হ'ব লাগিব পাৰে। II. কাৰ্যালয়ৰ ভৱন এই বছৰ জুইত পৰিব।"
     },
     "options": [
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Assumption I is implicit",
@@ -289,53 +289,61 @@
         "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The warning assumes children may take medicines by mistake; taste is not assumed.",
-      "as": "সতৰ্কবাণীয়ে শিশুৱে ভুলতে ঔষধ খাব পাৰে বুলি ধৰি লয়; সোৱাদ ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because training is arranged because the risk it prepares for is real. Assumption II is not implicit because a prediction that a fire will happen is not assumed by safety training. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ যি বিপদৰ বাবে প্ৰশিক্ষণ, সেই বিপদ আছেই বাবেই ব্যৱস্থা কৰা হয়। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ জুই লাগিব বুলি ভৱিষ্যদ্বাণী সুৰক্ষা প্ৰশিক্ষণে ধৰি লোৱা নাই। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-011",
     "q": {
-      "en": "Statement: The traffic police have put up speed-limit signs near the school.\nAssumptions: I. Vehicles may drive fast near the school. II. All drivers obey every sign.",
-      "as": "বিবৃতি: The traffic police have put up speed-limit signs near the school.\nঅনুমান: I. Vehicles may drive fast near the school. II. All drivers obey every sign."
+      "en": "Statement: The school has asked parents to check their children's homework daily.\nAssumptions: I. Parents can help their children's learning at home. II. All parents are trained teachers.",
+      "as": "বিবৃতি: বিদ্যালয়ে অভিভাৱকক প্ৰতিদিনে সন্তানৰ গৃহকৰ্ম চাবলৈ কৈছে।\nঅনুমান: I. অভিভাৱকে ঘৰত সন্তানৰ শিক্ষাত সহায় কৰিব পাৰে। II. আটাই অভিভাৱক প্ৰশিক্ষিত শিক্ষক।"
     },
     "options": [
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
-      {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "A speed limit is needed because vehicles may drive fast; obedience is hoped for, not assumed.",
-      "as": "গতিসীমা তেতিয়াহে প্ৰয়োজন যদি বাহন দ্ৰুত চলিব পাৰে; মানি চলা আশা, ধাৰণা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because asking parents to check assumes they are able to help. Assumption II is not implicit because helping at home does not require a teaching qualification. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ অভিভাৱকক চাবলৈ কোৱাৰ অৰ্থ তেওঁলোকৰ সহায়ৰ ক্ষমতা ধৰি লোৱা। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ ঘৰত সহায় কৰিবলৈ শিক্ষকৰ ডিগ্ৰীৰ প্ৰয়োজন নাই। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-012",
     "q": {
-      "en": "Statement: Wear a helmet while riding a two-wheeler.\nAssumptions: I. A helmet can reduce injury in an accident. II. Accidents never happen.",
-      "as": "বিবৃতি: Wear a helmet while riding a two-wheeler.\nঅনুমান: I. A helmet can reduce injury in an accident. II. Accidents never happen."
+      "en": "Statement: The health department has started a polio vaccination drive in every village.\nAssumptions: I. Some children are still not vaccinated. II. Polio can never return.",
+      "as": "বিবৃতি: স্বাস্থ্য বিভাগে প্ৰতিখন গাঁৱত পলিঅ' টিকাকৰণ অভিযান আৰম্ভ কৰিছে।\nঅনুমান: I. কিছু শিশু এতিয়াও টিকাকৰণ নোহোৱাকৈ আছে। II. পলিঅ' কেতিয়াও ঘূৰি নাহে।"
     },
     "options": [
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
@@ -343,27 +351,19 @@
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The advice assumes helmets reduce injury; it certainly does not assume accidents never happen.",
-      "as": "পৰামৰ্শই হেলমেটে আঘাত কমায় বুলি ধৰি লয়; দুৰ্ঘটনা নহয় বুলি ধৰাই নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a drive to reach every village exists because some children are still uncovered. Assumption II is not implicit because the drive exists precisely because the disease can return. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ প্ৰতিখন গাঁৱলৈ অভিযান যোৱাটোৱে বুজায় কিছু শিশু এতিয়াও বাকী আছে। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ ৰোগ ঘূৰি অহাৰ সম্ভাৱনা থকা বাবেই অভিযান চলোৱা হয়। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-013",
     "q": {
-      "en": "Statement: The bank has asked customers to update their mobile numbers.\nAssumptions: I. Customers can be contacted on mobile. II. All customers have smartphones.",
-      "as": "বিবৃতি: The bank has asked customers to update their mobile numbers.\nঅনুমান: I. Customers can be contacted on mobile. II. All customers have smartphones."
+      "en": "Statement: The district has decided to repair all rural roads before the monsoon.\nAssumptions: I. Rain damages roads further. II. No road has ever been repaired before.",
+      "as": "বিবৃতি: জিলাখনে বৰষুণৰ আগতে আটাইবোৰ গ্ৰাম্য পথ মেৰামতি কৰাৰ সিদ্ধান্ত লৈছে।\nঅনুমান: I. বৰষুণে পথৰ অৱস্থা আৰু বেয়া কৰে। II. ইয়াৰ আগতে কোনো পথ মেৰামতি হোৱা নাই।"
     },
     "options": [
       {
@@ -371,12 +371,12 @@
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
         "en": "Both I and II are implicit",
@@ -385,111 +385,107 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Updating a number assumes customers can be reached on mobile; a smartphone is not required.",
-      "as": "নম্বৰ আপডেট কৰিবলৈ কোৱাই গ্ৰাহকক ম'বাইলত যোগাযোগ কৰিব পৰা ধৰি লয়; স্মাৰ্টফোন প্ৰয়োজন নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because the deadline only matters because the monsoon makes roads worse. Assumption II is not implicit because the claim is plainly untrue and nothing in the decision needs it. So only assumption I is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ বৰষুণে পথ বেয়া নকৰিলে এই সময়সীমাৰ অৰ্থ নাথাকে। অনুমান II অন্তৰ্নিহিত নহয় কাৰণ দাবীটো স্পষ্টই অসত্য আৰু সিদ্ধান্তই তাৰ প্ৰয়োজন নকৰে। গতিকে কেৱল অনুমান I অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-014",
     "q": {
-      "en": "Statement: The college has introduced an online application process.\nAssumptions: I. Applicants have internet access. II. Applicants cannot fill paper forms.",
-      "as": "বিবৃতি: The college has introduced an online application process.\nঅনুমান: I. Applicants have internet access. II. Applicants cannot fill paper forms."
+      "en": "Statement: The government will give interest-free loans to small farmers.\nAssumptions: I. All farmers will repay the loan on time. II. Small farmers need credit they can afford.",
+      "as": "বিবৃতি: চৰকাৰে সৰু কৃষকক সুদবিহীন ঋণ দিব।\nঅনুমান: I. আটাই কৃষকে সময়মতে ঋণ ঘূৰাই দিব। II. সৰু কৃষকৰ সুলভ ঋণৰ প্ৰয়োজন।"
     },
     "options": [
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "An online process assumes internet access; it does not say paper forms are impossible.",
-      "as": "অনলাইন প্ৰক্ৰিয়াই ইণ্টাৰনেট প্ৰৱেশ ধৰি লয়; কাগজৰ ফৰ্ম অসম্ভৱ বুলি নকয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because an assumption cannot be that every borrower repays without fail. Assumption II is implicit because the scheme has no purpose unless affordable credit is the need. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ প্ৰতিজন ঋণগ্ৰহীতাই নিশ্চিতভাৱে ঘূৰাই দিব বুলি ধৰি লোৱা ন্যায্য নহয়। অনুমান II অন্তৰ্নিহিত কাৰণ সুলভ ঋণৰ প্ৰয়োজন নহ'লে আঁচনিখনৰ কোনো উদ্দেশ্য নাই। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-015",
     "q": {
-      "en": "Statement: The doctor advised the patient to reduce salt in his food.\nAssumptions: I. Excess salt can worsen the patient's condition. II. The patient cooks his own food.",
-      "as": "বিবৃতি: The doctor advised the patient to reduce salt in his food.\nঅনুমান: I. Excess salt can worsen the patient's condition. II. The patient cooks his own food."
+      "en": "Statement: The school has installed CCTV cameras in its corridors.\nAssumptions: I. No teacher will ever enter the corridor. II. Corridors need watching for safety.",
+      "as": "বিবৃতি: বিদ্যালয়ে কৰিড'ৰবোৰত চিচিটিভি কেমেৰা লগাইছে।\nঅনুমান: I. কোনো শিক্ষকে কেতিয়াও কৰিড'ৰত নোসোমাব। II. সুৰক্ষাৰ বাবে কৰিড'ৰত চকু ৰখাৰ প্ৰয়োজন।"
     },
     "options": [
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The advice assumes salt affects the condition; who cooks is not assumed.",
-      "as": "পৰামৰ্শই নিমখে অৱস্থা বেয়া কৰিব পাৰে বুলি ধৰি লয়; ৰন্ধা-বঢ়াৰ কথা ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because an extreme claim of this kind is never an assumption behind security cameras. Assumption II is implicit because cameras are installed because the corridor needs supervision. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ এনে অতিশয়োক্ত দাবী কেতিয়াও সুৰক্ষা কেমেৰাৰ পূৰ্বধাৰণা নহয়। অনুমান II অন্তৰ্নিহিত কাৰণ কৰিড'ৰত চকু ৰখাৰ প্ৰয়োজন থকা বাবেই কেমেৰা লগোৱা হয়। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-016",
     "q": {
-      "en": "Statement: The government is planting trees along the highway.\nAssumptions: I. Trees reduce dust and noise near roads. II. Trees stop all accidents.",
-      "as": "বিবৃতি: The government is planting trees along the highway.\nঅনুমান: I. Trees reduce dust and noise near roads. II. Trees stop all accidents."
+      "en": "Statement: The city will start a night bus service.\nAssumptions: I. Every citizen works at night. II. Some people need to travel at night.",
+      "as": "বিবৃতি: নগৰখনে ৰাতিৰ বাছ সেৱা আৰম্ভ কৰিব।\nঅনুমান: I. প্ৰতিজন নাগৰিকে ৰাতি কাম কৰে। II. কিছুমান লোকে ৰাতি যাত্ৰা কৰিব লাগে।"
     },
     "options": [
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Planting along a highway assumes trees reduce dust and noise; it does not claim to stop accidents.",
-      "as": "পথৰ কাষত ৰোপণে গছ-গছনিয়ে ধূলি আৰু শব্দ কমায় বুলি ধৰি লয়; দুৰ্ঘটনা বন্ধৰ দাবী নকৰে।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because a night service does not need everyone to work at night. Assumption II is implicit because a night service runs only if there is night travel to serve. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ ৰাতিৰ সেৱাৰ বাবে সকলোৱে ৰাতি কাম কৰা প্ৰয়োজন নাই। অনুমান II অন্তৰ্নিহিত কাৰণ ৰাতি যাত্ৰা কৰা লোক থাকিলেহে ৰাতিৰ সেৱাৰ অৰ্থ হয়। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-017",
     "q": {
-      "en": "Statement: Please switch off the lights when you leave the room.\nAssumptions: I. The person may leave the room. II. The room has no windows.",
-      "as": "বিবৃতি: Please switch off the lights when you leave the room.\nঅনুমান: I. The person may leave the room. II. The room has no windows."
+      "en": "Statement: The company has decided to move its office to the outskirts of the city.\nAssumptions: I. All employees own houses near the new site. II. Space or rent at the present office is not enough.",
+      "as": "বিবৃতি: কোম্পানীয়ে কাৰ্যালয় নগৰৰ উপকণ্ঠলৈ স্থানান্তৰ কৰাৰ সিদ্ধান্ত লৈছে।\nঅনুমান: I. আটাই কৰ্মচাৰীৰ নতুন ঠাইৰ ওচৰত ঘৰ আছে। II. বৰ্তমান কাৰ্যালয়ৰ ঠাই বা ভাড়া পৰ্যাপ্ত নহয়।"
     },
     "options": [
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
@@ -499,30 +495,30 @@
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The request assumes the person may leave; windows are irrelevant.",
-      "as": "অনুৰোধে ব্যক্তিজনে ৰুম এৰিব পাৰে বুলি ধৰি লয়; খিৰিকীৰ প্ৰাসংগিকতা নাই।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because the move does not depend on every employee living nearby. Assumption II is implicit because an office is moved because the present site has become unsuitable. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ স্থানান্তৰণ প্ৰতিজন কৰ্মচাৰী ওচৰত থকাৰ ওপৰত নিৰ্ভৰ নকৰে। অনুমান II অন্তৰ্নিহিত কাৰণ বৰ্তমান ঠাই অনুপযুক্ত হোৱা বাবেই কাৰ্যালয় স্থানান্তৰ কৰা হয়। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-018",
     "q": {
-      "en": "Statement: The shop offers a discount on bulk purchases.\nAssumptions: I. Some buyers purchase in bulk. II. All buyers purchase in bulk.",
-      "as": "বিবৃতি: The shop offers a discount on bulk purchases.\nঅনুমান: I. Some buyers purchase in bulk. II. All buyers purchase in bulk."
+      "en": "Statement: The university will hold its entrance test online.\nAssumptions: I. All candidates have a computer at home. II. Candidates can be tested without all of them gathering at one centre.",
+      "as": "বিবৃতি: বিশ্ববিদ্যালয়ে নিজৰ প্ৰৱেশ পৰীক্ষা অনলাইনত ল'ব।\nঅনুমান: I. আটাই প্ৰাৰ্থীৰ ঘৰত কম্পিউটাৰ আছে। II. সকলো প্ৰাৰ্থীক একে কেন্দ্ৰত ৰখাৰ প্ৰয়োজন নোহোৱাকৈ পৰীক্ষা ল'ব পাৰি।"
     },
     "options": [
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
         "en": "Neither I nor II is implicit",
@@ -531,89 +527,85 @@
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A bulk discount assumes at least some buyers purchase in bulk, not all.",
-      "as": "বাল্ক ৰেহাইয়ে অন্ততঃ কিছুমান ক্ৰেতাই বাল্কত কিনে বুলি ধৰি লয়, সকলোৱে নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because an online test can be taken at a centre, so home computers are not assumed. Assumption II is implicit because going online is done to avoid a single crowded centre. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ অনলাইন পৰীক্ষা কেন্দ্ৰতো দিব পাৰি, সেয়ে ঘৰত কম্পিউটাৰ ধৰি লোৱা নহয়। অনুমান II অন্তৰ্নিহিত কাৰণ একে ঠাইত ভিৰ নোহোৱাকৈ পৰীক্ষা ল'বলৈয়েই অনলাইন পদ্ধতি লোৱা হয়। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-019",
     "q": {
-      "en": "Statement: Carry an umbrella; it may rain this evening.\nAssumptions: I. Rain is possible this evening. II. It will certainly rain.",
-      "as": "বিবৃতি: Carry an umbrella; it may rain this evening.\nঅনুমান: I. Rain is possible this evening. II. It will certainly rain."
+      "en": "Statement: The state has banned loudspeakers after ten at night.\nAssumptions: I. Nobody likes music. II. Late-night loud noise disturbs residents.",
+      "as": "বিবৃতি: ৰাজ্যই ৰাতি দহ বজাৰ পিছত লাউডস্পীকাৰ নিষিদ্ধ কৰিছে।\nঅনুমান: I. কোনেও সংগীত ভাল নাপায়। II. ৰাতিৰ পিচত জোৰৰ শব্দই বাসিন্দাক আমনি কৰে।"
     },
     "options": [
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The advice assumes rain is possible; it does not claim rain is certain.",
-      "as": "পৰামৰ্শই বৰষুণ সম্ভৱ বুলি ধৰি লয়; নিশ্চিত বুলি দাবী নকৰে।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because a noise rule does not rest on a claim about everyone's taste. Assumption II is implicit because the time limit exists because late noise harms sleep. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ শব্দৰ নিয়ম সকোলোৰ ৰুচিৰ দাবীৰ ওপৰত নিৰ্ভৰ নকৰে। অনুমান II অন্তৰ্নিহিত কাৰণ ৰাতিৰ শব্দই টোপনিৰ ক্ষতি কৰে বাবেই সময়সীমা ৰখা হৈছে। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-020",
     "q": {
-      "en": "Statement: The examiner warned candidates against using unfair means.\nAssumptions: I. Some candidates may try unfair means. II. All candidates cheat.",
-      "as": "বিবৃতি: The examiner warned candidates against using unfair means.\nঅনুমান: I. Some candidates may try unfair means. II. All candidates cheat."
+      "en": "Statement: The bank has waived charges on small savings accounts.\nAssumptions: I. All customers are poor. II. Small charges discourage small savers.",
+      "as": "বিবৃতি: বেংকে সৰু সঞ্চয় একাউণ্টৰ মাচুল মাফ কৰিছে।\nঅনুমান: I. আটাই গ্ৰাহক দৰিদ্ৰ। II. সৰু মাচুলে সৰু সঞ্চয়কাৰীক নিৰুৎসাহিত কৰে।"
     },
     "options": [
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A warning is needed because some may cheat; it does not assume all cheat.",
-      "as": "সতৰ্কবাণী তেতিয়াহে প্ৰয়োজন যদি কিছুমানে প্ৰৱঞ্চনা কৰিব পাৰে; সকলোৱে কৰে বুলি ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because a fee waiver for small accounts does not assume every customer is poor. Assumption II is implicit because the waiver has a point only if those charges were holding savings back. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ সৰু একাউণ্টৰ মাচুল মাফ কৰাটোৱে প্ৰতিজন গ্ৰাহক দৰিদ্ৰ বুলি ধৰি লোৱা নাই। অনুমান II অন্তৰ্নিহিত কাৰণ সেই মাচুলে সঞ্চয় ৰখাত বাধা নিদিলে মাফ কৰাৰ অৰ্থ নাথাকে। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-021",
     "q": {
-      "en": "Statement: The municipality has started a door-to-door garbage collection.\nAssumptions: I. Residents will hand over their garbage. II. Residents enjoy collecting garbage.",
-      "as": "বিবৃতি: The municipality has started a door-to-door garbage collection.\nঅনুমান: I. Residents will hand over their garbage. II. Residents enjoy collecting garbage."
+      "en": "Statement: The school will serve free milk to all students every day.\nAssumptions: I. Milk is the only nutritious food. II. Some students do not get enough nutrition at home.",
+      "as": "বিবৃতি: বিদ্যালয়ে প্ৰতিদিনে আটাই শিক্ষাৰ্থীক বিনামূলীয়া গাখীৰ দিব।\nঅনুমান: I. গাখীৰেই একমাত্ৰ পুষ্টিকৰ খাদ্য। II. কিছু শিক্ষাৰ্থীয়ে ঘৰত পৰ্যাপ্ত পুষ্টি নাপায়।"
     },
     "options": [
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
@@ -621,51 +613,63 @@
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Door-to-door collection assumes residents will cooperate; nobody assumes they enjoy it.",
-      "as": "ঘৰে ঘৰে সংগ্ৰহই বাসিন্দাসকলে সহযোগ কৰিব বুলি ধৰি লয়; কোনেও ভাল পায় বুলি ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because the scheme does not need an exaggerated claim about milk. Assumption II is implicit because free milk is provided because some children lack nutrition. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ আঁচনিখনৰ বাবে গাখীৰৰ বিষয়ে অতিশয়োক্ত দাবীৰ প্ৰয়োজন নাই। অনুমান II অন্তৰ্নিহিত কাৰণ কিছু শিশুৰ পুষ্টিৰ অভাৱ থকা বাবেই বিনামূলীয়া গাখীৰ দিয়া হয়। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-022",
     "q": {
-      "en": "Statement: The airline asked passengers to reach the airport two hours early.\nAssumptions: I. Security checks take time. II. The flight will leave early.",
-      "as": "বিবৃতি: The airline asked passengers to reach the airport two hours early.\nঅনুমান: I. Security checks take time. II. The flight will leave early."
+      "en": "Statement: The government will plant trees along all highways.\nAssumptions: I. Trees grow without any water. II. Highway planting can cut dust and heat.",
+      "as": "বিবৃতি: চৰকাৰে আটাইবোৰ ঘাইপথৰ কাষত গছ ৰুব।\nঅনুমান: I. গছে পানী নোহোৱাকৈয়ো বাঢ়ে। II. ঘাইপথৰ কাষত ৰোপণে ধূলি আৰু গৰম কমাব পাৰে।"
     },
     "options": [
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Arriving early assumes checks take time; the flight time is unchanged.",
-      "as": "সোনকালে যোৱাই পৰীক্ষাত সময় লাগে বুলি ধৰি লয়; উৰণৰ সময় সলনি নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because the planting plan assumes trees need care, not that they need none. Assumption II is implicit because the plan is worth its cost only if the trees bring that benefit. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ ৰোপণ আঁচনিয়ে গছৰ যতনৰ প্ৰয়োজন ধৰি লয়, পানীৰ প্ৰয়োজন নাই বুলি নহয়। অনুমান II অন্তৰ্নিহিত কাৰণ গছে সেই উপকাৰ নিদিলে আঁচনিখনৰ খৰচৰ মূল্য নাই। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-023",
     "q": {
-      "en": "Statement: Eat fresh fruit every day to stay healthy.\nAssumptions: I. Fresh fruit contributes to health. II. Fruit is cheaper than medicine.",
-      "as": "বিবৃতি: Eat fresh fruit every day to stay healthy.\nঅনুমান: I. Fresh fruit contributes to health. II. Fruit is cheaper than medicine."
+      "en": "Statement: The hospital will keep a separate counter for senior citizens.\nAssumptions: I. Senior citizens cannot read. II. Senior citizens need faster service.",
+      "as": "বিবৃতি: চিকিৎসালয়ে বয়োজ্যেষ্ঠসকলৰ বাবে সুকীয়া কাউণ্টাৰ ৰাখিব।\nঅনুমান: I. বয়োজ্যেষ্ঠসকলে পঢ়িব নোৱাৰে। II. বয়োজ্যেষ্ঠসকলৰ দ্ৰুত সেৱাৰ প্ৰয়োজন।"
     },
     "options": [
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
+      },
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
@@ -677,89 +681,81 @@
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The advice assumes fruit helps health; cost is not assumed.",
-      "as": "পৰামৰ্শই ফল স্বাস্থ্যৰ বাবে সহায়ক বুলি ধৰি লয়; দামৰ কথা ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because the counter does not rest on a claim about literacy. Assumption II is implicit because a separate counter is opened because they need quicker attention. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ কাউণ্টাৰটো সাক্ষৰতাৰ দাবীৰ ওপৰত নিৰ্ভৰ নকৰে। অনুমান II অন্তৰ্নিহিত কাৰণ দ্ৰুত মনোযোগৰ প্ৰয়োজন থকা বাবেই সুকীয়া কাউণ্টাৰ খোলা হয়। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-024",
     "q": {
-      "en": "Statement: The school sent a notice to parents about the annual day.\nAssumptions: I. Parents are interested in the event. II. All parents will attend.",
-      "as": "বিবৃতি: The school sent a notice to parents about the annual day.\nঅনুমান: I. Parents are interested in the event. II. All parents will attend."
+      "en": "Statement: The municipality will collect household waste twice a day.\nAssumptions: I. All households produce the same amount of waste. II. Once-a-day collection is not enough.",
+      "as": "বিবৃতি: পৌৰসভাই দিনত দুবাৰ ঘৰুৱা আৱৰ্জনা সংগ্ৰহ কৰিব।\nঅনুমান: I. আটাই পৰিয়ালে একে পৰিমাণৰ আৱৰ্জনা উৎপন্ন কৰে। II. দিনত এবাৰ সংগ্ৰহ পৰ্যাপ্ত নহয়।"
     },
     "options": [
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
-      {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A notice assumes some interest; attendance is not assumed.",
-      "as": "জাননীয়ে কিছু আগ্ৰহ ধৰি লয়; উপস্থিতি ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because twice-a-day collection does not need equal quantities everywhere. Assumption II is implicit because a second round is added because the first is insufficient. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ দিনত দুবাৰ সংগ্ৰহৰ বাবে সকলোতে সমান পৰিমাণ ধৰি লোৱা নহয়। অনুমান II অন্তৰ্নিহিত কাৰণ এবাৰ সংগ্ৰহ পৰ্যাপ্ত নোহোৱা বাবেই দ্বিতীয়বাৰ যোগ কৰা হয়। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-025",
     "q": {
-      "en": "Statement: The team practised daily before the final match.\nAssumptions: I. Practice improves performance. II. The team will surely win.",
-      "as": "বিবৃতি: The team practised daily before the final match.\nঅনুমান: I. Practice improves performance. II. The team will surely win."
+      "en": "Statement: The college will publish examination results within a week.\nAssumptions: I. Every student will pass. II. Results can be prepared within a week with the present system.",
+      "as": "বিবৃতি: মহাবিদ্যালয়ে পৰীক্ষাৰ ফলাফল এসপ্তাহৰ ভিতৰত প্ৰকাশ কৰিব।\nঅনুমান: I. প্ৰতিজন শিক্ষাৰ্থী উত্তীৰ্ণ হ'ব। II. বৰ্তমান ব্যৱস্থাৰে এসপ্তাহৰ ভিতৰত ফলাফল ৰাখিব পাৰি।"
     },
     "options": [
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
-      {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Daily practice assumes practice helps; victory is not certain.",
-      "as": "দৈনিক অনুশীলনে অনুশীলন সহায়ক বুলি ধৰি লয়; বিজয় নিশ্চিত নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is not implicit because the deadline says nothing about who passes. Assumption II is implicit because a one-week promise is made only if the office can actually finish in a week. So only assumption II is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত নহয় কাৰণ সময়সীমাই কেতিয়া উত্তীৰ্ণ হয় তাৰ বিষয়ে একো নকয়। অনুমান II অন্তৰ্নিহিত কাৰণ এসপ্তাহত কাম শেষ হ'ব পৰা বাবেই এক সপ্তাহৰ প্ৰতিশ্ৰুতি দিয়া হয়। গতিকে কেৱল অনুমান II অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-026",
     "q": {
-      "en": "Statement: Install an anti-virus program on your computer.\nAssumptions: I. A computer can be infected by viruses. II. Anti-virus programs are free.",
-      "as": "বিবৃতি: Install an anti-virus program on your computer.\nঅনুমান: I. A computer can be infected by viruses. II. Anti-virus programs are free."
+      "en": "Statement: The school will hold extra classes in the morning for weak students.\nAssumptions: I. Weak students need extra help. II. Extra time can improve their performance.",
+      "as": "বিবৃতি: বিদ্যালয়ে দুৰ্বল শিক্ষাৰ্থীৰ বাবে ৰাতিপুৱা অতিৰিক্ত শ্ৰেণী ল'ব।\nঅনুমান: I. দুৰ্বল শিক্ষাৰ্থীৰ অতিৰিক্ত সহায়ৰ প্ৰয়োজন। II. অতিৰিক্ত সময়ে তেওঁলোকৰ ফলাফল উন্নত কৰিব পাৰে।"
     },
     "options": [
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
@@ -771,49 +767,53 @@
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The advice assumes infection is possible; cost is not assumed.",
-      "as": "পৰামৰ্শই সংক্ৰমণ সম্ভৱ বুলি ধৰি লয়; দামৰ কথা ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because the classes have no purpose unless some students need help, and assumption II is implicit because the school spends the extra hours only because time is expected to help. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ কিছু শিক্ষাৰ্থীৰ সহায়ৰ প্ৰয়োজন নহ'লে শ্ৰেণীৰ উদ্দেশ্য নাই, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ সময়ে সহায় কৰিব বুলি ভবা বাবেই বিদ্যালয়ে অতিৰিক্ত সময় খৰচ কৰে। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-027",
     "q": {
-      "en": "Statement: The company hired more staff for the festival season.\nAssumptions: I. Demand rises during the festival season. II. The staff will work without pay.",
-      "as": "বিবৃতি: The company hired more staff for the festival season.\nঅনুমান: I. Demand rises during the festival season. II. The staff will work without pay."
+      "en": "Statement: The company will give its staff a yearly health check-up.\nAssumptions: I. Staff health affects their work. II. A check-up can catch illness early.",
+      "as": "বিবৃতি: কোম্পানীয়ে কৰ্মচাৰীক বছৰেকত এবাৰ স্বাস্থ্য পৰীক্ষা দিব।\nঅনুমান: I. কৰ্মচাৰীৰ স্বাস্থ্যই তেওঁলোকৰ কামত প্ৰভাৱ পেলায়। II. পৰীক্ষাই ৰোগ আগতীয়াকৈ ধৰা পেলাব পাৰে।"
     },
     "options": [
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Extra hiring assumes higher demand; unpaid work is never assumed.",
-      "as": "অতিৰিক্ত নিযুক্তিয়ে বেছি চাহিদা ধৰি লয়; বিনা দৰমহাৰ কাম কেতিয়াও ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because the company pays for the check-up because staff health matters to the work, and assumption II is implicit because the check-up is worth its cost only if early detection is possible. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ কৰ্মচাৰীৰ স্বাস্থ্য কামৰ বাবে গুৰুত্বপূৰ্ণ বাবেই কোম্পানীয়ে খৰচ বহন কৰে, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ আগতীয়া ধৰা পেলোৱা সম্ভৱ নহ'লে পৰীক্ষাৰ খৰচৰ মূল্য নাই। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-028",
     "q": {
-      "en": "Statement: The farmer used organic manure for his crop.\nAssumptions: I. Organic manure can help the crop grow. II. Chemical fertiliser is banned.",
-      "as": "বিবৃতি: The farmer used organic manure for his crop.\nঅনুমান: I. Organic manure can help the crop grow. II. Chemical fertiliser is banned."
+      "en": "Statement: The state will open new primary health centres in rural areas.\nAssumptions: I. Rural patients travel far for basic treatment. II. More centres will bring care closer to patients.",
+      "as": "বিবৃতি: ৰাজ্যই গ্ৰাম্য অঞ্চলত নতুন প্ৰাথমিক স্বাস্থ্য কেন্দ্ৰ খুলিব।\nঅনুমান: I. গ্ৰাম্য ৰোগীয়ে সাধাৰণ চিকিৎসাৰ বাবে বহু দূৰ যাত্ৰা কৰে। II. অধিক কেন্দ্ৰই চিকিৎসা ৰোগীৰ ওচৰলৈ আনিব।"
     },
     "options": [
       {
@@ -821,12 +821,12 @@
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
-      {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption II is implicit",
@@ -835,15 +835,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Using organic manure assumes it helps growth; no ban is assumed.",
-      "as": "জৈৱ সাৰ ব্যৱহাৰে ই বৃদ্ধিত সহায় কৰে বুলি ধৰি লয়; নিষিদ্ধৰ কথা ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because new centres are opened because distance is the problem, and assumption II is implicit because the plan assumes the centres will actually shorten the distance. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ দূৰত্বই সমস্যা বাবেই নতুন কেন্দ্ৰ খোলা হয়, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ কেন্দ্ৰই দূৰত্ব কমাব বুলি আঁচনিখনে ধৰি লয়। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-029",
     "q": {
-      "en": "Statement: The city has banned honking near hospitals.\nAssumptions: I. Honking disturbs patients. II. Vehicles make no other noise.",
-      "as": "বিবৃতি: The city has banned honking near hospitals.\nঅনুমান: I. Honking disturbs patients. II. Vehicles make no other noise."
+      "en": "Statement: The state will build a second bridge over the Brahmaputra at Guwahati.\nAssumptions: I. The present bridge cannot carry the traffic. II. A second bridge will reduce travel time across the river.",
+      "as": "বিবৃতি: ৰাজ্যই গুৱাহাটীত ব্ৰহ্মপুত্ৰৰ ওপৰত দ্বিতীয় দলং নিৰ্মাণ কৰিব।\nঅনুমান: I. বৰ্তমানৰ দলঙে যান-জঁট বহন কৰিব নোৱাৰে। II. দ্বিতীয় দলঙে নদী পাৰ হ'বলৈ সময় কমাব।"
     },
     "options": [
       {
@@ -851,65 +851,61 @@
         "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The ban assumes honking disturbs patients; other noise is not excluded.",
-      "as": "নিষিদ্ধাই হৰ্ণই ৰোগীক আমনি কৰে বুলি ধৰি লয়; আন শব্দ বাদ দিয়া নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a second bridge is needed only because one is not enough, and assumption II is implicit because the cost is justified only if the crossing gets faster. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ এখন দলঙে পৰ্যাপ্ত নোহোৱা বাবেই দ্বিতীয়খনৰ প্ৰয়োজন, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ পাৰ হোৱা দ্ৰুত নহ'লে খৰচৰ যুক্তি নাই। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-030",
     "q": {
-      "en": "Statement: Read the instructions before using the machine.\nAssumptions: I. Incorrect use can cause harm. II. The machine is very cheap.",
-      "as": "বিবৃতি: Read the instructions before using the machine.\nঅনুমান: I. Incorrect use can cause harm. II. The machine is very cheap."
+      "en": "Statement: The bank will open a branch in the village.\nAssumptions: I. Villagers need banking services nearby. II. A branch can be run usefully at that place.",
+      "as": "বিবৃতি: বেংকে গাঁৱত এটা শাখা খুলিব।\nঅনুমান: I. গাঁৱলীয়াৰ ওচৰতে বেংকিং সেৱাৰ প্ৰয়োজন। II. সেই ঠাইত শাখা চলাব পৰা যাব।"
     },
     "options": [
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
-      {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The instruction assumes wrong use is risky; price is not assumed.",
-      "as": "নিৰ্দেশনাই ভুল ব্যৱহাৰ বিপদজনক বুলি ধৰি লয়; দাম ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a branch is opened where people need those services close by, and assumption II is implicit because the plan assumes the branch can actually function there. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ ওচৰতে সেৱাৰ প্ৰয়োজন থকা ঠাইতহে শাখা খোলা হয়, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ শাখাই তাত কাম কৰিব পাৰিব বুলি আঁচনিখনে ধৰি লয়। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-031",
     "q": {
-      "en": "Statement: The government announced a subsidy for farmers.\nAssumptions: I. Farmers need financial support. II. All farmers are poor.",
-      "as": "বিবৃতি: The government announced a subsidy for farmers.\nঅনুমান: I. Farmers need financial support. II. All farmers are poor."
+      "en": "Statement: The school will provide free uniforms to poor students.\nAssumptions: I. Some students cannot afford uniforms. II. Uniform cost affects attendance or dignity.",
+      "as": "বিবৃতি: বিদ্যালয়ে দৰিদ্ৰ শিক্ষাৰ্থীক বিনামূলীয়া ইউনিফৰ্ম দিব।\nঅনুমান: I. কিছু শিক্ষাৰ্থীয়ে ইউনিফৰ্ম কিনিব নোৱাৰে। II. ইউনিফৰ্মৰ খৰচে উপস্থিতি বা আত্মসন্মানত প্ৰভাৱ পেলায়।"
     },
     "options": [
-      {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
@@ -919,31 +915,27 @@
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "A subsidy assumes farmers need support; it does not assume all are poor.",
-      "as": "ভৰ্তুকিয়ে কৃষকৰ সহায়ৰ প্ৰয়োজন ধৰি লয়; সকলো দৰিদ্ৰ বুলি ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because free uniforms are given because the cost keeps some away, and assumption II is implicit because the help matters only if the cost has that effect. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ খৰচে কিছু শিক্ষাৰ্থীক আঁতৰাই ৰখা বাবেই বিনামূলীয়া ইউনিফৰ্ম দিয়া হয়, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ খৰচে প্ৰভাৱ নপেলালে সহায়ৰ প্ৰয়োজন নাই। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-032",
     "q": {
-      "en": "Statement: The teacher gave extra practice sheets to the class.\nAssumptions: I. Practice helps students learn. II. The class has no textbook.",
-      "as": "বিবৃতি: The teacher gave extra practice sheets to the class.\nঅনুমান: I. Practice helps students learn. II. The class has no textbook."
+      "en": "Statement: The city will widen the main road.\nAssumptions: I. The road carries more traffic than it can hold. II. Widening will ease the congestion.",
+      "as": "বিবৃতি: নগৰখনে মূল পথটো বহল কৰিব।\nঅনুমান: I. পথটোৱে ধাৰণক্ষমতাতকৈ অধিক যান বহন কৰে। II. বহল কৰিলে যান-জঁট কমিব।"
     },
     "options": [
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
@@ -951,51 +943,63 @@
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Practice sheets assume practice helps; no textbook is not implied.",
-      "as": "অনুশীলন পত্ৰই অনুশীলন সহায়ক বুলি ধৰি লয়; পাঠ্যপুথি নথকা বুজোৱা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because widening is done because the present width is the bottleneck, and assumption II is implicit because the money is spent only if the widening is expected to work. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ বৰ্তমানৰ প্ৰস্থই বাধা বাবেই বহল কৰা হয়, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ বহল কৰিলে কাম হ'ব বুলি ভবা বাবেই ধন খৰচ কৰা হয়। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-033",
     "q": {
-      "en": "Statement: Save money for a rainy day.\nAssumptions: I. Difficult times may come. II. It will certainly rain tomorrow.",
-      "as": "বিবৃতি: Save money for a rainy day.\nঅনুমান: I. Difficult times may come. II. It will certainly rain tomorrow."
+      "en": "Statement: The health department will test all school children for eye problems.\nAssumptions: I. Some children have undetected eye problems. II. Early detection helps their learning.",
+      "as": "বিবৃতি: স্বাস্থ্য বিভাগে আটাই বিদ্যালয়ৰ শিশুৰ চকু পৰীক্ষা কৰিব।\nঅনুমান: I. কিছু শিশুৰ চকুৰ সমস্যা ধৰা নপৰাকৈ আছে। II. আগতীয়াকৈ ধৰা পেলালে তেওঁলোকৰ শিক্ষাত সহায় হয়।"
     },
     "options": [
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The saying assumes hard times may come; literal rain is not meant.",
-      "as": "উক্তিটোৱে কষ্টৰ সময় আহিব পাৰে বুলি ধৰি লয়; আক্ষৰিক বৰষুণ নুবুজায়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a screening drive exists because cases are going unnoticed, and assumption II is implicit because the drive is worth the cost only if early detection helps. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ ধৰা নপৰা ৰোগ থকা বাবেই পৰীক্ষা অভিযান চলোৱা হয়, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ আগতীয়া ধৰণে সহায় নকৰিলে অভিযানৰ খৰচৰ মূল্য নাই। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-034",
     "q": {
-      "en": "Statement: The hotel displays a notice: 'Right of admission reserved'.\nAssumptions: I. The hotel may refuse some guests. II. The hotel has no rooms.",
-      "as": "বিবৃতি: The hotel displays a notice: 'Right of admission reserved'.\nঅনুমান: I. The hotel may refuse some guests. II. The hotel has no rooms."
+      "en": "Statement: The state will give subsidised cooking gas to poor families.\nAssumptions: I. Some families cannot afford gas at the market price. II. The subsidy will help them use cleaner fuel.",
+      "as": "বিবৃতি: ৰাজ্যই দৰিদ্ৰ পৰিয়ালক ৰেহাইমূল্যত ৰন্ধন গেছ দিব।\nঅনুমান: I. কিছু পৰিয়ালে বজাৰ মূল্যত গেছ কিনিব নোৱাৰে। II. ৰেহাইয়ে তেওঁলোকক পৰিষ্কাৰ ইন্ধন ব্যৱহাৰত সহায় কৰিব।"
     },
     "options": [
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
@@ -1007,92 +1011,88 @@
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The notice assumes the hotel may refuse admission; it does not say rooms are unavailable.",
-      "as": "জাননীয়ে হোটেলে কিছু অতিথি নাকচ কৰিব পাৰে বুলি ধৰি লয়; ৰুম নাই বুলি নকয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a subsidy exists because the price keeps some families out, and assumption II is implicit because the subsidy is justified only if it changes what they burn. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ মূল্যই কিছু পৰিয়ালক বাহিৰে ৰখা বাবেই ৰেহাই দিয়া হয়, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ কি ইন্ধন ব্যৱহাৰ কৰে সলনি নহ'লে ৰেহাইৰ যুক্তি নাই। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-035",
     "q": {
-      "en": "Statement: Wash your hands before eating.\nAssumptions: I. Hands may carry germs. II. Soap is always available.",
-      "as": "বিবৃতি: Wash your hands before eating.\nঅনুমান: I. Hands may carry germs. II. Soap is always available."
+      "en": "Statement: The college will start a placement cell for final-year students.\nAssumptions: I. Students need help finding jobs. II. A cell can connect students with employers.",
+      "as": "বিবৃতি: মহাবিদ্যালয়ে শেষ বৰ্ষৰ শিক্ষাৰ্থীৰ বাবে নিয়োগ কোষ আৰম্ভ কৰিব।\nঅনুমান: I. শিক্ষাৰ্থীক চাকৰি বিচৰাত সহায়ৰ প্ৰয়োজন। II. কোষে শিক্ষাৰ্থীক নিয়োগকৰ্তাৰ লগত সংযোগ কৰিব পাৰে।"
     },
     "options": [
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The advice assumes hands may carry germs; soap supply is not assumed.",
-      "as": "পৰামৰ্শই হাতত জীৱাণু থাকিব পাৰে বুলি ধৰি লয়; চাবোন উপলব্ধ বুলি ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because a placement cell has no purpose unless job search is the difficulty, and assumption II is implicit because the cell is set up because that connection is possible. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ চাকৰি বিচৰাটো কঠিন নহ'লে নিয়োগ কোষৰ উদ্দেশ্য নাই, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ সংযোগ সম্ভৱ বুলি ভবা বাবেই কোষ স্থাপন কৰা হয়। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-036",
     "q": {
-      "en": "Statement: The school has asked students to wear shoes during the monsoon.\nAssumptions: I. Shoes protect the feet from mud and water. II. All students own shoes.",
-      "as": "বিবৃতি: The school has asked students to wear shoes during the monsoon.\nঅনুমান: I. Shoes protect the feet from mud and water. II. All students own shoes."
+      "en": "Statement: The district will desilt the irrigation canals before the sowing season.\nAssumptions: I. The canals are silted now. II. Silt reduces the water flow to the fields.",
+      "as": "বিবৃতি: জিলাখনে সিঁচনৰ সময়ৰ আগতে জলসিঞ্চনৰ খালবোৰ পৰিষ্কাৰ কৰিব।\nঅনুমান: I. খালবোৰত এতিয়া পলস আছে। II. পলসে পথাৰলৈ পানীৰ সোঁত কমায়।"
     },
     "options": [
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The request assumes shoes protect feet in the monsoon; ownership is not assumed.",
-      "as": "অনুৰোধই বৰষুণত জোতাৰে ভৰি ৰক্ষা পায় বুলি ধৰি লয়; মালিকীস্বত্ব ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because desilting is ordered because silt is the present problem, and assumption II is implicit because the work is done before sowing only because silt cuts the flow. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ পলসেই বৰ্তমানৰ সমস্যা বাবেই পৰিষ্কাৰ কৰাৰ আদেশ দিয়া হয়, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ পলসে সোঁত নকমালে সিঁচনৰ আগতে কাম কৰাৰ প্ৰয়োজন নাই। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-037",
     "q": {
-      "en": "Statement: The doctor asked the patient to take the medicine after meals.\nAssumptions: I. Taking medicine after food is better for the patient. II. The patient always eats on time.",
-      "as": "বিবৃতি: The doctor asked the patient to take the medicine after meals.\nঅনুমান: I. Taking medicine after food is better for the patient. II. The patient always eats on time."
+      "en": "Statement: The railway will extend the platform at the town station.\nAssumptions: I. The present platform is too short for long trains. II. A longer platform lets more coaches stop.",
+      "as": "বিবৃতি: ৰে'লৱে নগৰৰ ষ্টেচনত প্লেটফৰ্ম দীঘল কৰিব।\nঅনুমান: I. বৰ্তমান প্লেটফৰ্ম দীঘল ৰে'লৰ বাবে চুটি। II. দীঘল প্লেটফৰ্মত অধিক ডবা ৰ'ব পাৰে।"
     },
     "options": [
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
-      {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Assumption I is implicit",
@@ -1103,83 +1103,79 @@
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The instruction assumes after-meal timing helps; punctuality is not assumed.",
-      "as": "নিৰ্দেশই আহাৰৰ পিছত ঔষধ ভাল বুলি ধৰি লয়; সময়পালন ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Assumption I is implicit because the platform is extended because its length is the limit, and assumption II is implicit because the work is sanctioned only if it lets longer trains stop. The decision rests on both, so both are implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। অনুমান I অন্তৰ্নিহিত কাৰণ দৈৰ্ঘ্যই সীমা বাবেই প্লেটফৰ্ম দীঘল কৰা হয়, আৰু অনুমান II অন্তৰ্নিহিত কাৰণ দীঘল ৰে'ল ৰ'ব পৰা বাবেইহে কামৰ অনুমোদন দিয়া হয়। সিদ্ধান্তই দুটোৰে ওপৰত নিৰ্ভৰ কৰে, গতিকে দুয়োটা অন্তৰ্নিহিত।"
     }
   },
   {
     "id": "statement-assumptions-038",
     "q": {
-      "en": "Statement: The company asked employees to attend a training programme.\nAssumptions: I. Training will improve employees' skills. II. All employees are new.",
-      "as": "বিবৃতি: The company asked employees to attend a training programme.\nঅনুমান: I. Training will improve employees' skills. II. All employees are new."
+      "en": "Statement: The school will hold a morning assembly every day.\nAssumptions: I. Assemblies must always be held indoors. II. No student will ever fall ill.",
+      "as": "বিবৃতি: বিদ্যালয়ে প্ৰতিদিনে ৰাতিপুৱা সমাৱেশ পাতিব।\nঅনুমান: I. সমাৱেশ সদায় ঘৰৰ ভিতৰতহে পাতিব লাগে। II. কোনো শিক্ষাৰ্থী কেতিয়াও অসুস্থ নহ'ব।"
     },
     "options": [
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A training programme assumes it improves skills; it does not assume all are new.",
-      "as": "প্ৰশিক্ষণ কাৰ্যসূচীয়ে দক্ষতা বঢ়ায় বুলি ধৰি লয়; সকলো নতুন বুলি ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that nothing in the decision says where the assembly must be held, and assumption II only claims that a claim that no one will fall ill is an extreme hope, not a premise. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে সিদ্ধান্তত সমাৱেশ ক'ত পতা হ'ব তাৰ একো নাই, আৰু অনুমান II এ কেৱল দাবী কৰে যে কোনেও অসুস্থ নহ'ব বুলি কোৱাটো অতিশয় আশা, পূৰ্বধাৰণা নহয়। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-039",
     "q": {
-      "en": "Statement: The government advised farmers to use drip irrigation.\nAssumptions: I. Drip irrigation saves water. II. All farmers are rich.",
-      "as": "বিবৃতি: The government advised farmers to use drip irrigation.\nঅনুমান: I. Drip irrigation saves water. II. All farmers are rich."
+      "en": "Statement: The housing society has started a free shuttle to the metro station.\nAssumptions: I. All residents work in the same office. II. Shuttles are cheaper than autos everywhere.",
+      "as": "বিবৃতি: আৱাসিক সমিতিয়ে মেট্ৰ' ষ্টেচনলৈ বিনামূলীয়া শাটল আৰম্ভ কৰিছে।\nঅনুমান: I. আটাই বাসিন্দাই একে কাৰ্যালয়ত কাম কৰে। II. সৰ্বত্ৰ শাটল অট'তকৈ সস্তা।"
     },
     "options": [
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The advice assumes drip irrigation saves water; wealth is not assumed.",
-      "as": "পৰামৰ্শই ড্ৰিপ জলসিঞ্চনে পানী সঞ্চয় কৰে বুলি ধৰি লয়; ধনী বুলি ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that the shuttle serves any resident going to the metro, not one office, and assumption II only claims that a general claim about fares everywhere is not needed for one society. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে শাটলে মেট্ৰ'লৈ যোৱা যিকোনো বাসিন্দাক সেৱা দিয়ে, এটা কাৰ্যালয়ক নহয়, আৰু অনুমান II এ কেৱল দাবী কৰে যে এখন সমিতিৰ বাবে সৰ্বত্ৰ ভাড়াৰ সাধাৰণ দাবীৰ প্ৰয়োজন নাই। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-040",
     "q": {
-      "en": "Statement: Please keep your seat belt fastened during the flight.\nAssumptions: I. A seat belt can protect during sudden movement. II. The flight will crash.",
-      "as": "বিবৃতি: Please keep your seat belt fastened during the flight.\nঅনুমান: I. A seat belt can protect during sudden movement. II. The flight will crash."
+      "en": "Statement: The state will build a new airport near the town.\nAssumptions: I. Airports are always built in deserts. II. No passenger will ever use it.",
+      "as": "বিবৃতি: ৰাজ্যই নগৰৰ ওচৰত নতুন বিমানবন্দৰ নিৰ্মাণ কৰিব।\nঅনুমান: I. বিমানবন্দৰ সদায় মৰুভূমিতহে সজা হয়। II. কোনো যাত্ৰীয়ে কেতিয়াও ইয়াক ব্যৱহাৰ নকৰিব।"
     },
     "options": [
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
@@ -1189,61 +1185,57 @@
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The instruction assumes seat belts protect; it does not predict a crash.",
-      "as": "নিৰ্দেশই ছিটবেল্টে সুৰক্ষা দিয়ে বুলি ধৰি লয়; দুৰ্ঘটনাৰ ভৱিষ্যদ্বাণী নকৰে।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that the claim about deserts is unrelated to this decision, and assumption II only claims that saying nobody will use it contradicts the very purpose of building it. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে মৰুভূমিৰ দাবীটো এই সিদ্ধান্তৰ লগত সম্পৰ্কহীন, আৰু অনুমান II এ কেৱল দাবী কৰে যে কোনেও ব্যৱহাৰ নকৰিব বুলি কোৱাটোৱে নিৰ্মাণৰ উদ্দেশ্যৰেই বিপৰীত। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-041",
     "q": {
-      "en": "Statement: The library asked readers to keep silence.\nAssumptions: I. Noise disturbs other readers. II. The library has no books.",
-      "as": "বিবৃতি: The library asked readers to keep silence.\nঅনুমান: I. Noise disturbs other readers. II. The library has no books."
+      "en": "Statement: The bank will install cash machines in every branch.\nAssumptions: I. The bank will never earn a profit. II. All customers will now become rich.",
+      "as": "বিবৃতি: বেংকে প্ৰতিটো শাখাত ধন উলিওৱা যন্ত্ৰ লগাব।\nঅনুমান: I. বেংকে কেতিয়াও লাভ নকৰিব। II. আটাই গ্ৰাহক এতিয়া ধনী হ'ব।"
     },
     "options": [
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
       {
         "en": "Both I and II are implicit",
         "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A silence request assumes noise disturbs others; books are not in question.",
-      "as": "নীৰৱতাৰ অনুৰোধই শব্দই আনক আমনি কৰে বুলি ধৰি লয়; কিতাপৰ প্ৰশ্ন নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that a profit claim is not what a cash machine decision rests on, and assumption II only claims that an exaggerated outcome for every customer is not assumed. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে লাভৰ দাবী ধন উলিওৱা যন্ত্ৰৰ সিদ্ধান্তৰ ভিত্তি নহয়, আৰু অনুমান II এ কেৱল দাবী কৰে যে প্ৰতিজন গ্ৰাহকৰ বাবে অতিশয় ফলাফল ধৰি লোৱা নহয়। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-042",
     "q": {
-      "en": "Statement: The bank asked customers to use the ATM for small withdrawals.\nAssumptions: I. The ATM can handle small withdrawals. II. The bank has no staff.",
-      "as": "বিবৃতি: The bank asked customers to use the ATM for small withdrawals.\nঅনুমান: I. The ATM can handle small withdrawals. II. The bank has no staff."
+      "en": "Statement: The hospital will start a free ambulance service.\nAssumptions: I. Ambulances are always painted white. II. Every patient prefers walking to a vehicle.",
+      "as": "বিবৃতি: চিকিৎসালয়ে বিনামূলীয়া এম্বুলেন্স সেৱা আৰম্ভ কৰিব।\nঅনুমান: I. এম্বুলেন্স সদায় বগা ৰঙত ৰঙোৱা হয়। II. প্ৰতিজন ৰোগীয়ে যানতকৈ খোজ কাঢ়িব বিচাৰে।"
     },
     "options": [
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
@@ -1251,79 +1243,87 @@
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The request assumes the ATM can serve small withdrawals; staff shortage is not assumed.",
-      "as": "অনুৰোধই ATM এ সৰু উলিওৱা কৰিব পাৰে বুলি ধৰি লয়; কৰ্মচাৰীৰ অভাৱ ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that the colour of the vehicle has nothing to do with the service, and assumption II only claims that a claim about everyone's preference is neither true nor needed. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে যানৰ ৰঙৰ সেৱাৰ লগত কোনো সম্পৰ্ক নাই, আৰু অনুমান II এ কেৱল দাবী কৰে যে সকলোৰে পছন্দৰ দাবী সত্যও নহয়, প্ৰয়োজনীয়ও নহয়। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-043",
     "q": {
-      "en": "Statement: The teacher asked the class to submit the project by Friday.\nAssumptions: I. The students can complete the project by Friday. II. The project is very easy.",
-      "as": "বিবৃতি: The teacher asked the class to submit the project by Friday.\nঅনুমান: I. The students can complete the project by Friday. II. The project is very easy."
+      "en": "Statement: The city will run a ferry service across the river.\nAssumptions: I. Ferries are always painted blue. II. Nobody will ever use the ferry.",
+      "as": "বিবৃতি: নগৰখনে নদীৰ ওপৰত ফেৰী সেৱা চলাব।\nঅনুমান: I. ফেৰী সদায় নীলা ৰঙত ৰঙোৱা হয়। II. কোনেও কেতিয়াও ফেৰী ব্যৱহাৰ নকৰিব।"
     },
     "options": [
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption I is implicit",
         "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A deadline assumes the work can be finished in time; difficulty is not assumed.",
-      "as": "সময়সীমাই সময়মতে কাম শেষ হ'ব বুলি ধৰি লয়; সহজতা ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that colour is beside the point for a transport decision, and assumption II only claims that a claim that nobody will use it contradicts the decision itself. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে পৰিবহণৰ সিদ্ধান্তত ৰং অসম্পৰ্কিত, আৰু অনুমান II এ কেৱল দাবী কৰে যে কোনেও ব্যৱহাৰ নকৰিব বুলি কোৱাটো সিদ্ধান্তৰেই বিপৰীত। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-044",
     "q": {
-      "en": "Statement: The city advised residents to compost kitchen waste.\nAssumptions: I. Composting reduces garbage. II. All residents have gardens.",
-      "as": "বিবৃতি: The city advised residents to compost kitchen waste.\nঅনুমান: I. Composting reduces garbage. II. All residents have gardens."
+      "en": "Statement: The state will give free textbooks to all primary students.\nAssumptions: I. Textbooks are printed only in the capital. II. Children dislike reading.",
+      "as": "বিবৃতি: ৰাজ্যই আটাই প্ৰাথমিক শিক্ষাৰ্থীক বিনামূলীয়া পাঠ্যপুথি দিব।\nঅনুমান: I. পাঠ্যপুথি কেৱল ৰাজধানীতহে ছপা হয়। II. শিশুৱে পঢ়িব নাপায়।"
     },
     "options": [
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The advice assumes composting cuts garbage; gardens are not required.",
-      "as": "পৰামৰ্শই কম্পোষ্টে আৱৰ্জনা কমায় বুলি ধৰি লয়; বাগিচাৰ প্ৰয়োজন নাই।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that where books are printed is not what the scheme assumes, and assumption II only claims that the scheme does not rest on a claim about children's liking. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে পুথি ক'ত ছপা হয় সেয়া আঁচনিখনে ধৰি লোৱা কথা নহয়, আৰু অনুমান II এ কেৱল দাবী কৰে যে আঁচনিখন শিশুৰ পছন্দৰ দাবীৰ ওপৰত নিৰ্ভৰ নকৰে। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-045",
     "q": {
-      "en": "Statement: The store offered a warranty on the television.\nAssumptions: I. The television may develop a fault. II. All televisions are faulty.",
-      "as": "বিবৃতি: The store offered a warranty on the television.\nঅনুমান: I. The television may develop a fault. II. All televisions are faulty."
+      "en": "Statement: The college will hold its annual sports day in January.\nAssumptions: I. Students dislike sports. II. January is the shortest month.",
+      "as": "বিবৃতি: মহাবিদ্যালয়ে নিজৰ বাৰ্ষিক ক্ৰীড়া দিৱস জানুৱাৰীত পাতিব।\nঅনুমান: I. শিক্ষাৰ্থীয়ে ক্ৰীড়া নাপায়। II. জানুৱাৰী আটাইতকৈ চুটি মাহ।"
     },
     "options": [
       {
@@ -1335,25 +1335,55 @@
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A warranty assumes a fault is possible, not certain.",
-      "as": "ৱাৰেণ্টিয়ে ত্ৰুটি সম্ভৱ বুলি ধৰি লয়, নিশ্চিত নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that a claim about dislike is not needed to fix a date, and assumption II only claims that the length of the month is a fact, not an assumption behind the choice. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে তাৰিখ ঠিক কৰিবলৈ অনাগ্ৰহৰ দাবীৰ প্ৰয়োজন নাই, আৰু অনুমান II এ কেৱল দাবী কৰে যে মাহৰ দৈৰ্ঘ্য এটা তথ্য, বাছনিৰ পিছৰ পূৰ্বধাৰণা নহয়। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-046",
     "q": {
-      "en": "Statement: The government has started a scheme to give free textbooks to poor students.\nAssumptions: I. Poor students cannot buy textbooks. II. All students are poor.",
-      "as": "বিবৃতি: The government has started a scheme to give free textbooks to poor students.\nঅনুমান: I. Poor students cannot buy textbooks. II. All students are poor."
+      "en": "Statement: The municipality will install street lights in every lane.\nAssumptions: I. Lamps are made of glass. II. Citizens will stop walking at night.",
+      "as": "বিবৃতি: পৌৰসভাই প্ৰতিটো লেনত পথৰ লাইট লগাব।\nঅনুমান: I. লেম্প কাচেৰে সজা হয়। II. নাগৰিকে ৰাতি খোজ কঢ়া বন্ধ কৰি দিব।"
+    },
+    "options": [
+      {
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that the material of a lamp is beside the point, and assumption II only claims that an extreme prediction about walking is not assumed. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে লেম্পৰ সামগ্ৰী অসম্পৰ্কিত কথা, আৰু অনুমান II এ কেৱল দাবী কৰে যে খোজ কঢ়াৰ বিষয়ে অতিশয় ভৱিষ্যদ্বাণী ধৰি লোৱা নহয়। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
+    }
+  },
+  {
+    "id": "statement-assumptions-047",
+    "q": {
+      "en": "Statement: The school will give every student a free set of notebooks.\nAssumptions: I. Notebooks are printed only in cities. II. All students like the colour blue.",
+      "as": "বিবৃতি: বিদ্যালয়ে প্ৰতিজন শিক্ষাৰ্থীক বিনামূলীয়া খাতাৰ এটা ছেট দিব।\nঅনুমান: I. খাতা কেৱল নগৰতহে ছপা হয়। II. আটাই শিক্ষাৰ্থীয়ে নীলা ৰং ভাল পায়।"
     },
     "options": [
       {
@@ -1367,6 +1397,36 @@
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that where notebooks are printed does not affect the decision, and assumption II only claims that a claim about everyone's favourite colour is not a premise. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে খাতা ক'ত ছপা হয় সেয়া সিদ্ধান্তত প্ৰভাৱ নপেলায়, আৰু অনুমান II এ কেৱল দাবী কৰে যে সকলোৰে পছন্দৰ ৰঙৰ দাবী পূৰ্বধাৰণা নহয়। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
+    }
+  },
+  {
+    "id": "statement-assumptions-048",
+    "q": {
+      "en": "Statement: The state will start mobile medical units for remote villages.\nAssumptions: I. Remote villages have no roads at all. II. Doctors refuse to work in villages.",
+      "as": "বিবৃতি: ৰাজ্যই দুৰ্গম গাঁৱৰ বাবে ভ্ৰাম্যমাণ চিকিৎসা দল আৰম্ভ কৰিব।\nঅনুমান: I. দুৰ্গম গাঁৱত পথেই নাই। II. চিকিৎসকে গাঁৱত কাম কৰিবলৈ অস্বীকাৰ কৰে।"
+    },
+    "options": [
+      {
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+      },
+      {
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
         "en": "Both I and II are implicit",
@@ -1375,105 +1435,45 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A free-textbook scheme assumes some students cannot buy books; not all are poor.",
-      "as": "বিনামূলীয়া পাঠ্যপুথি আঁচনিয়ে কিছুমান ছাত্ৰই কিনিব নোৱাৰে বুলি ধৰি লয়; সকলো দৰিদ্ৰ নহয়।"
-    }
-  },
-  {
-    "id": "statement-assumptions-047",
-    "q": {
-      "en": "Statement: The police have set up a help desk at the railway station.\nAssumptions: I. Passengers may need help at the station. II. All passengers are travellers in trouble.",
-      "as": "বিবৃতি: The police have set up a help desk at the railway station.\nঅনুমান: I. Passengers may need help at the station. II. All passengers are travellers in trouble."
-    },
-    "options": [
-      {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      },
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "A help desk assumes passengers may need help; it does not assume all are in trouble.",
-      "as": "সহায় ডেস্কই যাত্ৰীৰ সহায়ৰ প্ৰয়োজন হ'ব পাৰে বুলি ধৰি লয়; সকলো সমস্যাত বুলি ধৰা নহয়।"
-    }
-  },
-  {
-    "id": "statement-assumptions-048",
-    "q": {
-      "en": "Statement: The company has asked staff to wear identity cards.\nAssumptions: I. Identity cards help identify staff. II. All visitors carry identity cards.",
-      "as": "বিবৃতি: The company has asked staff to wear identity cards.\nঅনুমান: I. Identity cards help identify staff. II. All visitors carry identity cards."
-    },
-    "options": [
-      {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
-      },
-      {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The rule assumes cards help identify staff; visitors are not covered.",
-      "as": "নিয়মে কাৰ্ডে কৰ্মীক চিনাক্ত কৰে বুলি ধৰি লয়; দৰ্শনাৰ্থী সামৰি লোৱা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that the unit exists because roads are poor, not because there are none, and assumption II only claims that a sweeping claim about all doctors is not what the unit assumes. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে পথ নথকা বাবেই নহয়, পথ দুৰ্বল বাবেই ভ্ৰাম্যমাণ দলৰ প্ৰয়োজন, আৰু অনুমান II এ কেৱল দাবী কৰে যে আটাই চিকিৎসকৰ বিষয়ে সাধাৰণ দাবী দলটোৱে ধৰি লোৱা নহয়। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-049",
     "q": {
-      "en": "Statement: The school has started a parent-teacher meeting every month.\nAssumptions: I. Parents and teachers should discuss students' progress. II. All parents live near the school.",
-      "as": "বিবৃতি: The school has started a parent-teacher meeting every month.\nঅনুমান: I. Parents and teachers should discuss students' progress. II. All parents live near the school."
+      "en": "Statement: The government will give free seeds to farmers.\nAssumptions: I. Seeds are always sold in paper packets. II. Farmers own no land.",
+      "as": "বিবৃতি: চৰকাৰে কৃষকক বিনামূলীয়া গুটি দিব।\nঅনুমান: I. গুটি সদায় কাগজৰ পেকেটতহে বিক্ৰী হয়। II. কৃষকৰ মাটি নাই।"
     },
     "options": [
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Assumption I is implicit",
+        "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Assumption II is implicit",
-        "as": "অনুমান II অন্তৰ্নিহিত"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Neither I nor II is implicit",
         "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       },
       {
-        "en": "Assumption I is implicit",
-        "as": "অনুমান I অন্তৰ্নিহিত"
+        "en": "Assumption II is implicit",
+        "as": "অনুমান II অন্তৰ্নিহিত"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Monthly meetings assume discussion helps progress; proximity is not assumed.",
-      "as": "মাহেকীয়া সভাই আলোচনাই উন্নতিত সহায় কৰে বুলি ধৰি লয়; ওচৰত থকা ধৰা নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that packaging is unrelated to a seed subsidy, and assumption II only claims that a claim that no farmer owns land contradicts the scheme's purpose. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে পেকিং গুটিৰ ৰেহাইৰ লগত সম্পৰ্কহীন, আৰু অনুমান II এ কেৱল দাবী কৰে যে কোনো কৃষকৰ মাটি নাই বুলি কোৱাটো আঁচনিৰ উদ্দেশ্যৰ বিপৰীত। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   },
   {
     "id": "statement-assumptions-050",
     "q": {
-      "en": "Statement: The hospital has started a 24-hour emergency ward.\nAssumptions: I. Emergencies can happen at any time. II. All patients need emergency care.",
-      "as": "বিবৃতি: The hospital has started a 24-hour emergency ward.\nঅনুমান: I. Emergencies can happen at any time. II. All patients need emergency care."
+      "en": "Statement: The railway will add extra coaches to long-distance trains in December.\nAssumptions: I. Festivals are held only in winter. II. Trains cannot move at night.",
+      "as": "বিবৃতি: ৰে'লৱে ডিচেম্বৰত দূৰ-দূৰণিৰ ৰে'লত অতিৰিক্ত ডবা যোগ কৰিব।\nঅনুমান: I. উৎসৱ কেৱল শীতকালতহে হয়। II. ৰে'ল ৰাতি চলিব নোৱাৰে।"
     },
     "options": [
       {
@@ -1481,22 +1481,22 @@
         "as": "অনুমান I অন্তৰ্নিহিত"
       },
       {
-        "en": "Neither I nor II is implicit",
-        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
       },
       {
         "en": "Assumption II is implicit",
         "as": "অনুমান II অন্তৰ্নিহিত"
       },
       {
-        "en": "Both I and II are implicit",
-        "as": "I আৰু II দুয়োটা অন্তৰ্নিহিত"
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II কোনোটোৱেই অন্তৰ্নিহিত নহয়"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A 24-hour ward assumes emergencies can occur anytime; not all need it.",
-      "as": "24 ঘণ্টীয়া ৱাৰ্ডে যিকোনো সময়ত জৰুৰী অৱস্থা হ'ব পাৰে বুলি ধৰি লয়; সকলোৰে প্ৰয়োজন বুলি নহয়।"
+      "en": "An assumption is implicit when the statement cannot be acted on without taking it for granted; a claim that is merely possible, exaggerated or beside the point is not implicit. Neither meets it: assumption I only claims that the claim about festivals is unrelated to adding coaches, and assumption II only claims that an untrue claim about night running is not assumed. The statement stands without either, so neither is implicit.",
+      "as": "অনুমান তেতিয়াহে অন্তৰ্নিহিত হয় যেতিয়া সেই কথাটো ধৰি নলৈ বিবৃতিটোৰ ওপৰত কাম কৰিব নোৱাৰি; কেৱল সম্ভৱপৰ, অতিশয়োক্ত বা অসম্পৰ্কিত দাবী অন্তৰ্নিহিত নহয়। দুয়োটা এই চৰ্ত পূৰণ নকৰে: অনুমান I এ কেৱল দাবী কৰে যে উৎসৱৰ দাবীটো ডবা যোগ কৰাৰ লগত সম্পৰ্কহীন, আৰু অনুমান II এ কেৱল দাবী কৰে যে ৰাতি চলাৰ বিষয়ে অসত্য দাবী ধৰি লোৱা নহয়। কোনোটো নোহোৱাকৈও বিবৃতিটো ৰয়, গতিকে কোনোটোৱেই অন্তৰ্নিহিত নহয়।"
     }
   }
 ]

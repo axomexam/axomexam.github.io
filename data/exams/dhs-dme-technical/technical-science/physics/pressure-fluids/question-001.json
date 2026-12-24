@@ -11,16 +11,16 @@
         "as": "থাৰ্মোমিটাৰ"
       },
       {
-        "en": "Ammeter",
-        "as": "এমিটাৰ"
+        "en": "Hygrometer",
+        "as": "হাইগ্ৰোমিটাৰ"
       },
       {
         "en": "Barometer",
         "as": "বেৰোমিটাৰ"
       },
       {
-        "en": "Hygrometer",
-        "as": "হাইগ্ৰোমিটাৰ"
+        "en": "Ammeter",
+        "as": "এমিটাৰ"
       }
     ],
     "correct": 2,
@@ -37,23 +37,23 @@
     },
     "options": [
       {
-        "en": "Pascal",
-        "as": "পাস্কেল"
-      },
-      {
         "en": "Newton",
         "as": "নিউটন"
       },
       {
-        "en": "Joule",
-        "as": "জুল"
+        "en": "Pascal",
+        "as": "পাস্কেল"
       },
       {
         "en": "Watt",
         "as": "ৱাট"
+      },
+      {
+        "en": "Joule",
+        "as": "জুল"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Pressure is force per unit area (P = F/A), and its SI unit is the pascal (Pa); 1 Pa = 1 N/m².",
       "as": "চাপ = বল/কালি (P = F/A), ইয়াৰ SI একক পাস্কেল (Pa); 1 পাস্কেল = 1 নিউটন/বৰ্গমিটাৰ।"
@@ -67,6 +67,10 @@
     },
     "options": [
       {
+        "en": "100°C",
+        "as": "100°C"
+      },
+      {
         "en": "4°C",
         "as": "4°C"
       },
@@ -75,15 +79,11 @@
         "as": "0°C"
       },
       {
-        "en": "100°C",
-        "as": "100°C"
-      },
-      {
         "en": "–4°C",
         "as": "–4°C"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Water shows anomalous expansion: between 0°C and 4°C its volume decreases on heating, so its density is maximum at 4°C.",
       "as": "পানীয়ে অস্বাভাৱিক প্ৰসাৰণ দেখুৱায়; 0°C ৰ পৰা 4°C লৈ গৰম কৰিলে আয়তন কমে, সেয়ে 4°C ত ঘনত্ব সৰ্বাধিক হয়।"
@@ -97,20 +97,20 @@
     },
     "options": [
       {
-        "en": "Electricity",
-        "as": "বিদ্যুৎ"
+        "en": "Optics",
+        "as": "আলোকবিজ্ঞান"
       },
       {
         "en": "Buoyancy",
         "as": "উচ্ছতা"
       },
       {
-        "en": "Magnetism",
-        "as": "চুম্বকত্ব"
+        "en": "Electricity",
+        "as": "বিদ্যুৎ"
       },
       {
-        "en": "Optics",
-        "as": "আলোকবিজ্ঞান"
+        "en": "Magnetism",
+        "as": "চুম্বকত্ব"
       }
     ],
     "correct": 1,
@@ -127,8 +127,8 @@
     },
     "options": [
       {
-        "en": "Weight is greater than upthrust",
-        "as": "ওজন উচ্ছতাৰতকৈ বেছি"
+        "en": "Volume is zero",
+        "as": "আয়তন শূন্য"
       },
       {
         "en": "Density of body is much higher",
@@ -139,8 +139,8 @@
         "as": "ওজন উচ্ছতাৰ সমান"
       },
       {
-        "en": "Volume is zero",
-        "as": "আয়তন শূন্য"
+        "en": "Weight is greater than upthrust",
+        "as": "ওজন উচ্ছতাৰতকৈ বেছি"
       }
     ],
     "correct": 2,
@@ -157,6 +157,10 @@
     },
     "options": [
       {
+        "en": "Hydrometer",
+        "as": "হাইড্ৰোমিটাৰ"
+      },
+      {
         "en": "Barometer",
         "as": "বেৰোমিটাৰ"
       },
@@ -167,13 +171,9 @@
       {
         "en": "Ammeter",
         "as": "এমিটাৰ"
-      },
-      {
-        "en": "Hydrometer",
-        "as": "হাইড্ৰোমিটাৰ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "A hydrometer works on Archimedes' principle and is used to measure the relative density (specific gravity) of a liquid by its depth of floatation.",
       "as": "হাইড্ৰোমিটাৰ আৰ্কিমিডিছৰ নীতিত কাম কৰে আৰু ডুব যোৱা গভীৰতাৰ দ্বাৰা তৰলৰ আপেক্ষিক ঘনত্ব জোখে।"
@@ -195,12 +195,12 @@
         "as": "বিদ্যুৎ মটৰ"
       },
       {
-        "en": "Transformer",
-        "as": "ট্ৰান্সফৰ্মাৰ"
-      },
-      {
         "en": "Microphone",
         "as": "মাইক্ৰফোন"
+      },
+      {
+        "en": "Transformer",
+        "as": "ট্ৰান্সফৰ্মাৰ"
       }
     ],
     "correct": 0,
@@ -218,10 +218,6 @@
     },
     "options": [
       {
-        "en": "force per unit area",
-        "as": "একক কালিত বল"
-      },
-      {
         "en": "force multiplied by area",
         "as": "বল গুণ কালি"
       },
@@ -230,11 +226,15 @@
         "as": "একক বলত কালি"
       },
       {
+        "en": "force per unit area",
+        "as": "একক কালিত বল"
+      },
+      {
         "en": "force per unit volume",
         "as": "একক আয়তনত বল"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Pressure is the force acting normally on unit area, so the same force over a smaller area gives more pressure. That is why a sharp knife cuts easily.",
       "as": "চাপ একক কালিত লম্বভাৱে ক্ৰিয়া কৰা বল, সেয়ে একেই বল সৰু কালিত বেছি চাপ দিয়ে। সেয়ে ধাৰাল ছুৰীয়ে সহজে কাটে।"
@@ -253,16 +253,16 @@
         "as": "h d g"
       },
       {
-        "en": "h d",
-        "as": "h d"
+        "en": "d g",
+        "as": "d g"
       },
       {
         "en": "h g",
         "as": "h g"
       },
       {
-        "en": "d g",
-        "as": "d g"
+        "en": "h d",
+        "as": "h d"
       }
     ],
     "correct": 0,
@@ -280,10 +280,6 @@
     },
     "options": [
       {
-        "en": "the depth below the surface",
-        "as": "পৃষ্ঠৰ তলৰ গভীৰতা"
-      },
-      {
         "en": "the shape of the vessel",
         "as": "পাত্ৰৰ আকৃতি"
       },
@@ -294,9 +290,13 @@
       {
         "en": "the volume of the liquid only",
         "as": "কেৱল জুলীয়াৰ আয়তন"
+      },
+      {
+        "en": "the depth below the surface",
+        "as": "পৃষ্ঠৰ তলৰ গভীৰতা"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Pressure depends only on depth, density and gravity, not on the shape or size of the container. This is the hydrostatic paradox.",
       "as": "চাপ কেবল গভীৰতা, ঘনত্ব আৰু মহাকৰ্ষণৰ ওপৰত নিৰ্ভৰ, পাত্ৰৰ আকৃতি বা আকাৰৰ ওপৰত নহয়। এইয়া জলস্থিতিক আপাতবিৰোধ।"
@@ -311,6 +311,10 @@
     },
     "options": [
       {
+        "en": "reduced with depth",
+        "as": "গভীৰতাৰ সৈতে কমে"
+      },
+      {
         "en": "transmitted equally in all directions",
         "as": "সকলো দিশলৈ সমানে সঞ্চাৰিত হয়"
       },
@@ -319,15 +323,11 @@
         "as": "কেৱল তললৈ সঞ্চাৰিত হয়"
       },
       {
-        "en": "reduced with depth",
-        "as": "গভীৰতাৰ সৈতে কমে"
-      },
-      {
         "en": "lost at the walls",
         "as": "বেৰত হেৰায়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The applied pressure is passed on undiminished throughout the liquid, which is the basis of the hydraulic press and hydraulic brakes.",
       "as": "প্ৰয়োগ কৰা চাপ জুলীয়াৰ সকলো ঠাইতে অক্ষয়ভাৱে যায়, যি জলীয় প্ৰেছ আৰু জলীয় ব্ৰেকৰ ভিত্তি।"
@@ -373,23 +373,23 @@
     },
     "options": [
       {
-        "en": "the fluid displaced by the body",
-        "as": "বস্তুৱে আঁতৰোৱা জুলীয়াৰ"
-      },
-      {
-        "en": "the body itself",
-        "as": "বস্তুটোৰ নিজৰ"
+        "en": "the body in air",
+        "as": "বায়ুত বস্তুটোৰ"
       },
       {
         "en": "the fluid in the container",
         "as": "পাত্ৰৰ জুলীয়াৰ"
       },
       {
-        "en": "the body in air",
-        "as": "বায়ুত বস্তুটোৰ"
+        "en": "the body itself",
+        "as": "বস্তুটোৰ নিজৰ"
+      },
+      {
+        "en": "the fluid displaced by the body",
+        "as": "বস্তুৱে আঁতৰোৱা জুলীয়াৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "The upthrust equals the weight of the displaced fluid, which is why a ship floats by displacing a large volume of water.",
       "as": "উৰ্দ্ধচাপ আঁতৰোৱা জুলীয়াৰ ওজনৰ সমান, সেয়ে জাহাজে বহু পানী আঁতৰাই ওপঙে।"
@@ -404,23 +404,23 @@
     },
     "options": [
       {
-        "en": "less than that of the liquid",
-        "as": "জুলীয়াৰ ঘনত্বতকৈ কম"
-      },
-      {
         "en": "equal to that of the liquid",
         "as": "জুলীয়াৰ ঘনত্বৰ সমান"
       },
       {
-        "en": "greater than that of the liquid",
-        "as": "জুলীয়াৰ ঘনত্বতকৈ বেছি"
+        "en": "less than that of the liquid",
+        "as": "জুলীয়াৰ ঘনত্বতকৈ কম"
       },
       {
         "en": "independent of the liquid",
         "as": "জুলীয়াৰপৰা স্বতন্ত্ৰ"
+      },
+      {
+        "en": "greater than that of the liquid",
+        "as": "জুলীয়াৰ ঘনত্বতকৈ বেছি"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "A body floats when its density is lower than the liquid, so the upthrust balances its weight before it is fully submerged. Higher density makes it sink.",
       "as": "বস্তুৰ ঘনত্ব জুলীয়াৰতকৈ কম হ'লে ওপঙে, সেয়ে সম্পূৰ্ণ ডুবাৰ আগতে উৰ্দ্ধচাপে ওজন ভাৰসাম্য কৰে। বেছি ঘনত্বে ডুবায়।"
@@ -435,23 +435,23 @@
     },
     "options": [
       {
-        "en": "upwards",
-        "as": "ওপৰলৈ"
-      },
-      {
         "en": "downwards",
         "as": "তললৈ"
       },
       {
-        "en": "sideways only",
-        "as": "কেৱল কাষলৈ"
-      },
-      {
         "en": "in no fixed direction",
         "as": "কোনো নিৰ্দিষ্ট দিশলৈ নহয়"
+      },
+      {
+        "en": "upwards",
+        "as": "ওপৰলৈ"
+      },
+      {
+        "en": "sideways only",
+        "as": "কেৱল কাষলৈ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The pressure on the lower surface is greater than on the upper surface because it is deeper, so the net force is upward.",
       "as": "তলৰ পৃষ্ঠত চাপ ওপৰৰ পৃষ্ঠতকৈ বেছি কাৰণ ই বেছি গভীৰ, সেয়ে মুঠ বল ওপৰলৈ।"
@@ -466,23 +466,23 @@
     },
     "options": [
       {
-        "en": "relative density of a liquid",
-        "as": "জুলীয়াৰ আপেক্ষিক ঘনত্ব"
-      },
-      {
         "en": "atmospheric pressure",
         "as": "বায়ুমণ্ডলীয় চাপ"
+      },
+      {
+        "en": "temperature of a liquid",
+        "as": "জুলীয়াৰ উষ্ণতা"
       },
       {
         "en": "humidity of air",
         "as": "বায়ুৰ আৰ্দ্ৰতা"
       },
       {
-        "en": "temperature of a liquid",
-        "as": "জুলীয়াৰ উষ্ণতা"
+        "en": "relative density of a liquid",
+        "as": "জুলীয়াৰ আপেক্ষিক ঘনত্ব"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "A hydrometer floats at a depth that depends on the density of the liquid, so the scale reads relative density. A barometer reads pressure.",
       "as": "হাইড্ৰ'মিটাৰ জুলীয়াৰ ঘনত্বৰ ওপৰত নিৰ্ভৰ কৰি এটা গভীৰতাত ওপঙে, সেয়ে মাপকে আপেক্ষিক ঘনত্ব পঢ়ে। বেৰ'মিটাৰে চাপ পঢ়ে।"
@@ -497,10 +497,6 @@
     },
     "options": [
       {
-        "en": "76 cm of mercury",
-        "as": "76 ছেন্টিমিটাৰ পাৰা"
-      },
-      {
         "en": "13.6 cm of mercury",
         "as": "13.6 ছেন্টিমিটাৰ পাৰা"
       },
@@ -511,9 +507,13 @@
       {
         "en": "760 cm of mercury",
         "as": "760 ছেন্টিমিটাৰ পাৰা"
+      },
+      {
+        "en": "76 cm of mercury",
+        "as": "76 ছেন্টিমিটাৰ পাৰা"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Standard atmospheric pressure supports a mercury column of about seventy-six centimetres, which is one atmosphere. The figure 13.6 is the density of mercury.",
       "as": "প্ৰামাণ্য বায়ুমণ্ডলীয় চাপে প্ৰায় ছয়াতৰ ছেন্টিমিটাৰ পাৰাৰ স্তম্ভ ধৰি ৰাখে, যি এক বায়ুমণ্ডল। 13.6 পাৰাৰ ঘনত্ব।"
@@ -532,16 +532,16 @@
         "as": "বায়ুমণ্ডলীয় চাপ"
       },
       {
-        "en": "liquid density",
-        "as": "জুলীয়াৰ ঘনত্ব"
+        "en": "relative humidity",
+        "as": "আপেক্ষিক আৰ্দ্ৰতা"
       },
       {
         "en": "wind speed",
         "as": "বায়ুৰ গতি"
       },
       {
-        "en": "relative humidity",
-        "as": "আপেক্ষিক আৰ্দ্ৰতা"
+        "en": "liquid density",
+        "as": "জুলীয়াৰ ঘনত্ব"
       }
     ],
     "correct": 0,
@@ -559,23 +559,23 @@
     },
     "options": [
       {
-        "en": "water exerts an upward buoyant force",
-        "as": "পানীয়ে ওপৰলৈ উৰ্দ্ধচাপ বল দিয়ে"
+        "en": "water has no weight",
+        "as": "পানীৰ ওজন নাই"
       },
       {
-        "en": "water reduces the mass",
-        "as": "পানীয়ে ভৰ কমায়"
+        "en": "water exerts an upward buoyant force",
+        "as": "পানীয়ে ওপৰলৈ উৰ্দ্ধচাপ বল দিয়ে"
       },
       {
         "en": "gravity is weaker in water",
         "as": "পানীত মহাকৰ্ষণ দুৰ্বল"
       },
       {
-        "en": "water has no weight",
-        "as": "পানীৰ ওজন নাই"
+        "en": "water reduces the mass",
+        "as": "পানীয়ে ভৰ কমায়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The buoyant force acts upward and reduces the apparent weight, but the mass and the true weight are unchanged. Gravity is the same.",
       "as": "উৰ্দ্ধচাপ বল ওপৰলৈ ক্ৰিয়া কৰি আপাত ওজন কমায়, কিন্তু ভৰ আৰু প্ৰকৃত ওজন অপৰিৱৰ্তিত। মহাকৰ্ষণ একেই।"
@@ -594,16 +594,16 @@
         "as": "4 ডিগ্ৰী ছেলছিয়াছত পানীৰ"
       },
       {
+        "en": "the substance itself",
+        "as": "পদাৰ্থটোৰ নিজৰ"
+      },
+      {
         "en": "mercury",
         "as": "পাৰাৰ"
       },
       {
         "en": "air",
         "as": "বায়ুৰ"
-      },
-      {
-        "en": "the substance itself",
-        "as": "পদাৰ্থটোৰ নিজৰ"
       }
     ],
     "correct": 0,
@@ -621,10 +621,6 @@
     },
     "options": [
       {
-        "en": "the area of the base of the vessel",
-        "as": "পাত্ৰৰ তলৰ কালিৰ"
-      },
-      {
         "en": "the depth of the point",
         "as": "বিন্দুৰ গভীৰতাৰ"
       },
@@ -635,9 +631,13 @@
       {
         "en": "the acceleration due to gravity",
         "as": "মহাকৰ্ষণজনিত ত্বৰণৰ"
+      },
+      {
+        "en": "the area of the base of the vessel",
+        "as": "পাত্ৰৰ তলৰ কালিৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Only depth, density and gravity appear in the formula, so the base area does not matter. A wide and a narrow vessel of the same depth give the same pressure.",
       "as": "সূত্ৰত কেবল গভীৰতা, ঘনত্ব আৰু মহাকৰ্ষণ থাকে, সেয়ে তলৰ কালিয়ে নধৰে। একেই গভীৰতাৰ বহল আৰু সৰু পাত্ৰই একেই চাপ দিয়ে।"
@@ -652,23 +652,23 @@
     },
     "options": [
       {
-        "en": "hydraulic jack",
-        "as": "জলীয় জেক"
+        "en": "manometer",
+        "as": "মেন'মিটাৰ"
       },
       {
         "en": "screw gauge",
         "as": "স্ক্ৰু গজ"
       },
       {
-        "en": "barometer",
-        "as": "বেৰ'মিটাৰ"
+        "en": "hydraulic jack",
+        "as": "জলীয় জেক"
       },
       {
-        "en": "manometer",
-        "as": "মেন'মিটাৰ"
+        "en": "barometer",
+        "as": "বেৰ'মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The hydraulic jack uses Pascal's law, with a small piston creating pressure that acts on a large piston to raise the car.",
       "as": "জলীয় জেকে পাস্কেলৰ নীতি ব্যৱহাৰ কৰে, সৰু পিষ্টনে চাপ সৃষ্টি কৰি ডাঙৰ পিস্তনত ক্ৰিয়া কৰি গাড়ী তোলে।"
@@ -683,10 +683,6 @@
     },
     "options": [
       {
-        "en": "mass per unit volume",
-        "as": "একক আয়তনত ভৰ"
-      },
-      {
         "en": "volume per unit mass",
         "as": "একক ভৰত আয়তন"
       },
@@ -697,9 +693,13 @@
       {
         "en": "force per unit area",
         "as": "একক কালিত বল"
+      },
+      {
+        "en": "mass per unit volume",
+        "as": "একক আয়তনত ভৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Density is mass divided by volume, so a denser material packs more mass into the same space. Weight per unit area would be pressure.",
       "as": "ঘনত্ব ভৰ ভাগ আয়তন, সেয়ে বেছি ঘন পদাৰ্থই একেই ঠাইত বেছি ভৰ ৰাখে। একক কালিত ওজন চাপ হ'ব।"
@@ -714,6 +714,10 @@
     },
     "options": [
       {
+        "en": "zero",
+        "as": "শূন্য"
+      },
+      {
         "en": "less than that of water",
         "as": "পানীৰ ঘনত্বতকৈ কম"
       },
@@ -724,13 +728,9 @@
       {
         "en": "more than that of water",
         "as": "পানীৰ ঘনত্বতকৈ বেছি"
-      },
-      {
-        "en": "zero",
-        "as": "শূন্য"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Water expands when it freezes, so ice is less dense than liquid water and floats with about a tenth of its volume above the surface.",
       "as": "পানী জমিলে বিস্তৃত হয়, সেয়ে বৰফৰ ঘনত্ব কম আৰু ইয়াৰ প্ৰায় এক দশমাংশ পৃষ্ঠৰ ওপৰত থাকি ওপঙে।"
@@ -745,23 +745,23 @@
     },
     "options": [
       {
-        "en": "pressure of a gas",
-        "as": "গেছেৰ চাপ"
-      },
-      {
         "en": "density of a solid",
         "as": "কঠিনৰ ঘনত্ব"
       },
       {
-        "en": "humidity of air",
-        "as": "বায়ুৰ আৰ্দ্ৰতা"
+        "en": "pressure of a gas",
+        "as": "গেছেৰ চাপ"
       },
       {
         "en": "speed of a fluid",
         "as": "জুলীয়াৰ গতি"
+      },
+      {
+        "en": "humidity of air",
+        "as": "বায়ুৰ আৰ্দ্ৰতা"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "A manometer balances gas pressure against a liquid column and reads the difference. A barometer is for atmospheric pressure.",
       "as": "মেন'মিটাৰে গেছেৰ চাপ জুলীয়াৰ স্তম্ভৰ সৈতে ভাৰসাম্য কৰি পাৰ্থক্য পঢ়ে। বেৰ'মিটাৰ বায়ুমণ্ডলীয় চাপৰ বাবে।"
@@ -780,16 +780,16 @@
         "as": "বস্তুৰ ডুবা আয়তনৰ"
       },
       {
-        "en": "the mass of the body only",
-        "as": "কেৱল বস্তুৰ ভৰৰ"
+        "en": "the colour of the liquid",
+        "as": "জুলীয়াৰ ৰঙৰ"
       },
       {
         "en": "the shape of the body only",
         "as": "কেৱল বস্তুৰ আকৃতিৰ"
       },
       {
-        "en": "the colour of the liquid",
-        "as": "জুলীয়াৰ ৰঙৰ"
+        "en": "the mass of the body only",
+        "as": "কেৱল বস্তুৰ ভৰৰ"
       }
     ],
     "correct": 0,
@@ -807,23 +807,23 @@
     },
     "options": [
       {
-        "en": "the depth at the bottom is greater",
-        "as": "তলত গভীৰতা বেছি"
-      },
-      {
         "en": "water is denser at the bottom",
         "as": "তলত পানী বেছি ঘন"
+      },
+      {
+        "en": "gravity acts only at the bottom",
+        "as": "মহাকৰ্ষণ কেবল তলত ক্ৰিয়া কৰে"
       },
       {
         "en": "the bottom has more area",
         "as": "তলৰ কালি বেছি"
       },
       {
-        "en": "gravity acts only at the bottom",
-        "as": "মহাকৰ্ষণ কেবল তলত ক্ৰিয়া কৰে"
+        "en": "the depth at the bottom is greater",
+        "as": "তলত গভীৰতা বেছি"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Pressure grows with depth, so the lower layers carry the weight of the water above them. Density and area do not change this.",
       "as": "চাপ গভীৰতাৰ সৈতে বাঢ়ে, সেয়ে তলৰ স্তৰে ওপৰৰ পানীৰ ওজন বহন কৰে। ঘনত্ব আৰু কালিয়ে ইয়াক নসলায়।"
@@ -842,16 +842,16 @@
         "as": "ই সকলো বেৰত সমানে ক্ৰিয়া কৰে"
       },
       {
-        "en": "it acts only on the bottom",
-        "as": "ই কেবল তলত ক্ৰিয়া কৰে"
-      },
-      {
         "en": "it is zero at the top",
         "as": "ওপৰত শূন্য"
       },
       {
         "en": "it decreases with time always",
         "as": "সদায় সময়ৰ সৈতে কমে"
+      },
+      {
+        "en": "it acts only on the bottom",
+        "as": "ই কেবল তলত ক্ৰিয়া কৰে"
       }
     ],
     "correct": 0,
@@ -869,23 +869,23 @@
     },
     "options": [
       {
-        "en": "the weight of the body",
-        "as": "বস্তুৰ ওজনৰ"
+        "en": "the volume of the body",
+        "as": "বস্তুৰ আয়তনৰ"
       },
       {
         "en": "twice the weight of the body",
         "as": "বস্তুৰ ওজনৰ দুগুণ"
       },
       {
-        "en": "zero",
-        "as": "শূন্য"
+        "en": "the weight of the body",
+        "as": "বস্তুৰ ওজনৰ"
       },
       {
-        "en": "the volume of the body",
-        "as": "বস্তুৰ আয়তনৰ"
+        "en": "zero",
+        "as": "শূন্য"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "A floating body is in equilibrium, so the upward buoyant force must exactly balance its weight. A sinking body has less upthrust than weight.",
       "as": "ওপঙি থকা বস্তু সাম্যাৱস্থাত, সেয়ে ওপৰলৈ উৰ্দ্ধচাপে তাৰ ওজন ঠিক ভাৰসাম্য কৰিব লাগে। ডুবা বস্তুৰ উৰ্দ্ধচাপ ওজনতকৈ কম।"
@@ -900,10 +900,6 @@
     },
     "options": [
       {
-        "en": "taking in water into its ballast tanks",
-        "as": "তাৰ বেলাষ্ট টেংকিত পানী লৈ"
-      },
-      {
         "en": "increasing its speed",
         "as": "তাৰ গতি বঢ়াই"
       },
@@ -912,11 +908,15 @@
         "as": "তাৰ আয়তন কমাই"
       },
       {
+        "en": "taking in water into its ballast tanks",
+        "as": "তাৰ বেলাষ্ট টেংকিত পানী লৈ"
+      },
+      {
         "en": "heating the surrounding water",
         "as": "চাৰিওফালৰ পানী গৰম কৰি"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Filling the ballast tanks adds mass without much change in volume, so the average density rises above that of water and the vessel sinks.",
       "as": "বেলাষ্ট টেংক ভৰালে আয়তন প্ৰায় একেই থাকি ভৰ বাঢ়ে, সেয়ে গড় ঘনত্ব পানীতকৈ বেছি হয় আৰু জাহাজ ডোবে।"

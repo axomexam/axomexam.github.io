@@ -2,98 +2,98 @@
   {
     "id": "seating-arrangement-001",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is E, D, B, A, C. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম E, D, B, A, C। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "In a row facing north the order from left to right is C, E, D, A, B. How many people sit between D and B?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম C, E, D, A, B। D আৰু B ৰ মাজত কিমানজন বহি আছে?"
     },
     "options": [
       {
-        "en": "C",
-        "as": "C"
+        "en": "1",
+        "as": "1"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "E",
-        "as": "E"
+        "en": "3",
+        "as": "3"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "E is written first in the order, so E is at the extreme left end.",
-      "as": "E ক্ৰমত প্ৰথম, গতিকে E একেবাৰে বাওঁমূৰত।"
+      "en": "D is at the third seat and B at the fifth, with A strictly between them, so the count is 1. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "D তৃতীয় আসনত আৰু B পঞ্চম আসনত; সিহঁতৰ মাজত A, গতিকে সংখ্যাটো 1। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-002",
     "q": {
-      "en": "In a row facing north the order from left to right is D, E, A, C, B. Who is second to the left of A?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম D, E, A, C, B। A ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "A row facing north is arranged, from left to right, as G, A, D, B, C, F, E. How many people sit between G and C?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ G, A, D, B, C, F, E ধৰণে সজোৱা হৈছে। G আৰু C ৰ মাজত কিমানজন বহি আছে?"
     },
     "options": [
       {
-        "en": "C",
-        "as": "C"
+        "en": "6",
+        "as": "6"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "3",
+        "as": "3"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "5",
+        "as": "5"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Two places to the left of A is D.",
-      "as": "A ৰ বাওঁফালে দুটা ঠাইত D।"
+      "en": "G is at the first seat and C at the fifth, with A, D, B strictly between them, so the count is 3. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "G প্ৰথম আসনত আৰু C পঞ্চম আসনত; সিহঁতৰ মাজত A, D, B, গতিকে সংখ্যাটো 3। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-003",
     "q": {
-      "en": "In a row facing north the order from left to right is B, D, A, C, E. Who is second to the left of E?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম B, D, A, C, E। E ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Standing in a line and facing north, the group reads E, C, B, D, A from left to right. Who is at the extreme right end?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ E, C, B, D, A ক্ৰমত আছে। একেবাৰে সোঁমূৰত কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
+        "en": "B",
+        "as": "B"
       },
       {
         "en": "D",
         "as": "D"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "A",
+        "as": "A"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "E",
+        "as": "E"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Two places to the left of E is A.",
-      "as": "E ৰ বাওঁফালে দুটা ঠাইত A।"
+      "en": "Left to right the row is E, C, B, D, A, so the last name on that list holds the extreme right seat, and that name is A, which is the fifth seat counted from the left. The other three stand elsewhere: D at the fourth seat, E at the first seat, B at the third seat.",
+      "as": "বাওঁৰ পৰা সোঁলৈ শাৰীটো E, C, B, D, A, গতিকে শেষৰ নামটোৱেই একেবাৰে সোঁমূৰৰ আসনত, আৰু সেই নামটো A, যি বাওঁফালৰ পৰা পঞ্চম আসন। বাকী তিনিওটা আন আসনত: D চতুৰ্থ আসনত, E প্ৰথম আসনত, B তৃতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-004",
     "q": {
-      "en": "In a row facing north the order from left to right is B, A, C, E, D. Who is immediately to the right of B?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম B, A, C, E, D। B ৰ ঠিক সোঁফালে কোন?"
+      "en": "Facing north in a single row, the people stand in the order C, A, E, B, D, F from left to right. Who sits between B and F?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো C, A, E, B, D, F। B আৰু F ৰ মাজত কোন বহি আছে?"
     },
     "options": [
       {
@@ -101,29 +101,29 @@
         "as": "C"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "E",
+        "as": "E"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "A",
+        "as": "A"
       },
       {
         "en": "D",
         "as": "D"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "A is immediately to the right of B in the given order.",
-      "as": "দিয়া ক্ৰমত A, B ৰ ঠিক সোঁফালে।"
+      "en": "B is at the fourth seat and F at the sixth, so the single seat between them is the fifth, held by D. The other three stand elsewhere: E at the third seat, C at the first seat, A at the second seat.",
+      "as": "B চতুৰ্থ আসনত আৰু F ষষ্ঠ আসনত, গতিকে সিহঁতৰ মাজৰ একমাত্ৰ আসনটো পঞ্চম, য'ত D আছে। বাকী তিনিওটা আন আসনত: E তৃতীয় আসনত, C প্ৰথম আসনত, A দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-005",
     "q": {
-      "en": "In a row facing north the order from left to right is B, D, A, C, E. Who is second from the left?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম B, D, A, C, E। বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "The left to right order of a north-facing row is D, F, C, A, B, E. Who is third from the left?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম D, F, C, A, B, E। বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
       {
@@ -131,149 +131,149 @@
         "as": "C"
       },
       {
+        "en": "A",
+        "as": "A"
+      },
+      {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "D",
-        "as": "D"
-      },
-      {
-        "en": "A",
-        "as": "A"
+        "en": "F",
+        "as": "F"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Counting from the left, B is first and D is second.",
-      "as": "বাওঁফালৰ পৰা গণনা কৰিলে B প্ৰথম আৰু D দ্বিতীয়।"
+      "en": "Counting from the left the seats run D, F, C, A, B, E, so the third seat belongs to C. The other three stand elsewhere: B at the fifth seat, A at the fourth seat, F at the second seat.",
+      "as": "বাওঁফালৰ পৰা গণিলে আসনবোৰ D, F, C, A, B, E ক্ৰমত, গতিকে তৃতীয় আসনত C আছে। বাকী তিনিওটা আন আসনত: B পঞ্চম আসনত, A চতুৰ্থ আসনত, F দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-006",
     "q": {
-      "en": "In a row facing north the order from left to right is B, C, E, D, A. Who is second from the left?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম B, C, E, D, A। বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "In a row facing north the order from left to right is B, A, D, C, F, E. How many people sit between A and C?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ B, A, D, C, F, E ধৰণে সজোৱা হৈছে। A আৰু C ৰ মাজত কিমানজন বহি আছে?"
     },
     "options": [
       {
-        "en": "B",
-        "as": "B"
+        "en": "5",
+        "as": "5"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "1",
+        "as": "1"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "6",
+        "as": "6"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Counting from the left, B is first and C is second.",
-      "as": "বাওঁফালৰ পৰা গণনা কৰিলে B প্ৰথম আৰু C দ্বিতীয়।"
+      "en": "A is at the second seat and C at the fourth, with D strictly between them, so the count is 1. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "A দ্বিতীয় আসনত আৰু C চতুৰ্থ আসনত; সিহঁতৰ মাজত D, গতিকে সংখ্যাটো 1। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-007",
     "q": {
-      "en": "In a row facing north the order from left to right is E, D, A, B, C. Who is immediately to the right of E?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম E, D, A, B, C। E ৰ ঠিক সোঁফালে কোন?"
+      "en": "A row facing north is arranged, from left to right, as G, C, D, B, A, E, F. Who is immediately to the left of A?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ G, C, D, B, A, E, F ক্ৰমত আছে। A ৰ লগত লগাকৈ বাওঁফালে কোন?"
     },
     "options": [
       {
-        "en": "C",
-        "as": "C"
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "D",
-        "as": "D"
-      },
-      {
-        "en": "A",
-        "as": "A"
+        "en": "G",
+        "as": "G"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "D is immediately to the right of E in the given order.",
-      "as": "দিয়া ক্ৰমত D, E ৰ ঠিক সোঁফালে।"
+      "en": "A occupies the fifth seat from the left, counting G, C, D, B, A, E, F. Moving 1 seat to the left gives the fourth seat, which is B. The other three stand elsewhere: E at the sixth seat, D at the third seat, G at the first seat.",
+      "as": "A বাওঁফালৰ পৰা পঞ্চম আসনত, গণনা G, C, D, B, A, E, F ক্ৰমত। বাওঁফালে 1 আসন গলে চতুৰ্থ আসন পোৱা যায়, য'ত B আছে। বাকী তিনিওটা আন আসনত: E ষষ্ঠ আসনত, D তৃতীয় আসনত, G প্ৰথম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-008",
     "q": {
-      "en": "In a row facing north the order from left to right is D, B, E, C, A. Who is second from the left?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম D, B, E, C, A। বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Standing in a line and facing north, the group reads F, E, B, A, G, C, D from left to right. Who is second from the left?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো F, E, B, A, G, C, D। বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
       {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      },
-      {
-        "en": "D",
-        "as": "D"
+        "en": "E",
+        "as": "E"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Counting from the left, D is first and B is second.",
-      "as": "বাওঁফালৰ পৰা গণনা কৰিলে D প্ৰথম আৰু B দ্বিতীয়।"
+      "en": "Counting from the left the seats run F, E, B, A, G, C, D, so the second seat belongs to E. The other three stand elsewhere: G at the fifth seat, F at the first seat, B at the third seat.",
+      "as": "বাওঁফালৰ পৰা গণিলে আসনবোৰ F, E, B, A, G, C, D ক্ৰমত, গতিকে দ্বিতীয় আসনত E আছে। বাকী তিনিওটা আন আসনত: G পঞ্চম আসনত, F প্ৰথম আসনত, B তৃতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-009",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is B, C, A, E, D. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম B, C, A, E, D। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "Facing north in a single row, the people stand in the order F, C, B, A, E, G, D from left to right. Who is at the extreme right end?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম F, C, B, A, E, G, D। একেবাৰে সোঁমূৰত কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "G",
+        "as": "G"
       },
       {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "D",
-        "as": "D"
-      },
-      {
         "en": "C",
         "as": "C"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "B is written first in the order, so B is at the extreme left end.",
-      "as": "B ক্ৰমত প্ৰথম, গতিকে B একেবাৰে বাওঁমূৰত।"
+      "en": "Left to right the row is F, C, B, A, E, G, D, so the last name on that list holds the extreme right seat, and that name is D, which is the seventh seat counted from the left. The other three stand elsewhere: B at the third seat, G at the sixth seat, C at the second seat.",
+      "as": "বাওঁৰ পৰা সোঁলৈ শাৰীটো F, C, B, A, E, G, D, গতিকে শেষৰ নামটোৱেই একেবাৰে সোঁমূৰৰ আসনত, আৰু সেই নামটো D, যি বাওঁফালৰ পৰা সপ্তম আসন। বাকী তিনিওটা আন আসনত: B তৃতীয় আসনত, G ষষ্ঠ আসনত, C দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-010",
     "q": {
-      "en": "In a row facing north the order from left to right is C, B, E, D, A. Who is second from the left?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম C, B, E, D, A। বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "The left to right order of a north-facing row is F, G, B, D, A, C, E. Who is at the extreme left end?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ F, G, B, D, A, C, E ধৰণে সজোৱা হৈছে। একেবাৰে বাওঁমূৰত কোন?"
     },
     "options": [
       {
@@ -281,12 +281,12 @@
         "as": "C"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "F",
+        "as": "F"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "D",
@@ -295,15 +295,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Counting from the left, C is first and B is second.",
-      "as": "বাওঁফালৰ পৰা গণনা কৰিলে C প্ৰথম আৰু B দ্বিতীয়।"
+      "en": "Left to right the row is F, G, B, D, A, C, E, so the first name on that list holds the extreme left seat, and that name is F. The other three stand elsewhere: E at the seventh seat, C at the sixth seat, D at the fourth seat.",
+      "as": "বাওঁৰ পৰা সোঁলৈ শাৰীটো F, G, B, D, A, C, E, গতিকে তালিকাৰ প্ৰথম নামটোৱেই একেবাৰে বাওঁমূৰৰ আসনত, আৰু সেই নামটো F। বাকী তিনিওটা আন আসনত: E সপ্তম আসনত, C ষষ্ঠ আসনত, D চতুৰ্থ আসনত।"
     }
   },
   {
     "id": "seating-arrangement-011",
     "q": {
-      "en": "In a row facing north the order from left to right is D, A, B, E, C. How many people sit between C and D?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম D, A, B, E, C। C আৰু D ৰ মাজত কিমানজন বহে?"
+      "en": "In a row facing north the order from left to right is D, C, F, A, B, E. Which place does B occupy from the left?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ D, C, F, A, B, E ক্ৰমত আছে। বাওঁফালৰ পৰা B ৰ স্থান কিমান?"
     },
     "options": [
       {
@@ -311,89 +311,89 @@
         "as": "1"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "6",
+        "as": "6"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "C and D have 3 people between them.",
-      "as": "C আৰু D ৰ মাজত 3 জন আছে।"
+      "en": "Counting from the left, D, C, F, A, B, E puts B at the fifth seat, so the place number is 5. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "বাওঁফালৰ পৰা গণিলে D, C, F, A, B, E ক্ৰমত B পঞ্চম আসনত, গতিকে স্থান সংখ্যাটো 5। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-012",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is B, C, D, A, E. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম B, C, D, A, E। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "A row facing north is arranged, from left to right, as B, A, C, E, D. Who is immediately to the right of C?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো B, A, C, E, D। C ৰ লগত লগাকৈ সোঁফালে কোন?"
     },
     "options": [
-      {
-        "en": "D",
-        "as": "D"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      },
       {
         "en": "A",
         "as": "A"
       },
       {
+        "en": "D",
+        "as": "D"
+      },
+      {
         "en": "B",
         "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "B is written first in the order, so B is at the extreme left end.",
-      "as": "B ক্ৰমত প্ৰথম, গতিকে B একেবাৰে বাওঁমূৰত।"
+      "en": "C occupies the third seat from the left, counting B, A, C, E, D. Moving 1 seat to the right gives the fourth seat, which is E. The other three stand elsewhere: D at the fifth seat, B at the first seat, A at the second seat.",
+      "as": "C বাওঁফালৰ পৰা তৃতীয় আসনত, গণনা B, A, C, E, D ক্ৰমত। সোঁফালে 1 আসন গলে চতুৰ্থ আসন পোৱা যায়, য'ত E আছে। বাকী তিনিওটা আন আসনত: D পঞ্চম আসনত, B প্ৰথম আসনত, A দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-013",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is A, D, B, C, E, F. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, D, B, C, E, F। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "Standing in a line and facing north, the group reads F, C, D, A, B, E from left to right. Who sits between F and D?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম F, C, D, A, B, E। F আৰু D ৰ মাজত কোন বহি আছে?"
     },
     "options": [
       {
-        "en": "D",
-        "as": "D"
+        "en": "C",
+        "as": "C"
       },
       {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "C",
-        "as": "C"
-      },
-      {
         "en": "A",
         "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A is written first in the order, so A is at the extreme left end.",
-      "as": "A ক্ৰমত প্ৰথম, গতিকে A একেবাৰে বাওঁমূৰত।"
+      "en": "F is at the first seat and D at the third, so the single seat between them is the second, held by C. The other three stand elsewhere: E at the sixth seat, A at the fourth seat, B at the fifth seat.",
+      "as": "F প্ৰথম আসনত আৰু D তৃতীয় আসনত, গতিকে সিহঁতৰ মাজৰ একমাত্ৰ আসনটো দ্বিতীয়, য'ত C আছে। বাকী তিনিওটা আন আসনত: E ষষ্ঠ আসনত, A চতুৰ্থ আসনত, B পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-014",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is D, E, F, A, B, C. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম D, E, F, A, B, C। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "Facing north in a single row, the people stand in the order A, F, C, E, B, D from left to right. Who is second from the right?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ A, F, C, E, B, D ধৰণে সজোৱা হৈছে। সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
@@ -405,205 +405,205 @@
         "as": "B"
       },
       {
-        "en": "D",
-        "as": "D"
-      },
-      {
         "en": "A",
         "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "D is written first in the order, so D is at the extreme left end.",
-      "as": "D ক্ৰমত প্ৰথম, গতিকে D একেবাৰে বাওঁমূৰত।"
+      "en": "Counting from the right the seats run D, B, E, C, F, A, so the second seat from that end belongs to B, which is the fifth seat counted from the left. The other three stand elsewhere: A at the first seat, C at the third seat, E at the fourth seat.",
+      "as": "সোঁফালৰ পৰা গণিলে আসনবোৰ D, B, E, C, F, A ক্ৰমত, গতিকে সেই মূৰৰ পৰা দ্বিতীয় আসনত B আছে, যি বাওঁফালৰ পৰা পঞ্চম আসন। বাকী তিনিওটা আন আসনত: A প্ৰথম আসনত, C তৃতীয় আসনত, E চতুৰ্থ আসনত।"
     }
   },
   {
     "id": "seating-arrangement-015",
     "q": {
-      "en": "In a row facing north the order from left to right is A, B, D, F, C, E. Who is immediately to the right of C?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, B, D, F, C, E। C ৰ ঠিক সোঁফালে কোন?"
+      "en": "The left to right order of a north-facing row is C, E, D, B, A. Who is third from the left?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ C, E, D, B, A ক্ৰমত আছে। বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
       {
         "en": "E",
         "as": "E"
       },
       {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "C",
-        "as": "C"
+        "en": "D",
+        "as": "D"
       },
       {
         "en": "A",
         "as": "A"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "E is immediately to the right of C in the given order.",
-      "as": "দিয়া ক্ৰমত E, C ৰ ঠিক সোঁফালে।"
+      "en": "Counting from the left the seats run C, E, D, B, A, so the third seat belongs to D. The other three stand elsewhere: C at the first seat, E at the second seat, A at the fifth seat.",
+      "as": "বাওঁফালৰ পৰা গণিলে আসনবোৰ C, E, D, B, A ক্ৰমত, গতিকে তৃতীয় আসনত D আছে। বাকী তিনিওটা আন আসনত: C প্ৰথম আসনত, E দ্বিতীয় আসনত, A পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-016",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is A, D, C, F, E, B. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, D, C, F, E, B। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "In a row facing north the order from left to right is F, B, C, E, A, D. Who is at the extreme right end?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো F, B, C, E, A, D। একেবাৰে সোঁমূৰত কোন?"
     },
     "options": [
-      {
-        "en": "D",
-        "as": "D"
-      },
       {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "E",
+        "as": "E"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "D",
+        "as": "D"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A is written first in the order, so A is at the extreme left end.",
-      "as": "A ক্ৰমত প্ৰথম, গতিকে A একেবাৰে বাওঁমূৰত।"
+      "en": "Left to right the row is F, B, C, E, A, D, so the last name on that list holds the extreme right seat, and that name is D, which is the sixth seat counted from the left. The other three stand elsewhere: F at the first seat, E at the fourth seat, B at the second seat.",
+      "as": "বাওঁৰ পৰা সোঁলৈ শাৰীটো F, B, C, E, A, D, গতিকে শেষৰ নামটোৱেই একেবাৰে সোঁমূৰৰ আসনত, আৰু সেই নামটো D, যি বাওঁফালৰ পৰা ষষ্ঠ আসন। বাকী তিনিওটা আন আসনত: F প্ৰথম আসনত, E চতুৰ্থ আসনত, B দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-017",
     "q": {
-      "en": "In a row facing north the order from left to right is D, A, E, B, C, F. How many people sit between C and D?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম D, A, E, B, C, F। C আৰু D ৰ মাজত কিমানজন বহে?"
+      "en": "A row facing north is arranged, from left to right, as C, A, E, F, B, D. How many people sit between C and F?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম C, A, E, F, B, D। C আৰু F ৰ মাজত কিমানজন বহি আছে?"
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
-        "en": "1",
-        "as": "1"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "3",
+        "as": "3"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "C and D have 3 people between them.",
-      "as": "C আৰু D ৰ মাজত 3 জন আছে।"
+      "en": "C is at the first seat and F at the fourth, with A, E strictly between them, so the count is 2. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "C প্ৰথম আসনত আৰু F চতুৰ্থ আসনত; সিহঁতৰ মাজত A, E, গতিকে সংখ্যাটো 2। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-018",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is C, F, D, A, E, B. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম C, F, D, A, E, B। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "Standing in a line and facing north, the group reads E, B, A, D, C from left to right. Who is second from the left?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ E, B, A, D, C ধৰণে সজোৱা হৈছে। বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "B",
-        "as": "B"
+        "en": "D",
+        "as": "D"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "B",
+        "as": "B"
       },
       {
         "en": "A",
         "as": "A"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "C",
+        "as": "C"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "C is written first in the order, so C is at the extreme left end.",
-      "as": "C ক্ৰমত প্ৰথম, গতিকে C একেবাৰে বাওঁমূৰত।"
+      "en": "Counting from the left the seats run E, B, A, D, C, so the second seat belongs to B. The other three stand elsewhere: D at the fourth seat, A at the third seat, C at the fifth seat.",
+      "as": "বাওঁফালৰ পৰা গণিলে আসনবোৰ E, B, A, D, C ক্ৰমত, গতিকে দ্বিতীয় আসনত B আছে। বাকী তিনিওটা আন আসনত: D চতুৰ্থ আসনত, A তৃতীয় আসনত, C পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-019",
     "q": {
-      "en": "In a row facing north the order from left to right is F, C, B, A, E, D. Who is second to the left of D?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম F, C, B, A, E, D। D ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Facing north in a single row, the people stand in the order A, C, B, G, E, D, F from left to right. Who is immediately to the left of C?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ A, C, B, G, E, D, F ক্ৰমত আছে। C ৰ লগত লগাকৈ বাওঁফালে কোন?"
     },
     "options": [
       {
-        "en": "D",
-        "as": "D"
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "A",
         "as": "A"
       },
       {
-        "en": "C",
-        "as": "C"
-      },
-      {
-        "en": "B",
-        "as": "B"
+        "en": "G",
+        "as": "G"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Two places to the left of D is A.",
-      "as": "D ৰ বাওঁফালে দুটা ঠাইত A।"
+      "en": "C occupies the second seat from the left, counting A, C, B, G, E, D, F. Moving 1 seat to the left gives the first seat, which is A. The other three stand elsewhere: G at the fourth seat, B at the third seat, E at the fifth seat.",
+      "as": "C বাওঁফালৰ পৰা দ্বিতীয় আসনত, গণনা A, C, B, G, E, D, F ক্ৰমত। বাওঁফালে 1 আসন গলে প্ৰথম আসন পোৱা যায়, য'ত A আছে। বাকী তিনিওটা আন আসনত: G চতুৰ্থ আসনত, B তৃতীয় আসনত, E পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-020",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is E, F, B, A, D, C. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম E, F, B, A, D, C। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "The left to right order of a north-facing row is A, G, E, B, F, C, D. Who sits between B and C?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো A, G, E, B, F, C, D। B আৰু C ৰ মাজত কোন বহি আছে?"
     },
     "options": [
       {
-        "en": "E",
-        "as": "E"
-      },
-      {
-        "en": "C",
-        "as": "C"
+        "en": "D",
+        "as": "D"
       },
       {
         "en": "A",
         "as": "A"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "F",
+        "as": "F"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "E is written first in the order, so E is at the extreme left end.",
-      "as": "E ক্ৰমত প্ৰথম, গতিকে E একেবাৰে বাওঁমূৰত।"
+      "en": "B is at the fourth seat and C at the sixth, so the single seat between them is the fifth, held by F. The other three stand elsewhere: A at the first seat, D at the seventh seat, G at the second seat.",
+      "as": "B চতুৰ্থ আসনত আৰু C ষষ্ঠ আসনত, গতিকে সিহঁতৰ মাজৰ একমাত্ৰ আসনটো পঞ্চম, য'ত F আছে। বাকী তিনিওটা আন আসনত: A প্ৰথম আসনত, D সপ্তম আসনত, G দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-021",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is E, D, A, C, B, F. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম E, D, A, C, B, F। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "In a row facing north the order from left to right is B, A, C, E, D. Who is immediately to the left of A?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম B, A, C, E, D। A ৰ লগত লগাকৈ বাওঁফালে কোন?"
     },
     "options": [
       {
@@ -615,55 +615,55 @@
         "as": "E"
       },
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
         "en": "C",
         "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "E is written first in the order, so E is at the extreme left end.",
-      "as": "E ক্ৰমত প্ৰথম, গতিকে E একেবাৰে বাওঁমূৰত।"
+      "en": "A occupies the second seat from the left, counting B, A, C, E, D. Moving 1 seat to the left gives the first seat, which is B. The other three stand elsewhere: E at the fourth seat, C at the third seat, D at the fifth seat.",
+      "as": "A বাওঁফালৰ পৰা দ্বিতীয় আসনত, গণনা B, A, C, E, D ক্ৰমত। বাওঁফালে 1 আসন গলে প্ৰথম আসন পোৱা যায়, য'ত B আছে। বাকী তিনিওটা আন আসনত: E চতুৰ্থ আসনত, C তৃতীয় আসনত, D পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-022",
     "q": {
-      "en": "In a row facing north the order from left to right is E, F, B, D, A, C. Who is immediately to the right of E?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম E, F, B, D, A, C। E ৰ ঠিক সোঁফালে কোন?"
+      "en": "A row facing north is arranged, from left to right, as E, D, A, G, C, F, B. How many people sit between G and B?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ E, D, A, G, C, F, B ধৰণে সজোৱা হৈছে। G আৰু B ৰ মাজত কিমানজন বহি আছে?"
     },
     "options": [
       {
-        "en": "F",
-        "as": "F"
+        "en": "1",
+        "as": "1"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "3",
+        "as": "3"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "5",
+        "as": "5"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "F is immediately to the right of E in the given order.",
-      "as": "দিয়া ক্ৰমত F, E ৰ ঠিক সোঁফালে।"
+      "en": "G is at the fourth seat and B at the seventh, with C, F strictly between them, so the count is 2. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "G চতুৰ্থ আসনত আৰু B সপ্তম আসনত; সিহঁতৰ মাজত C, F, গতিকে সংখ্যাটো 2। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-023",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is A, D, B, F, E, C. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, D, B, F, E, C। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "Standing in a line and facing north, the group reads E, A, B, C, D from left to right. Who is second from the right?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ E, A, B, C, D ক্ৰমত আছে। সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
@@ -675,87 +675,91 @@
         "as": "D"
       },
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
         "en": "C",
         "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A is written first in the order, so A is at the extreme left end.",
-      "as": "A ক্ৰমত প্ৰথম, গতিকে A একেবাৰে বাওঁমূৰত।"
+      "en": "Counting from the right the seats run D, C, B, A, E, so the second seat from that end belongs to C, which is the fourth seat counted from the left. The other three stand elsewhere: D at the fifth seat, B at the third seat, A at the second seat.",
+      "as": "সোঁফালৰ পৰা গণিলে আসনবোৰ D, C, B, A, E ক্ৰমত, গতিকে সেই মূৰৰ পৰা দ্বিতীয় আসনত C আছে, যি বাওঁফালৰ পৰা চতুৰ্থ আসন। বাকী তিনিওটা আন আসনত: D পঞ্চম আসনত, B তৃতীয় আসনত, A দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-024",
     "q": {
-      "en": "In a row facing north the order from left to right is A, D, E, C, B, F. Who is second to the left of F?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, D, E, C, B, F। F ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Facing north in a single row, the people stand in the order B, C, E, A, D, F, G from left to right. Who is immediately to the right of C?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো B, C, E, A, D, F, G। C ৰ লগত লগাকৈ সোঁফালে কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "D",
-        "as": "D"
+        "en": "G",
+        "as": "G"
       },
       {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Two places to the left of F is C.",
-      "as": "F ৰ বাওঁফালে দুটা ঠাইত C।"
+      "en": "C occupies the second seat from the left, counting B, C, E, A, D, F, G. Moving 1 seat to the right gives the third seat, which is E. The other three stand elsewhere: B at the first seat, G at the seventh seat, A at the fourth seat.",
+      "as": "C বাওঁফালৰ পৰা দ্বিতীয় আসনত, গণনা B, C, E, A, D, F, G ক্ৰমত। সোঁফালে 1 আসন গলে তৃতীয় আসন পোৱা যায়, য'ত E আছে। বাকী তিনিওটা আন আসনত: B প্ৰথম আসনত, G সপ্তম আসনত, A চতুৰ্থ আসনত।"
     }
   },
   {
     "id": "seating-arrangement-025",
     "q": {
-      "en": "In a row facing north the order from left to right is C, E, A, D, B, F. Who is immediately to the right of C?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম C, E, A, D, B, F। C ৰ ঠিক সোঁফালে কোন?"
+      "en": "The left to right order of a north-facing row is D, E, A, C, B. Who is immediately to the left of C?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম D, E, A, C, B। C ৰ লগত লগাকৈ বাওঁফালে কোন?"
     },
     "options": [
       {
-        "en": "B",
-        "as": "B"
-      },
-      {
         "en": "A",
         "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
       },
       {
         "en": "E",
         "as": "E"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "B",
+        "as": "B"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "E is immediately to the right of C in the given order.",
-      "as": "দিয়া ক্ৰমত E, C ৰ ঠিক সোঁফালে।"
+      "en": "C occupies the fourth seat from the left, counting D, E, A, C, B. Moving 1 seat to the left gives the third seat, which is A. The other three stand elsewhere: D at the first seat, E at the second seat, B at the fifth seat.",
+      "as": "C বাওঁফালৰ পৰা চতুৰ্থ আসনত, গণনা D, E, A, C, B ক্ৰমত। বাওঁফালে 1 আসন গলে তৃতীয় আসন পোৱা যায়, য'ত A আছে। বাকী তিনিওটা আন আসনত: D প্ৰথম আসনত, E দ্বিতীয় আসনত, B পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-026",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is E, D, C, A, F, B. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম E, D, C, A, F, B। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "In a row facing north the order from left to right is E, A, B, C, F, D. Who is second to the left of F?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ E, A, B, C, F, D ধৰণে সজোৱা হৈছে। F ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
       {
         "en": "B",
         "as": "B"
@@ -767,23 +771,19 @@
       {
         "en": "C",
         "as": "C"
-      },
-      {
-        "en": "A",
-        "as": "A"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "E is written first in the order, so E is at the extreme left end.",
-      "as": "E ক্ৰমত প্ৰথম, গতিকে E একেবাৰে বাওঁমূৰত।"
+      "en": "F occupies the fifth seat from the left, counting E, A, B, C, F, D. Moving 2 seats to the left gives the third seat, which is B. The other three stand elsewhere: C at the fourth seat, E at the first seat, A at the second seat.",
+      "as": "F বাওঁফালৰ পৰা পঞ্চম আসনত, গণনা E, A, B, C, F, D ক্ৰমত। বাওঁফালে 2 আসন গলে তৃতীয় আসন পোৱা যায়, য'ত B আছে। বাকী তিনিওটা আন আসনত: C চতুৰ্থ আসনত, E প্ৰথম আসনত, A দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-027",
     "q": {
-      "en": "In a row facing north the order from left to right is B, A, E, D, G, F, C. Who is immediately to the right of B?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম B, A, E, D, G, F, C। B ৰ ঠিক সোঁফালে কোন?"
+      "en": "A row facing north is arranged, from left to right, as C, D, F, A, E, B. Who sits between D and A?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ C, D, F, A, E, B ক্ৰমত আছে। D আৰু A ৰ মাজত কোন বহি আছে?"
     },
     "options": [
       {
@@ -795,30 +795,34 @@
         "as": "B"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "F",
+        "as": "F"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "E",
+        "as": "E"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A is immediately to the right of B in the given order.",
-      "as": "দিয়া ক্ৰমত A, B ৰ ঠিক সোঁফালে।"
+      "en": "D is at the second seat and A at the fourth, so the single seat between them is the third, held by F. The other three stand elsewhere: C at the first seat, B at the sixth seat, E at the fifth seat.",
+      "as": "D দ্বিতীয় আসনত আৰু A চতুৰ্থ আসনত, গতিকে সিহঁতৰ মাজৰ একমাত্ৰ আসনটো তৃতীয়, য'ত F আছে। বাকী তিনিওটা আন আসনত: C প্ৰথম আসনত, B ষষ্ঠ আসনত, E পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-028",
     "q": {
-      "en": "In a row facing north the order from left to right is A, D, E, C, B, F, G. Who is second to the left of F?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, D, E, C, B, F, G। F ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Standing in a line and facing north, the group reads F, D, A, B, E, C from left to right. Who is second to the left of B?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো F, D, A, B, E, C। B ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "B",
-        "as": "B"
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "A",
@@ -827,23 +831,19 @@
       {
         "en": "D",
         "as": "D"
-      },
-      {
-        "en": "C",
-        "as": "C"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Two places to the left of F is C.",
-      "as": "F ৰ বাওঁফালে দুটা ঠাইত C।"
+      "en": "B occupies the fourth seat from the left, counting F, D, A, B, E, C. Moving 2 seats to the left gives the second seat, which is D. The other three stand elsewhere: E at the fifth seat, C at the sixth seat, A at the third seat.",
+      "as": "B বাওঁফালৰ পৰা চতুৰ্থ আসনত, গণনা F, D, A, B, E, C ক্ৰমত। বাওঁফালে 2 আসন গলে দ্বিতীয় আসন পোৱা যায়, য'ত D আছে। বাকী তিনিওটা আন আসনত: E পঞ্চম আসনত, C ষষ্ঠ আসনত, A তৃতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-029",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is F, E, A, D, C, G, B. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম F, E, A, D, C, G, B। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "Facing north in a single row, the people stand in the order A, C, G, E, D, B, F from left to right. Who is immediately to the left of G?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম A, C, G, E, D, B, F। G ৰ লগত লগাকৈ বাওঁফালে কোন?"
     },
     "options": [
       {
@@ -851,8 +851,8 @@
         "as": "C"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "F",
@@ -863,383 +863,379 @@
         "as": "B"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "F is written first in the order, so F is at the extreme left end.",
-      "as": "F ক্ৰমত প্ৰথম, গতিকে F একেবাৰে বাওঁমূৰত।"
+      "en": "G occupies the third seat from the left, counting A, C, G, E, D, B, F. Moving 1 seat to the left gives the second seat, which is C. The other three stand elsewhere: B at the sixth seat, F at the seventh seat, E at the fourth seat.",
+      "as": "G বাওঁফালৰ পৰা তৃতীয় আসনত, গণনা A, C, G, E, D, B, F ক্ৰমত। বাওঁফালে 1 আসন গলে দ্বিতীয় আসন পোৱা যায়, য'ত C আছে। বাকী তিনিওটা আন আসনত: B ষষ্ঠ আসনত, F সপ্তম আসনত, E চতুৰ্থ আসনত।"
     }
   },
   {
     "id": "seating-arrangement-030",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is A, B, E, C, F, G, D. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, B, E, C, F, G, D। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "The left to right order of a north-facing row is A, C, B, E, D. How many people sit between C and D?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ A, C, B, E, D ধৰণে সজোৱা হৈছে। C আৰু D ৰ মাজত কিমানজন বহি আছে?"
     },
     "options": [
       {
-        "en": "D",
-        "as": "D"
+        "en": "1",
+        "as": "1"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "4",
+        "as": "4"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "3",
+        "as": "3"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A is written first in the order, so A is at the extreme left end.",
-      "as": "A ক্ৰমত প্ৰথম, গতিকে A একেবাৰে বাওঁমূৰত।"
+      "en": "C is at the second seat and D at the fifth, with B, E strictly between them, so the count is 2. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "C দ্বিতীয় আসনত আৰু D পঞ্চম আসনত; সিহঁতৰ মাজত B, E, গতিকে সংখ্যাটো 2। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-031",
     "q": {
-      "en": "In a row facing north the order from left to right is G, F, B, D, E, C, A. Who is immediately to the right of E?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম G, F, B, D, E, C, A। E ৰ ঠিক সোঁফালে কোন?"
+      "en": "In a row facing north the order from left to right is C, G, A, E, B, F, D. Which place does A occupy from the left?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ C, G, A, E, B, F, D ক্ৰমত আছে। বাওঁফালৰ পৰা A ৰ স্থান কিমান?"
     },
     "options": [
       {
-        "en": "D",
-        "as": "D"
+        "en": "5",
+        "as": "5"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "7",
+        "as": "7"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "3",
+        "as": "3"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "6",
+        "as": "6"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "C is immediately to the right of E in the given order.",
-      "as": "দিয়া ক্ৰমত C, E ৰ ঠিক সোঁফালে।"
+      "en": "Counting from the left, C, G, A, E, B, F, D puts A at the third seat, so the place number is 3. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "বাওঁফালৰ পৰা গণিলে C, G, A, E, B, F, D ক্ৰমত A তৃতীয় আসনত, গতিকে স্থান সংখ্যাটো 3। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-032",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is B, E, D, A, G, C, F. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম B, E, D, A, G, C, F। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "A row facing north is arranged, from left to right, as B, G, A, C, D, F, E. Who is at the extreme left end?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো B, G, A, C, D, F, E। একেবাৰে বাওঁমূৰত কোন?"
     },
     "options": [
       {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "A",
-        "as": "A"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "D",
         "as": "D"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "B",
+        "as": "B"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "B is written first in the order, so B is at the extreme left end.",
-      "as": "B ক্ৰমত প্ৰথম, গতিকে B একেবাৰে বাওঁমূৰত।"
+      "en": "Left to right the row is B, G, A, C, D, F, E, so the first name on that list holds the extreme left seat, and that name is B. The other three stand elsewhere: E at the seventh seat, D at the fifth seat, G at the second seat.",
+      "as": "বাওঁৰ পৰা সোঁলৈ শাৰীটো B, G, A, C, D, F, E, গতিকে তালিকাৰ প্ৰথম নামটোৱেই একেবাৰে বাওঁমূৰৰ আসনত, আৰু সেই নামটো B। বাকী তিনিওটা আন আসনত: E সপ্তম আসনত, D পঞ্চম আসনত, G দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-033",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is A, B, D, C, E, G, F. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, B, D, C, E, G, F। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "Standing in a line and facing north, the group reads D, C, E, A, B from left to right. Who is second from the left?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম D, C, E, A, B। বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
+        "en": "C",
+        "as": "C"
       },
       {
         "en": "D",
         "as": "D"
       },
       {
-        "en": "C",
-        "as": "C"
-      },
-      {
         "en": "B",
         "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A is written first in the order, so A is at the extreme left end.",
-      "as": "A ক্ৰমত প্ৰথম, গতিকে A একেবাৰে বাওঁমূৰত।"
+      "en": "Counting from the left the seats run D, C, E, A, B, so the second seat belongs to C. The other three stand elsewhere: B at the fifth seat, D at the first seat, E at the third seat.",
+      "as": "বাওঁফালৰ পৰা গণিলে আসনবোৰ D, C, E, A, B ক্ৰমত, গতিকে দ্বিতীয় আসনত C আছে। বাকী তিনিওটা আন আসনত: B পঞ্চম আসনত, D প্ৰথম আসনত, E তৃতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-034",
     "q": {
-      "en": "In a row facing north the order from left to right is D, C, F, A, E, B, G. How many people sit between F and E?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম D, C, F, A, E, B, G। F আৰু E ৰ মাজত কিমানজন বহে?"
+      "en": "Facing north in a single row, the people stand in the order B, D, A, C, E from left to right. Who is second to the left of C?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ B, D, A, C, E ধৰণে সজোৱা হৈছে। C ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "A",
+        "as": "A"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "D",
+        "as": "D"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "E",
+        "as": "E"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "B",
+        "as": "B"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "F and E have 1 people between them.",
-      "as": "F আৰু E ৰ মাজত 1 জন আছে।"
+      "en": "C occupies the fourth seat from the left, counting B, D, A, C, E. Moving 2 seats to the left gives the second seat, which is D. The other three stand elsewhere: A at the third seat, E at the fifth seat, B at the first seat.",
+      "as": "C বাওঁফালৰ পৰা চতুৰ্থ আসনত, গণনা B, D, A, C, E ক্ৰমত। বাওঁফালে 2 আসন গলে দ্বিতীয় আসন পোৱা যায়, য'ত D আছে। বাকী তিনিওটা আন আসনত: A তৃতীয় আসনত, E পঞ্চম আসনত, B প্ৰথম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-035",
     "q": {
-      "en": "In a row facing north the order from left to right is G, F, D, E, A, B, C. Who is immediately to the right of B?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম G, F, D, E, A, B, C। B ৰ ঠিক সোঁফালে কোন?"
+      "en": "The left to right order of a north-facing row is D, E, C, B, A. Who is third from the left?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ D, E, C, B, A ক্ৰমত আছে। বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "B",
-        "as": "B"
-      },
-      {
         "en": "A",
         "as": "A"
-      },
-      {
-        "en": "D",
-        "as": "D"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "C is immediately to the right of B in the given order.",
-      "as": "দিয়া ক্ৰমত C, B ৰ ঠিক সোঁফালে।"
+      "en": "Counting from the left the seats run D, E, C, B, A, so the third seat belongs to C. The other three stand elsewhere: A at the fifth seat, E at the second seat, D at the first seat.",
+      "as": "বাওঁফালৰ পৰা গণিলে আসনবোৰ D, E, C, B, A ক্ৰমত, গতিকে তৃতীয় আসনত C আছে। বাকী তিনিওটা আন আসনত: A পঞ্চম আসনত, E দ্বিতীয় আসনত, D প্ৰথম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-036",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is A, B, C, E, G, F, D. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, B, C, E, G, F, D। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "In a row facing north the order from left to right is D, F, A, G, E, C, B. Who is at the extreme right end?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো D, F, A, G, E, C, B। একেবাৰে সোঁমূৰত কোন?"
     },
     "options": [
-      {
-        "en": "A",
-        "as": "A"
-      },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "B",
         "as": "B"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A is written first in the order, so A is at the extreme left end.",
-      "as": "A ক্ৰমত প্ৰথম, গতিকে A একেবাৰে বাওঁমূৰত।"
+      "en": "Left to right the row is D, F, A, G, E, C, B, so the last name on that list holds the extreme right seat, and that name is B, which is the seventh seat counted from the left. The other three stand elsewhere: C at the sixth seat, G at the fourth seat, E at the fifth seat.",
+      "as": "বাওঁৰ পৰা সোঁলৈ শাৰীটো D, F, A, G, E, C, B, গতিকে শেষৰ নামটোৱেই একেবাৰে সোঁমূৰৰ আসনত, আৰু সেই নামটো B, যি বাওঁফালৰ পৰা সপ্তম আসন। বাকী তিনিওটা আন আসনত: C ষষ্ঠ আসনত, G চতুৰ্থ আসনত, E পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-037",
     "q": {
-      "en": "In a row facing north the order from left to right is D, A, E, G, C, B, F. Who is immediately to the right of C?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম D, A, E, G, C, B, F। C ৰ ঠিক সোঁফালে কোন?"
+      "en": "A row facing north is arranged, from left to right, as B, C, F, D, E, A. Who is immediately to the right of B?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম B, C, F, D, E, A। B ৰ লগত লগাকৈ সোঁফালে কোন?"
     },
     "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
       {
         "en": "A",
         "as": "A"
       },
       {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "D",
-        "as": "D"
-      },
-      {
-        "en": "C",
-        "as": "C"
+        "en": "E",
+        "as": "E"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "B is immediately to the right of C in the given order.",
-      "as": "দিয়া ক্ৰমত B, C ৰ ঠিক সোঁফালে।"
+      "en": "B occupies the first seat from the left, counting B, C, F, D, E, A. Moving 1 seat to the right gives the second seat, which is C. The other three stand elsewhere: F at the third seat, A at the sixth seat, E at the fifth seat.",
+      "as": "B বাওঁফালৰ পৰা প্ৰথম আসনত, গণনা B, C, F, D, E, A ক্ৰমত। সোঁফালে 1 আসন গলে দ্বিতীয় আসন পোৱা যায়, য'ত C আছে। বাকী তিনিওটা আন আসনত: F তৃতীয় আসনত, A ষষ্ঠ আসনত, E পঞ্চম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-038",
     "q": {
-      "en": "In a row facing north the order from left to right is C, B, E, G, A, D, F. Who is immediately to the right of C?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম C, B, E, G, A, D, F। C ৰ ঠিক সোঁফালে কোন?"
+      "en": "Standing in a line and facing north, the group reads D, F, B, E, C, A, G from left to right. Which place does C occupy from the left?",
+      "as": "উত্তৰলৈ মুখ কৰা শাৰীএটা বাওঁৰ পৰা সোঁলৈ D, F, B, E, C, A, G ধৰণে সজোৱা হৈছে। বাওঁফালৰ পৰা C ৰ স্থান কিমান?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "5",
+        "as": "5"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "6",
+        "as": "6"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "B is immediately to the right of C in the given order.",
-      "as": "দিয়া ক্ৰমত B, C ৰ ঠিক সোঁফালে।"
+      "en": "Counting from the left, D, F, B, E, C, A, G puts C at the fifth seat, so the place number is 5. The numbers 2, 3 and 4 would each need a wider gap than this row leaves between the two people named in the question.",
+      "as": "বাওঁফালৰ পৰা গণিলে D, F, B, E, C, A, G ক্ৰমত C পঞ্চম আসনত, গতিকে স্থান সংখ্যাটো 5। 2, 3 আৰু 4 সংখ্যাই প্ৰশ্নত নাম দিয়া দুজনৰ মাজত ইয়াতকৈ বেছি ঠাই দাবী কৰে।"
     }
   },
   {
     "id": "seating-arrangement-039",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is A, B, D, G, C, E, F. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম A, B, D, G, C, E, F। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "Facing north in a single row, the people stand in the order A, C, D, F, G, E, B from left to right. Who is third from the right?",
+      "as": "শাৰীত থিয় হৈ উত্তৰলৈ মুখ কৰি থকা লোকসকল বাওঁৰ পৰা সোঁলৈ A, C, D, F, G, E, B ক্ৰমত আছে। সোঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "D",
-        "as": "D"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "C",
         "as": "C"
+      },
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "D",
+        "as": "D"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "A is written first in the order, so A is at the extreme left end.",
-      "as": "A ক্ৰমত প্ৰথম, গতিকে A একেবাৰে বাওঁমূৰত।"
+      "en": "Counting from the right the seats run B, E, G, F, D, C, A, so the third seat from that end belongs to G, which is the fifth seat counted from the left. The other three stand elsewhere: D at the third seat, E at the sixth seat, C at the second seat.",
+      "as": "সোঁফালৰ পৰা গণিলে আসনবোৰ B, E, G, F, D, C, A ক্ৰমত, গতিকে সেই মূৰৰ পৰা তৃতীয় আসনত G আছে, যি বাওঁফালৰ পৰা পঞ্চম আসন। বাকী তিনিওটা আন আসনত: D তৃতীয় আসনত, E ষষ্ঠ আসনত, C দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-040",
     "q": {
-      "en": "Five friends sit in a row facing north. The order from left to right is C, G, D, F, B, E, A. Who is at the extreme left end?",
-      "as": "পাঁচজন বন্ধুৱে উত্তৰলৈ মুখ কৰি এটা শাৰীত বহে। বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম C, G, D, F, B, E, A। একেবাৰে বাওঁমূৰত কোন?"
+      "en": "The left to right order of a north-facing row is E, C, F, A, G, B, D. Who is immediately to the right of A?",
+      "as": "উত্তৰমুৱা এটা শাৰীৰ বাওঁৰ পৰা সোঁলৈ ক্ৰমটো E, C, F, A, G, B, D। A ৰ লগত লগাকৈ সোঁফালে কোন?"
     },
     "options": [
       {
-        "en": "D",
-        "as": "D"
+        "en": "B",
+        "as": "B"
       },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "E",
+        "as": "E"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "G",
+        "as": "G"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "C is written first in the order, so C is at the extreme left end.",
-      "as": "C ক্ৰমত প্ৰথম, গতিকে C একেবাৰে বাওঁমূৰত।"
+      "en": "A occupies the fourth seat from the left, counting E, C, F, A, G, B, D. Moving 1 seat to the right gives the fifth seat, which is G. The other three stand elsewhere: E at the first seat, B at the sixth seat, C at the second seat.",
+      "as": "A বাওঁফালৰ পৰা চতুৰ্থ আসনত, গণনা E, C, F, A, G, B, D ক্ৰমত। সোঁফালে 1 আসন গলে পঞ্চম আসন পোৱা যায়, য'ত G আছে। বাকী তিনিওটা আন আসনত: E প্ৰথম আসনত, B ষষ্ঠ আসনত, C দ্বিতীয় আসনত।"
     }
   },
   {
     "id": "seating-arrangement-041",
     "q": {
-      "en": "In a row facing north the order from left to right is D, F, B, A, G, C, E. How many people sit between B and E?",
-      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফাললৈ ক্ৰম D, F, B, A, G, C, E। B আৰু E ৰ মাজত কিমানজন বহে?"
+      "en": "In a row facing north the order from left to right is A, F, E, B, C, D. Who is third from the right?",
+      "as": "উত্তৰলৈ মুখ কৰি এটা শাৰীত বাওঁফালৰ পৰা সোঁফালৈ ক্ৰম A, F, E, B, C, D। সোঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
+        "en": "B",
+        "as": "B"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "D",
+        "as": "D"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "E",
+        "as": "E"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "A",
+        "as": "A"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "B and E have 3 people between them.",
-      "as": "B আৰু E ৰ মাজত 3 জন আছে।"
+      "en": "Counting from the right the seats run D, C, B, E, F, A, so the third seat from that end belongs to B, which is the fourth seat counted from the left. The other three stand elsewhere: E at the third seat, D at the sixth seat, A at the first seat.",
+      "as": "সোঁফালৰ পৰা গণিলে আসনবোৰ D, C, B, E, F, A ক্ৰমত, গতিকে সেই মূৰৰ পৰা তৃতীয় আসনত B আছে, যি বাওঁফালৰ পৰা চতুৰ্থ আসন। বাকী তিনিওটা আন আসনত: E তৃতীয় আসনত, D ষষ্ঠ আসনত, A প্ৰথম আসনত।"
     }
   },
   {
     "id": "seating-arrangement-042",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order E, A, D, C, F, B. Who is second to the left of E?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত E, A, D, C, F, B ক্ৰমত বহে। E ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Eight friends sit around a circular table facing the centre, in clockwise order B, H, C, G, A, D, E, F. Who is immediately to the left of A?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে B, H, C, G, A, D, E, F বহি আছে। A ৰ লগত লগাকৈ বাওঁফালে কোন?"
     },
     "options": [
-      {
-        "en": "B",
-        "as": "B"
-      },
       {
         "en": "C",
         "as": "C"
@@ -1249,116 +1245,124 @@
         "as": "D"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "H",
+        "as": "H"
+      },
+      {
+        "en": "B",
+        "as": "B"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Two places to the left of E (clockwise) is D.",
-      "as": "E ৰ বাওঁফালে দুটা ঠাইত (ঘড়ীৰ কাঁটাৰ দিশত) D।"
+      "en": "The circle runs B, H, C, G, A, D, E, F clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. A is at seat 5; going 1 seat clockwise gives seat 6, which is D. The other three sit at C seat 3, H seat 2, B seat 1.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, H, C, G, A, D, E, F ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। A 5 নম্বৰ আসনত; ঘড়ীৰ দিশে 1 আসন গলে 6 নম্বৰ আসন পোৱা যায়, য'ত D আছে। বাকী তিনিওটা C 3 নম্বৰত, H 2 নম্বৰত, B 1 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-043",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order D, B, A, C, E, F. Who is second to the left of E?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত D, B, A, C, E, F ক্ৰমত বহে। E ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Around a circular table facing the centre sit six friends, clockwise in the order C, E, D, A, B, F. Who is second to the left of D?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে ছয়জন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম C, E, D, A, B, F। D ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "D",
-        "as": "D"
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "F",
+        "as": "F"
       },
       {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
         "en": "C",
         "as": "C"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Two places to the left of E (clockwise) is D.",
-      "as": "E ৰ বাওঁফালে দুটা ঠাইত (ঘড়ীৰ কাঁটাৰ দিশত) D।"
+      "en": "The circle runs C, E, D, A, B, F clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. D is at seat 3; going 2 seats clockwise gives seat 5, which is B. The other three sit at E seat 2, F seat 6, C seat 1.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে C, E, D, A, B, F ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। D 3 নম্বৰ আসনত; ঘড়ীৰ দিশে 2 আসন গলে 5 নম্বৰ আসন পোৱা যায়, য'ত B আছে। বাকী তিনিওটা E 2 নম্বৰত, F 6 নম্বৰত, C 1 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-044",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order B, C, A, E, F, D. Who sits opposite C?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, C, A, E, F, D ক্ৰমত বহে। C ৰ ঠিক বিৰুদ্ধে কোন বহে?"
+      "en": "Six friends are seated at a round table, all facing the centre; going clockwise the order is B, C, E, D, F, A. Who is second to the right of E?",
+      "as": "ছয়জন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো B, C, E, D, F, A। E ৰ সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "B",
-        "as": "B"
+        "en": "F",
+        "as": "F"
       },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "F",
-        "as": "F"
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "In a circle of 6, the person opposite is 3 places away, that is F.",
-      "as": "6 ৰ বৃত্তত বিৰুদ্ধজন 3 ঠাই আঁতৰত, অৰ্থাৎ F।"
+      "en": "The circle runs B, C, E, D, F, A clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. E is at seat 3; going 2 seats anticlockwise gives seat 1, which is B. The other three sit at D seat 4, F seat 5, C seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, C, E, D, F, A ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। E 3 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 2 আসন গলে 1 নম্বৰ আসন পোৱা যায়, য'ত B আছে। বাকী তিনিওটা D 4 নম্বৰত, F 5 নম্বৰত, C 2 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-045",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order D, B, E, A, F, C. Who is immediately to the left of E?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত D, B, E, A, F, C ক্ৰমত বহে। E ৰ ঠিক বাওঁফালে কোন?"
+      "en": "At a circular table facing the centre, eight friends are placed clockwise as H, E, F, A, D, G, C, B. Who is immediately to the right of B?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে H, E, F, A, D, G, C, B বহি আছে। B ৰ লগত লগাকৈ সোঁফালে কোন?"
     },
     "options": [
-      {
-        "en": "B",
-        "as": "B"
-      },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
         "en": "D",
         "as": "D"
+      },
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "F",
+        "as": "F"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is A.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ A।"
+      "en": "The circle runs H, E, F, A, D, G, C, B clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. B is at seat 8; going 1 seat anticlockwise gives seat 7, which is C. The other three sit at F seat 3, D seat 5, G seat 6.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে H, E, F, A, D, G, C, B ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। B 8 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 1 আসন গলে 7 নম্বৰ আসন পোৱা যায়, য'ত C আছে। বাকী তিনিওটা F 3 নম্বৰত, D 5 নম্বৰত, G 6 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-046",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order B, F, C, D, A, E. Who is immediately to the left of C?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, F, C, D, A, E ক্ৰমত বহে। C ৰ ঠিক বাওঁফালে কোন?"
+      "en": "Six friends sit around a circular table facing the centre, in clockwise order D, F, E, A, C, B. Who is third to the left of C?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে ছয়জন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম D, F, E, A, C, B। C ৰ বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "F",
+        "as": "F"
       },
       {
         "en": "D",
@@ -1367,29 +1371,21 @@
       {
         "en": "B",
         "as": "B"
-      },
-      {
-        "en": "C",
-        "as": "C"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is D.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ D।"
+      "en": "The circle runs D, F, E, A, C, B clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. C is at seat 5; going 3 seats clockwise gives seat 2, which is F. The other three sit at B seat 6, D seat 1, E seat 3.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে D, F, E, A, C, B ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। C 5 নম্বৰ আসনত; ঘড়ীৰ দিশে 3 আসন গলে 2 নম্বৰ আসন পোৱা যায়, য'ত F আছে। বাকী তিনিওটা B 6 নম্বৰত, D 1 নম্বৰত, E 3 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-047",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order E, F, A, B, C, D. Who is immediately to the left of E?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত E, F, A, B, C, D ক্ৰমত বহে। E ৰ ঠিক বাওঁফালে কোন?"
+      "en": "Around a circular table facing the centre sit six friends, clockwise in the order B, C, A, D, E, F. Who is second to the right of A?",
+      "as": "ছয়জন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো B, C, A, D, E, F। A ৰ সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
-      {
-        "en": "A",
-        "as": "A"
-      },
       {
         "en": "C",
         "as": "C"
@@ -1401,19 +1397,23 @@
       {
         "en": "B",
         "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is F.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ F।"
+      "en": "The circle runs B, C, A, D, E, F clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. A is at seat 3; going 2 seats anticlockwise gives seat 1, which is B. The other three sit at E seat 5, C seat 2, F seat 6.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, C, A, D, E, F ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। A 3 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 2 আসন গলে 1 নম্বৰ আসন পোৱা যায়, য'ত B আছে। বাকী তিনিওটা E 5 নম্বৰত, C 2 নম্বৰত, F 6 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-048",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order D, A, B, F, E, C. Who is immediately to the left of C?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত D, A, B, F, E, C ক্ৰমত বহে। C ৰ ঠিক বাওঁফালে কোন?"
+      "en": "Six friends are seated at a round table, all facing the centre; going clockwise the order is F, D, C, E, A, B. Who sits opposite E?",
+      "as": "ছয়জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে F, D, C, E, A, B বহি আছে। E ৰ বিপৰীত কোন বহি আছে?"
     },
     "options": [
       {
@@ -1429,23 +1429,27 @@
         "as": "A"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "F",
+        "as": "F"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is D.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ D।"
+      "en": "The circle runs F, D, C, E, A, B clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. E is at seat 4; going 3 seats clockwise gives seat 1, which is F. The other three sit at D seat 2, A seat 5, C seat 3.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে F, D, C, E, A, B ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। E 4 নম্বৰ আসনত; ঘড়ীৰ দিশে 3 আসন গলে 1 নম্বৰ আসন পোৱা যায়, য'ত F আছে। বাকী তিনিওটা D 2 নম্বৰত, A 5 নম্বৰত, C 3 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-049",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order D, E, F, C, A, B. Who sits opposite E?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত D, E, F, C, A, B ক্ৰমত বহে। E ৰ ঠিক বিৰুদ্ধে কোন বহে?"
+      "en": "At a circular table facing the centre, six friends are placed clockwise as F, A, D, B, C, E. Who is third to the left of D?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে ছয়জন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম F, A, D, B, C, E। D ৰ বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
       {
         "en": "C",
         "as": "C"
@@ -1455,85 +1459,81 @@
         "as": "A"
       },
       {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "D",
-        "as": "D"
+        "en": "F",
+        "as": "F"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "In a circle of 6, the person opposite is 3 places away, that is A.",
-      "as": "6 ৰ বৃত্তত বিৰুদ্ধজন 3 ঠাই আঁতৰত, অৰ্থাৎ A।"
+      "en": "The circle runs F, A, D, B, C, E clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. D is at seat 3; going 3 seats clockwise gives seat 6, which is E. The other three sit at C seat 5, F seat 1, A seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে F, A, D, B, C, E ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। D 3 নম্বৰ আসনত; ঘড়ীৰ দিশে 3 আসন গলে 6 নম্বৰ আসন পোৱা যায়, য'ত E আছে। বাকী তিনিওটা C 5 নম্বৰত, F 1 নম্বৰত, A 2 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-050",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order B, D, C, E, A, F. Who is immediately to the left of B?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, D, C, E, A, F ক্ৰমত বহে। B ৰ ঠিক বাওঁফালে কোন?"
+      "en": "Eight friends sit around a circular table facing the centre, in clockwise order A, D, E, H, B, C, F, G. Who is second to the right of D?",
+      "as": "আটজন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো A, D, E, H, B, C, F, G। D ৰ সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "B",
-        "as": "B"
+        "en": "E",
+        "as": "E"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "G",
+        "as": "G"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "F",
+        "as": "F"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "H",
+        "as": "H"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is D.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ D।"
+      "en": "The circle runs A, D, E, H, B, C, F, G clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. D is at seat 2; going 2 seats anticlockwise gives seat 8, which is G. The other three sit at H seat 4, F seat 7, E seat 3.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে A, D, E, H, B, C, F, G ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। D 2 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 2 আসন গলে 8 নম্বৰ আসন পোৱা যায়, য'ত G আছে। বাকী তিনিওটা H 4 নম্বৰত, F 7 নম্বৰত, E 3 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-051",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order E, C, F, A, B, D. Who sits opposite E?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত E, C, F, A, B, D ক্ৰমত বহে। E ৰ ঠিক বিৰুদ্ধে কোন বহে?"
+      "en": "Around a circular table facing the centre sit eight friends, clockwise in the order E, G, A, B, F, C, D, H. Who sits opposite G?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে E, G, A, B, F, C, D, H বহি আছে। G ৰ বিপৰীত কোন বহি আছে?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
         "en": "B",
         "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
       },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "E",
+        "as": "E"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "In a circle of 6, the person opposite is 3 places away, that is A.",
-      "as": "6 ৰ বৃত্তত বিৰুদ্ধজন 3 ঠাই আঁতৰত, অৰ্থাৎ A।"
+      "en": "The circle runs E, G, A, B, F, C, D, H clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. G is at seat 2; going 4 seats clockwise gives seat 6, which is C. The other three sit at E seat 1, A seat 3, B seat 4.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে E, G, A, B, F, C, D, H ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। G 2 নম্বৰ আসনত; ঘড়ীৰ দিশে 4 আসন গলে 6 নম্বৰ আসন পোৱা যায়, য'ত C আছে। বাকী তিনিওটা E 1 নম্বৰত, A 3 নম্বৰত, B 4 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-052",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order C, A, F, B, D, E. Who sits opposite A?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত C, A, F, B, D, E ক্ৰমত বহে। A ৰ ঠিক বিৰুদ্ধে কোন বহে?"
+      "en": "Six friends are seated at a round table, all facing the centre; going clockwise the order is A, F, C, E, B, D. Who is second to the left of F?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে ছয়জন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম A, F, C, E, B, D। F ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
@@ -1549,27 +1549,23 @@
         "as": "C"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "E",
+        "as": "E"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "In a circle of 6, the person opposite is 3 places away, that is D.",
-      "as": "6 ৰ বৃত্তত বিৰুদ্ধজন 3 ঠাই আঁতৰত, অৰ্থাৎ D।"
+      "en": "The circle runs A, F, C, E, B, D clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. F is at seat 2; going 2 seats clockwise gives seat 4, which is E. The other three sit at C seat 3, D seat 6, A seat 1.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে A, F, C, E, B, D ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। F 2 নম্বৰ আসনত; ঘড়ীৰ দিশে 2 আসন গলে 4 নম্বৰ আসন পোৱা যায়, য'ত E আছে। বাকী তিনিওটা C 3 নম্বৰত, D 6 নম্বৰত, A 1 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-053",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order B, F, E, C, A, D. Who is immediately to the left of B?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, F, E, C, A, D ক্ৰমত বহে। B ৰ ঠিক বাওঁফালে কোন?"
+      "en": "At a circular table facing the centre, six friends are placed clockwise as B, F, D, E, A, C. Who is immediately to the left of E?",
+      "as": "ছয়জন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো B, F, D, E, A, C। E ৰ লগত লগাকৈ বাওঁফালে কোন?"
     },
     "options": [
-      {
-        "en": "C",
-        "as": "C"
-      },
       {
         "en": "A",
         "as": "A"
@@ -1579,81 +1575,85 @@
         "as": "F"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is F.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ F।"
+      "en": "The circle runs B, F, D, E, A, C clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. E is at seat 4; going 1 seat clockwise gives seat 5, which is A. The other three sit at D seat 3, F seat 2, C seat 6.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, F, D, E, A, C ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। E 4 নম্বৰ আসনত; ঘড়ীৰ দিশে 1 আসন গলে 5 নম্বৰ আসন পোৱা যায়, য'ত A আছে। বাকী তিনিওটা D 3 নম্বৰত, F 2 নম্বৰত, C 6 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-054",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order D, F, B, A, E, C. Who is second to the left of B?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত D, F, B, A, E, C ক্ৰমত বহে। B ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Eight friends sit around a circular table facing the centre, in clockwise order F, B, D, A, H, G, E, C. Who is second to the right of C?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে F, B, D, A, H, G, E, C বহি আছে। C ৰ সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "B",
-        "as": "B"
+        "en": "H",
+        "as": "H"
+      },
+      {
+        "en": "G",
+        "as": "G"
       },
       {
         "en": "E",
         "as": "E"
       },
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "C",
-        "as": "C"
+        "en": "F",
+        "as": "F"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Two places to the left of B (clockwise) is E.",
-      "as": "B ৰ বাওঁফালে দুটা ঠাইত (ঘড়ীৰ কাঁটাৰ দিশত) E।"
+      "en": "The circle runs F, B, D, A, H, G, E, C clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. C is at seat 8; going 2 seats anticlockwise gives seat 6, which is G. The other three sit at F seat 1, H seat 5, E seat 7.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে F, B, D, A, H, G, E, C ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। C 8 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 2 আসন গলে 6 নম্বৰ আসন পোৱা যায়, য'ত G আছে। বাকী তিনিওটা F 1 নম্বৰত, H 5 নম্বৰত, E 7 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-055",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order C, F, D, E, A, B. Who sits opposite F?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত C, F, D, E, A, B ক্ৰমত বহে। F ৰ ঠিক বিৰুদ্ধে কোন বহে?"
+      "en": "Around a circular table facing the centre sit eight friends, clockwise in the order C, E, D, H, A, F, G, B. Who is third to the left of G?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে আটজন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম C, E, D, H, A, F, G, B। G ৰ বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
+        "en": "F",
+        "as": "F"
       },
       {
-        "en": "C",
-        "as": "C"
+        "en": "H",
+        "as": "H"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "B",
         "as": "B"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "In a circle of 6, the person opposite is 3 places away, that is A.",
-      "as": "6 ৰ বৃত্তত বিৰুদ্ধজন 3 ঠাই আঁতৰত, অৰ্থাৎ A।"
+      "en": "The circle runs C, E, D, H, A, F, G, B clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. G is at seat 7; going 3 seats clockwise gives seat 2, which is E. The other three sit at B seat 8, F seat 6, H seat 4.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে C, E, D, H, A, F, G, B ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। G 7 নম্বৰ আসনত; ঘড়ীৰ দিশে 3 আসন গলে 2 নম্বৰ আসন পোৱা যায়, য'ত E আছে। বাকী তিনিওটা B 8 নম্বৰত, F 6 নম্বৰত, H 4 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-056",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order B, F, C, D, E, A. Who sits opposite D?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, F, C, D, E, A ক্ৰমত বহে। D ৰ ঠিক বিৰুদ্ধে কোন বহে?"
+      "en": "Six friends are seated at a round table, all facing the centre; going clockwise the order is D, E, B, A, F, C. Who is third to the left of C?",
+      "as": "ছয়জন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো D, E, B, A, F, C। C ৰ বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
       {
@@ -1661,29 +1661,29 @@
         "as": "D"
       },
       {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      },
-      {
         "en": "A",
         "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "In a circle of 6, the person opposite is 3 places away, that is B.",
-      "as": "6 ৰ বৃত্তত বিৰুদ্ধজন 3 ঠাই আঁতৰত, অৰ্থাৎ B।"
+      "en": "The circle runs D, E, B, A, F, C clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. C is at seat 6; going 3 seats clockwise gives seat 3, which is B. The other three sit at D seat 1, A seat 4, E seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে D, E, B, A, F, C ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। C 6 নম্বৰ আসনত; ঘড়ীৰ দিশে 3 আসন গলে 3 নম্বৰ আসন পোৱা যায়, য'ত B আছে। বাকী তিনিওটা D 1 নম্বৰত, A 4 নম্বৰত, E 2 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-057",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre, in clockwise order B, E, A, C, F, D. Who is immediately to the left of C?",
-      "as": "6 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, E, A, C, F, D ক্ৰমত বহে। C ৰ ঠিক বাওঁফালে কোন?"
+      "en": "At a circular table facing the centre, eight friends are placed clockwise as E, F, B, C, A, G, D, H. Who is immediately to the right of C?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে E, F, B, C, A, G, D, H বহি আছে। C ৰ লগত লগাকৈ সোঁফালে কোন?"
     },
     "options": [
       {
@@ -1691,61 +1691,69 @@
         "as": "B"
       },
       {
-        "en": "F",
-        "as": "F"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      },
-      {
         "en": "A",
         "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "F",
+        "as": "F"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is F.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ F।"
+      "en": "The circle runs E, F, B, C, A, G, D, H clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. C is at seat 4; going 1 seat anticlockwise gives seat 3, which is B. The other three sit at E seat 1, F seat 2, A seat 5.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে E, F, B, C, A, G, D, H ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। C 4 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 1 আসন গলে 3 নম্বৰ আসন পোৱা যায়, য'ত B আছে। বাকী তিনিওটা E 1 নম্বৰত, F 2 নম্বৰত, A 5 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-058",
     "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order E, F, B, G, A, H, C, D. Who is immediately to the left of A?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত E, F, B, G, A, H, C, D ক্ৰমত বহে। A ৰ ঠিক বাওঁফালে কোন?"
+      "en": "Eight friends sit around a circular table facing the centre, in clockwise order B, G, F, H, E, A, D, C. Who sits opposite A?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে আটজন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম B, G, F, H, E, A, D, C। A ৰ বিপৰীত কোন বহি আছে?"
     },
     "options": [
       {
-        "en": "H",
-        "as": "H"
+        "en": "F",
+        "as": "F"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "G",
+        "as": "G"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "C",
         "as": "C"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is H.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ H।"
+      "en": "The circle runs B, G, F, H, E, A, D, C clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. A is at seat 6; going 4 seats clockwise gives seat 2, which is G. The other three sit at F seat 3, C seat 8, E seat 5.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, G, F, H, E, A, D, C ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। A 6 নম্বৰ আসনত; ঘড়ীৰ দিশে 4 আসন গলে 2 নম্বৰ আসন পোৱা যায়, য'ত G আছে। বাকী তিনিওটা F 3 নম্বৰত, C 8 নম্বৰত, E 5 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-059",
     "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order C, F, H, B, A, D, G, E. Who is immediately to the left of F?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত C, F, H, B, A, D, G, E ক্ৰমত বহে। F ৰ ঠিক বাওঁফালে কোন?"
+      "en": "Around a circular table facing the centre sit six friends, clockwise in the order B, C, A, F, E, D. Who is second to the right of E?",
+      "as": "ছয়জন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো B, C, A, F, E, D। E ৰ সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
       {
         "en": "A",
         "as": "A"
@@ -1753,130 +1761,122 @@
       {
         "en": "C",
         "as": "C"
-      },
-      {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "H",
-        "as": "H"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is H.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ H।"
+      "en": "The circle runs B, C, A, F, E, D clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. E is at seat 5; going 2 seats anticlockwise gives seat 3, which is A. The other three sit at B seat 1, F seat 4, C seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, C, A, F, E, D ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। E 5 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 2 আসন গলে 3 নম্বৰ আসন পোৱা যায়, য'ত A আছে। বাকী তিনিওটা B 1 নম্বৰত, F 4 নম্বৰত, C 2 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-060",
     "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order B, E, H, F, D, A, C, G. Who sits opposite H?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, E, H, F, D, A, C, G ক্ৰমত বহে। H ৰ ঠিক বিৰুদ্ধে কোন বহে?"
+      "en": "Eight friends are seated at a round table, all facing the centre; going clockwise the order is D, B, H, C, G, E, A, F. Who sits opposite D?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে D, B, H, C, G, E, A, F বহি আছে। D ৰ বিপৰীত কোন বহি আছে?"
     },
     "options": [
-      {
-        "en": "B",
-        "as": "B"
-      },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "B",
+        "as": "B"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "G",
+        "as": "G"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "In a circle of 8, the person opposite is 4 places away, that is C.",
-      "as": "8 ৰ বৃত্তত বিৰুদ্ধজন 4 ঠাই আঁতৰত, অৰ্থাৎ C।"
+      "en": "The circle runs D, B, H, C, G, E, A, F clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. D is at seat 1; going 4 seats clockwise gives seat 5, which is G. The other three sit at B seat 2, F seat 8, C seat 4.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে D, B, H, C, G, E, A, F ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। D 1 নম্বৰ আসনত; ঘড়ীৰ দিশে 4 আসন গলে 5 নম্বৰ আসন পোৱা যায়, য'ত G আছে। বাকী তিনিওটা B 2 নম্বৰত, F 8 নম্বৰত, C 4 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-061",
     "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order A, B, G, H, F, D, E, C. Who is second to the left of D?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত A, B, G, H, F, D, E, C ক্ৰমত বহে। D ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "At a circular table facing the centre, eight friends are placed clockwise as F, A, G, H, C, E, B, D. Who is second to the left of D?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে আটজন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম F, A, G, H, C, E, B, D। D ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "B",
-        "as": "B"
+        "en": "A",
+        "as": "A"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "F",
+        "as": "F"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Two places to the left of D (clockwise) is C.",
-      "as": "D ৰ বাওঁফালে দুটা ঠাইত (ঘড়ীৰ কাঁটাৰ দিশত) C।"
+      "en": "The circle runs F, A, G, H, C, E, B, D clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. D is at seat 8; going 2 seats clockwise gives seat 2, which is A. The other three sit at C seat 5, F seat 1, E seat 6.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে F, A, G, H, C, E, B, D ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। D 8 নম্বৰ আসনত; ঘড়ীৰ দিশে 2 আসন গলে 2 নম্বৰ আসন পোৱা যায়, য'ত A আছে। বাকী তিনিওটা C 5 নম্বৰত, F 1 নম্বৰত, E 6 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-062",
     "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order C, G, A, D, F, E, H, B. Who is second to the left of D?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত C, G, A, D, F, E, H, B ক্ৰমত বহে। D ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Eight friends sit around a circular table facing the centre, in clockwise order A, B, C, F, G, H, E, D. Who is second to the left of C?",
+      "as": "আটজন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো A, B, C, F, G, H, E, D। C ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "C",
-        "as": "C"
+        "en": "D",
+        "as": "D"
       },
       {
-        "en": "A",
-        "as": "A"
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "H",
+        "as": "H"
       },
       {
         "en": "E",
         "as": "E"
-      },
-      {
-        "en": "B",
-        "as": "B"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Two places to the left of D (clockwise) is E.",
-      "as": "D ৰ বাওঁফালে দুটা ঠাইত (ঘড়ীৰ কাঁটাৰ দিশত) E।"
+      "en": "The circle runs A, B, C, F, G, H, E, D clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. C is at seat 3; going 2 seats clockwise gives seat 5, which is G. The other three sit at H seat 6, E seat 7, D seat 8.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে A, B, C, F, G, H, E, D ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। C 3 নম্বৰ আসনত; ঘড়ীৰ দিশে 2 আসন গলে 5 নম্বৰ আসন পোৱা যায়, য'ত G আছে। বাকী তিনিওটা H 6 নম্বৰত, E 7 নম্বৰত, D 8 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-063",
     "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order A, C, F, D, H, E, G, B. Who is second to the left of A?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত A, C, F, D, H, E, G, B ক্ৰমত বহে। A ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Around a circular table facing the centre sit six friends, clockwise in the order D, B, E, C, F, A. Who is second to the left of F?",
+      "as": "ছয়জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে D, B, E, C, F, A বহি আছে। F ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "A",
-        "as": "A"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "B",
         "as": "B"
       },
       {
-        "en": "F",
-        "as": "F"
+        "en": "D",
+        "as": "D"
       },
       {
         "en": "C",
@@ -1885,17 +1885,111 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Two places to the left of A (clockwise) is F.",
-      "as": "A ৰ বাওঁফালে দুটা ঠাইত (ঘড়ীৰ কাঁটাৰ দিশত) F।"
+      "en": "The circle runs D, B, E, C, F, A clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. F is at seat 5; going 2 seats clockwise gives seat 1, which is D. The other three sit at C seat 4, E seat 3, B seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে D, B, E, C, F, A ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। F 5 নম্বৰ আসনত; ঘড়ীৰ দিশে 2 আসন গলে 1 নম্বৰ আসন পোৱা যায়, য'ত D আছে। বাকী তিনিওটা C 4 নম্বৰত, E 3 নম্বৰত, B 2 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-064",
     "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order F, D, H, E, B, A, G, C. Who sits opposite B?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত F, D, H, E, B, A, G, C ক্ৰমত বহে। B ৰ ঠিক বিৰুদ্ধে কোন বহে?"
+      "en": "Eight friends are seated at a round table, all facing the centre; going clockwise the order is A, H, C, B, F, E, D, G. Who is second to the right of H?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে আটজন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম A, H, C, B, F, E, D, G। H ৰ সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "G",
+        "as": "G"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The circle runs A, H, C, B, F, E, D, G clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. H is at seat 2; going 2 seats anticlockwise gives seat 8, which is G. The other three sit at A seat 1, F seat 5, D seat 7.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে A, H, C, B, F, E, D, G ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। H 2 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 2 আসন গলে 8 নম্বৰ আসন পোৱা যায়, য'ত G আছে। বাকী তিনিওটা A 1 নম্বৰত, F 5 নম্বৰত, D 7 নম্বৰত।"
+    }
+  },
+  {
+    "id": "seating-arrangement-065",
+    "q": {
+      "en": "At a circular table facing the centre, six friends are placed clockwise as F, B, E, C, D, A. Who sits opposite F?",
+      "as": "ছয়জন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো F, B, E, C, D, A। F ৰ বিপৰীত কোন বহি আছে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The circle runs F, B, E, C, D, A clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. F is at seat 1; going 3 seats clockwise gives seat 4, which is C. The other three sit at B seat 2, D seat 5, A seat 6.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে F, B, E, C, D, A ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। F 1 নম্বৰ আসনত; ঘড়ীৰ দিশে 3 আসন গলে 4 নম্বৰ আসন পোৱা যায়, য'ত C আছে। বাকী তিনিওটা B 2 নম্বৰত, D 5 নম্বৰত, A 6 নম্বৰত।"
+    }
+  },
+  {
+    "id": "seating-arrangement-066",
+    "q": {
+      "en": "Eight friends sit around a circular table facing the centre, in clockwise order E, G, A, D, H, B, F, C. Who sits opposite D?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে E, G, A, D, H, B, F, C বহি আছে। D ৰ বিপৰীত কোন বহি আছে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The circle runs E, G, A, D, H, B, F, C clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. D is at seat 4; going 4 seats clockwise gives seat 8, which is C. The other three sit at B seat 6, A seat 3, G seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে E, G, A, D, H, B, F, C ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। D 4 নম্বৰ আসনত; ঘড়ীৰ দিশে 4 আসন গলে 8 নম্বৰ আসন পোৱা যায়, য'ত C আছে। বাকী তিনিওটা B 6 নম্বৰত, A 3 নম্বৰত, G 2 নম্বৰত।"
+    }
+  },
+  {
+    "id": "seating-arrangement-067",
+    "q": {
+      "en": "Around a circular table facing the centre sit six friends, clockwise in the order E, F, B, A, D, C. Who is immediately to the left of E?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে ছয়জন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম E, F, B, A, D, C। E ৰ লগত লগাকৈ বাওঁফালে কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
       {
         "en": "B",
         "as": "B"
@@ -1903,40 +1997,6 @@
       {
         "en": "F",
         "as": "F"
-      },
-      {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "In a circle of 8, the person opposite is 4 places away, that is F.",
-      "as": "8 ৰ বৃত্তত বিৰুদ্ধজন 4 ঠাই আঁতৰত, অৰ্থাৎ F।"
-    }
-  },
-  {
-    "id": "seating-arrangement-065",
-    "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order G, F, A, H, B, C, D, E. Who sits opposite G?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত G, F, A, H, B, C, D, E ক্ৰমত বহে। G ৰ ঠিক বিৰুদ্ধে কোন বহে?"
-    },
-    "options": [
-      {
-        "en": "D",
-        "as": "D"
-      },
-      {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "B",
-        "as": "B"
       },
       {
         "en": "C",
@@ -1945,135 +2005,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In a circle of 8, the person opposite is 4 places away, that is B.",
-      "as": "8 ৰ বৃত্তত বিৰুদ্ধজন 4 ঠাই আঁতৰত, অৰ্থাৎ B।"
-    }
-  },
-  {
-    "id": "seating-arrangement-066",
-    "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order B, E, H, C, F, G, D, A. Who sits opposite F?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, E, H, C, F, G, D, A ক্ৰমত বহে। F ৰ ঠিক বিৰুদ্ধে কোন বহে?"
-    },
-    "options": [
-      {
-        "en": "D",
-        "as": "D"
-      },
-      {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      },
-      {
-        "en": "B",
-        "as": "B"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "In a circle of 8, the person opposite is 4 places away, that is B.",
-      "as": "8 ৰ বৃত্তত বিৰুদ্ধজন 4 ঠাই আঁতৰত, অৰ্থাৎ B।"
-    }
-  },
-  {
-    "id": "seating-arrangement-067",
-    "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order C, H, F, D, G, A, B, E. Who sits opposite D?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত C, H, F, D, G, A, B, E ক্ৰমত বহে। D ৰ ঠিক বিৰুদ্ধে কোন বহে?"
-    },
-    "options": [
-      {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "E",
-        "as": "E"
-      },
-      {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "In a circle of 8, the person opposite is 4 places away, that is E.",
-      "as": "8 ৰ বৃত্তত বিৰুদ্ধজন 4 ঠাই আঁতৰত, অৰ্থাৎ E।"
+      "en": "The circle runs E, F, B, A, D, C clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. E is at seat 1; going 1 seat clockwise gives seat 2, which is F. The other three sit at B seat 3, A seat 4, C seat 6.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে E, F, B, A, D, C ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। E 1 নম্বৰ আসনত; ঘড়ীৰ দিশে 1 আসন গলে 2 নম্বৰ আসন পোৱা যায়, য'ত F আছে। বাকী তিনিওটা B 3 নম্বৰত, A 4 নম্বৰত, C 6 নম্বৰত।"
     }
   },
   {
     "id": "seating-arrangement-068",
     "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order B, A, G, H, F, E, D, C. Who is immediately to the left of G?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, A, G, H, F, E, D, C ক্ৰমত বহে। G ৰ ঠিক বাওঁফালে কোন?"
-    },
-    "options": [
-      {
-        "en": "H",
-        "as": "H"
-      },
-      {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      },
-      {
-        "en": "A",
-        "as": "A"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is H.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ H।"
-    }
-  },
-  {
-    "id": "seating-arrangement-069",
-    "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order D, A, C, G, H, F, B, E. Who is immediately to the left of F?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত D, A, C, G, H, F, B, E ক্ৰমত বহে। F ৰ ঠিক বাওঁফালে কোন?"
-    },
-    "options": [
-      {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "D",
-        "as": "D"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      },
-      {
-        "en": "B",
-        "as": "B"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is B.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ B।"
-    }
-  },
-  {
-    "id": "seating-arrangement-070",
-    "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order D, H, C, G, A, F, E, B. Who is second to the left of G?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত D, H, C, G, A, F, E, B ক্ৰমত বহে। G ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+      "en": "Eight friends are seated at a round table, all facing the centre; going clockwise the order is D, F, C, B, A, E, G, H. Who sits opposite B?",
+      "as": "আটজন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো D, F, C, B, A, E, G, H। B ৰ বিপৰীত কোন বহি আছে?"
     },
     "options": [
       {
@@ -2081,102 +2021,12 @@
         "as": "F"
       },
       {
-        "en": "A",
-        "as": "A"
-      },
-      {
         "en": "C",
         "as": "C"
-      },
-      {
-        "en": "B",
-        "as": "B"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Two places to the left of G (clockwise) is F.",
-      "as": "G ৰ বাওঁফালে দুটা ঠাইত (ঘড়ীৰ কাঁটাৰ দিশত) F।"
-    }
-  },
-  {
-    "id": "seating-arrangement-071",
-    "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order B, E, F, A, G, C, D, H. Who is immediately to the left of B?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত B, E, F, A, G, C, D, H ক্ৰমত বহে। B ৰ ঠিক বাওঁফালে কোন?"
-    },
-    "options": [
-      {
-        "en": "E",
-        "as": "E"
-      },
-      {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "A",
-        "as": "A"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Facing the centre, the immediate left is the next place clockwise, which is E.",
-      "as": "কেন্দ্ৰলৈ মুখ কৰি, ঠিক বাওঁফালে হৈছে ঘড়ীৰ কাঁটাৰ দিশত পৰৱৰ্তী ঠাই, অৰ্থাৎ E।"
-    }
-  },
-  {
-    "id": "seating-arrangement-072",
-    "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order H, C, G, E, A, D, F, B. Who sits opposite E?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত H, C, G, E, A, D, F, B ক্ৰমত বহে। E ৰ ঠিক বিৰুদ্ধে কোন বহে?"
-    },
-    "options": [
-      {
-        "en": "C",
-        "as": "C"
-      },
-      {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "A",
-        "as": "A"
       },
       {
         "en": "D",
         "as": "D"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "In a circle of 8, the person opposite is 4 places away, that is B.",
-      "as": "8 ৰ বৃত্তত বিৰুদ্ধজন 4 ঠাই আঁতৰত, অৰ্থাৎ B।"
-    }
-  },
-  {
-    "id": "seating-arrangement-073",
-    "q": {
-      "en": "8 friends sit around a circular table facing the centre, in clockwise order D, H, A, G, F, B, E, C. Who is second to the left of C?",
-      "as": "8 জন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ মেজত ঘড়ীৰ কাঁটাৰ দিশত D, H, A, G, F, B, E, C ক্ৰমত বহে। C ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
-    },
-    "options": [
-      {
-        "en": "B",
-        "as": "B"
-      },
-      {
-        "en": "C",
-        "as": "C"
-      },
-      {
-        "en": "A",
-        "as": "A"
       },
       {
         "en": "H",
@@ -2185,8 +2035,158 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Two places to the left of C (clockwise) is H.",
-      "as": "C ৰ বাওঁফালে দুটা ঠাইত (ঘড়ীৰ কাঁটাৰ দিশত) H।"
+      "en": "The circle runs D, F, C, B, A, E, G, H clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. B is at seat 4; going 4 seats clockwise gives seat 8, which is H. The other three sit at C seat 3, D seat 1, F seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে D, F, C, B, A, E, G, H ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। B 4 নম্বৰ আসনত; ঘড়ীৰ দিশে 4 আসন গলে 8 নম্বৰ আসন পোৱা যায়, য'ত H আছে। বাকী তিনিওটা C 3 নম্বৰত, D 1 নম্বৰত, F 2 নম্বৰত।"
+    }
+  },
+  {
+    "id": "seating-arrangement-069",
+    "q": {
+      "en": "At a circular table facing the centre, eight friends are placed clockwise as A, F, E, C, B, D, H, G. Who is immediately to the right of A?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে A, F, E, C, B, D, H, G বহি আছে। A ৰ লগত লগাকৈ সোঁফালে কোন?"
+    },
+    "options": [
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The circle runs A, F, E, C, B, D, H, G clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. A is at seat 1; going 1 seat anticlockwise gives seat 8, which is G. The other three sit at C seat 4, B seat 5, F seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে A, F, E, C, B, D, H, G ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। A 1 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 1 আসন গলে 8 নম্বৰ আসন পোৱা যায়, য'ত G আছে। বাকী তিনিওটা C 4 নম্বৰত, B 5 নম্বৰত, F 2 নম্বৰত।"
+    }
+  },
+  {
+    "id": "seating-arrangement-070",
+    "q": {
+      "en": "Six friends sit around a circular table facing the centre, in clockwise order B, A, F, E, C, D. Who is second to the right of A?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে ছয়জন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম B, A, F, E, C, D। A ৰ সোঁফালৰ পৰা দ্বিতীয়জন কোন?"
+    },
+    "options": [
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The circle runs B, A, F, E, C, D clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. A is at seat 2; going 2 seats anticlockwise gives seat 6, which is D. The other three sit at F seat 3, C seat 5, E seat 4.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, A, F, E, C, D ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। A 2 নম্বৰ আসনত; ঘড়ীৰ বিপৰীত দিশে 2 আসন গলে 6 নম্বৰ আসন পোৱা যায়, য'ত D আছে। বাকী তিনিওটা F 3 নম্বৰত, C 5 নম্বৰত, E 4 নম্বৰত।"
+    }
+  },
+  {
+    "id": "seating-arrangement-071",
+    "q": {
+      "en": "Around a circular table facing the centre sit six friends, clockwise in the order B, A, C, F, E, D. Who is third to the left of D?",
+      "as": "ছয়জন বন্ধুৱে গোলমেজ এখনত কেন্দ্ৰলৈ মুখ কৰি বহি আছে; ঘড়ীৰ দিশে ক্ৰমটো B, A, C, F, E, D। D ৰ বাওঁফালৰ পৰা তৃতীয়জন কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The circle runs B, A, C, F, E, D clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. D is at seat 6; going 3 seats clockwise gives seat 3, which is C. The other three sit at E seat 5, A seat 2, F seat 4.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, A, C, F, E, D ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। D 6 নম্বৰ আসনত; ঘড়ীৰ দিশে 3 আসন গলে 3 নম্বৰ আসন পোৱা যায়, য'ত C আছে। বাকী তিনিওটা E 5 নম্বৰত, A 2 নম্বৰত, F 4 নম্বৰত।"
+    }
+  },
+  {
+    "id": "seating-arrangement-072",
+    "q": {
+      "en": "Eight friends are seated at a round table, all facing the centre; going clockwise the order is A, E, F, G, D, H, B, C. Who is third to the left of C?",
+      "as": "আটজন বন্ধুৱে কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজত ঘড়ীৰ দিশে ক্ৰমে A, E, F, G, D, H, B, C বহি আছে। C ৰ বাওঁফালৰ পৰা তৃতীয়জন কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The circle runs A, E, F, G, D, H, B, C clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. C is at seat 8; going 3 seats clockwise gives seat 3, which is F. The other three sit at D seat 5, G seat 4, A seat 1.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে A, E, F, G, D, H, B, C ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। C 8 নম্বৰ আসনত; ঘড়ীৰ দিশে 3 আসন গলে 3 নম্বৰ আসন পোৱা যায়, য'ত F আছে। বাকী তিনিওটা D 5 নম্বৰত, G 4 নম্বৰত, A 1 নম্বৰত।"
+    }
+  },
+  {
+    "id": "seating-arrangement-073",
+    "q": {
+      "en": "At a circular table facing the centre, six friends are placed clockwise as B, E, D, F, C, A. Who is second to the left of B?",
+      "as": "কেন্দ্ৰলৈ মুখ কৰি এখন গোলমেজৰ চাৰিওফালে ছয়জন বন্ধু বহি আছে, ঘড়ীৰ দিশে ক্ৰম B, E, D, F, C, A। B ৰ বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The circle runs B, E, D, F, C, A clockwise, everyone faces the centre, so a person's left is the next seat clockwise and their right the next seat anticlockwise. B is at seat 1; going 2 seats clockwise gives seat 3, which is D. The other three sit at C seat 5, F seat 4, E seat 2.",
+      "as": "গোলমেজখন ঘড়ীৰ দিশে B, E, D, F, C, A ক্ৰমত, সকলোৱে কেন্দ্ৰলৈ মুখ কৰি, গতিকে এজনৰ বাওঁফাল মানে ঘড়ীৰ দিশে পৰৱৰ্তী আসন আৰু সোঁফাল মানে ঘড়ীৰ বিপৰীত দিশৰ আসন। B 1 নম্বৰ আসনত; ঘড়ীৰ দিশে 2 আসন গলে 3 নম্বৰ আসন পোৱা যায়, য'ত D আছে। বাকী তিনিওটা C 5 নম্বৰত, F 4 নম্বৰত, E 2 নম্বৰত।"
     }
   }
 ]

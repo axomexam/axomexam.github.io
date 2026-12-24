@@ -1,0 +1,74 @@
+{
+ "batch": 870,
+ "file": "2 banks across data/exams (list in \"files\")",
+ "date": "2026-12-24",
+ "mode": "Final two banks of the position sweep (narration and sentence-correction). Half their rows have three options, and their explanations name option letters, so the sweep also rewrote each letter reference to follow the option it points at: 115 references checked, 0 broken.",
+ "summary": {
+  "scanned": 0,
+  "confirmed_on_article": 241,
+  "no_article_found": 0,
+  "explanations_rebuilt": 0,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 241,
+  "explanation_rewrites": 0,
+  "total_corrections": 241,
+  "already_correct": 241,
+  "gate": "answer_positions PASS except the two 3-option banks, where D is forced low",
+  "crosscheck": "A0 C0 E0 F0 G0 after the sweep",
+  "positions": "balanced per option count: 4-option rows cycle A-D, 3-option rows cycle A-C",
+  "removal": "241 rows, no question removed",
+  "answer_types": "unchanged; only the slot of each key moved",
+  "verifier": "keyed option text and option set compared with a backup of data/: 0 mismatches"
+ },
+ "defects": [
+  {
+   "q": "all banks listed",
+   "type": "position_leak",
+   "rows": 241,
+   "was": "one letter held 35 per cent or more of the keys",
+   "now": "no letter holds more than a third, and every 4-option row can land on any letter"
+  }
+ ],
+ "notes": [
+  "Sweep only: adds 0 to the wrong-answer counter."
+ ],
+ "files": [
+  {
+   "file": "data/exams/dhs-dme-technical/general-english/grammar/narration/question-001.json",
+   "rows": 129,
+   "before": {
+    "B": 31,
+    "D": 14,
+    "C": 48,
+    "A": 36
+   },
+   "after": {
+    "A": 38,
+    "C": 37,
+    "D": 16,
+    "B": 38
+   },
+   "skipped": 0
+  },
+  {
+   "file": "data/exams/dhs-dme-technical/general-english/grammar/sentence-correction/question-001.json",
+   "rows": 112,
+   "before": {
+    "D": 7,
+    "C": 40,
+    "A": 36,
+    "B": 29
+   },
+   "after": {
+    "D": 5,
+    "B": 36,
+    "C": 35,
+    "A": 36
+   },
+   "skipped": 0
+  }
+ ]
+}

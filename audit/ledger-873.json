@@ -1,0 +1,41 @@
+{
+ "batch": 873,
+ "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/counting-figures/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a counting-figure bank. Triangles, squares, rectangles and cubes. Every key was recomputed from the drawn line work instead of trusted. Wrong keys were moved to the count the lines really make, option sets were rebuilt around the true number, figures that could not support the question (bare crosses, grids of 30 by 25 cells, missing figures, flat cube outlines) were redrawn, and every explanation was rewritten as the actual count.",
+ "summary": {
+  "scanned": 45,
+  "confirmed_on_article": 45,
+  "no_article_found": 0,
+  "explanations_rebuilt": 45,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 16,
+  "explanation_rewrites": 45,
+  "total_corrections": 61,
+  "already_correct": 45,
+  "gate": "audit_file PASS 45/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - answers spread over the four letters",
+  "removal": "45->45 questions, no question removed",
+  "answer_types": "numeric options; the key sits on the option holding the true count",
+  "verifier": "audit/figcount.py recomputes every figure: 0 mismatches after the repair"
+ },
+ "defects": [
+  {
+   "rows": 16,
+   "detail": "figure redrawn or rescaled: bare cross, 30x25 grid cells, missing figure, flat cube outline, or a repeat of another row",
+   "type": "figure_rebuilt"
+  },
+  {
+   "rows": 45,
+   "detail": "explanation replaced by the count the figure actually yields",
+   "type": "explanation_stub"
+  }
+ ],
+ "notes": [
+  "Counts are the ground truth in this bank, so the key follows the drawing."
+ ]
+}

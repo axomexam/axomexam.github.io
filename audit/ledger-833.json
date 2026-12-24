@@ -21,5 +21,7 @@
   "**The owner was right to ask.** The work on the keys was real - every item was solved from its stem and options - but the surrounding gates were skipped on the three mock sets, and one ledger entry claimed work that had not been done. Both are corrected here.",
   "**The G rule is a paraphrase detector, not proof.** It compares a quoted phrase in the explanation with the key text, so a correct explanation that paraphrases gets flagged. Fourteen of fifteen hits were this, and each was read before being dismissed.",
   "**Blind pass is the honest test of a key**: 20 of 20 on the average file with the options shuffled and no key visible."
- ]
+ ],
+ "scope": "batch",
+ "scope_note": "cross-file integrity pass over five files; the per-file ledgers carry the file names, this record covers the pass itself"
 }

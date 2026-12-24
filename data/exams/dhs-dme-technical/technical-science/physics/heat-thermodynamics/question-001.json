@@ -37,23 +37,23 @@
     },
     "options": [
       {
-        "en": "0°C",
-        "as": "0°C"
-      },
-      {
-        "en": "32°C",
-        "as": "32°C"
+        "en": "100°C",
+        "as": "100°C"
       },
       {
         "en": "273°C",
         "as": "273°C"
       },
       {
-        "en": "100°C",
-        "as": "100°C"
+        "en": "0°C",
+        "as": "0°C"
+      },
+      {
+        "en": "32°C",
+        "as": "32°C"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "At standard atmospheric pressure (1 atm), pure water boils at 100°C.",
       "as": "মানক বায়ুমণ্ডলীয় চাপত (1 atm) বিশুদ্ধ পানী 100°C ত উতলে।"
@@ -127,23 +127,23 @@
     },
     "options": [
       {
-        "en": "Clinical thermometer",
-        "as": "ক্লিনিকেল থাৰ্মোমিটাৰ"
-      },
-      {
-        "en": "Barometer",
-        "as": "বেৰোমিটাৰ"
-      },
-      {
         "en": "Hygrometer",
         "as": "হাইগ্ৰোমিটাৰ"
       },
       {
         "en": "Pyrometer",
         "as": "পাইৰোমিটাৰ"
+      },
+      {
+        "en": "Clinical thermometer",
+        "as": "ক্লিনিকেল থাৰ্মোমিটাৰ"
+      },
+      {
+        "en": "Barometer",
+        "as": "বেৰোমিটাৰ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "A pyrometer is used to measure very high temperatures such as those of furnaces by detecting the radiation emitted. Clinical thermometers cannot measure such high temperatures.",
       "as": "পাইৰোমিটাৰে বিকিৰণ ধৰা পেলাই চুলিৰ দৰে অতি উচ্চ উষ্ণতা জুখিবলৈ ব্যৱহাৰ হয়। ক্লিনিকেল থাৰ্মোমিটাৰে এনে উচ্চ উষ্ণতা জুখিব নোৱাৰে।"
@@ -161,12 +161,12 @@
         "as": "কেৱল 1 জুল/গ্ৰাম°C"
       },
       {
-        "en": "0.5 cal/g°C",
-        "as": "0.5 কেলৰি/গ্ৰাম°C"
-      },
-      {
         "en": "2 cal/g°C",
         "as": "2 কেলৰি/গ্ৰাম°C"
+      },
+      {
+        "en": "0.5 cal/g°C",
+        "as": "0.5 কেলৰি/গ্ৰাম°C"
       },
       {
         "en": "1 cal/g°C",
@@ -191,19 +191,19 @@
         "as": "আলফা ৰশ্মি"
       },
       {
-        "en": "Gamma rays",
-        "as": "গামা ৰশ্মি"
+        "en": "Infrared rays",
+        "as": "অন্তৰক্তি ৰশ্মি"
       },
       {
         "en": "Beta rays",
         "as": "বিটা ৰশ্মি"
       },
       {
-        "en": "Infrared rays",
-        "as": "অন্তৰক্তি ৰশ্মি"
+        "en": "Gamma rays",
+        "as": "গামা ৰশ্মি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "Gamma rays are electromagnetic radiation with very short wavelength and no charge, giving them the highest penetrating power among alpha, beta and gamma radiations.",
       "as": "গামা ৰশ্মি অতি চুটি তৰংগদৈৰ্ঘ্যৰ আৰু আধানবিহীন বিদ্যুৎচুম্বকীয় ৰশ্মি; সেয়ে আলফা, বিটা আৰু গামাৰ ভিতৰত ইয়াৰ ভেদন ক্ষমতা সৰ্বাধিক।"
@@ -222,12 +222,12 @@
         "as": "বিকিৰণ"
       },
       {
-        "en": "conduction",
-        "as": "পৰিবহন"
-      },
-      {
         "en": "convection",
         "as": "পৰিচলন"
+      },
+      {
+        "en": "conduction",
+        "as": "পৰিবহন"
       },
       {
         "en": "diffusion",
@@ -249,12 +249,12 @@
     },
     "options": [
       {
-        "en": "conduction",
-        "as": "পৰিবহন"
-      },
-      {
         "en": "convection",
         "as": "পৰিচলন"
+      },
+      {
+        "en": "conduction",
+        "as": "পৰিবহন"
       },
       {
         "en": "radiation",
@@ -265,7 +265,7 @@
         "as": "বাষ্পীভৱন"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "In a solid the particles are fixed and pass energy to neighbours without moving themselves, which is conduction. Convection needs a moving fluid.",
       "as": "কঠিনত কণিকা স্থিৰ আৰু নিজে নলৰাকৈ ওচৰৰ কণিকালৈ শক্তি যায়, যি পৰিবহন। পৰিচলনলৈ চলাচল কৰা জুলীয়া লাগে।"
@@ -284,16 +284,16 @@
         "as": "গৰম জুলীয়া কম ঘন আৰু ওপৰলৈ যায়"
       },
       {
-        "en": "liquid particles move at random",
-        "as": "জুলীয়াৰ কণিকা যাদৃচ্ছিকভাৱে চলে"
-      },
-      {
         "en": "the liquid conducts electricity",
         "as": "জুলীয়াই বিদ্যুৎ পৰিবহন কৰে"
       },
       {
         "en": "the container is closed",
         "as": "পাত্ৰ বন্ধ"
+      },
+      {
+        "en": "liquid particles move at random",
+        "as": "জুলীয়াৰ কণিকা যাদৃচ্ছিকভাৱে চলে"
       }
     ],
     "correct": 0,
@@ -311,10 +311,6 @@
     },
     "options": [
       {
-        "en": "specific heat capacity",
-        "as": "বিশিষ্ট তাপ ধাৰকত্ব"
-      },
-      {
         "en": "latent heat",
         "as": "সুপ্ত তাপ"
       },
@@ -325,9 +321,13 @@
       {
         "en": "heat capacity only",
         "as": "কেৱল তাপ ধাৰকত্ব"
+      },
+      {
+        "en": "specific heat capacity",
+        "as": "বিশিষ্ট তাপ ধাৰকত্ব"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Specific heat capacity is quoted per kilogram, so it is a property of the material. Heat capacity alone refers to the whole body.",
       "as": "বিশিষ্ট তাপ ধাৰকত্ব প্ৰতি কিলোগ্ৰামত দিয়া হয়, সেয়ে ই পদাৰ্থৰ ধৰ্ম। অকলৈ তাপ ধাৰকত্বই গোটেই বস্তুক বুজায়।"
@@ -342,8 +342,8 @@
     },
     "options": [
       {
-        "en": "high specific heat capacity",
-        "as": "বিশিষ্ট তাপ ধাৰকত্ব বেছি"
+        "en": "low thermal conductivity",
+        "as": "তাপ পৰিবাহিতা কম"
       },
       {
         "en": "low boiling point",
@@ -354,11 +354,11 @@
         "as": "ঘনত্ব বেছি"
       },
       {
-        "en": "low thermal conductivity",
-        "as": "তাপ পৰিবাহিতা কম"
+        "en": "high specific heat capacity",
+        "as": "বিশিষ্ট তাপ ধাৰকত্ব বেছি"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Water absorbs a lot of heat for a small rise in temperature, so it carries heat away efficiently. Low conductivity would make it poor at this.",
       "as": "পানীয়ে সৰু উষ্ণতা বৃদ্ধিত বহু তাপ শোষে, সেয়ে ই তাপ দক্ষভাৱে লৈ যায়। কম পৰিবাহিতাই ইয়াক দুৰ্বল কৰিব।"
@@ -377,12 +377,12 @@
         "as": "গলনাংকত উষ্ণতা নসলোৱাকৈ কঠিনক জুলীয়ালৈ সলনি কৰিবলৈ"
       },
       {
-        "en": "raise the temperature of a liquid",
-        "as": "জুলীয়াৰ উষ্ণতা বঢ়াবলৈ"
-      },
-      {
         "en": "change a liquid into vapour",
         "as": "জুলীয়াক ভাপলৈ সলনি কৰিবলৈ"
+      },
+      {
+        "en": "raise the temperature of a liquid",
+        "as": "জুলীয়াৰ উষ্ণতা বঢ়াবলৈ"
       },
       {
         "en": "heat a gas at constant volume",
@@ -404,6 +404,10 @@
     },
     "options": [
       {
+        "en": "conservation of momentum",
+        "as": "ভৰবেগ সংৰক্ষণ"
+      },
+      {
         "en": "conservation of energy",
         "as": "শক্তি সংৰক্ষণ"
       },
@@ -412,15 +416,11 @@
         "as": "ভৰ সংৰক্ষণ"
       },
       {
-        "en": "conservation of momentum",
-        "as": "ভৰবেগ সংৰক্ষণ"
-      },
-      {
         "en": "increase of entropy only",
         "as": "কেৱল এণ্ট্ৰপি বৃদ্ধি"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "The first law says heat added to a system either raises its internal energy or is used in doing work, so energy is conserved. The second law deals with entropy.",
       "as": "প্ৰথম সূত্ৰই কয় যে দিয়া তাপ হয় আভ্যন্তৰীণ শক্তি বঢ়ায় নাইবা কামত খৰচ হয়, সেয়ে শক্তি সংৰক্ষিত। দ্বিতীয় সূত্ৰই এণ্ট্ৰপি চম্ভালে।"
@@ -435,23 +435,23 @@
     },
     "options": [
       {
-        "en": "coefficients of expansion",
-        "as": "প্ৰসাৰণ গুণাংক"
+        "en": "melting points only",
+        "as": "কেৱল গলনাংক"
       },
       {
         "en": "densities",
         "as": "ঘনত্ব"
       },
       {
-        "en": "melting points only",
-        "as": "কেৱল গলনাংক"
-      },
-      {
         "en": "colours",
         "as": "ৰং"
+      },
+      {
+        "en": "coefficients of expansion",
+        "as": "প্ৰসাৰণ গুণাংক"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "One metal expands more than the other for the same rise in temperature, so the strip curves towards the metal that expands less. This drives a thermostat.",
       "as": "একেই উষ্ণতা বৃদ্ধিত এটা ধাতু আনটোতকৈ বেছি বিস্তৃত হয়, সেয়ে পটি কম বিস্তৃত ধাতুৰ ফালে বেঁকা হয়। এইয়া থাৰ্মষ্টেট চলায়।"
@@ -466,23 +466,23 @@
     },
     "options": [
       {
-        "en": "a vacuum between double walls",
-        "as": "দুটা বেৰৰ মাজত শূন্য"
-      },
-      {
-        "en": "a thick glass wall",
-        "as": "ডাঙৰ কাচৰ বেৰ"
-      },
-      {
         "en": "a metal outer case",
         "as": "ধাতুৰ বাহিৰা খোলা"
       },
       {
         "en": "filling it completely",
         "as": "সম্পূৰ্ণ ভৰাই"
+      },
+      {
+        "en": "a vacuum between double walls",
+        "as": "দুটা বেৰৰ মাজত শূন্য"
+      },
+      {
+        "en": "a thick glass wall",
+        "as": "ডাঙৰ কাচৰ বেৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "The vacuum stops conduction and convection, and the silvered walls reflect radiation, so all three routes are blocked.",
       "as": "শূন্যে পৰিবহন আৰু পৰিচলন বন্ধ কৰে, আৰু ৰূপালী বেৰে বিকিৰণ প্ৰতিফলিত কৰে, সেয়ে তিনিও পথ বন্ধ হয়।"
@@ -528,12 +528,12 @@
     },
     "options": [
       {
-        "en": "convection",
-        "as": "পৰিচলন"
-      },
-      {
         "en": "conduction",
         "as": "পৰিবহন"
+      },
+      {
+        "en": "convection",
+        "as": "পৰিচলন"
       },
       {
         "en": "radiation",
@@ -544,7 +544,7 @@
         "as": "উৎপতন"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Convection moves the heated fluid itself, carrying energy with it. Conduction passes energy between neighbouring particles without bulk movement.",
       "as": "পৰিচলনে গৰম জুলীয়াক নিজেই লৰায় আৰু শক্তি লগত নিয়ে। পৰিবহনে ওচৰৰ কণিকাৰ মাজেৰে শক্তি যায়, গোটেই পদাৰ্থ নলৰে।"
@@ -567,12 +567,12 @@
         "as": "1000 জুল"
       },
       {
-        "en": "4.186 joule",
-        "as": "4.186 জুল"
-      },
-      {
         "en": "100 joule",
         "as": "100 জুল"
+      },
+      {
+        "en": "4.186 joule",
+        "as": "4.186 জুল"
       }
     ],
     "correct": 0,
@@ -590,23 +590,23 @@
     },
     "options": [
       {
-        "en": "a thermostat",
-        "as": "থাৰ্মষ্টেট"
+        "en": "an ammeter",
+        "as": "এমিটাৰ"
       },
       {
         "en": "a barometer",
         "as": "বেৰ'মিটাৰ"
       },
       {
-        "en": "an ammeter",
-        "as": "এমিটাৰ"
+        "en": "a thermostat",
+        "as": "থাৰ্মষ্টেট"
       },
       {
         "en": "a hydrometer",
         "as": "হাইড্ৰ'মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "A bimetallic strip in a thermostat bends as it warms and breaks the circuit, keeping the temperature steady. The others measure pressure or current.",
       "as": "থাৰ্মষ্টেটত দ্বিধাতৱীয় পটিয়ে গৰম হ'লে বেঁকা হৈ বৰ্তনী ভাঙে, উষ্ণতা স্থিৰ ৰাখে। বাকীবোৰে চাপ বা প্ৰবাহ জোখে।"
@@ -621,10 +621,6 @@
     },
     "options": [
       {
-        "en": "atmospheric pressure is lower there",
-        "as": "তাত বায়ুমণ্ডলীয় চাপ কম"
-      },
-      {
         "en": "water is purer there",
         "as": "তাত পানী বেছি বিশুদ্ধ"
       },
@@ -635,9 +631,13 @@
       {
         "en": "the air is colder there",
         "as": "তাত বায়ু ঠাণ্ডা"
+      },
+      {
+        "en": "atmospheric pressure is lower there",
+        "as": "তাত বায়ুমণ্ডলীয় চাপ কম"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Boiling happens when vapour pressure equals atmospheric pressure, and at height the pressure is lower, so boiling starts sooner.",
       "as": "ভাপৰ চাপ বায়ুমণ্ডলীয় চাপৰ সমান হ'লে উতলে, আৰু ওপৰত চাপ কম, সেয়ে উতলিবলৈ কম উষ্ণতা লাগে।"
@@ -652,23 +652,23 @@
     },
     "options": [
       {
-        "en": "joule",
-        "as": "জুল"
-      },
-      {
-        "en": "newton",
-        "as": "নিউটন"
+        "en": "pascal",
+        "as": "পাস্কেল"
       },
       {
         "en": "watt",
         "as": "ৱাট"
       },
       {
-        "en": "pascal",
-        "as": "পাস্কেল"
+        "en": "joule",
+        "as": "জুল"
+      },
+      {
+        "en": "newton",
+        "as": "নিউটন"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Heat is a form of energy, so the joule is the SI unit. The older calorie is still met in problems but joule is the standard.",
       "as": "তাপ শক্তিৰ এক ৰূপ, সেয়ে জুল SI একক। পুৰণি কেলৰি সমস্যাত পোৱা যায় কিন্তু জুলেই প্ৰামাণ্য।"
@@ -691,12 +691,12 @@
         "as": "চাপ স্থিৰ থাকে"
       },
       {
-        "en": "volume remains constant",
-        "as": "আয়তন স্থিৰ থাকে"
-      },
-      {
         "en": "heat is zero",
         "as": "তাপ শূন্য"
+      },
+      {
+        "en": "volume remains constant",
+        "as": "আয়তন স্থিৰ থাকে"
       }
     ],
     "correct": 0,
@@ -714,23 +714,23 @@
     },
     "options": [
       {
-        "en": "copper",
-        "as": "তাম"
-      },
-      {
-        "en": "wood",
-        "as": "কাঠ"
+        "en": "plastic",
+        "as": "প্লাষ্টিক"
       },
       {
         "en": "air",
         "as": "বায়ু"
       },
       {
-        "en": "plastic",
-        "as": "প্লাষ্টিক"
+        "en": "copper",
+        "as": "তাম"
+      },
+      {
+        "en": "wood",
+        "as": "কাঠ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Metals have free electrons that carry energy quickly, and copper is among the best. Wood, air and plastic are insulators.",
       "as": "ধাতুত মুক্ত ইলেক্ট্ৰন থাকে যি শক্তি দ্ৰুত নিয়ে, আৰু তাম আটাই ভাল। কাঠ, বায়ু আৰু প্লাষ্টিক অন্তৰোধক।"
@@ -745,23 +745,23 @@
     },
     "options": [
       {
-        "en": "poor conductors of heat",
-        "as": "তাপৰ দুৰ্বল পৰিবাহী"
+        "en": "stronger than metal",
+        "as": "ধাতুতকৈ শক্তিশালী"
       },
       {
         "en": "good conductors of heat",
         "as": "তাপৰ ভাল পৰিবাহী"
       },
       {
-        "en": "cheap only",
-        "as": "কেৱল সস্তা"
+        "en": "poor conductors of heat",
+        "as": "তাপৰ দুৰ্বল পৰিবাহী"
       },
       {
-        "en": "stronger than metal",
-        "as": "ধাতুতকৈ শক্তিশালী"
+        "en": "cheap only",
+        "as": "কেৱল সস্তা"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "A poor conductor slows the heat reaching your hand, so you can hold the pan. A metal handle would soon be too hot.",
       "as": "দুৰ্বল পৰিবাহীয়ে হাতলৈ অহা তাপ লেহেম কৰে, সেয়ে পাত্ৰ ধৰিব পাৰি। ধাতুৰ হাতল সোনকালে অতি গৰম হ'ব।"
@@ -776,23 +776,23 @@
     },
     "options": [
       {
-        "en": "a hotter body to a colder body",
-        "as": "গৰম বস্তুৰপৰা ঠাণ্ডা বস্তুলৈ"
-      },
-      {
-        "en": "a colder body to a hotter body",
-        "as": "ঠাণ্ডা বস্তুৰপৰা গৰম বস্তুলৈ"
-      },
-      {
         "en": "a solid to a gas only",
         "as": "কেৱল কঠিনৰপৰা গেছলৈ"
       },
       {
         "en": "any body to a vacuum only",
         "as": "কেৱল যিকোনো বস্তুৰপৰা শূন্যলৈ"
+      },
+      {
+        "en": "a colder body to a hotter body",
+        "as": "ঠাণ্ডা বস্তুৰপৰা গৰম বস্তুলৈ"
+      },
+      {
+        "en": "a hotter body to a colder body",
+        "as": "গৰম বস্তুৰপৰা ঠাণ্ডা বস্তুলৈ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Heat flows on its own only from hot to cold, and the reverse needs a refrigerator doing work. This is why engines cannot be perfectly efficient.",
       "as": "তাপ নিজে নিজে কেবল গৰমৰপৰা ঠাণ্ডালৈ যায়, ওলোটাৰ বাবে কাম কৰা ফ্ৰিজ লাগে। সেয়ে ইঞ্জিন সম্পূৰ্ণ দক্ষ হ'ব নোৱাৰে।"
@@ -807,23 +807,23 @@
     },
     "options": [
       {
-        "en": "absorb more radiation",
-        "as": "বেছি বিকিৰণ শোষে"
-      },
-      {
         "en": "conduct more heat",
         "as": "বেছি তাপ পৰিবহন কৰে"
       },
       {
-        "en": "convect more heat",
-        "as": "বেছি তাপ পৰিচলন কৰে"
+        "en": "absorb more radiation",
+        "as": "বেছি বিকিৰণ শোষে"
       },
       {
         "en": "have higher density",
         "as": "ঘনত্ব বেছি"
+      },
+      {
+        "en": "convect more heat",
+        "as": "বেছি তাপ পৰিচলন কৰে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "A black surface absorbs almost all the radiation falling on it, which is why solar cookers and water heaters are painted black.",
       "as": "ক'লা পৃষ্ঠত পৰা প্ৰায় সকলো বিকিৰণ শোষে, সেয়ে সৌৰ চুলা আৰু পানী গৰম কৰা যন্ত্ৰ ক'লাকৈ ৰঙা হয়।"
@@ -842,12 +842,12 @@
         "as": "বাষ্পীভৱন"
       },
       {
-        "en": "fusion",
-        "as": "গলন"
-      },
-      {
         "en": "sublimation",
         "as": "উৎপতন"
+      },
+      {
+        "en": "fusion",
+        "as": "গলন"
       },
       {
         "en": "conduction",
@@ -869,6 +869,10 @@
     },
     "options": [
       {
+        "en": "its density falls",
+        "as": "তাৰ ঘনত্ব কমে"
+      },
+      {
         "en": "work done on the gas raises its internal energy",
         "as": "গেছত কৰা কামে আভ্যন্তৰীণ শক্তি বঢ়ায়"
       },
@@ -879,13 +883,9 @@
       {
         "en": "its mass increases",
         "as": "তাৰ ভৰ বাঢ়ে"
-      },
-      {
-        "en": "its density falls",
-        "as": "তাৰ ঘনত্ব কমে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Compression does work on the gas, and with little time for heat to escape that work appears as internal energy and a higher temperature.",
       "as": "সংকোচনে গেছত কাম কৰে, আৰু তাপ ওলোৱাৰ সময় কম হোৱা বাবে সেই কাম আভ্যন্তৰীণ শক্তি আৰু বেছি উষ্ণতা হিচাপে দেখা দিয়ে।"
@@ -900,6 +900,10 @@
     },
     "options": [
       {
+        "en": "27 degrees",
+        "as": "27 ডিগ্ৰী"
+      },
+      {
         "en": "37 degrees",
         "as": "37 ডিগ্ৰী"
       },
@@ -908,15 +912,11 @@
         "as": "98 ডিগ্ৰী"
       },
       {
-        "en": "27 degrees",
-        "as": "27 ডিগ্ৰী"
-      },
-      {
         "en": "47 degrees",
         "as": "47 ডিগ্ৰী"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Normal body temperature is about thirty-seven degrees Celsius, which corresponds to about ninety-eight point six Fahrenheit.",
       "as": "স্বাভাৱিক শৰীৰ উষ্ণতা প্ৰায় সাঁইত্ৰিছ ডিগ্ৰী ছেলছিয়াছ, যি প্ৰায় আঠানব্বৈ দশমিক ছয় ফাৰেনহাইট।"

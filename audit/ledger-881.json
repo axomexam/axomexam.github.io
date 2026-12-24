@@ -1,0 +1,46 @@
+{
+ "batch": 881,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/cubes-dice/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 cubes-dice bank. All 53 keys recomputed (dice views, standard die 7 − n, painted-cube split, volume products, solid definitions) and all 53 agree. The defects were language and explanation quality, plus two questions that asked the same thing twice.",
+ "summary": {
+  "scanned": 53,
+  "confirmed_on_article": 53,
+  "no_article_found": 0,
+  "explanations_rebuilt": 53,
+  "duplicate_facts_repaired": 2,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 53,
+  "total_corrections": 107,
+  "already_correct": 53,
+  "gate": "audit_file PASS 53/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A12 B13 C17 D11, longest run 4",
+  "removal": "53->53 questions, no question removed",
+  "answer_types": "numeric options, now with সংখ্যা N in the Assamese field",
+  "verifier": "audit/check_881.py: 53 keys recomputed, 0 disagreements"
+ },
+ "defects": [
+  {
+   "type": "untranslated_option",
+   "rows": 208,
+   "detail": "every numeric option had its English copied into the Assamese field; they now read সংখ্যা N"
+  },
+  {
+   "type": "explanation_stub",
+   "rows": 53,
+   "detail": "all 53 explanations were a single short line and 39 of them simply repeated the keyed number (\"A cube has 6 square faces.\"); each now derives the answer and says why the count is what it is, in both languages"
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 2,
+   "detail": "\"A dice is rolled and 6 appears. What is opposite to 6?\" repeated the 6-on-top question, and \"How many faces does a solid cuboid have?\" repeated the cuboid-faces question; the first became a top-and-bottom sum question and the second a question about how many different edge lengths a cuboid has"
+  }
+ ],
+ "notes": [
+  "Only six (target, answer) pairs exist for standard-die opposite questions, so a seventh question of that shape must be replaced by a different fact, not reworded."
+ ]
+}

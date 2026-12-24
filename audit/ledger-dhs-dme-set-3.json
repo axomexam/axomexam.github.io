@@ -1,45 +1,46 @@
 {
-  "batch": 690,
-  "file": "data/exam-mock-sets/dhs-dme/set-3.json",
-  "date": "2026-12-22",
-  "mode": "100-question strict deep check: every key solved independently, arithmetic recomputed, grammar rules applied, Assam, polity, science and literature claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
-  "summary": {
-    "scanned": 100,
-    "wrong_key": 1,
-    "unsourced_claim": 4,
-    "wrong_figure": 0,
-    "structural": 3,
-    "duplicate_fact": 2,
-    "over_claim": 0,
-    "defects_total": 10,
-    "factual_wrong": 1,
-    "structural_fixes": 10,
-    "total_corrections": 10,
-    "explanation_rewrites": 100,
-    "already_correct": 90,
-    "removed": 0,
-    "rebalanced": 77,
-    "blind_reaudit": "21/21",
-    "gate": "PASS 100/0",
-    "crosscheck": "A0 C0 E0 F0",
-    "positions": {
-      "before": "A33 B19 C28 D20, longest run 4",
-      "after": "A25 B25 C25 D25, longest run 1"
-    },
-    "removal": "100->100, 0 questions/options removed",
-    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
-    "deep_check": "28 OK, 0 ANSWER, 0 QUOTE, 72 NOENTRY",
-    "verified_rows": 100,
-    "verified_quotes": "28 OK, 0 MISS/PART/ERR",
-    "unverified": "none new; the global unverified_check backlog is unchanged at 38 files"
+ "batch": 690,
+ "file": "data/exam-mock-sets/dhs-dme/set-3.json",
+ "date": "2026-12-22",
+ "mode": "100-question strict deep check: every key solved independently, arithmetic recomputed, grammar rules applied, Assam, polity, science and literature claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 1,
+  "unsourced_claim": 4,
+  "wrong_figure": 0,
+  "structural": 3,
+  "duplicate_fact": 2,
+  "over_claim": 0,
+  "defects_total": 10,
+  "factual_wrong": 1,
+  "structural_fixes": 10,
+  "total_corrections": 10,
+  "explanation_rewrites": 100,
+  "already_correct": 90,
+  "removed": 0,
+  "rebalanced": 77,
+  "blind_reaudit": "21/21",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0",
+  "positions": {
+   "before": "A33 B19 C28 D20, longest run 4",
+   "after": "A25 B25 C25 D25, longest run 1"
   },
-  "notes": [
-    "One wrong key: Q99 keyed Nagaon (Sualkuchi), but the Sualkuchi article gives Kamrup as the district, so the option and both explanations now say Kamrup. The weaving town itself was right; its district was not.",
-    "Two duplicate facts: Q84 repeated Q9's compound-interest setup (1000 at 10 per cent, only the years changed) and became a simple-interest sum; Q80 used Q52's answer (Thursday, 15 August 2024) as its own premise and became a January calendar count.",
-    "Three rule A leaks: Q32 and Q87 listed all four options inside the stem, and Q42 printed the keyed BAT. The lists now sit only in the options.",
-    "Four claims had no page behind them: coal as the early power source of Assam's tea factories (Q43, now the Digboi refinery), Chakratirtha (Q50, now Mrityunjay), the state animal label (Q56, now what Kaziranga is known for) and the either-House wording of presidential impeachment (Q63, now the two-thirds majority of each House).",
-    "Eleven option sets were bare English and now carry distinct Assamese glosses, including the e^x and ln x expressions.",
-    "All 100 explanations were rewritten: the batch opened with 85 EN and 71 AS under the length floor and 80 EN / 66 AS tautologies.",
-    "77 questions only had their options reordered for position balance; comparing with git show HEAD shows exactly 9 stems, 4 option sets and 4 keys changed."
-  ]
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+  "deep_check": "28 OK, 0 ANSWER, 0 QUOTE, 72 NOENTRY",
+  "verified_rows": 100,
+  "verified_quotes": "28 OK, 0 MISS/PART/ERR",
+  "unverified": "none new; the global unverified_check backlog is unchanged at 38 files"
+ },
+ "notes": [
+  "One wrong key: Q99 keyed Nagaon (Sualkuchi), but the Sualkuchi article gives Kamrup as the district, so the option and both explanations now say Kamrup. The weaving town itself was right; its district was not.",
+  "Two duplicate facts: Q84 repeated Q9's compound-interest setup (1000 at 10 per cent, only the years changed) and became a simple-interest sum; Q80 used Q52's answer (Thursday, 15 August 2024) as its own premise and became a January calendar count.",
+  "Three rule A leaks: Q32 and Q87 listed all four options inside the stem, and Q42 printed the keyed BAT. The lists now sit only in the options.",
+  "Four claims had no page behind them: coal as the early power source of Assam's tea factories (Q43, now the Digboi refinery), Chakratirtha (Q50, now Mrityunjay), the state animal label (Q56, now what Kaziranga is known for) and the either-House wording of presidential impeachment (Q63, now the two-thirds majority of each House).",
+  "Eleven option sets were bare English and now carry distinct Assamese glosses, including the e^x and ln x expressions.",
+  "All 100 explanations were rewritten: the batch opened with 85 EN and 71 AS under the length floor and 80 EN / 66 AS tautologies.",
+  "77 questions only had their options reordered for position balance; comparing with git show HEAD shows exactly 9 stems, 4 option sets and 4 keys changed."
+ ],
+ "superseded_by": "audit/ledger-830.json"
 }

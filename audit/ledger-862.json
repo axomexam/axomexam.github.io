@@ -1,0 +1,61 @@
+{
+ "batch": 862,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/statement-assumptions/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a statement-assumptions bank. The Assamese column carried the English statement and assumptions on all 50 rows, 49 of 50 keys were \"Assumption I is implicit\" because the second assumption was always an extreme claim, and 40 explanations were below the floor. The bank was rebuilt from a curated table with all four answer types in play.",
+ "summary": {
+  "scanned": 50,
+  "confirmed_on_article": 50,
+  "no_article_found": 0,
+  "explanations_rebuilt": 50,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 50,
+  "explanation_rewrites": 40,
+  "total_corrections": 90,
+  "already_correct": 0,
+  "gate": "audit_file PASS 50/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A12 B12 C13 D13, PASS; every answer type spread over all four letters",
+  "removal": "50->50 questions, 200->200 options",
+  "answer_types": "both 12, only I 12, only II 13, neither 13",
+  "blind": "seed 4862, 12 items; then all 50 rows judged again from the stems, 0 disagreements"
+ },
+ "defects": [
+  {
+   "q": "all 50",
+   "type": "bilingual_parity",
+   "rows": 50,
+   "was": "the Assamese field repeated the English statement and assumptions, for example \"বিবৃতি: The school has decided to hold extra classes on Sundays for weak students.\"",
+   "now": "every statement and both assumptions are written in Assamese, with the I./II. labels kept"
+  },
+  {
+   "q": "all 50",
+   "type": "template_monotony",
+   "rows": 49,
+   "was": "assumption II was always an extreme claim (\"All employees own cars\", \"No one travels by bus\"), so 49 rows keyed \"Assumption I is implicit\" and the bank taught one pattern",
+   "now": "the four answer types appear 12, 12, 13 and 13 times, and assumption II is sometimes the implicit one (\"Employees need transport to reach the office\")"
+  },
+  {
+   "q": "all 50",
+   "type": "explanation_stub",
+   "rows": 40,
+   "was": "\"A bus service makes sense only if employees need transport; it does not assume they own cars\" - under the floor in English on 40 rows and in Assamese on 18",
+   "now": "each explanation states the test, gives the reason each assumption is or is not implicit, and names the answer"
+  },
+  {
+   "q": "all 50",
+   "type": "position_skew",
+   "rows": 50,
+   "was": "the first build cycled the key position with the row index while the answer type also cycled with it, so each type sat at a fixed letter",
+   "now": "each answer type starts at a different letter and rotates; every type appears at every position (3/3/3/3 or 3/3/3/4)"
+  }
+ ],
+ "notes": [
+  "Assumption strength is a judgement, so the check is the reasoning table plus a full pass over all 50 stems, which agreed with every key.",
+  "The test is written into every explanation because a reader who does not know it cannot see why \"All employees own cars\" is not implicit while \"Employees need transport\" is.",
+  "X1 and X2 are both 0: none of these statements repeats another row or appears in another file."
+ ]
+}

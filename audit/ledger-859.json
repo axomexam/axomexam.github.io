@@ -1,0 +1,96 @@
+{
+ "batch": 859,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/inequality/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of an inequality bank. The chains were written without separators, the explanations were tautologies, the symbols were mixed, and every row asked the same question with the same four letters. The bank was rebuilt so that every key is decided by enumeration and every item asks about a pair that needs at least one composition step.",
+ "summary": {
+  "scanned": 53,
+  "confirmed_on_article": 53,
+  "no_article_found": 0,
+  "explanations_rebuilt": 53,
+  "duplicate_facts_repaired": 5,
+  "crosscheck_fixed": 53,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 53,
+  "explanation_rewrites": 53,
+  "total_corrections": 106,
+  "already_correct": 0,
+  "gate": "audit_file PASS 53/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A13 B13 C14 D13, PASS; each answer kind spread over all four letters",
+  "removal": "53->53 questions, 212->212 options",
+  "solver": "solve859.py decided 53 of 53 rows, 0 problems",
+  "blind": "seed 1859, 12 items: [9, 12, 14, 16, 23, 29, 35, 36, 41, 46, 47, 50]"
+ },
+ "defects": [
+  {
+   "q": "all 53",
+   "type": "malformed_chain",
+   "rows": 53,
+   "was": "the relations ran together without a separator: \"If P > Q Q = R R >= S\"",
+   "now": "every chain is written with \"and\" between the links, \"If P > Q and Q = R and R ≥ S\""
+  },
+  {
+   "q": "all 53",
+   "type": "explanation_tautology",
+   "rows": 49,
+   "was": "\"The chain P > Q Q = R R >= S always gives P > S, while the other relations are not forced\" - the chain restated, nothing explained",
+   "now": "each explanation composes the chain step by step (\"P > Q; with Q = R that gives P > R\") and says why the three other options fail"
+  },
+  {
+   "q": "all 53",
+   "type": "explanation_stub",
+   "rows": 30,
+   "was": "under the length floor in English, 5 rows under it in Assamese",
+   "now": "every explanation clears the floor in both languages"
+  },
+  {
+   "q": "all 53",
+   "type": "symbol_mix",
+   "rows": 53,
+   "was": "the same bank used \">=\" in some rows and \"≥\" in others",
+   "now": "one symbol set, \"≥\" and \"≤\", everywhere"
+  },
+  {
+   "q": "all 53",
+   "type": "template_monotony",
+   "rows": 53,
+   "was": "every row asked \"which conclusion is definitely true?\" about P and Q or P and R, and 16 rows were literal duplicates of each other",
+   "now": "four stem openings and five question forms, letters drawn from eleven variable sets, and 53 distinct items with no duplicate stem"
+  },
+  {
+   "q": "all 53",
+   "type": "answer_printed_in_chain",
+   "rows": 53,
+   "was": "several rows asked about the two letters whose relation the chain states outright, so the stem carried the answer",
+   "now": "every row asks about a pair that needs at least one composition step, and the longest span is preferred"
+  },
+  {
+   "q": "all 53",
+   "type": "position_skew",
+   "rows": 53,
+   "was": "the first rebuild put every \"definitely false\" key on option D, so the letter alone answered the row",
+   "now": "the key position rotates per answer kind: the 40 \"definitely true\" rows sit 10 each on A, B, C and D, and the 13 \"definitely false\" rows sit 3, 3, 4 and 3 across the same letters"
+  },
+  {
+   "q": "9, 21",
+   "type": "duplicate_reasoning",
+   "rows": 2,
+   "was": "two rows asked about the same pair over chains that differed only in a link nobody used, so the same explanation served both",
+   "now": "every row asks about the two ends of its chain, so every link carries weight and all 53 explanations are distinct"
+  },
+  {
+   "q": "6 rows",
+   "type": "single_answer_type",
+   "rows": 53,
+   "was": "all 53 rows asked \"definitely true\"",
+   "now": "40 \"definitely true\" and 13 \"definitely false\", each with exactly one option of the asked class"
+  }
+ ],
+ "notes": [
+  "This is the first bank in the run where the answer can be computed rather than judged: audit/solve859.py parses each stem, enumerates every assignment in 0-6 and decides the row, so a wrong key cannot survive.",
+  "Thirteen rows carry the \"definitely false\" form; each has exactly one impossible option and three that are forced or open, which the enumeration proves.",
+  "X2 stays at 213 because every stem in an inequality bank shares the chain vocabulary; X7 stays at 50 for the same reason, since the option vocabulary is five relations over one letter pair."
+ ]
+}

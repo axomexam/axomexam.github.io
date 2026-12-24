@@ -27,7 +27,38 @@ duplicate option, language and layout defects.
 | 856 | complex-puzzles | 63 | 0 | 0 | 63 | 108 |
 | 857 | decision-making | 70 | 13 | 0 | 70 | 84 |
 | 858 | drawing-inferences | 50 | 0 | 0 | 50 | 52 |
-| **total** | **19 batches** | **4928** | **101** | **449** | **4928** | **995** |
+| 859 | inequality | 53 | 0 | 0 | 30 | 369 |
+| 860 | seating-arrangement | 73 | 0 | 0 | 73 | 97 |
+| 861 | statement-arguments | 53 | 3 | 0 | 52 | 154 |
+| 862 | statement-assumptions | 50 | 0 | 0 | 40 | 149 |
+| 863 | statement-conclusions | 51 | 3 | 0 | 50 | 153 |
+| 864 | statement-course-of-action | 53 | 0 | 0 | 53 | 106 |
+| 865 | percentage | 28 | 0 | 0 | 28 | 37 |
+| 866 | indian-polity-constitution | 28 | 0 | 0 | 22 | 30 |
+| 867 | geography | 25 | 0 | 0 | 24 | 27 |
+| 871 | counting-figures | 56 | 0 | 0 | 56 | 16 |
+| 872 | counting-figures | 70 | 1 | 0 | 70 | 19 |
+| 873 | counting-figures | 45 | 0 | 0 | 45 | 16 |
+| 874 | counting-figures | 120 | 6 | 0 | 120 | 57 |
+| 875 | counting-figures | 92 | 9 | 0 | 91 | 50 |
+| 876 | counting-figures | 53 | 0 | 0 | 53 | 15 |
+| 877 | cube-dice | 133 | 1 | 0 | 133 | 11 |
+| 878 | cube-dice | 70 | 0 | 0 | 70 | 25 |
+| 879 | cubes-dice | 100 | 0 | 0 | 100 | 44 |
+| 880 | cubes-dice | 120 | 0 | 0 | 120 | 25 |
+| 881 | cubes-dice | 53 | 0 | 0 | 53 | 210 |
+| 882 | cubes-dice | 40 | 0 | 0 | 40 | 11 |
+| 883 | embedded-figures | 117 | 3 | 0 | 117 | 132 |
+| 884 | figure-analogy | 68 | 2 | 0 | 68 | 72 |
+| 885 | figure-classification | 164 | 0 | 0 | 164 | 226 |
+| 886 | figure-matrix | 66 | 0 | 0 | 66 | 91 |
+| 887 | figure-series | 65 | 0 | 0 | 65 | 42 |
+| 888 | mirror-water-image | 60 | 0 | 0 | 60 | 59 |
+| 889 | paper-folding-cutting | 76 | 0 | 0 | 76 | 108 |
+| 890 | pattern-completion | 57 | 0 | 0 | 57 | 47 |
+| 891 | rule-detection | 69 | 0 | 0 | 69 | 68 |
+| 892 | embedded-figures | 117 | 0 | 0 | 117 | 119 |
+| **total** | **50 batches** | **7153** | **129** | **449** | **7110** | **3580** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -262,4 +293,305 @@ Source check: 50 of 50 confirmed on an article.
 | 1 | bilingual_parity | 50 | the passage and all four options sat in English inside the Assamese field, for example the Assamese question read "অনুচ্ছেদ: All the windows in the ha | every passage, option and explanation is Assamese, and the inference options are phrased as reasoning rather than translated word for word |
 | 2 | explanation_stub | 50 | one-line restatements such as "With every window shut, the water on the floor must have come from inside" | each explanation gives the reasoning, then says why each of the other three options fails |
 | 3 | tautological_inference | 2 | the "inference" only repeated the passage: practice in the morning and a match at night was keyed "the practice time differed from the match time", an | row 11 asks what the side had to adapt to (playing under lights) and row 21 asks what the passage proves (fireworks are not essential to a celebration |
+
+## Batch 859 — inequality (53 q)
+Source check: 53 of 53 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | malformed_chain | 53 | the relations ran together without a separator: "If P > Q Q = R R >= S" | every chain is written with "and" between the links, "If P > Q and Q = R and R ≥ S" |
+| 2 | symbol_mix | 53 | the same bank used ">=" in some rows and "≥" in others | one symbol set, "≥" and "≤", everywhere |
+| 3 | template_monotony | 53 | every row asked "which conclusion is definitely true?" about P and Q or P and R, and 16 rows were literal duplicates of each other | four stem openings and five question forms, letters drawn from eleven variable sets, and 53 distinct items with no duplicate stem |
+| 4 | answer_printed_in_chain | 53 | several rows asked about the two letters whose relation the chain states outright, so the stem carried the answer | every row asks about a pair that needs at least one composition step, and the longest span is preferred |
+| 5 | position_skew | 53 | the first rebuild put every "definitely false" key on option D, so the letter alone answered the row | the key position rotates per answer kind: the 40 "definitely true" rows sit 10 each on A, B, C and D, and the 13 "definitely false" rows sit 3, 3, 4 a |
+| 6 | single_answer_type | 53 | all 53 rows asked "definitely true" | 40 "definitely true" and 13 "definitely false", each with exactly one option of the asked class |
+| 7 | explanation_tautology | 49 | "The chain P > Q Q = R R >= S always gives P > S, while the other relations are not forced" - the chain restated, nothing explained | each explanation composes the chain step by step ("P > Q; with Q = R that gives P > R") and says why the three other options fail |
+| 8 | explanation_stub | 30 | under the length floor in English, 5 rows under it in Assamese | every explanation clears the floor in both languages |
+| 9 | duplicate_reasoning | 2 | two rows asked about the same pair over chains that differed only in a link nobody used, so the same explanation served both | every row asks about the two ends of its chain, so every link carries weight and all 53 explanations are distinct |
+
+## Batch 860 — seating-arrangement (73 q)
+Source check: 73 of 73 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 73 | "Two places to the left of A is D" - the answer restated with no seat numbers, no order and nothing about the other options | each explanation gives the order, the seat numbers of the key and the question person, the step that lands on the key, and where each distractor actua |
+| 2 | template_monotony | 73 | four shapes over 73 rows, with "Who is at the extreme left end?" asked fifteen times and every row opening with the same sentence | eleven linear shapes and six circular shapes, five different stem openings for rows and four for circles, 73 distinct items |
+| 3 | count_mismatch | 15 | the stem said "Five friends sit in a row" while the order listed six or seven names | the count in the stem is derived from the order, and every row lists exactly as many names as it claims |
+| 4 | option_hygiene | 9 | a person named in the stem was offered as an option, so a solver could pick it by matching the letters in the question | the people named in the stem never appear among the options |
+
+## Batch 861 — statement-arguments (53 q)
+Source check: 53 of 53 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | bilingual_parity | 53 | the Assamese field repeated the English statement and arguments word for word, for example "বিবৃতি: Should mobile phones be banned in classrooms?" | every statement and both arguments are written in Assamese, with the I./II. labels kept |
+| 2 | position_skew | 53 | the first rebuild cycled the key position with the row index, so "Both I and II are strong" was always option A, "Neither" always D and "Only I" alway | each answer type starts at a different letter and rotates, so every type appears at every position (4/4/3/3 per type) |
+| 3 | explanation_stub | 52 | "Distraction is directly about learning; cost is irrelevant to classroom use" - a note, not an explanation, and under the length floor in both languag | each explanation states the test, gives the reason argument I is strong or weak, gives the reason argument II is strong or weak, and names the answer |
+| 4 | template_monotony | 47 | argument II was always a personal opinion ("because I like the sound", "because my cousin drives well"), so 47 rows keyed "Only argument I is strong"  | the four answer types appear 14, 13, 13 and 13 times, and argument II is sometimes the strong side ("younger drivers are involved in more road acciden |
+| 5 | wrong_key | 3 | a substantive second argument was marked weak: the health harm of horns against "horns warn of danger", safety of under-tens against "they can learn n | row 29 keys both strong, row 30 keys only argument II, and row 39 is rebuilt so the second argument carries the public reason |
+| 6 | assamese_digits | 1 | the Assamese statement wrote the size as "৫০ মাইক্ৰন" | written as "50 মাইক্ৰন" so the figure matches the English stem |
+
+## Batch 862 — statement-assumptions (50 q)
+Source check: 50 of 50 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | bilingual_parity | 50 | the Assamese field repeated the English statement and assumptions, for example "বিবৃতি: The school has decided to hold extra classes on Sundays for we | every statement and both assumptions are written in Assamese, with the I./II. labels kept |
+| 2 | position_skew | 50 | the first build cycled the key position with the row index while the answer type also cycled with it, so each type sat at a fixed letter | each answer type starts at a different letter and rotates; every type appears at every position (3/3/3/3 or 3/3/3/4) |
+| 3 | template_monotony | 49 | assumption II was always an extreme claim ("All employees own cars", "No one travels by bus"), so 49 rows keyed "Assumption I is implicit" and the ban | the four answer types appear 12, 12, 13 and 13 times, and assumption II is sometimes the implicit one ("Employees need transport to reach the office") |
+| 4 | explanation_stub | 40 | "A bus service makes sense only if employees need transport; it does not assume they own cars" - under the floor in English on 40 rows and in Assamese | each explanation states the test, gives the reason each assumption is or is not implicit, and names the answer |
+
+## Batch 863 — statement-conclusions (51 q)
+Source check: 51 of 51 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | bilingual_parity | 51 | the Assamese field repeated the English statements and conclusions | every statement and conclusion is written in Assamese with the I./II. labels kept |
+| 2 | template_monotony | 51 | the keys were 33 "only I", 11 "neither", 7 "only II" and never "both", so one pattern covered two thirds of the bank | both 13, only I 13, only II 13, neither 12, and each type sits at every letter |
+| 3 | position_skew | 51 | nothing in the old file forced a spread, and the first rebuild fixed the letter to the type | the key position rotates per answer type from a different starting letter |
+| 4 | explanation_stub | 50 | "Roses are inside flowers and flowers inside plants, so I follows; II reverses the relation" | each explanation restates both premises, gives the reason each conclusion does or does not follow, states the no-existence convention and names the an |
+| 5 | wrong_key | 3 | the key made "Some heavy things are stones" follow from "All stones are heavy", "Some roses have thorns" from "Every rose has thorns", and "Some woode | the bank states the no-existence rule in every explanation and no key relies on it |
+
+## Batch 864 — statement-course-of-action (53 q)
+Source check: 53 of 53 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | bilingual_parity | 53 | the Assamese field repeated the English problem and courses | problem and both courses are written in Assamese |
+| 2 | template_monotony | 53 | every key was "Only course of action I follows"; the second course was always an extreme step such as "close the crossing permanently" | both 14, only I 13, only II 13, neither 13, and each type sits at every letter |
+| 3 | explanation_stub | 53 | one line per row, usually only "the second course is too extreme" | each explanation names the problem, says why each course passes or fails the two tests, states the test itself and names the answer |
+
+## Batch 865 — percentage (28 q)
+Source check: 28 of 28 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 28 | "3/5 × 100 = 60%. So 3/5 = 60%." - the answer restated, no reasoning | each explanation states the rule, shows the arithmetic step by step and checks the result |
+| 2 | position_skew | 28 | B12 A8 C7 D1 - the last letter almost unused | A7 B8 C6 D7 |
+| 3 | language_digits | 5 | Assamese explanations used Assamese numerals while the rest of the site uses Latin digits | Latin digits throughout, as the language gate requires |
+| 4 | garbled_text | 3 | the variable x was written as a multiplication sign: "40% of × = 300, so × = 750" | the working uses words and numbers only |
+| 5 | year_like_figure | 1 | the marked price 1200 read as a year against the answer 1080 | the item is marked at 800 and sells for 720, so no figure reads as a year |
+
+## Batch 866 — indian-polity-constitution (28 q)
+Source check: 28 of 28 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | position_skew | 28 | B15 A7 C4 D2 - the key sat on B more than half the time | A7 B7 C7 D7 |
+| 2 | explanation_stub | 22 | "The Chief Justice of India administers the oath of office to the President." - the answer restated with no article, no contrast with the wrong option | each explanation names the article or amendment, says what the other options actually belong to, and closes the point |
+| 3 | year_conflict | 1 | the explanation said the first general election was held in 1951-52 while the key was 1952 | the explanation gives 1952 as the year and mentions 1950 only for the republic day |
+| 4 | ambiguous_stem | 1 | "How many subjects are listed in the Union List?" with 97 and 100 both offered as options and no hint of which count is meant | the explanation says the original count was 97 and later amendments took it to about 100, so the keyed figure is the one the question asks for |
+
+## Batch 867 — geography (25 q)
+Source check: 25 of 25 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | position_skew | 25 | every one of the 25 keys sat on option A | A7 B6 C6 D6, and the option text of each row is unchanged |
+| 2 | explanation_stub | 24 | "Rice requires high temperature and heavy rainfall to grow well." - the answer restated | each explanation gives the fact behind the key, says why the other three options fail, and adds a second detail that fixes the fact in memory |
+| 3 | language_script | 2 | Assamese explanations carried Latin plant names (Som, Soalu, Antheraea assamensis) and the Latin state name Bongaigaon | all Assamese text is in Assamese script |
+
+## Batch 871 — counting-figures (56 q)
+Source check: 56 of 56 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 56 | "The figure has 3 triangles in all." - the keyed number restated with no counting method | triangles: the base is cut into parts and a triangle is fixed by two base points, counted by width; squares: the size ladder from one cell upward; rec |
+| 2 | broken_figure | 16 | the square figures drew cells 30 wide and 25 high, so the drawn figure held no square and the key (5, 14, 55, 91) could not be reached from the pictur | each grid is redrawn with true square cells, centred in the frame, and the recount gives exactly the keyed number |
+
+## Batch 872 — counting-figures (70 q)
+Source check: 70 of 70 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 70 | None | None |
+| 2 | figure_rebuilt | 19 | None | None |
+| 3 | wrong_key | 1 | None | None |
+
+## Batch 873 — counting-figures (45 q)
+Source check: 45 of 45 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 45 | None | None |
+| 2 | figure_rebuilt | 16 | None | None |
+
+## Batch 874 — counting-figures (120 q)
+Source check: 120 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 120 | None | None |
+| 2 | figure_rebuilt | 57 | None | None |
+| 3 | wrong_key | 6 | None | None |
+
+## Batch 875 — counting-figures (92 q)
+Source check: 92 of 92 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 91 | None | None |
+| 2 | figure_rebuilt | 50 | None | None |
+| 3 | wrong_key | 9 | None | None |
+
+## Batch 876 — counting-figures (53 q)
+Source check: 53 of 53 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 53 | None | None |
+| 2 | figure_rebuilt | 15 | None | None |
+
+## Batch 877 — cube-dice (133 q)
+Source check: 133 of 133 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 133 | None | None |
+| 2 | duplicate_fact | 10 | None | None |
+| 3 | wrong_answer_type | 1 | None | None |
+| 4 | answer_in_stem | 1 | None | None |
+
+## Batch 878 — cube-dice (70 q)
+Source check: 70 of 70 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 70 | None | None |
+| 2 | duplicate_fact | 25 | None | None |
+
+## Batch 879 — cubes-dice (100 q)
+Source check: 100 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 100 | None | None |
+| 2 | figure_text_mismatch | 36 | None | None |
+| 3 | duplicate_fact | 8 | None | None |
+
+## Batch 880 — cubes-dice (120 q)
+Source check: 120 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 120 | None | None |
+| 2 | untranslated_option | 16 | None | None |
+| 3 | position_run | 7 | None | None |
+| 4 | duplicate_fact | 2 | None | None |
+
+## Batch 881 — cubes-dice (53 q)
+Source check: 53 of 53 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 208 | None | None |
+| 2 | explanation_stub | 53 | None | None |
+| 3 | duplicate_fact | 2 | None | None |
+
+## Batch 882 — cubes-dice (40 q)
+Source check: 40 of 40 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 40 | None | None |
+| 2 | duplicate_fact | 7 | None | None |
+| 3 | position_bias | 3 | None | None |
+| 4 | duplicate_fact | 1 | None | None |
+
+## Batch 883 — embedded-figures (117 q)
+Source check: 117 of 117 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 117 | None | None |
+| 2 | duplicate_fact | 66 | None | None |
+| 3 | ambiguous_option | 63 | None | None |
+| 4 | wrong_key | 3 | None | None |
+| 5 | shape_mismatch | 3 | None | None |
+
+## Batch 884 — figure-analogy (68 q)
+Source check: 68 of 68 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 68 | None | None |
+| 2 | ambiguous_option | 42 | None | None |
+| 3 | duplicate_fact | 30 | None | None |
+| 4 | wrong_key | 2 | None | None |
+
+## Batch 885 — figure-classification (164 q)
+Source check: 164 of 164 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | templated_explanation | 164 | None | None |
+| 2 | ambiguous_paint | 48 | None | None |
+| 3 | explanation_names_wrong_figure | 12 | None | None |
+| 4 | duplicate_fact | 2 | None | None |
+
+## Batch 886 — figure-matrix (66 q)
+Source check: 66 of 66 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | templated_explanation | 66 | None | None |
+| 2 | duplicate_option | 22 | None | None |
+| 3 | empty_matrix | 3 | None | None |
+
+## Batch 887 — figure-series (65 q)
+Source check: 65 of 65 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | templated_explanation | 23 | None | None |
+| 2 | duplicate_fact | 8 | None | None |
+| 3 | blank_panel | 7 | None | None |
+| 4 | key_contradicts_series | 3 | None | None |
+| 5 | series_does_not_repeat | 1 | None | None |
+
+## Batch 888 — mirror-water-image (60 q)
+Source check: 60 of 60 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | duplicate_fact | 26 | None | None |
+| 2 | templated_explanation | 23 | None | None |
+| 3 | collapsed_options | 10 | None | None |
+
+## Batch 889 — paper-folding-cutting (76 q)
+Source check: 76 of 76 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | templated_explanation | 61 | None | None |
+| 2 | false_explanation | 47 | None | None |
+
+## Batch 890 — pattern-completion (57 q)
+Source check: 57 of 57 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | templated_explanation | 21 | None | None |
+| 2 | several_correct | 17 | None | None |
+| 3 | invisible_rule | 8 | None | None |
+| 4 | key_contradicts_pattern | 1 | None | None |
+
+## Batch 891 — rule-detection (69 q)
+Source check: 69 of 69 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | templated_explanation | 45 | None | None |
+| 2 | key_contradicts_panels | 16 | None | None |
+| 3 | blank_strip | 4 | None | None |
+| 4 | several_true | 3 | None | None |
+
+## Batch 892 — embedded-figures (117 q)
+Source check: 117 of 117 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | duplicate_fact | 64 | None | None |
+| 2 | self_contradicting_sentence | 32 | None | None |
+| 3 | unverifiable_key | 23 | None | None |
 

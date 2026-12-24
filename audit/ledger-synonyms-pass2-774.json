@@ -41,5 +41,6 @@
   "**The stub was the same sentence in 95 items**: 'X is a synonym of KEY; both words have nearly the same meaning' - it names the answer twice and teaches nothing, which is exactly what the tautology rule exists to catch.",
   "**Seven Assamese explanations were under 100 characters** and so still counted as tautologies (the rule fires when the answer text appears in an explanation shorter than TAUT_MAX); they were lengthened, not shortened.",
   "**Keys untouched**: all 438 correct indices and keyed texts are byte-identical to the batch that fixed them."
- ]
+ ],
+ "superseded_by": "audit/ledger-synonyms-wordnet-775.json"
 }

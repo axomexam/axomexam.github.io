@@ -7,12 +7,12 @@
     },
     "options": [
       {
-        "en": "Rose",
-        "as": "গোলাপ"
-      },
-      {
         "en": "Lotus",
         "as": "পদুম"
+      },
+      {
+        "en": "Rose",
+        "as": "গোলাপ"
       },
       {
         "en": "Marigold",
@@ -37,23 +37,23 @@
     },
     "options": [
       {
-        "en": "Lion",
-        "as": "সিংহ"
-      },
-      {
         "en": "Tiger",
         "as": "বাঘ"
       },
       {
-        "en": "Leopard",
-        "as": "নাহৰফুটুকী"
+        "en": "Lion",
+        "as": "সিংহ"
       },
       {
         "en": "Cow",
         "as": "গৰু"
+      },
+      {
+        "en": "Leopard",
+        "as": "নাহৰফুটুকী"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "Lion, tiger and leopard are wild animals; the cow is a domestic animal.",
       "as": "সিংহ, বাঘ আৰু নাহৰফুটুকী বনৰীয়া জন্তু; গৰু ঘৰচীয়া।"
@@ -67,23 +67,23 @@
     },
     "options": [
       {
-        "en": "Wood",
-        "as": "কাঠ"
+        "en": "Copper",
+        "as": "তাম"
       },
       {
         "en": "Gold",
         "as": "সোণ"
       },
       {
-        "en": "Copper",
-        "as": "তাম"
-      },
-      {
         "en": "Iron",
         "as": "লো"
+      },
+      {
+        "en": "Wood",
+        "as": "কাঠ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Copper, iron and gold are metals, while wood is not.",
       "as": "তাম, লো আৰু সোণ ধাতু, কাঠ নহয়।"
@@ -97,23 +97,23 @@
     },
     "options": [
       {
-        "en": "Nose",
-        "as": "নাক"
-      },
-      {
-        "en": "Glove",
-        "as": "জোঙাল কাপোৰ"
-      },
-      {
         "en": "Ear",
         "as": "কাণ"
       },
       {
+        "en": "Nose",
+        "as": "নাক"
+      },
+      {
         "en": "Eye",
         "as": "চকু"
+      },
+      {
+        "en": "Glove",
+        "as": "জোঙাল কাপোৰ"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "Eye, ear and nose are sense organs; a glove is an article of clothing.",
       "as": "চকু, কাণ আৰু নাক জ্ঞানেন্দ্ৰিয়; জোঙাল কাপোৰ এটা বস্ত্ৰ।"
@@ -127,10 +127,6 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "9",
         "as": "9"
       },
@@ -139,11 +135,15 @@
         "as": "6"
       },
       {
+        "en": "2",
+        "as": "2"
+      },
+      {
         "en": "4",
         "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "2, 4 and 6 are even numbers; 9 is odd.",
       "as": "2, 4 আৰু 6 যুগ্ম সংখ্যা; 9 অযুগ্ম।"
@@ -157,6 +157,10 @@
     },
     "options": [
       {
+        "en": "10",
+        "as": "10"
+      },
+      {
         "en": "5",
         "as": "5"
       },
@@ -165,15 +169,11 @@
         "as": "3"
       },
       {
-        "en": "10",
-        "as": "10"
-      },
-      {
         "en": "7",
         "as": "7"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "3, 5 and 7 are prime numbers; 10 is not prime.",
       "as": "3, 5 আৰু 7 মৌলিক সংখ্যা; 10 মৌলিক নহয়।"
@@ -217,23 +217,23 @@
     },
     "options": [
       {
-        "en": "64",
-        "as": "64"
-      },
-      {
-        "en": "100",
-        "as": "100"
-      },
-      {
         "en": "27",
         "as": "27"
       },
       {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "100",
+        "as": "100"
+      },
+      {
+        "en": "64",
+        "as": "64"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "8, 27 and 64 are perfect cubes; 100 is not.",
       "as": "8, 27 আৰু 64 পূৰ্ণঘন; 100 নহয়।"
@@ -255,12 +255,12 @@
         "as": "চেন্নাই"
       },
       {
-        "en": "Mumbai",
-        "as": "মুম্বাই"
-      },
-      {
         "en": "Delhi",
         "as": "দিল্লী"
+      },
+      {
+        "en": "Mumbai",
+        "as": "মুম্বাই"
       }
     ],
     "correct": 0,
@@ -277,23 +277,23 @@
     },
     "options": [
       {
-        "en": "Assam",
-        "as": "অসম"
-      },
-      {
         "en": "Bihar",
         "as": "বিহাৰ"
+      },
+      {
+        "en": "Guwahati",
+        "as": "গুৱাহাটী"
       },
       {
         "en": "Odisha",
         "as": "ওড়িশা"
       },
       {
-        "en": "Guwahati",
-        "as": "গুৱাহাটী"
+        "en": "Assam",
+        "as": "অসম"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "Assam, Bihar and Odisha are states; Guwahati is a city.",
       "as": "অসম, বিহাৰ আৰু ওড়িশা ৰাজ্য; গুৱাহাটী এখন চহৰ।"
@@ -307,23 +307,23 @@
     },
     "options": [
       {
-        "en": "Brahmaputra",
-        "as": "ব্ৰহ্মপুত্ৰ"
-      },
-      {
-        "en": "Yamuna",
-        "as": "যমুনা"
+        "en": "Ganga",
+        "as": "গংগা"
       },
       {
         "en": "Himalaya",
         "as": "হিমালয়"
       },
       {
-        "en": "Ganga",
-        "as": "গংগা"
+        "en": "Brahmaputra",
+        "as": "ব্ৰহ্মপুত্ৰ"
+      },
+      {
+        "en": "Yamuna",
+        "as": "যমুনা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "Ganga, Yamuna and Brahmaputra are rivers; the Himalaya is a mountain range.",
       "as": "গংগা, যমুনা আৰু ব্ৰহ্মপুত্ৰ নদী; হিমালয় পৰ্বতশ্ৰেণী।"
@@ -337,23 +337,23 @@
     },
     "options": [
       {
-        "en": "Football",
-        "as": "ফুটবল"
+        "en": "Chess",
+        "as": "দবা"
       },
       {
         "en": "Hockey",
         "as": "হকী"
       },
       {
-        "en": "Chess",
-        "as": "দবা"
+        "en": "Football",
+        "as": "ফুটবল"
       },
       {
         "en": "Cricket",
         "as": "ক্ৰিকেট"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "Cricket, football and hockey are outdoor games; chess is an indoor game.",
       "as": "ক্ৰিকেট, ফুটবল আৰু হকী বাহিৰৰ খেল; দবা ভিতৰৰ খেল।"
@@ -367,23 +367,23 @@
     },
     "options": [
       {
-        "en": "Chair",
-        "as": "চকী"
-      },
-      {
-        "en": "Sofa",
-        "as": "চ'ফা"
-      },
-      {
         "en": "Table",
         "as": "মেজ"
       },
       {
         "en": "Fan",
         "as": "ফেন"
+      },
+      {
+        "en": "Sofa",
+        "as": "চ'ফা"
+      },
+      {
+        "en": "Chair",
+        "as": "চকী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "Table, chair and sofa are furniture; a fan is an electrical appliance.",
       "as": "মেজ, চকী আৰু চ'ফা আচবাব; ফেন বিদ্যুৎ সঁজুলি।"
@@ -397,20 +397,20 @@
     },
     "options": [
       {
-        "en": "Engineer",
-        "as": "ইঞ্জিনিয়াৰ"
+        "en": "Doctor",
+        "as": "ডাক্তৰ"
       },
       {
         "en": "Hospital",
         "as": "চিকিৎসালয়"
       },
       {
-        "en": "Doctor",
-        "as": "ডাক্তৰ"
-      },
-      {
         "en": "Teacher",
         "as": "শিক্ষক"
+      },
+      {
+        "en": "Engineer",
+        "as": "ইঞ্জিনিয়াৰ"
       }
     ],
     "correct": 1,
@@ -427,10 +427,6 @@
     },
     "options": [
       {
-        "en": "Second",
-        "as": "ছেকেণ্ড"
-      },
-      {
         "en": "Litre",
         "as": "লিটাৰ"
       },
@@ -439,11 +435,15 @@
         "as": "মিটাৰ"
       },
       {
+        "en": "Second",
+        "as": "ছেকেণ্ড"
+      },
+      {
         "en": "Kilogram",
         "as": "কিলোগ্ৰাম"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Kilogram, metre and litre are metric units of mass, length and volume; second is a unit of time but in a different class, making it the odd one in this set as presented.",
       "as": "কিলোগ্ৰাম, মিটাৰ আৰু লিটাৰ ক্ৰমে ভৰ, দীঘল আৰু আয়তনৰ একক; ছেকেণ্ড সময়ৰ একক।"
@@ -461,19 +461,19 @@
         "as": "পেহী/মাহী"
       },
       {
-        "en": "Friend",
-        "as": "বন্ধু"
-      },
-      {
         "en": "Uncle",
         "as": "খুৰা/মামা"
       },
       {
         "en": "Cousin",
         "as": "খুৰাত ভাই-ভনী"
+      },
+      {
+        "en": "Friend",
+        "as": "বন্ধু"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "Aunt, uncle and cousin are relatives; a friend is not necessarily a relative.",
       "as": "পেহী, খুৰা আৰু খুৰাত ভাই আত্মীয়; বন্ধু আত্মীয় নহ'বও পাৰে।"
@@ -487,8 +487,8 @@
     },
     "options": [
       {
-        "en": "Maize",
-        "as": "মাকৈ"
+        "en": "Potato",
+        "as": "আলু"
       },
       {
         "en": "Wheat",
@@ -499,11 +499,11 @@
         "as": "চাউল"
       },
       {
-        "en": "Potato",
-        "as": "আলু"
+        "en": "Maize",
+        "as": "মাকৈ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "Rice, wheat and maize are cereals; potato is a tuber.",
       "as": "চাউল, ঘেঁহু আৰু মাকৈ শস্য; আলু এটা কন্দ।"
@@ -547,8 +547,8 @@
     },
     "options": [
       {
-        "en": "Hand",
-        "as": "হাত"
+        "en": "Eye",
+        "as": "চকু"
       },
       {
         "en": "Ear",
@@ -559,11 +559,11 @@
         "as": "ভৰি"
       },
       {
-        "en": "Eye",
-        "as": "চকু"
+        "en": "Hand",
+        "as": "হাত"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "Hand, leg and ear are external body parts; the eye is also external, but among the given set the eye is a paired sense organ of sight, distinct from the limbs.",
       "as": "হাত, ভৰি আৰু কাণ বাহ্যিক অংগ; চকু দৃষ্টিৰ জ্ঞানেন্দ্ৰিয়।"
@@ -577,23 +577,23 @@
     },
     "options": [
       {
-        "en": "Lotus",
-        "as": "পদুম"
-      },
-      {
         "en": "Lily",
         "as": "লিলি"
       },
       {
-        "en": "Rose",
-        "as": "গোলাপ"
+        "en": "Lotus",
+        "as": "পদুম"
       },
       {
         "en": "Bamboo",
         "as": "বাঁহ"
+      },
+      {
+        "en": "Rose",
+        "as": "গোলাপ"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "Rose, lily and lotus are flowers; bamboo is a plant that is not grown for its flower.",
       "as": "গোলাপ, লিলি আৰু পদুম ফুল; বাঁহ ফুলৰ বাবে নুখোজা উদ্ভিদ।"
@@ -611,19 +611,19 @@
         "as": "শুক্ৰ"
       },
       {
-        "en": "Moon",
-        "as": "চন্দ্ৰ"
-      },
-      {
         "en": "Mercury",
         "as": "বুধ"
+      },
+      {
+        "en": "Moon",
+        "as": "চন্দ্ৰ"
       },
       {
         "en": "Mars",
         "as": "মঙ্গল"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
       "en": "Mercury, Venus and Mars are planets; the Moon is a satellite.",
       "as": "বুধ, শুক্ৰ আৰু মঙ্গল গ্ৰহ; চন্দ্ৰ উপগ্ৰহ।"
@@ -641,16 +641,16 @@
         "as": "ঘনক"
       },
       {
-        "en": "Triangle",
-        "as": "ত্ৰিভুজ"
+        "en": "Circle",
+        "as": "বৃত্ত"
       },
       {
         "en": "Square",
         "as": "বৰ্গ"
       },
       {
-        "en": "Circle",
-        "as": "বৃত্ত"
+        "en": "Triangle",
+        "as": "ত্ৰিভুজ"
       }
     ],
     "correct": 0,
@@ -667,23 +667,23 @@
     },
     "options": [
       {
-        "en": "18",
-        "as": "18"
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "12",
         "as": "12"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "18",
+        "as": "18"
       },
       {
-        "en": "25",
-        "as": "25"
+        "en": "24",
+        "as": "24"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "12, 18 and 24 are multiples of 6; 25 is not.",
       "as": "12, 18 আৰু 24, 6 ৰ গুণিতক; 25 নহয়।"
@@ -701,19 +701,19 @@
         "as": "EF"
       },
       {
+        "en": "GH",
+        "as": "GH"
+      },
+      {
         "en": "AB",
         "as": "AB"
       },
       {
         "en": "CD",
         "as": "CD"
-      },
-      {
-        "en": "GH",
-        "as": "GH"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "In AB, CD and EF each pair skips one letter after the pair (B→C, D→E); GH follows the same pattern, but the set as given is grouped by pairs, so the last in a 3-of-4 grouping is the intended odd one.",
       "as": "AB, CD আৰু EF ৰ পিছত এটা আখৰ এৰি যায়; সেয়ে GH চতুৰ্থ।"
@@ -727,12 +727,12 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "2",
@@ -743,7 +743,7 @@
         "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "2, 3 and 5 are prime numbers; 9 is composite.",
       "as": "2, 3 আৰু 5 মৌলিক; 9 যৌগিক।"
@@ -757,23 +757,23 @@
     },
     "options": [
       {
-        "en": "Bread",
-        "as": "পাউৰুটী"
-      },
-      {
-        "en": "Curd",
-        "as": "দৈ"
-      },
-      {
         "en": "Butter",
         "as": "মাখন"
       },
       {
+        "en": "Bread",
+        "as": "পাউৰুটী"
+      },
+      {
         "en": "Milk",
         "as": "গাখীৰ"
+      },
+      {
+        "en": "Curd",
+        "as": "দৈ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
       "en": "Milk, curd and butter are milk products; bread is made from flour.",
       "as": "গাখীৰ, দৈ আৰু মাখন গাখীৰৰ পৰা; পাউৰুটী আটাৰ পৰা।"
@@ -787,23 +787,23 @@
     },
     "options": [
       {
-        "en": "May",
-        "as": "মে'"
-      },
-      {
-        "en": "March",
-        "as": "মাৰ্চ"
-      },
-      {
         "en": "Sunday",
         "as": "দেওবাৰ"
       },
       {
         "en": "January",
         "as": "জানুৱাৰী"
+      },
+      {
+        "en": "May",
+        "as": "মে'"
+      },
+      {
+        "en": "March",
+        "as": "মাৰ্চ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "January, March and May are months; Sunday is a day of the week.",
       "as": "জানুৱাৰী, মাৰ্চ আৰু মে' মাহ; দেওবাৰ সপ্তাহৰ দিন।"
@@ -821,19 +821,19 @@
         "as": "ৰাবাৰ"
       },
       {
-        "en": "Pencil",
-        "as": "পেঞ্চিল"
+        "en": "Paper",
+        "as": "কাগজ"
       },
       {
         "en": "Pen",
         "as": "কলম"
       },
       {
-        "en": "Paper",
-        "as": "কাগজ"
+        "en": "Pencil",
+        "as": "পেঞ্চিল"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "Pen, pencil and eraser are writing tools held in the hand; paper is the surface written on.",
       "as": "কলম, পেঞ্চিল আৰু ৰাবাৰ লিখাৰ সঁজুলি; কাগজ লিখাৰ পৃষ্ঠ।"
@@ -847,23 +847,23 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "18",
         "as": "18"
       },
       {
-        "en": "6",
-        "as": "6"
-      },
-      {
         "en": "25",
         "as": "25"
+      },
+      {
+        "en": "12",
+        "as": "12"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "6, 12, 18 are multiples of 6, while 25 is not.",
       "as": "6, 12, 18 বোৰ 6 ৰ গুণিতক, আনহাতে 25 নহয়।"
@@ -877,23 +877,23 @@
     },
     "options": [
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "24",
         "as": "24"
       },
       {
+        "en": "8",
+        "as": "8"
+      },
+      {
         "en": "35",
         "as": "35"
+      },
+      {
+        "en": "16",
+        "as": "16"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "8, 16, 24 are multiples of 8, while 35 is not.",
       "as": "8, 16, 24 বোৰ 8 ৰ গুণিতক, আনহাতে 35 নহয়।"
@@ -907,23 +907,23 @@
     },
     "options": [
       {
-        "en": "15",
-        "as": "15"
-      },
-      {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "10",
         "as": "10"
       },
       {
         "en": "22",
         "as": "22"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "15",
+        "as": "15"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "5, 10, 15 are multiples of 5, while 22 is not.",
       "as": "5, 10, 15 বোৰ 5 ৰ গুণিতক, আনহাতে 22 নহয়।"
@@ -937,6 +937,10 @@
     },
     "options": [
       {
+        "en": "30",
+        "as": "30"
+      },
+      {
         "en": "14",
         "as": "14"
       },
@@ -945,15 +949,11 @@
         "as": "21"
       },
       {
-        "en": "30",
-        "as": "30"
-      },
-      {
         "en": "7",
         "as": "7"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "7, 14, 21 are multiples of 7, while 30 is not.",
       "as": "7, 14, 21 বোৰ 7 ৰ গুণিতক, আনহাতে 30 নহয়।"
@@ -967,12 +967,12 @@
     },
     "options": [
       {
-        "en": "11",
-        "as": "11"
-      },
-      {
         "en": "33",
         "as": "33"
+      },
+      {
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "22",
@@ -997,12 +997,12 @@
     },
     "options": [
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "18",
         "as": "18"
+      },
+      {
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "27",
@@ -1027,6 +1027,10 @@
     },
     "options": [
       {
+        "en": "25",
+        "as": "25"
+      },
+      {
         "en": "16",
         "as": "16"
       },
@@ -1035,15 +1039,11 @@
         "as": "9"
       },
       {
-        "en": "25",
-        "as": "25"
-      },
-      {
         "en": "4",
         "as": "4"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
       "en": "All except 25 are perfect squares.",
       "as": "25 ৰ বাহিৰে বাকীবোৰ পূৰ্ণবৰ্গ।"
@@ -1057,23 +1057,23 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "9",
         "as": "9"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "20",
         "as": "20"
+      },
+      {
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "All except 20 are perfect squares.",
       "as": "20 ৰ বাহিৰে বাকীবোৰ পূৰ্ণবৰ্গ।"
@@ -1091,19 +1091,19 @@
         "as": "25"
       },
       {
-        "en": "50",
-        "as": "50"
-      },
-      {
         "en": "16",
         "as": "16"
       },
       {
         "en": "36",
         "as": "36"
+      },
+      {
+        "en": "50",
+        "as": "50"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "All except 50 are perfect squares.",
       "as": "50 ৰ বাহিৰে বাকীবোৰ পূৰ্ণবৰ্গ।"
@@ -1117,16 +1117,16 @@
     },
     "options": [
       {
-        "en": "25",
-        "as": "25"
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "40",
         "as": "40"
       },
       {
-        "en": "16",
-        "as": "16"
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "9",
@@ -1147,20 +1147,20 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "27",
+        "as": "27"
       },
       {
         "en": "64",
         "as": "64"
       },
       {
-        "en": "27",
-        "as": "27"
+        "en": "1",
+        "as": "1"
       }
     ],
     "correct": 2,
@@ -1177,23 +1177,23 @@
     },
     "options": [
       {
-        "en": "50",
-        "as": "50"
-      },
-      {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
         "en": "27",
         "as": "27"
+      },
+      {
+        "en": "50",
+        "as": "50"
+      },
+      {
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "All except 50 are perfect cubes.",
       "as": "50 ৰ বাহিৰে বাকীবোৰ পূৰ্ণঘন।"
@@ -1211,19 +1211,19 @@
         "as": "5"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "2",
         "as": "2"
       },
       {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "All except 9 are prime numbers.",
       "as": "9 ৰ বাহিৰে বাকীবোৰ মৌলিক সংখ্যা।"
@@ -1237,10 +1237,6 @@
     },
     "options": [
       {
-        "en": "17",
-        "as": "17"
-      },
-      {
         "en": "11",
         "as": "11"
       },
@@ -1251,9 +1247,13 @@
       {
         "en": "13",
         "as": "13"
+      },
+      {
+        "en": "17",
+        "as": "17"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "All except 21 are prime numbers.",
       "as": "21 ৰ বাহিৰে বাকীবোৰ মৌলিক সংখ্যা।"
@@ -1267,23 +1267,23 @@
     },
     "options": [
       {
-        "en": "23",
-        "as": "23"
-      },
-      {
         "en": "29",
         "as": "29"
+      },
+      {
+        "en": "33",
+        "as": "33"
       },
       {
         "en": "19",
         "as": "19"
       },
       {
-        "en": "33",
-        "as": "33"
+        "en": "23",
+        "as": "23"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "All except 33 are prime numbers.",
       "as": "33 ৰ বাহিৰে বাকীবোৰ মৌলিক সংখ্যা।"
@@ -1297,23 +1297,23 @@
     },
     "options": [
       {
-        "en": "31",
-        "as": "31"
+        "en": "45",
+        "as": "45"
       },
       {
         "en": "41",
         "as": "41"
       },
       {
-        "en": "37",
-        "as": "37"
+        "en": "31",
+        "as": "31"
       },
       {
-        "en": "45",
-        "as": "45"
+        "en": "37",
+        "as": "37"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
       "en": "All except 45 are prime numbers.",
       "as": "45 ৰ বাহিৰে বাকীবোৰ মৌলিক সংখ্যা।"
@@ -1327,16 +1327,16 @@
     },
     "options": [
       {
-        "en": "AZ",
-        "as": "AZ"
+        "en": "CX",
+        "as": "CX"
       },
       {
         "en": "DW",
         "as": "DW"
       },
       {
-        "en": "CX",
-        "as": "CX"
+        "en": "AZ",
+        "as": "AZ"
       },
       {
         "en": "BY",
@@ -1361,19 +1361,19 @@
         "as": "DE"
       },
       {
-        "en": "HI",
-        "as": "HI"
-      },
-      {
         "en": "BC",
         "as": "BC"
       },
       {
         "en": "FG",
         "as": "FG"
+      },
+      {
+        "en": "HI",
+        "as": "HI"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "BC, DE and FG are pairs with a gap; HI is the odd continuation",
       "as": "HI ধৰণটো ভাঙে।"
@@ -1391,19 +1391,19 @@
         "as": "CE"
       },
       {
-        "en": "DG",
-        "as": "DG"
-      },
-      {
         "en": "AC",
         "as": "AC"
       },
       {
         "en": "BD",
         "as": "BD"
+      },
+      {
+        "en": "DG",
+        "as": "DG"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "AC, BD and CE skip one letter each; DG breaks the skip",
       "as": "DG ধৰণটো ভাঙে।"
@@ -1421,19 +1421,19 @@
         "as": "DC"
       },
       {
+        "en": "BA",
+        "as": "BA"
+      },
+      {
         "en": "FE",
         "as": "FE"
       },
       {
         "en": "HG",
         "as": "HG"
-      },
-      {
-        "en": "BA",
-        "as": "BA"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "BA, DC and FE are reversed pairs; HG breaks the reversal",
       "as": "HG ধৰণটো ভাঙে।"
@@ -1447,23 +1447,23 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "1",
+        "as": "1"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
       "en": "All except 20 are perfect squares.",
       "as": "20 ৰ বাহিৰে বাকীবোৰ পূৰ্ণবৰ্গ।"
@@ -1477,10 +1477,6 @@
     },
     "options": [
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
         "en": "2",
         "as": "2"
       },
@@ -1491,9 +1487,13 @@
       {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "All except 30 are powers of 2.",
       "as": "30 ৰ বাহিৰে বাকীবোৰ 2 ৰ ঘাত।"
@@ -1507,23 +1507,23 @@
     },
     "options": [
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "15",
-        "as": "15"
-      },
-      {
         "en": "6",
         "as": "6"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "15",
+        "as": "15"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "All except 15 are multiples of 3.",
       "as": "15 ৰ বাহিৰে বাকীবোৰ 3 ৰ গুণিতক।"
@@ -1537,23 +1537,23 @@
     },
     "options": [
       {
-        "en": "10",
-        "as": "10"
-      },
-      {
-        "en": "27",
-        "as": "27"
-      },
-      {
         "en": "5",
         "as": "5"
       },
       {
+        "en": "10",
+        "as": "10"
+      },
+      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "27",
+        "as": "27"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
       "en": "All except 27 are multiples of 5.",
       "as": "27 ৰ বাহিৰে বাকীবোৰ 5 ৰ গুণিতক।"
@@ -1567,23 +1567,23 @@
     },
     "options": [
       {
-        "en": "50",
-        "as": "50"
-      },
-      {
-        "en": "22",
-        "as": "22"
+        "en": "33",
+        "as": "33"
       },
       {
         "en": "11",
         "as": "11"
       },
       {
-        "en": "33",
-        "as": "33"
+        "en": "22",
+        "as": "22"
+      },
+      {
+        "en": "50",
+        "as": "50"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "All except 50 are multiples of 11.",
       "as": "50 ৰ বাহিৰে বাকীবোৰ 11 ৰ গুণিতক।"
@@ -1597,8 +1597,8 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "2",
@@ -1609,8 +1609,8 @@
         "as": "14"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "3",
+        "as": "3"
       }
     ],
     "correct": 2,
@@ -1627,16 +1627,16 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "8",
         "as": "8"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "22",
@@ -1657,10 +1657,6 @@
     },
     "options": [
       {
-        "en": "10",
-        "as": "10"
-      },
-      {
         "en": "55",
         "as": "55"
       },
@@ -1671,9 +1667,13 @@
       {
         "en": "30",
         "as": "30"
+      },
+      {
+        "en": "10",
+        "as": "10"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "All except 55 are multiples of 10.",
       "as": "55 ৰ বাহিৰে বাকীবোৰ 10 ৰ গুণিতক।"

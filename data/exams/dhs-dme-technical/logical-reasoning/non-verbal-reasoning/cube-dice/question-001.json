@@ -3,10 +3,10 @@
     "id": "nv-cube-dice-001",
     "leaf": "cube-dice",
     "q": {
-      "en": "A standard die shows 1 on its top face. The number on the face opposite it is",
-      "as": "এটা প্ৰামাণ্য লুডুত ওপৰৰ পিঠিত 1 আছে। ইয়াৰ বিপৰীত পিঠিৰ সংখ্যা"
+      "en": "In the given net of a cube, the number opposite 1 is",
+      "as": "দিয়া ঘনকৰ নেটত 1 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"80\" height=\"80\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><polygon points=\"50,8 78,26 50,44 22,26\" fill=\"none\"/><circle cx=\"50.0\" cy=\"26.0\" r=\"2.3\" fill=\"#0f172a\"/><polygon points=\"22,26 50,44 50,78 22,60\" fill=\"none\"/><circle cx=\"28.7\" cy=\"38.5\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"43.3\" cy=\"65.5\" r=\"2.3\" fill=\"#0f172a\"/><polygon points=\"50,44 78,26 78,60 50,78\" fill=\"none\"/><circle cx=\"56.7\" cy=\"47.8\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"64.0\" cy=\"52.0\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"71.3\" cy=\"56.2\" r=\"2.3\" fill=\"#0f172a\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
     "options": [
       {
         "en": "2",
@@ -31,8 +31,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In a standard die the opposite faces always add up to 7, so the opposite of 1 is 7 - 1 = 6.",
-      "as": "প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ সংখ্যাৰ যোগফল 7, সেয়ে 1 ৰ বিপৰীত পিঠিত 7 - 1 = 6।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 4; 3 faces 5. So the square carrying 1 ends up facing the square carrying 6. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 4; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -67,8 +67,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In a standard die the opposite faces always add up to 7, so the opposite of 2 is 7 - 2 = 5.",
-      "as": "প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ সংখ্যাৰ যোগফল 7, সেয়ে 2 ৰ বিপৰীত পিঠিত 7 - 2 = 5।"
+      "en": "Opposite faces of a die add to 7. The top face shows 2, so the bottom face, which is opposite it, carries 7 − 2 = 5.",
+      "as": "পাশাৰ বিপৰীত পিঠিৰ যোগফল 7। ওপৰৰ পিঠিত 2 আছে, গতিকে ইয়াৰ বিপৰীত তলৰ পিঠিত 7 − 2 = 5। প্ৰামাণ্য পাশাৰ যোৰবোৰ 1–6, 2–5 আৰু 3–4, গতিকে যিকোনো সংখ্যা ওপৰত থাকক, যোৰটোৰ দুয়োপিঠিৰ যোগফল সদায় 7 হয়।"
     }
   },
   {
@@ -103,8 +103,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In a standard die the opposite faces always add up to 7, so the opposite of 3 is 7 - 3 = 4.",
-      "as": "প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ সংখ্যাৰ যোগফল 7, সেয়ে 3 ৰ বিপৰীত পিঠিত 7 - 3 = 4।"
+      "en": "Opposite faces of a die add to 7. The top face shows 3, so the bottom face, which is opposite it, carries 7 − 3 = 4.",
+      "as": "পাশাৰ বিপৰীত পিঠিৰ যোগফল 7। ওপৰৰ পিঠিত 3 আছে, গতিকে ইয়াৰ বিপৰীত তলৰ পিঠিত 7 − 3 = 4। প্ৰামাণ্য পাশাৰ যোৰবোৰ 1–6, 2–5 আৰু 3–4, গতিকে যিকোনো সংখ্যা ওপৰত থাকক, যোৰটোৰ দুয়োপিঠিৰ যোগফল সদায় 7 হয়।"
     }
   },
   {
@@ -139,18 +139,18 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In a standard die the opposite faces always add up to 7, so the opposite of 4 is 7 - 4 = 3.",
-      "as": "প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ সংখ্যাৰ যোগফল 7, সেয়ে 4 ৰ বিপৰীত পিঠিত 7 - 4 = 3।"
+      "en": "Opposite faces of a die add to 7. The top face shows 4, so the bottom face, which is opposite it, carries 7 − 4 = 3.",
+      "as": "পাশাৰ বিপৰীত পিঠিৰ যোগফল 7। ওপৰৰ পিঠিত 4 আছে, গতিকে ইয়াৰ বিপৰীত তলৰ পিঠিত 7 − 4 = 3। প্ৰামাণ্য পাশাৰ যোৰবোৰ 1–6, 2–5 আৰু 3–4, গতিকে যিকোনো সংখ্যা ওপৰত থাকক, যোৰটোৰ দুয়োপিঠিৰ যোগফল সদায় 7 হয়।"
     }
   },
   {
     "id": "nv-cube-dice-005",
     "leaf": "cube-dice",
     "q": {
-      "en": "A standard die shows 5 on its top face. The number on the face opposite it is",
-      "as": "এটা প্ৰামাণ্য লুডুত ওপৰৰ পিঠিত 5 আছে। ইয়াৰ বিপৰীত পিঠিৰ সংখ্যা"
+      "en": "In the given net of a cube, the number opposite 5 is",
+      "as": "দিয়া ঘনকৰ নেটত 5 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"80\" height=\"80\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><polygon points=\"50,8 78,26 50,44 22,26\" fill=\"none\"/><circle cx=\"50.0\" cy=\"16.6\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"64.6\" cy=\"26.0\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"50.0\" cy=\"26.0\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"35.4\" cy=\"26.0\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"50.0\" cy=\"35.4\" r=\"2.3\" fill=\"#0f172a\"/><polygon points=\"22,26 50,44 50,78 22,60\" fill=\"none\"/><circle cx=\"36.0\" cy=\"52.0\" r=\"2.3\" fill=\"#0f172a\"/><polygon points=\"50,44 78,26 78,60 50,78\" fill=\"none\"/><circle cx=\"56.7\" cy=\"47.8\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"64.0\" cy=\"52.0\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"71.3\" cy=\"56.2\" r=\"2.3\" fill=\"#0f172a\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
     "options": [
       {
         "en": "1",
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In a standard die the opposite faces always add up to 7, so the opposite of 5 is 7 - 5 = 2.",
-      "as": "প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ সংখ্যাৰ যোগফল 7, সেয়ে 5 ৰ বিপৰীত পিঠিত 7 - 5 = 2।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 5; 4 faces 6. So the square carrying 5 ends up facing the square carrying 2. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -211,8 +211,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In a standard die the opposite faces always add up to 7, so the opposite of 6 is 7 - 6 = 1.",
-      "as": "প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ সংখ্যাৰ যোগফল 7, সেয়ে 6 ৰ বিপৰীত পিঠিত 7 - 6 = 1।"
+      "en": "Opposite faces of a die add to 7. The top face shows 6, so the bottom face, which is opposite it, carries 7 − 6 = 1.",
+      "as": "পাশাৰ বিপৰীত পিঠিৰ যোগফল 7। ওপৰৰ পিঠিত 6 আছে, গতিকে ইয়াৰ বিপৰীত তলৰ পিঠিত 7 − 6 = 1। প্ৰামাণ্য পাশাৰ যোৰবোৰ 1–6, 2–5 আৰু 3–4, গতিকে যিকোনো সংখ্যা ওপৰত থাকক, যোৰটোৰ দুয়োপিঠিৰ যোগফল সদায় 7 হয়।"
     }
   },
   {
@@ -247,8 +247,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The five visible numbers are 1, 2, 3, 4 and 5; every one of them touches the face 1, so the only number left, 6, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 1, 2, 3, 4, 5 — ইয়াৰ প্ৰতিটোৱে 1 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 6 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 1 together with 2, 3, and the second shows 1 together with 4, 5. Faces seen together are neighbours, so 1 touches 2, 3, 4, 5. Among 1 to 6 the only number left is 6, so 6 must be opposite 1.",
+      "as": "প্ৰথম দৃশ্যত 1-ৰ লগত 2, 3, দ্বিতীয় দৃশ্যত 1-ৰ লগত 4, 5 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 1-এ 2, 3, 4, 5-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 6, গতিকে 6 টো 1-ৰ বিপৰীত।"
     }
   },
   {
@@ -283,8 +283,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The five visible numbers are 1, 2, 4, 3 and 6; every one of them touches the face 1, so the only number left, 5, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 1, 2, 4, 3, 6 — ইয়াৰ প্ৰতিটোৱে 1 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 5 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 1 together with 2, 4, and the second shows 1 together with 3, 6. Faces seen together are neighbours, so 1 touches 2, 3, 4, 6. Among 1 to 6 the only number left is 5, so 5 must be opposite 1.",
+      "as": "প্ৰথম দৃশ্যত 1-ৰ লগত 2, 4, দ্বিতীয় দৃশ্যত 1-ৰ লগত 3, 6 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 1-এ 2, 3, 4, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 5, গতিকে 5 টো 1-ৰ বিপৰীত।"
     }
   },
   {
@@ -319,8 +319,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The five visible numbers are 2, 1, 3, 5 and 6; every one of them touches the face 2, so the only number left, 4, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 2, 1, 3, 5, 6 — ইয়াৰ প্ৰতিটোৱে 2 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 4 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 2 together with 1, 3, and the second shows 2 together with 5, 6. Faces seen together are neighbours, so 2 touches 1, 3, 5, 6. Among 1 to 6 the only number left is 4, so 4 must be opposite 2.",
+      "as": "প্ৰথম দৃশ্যত 2-ৰ লগত 1, 3, দ্বিতীয় দৃশ্যত 2-ৰ লগত 5, 6 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 2-এ 1, 3, 5, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 4, গতিকে 4 টো 2-ৰ বিপৰীত।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The five visible numbers are 2, 4, 6, 1 and 5; every one of them touches the face 2, so the only number left, 3, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 2, 4, 6, 1, 5 — ইয়াৰ প্ৰতিটোৱে 2 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 3 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 2 together with 4, 6, and the second shows 2 together with 1, 5. Faces seen together are neighbours, so 2 touches 1, 4, 5, 6. Among 1 to 6 the only number left is 3, so 3 must be opposite 2.",
+      "as": "প্ৰথম দৃশ্যত 2-ৰ লগত 4, 6, দ্বিতীয় দৃশ্যত 2-ৰ লগত 1, 5 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 2-এ 1, 4, 5, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 3, গতিকে 3 টো 2-ৰ বিপৰীত।"
     }
   },
   {
@@ -391,8 +391,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The five visible numbers are 3, 1, 4, 2 and 6; every one of them touches the face 3, so the only number left, 5, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 3, 1, 4, 2, 6 — ইয়াৰ প্ৰতিটোৱে 3 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 5 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 3 together with 1, 4, and the second shows 3 together with 2, 6. Faces seen together are neighbours, so 3 touches 1, 2, 4, 6. Among 1 to 6 the only number left is 5, so 5 must be opposite 3.",
+      "as": "প্ৰথম দৃশ্যত 3-ৰ লগত 1, 4, দ্বিতীয় দৃশ্যত 3-ৰ লগত 2, 6 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 3-এ 1, 2, 4, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 5, গতিকে 5 টো 3-ৰ বিপৰীত।"
     }
   },
   {
@@ -427,8 +427,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The five visible numbers are 3, 5, 6, 2 and 4; every one of them touches the face 3, so the only number left, 1, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 3, 5, 6, 2, 4 — ইয়াৰ প্ৰতিটোৱে 3 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 1 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 3 together with 5, 6, and the second shows 3 together with 2, 4. Faces seen together are neighbours, so 3 touches 2, 4, 5, 6. Among 1 to 6 the only number left is 1, so 1 must be opposite 3.",
+      "as": "প্ৰথম দৃশ্যত 3-ৰ লগত 5, 6, দ্বিতীয় দৃশ্যত 3-ৰ লগত 2, 4 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 3-এ 2, 4, 5, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 1, গতিকে 1 টো 3-ৰ বিপৰীত।"
     }
   },
   {
@@ -463,8 +463,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The five visible numbers are 4, 1, 2, 3 and 5; every one of them touches the face 4, so the only number left, 6, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 4, 1, 2, 3, 5 — ইয়াৰ প্ৰতিটোৱে 4 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 6 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 4 together with 1, 2, and the second shows 4 together with 3, 5. Faces seen together are neighbours, so 4 touches 1, 2, 3, 5. Among 1 to 6 the only number left is 6, so 6 must be opposite 4.",
+      "as": "প্ৰথম দৃশ্যত 4-ৰ লগত 1, 2, দ্বিতীয় দৃশ্যত 4-ৰ লগত 3, 5 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 4-এ 1, 2, 3, 5-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 6, গতিকে 6 টো 4-ৰ বিপৰীত।"
     }
   },
   {
@@ -499,8 +499,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The five visible numbers are 4, 5, 6, 1 and 3; every one of them touches the face 4, so the only number left, 2, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 4, 5, 6, 1, 3 — ইয়াৰ প্ৰতিটোৱে 4 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 2 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 4 together with 5, 6, and the second shows 4 together with 1, 3. Faces seen together are neighbours, so 4 touches 1, 3, 5, 6. Among 1 to 6 the only number left is 2, so 2 must be opposite 4.",
+      "as": "প্ৰথম দৃশ্যত 4-ৰ লগত 5, 6, দ্বিতীয় দৃশ্যত 4-ৰ লগত 1, 3 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 4-এ 1, 3, 5, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 2, গতিকে 2 টো 4-ৰ বিপৰীত।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The five visible numbers are 5, 1, 6, 2 and 3; every one of them touches the face 5, so the only number left, 4, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 5, 1, 6, 2, 3 — ইয়াৰ প্ৰতিটোৱে 5 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 4 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 5 together with 1, 6, and the second shows 5 together with 2, 3. Faces seen together are neighbours, so 5 touches 1, 2, 3, 6. Among 1 to 6 the only number left is 4, so 4 must be opposite 5.",
+      "as": "প্ৰথম দৃশ্যত 5-ৰ লগত 1, 6, দ্বিতীয় দৃশ্যত 5-ৰ লগত 2, 3 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 5-এ 1, 2, 3, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 4, গতিকে 4 টো 5-ৰ বিপৰীত।"
     }
   },
   {
@@ -571,8 +571,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The five visible numbers are 5, 2, 4, 1 and 6; every one of them touches the face 5, so the only number left, 3, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 5, 2, 4, 1, 6 — ইয়াৰ প্ৰতিটোৱে 5 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 3 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 5 together with 2, 4, and the second shows 5 together with 1, 6. Faces seen together are neighbours, so 5 touches 1, 2, 4, 6. Among 1 to 6 the only number left is 3, so 3 must be opposite 5.",
+      "as": "প্ৰথম দৃশ্যত 5-ৰ লগত 2, 4, দ্বিতীয় দৃশ্যত 5-ৰ লগত 1, 6 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 5-এ 1, 2, 4, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 3, গতিকে 3 টো 5-ৰ বিপৰীত।"
     }
   },
   {
@@ -607,8 +607,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The five visible numbers are 6, 1, 2, 3 and 4; every one of them touches the face 6, so the only number left, 5, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 6, 1, 2, 3, 4 — ইয়াৰ প্ৰতিটোৱে 6 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 5 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 6 together with 1, 2, and the second shows 6 together with 3, 4. Faces seen together are neighbours, so 6 touches 1, 2, 3, 4. Among 1 to 6 the only number left is 5, so 5 must be opposite 6.",
+      "as": "প্ৰথম দৃশ্যত 6-ৰ লগত 1, 2, দ্বিতীয় দৃশ্যত 6-ৰ লগত 3, 4 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 6-এ 1, 2, 3, 4-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 5, গতিকে 5 টো 6-ৰ বিপৰীত।"
     }
   },
   {
@@ -643,8 +643,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The five visible numbers are 6, 3, 5, 1 and 4; every one of them touches the face 6, so the only number left, 2, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 6, 3, 5, 1, 4 — ইয়াৰ প্ৰতিটোৱে 6 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 2 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 6 together with 3, 5, and the second shows 6 together with 1, 4. Faces seen together are neighbours, so 6 touches 1, 3, 4, 5. Among 1 to 6 the only number left is 2, so 2 must be opposite 6.",
+      "as": "প্ৰথম দৃশ্যত 6-ৰ লগত 3, 5, দ্বিতীয় দৃশ্যত 6-ৰ লগত 1, 4 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 6-এ 1, 3, 4, 5-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 2, গতিকে 2 টো 6-ৰ বিপৰীত।"
     }
   },
   {
@@ -679,8 +679,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The five visible numbers are 1, 5, 6, 2 and 4; every one of them touches the face 1, so the only number left, 3, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 1, 5, 6, 2, 4 — ইয়াৰ প্ৰতিটোৱে 1 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 3 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 1 together with 5, 6, and the second shows 1 together with 2, 4. Faces seen together are neighbours, so 1 touches 2, 4, 5, 6. Among 1 to 6 the only number left is 3, so 3 must be opposite 1.",
+      "as": "প্ৰথম দৃশ্যত 1-ৰ লগত 5, 6, দ্বিতীয় দৃশ্যত 1-ৰ লগত 2, 4 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 1-এ 2, 4, 5, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 3, গতিকে 3 টো 1-ৰ বিপৰীত।"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The five visible numbers are 2, 3, 5, 4 and 6; every one of them touches the face 2, so the only number left, 1, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 2, 3, 5, 4, 6 — ইয়াৰ প্ৰতিটোৱে 2 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 1 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 2 together with 3, 5, and the second shows 2 together with 4, 6. Faces seen together are neighbours, so 2 touches 3, 4, 5, 6. Among 1 to 6 the only number left is 1, so 1 must be opposite 2.",
+      "as": "প্ৰথম দৃশ্যত 2-ৰ লগত 3, 5, দ্বিতীয় দৃশ্যত 2-ৰ লগত 4, 6 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 2-এ 3, 4, 5, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 1, গতিকে 1 টো 2-ৰ বিপৰীত।"
     }
   },
   {
@@ -751,8 +751,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The five visible numbers are 3, 2, 6, 4 and 5; every one of them touches the face 3, so the only number left, 1, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 3, 2, 6, 4, 5 — ইয়াৰ প্ৰতিটোৱে 3 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 1 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 3 together with 2, 6, and the second shows 3 together with 4, 5. Faces seen together are neighbours, so 3 touches 2, 4, 5, 6. Among 1 to 6 the only number left is 1, so 1 must be opposite 3.",
+      "as": "প্ৰথম দৃশ্যত 3-ৰ লগত 2, 6, দ্বিতীয় দৃশ্যত 3-ৰ লগত 4, 5 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 3-এ 2, 4, 5, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 1, গতিকে 1 টো 3-ৰ বিপৰীত।"
     }
   },
   {
@@ -787,8 +787,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The five visible numbers are 4, 2, 3, 5 and 6; every one of them touches the face 4, so the only number left, 1, must be opposite it.",
-      "as": "দৃশ্যমান পাঁচটা সংখ্যা 4, 2, 3, 5, 6 — ইয়াৰ প্ৰতিটোৱে 4 পিঠিক স্পৰ্শ কৰে, সেয়ে বাকী থকা একমাত্ৰ সংখ্যা 1 হে ইয়াৰ বিপৰীত পিঠিত থাকিব।"
+      "en": "The first view shows 4 together with 2, 3, and the second shows 4 together with 5, 6. Faces seen together are neighbours, so 4 touches 2, 3, 5, 6. Among 1 to 6 the only number left is 1, so 1 must be opposite 4.",
+      "as": "প্ৰথম দৃশ্যত 4-ৰ লগত 2, 3, দ্বিতীয় দৃশ্যত 4-ৰ লগত 5, 6 দেখা যায়। একেলগে দেখা পিঠিবোৰ কাষৰীয়া, গতিকে 4-এ 2, 3, 5, 6-ক স্পৰ্শ কৰে। 1 ৰ পৰা 6 ৰ ভিতৰত বাকী থকা একমাত্ৰ সংখ্যা 1, গতিকে 1 টো 4-ৰ বিপৰীত।"
     }
   },
   {
@@ -823,8 +823,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 3, 4; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 1 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 1 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -834,7 +834,7 @@
       "en": "In the given net of a cube, the number opposite 2 is",
       "as": "দিয়া ঘনকৰ নেটত 2 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>",
     "options": [
       {
         "en": "4",
@@ -859,8 +859,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 3, 4; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 2 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 4; 3 faces 6. So the square carrying 2 ends up facing the square carrying 4. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 4; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -870,7 +870,7 @@
       "en": "In the given net of a cube, the number opposite 3 is",
       "as": "দিয়া ঘনকৰ নেটত 3 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 104\" width=\"484\" height=\"208\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"238\" height=\"100\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"98\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"144\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"190\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"213\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
     "options": [
       {
         "en": "2",
@@ -895,8 +895,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 3, 4; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 3 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 5; 4 faces 6. So the square carrying 3 ends up facing the square carrying 1. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -906,7 +906,7 @@
       "en": "In the given net of a cube, the number opposite 4 is",
       "as": "দিয়া ঘনকৰ নেটত 4 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>",
     "options": [
       {
         "en": "1",
@@ -931,8 +931,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 3, 4; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 4 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 4; 3 faces 5. So the square carrying 4 ends up facing the square carrying 2. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 4; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -967,8 +967,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 4, 5; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 2 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 4; 3 faces 5. So the square carrying 2 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 4; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -978,7 +978,7 @@
       "en": "In the given net of a cube, the number opposite 3 is",
       "as": "দিয়া ঘনকৰ নেটত 3 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>",
     "options": [
       {
         "en": "2",
@@ -1003,8 +1003,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 4, 5; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 3 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 6; 3 faces 5. So the square carrying 3 ends up facing the square carrying 5. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 6; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1039,8 +1039,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 4, 5; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 4 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 4; 3 faces 5. So the square carrying 4 ends up facing the square carrying 2.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 4; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1050,7 +1050,7 @@
       "en": "In the given net of a cube, the number opposite 5 is",
       "as": "দিয়া ঘনকৰ নেটত 5 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>",
     "options": [
       {
         "en": "3",
@@ -1075,8 +1075,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 4, 5; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 5 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 5; 4 faces 6. So the square carrying 5 ends up facing the square carrying 3. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1111,8 +1111,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 2, 6; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 3 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 6; 4 faces 5. So the square carrying 3 ends up facing the square carrying 6.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1122,7 +1122,7 @@
       "en": "In the given net of a cube, the number opposite 1 is",
       "as": "দিয়া ঘনকৰ নেটত 1 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>",
     "options": [
       {
         "en": "3",
@@ -1147,8 +1147,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 2, 6; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 1 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 4; 5 faces 6. So the square carrying 1 ends up facing the square carrying 2. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1158,7 +1158,7 @@
       "en": "In the given net of a cube, the number opposite 6 is",
       "as": "দিয়া ঘনকৰ নেটত 6 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>",
     "options": [
       {
         "en": "1",
@@ -1183,8 +1183,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 2, 6; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 6 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 5; 3 faces 6. So the square carrying 6 ends up facing the square carrying 3. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 5; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1219,8 +1219,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 2, 6; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 2 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 6; 4 faces 5. So the square carrying 2 ends up facing the square carrying 1.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1255,8 +1255,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 4 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 3; 5 faces 6. So the square carrying 4 ends up facing the square carrying 1.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 3; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1291,8 +1291,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 5 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 3; 5 faces 6. So the square carrying 5 ends up facing the square carrying 6.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 3; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1327,8 +1327,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 1 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 3; 5 faces 6. So the square carrying 1 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 3; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1363,8 +1363,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 6 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 3; 5 faces 6. So the square carrying 6 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 3; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1374,7 +1374,7 @@
       "en": "In the given net of a cube, the number opposite 5 is",
       "as": "দিয়া ঘনকৰ নেটত 5 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"6\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
     "options": [
       {
         "en": "5",
@@ -1399,8 +1399,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 5, 6; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 5 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 5; 3 faces 4. So the square carrying 5 ends up facing the square carrying 2. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 5; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1435,8 +1435,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 5, 6; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 6 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 5; 3 faces 6. So the square carrying 6 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 5; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1471,8 +1471,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 5, 6; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 2 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 5; 3 faces 6. So the square carrying 2 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 5; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1507,8 +1507,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 5, 6; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 3 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 5; 3 faces 6. So the square carrying 3 ends up facing the square carrying 6.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 5; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1518,7 +1518,7 @@
       "en": "In the given net of a cube, the number opposite 6 is",
       "as": "দিয়া ঘনকৰ নেটত 6 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"98\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>",
     "options": [
       {
         "en": "6",
@@ -1543,8 +1543,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 6 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 6 ends up facing the square carrying 5. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1554,7 +1554,7 @@
       "en": "In the given net of a cube, the number opposite 4 is",
       "as": "দিয়া ঘনকৰ নেটত 4 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"98\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
     "options": [
       {
         "en": "6",
@@ -1579,8 +1579,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 4 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 3; 5 faces 6. So the square carrying 4 ends up facing the square carrying 1. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 3; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1590,7 +1590,7 @@
       "en": "In the given net of a cube, the number opposite 5 is",
       "as": "দিয়া ঘনকৰ নেটত 5 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
     "options": [
       {
         "en": "4",
@@ -1615,8 +1615,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 5 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 5 ends up facing the square carrying 6. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1626,7 +1626,7 @@
       "en": "In the given net of a cube, the number opposite 1 is",
       "as": "দিয়া ঘনকৰ নেটত 1 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"6\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
     "options": [
       {
         "en": "6",
@@ -1651,8 +1651,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 1 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 6; 3 faces 5. So the square carrying 1 ends up facing the square carrying 4. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 6; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1687,8 +1687,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 3, 6; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 1 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 6; 4 faces 5. So the square carrying 1 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1698,7 +1698,7 @@
       "en": "In the given net of a cube, the number opposite 6 is",
       "as": "দিয়া ঘনকৰ নেটত 6 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"6\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>",
     "options": [
       {
         "en": "2",
@@ -1723,8 +1723,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 3, 6; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 6 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 6; 3 faces 4. So the square carrying 6 ends up facing the square carrying 2. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 6; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1759,8 +1759,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 3, 6; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 3 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 6; 4 faces 5. So the square carrying 3 ends up facing the square carrying 1.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1795,8 +1795,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 3, 6; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 2 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 6; 4 faces 5. So the square carrying 2 ends up facing the square carrying 6.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1831,8 +1831,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 5, 4; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 2 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 4; 3 faces 6. So the square carrying 2 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 4; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1842,7 +1842,7 @@
       "en": "In the given net of a cube, the number opposite 5 is",
       "as": "দিয়া ঘনকৰ নেটত 5 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>",
     "options": [
       {
         "en": "2",
@@ -1867,8 +1867,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 5, 4; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 5 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 3; 4 faces 6. So the square carrying 5 ends up facing the square carrying 1. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 3; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1903,8 +1903,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 5, 4; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 4 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 4; 3 faces 6. So the square carrying 4 ends up facing the square carrying 2.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 4; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1939,8 +1939,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 5, 4; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 1 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 4; 3 faces 6. So the square carrying 1 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 4; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -1950,7 +1950,7 @@
       "en": "In the given net of a cube, the number opposite 3 is",
       "as": "দিয়া ঘনকৰ নেটত 3 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>",
     "options": [
       {
         "en": "3",
@@ -1975,8 +1975,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 3, 4, 6, 5; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 3 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 4; 3 faces 6. So the square carrying 3 ends up facing the square carrying 6. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 4; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -1986,7 +1986,7 @@
       "en": "In the given net of a cube, the number opposite 4 is",
       "as": "দিয়া ঘনকৰ নেটত 4 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>",
     "options": [
       {
         "en": "3",
@@ -2011,8 +2011,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 3, 4, 6, 5; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 4 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 3; 4 faces 5. So the square carrying 4 ends up facing the square carrying 5. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 3; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -2047,8 +2047,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 3, 4, 6, 5; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 6 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 6; 4 faces 5. So the square carrying 6 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2083,8 +2083,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 3, 4, 6, 5; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 5 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 6; 4 faces 5. So the square carrying 5 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2119,8 +2119,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 4, 5; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 4 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 6; 3 faces 5. So the square carrying 4 ends up facing the square carrying 1.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 6; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2155,8 +2155,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 4, 5; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 3 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 6; 3 faces 5. So the square carrying 3 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 6; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2191,8 +2191,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 4, 5; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 1 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 6; 3 faces 5. So the square carrying 1 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 6; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2227,8 +2227,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 4, 5; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 5 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 4; 2 faces 6; 3 faces 5. So the square carrying 5 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 4; 2 faces 6; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2263,8 +2263,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 6, 5; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 5 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 5; 3 faces 4. So the square carrying 5 ends up facing the square carrying 2.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 5; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2299,8 +2299,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 6, 5; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 1 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 5; 3 faces 4. So the square carrying 1 ends up facing the square carrying 6.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 5; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2335,8 +2335,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 6, 5; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 2 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 5; 3 faces 4. So the square carrying 2 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 5; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2371,8 +2371,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 6, 5; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 6 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 5; 3 faces 4. So the square carrying 6 ends up facing the square carrying 1.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 5; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2407,8 +2407,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 6 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 6 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2443,8 +2443,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 2 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 2 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2479,8 +2479,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 5 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 5 ends up facing the square carrying 6.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2515,8 +2515,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 4 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 4 ends up facing the square carrying 2.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2551,8 +2551,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 5, 3; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 1 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 3; 4 faces 6. So the square carrying 1 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 3; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2587,8 +2587,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 5, 3; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 3 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 3; 4 faces 6. So the square carrying 3 ends up facing the square carrying 2.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 3; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2623,8 +2623,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 5, 3; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 5 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 3; 4 faces 6. So the square carrying 5 ends up facing the square carrying 1.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 3; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2659,8 +2659,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 2, 5, 3; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 2 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 3; 4 faces 6. So the square carrying 2 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 3; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2695,8 +2695,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 6, 4; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 2 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 6; 3 faces 4. So the square carrying 2 ends up facing the square carrying 6.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 6; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2731,8 +2731,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 6, 4; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 4 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 6; 3 faces 4. So the square carrying 4 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 6; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2767,8 +2767,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 6, 4; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 6 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 6; 3 faces 4. So the square carrying 6 ends up facing the square carrying 2.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 6; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2803,8 +2803,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 3, 6, 4; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 3 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 6; 3 faces 4. So the square carrying 3 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 6; 3 faces 4 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2814,7 +2814,7 @@
       "en": "In the given net of a cube, the number opposite 3 is",
       "as": "দিয়া ঘনকৰ নেটত 3 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"144\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
     "options": [
       {
         "en": "3",
@@ -2839,8 +2839,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 4, 3, 5; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 3 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 5; 4 faces 6. So the square carrying 3 ends up facing the square carrying 1. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -2875,8 +2875,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 4, 3, 5; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 5 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 6; 4 faces 5. So the square carrying 5 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2886,7 +2886,7 @@
       "en": "In the given net of a cube, the number opposite 1 is",
       "as": "দিয়া ঘনকৰ নেটত 1 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>",
     "options": [
       {
         "en": "5",
@@ -2911,8 +2911,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 4, 3, 5; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 1 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 5; 4 faces 6. So the square carrying 1 ends up facing the square carrying 3. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -2947,8 +2947,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 4, 3, 5; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 4 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 6; 4 faces 5. So the square carrying 4 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 6; 4 faces 5 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -2958,7 +2958,7 @@
       "en": "In the given net of a cube, the number opposite 4 is",
       "as": "দিয়া ঘনকৰ নেটত 4 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"98\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"144\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>",
     "options": [
       {
         "en": "2",
@@ -2983,8 +2983,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 4 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 6; 2 faces 4; 3 faces 5. So the square carrying 4 ends up facing the square carrying 2. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 6; 2 faces 4; 3 faces 5 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -2994,7 +2994,7 @@
       "en": "In the given net of a cube, the number opposite 6 is",
       "as": "দিয়া ঘনকৰ নেটত 6 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 196\" width=\"300\" height=\"392\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"146\" height=\"192\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"144\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"175\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>",
     "options": [
       {
         "en": "5",
@@ -3019,8 +3019,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 6 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 6 ends up facing the square carrying 5. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -3030,7 +3030,7 @@
       "en": "In the given net of a cube, the number opposite 2 is",
       "as": "দিয়া ঘনকৰ নেটত 2 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
     "options": [
       {
         "en": "6",
@@ -3055,8 +3055,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 2 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 5; 2 faces 4; 3 faces 6. So the square carrying 2 ends up facing the square carrying 4. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 5; 2 faces 4; 3 faces 6 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -3066,7 +3066,7 @@
       "en": "In the given net of a cube, the number opposite 5 is",
       "as": "দিয়া ঘনকৰ নেটত 5 ৰ বিপৰীত সংখ্যা"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"98\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 150\" width=\"392\" height=\"300\" role=\"img\" aria-label=\"cube net\"><rect x=\"2\" y=\"2\" width=\"192\" height=\"146\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"6\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"29\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">6</text><rect x=\"52\" y=\"6\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"37\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text><rect x=\"52\" y=\"98\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"129\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text><rect x=\"98\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"121\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text><rect x=\"144\" y=\"52\" width=\"46\" height=\"46\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"167\" y=\"83\" font-size=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>",
     "options": [
       {
         "en": "4",
@@ -3091,8 +3091,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 2, 5, 4, 6; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 5 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 4; 5 faces 6. So the square carrying 5 ends up facing the square carrying 6. The three pairs use all six numbers, so each number has exactly one opposite and the fold alone decides which.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 4; 5 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়। তিনিটা যোৰে ছটা সংখ্যাই ব্যৱহাৰ কৰে, গতিকে প্ৰতিটো সংখ্যাৰ এটাই বিপৰীত থাকে।"
     }
   },
   {
@@ -3127,8 +3127,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 2, 5; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 5 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 5 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 5; 4 faces 6. So the square carrying 5 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 5 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -3163,8 +3163,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 2, 5; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 2 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 2 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 5; 4 faces 6. So the square carrying 2 ends up facing the square carrying 1.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 2 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -3199,8 +3199,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 2, 5; two faces apart in one straight strip fold onto opposite sides, so 5 is opposite 3 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 5 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 5; 4 faces 6. So the square carrying 3 ends up facing the square carrying 5.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 5 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -3235,8 +3235,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 3, 2, 5; two faces apart in one straight strip fold onto opposite sides, so 2 is opposite 1 - option A.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 2 — বিকল্প A।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 2; 3 faces 5; 4 faces 6. So the square carrying 1 ends up facing the square carrying 2.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 2; 3 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 2 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -3271,8 +3271,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 4, 3, 6; two faces apart in one straight strip fold onto opposite sides, so 4 is opposite 6 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 6 ৰ বিপৰীত পৃষ্ঠা হয় 4 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 5; 4 faces 6. So the square carrying 6 ends up facing the square carrying 4.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 6 থকা বৰ্গটো 4 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -3307,8 +3307,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 4, 3, 6; two faces apart in one straight strip fold onto opposite sides, so 3 is opposite 1 - option B.",
-      "as": "নেটখন ভাঁজ কৰিলে 1 ৰ বিপৰীত পৃষ্ঠা হয় 3 — বিকল্প B।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 5; 4 faces 6. So the square carrying 1 ends up facing the square carrying 3.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 1 থকা বৰ্গটো 3 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -3343,8 +3343,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 4, 3, 6; two faces apart in one straight strip fold onto opposite sides, so 6 is opposite 4 - option C.",
-      "as": "নেটখন ভাঁজ কৰিলে 4 ৰ বিপৰীত পৃষ্ঠা হয় 6 — বিকল্প C।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 5; 4 faces 6. So the square carrying 4 ends up facing the square carrying 6.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 4 থকা বৰ্গটো 6 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -3379,8 +3379,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this net the horizontal strip reading left to right runs 1, 4, 3, 6; two faces apart in one straight strip fold onto opposite sides, so 1 is opposite 3 - option D.",
-      "as": "নেটখন ভাঁজ কৰিলে 3 ৰ বিপৰীত পৃষ্ঠা হয় 1 — বিকল্প D।"
+      "en": "Folding the net along its edges brings two squares face to face at a time, and the fold pairs the squares as 1 faces 3; 2 faces 5; 4 faces 6. So the square carrying 3 ends up facing the square carrying 1.",
+      "as": "জালটো ধাৰৰ লগে লগে ভাঁজ কৰিলে দুটা বৰ্গ এটা সময়ত ইটোৱে সিটোৰ মুখামুখি হয়, আৰু ভাঁজে বৰ্গবোৰ 1 faces 3; 2 faces 5; 4 faces 6 হিচাপে যোৰা মিলায়। গতিকে 3 থকা বৰ্গটো 1 থকা বৰ্গটোৰ বিপৰীত হয়।"
     }
   },
   {
@@ -3415,8 +3415,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Only the 8 corner cubes show three painted faces, whatever the size of the cube.",
-      "as": "কেৱল 8 টা কোণৰ ঘনকতহে তিনিটা ৰঙীন পিঠি থাকে।"
+      "en": "Three painted faces are only possible at the corners of the cube, and a cube has 8 corners, so 8 of the 27 unit cubes have three painted faces.",
+      "as": "তিনিপিঠি ৰঙ কেৱল ঘনকৰ কোণতহে সম্ভৱ, আৰু ঘনকৰ 8 টা কোণ আছে, গতিকে 27 একক ঘনকৰ 8 টাত তিনিপিঠি ৰঙ আছে। বাকী ঘনকবোৰ ধাৰত, পিঠিত বা থোকটোৰ ভিতৰত থাকে, গতিকে সিহঁতত এক, দুই বা শূন্য পিঠি ৰঙহে দেখা যায়।"
     }
   },
   {
@@ -3451,8 +3451,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each of the 12 edges leaves 1 cubes with two painted faces, so 12 x 1 = 12.",
-      "as": "12 টা কাষৰ প্ৰতিটোত 1 টা ঘনকত দুটা ৰঙীন পিঠি থাকে, সেয়ে 12 × 1 = 12।"
+      "en": "Two painted faces sit along the 12 edges. Each edge carries 3 − 2 = 1 such cubes, so 12 × 1 = 12. The corners show three painted faces and the face centres show one, so the edge cubes are the only ones with exactly two.",
+      "as": "দুইপিঠি ৰঙ 12 টা ধাৰত থাকে। প্ৰতিটো ধাৰত 3 − 2 = 1 টা এনে ঘনক থাকে, গতিকে 12 × 1 = 12। কোণৰ ঘনকত তিনিপিঠি আৰু পিঠিৰ মাজৰ ঘনকত একপিঠি ৰঙ থাকে, গতিকে ধাৰৰ ঘনকবোৰেই ঠিক দুইপিঠি ৰঙযুক্ত।"
     }
   },
   {
@@ -3487,8 +3487,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each of the 6 faces carries a 1 by 1 block of such cubes, so 6 x 1^2 = 6.",
-      "as": "6 টা পিঠিৰ প্ৰতিটোত 1 × 1 টা ঘনক থাকে, সেয়ে 6 × 1² = 6।"
+      "en": "One painted face sits in the middle of each face. Each face carries a 1 by 1 patch, so 6 × 1² = 6. The corners show three painted faces and the edges show two, so only the middle square of a face has exactly one.",
+      "as": "একপিঠি ৰঙ প্ৰতিখন পিঠিৰ মাজত থাকে। প্ৰতিখন পিঠিত 1 × 1 অংশ থাকে, গতিকে 6 × 1² = 6। কোণৰ ঘনকত তিনিপিঠি আৰু ধাৰৰ ঘনকত দুইপিঠি ৰঙ থাকে, গতিকে পিঠিৰ মাজৰ বৰ্গতহে ঠিক একপিঠি ৰঙ থাকে।"
     }
   },
   {
@@ -3523,8 +3523,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The unpainted cubes form the inner block of side 1, so (1)^3 = 1.",
-      "as": "ৰং নথকা ঘনকবোৰ ভিতৰৰ 1 একক বাহুৰ অংশ, সেয়ে (1)³ = 1।"
+      "en": "The unpainted cubes are the inner ones, a 1 by 1 by 1 block, so (1)³ = 1. Adding the four groups back together, 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³, counts every unit cube exactly once.",
+      "as": "ৰঙ নোপোৱা ঘনকবোৰ ভিতৰৰ, 1 × 1 × 1 থোক, গতিকে (1)³ = 1। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
@@ -3559,8 +3559,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "All 27 cubes minus the 1 inner ones gives 26.",
-      "as": "মুঠ 27 ৰপৰা ভিতৰৰ 1 টা বাদ দিলে 26 টা পোৱা যায়।"
+      "en": "The cube is cut into 3 × 3 × 3 = 27 unit cubes. Only the ones fully inside stay unpainted, and they form a 1 by 1 by 1 block of 1 cubes, so 27 − 1 = 26 cubes have paint on at least one face.",
+      "as": "ঘনকটো 3 × 3 × 3 = 27 একক ঘনকত কটা হয়। ভিতৰত সম্পূৰ্ণৰূপে থকা ঘনকবোৰহে ৰঙ নোপোৱাকৈ থাকে, সেইবোৰে 1 × 1 × 1 = 1 ঘনকৰ থোক গঠন কৰে, গতিকে 27 − 1 = 26 ঘনকত অন্ততঃ এপিঠিত ৰঙ আছে।"
     }
   },
   {
@@ -3595,8 +3595,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Only the 8 corner cubes show three painted faces, whatever the size of the cube.",
-      "as": "কেৱল 8 টা কোণৰ ঘনকতহে তিনিটা ৰঙীন পিঠি থাকে।"
+      "en": "Three painted faces are only possible at the corners of the cube, and a cube has 8 corners, so 8 of the 64 unit cubes have three painted faces.",
+      "as": "তিনিপিঠি ৰঙ কেৱল ঘনকৰ কোণতহে সম্ভৱ, আৰু ঘনকৰ 8 টা কোণ আছে, গতিকে 64 একক ঘনকৰ 8 টাত তিনিপিঠি ৰঙ আছে। বাকী ঘনকবোৰ ধাৰত, পিঠিত বা থোকটোৰ ভিতৰত থাকে, গতিকে সিহঁতত এক, দুই বা শূন্য পিঠি ৰঙহে দেখা যায়।"
     }
   },
   {
@@ -3631,8 +3631,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each of the 12 edges leaves 2 cubes with two painted faces, so 12 x 2 = 24.",
-      "as": "12 টা কাষৰ প্ৰতিটোত 2 টা ঘনকত দুটা ৰঙীন পিঠি থাকে, সেয়ে 12 × 2 = 24।"
+      "en": "Two painted faces sit along the 12 edges. Each edge carries 4 − 2 = 2 such cubes, so 12 × 2 = 24. The corners show three painted faces and the face centres show one, so the edge cubes are the only ones with exactly two.",
+      "as": "দুইপিঠি ৰঙ 12 টা ধাৰত থাকে। প্ৰতিটো ধাৰত 4 − 2 = 2 টা এনে ঘনক থাকে, গতিকে 12 × 2 = 24। কোণৰ ঘনকত তিনিপিঠি আৰু পিঠিৰ মাজৰ ঘনকত একপিঠি ৰঙ থাকে, গতিকে ধাৰৰ ঘনকবোৰেই ঠিক দুইপিঠি ৰঙযুক্ত।"
     }
   },
   {
@@ -3667,8 +3667,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each of the 6 faces carries a 2 by 2 block of such cubes, so 6 x 2^2 = 24.",
-      "as": "6 টা পিঠিৰ প্ৰতিটোত 2 × 2 টা ঘনক থাকে, সেয়ে 6 × 2² = 24।"
+      "en": "One painted face sits in the middle of each face. Each face carries a 2 by 2 patch, so 6 × 2² = 24. The corners show three painted faces and the edges show two, so only the middle square of a face has exactly one.",
+      "as": "একপিঠি ৰঙ প্ৰতিখন পিঠিৰ মাজত থাকে। প্ৰতিখন পিঠিত 2 × 2 অংশ থাকে, গতিকে 6 × 2² = 24। কোণৰ ঘনকত তিনিপিঠি আৰু ধাৰৰ ঘনকত দুইপিঠি ৰঙ থাকে, গতিকে পিঠিৰ মাজৰ বৰ্গতহে ঠিক একপিঠি ৰঙ থাকে।"
     }
   },
   {
@@ -3703,8 +3703,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The unpainted cubes form the inner block of side 2, so (2)^3 = 8.",
-      "as": "ৰং নথকা ঘনকবোৰ ভিতৰৰ 2 একক বাহুৰ অংশ, সেয়ে (2)³ = 8।"
+      "en": "The unpainted cubes are the inner ones, a 2 by 2 by 2 block, so (2)³ = 8. Adding the four groups back together, 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³, counts every unit cube exactly once.",
+      "as": "ৰঙ নোপোৱা ঘনকবোৰ ভিতৰৰ, 2 × 2 × 2 থোক, গতিকে (2)³ = 8। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
@@ -3739,8 +3739,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "All 64 cubes minus the 8 inner ones gives 56.",
-      "as": "মুঠ 64 ৰপৰা ভিতৰৰ 8 টা বাদ দিলে 56 টা পোৱা যায়।"
+      "en": "The cube is cut into 4 × 4 × 4 = 64 unit cubes. Only the ones fully inside stay unpainted, and they form a 2 by 2 by 2 block of 8 cubes, so 64 − 8 = 56 cubes have paint on at least one face.",
+      "as": "ঘনকটো 4 × 4 × 4 = 64 একক ঘনকত কটা হয়। ভিতৰত সম্পূৰ্ণৰূপে থকা ঘনকবোৰহে ৰঙ নোপোৱাকৈ থাকে, সেইবোৰে 2 × 2 × 2 = 8 ঘনকৰ থোক গঠন কৰে, গতিকে 64 − 8 = 56 ঘনকত অন্ততঃ এপিঠিত ৰঙ আছে।"
     }
   },
   {
@@ -3775,8 +3775,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Only the 8 corner cubes show three painted faces, whatever the size of the cube.",
-      "as": "কেৱল 8 টা কোণৰ ঘনকতহে তিনিটা ৰঙীন পিঠি থাকে।"
+      "en": "Three painted faces are only possible at the corners of the cube, and a cube has 8 corners, so 8 of the 125 unit cubes have three painted faces.",
+      "as": "তিনিপিঠি ৰঙ কেৱল ঘনকৰ কোণতহে সম্ভৱ, আৰু ঘনকৰ 8 টা কোণ আছে, গতিকে 125 একক ঘনকৰ 8 টাত তিনিপিঠি ৰঙ আছে। বাকী ঘনকবোৰ ধাৰত, পিঠিত বা থোকটোৰ ভিতৰত থাকে, গতিকে সিহঁতত এক, দুই বা শূন্য পিঠি ৰঙহে দেখা যায়।"
     }
   },
   {
@@ -3811,8 +3811,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each of the 12 edges leaves 3 cubes with two painted faces, so 12 x 3 = 36.",
-      "as": "12 টা কাষৰ প্ৰতিটোত 3 টা ঘনকত দুটা ৰঙীন পিঠি থাকে, সেয়ে 12 × 3 = 36।"
+      "en": "Two painted faces sit along the 12 edges. Each edge carries 5 − 2 = 3 such cubes, so 12 × 3 = 36. The corners show three painted faces and the face centres show one, so the edge cubes are the only ones with exactly two.",
+      "as": "দুইপিঠি ৰঙ 12 টা ধাৰত থাকে। প্ৰতিটো ধাৰত 5 − 2 = 3 টা এনে ঘনক থাকে, গতিকে 12 × 3 = 36। কোণৰ ঘনকত তিনিপিঠি আৰু পিঠিৰ মাজৰ ঘনকত একপিঠি ৰঙ থাকে, গতিকে ধাৰৰ ঘনকবোৰেই ঠিক দুইপিঠি ৰঙযুক্ত।"
     }
   },
   {
@@ -3847,8 +3847,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each of the 6 faces carries a 3 by 3 block of such cubes, so 6 x 3^2 = 54.",
-      "as": "6 টা পিঠিৰ প্ৰতিটোত 3 × 3 টা ঘনক থাকে, সেয়ে 6 × 3² = 54।"
+      "en": "One painted face sits in the middle of each face. Each face carries a 3 by 3 patch, so 6 × 3² = 54. The corners show three painted faces and the edges show two, so only the middle square of a face has exactly one.",
+      "as": "একপিঠি ৰঙ প্ৰতিখন পিঠিৰ মাজত থাকে। প্ৰতিখন পিঠিত 3 × 3 অংশ থাকে, গতিকে 6 × 3² = 54। কোণৰ ঘনকত তিনিপিঠি আৰু ধাৰৰ ঘনকত দুইপিঠি ৰঙ থাকে, গতিকে পিঠিৰ মাজৰ বৰ্গতহে ঠিক একপিঠি ৰঙ থাকে।"
     }
   },
   {
@@ -3883,8 +3883,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The unpainted cubes form the inner block of side 3, so (3)^3 = 27.",
-      "as": "ৰং নথকা ঘনকবোৰ ভিতৰৰ 3 একক বাহুৰ অংশ, সেয়ে (3)³ = 27।"
+      "en": "The unpainted cubes are the inner ones, a 3 by 3 by 3 block, so (3)³ = 27. Adding the four groups back together, 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³, counts every unit cube exactly once.",
+      "as": "ৰঙ নোপোৱা ঘনকবোৰ ভিতৰৰ, 3 × 3 × 3 থোক, গতিকে (3)³ = 27। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
@@ -3919,8 +3919,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "All 125 cubes minus the 27 inner ones gives 98.",
-      "as": "মুঠ 125 ৰপৰা ভিতৰৰ 27 টা বাদ দিলে 98 টা পোৱা যায়।"
+      "en": "The cube is cut into 5 × 5 × 5 = 125 unit cubes. Only the ones fully inside stay unpainted, and they form a 3 by 3 by 3 block of 27 cubes, so 125 − 27 = 98 cubes have paint on at least one face.",
+      "as": "ঘনকটো 5 × 5 × 5 = 125 একক ঘনকত কটা হয়। ভিতৰত সম্পূৰ্ণৰূপে থকা ঘনকবোৰহে ৰঙ নোপোৱাকৈ থাকে, সেইবোৰে 3 × 3 × 3 = 27 ঘনকৰ থোক গঠন কৰে, গতিকে 125 − 27 = 98 ঘনকত অন্ততঃ এপিঠিত ৰঙ আছে।"
     }
   },
   {
@@ -3955,8 +3955,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Only the 8 corner cubes show three painted faces, whatever the size of the cube.",
-      "as": "কেৱল 8 টা কোণৰ ঘনকতহে তিনিটা ৰঙীন পিঠি থাকে।"
+      "en": "Three painted faces are only possible at the corners of the cube, and a cube has 8 corners, so 8 of the 216 unit cubes have three painted faces.",
+      "as": "তিনিপিঠি ৰঙ কেৱল ঘনকৰ কোণতহে সম্ভৱ, আৰু ঘনকৰ 8 টা কোণ আছে, গতিকে 216 একক ঘনকৰ 8 টাত তিনিপিঠি ৰঙ আছে। বাকী ঘনকবোৰ ধাৰত, পিঠিত বা থোকটোৰ ভিতৰত থাকে, গতিকে সিহঁতত এক, দুই বা শূন্য পিঠি ৰঙহে দেখা যায়।"
     }
   },
   {
@@ -3991,8 +3991,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each of the 12 edges leaves 4 cubes with two painted faces, so 12 x 4 = 48.",
-      "as": "12 টা কাষৰ প্ৰতিটোত 4 টা ঘনকত দুটা ৰঙীন পিঠি থাকে, সেয়ে 12 × 4 = 48।"
+      "en": "Two painted faces sit along the 12 edges. Each edge carries 6 − 2 = 4 such cubes, so 12 × 4 = 48. The corners show three painted faces and the face centres show one, so the edge cubes are the only ones with exactly two.",
+      "as": "দুইপিঠি ৰঙ 12 টা ধাৰত থাকে। প্ৰতিটো ধাৰত 6 − 2 = 4 টা এনে ঘনক থাকে, গতিকে 12 × 4 = 48। কোণৰ ঘনকত তিনিপিঠি আৰু পিঠিৰ মাজৰ ঘনকত একপিঠি ৰঙ থাকে, গতিকে ধাৰৰ ঘনকবোৰেই ঠিক দুইপিঠি ৰঙযুক্ত।"
     }
   },
   {
@@ -4027,8 +4027,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each of the 6 faces carries a 4 by 4 block of such cubes, so 6 x 4^2 = 96.",
-      "as": "6 টা পিঠিৰ প্ৰতিটোত 4 × 4 টা ঘনক থাকে, সেয়ে 6 × 4² = 96।"
+      "en": "One painted face sits in the middle of each face. Each face carries a 4 by 4 patch, so 6 × 4² = 96. The corners show three painted faces and the edges show two, so only the middle square of a face has exactly one.",
+      "as": "একপিঠি ৰঙ প্ৰতিখন পিঠিৰ মাজত থাকে। প্ৰতিখন পিঠিত 4 × 4 অংশ থাকে, গতিকে 6 × 4² = 96। কোণৰ ঘনকত তিনিপিঠি আৰু ধাৰৰ ঘনকত দুইপিঠি ৰঙ থাকে, গতিকে পিঠিৰ মাজৰ বৰ্গতহে ঠিক একপিঠি ৰঙ থাকে।"
     }
   },
   {
@@ -4063,8 +4063,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The unpainted cubes form the inner block of side 4, so (4)^3 = 64.",
-      "as": "ৰং নথকা ঘনকবোৰ ভিতৰৰ 4 একক বাহুৰ অংশ, সেয়ে (4)³ = 64।"
+      "en": "The unpainted cubes are the inner ones, a 4 by 4 by 4 block, so (4)³ = 64. Adding the four groups back together, 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³, counts every unit cube exactly once.",
+      "as": "ৰঙ নোপোৱা ঘনকবোৰ ভিতৰৰ, 4 × 4 × 4 থোক, গতিকে (4)³ = 64। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
@@ -4099,8 +4099,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "All 216 cubes minus the 64 inner ones gives 152.",
-      "as": "মুঠ 216 ৰপৰা ভিতৰৰ 64 টা বাদ দিলে 152 টা পোৱা যায়।"
+      "en": "The cube is cut into 6 × 6 × 6 = 216 unit cubes. Only the ones fully inside stay unpainted, and they form a 4 by 4 by 4 block of 64 cubes, so 216 − 64 = 152 cubes have paint on at least one face.",
+      "as": "ঘনকটো 6 × 6 × 6 = 216 একক ঘনকত কটা হয়। ভিতৰত সম্পূৰ্ণৰূপে থকা ঘনকবোৰহে ৰঙ নোপোৱাকৈ থাকে, সেইবোৰে 4 × 4 × 4 = 64 ঘনকৰ থোক গঠন কৰে, গতিকে 216 − 64 = 152 ঘনকত অন্ততঃ এপিঠিত ৰঙ আছে।"
     }
   },
   {
@@ -4135,8 +4135,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Only the 8 corner cubes show three painted faces, whatever the size of the cube.",
-      "as": "কেৱল 8 টা কোণৰ ঘনকতহে তিনিটা ৰঙীন পিঠি থাকে।"
+      "en": "Three painted faces are only possible at the corners of the cube, and a cube has 8 corners, so 8 of the 343 unit cubes have three painted faces.",
+      "as": "তিনিপিঠি ৰঙ কেৱল ঘনকৰ কোণতহে সম্ভৱ, আৰু ঘনকৰ 8 টা কোণ আছে, গতিকে 343 একক ঘনকৰ 8 টাত তিনিপিঠি ৰঙ আছে। বাকী ঘনকবোৰ ধাৰত, পিঠিত বা থোকটোৰ ভিতৰত থাকে, গতিকে সিহঁতত এক, দুই বা শূন্য পিঠি ৰঙহে দেখা যায়।"
     }
   },
   {
@@ -4171,8 +4171,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each of the 12 edges leaves 5 cubes with two painted faces, so 12 x 5 = 60.",
-      "as": "12 টা কাষৰ প্ৰতিটোত 5 টা ঘনকত দুটা ৰঙীন পিঠি থাকে, সেয়ে 12 × 5 = 60।"
+      "en": "Two painted faces sit along the 12 edges. Each edge carries 7 − 2 = 5 such cubes, so 12 × 5 = 60. The corners show three painted faces and the face centres show one, so the edge cubes are the only ones with exactly two.",
+      "as": "দুইপিঠি ৰঙ 12 টা ধাৰত থাকে। প্ৰতিটো ধাৰত 7 − 2 = 5 টা এনে ঘনক থাকে, গতিকে 12 × 5 = 60। কোণৰ ঘনকত তিনিপিঠি আৰু পিঠিৰ মাজৰ ঘনকত একপিঠি ৰঙ থাকে, গতিকে ধাৰৰ ঘনকবোৰেই ঠিক দুইপিঠি ৰঙযুক্ত।"
     }
   },
   {
@@ -4207,8 +4207,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each of the 6 faces carries a 5 by 5 block of such cubes, so 6 x 5^2 = 150.",
-      "as": "6 টা পিঠিৰ প্ৰতিটোত 5 × 5 টা ঘনক থাকে, সেয়ে 6 × 5² = 150।"
+      "en": "One painted face sits in the middle of each face. Each face carries a 5 by 5 patch, so 6 × 5² = 150. The corners show three painted faces and the edges show two, so only the middle square of a face has exactly one.",
+      "as": "একপিঠি ৰঙ প্ৰতিখন পিঠিৰ মাজত থাকে। প্ৰতিখন পিঠিত 5 × 5 অংশ থাকে, গতিকে 6 × 5² = 150। কোণৰ ঘনকত তিনিপিঠি আৰু ধাৰৰ ঘনকত দুইপিঠি ৰঙ থাকে, গতিকে পিঠিৰ মাজৰ বৰ্গতহে ঠিক একপিঠি ৰঙ থাকে।"
     }
   },
   {
@@ -4243,8 +4243,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The unpainted cubes form the inner block of side 5, so (5)^3 = 125.",
-      "as": "ৰং নথকা ঘনকবোৰ ভিতৰৰ 5 একক বাহুৰ অংশ, সেয়ে (5)³ = 125।"
+      "en": "The unpainted cubes are the inner ones, a 5 by 5 by 5 block, so (5)³ = 125. Adding the four groups back together, 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³, counts every unit cube exactly once.",
+      "as": "ৰঙ নোপোৱা ঘনকবোৰ ভিতৰৰ, 5 × 5 × 5 থোক, গতিকে (5)³ = 125। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
@@ -4279,8 +4279,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "All 343 cubes minus the 125 inner ones gives 218.",
-      "as": "মুঠ 343 ৰপৰা ভিতৰৰ 125 টা বাদ দিলে 218 টা পোৱা যায়।"
+      "en": "The cube is cut into 7 × 7 × 7 = 343 unit cubes. Only the ones fully inside stay unpainted, and they form a 5 by 5 by 5 block of 125 cubes, so 343 − 125 = 218 cubes have paint on at least one face.",
+      "as": "ঘনকটো 7 × 7 × 7 = 343 একক ঘনকত কটা হয়। ভিতৰত সম্পূৰ্ণৰূপে থকা ঘনকবোৰহে ৰঙ নোপোৱাকৈ থাকে, সেইবোৰে 5 × 5 × 5 = 125 ঘনকৰ থোক গঠন কৰে, গতিকে 343 − 125 = 218 ঘনকত অন্ততঃ এপিঠিত ৰঙ আছে।"
     }
   },
   {
@@ -4309,15 +4309,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In a 2×2×2 cut every small cube lies at a corner of the big cube, and every corner cube has exactly 3 painted faces; hence all 8 small cubes qualify.",
-      "as": "2×2×2 কাটত প্ৰতিটো সৰু ঘনক ডাঙৰ ঘনকৰ কোণত থাকে আৰু প্ৰতিটো কোণৰ ঘনকৰ ঠিক 3 টা পিঠি ৰঙা হয়; সেয়ে মুঠ 8 টা।"
+      "en": "The unpainted cubes are the inner ones, a 0 by 0 by 0 block, so (0)³ = 8. Adding the four groups back together, 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³, counts every unit cube exactly once.",
+      "as": "ৰঙ নোপোৱা ঘনকবোৰ ভিতৰৰ, 0 × 0 × 0 থোক, গতিকে (0)³ = 8। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
     "id": "non-verbal-reasoning-018",
     "q": {
-      "en": "Odd one: Cube, Sphere, Cylinder, Triangle",
-      "as": "বেলেগটো: ঘনক, গোলক, চিলিণ্ডাৰ, ত্ৰিভুজ"
+      "en": "Three of these are three-dimensional solids and one is a flat plane figure. Which one is the plane figure?",
+      "as": "ইয়াৰ তিনিাটা ত্ৰিমাত্ৰিক ঘন বস্তু আৰু এটা সমতল দ্বিমাত্ৰিক আকৃতি। কোনটো সমতল আকৃতি?"
     },
     "options": [
       {
@@ -4339,8 +4339,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Triangle is a two-dimensional plane figure, whereas cube, sphere and cylinder are three-dimensional solids.",
-      "as": "ত্ৰিভুজ এটা দ্বিমাত্ৰিক সমতল আকৃতি, কিন্তু ঘনক, গোলক আৰু চিলিণ্ডাৰ ত্ৰিমাত্ৰিক কঠিন বস্তু।"
+      "en": "A cube, a sphere and a cylinder all have length, breadth and height, so they are three-dimensional solids that occupy space. A triangle has only length and breadth, so it is the flat figure and the odd one out.",
+      "as": "ঘনক, গোলক আৰু চিলিণ্ডাৰৰ দীঘ, প্ৰস্থ আৰু উচ্চতা তিনিওটা থাকে, গতিকে সিহঁত স্থান অধিকাৰ কৰা ত্ৰিমাত্ৰিক ঘন বস্তু। ত্ৰিভুজৰ কেৱল দীঘ আৰু প্ৰস্থ থাকে, গতিকে সেয়া সমতল আকৃতি আৰু বেলেগ।"
     }
   },
   {
@@ -4369,8 +4369,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Faces meeting at one corner are mutually adjacent, and adjacent faces can never be opposite. Since 1, 2 and 3 meet together, both 2 and 3 are adjacent to 1, so the opposite of 1 cannot be 2 or 3.",
-      "as": "একে কোণত মিলা পিঠিবোৰ পৰস্পৰ সংলগ্ন, আৰু সংলগ্ন পিঠি কেতিয়াও বিপৰীত নহয়। 1, 2, 3 একে কোণত থকা বাবে 2 আৰু 3 দুয়ো 1-ৰ সংলগ্ন, সেয়ে 1-ৰ বিপৰীত 2 বা 3 হ'ব নোৱাৰে।"
+      "en": "Faces that meet at one corner all touch each other, and two faces that touch can never be opposite. Since 1, 2 and 3 meet at the same corner, both 2 and 3 touch 1, so neither can be opposite 1.",
+      "as": "একে কোণত লগ হোৱা পিঠিবোৰে এটাই আনটোক স্পৰ্শ কৰে, আৰু স্পৰ্শ কৰা দুটা পিঠি কেতিয়াও বিপৰীত নহয়। 1, 2 আৰু 3 একে কোণত লগ হোৱা বাবে 2 আৰু 3 দুয়োটাই 1-ক স্পৰ্শ কৰে, গতিকে কোনোটাই 1-ৰ বিপৰীত নহয়।"
     }
   },
   {
@@ -4399,8 +4399,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In a 3×3×3 painted cube, small cubes with exactly one face painted lie at the centre of each of the 6 faces, giving 6.",
-      "as": "3×3×3 ৰঙা ঘনকত কেৱল এটা পিঠি ৰঙা সৰু ঘনকবোৰ 6 টা পিঠিৰ প্ৰতিখনৰ কেন্দ্ৰত থাকে, সেয়ে মুঠ 6 টা।"
+      "en": "A 3 by 3 by 3 cube has one centre square on each of its 6 faces, and that centre square is the only cube on the face with a single painted side: 6 faces × 1 = 6.",
+      "as": "3×3×3 ঘনকৰ 6 খন পিঠিৰ প্ৰতিখনৰ মাজত এটা কেন্দ্ৰীয় বৰ্গ থাকে, আৰু সেইটোৱেই একমাত্ৰ এক পিঠি ৰঙীন ঘনক: 6 × 1 = 6।"
     }
   },
   {
@@ -4429,8 +4429,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Cubes with exactly two faces painted lie on the edges excluding the corners; a cube has 12 edges, each giving one such cube, so 12.",
-      "as": "2 পিঠি ৰঙা সৰু ঘনকবোৰ কাষত (কোণ বাদ দি) থাকে; ঘনকৰ 12 ডাল কাষ থাকে, প্ৰতিডালৰ পৰা এটাকৈ, মুঠ 12।"
+      "en": "Two painted faces sit along the edges. A 3 by 3 by 3 cube has 12 edges with 3 − 2 = 1 middle cube each, so 12 × 1 = 12.",
+      "as": "দুই পিঠি ৰঙীন ঘনক ধাৰত থাকে। 3×3×3 ঘনকৰ 12 টা ধাৰ আছে, প্ৰতিটোত 3 − 2 = 1 টা মাজৰ ঘনক, গতিকে 12 × 1 = 12। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
@@ -4459,8 +4459,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A 2×3 block of six squares folds onto itself with overlapping faces and cannot close into a cube; valid cube nets are cross or T-type arrangements instead.",
-      "as": "6 টা বৰ্গৰ 2×3 আয়তটো ভাঁজ কৰিলে বৰ্গবোৰ ওপৰত পৰি যায় আৰু বন্ধ ঘনক নহয়; ক্ৰছ বা টি আকৃতিৰ নেটেহে ঘনক গঠন কৰে।"
+      "en": "Six squares in a 2 by 3 block cannot fold into a cube: folding the block closes a tube of four squares and the remaining two land on top of each other, leaving two faces open. The other arrangements listed are the eleven valid nets.",
+      "as": "2×3 আকৃতিৰ ছয় বৰ্গে ঘনক নহয়: ভাঁজ কৰিলে চাৰিটা বৰ্গৰ নলী বন্ধ হয় আৰু বাকী দুটা এটাৰ ওপৰত এটা পৰি দুই পিঠি খোলা থাকি যায়। আনবোৰ তালিকাভুক্ত বিন্যাস এঘাৰটা বৈধ জালৰ ভিতৰত।"
     }
   },
   {
@@ -4489,8 +4489,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The number of faces is a shape property; doubling each side of a cube changes its size and volume but it still has 6 faces.",
-      "as": "পিঠিৰ সংখ্যা এটা আকৃতিৰ ধৰ্ম; ঘনকৰ প্ৰতি বাহু দুগুণ কৰিলে আকাৰ আৰু আয়তন সলনি হয়, কিন্তু পিঠি 6-এই থাকে।"
+      "en": "Doubling every side makes the cube eight times bigger in volume, but the number of faces does not depend on size: a cube always has 6 faces, so it remains 6.",
+      "as": "প্ৰতিটো বাহু দুগুণ কৰিলে ঘনকৰ আয়তন আঠগুণ হয়, কিন্তু পিঠিৰ সংখ্যা জোখৰ ওপৰত নিৰ্ভৰ নকৰে: ঘনকৰ সদায় 6 টা পিঠি থাকে, গতিকে 6-তেই থাকে।"
     }
   },
   {
@@ -4519,38 +4519,38 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A cube has 6 faces, and a cuboid is also a solid with 6 rectangular faces, so the analogy Cube : 6 :: Cuboid : 6 gives 6.",
-      "as": "ঘনকৰ 6 টা পিঠি থাকে; ঘনাকৃতিও এটা ঘনবস্তু যাৰ 6 টা আয়তাকাৰ পিঠি থাকে, সেয়ে ঘনক : 6 :: ঘনাকৃতি : 6, অৰ্থাৎ উত্তৰ 6।"
+      "en": "The pair is asking for the number of faces of the second solid. A cuboid is a box whose six sides are rectangles instead of squares, and it still has a top and bottom, a front and back, a left and right, so the answer is the same as for the cube: 6 faces.",
+      "as": "যোৰটোৱে দ্বিতীয় ঘনবস্তুটোৰ পিঠিৰ সংখ্যা সুধিছে। ঘনাকাৰ বাকচৰ ছখন পিঠি বৰ্গৰ সলনি আয়তাকাৰ, কিন্তু ওপৰ-তল, আগ-পিছ, বাওঁ-সোঁ এই ছখন পিঠি সদায় থাকে, গতিকে ঘনকৰ দৰেই উত্তৰটো 6 পিঠি।"
     }
   },
   {
     "id": "non-verbal-reasoning-050",
     "q": {
-      "en": "If a dice shows 4 on top and 2 in front, which cannot be on the bottom if 4 opposite 3?",
-      "as": "পাশাত ওপৰত 4, সন্মুখত 2। যদি 4-ৰ বিপৰীতে 3, তলত কি নহ’ব?"
+      "en": "A die shows 1 on its top face and 3 on its front face. Which number is on the bottom face?",
+      "as": "পাশাৰ ওপৰৰ পিঠিত 1 আৰু সন্মুখৰ পিঠিত 3 আছে। তলৰ পিঠিত কোন সংখ্যা?"
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "6",
+        "as": "6"
       },
       {
-        "en": "3 is on bottom so 2 cannot be bottom",
-        "as": "তলত 3 সেয়ে 2 তলত নহয়"
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "5",
         "as": "5"
-      },
-      {
-        "en": "6",
-        "as": "6"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Faces 4 and 3 are opposite, so if 4 is on top then 3 must be on the bottom; since 2 is already at the front, 2 cannot also be on the bottom.",
-      "as": "4 আৰু 3 পৰস্পৰ বিপৰীত, সেয়ে ওপৰত 4 হ'লে তলত 3 থাকিবই; 2 সন্মুখত থকা বাবে তলতো থাকিব নোৱাৰে।"
+      "en": "Opposite faces of a die add to 7, so with 1 on top the bottom face is 7 − 1 = 6. The front face 3 does not change that, and 3 is a neighbour of 1, which a real die allows.",
+      "as": "পাশাৰ বিপৰীত পিঠিৰ যোগফল 7, গতিকে ওপৰত 1 থাকিলে তলৰ পিঠি 7 − 1 = 6 হয়। সন্মুখৰ পিঠি 3-এ এইটো সলনি নকৰে, আৰু প্ৰকৃত পাশাত 3, 1-ৰ কাষৰীয়া পিঠি হয়।"
     }
   },
   {
@@ -4579,8 +4579,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Only the inner cubes with no face on the surface remain unpainted; for a 4×4×4 cube this is (4−2)³ = 2³ = 8.",
-      "as": "কেৱল ভিতৰৰ যিবোৰ ঘনকৰ কোনো পিঠি বাহিৰৰ পৃষ্ঠত নাই সেইবোৰ ৰং নোহোৱা থাকে; 4×4×4 ঘনকৰ বাবে ই (4−2)³ = 8।"
+      "en": "The unpainted cubes are the ones with no face on the outside, which form a 4 − 2 = 2 by 2 by 2 block inside: 2 × 2 × 2 = 8.",
+      "as": "ৰঙ নোপোৱা ঘনকবোৰ বাহিৰৰ পিঠিত নপৰা ঘনক, সেইবোৰে ভিতৰত 4 − 2 = 2 × 2 × 2 আকৃতিৰ থোক গঠন কৰে: 2 × 2 × 2 = 8। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
@@ -4609,8 +4609,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A cube viewed along a body diagonal, i.e. from a vertex, projects as a regular hexagon, so hexagon is correct.",
-      "as": "ঘনক এটা শীৰ্ষবিন্দুৰ পৰা কৰ্ণৰ দিশে চালে নিয়মিত ষড়ভুজ হিচাপে দেখা যায়, সেয়ে ষড়ভুজ শুদ্ধ।"
+      "en": "Looking along a body diagonal, that is straight at a corner, the three faces that meet there project as three equal rhombi, and the outline of the cube becomes a regular hexagon.",
+      "as": "ঘনকৰ দেহ কৰ্ণৰ দিশেৰে, অৰ্থাৎ এটা কোণৰ পৰা চালে সেই কোণত লগ হোৱা তিনিখন পিঠি তিনিটা সমান ৰম্বাছ হিচাপে দেখা যায়, আৰু ঘনকৰ বাহিৰা ৰেখা এটা সমষড়ভুজ হয়।"
     }
   },
   {
@@ -4639,15 +4639,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The small cubes at the middle of each edge have exactly two painted faces; a cube has 12 edges, so there are 12 such cubes.",
-      "as": "প্ৰতিটো ধাৰৰ মাজত থকা সৰু ঘনকত ঠিক দুটা ৰঙা পিঠি থাকে; ঘনকৰ 12টা ধাৰ, সেয়ে এনে 12টা ঘনক আছে।"
+      "en": "The unpainted cubes are the inner ones, a 1 by 1 by 1 block, so (1)³ = 12. Adding the four groups back together, 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³, counts every unit cube exactly once.",
+      "as": "ৰঙ নোপোৱা ঘনকবোৰ ভিতৰৰ, 1 × 1 × 1 থোক, গতিকে (1)³ = 12। চাৰিওটা দল যোগ কৰিলে 8 + 12(n − 2) + 6(n − 2)² + (n − 2)³ = n³ হয়, অৰ্থাৎ প্ৰতিটো একক ঘনক এবাৰকৈ ধৰা পৰে।"
     }
   },
   {
     "id": "non-verbal-reasoning-072",
     "q": {
-      "en": "On a dice, opposite faces add up to 7. If 3 is on top, which number is at the bottom?",
-      "as": "পাশাত বিপৰীত পিঠিৰ যোগফল 7। যদি 3 ওপৰত থাকে, তলৰ সংখ্যা কি?"
+      "en": "On a dice, opposite faces add up to 7. If 5 is on top, which number is at the bottom?",
+      "as": "পাশাত বিপৰীত পিঠিৰ যোগফল 7। যদি 5 ওপৰত থাকে, তলৰ সংখ্যা কি?"
     },
     "options": [
       {
@@ -4667,10 +4667,10 @@
         "as": "5"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The bottom face is opposite the top face, so it is 7 - 3 = 4.",
-      "as": "তলৰ পিঠি ওপৰৰ পিঠিৰ বিপৰীত, সেয়ে ই 7 − 3 = 4।"
+      "en": "Opposite faces of a die add to 7, so the bottom face is 7 minus the top face: 7 − 5 = 2. The pairs 1–6, 2–5 and 3–4 always hold, so a 5 on top puts its partner 2 underneath.",
+      "as": "পাশাৰ বিপৰীত পিঠিৰ যোগফল 7, গতিকে তলৰ পিঠি = 7 − ওপৰৰ পিঠি = 7 − 5 = 2। 1–6, 2–5 আৰু 3–4 যোৰবোৰ সদায় থাকে, গতিকে ওপৰত 5 থাকিলে তলত তাৰ যোৰধৰা 2 থাকে।"
     }
   },
   {
@@ -4699,8 +4699,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A cube has 6 faces, so its net is made of 6 squares.",
-      "as": "ঘনকৰ 6টা পিঠি, সেয়ে ইয়াৰ জাল 6টা বৰ্গৰে গঠিত।"
+      "en": "A net is the cube unfolded flat, so it needs one square for every face. A cube has 6 faces, so 6 squares.",
+      "as": "জাল হৈছে ঘনক সমতলত মেলি দিয়া ৰূপ, গতিকে প্ৰতিখন পিঠিৰ বাবে এটা বৰ্গ লাগে। ঘনকৰ 6 পিঠি, গতিকে 6 বৰ্গ।"
     }
   }
 ]

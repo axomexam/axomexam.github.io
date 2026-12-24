@@ -1,0 +1,50 @@
+{
+ "batch": 892,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/embedded-figures/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 embedded-figure bank. Built audit/embedded.py, which reads the drawing as a graph of segments (outline, chords, plain rectangles), lists every simple cycle, and compares each option with those cycles by side count and shape. The rebuilt bank verifies 117 of 117.",
+ "summary": {
+  "scanned": 117,
+  "confirmed_on_article": 117,
+  "no_article_found": 0,
+  "explanations_rebuilt": 117,
+  "duplicate_facts_repaired": 64,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 32,
+  "structural_fixes": 117,
+  "explanation_rewrites": 117,
+  "total_corrections": 234,
+  "already_correct": 0,
+  "gate": "audit_file PASS 117/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A26 B28 C24 D39, longest run 4",
+  "removal": "117->117 questions, no question removed",
+  "answer_types": "options are four drawn polygons",
+  "verifier": "audit/embedded.py: 117 of 117 rows have exactly one option among the drawn cycles"
+ },
+ "defects": [
+  {
+   "type": "self_contradicting_sentence",
+   "rows": 32,
+   "detail": "the sentence read \"the 0 chords drawn inside it close a square\" — it counted zero chords and then said those chords closed a shape"
+  },
+  {
+   "type": "duplicate_fact",
+   "rows": 64,
+   "detail": "one drawing was reused 64 times, so a third of the bank asked the same picture again"
+  },
+  {
+   "type": "unverifiable_key",
+   "rows": 23,
+   "detail": "the keyed option was a bare line, which no cycle can confirm, and the drawing itself was a nested copy of another sheet"
+  }
+ ],
+ "notes": [
+  "A drawing is a graph: outline edges plus chords. Every simple cycle is a shape the drawing really contains, and that is what \"embedded\" means.",
+  "The outline rectangle in these files is sometimes a plain <rect> rather than a polygon, so the reader has to accept both, and ignore the rounded frame.",
+  "A chord endpoint on an outline edge splits that edge in two, so collinear vertices must be dropped before shapes are compared."
+ ],
+ "final_state": "117 distinct drawings, 117 distinct explanations in both languages, four different side counts per row with exactly one of them drawn",
+ "supersedes": "audit/ledger-883.json (deleted: it described drawings that no longer exist, and its reader counted shapes whose edges were never drawn)"
+}

@@ -31,8 +31,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The apex is joined to 1 point on the base, so the base is cut into 2 parts. Picking any two base points with the apex gives 2 + 1 + ... + 1 = 3 triangles.",
-      "as": "শীৰ্ষবিন্দুৰপৰা ভূমিৰ 1 টা বিন্দুলৈ ৰেখা টনা হৈছে, সেয়ে ভূমি 2 ভাগত বিভক্ত। শীৰ্ষবিন্দুৰ সৈতে যিকোনো দুটা ভূমি-বিন্দু ল'লে 3 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 2, 1 - the total is 3.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 2, 1 - মুঠ 3 টা।"
     }
   },
   {
@@ -42,7 +42,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"12\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"50\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"14.28\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "5",
@@ -67,8 +67,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There is 1 line from the apex plus the two sides and the base, so 4 straight lines.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 1 টা ৰেখা, দুটা বাহু আৰু ভূমি লৈ মুঠ 4 টা সৰলৰেখা।"
+      "en": "The drawing has 4 line pieces, but pieces that lie on the same straight line count as one, so the figure has 4 straight lines.",
+      "as": "চিত্ৰখনত 4 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 4 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -103,8 +103,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The apex is joined to 2 points on the base, so the base is cut into 3 parts. Picking any two base points with the apex gives 3 + 2 + ... + 1 = 6 triangles.",
-      "as": "শীৰ্ষবিন্দুৰপৰা ভূমিৰ 2 টা বিন্দুলৈ ৰেখা টনা হৈছে, সেয়ে ভূমি 3 ভাগত বিভক্ত। শীৰ্ষবিন্দুৰ সৈতে যিকোনো দুটা ভূমি-বিন্দু ল'লে 6 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 1, 2, 2, 1 - the total is 6.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 1, 2, 2, 1 - মুঠ 6 টা।"
     }
   },
   {
@@ -114,7 +114,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"12\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"37\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"63\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"14.28\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"38.78\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"63.22\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "6",
@@ -139,8 +139,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 2 lines from the apex plus the two sides and the base, so 5 straight lines.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 2 টা ৰেখা, দুটা বাহু আৰু ভূমি লৈ মুঠ 5 টা সৰলৰেখা।"
+      "en": "The drawing has 5 line pieces, but pieces that lie on the same straight line count as one, so the figure has 5 straight lines.",
+      "as": "চিত্ৰখনত 5 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 5 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The apex is joined to 3 points on the base, so the base is cut into 4 parts. Picking any two base points with the apex gives 4 + 3 + ... + 1 = 10 triangles.",
-      "as": "শীৰ্ষবিন্দুৰপৰা ভূমিৰ 3 টা বিন্দুলৈ ৰেখা টনা হৈছে, সেয়ে ভূমি 4 ভাগত বিভক্ত। শীৰ্ষবিন্দুৰ সৈতে যিকোনো দুটা ভূমি-বিন্দু ল'লে 10 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 3, 2, 1 - the total is 10.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 3, 2, 1 - মুঠ 10 টা।"
     }
   },
   {
@@ -186,7 +186,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"12\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"50\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"70\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"14.28\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"32.20\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"69.80\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "6",
@@ -211,8 +211,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 3 lines from the apex plus the two sides and the base, so 6 straight lines.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 3 টা ৰেখা, দুটা বাহু আৰু ভূমি লৈ মুঠ 6 টা সৰলৰেখা।"
+      "en": "The drawing has 6 line pieces, but pieces that lie on the same straight line count as one, so the figure has 6 straight lines.",
+      "as": "চিত্ৰখনত 6 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 6 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -247,8 +247,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The apex is joined to 4 points on the base, so the base is cut into 5 parts. Picking any two base points with the apex gives 5 + 4 + ... + 1 = 15 triangles.",
-      "as": "শীৰ্ষবিন্দুৰপৰা ভূমিৰ 4 টা বিন্দুলৈ ৰেখা টনা হৈছে, সেয়ে ভূমি 5 ভাগত বিভক্ত। শীৰ্ষবিন্দুৰ সৈতে যিকোনো দুটা ভূমি-বিন্দু ল'লে 15 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 5, 4, 3, 2, 1 - the total is 15.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 5, 4, 3, 2, 1 - মুঠ 15 টা।"
     }
   },
   {
@@ -258,7 +258,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"12\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"26\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"42\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"58\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"74\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"14.28\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"28.44\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"43.48\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"58.52\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"73.56\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "8",
@@ -283,8 +283,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 4 lines from the apex plus the two sides and the base, so 7 straight lines.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 4 টা ৰেখা, দুটা বাহু আৰু ভূমি লৈ মুঠ 7 টা সৰলৰেখা।"
+      "en": "The drawing has 7 line pieces, but pieces that lie on the same straight line count as one, so the figure has 7 straight lines.",
+      "as": "চিত্ৰখনত 7 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 7 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -319,8 +319,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The apex is joined to 5 points on the base, so the base is cut into 6 parts. Picking any two base points with the apex gives 6 + 5 + ... + 1 = 21 triangles.",
-      "as": "শীৰ্ষবিন্দুৰপৰা ভূমিৰ 5 টা বিন্দুলৈ ৰেখা টনা হৈছে, সেয়ে ভূমি 6 ভাগত বিভক্ত। শীৰ্ষবিন্দুৰ সৈতে যিকোনো দুটা ভূমি-বিন্দু ল'লে 21 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 2, 1, 4, 4, 2, 1, 2, 1 - the total is 21.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 2, 1, 4, 4, 2, 1, 2, 1 - মুঠ 21 টা।"
     }
   },
   {
@@ -330,7 +330,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"12\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"23\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"37\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"50\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"63\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"77\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"14.28\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"25.62\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"38.78\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"63.22\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"76.38\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "9",
@@ -355,8 +355,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 5 lines from the apex plus the two sides and the base, so 8 straight lines.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 5 টা ৰেখা, দুটা বাহু আৰু ভূমি লৈ মুঠ 8 টা সৰলৰেখা।"
+      "en": "The drawing has 8 line pieces, but pieces that lie on the same straight line count as one, so the figure has 8 straight lines.",
+      "as": "চিত্ৰখনত 8 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 8 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -391,8 +391,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The apex is joined to 6 points on the base, so the base is cut into 7 parts. Picking any two base points with the apex gives 7 + 6 + ... + 1 = 28 triangles.",
-      "as": "শীৰ্ষবিন্দুৰপৰা ভূমিৰ 6 টা বিন্দুলৈ ৰেখা টনা হৈছে, সেয়ে ভূমি 7 ভাগত বিভক্ত। শীৰ্ষবিন্দুৰ সৈতে যিকোনো দুটা ভূমি-বিন্দু ল'লে 28 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 3, 6, 3, 2, 4, 2, 1, 2, 1 - the total is 28.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 3, 6, 3, 2, 4, 2, 1, 2, 1 - মুঠ 28 টা।"
     }
   },
   {
@@ -402,7 +402,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"12\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"21\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"33\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"44\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"56\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"67\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"79\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"14.28\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"23.74\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"35.02\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"45.36\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"56.64\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"66.98\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"78.26\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "9",
@@ -427,8 +427,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 6 lines from the apex plus the two sides and the base, so 9 straight lines.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 6 টা ৰেখা, দুটা বাহু আৰু ভূমি লৈ মুঠ 9 টা সৰলৰেখা।"
+      "en": "The drawing has 9 line pieces, but pieces that lie on the same straight line count as one, so the figure has 9 straight lines.",
+      "as": "চিত্ৰখনত 9 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 9 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -463,8 +463,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The apex is joined to 7 points on the base, so the base is cut into 8 parts. Picking any two base points with the apex gives 8 + 7 + ... + 1 = 36 triangles.",
-      "as": "শীৰ্ষবিন্দুৰপৰা ভূমিৰ 7 টা বিন্দুলৈ ৰেখা টনা হৈছে, সেয়ে ভূমি 8 ভাগত বিভক্ত। শীৰ্ষবিন্দুৰ সৈতে যিকোনো দুটা ভূমি-বিন্দু ল'লে 36 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 8, 7, 6, 5, 4, 3, 2, 1 - the total is 36.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 8, 7, 6, 5, 4, 3, 2, 1 - মুঠ 36 টা।"
     }
   },
   {
@@ -474,7 +474,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"12\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"20\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"40\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"50\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"60\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"70\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"80\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"14.28\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"22.80\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"32.20\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"41.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"60.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"69.80\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"79.20\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "11",
@@ -499,8 +499,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 7 lines from the apex plus the two sides and the base, so 10 straight lines.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 7 টা ৰেখা, দুটা বাহু আৰু ভূমি লৈ মুঠ 10 টা সৰলৰেখা।"
+      "en": "The drawing has 10 line pieces, but pieces that lie on the same straight line count as one, so the figure has 10 straight lines.",
+      "as": "চিত্ৰখনত 10 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 10 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The apex is joined to 8 points on the base, so the base is cut into 9 parts. Picking any two base points with the apex gives 9 + 8 + ... + 1 = 45 triangles.",
-      "as": "শীৰ্ষবিন্দুৰপৰা ভূমিৰ 8 টা বিন্দুলৈ ৰেখা টনা হৈছে, সেয়ে ভূমি 9 ভাগত বিভক্ত। শীৰ্ষবিন্দুৰ সৈতে যিকোনো দুটা ভূমি-বিন্দু ল'লে 45 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 1, 8, 2, 6, 3, 4, 4, 2, 5, 4, 3, 2, 1 - the total is 45.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 1, 8, 2, 6, 3, 4, 4, 2, 5, 4, 3, 2, 1 - মুঠ 45 টা।"
     }
   },
   {
@@ -546,7 +546,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"12\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"19\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"28\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"37\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"46\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"54\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"63\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"72\" y2=\"90\"/><line x1=\"50\" y1=\"12\" x2=\"81\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"14.28\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"21.86\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"30.32\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"38.78\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"47.24\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"54.76\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"63.22\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"71.68\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"14.28\" x2=\"80.14\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "12",
@@ -571,8 +571,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 8 lines from the apex plus the two sides and the base, so 11 straight lines.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 8 টা ৰেখা, দুটা বাহু আৰু ভূমি লৈ মুঠ 11 টা সৰলৰেখা।"
+      "en": "The drawing has 11 line pieces, but pieces that lie on the same straight line count as one, so the figure has 11 straight lines.",
+      "as": "চিত্ৰখনত 11 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 11 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -607,8 +607,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Count by size: 4 of 1x1, 1 of 2x2 = 5 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 4 টা 1×1, 1 টা 2×2 = 5 টা বৰ্গ।"
+      "en": "The figure is a grid of 2 columns and 2 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 2 = 4; side 2: 1 × 1 = 1. The total is 5.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 2 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 2 = 4; side 2: 1 × 1 = 1। মুঠ 5 টা।"
     }
   },
   {
@@ -618,7 +618,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"62\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"62\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"62\"/><line x1=\"10\" y1=\"10\" x2=\"62\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"62\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"62\" y2=\"62\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.84\" y1=\"12.40\" x2=\"37.84\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.28\" y1=\"12.40\" x2=\"62.28\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"62.28\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"36.84\" x2=\"62.28\" y2=\"36.84\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"61.28\" x2=\"62.28\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "9",
@@ -643,8 +643,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Choosing 2 of the 3 vertical lines and 2 of the 3 horizontal lines gives 3C2 x 3C2 = 9 rectangles.",
-      "as": "3 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 3 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 9 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 3 vertical and 3 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(3,2) = 3 × 3 = 9.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 3 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(3,2) = 9।"
     }
   },
   {
@@ -679,8 +679,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Count by size: 6 of 1x1, 2 of 2x2 = 8 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 6 টা 1×1, 2 টা 2×2 = 8 টা বৰ্গ।"
+      "en": "The figure is a grid of 2 columns and 3 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 3 = 6; side 2: 1 × 2 = 2. The total is 8.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 3 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 3 = 6; side 2: 1 × 2 = 2। মুঠ 8 টা।"
     }
   },
   {
@@ -690,7 +690,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"62\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"62\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"62\" y2=\"62\"/><line x1=\"10\" y1=\"88\" x2=\"62\" y2=\"88\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.84\" y1=\"12.40\" x2=\"37.84\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.28\" y1=\"12.40\" x2=\"62.28\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"62.28\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"36.84\" x2=\"62.28\" y2=\"36.84\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"61.28\" x2=\"62.28\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"85.72\" x2=\"62.28\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "19",
@@ -715,8 +715,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choosing 2 of the 3 vertical lines and 2 of the 4 horizontal lines gives 3C2 x 4C2 = 18 rectangles.",
-      "as": "3 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 4 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 18 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 3 vertical and 4 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(4,2) = 3 × 6 = 18.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 4 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(4,2) = 18।"
     }
   },
   {
@@ -751,8 +751,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Count by size: 9 of 1x1, 4 of 2x2, 1 of 3x3 = 14 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 9 টা 1×1, 4 টা 2×2, 1 টা 3×3 = 14 টা বৰ্গ।"
+      "en": "The figure is a grid of 3 columns and 3 rows of unit squares, so every square side is a whole number of cells. side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1. The total is 14.",
+      "as": "চিত্ৰখন 3 স্তম্ভ আৰু 3 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1। মুঠ 14 টা।"
     }
   },
   {
@@ -762,7 +762,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"88\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"88\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"88\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"88\" y2=\"62\"/><line x1=\"10\" y1=\"88\" x2=\"88\" y2=\"88\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.84\" y1=\"12.40\" x2=\"37.84\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.28\" y1=\"12.40\" x2=\"62.28\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"86.72\" y1=\"12.40\" x2=\"86.72\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"86.72\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"36.84\" x2=\"86.72\" y2=\"36.84\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"61.28\" x2=\"86.72\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"85.72\" x2=\"86.72\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "37",
@@ -787,8 +787,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Choosing 2 of the 4 vertical lines and 2 of the 4 horizontal lines gives 4C2 x 4C2 = 36 rectangles.",
-      "as": "4 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 4 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 36 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 4 vertical and 4 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(4,2) × C(4,2) = 6 × 6 = 36.",
+      "as": "চিত্ৰখনত 4 টা উলম্ব আৰু 4 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(4,2) × C(4,2) = 36।"
     }
   },
   {
@@ -823,8 +823,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Count by size: 8 of 1x1, 3 of 2x2 = 11 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 8 টা 1×1, 3 টা 2×2 = 11 টা বৰ্গ।"
+      "en": "The figure is a grid of 2 columns and 4 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 4 = 8; side 2: 1 × 3 = 3. The total is 11.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 4 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 4 = 8; side 2: 1 × 3 = 3। মুঠ 11 টা।"
     }
   },
   {
@@ -834,7 +834,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"50\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"50\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"50\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"50\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"32.20\" y1=\"12.40\" x2=\"32.20\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"12.40\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"51.00\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"31.20\" x2=\"51.00\" y2=\"31.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"50.00\" x2=\"51.00\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"68.80\" x2=\"51.00\" y2=\"68.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "30",
@@ -859,8 +859,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Choosing 2 of the 3 vertical lines and 2 of the 5 horizontal lines gives 3C2 x 5C2 = 30 rectangles.",
-      "as": "3 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 5 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 30 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 3 vertical and 5 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(5,2) = 3 × 10 = 30.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 5 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(5,2) = 30।"
     }
   },
   {
@@ -895,8 +895,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Count by size: 12 of 1x1, 6 of 2x2, 2 of 3x3 = 20 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 12 টা 1×1, 6 টা 2×2, 2 টা 3×3 = 20 টা বৰ্গ।"
+      "en": "The figure is a grid of 3 columns and 4 rows of unit squares, so every square side is a whole number of cells. side 1: 3 × 4 = 12; side 2: 2 × 3 = 6; side 3: 1 × 2 = 2. The total is 20.",
+      "as": "চিত্ৰখন 3 স্তম্ভ আৰু 4 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 3 × 4 = 12; side 2: 2 × 3 = 6; side 3: 1 × 2 = 2। মুঠ 20 টা।"
     }
   },
   {
@@ -906,7 +906,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"70\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"70\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"70\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"70\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"70\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"32.20\" y1=\"12.40\" x2=\"32.20\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"12.40\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"69.80\" y1=\"12.40\" x2=\"69.80\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"69.80\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"31.20\" x2=\"69.80\" y2=\"31.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"50.00\" x2=\"69.80\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"68.80\" x2=\"69.80\" y2=\"68.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"69.80\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "61",
@@ -931,8 +931,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Choosing 2 of the 4 vertical lines and 2 of the 5 horizontal lines gives 4C2 x 5C2 = 60 rectangles.",
-      "as": "4 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 5 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 60 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 4 vertical and 5 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(4,2) × C(5,2) = 6 × 10 = 60.",
+      "as": "চিত্ৰখনত 4 টা উলম্ব আৰু 5 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(4,2) × C(5,2) = 60।"
     }
   },
   {
@@ -967,8 +967,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Count by size: 16 of 1x1, 9 of 2x2, 4 of 3x3, 1 of 4x4 = 30 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 16 টা 1×1, 9 টা 2×2, 4 টা 3×3, 1 টা 4×4 = 30 টা বৰ্গ।"
+      "en": "The figure is a grid of 4 columns and 4 rows of unit squares, so every square side is a whole number of cells. side 1: 4 × 4 = 16; side 2: 3 × 3 = 9; side 3: 2 × 2 = 4; side 4: 1 × 1 = 1. The total is 30.",
+      "as": "চিত্ৰখন 4 স্তম্ভ আৰু 4 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 4 × 4 = 16; side 2: 3 × 3 = 9; side 3: 2 × 2 = 4; side 4: 1 × 1 = 1। মুঠ 30 টা।"
     }
   },
   {
@@ -978,7 +978,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"90\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"90\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"90\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"32.20\" y1=\"12.40\" x2=\"32.20\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"12.40\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"69.80\" y1=\"12.40\" x2=\"69.80\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"12.40\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"88.60\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"31.20\" x2=\"88.60\" y2=\"31.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"50.00\" x2=\"88.60\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"68.80\" x2=\"88.60\" y2=\"68.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "101",
@@ -1003,8 +1003,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Choosing 2 of the 5 vertical lines and 2 of the 5 horizontal lines gives 5C2 x 5C2 = 100 rectangles.",
-      "as": "5 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 5 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 100 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 5 vertical and 5 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(5,2) × C(5,2) = 10 × 10 = 100.",
+      "as": "চিত্ৰখনত 5 টা উলম্ব আৰু 5 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(5,2) × C(5,2) = 100।"
     }
   },
   {
@@ -1039,8 +1039,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Count by size: 10 of 1x1, 4 of 2x2 = 14 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 10 টা 1×1, 4 টা 2×2 = 14 টা বৰ্গ।"
+      "en": "The figure is a grid of 2 columns and 5 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 5 = 10; side 2: 1 × 4 = 4. The total is 14.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 5 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 5 = 10; side 2: 1 × 4 = 4। মুঠ 14 টা।"
     }
   },
   {
@@ -1050,7 +1050,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"26\" y1=\"10\" x2=\"26\" y2=\"90\"/><line x1=\"42\" y1=\"10\" x2=\"42\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"42\" y2=\"10\"/><line x1=\"10\" y1=\"26\" x2=\"42\" y2=\"26\"/><line x1=\"10\" y1=\"42\" x2=\"42\" y2=\"42\"/><line x1=\"10\" y1=\"58\" x2=\"42\" y2=\"58\"/><line x1=\"10\" y1=\"74\" x2=\"42\" y2=\"74\"/><line x1=\"10\" y1=\"90\" x2=\"42\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"28.44\" y1=\"12.40\" x2=\"28.44\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"43.48\" y1=\"12.40\" x2=\"43.48\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"43.48\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"27.44\" x2=\"43.48\" y2=\"27.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"42.48\" x2=\"43.48\" y2=\"42.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"57.52\" x2=\"43.48\" y2=\"57.52\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"72.56\" x2=\"43.48\" y2=\"72.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"43.48\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "45",
@@ -1075,8 +1075,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Choosing 2 of the 3 vertical lines and 2 of the 6 horizontal lines gives 3C2 x 6C2 = 45 rectangles.",
-      "as": "3 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 6 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 45 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 3 vertical and 6 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(6,2) = 3 × 15 = 45.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 6 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(6,2) = 45।"
     }
   },
   {
@@ -1111,8 +1111,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Count by size: 15 of 1x1, 8 of 2x2, 3 of 3x3 = 26 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 15 টা 1×1, 8 টা 2×2, 3 টা 3×3 = 26 টা বৰ্গ।"
+      "en": "The figure is a grid of 3 columns and 5 rows of unit squares, so every square side is a whole number of cells. side 1: 3 × 5 = 15; side 2: 2 × 4 = 8; side 3: 1 × 3 = 3. The total is 26.",
+      "as": "চিত্ৰখন 3 স্তম্ভ আৰু 5 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 3 × 5 = 15; side 2: 2 × 4 = 8; side 3: 1 × 3 = 3। মুঠ 26 টা।"
     }
   },
   {
@@ -1122,7 +1122,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"26\" y1=\"10\" x2=\"26\" y2=\"90\"/><line x1=\"42\" y1=\"10\" x2=\"42\" y2=\"90\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"58\" y2=\"10\"/><line x1=\"10\" y1=\"26\" x2=\"58\" y2=\"26\"/><line x1=\"10\" y1=\"42\" x2=\"58\" y2=\"42\"/><line x1=\"10\" y1=\"58\" x2=\"58\" y2=\"58\"/><line x1=\"10\" y1=\"74\" x2=\"58\" y2=\"74\"/><line x1=\"10\" y1=\"90\" x2=\"58\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"28.44\" y1=\"12.40\" x2=\"28.44\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"43.48\" y1=\"12.40\" x2=\"43.48\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"58.52\" y1=\"12.40\" x2=\"58.52\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"58.52\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"27.44\" x2=\"58.52\" y2=\"27.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"42.48\" x2=\"58.52\" y2=\"42.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"57.52\" x2=\"58.52\" y2=\"57.52\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"72.56\" x2=\"58.52\" y2=\"72.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"58.52\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "91",
@@ -1147,8 +1147,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choosing 2 of the 4 vertical lines and 2 of the 6 horizontal lines gives 4C2 x 6C2 = 90 rectangles.",
-      "as": "4 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 6 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 90 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 4 vertical and 6 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(4,2) × C(6,2) = 6 × 15 = 90.",
+      "as": "চিত্ৰখনত 4 টা উলম্ব আৰু 6 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(4,2) × C(6,2) = 90।"
     }
   },
   {
@@ -1183,8 +1183,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Count by size: 20 of 1x1, 12 of 2x2, 6 of 3x3, 2 of 4x4 = 40 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 20 টা 1×1, 12 টা 2×2, 6 টা 3×3, 2 টা 4×4 = 40 টা বৰ্গ।"
+      "en": "The figure is a grid of 4 columns and 5 rows of unit squares, so every square side is a whole number of cells. side 1: 4 × 5 = 20; side 2: 3 × 4 = 12; side 3: 2 × 3 = 6; side 4: 1 × 2 = 2. The total is 40.",
+      "as": "চিত্ৰখন 4 স্তম্ভ আৰু 5 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 4 × 5 = 20; side 2: 3 × 4 = 12; side 3: 2 × 3 = 6; side 4: 1 × 2 = 2। মুঠ 40 টা।"
     }
   },
   {
@@ -1194,7 +1194,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"26\" y1=\"10\" x2=\"26\" y2=\"90\"/><line x1=\"42\" y1=\"10\" x2=\"42\" y2=\"90\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"90\"/><line x1=\"74\" y1=\"10\" x2=\"74\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"74\" y2=\"10\"/><line x1=\"10\" y1=\"26\" x2=\"74\" y2=\"26\"/><line x1=\"10\" y1=\"42\" x2=\"74\" y2=\"42\"/><line x1=\"10\" y1=\"58\" x2=\"74\" y2=\"58\"/><line x1=\"10\" y1=\"74\" x2=\"74\" y2=\"74\"/><line x1=\"10\" y1=\"90\" x2=\"74\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"28.44\" y1=\"12.40\" x2=\"28.44\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"43.48\" y1=\"12.40\" x2=\"43.48\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"58.52\" y1=\"12.40\" x2=\"58.52\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"73.56\" y1=\"12.40\" x2=\"73.56\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"73.56\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"27.44\" x2=\"73.56\" y2=\"27.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"42.48\" x2=\"73.56\" y2=\"42.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"57.52\" x2=\"73.56\" y2=\"57.52\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"72.56\" x2=\"73.56\" y2=\"72.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"73.56\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "151",
@@ -1219,8 +1219,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Choosing 2 of the 5 vertical lines and 2 of the 6 horizontal lines gives 5C2 x 6C2 = 150 rectangles.",
-      "as": "5 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 6 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 150 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 5 vertical and 6 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(5,2) × C(6,2) = 10 × 15 = 150.",
+      "as": "চিত্ৰখনত 5 টা উলম্ব আৰু 6 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(5,2) × C(6,2) = 150।"
     }
   },
   {
@@ -1255,8 +1255,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Count by size: 5 of 1x1 = 5 squares.",
-      "as": "আকাৰ অনুসৰি গণনা: 5 টা 1×1 = 5 টা বৰ্গ।"
+      "en": "The figure is a grid of 1 columns and 5 rows of unit squares, so every square side is a whole number of cells. side 1: 1 × 5 = 5. The total is 5.",
+      "as": "চিত্ৰখন 1 স্তম্ভ আৰু 5 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 1 × 5 = 5। মুঠ 5 টা।"
     }
   },
   {
@@ -1266,7 +1266,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"26\" y1=\"10\" x2=\"26\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"26\" y2=\"10\"/><line x1=\"10\" y1=\"26\" x2=\"26\" y2=\"26\"/><line x1=\"10\" y1=\"42\" x2=\"26\" y2=\"42\"/><line x1=\"10\" y1=\"58\" x2=\"26\" y2=\"58\"/><line x1=\"10\" y1=\"74\" x2=\"26\" y2=\"74\"/><line x1=\"10\" y1=\"90\" x2=\"26\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"28.44\" y1=\"12.40\" x2=\"28.44\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"28.44\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"27.44\" x2=\"28.44\" y2=\"27.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"42.48\" x2=\"28.44\" y2=\"42.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"57.52\" x2=\"28.44\" y2=\"57.52\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"72.56\" x2=\"28.44\" y2=\"72.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"28.44\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "15",
@@ -1291,8 +1291,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Choosing 2 of the 2 vertical lines and 2 of the 6 horizontal lines gives 2C2 x 6C2 = 15 rectangles.",
-      "as": "2 টা উলম্ব ৰেখাৰপৰা 2 টা আৰু 6 টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে 15 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 2 vertical and 6 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(2,2) × C(6,2) = 1 × 15 = 15.",
+      "as": "চিত্ৰখনত 2 টা উলম্ব আৰু 6 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(2,2) × C(6,2) = 15।"
     }
   },
   {
@@ -1302,7 +1302,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"62\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"62\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"62\"/><line x1=\"10\" y1=\"10\" x2=\"62\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"62\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"62\" y2=\"62\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"16.80\" y1=\"14.80\" x2=\"16.80\" y2=\"60.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"39.68\" y1=\"14.80\" x2=\"39.68\" y2=\"60.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.56\" y1=\"14.80\" x2=\"62.56\" y2=\"60.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"14.80\" x2=\"62.56\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"37.68\" x2=\"62.56\" y2=\"37.68\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"60.56\" x2=\"62.56\" y2=\"60.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "7",
@@ -1327,8 +1327,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The grid has 3 vertical and 3 horizontal lines, so 6 straight lines.",
-      "as": "গ্ৰিডত 3 টা উলম্ব আৰু 3 টা অনুভূমিক ৰেখা, সেয়ে 6 টা সৰলৰেখা।"
+      "en": "The drawing has 6 line pieces, but pieces that lie on the same straight line count as one, so the figure has 6 straight lines.",
+      "as": "চিত্ৰখনত 6 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 6 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -1338,7 +1338,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"88\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"88\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"88\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"88\" y2=\"62\"/><line x1=\"10\" y1=\"88\" x2=\"88\" y2=\"88\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"16.80\" y1=\"14.80\" x2=\"16.80\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"39.68\" y1=\"14.80\" x2=\"39.68\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.56\" y1=\"14.80\" x2=\"62.56\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.44\" y1=\"14.80\" x2=\"85.44\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"14.80\" x2=\"85.44\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"37.68\" x2=\"85.44\" y2=\"37.68\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"60.56\" x2=\"85.44\" y2=\"60.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"83.44\" x2=\"85.44\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "9",
@@ -1363,8 +1363,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The grid has 4 vertical and 4 horizontal lines, so 8 straight lines.",
-      "as": "গ্ৰিডত 4 টা উলম্ব আৰু 4 টা অনুভূমিক ৰেখা, সেয়ে 8 টা সৰলৰেখা।"
+      "en": "The drawing has 8 line pieces, but pieces that lie on the same straight line count as one, so the figure has 8 straight lines.",
+      "as": "চিত্ৰখনত 8 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 8 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -1374,7 +1374,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"62\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"62\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"62\" y2=\"62\"/><line x1=\"10\" y1=\"88\" x2=\"62\" y2=\"88\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"16.80\" y1=\"14.80\" x2=\"16.80\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"39.68\" y1=\"14.80\" x2=\"39.68\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.56\" y1=\"14.80\" x2=\"62.56\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"14.80\" x2=\"62.56\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"37.68\" x2=\"62.56\" y2=\"37.68\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"60.56\" x2=\"62.56\" y2=\"60.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"83.44\" x2=\"62.56\" y2=\"83.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "8",
@@ -1399,8 +1399,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The grid has 3 vertical and 4 horizontal lines, so 7 straight lines.",
-      "as": "গ্ৰিডত 3 টা উলম্ব আৰু 4 টা অনুভূমিক ৰেখা, সেয়ে 7 টা সৰলৰেখা।"
+      "en": "The drawing has 7 line pieces, but pieces that lie on the same straight line count as one, so the figure has 7 straight lines.",
+      "as": "চিত্ৰখনত 7 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 7 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -1410,7 +1410,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"90\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"90\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"90\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"16.80\" y1=\"14.80\" x2=\"16.80\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"34.40\" y1=\"14.80\" x2=\"34.40\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"52.00\" y1=\"14.80\" x2=\"52.00\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"69.60\" y1=\"14.80\" x2=\"69.60\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.20\" y1=\"14.80\" x2=\"87.20\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"14.80\" x2=\"87.20\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"32.40\" x2=\"87.20\" y2=\"32.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"50.00\" x2=\"87.20\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"67.60\" x2=\"87.20\" y2=\"67.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"85.20\" x2=\"87.20\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "11",
@@ -1435,8 +1435,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The grid has 5 vertical and 5 horizontal lines, so 10 straight lines.",
-      "as": "গ্ৰিডত 5 টা উলম্ব আৰু 5 টা অনুভূমিক ৰেখা, সেয়ে 10 টা সৰলৰেখা।"
+      "en": "The drawing has 10 line pieces, but pieces that lie on the same straight line count as one, so the figure has 10 straight lines.",
+      "as": "চিত্ৰখনত 10 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 10 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -1449,8 +1449,116 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"62\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"62\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"62\"/><line x1=\"10\" y1=\"10\" x2=\"62\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"62\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"62\" y2=\"62\"/><line x1=\"10\" y1=\"10\" x2=\"36\" y2=\"36\"/><line x1=\"36\" y1=\"10\" x2=\"10\" y2=\"36\"/><line x1=\"10\" y1=\"36\" x2=\"36\" y2=\"62\"/><line x1=\"36\" y1=\"36\" x2=\"10\" y2=\"62\"/><line x1=\"36\" y1=\"10\" x2=\"62\" y2=\"36\"/><line x1=\"62\" y1=\"10\" x2=\"36\" y2=\"36\"/><line x1=\"36\" y1=\"36\" x2=\"62\" y2=\"62\"/><line x1=\"62\" y1=\"36\" x2=\"36\" y2=\"62\"/></g></svg>",
     "options": [
       {
-        "en": "41",
-        "as": "41",
+        "en": "46",
+        "as": "46",
+        "fig": ""
+      },
+      {
+        "en": "43",
+        "as": "43",
+        "fig": ""
+      },
+      {
+        "en": "45",
+        "as": "45",
+        "fig": ""
+      },
+      {
+        "en": "44",
+        "as": "44",
+        "fig": ""
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 16, 16, 8, 4 - the total is 44.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 16, 16, 8, 4 - মুঠ 44 টা।"
+    }
+  },
+  {
+    "id": "nv-counting-figures-042",
+    "leaf": "counting-figures",
+    "q": {
+      "en": "How many triangles are there in the figure?",
+      "as": "চিত্ৰত মুঠ কিমানটা ত্ৰিভুজ আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"88\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"88\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"88\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"88\" y2=\"62\"/><line x1=\"10\" y1=\"88\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"36\" y2=\"36\"/><line x1=\"10\" y1=\"36\" x2=\"36\" y2=\"62\"/><line x1=\"10\" y1=\"62\" x2=\"36\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"62\" y2=\"36\"/><line x1=\"36\" y1=\"36\" x2=\"62\" y2=\"62\"/><line x1=\"36\" y1=\"62\" x2=\"62\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"88\" y2=\"36\"/><line x1=\"62\" y1=\"36\" x2=\"88\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"88\" y2=\"88\"/></g></svg>",
+    "options": [
+      {
+        "en": "29",
+        "as": "29",
+        "fig": ""
+      },
+      {
+        "en": "27",
+        "as": "27",
+        "fig": ""
+      },
+      {
+        "en": "30",
+        "as": "30",
+        "fig": ""
+      },
+      {
+        "en": "28",
+        "as": "28",
+        "fig": ""
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 18, 8, 2 - the total is 28.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 18, 8, 2 - মুঠ 28 টা।"
+    }
+  },
+  {
+    "id": "nv-counting-figures-043",
+    "leaf": "counting-figures",
+    "q": {
+      "en": "How many triangles are there in the figure?",
+      "as": "চিত্ৰত মুঠ কিমানটা ত্ৰিভুজ আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"88\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"88\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"88\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"88\" y2=\"62\"/><line x1=\"10\" y1=\"88\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"36\" y2=\"36\"/><line x1=\"36\" y1=\"10\" x2=\"10\" y2=\"36\"/><line x1=\"10\" y1=\"36\" x2=\"36\" y2=\"62\"/><line x1=\"36\" y1=\"36\" x2=\"10\" y2=\"62\"/><line x1=\"10\" y1=\"62\" x2=\"36\" y2=\"88\"/><line x1=\"36\" y1=\"62\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"62\" y2=\"36\"/><line x1=\"62\" y1=\"10\" x2=\"36\" y2=\"36\"/><line x1=\"36\" y1=\"36\" x2=\"62\" y2=\"62\"/><line x1=\"62\" y1=\"36\" x2=\"36\" y2=\"62\"/><line x1=\"36\" y1=\"62\" x2=\"62\" y2=\"88\"/><line x1=\"62\" y1=\"62\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"88\" y2=\"36\"/><line x1=\"88\" y1=\"10\" x2=\"62\" y2=\"36\"/><line x1=\"62\" y1=\"36\" x2=\"88\" y2=\"62\"/><line x1=\"88\" y1=\"36\" x2=\"62\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"88\" y2=\"88\"/><line x1=\"88\" y1=\"62\" x2=\"62\" y2=\"88\"/></g></svg>",
+    "options": [
+      {
+        "en": "125",
+        "as": "125",
+        "fig": ""
+      },
+      {
+        "en": "123",
+        "as": "123",
+        "fig": ""
+      },
+      {
+        "en": "124",
+        "as": "124",
+        "fig": ""
+      },
+      {
+        "en": "126",
+        "as": "126",
+        "fig": ""
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 36, 36, 24, 16, 8, 4 - the total is 124.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 36, 36, 24, 16, 8, 4 - মুঠ 124 টা।"
+    }
+  },
+  {
+    "id": "nv-counting-figures-044",
+    "leaf": "counting-figures",
+    "q": {
+      "en": "How many triangles are there in the figure?",
+      "as": "চিত্ৰত মুঠ কিমানটা ত্ৰিভুজ আছে?"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"70\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"70\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"70\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"70\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"70\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"30\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"50\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"70\"/><line x1=\"10\" y1=\"70\" x2=\"30\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"30\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"50\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"70\"/><line x1=\"30\" y1=\"70\" x2=\"50\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"70\" y2=\"30\"/><line x1=\"50\" y1=\"30\" x2=\"70\" y2=\"50\"/><line x1=\"50\" y1=\"50\" x2=\"70\" y2=\"70\"/><line x1=\"50\" y1=\"70\" x2=\"70\" y2=\"90\"/></g></svg>",
+    "options": [
+      {
+        "en": "42",
+        "as": "42",
         "fig": ""
       },
       {
@@ -1464,123 +1572,15 @@
         "fig": ""
       },
       {
-        "en": "42",
-        "as": "42",
+        "en": "41",
+        "as": "41",
         "fig": ""
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each of the 4 cells is cut by both diagonals, and the diagonals also meet along the grid lines. Counting every size once gives 40 triangles.",
-      "as": "4 টা কোঠাৰ প্ৰতিটো দুয়োখন কৰ্ণৰে কটা হৈছে; প্ৰতিটো আকাৰ এবাৰ গণি মুঠ 40 টা ত্ৰিভুজ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "nv-counting-figures-042",
-    "leaf": "counting-figures",
-    "q": {
-      "en": "How many triangles are there in the figure?",
-      "as": "চিত্ৰত মুঠ কিমানটা ত্ৰিভুজ আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"88\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"88\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"88\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"88\" y2=\"62\"/><line x1=\"10\" y1=\"88\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"36\" y2=\"36\"/><line x1=\"10\" y1=\"36\" x2=\"36\" y2=\"62\"/><line x1=\"10\" y1=\"62\" x2=\"36\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"62\" y2=\"36\"/><line x1=\"36\" y1=\"36\" x2=\"62\" y2=\"62\"/><line x1=\"36\" y1=\"62\" x2=\"62\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"88\" y2=\"36\"/><line x1=\"62\" y1=\"36\" x2=\"88\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"88\" y2=\"88\"/></g></svg>",
-    "options": [
-      {
-        "en": "18",
-        "as": "18",
-        "fig": ""
-      },
-      {
-        "en": "19",
-        "as": "19",
-        "fig": ""
-      },
-      {
-        "en": "17",
-        "as": "17",
-        "fig": ""
-      },
-      {
-        "en": "20",
-        "as": "20",
-        "fig": ""
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Each of the 9 cells is cut by one diagonal, and the diagonals also meet along the grid lines. Counting every size once gives 18 triangles.",
-      "as": "9 টা কোঠাৰ প্ৰতিটো এখন কৰ্ণৰে কটা হৈছে; প্ৰতিটো আকাৰ এবাৰ গণি মুঠ 18 টা ত্ৰিভুজ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "nv-counting-figures-043",
-    "leaf": "counting-figures",
-    "q": {
-      "en": "How many triangles are there in the figure?",
-      "as": "চিত্ৰত মুঠ কিমানটা ত্ৰিভুজ আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"88\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"88\" y2=\"10\"/><line x1=\"10\" y1=\"36\" x2=\"88\" y2=\"36\"/><line x1=\"10\" y1=\"62\" x2=\"88\" y2=\"62\"/><line x1=\"10\" y1=\"88\" x2=\"88\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"36\" y2=\"36\"/><line x1=\"36\" y1=\"10\" x2=\"10\" y2=\"36\"/><line x1=\"10\" y1=\"36\" x2=\"36\" y2=\"62\"/><line x1=\"36\" y1=\"36\" x2=\"10\" y2=\"62\"/><line x1=\"10\" y1=\"62\" x2=\"36\" y2=\"88\"/><line x1=\"36\" y1=\"62\" x2=\"10\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"62\" y2=\"36\"/><line x1=\"62\" y1=\"10\" x2=\"36\" y2=\"36\"/><line x1=\"36\" y1=\"36\" x2=\"62\" y2=\"62\"/><line x1=\"62\" y1=\"36\" x2=\"36\" y2=\"62\"/><line x1=\"36\" y1=\"62\" x2=\"62\" y2=\"88\"/><line x1=\"62\" y1=\"62\" x2=\"36\" y2=\"88\"/><line x1=\"62\" y1=\"10\" x2=\"88\" y2=\"36\"/><line x1=\"88\" y1=\"10\" x2=\"62\" y2=\"36\"/><line x1=\"62\" y1=\"36\" x2=\"88\" y2=\"62\"/><line x1=\"88\" y1=\"36\" x2=\"62\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"88\" y2=\"88\"/><line x1=\"88\" y1=\"62\" x2=\"62\" y2=\"88\"/></g></svg>",
-    "options": [
-      {
-        "en": "97",
-        "as": "97",
-        "fig": ""
-      },
-      {
-        "en": "95",
-        "as": "95",
-        "fig": ""
-      },
-      {
-        "en": "98",
-        "as": "98",
-        "fig": ""
-      },
-      {
-        "en": "96",
-        "as": "96",
-        "fig": ""
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Each of the 9 cells is cut by both diagonals, and the diagonals also meet along the grid lines. Counting every size once gives 96 triangles.",
-      "as": "9 টা কোঠাৰ প্ৰতিটো দুয়োখন কৰ্ণৰে কটা হৈছে; প্ৰতিটো আকাৰ এবাৰ গণি মুঠ 96 টা ত্ৰিভুজ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "nv-counting-figures-044",
-    "leaf": "counting-figures",
-    "q": {
-      "en": "How many triangles are there in the figure?",
-      "as": "চিত্ৰত মুঠ কিমানটা ত্ৰিভুজ আছে?"
-    },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"70\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"70\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"70\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"70\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"70\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"30\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"50\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"70\"/><line x1=\"10\" y1=\"70\" x2=\"30\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"30\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"50\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"70\"/><line x1=\"30\" y1=\"70\" x2=\"50\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"70\" y2=\"30\"/><line x1=\"50\" y1=\"30\" x2=\"70\" y2=\"50\"/><line x1=\"50\" y1=\"50\" x2=\"70\" y2=\"70\"/><line x1=\"50\" y1=\"70\" x2=\"70\" y2=\"90\"/></g></svg>",
-    "options": [
-      {
-        "en": "25",
-        "as": "25",
-        "fig": ""
-      },
-      {
-        "en": "24",
-        "as": "24",
-        "fig": ""
-      },
-      {
-        "en": "23",
-        "as": "23",
-        "fig": ""
-      },
-      {
-        "en": "26",
-        "as": "26",
-        "fig": ""
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Each of the 12 cells is cut by one diagonal, and the diagonals also meet along the grid lines. Counting every size once gives 24 triangles.",
-      "as": "12 টা কোঠাৰ প্ৰতিটো এখন কৰ্ণৰে কটা হৈছে; প্ৰতিটো আকাৰ এবাৰ গণি মুঠ 24 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 24, 12, 4 - the total is 40.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 24, 12, 4 - মুঠ 40 টা।"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In the square with both diagonals, every triangle formed by the drawn lines is counted once; the total is 8.",
-      "as": "square with both diagonals চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 8 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 4 - the total is 8.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 4 - মুঠ 8 টা।"
     }
   },
   {
@@ -1626,7 +1626,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"90\" x2=\"10\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"10\" y2=\"10\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"10\" x2=\"10\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"88.60\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"12.40\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"87.60\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"13.40\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "7",
@@ -1651,8 +1651,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The square with both diagonals is drawn with 6 straight lines.",
-      "as": "square with both diagonals চিত্ৰ 6 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 6 line pieces, but pieces that lie on the same straight line count as one, so the figure has 6 straight lines.",
+      "as": "চিত্ৰখনত 6 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 6 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -1687,8 +1687,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In the square with both diagonals and both midlines, every triangle formed by the drawn lines is counted once; the total is 16.",
-      "as": "square with both diagonals and both midlines চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 16 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 8, 4, 4 - the total is 16.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 8, 4, 4 - মুঠ 16 টা।"
     }
   },
   {
@@ -1698,7 +1698,7 @@
       "en": "How many squares are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা বৰ্গ আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"90\" x2=\"10\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"10\" y2=\"10\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"88.60\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"12.40\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"87.60\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"13.40\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"12.40\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"50.00\" x2=\"88.60\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "5",
@@ -1723,8 +1723,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The square with both diagonals and both midlines contains 5 squares of different sizes.",
-      "as": "square with both diagonals and both midlines চিত্ৰত ভিন্ন আকাৰৰ 5 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 2 columns and 2 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 2 = 4; side 2: 1 × 1 = 1. The total is 5.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 2 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 2 = 4; side 2: 1 × 1 = 1। মুঠ 5 টা।"
     }
   },
   {
@@ -1734,7 +1734,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"90\" x2=\"10\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"10\" y2=\"10\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"16.80\" y1=\"14.80\" x2=\"87.20\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.20\" y1=\"14.80\" x2=\"87.20\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.20\" y1=\"85.20\" x2=\"16.80\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"85.20\" x2=\"16.80\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"14.80\" x2=\"87.20\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.20\" y1=\"14.80\" x2=\"16.80\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"52.00\" y1=\"14.80\" x2=\"52.00\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"50.00\" x2=\"87.20\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "10",
@@ -1759,8 +1759,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The square with both diagonals and both midlines contains 9 rectangles when every size is counted.",
-      "as": "square with both diagonals and both midlines চিত্ৰত প্ৰতিটো আকাৰ গণি 9 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 3 vertical and 3 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(3,2) = 3 × 3 = 9.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 3 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(3,2) = 9।"
     }
   },
   {
@@ -1770,7 +1770,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"90\" x2=\"10\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"10\" y2=\"10\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"20.20\" y1=\"17.20\" x2=\"85.80\" y2=\"17.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.80\" y1=\"17.20\" x2=\"85.80\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.80\" y1=\"82.80\" x2=\"20.20\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.20\" y1=\"82.80\" x2=\"20.20\" y2=\"17.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.20\" y1=\"17.20\" x2=\"85.80\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.80\" y1=\"17.20\" x2=\"20.20\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"53.00\" y1=\"17.20\" x2=\"53.00\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.20\" y1=\"50.00\" x2=\"85.80\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "9",
@@ -1795,8 +1795,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The square with both diagonals and both midlines is drawn with 8 straight lines.",
-      "as": "square with both diagonals and both midlines চিত্ৰ 8 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 8 line pieces, but pieces that lie on the same straight line count as one, so the figure has 8 straight lines.",
+      "as": "চিত্ৰখনত 8 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 8 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -1831,8 +1831,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In the square with one diagonal and both midlines, every triangle formed by the drawn lines is counted once; the total is 6.",
-      "as": "square with one diagonal and both midlines চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 6 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 2 - the total is 6.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 2 - মুঠ 6 টা।"
     }
   },
   {
@@ -1842,7 +1842,7 @@
       "en": "How many squares are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা বৰ্গ আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"90\" x2=\"10\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"10\" y2=\"10\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"88.60\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"12.40\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"87.60\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"13.40\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"88.60\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"12.40\" x2=\"51.00\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"50.00\" x2=\"88.60\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "6",
@@ -1867,8 +1867,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The square with one diagonal and both midlines contains 5 squares of different sizes.",
-      "as": "square with one diagonal and both midlines চিত্ৰত ভিন্ন আকাৰৰ 5 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 2 columns and 2 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 2 = 4; side 2: 1 × 1 = 1. The total is 5.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 2 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 2 = 4; side 2: 1 × 1 = 1। মুঠ 5 টা।"
     }
   },
   {
@@ -1878,7 +1878,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"90\" x2=\"10\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"10\" y2=\"10\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"16.80\" y1=\"14.80\" x2=\"87.20\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.20\" y1=\"14.80\" x2=\"87.20\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.20\" y1=\"85.20\" x2=\"16.80\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"85.20\" x2=\"16.80\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"14.80\" x2=\"87.20\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"52.00\" y1=\"14.80\" x2=\"52.00\" y2=\"85.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"50.00\" x2=\"87.20\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "10",
@@ -1903,8 +1903,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The square with one diagonal and both midlines contains 9 rectangles when every size is counted.",
-      "as": "square with one diagonal and both midlines চিত্ৰত প্ৰতিটো আকাৰ গণি 9 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 3 vertical and 3 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(3,2) = 3 × 3 = 9.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 3 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(3,2) = 9।"
     }
   },
   {
@@ -1914,7 +1914,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"90\" y1=\"90\" x2=\"10\" y2=\"90\"/><line x1=\"10\" y1=\"90\" x2=\"10\" y2=\"10\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"20.20\" y1=\"17.20\" x2=\"85.80\" y2=\"17.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.80\" y1=\"17.20\" x2=\"85.80\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.80\" y1=\"82.80\" x2=\"20.20\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.20\" y1=\"82.80\" x2=\"20.20\" y2=\"17.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.20\" y1=\"17.20\" x2=\"85.80\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"53.00\" y1=\"17.20\" x2=\"53.00\" y2=\"82.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.20\" y1=\"50.00\" x2=\"85.80\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "7",
@@ -1939,8 +1939,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The square with one diagonal and both midlines is drawn with 7 straight lines.",
-      "as": "square with one diagonal and both midlines চিত্ৰ 7 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 7 line pieces, but pieces that lie on the same straight line count as one, so the figure has 7 straight lines.",
+      "as": "চিত্ৰখনত 7 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 7 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -1975,8 +1975,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "In the rectangle with both diagonals, every triangle formed by the drawn lines is counted once; the total is 8.",
-      "as": "rectangle with both diagonals চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 8 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 4 - the total is 8.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 4 - মুঠ 8 টা।"
     }
   },
   {
@@ -1986,7 +1986,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"0\" y1=\"20\" x2=\"100\" y2=\"20\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"80\"/><line x1=\"100\" y1=\"80\" x2=\"0\" y2=\"80\"/><line x1=\"0\" y1=\"80\" x2=\"0\" y2=\"20\"/><line x1=\"0\" y1=\"20\" x2=\"100\" y2=\"80\"/><line x1=\"100\" y1=\"20\" x2=\"0\" y2=\"80\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"4.00\" y1=\"21.80\" x2=\"98.00\" y2=\"21.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"98.00\" y1=\"21.80\" x2=\"98.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"98.00\" y1=\"78.20\" x2=\"4.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"4.00\" y1=\"78.20\" x2=\"4.00\" y2=\"21.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"4.00\" y1=\"21.80\" x2=\"98.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"98.00\" y1=\"21.80\" x2=\"4.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "7",
@@ -2011,8 +2011,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The rectangle with both diagonals is drawn with 6 straight lines.",
-      "as": "rectangle with both diagonals চিত্ৰ 6 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 6 line pieces, but pieces that lie on the same straight line count as one, so the figure has 6 straight lines.",
+      "as": "চিত্ৰখনত 6 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 6 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -2047,8 +2047,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In the rectangle with both diagonals and both midlines, every triangle formed by the drawn lines is counted once; the total is 16.",
-      "as": "rectangle with both diagonals and both midlines চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 16 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 8, 4, 4 - the total is 16.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 8, 4, 4 - মুঠ 16 টা।"
     }
   },
   {
@@ -2058,7 +2058,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"0\" y1=\"20\" x2=\"100\" y2=\"20\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"80\"/><line x1=\"100\" y1=\"80\" x2=\"0\" y2=\"80\"/><line x1=\"0\" y1=\"80\" x2=\"0\" y2=\"20\"/><line x1=\"0\" y1=\"20\" x2=\"100\" y2=\"80\"/><line x1=\"100\" y1=\"20\" x2=\"0\" y2=\"80\"/><line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"80\"/><line x1=\"0\" y1=\"50\" x2=\"100\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"4.00\" y1=\"21.80\" x2=\"98.00\" y2=\"21.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"98.00\" y1=\"21.80\" x2=\"98.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"98.00\" y1=\"78.20\" x2=\"4.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"4.00\" y1=\"78.20\" x2=\"4.00\" y2=\"21.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"4.00\" y1=\"21.80\" x2=\"98.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"98.00\" y1=\"21.80\" x2=\"4.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"21.80\" x2=\"51.00\" y2=\"78.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"4.00\" y1=\"50.00\" x2=\"98.00\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "10",
@@ -2083,8 +2083,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The rectangle with both diagonals and both midlines contains 9 rectangles when every size is counted.",
-      "as": "rectangle with both diagonals and both midlines চিত্ৰত প্ৰতিটো আকাৰ গণি 9 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 3 vertical and 3 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(3,2) = 3 × 3 = 9.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 3 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(3,2) = 9।"
     }
   },
   {
@@ -2094,7 +2094,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"0\" y1=\"20\" x2=\"100\" y2=\"20\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"80\"/><line x1=\"100\" y1=\"80\" x2=\"0\" y2=\"80\"/><line x1=\"0\" y1=\"80\" x2=\"0\" y2=\"20\"/><line x1=\"0\" y1=\"20\" x2=\"100\" y2=\"80\"/><line x1=\"100\" y1=\"20\" x2=\"0\" y2=\"80\"/><line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"80\"/><line x1=\"0\" y1=\"50\" x2=\"100\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"8.00\" y1=\"23.60\" x2=\"96.00\" y2=\"23.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.00\" y1=\"23.60\" x2=\"96.00\" y2=\"76.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.00\" y1=\"76.40\" x2=\"8.00\" y2=\"76.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"8.00\" y1=\"76.40\" x2=\"8.00\" y2=\"23.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"8.00\" y1=\"23.60\" x2=\"96.00\" y2=\"76.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.00\" y1=\"23.60\" x2=\"8.00\" y2=\"76.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"52.00\" y1=\"23.60\" x2=\"52.00\" y2=\"76.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"8.00\" y1=\"50.00\" x2=\"96.00\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "8",
@@ -2119,8 +2119,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The rectangle with both diagonals and both midlines is drawn with 8 straight lines.",
-      "as": "rectangle with both diagonals and both midlines চিত্ৰ 8 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 8 line pieces, but pieces that lie on the same straight line count as one, so the figure has 8 straight lines.",
+      "as": "চিত্ৰখনত 8 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 8 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -2155,8 +2155,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In the rhombus with both diagonals, every triangle formed by the drawn lines is counted once; the total is 8.",
-      "as": "rhombus with both diagonals চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 8 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 4 - the total is 8.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 4 - মুঠ 8 টা।"
     }
   },
   {
@@ -2166,7 +2166,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"50\" y1=\"8\" x2=\"92\" y2=\"50\"/><line x1=\"92\" y1=\"50\" x2=\"50\" y2=\"92\"/><line x1=\"50\" y1=\"92\" x2=\"8\" y2=\"50\"/><line x1=\"8\" y1=\"50\" x2=\"50\" y2=\"8\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"92\"/><line x1=\"92\" y1=\"50\" x2=\"8\" y2=\"50\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"51.00\" y1=\"10.52\" x2=\"90.48\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.48\" y1=\"50.00\" x2=\"51.00\" y2=\"89.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"89.48\" x2=\"11.52\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"11.52\" y1=\"50.00\" x2=\"51.00\" y2=\"10.52\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"10.52\" x2=\"51.00\" y2=\"89.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.48\" y1=\"50.00\" x2=\"11.52\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "7",
@@ -2191,8 +2191,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The rhombus with both diagonals is drawn with 6 straight lines.",
-      "as": "rhombus with both diagonals চিত্ৰ 6 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 6 line pieces, but pieces that lie on the same straight line count as one, so the figure has 6 straight lines.",
+      "as": "চিত্ৰখনত 6 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 6 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -2205,30 +2205,30 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"14\" y1=\"16\" x2=\"86\" y2=\"16\"/><line x1=\"86\" y1=\"16\" x2=\"96\" y2=\"88\"/><line x1=\"96\" y1=\"88\" x2=\"4\" y2=\"88\"/><line x1=\"4\" y1=\"88\" x2=\"14\" y2=\"16\"/><line x1=\"14\" y1=\"16\" x2=\"96\" y2=\"88\"/><line x1=\"86\" y1=\"16\" x2=\"4\" y2=\"88\"/></g></svg>",
     "options": [
       {
-        "en": "5",
-        "as": "5",
+        "en": "9",
+        "as": "9",
         "fig": ""
       },
       {
-        "en": "3",
-        "as": "3",
+        "en": "8",
+        "as": "8",
         "fig": ""
       },
       {
-        "en": "4",
-        "as": "4",
+        "en": "10",
+        "as": "10",
         "fig": ""
       },
       {
-        "en": "6",
-        "as": "6",
+        "en": "7",
+        "as": "7",
         "fig": ""
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "In the trapezium with both diagonals, every triangle formed by the drawn lines is counted once; the total is 4.",
-      "as": "trapezium with both diagonals চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 4 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 1, 2, 1, 2, 2 - the total is 8.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 1, 2, 1, 2, 2 - মুঠ 8 টা।"
     }
   },
   {
@@ -2238,7 +2238,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"14\" y1=\"16\" x2=\"86\" y2=\"16\"/><line x1=\"86\" y1=\"16\" x2=\"96\" y2=\"88\"/><line x1=\"96\" y1=\"88\" x2=\"4\" y2=\"88\"/><line x1=\"4\" y1=\"88\" x2=\"14\" y2=\"16\"/><line x1=\"14\" y1=\"16\" x2=\"96\" y2=\"88\"/><line x1=\"86\" y1=\"16\" x2=\"4\" y2=\"88\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"17.16\" y1=\"18.04\" x2=\"84.84\" y2=\"18.04\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"84.84\" y1=\"18.04\" x2=\"94.24\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"94.24\" y1=\"85.72\" x2=\"7.76\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"7.76\" y1=\"85.72\" x2=\"17.16\" y2=\"18.04\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"17.16\" y1=\"18.04\" x2=\"94.24\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"84.84\" y1=\"18.04\" x2=\"7.76\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "7",
@@ -2263,8 +2263,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The trapezium with both diagonals is drawn with 6 straight lines.",
-      "as": "trapezium with both diagonals চিত্ৰ 6 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 6 line pieces, but pieces that lie on the same straight line count as one, so the figure has 6 straight lines.",
+      "as": "চিত্ৰখনত 6 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 6 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -2299,8 +2299,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In the house shape with diagonals in the square, every triangle formed by the drawn lines is counted once; the total is 9.",
-      "as": "house shape with diagonals in the square চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 9 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 1, 4 - the total is 9.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 1, 4 - মুঠ 9 টা।"
     }
   },
   {
@@ -2310,7 +2310,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"20\" y1=\"44\" x2=\"80\" y2=\"44\"/><line x1=\"80\" y1=\"44\" x2=\"80\" y2=\"92\"/><line x1=\"80\" y1=\"92\" x2=\"20\" y2=\"92\"/><line x1=\"20\" y1=\"92\" x2=\"20\" y2=\"44\"/><line x1=\"20\" y1=\"44\" x2=\"50\" y2=\"10\"/><line x1=\"50\" y1=\"10\" x2=\"80\" y2=\"44\"/><line x1=\"20\" y1=\"44\" x2=\"80\" y2=\"92\"/><line x1=\"80\" y1=\"44\" x2=\"20\" y2=\"92\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"22.80\" y1=\"44.36\" x2=\"79.20\" y2=\"44.36\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"79.20\" y1=\"44.36\" x2=\"79.20\" y2=\"89.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"79.20\" y1=\"89.48\" x2=\"22.80\" y2=\"89.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"89.48\" x2=\"22.80\" y2=\"44.36\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"44.36\" x2=\"51.00\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"12.40\" x2=\"79.20\" y2=\"44.36\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"44.36\" x2=\"79.20\" y2=\"89.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"79.20\" y1=\"44.36\" x2=\"22.80\" y2=\"89.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "9",
@@ -2335,8 +2335,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The house shape with diagonals in the square is drawn with 8 straight lines.",
-      "as": "house shape with diagonals in the square চিত্ৰ 8 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 8 line pieces, but pieces that lie on the same straight line count as one, so the figure has 8 straight lines.",
+      "as": "চিত্ৰখনত 8 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 8 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -2349,30 +2349,30 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"26\" x2=\"90\" y2=\"26\"/><line x1=\"90\" y1=\"26\" x2=\"90\" y2=\"88\"/><line x1=\"90\" y1=\"88\" x2=\"10\" y2=\"88\"/><line x1=\"10\" y1=\"88\" x2=\"10\" y2=\"26\"/><line x1=\"10\" y1=\"26\" x2=\"90\" y2=\"88\"/><line x1=\"90\" y1=\"26\" x2=\"10\" y2=\"88\"/><line x1=\"50\" y1=\"26\" x2=\"10\" y2=\"88\"/><line x1=\"50\" y1=\"26\" x2=\"90\" y2=\"88\"/></g></svg>",
     "options": [
       {
-        "en": "13",
-        "as": "13",
+        "en": "24",
+        "as": "24",
         "fig": ""
       },
       {
-        "en": "14",
-        "as": "14",
+        "en": "25",
+        "as": "25",
         "fig": ""
       },
       {
-        "en": "12",
-        "as": "12",
+        "en": "23",
+        "as": "23",
         "fig": ""
       },
       {
-        "en": "15",
-        "as": "15",
+        "en": "22",
+        "as": "22",
         "fig": ""
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "In the envelope with diagonals and a roof, every triangle formed by the drawn lines is counted once; the total is 13.",
-      "as": "envelope with diagonals and a roof চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 13 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 4, 8, 2, 5 - the total is 23.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 4, 8, 2, 5 - মুঠ 23 টা।"
     }
   },
   {
@@ -2382,7 +2382,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"26\" x2=\"90\" y2=\"26\"/><line x1=\"90\" y1=\"26\" x2=\"90\" y2=\"88\"/><line x1=\"90\" y1=\"88\" x2=\"10\" y2=\"88\"/><line x1=\"10\" y1=\"88\" x2=\"10\" y2=\"26\"/><line x1=\"10\" y1=\"26\" x2=\"90\" y2=\"88\"/><line x1=\"90\" y1=\"26\" x2=\"10\" y2=\"88\"/><line x1=\"50\" y1=\"26\" x2=\"10\" y2=\"88\"/><line x1=\"50\" y1=\"26\" x2=\"90\" y2=\"88\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"27.44\" x2=\"88.60\" y2=\"27.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"27.44\" x2=\"88.60\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"85.72\" x2=\"13.40\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"85.72\" x2=\"13.40\" y2=\"27.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"27.44\" x2=\"88.60\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.60\" y1=\"27.44\" x2=\"13.40\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"27.44\" x2=\"13.40\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"51.00\" y1=\"27.44\" x2=\"88.60\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "9",
@@ -2407,8 +2407,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The envelope with diagonals and a roof is drawn with 8 straight lines.",
-      "as": "envelope with diagonals and a roof চিত্ৰ 8 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 8 line pieces, but pieces that lie on the same straight line count as one, so the figure has 8 straight lines.",
+      "as": "চিত্ৰখনত 8 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 8 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -2443,8 +2443,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In the two overlapping squares, every triangle formed by the drawn lines is counted once; the total is 0.",
-      "as": "two overlapping squares চিত্ৰত টনা ৰেখাৰে গঠিত প্ৰতিটো ত্ৰিভুজ এবাৰ গণি মুঠ 0 টা পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first:  - the total is 0.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা:  - মুঠ 0 টা।"
     }
   },
   {
@@ -2454,7 +2454,7 @@
       "en": "How many squares are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা বৰ্গ আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"62\" y2=\"10\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"10\" y2=\"62\"/><line x1=\"10\" y1=\"62\" x2=\"10\" y2=\"10\"/><line x1=\"40\" y1=\"40\" x2=\"92\" y2=\"40\"/><line x1=\"92\" y1=\"40\" x2=\"92\" y2=\"92\"/><line x1=\"92\" y1=\"92\" x2=\"40\" y2=\"92\"/><line x1=\"40\" y1=\"92\" x2=\"40\" y2=\"40\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"62.28\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.28\" y1=\"12.40\" x2=\"62.28\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.28\" y1=\"61.28\" x2=\"13.40\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"61.28\" x2=\"13.40\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"41.60\" y1=\"40.60\" x2=\"90.48\" y2=\"40.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.48\" y1=\"40.60\" x2=\"90.48\" y2=\"89.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.48\" y1=\"89.48\" x2=\"41.60\" y2=\"89.48\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"41.60\" y1=\"89.48\" x2=\"41.60\" y2=\"40.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "4",
@@ -2479,8 +2479,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The two overlapping squares contains 3 squares of different sizes.",
-      "as": "two overlapping squares চিত্ৰত ভিন্ন আকাৰৰ 3 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 3 columns and 3 rows of unit squares, so every square side is a whole number of cells. side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1. The total is 3.",
+      "as": "চিত্ৰখন 3 স্তম্ভ আৰু 3 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1। মুঠ 3 টা।"
     }
   },
   {
@@ -2490,7 +2490,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"62\" y2=\"10\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"10\" y2=\"62\"/><line x1=\"10\" y1=\"62\" x2=\"10\" y2=\"10\"/><line x1=\"40\" y1=\"40\" x2=\"92\" y2=\"40\"/><line x1=\"92\" y1=\"40\" x2=\"92\" y2=\"92\"/><line x1=\"92\" y1=\"92\" x2=\"40\" y2=\"92\"/><line x1=\"40\" y1=\"92\" x2=\"40\" y2=\"40\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"16.80\" y1=\"14.80\" x2=\"62.56\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.56\" y1=\"14.80\" x2=\"62.56\" y2=\"60.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.56\" y1=\"60.56\" x2=\"16.80\" y2=\"60.56\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"16.80\" y1=\"60.56\" x2=\"16.80\" y2=\"14.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"43.20\" y1=\"41.20\" x2=\"88.96\" y2=\"41.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.96\" y1=\"41.20\" x2=\"88.96\" y2=\"86.96\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"88.96\" y1=\"86.96\" x2=\"43.20\" y2=\"86.96\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"43.20\" y1=\"86.96\" x2=\"43.20\" y2=\"41.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "4",
@@ -2515,8 +2515,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The two overlapping squares contains 3 rectangles when every size is counted.",
-      "as": "two overlapping squares চিত্ৰত প্ৰতিটো আকাৰ গণি 3 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 4 vertical and 4 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(4,2) × C(4,2) = 6 × 6 = 3.",
+      "as": "চিত্ৰখনত 4 টা উলম্ব আৰু 4 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(4,2) × C(4,2) = 3।"
     }
   },
   {
@@ -2526,7 +2526,7 @@
       "en": "How many straight lines are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা সৰলৰেখা আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"62\" y2=\"10\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"10\" y2=\"62\"/><line x1=\"10\" y1=\"62\" x2=\"10\" y2=\"10\"/><line x1=\"40\" y1=\"40\" x2=\"92\" y2=\"40\"/><line x1=\"92\" y1=\"40\" x2=\"92\" y2=\"92\"/><line x1=\"92\" y1=\"92\" x2=\"40\" y2=\"92\"/><line x1=\"40\" y1=\"92\" x2=\"40\" y2=\"40\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"20.20\" y1=\"17.20\" x2=\"62.84\" y2=\"17.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.84\" y1=\"17.20\" x2=\"62.84\" y2=\"59.84\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.84\" y1=\"59.84\" x2=\"20.20\" y2=\"59.84\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.20\" y1=\"59.84\" x2=\"20.20\" y2=\"17.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"44.80\" y1=\"41.80\" x2=\"87.44\" y2=\"41.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.44\" y1=\"41.80\" x2=\"87.44\" y2=\"84.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.44\" y1=\"84.44\" x2=\"44.80\" y2=\"84.44\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"44.80\" y1=\"84.44\" x2=\"44.80\" y2=\"41.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "8",
@@ -2551,8 +2551,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The two overlapping squares is drawn with 8 straight lines.",
-      "as": "two overlapping squares চিত্ৰ 8 টা সৰলৰেখাৰে অঁকা হৈছে।"
+      "en": "The drawing has 8 line pieces, but pieces that lie on the same straight line count as one, so the figure has 8 straight lines.",
+      "as": "চিত্ৰখনত 8 টা ৰেখাখণ্ড আছে, কিন্তু একে সৰল ৰেখাত পৰা খণ্ডবোৰ এটাহে, গতিকে চিত্ৰখনত 8 টা সৰল ৰেখা আছে।"
     }
   },
   {
@@ -2587,8 +2587,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A 1 by 4 grid holds 4 squares of every size.",
-      "as": "1 বাই 4 গ্ৰিডত প্ৰতিটো আকাৰ লৈ 4 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 1 columns and 4 rows of unit squares, so every square side is a whole number of cells. side 1: 1 × 4 = 4. The total is 4.",
+      "as": "চিত্ৰখন 1 স্তম্ভ আৰু 4 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 1 × 4 = 4। মুঠ 4 টা।"
     }
   },
   {
@@ -2598,7 +2598,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"30\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"30\" y2=\"90\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"32.20\" y1=\"12.40\" x2=\"32.20\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"32.20\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"31.20\" x2=\"32.20\" y2=\"31.20\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"50.00\" x2=\"32.20\" y2=\"50.00\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"68.80\" x2=\"32.20\" y2=\"68.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"87.60\" x2=\"32.20\" y2=\"87.60\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "11",
@@ -2623,8 +2623,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choosing 2 of the 2 vertical and 2 of the 5 horizontal lines gives 10 rectangles.",
-      "as": "2 টা উলম্ব আৰু 5 টা অনুভূমিক ৰেখাৰপৰা 2 টা 2 টাকৈ বাছিলে 10 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 2 vertical and 5 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(2,2) × C(5,2) = 1 × 10 = 10.",
+      "as": "চিত্ৰখনত 2 টা উলম্ব আৰু 5 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(2,2) × C(5,2) = 10।"
     }
   },
   {
@@ -2659,8 +2659,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A 1 by 6 grid holds 6 squares of every size.",
-      "as": "1 বাই 6 গ্ৰিডত প্ৰতিটো আকাৰ লৈ 6 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 1 columns and 6 rows of unit squares, so every square side is a whole number of cells. side 1: 1 × 6 = 6. The total is 6.",
+      "as": "চিত্ৰখন 1 স্তম্ভ আৰু 6 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 1 × 6 = 6। মুঠ 6 টা।"
     }
   },
   {
@@ -2670,7 +2670,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"23\" y1=\"10\" x2=\"23\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"23\" y2=\"10\"/><line x1=\"10\" y1=\"23\" x2=\"23\" y2=\"23\"/><line x1=\"10\" y1=\"36\" x2=\"23\" y2=\"36\"/><line x1=\"10\" y1=\"49\" x2=\"23\" y2=\"49\"/><line x1=\"10\" y1=\"62\" x2=\"23\" y2=\"62\"/><line x1=\"10\" y1=\"75\" x2=\"23\" y2=\"75\"/><line x1=\"10\" y1=\"88\" x2=\"23\" y2=\"88\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"25.62\" y1=\"12.40\" x2=\"25.62\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"25.62\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"24.62\" x2=\"25.62\" y2=\"24.62\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"36.84\" x2=\"25.62\" y2=\"36.84\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"49.06\" x2=\"25.62\" y2=\"49.06\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"61.28\" x2=\"25.62\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"73.50\" x2=\"25.62\" y2=\"73.50\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"85.72\" x2=\"25.62\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "22",
@@ -2695,8 +2695,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Choosing 2 of the 2 vertical and 2 of the 7 horizontal lines gives 21 rectangles.",
-      "as": "2 টা উলম্ব আৰু 7 টা অনুভূমিক ৰেখাৰপৰা 2 টা 2 টাকৈ বাছিলে 21 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 2 vertical and 7 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(2,2) × C(7,2) = 1 × 21 = 21.",
+      "as": "চিত্ৰখনত 2 টা উলম্ব আৰু 7 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(2,2) × C(7,2) = 21।"
     }
   },
   {
@@ -2731,8 +2731,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A 2 by 6 grid holds 17 squares of every size.",
-      "as": "2 বাই 6 গ্ৰিডত প্ৰতিটো আকাৰ লৈ 17 টা বৰ্গ আছে।"
+      "en": "The figure is a grid of 2 columns and 6 rows of unit squares, so every square side is a whole number of cells. side 1: 2 × 6 = 12; side 2: 1 × 5 = 5. The total is 17.",
+      "as": "চিত্ৰখন 2 স্তম্ভ আৰু 6 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 2 × 6 = 12; side 2: 1 × 5 = 5। মুঠ 17 টা।"
     }
   },
   {
@@ -2742,7 +2742,7 @@
       "en": "How many rectangles are there in the figure?",
       "as": "চিত্ৰত মুঠ কিমানটা আয়ত আছে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"88\"/><line x1=\"23\" y1=\"10\" x2=\"23\" y2=\"88\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"88\"/><line x1=\"10\" y1=\"10\" x2=\"36\" y2=\"10\"/><line x1=\"10\" y1=\"23\" x2=\"36\" y2=\"23\"/><line x1=\"10\" y1=\"36\" x2=\"36\" y2=\"36\"/><line x1=\"10\" y1=\"49\" x2=\"36\" y2=\"49\"/><line x1=\"10\" y1=\"62\" x2=\"36\" y2=\"62\"/><line x1=\"10\" y1=\"75\" x2=\"36\" y2=\"75\"/><line x1=\"10\" y1=\"88\" x2=\"36\" y2=\"88\"/></g></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"13.40\" y1=\"12.40\" x2=\"13.40\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"25.62\" y1=\"12.40\" x2=\"25.62\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.84\" y1=\"12.40\" x2=\"37.84\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"12.40\" x2=\"37.84\" y2=\"12.40\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"24.62\" x2=\"37.84\" y2=\"24.62\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"36.84\" x2=\"37.84\" y2=\"36.84\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"49.06\" x2=\"37.84\" y2=\"49.06\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"61.28\" x2=\"37.84\" y2=\"61.28\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"73.50\" x2=\"37.84\" y2=\"73.50\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"13.40\" y1=\"85.72\" x2=\"37.84\" y2=\"85.72\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></svg>",
     "options": [
       {
         "en": "64",
@@ -2767,8 +2767,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choosing 2 of the 3 vertical and 2 of the 7 horizontal lines gives 63 rectangles.",
-      "as": "3 টা উলম্ব আৰু 7 টা অনুভূমিক ৰেখাৰপৰা 2 টা 2 টাকৈ বাছিলে 63 টা আয়ত পোৱা যায়।"
+      "en": "The figure has 3 vertical and 7 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(7,2) = 3 × 21 = 63.",
+      "as": "চিত্ৰখনত 3 টা উলম্ব আৰু 7 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(3,2) × C(7,2) = 63।"
     }
   },
   {
@@ -2803,8 +2803,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With 9 lines from the apex the base has 11 points, and any two of them with the apex form a triangle.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 9 টা ৰেখা থাকিলে ভূমিত 11 টা বিন্দু হয়; যিকোনো দুটা বিন্দু শীৰ্ষবিন্দুৰ সৈতে ল'লে ত্ৰিভুজ হয়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 10, 9, 8, 7, 6, 5, 4, 3, 2, 1 - the total is 55.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 10, 9, 8, 7, 6, 5, 4, 3, 2, 1 - মুঠ 55 টা।"
     }
   },
   {
@@ -2839,8 +2839,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With 10 lines from the apex the base has 12 points, and any two of them with the apex form a triangle.",
-      "as": "শীৰ্ষবিন্দুৰপৰা 10 টা ৰেখা থাকিলে ভূমিত 12 টা বিন্দু হয়; যিকোনো দুটা বিন্দু শীৰ্ষবিন্দুৰ সৈতে ল'লে ত্ৰিভুজ হয়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 8, 3, 4, 6, 2, 7, 8, 5, 2, 2, 4, 1, 4, 4, 2, 1, 2, 1 - the total is 66.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 8, 3, 4, 6, 2, 7, 8, 5, 2, 2, 4, 1, 4, 4, 2, 1, 2, 1 - মুঠ 66 টা।"
     }
   },
   {
@@ -2853,30 +2853,30 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"90\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"90\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"90\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"90\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"90\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"30\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"50\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"70\"/><line x1=\"10\" y1=\"70\" x2=\"30\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"30\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"50\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"70\"/><line x1=\"30\" y1=\"70\" x2=\"50\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"70\" y2=\"30\"/><line x1=\"50\" y1=\"30\" x2=\"70\" y2=\"50\"/><line x1=\"50\" y1=\"50\" x2=\"70\" y2=\"70\"/><line x1=\"50\" y1=\"70\" x2=\"70\" y2=\"90\"/><line x1=\"70\" y1=\"10\" x2=\"90\" y2=\"30\"/><line x1=\"70\" y1=\"30\" x2=\"90\" y2=\"50\"/><line x1=\"70\" y1=\"50\" x2=\"90\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"90\" y2=\"90\"/></g></svg>",
     "options": [
       {
-        "en": "33",
-        "as": "33",
+        "en": "62",
+        "as": "62",
         "fig": ""
       },
       {
-        "en": "32",
-        "as": "32",
+        "en": "60",
+        "as": "60",
         "fig": ""
       },
       {
-        "en": "31",
-        "as": "31",
+        "en": "61",
+        "as": "61",
         "fig": ""
       },
       {
-        "en": "34",
-        "as": "34",
+        "en": "59",
+        "as": "59",
         "fig": ""
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each cell of the 4 by 4 grid carries one diagonal; counted once per size the figure holds 32 triangles.",
-      "as": "4 বাই 4 গ্ৰিডৰ প্ৰতিটো কোঠাত এখন কৰ্ণ আছে; প্ৰতিটো আকাৰ এবাৰ গণি 32 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 32, 18, 8, 2 - the total is 60.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 32, 18, 8, 2 - মুঠ 60 টা।"
     }
   },
   {
@@ -2889,30 +2889,30 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"90\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"50\" y2=\"10\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\"/><line x1=\"10\" y1=\"50\" x2=\"50\" y2=\"50\"/><line x1=\"10\" y1=\"70\" x2=\"50\" y2=\"70\"/><line x1=\"10\" y1=\"90\" x2=\"50\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"30\"/><line x1=\"30\" y1=\"10\" x2=\"10\" y2=\"30\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"50\"/><line x1=\"30\" y1=\"30\" x2=\"10\" y2=\"50\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"70\"/><line x1=\"30\" y1=\"50\" x2=\"10\" y2=\"70\"/><line x1=\"10\" y1=\"70\" x2=\"30\" y2=\"90\"/><line x1=\"30\" y1=\"70\" x2=\"10\" y2=\"90\"/><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"30\"/><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"50\"/><line x1=\"50\" y1=\"30\" x2=\"30\" y2=\"50\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"70\"/><line x1=\"50\" y1=\"50\" x2=\"30\" y2=\"70\"/><line x1=\"30\" y1=\"70\" x2=\"50\" y2=\"90\"/><line x1=\"50\" y1=\"70\" x2=\"30\" y2=\"90\"/></g></svg>",
     "options": [
       {
-        "en": "85",
-        "as": "85",
+        "en": "102",
+        "as": "102",
         "fig": ""
       },
       {
-        "en": "83",
-        "as": "83",
+        "en": "101",
+        "as": "101",
         "fig": ""
       },
       {
-        "en": "84",
-        "as": "84",
+        "en": "104",
+        "as": "104",
         "fig": ""
       },
       {
-        "en": "86",
-        "as": "86",
+        "en": "103",
+        "as": "103",
         "fig": ""
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Each cell of the 2 by 4 grid carries both diagonals; counted once per size the figure holds 84 triangles.",
-      "as": "2 বাই 4 গ্ৰিডৰ প্ৰতিটো কোঠাত দুয়োখন কৰ্ণ আছে; প্ৰতিটো আকাৰ এবাৰ গণি 84 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 32, 32, 20, 12, 4, 2 - the total is 102.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 32, 32, 20, 12, 4, 2 - মুঠ 102 টা।"
     }
   },
   {
@@ -2925,30 +2925,30 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"figure\"><g stroke=\"#0f172a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"90\"/><line x1=\"26\" y1=\"10\" x2=\"26\" y2=\"90\"/><line x1=\"42\" y1=\"10\" x2=\"42\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"42\" y2=\"10\"/><line x1=\"10\" y1=\"26\" x2=\"42\" y2=\"26\"/><line x1=\"10\" y1=\"42\" x2=\"42\" y2=\"42\"/><line x1=\"10\" y1=\"58\" x2=\"42\" y2=\"58\"/><line x1=\"10\" y1=\"74\" x2=\"42\" y2=\"74\"/><line x1=\"10\" y1=\"90\" x2=\"42\" y2=\"90\"/><line x1=\"10\" y1=\"10\" x2=\"26\" y2=\"26\"/><line x1=\"10\" y1=\"26\" x2=\"26\" y2=\"42\"/><line x1=\"10\" y1=\"42\" x2=\"26\" y2=\"58\"/><line x1=\"10\" y1=\"58\" x2=\"26\" y2=\"74\"/><line x1=\"10\" y1=\"74\" x2=\"26\" y2=\"90\"/><line x1=\"26\" y1=\"10\" x2=\"42\" y2=\"26\"/><line x1=\"26\" y1=\"26\" x2=\"42\" y2=\"42\"/><line x1=\"26\" y1=\"42\" x2=\"42\" y2=\"58\"/><line x1=\"26\" y1=\"58\" x2=\"42\" y2=\"74\"/><line x1=\"26\" y1=\"74\" x2=\"42\" y2=\"90\"/></g></svg>",
     "options": [
       {
-        "en": "21",
-        "as": "21",
+        "en": "29",
+        "as": "29",
         "fig": ""
       },
       {
-        "en": "19",
-        "as": "19",
+        "en": "27",
+        "as": "27",
         "fig": ""
       },
       {
-        "en": "22",
-        "as": "22",
+        "en": "30",
+        "as": "30",
         "fig": ""
       },
       {
-        "en": "20",
-        "as": "20",
+        "en": "28",
+        "as": "28",
         "fig": ""
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each cell of the 2 by 5 grid carries one diagonal; counted once per size the figure holds 20 triangles.",
-      "as": "2 বাই 5 গ্ৰিডৰ প্ৰতিটো কোঠাত এখন কৰ্ণ আছে; প্ৰতিটো আকাৰ এবাৰ গণি 20 টা ত্ৰিভুজ পোৱা যায়।"
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 20, 8 - the total is 28.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 20, 8 - মুঠ 28 টা।"
     }
   },
   {
@@ -2977,9 +2977,10 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A rectangle that is not a square has exactly 2 lines of symmetry - the horizontal and vertical lines through the midpoints of opposite sides.",
-      "as": "বৰ্গ নোহোৱা আয়তৰ ঠিক 2 টা সমমিতি ৰেখা থাকে - বিপৰীত বাহুৰ মধ্যবিন্দুৰ মাজেৰে যোৱা অনুভূমিক আৰু উলম্ব ৰেখা।"
-    }
+      "en": "The figure has 4 vertical and 2 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(4,2) × C(2,2) = 6 × 1 = 2.",
+      "as": "চিত্ৰখনত 4 টা উলম্ব আৰু 2 টা অনুভূমিক ৰেখা আছে। প্ৰতিটো আয়ত দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখাই নিৰ্ধাৰণ কৰে, গতিকে C(4,2) × C(2,2) = 2।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"70\" y2=\"30\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"80\" x2=\"20\" y2=\"80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"80\" x2=\"20\" y2=\"30\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"30\" x2=\"150\" y2=\"30\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"80\" x2=\"100\" y2=\"80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"80\" x2=\"100\" y2=\"30\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "non-verbal-reasoning-010",
@@ -3007,9 +3008,10 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A square has 4 lines of symmetry: 2 through the midpoints of opposite sides and 2 along its diagonals.",
-      "as": "বৰ্গৰ 4 টা সমমিতি ৰেখা থাকে: বিপৰীত বাহুৰ মধ্যবিন্দুৰ মাজেৰে 2 টা আৰু কৰ্ণৰ লগত 2 টা।"
-    }
+      "en": "The figure is a grid of 1 columns and 4 rows of unit squares, so every square side is a whole number of cells. side 1: 1 × 4 = 4. The total is 4.",
+      "as": "চিত্ৰখন 1 স্তম্ভ আৰু 4 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 1 × 4 = 4। মুঠ 4 টা।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"20.0\" x2=\"45.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"45.0\" x2=\"45.0\" y2=\"45.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"70.0\" x2=\"45.0\" y2=\"70.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"95.0\" x2=\"45.0\" y2=\"95.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"120.0\" x2=\"45.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"20\" x2=\"20.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"20\" x2=\"45.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "non-verbal-reasoning-023",
@@ -3037,9 +3039,10 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "One line from a vertex to the opposite side gives 2 small triangles, and the original triangle makes a third, so the count is 3.",
-      "as": "এটা শীৰ্ষবিন্দুৰ পৰা বিপৰীত বাহুলৈ এডাল ৰেখা টানিলে 2 টা সৰু ত্ৰিভুজ হয়, আৰু মূল ত্ৰিভুজটো লগ হৈ মুঠ 3 টা ত্ৰিভুজ পোৱা যায়।"
-    }
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 1, 1, 1 - the total is 3.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 1, 1, 1 - মুঠ 3 টা।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"85\" y1=\"20\" x2=\"15\" y2=\"120\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"20\" x2=\"155\" y2=\"120\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"15\" y1=\"120\" x2=\"155\" y2=\"120\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"61.67\" y1=\"53.33\" x2=\"108.33\" y2=\"53.33\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"38.33\" y1=\"86.67\" x2=\"131.67\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "non-verbal-reasoning-028",
@@ -3097,9 +3100,10 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The two diagonals cut the square into 4 small triangles, and each pair of them forms a half-square triangle, so the total is 4 + 4 = 8.",
-      "as": "দুয়োখন কৰ্ণই বৰ্গটো 4 টা সৰু ত্ৰিভুজত ভাগ কৰে, আৰু প্ৰতিযোৰে এটা আধা-বৰ্গ ত্ৰিভুজ গঠন কৰে, সেয়ে মুঠ 4 + 4 = 8।"
-    }
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 4 - the total is 8.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 4 - মুঠ 8 টা।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"20.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"120.0\" x2=\"120.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"20\" x2=\"20.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"20\" x2=\"120.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"120.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"120.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "non-verbal-reasoning-037",
@@ -3127,8 +3131,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For an m×n grid, the number of rectangles is [m(m+1)/2] × [n(n+1)/2]; for a 2×3 grid this is 3 × 6 = 18.",
-      "as": "m×n গ্ৰিডত আয়তৰ সংখ্যা = [m(m+1)/2] × [n(n+1)/2]; 2×3 গ্ৰিডৰ বাবে 3 × 6 = 18।"
+      "en": "A 2 by 3 grid has 3 vertical and 4 horizontal lines. Every rectangle is fixed by two vertical and two horizontal lines, so the count is C(3,2) × C(4,2) = 3 × 6 = 18.",
+      "as": "2×3 জাল এখনত 3 টা উলম্ব আৰু 4 টা অনুভূমিক ৰেখা থাকে। প্ৰতিটো আয়তৰ বাবে দুটা উলম্ব আৰু দুটা অনুভূমিক ৰেখা বাছি ল'ব লাগে, গতিকে C(3,2) × C(4,2) = 3 × 6 = 18 টা আয়ত।"
     }
   },
   {
@@ -3157,9 +3161,10 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "In an n×n grid the number of squares of all sizes is 1²+2²+...+n²; for a 4×4 grid this is 16+9+4+1 = 30.",
-      "as": "n×n গ্ৰিডত সকলো আকাৰৰ বৰ্গৰ সংখ্যা 1²+2²+...+n²; 4×4 গ্ৰিডৰ বাবে ই 16+9+4+1 = 30।"
-    }
+      "en": "The figure is a grid of 4 columns and 4 rows of unit squares, so every square side is a whole number of cells. side 1: 4 × 4 = 16; side 2: 3 × 3 = 9; side 3: 2 × 2 = 4; side 4: 1 × 1 = 1. The total is 30.",
+      "as": "চিত্ৰখন 4 স্তম্ভ আৰু 4 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 4 × 4 = 16; side 2: 3 × 3 = 9; side 3: 2 × 2 = 4; side 4: 1 × 1 = 1। মুঠ 30 টা।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"20.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"45.0\" x2=\"120.0\" y2=\"45.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"70.0\" x2=\"120.0\" y2=\"70.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"95.0\" x2=\"120.0\" y2=\"95.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"120.0\" x2=\"120.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"20\" x2=\"20.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"20\" x2=\"45.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"20\" x2=\"70.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"20\" x2=\"95.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"20\" x2=\"120.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "non-verbal-reasoning-058",
@@ -3187,9 +3192,10 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In the Star of David the two large overlapping triangles together with the 6 small triangles formed by their intersections give 2 + 6 = 8 triangles.",
-      "as": "ডেভিদৰ তৰাত দুটা ডাঙৰ ওপৰাওপৰি ত্ৰিভুজ আৰু তেওঁলোকৰ ছেদৰ পৰা সৃষ্টি হোৱা 6 টা সৰু ত্ৰিভুজ মিলি 2 + 6 = 8 টা ত্ৰিভুজ পোৱা যায়।"
-    }
+      "en": "Every triangle whose three sides are drawn is counted once, including the ones whose sides run through several pieces. Counting by size, smallest first: 4, 4 - the total is 8.",
+      "as": "যি ত্ৰিভুজৰ তিনিওটা বাহু অঁকা আছে সেয়া এটাবাৰকৈ গণনা কৰা হয়; বাহু কেবাটাও খণ্ডৰ পৰাও হ'ব পাৰে। আকাৰ অনুসৰি সৰুৰ পৰা: 4, 4 - মুঠ 8 টা।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"22.80\" y1=\"21.80\" x2=\"116.80\" y2=\"21.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"115.80\" x2=\"116.80\" y2=\"115.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"21.80\" x2=\"22.80\" y2=\"115.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"116.80\" y1=\"21.80\" x2=\"116.80\" y2=\"115.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"21.80\" x2=\"116.80\" y2=\"115.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"115.80\" x2=\"116.80\" y2=\"21.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "non-verbal-reasoning-074",
@@ -3217,9 +3223,10 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 9 one-by-one squares, 4 two-by-two squares and 1 three-by-three square, giving 9 + 4 + 1 = 14.",
-      "as": "9টা 1×1, 4টা 2×2 আৰু 1টা 3×3 বৰ্গ আছে, মুঠ 9 + 4 + 1 = 14।"
-    }
+      "en": "The figure is a grid of 3 columns and 3 rows of unit squares, so every square side is a whole number of cells. side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1. The total is 14.",
+      "as": "চিত্ৰখন 3 স্তম্ভ আৰু 3 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 3 × 3 = 9; side 2: 2 × 2 = 4; side 3: 1 × 1 = 1। মুঠ 14 টা।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"20.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"53.33\" x2=\"120.0\" y2=\"53.33\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"86.67\" x2=\"120.0\" y2=\"86.67\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"120.0\" x2=\"120.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"20\" x2=\"20.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"53.33\" y1=\"20\" x2=\"53.33\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"86.67\" y1=\"20\" x2=\"86.67\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"20\" x2=\"120.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "non-verbal-reasoning-078",
@@ -3247,8 +3254,9 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A square has 4 lines of symmetry: its two diagonals and the two lines through the midpoints of opposite sides.",
-      "as": "বৰ্গৰ 4টা সমমিতি ৰেখা থাকে: দুটা কৰ্ণ আৰু বিপৰীত বাহুৰ মধ্যবিন্দুৰ মাজেৰে যোৱা দুটা ৰেখা।"
-    }
+      "en": "The figure is a grid of 1 columns and 4 rows of unit squares, so every square side is a whole number of cells. side 1: 1 × 4 = 4. The total is 4.",
+      "as": "চিত্ৰখন 1 স্তম্ভ আৰু 4 শাৰীৰ একক বৰ্গৰ জাল, গতিকে প্ৰতিটো বৰ্গৰ বাহুই পূৰ্ণ কোঠালিৰ জোখ। side 1: 1 × 4 = 4। মুঠ 4 টা।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 140\" width=\"170\" height=\"140\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"22.80\" y1=\"21.80\" x2=\"46.30\" y2=\"21.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"45.30\" x2=\"46.30\" y2=\"45.30\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"68.80\" x2=\"46.30\" y2=\"68.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"92.30\" x2=\"46.30\" y2=\"92.30\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"115.80\" x2=\"46.30\" y2=\"115.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22.80\" y1=\"21.80\" x2=\"22.80\" y2=\"115.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"46.30\" y1=\"21.80\" x2=\"46.30\" y2=\"115.80\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
   }
 ]
