@@ -23,7 +23,9 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'data', 'short-notes', 'notes')
-OUT = os.path.join(ROOT, 'audit')
+EXTRA_FILE = os.path.join(ROOT, 'audit', 'short-notes', 'extra-articles.json')
+EXTRA = json.load(open(EXTRA_FILE, encoding='utf8')) if os.path.exists(EXTRA_FILE) else {}
+OUT = os.path.join(ROOT, 'audit', 'short-notes')
 CACHE = '/tmp/wp-cache-shortnotes'
 UA = 'axomexam-short-notes-audit/1.0 (https://axomexam.in)'
 
@@ -155,6 +157,8 @@ def audit(slug):
     path = os.path.join(NOTES, slug + '.json')
     note = json.load(open(path, encoding='utf8'))
     sources = note.get('sources') or []
+    extras = EXTRA.get(slug, [])
+    source_titles = {(s.get('title') if isinstance(s, dict) else s) for s in sources}
     corpus = []
     for src in sources:
         t = src.get('title') if isinstance(src, dict) else src
@@ -163,12 +167,19 @@ def audit(slug):
         rec = fetch(t)
         if rec.get('text'):
             corpus.append((rec['title'], rec['text'], sentences(rec['text'])))
+    for t in extras:
+        rec = fetch(t)
+        if rec.get('text'):
+            corpus.append((rec['title'], rec['text'], sentences(rec['text'])))
     rows = []
     for kind, label, text in items_of(note):
         status, article, quote, searched = check_row(text, corpus)
-        rows.append({'item': text, 'kind': kind, 'section': label,
-                     'status': status, 'article': article,
-                     'quote': quote, 'searched': searched})
+        row = {'item': text, 'kind': kind, 'section': label,
+               'status': status, 'article': article,
+               'quote': quote, 'searched': searched}
+        if status == 'confirmed' and article not in source_titles:
+            row['via'] = 'second article'
+        rows.append(row)
     ok = sum(1 for r in rows if r['status'] == 'confirmed')
     rec = {'note': slug,
            'articles': [c[0] for c in corpus],
@@ -176,8 +187,9 @@ def audit(slug):
            'confirmed': ok,
            'no_match': len(rows) - ok,
            'rows': rows}
+    os.makedirs(OUT, exist_ok=True)
     json.dump(rec, open(os.path.join(OUT, 'verified-%s.json' % slug), 'w',
-                        encoding='utf8'), ensure_ascii=False, indent=1)
+                        encoding='utf8'), ensure_ascii=False, indent=2)
     return rec
 
 
