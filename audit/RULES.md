@@ -275,8 +275,9 @@ batch once 100 wrong answers have piled up since the previous push.
 
 ```
 wrong answers since the last push     0 of 100
-batches waiting to be pushed          0   (pushed in batches 212 to 230, PR #106)
-last push                             PR 104 (batches 209 to 211)
+batches waiting to be pushed          0   (pushed in batches 859 to 892, PR #144)
+last push                             PR #144 (batches 859 to 892, 107 wrong answers)
+previous push                         PR #143 (batches 840 to 858, 101 wrong answers)
 ```
 
 ### A good explanation
