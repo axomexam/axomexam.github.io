@@ -97,7 +97,20 @@ duplicate option, language and layout defects.
 | 945 | assamese-literature | 355 | 12 | 0 | 355 | 715 |
 | 946 | subject-verb-agreement | 50 | 5 | 0 | 50 | 150 |
 | 947 | tenses-rules | 110 | 33 | 0 | 110 | 324 |
-| **total** | **89 batches** | **10871** | **213** | **449** | **10778** | **12078** |
+| 948 | voice-change | 70 | 2 | 0 | 70 | 136 |
+| 949 | error-detection | 110 | 0 | 0 | 110 | 243 |
+| 950 | fill-in-the-blanks | 55 | 0 | 0 | 55 | 25 |
+| 951 | idioms-phrases | 155 | 0 | 0 | 155 | 0 |
+| 952 | one-word-substitution | 220 | 0 | 0 | 220 | 220 |
+| 953 | synonyms-antonyms | 332 | 0 | 0 | 332 | 332 |
+| 954 | assam-national-parks | 110 | 0 | 0 | 110 | 16 |
+| 955 | assam-natural-resources | 110 | 0 | 0 | 110 | 45 |
+| 956 | brahmaputra-barak | 150 | 4 | 0 | 150 | 8 |
+| 957 | ahom-koch-kingdoms | 150 | 0 | 0 | 150 | 2 |
+| 958 | ancient-assam | 150 | 2 | 0 | 150 | 3 |
+| 959 | assam-folk-culture | 150 | 0 | 0 | 150 | 2 |
+| 960 | assam-freedom-struggle | 106 | 0 | 0 | 106 | 2 |
+| **total** | **102 batches** | **12739** | **221** | **449** | **12646** | **13112** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1030,4 +1043,120 @@ Source check: 0 of 110 confirmed on an article.
 | 2 | explanation_tautology | 110 | None | None |
 | 3 | explanation_too_short | 104 | None | None |
 | 4 | second_valid_option | 33 | None | None |
+
+## Batch 948 — voice-change (70 q)
+Source check: 0 of 70 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 70 | None | None |
+| 2 | explanation_too_short | 66 | None | None |
+| 3 | second_valid_option | 2 | None | None |
+
+## Batch 949 — error-detection (110 q)
+Source check: 0 of 110 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 110 | None | None |
+| 2 | explanation_too_short | 85 | None | None |
+| 3 | tautology | 45 | None | None |
+| 4 | duplicate_row | 3 | None | None |
+
+## Batch 950 — fill-in-the-blanks (55 q)
+Source check: 0 of 55 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 55 | None | None |
+| 2 | explanation_too_short | 25 | None | None |
+
+## Batch 951 — idioms-phrases (155 q)
+Source check: 27 of 155 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 155 | None | None |
+
+## Batch 952 — one-word-substitution (220 q)
+Source check: 0 of 220 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 220 | None | None |
+| 2 | explanation_stub | 220 | None | None |
+
+## Batch 953 — synonyms-antonyms (332 q)
+Source check: 0 of 332 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | filler_option_pool | 332 | None | None |
+| 2 | explanation_stub | 332 | None | None |
+
+## Batch 954 — assam-national-parks (110 q)
+Source check: 9 of 110 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 110 | None | None |
+| 2 | filler_option_pool | 11 | None | None |
+| 3 | unsourced_stem | 2 | None | None |
+| 4 | answer_in_stem | 2 | None | None |
+| 5 | duplicate_option_text | 1 | None | None |
+
+## Batch 955 — assam-natural-resources (110 q)
+Source check: 7 of 110 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 110 | None | None |
+| 2 | filler_option_pool | 42 | None | None |
+| 3 | answer_in_stem | 3 | None | None |
+
+## Batch 956 — brahmaputra-barak (150 q)
+Source check: 5 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 150 | None | None |
+| 2 | wrong_key | 4 | None | None |
+| 3 | answer_in_stem | 4 | None | None |
+| 4 | silly_option_pool | 4 | None | None |
+
+## Batch 957 — ahom-koch-kingdoms (150 q)
+Source check: 10 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 150 | None | None |
+| 2 | unverifiable_stem | 2 | None | None |
+
+## Batch 958 — ancient-assam (150 q)
+Source check: 7 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 150 | None | None |
+| 2 | wrong_key | 2 | None | None |
+| 3 | unverifiable_stem | 2 | None | None |
+| 4 | stem_premise | 1 | None | None |
+
+## Batch 959 — assam-folk-culture (150 q)
+Source check: 10 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 150 | None | None |
+| 2 | false_claim_in_stem | 1 | None | None |
+| 3 | answer_in_stem | 1 | None | None |
+
+## Batch 960 — assam-freedom-struggle (106 q)
+Source check: 8 of 106 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 106 | None | None |
+| 2 | unverifiable_stem | 1 | None | None |
+| 3 | ambiguous_figure | 1 | None | None |
 
