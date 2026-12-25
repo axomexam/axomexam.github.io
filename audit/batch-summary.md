@@ -98,7 +98,8 @@ duplicate option, language and layout defects.
 | 946 | subject-verb-agreement | 50 | 5 | 0 | 50 | 150 |
 | 947 | tenses-rules | 110 | 33 | 0 | 110 | 324 |
 | 948 | voice-change | 70 | 2 | 0 | 70 | 136 |
-| **total** | **90 batches** | **10941** | **215** | **449** | **10848** | **12214** |
+| 949 | error-detection | 110 | 0 | 0 | 110 | 243 |
+| **total** | **91 batches** | **11051** | **215** | **449** | **10958** | **12457** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1040,4 +1041,14 @@ Source check: 0 of 70 confirmed on an article.
 | 1 | untranslated_option | 70 | None | None |
 | 2 | explanation_too_short | 66 | None | None |
 | 3 | second_valid_option | 2 | None | None |
+
+## Batch 949 — error-detection (110 q)
+Source check: 0 of 110 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 110 | None | None |
+| 2 | explanation_too_short | 85 | None | None |
+| 3 | tautology | 45 | None | None |
+| 4 | duplicate_row | 3 | None | None |
 
