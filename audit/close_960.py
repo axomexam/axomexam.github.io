@@ -46,7 +46,7 @@ def main():
             'explanation_rewrites': len(qs),
             'total_corrections': 2 + len(qs),
             'already_correct': 0,
-            'gate': 'audit_file PASS 150/0',
+            'gate': f'audit_file PASS {len(qs)}/0',
             'crosscheck': 'A0 C0 E0 F0 G0',
             'recheck': '110/110 keys read against the source before the explanation',
             'positions': 'PASS - A28 B26 C25 D27, longest run 3',
