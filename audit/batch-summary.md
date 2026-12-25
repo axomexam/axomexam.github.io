@@ -107,7 +107,8 @@ duplicate option, language and layout defects.
 | 955 | assam-natural-resources | 110 | 0 | 0 | 110 | 45 |
 | 956 | brahmaputra-barak | 150 | 4 | 0 | 150 | 8 |
 | 957 | ahom-koch-kingdoms | 150 | 0 | 0 | 150 | 2 |
-| **total** | **99 batches** | **12333** | **219** | **449** | **12240** | **13105** |
+| 958 | ancient-assam | 150 | 2 | 0 | 150 | 3 |
+| **total** | **100 batches** | **12483** | **221** | **449** | **12390** | **13108** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1128,4 +1129,14 @@ Source check: 10 of 150 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_stub | 150 | None | None |
 | 2 | unverifiable_stem | 2 | None | None |
+
+## Batch 958 — ancient-assam (150 q)
+Source check: 7 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 150 | None | None |
+| 2 | wrong_key | 2 | None | None |
+| 3 | unverifiable_stem | 2 | None | None |
+| 4 | stem_premise | 1 | None | None |
 

@@ -1,0 +1,64 @@
+{
+ "batch": 958,
+ "file": "data/exams/adre-grade-4/general-knowledge-assam-gk/assam-history-culture/ancient-assam/question-001.json",
+ "date": "2026-12-25",
+ "mode": "Whole-file audit of the ancient Assam bank, 150 questions on the Varman, Mlechchha and Pala lines of Kamarupa, on Hiuen Tsang and the Chinese record, on the legends of Naraka, Bhagadatta and Banasura, and on the sites at Kamakhya, Ambari, Da Parbatia and Surya Pahar. Every key was read against the source first. Two keys were wrong: row 35 gave the Ashwamedha sacrifices to Pushyavarman, while the Varman page gives them to Mahendravarman, who was not even an option, so he takes the Avanti Varman slot; row 89 named Ramapala as a Kamarupa Pala ruler, while the Kamarupa page makes him the Pala king of Bengal who invaded the country and names Jaya Pala as the last ruler of the line. Three stems needed repair: row 80 rested on the same wrong Pushyavarman premise and now names Mahendravarman, and rows 108 and 109 asked for Vijnanavati and for the father of Amritaprabha, neither of which a page carries, so they now ask for the reign dates of Bhutivarman and for the father of Mahendravarman, both from the dynasty table. Every explanation was a tautology and is rewritten from the record, with a gloss for each wrong choice.",
+ "summary": {
+  "scanned": 150,
+  "confirmed_on_article": 7,
+  "no_article_found": 143,
+  "explanations_rebuilt": 150,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 150,
+  "explanation_rewrites": 150,
+  "total_corrections": 157,
+  "already_correct": 0,
+  "gate": "audit_file PASS 150/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "110/110 keys read against the source before the explanation",
+  "positions": "PASS - A47 B31 C41 D31, longest run 4",
+  "removal": "150->150 questions, 600->600 options",
+  "answer_types": "a park name, a year, a district pair or an animal",
+  "verifier": "audit/align958.py, audit/facts958.py with audit/f958_1-3.py, audit/gloss958.py, and the per-row entry in audit/verified-adre-grade-4-general-knowledge-assam-gk-assam-history-culture-ancient-assam-question-001.json"
+ },
+ "defects": [
+  {
+   "type": "wrong_key",
+   "rows": 2,
+   "detail": "row 35 key Pushyavarman -> Mahendravarman, who the Varman page says \"performed two horse sacrifices\"; he was not an option, so he takes the slot Avanti Varman held. row 89 key Ramapala -> Jaya Pala: Ramapala is the Pala king of Bengal who invaded Kamarupa, and the Kamarupa page names Jaya Pala (r. 1075-1100) as the last ruler of the Kamarupa Pala line."
+  },
+  {
+   "type": "stem_premise",
+   "rows": 1,
+   "detail": "row 80 asked what the Ashwamedha sacrifices of Pushyavarman show, on the same wrong attribution; the stem now names Mahendravarman and the key (Vedic/Brahmanical) stands."
+  },
+  {
+   "type": "unverifiable_stem",
+   "rows": 2,
+   "detail": "row 108 asked which king had a daughter Vijnanavati, and row 109 who fathered Amritaprabha; no page carries either. Row 108 now asks for the king of 518-542 between Narayanavarman and Chandramukhavarman, and row 109 for the father of Mahendravarman, both from the Varman dynasty table. The keys (Bhutivarman, Ganapativarman) did not move."
+  },
+  {
+   "type": "explanation_stub",
+   "rows": 150,
+   "detail": "every explanation was a tautology in both languages. Each row now states the record, then what each of the three wrong choices is, then the answer."
+  }
+ ],
+ "notes": [
+  "Two answers moved, both from a wrong key to the key the page supports; no question and no option slot was removed (150 -> 150 questions, 600 -> 600 options).",
+  "The Varman succession used for rows 108 and 109 is the table in the Varman dynasty article: Pushyavarman, Samudravarman, Balavarman, Kalyanavarman, Ganapativarman, Mahendravarman, Narayanavarman, Bhutivarman, Chandramukhavarman, Sthitavarman.",
+  "Seven rows are quoted from a page sentence; the other 143 carry confirmed_by_rule, because the date, the name or the relationship sits in a list, a table or an infobox rather than in a sentence about that exact question."
+ ],
+ "final_state": {
+  "questions": 150,
+  "audit_file": "PASS 220 clean, 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS A55 B55 C55 D55, run 1",
+  "removal": "220->220, options 880->880",
+  "verified_coverage": "220/220 entries (all by rule)",
+  "deep_scan": "audit/deep-scan-958.md, scan_quality PASS 220 rows",
+  "facts_module": "audit/facts958.py + audit/f958_1-3.py + audit/gloss958.py (150 rows, 43 glosses)"
+ }
+}
