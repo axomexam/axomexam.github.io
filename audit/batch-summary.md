@@ -104,7 +104,8 @@ duplicate option, language and layout defects.
 | 952 | one-word-substitution | 220 | 0 | 0 | 220 | 220 |
 | 953 | synonyms-antonyms | 332 | 0 | 0 | 332 | 332 |
 | 954 | assam-national-parks | 110 | 0 | 0 | 110 | 16 |
-| **total** | **96 batches** | **11923** | **215** | **449** | **11830** | **13050** |
+| 955 | assam-natural-resources | 110 | 0 | 0 | 110 | 45 |
+| **total** | **97 batches** | **12033** | **215** | **449** | **11940** | **13095** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1098,4 +1099,13 @@ Source check: 9 of 110 confirmed on an article.
 | 3 | unsourced_stem | 2 | None | None |
 | 4 | answer_in_stem | 2 | None | None |
 | 5 | duplicate_option_text | 1 | None | None |
+
+## Batch 955 — assam-natural-resources (110 q)
+Source check: 7 of 110 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 110 | None | None |
+| 2 | filler_option_pool | 42 | None | None |
+| 3 | answer_in_stem | 3 | None | None |
 
