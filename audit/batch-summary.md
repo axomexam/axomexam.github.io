@@ -96,7 +96,8 @@ duplicate option, language and layout defects.
 | 929 | prepositions | 50 | 0 | 0 | 0 | 10 |
 | 945 | assamese-literature | 355 | 12 | 0 | 355 | 715 |
 | 946 | subject-verb-agreement | 50 | 5 | 0 | 50 | 150 |
-| **total** | **88 batches** | **10761** | **180** | **449** | **10668** | **11754** |
+| 947 | tenses-rules | 110 | 33 | 0 | 110 | 324 |
+| **total** | **89 batches** | **10871** | **213** | **449** | **10778** | **12078** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1019,4 +1020,14 @@ Source check: 2 of 50 confirmed on an article.
 | 3 | explanation_too_short | 50 | None | None |
 | 4 | second_valid_option | 4 | None | None |
 | 5 | second_valid_option | 1 | None | None |
+
+## Batch 947 — tenses-rules (110 q)
+Source check: 0 of 110 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 110 | None | None |
+| 2 | explanation_tautology | 110 | None | None |
+| 3 | explanation_too_short | 104 | None | None |
+| 4 | second_valid_option | 33 | None | None |
 
