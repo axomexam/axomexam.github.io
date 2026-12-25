@@ -106,7 +106,8 @@ duplicate option, language and layout defects.
 | 954 | assam-national-parks | 110 | 0 | 0 | 110 | 16 |
 | 955 | assam-natural-resources | 110 | 0 | 0 | 110 | 45 |
 | 956 | brahmaputra-barak | 150 | 4 | 0 | 150 | 8 |
-| **total** | **98 batches** | **12183** | **219** | **449** | **12090** | **13103** |
+| 957 | ahom-koch-kingdoms | 150 | 0 | 0 | 150 | 2 |
+| **total** | **99 batches** | **12333** | **219** | **449** | **12240** | **13105** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1119,4 +1120,12 @@ Source check: 5 of 150 confirmed on an article.
 | 2 | wrong_key | 4 | None | None |
 | 3 | answer_in_stem | 4 | None | None |
 | 4 | silly_option_pool | 4 | None | None |
+
+## Batch 957 — ahom-koch-kingdoms (150 q)
+Source check: 10 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 150 | None | None |
+| 2 | unverifiable_stem | 2 | None | None |
 
