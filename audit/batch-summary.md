@@ -93,7 +93,9 @@ duplicate option, language and layout defects.
 | 926 | time-work | 55 | 0 | 0 | 55 | 167 |
 | 927 | articles-determiners | 159 | 0 | 0 | 159 | 618 |
 | 928 | parts-of-speech | 160 | 1 | 0 | 160 | 481 |
-| **total** | **85 batches** | **10306** | **163** | **449** | **10263** | **10879** |
+| 929 | prepositions | 50 | 0 | 0 | 0 | 10 |
+| 945 | assamese-literature | 355 | 4 | 0 | 355 | 723 |
+| **total** | **87 batches** | **10711** | **167** | **449** | **10618** | **11612** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -977,4 +979,32 @@ Source check: 160 of 160 confirmed on an article.
 | 3 | untranslated_option | 159 | None | None |
 | 4 | answer_in_stem | 2 | None | None |
 | 5 | ambiguous_key | 1 | None | None |
+
+## Batch 929 — prepositions (50 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | unknown | 1 | None | None |
+| 2 | unknown | 1 | None | None |
+| 3 | unknown | 1 | None | None |
+| 4 | unknown | 1 | None | None |
+| 5 | unknown | 1 | None | None |
+| 6 | unknown | 1 | None | None |
+| 7 | unknown | 1 | None | None |
+| 8 | unknown | 1 | None | None |
+| 9 | unknown | 1 | None | None |
+| 10 | unknown | 1 | None | None |
+
+## Batch 945 — assamese-literature (355 q)
+Source check: 333 of 355 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 355 | None | None |
+| 2 | explanation_too_short | 355 | None | None |
+| 3 | stem_false | 6 | None | None |
+| 4 | wrong_key | 4 | None | None |
+| 5 | negative_stem_unflagged | 4 | None | None |
+| 6 | contested_first | 2 | None | None |
+| 7 | option_corrupted | 1 | None | None |
 

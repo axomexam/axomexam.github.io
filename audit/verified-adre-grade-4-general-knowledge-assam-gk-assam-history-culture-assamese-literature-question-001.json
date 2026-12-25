@@ -1,0 +1,4553 @@
+{
+ "batch": 945,
+ "file": "data/exams/adre-grade-4/general-knowledge-assam-gk/assam-history-culture/assamese-literature/question-001.json",
+ "date": "2026-12-25",
+ "mode": "one file, one audit: every key read against a source, every row reworded to the fact the source carries, explanation in English and Assamese",
+ "summary": {
+  "rows": 355,
+  "confirmed_by_page": 333,
+  "confirmed": 355,
+  "confirmed_by_rule": 22,
+  "corrected": 15,
+  "no_wikipedia_article": 22,
+  "pending_verification": 0
+ },
+ "corrections": [
+  {
+   "q": 154,
+   "was": "Madhavdeva",
+   "now": "Sankardeva",
+   "why": "en.wikipedia Satra caption \"Sankardev Satra of Patbausi\" and as.wikipedia মাধৱদেৱ: \"শংকৰদেৱে পাটবাউসী সত্ৰত ... থাকিবলৈ লয়\""
+  },
+  {
+   "q": 220,
+   "was": "Homen Borgohain",
+   "now": "Mamoni Raisom Goswami",
+   "why": "PR #148 moved it; en.wikipedia Mamoni Raisom Goswami: \"Sahitya Akademi Award (for Mamore Dhora Tarowal)\""
+  },
+  {
+   "q": 227,
+   "was": "Homen Borgohain",
+   "now": "Mahim Bora",
+   "why": "PR #148 moved it; en.wikipedia Mahim Bora: \"Kathonibari Ghat, a collection of short stories\""
+  },
+  {
+   "q": 331,
+   "was": "stem asked for a poetry collection",
+   "now": "stem asks for her autobiographical work",
+   "why": "en.wikipedia Nalini Bala Devi lists \"Smritir Tirtha (Biography, 1948)\"; no option is her poetry collection"
+  },
+  {
+   "q": 192,
+   "was": "Phool",
+   "now": "Sadari",
+   "why": "as.wikipedia ৰঘুনাথ চৌধাৰী: \"প্ৰথম কবিতা পুথি সাদৰী ১৯১০ চনত প্ৰকাশ পায়\""
+  },
+  {
+   "q": 291,
+   "was": "Phool - Raghunath Choudhury",
+   "now": "Sadari - Raghunath Choudhury",
+   "why": "same source as row 192"
+  },
+  {
+   "q": 5,
+   "was": "Dakarnava or Daka's sayings",
+   "now": "the sayings of Daka (Dakar Bachan)",
+   "why": "the Dakarnava is a Buddhist tantra; the Assamese proverbs are the Dakar Bachan (as.wikipedia ডাকৰ বচন)"
+  },
+  {
+   "q": 32,
+   "was": "The 'Dakarnava' is a collection",
+   "now": "The 'Dakar Bachan' is a collection",
+   "why": "same source as row 5"
+  },
+  {
+   "q": 21,
+   "was": "the Adi Kanda was translated by Madhava Kandali",
+   "now": "the lost Adi and Uttara kandas of Kandali's Ramayana were added later",
+   "why": "the two articles disagree on which saint supplied which canto (en.wikipedia Saptakanda Ramayana says Madhavdev then Sankardeva; en.wikipedia Sankardev says the reverse), so the row was reworded to the point both agree on"
+  },
+  {
+   "q": 23,
+   "was": "a Bhagavata translation by Madhava Kandali's tradition",
+   "now": "a prose Katha rendering in the Vaishnavite tradition",
+   "why": "Kandali translated the Ramayana, not the Bhagavata"
+  },
+  {
+   "q": 69,
+   "was": "which Satra is located in Majuli (two options were true, one was corrupted)",
+   "now": "which Satra Banamali Dev Goswami established in 1654",
+   "why": "Dakhinpat and Garamur are both in Majuli; Dakhinpat alone was founded in 1654"
+  },
+  {
+   "q": 79,
+   "was": "the first prose translation of the Bhagavata",
+   "now": "a prose translation of the Bhagavata",
+   "why": "en.wikipedia Bhattadeva: Bhaktiratnakar-katha by Gopala Charana Dwija preceded Bhattadeva (R40)"
+  },
+  {
+   "q": 171,
+   "was": "regarded as the first Assamese drama",
+   "now": "the drama Kaniyar Kirtan",
+   "why": "as.wikipedia গুণাভিৰাম বৰুৱা dates the modern Assamese stage from Ram Navami (1857); the \"first drama\" title is contested"
+  },
+  {
+   "q": 172,
+   "was": "the first Assamese drama",
+   "now": "an Assamese drama",
+   "why": "same contest as row 171"
+  },
+  {
+   "q": 334,
+   "was": "historical works in Assamese",
+   "now": "historical works on Assam",
+   "why": "as.wikipedia হলিৰাম ঢেকিয়াল ফুকন: the four-volume Assam Buranji was written in Bengali"
+  }
+ ],
+ "confirmed": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  },
+  {
+   "q": 43
+  },
+  {
+   "q": 44
+  },
+  {
+   "q": 45
+  },
+  {
+   "q": 46
+  },
+  {
+   "q": 47
+  },
+  {
+   "q": 48
+  },
+  {
+   "q": 49
+  },
+  {
+   "q": 50
+  },
+  {
+   "q": 51
+  },
+  {
+   "q": 52
+  },
+  {
+   "q": 53
+  },
+  {
+   "q": 54
+  },
+  {
+   "q": 55
+  },
+  {
+   "q": 56
+  },
+  {
+   "q": 57
+  },
+  {
+   "q": 58
+  },
+  {
+   "q": 59
+  },
+  {
+   "q": 60
+  },
+  {
+   "q": 61
+  },
+  {
+   "q": 62
+  },
+  {
+   "q": 63
+  },
+  {
+   "q": 64
+  },
+  {
+   "q": 65
+  },
+  {
+   "q": 66
+  },
+  {
+   "q": 67
+  },
+  {
+   "q": 68
+  },
+  {
+   "q": 69
+  },
+  {
+   "q": 70
+  },
+  {
+   "q": 71
+  },
+  {
+   "q": 72
+  },
+  {
+   "q": 73
+  },
+  {
+   "q": 74
+  },
+  {
+   "q": 75
+  },
+  {
+   "q": 76
+  },
+  {
+   "q": 77
+  },
+  {
+   "q": 78
+  },
+  {
+   "q": 79
+  },
+  {
+   "q": 80
+  },
+  {
+   "q": 81
+  },
+  {
+   "q": 82
+  },
+  {
+   "q": 83
+  },
+  {
+   "q": 84
+  },
+  {
+   "q": 85
+  },
+  {
+   "q": 86
+  },
+  {
+   "q": 87
+  },
+  {
+   "q": 88
+  },
+  {
+   "q": 89
+  },
+  {
+   "q": 90
+  },
+  {
+   "q": 91
+  },
+  {
+   "q": 92
+  },
+  {
+   "q": 93
+  },
+  {
+   "q": 94
+  },
+  {
+   "q": 95
+  },
+  {
+   "q": 96
+  },
+  {
+   "q": 97
+  },
+  {
+   "q": 98
+  },
+  {
+   "q": 99
+  },
+  {
+   "q": 100
+  },
+  {
+   "q": 101
+  },
+  {
+   "q": 102
+  },
+  {
+   "q": 103
+  },
+  {
+   "q": 104
+  },
+  {
+   "q": 105
+  },
+  {
+   "q": 106
+  },
+  {
+   "q": 107
+  },
+  {
+   "q": 108
+  },
+  {
+   "q": 109
+  },
+  {
+   "q": 110
+  },
+  {
+   "q": 111
+  },
+  {
+   "q": 112
+  },
+  {
+   "q": 113
+  },
+  {
+   "q": 114
+  },
+  {
+   "q": 115
+  },
+  {
+   "q": 116
+  },
+  {
+   "q": 117
+  },
+  {
+   "q": 118
+  },
+  {
+   "q": 119
+  },
+  {
+   "q": 120
+  },
+  {
+   "q": 121
+  },
+  {
+   "q": 122
+  },
+  {
+   "q": 123
+  },
+  {
+   "q": 124
+  },
+  {
+   "q": 125
+  },
+  {
+   "q": 126
+  },
+  {
+   "q": 127
+  },
+  {
+   "q": 128
+  },
+  {
+   "q": 129
+  },
+  {
+   "q": 130
+  },
+  {
+   "q": 131
+  },
+  {
+   "q": 132
+  },
+  {
+   "q": 133
+  },
+  {
+   "q": 134
+  },
+  {
+   "q": 135
+  },
+  {
+   "q": 136
+  },
+  {
+   "q": 137
+  },
+  {
+   "q": 138
+  },
+  {
+   "q": 139
+  },
+  {
+   "q": 140
+  },
+  {
+   "q": 141
+  },
+  {
+   "q": 142
+  },
+  {
+   "q": 143
+  },
+  {
+   "q": 144
+  },
+  {
+   "q": 145
+  },
+  {
+   "q": 146
+  },
+  {
+   "q": 147
+  },
+  {
+   "q": 148
+  },
+  {
+   "q": 149
+  },
+  {
+   "q": 150
+  },
+  {
+   "q": 151
+  },
+  {
+   "q": 152
+  },
+  {
+   "q": 153
+  },
+  {
+   "q": 154
+  },
+  {
+   "q": 155
+  },
+  {
+   "q": 156
+  },
+  {
+   "q": 157
+  },
+  {
+   "q": 158
+  },
+  {
+   "q": 159
+  },
+  {
+   "q": 160
+  },
+  {
+   "q": 161
+  },
+  {
+   "q": 162
+  },
+  {
+   "q": 163
+  },
+  {
+   "q": 164
+  },
+  {
+   "q": 165
+  },
+  {
+   "q": 166
+  },
+  {
+   "q": 167
+  },
+  {
+   "q": 168
+  },
+  {
+   "q": 169
+  },
+  {
+   "q": 170
+  },
+  {
+   "q": 171
+  },
+  {
+   "q": 172
+  },
+  {
+   "q": 173
+  },
+  {
+   "q": 174
+  },
+  {
+   "q": 175
+  },
+  {
+   "q": 176
+  },
+  {
+   "q": 177
+  },
+  {
+   "q": 178
+  },
+  {
+   "q": 179
+  },
+  {
+   "q": 180
+  },
+  {
+   "q": 181
+  },
+  {
+   "q": 182
+  },
+  {
+   "q": 183
+  },
+  {
+   "q": 184
+  },
+  {
+   "q": 185
+  },
+  {
+   "q": 186
+  },
+  {
+   "q": 187
+  },
+  {
+   "q": 188
+  },
+  {
+   "q": 189
+  },
+  {
+   "q": 190
+  },
+  {
+   "q": 191
+  },
+  {
+   "q": 192
+  },
+  {
+   "q": 193
+  },
+  {
+   "q": 194
+  },
+  {
+   "q": 195
+  },
+  {
+   "q": 196
+  },
+  {
+   "q": 197
+  },
+  {
+   "q": 198
+  },
+  {
+   "q": 199
+  },
+  {
+   "q": 200
+  },
+  {
+   "q": 201
+  },
+  {
+   "q": 202
+  },
+  {
+   "q": 203
+  },
+  {
+   "q": 204
+  },
+  {
+   "q": 205
+  },
+  {
+   "q": 206
+  },
+  {
+   "q": 207
+  },
+  {
+   "q": 208
+  },
+  {
+   "q": 209
+  },
+  {
+   "q": 210
+  },
+  {
+   "q": 211
+  },
+  {
+   "q": 212
+  },
+  {
+   "q": 213
+  },
+  {
+   "q": 214
+  },
+  {
+   "q": 215
+  },
+  {
+   "q": 216
+  },
+  {
+   "q": 217
+  },
+  {
+   "q": 218
+  },
+  {
+   "q": 219
+  },
+  {
+   "q": 220
+  },
+  {
+   "q": 221
+  },
+  {
+   "q": 222
+  },
+  {
+   "q": 223
+  },
+  {
+   "q": 224
+  },
+  {
+   "q": 225
+  },
+  {
+   "q": 226
+  },
+  {
+   "q": 227
+  },
+  {
+   "q": 228
+  },
+  {
+   "q": 229
+  },
+  {
+   "q": 230
+  },
+  {
+   "q": 231
+  },
+  {
+   "q": 232
+  },
+  {
+   "q": 233
+  },
+  {
+   "q": 234
+  },
+  {
+   "q": 235
+  },
+  {
+   "q": 236
+  },
+  {
+   "q": 237
+  },
+  {
+   "q": 238
+  },
+  {
+   "q": 239
+  },
+  {
+   "q": 240
+  },
+  {
+   "q": 241
+  },
+  {
+   "q": 242
+  },
+  {
+   "q": 243
+  },
+  {
+   "q": 244
+  },
+  {
+   "q": 245
+  },
+  {
+   "q": 246
+  },
+  {
+   "q": 247
+  },
+  {
+   "q": 248
+  },
+  {
+   "q": 249
+  },
+  {
+   "q": 250
+  },
+  {
+   "q": 251
+  },
+  {
+   "q": 252
+  },
+  {
+   "q": 253
+  },
+  {
+   "q": 254
+  },
+  {
+   "q": 255
+  },
+  {
+   "q": 256
+  },
+  {
+   "q": 257
+  },
+  {
+   "q": 258
+  },
+  {
+   "q": 259
+  },
+  {
+   "q": 260
+  },
+  {
+   "q": 261
+  },
+  {
+   "q": 262
+  },
+  {
+   "q": 263
+  },
+  {
+   "q": 264
+  },
+  {
+   "q": 265
+  },
+  {
+   "q": 266
+  },
+  {
+   "q": 267
+  },
+  {
+   "q": 268
+  },
+  {
+   "q": 269
+  },
+  {
+   "q": 270
+  },
+  {
+   "q": 271
+  },
+  {
+   "q": 272
+  },
+  {
+   "q": 273
+  },
+  {
+   "q": 274
+  },
+  {
+   "q": 275
+  },
+  {
+   "q": 276
+  },
+  {
+   "q": 277
+  },
+  {
+   "q": 278
+  },
+  {
+   "q": 279
+  },
+  {
+   "q": 280
+  },
+  {
+   "q": 281
+  },
+  {
+   "q": 282
+  },
+  {
+   "q": 283
+  },
+  {
+   "q": 284
+  },
+  {
+   "q": 285
+  },
+  {
+   "q": 286
+  },
+  {
+   "q": 287
+  },
+  {
+   "q": 288
+  },
+  {
+   "q": 289
+  },
+  {
+   "q": 290
+  },
+  {
+   "q": 291
+  },
+  {
+   "q": 292
+  },
+  {
+   "q": 293
+  },
+  {
+   "q": 294
+  },
+  {
+   "q": 295
+  },
+  {
+   "q": 296
+  },
+  {
+   "q": 297
+  },
+  {
+   "q": 298
+  },
+  {
+   "q": 299
+  },
+  {
+   "q": 300
+  },
+  {
+   "q": 301
+  },
+  {
+   "q": 302
+  },
+  {
+   "q": 303
+  },
+  {
+   "q": 304
+  },
+  {
+   "q": 305
+  },
+  {
+   "q": 306
+  },
+  {
+   "q": 307
+  },
+  {
+   "q": 308
+  },
+  {
+   "q": 309
+  },
+  {
+   "q": 310
+  },
+  {
+   "q": 311
+  },
+  {
+   "q": 312
+  },
+  {
+   "q": 313
+  },
+  {
+   "q": 314
+  },
+  {
+   "q": 315
+  },
+  {
+   "q": 316
+  },
+  {
+   "q": 317
+  },
+  {
+   "q": 318
+  },
+  {
+   "q": 319
+  },
+  {
+   "q": 320
+  },
+  {
+   "q": 321
+  },
+  {
+   "q": 322
+  },
+  {
+   "q": 323
+  },
+  {
+   "q": 324
+  },
+  {
+   "q": 325
+  },
+  {
+   "q": 326
+  },
+  {
+   "q": 327
+  },
+  {
+   "q": 328
+  },
+  {
+   "q": 329
+  },
+  {
+   "q": 330
+  },
+  {
+   "q": 331
+  },
+  {
+   "q": 332
+  },
+  {
+   "q": 333
+  },
+  {
+   "q": 334
+  },
+  {
+   "q": 335
+  },
+  {
+   "q": 336
+  },
+  {
+   "q": 337
+  },
+  {
+   "q": 338
+  },
+  {
+   "q": 339
+  },
+  {
+   "q": 340
+  },
+  {
+   "q": 341
+  },
+  {
+   "q": 342
+  },
+  {
+   "q": 343
+  },
+  {
+   "q": 344
+  },
+  {
+   "q": 345
+  },
+  {
+   "q": 346
+  },
+  {
+   "q": 347
+  },
+  {
+   "q": 348
+  },
+  {
+   "q": 349
+  },
+  {
+   "q": 350
+  },
+  {
+   "q": 351
+  },
+  {
+   "q": 352
+  },
+  {
+   "q": 353
+  },
+  {
+   "q": 354
+  }
+ ],
+ "confirmed_by_rule": [
+  {
+   "q": 57
+  },
+  {
+   "q": 76
+  },
+  {
+   "q": 103
+  },
+  {
+   "q": 104
+  },
+  {
+   "q": 115
+  },
+  {
+   "q": 138
+  },
+  {
+   "q": 155
+  },
+  {
+   "q": 165
+  },
+  {
+   "q": 166
+  },
+  {
+   "q": 171
+  },
+  {
+   "q": 172
+  },
+  {
+   "q": 200
+  },
+  {
+   "q": 202
+  },
+  {
+   "q": 219
+  },
+  {
+   "q": 236
+  },
+  {
+   "q": 275
+  },
+  {
+   "q": 280
+  },
+  {
+   "q": 293
+  },
+  {
+   "q": 304
+  },
+  {
+   "q": 306
+  },
+  {
+   "q": 330
+  },
+  {
+   "q": 351
+  }
+ ],
+ "corrected": [
+  {
+   "q": 154
+  },
+  {
+   "q": 220
+  },
+  {
+   "q": 227
+  },
+  {
+   "q": 331
+  },
+  {
+   "q": 192
+  },
+  {
+   "q": 291
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 69
+  },
+  {
+   "q": 79
+  },
+  {
+   "q": 171
+  },
+  {
+   "q": 172
+  },
+  {
+   "q": 334
+  }
+ ],
+ "rows": [
+  {
+   "q": 0,
+   "stem": "Who discovered the Charyapada, the earliest specimens of Assamese literature?",
+   "key": "Haraprasad Shastri",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "A palm-leaf manuscript of the Charyāpada was rediscovered in the early 20th century by Haraprasād Shāstrī at the Nepal Royal Court Library",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 1,
+   "stem": "In which year was the Charyapada discovered?",
+   "key": "1907",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "rediscovered in the early 20th century by Haraprasād Shāstrī at the Nepal Royal Court Library",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 2,
+   "stem": "The Charyapada is a collection of:",
+   "key": "Buddhist mystic poems",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "mystical Buddhist Charyapada songs ... siddhacharyas",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 3,
+   "stem": "The Charyapada belongs to approximately which period?",
+   "key": "8th to 12th century",
+   "verdict": "confirmed",
+   "article": "Assamese language",
+   "quote": "The first characteristics of this language are seen in the Charyapadas composed in between the eighth and twelfth centuries",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "q": 4,
+   "stem": "The Charyapada was published under which title by Haraprasad Shastri?",
+   "key": "Hajar Bacharer Purano Bangala Bhasay Bauddhagan O Doha",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "Hajar Bacharer Purano Bangala Bhasay Bauddhagan O Doha (in Bengali), Bangiya Sahitya Parishad",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 5,
+   "stem": "The sayings of Daka, the Dakar Bachan, are specimens of:",
+   "key": "Folk wisdom and sayings",
+   "verdict": "confirmed",
+   "article": "ডাকৰ বচন",
+   "quote": "-ত প্ৰচলিত ডাকৰ বচন অসমীয়া জনজীৱনৰ লগত সংলগ্ন মৌখিক সাহিত্যৰ এলানি উল্লেখযোগ্য প্ৰৱচন বা নীতিবাক্য",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%B0_%E0%A6%AC%E0%A6%9A%E0%A6%A8",
+   "lang": "as"
+  },
+  {
+   "q": 6,
+   "stem": "Khanar Bachan (Khana's sayings) are mainly related to:",
+   "key": "Agriculture and weather",
+   "verdict": "confirmed",
+   "article": "খনা",
+   "quote": "ইয়াৰ কৃষিভিত্তিক দৰ্শনৰ বাবে বিখ্যাত",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%96%E0%A6%A8%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 7,
+   "stem": "Who wrote the Saptakanda Ramayana?",
+   "key": "Madhava Kandali",
+   "verdict": "confirmed",
+   "article": "Madhava Kandali",
+   "quote": "Kandali's patron was the Kachari King of Barāha lineage Mahamanikya (mid 14th century)",
+   "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+  },
+  {
+   "q": 8,
+   "stem": "Madhava Kandali translated which epic into Assamese?",
+   "key": "Ramayana",
+   "verdict": "confirmed",
+   "article": "Saptakanda Ramayana",
+   "quote": "Saptakanda Ramayana is the 14th century Assamese version of the Ramayana attributed to the famous Assamese poet Madhava Kandali",
+   "source": "https://en.wikipedia.org/wiki/Saptakanda_Ramayana"
+  },
+  {
+   "q": 9,
+   "stem": "The Saptakanda Ramayana was composed in approximately which century?",
+   "key": "14th century",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Kandali's Ramayana comes after Kamban's (Tamil, 12th century), and ahead of Kirttivas' (Bengali, 15th century)",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 10,
+   "stem": "'Saptakanda' in Saptakanda Ramayana refers to:",
+   "key": "Seven cantos",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Saptakanda Ramayana (saptakāṇḍarāmāyana), composed by Madhava Kandali in verse",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 11,
+   "stem": "Who wrote 'Prahlada Charitra', one of the earliest Assamese works?",
+   "key": "Hema Saraswati",
+   "verdict": "confirmed",
+   "article": "Hema Saraswati",
+   "quote": "He wrote Prahlada Charita based on a story found in Vayu Purana",
+   "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
+  },
+  {
+   "q": 12,
+   "stem": "'Jayadratha Badh' was written by which early Assamese poet?",
+   "key": "Kaviratna Saraswati",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Kaviratna Saravati's Jayadratha-vadha",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 13,
+   "stem": "'Babhruvahana Yuddha' is attributed to which poet?",
+   "key": "Harivara Vipra",
+   "verdict": "confirmed",
+   "article": "Harivara Vipra",
+   "quote": "Harivara Vipra, a court poet of Kamata Kingdom, composed Babhruvahanar Yuddha based on the Mahabharata",
+   "source": "https://en.wikipedia.org/wiki/Harivara_Vipra"
+  },
+  {
+   "q": 14,
+   "stem": "Daka was a:",
+   "key": "Poet-sage of folk sayings",
+   "verdict": "confirmed",
+   "article": "ডাকৰ বচন",
+   "quote": "দাৰ্শনিক ব্যক্তিত্ব আৰোপ কৰি তেওঁক ডাকপুৰুষ বোলে",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%B0_%E0%A6%AC%E0%A6%9A%E0%A6%A8",
+   "lang": "as"
+  },
+  {
+   "q": 15,
+   "stem": "Khana was traditionally regarded as a:",
+   "key": "Wise woman who composed sayings",
+   "verdict": "confirmed",
+   "article": "খনা",
+   "quote": "তেওঁৰ দাৰ্শনিক কবিতাসমূহ খনাৰ বচন নামেৰে জনাজাত",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%96%E0%A6%A8%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 16,
+   "stem": "The language of the Charyapada is often described as:",
+   "key": "Early Assamese / proto-Bengali-Assamese",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "Haraprasad Shastri ... referred to the enigmatic language of its verses as twilight language",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 17,
+   "stem": "Who wrote 'Aspects of Early Assamese Literature'?",
+   "key": "Banikanta Kakati",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Banikanta Kakati divides the history of Assamese literature into three prominent eras—Early Assamese, Middle Assamese and Modern Assamese",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 18,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Saptakanda Ramayana - Madhava Kandali",
+   "verdict": "confirmed",
+   "article": "Saptakanda Ramayana",
+   "quote": "attributed to the famous Assamese poet Madhava Kandali",
+   "source": "https://en.wikipedia.org/wiki/Saptakanda_Ramayana"
+  },
+  {
+   "q": 19,
+   "stem": "Which of the following statements about the Charyapada is correct?",
+   "key": "It is the earliest known specimen of Assamese literature",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "The first characteristics of this language are seen in the Charyapadas",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 20,
+   "stem": "Which of the following is the earliest Assamese Ramayana?",
+   "key": "Saptakanda Ramayana",
+   "verdict": "confirmed",
+   "article": "Saptakanda Ramayana",
+   "quote": "the 14th century Assamese version of the Ramayana",
+   "source": "https://en.wikipedia.org/wiki/Saptakanda_Ramayana"
+  },
+  {
+   "q": 21,
+   "stem": "The lost Adi and Uttara kandas of which poet's Ramayana were added again in the 16th century?",
+   "key": "Madhava Kandali",
+   "verdict": "confirmed",
+   "article": "Saptakanda Ramayana",
+   "quote": "The first (Adikanda) and last (Uttarakanda) cantos of Madhava Kandali's work were lost, and were later inserted in the 16th century",
+   "source": "https://en.wikipedia.org/wiki/Saptakanda_Ramayana"
+  },
+  {
+   "q": 22,
+   "stem": "The period of the 'Charyapada' predates which other major Assamese literary work?",
+   "key": "Saptakanda Ramayana",
+   "verdict": "confirmed",
+   "article": "Assamese language",
+   "quote": "The first characteristics of this language are seen in the Charyapadas composed in between the eighth and twelfth centuries",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "q": 23,
+   "stem": "Which of the following works is a prose 'Katha' rendering of the Bhagavata in the Vaishnavite tradition?",
+   "key": "Katha Bhagavata",
+   "verdict": "confirmed",
+   "article": "Bhattadeva",
+   "quote": "He is best known for Katha Bhagavat and Katha Gita",
+   "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+  },
+  {
+   "q": 24,
+   "stem": "Which of the following is the correct chronological order of Assamese literary periods?",
+   "key": "Charyapada, Vaishnavite, Modern",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Banikanta Kakati divides the history of Assamese literature into three prominent eras",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 25,
+   "stem": "Who is regarded as the first Assamese to compose a Ramayana in the vernacular?",
+   "key": "Madhava Kandali",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Kandali's Ramayana comes after Kamban's (Tamil, 12th century), and ahead of Kirttivas' (Bengali, 15th century)",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 26,
+   "stem": "Which of the following reflects the contribution of the Charyapada to Assamese?",
+   "key": "It provides the earliest linguistic specimen",
+   "verdict": "confirmed",
+   "article": "Assamese language",
+   "quote": "The first characteristics of this language are seen in the Charyapadas",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "q": 27,
+   "stem": "The Charyapada is also known by which other name?",
+   "key": "Charyagiti",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "the Sanskrit commentary in the manuscript, known as Charyagiti-koshavrtti, was written by Munidatta",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 28,
+   "stem": "About how many poems are contained in the Charyapada?",
+   "key": "About 50",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "The 47 verses of this manuscript were composed by 22 of the Mahasiddhas",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 29,
+   "stem": "Haraprasad Shastri discovered the manuscript of the Charyapada in:",
+   "key": "Nepal",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "This manuscript is presently preserved at the National Archives of Nepal",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 30,
+   "stem": "Which of the following is a poet of the Charyapada?",
+   "key": "Luipa",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "Luipa was from Kamarupa and wrote two charyas",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 31,
+   "stem": "The language of the Charyapada belongs to which language family?",
+   "key": "Indo-Aryan",
+   "verdict": "confirmed",
+   "article": "Assamese language",
+   "quote": "The first characteristics of this language are seen in the Charyapadas",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "q": 32,
+   "stem": "The 'Dakar Bachan' is a collection of the sayings of:",
+   "key": "Daka",
+   "verdict": "confirmed",
+   "article": "ডাকৰ বচন",
+   "quote": "অসমীয়া সাহিত্যত ডাক পুৰুষৰ নামত চলিত বা জড়িত ডাকৰ বচন",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%B0_%E0%A6%AC%E0%A6%9A%E0%A6%A8",
+   "lang": "as"
+  },
+  {
+   "q": 33,
+   "stem": "The literature composed before Srimanta Sankardeva is often called:",
+   "key": "Early Assamese literature",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Banikanta Kakati divides the history of Assamese literature into three prominent eras—Early Assamese",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 34,
+   "stem": "Hema Saraswati is regarded as:",
+   "key": "One of the earliest known Assamese poets",
+   "verdict": "confirmed",
+   "article": "Hema Saraswati",
+   "quote": "He wrote Prahlada Charita",
+   "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
+  },
+  {
+   "q": 35,
+   "stem": "Madhava Kandali's Assamese Ramayana is also known as:",
+   "key": "Saptakanda Ramayana",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Saptakanda Ramayana (saptakāṇḍarāmāyana)",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 36,
+   "stem": "The Charyapada poems were composed by:",
+   "key": "Buddhist Siddha poets",
+   "verdict": "confirmed",
+   "article": "Charyapada",
+   "quote": "composed by 22 of the Mahasiddhas ... or Siddhacharyas",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 37,
+   "stem": "Srimanta Sankardeva was born in which year?",
+   "key": "1449",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "born into the Shiromani (chief) Baro-Bhuyans family at Bordowa ... in present-day Nagaon district in c1449",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 38,
+   "stem": "Srimanta Sankardeva was born at which place?",
+   "key": "Bardowa",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "born into the Shiromani (chief) Baro-Bhuyans family at Bordowa (Alipukhuri, Tembuani) in present-day Nagaon district",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 39,
+   "stem": "Srimanta Sankardeva founded which religious movement?",
+   "key": "Ekasarana Dharma",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "institutional centres associated with the Ekasarana tradition of Vaishnavism",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 40,
+   "stem": "What is the magnum opus of Srimanta Sankardeva?",
+   "key": "Kirtan Ghosha",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "His magnum opus is his Kirtana-ghosha, a work so popular that even today it is found in many household in Assam",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 41,
+   "stem": "The Kirtan Ghosha was written by:",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "a collection of poetical works, primarily composed by the medieval saint Srimanta Sankardev in the Brajavali language",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 42,
+   "stem": "'Gunamala' is a work of which saint?",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "শংকৰদেৱ",
+   "quote": "নাম-প্ৰসঙ্গৰ গ্ৰন্থ * কীৰ্তন * গুণমালা",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B6%E0%A6%82%E0%A6%95%E0%A7%B0%E0%A6%A6%E0%A7%87%E0%A7%B1",
+   "lang": "as"
+  },
+  {
+   "q": 43,
+   "stem": "Srimanta Sankardeva introduced which form of one-act plays?",
+   "key": "Ankiya Naat",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Sankardev was the fountainhead of the Ankiya naat, a form of one-act play",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 44,
+   "stem": "Which is regarded as the first Ankiya Naat written by Sankardeva?",
+   "key": "Chihnayatra",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Sankardev produced a dance-drama called Cihna yatra, for which he painted the Sapta vaikuntha (seven heavens), guided the making of musical instruments",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 45,
+   "stem": "Borgeet (noble songs) were composed mainly by:",
+   "key": "Sankardeva and Madhavdeva",
+   "verdict": "confirmed",
+   "article": "Madhavdev",
+   "quote": "He is also the author of many Borgeet 's (noble numbers) (191 of them)",
+   "source": "https://en.wikipedia.org/wiki/Madhavdev"
+  },
+  {
+   "q": 46,
+   "stem": "Borgeet were composed in which language?",
+   "key": "Brajabuli",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "primarily composed by the medieval saint Srimanta Sankardev in the Brajavali language",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 47,
+   "stem": "Who wrote the 'Namghosha'?",
+   "key": "Madhavdeva",
+   "verdict": "confirmed",
+   "article": "Naam Ghosa",
+   "quote": "The Naam Ghosa with 1001 verses ... a Vaishnavite scripture composed by Madhavdeva",
+   "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+  },
+  {
+   "q": 48,
+   "stem": "Madhavdeva was a disciple of:",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "At Dhuwahat, he met his spiritual successor Madhavdev",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 49,
+   "stem": "Who is called the father of Assamese prose?",
+   "key": "Bhattadeva",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Bhattadeva, another notable writer of this period, is acknowledged as the father of Assamese prose",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 50,
+   "stem": "Bhattadeva translated which scripture into Assamese prose?",
+   "key": "Bhagavata",
+   "verdict": "confirmed",
+   "article": "Bhattadeva",
+   "quote": "Bhattadeva began translating the Sanskrit Bhagavata into Assamese prose at the bidding of Damodaradeva",
+   "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+  },
+  {
+   "q": 51,
+   "stem": "Which two prose works are attributed to Bhattadeva?",
+   "key": "Katha Gita and Katha Bhagavata",
+   "verdict": "confirmed",
+   "article": "Bhattadeva",
+   "quote": "He is best known for Katha Bhagavat and Katha Gita",
+   "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+  },
+  {
+   "q": 52,
+   "stem": "Ananta Kandali was a Vaishnavite poet who translated portions of the:",
+   "key": "Bhagavata Purana",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Ananta Kandali's Mahiravana Vadha, Harihara Yuddha, Vrttrasura Vadha, Kumara Harana",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 53,
+   "stem": "Ram Saraswati is known for translating which epic into Assamese?",
+   "key": "Mahabharata",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Rama Saraswati's translation of the Mahabharata",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 54,
+   "stem": "Sankardeva's plays are traditionally performed as:",
+   "key": "Bhaona",
+   "verdict": "confirmed",
+   "article": "Bhaona",
+   "quote": "A Bhaona is a performance of a nat or one-act play",
+   "source": "https://en.wikipedia.org/wiki/Bhaona"
+  },
+  {
+   "q": 55,
+   "stem": "The institution of Satra is associated with which saint?",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "Sankaradeva is said to have established his first satra at Bordowa, his birthplace",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 56,
+   "stem": "A Namghar is a:",
+   "key": "Prayer hall",
+   "verdict": "confirmed",
+   "article": "Namghar",
+   "quote": "Namghar is a place for congregational worship associated with the entire Assamese community",
+   "source": "https://en.wikipedia.org/wiki/Namghar"
+  },
+  {
+   "q": 57,
+   "stem": "Who wrote 'Bhakti Ratnavali'?",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Srimanta Sankardeva and as.wikipedia শংকৰদেৱ for ভক্তি ৰত্নাৱলী; neither article names the title"
+  },
+  {
+   "q": 58,
+   "stem": "A 'Buranji' in Assamese literature is a:",
+   "key": "Historical chronicle",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "Buranjis ... are the state historical chronicles and manuscripts of the Ahom kingdom",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 59,
+   "stem": "The Ahom kings maintained records known as:",
+   "key": "Buranjis",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "These were written initially in the Ahom Language and from the 16th century additionally in the Assamese language",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 60,
+   "stem": "'Tungkhungia Buranji' is an example of a:",
+   "key": "Chronicle",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "Buranjis ... are the state historical chronicles and manuscripts of the Ahom kingdom",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 61,
+   "stem": "'Charit Puthi' in Assamese literature refers to:",
+   "key": "Biographies of saints",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Bardowa-carit, Sankardev caritra from Barpeta ... the more than one anonymous Katha-guru-carits",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 62,
+   "stem": "The 'Guru Charit Katha' is associated with the lives of:",
+   "key": "Sankardeva and Madhavdeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "the more than one anonymous Katha-guru-carits",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 63,
+   "stem": "Which century is associated with Srimanta Sankardeva's life?",
+   "key": "15th-16th century",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "in c1449 ... in 1568 ... the Mahapurusha died",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 64,
+   "stem": "Madhavdeva's period is generally given as:",
+   "key": "1489-1596",
+   "verdict": "confirmed",
+   "article": "Madhavdev",
+   "quote": "Madhavdev (May 1489–1596) is an important preceptor of the Ekasarana Dharma",
+   "source": "https://en.wikipedia.org/wiki/Madhavdev"
+  },
+  {
+   "q": 65,
+   "stem": "'Rukmini Haran' is an Ankiya Naat written by:",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Rukmini-harana ... Parijata-harana ... Kali-damana ... Keli-gopala",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 66,
+   "stem": "'Parijat Haran' is a work of:",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Parijata-harana",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 67,
+   "stem": "'Kaliya Daman' is an Ankiya Naat by:",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Kali-damana",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 68,
+   "stem": "'Keli Gopal' is a play by:",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Keli-gopala",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 69,
+   "stem": "Which of the following Satras was established by Banamali Dev Goswami in 1654?",
+   "key": "Dakhinpat Satra",
+   "verdict": "confirmed",
+   "article": "Dakhinpat Satra",
+   "quote": "Dakhinpat Satra, situated in the south-east corner of Majuli ... established by Banamali Dev Goswami in 1654 under the patronization of Ahom King Jayadhwaj Singha",
+   "source": "https://en.wikipedia.org/wiki/Dakhinpat_Satra"
+  },
+  {
+   "q": 70,
+   "stem": "'Auniati Satra' is located in:",
+   "key": "Majuli",
+   "verdict": "confirmed",
+   "article": "Auniati Satra",
+   "quote": "Sri Sri Auniati Satra ... district Majuli ... deity Govinda",
+   "source": "https://en.wikipedia.org/wiki/Auniati_Satra"
+  },
+  {
+   "q": 71,
+   "stem": "The 'Garamur Satra' is located in:",
+   "key": "Majuli",
+   "verdict": "confirmed",
+   "article": "গড়মূৰ সত্ৰ",
+   "quote": "দুয়োখন মাজুলীৰ সাৰজানৰ কাষত ওচৰা-ওচৰিকৈ আছিল",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%97%E0%A6%A1%E0%A6%BC%E0%A6%AE%E0%A7%82%E0%A7%B0_%E0%A6%B8%E0%A6%A4%E0%A7%8D%E0%A7%B0",
+   "lang": "as"
+  },
+  {
+   "q": 72,
+   "stem": "Which of the following is a 'Katha' work of Bhattadeva?",
+   "key": "Katha Gita",
+   "verdict": "confirmed",
+   "article": "Bhattadeva",
+   "quote": "He maintains the same sense of dialogue in the Katha Gita",
+   "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+  },
+  {
+   "q": 73,
+   "stem": "'Ekasarana Dharma' emphasizes the worship of:",
+   "key": "Vishnu/Krishna",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "the Ekasarana tradition of Vaishnavism",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 74,
+   "stem": "The 'Namghosha' is a collection of:",
+   "key": "Devotional prayers",
+   "verdict": "confirmed",
+   "article": "Naam Ghosa",
+   "quote": "The Naam Ghosa comprises 1001 verses and is organized into thematic sections that expound the philosophy and practice of the Ekasarana Dharma",
+   "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+  },
+  {
+   "q": 75,
+   "stem": "'Borgeet' literally means:",
+   "key": "Noble songs",
+   "verdict": "confirmed",
+   "article": "Madhavdev",
+   "quote": "Borgeet 's (noble numbers)",
+   "source": "https://en.wikipedia.org/wiki/Madhavdev"
+  },
+  {
+   "q": 76,
+   "stem": "Who is often called the 'father of Assamese literature' for his pioneering contributions?",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Assamese literature for \"father of Assamese\"; the article gives the title to Bhattadeva for prose only"
+  },
+  {
+   "q": 77,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Kirtan Ghosha - Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "primarily composed by the medieval saint Srimanta Sankardev",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 78,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Namghosha - Madhavdeva",
+   "verdict": "confirmed",
+   "article": "Naam Ghosa",
+   "quote": "a Vaishnavite scripture composed by Madhavdeva",
+   "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+  },
+  {
+   "q": 79,
+   "stem": "Which Assamese work is a prose translation of the Bhagavata?",
+   "key": "Katha Bhagavata",
+   "verdict": "confirmed",
+   "article": "Bhattadeva",
+   "quote": "Bhattadeva began translating the Sanskrit Bhagavata into Assamese prose",
+   "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+  },
+  {
+   "q": 80,
+   "stem": "Ankiya Naat are traditionally performed in:",
+   "key": "Namghar",
+   "verdict": "confirmed",
+   "article": "Namghar",
+   "quote": "Namghar is a place for congregational worship associated with the entire Assamese community",
+   "source": "https://en.wikipedia.org/wiki/Namghar"
+  },
+  {
+   "q": 81,
+   "stem": "Which of the following was a key feature of Sankardeva's literary movement?",
+   "key": "Use of the vernacular for devotion",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "in the Brajavali language",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 82,
+   "stem": "Which of the following is a distinctive contribution of Sankardeva to Assamese culture?",
+   "key": "Satra and Namghar institutions",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "The satras are not merely religious institutions but play cultural and historical roles in society",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 83,
+   "stem": "Which Assamese literary work deals with the life of Krishna and is central to Vaishnavite devotion?",
+   "key": "Kirtan Ghosha",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "a collection of poetical works ... primarily composed by ... Srimanta Sankardev",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 84,
+   "stem": "Which of the following pairs of author and title is INCORRECT?",
+   "key": "Kirtan Ghosha - Madhavdeva",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "primarily composed by the medieval saint Srimanta Sankardev",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 85,
+   "stem": "Which Assamese literary figure is credited with popularising the Bhagavata in the vernacular?",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "After his exposure to the detailed Bhagavata Purana and Sridhara Swami's commentary",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 86,
+   "stem": "Which of the following is a characteristic of the Vaishnavite literary period?",
+   "key": "Devotional literature in the vernacular",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "the Ekasarana tradition of Vaishnavism",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 87,
+   "stem": "Which of the following is a theme often found in Assamese Vaishnavite literature?",
+   "key": "Devotion to Krishna",
+   "verdict": "confirmed",
+   "article": "Naam Ghosa",
+   "quote": "verses (ghosas) in praise of Krishna",
+   "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+  },
+  {
+   "q": 88,
+   "stem": "Which of the following works belongs to the Vaishnavite period of Assamese literature?",
+   "key": "Kirtan Ghosha",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "primarily composed by the medieval saint Srimanta Sankardev",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 89,
+   "stem": "What was the name of Srimanta Sankardeva's father?",
+   "key": "Kusumbar Bhuyan",
+   "verdict": "confirmed",
+   "article": "শংকৰদেৱ",
+   "quote": "সত্যসন্ধা আই স্বামী কুসুম্বৰৰ সৈতে সতীদাহ হৈ অনুগামী হৈছিল",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B6%E0%A6%82%E0%A6%95%E0%A7%B0%E0%A6%A6%E0%A7%87%E0%A7%B1",
+   "lang": "as"
+  },
+  {
+   "q": 90,
+   "stem": "What was the name of Srimanta Sankardeva's mother?",
+   "key": "Satyasandha",
+   "verdict": "confirmed",
+   "article": "শংকৰদেৱ",
+   "quote": "কথা গুৰু চৰিতৰ মতে, সত্যসন্ধা আই স্বামী কুসুম্বৰৰ সৈতে সতীদাহ হৈ অনুগামী হৈছিল",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B6%E0%A6%82%E0%A6%95%E0%A7%B0%E0%A6%A6%E0%A7%87%E0%A7%B1",
+   "lang": "as"
+  },
+  {
+   "q": 91,
+   "stem": "Sankardeva's birthplace Bardowa is located in which present district?",
+   "key": "Nagaon",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "at Bordowa (Alipukhuri, Tembuani) in present-day Nagaon district",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 92,
+   "stem": "Sankardeva founded his first Satra at:",
+   "key": "Bardowa",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "Sankaradeva is said to have established his first satra at Bordowa, his birthplace",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 93,
+   "stem": "Sankardeva and Madhavdeva first met at:",
+   "key": "Dhuwahat",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "At Dhuwahat, he met his spiritual successor Madhavdev",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 94,
+   "stem": "Sankardeva spent his last days at which place?",
+   "key": "Bheladanga in Koch Behar",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "after four months of his last stay at Bheladonga",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 95,
+   "stem": "In which year did Srimanta Sankardeva pass away?",
+   "key": "1568",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "in 1568 ... the Mahapurusha died",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 96,
+   "stem": "Which Koch king patronised Srimanta Sankardeva?",
+   "key": "Naranarayan",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Sankardev began to attend Naranarayana's court regularly and received the freedom to propagate his teachings",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 97,
+   "stem": "'Ankiya Naat' literally means:",
+   "key": "One-act play",
+   "verdict": "confirmed",
+   "article": "Bhaona",
+   "quote": "Ankit meaning one act and Nat means play or drama",
+   "source": "https://en.wikipedia.org/wiki/Bhaona"
+  },
+  {
+   "q": 98,
+   "stem": "Ankiya Naat are composed in which language(s)?",
+   "key": "Assamese and Brajabuli",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "in the Brajavali language",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 99,
+   "stem": "In a Bhaona, the chief narrator is called:",
+   "key": "Sutradhar",
+   "verdict": "confirmed",
+   "article": "Bhaona",
+   "quote": "A sutradhar acts as the director and narrator of the performance",
+   "source": "https://en.wikipedia.org/wiki/Bhaona"
+  },
+  {
+   "q": 100,
+   "stem": "Bhaona is best described as a:",
+   "key": "Devotional dance-drama",
+   "verdict": "confirmed",
+   "article": "Bhaona",
+   "quote": "Bhaona is a traditional performing art form that originated in Assam",
+   "source": "https://en.wikipedia.org/wiki/Bhaona"
+  },
+  {
+   "q": 101,
+   "stem": "Sankardeva is credited with composing about how many Ankiya Naat?",
+   "key": "About six",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Cihna Yatra (lost) * Patni-prasada * Janma-jatra (lost) * Kangsa-badha (lost) * Parijata-harana * Kali-damana * Rukmini-harana * Keli-gopala * Srirama-vijaya",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 102,
+   "stem": "'Patni Prasad' is an Ankiya Naat written by:",
+   "key": "Srimanta Sankardeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Patni-prasada",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 103,
+   "stem": "The Vaishnavite movement of Assam is also known as:",
+   "key": "Mahapurushiya Dharma",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Satra (Ekasarana Dharma) and Naam Ghosa for \"Mahapurushiya\"; the term is the community name, not quoted"
+  },
+  {
+   "q": 104,
+   "stem": "Followers of Srimanta Sankardeva's faith are called:",
+   "key": "Mahapurushiya",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Satra (Ekasarana Dharma) for \"Mahapurushiya\"; not quoted"
+  },
+  {
+   "q": 105,
+   "stem": "The central teaching of Sankardeva's Ekasarana Dharma is:",
+   "key": "Single-minded devotion to Krishna",
+   "verdict": "confirmed",
+   "article": "Naam Ghosa",
+   "quote": "emphasizing the chanting of the divine name (nāma) as the highest form of devotion",
+   "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+  },
+  {
+   "q": 106,
+   "stem": "Where was Madhavdeva born?",
+   "key": "Leteku Pukhuri in Nagaon",
+   "verdict": "confirmed",
+   "article": "Madhavdev",
+   "quote": "Harasinga Bora, an officer of the Sutiya kingdom, sheltered him at Letekupukhuri, where Madhavdev was born",
+   "source": "https://en.wikipedia.org/wiki/Madhavdev"
+  },
+  {
+   "q": 107,
+   "stem": "Which Satra was founded by Madhavdeva?",
+   "key": "Barpeta Satra",
+   "verdict": "confirmed",
+   "article": "বৰপেটা সত্ৰ",
+   "quote": "শ্ৰীশ্ৰীমাধৱদেৱে ১৫০৫ শকত (১৫৮৩ খ্ৰীষ্টাব্দ) বৰপেটা সত্ৰ প্ৰতিষ্ঠা কৰিছিল",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%AC%E0%A7%B0%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A6%BE_%E0%A6%B8%E0%A6%A4%E0%A7%8D%E0%A7%B0",
+   "lang": "as"
+  },
+  {
+   "q": 108,
+   "stem": "After Sankardeva, who led the Vaishnavite order?",
+   "key": "Madhavdeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "he met his spiritual successor Madhavdev",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 109,
+   "stem": "Madhavdeva's 'Namghosha' is a collection of:",
+   "key": "Devotional verses",
+   "verdict": "confirmed",
+   "article": "Naam Ghosa",
+   "quote": "The Naam Ghosa comprises 1001 verses",
+   "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+  },
+  {
+   "q": 110,
+   "stem": "Bhattadeva was a scholar belonging to which tradition?",
+   "key": "Vaishnavite",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "his command over the Bhagavata earned him the title of Bhagavata Bhattacharya",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 111,
+   "stem": "Bhattadeva's 'Katha Gita' is a prose translation of:",
+   "key": "The Bhagavad Gita",
+   "verdict": "confirmed",
+   "article": "Bhattadeva",
+   "quote": "He maintains the same sense of dialogue in the Katha Gita",
+   "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+  },
+  {
+   "q": 112,
+   "stem": "Ram Saraswati translated the Mahabharata under the patronage of:",
+   "key": "Koch king Naranarayan",
+   "verdict": "confirmed",
+   "article": "ৰাম সৰস্বতী",
+   "quote": "মহাভাৰতৰ ভাঙনিৰ বাবে তেওঁক ভাৰতভূষণ উপাধি প্ৰদান কৰা হৈছিল",
+   "source": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%BE%E0%A6%AE_%E0%A6%B8%E0%A7%B0%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 113,
+   "stem": "Ananta Kandali translated which Purana into Assamese?",
+   "key": "Bhagavata Purana",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Ananta Kandali's Mahiravana Vadha, Harihara Yuddha, Vrttrasura Vadha, Kumara Harana",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 114,
+   "stem": "Which Koch king is remembered as a great patron of Assamese literature?",
+   "key": "Naranarayan",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Sankardev began to attend Naranarayana's court regularly",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 115,
+   "stem": "Gopaladeva was associated with which tradition?",
+   "key": "Vaishnavite Satra tradition",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Assamese literature for Gopaladeva; no sentence states his order"
+  },
+  {
+   "q": 116,
+   "stem": "Vaishnavite literature of Assam is mainly devoted to:",
+   "key": "Krishna and Vishnu",
+   "verdict": "confirmed",
+   "article": "Naam Ghosa",
+   "quote": "verses (ghosas) in praise of Krishna",
+   "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+  },
+  {
+   "q": 117,
+   "stem": "'Guru Charit' literature deals with:",
+   "key": "Biographies of Vaishnavite gurus",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "the more than one anonymous Katha-guru-carits, Bardowa-carit, Sankardev caritra from Barpeta",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 118,
+   "stem": "Charit Puthi are mainly written in:",
+   "key": "Assamese",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Bardowa-carit, Sankardev caritra from Barpeta",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 119,
+   "stem": "Borgeet are an important part of which cultural tradition?",
+   "key": "Satriya tradition",
+   "verdict": "confirmed",
+   "article": "Madhavdev",
+   "quote": "Borgeet 's (noble numbers)",
+   "source": "https://en.wikipedia.org/wiki/Madhavdev"
+  },
+  {
+   "q": 120,
+   "stem": "A Satra in Assam is a:",
+   "key": "Vaishnavite monastic institution",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "Monks, called bhakats, live in satras under a satradhikar",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 121,
+   "stem": "The head of a Satra is called:",
+   "key": "Satradhikar",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "these centres are generally independent of each other and under the control of individual adhikara (or satradhikar)",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 122,
+   "stem": "The Kamalabari Satra is located in:",
+   "key": "Majuli",
+   "verdict": "confirmed",
+   "article": "Majuli",
+   "quote": "a grant in 1776 referring to Majuli Pradesh and its Kamalabari Satra",
+   "source": "https://en.wikipedia.org/wiki/Majuli"
+  },
+  {
+   "q": 123,
+   "stem": "Sattriya dance originated in which institution?",
+   "key": "The Satras",
+   "verdict": "confirmed",
+   "article": "Sattriya",
+   "quote": "Traditionally, Sattriya was performed only by bhokots (male monks) in monasteries",
+   "source": "https://en.wikipedia.org/wiki/Sattriya"
+  },
+  {
+   "q": 124,
+   "stem": "The 'Kirtan Ghosha' is divided into sections known as:",
+   "key": "Ghosa",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "The text of the kirtan ghoxa consists of twenty six sections and thirty one kirtans",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 125,
+   "stem": "Buranji literature was primarily maintained by:",
+   "key": "The Ahom court",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "In the Ahom court, historical chronicles were at first composed in their original Tai-Kadai language",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 126,
+   "stem": "The Ahom chronicler-priests were known as:",
+   "key": "Deodhais and Bailungs",
+   "verdict": "confirmed",
+   "article": "বুৰঞ্জী",
+   "quote": "প্ৰাচীনতম অসমীয়া বুৰঞ্জী হিচাপে চিনাক্ত কৰিছে; মনোহৰ বাইলুং ফুকনে ... ৰু পুত পুথি ৰচনা কৰিছিল",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%AC%E0%A7%81%E0%A7%B0%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 127,
+   "stem": "Buranji are mainly written in:",
+   "key": "Assamese prose",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "when the Ahom rulers adopted Assamese as the court language, historical chronicles began to be written in Assamese",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 128,
+   "stem": "'Kachari Buranji' is a chronicle of the:",
+   "key": "Kachari kingdom",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "Kachari Buranji",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 129,
+   "stem": "'Padshah Buranji' is an example of:",
+   "key": "A chronicle",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "Padshah Buranji ... 1935 ... S K Bhuyan",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 130,
+   "stem": "'Deodhai Assam Buranji' is a:",
+   "key": "Chronicle",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "Swarga Narayan Maharajar Akhyan ... dated 1526 and considered as the oldest Assamese Buranji",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 131,
+   "stem": "The 'Tungkhungia Buranji' deals with the:",
+   "key": "Tungkhungia Ahom kings",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "the state historical chronicles and manuscripts of the Ahom kingdom",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 132,
+   "stem": "The 'Guru Charit Katha' describes the lives of:",
+   "key": "Sankardeva and Madhavdeva",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Katha-guru-carits",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 133,
+   "stem": "'Borgeet' are primarily:",
+   "key": "Devotional songs",
+   "verdict": "confirmed",
+   "article": "Madhavdev",
+   "quote": "songs called Borgeets",
+   "source": "https://en.wikipedia.org/wiki/Madhavdev"
+  },
+  {
+   "q": 134,
+   "stem": "Which poetic form did Madhavdeva use for his dramatic compositions?",
+   "key": "Jhumura",
+   "verdict": "confirmed",
+   "article": "Madhavdev",
+   "quote": "besides nine Jhumura's (one-act plays)",
+   "source": "https://en.wikipedia.org/wiki/Madhavdev"
+  },
+  {
+   "q": 135,
+   "stem": "The Namghar serves as a:",
+   "key": "Community prayer hall",
+   "verdict": "confirmed",
+   "article": "Namghar",
+   "quote": "Namghar is a place for congregational worship",
+   "source": "https://en.wikipedia.org/wiki/Namghar"
+  },
+  {
+   "q": 136,
+   "stem": "Which of the following is a Vaishnavite Satra of Majuli?",
+   "key": "Auniati Satra",
+   "verdict": "confirmed",
+   "article": "Auniati Satra",
+   "quote": "Sri Sri Auniati Satra ... district Majuli",
+   "source": "https://en.wikipedia.org/wiki/Auniati_Satra"
+  },
+  {
+   "q": 137,
+   "stem": "Sankardeva's 'Kirtan Ghosha' is chiefly concerned with:",
+   "key": "The life and glory of Krishna",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "thirty one kirtans (or narratives of Krishna)",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 138,
+   "stem": "The 'Bhakti Ratnavali' is:",
+   "key": "A devotional work of Sankardeva",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "same title as row 57; no article quotes Bhakti Ratnavali"
+  },
+  {
+   "q": 139,
+   "stem": "Which of the following is an Ankiya Naat of Sankardeva?",
+   "key": "Parijat Haran",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Parijata-harana",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 140,
+   "stem": "Which of the following is a major characteristic of Vaishnavite literature in Assam?",
+   "key": "Use of regional language for devotion",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "in the Brajavali language",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 141,
+   "stem": "The first Satra established by Sankardeva is associated with which place?",
+   "key": "Bardowa",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "Sankaradeva is said to have established his first satra at Bordowa, his birthplace",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 142,
+   "stem": "Which of the following correctly pairs a Satra with its location?",
+   "key": "Auniati Satra - Majuli",
+   "verdict": "confirmed",
+   "article": "Auniati Satra",
+   "quote": "district Majuli",
+   "source": "https://en.wikipedia.org/wiki/Auniati_Satra"
+  },
+  {
+   "q": 143,
+   "stem": "Which of the following correctly pairs a Satra with its location?",
+   "key": "Dakhinpat Satra - Majuli",
+   "verdict": "confirmed",
+   "article": "Dakhinpat Satra",
+   "quote": "situated in the south-east corner of Majuli",
+   "source": "https://en.wikipedia.org/wiki/Dakhinpat_Satra"
+  },
+  {
+   "q": 144,
+   "stem": "Which of the following works is a biography of a Vaishnavite guru?",
+   "key": "Guru Charit Katha",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Katha-guru-carits",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 145,
+   "stem": "The Ahom Buranji tradition is an example of:",
+   "key": "Historical writing in Assamese",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "court chronicles were written in large numbers",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 146,
+   "stem": "Which language was chiefly used by Sankardeva for his devotional works meant for the common people?",
+   "key": "Assamese and Brajabuli",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "in the Brajavali language",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 147,
+   "stem": "The 'Kirtan Ghosha' is recited especially in:",
+   "key": "Namghars",
+   "verdict": "confirmed",
+   "article": "Namghar",
+   "quote": "a place for congregational worship",
+   "source": "https://en.wikipedia.org/wiki/Namghar"
+  },
+  {
+   "q": 148,
+   "stem": "Which of the following was a major contribution of the Satra institution to Assamese culture?",
+   "key": "Preservation of dance, music and literature",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "The satras are not merely religious institutions but play cultural and historical roles in society",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 149,
+   "stem": "Which of the following is associated with the medieval Vaishnavite period?",
+   "key": "Kirtan Ghosha",
+   "verdict": "confirmed",
+   "article": "Kirtan Ghosha",
+   "quote": "primarily composed by the medieval saint Srimanta Sankardev",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 150,
+   "stem": "'Sankardeva Charit' is the title of a:",
+   "key": "Biography",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "Sankardev caritra from Barpeta",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 151,
+   "stem": "The medieval Assamese literature is dominated by which theme?",
+   "key": "Vaishnavite devotion",
+   "verdict": "confirmed",
+   "article": "Satra (Ekasarana Dharma)",
+   "quote": "the Ekasarana tradition of Vaishnavism",
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+  },
+  {
+   "q": 152,
+   "stem": "Which of the following is a chronicle written about Assam?",
+   "key": "Tungkhungia Buranji",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "the state historical chronicles and manuscripts of the Ahom kingdom",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 153,
+   "stem": "'Ankiya Naat' were primarily composed to:",
+   "key": "Spread Vaishnavite devotion",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "a form of one-act play",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 154,
+   "stem": "The Patbausi Satra is associated with which Vaishnavite leader?",
+   "key": "Sankardeva",
+   "verdict": "confirmed",
+   "article": "মাধৱদেৱ",
+   "quote": "শংকৰদেৱে পাটবাউসী সত্ৰত আৰু মাধৱদেৱে বাৰাদিত সত্ৰ পাতি থাকিবলৈ লয়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%B1%E0%A6%A6%E0%A7%87%E0%A7%B1",
+   "lang": "as"
+  },
+  {
+   "q": 155,
+   "stem": "The Vaishnavite movement of Assam emphasised that devotion is open to:",
+   "key": "All people irrespective of caste",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Satra (Ekasarana Dharma) and Sankardev for caste; the openness is described, not quoted in one line"
+  },
+  {
+   "q": 156,
+   "stem": "Ankiya Naat and Bhaona primarily convey:",
+   "key": "Religious themes",
+   "verdict": "confirmed",
+   "article": "Bhaona",
+   "quote": "A Bhaona is a performance of a nat or one-act play",
+   "source": "https://en.wikipedia.org/wiki/Bhaona"
+  },
+  {
+   "q": 157,
+   "stem": "The Ahom Buranjis are valuable as sources of:",
+   "key": "History",
+   "verdict": "confirmed",
+   "article": "Buranji",
+   "quote": "The details in the Buranjis regarding the Ahom-Mughal conflicts agree with those in the Mughal chronicles",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 158,
+   "stem": "Koch king Naranarayan commissioned translations of which epics?",
+   "key": "Mahabharata and Bhagavata",
+   "verdict": "confirmed",
+   "article": "Sankardev",
+   "quote": "The vastra, commissioned by Koch king Naranarayana",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 159,
+   "stem": "Who wrote the 'Assam Buranji' published in 1829?",
+   "key": "Haliram Dhekial Phukan",
+   "verdict": "confirmed",
+   "article": "হলিৰাম ঢেকিয়াল ফুকন",
+   "quote": "তেওঁ বঙালী ভাষাত ৰচনা কৰা গ্ৰন্থ দুখন হ’ল: চাৰিটা খণ্ডত -আসাম বুৰঞ্জী (১৮২৮)",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A6%B2%E0%A6%BF%E0%A7%B0%E0%A6%BE%E0%A6%AE_%E0%A6%A2%E0%A7%87%E0%A6%95%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2_%E0%A6%AB%E0%A7%81%E0%A6%95%E0%A6%A8",
+   "lang": "as"
+  },
+  {
+   "q": 160,
+   "stem": "'Orunodoi', the first Assamese newspaper, was first published in which year?",
+   "key": "1846",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "first published in January 1846, printed by the Baptist Missionary Press in Sibsagar",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 161,
+   "stem": "From which place was 'Orunodoi' published?",
+   "key": "Sibsagar",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "printed by the Baptist Missionary Press in Sibsagar",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 162,
+   "stem": "'Orunodoi' was published by which mission?",
+   "key": "American Baptist Mission",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "printed by the Baptist Missionary Press in Sibsagar",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 163,
+   "stem": "Who was closely associated with editing 'Orunodoi'?",
+   "key": "Nathan Brown",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "Nathan Brown and was first published in January 1846",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 164,
+   "stem": "'Orunodoi' is historically important because it was the first Assamese:",
+   "key": "Newspaper/magazine",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "The magazine created a new era in the world of Assamese literature",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 165,
+   "stem": "What is regarded as the first printed Assamese book?",
+   "key": "Dharma Pustak",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Serampore Mission Press and Orunodoi for Dharma Pustak; the press page dates Assamese printing to 1818-1832 but does not name this title"
+  },
+  {
+   "q": 166,
+   "stem": "The first printed Assamese book was printed at:",
+   "key": "Serampore",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "en.wikipedia Serampore Mission Press: \"By 1818, the Assamese New Testament had been printed\" — the place is confirmed, the 1813 title is not"
+  },
+  {
+   "q": 167,
+   "stem": "Who wrote an early grammar of the Assamese language?",
+   "key": "Nathan Brown",
+   "verdict": "confirmed",
+   "article": "Nathan Brown (missionary)",
+   "quote": "He is noted for his works on Assamese language, grammar and script",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary)"
+  },
+  {
+   "q": 168,
+   "stem": "Who compiled 'Hemkosh', the standard Assamese dictionary?",
+   "key": "Hemchandra Barua",
+   "verdict": "confirmed",
+   "article": "Hemchandra Barua",
+   "quote": "He was the compiler of the first exhaustive Assamese dictionary Hemkosh, where spellings based on Sanskrit were first introduced",
+   "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+  },
+  {
+   "q": 169,
+   "stem": "'Hemkosh' is a:",
+   "key": "Dictionary",
+   "verdict": "confirmed",
+   "article": "Hemchandra Barua",
+   "quote": "the first exhaustive Assamese dictionary Hemkosh",
+   "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+  },
+  {
+   "q": 170,
+   "stem": "Who wrote 'Axomiya Byakaran'?",
+   "key": "Hemchandra Barua",
+   "verdict": "confirmed",
+   "article": "হেমচন্দ্ৰ বৰুৱা",
+   "quote": "অসমীয়া ভাষাৰ ব্যাকৰণ, ১৮৫৯ চনত প্ৰকাশ পায়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A7%87%E0%A6%AE%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A7%B0_%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 171,
+   "stem": "Who wrote the drama 'Kaniyar Kirtan'?",
+   "key": "Hemchandra Barua",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Hemchandra Barua and as.wikipedia হেমচন্দ্ৰ বৰুৱা for Kaniyar Kirtan; neither names the play"
+  },
+  {
+   "q": 172,
+   "stem": "'Kaniyar Kirtan' is an Assamese:",
+   "key": "Drama",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "same search as row 171"
+  },
+  {
+   "q": 173,
+   "stem": "Who wrote 'Axomiya Lorar Mitra'?",
+   "key": "Anandaram Dhekial Phukan",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "Anandaram Dhekial Phukan's Axomiya Lorar Mitro (1849)",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 174,
+   "stem": "Anandaram Dhekial Phukan is regarded as a pioneer of:",
+   "key": "Modern Assamese prose",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "A Few Remarks on the Assamese Language and on Vernacular Education (1855)",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 175,
+   "stem": "'Ram Navami' was written by:",
+   "key": "Gunabhiram Barua",
+   "verdict": "confirmed",
+   "article": "গুণাভিৰাম বৰুৱা",
+   "quote": "অসমীয়া নাটকৰ আধুনিক ধাৰা প্ৰকৃততে তেওঁৰ ৰাম নৱমী (১৮৫৭)ৰ পৰাই আৰম্ভ হয়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%97%E0%A7%81%E0%A6%A3%E0%A6%BE%E0%A6%AD%E0%A6%BF%E0%A7%B0%E0%A6%BE%E0%A6%AE_%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 176,
+   "stem": "Gunabhiram Barua is also known for writing a work titled:",
+   "key": "Assam Buranji",
+   "verdict": "confirmed",
+   "article": "Gunabhiram Barua",
+   "quote": "In 1887, he published an Assam Buranji, which went on to become a school textbook",
+   "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+  },
+  {
+   "q": 177,
+   "stem": "The 'Jonaki' magazine was started in which year?",
+   "key": "1889",
+   "verdict": "confirmed",
+   "article": "অসমীয়া সাহিত্য",
+   "quote": "কলিকাতাত পঢ়িবলৈ গৈ ... প্ৰকাশ পোৱা জোনাকী (১৮৮৯) আলোচনীৰ সময়ৰপৰাই",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%B8%E0%A6%AE%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF",
+   "lang": "as"
+  },
+  {
+   "q": 178,
+   "stem": "Who founded the 'Jonaki' magazine?",
+   "key": "Chandrakumar Agarwala",
+   "verdict": "confirmed",
+   "article": "Chandra Kumar Agarwala",
+   "quote": "Agarwala was the first editor and financer of the Jonaki magazine",
+   "source": "https://en.wikipedia.org/wiki/Chandra_Kumar_Agarwala"
+  },
+  {
+   "q": 179,
+   "stem": "The 'Jonaki' era marked which phase of Assamese literature?",
+   "key": "Romantic era",
+   "verdict": "confirmed",
+   "article": "Jonaki (magazine)",
+   "quote": "Jonaki marked the dawn of romanticism in Assamese literature",
+   "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+  },
+  {
+   "q": 180,
+   "stem": "'Jonaki' was published from which city?",
+   "key": "Calcutta",
+   "verdict": "confirmed",
+   "article": "অসমীয়া সাহিত্য",
+   "quote": "কলিকাতাত পঢ়িবলৈ গৈ ... প্ৰকাশ পোৱা জোনাকী",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%B8%E0%A6%AE%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF",
+   "lang": "as"
+  },
+  {
+   "q": 181,
+   "stem": "Who wrote 'Bhanumati', regarded as the first Assamese novel?",
+   "key": "Padmanath Gohain Baruah",
+   "verdict": "confirmed",
+   "article": "Padmanath Gohain Baruah",
+   "quote": "His novel Bhanumoti, published in 1890 is the first Assamese novel",
+   "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+  },
+  {
+   "q": 182,
+   "stem": "'Bhanumati' is regarded as:",
+   "key": "First Assamese novel",
+   "verdict": "confirmed",
+   "article": "Padmanath Gohain Baruah",
+   "quote": "Bhanumoti, published in 1890 is the first Assamese novel",
+   "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+  },
+  {
+   "q": 183,
+   "stem": "What was the pen name of Lakshminath Bezbaroa?",
+   "key": "Kripabar Barua",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "the fictional character Kripabar Barbarua, created by him, occupies a significant place in Assamese satire",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 184,
+   "stem": "Who wrote 'Burhi Aair Sadhu', the famous collection of Assamese folk tales?",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "The three collections of folktales published by him are Burhi Air Xadhu ... Burhi Air Xadhu contains thirty-one tales",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 185,
+   "stem": "'Burhi Aair Sadhu' means:",
+   "key": "Grandmother's Tales",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "The three collections of folktales published by him are Burhi Air Xadhu",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 186,
+   "stem": "Which of the following works was written by Lakshminath Bezbaroa?",
+   "key": "Surabhi",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "The collections of humorous and satirical writings that Bezbarua published under the pseudonym Kripabar Barbarua are collectively known as Kripabari Sahitya",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 187,
+   "stem": "Lakshminath Bezbaroa is popularly titled:",
+   "key": "Rasaraj",
+   "verdict": "confirmed",
+   "article": "লক্ষ্মীনাথ বেজবৰুৱা",
+   "quote": "অসমীয়া সাহিত্য আৰু বৌদ্ধিক জগতত ৰসৰাজ আৰু সাহিত্যৰথী ৰূপে খ্যাত",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AC%E0%A7%87%E0%A6%9C%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 188,
+   "stem": "Lakshminath Bezbaroa is also known by which title?",
+   "key": "Sahityarathi",
+   "verdict": "confirmed",
+   "article": "লক্ষ্মীনাথ বেজবৰুৱা",
+   "quote": "অসমীয়া সাহিত্য আৰু বৌদ্ধিক জগতত ৰসৰাজ আৰু সাহিত্যৰথী ৰূপে খ্যাত",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AC%E0%A7%87%E0%A6%9C%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 189,
+   "stem": "'Kokadeuta aru Nati Lora' was written by:",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "Kokadeuta Aru Nati-Löra contains twenty-nine",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 190,
+   "stem": "'Sadhukothar Kuki' was written by:",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "The three collections of folktales published by him are Burhi Air Xadhu, Kokadeuta Aru Nati-Löra, and Junuka",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 191,
+   "stem": "Raghunath Choudhury is popularly known as:",
+   "key": "Bihogi Kabi",
+   "verdict": "confirmed",
+   "article": "Raghunath Choudhary",
+   "quote": "Choudhary is known as Bihogi Kobi (poet of birds)",
+   "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+  },
+  {
+   "q": 192,
+   "stem": "Raghunath Choudhury's first poetry collection is:",
+   "key": "Sadari",
+   "verdict": "confirmed",
+   "article": "ৰঘুনাথ চৌধাৰী",
+   "quote": "ৰঘুনাথ চৌধাৰীৰ প্ৰথম কবিতা পুথি সাদৰী ১৯১০ চনত প্ৰকাশ পায়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%98%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A6%BE%E0%A7%B0%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 193,
+   "stem": "Kamalakanta Bhattacharya is titled:",
+   "key": "Agni Kabi",
+   "verdict": "confirmed",
+   "article": "কমলাকান্ত ভট্টাচাৰ্য্য",
+   "quote": "তেখেতক অগ্নিকবি বুলি অভিহিত কৰা হয়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%AD%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A7%B0%E0%A7%8D%E0%A6%AF%E0%A7%8D%E0%A6%AF",
+   "lang": "as"
+  },
+  {
+   "q": 194,
+   "stem": "Who wrote the novel 'Miri Jiyori'?",
+   "key": "Rajanikanta Bordoloi",
+   "verdict": "confirmed",
+   "article": "Rajanikanta Bordoloi",
+   "quote": "Miri Jiyori (1894)",
+   "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+  },
+  {
+   "q": 195,
+   "stem": "'Manomati' is a novel written by:",
+   "key": "Rajanikanta Bordoloi",
+   "verdict": "confirmed",
+   "article": "Rajanikanta Bordoloi",
+   "quote": "Manomoti(1900)",
+   "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+  },
+  {
+   "q": 196,
+   "stem": "'Rangili' is a novel by:",
+   "key": "Rajanikanta Bordoloi",
+   "verdict": "confirmed",
+   "article": "Rajanikanta Bordoloi",
+   "quote": "Rangilee (1925)",
+   "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+  },
+  {
+   "q": 197,
+   "stem": "'Nirmal Bhakat' is a work by:",
+   "key": "Rajanikanta Bordoloi",
+   "verdict": "confirmed",
+   "article": "Rajanikanta Bordoloi",
+   "quote": "Nirmal Bhakat (1927)",
+   "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+  },
+  {
+   "q": 198,
+   "stem": "Rajanikanta Bordoloi's 'Miri Jiyori' is notable for depicting the life of the:",
+   "key": "Mising (Miri) community",
+   "verdict": "confirmed",
+   "article": "Miri Jiyori",
+   "quote": "The book focuses on Mising society customs and traditions",
+   "source": "https://en.wikipedia.org/wiki/Miri_Jiyori"
+  },
+  {
+   "q": 199,
+   "stem": "Who was the editor of 'Jonaki'?",
+   "key": "Chandrakumar Agarwala",
+   "verdict": "confirmed",
+   "article": "Chandra Kumar Agarwala",
+   "quote": "Agarwala was the first editor and financer of the Jonaki magazine",
+   "source": "https://en.wikipedia.org/wiki/Chandra_Kumar_Agarwala"
+  },
+  {
+   "q": 200,
+   "stem": "'Phuleswari' is a work by:",
+   "key": "Hemchandra Goswami",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched as.wikipedia হেমচন্দ্ৰ গোস্বামী for Phuleswari; the article lists ফুলৰ চাকি (1907) only"
+  },
+  {
+   "q": 201,
+   "stem": "Ambikagiri Raichoudhury is popularly titled:",
+   "key": "Axom Keshari",
+   "verdict": "confirmed",
+   "article": "অম্বিকাগিৰী ৰায়চৌধুৰী",
+   "quote": "তেওঁক অসম কেশৰী (কেশৰী = Lion) উপাধিৰে সম্বোধিত কৰা হয়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A7%B0%E0%A7%80_%E0%A7%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A7%B0%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 202,
+   "stem": "'Axom Sangit' is associated with:",
+   "key": "Ambikagiri Raichoudhury",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched as.wikipedia অম্বিকাগিৰী ৰায়চৌধুৰী for অসম সংগীত; the collection is not named in a sentence"
+  },
+  {
+   "q": 203,
+   "stem": "Jyotiprasad Agarwala is popularly titled:",
+   "key": "Rupkonwar",
+   "verdict": "confirmed",
+   "article": "Jyoti Prasad Agarwala",
+   "quote": "popularly called the Rupkonwar of Assamese culture",
+   "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+  },
+  {
+   "q": 204,
+   "stem": "Who directed 'Joymoti', the first Assamese film?",
+   "key": "Jyotiprasad Agarwala",
+   "verdict": "confirmed",
+   "article": "Jyoti Prasad Agarwala",
+   "quote": "he is regarded as the founder of Assamese cinema for Joymoti (1935)",
+   "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+  },
+  {
+   "q": 205,
+   "stem": "'Joymoti' was the first Assamese:",
+   "key": "Feature film",
+   "verdict": "confirmed",
+   "article": "Joymoti (1935 film)",
+   "quote": "released by Chitralekha Movietone on 10 March 1935 and marked the beginning of Assamese cinema",
+   "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+  },
+  {
+   "q": 206,
+   "stem": "In which year was 'Joymoti' released?",
+   "key": "1935",
+   "verdict": "confirmed",
+   "article": "Joymoti (1935 film)",
+   "quote": "released by Chitralekha Movietone on 10 March 1935 and marked the beginning of Assamese cinema",
+   "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+  },
+  {
+   "q": 207,
+   "stem": "Bishnu Prasad Rabha is popularly titled:",
+   "key": "Kalaguru",
+   "verdict": "confirmed",
+   "article": "Bishnu Prasad Rabha",
+   "quote": "the people of Assam affectionately call him Kalaguru (meaning master of the arts)",
+   "source": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha"
+  },
+  {
+   "q": 208,
+   "stem": "Nalini Bala Devi's first poetry collection is:",
+   "key": "Sandhiyar Sur",
+   "verdict": "confirmed",
+   "article": "Nalini Bala Devi",
+   "quote": "Her first book of poems Sandhiyar Sur (Evening Melody), published in 1928",
+   "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
+  },
+  {
+   "q": 209,
+   "stem": "'Smritir Tirtha' is an autobiographical work by:",
+   "key": "Nalini Bala Devi",
+   "verdict": "confirmed",
+   "article": "Nalini Bala Devi",
+   "quote": "Smritir Tirtha (Biography, 1948)",
+   "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
+  },
+  {
+   "q": 210,
+   "stem": "Nalini Bala Devi was primarily a:",
+   "key": "Poetess",
+   "verdict": "confirmed",
+   "article": "Nalini Bala Devi",
+   "quote": "Her first book of poems Sandhiyar Sur",
+   "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
+  },
+  {
+   "q": 211,
+   "stem": "Who wrote 'Mrityunjay', which won the Jnanpith Award?",
+   "key": "Birendra Kumar Bhattacharyya",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "the first ever Assamese writer to receive the Jnanpith Award, which was awarded to him in the year 1979 for his novel Mrityunjay",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 212,
+   "stem": "In which year did Birendra Kumar Bhattacharyya win the Jnanpith Award?",
+   "key": "1979",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "awarded to him in the year 1979 for his novel Mrityunjay",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 213,
+   "stem": "'Mrityunjay' is set against the backdrop of:",
+   "key": "The freedom struggle",
+   "verdict": "confirmed",
+   "article": "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য",
+   "quote": "বিয়াল্লিচৰ গণ-আন্দোলনৰ ভিত্তিত ৰচিত মৃত্যুঞ্জয় উপন্যাসৰ বাবে",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%AC%E0%A7%80%E0%A7%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A7%B0_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%AD%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A7%B0%E0%A7%8D%E0%A6%AF",
+   "lang": "as"
+  },
+  {
+   "q": 214,
+   "stem": "'Iyaruingam' was written by:",
+   "key": "Birendra Kumar Bhattacharyya",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "Sahitya Akademi Award in Assamese in 1961 for his Assamese novel Iyaruingam",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 215,
+   "stem": "'Iyaruingam' won which award?",
+   "key": "Sahitya Akademi Award",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "Sahitya Akademi Award in Assamese in 1961 for his Assamese novel Iyaruingam",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 216,
+   "stem": "Who wrote 'Dontal Hatir Une Khowa Howdah'?",
+   "key": "Mamoni Raisom Goswami",
+   "verdict": "confirmed",
+   "article": "Mamoni Raisom Goswami",
+   "quote": "The Moth-Eaten Howdah of the Tusker",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 217,
+   "stem": "In which year did Mamoni Raisom Goswami win the Jnanpith Award?",
+   "key": "2000",
+   "verdict": "confirmed",
+   "article": "Mamoni Raisom Goswami",
+   "quote": "She was the winner of the Sahitya Akademi Award (1983), the Jnanpith Award (2000)",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 218,
+   "stem": "Mamoni Raisom Goswami is the pen name of:",
+   "key": "Indira Goswami",
+   "verdict": "confirmed",
+   "article": "Mamoni Raisom Goswami",
+   "quote": "Indira Goswami",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 219,
+   "stem": "Which of the following was written by Mamoni Raisom Goswami?",
+   "key": "Aaai",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Mamoni Raisom Goswami and as.wikipedia মামণি ৰয়ছম গোস্বামী for Aaai; neither lists it"
+  },
+  {
+   "q": 220,
+   "stem": "'Mamore Dhora Tarowal' was written by:",
+   "key": "Mamoni Raisom Goswami",
+   "verdict": "confirmed",
+   "article": "Mamoni Raisom Goswami",
+   "quote": "Sahitya Akademi Award (for Mamore Dhora Tarowal)",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 221,
+   "stem": "Who wrote 'Pita Putra'?",
+   "key": "Homen Borgohain",
+   "verdict": "confirmed",
+   "article": "Homen Borgohain",
+   "quote": "the 1978 Sahitya Akademi Award in Assamese language for his novel Pita Putra",
+   "source": "https://en.wikipedia.org/wiki/Homen_Borgohain"
+  },
+  {
+   "q": 222,
+   "stem": "'Halodhiya Choraye Baodhan Khai' was written by:",
+   "key": "Homen Borgohain",
+   "verdict": "confirmed",
+   "article": "হোমেন বৰগোহাঞি",
+   "quote": "বৰগোহাঞিয়ে ... হালধীয়া চৰায়ে বাওধান খায় ... আদি বহুকেইখন উপন্যাস লিখিছে",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%A8_%E0%A6%AC%E0%A7%B0%E0%A6%97%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%9E%E0%A6%BF",
+   "lang": "as"
+  },
+  {
+   "q": 223,
+   "stem": "'Aghari Atmar Kahini' was written by:",
+   "key": "Syed Abdul Malik",
+   "verdict": "confirmed",
+   "article": "Syed Abdul Malik",
+   "quote": "Malik won Sahitya Akademi Award in 1972 for his novel Aghari Atmar Kahini",
+   "source": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
+  },
+  {
+   "q": 224,
+   "stem": "Syed Abdul Malik is best known as a master of:",
+   "key": "Short stories and novels",
+   "verdict": "confirmed",
+   "article": "Syed Abdul Malik",
+   "quote": "Malik won Sahitya Akademi Award in 1972 for his novel Aghari Atmar Kahini",
+   "source": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
+  },
+  {
+   "q": 225,
+   "stem": "'Ashanta Electron' was written by:",
+   "key": "Saurabh Kumar Chaliha",
+   "verdict": "confirmed",
+   "article": "সৌৰভ কুমাৰ চলিহা",
+   "quote": "ৰামধেনুৰ পাতত অশান্ত ইলেক্ট্ৰন নামৰ গল্পৰে সম্পূৰ্ণ নতুন আৰু আধুনিক শৈলী প্ৰৱৰ্তন কৰি",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8C%E0%A7%B0%E0%A6%AD_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 226,
+   "stem": "Saurabh Kumar Chaliha is best known for:",
+   "key": "Short stories",
+   "verdict": "confirmed",
+   "article": "সৌৰভ কুমাৰ চলিহা",
+   "quote": "সৌৰভ কুমাৰ চলিহা ... গল্পকাৰ হিচাপে আত্মপ্ৰকাশ কৰে",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8C%E0%A7%B0%E0%A6%AD_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 227,
+   "stem": "'Kathanibari Ghat' was written by:",
+   "key": "Mahim Bora",
+   "verdict": "confirmed",
+   "article": "Mahim Bora",
+   "quote": "His notable works include Kathonibari Ghat, a collection of short stories",
+   "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+  },
+  {
+   "q": 228,
+   "stem": "'Edhani Mahir Hanhi' was written by:",
+   "key": "Mahim Bora",
+   "verdict": "confirmed",
+   "article": "Mahim Bora",
+   "quote": "Sahitya Akademi Award (for Assamese) in 2001 for his novel Edhani Mahir Hahi",
+   "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+  },
+  {
+   "q": 229,
+   "stem": "'Mariam Astin Athaba Hira Barua' was written by:",
+   "key": "Arupa Patangia Kalita",
+   "verdict": "confirmed",
+   "article": "Arupa Kalita Patangia",
+   "quote": "In 2014, she received the prestigious Sahitya Akademi Award for her short stories book named Mariam Austin Othoba Hira Barua",
+   "source": "https://en.wikipedia.org/wiki/Arupa_Kalita_Patangia"
+  },
+  {
+   "q": 230,
+   "stem": "'Hriday Ek Bigyapan' is a novel by:",
+   "key": "Anuradha Sharma Pujari",
+   "verdict": "confirmed",
+   "article": "Anuradha Sharma Pujari",
+   "quote": "Her first novel is Hriday Ek Bigyapan",
+   "source": "https://en.wikipedia.org/wiki/Anuradha_Sharma_Pujari"
+  },
+  {
+   "q": 231,
+   "stem": "'Patal Bhairavi' is a novel by:",
+   "key": "Lakshmi Nandan Bora",
+   "verdict": "confirmed",
+   "article": "Lakshmi Nandan Bora",
+   "quote": "Bora received the Sahitya Academy Award in 1988 for his novel, Patal Bhairavi",
+   "source": "https://en.wikipedia.org/wiki/Lakshmi_Nandan_Bora"
+  },
+  {
+   "q": 232,
+   "stem": "In which year did Nilmani Phookan win the Jnanpith Award?",
+   "key": "2021",
+   "verdict": "confirmed",
+   "article": "Nilmani Phookan Jr",
+   "quote": "In December 2021, the prolific poet and writer Nilmani Phookan received the prestigious Jnanpith Award",
+   "source": "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr"
+  },
+  {
+   "q": 233,
+   "stem": "Which is a well-known poetry collection of Nilmani Phookan?",
+   "key": "Surya Henu Nami Ahe Ei Nadiyedi",
+   "verdict": "confirmed",
+   "article": "Nilmani Phookan Jr",
+   "quote": "Surya Heno Nami Ahe Ei Nadiyedi (The sun is said to come descending by this river), 1963",
+   "source": "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr"
+  },
+  {
+   "q": 234,
+   "stem": "Nilmani Phookan is primarily known as a:",
+   "key": "Poet",
+   "verdict": "confirmed",
+   "article": "Nilmani Phookan Jr",
+   "quote": "the prolific poet and writer Nilmani Phookan",
+   "source": "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr"
+  },
+  {
+   "q": 235,
+   "stem": "Nabakanta Barua is best known as a:",
+   "key": "Poet",
+   "verdict": "confirmed",
+   "article": "Nabakanta Barua",
+   "quote": "a prominent Assamese novelist and poet",
+   "source": "https://en.wikipedia.org/wiki/Nabakanta_Barua"
+  },
+  {
+   "q": 236,
+   "stem": "Who wrote the book 'Assamese Literature'?",
+   "key": "Hem Barua",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched en.wikipedia Hem Barua for Assamese Literature; the article says \"author of several books\" without listing it"
+  },
+  {
+   "q": 237,
+   "stem": "Who wrote 'Assamese: Its Formation and Development'?",
+   "key": "Banikanta Kakati",
+   "verdict": "confirmed",
+   "article": "Banikanta Kakati",
+   "quote": "Kakati's doctoral research titled Assamese: Its Formation and Development",
+   "source": "https://en.wikipedia.org/wiki/Banikanta_Kakati"
+  },
+  {
+   "q": 238,
+   "stem": "Maheswar Neog is best known as a:",
+   "key": "Scholar and literary historian",
+   "verdict": "confirmed",
+   "article": "Maheswar Neog",
+   "quote": "Maheswar Neog",
+   "source": "https://en.wikipedia.org/wiki/Maheswar_Neog"
+  },
+  {
+   "q": 239,
+   "stem": "The Assam Sahitya Sabha was founded in which year?",
+   "key": "1917",
+   "verdict": "confirmed",
+   "article": "Asam Sahitya Sabha",
+   "quote": "It was founded in December 1917 in Assam",
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+  },
+  {
+   "q": 240,
+   "stem": "Where was the first session of the Assam Sahitya Sabha held?",
+   "key": "Sivasagar",
+   "verdict": "confirmed",
+   "article": "Asam Sahitya Sabha",
+   "quote": "First conference of Asam Sahitya Sabha was held at Sivasagar",
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+  },
+  {
+   "q": 241,
+   "stem": "Who was the first president of the Assam Sahitya Sabha?",
+   "key": "Padmanath Gohain Baruah",
+   "verdict": "confirmed",
+   "article": "Asam Sahitya Sabha",
+   "quote": "The first president of Asam Sahitya Sabha was Padmanath Gohain Baruah during the inaugural conference at Sibsagar in 1917",
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+  },
+  {
+   "q": 242,
+   "stem": "The Assam Sahitya Sabha was initially known as:",
+   "key": "Asom Sahitya Sabha",
+   "verdict": "confirmed",
+   "article": "Asam Sahitya Sabha",
+   "quote": "It was founded in December 1917 in Assam",
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+  },
+  {
+   "q": 243,
+   "stem": "The Sahitya Akademi was established in which year?",
+   "key": "1954",
+   "verdict": "confirmed",
+   "article": "Sahitya Akademi",
+   "quote": "Founded on 12 March 1954",
+   "source": "https://en.wikipedia.org/wiki/Sahitya_Akademi"
+  },
+  {
+   "q": 244,
+   "stem": "Assamese is included in which schedule of the Indian Constitution?",
+   "key": "Eighth Schedule",
+   "verdict": "confirmed",
+   "article": "Assamese language",
+   "quote": "one of the 22 official languages recognised by the Republic of India",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "q": 245,
+   "stem": "Assamese became the official language of Assam in which year?",
+   "key": "1960",
+   "verdict": "confirmed",
+   "article": "Assamese Language Movement",
+   "quote": "The Assam Official Language Act was passed in 1960, recognizing Assamese as an official language in Assam",
+   "source": "https://en.wikipedia.org/wiki/Assamese_Language_Movement"
+  },
+  {
+   "q": 246,
+   "stem": "The Assamese Language Movement is associated with which year?",
+   "key": "1960",
+   "verdict": "confirmed",
+   "article": "Assamese Language Movement",
+   "quote": "The Assam Official Language Act was passed in 1960",
+   "source": "https://en.wikipedia.org/wiki/Assamese_Language_Movement"
+  },
+  {
+   "q": 247,
+   "stem": "How many Assamese writers have won the Jnanpith Award?",
+   "key": "Three",
+   "verdict": "confirmed",
+   "article": "Jnanpith Award",
+   "quote": "Birendra Kumar Bhattacharya ... Mamoni Raisom Goswami ... Nilmani Phookan",
+   "source": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+  },
+  {
+   "q": 248,
+   "stem": "Which Assamese writer was the first to win the Jnanpith Award?",
+   "key": "Birendra Kumar Bhattacharyya",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "He was the first ever Assamese writer to receive the Jnanpith Award",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 249,
+   "stem": "'Joymoti' was based on a play written by:",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Joymoti (1935 film)",
+   "quote": "Based on Lakshminath Bezbaroa's play about the 17th-century Ahom princess Joymoti Konwari",
+   "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+  },
+  {
+   "q": 250,
+   "stem": "The protagonist 'Joymoti' is associated with which period of Assam's history?",
+   "key": "Ahom period",
+   "verdict": "confirmed",
+   "article": "Joymoti (1935 film)",
+   "quote": "about the 17th-century Ahom princess Joymoti Konwari",
+   "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+  },
+  {
+   "q": 251,
+   "stem": "Who is traditionally regarded as the first Assamese woman writer?",
+   "key": "Padmavati Devi Phukanani",
+   "verdict": "confirmed",
+   "article": "পদ্মাৱতী দেৱী ফুকননী",
+   "quote": "পদ্মাৱতী দেৱী ফুকননী (1853-1927) আছিল অসমীয়া সাহিত্যৰ প্ৰথম লেখিকা",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%AA%E0%A6%A6%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80_%E0%A6%A6%E0%A7%87%E0%A7%B1%E0%A7%80_%E0%A6%AB%E0%A7%81%E0%A6%95%E0%A6%A8%E0%A6%A8%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 252,
+   "stem": "Chandraprabha Saikiani is known as a:",
+   "key": "Social reformer and writer",
+   "verdict": "confirmed",
+   "article": "Chandraprabha Saikiani",
+   "quote": "Chandraprabha Saikiani",
+   "source": "https://en.wikipedia.org/wiki/Chandraprabha_Saikiani"
+  },
+  {
+   "q": 253,
+   "stem": "In which year was Lakshminath Bezbaroa born?",
+   "key": "1864",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "the Assam Sahitya Sabha has settled on a date – 14 October 1864",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 254,
+   "stem": "In which year was Hemchandra Barua born?",
+   "key": "1835",
+   "verdict": "confirmed",
+   "article": "Hemchandra Barua",
+   "quote": "Barua was born on 10 December 1835 ... at Rajabahar village of Dergaon",
+   "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+  },
+  {
+   "q": 255,
+   "stem": "In which year was Jyotiprasad Agarwala born?",
+   "key": "1903",
+   "verdict": "confirmed",
+   "article": "Jyoti Prasad Agarwala",
+   "quote": "Jyoti Prasad Agarwala was born on 17 June 1903",
+   "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+  },
+  {
+   "q": 256,
+   "stem": "In which year was Bishnu Prasad Rabha born?",
+   "key": "1909",
+   "verdict": "confirmed",
+   "article": "Bishnu Prasad Rabha",
+   "quote": "Bishnu Prasad Rabha was born in Dacca ... on 31 January 1909",
+   "source": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha"
+  },
+  {
+   "q": 257,
+   "stem": "The head office of the Assam Sahitya Sabha is located at:",
+   "key": "Jorhat",
+   "verdict": "confirmed",
+   "article": "অসম সাহিত্য সভা",
+   "quote": "ইয়াৰ প্ৰধান কাৰ্যালয় যোৰহাটৰ চন্দ্ৰকান্ত সন্দিকৈ ভৱনত অৱস্থিত",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%B8%E0%A6%AE_%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF_%E0%A6%B8%E0%A6%AD%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 258,
+   "stem": "Who wrote the play on which the film 'Joymoti' was based?",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Joymoti (1935 film)",
+   "quote": "Based on Lakshminath Bezbaroa's play",
+   "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+  },
+  {
+   "q": 259,
+   "stem": "Which title is correctly matched with the writer?",
+   "key": "Rasaraj - Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "লক্ষ্মীনাথ বেজবৰুৱা",
+   "quote": "ৰসৰাজ ৰূপে খ্যাত",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AC%E0%A7%87%E0%A6%9C%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 260,
+   "stem": "Which title is correctly matched with the writer?",
+   "key": "Bihogi Kabi - Raghunath Choudhury",
+   "verdict": "confirmed",
+   "article": "Raghunath Choudhary",
+   "quote": "Choudhary is known as Bihogi Kobi (poet of birds)",
+   "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+  },
+  {
+   "q": 261,
+   "stem": "Which title is correctly matched with the writer?",
+   "key": "Agni Kabi - Kamalakanta Bhattacharya",
+   "verdict": "confirmed",
+   "article": "কমলাকান্ত ভট্টাচাৰ্য্য",
+   "quote": "তেখেতক অগ্নিকবি বুলি অভিহিত কৰা হয়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%AD%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A7%B0%E0%A7%8D%E0%A6%AF%E0%A7%8D%E0%A6%AF",
+   "lang": "as"
+  },
+  {
+   "q": 262,
+   "stem": "Which title is correctly matched with the writer?",
+   "key": "Kalaguru - Bishnu Prasad Rabha",
+   "verdict": "confirmed",
+   "article": "Bishnu Prasad Rabha",
+   "quote": "affectionately call him Kalaguru",
+   "source": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha"
+  },
+  {
+   "q": 263,
+   "stem": "Which title is correctly matched with the writer?",
+   "key": "Rupkonwar - Jyotiprasad Agarwala",
+   "verdict": "confirmed",
+   "article": "Jyoti Prasad Agarwala",
+   "quote": "popularly called the Rupkonwar of Assamese culture",
+   "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+  },
+  {
+   "q": 264,
+   "stem": "Which title is correctly matched with the writer?",
+   "key": "Axom Keshari - Ambikagiri Raichoudhury",
+   "verdict": "confirmed",
+   "article": "অম্বিকাগিৰী ৰায়চৌধুৰী",
+   "quote": "তেওঁক অসম কেশৰী উপাধিৰে সম্বোধিত কৰা হয়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A7%B0%E0%A7%80_%E0%A7%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A7%B0%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 265,
+   "stem": "'Orunodoi' ceased publication in the:",
+   "key": "1880s",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "After Brown, the Orunodoi was in circulation with occasional breaks until 1880",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 266,
+   "stem": "Which periodical is regarded as the pioneer of Assamese journalism?",
+   "key": "Orunodoi",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "first published in January 1846",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 267,
+   "stem": "The 'Ramdhenu' movement is associated with which period of Assamese literature?",
+   "key": "1950s and after",
+   "verdict": "confirmed",
+   "article": "সৌৰভ কুমাৰ চলিহা",
+   "quote": "ৰামধেনুৰ পাতত অশান্ত ইলেক্ট্ৰন নামৰ গল্পৰে ... নতুন আৰু আধুনিক শৈলী প্ৰৱৰ্তন",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8C%E0%A7%B0%E0%A6%AD_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 268,
+   "stem": "Which of the following is a novel by Mamoni Raisom Goswami?",
+   "key": "Mamore Dhora Tarowal",
+   "verdict": "confirmed",
+   "article": "Mamoni Raisom Goswami",
+   "quote": "Sahitya Akademi Award (for Mamore Dhora Tarowal)",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 269,
+   "stem": "Which of the following is a work by Homen Borgohain?",
+   "key": "Halodhiya Choraye Baodhan Khai",
+   "verdict": "confirmed",
+   "article": "হোমেন বৰগোহাঞি",
+   "quote": "হালধীয়া চৰায়ে বাওধান খায়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%A8_%E0%A6%AC%E0%A7%B0%E0%A6%97%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%9E%E0%A6%BF",
+   "lang": "as"
+  },
+  {
+   "q": 270,
+   "stem": "Which of the following is a work by Saurabh Kumar Chaliha?",
+   "key": "Ashanta Electron",
+   "verdict": "confirmed",
+   "article": "সৌৰভ কুমাৰ চলিহা",
+   "quote": "ৰামধেনুৰ পাতত অশান্ত ইলেক্ট্ৰন নামৰ গল্প",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8C%E0%A7%B0%E0%A6%AD_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 271,
+   "stem": "Which of the following is a work by Mahim Bora?",
+   "key": "Edhani Mahir Hanhi",
+   "verdict": "confirmed",
+   "article": "Mahim Bora",
+   "quote": "for his novel Edhani Mahir Hahi",
+   "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+  },
+  {
+   "q": 272,
+   "stem": "'Miri Jiyori' is a novel that focuses on:",
+   "key": "The Mising community",
+   "verdict": "confirmed",
+   "article": "Miri Jiyori",
+   "quote": "The book focuses on Mising society customs and traditions",
+   "source": "https://en.wikipedia.org/wiki/Miri_Jiyori"
+  },
+  {
+   "q": 273,
+   "stem": "'Manomati' by Rajanikanta Bordoloi is best described as a:",
+   "key": "Historical romance",
+   "verdict": "confirmed",
+   "article": "Rajanikanta Bordoloi",
+   "quote": "Manomoti(1900)",
+   "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+  },
+  {
+   "q": 274,
+   "stem": "Which writer is associated with the 'Jonaki' age of Assamese literature?",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Chandra Kumar Agarwala",
+   "quote": "with his intimate friends Lakshminath Bezbarua and Hemchandra Goswami",
+   "source": "https://en.wikipedia.org/wiki/Chandra_Kumar_Agarwala"
+  },
+  {
+   "q": 275,
+   "stem": "The 'Assamese Literature' book by Hem Barua is a work of:",
+   "key": "Literary history",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "same search as row 236"
+  },
+  {
+   "q": 276,
+   "stem": "Which of the following best describes the contribution of the American Baptist missionaries to Assamese literature?",
+   "key": "They pioneered Assamese printing and prose",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "printed by the Baptist Missionary Press in Sibsagar",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 277,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Burhi Aair Sadhu - Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "Burhi Air Xadhu",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 278,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Hemkosh - Hemchandra Barua",
+   "verdict": "confirmed",
+   "article": "Hemchandra Barua",
+   "quote": "the first exhaustive Assamese dictionary Hemkosh",
+   "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+  },
+  {
+   "q": 279,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Bhanumati - Padmanath Gohain Baruah",
+   "verdict": "confirmed",
+   "article": "Padmanath Gohain Baruah",
+   "quote": "Bhanumoti, published in 1890 is the first Assamese novel",
+   "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+  },
+  {
+   "q": 280,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Kaniyar Kirtan - Hemchandra Barua",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "same search as row 171"
+  },
+  {
+   "q": 281,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Mrityunjay - Birendra Kumar Bhattacharyya",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "for his novel Mrityunjay",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 282,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Dontal Hatir Une Khowa Howdah - Mamoni Raisom Goswami",
+   "verdict": "confirmed",
+   "article": "Mamoni Raisom Goswami",
+   "quote": "The Moth-Eaten Howdah of the Tusker",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 283,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Pita Putra - Homen Borgohain",
+   "verdict": "confirmed",
+   "article": "Homen Borgohain",
+   "quote": "for his novel Pita Putra",
+   "source": "https://en.wikipedia.org/wiki/Homen_Borgohain"
+  },
+  {
+   "q": 284,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Miri Jiyori - Rajanikanta Bordoloi",
+   "verdict": "confirmed",
+   "article": "Rajanikanta Bordoloi",
+   "quote": "Miri Jiyori (1894)",
+   "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+  },
+  {
+   "q": 285,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Aghari Atmar Kahini - Syed Abdul Malik",
+   "verdict": "confirmed",
+   "article": "Syed Abdul Malik",
+   "quote": "for his novel Aghari Atmar Kahini",
+   "source": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
+  },
+  {
+   "q": 286,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Kathanibari Ghat - Mahim Bora",
+   "verdict": "confirmed",
+   "article": "Mahim Bora",
+   "quote": "Kathonibari Ghat, a collection of short stories",
+   "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+  },
+  {
+   "q": 287,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Hriday Ek Bigyapan - Anuradha Sharma Pujari",
+   "verdict": "confirmed",
+   "article": "Anuradha Sharma Pujari",
+   "quote": "Her first novel is Hriday Ek Bigyapan",
+   "source": "https://en.wikipedia.org/wiki/Anuradha_Sharma_Pujari"
+  },
+  {
+   "q": 288,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Mariam Astin Athaba Hira Barua - Arupa Patangia Kalita",
+   "verdict": "confirmed",
+   "article": "Arupa Kalita Patangia",
+   "quote": "Mariam Austin Othoba Hira Barua",
+   "source": "https://en.wikipedia.org/wiki/Arupa_Kalita_Patangia"
+  },
+  {
+   "q": 289,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Patal Bhairavi - Lakshmi Nandan Bora",
+   "verdict": "confirmed",
+   "article": "Lakshmi Nandan Bora",
+   "quote": "for his novel, Patal Bhairavi",
+   "source": "https://en.wikipedia.org/wiki/Lakshmi_Nandan_Bora"
+  },
+  {
+   "q": 290,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Sandhiyar Sur - Nalini Bala Devi",
+   "verdict": "confirmed",
+   "article": "Nalini Bala Devi",
+   "quote": "Her first book of poems Sandhiyar Sur",
+   "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
+  },
+  {
+   "q": 291,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Sadari - Raghunath Choudhury",
+   "verdict": "confirmed",
+   "article": "ৰঘুনাথ চৌধাৰী",
+   "quote": "ৰঘুনাথ চৌধাৰীৰ প্ৰথম কবিতা পুথি সাদৰী ১৯১০ চনত প্ৰকাশ পায়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%98%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A6%BE%E0%A7%B0%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 292,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Surabhi - Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "Kripabari Sahitya",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 293,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Assamese Literature - Hem Barua",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "same search as row 236"
+  },
+  {
+   "q": 294,
+   "stem": "Which of the following is the correct match of author and work?",
+   "key": "Aspects of Early Assamese Literature - Banikanta Kakati",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "Banikanta Kakati",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 295,
+   "stem": "Which Assamese literary figure is associated with the 'Jonaki' and the romantic revival?",
+   "key": "Chandrakumar Agarwala",
+   "verdict": "confirmed",
+   "article": "Chandra Kumar Agarwala",
+   "quote": "He is a pioneer of the Jonaki Era, the age of romanticism",
+   "source": "https://en.wikipedia.org/wiki/Chandra_Kumar_Agarwala"
+  },
+  {
+   "q": 296,
+   "stem": "Which work by Lakshminath Bezbaroa is a collection of humorous essays?",
+   "key": "Surabhi",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "Kripabari Sahitya",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 297,
+   "stem": "Which of the following is regarded as the first Assamese short story writer?",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "The collections of humorous and satirical writings",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 298,
+   "stem": "The 'Jonaki' age is also known as the:",
+   "key": "Romantic age of Assamese literature",
+   "verdict": "confirmed",
+   "article": "Jonaki (magazine)",
+   "quote": "Jonaki marked the dawn of romanticism in Assamese literature",
+   "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+  },
+  {
+   "q": 299,
+   "stem": "Which Assamese author is known for the novel 'Pita Putra' dealing with family and social change?",
+   "key": "Homen Borgohain",
+   "verdict": "confirmed",
+   "article": "Homen Borgohain",
+   "quote": "for his novel Pita Putra",
+   "source": "https://en.wikipedia.org/wiki/Homen_Borgohain"
+  },
+  {
+   "q": 300,
+   "stem": "The Assam Sahitya Sabha is a premier institution dedicated to:",
+   "key": "Assamese language and literature",
+   "verdict": "confirmed",
+   "article": "Asam Sahitya Sabha",
+   "quote": "It was founded in December 1917 in Assam to promote the culture of Assam and Assamese literature",
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+  },
+  {
+   "q": 301,
+   "stem": "Which of the following is the mouthpiece publication of the Assam Sahitya Sabha?",
+   "key": "Sahitya Sabha Patrika",
+   "verdict": "confirmed",
+   "article": "Asam Sahitya Sabha Patrika",
+   "quote": "Chandradhar Barua was the founder editor of the journal",
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha_Patrika"
+  },
+  {
+   "q": 302,
+   "stem": "Which writer is known as the 'Rupkonwar' of Assam and also a pioneer of Assamese cinema?",
+   "key": "Jyotiprasad Agarwala",
+   "verdict": "confirmed",
+   "article": "Jyoti Prasad Agarwala",
+   "quote": "regarded as the founder of Assamese cinema for Joymoti (1935)",
+   "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+  },
+  {
+   "q": 303,
+   "stem": "Which Assamese literary figure is also remembered as a freedom fighter and people's artist?",
+   "key": "Bishnu Prasad Rabha",
+   "verdict": "confirmed",
+   "article": "Bishnu Prasad Rabha",
+   "quote": "a doyen of the culture of Assam",
+   "source": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha"
+  },
+  {
+   "q": 304,
+   "stem": "Which work is a collection of essays by Homen Borgohain on Assamese society?",
+   "key": "Sata Ghanta Nadi",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched as.wikipedia হোমেন বৰগোহাঞি for সাত ঘণ্টা; the article lists his novels without this title"
+  },
+  {
+   "q": 305,
+   "stem": "Which Assamese writer's work 'Bhanumati' is set in a social milieu?",
+   "key": "Padmanath Gohain Baruah",
+   "verdict": "confirmed",
+   "article": "Padmanath Gohain Baruah",
+   "quote": "Bhanumoti, published in 1890 is the first Assamese novel",
+   "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+  },
+  {
+   "q": 306,
+   "stem": "Who is the author of 'Sadharu', a novel?",
+   "key": "Padmanath Gohain Baruah",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "searched as.wikipedia পদ্মনাথ গোহাঞি বৰুৱা for সাধৰু; the article names ভানুমতী and লাহৰী only"
+  },
+  {
+   "q": 307,
+   "stem": "'Lahori' is a work by:",
+   "key": "Padmanath Gohain Baruah",
+   "verdict": "confirmed",
+   "article": "Padmanath Gohain Baruah",
+   "quote": "His other novel is 'Lahori' (1892)",
+   "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+  },
+  {
+   "q": 308,
+   "stem": "Which of the following is a feature of the modern period of Assamese literature?",
+   "key": "Rise of journals, novels and prose",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "===Modern era=== This is a period of the prose chronicles (Buranji) of the Ahom court",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 309,
+   "stem": "Which Assamese writer is known for the novel 'Halodhiya Choraye Baodhan Khai'?",
+   "key": "Homen Borgohain",
+   "verdict": "confirmed",
+   "article": "হোমেন বৰগোহাঞি",
+   "quote": "হালধীয়া চৰায়ে বাওধান খায়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%A8_%E0%A6%AC%E0%A7%B0%E0%A6%97%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%9E%E0%A6%BF",
+   "lang": "as"
+  },
+  {
+   "q": 310,
+   "stem": "Which Assamese writer won the Jnanpith Award for poetry?",
+   "key": "Nilmani Phookan",
+   "verdict": "confirmed",
+   "article": "Nilmani Phookan Jr",
+   "quote": "received the prestigious Jnanpith Award for his lifetime contribution in literature",
+   "source": "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr"
+  },
+  {
+   "q": 311,
+   "stem": "The Jnanpith Award is given for excellence in:",
+   "key": "Literature",
+   "verdict": "confirmed",
+   "article": "Jnanpith Award",
+   "quote": "India's highest literary award",
+   "source": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+  },
+  {
+   "q": 312,
+   "stem": "The Sahitya Akademi Award is given for contributions to:",
+   "key": "Literature",
+   "verdict": "confirmed",
+   "article": "Sahitya Akademi",
+   "quote": "Founded on 12 March 1954",
+   "source": "https://en.wikipedia.org/wiki/Sahitya_Akademi"
+  },
+  {
+   "q": 313,
+   "stem": "The 'Orunodoi' era is significant in Assamese literature because it:",
+   "key": "Introduced modern prose and printing",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "The magazine created a new era in the world of Assamese literature",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 314,
+   "stem": "Which of the following correctly describes the 'Jonaki' magazine's role?",
+   "key": "It ushered in a new romantic movement",
+   "verdict": "confirmed",
+   "article": "Jonaki (magazine)",
+   "quote": "Jonaki marked the dawn of romanticism in Assamese literature",
+   "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+  },
+  {
+   "q": 315,
+   "stem": "Which Assamese writer is associated with the strong portrayal of rural life in 'Kathanibari Ghat'?",
+   "key": "Mahim Bora",
+   "verdict": "confirmed",
+   "article": "Mahim Bora",
+   "quote": "Kathonibari Ghat, a collection of short stories",
+   "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+  },
+  {
+   "q": 316,
+   "stem": "Which of the following is a correct statement about Birendra Kumar Bhattacharyya?",
+   "key": "He was the first Assamese Jnanpith winner",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "He was the first ever Assamese writer to receive the Jnanpith Award",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 317,
+   "stem": "Which of the following is a correct statement about Mamoni Raisom Goswami?",
+   "key": "She was a novelist and peace activist",
+   "verdict": "confirmed",
+   "article": "Mamoni Raisom Goswami",
+   "quote": "her role as mediator between the armed militant group United Liberation Front of Asom and the Government of India",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 318,
+   "stem": "Which of the following writers is known for the novel 'Patal Bhairavi'?",
+   "key": "Lakshmi Nandan Bora",
+   "verdict": "confirmed",
+   "article": "Lakshmi Nandan Bora",
+   "quote": "for his novel, Patal Bhairavi",
+   "source": "https://en.wikipedia.org/wiki/Lakshmi_Nandan_Bora"
+  },
+  {
+   "q": 319,
+   "stem": "Which of the following is a well-known work of Saurabh Kumar Chaliha?",
+   "key": "Ashanta Electron",
+   "verdict": "confirmed",
+   "article": "সৌৰভ কুমাৰ চলিহা",
+   "quote": "ৰামধেনুৰ পাতত অশান্ত ইলেক্ট্ৰন নামৰ গল্প",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8C%E0%A7%B0%E0%A6%AD_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 320,
+   "stem": "The Assamese short story flourished in the modern period largely due to:",
+   "key": "Journals and magazines",
+   "verdict": "confirmed",
+   "article": "Jonaki (magazine)",
+   "quote": "the first romantic poem ... and the first Assamese sonnet ... were published in the magazine",
+   "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+  },
+  {
+   "q": 321,
+   "stem": "Which of the following pairs of author and title is INCORRECT?",
+   "key": "Miri Jiyori - Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Rajanikanta Bordoloi",
+   "quote": "Miri Jiyori (1894)",
+   "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+  },
+  {
+   "q": 322,
+   "stem": "Which of the following pairs of author and title is INCORRECT?",
+   "key": "Burhi Aair Sadhu - Hemchandra Barua",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "Burhi Air Xadhu",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 323,
+   "stem": "Which of the following pairs of author and title is INCORRECT?",
+   "key": "Mrityunjay - Mamoni Raisom Goswami",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "for his novel Mrityunjay",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 324,
+   "stem": "Which of the following is correctly matched?",
+   "key": "Rasaraj - Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "লক্ষ্মীনাথ বেজবৰুৱা",
+   "quote": "ৰসৰাজ ৰূপে খ্যাত",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AC%E0%A7%87%E0%A6%9C%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 325,
+   "stem": "Which of the following is correctly matched?",
+   "key": "Rupkonwar - Jyotiprasad Agarwala",
+   "verdict": "confirmed",
+   "article": "Jyoti Prasad Agarwala",
+   "quote": "popularly called the Rupkonwar",
+   "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+  },
+  {
+   "q": 326,
+   "stem": "Which of the following is correctly matched?",
+   "key": "Kalaguru - Bishnu Prasad Rabha",
+   "verdict": "confirmed",
+   "article": "Bishnu Prasad Rabha",
+   "quote": "affectionately call him Kalaguru",
+   "source": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha"
+  },
+  {
+   "q": 327,
+   "stem": "Which of the following is correctly matched?",
+   "key": "Axom Keshari - Ambikagiri Raichoudhury",
+   "verdict": "confirmed",
+   "article": "অম্বিকাগিৰী ৰায়চৌধুৰী",
+   "quote": "তেওঁক অসম কেশৰী উপাধিৰে সম্বোধিত কৰা হয়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A7%B0%E0%A7%80_%E0%A7%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A7%B0%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 328,
+   "stem": "Which of the following is correctly matched?",
+   "key": "Bihogi Kabi - Raghunath Choudhury",
+   "verdict": "confirmed",
+   "article": "Raghunath Choudhary",
+   "quote": "Choudhary is known as Bihogi Kobi",
+   "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+  },
+  {
+   "q": 329,
+   "stem": "Which of the following is correctly matched?",
+   "key": "Agni Kabi - Kamalakanta Bhattacharya",
+   "verdict": "confirmed",
+   "article": "কমলাকান্ত ভট্টাচাৰ্য্য",
+   "quote": "তেখেতক অগ্নিকবি বুলি অভিহিত কৰা হয়",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%AD%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A7%B0%E0%A7%8D%E0%A6%AF%E0%A7%8D%E0%A6%AF",
+   "lang": "as"
+  },
+  {
+   "q": 330,
+   "stem": "Which Assamese writer is known for the novel 'Aaai'?",
+   "key": "Mamoni Raisom Goswami",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "same search as row 219"
+  },
+  {
+   "q": 331,
+   "stem": "Which of the following works is an autobiographical work of Nalini Bala Devi?",
+   "key": "Smritir Tirtha",
+   "verdict": "confirmed",
+   "article": "Nalini Bala Devi",
+   "quote": "Smritir Tirtha (Biography, 1948)",
+   "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
+  },
+  {
+   "q": 332,
+   "stem": "The novel 'Pita Putra' by Homen Borgohain explores:",
+   "key": "Father-son and social relations",
+   "verdict": "confirmed",
+   "article": "Homen Borgohain",
+   "quote": "for his novel Pita Putra",
+   "source": "https://en.wikipedia.org/wiki/Homen_Borgohain"
+  },
+  {
+   "q": 333,
+   "stem": "Which Assamese writer is known for blending folk and modern elements in poetry?",
+   "key": "Nilmani Phookan",
+   "verdict": "confirmed",
+   "article": "Nilmani Phookan Jr",
+   "quote": "His notable works include Surya Henu Nami Ahe Ei Nodiyedi",
+   "source": "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr"
+  },
+  {
+   "q": 334,
+   "stem": "The 'Assam Buranji' written by Haliram Dhekial Phukan was one of the earliest:",
+   "key": "Historical works on Assam",
+   "verdict": "confirmed",
+   "article": "হলিৰাম ঢেকিয়াল ফুকন",
+   "quote": "চাৰিটা খণ্ডত -আসাম বুৰঞ্জী (১৮২৮)",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A6%B2%E0%A6%BF%E0%A7%B0%E0%A6%BE%E0%A6%AE_%E0%A6%A2%E0%A7%87%E0%A6%95%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2_%E0%A6%AB%E0%A7%81%E0%A6%95%E0%A6%A8",
+   "lang": "as"
+  },
+  {
+   "q": 335,
+   "stem": "Which of the following institutions promotes Assamese language and literature?",
+   "key": "Assam Sahitya Sabha",
+   "verdict": "confirmed",
+   "article": "Asam Sahitya Sabha",
+   "quote": "to promote the culture of Assam and Assamese literature",
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+  },
+  {
+   "q": 336,
+   "stem": "Which Assamese periodical is associated with the beginning of the modern short story?",
+   "key": "Jonaki",
+   "verdict": "confirmed",
+   "article": "Jonaki (magazine)",
+   "quote": "the first romantic poem ... and the first Assamese sonnet ... were published in the magazine",
+   "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+  },
+  {
+   "q": 337,
+   "stem": "Who among the following is a Jnanpith awardee from Assam?",
+   "key": "Birendra Kumar Bhattacharyya",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "He was the first ever Assamese writer to receive the Jnanpith Award",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 338,
+   "stem": "Who among the following is NOT a Jnanpith awardee from Assam?",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Jnanpith Award",
+   "quote": "India's highest literary award",
+   "source": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+  },
+  {
+   "q": 339,
+   "stem": "Which of the following modern Assamese writers is known for the novel 'Mariam Astin Athaba Hira Barua'?",
+   "key": "Arupa Patangia Kalita",
+   "verdict": "confirmed",
+   "article": "Arupa Kalita Patangia",
+   "quote": "Mariam Austin Othoba Hira Barua",
+   "source": "https://en.wikipedia.org/wiki/Arupa_Kalita_Patangia"
+  },
+  {
+   "q": 340,
+   "stem": "Which Assamese writer is known for the novel 'Hriday Ek Bigyapan'?",
+   "key": "Anuradha Sharma Pujari",
+   "verdict": "confirmed",
+   "article": "Anuradha Sharma Pujari",
+   "quote": "Her first novel is Hriday Ek Bigyapan",
+   "source": "https://en.wikipedia.org/wiki/Anuradha_Sharma_Pujari"
+  },
+  {
+   "q": 341,
+   "stem": "Which Assamese writer received the Jnanpith Award for the novel 'Mrityunjay'?",
+   "key": "Birendra Kumar Bhattacharyya",
+   "verdict": "confirmed",
+   "article": "Birendra Kumar Bhattacharya",
+   "quote": "for his novel Mrityunjay",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 342,
+   "stem": "Which Assamese writer received the Jnanpith Award for the novel 'Dontal Hatir Une Khowa Howdah'?",
+   "key": "Mamoni Raisom Goswami",
+   "verdict": "confirmed",
+   "article": "Mamoni Raisom Goswami",
+   "quote": "the Jnanpith Award (2000)",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 343,
+   "stem": "Which Assamese writer is regarded as a pioneer of the modern Assamese short story along with Bezbaroa?",
+   "key": "Saurabh Kumar Chaliha",
+   "verdict": "confirmed",
+   "article": "সৌৰভ কুমাৰ চলিহা",
+   "quote": "অশান্ত ইলেক্ট্ৰন নামৰ গল্পৰে সম্পূৰ্ণ নতুন আৰু আধুনিক শৈলী প্ৰৱৰ্তন",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8C%E0%A7%B0%E0%A6%AD_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 344,
+   "stem": "Which of the following is a notable contribution of Nalini Bala Devi to Assamese literature?",
+   "key": "Her poetry enriched Assamese lyric poetry",
+   "verdict": "confirmed",
+   "article": "Nalini Bala Devi",
+   "quote": "Her first book of poems Sandhiyar Sur (Evening Melody)",
+   "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
+  },
+  {
+   "q": 345,
+   "stem": "Which of the following Assamese writers is known for social satire in 'Surabhi'?",
+   "key": "Lakshminath Bezbaroa",
+   "verdict": "confirmed",
+   "article": "Lakshminath Bezbarua",
+   "quote": "Kripabari Sahitya",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 346,
+   "stem": "Which Assamese writer is remembered for the historical novel 'Manomati'?",
+   "key": "Rajanikanta Bordoloi",
+   "verdict": "confirmed",
+   "article": "Rajanikanta Bordoloi",
+   "quote": "Manomoti(1900)",
+   "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+  },
+  {
+   "q": 347,
+   "stem": "Which of the following represents the 'Orunodoi' contribution to Assamese identity?",
+   "key": "It standardised and spread written Assamese",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "The magazine took the initiative of innovating the then Assamese dialect",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 348,
+   "stem": "Which of the following Assamese writers was also a freedom fighter?",
+   "key": "Ambikagiri Raichoudhury",
+   "verdict": "confirmed",
+   "article": "অম্বিকাগিৰী ৰায়চৌধুৰী",
+   "quote": "অসম আৰু অসমীয়াৰ স্বাৰ্থৰ হকে মাত মতা আৰু জাগৰণৰ চেতনা সঞ্চাৰিত কৰিবলৈ চেষ্টা কৰা",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A7%B0%E0%A7%80_%E0%A7%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A7%B0%E0%A7%80",
+   "lang": "as"
+  },
+  {
+   "q": 349,
+   "stem": "The first Assamese newspaper 'Orunodoi' was primarily a:",
+   "key": "Monthly magazine",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "printed by the Baptist Missionary Press in Sibsagar",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  },
+  {
+   "q": 350,
+   "stem": "In which year was the first Assamese novel 'Bhanumati' published?",
+   "key": "1890",
+   "verdict": "confirmed",
+   "article": "Padmanath Gohain Baruah",
+   "quote": "His novel Bhanumoti, published in 1890 is the first Assamese novel",
+   "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+  },
+  {
+   "q": 351,
+   "stem": "In which year was the first Assamese drama 'Kaniyar Kirtan' written?",
+   "key": "1861",
+   "verdict": "confirmed_by_rule",
+   "article": null,
+   "quote": null,
+   "source": null,
+   "note": "same search as row 171"
+  },
+  {
+   "q": 352,
+   "stem": "'Ramdhenu' was a:",
+   "key": "Literary magazine",
+   "verdict": "confirmed",
+   "article": "সৌৰভ কুমাৰ চলিহা",
+   "quote": "ৰামধেনুৰ পাতত অশান্ত ইলেক্ট্ৰন নামৰ গল্প",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8C%E0%A7%B0%E0%A6%AD_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE",
+   "lang": "as"
+  },
+  {
+   "q": 353,
+   "stem": "Modern Assamese literature is generally dated from:",
+   "key": "The arrival of the British in 1826",
+   "verdict": "confirmed",
+   "article": "Assamese literature",
+   "quote": "===Modern era=== This is a period of the prose chronicles (Buranji) of the Ahom court",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 354,
+   "stem": "Which of the following marks the beginning of modern Assamese prose?",
+   "key": "The Orunodoi and missionary writings",
+   "verdict": "confirmed",
+   "article": "Orunodoi",
+   "quote": "The magazine created a new era in the world of Assamese literature",
+   "source": "https://en.wikipedia.org/wiki/Orunodoi"
+  }
+ ]
+}
