@@ -108,7 +108,8 @@ duplicate option, language and layout defects.
 | 956 | brahmaputra-barak | 150 | 4 | 0 | 150 | 8 |
 | 957 | ahom-koch-kingdoms | 150 | 0 | 0 | 150 | 2 |
 | 958 | ancient-assam | 150 | 2 | 0 | 150 | 3 |
-| **total** | **100 batches** | **12483** | **221** | **449** | **12390** | **13108** |
+| 959 | assam-folk-culture | 150 | 0 | 0 | 150 | 2 |
+| **total** | **101 batches** | **12633** | **221** | **449** | **12540** | **13110** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1139,4 +1140,13 @@ Source check: 7 of 150 confirmed on an article.
 | 2 | wrong_key | 2 | None | None |
 | 3 | unverifiable_stem | 2 | None | None |
 | 4 | stem_premise | 1 | None | None |
+
+## Batch 959 — assam-folk-culture (150 q)
+Source check: 10 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 150 | None | None |
+| 2 | false_claim_in_stem | 1 | None | None |
+| 3 | answer_in_stem | 1 | None | None |
 
