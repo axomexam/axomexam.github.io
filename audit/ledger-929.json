@@ -1,0 +1,86 @@
+{
+ "batch": 929,
+ "file": "data/exams/adre-grade-4/general-english/grammar/prepositions/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the prepositions bank. Every key was derived from the stem before the keyed option was read: the time, date, clock, duration and quantity rows by pattern (audit/recheck929.py), the collocation rows by the headword the stem names, and each answer then confirmed against the dictionary entry for that headword (Wiktionary; the criminal-charge row on English Wikipedia). One row per question sits in audit/verified-adre-grade-4-general-english-grammar-prepositions-question-001.json. All 50 keys hold.",
+ "summary": {
+  "questions": 50,
+  "wrong_keys": 0,
+  "recheck": "50 recomputed / 0 mismatch / 0 unverified",
+  "verified_file": "50/50",
+  "options_total": 200,
+  "stems_rewritten": 6,
+  "distractor_rows_repaired": 9
+ },
+ "defects": [
+  {
+   "row": 14,
+   "kind": "second true option",
+   "detail": "offered 'than' and 'to' beside 'from'; usage note at 'different' allows from, to or than",
+   "fix": "distractors became 'with' and 'by'"
+  },
+  {
+   "row": 46,
+   "kind": "second true option",
+   "detail": "offered 'over', true of a plane above the clouds",
+   "fix": "distractor became 'behind'"
+  },
+  {
+   "row": 48,
+   "kind": "second true option",
+   "detail": "offered 'at', allowed by the usage note at 'angry' for a person",
+   "fix": "distractor became 'upon'"
+  },
+  {
+   "row": 0,
+   "kind": "stem ambiguous",
+   "detail": "'good in mathematics' is American usage",
+   "fix": "stem now reads 'good at playing the violin'"
+  },
+  {
+   "row": 7,
+   "kind": "stem ambiguous",
+   "detail": "could be read with 'look at'",
+   "fix": "stem now names the meaning of the phrasal verb (take care of)"
+  },
+  {
+   "row": 8,
+   "kind": "stem ambiguous",
+   "detail": "could be read as an ordinary sentence",
+   "fix": "stem now names the meaning (try to find)"
+  },
+  {
+   "row": 9,
+   "kind": "stem ambiguous",
+   "detail": "allowed 'look for the sun'",
+   "fix": "reason clause added"
+  },
+  {
+   "row": 39,
+   "kind": "stem ambiguous",
+   "detail": "'between the four children' defensible",
+   "fix": "stem sets the tallest girl against a whole class"
+  },
+  {
+   "row": 46,
+   "kind": "stem ambiguous",
+   "detail": "allowed 'over'",
+   "fix": "stem says the plane flew higher than the clouds"
+  },
+  {
+   "row": "all",
+   "kind": "Assamese side",
+   "detail": "all 200 options printed the bare English preposition",
+   "fix": "each option now carries a gloss (at — ত (নিৰ্দিষ্ট স্থান বা সময়ত), among — মাজত (সমগ্ৰ ৰাশিৰ))"
+  }
+ ],
+ "notes": "The verified file is owner-prefixed because four exams share this topic path, and verified_coverage.py tries that name first.",
+ "final_state": {
+  "gate": "PASS 50/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A13 B13 C12 D12 run 3",
+  "words": "min 35 in EN and AS, 50 distinct",
+  "removal": "50->50 questions, 200->200 options",
+  "verified": "50/50"
+ }
+}
