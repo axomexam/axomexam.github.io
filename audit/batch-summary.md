@@ -84,7 +84,13 @@ duplicate option, language and layout defects.
 | 917 | lcm-hcf | 56 | 0 | 0 | 56 | 114 |
 | 918 | number-system | 58 | 0 | 0 | 58 | 117 |
 | 919 | percentage | 54 | 0 | 0 | 54 | 126 |
-| **total** | **76 batches** | **9624** | **162** | **449** | **9581** | **8742** |
+| 920 | problems-on-ages | 48 | 0 | 0 | 48 | 90 |
+| 921 | profit-loss | 52 | 0 | 0 | 52 | 156 |
+| 922 | ratio-proportion | 52 | 0 | 0 | 52 | 156 |
+| 923 | simple-compound-interest | 52 | 0 | 0 | 52 | 156 |
+| 924 | simplification-fractions | 52 | 0 | 0 | 52 | 156 |
+| 925 | time-speed-distance | 52 | 0 | 0 | 52 | 157 |
+| **total** | **82 batches** | **9932** | **162** | **449** | **9889** | **9613** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -882,4 +888,59 @@ Source check: 54 of 54 confirmed on an article.
 | 1 | explanation_tautology | 54 | None | None |
 | 2 | explanation_too_short | 54 | None | None |
 | 3 | untranslated_option | 18 | None | None |
+
+## Batch 920 — problems-on-ages (48 q)
+Source check: 48 of 48 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 48 | None | None |
+| 2 | explanation_tautology | 36 | None | None |
+| 3 | answer_in_stem | 6 | None | None |
+
+## Batch 921 — profit-loss (52 q)
+Source check: 52 of 52 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 52 | None | None |
+| 2 | explanation_too_short | 52 | None | None |
+| 3 | no_check_step | 52 | None | None |
+
+## Batch 922 — ratio-proportion (52 q)
+Source check: 52 of 52 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 52 | None | None |
+| 2 | explanation_too_short | 52 | None | None |
+| 3 | no_check_step | 52 | None | None |
+
+## Batch 923 — simple-compound-interest (52 q)
+Source check: 52 of 52 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 52 | None | None |
+| 2 | explanation_too_short | 52 | None | None |
+| 3 | no_check_step | 52 | None | None |
+
+## Batch 924 — simplification-fractions (52 q)
+Source check: 52 of 52 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 52 | None | None |
+| 2 | explanation_too_short | 52 | None | None |
+| 3 | no_check_step | 52 | None | None |
+
+## Batch 925 — time-speed-distance (52 q)
+Source check: 52 of 52 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 52 | None | None |
+| 2 | explanation_too_short | 52 | None | None |
+| 3 | no_check_step | 52 | None | None |
+| 4 | answer_printed_in_stem | 1 | None | None |
 

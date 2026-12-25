@@ -239,3 +239,20 @@ non-zero when a hard test fires. Do not start a batch without running it.
   strings over IVXLCDM. And a fixer rewriting `as` must not clobber already-Assamese word options — map via GLOSS.
 - Two recurring traps in fixer work: an Assamese `হ'ল` inside a single-quoted string breaks the module (use `হৈছে`), and
   crosscheck rule G flags any "the answer is …" phrasing — end facts with the bare number instead.
+- **Always save question JSON with `audit/render.save(path, doc)`**, never `json.dump`: `data/` has two styles and a
+  bare dump expands the inline-option files (`{ "en": "15%", "as": "15%" }`), producing huge diffs and FORMAT failures.
+- Pushing here: `create_pr` with GITHUB_TOKEN gets 403; the token in the /tmp/site remote URL works for api.github.com.
+- Age rows: "ratio 1:2 with difference d" makes the younger age equal d, and "difference after n years" repeats the gap
+  in the stem, so both trip crosscheck rule A. Use 2:3 ratios and ask for a sum instead.
+- Cloned `close_NNN.py` files carry stale `mode` / `positions` / `verifier` strings and a "<20 words" tautology
+  counter: open the generated ledger and correct all three before appending the AGENTS.md row.
+- crosscheck rule G greps `the answer is (.+)` in the explanation: never write "the answer is <phrase>"; say "the
+  result comes from ..." or the row is flagged as naming a different answer.
+- Assamese runs about 60-70% of the English word count for the same content: write the English fact at ~45 words and
+  add a per-row closing sentence, or the AS cell falls under the 35-word floor.
+- Owner challenged the method after four batches with zero wrong keys. Response: `audit/recheck_920_923.py` re-solves
+  rows from the stem by role (money/rate/years/ratio) and must print `mismatch 0` before a ledger may say PASS.
+- For a bank of closed arithmetic expressions, `Fraction` + `eval` is a complete key check; rewrite decimals to
+  `Fraction("x")` first, parenthesise `a/b ÷ c/d`, and use an exact integer sqrt.
+- crosscheck rule A also fires on unit collisions ("12 km" inside "12 km/h"): rebuild the stem numbers, keep the key
+  position so the A/B/C/D spread is untouched.

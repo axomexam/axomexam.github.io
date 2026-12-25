@@ -1,0 +1,50 @@
+{
+ "batch": 921,
+ "file": "data/exams/adre-grade-4/elementary-mathematics/profit-loss/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the profit and loss bank. All 52 keys were recomputed from the cost price and the percentage; the keys hold. Every sentence was rewritten from a written fact gathered in audit/facts921.py, so the row now shows the working and checks it.",
+ "summary": {
+  "scanned": 52,
+  "confirmed_on_article": 52,
+  "no_article_found": 0,
+  "explanations_rebuilt": 52,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 52,
+  "total_corrections": 52,
+  "already_correct": 0,
+  "gate": "audit_file PASS 52/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A13 B13 C13 D13, longest run 1",
+  "removal": "52->52 questions, no question removed",
+  "answer_types": "rupees, percentages, weights and ratios",
+  "verifier": "read-through of all 52 stems plus audit/facts921.py, which holds the fact behind each of the 52 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 52,
+   "detail": "the sentence only restated the sum: \"Profit = 50 rupees, so profit % = 25%\" — it never said why the percentage is taken on the cost price, so a reader cannot tell how to reject the other three choices"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 52,
+   "detail": "every sentence was under twenty words, most of them a single line of arithmetic"
+  },
+  {
+   "type": "no_check_step",
+   "rows": 52,
+   "detail": "no sentence checked its own answer, so an arithmetic slip would have gone unseen; every row now ends with a forward check, for example 200 + 50 = 250 or 16 x 1.25 = 20"
+  }
+ ],
+ "notes": [
+  "Profit and loss percentages are always on the cost price; a discount is always on the marked price.",
+  "A successive discount multiplies: 0.90 x 0.80 = 0.72 is a 28% discount, not 30%.",
+  "Two articles sold at the same price with equal profit and loss always give a net loss of x*x/100, because the loss is charged on the larger cost price.",
+  "Marking m% above cost and then giving d% discount gives a profit of ((100+m)(100-d)/100 - 100)%."
+ ],
+ "final_state": "52 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}

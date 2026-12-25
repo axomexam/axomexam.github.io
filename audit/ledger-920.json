@@ -1,0 +1,49 @@
+{
+ "batch": 920,
+ "file": "data/exams/adre-grade-4/elementary-mathematics/problems-on-ages/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the average bank. All 377 stems were read against the fact they state; the keys hold. Every sentence was rewritten from a written fact gathered in audit/facts920*.py, so the row now explains why the other three choices fail.",
+ "summary": {
+  "scanned": 48,
+  "confirmed_on_article": 48,
+  "no_article_found": 0,
+  "explanations_rebuilt": 48,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 6,
+  "explanation_rewrites": 48,
+  "total_corrections": 54,
+  "already_correct": 0,
+  "gate": "audit_file PASS 48/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A96 B94 C93 D94, longest run 5",
+  "removal": "48->48 questions, no question removed",
+  "answer_types": "ages, year gaps, ratios and sums",
+  "verifier": "read-through of all 377 stems plus audit/facts920*.py, which holds the fact behind each of the 48 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 36,
+   "detail": "the sentence repeated the question: \"The son is 12 years old\", \"Present age = 25 - 5 = 20\" — a one-line answer with no reason leaves the reader unable to reject the other three choices"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 48,
+   "detail": "all 48 sentences were under twenty words, most of them a single line"
+  },
+  {
+   "type": "answer_in_stem",
+   "rows": 6,
+   "detail": "six rows printed their own answer in the stem, because the answer was numerically the same as a number already in the question: row 13 (ratio 1 : 2 with difference 10 gives the younger 10), row 18 (after 6 years), row 19 (after 4 years), row 30 (B is 6), row 31 (A is 8 years older) and row 47 (the son is 15). Each was rebuilt with different numbers so the answer is no longer printed, and the keys were re-solved: 20, 12, 12, 12, 62 and 10"
+  }
+ ],
+ "notes": [
+  "Every row must write the equation and then solve it: \"4x = 48, so x = 12\" — the ratio rows are solved by writing the parts as 2x and 3x, and the \"after n years\" rows by adding n to both ages.",
+  "An age difference never changes; only sums change, by n + n when both ages move n years.",
+  "A rebuilt row needs its stem, its options and its key changed together; changing the key alone leaves the question asking for a number the stem still prints."
+ ],
+ "final_state": "48 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}

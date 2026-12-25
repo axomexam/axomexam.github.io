@@ -1,0 +1,50 @@
+{
+ "batch": 923,
+ "file": "data/exams/adre-grade-4/elementary-mathematics/simple-compound-interest/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the simple and compound interest bank. All 52 keys were recomputed from P x R x T / 100 and from the compound amount P x (1 + R/100)^T; the keys hold. Every sentence was rewritten from a written fact gathered in audit/facts923.py, so the row now shows the formula, the substitution and a check.",
+ "summary": {
+  "scanned": 52,
+  "confirmed_on_article": 52,
+  "no_article_found": 0,
+  "explanations_rebuilt": 52,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 52,
+  "total_corrections": 52,
+  "already_correct": 0,
+  "gate": "audit_file PASS 52/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A13 B13 C13 D13, longest run 1",
+  "removal": "52->52 questions, no question removed",
+  "answer_types": "rupees, rates, years and populations",
+  "verifier": "read-through of all 52 stems plus audit/facts923.py, which holds the fact behind each of the 52 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 52,
+   "detail": "the sentence was the formula alone: \"SI = (5000 x 10 x 2) / 100 = 1000\" or \"Amount = 1000 x (1.1)^2 = 1210\" — it never said why the rate is yearly, why compound interest charges the next year on a bigger base, or how to check the answer"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 52,
+   "detail": "all 52 sentences were under twenty words, most of them a single line of arithmetic"
+  },
+  {
+   "type": "no_check_step",
+   "rows": 52,
+   "detail": "no sentence checked itself, so a slip in the power or the fraction of a year would have gone unseen; every row now ends with a check such as 200 + 210 = 410 or 400 x 3 = 1200"
+  }
+ ],
+ "notes": [
+  "Simple interest is charged every year on the principal alone, so the yearly interest is constant and the years simply add up.",
+  "Compound interest charges the next year on principal plus the interest already earned, which is why it always exceeds simple interest and why the difference for two years is P x (R/100)^2.",
+  "A rate is quoted for a year, so months must be written as a fraction of a year before they go into P x R x T / 100.",
+  "Half-yearly compounding halves the rate and doubles the number of periods."
+ ],
+ "final_state": "52 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}
