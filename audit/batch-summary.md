@@ -97,7 +97,8 @@ duplicate option, language and layout defects.
 | 945 | assamese-literature | 355 | 12 | 0 | 355 | 715 |
 | 946 | subject-verb-agreement | 50 | 5 | 0 | 50 | 150 |
 | 947 | tenses-rules | 110 | 33 | 0 | 110 | 324 |
-| **total** | **89 batches** | **10871** | **213** | **449** | **10778** | **12078** |
+| 948 | voice-change | 70 | 2 | 0 | 70 | 136 |
+| **total** | **90 batches** | **10941** | **215** | **449** | **10848** | **12214** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1030,4 +1031,13 @@ Source check: 0 of 110 confirmed on an article.
 | 2 | explanation_tautology | 110 | None | None |
 | 3 | explanation_too_short | 104 | None | None |
 | 4 | second_valid_option | 33 | None | None |
+
+## Batch 948 — voice-change (70 q)
+Source check: 0 of 70 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 70 | None | None |
+| 2 | explanation_too_short | 66 | None | None |
+| 3 | second_valid_option | 2 | None | None |
 
