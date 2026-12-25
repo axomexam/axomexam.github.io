@@ -100,7 +100,8 @@ duplicate option, language and layout defects.
 | 948 | voice-change | 70 | 2 | 0 | 70 | 136 |
 | 949 | error-detection | 110 | 0 | 0 | 110 | 243 |
 | 950 | fill-in-the-blanks | 55 | 0 | 0 | 55 | 25 |
-| **total** | **92 batches** | **11106** | **215** | **449** | **11013** | **12482** |
+| 951 | idioms-phrases | 155 | 0 | 0 | 155 | 0 |
+| **total** | **93 batches** | **11261** | **215** | **449** | **11168** | **12482** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1060,4 +1061,11 @@ Source check: 0 of 55 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_stub | 55 | None | None |
 | 2 | explanation_too_short | 25 | None | None |
+
+## Batch 951 — idioms-phrases (155 q)
+Source check: 27 of 155 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 155 | None | None |
 
