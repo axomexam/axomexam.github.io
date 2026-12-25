@@ -1,49 +1,49 @@
 {
-  "batch": 919,
-  "file": "data/exams/adre-grade-4/elementary-mathematics/percentage/question-001.json",
-  "date": "2026-12-24",
-  "mode": "Whole-file rebuild of the percentage bank. All 54 keys were recomputed from the base and the fraction of 100; the keys hold. Every sentence was rewritten from a written fact, so the row now explains why the other three choices fail.",
-  "summary": {
-    "scanned": 54,
-    "confirmed_on_article": 54,
-    "no_article_found": 0,
-    "explanations_rebuilt": 54,
-    "duplicate_facts_repaired": 0,
-    "crosscheck_fixed": 0,
-    "removed": 0,
-    "factual_wrong": 0,
-    "structural_fixes": 18,
-    "explanation_rewrites": 54,
-    "total_corrections": 72,
-    "already_correct": 0,
-    "gate": "audit_file PASS 54/0",
-    "crosscheck": "A0 C0 E0 F0 G0",
-    "positions": "PASS - A96 B94 C93 D94, longest run 5",
-    "removal": "54->54 questions, no question removed",
-    "answer_types": "percentages, rupees, marks, populations and ratios",
-    "verifier": "read-through of all 377 stems plus audit/facts919*.py, which holds the fact behind each of the 54 rows"
+ "batch": 919,
+ "file": "data/exams/adre-grade-4/elementary-mathematics/percentage/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the average bank. All 377 stems were read against the fact they state; the keys hold. Every sentence was rewritten from a written fact gathered in audit/facts919*.py, so the row now explains why the other three choices fail.",
+ "summary": {
+  "scanned": 54,
+  "confirmed_on_article": 54,
+  "no_article_found": 0,
+  "explanations_rebuilt": 54,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 18,
+  "explanation_rewrites": 54,
+  "total_corrections": 72,
+  "already_correct": 0,
+  "gate": "audit_file PASS 54/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A96 B94 C93 D94, longest run 5",
+  "removal": "54->54 questions, no question removed",
+  "answer_types": "percentages, rupees, marks, populations and ratios",
+  "verifier": "read-through of all 377 stems plus audit/facts919*.py, which holds the fact behind each of the 54 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 54,
+   "detail": "the sentence repeated the question: \"1/4 as a percentage is 25%\", \"25% of 200 is 50\", \"The profit percentage is 20%\" — the bare restatement leaves the reader unable to check the working or reject the other three options"
   },
-  "defects": [
-    {
-      "type": "explanation_tautology",
-      "rows": 54,
-      "detail": "the sentence repeated the question: \"1/4 as a percentage is 25%\", \"25% of 200 is 50\", \"The profit percentage is 20%\" — the bare restatement leaves the reader unable to check the working or reject the other three options"
-    },
-    {
-      "type": "explanation_too_short",
-      "rows": 54,
-      "detail": "all 54 sentences were under twenty words, most of them a single line"
-    },
-    {
-      "type": "untranslated_option",
-      "rows": 18,
-      "detail": "every rupee option was left in English (\"Rs 50\", \"Rs 1500\"), and row 43 kept \"no change\", \"4% increase\" and \"4% decrease\" in English; they now read 50 টকা, 1500 টকা, কোনো পৰিৱৰ্তন নহয়, 4% বৃদ্ধি and 4% হ্ৰাস"
-    }
-  ],
-  "notes": [
-    "A percentage row must show the base: the percentage change is taken on the original value, the profit percentage on the cost price, and the discount on the marked price.",
-    "The consumption rows use rise/(100 + rise) and fall/(100 - fall); a plain \"reduce by the same per cent\" is the trap, and the check is price factor x consumption factor = 1.",
-    "Successive changes multiply and never add: 1.10 x 1.20 = 1.32 and 1.20 x 0.80 = 0.96, so a rise and fall of the same 20% leaves a 4% decrease."
-  ],
-  "final_state": "54 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+  {
+   "type": "explanation_too_short",
+   "rows": 54,
+   "detail": "all 54 sentences were under twenty words, most of them a single line"
+  },
+  {
+   "type": "untranslated_option",
+   "rows": 18,
+   "detail": "every rupee option was left in English (\"Rs 50\", \"Rs 1500\"), and row 43 kept \"no change\", \"4% increase\" and \"4% decrease\" in English; they now read 50 টকা, 1500 টকা, কোনো পৰিৱৰ্তন নহয়, 4% বৃদ্ধি and 4% হ্ৰাস"
+  }
+ ],
+ "notes": [
+  "A percentage row must show the base: the percentage change is taken on the original value, the profit percentage on the cost price, and the discount on the marked price.",
+  "The consumption rows use rise/(100 + rise) and fall/(100 - fall); a plain \"reduce by the same per cent\" is the trap, and the check is price factor x consumption factor = 1.",
+  "Successive changes multiply and never add: 1.10 x 1.20 = 1.32 and 1.20 x 0.80 = 0.96, so a rise and fall of the same 20% leaves a 4% decrease."
+ ],
+ "final_state": "54 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
 }

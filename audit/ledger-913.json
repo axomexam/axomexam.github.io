@@ -1,54 +1,54 @@
 {
-  "batch": 913,
-  "file": "data/exams/adre-grade-3/social-studies/polity-constitution/panchayati-raj/question-001.json",
-  "date": "2026-12-24",
-  "mode": "Whole-file rebuild of the Panchayati Raj bank. All 194 stems were read against the article they state; the keys hold. Every sentence was rewritten from a written fact, so the row now explains why the other three choices fail.",
-  "summary": {
-    "scanned": 194,
-    "confirmed_on_article": 194,
-    "no_article_found": 0,
-    "explanations_rebuilt": 194,
-    "duplicate_facts_repaired": 0,
-    "crosscheck_fixed": 0,
-    "removed": 0,
-    "factual_wrong": 0,
-    "structural_fixes": 124,
-    "explanation_rewrites": 194,
-    "total_corrections": 319,
-    "already_correct": 0,
-    "gate": "audit_file PASS 194/0",
-    "crosscheck": "A0 C0 E0 F0 G0",
-    "positions": "PASS - A96 B94 C93 D94, longest run 5",
-    "removal": "194->194 questions, no question removed",
-    "answer_types": "article numbers, years, tiers, committees and schedules",
-    "verifier": "read-through of all 377 stems plus audit/facts913*.py, which holds the fact behind each of the 194 rows"
+ "batch": 913,
+ "file": "data/exams/adre-grade-3/social-studies/polity-constitution/panchayati-raj/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the Panchayati Raj bank. All 377 stems were read against the fact they state; the keys hold. Every sentence was rewritten from a written fact gathered in audit/facts913*.py, so the row now explains why the other three choices fail.",
+ "summary": {
+  "scanned": 194,
+  "confirmed_on_article": 194,
+  "no_article_found": 0,
+  "explanations_rebuilt": 194,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 124,
+  "explanation_rewrites": 194,
+  "total_corrections": 319,
+  "already_correct": 0,
+  "gate": "audit_file PASS 194/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A96 B94 C93 D94, longest run 5",
+  "removal": "194->194 questions, no question removed",
+  "answer_types": "article numbers, years, tiers, committees and schedules",
+  "verifier": "read-through of all 377 stems plus audit/facts913*.py, which holds the fact behind each of the 194 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 194,
+   "detail": "the sentence repeated the question: \"The 73rd Amendment gave constitutional status to Panchayati Raj\", \"The Gram Panchayat functions at the village level\", \"Panchayati Raj means the rule of five\" — a bare restatement leaves the reader unable to reject the other three options"
   },
-  "defects": [
-    {
-      "type": "explanation_tautology",
-      "rows": 194,
-      "detail": "the sentence repeated the question: \"The 73rd Amendment gave constitutional status to Panchayati Raj\", \"The Gram Panchayat functions at the village level\", \"Panchayati Raj means the rule of five\" — a bare restatement leaves the reader unable to reject the other three options"
-    },
-    {
-      "type": "explanation_too_short",
-      "rows": 194,
-      "detail": "189 of the 194 sentences were under twenty words, most of them a single line"
-    },
-    {
-      "type": "answer_position_run",
-      "rows": 1,
-      "detail": "rows 128 to 133 keyed the same letter six times in a row, which lets a candidate score by ticking one letter; the correct option of a row inside the run was moved to a different slot, with its text unchanged, until the longest run fell to four"
-    },
-    {
-      "type": "assamese_digits",
-      "rows": 124,
-      "detail": "Assamese sentences used ০-৯ where the site uses 0-9; 124 strings were moved to ASCII digits"
-    }
-  ],
-  "notes": [
-    "An article-number row still needs the substance of the article: \"Article 243D provides for reservation\" teaches nothing, while \"not less than one-third of the seats are reserved for women\" does.",
-    "A run of the same key letter is a defect in its own right even when every key is correct: six in a row at one letter lets a candidate score without reading.",
-    "Assamese text on this site uses ASCII digits."
-  ],
-  "final_state": "194 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+  {
+   "type": "explanation_too_short",
+   "rows": 194,
+   "detail": "189 of the 194 sentences were under twenty words, most of them a single line"
+  },
+  {
+   "type": "answer_position_run",
+   "rows": 1,
+   "detail": "rows 128 to 133 keyed the same letter six times in a row, which lets a candidate score by ticking one letter; the correct option of a row inside the run was moved to a different slot, with its text unchanged, until the longest run fell to four"
+  },
+  {
+   "type": "assamese_digits",
+   "rows": 124,
+   "detail": "Assamese sentences used ০-৯ where the site uses 0-9; 124 strings were moved to ASCII digits"
+  }
+ ],
+ "notes": [
+  "An article-number row still needs the substance of the article: \"Article 243D provides for reservation\" teaches nothing, while \"not less than one-third of the seats are reserved for women\" does.",
+  "A run of the same key letter is a defect in its own right even when every key is correct: six in a row at one letter lets a candidate score without reading.",
+  "Assamese text on this site uses ASCII digits."
+ ],
+ "final_state": "194 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
 }

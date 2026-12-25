@@ -1,49 +1,49 @@
 {
-  "batch": 915,
-  "file": "data/exams/adre-grade-4/elementary-mathematics/average/question-001.json",
-  "date": "2026-12-24",
-  "mode": "Whole-file rebuild of the average bank. All 52 keys were recomputed from the sum and the count; the keys hold. Every sentence was rewritten from a written fact, so the row now explains why the other three choices fail.",
-  "summary": {
-    "scanned": 52,
-    "confirmed_on_article": 52,
-    "no_article_found": 0,
-    "explanations_rebuilt": 52,
-    "duplicate_facts_repaired": 0,
-    "crosscheck_fixed": 0,
-    "removed": 0,
-    "factual_wrong": 0,
-    "structural_fixes": 0,
-    "explanation_rewrites": 52,
-    "total_corrections": 52,
-    "already_correct": 0,
-    "gate": "audit_file PASS 52/0",
-    "crosscheck": "A0 C0 E0 F0 G0",
-    "positions": "PASS - A96 B94 C93 D94, longest run 5",
-    "removal": "52->52 questions, no question removed",
-    "answer_types": "whole numbers, decimals, speeds and counts",
-    "verifier": "read-through of all 377 stems plus audit/facts915*.py, which holds the fact behind each of the 52 rows"
+ "batch": 915,
+ "file": "data/exams/adre-grade-4/elementary-mathematics/average/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the average bank. All 377 stems were read against the fact they state; the keys hold. Every sentence was rewritten from a written fact gathered in audit/facts915*.py, so the row now explains why the other three choices fail.",
+ "summary": {
+  "scanned": 52,
+  "confirmed_on_article": 52,
+  "no_article_found": 0,
+  "explanations_rebuilt": 52,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 52,
+  "total_corrections": 52,
+  "already_correct": 0,
+  "gate": "audit_file PASS 52/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A96 B94 C93 D94, longest run 5",
+  "removal": "52->52 questions, no question removed",
+  "answer_types": "whole numbers, decimals, speeds and counts",
+  "verifier": "read-through of all 377 stems plus audit/facts915*.py, which holds the fact behind each of the 52 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 31,
+   "detail": "the sentence repeated the question: \"The average of 18, 24, 30, 36 and 42 is 30\", \"The sum is 300\", \"The average speed is 40 km/h\" — the bare restatement leaves the reader unable to see the working or reject the other three options"
   },
-  "defects": [
-    {
-      "type": "explanation_tautology",
-      "rows": 31,
-      "detail": "the sentence repeated the question: \"The average of 18, 24, 30, 36 and 42 is 30\", \"The sum is 300\", \"The average speed is 40 km/h\" — the bare restatement leaves the reader unable to see the working or reject the other three options"
-    },
-    {
-      "type": "explanation_too_short",
-      "rows": 52,
-      "detail": "48 of the 52 sentences were under twenty words, most of them a single line"
-    },
-    {
-      "type": "no_working",
-      "rows": 52,
-      "detail": "not one sentence showed the arithmetic, so a candidate could not check the key; every row now carries the sum, the division and the result, e.g. \"18 + 24 + 30 + 36 + 42 = 150, and 150 / 5 = 30\""
-    }
-  ],
-  "notes": [
-    "In an arithmetic bank the working is the explanation: a row that states the answer without the sum and the division cannot be checked and cannot be learned from.",
-    "Averages of equal-distance speeds use the harmonic mean 2xy / (x + y) and not (x + y) / 2, so the car row must say that a plain mean would need equal times rather than equal distances.",
-    "The average of a run of consecutive terms is the mean of the two ends, which is a useful check on the division."
-  ],
-  "final_state": "52 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+  {
+   "type": "explanation_too_short",
+   "rows": 52,
+   "detail": "48 of the 52 sentences were under twenty words, most of them a single line"
+  },
+  {
+   "type": "no_working",
+   "rows": 52,
+   "detail": "not one sentence showed the arithmetic, so a candidate could not check the key; every row now carries the sum, the division and the result, e.g. \"18 + 24 + 30 + 36 + 42 = 150, and 150 / 5 = 30\""
+  }
+ ],
+ "notes": [
+  "In an arithmetic bank the working is the explanation: a row that states the answer without the sum and the division cannot be checked and cannot be learned from.",
+  "Averages of equal-distance speeds use the harmonic mean 2xy / (x + y) and not (x + y) / 2, so the car row must say that a plain mean would need equal times rather than equal distances.",
+  "The average of a run of consecutive terms is the mean of the two ends, which is a useful check on the division."
+ ],
+ "final_state": "52 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
 }

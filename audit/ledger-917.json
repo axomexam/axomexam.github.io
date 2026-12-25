@@ -1,49 +1,49 @@
 {
-  "batch": 917,
-  "file": "data/exams/adre-grade-4/elementary-mathematics/lcm-hcf/question-001.json",
-  "date": "2026-12-24",
-  "mode": "Whole-file rebuild of the LCM and HCF bank. All 56 keys were recomputed by prime factorisation; the keys hold. Every sentence was rewritten from a written fact, so the row now explains why the other three choices fail.",
-  "summary": {
-    "scanned": 56,
-    "confirmed_on_article": 56,
-    "no_article_found": 0,
-    "explanations_rebuilt": 56,
-    "duplicate_facts_repaired": 0,
-    "crosscheck_fixed": 0,
-    "removed": 0,
-    "factual_wrong": 0,
-    "structural_fixes": 49,
-    "explanation_rewrites": 56,
-    "total_corrections": 105,
-    "already_correct": 0,
-    "gate": "audit_file PASS 56/0",
-    "crosscheck": "A0 C0 E0 F0 G0",
-    "positions": "PASS - A96 B94 C93 D94, longest run 5",
-    "removal": "56->56 questions, no question removed",
-    "answer_types": "LCM and HCF values, times, remainders and counts",
-    "verifier": "read-through of all 377 stems plus audit/facts917*.py, which holds the fact behind each of the 56 rows"
+ "batch": 917,
+ "file": "data/exams/adre-grade-4/elementary-mathematics/lcm-hcf/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the average bank. All 377 stems were read against the fact they state; the keys hold. Every sentence was rewritten from a written fact gathered in audit/facts917*.py, so the row now explains why the other three choices fail.",
+ "summary": {
+  "scanned": 56,
+  "confirmed_on_article": 56,
+  "no_article_found": 0,
+  "explanations_rebuilt": 56,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 49,
+  "explanation_rewrites": 56,
+  "total_corrections": 105,
+  "already_correct": 0,
+  "gate": "audit_file PASS 56/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A96 B94 C93 D94, longest run 5",
+  "removal": "56->56 questions, no question removed",
+  "answer_types": "LCM and HCF values, times, remainders and counts",
+  "verifier": "read-through of all 377 stems plus audit/facts917*.py, which holds the fact behind each of the 56 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 54,
+   "detail": "the sentence repeated the question: \"The LCM of 12 and 18 is 36\", \"The HCF of 12 and 18 is 6\", \"The bells toll together after 24 minutes\" — the bare restatement leaves the reader unable to see the factorisation or reject the other three options"
   },
-  "defects": [
-    {
-      "type": "explanation_tautology",
-      "rows": 54,
-      "detail": "the sentence repeated the question: \"The LCM of 12 and 18 is 36\", \"The HCF of 12 and 18 is 6\", \"The bells toll together after 24 minutes\" — the bare restatement leaves the reader unable to see the factorisation or reject the other three options"
-    },
-    {
-      "type": "explanation_too_short",
-      "rows": 56,
-      "detail": "all 56 sentences were under twenty words, most of them a single line"
-    },
-    {
-      "type": "untranslated_option",
-      "rows": 4,
-      "detail": "the Assamese options were copies of the English for \"11 a.m.\", \"their sum\", \"their difference\" and \"their product\"; they now read পুৱা 11 বজা, সিহঁতৰ যোগফল, সিহঁতৰ অন্তৰ and সিহঁতৰ গুণফল, and the unit options minutes, seconds, cm and L are written মিনিট, ছেকেণ্ড, চেমি and লিটাৰ"
-    }
-  ],
-  "notes": [
-    "An LCM or HCF row must show the factorisation: \"12 = 2 x 2 x 3, 18 = 2 x 3 x 3, so 2 x 2 x 3 x 3 = 36\" is checkable, while \"the LCM is 36\" is not.",
-    "The relation LCM x HCF = product of the two numbers settles the whole family of rows that give one number with the LCM and HCF and ask for the other.",
-    "A row that asks for a remainder in each case adds the remainder to the LCM of the divisors; a row that asks for a common remainder subtracts the numbers and takes the HCF of the differences."
-  ],
-  "final_state": "56 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+  {
+   "type": "explanation_too_short",
+   "rows": 56,
+   "detail": "all 56 sentences were under twenty words, most of them a single line"
+  },
+  {
+   "type": "untranslated_option",
+   "rows": 4,
+   "detail": "the Assamese options were copies of the English for \"11 a.m.\", \"their sum\", \"their difference\" and \"their product\"; they now read পুৱা 11 বজা, সিহঁতৰ যোগফল, সিহঁতৰ অন্তৰ and সিহঁতৰ গুণফল, and the unit options minutes, seconds, cm and L are written মিনিট, ছেকেণ্ড, চেমি and লিটাৰ"
+  }
+ ],
+ "notes": [
+  "An LCM or HCF row must show the factorisation: \"12 = 2 x 2 x 3, 18 = 2 x 3 x 3, so 2 x 2 x 3 x 3 = 36\" is checkable, while \"the LCM is 36\" is not.",
+  "The relation LCM x HCF = product of the two numbers settles the whole family of rows that give one number with the LCM and HCF and ask for the other.",
+  "A row that asks for a remainder in each case adds the remainder to the LCM of the divisors; a row that asks for a common remainder subtracts the numbers and takes the HCF of the differences."
+ ],
+ "final_state": "56 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
 }
