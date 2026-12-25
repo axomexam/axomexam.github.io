@@ -99,7 +99,8 @@ duplicate option, language and layout defects.
 | 947 | tenses-rules | 110 | 33 | 0 | 110 | 324 |
 | 948 | voice-change | 70 | 2 | 0 | 70 | 136 |
 | 949 | error-detection | 110 | 0 | 0 | 110 | 243 |
-| **total** | **91 batches** | **11051** | **215** | **449** | **10958** | **12457** |
+| 950 | fill-in-the-blanks | 55 | 0 | 0 | 55 | 25 |
+| **total** | **92 batches** | **11106** | **215** | **449** | **11013** | **12482** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1051,4 +1052,12 @@ Source check: 0 of 110 confirmed on an article.
 | 2 | explanation_too_short | 85 | None | None |
 | 3 | tautology | 45 | None | None |
 | 4 | duplicate_row | 3 | None | None |
+
+## Batch 950 — fill-in-the-blanks (55 q)
+Source check: 0 of 55 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 55 | None | None |
+| 2 | explanation_too_short | 25 | None | None |
 
