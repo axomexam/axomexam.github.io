@@ -109,7 +109,8 @@ duplicate option, language and layout defects.
 | 957 | ahom-koch-kingdoms | 150 | 0 | 0 | 150 | 2 |
 | 958 | ancient-assam | 150 | 2 | 0 | 150 | 3 |
 | 959 | assam-folk-culture | 150 | 0 | 0 | 150 | 2 |
-| **total** | **101 batches** | **12633** | **221** | **449** | **12540** | **13110** |
+| 960 | assam-freedom-struggle | 106 | 0 | 0 | 106 | 2 |
+| **total** | **102 batches** | **12739** | **221** | **449** | **12646** | **13112** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1149,4 +1150,13 @@ Source check: 10 of 150 confirmed on an article.
 | 1 | explanation_stub | 150 | None | None |
 | 2 | false_claim_in_stem | 1 | None | None |
 | 3 | answer_in_stem | 1 | None | None |
+
+## Batch 960 — assam-freedom-struggle (106 q)
+Source check: 8 of 106 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 106 | None | None |
+| 2 | unverifiable_stem | 1 | None | None |
+| 3 | ambiguous_figure | 1 | None | None |
 
