@@ -31,7 +31,13 @@ def verified_path(path):
     # adre-grade-3 both hold elementary-mathematics/percentage/question-001.json,
     # so the four-level name is tried before the three-level one.
     exam = os.path.basename(os.path.dirname(os.path.dirname(os.path.dirname(path))))
-    for cand in (f'audit/verified-{exam}-{grandparent}-{parent}-{base}.json',
+    # Two banks can sit under the same exam folder (adre-grade-3 and adre-grade-4
+    # both hold general-knowledge-assam-gk/assam-history-culture/assamese-literature/
+    # question-001.json), and the exam-level name is then the same string for both.
+    # The grade folder is part of the path, so it is tried before the exam folder.
+    grade = os.path.basename(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(path)))))
+    for cand in (f'audit/verified-{grade}-{exam}-{grandparent}-{parent}-{base}.json',
+                 f'audit/verified-{exam}-{grandparent}-{parent}-{base}.json',
                  f'audit/verified-{grandparent}-{parent}-{base}.json',
                  f'audit/verified-{parent}-{base}.json',
                  f'audit/verified-{base}.json'):

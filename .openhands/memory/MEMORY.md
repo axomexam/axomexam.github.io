@@ -256,3 +256,15 @@ non-zero when a hard test fires. Do not start a batch without running it.
   `Fraction("x")` first, parenthesise `a/b ÷ c/d`, and use an exact integer sqrt.
 - crosscheck rule A also fires on unit collisions ("12 km" inside "12 km/h"): rebuild the stem numbers, keep the key
   position so the A/B/C/D spread is untouched.
+
+## Explanation batches in the Gondi/Assamese-style literature files (added 2026-12-25)
+- Write facts as **part modules**: `factsNNN.py` merges `fNNN_*.py` (`R`, `X`, `C`) at import.
+  Shell heredocs of 40 long Assamese strings fail silently — use the file editor and pass parts.
+- Compose, never hand-write, the rejection sentence: read the row's real wrong options so the text
+  cannot desync from the option list; apply through `audit/render.py` and re-run `audit_file.py`.
+- `verified_coverage.py` now tries `verified-<grade>-<exam>-<parent>-<base>.json` first; the exam
+  folder alone is not unique (adre-grade-3 and adre-grade-4 collide).
+- Rows built on a title no Wikipedia article carries (e.g. a "Phool" collection for Raghunath
+  Choudhury) are wrong keys, not weak sources. as.wikipedia is good for Assamese book lists.
+- Contested "first X" titles (Kaniyar Kirtan 1861 vs Ram Navami 1857 for the first Assamese drama)
+  must leave the stem, not be explained away.

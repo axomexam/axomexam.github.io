@@ -93,7 +93,11 @@ duplicate option, language and layout defects.
 | 926 | time-work | 55 | 0 | 0 | 55 | 167 |
 | 927 | articles-determiners | 159 | 0 | 0 | 159 | 618 |
 | 928 | parts-of-speech | 160 | 1 | 0 | 160 | 481 |
-| **total** | **85 batches** | **10306** | **163** | **449** | **10263** | **10879** |
+| 929 | prepositions | 50 | 0 | 0 | 0 | 10 |
+| 945 | assamese-literature | 355 | 12 | 0 | 355 | 715 |
+| 946 | subject-verb-agreement | 50 | 5 | 0 | 50 | 150 |
+| 947 | tenses-rules | 110 | 33 | 0 | 110 | 324 |
+| **total** | **89 batches** | **10871** | **213** | **449** | **10778** | **12078** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -977,4 +981,53 @@ Source check: 160 of 160 confirmed on an article.
 | 3 | untranslated_option | 159 | None | None |
 | 4 | answer_in_stem | 2 | None | None |
 | 5 | ambiguous_key | 1 | None | None |
+
+## Batch 929 — prepositions (50 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | unknown | 1 | None | None |
+| 2 | unknown | 1 | None | None |
+| 3 | unknown | 1 | None | None |
+| 4 | unknown | 1 | None | None |
+| 5 | unknown | 1 | None | None |
+| 6 | unknown | 1 | None | None |
+| 7 | unknown | 1 | None | None |
+| 8 | unknown | 1 | None | None |
+| 9 | unknown | 1 | None | None |
+| 10 | unknown | 1 | None | None |
+
+## Batch 945 — assamese-literature (355 q)
+Source check: 333 of 355 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 355 | None | None |
+| 2 | explanation_too_short | 355 | None | None |
+| 3 | factual_error | 6 | None | None |
+| 4 | wrong_key | 4 | None | None |
+| 5 | negative_stem_unflagged | 4 | None | None |
+| 6 | ambiguous_key | 2 | None | None |
+| 7 | option_corrupted | 1 | None | None |
+
+## Batch 946 — subject-verb-agreement (50 q)
+Source check: 2 of 50 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 50 | None | None |
+| 2 | explanation_tautology | 50 | None | None |
+| 3 | explanation_too_short | 50 | None | None |
+| 4 | second_valid_option | 4 | None | None |
+| 5 | second_valid_option | 1 | None | None |
+
+## Batch 947 — tenses-rules (110 q)
+Source check: 0 of 110 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 110 | None | None |
+| 2 | explanation_tautology | 110 | None | None |
+| 3 | explanation_too_short | 104 | None | None |
+| 4 | second_valid_option | 33 | None | None |
 
