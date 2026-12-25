@@ -94,9 +94,9 @@ duplicate option, language and layout defects.
 | 927 | articles-determiners | 159 | 0 | 0 | 159 | 618 |
 | 928 | parts-of-speech | 160 | 1 | 0 | 160 | 481 |
 | 929 | prepositions | 50 | 0 | 0 | 0 | 10 |
-| 945 | assamese-literature | 355 | 4 | 0 | 355 | 723 |
-| 946 | subject-verb-agreement | 50 | 0 | 0 | 50 | 155 |
-| **total** | **88 batches** | **10761** | **167** | **449** | **10668** | **11767** |
+| 945 | assamese-literature | 355 | 12 | 0 | 355 | 715 |
+| 946 | subject-verb-agreement | 50 | 5 | 0 | 50 | 150 |
+| **total** | **88 batches** | **10761** | **180** | **449** | **10668** | **11754** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1003,10 +1003,10 @@ Source check: 333 of 355 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_tautology | 355 | None | None |
 | 2 | explanation_too_short | 355 | None | None |
-| 3 | stem_false | 6 | None | None |
+| 3 | factual_error | 6 | None | None |
 | 4 | wrong_key | 4 | None | None |
 | 5 | negative_stem_unflagged | 4 | None | None |
-| 6 | contested_first | 2 | None | None |
+| 6 | ambiguous_key | 2 | None | None |
 | 7 | option_corrupted | 1 | None | None |
 
 ## Batch 946 — subject-verb-agreement (50 q)
@@ -1017,6 +1017,6 @@ Source check: 2 of 50 confirmed on an article.
 | 1 | untranslated_option | 50 | None | None |
 | 2 | explanation_tautology | 50 | None | None |
 | 3 | explanation_too_short | 50 | None | None |
-| 4 | two_correct_options | 4 | None | None |
-| 5 | proverb_form_lost | 1 | None | None |
+| 4 | second_valid_option | 4 | None | None |
+| 5 | second_valid_option | 1 | None | None |
 

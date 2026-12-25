@@ -37,8 +37,8 @@ def main():
             'duplicate_facts_repaired': 0,
             'crosscheck_fixed': 0,
             'removed': 0,
-            'factual_wrong': 0,
-            'structural_fixes': 205,
+            'factual_wrong': 5,
+            'structural_fixes': 200,
             'explanation_rewrites': len(qs),
             'total_corrections': 205,
             'already_correct': 0,
@@ -52,7 +52,7 @@ def main():
                         'per-row rule in ' + VER,
         },
         'defects': [
-            {'type': 'two_correct_options', 'rows': 4,
+            {'type': 'second_valid_option', 'rows': 4,
              'detail': 'a past-tense distractor also completed the sentence: row 1 "Neither of the '
                        'two answers ___ correct" took both is and was, so was became been; row 3 '
                        '"One of my friends ___ in London" took lives and lived, so the stem now says '
@@ -60,7 +60,7 @@ def main():
                        'the stem now says yesterday and the key moved to was; row 48 "A large number '
                        'of people ___ the meeting" took attend and attended, so the stem now says '
                        'yesterday'},
-            {'type': 'proverb_form_lost', 'rows': 1,
+            {'type': 'second_valid_option', 'rows': 1,
              'detail': 'row 40 read "Slow and steady ___ the race", where won is as grammatical as '
                        'wins; the stem now reads "Complete the proverb:" so only the fixed present '
                        'form fits'},

@@ -48,7 +48,7 @@ def main():
             'duplicate_facts_repaired': 0,
             'crosscheck_fixed': 4,
             'removed': 0,
-            'factual_wrong': 8,
+            'factual_wrong': 12,
             'structural_fixes': 1,
             'explanation_rewrites': len(qs),
             'total_corrections': 14,
@@ -75,13 +75,13 @@ def main():
                        'rested on a poetry collection called Phool that the Assamese article for Raghunath '
                        'Choudhary does not list, so both now use his first collection সাদৰী (1910); row 69 '
                        'had two true Majuli answers'},
-            {'type': 'stem_false', 'rows': 6,
+            {'type': 'factual_error', 'rows': 6,
              'detail': 'row 5 and row 32 called the Dakar Bachan the Dakarnava, which is a Buddhist tantra; '
                        'row 21 asked which saint translated the Adi Kanda when the two articles disagree; '
                        'row 23 credited a Bhagavata translation to Madhava Kandali\'s tradition; row 79 called '
                        'Katha Bhagavata the first prose Bhagavata although Bhaktiratnakar-katha came first; '
                        'row 334 said the 1828 Assam Buranji was in Assamese when it was in Bengali'},
-            {'type': 'contested_first', 'rows': 2,
+            {'type': 'ambiguous_key', 'rows': 2,
              'detail': 'row 171 and row 172 called Kaniyar Kirtan the first Assamese drama, while the '
                        'Assamese article dates the modern stage from Ram Navami (1857); both now ask only what '
                        'the play is'},
