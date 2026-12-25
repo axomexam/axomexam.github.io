@@ -102,7 +102,8 @@ duplicate option, language and layout defects.
 | 950 | fill-in-the-blanks | 55 | 0 | 0 | 55 | 25 |
 | 951 | idioms-phrases | 155 | 0 | 0 | 155 | 0 |
 | 952 | one-word-substitution | 220 | 0 | 0 | 220 | 220 |
-| **total** | **94 batches** | **11481** | **215** | **449** | **11388** | **12702** |
+| 953 | synonyms-antonyms | 332 | 0 | 0 | 332 | 332 |
+| **total** | **95 batches** | **11813** | **215** | **449** | **11720** | **13034** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1077,4 +1078,12 @@ Source check: 0 of 220 confirmed on an article.
 |---|---|---|---|---|
 | 1 | untranslated_option | 220 | None | None |
 | 2 | explanation_stub | 220 | None | None |
+
+## Batch 953 — synonyms-antonyms (332 q)
+Source check: 0 of 332 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | filler_option_pool | 332 | None | None |
+| 2 | explanation_stub | 332 | None | None |
 

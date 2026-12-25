@@ -47,7 +47,7 @@ T = {
 'Polite': ('adj', 'showing good manners', 'ভদ্ৰ আচৰণ দেখুওৱা',
            'Kind', 'Tidy', 'Loud', 'Rough'),
 'Poor': ('adj', 'having little money', 'ধন কম থকা',
-         'Needy', 'Feeble', 'Tidy', 'Costly'),
+         'Feeble', 'Stingy', 'Tidy', 'Costly'),
 'Praise': ('verb', 'to speak well of a person', 'মানুহৰ ভাল কথা কোৱা',
            'Bless', 'Build', 'Speak', 'Walk'),
 'Pride': ('noun', 'a proper sense of one\'s worth', 'নিজৰ মূল্যৰ সচেতনতা',
