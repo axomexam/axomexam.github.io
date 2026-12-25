@@ -849,9 +849,17 @@ print(len(d['questions'] if isinstance(d,dict) else d))" <file>
 - Report per batch with counts and details.
 - The owner pushes, not the agent.
 
-## Serialisation
+## Independent recomputation (from batch 920 on)
 
-Write every question file back with `audit/render.py`'s `save(path, doc)`, never with a bare `json.dump`.
-Two styles live in `data/`: most files print each option on its own lines, but a large group prints short options
-inline as `{ "en": "15%", "as": "15%" }`. `render.save` reads the style from git HEAD and reproduces it byte for
-byte, so a rewrite touches only the lines whose text changed.
+A batch is not closed on my own arithmetic. `python3 audit/recheck_920_923.py` re-solves every row of the batch straight
+from its stem — money, rate, years and ratios are parsed by role, not by position — and compares the result with the
+keyed option. The ledger may only say `PASS` once that script prints `mismatch 0` for the batch, or once every row it
+cannot parse is listed in the ledger as hand-checked with the working shown.
+
+Parser rules learned the hard way:
+
+* read a quantity by its role (`₹` amount, `%` rate, `year`, ratio pair), never by the order it appears,
+* strip commas for money but keep the raw stem for lists like `5, 15, x and 45`,
+* convert number words (`three times`, `twice`, `Ten years ago`) before matching,
+* a loss answer is a magnitude, so compare `abs`,
+* test the narrow pattern (three-way split, mark-up then discount) before the broad one (divide, discount).
