@@ -105,7 +105,8 @@ duplicate option, language and layout defects.
 | 953 | synonyms-antonyms | 332 | 0 | 0 | 332 | 332 |
 | 954 | assam-national-parks | 110 | 0 | 0 | 110 | 16 |
 | 955 | assam-natural-resources | 110 | 0 | 0 | 110 | 45 |
-| **total** | **97 batches** | **12033** | **215** | **449** | **11940** | **13095** |
+| 956 | brahmaputra-barak | 150 | 4 | 0 | 150 | 8 |
+| **total** | **98 batches** | **12183** | **219** | **449** | **12090** | **13103** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1108,4 +1109,14 @@ Source check: 7 of 110 confirmed on an article.
 | 1 | explanation_stub | 110 | None | None |
 | 2 | filler_option_pool | 42 | None | None |
 | 3 | answer_in_stem | 3 | None | None |
+
+## Batch 956 — brahmaputra-barak (150 q)
+Source check: 5 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 150 | None | None |
+| 2 | wrong_key | 4 | None | None |
+| 3 | answer_in_stem | 4 | None | None |
+| 4 | silly_option_pool | 4 | None | None |
 
