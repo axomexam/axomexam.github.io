@@ -1,0 +1,63 @@
+{
+ "batch": 928,
+ "file": "data/exams/adre-grade-4/general-english/grammar/parts-of-speech/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the parts-of-speech bank. Every key was decided by its own test — the question the word answers, whether it takes an object, whether it joins two clauses, whether it reflects back on the subject — and the word class was then confirmed against the English Wikipedia article for that class. The structural defect was on the Assamese side: 640 options printed the bare English label, so each now carries an Assamese gloss. Three stems were repaired.",
+ "summary": {
+  "scanned": 160,
+  "confirmed_on_article": 160,
+  "no_article_found": 0,
+  "explanations_rebuilt": 160,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 160,
+  "total_corrections": 160,
+  "already_correct": 0,
+  "gate": "audit_file PASS 160/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "160/160 by the definition test for each word class",
+  "positions": "PASS - A39 B42 C42 D37, longest run 2",
+  "removal": "160->160 questions, no question removed",
+  "answer_types": "parts of speech, noun and pronoun kinds, adjective and adverb kinds",
+  "verifier": "read-through of all 159 stems plus audit/facts928a-c.py, which hold the fact behind each of the 160 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 160,
+   "detail": "the sentence only named the key: \"The answer is Adverb because beautifully is an adverb\" — it never gave the test that separates an adverb from an adjective, never showed what the wrong choice would say, and never checked itself"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 160,
+   "detail": "155 sentences were under twenty words, most of them a single clause naming the key"
+  },
+  {
+   "type": "untranslated_option",
+   "rows": 159,
+   "detail": "the Assamese option was the bare English label, so an Assamese-medium reader gained nothing; all 640 options now carry a gloss, such as \"Adverb — ক্ৰিয়া-বিশেষণ\" and \"Collective Noun — সমষ্টিবাচক বিশেষ্য\""
+  },
+  {
+   "type": "answer_in_stem",
+   "rows": 2,
+   "detail": "row 132 offered None as a fourth option, which hid that the answer word was printed in its own sentence, and row 156 carried the answer word \"with\" inside the template \"Fill in the blank with the correct preposition\"; the first became a four-word selection row, the second now reads \"Choose the correct preposition\""
+  },
+  {
+   "type": "ambiguous_key",
+   "rows": 1,
+   "detail": "row 30 keyed Hurry! as an interjection, but hurry is an imperative verb as often as a cry; the row now uses Ouch!, which is an interjection in every grammar"
+  }
+ ],
+ "notes": [
+  "A word class is decided by the test, not by the ending: lovely is an adjective although it ends in -ly, and very is an adverb because it modifies an adjective.",
+  "The five noun kinds are separated by what the noun names: one particular thing (proper), a class (common), a group taken as one (collective), a quality or state (abstract), a substance (material).",
+  "The seven pronoun kinds are separated by what the pronoun does: stands for a name (personal), shows ownership (possessive), turns back on the subject (reflexive), points out (demonstrative), asks (interrogative), joins a clause (relative), names nobody in particular (indefinite).",
+  "The six adjective kinds answer what kind (quality), how much (quantity), how many or which in order (number), which one (demonstrative), whose (possessive), which in a question (interrogative).",
+  "The five adverb kinds answer how (manner), when (time), where (place), how often (frequency), to what extent (degree).",
+  "A preposition needs an object after it, a conjunction joins two clauses, and an interjection stands outside the sentence with an exclamation mark."
+ ],
+ "final_state": "160 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}

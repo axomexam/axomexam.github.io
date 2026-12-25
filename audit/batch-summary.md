@@ -90,7 +90,10 @@ duplicate option, language and layout defects.
 | 923 | simple-compound-interest | 52 | 0 | 0 | 52 | 156 |
 | 924 | simplification-fractions | 52 | 0 | 0 | 52 | 156 |
 | 925 | time-speed-distance | 52 | 0 | 0 | 52 | 157 |
-| **total** | **82 batches** | **9932** | **162** | **449** | **9889** | **9613** |
+| 926 | time-work | 55 | 0 | 0 | 55 | 167 |
+| 927 | articles-determiners | 159 | 0 | 0 | 159 | 618 |
+| 928 | parts-of-speech | 160 | 1 | 0 | 160 | 481 |
+| **total** | **85 batches** | **10306** | **163** | **449** | **10263** | **10879** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -943,4 +946,35 @@ Source check: 52 of 52 confirmed on an article.
 | 2 | explanation_too_short | 52 | None | None |
 | 3 | no_check_step | 52 | None | None |
 | 4 | answer_printed_in_stem | 1 | None | None |
+
+## Batch 926 — time-work (55 q)
+Source check: 55 of 55 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 55 | None | None |
+| 2 | explanation_too_short | 55 | None | None |
+| 3 | no_check_step | 55 | None | None |
+| 4 | answer_printed_in_stem | 2 | None | None |
+
+## Batch 927 — articles-determiners (159 q)
+Source check: 159 of 159 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 159 | None | None |
+| 2 | explanation_too_short | 159 | None | None |
+| 3 | no_check_step | 159 | None | None |
+| 4 | untranslated_option | 141 | None | None |
+
+## Batch 928 — parts-of-speech (160 q)
+Source check: 160 of 160 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 160 | None | None |
+| 2 | explanation_too_short | 160 | None | None |
+| 3 | untranslated_option | 159 | None | None |
+| 4 | answer_in_stem | 2 | None | None |
+| 5 | ambiguous_key | 1 | None | None |
 

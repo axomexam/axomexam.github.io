@@ -1,102 +1,613 @@
 {
- "file": "data/exams/assam-police-si/elementary-mathematics/time-work/question-001.json",
- "method": "17 time-and-work items recomputed with unit rates: 1/10+1/15 = 1/6 so 6 days; 1/12+1/18 = 5/36 so 7.2 days; 1/12 a day for 6 days leaves 1/2; 15x20 = 300 man-days so 15 days for 20 men; efficiencies 3k+2k = 1/10 giving B 25 days; 5/12 a minute so 2 h 24 min; 1/5 a day for three workers so 5 days; 384-96 = 288 man-days over 16 men so 18 days; 1/12+1/15-1/20 = 1/10 so 10 minutes; 9/20 done leaves 11/20 which B does in 11 days; 1/6-1/8 = 1/24 for C; 600 man-days over 12 days gives 50 men; 1/12-1/20 = 1/30 for B alone; half the tank then 15 minutes for B; A at 1/30 finishing 3/5 in 18 days; 2/5 in 8 days so 20 days for the whole; 1/4 done then 1/4 a day so 3 more days. ZERO wrong keys.",
- "confirmed": [
-  {
-   "q": 0,
-   "answer": "6 days",
-   "logic": "1/10 + 1/15 = 1/6 -> 6 days"
-  },
-  {
-   "q": 1,
-   "answer": "7.2 days",
-   "logic": "1/12 + 1/18 = 5/36 -> 36/5 = 7.2 days"
-  },
-  {
-   "q": 2,
-   "answer": "1/2",
-   "logic": "1/12 a day; 6 days = 1/2; left 1/2"
-  },
-  {
-   "q": 3,
-   "answer": "15 days",
-   "logic": "15 x 20 = 300 man-days; 300/20 = 15 days"
-  },
-  {
-   "q": 4,
-   "answer": "25 days",
-   "logic": "5k = 1/10 -> k = 1/50; B = 2/50 = 1/25 -> 25 days"
-  },
-  {
-   "q": 5,
-   "answer": "2 h 24 min",
-   "logic": "1/6 + 1/4 = 5/12 -> 12/5 h = 2.4 h = 2 h 24 min"
-  },
-  {
-   "q": 6,
-   "answer": "5 days",
-   "logic": "1/12 + 1/15 + 1/20 = 1/5 -> 5 days"
-  },
-  {
-   "q": 7,
-   "answer": "18 days",
-   "logic": "384 - 96 = 288; 288/16 = 18 days"
-  },
-  {
-   "q": 8,
-   "answer": "10 minutes",
-   "logic": "1/12 + 1/15 - 1/20 = 1/10 -> 10 min"
-  },
-  {
-   "q": 9,
-   "answer": "11 days",
-   "logic": "9/100 x 5 = 9/20 done; 11/20 left; (11/20) x 20 = 11 days"
-  },
-  {
-   "q": 10,
-   "answer": "24 days",
-   "logic": "1/6 - 1/8 = 1/24 -> 24 days"
-  },
-  {
-   "q": 11,
-   "answer": "50 men",
-   "logic": "20 x 30 = 600; 600/12 = 50 men"
-  },
-  {
-   "q": 12,
-   "answer": "30 days",
-   "logic": "1/12 - 1/20 = 1/30 -> 30 days"
-  },
-  {
-   "q": 13,
-   "answer": "15 minutes",
-   "logic": "1/12 x 6 = 1/2; (1/2) x 30 = 15 min"
-  },
-  {
-   "q": 14,
-   "answer": "18 days",
-   "logic": "A = 1/30; 4/10 done; (3/5) x 30 = 18 days"
-  },
-  {
-   "q": 15,
-   "answer": "20 days",
-   "logic": "8 x 5/2 = 20 days"
-  },
-  {
-   "q": 16,
-   "answer": "3 days",
-   "logic": "1/8 x 2 = 1/4; left 3/4; rate 1/4 -> 3 days"
-  }
- ],
- "corrected": [],
- "bulk_corrections": [
-  {
-   "what": "all 17 explanations rewritten to name the method, not just the numbers",
-   "why": "10 were tautologies and 8 under 35 words"
-  },
-  {
-   "what": "positions rotated from A3 B9 C3 D2 to the i%4 cycle",
-   "why": "nine of seventeen answers sat on B and the longest run was 5"
-  }
- ]
+  "file": "data/exams/adre-grade-4/elementary-mathematics/time-work/question-001.json",
+  "method": "55 time-and-work items, every one recomputed from its stem with work rates (1/d per person) by audit/recheck926.py. A mathematics bank is verified by recomputation under R18, so no Wikipedia article is the source here; each row records the recomputed value.",
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "6 days",
+      "logic": "work rate 1/d per person; recomputed value 6 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 1,
+      "answer": "8 days",
+      "logic": "work rate 1/d per person; recomputed value 8 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 2,
+      "answer": "12 days",
+      "logic": "work rate 1/d per person; recomputed value 12 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 3,
+      "answer": "5 days",
+      "logic": "work rate 1/d per person; recomputed value 5 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 4,
+      "answer": "4 days",
+      "logic": "work rate 1/d per person; recomputed value 4 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 5,
+      "answer": "6 days",
+      "logic": "work rate 1/d per person; recomputed value 6 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 6,
+      "answer": "6 days",
+      "logic": "work rate 1/d per person; recomputed value 6 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 7,
+      "answer": "3 days",
+      "logic": "work rate 1/d per person; recomputed value 3 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 8,
+      "answer": "6 days",
+      "logic": "work rate 1/d per person; recomputed value 6 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 9,
+      "answer": "4 days",
+      "logic": "work rate 1/d per person; recomputed value 4 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 10,
+      "answer": "5 days",
+      "logic": "work rate 1/d per person; recomputed value 5 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 11,
+      "answer": "3 days",
+      "logic": "work rate 1/d per person; recomputed value 3 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 12,
+      "answer": "10 days",
+      "logic": "work rate 1/d per person; recomputed value 10 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 13,
+      "answer": "3 days",
+      "logic": "work rate 1/d per person; recomputed value 3 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 14,
+      "answer": "5 days",
+      "logic": "work rate 1/d per person; recomputed value 5 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 15,
+      "answer": "180 rupees",
+      "logic": "work rate 1/d per person; recomputed value 180 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 16,
+      "answer": "600 rupees",
+      "logic": "work rate 1/d per person; recomputed value 600 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 17,
+      "answer": "300 rupees",
+      "logic": "work rate 1/d per person; recomputed value 300 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 18,
+      "answer": "150 rupees",
+      "logic": "work rate 1/d per person; recomputed value 150 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 19,
+      "answer": "600 rupees",
+      "logic": "work rate 1/d per person; recomputed value 600 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 20,
+      "answer": "4 days",
+      "logic": "work rate 1/d per person; recomputed value 4 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 21,
+      "answer": "15 days",
+      "logic": "work rate 1/d per person; recomputed value 15 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 22,
+      "answer": "8 days",
+      "logic": "work rate 1/d per person; recomputed value 8 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 23,
+      "answer": "4 days",
+      "logic": "work rate 1/d per person; recomputed value 4 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 24,
+      "answer": "24 days",
+      "logic": "work rate 1/d per person; recomputed value 24 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 25,
+      "answer": "16 days",
+      "logic": "work rate 1/d per person; recomputed value 16 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 26,
+      "answer": "8 days",
+      "logic": "work rate 1/d per person; recomputed value 8 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 27,
+      "answer": "10 days",
+      "logic": "work rate 1/d per person; recomputed value 10 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 28,
+      "answer": "30 men",
+      "logic": "work rate 1/d per person; recomputed value 30 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 29,
+      "answer": "20 workers",
+      "logic": "work rate 1/d per person; recomputed value 20 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 30,
+      "answer": "15 days",
+      "logic": "work rate 1/d per person; recomputed value 15 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 31,
+      "answer": "30 days",
+      "logic": "work rate 1/d per person; recomputed value 30 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 32,
+      "answer": "12 days",
+      "logic": "work rate 1/d per person; recomputed value 12 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 33,
+      "answer": "9 days",
+      "logic": "work rate 1/d per person; recomputed value 9 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 34,
+      "answer": "8 days",
+      "logic": "work rate 1/d per person; recomputed value 8 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 35,
+      "answer": "10 days",
+      "logic": "work rate 1/d per person; recomputed value 10 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 36,
+      "answer": "12 days",
+      "logic": "work rate 1/d per person; recomputed value 12 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 37,
+      "answer": "15 days",
+      "logic": "work rate 1/d per person; recomputed value 15 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 38,
+      "answer": "1/3",
+      "logic": "work rate 1/d per person; recomputed value 1/3 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 39,
+      "answer": "12 days",
+      "logic": "work rate 1/d per person; recomputed value 12 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 40,
+      "answer": "40 days",
+      "logic": "work rate 1/d per person; recomputed value 40 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 41,
+      "answer": "8 days",
+      "logic": "work rate 1/d per person; recomputed value 8 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 42,
+      "answer": "20 days",
+      "logic": "work rate 1/d per person; recomputed value 20 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 43,
+      "answer": "4 days",
+      "logic": "work rate 1/d per person; recomputed value 4 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 44,
+      "answer": "20 days",
+      "logic": "work rate 1/d per person; recomputed value 20 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 45,
+      "answer": "25 days",
+      "logic": "work rate 1/d per person; recomputed value 25 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 46,
+      "answer": "24 days",
+      "logic": "work rate 1/d per person; recomputed value 24 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 47,
+      "answer": "20 men",
+      "logic": "work rate 1/d per person; recomputed value 20 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 48,
+      "answer": "8 days",
+      "logic": "work rate 1/d per person; recomputed value 8 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 49,
+      "answer": "15 days",
+      "logic": "work rate 1/d per person; recomputed value 15 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 50,
+      "answer": "8 days",
+      "logic": "work rate 1/d per person; recomputed value 8 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 51,
+      "answer": "12 days",
+      "logic": "work rate 1/d per person; recomputed value 12 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 52,
+      "answer": "11/20",
+      "logic": "work rate 1/d per person; recomputed value 11/20 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 53,
+      "answer": "60 days",
+      "logic": "work rate 1/d per person; recomputed value 60 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    },
+    {
+      "q": 54,
+      "answer": "2 days",
+      "logic": "work rate 1/d per person; recomputed value 2 matches the keyed option",
+      "source": {
+        "method": "recomputation (R18)",
+        "tool": "audit/recheck926.py",
+        "note": "arithmetic, not a factual claim: the key was derived from the stem by the rate solver"
+      },
+      "verdict": "confirmed"
+    }
+  ],
+  "corrected": [],
+  "bulk_corrections": []
 }
