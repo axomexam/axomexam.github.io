@@ -6,26 +6,26 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
         "as": "4"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply by 2 to make every prime exponent even. Correct answer: 2.",
-      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ 2 ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: 2।"
+      "en": "A square needs every prime exponent to be even, so the odd ones are topped up. 72 = 2^3 x 3^2; 72 x 2 = 144 = 12^2. Multiplying by 3 would double an already even exponent and leave the odd one alone. Check: \"72 x 2 = 144; 12 x 12 = 144\".",
+      "as": "বৰ্গলৈ প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম হব লাগে, গতিকে অযুগ্মবোৰ পূৰ কৰা হয়। 72 = 2^3 x 3^2; 72 x 2 = 144 = 12^2। যুগ্ম ঘাত থকা 3 ৰে পূৰণ কৰিলে অযুগ্ম ঘাতটো তেনেদৰেই থাকে। পৰীক্ষা: \"72 x 2 = 144; 12 x 12 = 144\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -46,8 +46,8 @@
     },
     "options": [
       {
-        "en": "21",
-        "as": "21"
+        "en": "23",
+        "as": "23"
       },
       {
         "en": "22",
@@ -58,14 +58,14 @@
         "as": "20"
       },
       {
-        "en": "23",
-        "as": "23"
+        "en": "21",
+        "as": "21"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The next square is 39^2 = 1521; add 21. Correct answer: 21.",
-      "as": "পৰৱৰ্তী পূৰ্ণবৰ্গ 39^2 = 1521; 21 যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: 21।"
+      "en": "The next square above the number gives the least amount to be added. 39^2 = 1521; 1521 - 1500 = 21. Going one square further (100) would add more than needed. Check: \"1500 + 21 = 1521 = 39^2\".",
+      "as": "সংখ্যাটোৰ ওপৰৰ পৰৱৰ্তী বৰ্গই যোগ কৰিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 39^2 = 1521; 1521 - 1500 = 21। আৰু এটা বৰ্গ আগবাঢ়িলে (100) প্ৰয়োজনতকৈ বেছি যোগ হয়। পৰীক্ষা: \"1500 + 21 = 1521 = 39^2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -104,8 +104,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "∛0.729 ≈ 0.9. Correct answer: 0.9.",
-      "as": "∛0.729 ≈ 0.9। শুদ্ধ উত্তৰ: 0.9।"
+      "en": "A decimal cube root is taken on the fraction, because the cube of a tenth is a thousandth. 729 = 9^3; 1000 = 10^3; 9/10 = 0.9. Reading the decimal point as one place out (0.09) forgets that a cube has three factors. Check: \"0.9 x 0.9 x 0.9 = 0.73\".",
+      "as": "দশমিকৰ ঘনমূল ভগ্নাংশত উলিওৱা হয়, কাৰণ এক দশাংশৰ ঘন এক সহস্ৰাংশ। 729 = 9^3; 1000 = 10^3; 9/10 = 0.9। দশমিকৰ ঠাই এটা ধৰিলে (0.09) ঘনত তিনি উৎপাদক থাকে বুলি পাহৰি যায়। পৰীক্ষা: \"0.9 x 0.9 x 0.9 = 0.73\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -126,12 +126,12 @@
     },
     "options": [
       {
-        "en": "7",
-        "as": "7"
-      },
-      {
         "en": "-3",
         "as": "-3"
+      },
+      {
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "29",
@@ -142,10 +142,10 @@
         "as": "100"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The expression is (√4 + √25)^2, so the root is 7. Correct answer: 7.",
-      "as": "প্ৰকাশটো (√4 + √25)^2, সেয়ে মূল 7। শুদ্ধ উত্তৰ: 7।"
+      "en": "A sum of a square plus twice a product is the square of a sum, so the root is the two roots added. 4 + 25 = 29; 4 x 25 = 100; √4 + √25 = 7. Subtracting the two roots (3) answers the square of a difference instead. Check: \"7^2 = 49\".",
+      "as": "বৰ্গ যোগ দুগুণ গুণফল = যোগফলৰ বৰ্গ, গতিকে মূল = দুয়োটা মূলৰ যোগফল। 4 + 25 = 29; 4 x 25 = 100; √4 + √25 = 7। দুয়োটা মূল বাদ দিলে (3) পাৰ্থক্যৰ বৰ্গৰ উত্তৰ আহে। পৰীক্ষা: \"7^2 = 49\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -167,26 +167,26 @@
     },
     "options": [
       {
-        "en": "7/8",
-        "as": "7/8"
+        "en": "-1/8",
+        "as": "-1/8"
       },
       {
         "en": "15/8",
         "as": "15/8"
       },
       {
-        "en": "-1/8",
-        "as": "-1/8"
+        "en": "7/8",
+        "as": "7/8"
       },
       {
         "en": "7/4",
         "as": "7/4"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "√49/√64 = 7/8 = 7/8. Correct answer: 7/8.",
-      "as": "√49/√64 = 7/8 = 7/8। শুদ্ধ উত্তৰ: 7/8।"
+      "en": "The root of a fraction is the root of the top over the root of the bottom. √49 = 7; √64 = 8; 7/8. Adding the two roots (15) is not a root of anything in the row. Check: \"7/8 x 7/8 = 49/64\".",
+      "as": "ভগ্নাংশৰ মূল = ওপৰৰ মূল ÷ তলৰ মূল। √49 = 7; √64 = 8; 7/8। দুয়োটা মূল যোগ কৰিলে (15) কোনো পদৰ মূল নহয়। পৰীক্ষা: \"7/8 x 7/8 = 49/64\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -208,8 +208,8 @@
     },
     "options": [
       {
-        "en": "9",
-        "as": "9"
+        "en": "√729",
+        "as": "√729"
       },
       {
         "en": "√240",
@@ -220,14 +220,14 @@
         "as": "81"
       },
       {
-        "en": "√729",
-        "as": "√729"
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "√243 / √3 = √81. Correct answer: 9.",
-      "as": "√243 / √3 = √81। শুদ্ধ উত্তৰ: 9।"
+      "en": "Dividing two roots is the root of the quotient, because both share the same root sign. √243 / √3 = √(243 / 3) = √81 = 9. Leaving the quotient under the root (81) stops before the root is taken. Check: \"9 x 9 = 81; 9^2 = 81\".",
+      "as": "দুটা মূলৰ হৰণফল = ভাগফলৰ মূল, কাৰণ দুয়োটাৰে মূল চিহ্ন একেই। √243 / √3 = √(243 / 3) = √81 = 9। ভাগফল মূলৰ তলত এৰিলে (81) মূল উলিওৱা কাম বাকী থাকে। পৰীক্ষা: \"9 x 9 = 81; 9^2 = 81\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -267,8 +267,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Add the coefficients: (3+5)√2 = 8√2. Correct answer: 8√2.",
-      "as": "সহগ যোগ কৰা: (3+5)√2 = 8√2। শুদ্ধ উত্তৰ: 8√2।"
+      "en": "Like surds have the same number under the root, so only the coefficients are added. (3 + 5)√2 = 8√2. Multiplying the coefficients (15) would square the surd instead of adding it. Check: \"8√2 x 8√2 = 128\".",
+      "as": "সদৃশ কৰণিত মূলৰ তলত একেই সংখ্যা থাকে, গতিকে কেৱল গুণাংক যোগ হয়। (3 + 5)√2 = 8√2। গুণাংক পূৰণ কৰিলে (15) কৰণিটো যোগ নহৈ বৰ্গ হৈ যায়। পৰীক্ষা: \"8√2 x 8√2 = 128\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -291,12 +291,12 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "1",
@@ -307,10 +307,10 @@
         "as": "4"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "√1521 = 39, which has 2 digits. Correct answer: 2.",
-      "as": "√1521 = 39, য'ত 2 অংক আছে। শুদ্ধ উত্তৰ: 2।"
+      "en": "The number of digits in the root is counted after the root is taken, not from the square. 39 x 39 = 1521; √1521 = 39. Counting the digits of 1521 itself gives the wrong figure. Check: \"39 x 39 = 1521\".",
+      "as": "মূলত কিমান অংক আছে সেয়া মূল উলিওৱাৰ পিছত গণা হয়, বৰ্গৰ পৰা নহয়। 39 x 39 = 1521; √1521 = 39। 1521 ৰ অংক গণিলে ভুল সংখ্যা আহে। পৰীক্ষা: \"39 x 39 = 1521\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -331,26 +331,26 @@
     },
     "options": [
       {
-        "en": "1225",
-        "as": "1225"
+        "en": "1215",
+        "as": "1215"
       },
       {
         "en": "1235",
         "as": "1235"
       },
       {
-        "en": "1215",
-        "as": "1215"
+        "en": "1225",
+        "as": "1225"
       },
       {
         "en": "1325",
         "as": "1325"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "35^2 = 3 x 4 followed by 25 = 1225. Correct answer: 1225.",
-      "as": "35^2 = 3 x 4 ৰ পিছত 25 = 1225। শুদ্ধ উত্তৰ: 1225।"
+      "en": "A number ending in five squares to the product of its tens digit with the next number, then 25. 3 x 4 = 12; 12 ; 25 -> 1225. Writing 9 before the 25 skips the carry that the product needs. Check: \"35 x 35 = 1225\".",
+      "as": "পাঁচেৰে শেষ হোৱা সংখ্যাৰ বৰ্গ = দহকৰ অংক x পৰৱৰ্তী সংখ্যা, তাৰ পিছত 25। 3 x 4 = 12; 12 ; 25 -> 1225। 9 প্ৰথমে লিখিলে (925) পূৰণফলৰ কেৰী বাদ পৰে। পৰীক্ষা: \"35 x 35 = 1225\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -371,8 +371,8 @@
     },
     "options": [
       {
-        "en": ">",
-        "as": ">"
+        "en": "Cannot be determined",
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
@@ -383,14 +383,14 @@
         "as": "="
       },
       {
-        "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "en": ">",
+        "as": ">"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Since 7 > 5, √7 > √5. Correct answer: >.",
-      "as": "7 > 5 হোৱাৰ বাবে √7 > √5। শুদ্ধ উত্তৰ: >।"
+      "en": "For positive numbers the root keeps the order, so the bigger number has the bigger root. 7 > 5 -> √7 > √5. Roots are not read as their numbers reversed: the larger radicand always gives the larger root. Check: \"7 = 2.6 x 2.6; 5 = 2.2 x 2.2\".",
+      "as": "ধনাত্মক সংখ্যাত মূলই ক্ৰম ৰাখে, গতিকে ডাঙৰ সংখ্যাৰ মূলো ডাঙৰ। 7 > 5 -> √7 > √5। মূলত সংখ্যা ওলোটা নহয়: ডাঙৰ কৰণিয়ে সদায় ডাঙৰ মূল দিয়ে। পৰীক্ষা: \"7 = 2.6 x 2.6; 5 = 2.2 x 2.2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -413,25 +413,25 @@
     "options": [
       {
         "en": "144 sq m",
-        "as": "144 sq m"
+        "as": "144 বৰ্গ মিটাৰ"
       },
       {
         "en": "156 sq m",
-        "as": "156 sq m"
+        "as": "156 বৰ্গ মিটাৰ"
       },
       {
         "en": "132 sq m",
-        "as": "132 sq m"
+        "as": "132 বৰ্গ মিটাৰ"
       },
       {
         "en": "48 sq m",
-        "as": "48 sq m"
+        "as": "48 বৰ্গ মিটাৰ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Area = side^2 = 12^2 = 144 sq m. Correct answer: 144 sq m.",
-      "as": "কালি = বাহু^2 = 12^2 = 144 বৰ্গ মি। শুদ্ধ উত্তৰ: 144 sq m।"
+      "en": "The area of a square is the side multiplied by itself. 12 x 12 = 144. Adding four sides (48) gives the perimeter, not the area. Check: \"√144 = 12\".",
+      "as": "বৰ্গৰ কালি = বাহু x বাহু। 12 x 12 = 144। চাৰি বাহু যোগ কৰিলে (48) পৰিসীমা আহে, কালি নহয়। পৰীক্ষা: \"√144 = 12\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -452,12 +452,12 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "144",
         "as": "144"
+      },
+      {
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "√26",
@@ -468,10 +468,10 @@
         "as": "18√8"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "√18 x √8 = √144. Correct answer: 12.",
-      "as": "√18 x √8 = √144। শুদ্ধ উত্তৰ: 12।"
+      "en": "Two roots multiplied are the root of the product, because each factor keeps its own root. √18 x √8 = √144 = 12. Adding the numbers under the roots (26) is not how roots multiply. Check: \"12 x 12 = 144\".",
+      "as": "দুটা মূলৰ পূৰণফল = গুণফলৰ মূল, কাৰণ প্ৰতিটো উৎপাদকৰ নিজৰ মূল থাকে। √18 x √8 = √144 = 12। মূলৰ তলৰ সংখ্যা যোগ কৰিলে (26) মূলৰ পূৰণ নহয়। পৰীক্ষা: \"12 x 12 = 144\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -493,26 +493,26 @@
     },
     "options": [
       {
-        "en": "9",
-        "as": "9"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "0",
         "as": "0"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The unit digit of 123 is 3; its square ends in 9. Correct answer: 9.",
-      "as": "123 ৰ একক অংক 3; তাৰ বৰ্গই 9 ত শেষ হয়। শুদ্ধ উত্তৰ: 9।"
+      "en": "Only the unit digit matters in a square, because every other place is a multiple of ten. 3 x 3 = 9; 9 -> 9. Squaring the whole number as if its last digit were the answer (4) gives the wrong unit. Check: \"9 - 0 = 9\".",
+      "as": "বৰ্গত কেৱল এককৰ অংকই কাম কৰে, কাৰণ আন ঠাইবোৰ দহৰ গুণিতক। 3 x 3 = 9; 9 -> 9। গোটেই সংখ্যাৰ একক ধৰি (4) ভুল একক অংক আহে। পৰীক্ষা: \"9 - 0 = 9\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -533,8 +533,8 @@
     },
     "options": [
       {
-        "en": "6√2",
-        "as": "6√2"
+        "en": "6√4",
+        "as": "6√4"
       },
       {
         "en": "√72",
@@ -545,14 +545,14 @@
         "as": "7√2"
       },
       {
-        "en": "6√4",
-        "as": "6√4"
+        "en": "6√2",
+        "as": "6√2"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "√72 = 6√2. Correct answer: 6√2.",
-      "as": "√72 = 6√2। শুদ্ধ উত্তৰ: 6√2।"
+      "en": "The largest square inside the number is taken out and left in front as its root. 72 = 36 x 2; √72 = 6√2. Leaving the whole number under the root (72) is not the simplified form. Check: \"6√2 x 6√2 = 72\".",
+      "as": "সংখ্যাটোৰ ভিতৰৰ আটাইতকৈ ডাঙৰ বৰ্গ বাহিৰ কৰি তাৰ মূল আগত লিখা হয়। 72 = 36 x 2; √72 = 6√2। গোটেই সংখ্যা মূলৰ তলত এৰিলে (72) সৰল ৰূপ নহয়। পৰীক্ষা: \"6√2 x 6√2 = 72\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -591,8 +591,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Pairing equal prime factors gives √1296 = 36. Correct answer: 36.",
-      "as": "সমান মৌলিক উৎপাদক যোৰ কৰিলে √1296 = 36। শুদ্ধ উত্তৰ: 36।"
+      "en": "Prime factorisation pairs equal factors, and one factor from each pair is taken out. 1296 = 2^4 x 3^4; √1296 = 36. Taking one factor from every pair and then squaring it again (72) doubles the answer. Check: \"36 x 36 = 1296\".",
+      "as": "মৌলিক উৎপাদক বিশ্লেষণত সমান উৎপাদক যোৰ হয়, প্ৰতিটো যোৰৰ এটা উৎপাদক বাহিৰ হয়। 1296 = 2^4 x 3^4; √1296 = 36। প্ৰতিটো যোৰৰ এটা লৈ পুনৰ বৰ্গ কৰিলে (72) উত্তৰ দুগুণ হয়। পৰীক্ষা: \"36 x 36 = 1296\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -613,12 +613,12 @@
     },
     "options": [
       {
-        "en": "1728",
-        "as": "1728"
-      },
-      {
         "en": "1872",
         "as": "1872"
+      },
+      {
+        "en": "1728",
+        "as": "1728"
       },
       {
         "en": "1584",
@@ -629,10 +629,10 @@
         "as": "1740"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "12^3 = 12 x 12 x 12 = 1728. Correct answer: 1728.",
-      "as": "12^3 = 12 x 12 x 12 = 1728। শুদ্ধ উত্তৰ: 1728।"
+      "en": "The cube of a number is that number used as a factor three times. 12 x 12 x 12 = 1728. Three times the number (36) is a multiple, not a cube. Check: \"12 x 12 = 144; 1728 / 144 = 12\".",
+      "as": "সংখ্যাৰ ঘন = সংখ্যাটো তিনিবাৰ উৎপাদক হিচাপে লোৱা। 12 x 12 x 12 = 1728। তিনিগুণ সংখ্যা (36) ঘন নহয়, গুণিতকহে। পৰীক্ষা: \"12 x 12 = 144; 1728 / 144 = 12\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -661,18 +661,18 @@
         "as": "2"
       },
       {
-        "en": "6",
-        "as": "6"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "6",
+        "as": "6"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply by 3 to make every prime exponent even. Correct answer: 3.",
-      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ 3 ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: 3।"
+      "en": "A square needs every prime exponent to be even, so the odd ones are topped up. 108 = 2^2 x 3^3; 108 x 3 = 324 = 18^2. Multiplying by 2 would double an already even exponent and leave the odd one alone. Check: \"108 x 3 = 324; 18 x 18 = 324\".",
+      "as": "বৰ্গলৈ প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম হব লাগে, গতিকে অযুগ্মবোৰ পূৰ কৰা হয়। 108 = 2^2 x 3^3; 108 x 3 = 324 = 18^2। যুগ্ম ঘাত থকা 2 ৰে পূৰণ কৰিলে অযুগ্ম ঘাতটো তেনেদৰেই থাকে। পৰীক্ষা: \"108 x 3 = 324; 18 x 18 = 324\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -711,8 +711,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The next square is 46^2 = 2116; add 16. Correct answer: 16.",
-      "as": "পৰৱৰ্তী পূৰ্ণবৰ্গ 46^2 = 2116; 16 যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: 16।"
+      "en": "The next square above the number gives the least amount to be added. 46^2 = 2116; 2116 - 2100 = 16. Going one square further (109) would add more than needed. Check: \"2100 + 16 = 2116 = 46^2\".",
+      "as": "সংখ্যাটোৰ ওপৰৰ পৰৱৰ্তী বৰ্গই যোগ কৰিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 46^2 = 2116; 2116 - 2100 = 16। আৰু এটা বৰ্গ আগবাঢ়িলে (109) প্ৰয়োজনতকৈ বেছি যোগ হয়। পৰীক্ষা: \"2100 + 16 = 2116 = 46^2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -733,8 +733,8 @@
     },
     "options": [
       {
-        "en": "1.3",
-        "as": "1.3"
+        "en": "1.2",
+        "as": "1.2"
       },
       {
         "en": "1.1",
@@ -745,14 +745,14 @@
         "as": "2.4"
       },
       {
-        "en": "1.2",
-        "as": "1.2"
+        "en": "1.3",
+        "as": "1.3"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "∛1.728 ≈ 1.2. Correct answer: 1.2.",
-      "as": "∛1.728 ≈ 1.2। শুদ্ধ উত্তৰ: 1.2।"
+      "en": "A decimal cube root is taken on the fraction, because the cube of a tenth is a thousandth. 216 = 6^3; 125 = 5^3; 6/5 = 1.2. Reading the decimal point as one place out (0.12) forgets that a cube has three factors. Check: \"1.2 x 1.2 x 1.2 = 1.73\".",
+      "as": "দশমিকৰ ঘনমূল ভগ্নাংশত উলিওৱা হয়, কাৰণ এক দশাংশৰ ঘন এক সহস্ৰাংশ। 216 = 6^3; 125 = 5^3; 6/5 = 1.2। দশমিকৰ ঠাই এটা ধৰিলে (0.12) ঘনত তিনি উৎপাদক থাকে বুলি পাহৰি যায়। পৰীক্ষা: \"1.2 x 1.2 x 1.2 = 1.73\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -777,22 +777,22 @@
         "as": "-4"
       },
       {
-        "en": "58",
-        "as": "58"
+        "en": "10",
+        "as": "10"
       },
       {
         "en": "441",
         "as": "441"
       },
       {
-        "en": "10",
-        "as": "10"
+        "en": "58",
+        "as": "58"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The expression is (√9 + √49)^2, so the root is 10. Correct answer: 10.",
-      "as": "প্ৰকাশটো (√9 + √49)^2, সেয়ে মূল 10। শুদ্ধ উত্তৰ: 10।"
+      "en": "A sum of a square plus twice a product is the square of a sum, so the root is the two roots added. 9 + 49 = 58; 9 x 49 = 441; √9 + √49 = 10. Subtracting the two roots (4) answers the square of a difference instead. Check: \"10^2 = 100\".",
+      "as": "বৰ্গ যোগ দুগুণ গুণফল = যোগফলৰ বৰ্গ, গতিকে মূল = দুয়োটা মূলৰ যোগফল। 9 + 49 = 58; 9 x 49 = 441; √9 + √49 = 10। দুয়োটা মূল বাদ দিলে (4) পাৰ্থক্যৰ বৰ্গৰ উত্তৰ আহে। পৰীক্ষা: \"10^2 = 100\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -822,18 +822,18 @@
         "as": "-1/12"
       },
       {
-        "en": "11/6",
-        "as": "11/6"
-      },
-      {
         "en": "11/12",
         "as": "11/12"
+      },
+      {
+        "en": "11/6",
+        "as": "11/6"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "√121/√144 = 11/12 = 11/12. Correct answer: 11/12.",
-      "as": "√121/√144 = 11/12 = 11/12। শুদ্ধ উত্তৰ: 11/12।"
+      "en": "The root of a fraction is the root of the top over the root of the bottom. √121 = 11; √144 = 12; 11/12. Adding the two roots (23) is not a root of anything in the row. Check: \"11/12 x 11/12 = 121/144\".",
+      "as": "ভগ্নাংশৰ মূল = ওপৰৰ মূল ÷ তলৰ মূল। √121 = 11; √144 = 12; 11/12। দুয়োটা মূল যোগ কৰিলে (23) কোনো পদৰ মূল নহয়। পৰীক্ষা: \"11/12 x 11/12 = 121/144\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -873,8 +873,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "√175 / √7 = √25. Correct answer: 5.",
-      "as": "√175 / √7 = √25। শুদ্ধ উত্তৰ: 5।"
+      "en": "Dividing two roots is the root of the quotient, because both share the same root sign. √175 / √7 = √(175 / 7) = √25 = 5. Leaving the quotient under the root (25) stops before the root is taken. Check: \"5 x 5 = 25; 5^2 = 25\".",
+      "as": "দুটা মূলৰ হৰণফল = ভাগফলৰ মূল, কাৰণ দুয়োটাৰে মূল চিহ্ন একেই। √175 / √7 = √(175 / 7) = √25 = 5। ভাগফল মূলৰ তলত এৰিলে (25) মূল উলিওৱা কাম বাকী থাকে। পৰীক্ষা: \"5 x 5 = 25; 5^2 = 25\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -896,8 +896,8 @@
     },
     "options": [
       {
-        "en": "24√3",
-        "as": "24√3"
+        "en": "10√3",
+        "as": "10√3"
       },
       {
         "en": "10√6",
@@ -908,14 +908,14 @@
         "as": "11√3"
       },
       {
-        "en": "10√3",
-        "as": "10√3"
+        "en": "24√3",
+        "as": "24√3"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Add the coefficients: (4+6)√3 = 10√3. Correct answer: 10√3.",
-      "as": "সহগ যোগ কৰা: (4+6)√3 = 10√3। শুদ্ধ উত্তৰ: 10√3।"
+      "en": "Like surds have the same number under the root, so only the coefficients are added. (4 + 6)√3 = 10√3. Multiplying the coefficients (24) would square the surd instead of adding it. Check: \"10√3 x 10√3 = 300\".",
+      "as": "সদৃশ কৰণিত মূলৰ তলত একেই সংখ্যা থাকে, গতিকে কেৱল গুণাংক যোগ হয়। (4 + 6)√3 = 10√3। গুণাংক পূৰণ কৰিলে (24) কৰণিটো যোগ নহৈ বৰ্গ হৈ যায়। পৰীক্ষা: \"10√3 x 10√3 = 300\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -942,22 +942,22 @@
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "5",
         "as": "5"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "√10201 = 101, which has 3 digits. Correct answer: 3.",
-      "as": "√10201 = 101, য'ত 3 অংক আছে। শুদ্ধ উত্তৰ: 3।"
+      "en": "The number of digits in the root is counted after the root is taken, not from the square. 101 x 101 = 10201; √10201 = 101. Counting the digits of 10201 itself gives the wrong figure. Check: \"101 x 101 = 10201\".",
+      "as": "মূলত কিমান অংক আছে সেয়া মূল উলিওৱাৰ পিছত গণা হয়, বৰ্গৰ পৰা নহয়। 101 x 101 = 10201; √10201 = 101। 10201 ৰ অংক গণিলে ভুল সংখ্যা আহে। পৰীক্ষা: \"101 x 101 = 10201\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -986,18 +986,18 @@
         "as": "2015"
       },
       {
-        "en": "2125",
-        "as": "2125"
-      },
-      {
         "en": "2025",
         "as": "2025"
+      },
+      {
+        "en": "2125",
+        "as": "2125"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "45^2 = 4 x 5 followed by 25 = 2025. Correct answer: 2025.",
-      "as": "45^2 = 4 x 5 ৰ পিছত 25 = 2025। শুদ্ধ উত্তৰ: 2025।"
+      "en": "A number ending in five squares to the product of its tens digit with the next number, then 25. 4 x 5 = 20; 20 ; 25 -> 2025. Writing 16 before the 25 skips the carry that the product needs. Check: \"45 x 45 = 2025\".",
+      "as": "পাঁচেৰে শেষ হোৱা সংখ্যাৰ বৰ্গ = দহকৰ অংক x পৰৱৰ্তী সংখ্যা, তাৰ পিছত 25। 4 x 5 = 20; 20 ; 25 -> 2025। 16 প্ৰথমে লিখিলে (1625) পূৰণফলৰ কেৰী বাদ পৰে। পৰীক্ষা: \"45 x 45 = 2025\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1027,7 +1027,7 @@
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
@@ -1036,8 +1036,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Since 11 < 13, √11 < √13. Correct answer: <.",
-      "as": "11 < 13 হোৱাৰ বাবে √11 < √13। শুদ্ধ উত্তৰ: <।"
+      "en": "For positive numbers the root keeps the order, so the bigger number has the bigger root. 11 < 13 -> √11 < √13. Roots are not read as their numbers reversed: the larger radicand always gives the larger root. Check: \"11 = 3.3 x 3.3; 13 = 3.6 x 3.6\".",
+      "as": "ধনাত্মক সংখ্যাত মূলই ক্ৰম ৰাখে, গতিকে ডাঙৰ সংখ্যাৰ মূলো ডাঙৰ। 11 < 13 -> √11 < √13। মূলত সংখ্যা ওলোটা নহয়: ডাঙৰ কৰণিয়ে সদায় ডাঙৰ মূল দিয়ে। পৰীক্ষা: \"11 = 3.3 x 3.3; 13 = 3.6 x 3.6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1059,26 +1059,26 @@
     },
     "options": [
       {
-        "en": "240 sq m",
-        "as": "240 sq m"
+        "en": "225 sq m",
+        "as": "225 বৰ্গ মিটাৰ"
       },
       {
         "en": "210 sq m",
-        "as": "210 sq m"
+        "as": "210 বৰ্গ মিটাৰ"
       },
       {
         "en": "60 sq m",
-        "as": "60 sq m"
+        "as": "60 বৰ্গ মিটাৰ"
       },
       {
-        "en": "225 sq m",
-        "as": "225 sq m"
+        "en": "240 sq m",
+        "as": "240 বৰ্গ মিটাৰ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Area = side^2 = 15^2 = 225 sq m. Correct answer: 225 sq m.",
-      "as": "কালি = বাহু^2 = 15^2 = 225 বৰ্গ মি। শুদ্ধ উত্তৰ: 225 sq m।"
+      "en": "The area of a square is the side multiplied by itself. 15 x 15 = 225. Adding four sides (60) gives the perimeter, not the area. Check: \"√225 = 15\".",
+      "as": "বৰ্গৰ কালি = বাহু x বাহু। 15 x 15 = 225। চাৰি বাহু যোগ কৰিলে (60) পৰিসীমা আহে, কালি নহয়। পৰীক্ষা: \"√225 = 15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1103,22 +1103,22 @@
         "as": "324"
       },
       {
-        "en": "√39",
-        "as": "√39"
+        "en": "18",
+        "as": "18"
       },
       {
         "en": "12√27",
         "as": "12√27"
       },
       {
-        "en": "18",
-        "as": "18"
+        "en": "√39",
+        "as": "√39"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "√12 x √27 = √324. Correct answer: 18.",
-      "as": "√12 x √27 = √324। শুদ্ধ উত্তৰ: 18।"
+      "en": "Two roots multiplied are the root of the product, because each factor keeps its own root. √12 x √27 = √324 = 18. Adding the numbers under the roots (39) is not how roots multiply. Check: \"18 x 18 = 324\".",
+      "as": "দুটা মূলৰ পূৰণফল = গুণফলৰ মূল, কাৰণ প্ৰতিটো উৎপাদকৰ নিজৰ মূল থাকে। √12 x √27 = √324 = 18। মূলৰ তলৰ সংখ্যা যোগ কৰিলে (39) মূলৰ পূৰণ নহয়। পৰীক্ষা: \"18 x 18 = 324\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1148,18 +1148,18 @@
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The unit digit of 247 is 7; its square ends in 9. Correct answer: 9.",
-      "as": "247 ৰ একক অংক 7; তাৰ বৰ্গই 9 ত শেষ হয়। শুদ্ধ উত্তৰ: 9।"
+      "en": "Only the unit digit matters in a square, because every other place is a multiple of ten. 7 x 7 = 49; 49 -> 9. Squaring the whole number as if its last digit were the answer (8) gives the wrong unit. Check: \"49 - 40 = 9\".",
+      "as": "বৰ্গত কেৱল এককৰ অংকই কাম কৰে, কাৰণ আন ঠাইবোৰ দহৰ গুণিতক। 7 x 7 = 49; 49 -> 9। গোটেই সংখ্যাৰ একক ধৰি (8) ভুল একক অংক আহে। পৰীক্ষা: \"49 - 40 = 9\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1198,8 +1198,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "√108 = 6√3. Correct answer: 6√3.",
-      "as": "√108 = 6√3। শুদ্ধ উত্তৰ: 6√3।"
+      "en": "The largest square inside the number is taken out and left in front as its root. 108 = 36 x 3; √108 = 6√3. Leaving the whole number under the root (108) is not the simplified form. Check: \"6√3 x 6√3 = 108\".",
+      "as": "সংখ্যাটোৰ ভিতৰৰ আটাইতকৈ ডাঙৰ বৰ্গ বাহিৰ কৰি তাৰ মূল আগত লিখা হয়। 108 = 36 x 3; √108 = 6√3। গোটেই সংখ্যা মূলৰ তলত এৰিলে (108) সৰল ৰূপ নহয়। পৰীক্ষা: \"6√3 x 6√3 = 108\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1220,8 +1220,8 @@
     },
     "options": [
       {
-        "en": "46",
-        "as": "46"
+        "en": "45",
+        "as": "45"
       },
       {
         "en": "44",
@@ -1232,14 +1232,14 @@
         "as": "47"
       },
       {
-        "en": "45",
-        "as": "45"
+        "en": "46",
+        "as": "46"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Pairing equal prime factors gives √2025 = 45. Correct answer: 45.",
-      "as": "সমান মৌলিক উৎপাদক যোৰ কৰিলে √2025 = 45। শুদ্ধ উত্তৰ: 45।"
+      "en": "Prime factorisation pairs equal factors, and one factor from each pair is taken out. 2025 = 3^4 x 5^2; √2025 = 45. Taking one factor from every pair and then squaring it again (90) doubles the answer. Check: \"45 x 45 = 2025\".",
+      "as": "মৌলিক উৎপাদক বিশ্লেষণত সমান উৎপাদক যোৰ হয়, প্ৰতিটো যোৰৰ এটা উৎপাদক বাহিৰ হয়। 2025 = 3^4 x 5^2; √2025 = 45। প্ৰতিটো যোৰৰ এটা লৈ পুনৰ বৰ্গ কৰিলে (90) উত্তৰ দুগুণ হয়। পৰীক্ষা: \"45 x 45 = 2025\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1264,22 +1264,22 @@
         "as": "3600"
       },
       {
-        "en": "3150",
-        "as": "3150"
+        "en": "3375",
+        "as": "3375"
       },
       {
         "en": "3390",
         "as": "3390"
       },
       {
-        "en": "3375",
-        "as": "3375"
+        "en": "3150",
+        "as": "3150"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "15^3 = 15 x 15 x 15 = 3375. Correct answer: 3375.",
-      "as": "15^3 = 15 x 15 x 15 = 3375। শুদ্ধ উত্তৰ: 3375।"
+      "en": "The cube of a number is that number used as a factor three times. 15 x 15 x 15 = 3375. Three times the number (45) is a multiple, not a cube. Check: \"15 x 15 = 225; 3375 / 225 = 15\".",
+      "as": "সংখ্যাৰ ঘন = সংখ্যাটো তিনিবাৰ উৎপাদক হিচাপে লোৱা। 15 x 15 x 15 = 3375। তিনিগুণ সংখ্যা (45) ঘন নহয়, গুণিতকহে। পৰীক্ষা: \"15 x 15 = 225; 3375 / 225 = 15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1318,8 +1318,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply by 5 to make every prime exponent even. Correct answer: 5.",
-      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ 5 ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: 5।"
+      "en": "A square needs every prime exponent to be even, so the odd ones are topped up. 180 = 2^2 x 3^2 x 5^1; 180 x 5 = 900 = 30^2. Multiplying by 2 would double an already even exponent and leave the odd one alone. Check: \"180 x 5 = 900; 30 x 30 = 900\".",
+      "as": "বৰ্গলৈ প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম হব লাগে, গতিকে অযুগ্মবোৰ পূৰ কৰা হয়। 180 = 2^2 x 3^2 x 5^1; 180 x 5 = 900 = 30^2। যুগ্ম ঘাত থকা 2 ৰে পূৰণ কৰিলে অযুগ্ম ঘাতটো তেনেদৰেই থাকে। পৰীক্ষা: \"180 x 5 = 900; 30 x 30 = 900\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1348,18 +1348,18 @@
         "as": "51"
       },
       {
-        "en": "49",
-        "as": "49"
-      },
-      {
         "en": "50",
         "as": "50"
+      },
+      {
+        "en": "49",
+        "as": "49"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The next square is 57^2 = 3249; add 49. Correct answer: 49.",
-      "as": "পৰৱৰ্তী পূৰ্ণবৰ্গ 57^2 = 3249; 49 যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: 49।"
+      "en": "The next square above the number gives the least amount to be added. 57^2 = 3249; 3249 - 3200 = 49. Going one square further (164) would add more than needed. Check: \"3200 + 49 = 3249 = 57^2\".",
+      "as": "সংখ্যাটোৰ ওপৰৰ পৰৱৰ্তী বৰ্গই যোগ কৰিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 57^2 = 3249; 3249 - 3200 = 49। আৰু এটা বৰ্গ আগবাঢ়িলে (164) প্ৰয়োজনতকৈ বেছি যোগ হয়। পৰীক্ষা: \"3200 + 49 = 3249 = 57^2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1380,26 +1380,26 @@
     },
     "options": [
       {
-        "en": "1.4",
-        "as": "1.4"
+        "en": "1.5",
+        "as": "1.5"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "1.5",
-        "as": "1.5"
+        "en": "1.4",
+        "as": "1.4"
       },
       {
         "en": "1.6",
         "as": "1.6"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "∛3.375 ≈ 1.5. Correct answer: 1.5.",
-      "as": "∛3.375 ≈ 1.5। শুদ্ধ উত্তৰ: 1.5।"
+      "en": "A decimal cube root is taken on the fraction, because the cube of a tenth is a thousandth. 27 = 3^3; 8 = 2^3; 3/2 = 1.5. Reading the decimal point as one place out (0.15) forgets that a cube has three factors. Check: \"1.5 x 1.5 x 1.5 = 3.38\".",
+      "as": "দশমিকৰ ঘনমূল ভগ্নাংশত উলিওৱা হয়, কাৰণ এক দশাংশৰ ঘন এক সহস্ৰাংশ। 27 = 3^3; 8 = 2^3; 3/2 = 1.5। দশমিকৰ ঠাই এটা ধৰিলে (0.15) ঘনত তিনি উৎপাদক থাকে বুলি পাহৰি যায়। পৰীক্ষা: \"1.5 x 1.5 x 1.5 = 3.38\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -1424,22 +1424,22 @@
         "as": "97"
       },
       {
-        "en": "1296",
-        "as": "1296"
-      },
-      {
         "en": "13",
         "as": "13"
+      },
+      {
+        "en": "1296",
+        "as": "1296"
       },
       {
         "en": "-5",
         "as": "-5"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The expression is (√16 + √81)^2, so the root is 13. Correct answer: 13.",
-      "as": "প্ৰকাশটো (√16 + √81)^2, সেয়ে মূল 13। শুদ্ধ উত্তৰ: 13।"
+      "en": "A sum of a square plus twice a product is the square of a sum, so the root is the two roots added. 16 + 81 = 97; 16 x 81 = 1296; √16 + √81 = 13. Subtracting the two roots (5) answers the square of a difference instead. Check: \"13^2 = 169\".",
+      "as": "বৰ্গ যোগ দুগুণ গুণফল = যোগফলৰ বৰ্গ, গতিকে মূল = দুয়োটা মূলৰ যোগফল। 16 + 81 = 97; 16 x 81 = 1296; √16 + √81 = 13। দুয়োটা মূল বাদ দিলে (5) পাৰ্থক্যৰ বৰ্গৰ উত্তৰ আহে। পৰীক্ষা: \"13^2 = 169\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1479,8 +1479,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "√169/√196 = 13/14 = 13/14. Correct answer: 13/14.",
-      "as": "√169/√196 = 13/14 = 13/14। শুদ্ধ উত্তৰ: 13/14।"
+      "en": "The root of a fraction is the root of the top over the root of the bottom. √169 = 13; √196 = 14; 13/14. Adding the two roots (27) is not a root of anything in the row. Check: \"13/14 x 13/14 = 169/196\".",
+      "as": "ভগ্নাংশৰ মূল = ওপৰৰ মূল ÷ তলৰ মূল। √169 = 13; √196 = 14; 13/14। দুয়োটা মূল যোগ কৰিলে (27) কোনো পদৰ মূল নহয়। পৰীক্ষা: \"13/14 x 13/14 = 169/196\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1510,18 +1510,18 @@
         "as": "√576"
       },
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "√286",
         "as": "√286"
+      },
+      {
+        "en": "12",
+        "as": "12"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "√288 / √2 = √144. Correct answer: 12.",
-      "as": "√288 / √2 = √144। শুদ্ধ উত্তৰ: 12।"
+      "en": "Dividing two roots is the root of the quotient, because both share the same root sign. √288 / √2 = √(288 / 2) = √144 = 12. Leaving the quotient under the root (144) stops before the root is taken. Check: \"12 x 12 = 144; 12^2 = 144\".",
+      "as": "দুটা মূলৰ হৰণফল = ভাগফলৰ মূল, কাৰণ দুয়োটাৰে মূল চিহ্ন একেই। √288 / √2 = √(288 / 2) = √144 = 12। ভাগফল মূলৰ তলত এৰিলে (144) মূল উলিওৱা কাম বাকী থাকে। পৰীক্ষা: \"12 x 12 = 144; 12^2 = 144\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1543,26 +1543,26 @@
     },
     "options": [
       {
-        "en": "12√10",
-        "as": "12√10"
+        "en": "12√5",
+        "as": "12√5"
       },
       {
         "en": "13√5",
         "as": "13√5"
       },
       {
-        "en": "12√5",
-        "as": "12√5"
+        "en": "12√10",
+        "as": "12√10"
       },
       {
         "en": "35√5",
         "as": "35√5"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Add the coefficients: (5+7)√5 = 12√5. Correct answer: 12√5.",
-      "as": "সহগ যোগ কৰা: (5+7)√5 = 12√5। শুদ্ধ উত্তৰ: 12√5।"
+      "en": "Like surds have the same number under the root, so only the coefficients are added. (5 + 7)√5 = 12√5. Multiplying the coefficients (35) would square the surd instead of adding it. Check: \"12√5 x 12√5 = 720\".",
+      "as": "সদৃশ কৰণিত মূলৰ তলত একেই সংখ্যা থাকে, গতিকে কেৱল গুণাংক যোগ হয়। (5 + 7)√5 = 12√5। গুণাংক পূৰণ কৰিলে (35) কৰণিটো যোগ নহৈ বৰ্গ হৈ যায়। পৰীক্ষা: \"12√5 x 12√5 = 720\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1589,22 +1589,22 @@
         "as": "2"
       },
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "4",
         "as": "4"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "√998001 = 999, which has 3 digits. Correct answer: 3.",
-      "as": "√998001 = 999, য'ত 3 অংক আছে। শুদ্ধ উত্তৰ: 3।"
+      "en": "The number of digits in the root is counted after the root is taken, not from the square. 999 x 999 = 998001; √998001 = 999. Counting the digits of 998001 itself gives the wrong figure. Check: \"999 x 999 = 998001\".",
+      "as": "মূলত কিমান অংক আছে সেয়া মূল উলিওৱাৰ পিছত গণা হয়, বৰ্গৰ পৰা নহয়। 999 x 999 = 998001; √998001 = 999। 998001 ৰ অংক গণিলে ভুল সংখ্যা আহে। পৰীক্ষা: \"999 x 999 = 998001\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1643,8 +1643,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "65^2 = 6 x 7 followed by 25 = 4225. Correct answer: 4225.",
-      "as": "65^2 = 6 x 7 ৰ পিছত 25 = 4225। শুদ্ধ উত্তৰ: 4225।"
+      "en": "A number ending in five squares to the product of its tens digit with the next number, then 25. 6 x 7 = 42; 42 ; 25 -> 4225. Writing 36 before the 25 skips the carry that the product needs. Check: \"65 x 65 = 4225\".",
+      "as": "পাঁচেৰে শেষ হোৱা সংখ্যাৰ বৰ্গ = দহকৰ অংক x পৰৱৰ্তী সংখ্যা, তাৰ পিছত 25। 6 x 7 = 42; 42 ; 25 -> 4225। 36 প্ৰথমে লিখিলে (3625) পূৰণফলৰ কেৰী বাদ পৰে। পৰীক্ষা: \"65 x 65 = 4225\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1670,21 +1670,21 @@
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
-      },
-      {
-        "en": ">",
-        "as": ">"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
         "as": "<"
+      },
+      {
+        "en": ">",
+        "as": ">"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Since 17 > 15, √17 > √15. Correct answer: >.",
-      "as": "17 > 15 হোৱাৰ বাবে √17 > √15। শুদ্ধ উত্তৰ: >।"
+      "en": "For positive numbers the root keeps the order, so the bigger number has the bigger root. 17 > 15 -> √17 > √15. Roots are not read as their numbers reversed: the larger radicand always gives the larger root. Check: \"17 = 4.1 x 4.1; 15 = 3.8 x 3.8\".",
+      "as": "ধনাত্মক সংখ্যাত মূলই ক্ৰম ৰাখে, গতিকে ডাঙৰ সংখ্যাৰ মূলো ডাঙৰ। 17 > 15 -> √17 > √15। মূলত সংখ্যা ওলোটা নহয়: ডাঙৰ কৰণিয়ে সদায় ডাঙৰ মূল দিয়ে। পৰীক্ষা: \"17 = 4.1 x 4.1; 15 = 3.8 x 3.8\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1706,26 +1706,26 @@
     },
     "options": [
       {
-        "en": "306 sq m",
-        "as": "306 sq m"
+        "en": "324 sq m",
+        "as": "324 বৰ্গ মিটাৰ"
       },
       {
         "en": "72 sq m",
-        "as": "72 sq m"
+        "as": "72 বৰ্গ মিটাৰ"
       },
       {
-        "en": "324 sq m",
-        "as": "324 sq m"
+        "en": "306 sq m",
+        "as": "306 বৰ্গ মিটাৰ"
       },
       {
         "en": "342 sq m",
-        "as": "342 sq m"
+        "as": "342 বৰ্গ মিটাৰ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Area = side^2 = 18^2 = 324 sq m. Correct answer: 324 sq m.",
-      "as": "কালি = বাহু^2 = 18^2 = 324 বৰ্গ মি। শুদ্ধ উত্তৰ: 324 sq m।"
+      "en": "The area of a square is the side multiplied by itself. 18 x 18 = 324. Adding four sides (72) gives the perimeter, not the area. Check: \"√324 = 18\".",
+      "as": "বৰ্গৰ কালি = বাহু x বাহু। 18 x 18 = 324। চাৰি বাহু যোগ কৰিলে (72) পৰিসীমা আহে, কালি নহয়। পৰীক্ষা: \"√324 = 18\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1750,22 +1750,22 @@
         "as": "√82"
       },
       {
-        "en": "32√50",
-        "as": "32√50"
-      },
-      {
         "en": "40",
         "as": "40"
+      },
+      {
+        "en": "32√50",
+        "as": "32√50"
       },
       {
         "en": "1600",
         "as": "1600"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "√32 x √50 = √1600. Correct answer: 40.",
-      "as": "√32 x √50 = √1600। শুদ্ধ উত্তৰ: 40।"
+      "en": "Two roots multiplied are the root of the product, because each factor keeps its own root. √32 x √50 = √1600 = 40. Adding the numbers under the roots (82) is not how roots multiply. Check: \"40 x 40 = 1600\".",
+      "as": "দুটা মূলৰ পূৰণফল = গুণফলৰ মূল, কাৰণ প্ৰতিটো উৎপাদকৰ নিজৰ মূল থাকে। √32 x √50 = √1600 = 40। মূলৰ তলৰ সংখ্যা যোগ কৰিলে (82) মূলৰ পূৰণ নহয়। পৰীক্ষা: \"40 x 40 = 1600\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1805,8 +1805,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The unit digit of 356 is 6; its square ends in 6. Correct answer: 6.",
-      "as": "356 ৰ একক অংক 6; তাৰ বৰ্গই 6 ত শেষ হয়। শুদ্ধ উত্তৰ: 6।"
+      "en": "Only the unit digit matters in a square, because every other place is a multiple of ten. 6 x 6 = 36; 36 -> 6. Squaring the whole number as if its last digit were the answer (7) gives the wrong unit. Check: \"36 - 30 = 6\".",
+      "as": "বৰ্গত কেৱল এককৰ অংকই কাম কৰে, কাৰণ আন ঠাইবোৰ দহৰ গুণিতক। 6 x 6 = 36; 36 -> 6। গোটেই সংখ্যাৰ একক ধৰি (7) ভুল একক অংক আহে। পৰীক্ষা: \"36 - 30 = 6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1835,18 +1835,18 @@
         "as": "6√10"
       },
       {
-        "en": "6√5",
-        "as": "6√5"
-      },
-      {
         "en": "√180",
         "as": "√180"
+      },
+      {
+        "en": "6√5",
+        "as": "6√5"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "√180 = 6√5. Correct answer: 6√5.",
-      "as": "√180 = 6√5। শুদ্ধ উত্তৰ: 6√5।"
+      "en": "The largest square inside the number is taken out and left in front as its root. 180 = 36 x 5; √180 = 6√5. Leaving the whole number under the root (180) is not the simplified form. Check: \"6√5 x 6√5 = 180\".",
+      "as": "সংখ্যাটোৰ ভিতৰৰ আটাইতকৈ ডাঙৰ বৰ্গ বাহিৰ কৰি তাৰ মূল আগত লিখা হয়। 180 = 36 x 5; √180 = 6√5। গোটেই সংখ্যা মূলৰ তলত এৰিলে (180) সৰল ৰূপ নহয়। পৰীক্ষা: \"6√5 x 6√5 = 180\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1867,26 +1867,26 @@
     },
     "options": [
       {
-        "en": "55",
-        "as": "55"
+        "en": "56",
+        "as": "56"
       },
       {
         "en": "58",
         "as": "58"
       },
       {
-        "en": "56",
-        "as": "56"
+        "en": "55",
+        "as": "55"
       },
       {
         "en": "57",
         "as": "57"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Pairing equal prime factors gives √3136 = 56. Correct answer: 56.",
-      "as": "সমান মৌলিক উৎপাদক যোৰ কৰিলে √3136 = 56। শুদ্ধ উত্তৰ: 56।"
+      "en": "Prime factorisation pairs equal factors, and one factor from each pair is taken out. 3136 = 2^6 x 7^2; √3136 = 56. Taking one factor from every pair and then squaring it again (112) doubles the answer. Check: \"56 x 56 = 3136\".",
+      "as": "মৌলিক উৎপাদক বিশ্লেষণত সমান উৎপাদক যোৰ হয়, প্ৰতিটো যোৰৰ এটা উৎপাদক বাহিৰ হয়। 3136 = 2^6 x 7^2; √3136 = 56। প্ৰতিটো যোৰৰ এটা লৈ পুনৰ বৰ্গ কৰিলে (112) উত্তৰ দুগুণ হয়। পৰীক্ষা: \"56 x 56 = 3136\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1911,22 +1911,22 @@
         "as": "5508"
       },
       {
-        "en": "5850",
-        "as": "5850"
-      },
-      {
         "en": "5832",
         "as": "5832"
+      },
+      {
+        "en": "5850",
+        "as": "5850"
       },
       {
         "en": "6156",
         "as": "6156"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "18^3 = 18 x 18 x 18 = 5832. Correct answer: 5832.",
-      "as": "18^3 = 18 x 18 x 18 = 5832। শুদ্ধ উত্তৰ: 5832।"
+      "en": "The cube of a number is that number used as a factor three times. 18 x 18 x 18 = 5832. Three times the number (54) is a multiple, not a cube. Check: \"18 x 18 = 324; 5832 / 324 = 18\".",
+      "as": "সংখ্যাৰ ঘন = সংখ্যাটো তিনিবাৰ উৎপাদক হিচাপে লোৱা। 18 x 18 x 18 = 5832। তিনিগুণ সংখ্যা (54) ঘন নহয়, গুণিতকহে। পৰীক্ষা: \"18 x 18 = 324; 5832 / 324 = 18\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1951,22 +1951,22 @@
         "as": "14"
       },
       {
-        "en": "7",
-        "as": "7"
-      },
-      {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply by 7 to make every prime exponent even. Correct answer: 7.",
-      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ 7 ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: 7।"
+      "en": "A square needs every prime exponent to be even, so the odd ones are topped up. 252 = 2^2 x 3^2 x 7^1; 252 x 7 = 1764 = 42^2. Multiplying by 2 would double an already even exponent and leave the odd one alone. Check: \"252 x 7 = 1764; 42 x 42 = 1764\".",
+      "as": "বৰ্গলৈ প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম হব লাগে, গতিকে অযুগ্মবোৰ পূৰ কৰা হয়। 252 = 2^2 x 3^2 x 7^1; 252 x 7 = 1764 = 42^2। যুগ্ম ঘাত থকা 2 ৰে পূৰণ কৰিলে অযুগ্ম ঘাতটো তেনেদৰেই থাকে। পৰীক্ষা: \"252 x 7 = 1764; 42 x 42 = 1764\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -1991,22 +1991,22 @@
         "as": "126"
       },
       {
-        "en": "124",
-        "as": "124"
+        "en": "123",
+        "as": "123"
       },
       {
         "en": "125",
         "as": "125"
       },
       {
-        "en": "123",
-        "as": "123"
+        "en": "124",
+        "as": "124"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The next square is 68^2 = 4624; add 124. Correct answer: 124.",
-      "as": "পৰৱৰ্তী পূৰ্ণবৰ্গ 68^2 = 4624; 124 যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: 124।"
+      "en": "The next square above the number gives the least amount to be added. 68^2 = 4624; 4624 - 4500 = 124. Going one square further (261) would add more than needed. Check: \"4500 + 124 = 4624 = 68^2\".",
+      "as": "সংখ্যাটোৰ ওপৰৰ পৰৱৰ্তী বৰ্গই যোগ কৰিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 68^2 = 4624; 4624 - 4500 = 124। আৰু এটা বৰ্গ আগবাঢ়িলে (261) প্ৰয়োজনতকৈ বেছি যোগ হয়। পৰীক্ষা: \"4500 + 124 = 4624 = 68^2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2027,12 +2027,12 @@
     },
     "options": [
       {
-        "en": "3.4",
-        "as": "3.4"
-      },
-      {
         "en": "1.7",
         "as": "1.7"
+      },
+      {
+        "en": "3.4",
+        "as": "3.4"
       },
       {
         "en": "1.8",
@@ -2043,10 +2043,10 @@
         "as": "1.6"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "∛4.913 ≈ 1.7. Correct answer: 1.7.",
-      "as": "∛4.913 ≈ 1.7। শুদ্ধ উত্তৰ: 1.7।"
+      "en": "A decimal cube root is taken on the fraction, because the cube of a tenth is a thousandth. 4913 = 17^3; 1000 = 10^3; 17/10 = 1.7. Reading the decimal point as one place out (0.17) forgets that a cube has three factors. Check: \"1.7 x 1.7 x 1.7 = 4.91\".",
+      "as": "দশমিকৰ ঘনমূল ভগ্নাংশত উলিওৱা হয়, কাৰণ এক দশাংশৰ ঘন এক সহস্ৰাংশ। 4913 = 17^3; 1000 = 10^3; 17/10 = 1.7। দশমিকৰ ঠাই এটা ধৰিলে (0.17) ঘনত তিনি উৎপাদক থাকে বুলি পাহৰি যায়। পৰীক্ষা: \"1.7 x 1.7 x 1.7 = 4.91\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -2085,8 +2085,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The expression is (√25 + √121)^2, so the root is 16. Correct answer: 16.",
-      "as": "প্ৰকাশটো (√25 + √121)^2, সেয়ে মূল 16। শুদ্ধ উত্তৰ: 16।"
+      "en": "A sum of a square plus twice a product is the square of a sum, so the root is the two roots added. 25 + 121 = 146; 25 x 121 = 3025; √25 + √121 = 16. Subtracting the two roots (6) answers the square of a difference instead. Check: \"16^2 = 256\".",
+      "as": "বৰ্গ যোগ দুগুণ গুণফল = যোগফলৰ বৰ্গ, গতিকে মূল = দুয়োটা মূলৰ যোগফল। 25 + 121 = 146; 25 x 121 = 3025; √25 + √121 = 16। দুয়োটা মূল বাদ দিলে (6) পাৰ্থক্যৰ বৰ্গৰ উত্তৰ আহে। পৰীক্ষা: \"16^2 = 256\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2112,22 +2112,22 @@
         "as": "15/8"
       },
       {
-        "en": "15/16",
-        "as": "15/16"
-      },
-      {
         "en": "31/16",
         "as": "31/16"
+      },
+      {
+        "en": "15/16",
+        "as": "15/16"
       },
       {
         "en": "-1/16",
         "as": "-1/16"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "√225/√256 = 15/16 = 15/16. Correct answer: 15/16.",
-      "as": "√225/√256 = 15/16 = 15/16। শুদ্ধ উত্তৰ: 15/16।"
+      "en": "The root of a fraction is the root of the top over the root of the bottom. √225 = 15; √256 = 16; 15/16. Adding the two roots (31) is not a root of anything in the row. Check: \"15/16 x 15/16 = 225/256\".",
+      "as": "ভগ্নাংশৰ মূল = ওপৰৰ মূল ÷ তলৰ মূল। √225 = 15; √256 = 16; 15/16। দুয়োটা মূল যোগ কৰিলে (31) কোনো পদৰ মূল নহয়। পৰীক্ষা: \"15/16 x 15/16 = 225/256\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2153,22 +2153,22 @@
         "as": "√3136"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "49",
+        "as": "49"
       },
       {
         "en": "√384",
         "as": "√384"
       },
       {
-        "en": "49",
-        "as": "49"
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "√392 / √8 = √49. Correct answer: 7.",
-      "as": "√392 / √8 = √49। শুদ্ধ উত্তৰ: 7।"
+      "en": "Dividing two roots is the root of the quotient, because both share the same root sign. √392 / √8 = √(392 / 8) = √49 = 7. Leaving the quotient under the root (49) stops before the root is taken. Check: \"7 x 7 = 49; 7^2 = 49\".",
+      "as": "দুটা মূলৰ হৰণফল = ভাগফলৰ মূল, কাৰণ দুয়োটাৰে মূল চিহ্ন একেই। √392 / √8 = √(392 / 8) = √49 = 7। ভাগফল মূলৰ তলত এৰিলে (49) মূল উলিওৱা কাম বাকী থাকে। পৰীক্ষা: \"7 x 7 = 49; 7^2 = 49\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2190,12 +2190,12 @@
     },
     "options": [
       {
-        "en": "16√7",
-        "as": "16√7"
-      },
-      {
         "en": "15√7",
         "as": "15√7"
+      },
+      {
+        "en": "16√7",
+        "as": "16√7"
       },
       {
         "en": "54√7",
@@ -2206,10 +2206,10 @@
         "as": "15√14"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Add the coefficients: (6+9)√7 = 15√7. Correct answer: 15√7.",
-      "as": "সহগ যোগ কৰা: (6+9)√7 = 15√7। শুদ্ধ উত্তৰ: 15√7।"
+      "en": "Like surds have the same number under the root, so only the coefficients are added. (6 + 9)√7 = 15√7. Multiplying the coefficients (54) would square the surd instead of adding it. Check: \"15√7 x 15√7 = 1575\".",
+      "as": "সদৃশ কৰণিত মূলৰ তলত একেই সংখ্যা থাকে, গতিকে কেৱল গুণাংক যোগ হয়। (6 + 9)√7 = 15√7। গুণাংক পূৰণ কৰিলে (54) কৰণিটো যোগ নহৈ বৰ্গ হৈ যায়। পৰীক্ষা: \"15√7 x 15√7 = 1575\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2250,8 +2250,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "√1234321 = 1111, which has 4 digits. Correct answer: 4.",
-      "as": "√1234321 = 1111, য'ত 4 অংক আছে। শুদ্ধ উত্তৰ: 4।"
+      "en": "The number of digits in the root is counted after the root is taken, not from the square. 1111 x 1111 = 1234321; √1234321 = 1111. Counting the digits of 1234321 itself gives the wrong figure. Check: \"1111 x 1111 = 1234321\".",
+      "as": "মূলত কিমান অংক আছে সেয়া মূল উলিওৱাৰ পিছত গণা হয়, বৰ্গৰ পৰা নহয়। 1111 x 1111 = 1234321; √1234321 = 1111। 1234321 ৰ অংক গণিলে ভুল সংখ্যা আহে। পৰীক্ষা: \"1111 x 1111 = 1234321\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2276,22 +2276,22 @@
         "as": "7325"
       },
       {
-        "en": "7225",
-        "as": "7225"
-      },
-      {
         "en": "7235",
         "as": "7235"
+      },
+      {
+        "en": "7225",
+        "as": "7225"
       },
       {
         "en": "7215",
         "as": "7215"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "85^2 = 8 x 9 followed by 25 = 7225. Correct answer: 7225.",
-      "as": "85^2 = 8 x 9 ৰ পিছত 25 = 7225। শুদ্ধ উত্তৰ: 7225।"
+      "en": "A number ending in five squares to the product of its tens digit with the next number, then 25. 8 x 9 = 72; 72 ; 25 -> 7225. Writing 64 before the 25 skips the carry that the product needs. Check: \"85 x 85 = 7225\".",
+      "as": "পাঁচেৰে শেষ হোৱা সংখ্যাৰ বৰ্গ = দহকৰ অংক x পৰৱৰ্তী সংখ্যা, তাৰ পিছত 25। 8 x 9 = 72; 72 ; 25 -> 7225। 64 প্ৰথমে লিখিলে (6425) পূৰণফলৰ কেৰী বাদ পৰে। পৰীক্ষা: \"85 x 85 = 7225\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2313,25 +2313,25 @@
     "options": [
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": ">",
-        "as": ">"
+        "en": "=",
+        "as": "="
       },
       {
         "en": "<",
         "as": "<"
       },
       {
-        "en": "=",
-        "as": "="
+        "en": ">",
+        "as": ">"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Since 21 > 19, √21 > √19. Correct answer: >.",
-      "as": "21 > 19 হোৱাৰ বাবে √21 > √19। শুদ্ধ উত্তৰ: >।"
+      "en": "For positive numbers the root keeps the order, so the bigger number has the bigger root. 21 > 19 -> √21 > √19. Roots are not read as their numbers reversed: the larger radicand always gives the larger root. Check: \"21 = 4.5 x 4.5; 19 = 4.3 x 4.3\".",
+      "as": "ধনাত্মক সংখ্যাত মূলই ক্ৰম ৰাখে, গতিকে ডাঙৰ সংখ্যাৰ মূলো ডাঙৰ। 21 > 19 -> √21 > √19। মূলত সংখ্যা ওলোটা নহয়: ডাঙৰ কৰণিয়ে সদায় ডাঙৰ মূল দিয়ে। পৰীক্ষা: \"21 = 4.5 x 4.5; 19 = 4.3 x 4.3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2353,26 +2353,26 @@
     },
     "options": [
       {
-        "en": "84 sq m",
-        "as": "84 sq m"
+        "en": "441 sq m",
+        "as": "441 বৰ্গ মিটাৰ"
       },
       {
-        "en": "441 sq m",
-        "as": "441 sq m"
+        "en": "84 sq m",
+        "as": "84 বৰ্গ মিটাৰ"
       },
       {
         "en": "462 sq m",
-        "as": "462 sq m"
+        "as": "462 বৰ্গ মিটাৰ"
       },
       {
         "en": "420 sq m",
-        "as": "420 sq m"
+        "as": "420 বৰ্গ মিটাৰ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Area = side^2 = 21^2 = 441 sq m. Correct answer: 441 sq m.",
-      "as": "কালি = বাহু^2 = 21^2 = 441 বৰ্গ মি। শুদ্ধ উত্তৰ: 441 sq m।"
+      "en": "The area of a square is the side multiplied by itself. 21 x 21 = 441. Adding four sides (84) gives the perimeter, not the area. Check: \"√441 = 21\".",
+      "as": "বৰ্গৰ কালি = বাহু x বাহু। 21 x 21 = 441। চাৰি বাহু যোগ কৰিলে (84) পৰিসীমা আহে, কালি নহয়। পৰীক্ষা: \"√441 = 21\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2411,8 +2411,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "√45 x √20 = √900. Correct answer: 30.",
-      "as": "√45 x √20 = √900। শুদ্ধ উত্তৰ: 30।"
+      "en": "Two roots multiplied are the root of the product, because each factor keeps its own root. √45 x √20 = √900 = 30. Adding the numbers under the roots (65) is not how roots multiply. Check: \"30 x 30 = 900\".",
+      "as": "দুটা মূলৰ পূৰণফল = গুণফলৰ মূল, কাৰণ প্ৰতিটো উৎপাদকৰ নিজৰ মূল থাকে। √45 x √20 = √900 = 30। মূলৰ তলৰ সংখ্যা যোগ কৰিলে (65) মূলৰ পূৰণ নহয়। পৰীক্ষা: \"30 x 30 = 900\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2438,22 +2438,22 @@
         "as": "4"
       },
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The unit digit of 489 is 9; its square ends in 1. Correct answer: 1.",
-      "as": "489 ৰ একক অংক 9; তাৰ বৰ্গই 1 ত শেষ হয়। শুদ্ধ উত্তৰ: 1।"
+      "en": "Only the unit digit matters in a square, because every other place is a multiple of ten. 9 x 9 = 81; 81 -> 1. Squaring the whole number as if its last digit were the answer (10) gives the wrong unit. Check: \"81 - 80 = 1\".",
+      "as": "বৰ্গত কেৱল এককৰ অংকই কাম কৰে, কাৰণ আন ঠাইবোৰ দহৰ গুণিতক। 9 x 9 = 81; 81 -> 1। গোটেই সংখ্যাৰ একক ধৰি (10) ভুল একক অংক আহে। পৰীক্ষা: \"81 - 80 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2478,22 +2478,22 @@
         "as": "6√14"
       },
       {
-        "en": "6√7",
-        "as": "6√7"
+        "en": "7√7",
+        "as": "7√7"
       },
       {
         "en": "√252",
         "as": "√252"
       },
       {
-        "en": "7√7",
-        "as": "7√7"
+        "en": "6√7",
+        "as": "6√7"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "√252 = 6√7. Correct answer: 6√7.",
-      "as": "√252 = 6√7। শুদ্ধ উত্তৰ: 6√7।"
+      "en": "The largest square inside the number is taken out and left in front as its root. 252 = 36 x 7; √252 = 6√7. Leaving the whole number under the root (252) is not the simplified form. Check: \"6√7 x 6√7 = 252\".",
+      "as": "সংখ্যাটোৰ ভিতৰৰ আটাইতকৈ ডাঙৰ বৰ্গ বাহিৰ কৰি তাৰ মূল আগত লিখা হয়। 252 = 36 x 7; √252 = 6√7। গোটেই সংখ্যা মূলৰ তলত এৰিলে (252) সৰল ৰূপ নহয়। পৰীক্ষা: \"6√7 x 6√7 = 252\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2514,12 +2514,12 @@
     },
     "options": [
       {
-        "en": "70",
-        "as": "70"
-      },
-      {
         "en": "68",
         "as": "68"
+      },
+      {
+        "en": "70",
+        "as": "70"
       },
       {
         "en": "69",
@@ -2530,10 +2530,10 @@
         "as": "67"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Pairing equal prime factors gives √4624 = 68. Correct answer: 68.",
-      "as": "সমান মৌলিক উৎপাদক যোৰ কৰিলে √4624 = 68। শুদ্ধ উত্তৰ: 68।"
+      "en": "Prime factorisation pairs equal factors, and one factor from each pair is taken out. 4624 = 2^4 x 17^2; √4624 = 68. Taking one factor from every pair and then squaring it again (136) doubles the answer. Check: \"68 x 68 = 4624\".",
+      "as": "মৌলিক উৎপাদক বিশ্লেষণত সমান উৎপাদক যোৰ হয়, প্ৰতিটো যোৰৰ এটা উৎপাদক বাহিৰ হয়। 4624 = 2^4 x 17^2; √4624 = 68। প্ৰতিটো যোৰৰ এটা লৈ পুনৰ বৰ্গ কৰিলে (136) উত্তৰ দুগুণ হয়। পৰীক্ষা: \"68 x 68 = 4624\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2572,8 +2572,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "21^3 = 21 x 21 x 21 = 9261. Correct answer: 9261.",
-      "as": "21^3 = 21 x 21 x 21 = 9261। শুদ্ধ উত্তৰ: 9261।"
+      "en": "The cube of a number is that number used as a factor three times. 21 x 21 x 21 = 9261. Three times the number (63) is a multiple, not a cube. Check: \"21 x 21 = 441; 9261 / 441 = 21\".",
+      "as": "সংখ্যাৰ ঘন = সংখ্যাটো তিনিবাৰ উৎপাদক হিচাপে লোৱা। 21 x 21 x 21 = 9261। তিনিগুণ সংখ্যা (63) ঘন নহয়, গুণিতকহে। পৰীক্ষা: \"21 x 21 = 441; 9261 / 441 = 21\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2594,26 +2594,26 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
         "as": "4"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Divide by 2 to remove the unpaired prime factors. Correct answer: 2.",
-      "as": "অযুগ্ম মৌলিক উৎপাদক আঁতৰাবলৈ 2 ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: 2।"
+      "en": "Dividing by the unpaired primes leaves only even exponents behind. 72 = 2^3 x 3^2; 72 / 2 = 36 = 6^2. Dividing by an even power (3) leaves the odd one standing. Check: \"6 x 6 = 36\".",
+      "as": "অযুগ্ম মৌলিক উৎপাদকেৰে হৰণ কৰিলে কেৱল যুগ্ম ঘাত থাকে। 72 = 2^3 x 3^2; 72 / 2 = 36 = 6^2। যুগ্ম ঘাতৰ উৎপাদকেৰে হৰণ কৰিলে (3) অযুগ্মটো তেনেদৰেই থাকে। পৰীক্ষা: \"6 x 6 = 36\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2634,8 +2634,8 @@
     },
     "options": [
       {
-        "en": "56",
-        "as": "56"
+        "en": "58",
+        "as": "58"
       },
       {
         "en": "57",
@@ -2646,14 +2646,14 @@
         "as": "55"
       },
       {
-        "en": "58",
-        "as": "58"
+        "en": "56",
+        "as": "56"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The largest square below 1500 is 38^2 = 1444; subtract 56. Correct answer: 56.",
-      "as": "1500 তকৈ সৰু সৰ্বাধিক পূৰ্ণবৰ্গ 38^2 = 1444; 56 বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: 56।"
+      "en": "The largest square below the number gives the least amount to be taken away. 38^2 = 1444; 1500 - 1444 = 56. Going one square lower (75 larger) would take away too much. Check: \"1500 - 56 = 1444 = 38^2\".",
+      "as": "সংখ্যাটোৰ তলৰ আটাইতকৈ ডাঙৰ বৰ্গই বাদ দিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 38^2 = 1444; 1500 - 1444 = 56। আৰু এটা বৰ্গ তললৈ গলে (75 বেছি) প্ৰয়োজনতকৈ বেছি বাদ যায়। পৰীক্ষা: \"1500 - 56 = 1444 = 38^2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2692,8 +2692,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "∛8/∛27 = 2/3 = 2/3. Correct answer: 2/3.",
-      "as": "∛8/∛27 = 2/3 = 2/3। শুদ্ধ উত্তৰ: 2/3।"
+      "en": "The cube root of a fraction is the root of the top over the root of the bottom. ∛8 = 2; ∛27 = 3; 2/3. Halving instead of taking the cube root (0.15) is the square-root mistake. Check: \"2/3 x 2/3 x 2/3 = 8/27\".",
+      "as": "ভগ্নাংশৰ ঘনমূল = ওপৰৰ ঘনমূল ÷ তলৰ ঘনমূল। ∛8 = 2; ∛27 = 3; 2/3। ঘনমূলৰ সলনি আধা কৰিলে (0.15) বৰ্গমূলৰ ভুল হয়। পৰীক্ষা: \"2/3 x 2/3 x 2/3 = 8/27\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -2715,12 +2715,12 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "6",
@@ -2731,10 +2731,10 @@
         "as": "4"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The expression is (√9 + √4)^2 = (3+2)^2, so the root is 5. Correct answer: 5.",
-      "as": "প্ৰকাশটো (√9 + √4)^2, সেয়ে মূল 5। শুদ্ধ উত্তৰ: 5।"
+      "en": "A sum of two squares plus twice their product is a perfect square, so the root is the roots added. 9 + 4 = 13; 9 x 4 = 36; √9 + √4 = 5. Adding the roots of the first term alone (0) ignores the middle term. Check: \"5^2 = 25\".",
+      "as": "দুটা বৰ্গৰ যোগফল যোগ তাৰ দুগুণ গুণফল এটা পূৰ্ণ বৰ্গ, গতিকে মূল = মূলৰ যোগফল। 9 + 4 = 13; 9 x 4 = 36; √9 + √4 = 5। কেৱল প্ৰথম পদৰ মূল ললে (0) মধ্যপদ পাহৰি যায়। পৰীক্ষা: \"5^2 = 25\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2756,26 +2756,26 @@
     },
     "options": [
       {
-        "en": "5√3",
-        "as": "5√3"
+        "en": "5√6",
+        "as": "5√6"
       },
       {
         "en": "13√3",
         "as": "13√3"
       },
       {
-        "en": "5√6",
-        "as": "5√6"
+        "en": "5√3",
+        "as": "5√3"
       },
       {
         "en": "6√3",
         "as": "6√3"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Subtract the coefficients: (9-4)√3 = 5√3. Correct answer: 5√3.",
-      "as": "সহগ বিয়োগ কৰা: (9-4)√3 = 5√3। শুদ্ধ উত্তৰ: 5√3।"
+      "en": "Like surds keep the same number under the root, so their coefficients are subtracted. (9 - 4)√3 = 5√3. Adding the coefficients (13) would reverse the question instead of answering it. Check: \"5√3 + 4√3 = 9√3\".",
+      "as": "সদৃশ কৰণিত মূলৰ তলত একেই সংখ্যা থাকে, গতিকে গুণাংক বাদ দিয়া হয়। (9 - 4)√3 = 5√3। গুণাংক যোগ কৰিলে (13) প্ৰশ্নৰ ওলোটা কাম হয়। পৰীক্ষা: \"5√3 + 4√3 = 9√3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2798,8 +2798,8 @@
     },
     "options": [
       {
-        "en": "9604",
-        "as": "9604"
+        "en": "9804",
+        "as": "9804"
       },
       {
         "en": "9704",
@@ -2810,14 +2810,14 @@
         "as": "9504"
       },
       {
-        "en": "9804",
-        "as": "9804"
+        "en": "9604",
+        "as": "9604"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "98 = 100 - 2; apply the identity to get 9604. Correct answer: 9604.",
-      "as": "98 = 100 - 2; অভেদ প্ৰয়োগ কৰিলে 9604 পোৱা যায়। শুদ্ধ উত্তৰ: 9604।"
+      "en": "A number just below a round base is squared with the base, the small gap, and the gap squared. 100^2 - 2 x 100 x 2 + 2^2 = 9604. Taking off only the first correction (9600) leaves the squared gap out. Check: \"98 x 98 = 9604\".",
+      "as": "ৰাউণ্ড ভিত্তিৰ অলপ তলৰ সংখ্যাৰ বৰ্গত ভিত্তি, সৰু ব্যৱধান আৰু ব্যৱধানৰ বৰ্গ লাগে। 100^2 - 2 x 100 x 2 + 2^2 = 9604। কেৱল প্ৰথম সংশোধন বাদ দিলে (9600) ব্যৱধানৰ বৰ্গ বাদ পৰে। পৰীক্ষা: \"98 x 98 = 9604\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2857,8 +2857,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The unit digit of 123 is 3; its cube ends in 7. Correct answer: 7.",
-      "as": "123 ৰ একক অংক 3; তাৰ ঘনই 7 ত শেষ হয়। শুদ্ধ উত্তৰ: 7।"
+      "en": "Only the unit digit matters in a cube, because every higher place is a multiple of ten. 3 x 3 x 3 = 27; 27 -> 7. Using the square of the unit digit (9) answers the square, not the cube. Check: \"27 - 20 = 7\".",
+      "as": "ঘনত কেৱল এককৰ অংকই কাম কৰে, কাৰণ ওপৰৰ প্ৰতিটো ঠাই দহৰ গুণিতক। 3 x 3 x 3 = 27; 27 -> 7। এককৰ বৰ্গ ললে (9) ঘনৰ সলনি বৰ্গৰ উত্তৰ আহে। পৰীক্ষা: \"27 - 20 = 7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2883,22 +2883,22 @@
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "6",
         "as": "6"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Divide by 3 to remove the unpaired prime factors. Correct answer: 3.",
-      "as": "অযুগ্ম মৌলিক উৎপাদক আঁতৰাবলৈ 3 ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: 3।"
+      "en": "Dividing by the unpaired primes leaves only even exponents behind. 108 = 2^2 x 3^3; 108 / 3 = 36 = 6^2. Dividing by an even power (2) leaves the odd one standing. Check: \"6 x 6 = 36\".",
+      "as": "অযুগ্ম মৌলিক উৎপাদকেৰে হৰণ কৰিলে কেৱল যুগ্ম ঘাত থাকে। 108 = 2^2 x 3^3; 108 / 3 = 36 = 6^2। যুগ্ম ঘাতৰ উৎপাদকেৰে হৰণ কৰিলে (2) অযুগ্মটো তেনেদৰেই থাকে। পৰীক্ষা: \"6 x 6 = 36\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2927,18 +2927,18 @@
         "as": "74"
       },
       {
-        "en": "77",
-        "as": "77"
-      },
-      {
         "en": "75",
         "as": "75"
+      },
+      {
+        "en": "77",
+        "as": "77"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The largest square below 2100 is 45^2 = 2025; subtract 75. Correct answer: 75.",
-      "as": "2100 তকৈ সৰু সৰ্বাধিক পূৰ্ণবৰ্গ 45^2 = 2025; 75 বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: 75।"
+      "en": "The largest square below the number gives the least amount to be taken away. 45^2 = 2025; 2100 - 2025 = 75. Going one square lower (89 larger) would take away too much. Check: \"2100 - 75 = 2025 = 45^2\".",
+      "as": "সংখ্যাটোৰ তলৰ আটাইতকৈ ডাঙৰ বৰ্গই বাদ দিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 45^2 = 2025; 2100 - 2025 = 75। আৰু এটা বৰ্গ তললৈ গলে (89 বেছি) প্ৰয়োজনতকৈ বেছি বাদ যায়। পৰীক্ষা: \"2100 - 75 = 2025 = 45^2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -2977,8 +2977,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "∛64/∛125 = 4/5 = 4/5. Correct answer: 4/5.",
-      "as": "∛64/∛125 = 4/5 = 4/5। শুদ্ধ উত্তৰ: 4/5।"
+      "en": "The cube root of a fraction is the root of the top over the root of the bottom. ∛64 = 4; ∛125 = 5; 4/5. Halving instead of taking the cube root (0.26) is the square-root mistake. Check: \"4/5 x 4/5 x 4/5 = 64/125\".",
+      "as": "ভগ্নাংশৰ ঘনমূল = ওপৰৰ ঘনমূল ÷ তলৰ ঘনমূল। ∛64 = 4; ∛125 = 5; 4/5। ঘনমূলৰ সলনি আধা কৰিলে (0.26) বৰ্গমূলৰ ভুল হয়। পৰীক্ষা: \"4/5 x 4/5 x 4/5 = 64/125\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -3000,8 +3000,8 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "8",
@@ -3012,14 +3012,14 @@
         "as": "12"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "1",
+        "as": "1"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The expression is (√16 + √9)^2 = (4+3)^2, so the root is 7. Correct answer: 7.",
-      "as": "প্ৰকাশটো (√16 + √9)^2, সেয়ে মূল 7। শুদ্ধ উত্তৰ: 7।"
+      "en": "A sum of two squares plus twice their product is a perfect square, so the root is the roots added. 16 + 9 = 25; 16 x 9 = 144; √16 + √9 = 7. Adding the roots of the first term alone (5) ignores the middle term. Check: \"7^2 = 49\".",
+      "as": "দুটা বৰ্গৰ যোগফল যোগ তাৰ দুগুণ গুণফল এটা পূৰ্ণ বৰ্গ, গতিকে মূল = মূলৰ যোগফল। 16 + 9 = 25; 16 x 9 = 144; √16 + √9 = 7। কেৱল প্ৰথম পদৰ মূল ললে (5) মধ্যপদ পাহৰি যায়। পৰীক্ষা: \"7^2 = 49\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3045,22 +3045,22 @@
         "as": "16√2"
       },
       {
-        "en": "6√4",
-        "as": "6√4"
+        "en": "6√2",
+        "as": "6√2"
       },
       {
         "en": "7√2",
         "as": "7√2"
       },
       {
-        "en": "6√2",
-        "as": "6√2"
+        "en": "6√4",
+        "as": "6√4"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Subtract the coefficients: (11-5)√2 = 6√2. Correct answer: 6√2.",
-      "as": "সহগ বিয়োগ কৰা: (11-5)√2 = 6√2। শুদ্ধ উত্তৰ: 6√2।"
+      "en": "Like surds keep the same number under the root, so their coefficients are subtracted. (11 - 5)√2 = 6√2. Adding the coefficients (16) would reverse the question instead of answering it. Check: \"6√2 + 5√2 = 11√2\".",
+      "as": "সদৃশ কৰণিত মূলৰ তলত একেই সংখ্যা থাকে, গতিকে গুণাংক বাদ দিয়া হয়। (11 - 5)√2 = 6√2। গুণাংক যোগ কৰিলে (16) প্ৰশ্নৰ ওলোটা কাম হয়। পৰীক্ষা: \"6√2 + 5√2 = 11√2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3091,18 +3091,18 @@
         "as": "10304"
       },
       {
-        "en": "10604",
-        "as": "10604"
-      },
-      {
         "en": "10404",
         "as": "10404"
+      },
+      {
+        "en": "10604",
+        "as": "10604"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "102 = 100 + 2; apply the identity to get 10404. Correct answer: 10404.",
-      "as": "102 = 100 + 2; অভেদ প্ৰয়োগ কৰিলে 10404 পোৱা যায়। শুদ্ধ উত্তৰ: 10404।"
+      "en": "A number just below a round base is squared with the base, the small gap, and the gap squared. 100^2 - 2 x 100 x -2 + -2^2 = 10404. Taking off only the first correction (10400) leaves the squared gap out. Check: \"102 x 102 = 10404\".",
+      "as": "ৰাউণ্ড ভিত্তিৰ অলপ তলৰ সংখ্যাৰ বৰ্গত ভিত্তি, সৰু ব্যৱধান আৰু ব্যৱধানৰ বৰ্গ লাগে। 100^2 - 2 x 100 x -2 + -2^2 = 10404। কেৱল প্ৰথম সংশোধন বাদ দিলে (10400) ব্যৱধানৰ বৰ্গ বাদ পৰে। পৰীক্ষা: \"102 x 102 = 10404\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3142,8 +3142,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The unit digit of 247 is 7; its cube ends in 3. Correct answer: 3.",
-      "as": "247 ৰ একক অংক 7; তাৰ ঘনই 3 ত শেষ হয়। শুদ্ধ উত্তৰ: 3।"
+      "en": "Only the unit digit matters in a cube, because every higher place is a multiple of ten. 7 x 7 x 7 = 343; 343 -> 3. Using the square of the unit digit (9) answers the square, not the cube. Check: \"343 - 340 = 3\".",
+      "as": "ঘনত কেৱল এককৰ অংকই কাম কৰে, কাৰণ ওপৰৰ প্ৰতিটো ঠাই দহৰ গুণিতক। 7 x 7 x 7 = 343; 343 -> 3। এককৰ বৰ্গ ললে (9) ঘনৰ সলনি বৰ্গৰ উত্তৰ আহে। পৰীক্ষা: \"343 - 340 = 3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3164,26 +3164,26 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "10",
         "as": "10"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Divide by 5 to remove the unpaired prime factors. Correct answer: 5.",
-      "as": "অযুগ্ম মৌলিক উৎপাদক আঁতৰাবলৈ 5 ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: 5।"
+      "en": "Dividing by the unpaired primes leaves only even exponents behind. 180 = 2^2 x 3^2 x 5^1; 180 / 5 = 36 = 6^2. Dividing by an even power (2) leaves the odd one standing. Check: \"6 x 6 = 36\".",
+      "as": "অযুগ্ম মৌলিক উৎপাদকেৰে হৰণ কৰিলে কেৱল যুগ্ম ঘাত থাকে। 180 = 2^2 x 3^2 x 5^1; 180 / 5 = 36 = 6^2। যুগ্ম ঘাতৰ উৎপাদকেৰে হৰণ কৰিলে (2) অযুগ্মটো তেনেদৰেই থাকে। পৰীক্ষা: \"6 x 6 = 36\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3208,22 +3208,22 @@
         "as": "63"
       },
       {
-        "en": "66",
-        "as": "66"
-      },
-      {
         "en": "64",
         "as": "64"
+      },
+      {
+        "en": "66",
+        "as": "66"
       },
       {
         "en": "65",
         "as": "65"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The largest square below 3200 is 56^2 = 3136; subtract 64. Correct answer: 64.",
-      "as": "3200 তকৈ সৰু সৰ্বাধিক পূৰ্ণবৰ্গ 56^2 = 3136; 64 বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: 64।"
+      "en": "The largest square below the number gives the least amount to be taken away. 56^2 = 3136; 3200 - 3136 = 64. Going one square lower (111 larger) would take away too much. Check: \"3200 - 64 = 3136 = 56^2\".",
+      "as": "সংখ্যাটোৰ তলৰ আটাইতকৈ ডাঙৰ বৰ্গই বাদ দিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 56^2 = 3136; 3200 - 3136 = 64। আৰু এটা বৰ্গ তললৈ গলে (111 বেছি) প্ৰয়োজনতকৈ বেছি বাদ যায়। পৰীক্ষা: \"3200 - 64 = 3136 = 56^2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3262,8 +3262,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "∛216/∛343 = 6/7 = 6/7. Correct answer: 6/7.",
-      "as": "∛216/∛343 = 6/7 = 6/7। শুদ্ধ উত্তৰ: 6/7।"
+      "en": "The cube root of a fraction is the root of the top over the root of the bottom. ∛216 = 6; ∛343 = 7; 6/7. Halving instead of taking the cube root (0.31) is the square-root mistake. Check: \"6/7 x 6/7 x 6/7 = 216/343\".",
+      "as": "ভগ্নাংশৰ ঘনমূল = ওপৰৰ ঘনমূল ÷ তলৰ ঘনমূল। ∛216 = 6; ∛343 = 7; 6/7। ঘনমূলৰ সলনি আধা কৰিলে (0.31) বৰ্গমূলৰ ভুল হয়। পৰীক্ষা: \"6/7 x 6/7 x 6/7 = 216/343\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -3293,18 +3293,18 @@
         "as": "20"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The expression is (√25 + √16)^2 = (5+4)^2, so the root is 9. Correct answer: 9.",
-      "as": "প্ৰকাশটো (√25 + √16)^2, সেয়ে মূল 9। শুদ্ধ উত্তৰ: 9।"
+      "en": "A sum of two squares plus twice their product is a perfect square, so the root is the roots added. 25 + 16 = 41; 25 x 16 = 400; √25 + √16 = 9. Adding the roots of the first term alone (0) ignores the middle term. Check: \"9^2 = 81\".",
+      "as": "দুটা বৰ্গৰ যোগফল যোগ তাৰ দুগুণ গুণফল এটা পূৰ্ণ বৰ্গ, গতিকে মূল = মূলৰ যোগফল। 25 + 16 = 41; 25 x 16 = 400; √25 + √16 = 9। কেৱল প্ৰথম পদৰ মূল ললে (0) মধ্যপদ পাহৰি যায়। পৰীক্ষা: \"9^2 = 81\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3326,26 +3326,26 @@
     },
     "options": [
       {
-        "en": "7√10",
-        "as": "7√10"
+        "en": "7√5",
+        "as": "7√5"
       },
       {
         "en": "8√5",
         "as": "8√5"
       },
       {
-        "en": "7√5",
-        "as": "7√5"
+        "en": "7√10",
+        "as": "7√10"
       },
       {
         "en": "19√5",
         "as": "19√5"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Subtract the coefficients: (13-6)√5 = 7√5. Correct answer: 7√5.",
-      "as": "সহগ বিয়োগ কৰা: (13-6)√5 = 7√5। শুদ্ধ উত্তৰ: 7√5।"
+      "en": "Like surds keep the same number under the root, so their coefficients are subtracted. (13 - 6)√5 = 7√5. Adding the coefficients (19) would reverse the question instead of answering it. Check: \"7√5 + 6√5 = 13√5\".",
+      "as": "সদৃশ কৰণিত মূলৰ তলত একেই সংখ্যা থাকে, গতিকে গুণাংক বাদ দিয়া হয়। (13 - 6)√5 = 7√5। গুণাংক যোগ কৰিলে (19) প্ৰশ্নৰ ওলোটা কাম হয়। পৰীক্ষা: \"7√5 + 6√5 = 13√5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3372,22 +3372,22 @@
         "as": "9309"
       },
       {
-        "en": "9609",
-        "as": "9609"
-      },
-      {
         "en": "9409",
         "as": "9409"
+      },
+      {
+        "en": "9609",
+        "as": "9609"
       },
       {
         "en": "9509",
         "as": "9509"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "97 = 100 - 3; apply the identity to get 9409. Correct answer: 9409.",
-      "as": "97 = 100 - 3; অভেদ প্ৰয়োগ কৰিলে 9409 পোৱা যায়। শুদ্ধ উত্তৰ: 9409।"
+      "en": "A number just below a round base is squared with the base, the small gap, and the gap squared. 100^2 - 2 x 100 x 3 + 3^2 = 9409. Taking off only the first correction (9400) leaves the squared gap out. Check: \"97 x 97 = 9409\".",
+      "as": "ৰাউণ্ড ভিত্তিৰ অলপ তলৰ সংখ্যাৰ বৰ্গত ভিত্তি, সৰু ব্যৱধান আৰু ব্যৱধানৰ বৰ্গ লাগে। 100^2 - 2 x 100 x 3 + 3^2 = 9409। কেৱল প্ৰথম সংশোধন বাদ দিলে (9400) ব্যৱধানৰ বৰ্গ বাদ পৰে। পৰীক্ষা: \"97 x 97 = 9409\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3427,8 +3427,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The unit digit of 356 is 6; its cube ends in 6. Correct answer: 6.",
-      "as": "356 ৰ একক অংক 6; তাৰ ঘনই 6 ত শেষ হয়। শুদ্ধ উত্তৰ: 6।"
+      "en": "Only the unit digit matters in a cube, because every higher place is a multiple of ten. 6 x 6 x 6 = 216; 216 -> 6. Using the square of the unit digit (6) answers the square, not the cube. Check: \"216 - 210 = 6\".",
+      "as": "ঘনত কেৱল এককৰ অংকই কাম কৰে, কাৰণ ওপৰৰ প্ৰতিটো ঠাই দহৰ গুণিতক। 6 x 6 x 6 = 216; 216 -> 6। এককৰ বৰ্গ ললে (6) ঘনৰ সলনি বৰ্গৰ উত্তৰ আহে। পৰীক্ষা: \"216 - 210 = 6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3453,22 +3453,22 @@
         "as": "14"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "8",
         "as": "8"
       },
       {
-        "en": "6",
-        "as": "6"
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Divide by 7 to remove the unpaired prime factors. Correct answer: 7.",
-      "as": "অযুগ্ম মৌলিক উৎপাদক আঁতৰাবলৈ 7 ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: 7।"
+      "en": "Dividing by the unpaired primes leaves only even exponents behind. 252 = 2^2 x 3^2 x 7^1; 252 / 7 = 36 = 6^2. Dividing by an even power (2) leaves the odd one standing. Check: \"6 x 6 = 36\".",
+      "as": "অযুগ্ম মৌলিক উৎপাদকেৰে হৰণ কৰিলে কেৱল যুগ্ম ঘাত থাকে। 252 = 2^2 x 3^2 x 7^1; 252 / 7 = 36 = 6^2। যুগ্ম ঘাতৰ উৎপাদকেৰে হৰণ কৰিলে (2) অযুগ্মটো তেনেদৰেই থাকে। পৰীক্ষা: \"6 x 6 = 36\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3489,12 +3489,12 @@
     },
     "options": [
       {
-        "en": "13",
-        "as": "13"
-      },
-      {
         "en": "11",
         "as": "11"
+      },
+      {
+        "en": "13",
+        "as": "13"
       },
       {
         "en": "12",
@@ -3505,10 +3505,10 @@
         "as": "10"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The largest square below 4500 is 67^2 = 4489; subtract 11. Correct answer: 11.",
-      "as": "4500 তকৈ সৰু সৰ্বাধিক পূৰ্ণবৰ্গ 67^2 = 4489; 11 বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: 11।"
+      "en": "The largest square below the number gives the least amount to be taken away. 67^2 = 4489; 4500 - 4489 = 11. Going one square lower (133 larger) would take away too much. Check: \"4500 - 11 = 4489 = 67^2\".",
+      "as": "সংখ্যাটোৰ তলৰ আটাইতকৈ ডাঙৰ বৰ্গই বাদ দিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 67^2 = 4489; 4500 - 4489 = 11। আৰু এটা বৰ্গ তললৈ গলে (133 বেছি) প্ৰয়োজনতকৈ বেছি বাদ যায়। পৰীক্ষা: \"4500 - 11 = 4489 = 67^2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3547,8 +3547,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "∛512/∛729 = 8/9 = 8/9. Correct answer: 8/9.",
-      "as": "∛512/∛729 = 8/9 = 8/9। শুদ্ধ উত্তৰ: 8/9।"
+      "en": "The cube root of a fraction is the root of the top over the root of the bottom. ∛512 = 8; ∛729 = 9; 8/9. Halving instead of taking the cube root (0.35) is the square-root mistake. Check: \"8/9 x 8/9 x 8/9 = 512/729\".",
+      "as": "ভগ্নাংশৰ ঘনমূল = ওপৰৰ ঘনমূল ÷ তলৰ ঘনমূল। ∛512 = 8; ∛729 = 9; 8/9। ঘনমূলৰ সলনি আধা কৰিলে (0.35) বৰ্গমূলৰ ভুল হয়। পৰীক্ষা: \"8/9 x 8/9 x 8/9 = 512/729\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -3574,22 +3574,22 @@
         "as": "30"
       },
       {
-        "en": "11",
-        "as": "11"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "12",
         "as": "12"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The expression is (√36 + √25)^2 = (6+5)^2, so the root is 11. Correct answer: 11.",
-      "as": "প্ৰকাশটো (√36 + √25)^2, সেয়ে মূল 11। শুদ্ধ উত্তৰ: 11।"
+      "en": "A sum of two squares plus twice their product is a perfect square, so the root is the roots added. 36 + 25 = 61; 36 x 25 = 900; √36 + √25 = 11. Adding the roots of the first term alone (0) ignores the middle term. Check: \"11^2 = 121\".",
+      "as": "দুটা বৰ্গৰ যোগফল যোগ তাৰ দুগুণ গুণফল এটা পূৰ্ণ বৰ্গ, গতিকে মূল = মূলৰ যোগফল। 36 + 25 = 61; 36 x 25 = 900; √36 + √25 = 11। কেৱল প্ৰথম পদৰ মূল ললে (0) মধ্যপদ পাহৰি যায়। পৰীক্ষা: \"11^2 = 121\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3615,22 +3615,22 @@
         "as": "9√6"
       },
       {
-        "en": "8√6",
-        "as": "8√6"
+        "en": "8√12",
+        "as": "8√12"
       },
       {
         "en": "22√6",
         "as": "22√6"
       },
       {
-        "en": "8√12",
-        "as": "8√12"
+        "en": "8√6",
+        "as": "8√6"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Subtract the coefficients: (15-7)√6 = 8√6. Correct answer: 8√6.",
-      "as": "সহগ বিয়োগ কৰা: (15-7)√6 = 8√6। শুদ্ধ উত্তৰ: 8√6।"
+      "en": "Like surds keep the same number under the root, so their coefficients are subtracted. (15 - 7)√6 = 8√6. Adding the coefficients (22) would reverse the question instead of answering it. Check: \"8√6 + 7√6 = 15√6\".",
+      "as": "সদৃশ কৰণিত মূলৰ তলত একেই সংখ্যা থাকে, গতিকে গুণাংক বাদ দিয়া হয়। (15 - 7)√6 = 8√6। গুণাংক যোগ কৰিলে (22) প্ৰশ্নৰ ওলোটা কাম হয়। পৰীক্ষা: \"8√6 + 7√6 = 15√6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3653,12 +3653,12 @@
     },
     "options": [
       {
-        "en": "10809",
-        "as": "10809"
-      },
-      {
         "en": "10609",
         "as": "10609"
+      },
+      {
+        "en": "10809",
+        "as": "10809"
       },
       {
         "en": "10709",
@@ -3669,10 +3669,10 @@
         "as": "10509"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "103 = 100 + 3; apply the identity to get 10609. Correct answer: 10609.",
-      "as": "103 = 100 + 3; অভেদ প্ৰয়োগ কৰিলে 10609 পোৱা যায়। শুদ্ধ উত্তৰ: 10609।"
+      "en": "A number just below a round base is squared with the base, the small gap, and the gap squared. 100^2 - 2 x 100 x -3 + -3^2 = 10609. Taking off only the first correction (10600) leaves the squared gap out. Check: \"103 x 103 = 10609\".",
+      "as": "ৰাউণ্ড ভিত্তিৰ অলপ তলৰ সংখ্যাৰ বৰ্গত ভিত্তি, সৰু ব্যৱধান আৰু ব্যৱধানৰ বৰ্গ লাগে। 100^2 - 2 x 100 x -3 + -3^2 = 10609। কেৱল প্ৰথম সংশোধন বাদ দিলে (10600) ব্যৱধানৰ বৰ্গ বাদ পৰে। পৰীক্ষা: \"103 x 103 = 10609\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3712,8 +3712,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The unit digit of 489 is 9; its cube ends in 9. Correct answer: 9.",
-      "as": "489 ৰ একক অংক 9; তাৰ ঘনই 9 ত শেষ হয়। শুদ্ধ উত্তৰ: 9।"
+      "en": "Only the unit digit matters in a cube, because every higher place is a multiple of ten. 9 x 9 x 9 = 729; 729 -> 9. Using the square of the unit digit (1) answers the square, not the cube. Check: \"729 - 720 = 9\".",
+      "as": "ঘনত কেৱল এককৰ অংকই কাম কৰে, কাৰণ ওপৰৰ প্ৰতিটো ঠাই দহৰ গুণিতক। 9 x 9 x 9 = 729; 729 -> 9। এককৰ বৰ্গ ললে (1) ঘনৰ সলনি বৰ্গৰ উত্তৰ আহে। পৰীক্ষা: \"729 - 720 = 9\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3734,26 +3734,26 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply by 3 to make every prime exponent a multiple of 3. Correct answer: 3.",
-      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত 3 ৰ গুণিতক কৰিবলৈ 3 ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: 3।"
+      "en": "A cube needs every prime exponent to be a multiple of three, so the shortfall is supplied. 72 = 2^3 x 3^2; 72 x 3 = 216 = 6^3. Multiplying by 2 (144) moves the exponent to four and still misses a cube. Check: \"72 x 3 = 216; 6^3 = 216\".",
+      "as": "ঘনলৈ প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত তিনিৰ গুণিতক হব লাগে, গতিকে কমিটো যোগোৱা হয়। 72 = 2^3 x 3^2; 72 x 3 = 216 = 6^3। 2 ৰে পূৰণ কৰিলে (144) ঘাত চাৰি হয় আৰু ঘন সম্পূৰ্ণ নহয়। পৰীক্ষা: \"72 x 3 = 216; 6^3 = 216\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3774,8 +3774,8 @@
     },
     "options": [
       {
-        "en": "197",
-        "as": "197"
+        "en": "199",
+        "as": "199"
       },
       {
         "en": "198",
@@ -3786,14 +3786,14 @@
         "as": "196"
       },
       {
-        "en": "199",
-        "as": "199"
+        "en": "197",
+        "as": "197"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The next cube is 13^3 = 2197; add 197. Correct answer: 197.",
-      "as": "পৰৱৰ্তী পূৰ্ণঘন 13^3 = 2197; 197 যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: 197।"
+      "en": "The next cube above the number gives the least amount to be added. 13^3 = 2197; 2197 - 2000 = 197. Using the cube below (272) would be a subtraction, not an addition. Check: \"2000 + 197 = 2197 = 13^3\".",
+      "as": "সংখ্যাটোৰ ওপৰৰ পৰৱৰ্তী ঘনই যোগ কৰিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 13^3 = 2197; 2197 - 2000 = 197। তলৰ ঘন ললে (272) যোগ নহৈ বাদ পৰে। পৰীক্ষা: \"2000 + 197 = 2197 = 13^3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3832,8 +3832,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "12^3 = 1728, so ∛1728 = 12. Correct answer: 12.",
-      "as": "12^3 = 1728, সেয়ে ∛1728 = 12। শুদ্ধ উত্তৰ: 12।"
+      "en": "A perfect cube has its root in every group of three equal prime factors. 1728 = 2^6 x 3^3; ∛1728 = 12. Halving the number (864) is the square-root habit, not a cube root. Check: \"12 x 12 x 12 = 1728\".",
+      "as": "পূৰ্ণ ঘনত প্ৰতিটো তিনি সমান মৌলিক উৎপাদকৰ দলৰ পৰা এটা মূল আহে। 1728 = 2^6 x 3^3; ∛1728 = 12। সংখ্যা আধা কৰিলে (864) বৰ্গমূলৰ অভ্যাস, ঘনমূল নহয়। পৰীক্ষা: \"12 x 12 x 12 = 1728\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -3854,12 +3854,12 @@
     },
     "options": [
       {
-        "en": "0.8",
-        "as": "0.8"
-      },
-      {
         "en": "0.9",
         "as": "0.9"
+      },
+      {
+        "en": "0.8",
+        "as": "0.8"
       },
       {
         "en": "0.7",
@@ -3870,10 +3870,10 @@
         "as": "1.6"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "√0.64 = 0.8. Correct answer: 0.8.",
-      "as": "√0.64 = 0.8। শুদ্ধ উত্তৰ: 0.8।"
+      "en": "A decimal square root is taken on the fraction, because the square of a tenth is a hundredth. 16 = 4^2; 25 = 5^2; 4/5 = 0.8. Reading the decimal point one place out (8) doubles the answer. Check: \"0.8 x 0.8 = 0.64\".",
+      "as": "দশমিকৰ বৰ্গমূল ভগ্নাংশত উলিওৱা হয়, কাৰণ এক দশাংশৰ বৰ্গ এক শতাংশ। 16 = 4^2; 25 = 5^2; 4/5 = 0.8। দশমিকৰ ঠাই এটা বেলেগকৈ ললে (8) উত্তৰ দুগুণ হয়। পৰীক্ষা: \"0.8 x 0.8 = 0.64\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -3902,18 +3902,18 @@
         "as": "1"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply by 2 to make every prime exponent a multiple of 3. Correct answer: 2.",
-      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত 3 ৰ গুণিতক কৰিবলৈ 2 ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: 2।"
+      "en": "A cube needs every prime exponent to be a multiple of three, so the shortfall is supplied. 108 = 2^2 x 3^3; 108 x 2 = 216 = 6^3. Multiplying by 2 (216) moves the exponent to four and still misses a cube. Check: \"108 x 2 = 216; 6^3 = 216\".",
+      "as": "ঘনলৈ প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত তিনিৰ গুণিতক হব লাগে, গতিকে কমিটো যোগোৱা হয়। 108 = 2^2 x 3^3; 108 x 2 = 216 = 6^3। 2 ৰে পূৰণ কৰিলে (216) ঘাত চাৰি হয় আৰু ঘন সম্পূৰ্ণ নহয়। পৰীক্ষা: \"108 x 2 = 216; 6^3 = 216\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3952,8 +3952,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The next cube is 15^3 = 3375; add 375. Correct answer: 375.",
-      "as": "পৰৱৰ্তী পূৰ্ণঘন 15^3 = 3375; 375 যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: 375।"
+      "en": "The next cube above the number gives the least amount to be added. 15^3 = 3375; 3375 - 3000 = 375. Using the cube below (256) would be a subtraction, not an addition. Check: \"3000 + 375 = 3375 = 15^3\".",
+      "as": "সংখ্যাটোৰ ওপৰৰ পৰৱৰ্তী ঘনই যোগ কৰিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 15^3 = 3375; 3375 - 3000 = 375। তলৰ ঘন ললে (256) যোগ নহৈ বাদ পৰে। পৰীক্ষা: \"3000 + 375 = 3375 = 15^3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3974,8 +3974,8 @@
     },
     "options": [
       {
-        "en": "16",
-        "as": "16"
+        "en": "15",
+        "as": "15"
       },
       {
         "en": "14",
@@ -3986,14 +3986,14 @@
         "as": "17"
       },
       {
-        "en": "15",
-        "as": "15"
+        "en": "16",
+        "as": "16"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "15^3 = 3375, so ∛3375 = 15. Correct answer: 15.",
-      "as": "15^3 = 3375, সেয়ে ∛3375 = 15। শুদ্ধ উত্তৰ: 15।"
+      "en": "A perfect cube has its root in every group of three equal prime factors. 3375 = 3^3 x 5^3; ∛3375 = 15. Halving the number (1687) is the square-root habit, not a cube root. Check: \"15 x 15 x 15 = 3375\".",
+      "as": "পূৰ্ণ ঘনত প্ৰতিটো তিনি সমান মৌলিক উৎপাদকৰ দলৰ পৰা এটা মূল আহে। 3375 = 3^3 x 5^3; ∛3375 = 15। সংখ্যা আধা কৰিলে (1687) বৰ্গমূলৰ অভ্যাস, ঘনমূল নহয়। পৰীক্ষা: \"15 x 15 x 15 = 3375\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -4018,22 +4018,22 @@
         "as": "1.3"
       },
       {
-        "en": "1.1",
-        "as": "1.1"
+        "en": "1.2",
+        "as": "1.2"
       },
       {
         "en": "2.4",
         "as": "2.4"
       },
       {
-        "en": "1.2",
-        "as": "1.2"
+        "en": "1.1",
+        "as": "1.1"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "√1.44 = 1.2. Correct answer: 1.2.",
-      "as": "√1.44 = 1.2। শুদ্ধ উত্তৰ: 1.2।"
+      "en": "A decimal square root is taken on the fraction, because the square of a tenth is a hundredth. 36 = 6^2; 25 = 5^2; 6/5 = 1.2. Reading the decimal point one place out (12) doubles the answer. Check: \"1.2 x 1.2 = 1.44\".",
+      "as": "দশমিকৰ বৰ্গমূল ভগ্নাংশত উলিওৱা হয়, কাৰণ এক দশাংশৰ বৰ্গ এক শতাংশ। 36 = 6^2; 25 = 5^2; 6/5 = 1.2। দশমিকৰ ঠাই এটা বেলেগকৈ ললে (12) উত্তৰ দুগুণ হয়। পৰীক্ষা: \"1.2 x 1.2 = 1.44\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -4072,8 +4072,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply by 150 to make every prime exponent a multiple of 3. Correct answer: 150.",
-      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত 3 ৰ গুণিতক কৰিবলৈ 150 ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: 150।"
+      "en": "A cube needs every prime exponent to be a multiple of three, so the shortfall is supplied. 180 = 2^2 x 3^2 x 5^1; 180 x 150 = 27000 = 30^3. Multiplying by 2 (360) moves the exponent to four and still misses a cube. Check: \"180 x 150 = 27000; 30^3 = 27000\".",
+      "as": "ঘনলৈ প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত তিনিৰ গুণিতক হব লাগে, গতিকে কমিটো যোগোৱা হয়। 180 = 2^2 x 3^2 x 5^1; 180 x 150 = 27000 = 30^3। 2 ৰে পূৰণ কৰিলে (360) ঘাত চাৰি হয় আৰু ঘন সম্পূৰ্ণ নহয়। পৰীক্ষা: \"180 x 150 = 27000; 30^3 = 27000\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4102,18 +4102,18 @@
         "as": "834"
       },
       {
-        "en": "832",
-        "as": "832"
-      },
-      {
         "en": "833",
         "as": "833"
+      },
+      {
+        "en": "832",
+        "as": "832"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The next cube is 18^3 = 5832; add 832. Correct answer: 832.",
-      "as": "পৰৱৰ্তী পূৰ্ণঘন 18^3 = 5832; 832 যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: 832।"
+      "en": "The next cube above the number gives the least amount to be added. 18^3 = 5832; 5832 - 5000 = 832. Using the cube below (87) would be a subtraction, not an addition. Check: \"5000 + 832 = 5832 = 18^3\".",
+      "as": "সংখ্যাটোৰ ওপৰৰ পৰৱৰ্তী ঘনই যোগ কৰিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 18^3 = 5832; 5832 - 5000 = 832। তলৰ ঘন ললে (87) যোগ নহৈ বাদ পৰে। পৰীক্ষা: \"5000 + 832 = 5832 = 18^3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4134,26 +4134,26 @@
     },
     "options": [
       {
-        "en": "17",
-        "as": "17"
+        "en": "18",
+        "as": "18"
       },
       {
         "en": "20",
         "as": "20"
       },
       {
-        "en": "18",
-        "as": "18"
+        "en": "17",
+        "as": "17"
       },
       {
         "en": "19",
         "as": "19"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "18^3 = 5832, so ∛5832 = 18. Correct answer: 18.",
-      "as": "18^3 = 5832, সেয়ে ∛5832 = 18। শুদ্ধ উত্তৰ: 18।"
+      "en": "A perfect cube has its root in every group of three equal prime factors. 5832 = 2^3 x 3^6; ∛5832 = 18. Halving the number (2916) is the square-root habit, not a cube root. Check: \"18 x 18 x 18 = 5832\".",
+      "as": "পূৰ্ণ ঘনত প্ৰতিটো তিনি সমান মৌলিক উৎপাদকৰ দলৰ পৰা এটা মূল আহে। 5832 = 2^3 x 3^6; ∛5832 = 18। সংখ্যা আধা কৰিলে (2916) বৰ্গমূলৰ অভ্যাস, ঘনমূল নহয়। পৰীক্ষা: \"18 x 18 x 18 = 5832\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -4178,22 +4178,22 @@
         "as": "1.4"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "1.5",
         "as": "1.5"
+      },
+      {
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "1.6",
         "as": "1.6"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "√2.25 = 1.5. Correct answer: 1.5.",
-      "as": "√2.25 = 1.5। শুদ্ধ উত্তৰ: 1.5।"
+      "en": "A decimal square root is taken on the fraction, because the square of a tenth is a hundredth. 9 = 3^2; 4 = 2^2; 3/2 = 1.5. Reading the decimal point one place out (15) doubles the answer. Check: \"1.5 x 1.5 = 2.25\".",
+      "as": "দশমিকৰ বৰ্গমূল ভগ্নাংশত উলিওৱা হয়, কাৰণ এক দশাংশৰ বৰ্গ এক শতাংশ। 9 = 3^2; 4 = 2^2; 3/2 = 1.5। দশমিকৰ ঠাই এটা বেলেগকৈ ললে (15) উত্তৰ দুগুণ হয়। পৰীক্ষা: \"1.5 x 1.5 = 2.25\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -4218,22 +4218,22 @@
         "as": "588"
       },
       {
-        "en": "294",
-        "as": "294"
-      },
-      {
         "en": "295",
         "as": "295"
+      },
+      {
+        "en": "294",
+        "as": "294"
       },
       {
         "en": "293",
         "as": "293"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply by 294 to make every prime exponent a multiple of 3. Correct answer: 294.",
-      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত 3 ৰ গুণিতক কৰিবলৈ 294 ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: 294।"
+      "en": "A cube needs every prime exponent to be a multiple of three, so the shortfall is supplied. 252 = 2^2 x 3^2 x 7^1; 252 x 294 = 74088 = 42^3. Multiplying by 2 (504) moves the exponent to four and still misses a cube. Check: \"252 x 294 = 74088; 42^3 = 74088\".",
+      "as": "ঘনলৈ প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত তিনিৰ গুণিতক হব লাগে, গতিকে কমিটো যোগোৱা হয়। 252 = 2^2 x 3^2 x 7^1; 252 x 294 = 74088 = 42^3। 2 ৰে পূৰণ কৰিলে (504) ঘাত চাৰি হয় আৰু ঘন সম্পূৰ্ণ নহয়। পৰীক্ষা: \"252 x 294 = 74088; 42^3 = 74088\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4258,22 +4258,22 @@
         "as": "1002"
       },
       {
-        "en": "1000",
-        "as": "1000"
+        "en": "999",
+        "as": "999"
       },
       {
         "en": "1001",
         "as": "1001"
       },
       {
-        "en": "999",
-        "as": "999"
+        "en": "1000",
+        "as": "1000"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The next cube is 20^3 = 8000; add 1000. Correct answer: 1000.",
-      "as": "পৰৱৰ্তী পূৰ্ণঘন 20^3 = 8000; 1000 যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: 1000।"
+      "en": "The next cube above the number gives the least amount to be added. 20^3 = 8000; 8000 - 7000 = 1000. Using the cube below (141) would be a subtraction, not an addition. Check: \"7000 + 1000 = 8000 = 20^3\".",
+      "as": "সংখ্যাটোৰ ওপৰৰ পৰৱৰ্তী ঘনই যোগ কৰিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 20^3 = 8000; 8000 - 7000 = 1000। তলৰ ঘন ললে (141) যোগ নহৈ বাদ পৰে। পৰীক্ষা: \"7000 + 1000 = 8000 = 20^3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4294,12 +4294,12 @@
     },
     "options": [
       {
-        "en": "23",
-        "as": "23"
-      },
-      {
         "en": "21",
         "as": "21"
+      },
+      {
+        "en": "23",
+        "as": "23"
       },
       {
         "en": "22",
@@ -4310,10 +4310,10 @@
         "as": "20"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "21^3 = 9261, so ∛9261 = 21. Correct answer: 21.",
-      "as": "21^3 = 9261, সেয়ে ∛9261 = 21। শুদ্ধ উত্তৰ: 21।"
+      "en": "A perfect cube has its root in every group of three equal prime factors. 9261 = 3^3 x 7^3; ∛9261 = 21. Halving the number (4630) is the square-root habit, not a cube root. Check: \"21 x 21 x 21 = 9261\".",
+      "as": "পূৰ্ণ ঘনত প্ৰতিটো তিনি সমান মৌলিক উৎপাদকৰ দলৰ পৰা এটা মূল আহে। 9261 = 3^3 x 7^3; ∛9261 = 21। সংখ্যা আধা কৰিলে (4630) বৰ্গমূলৰ অভ্যাস, ঘনমূল নহয়। পৰীক্ষা: \"21 x 21 x 21 = 9261\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Cube_root",
     "difficulty": "hard",
@@ -4352,8 +4352,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "√6.25 = 2.5. Correct answer: 2.5.",
-      "as": "√6.25 = 2.5। শুদ্ধ উত্তৰ: 2.5।"
+      "en": "A decimal square root is taken on the fraction, because the square of a tenth is a hundredth. 25 = 5^2; 4 = 2^2; 5/2 = 2.5. Reading the decimal point one place out (25) doubles the answer. Check: \"2.5 x 2.5 = 6.25\".",
+      "as": "দশমিকৰ বৰ্গমূল ভগ্নাংশত উলিওৱা হয়, কাৰণ এক দশাংশৰ বৰ্গ এক শতাংশ। 25 = 5^2; 4 = 2^2; 5/2 = 2.5। দশমিকৰ ঠাই এটা বেলেগকৈ ললে (25) উত্তৰ দুগুণ হয়। পৰীক্ষা: \"2.5 x 2.5 = 6.25\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -4374,26 +4374,26 @@
     },
     "options": [
       {
-        "en": "9",
-        "as": "9"
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "10",
         "as": "10"
       },
       {
-        "en": "8",
-        "as": "8"
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "18",
         "as": "18"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Divide by 9 to remove the prime powers not divisible by 3. Correct answer: 9.",
-      "as": "3 ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ 9 ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: 9।"
+      "en": "Dividing by the prime powers that are not complete triples leaves only cube exponents. 72 = 2^3 x 3^2; 72 / 9 = 8 = 2^3. Dividing by 8 would leave 9, which is not a whole cube. Check: \"2^3 = 8; 8 x 9 = 72\".",
+      "as": "সম্পূৰ্ণ তিনিৰ দল নোহোৱা মৌলিক ঘাতেৰে হৰণ কৰিলে কেৱল ঘন ঘাত থাকে। 72 = 2^3 x 3^2; 72 / 9 = 8 = 2^3। 8 ৰে হৰণ কৰিলে 9 থাকে, যি পূৰ্ণ ঘন নহয়। পৰীক্ষা: \"2^3 = 8; 8 x 9 = 72\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4414,8 +4414,8 @@
     },
     "options": [
       {
-        "en": "272",
-        "as": "272"
+        "en": "274",
+        "as": "274"
       },
       {
         "en": "273",
@@ -4426,14 +4426,14 @@
         "as": "271"
       },
       {
-        "en": "274",
-        "as": "274"
+        "en": "272",
+        "as": "272"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The largest cube below 2000 is 12^3 = 1728; subtract 272. Correct answer: 272.",
-      "as": "2000 তকৈ সৰু সৰ্বাধিক পূৰ্ণঘন 12^3 = 1728; 272 বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: 272।"
+      "en": "The largest cube below the number gives the least amount to be taken away. 12^3 = 1728; 2000 - 1728 = 272. Using the next cube up (197) would need an addition instead. Check: \"2000 - 272 = 1728 = 12^3\".",
+      "as": "সংখ্যাটোৰ তলৰ আটাইতকৈ ডাঙৰ ঘনই বাদ দিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 12^3 = 1728; 2000 - 1728 = 272। ওপৰৰ ঘন ললে (197) যোগ কৰিব লাগিব। পৰীক্ষা: \"2000 - 272 = 1728 = 12^3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4472,8 +4472,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "43^2 = 1849, so √1849 = 43. Correct answer: 43.",
-      "as": "43^2 = 1849, সেয়ে √1849 = 43। শুদ্ধ উত্তৰ: 43।"
+      "en": "The square root of a perfect square is the number whose square it is. 43 x 43 = 1849; √1849 = 43. One more than the root (44) squares past the given number. Check: \"43 x 43 = 1849\".",
+      "as": "পূৰ্ণ বৰ্গৰ বৰ্গমূল = যি সংখ্যাৰ বৰ্গ সেয়া। 43 x 43 = 1849; √1849 = 43। মূলতকৈ এটা বেছি ললে (44) দিয়া সংখ্যাৰ পৰা ওপৰলৈ যায়। পৰীক্ষা: \"43 x 43 = 1849\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -4498,22 +4498,22 @@
         "as": "5"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "8",
         "as": "8"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Divide by 4 to remove the prime powers not divisible by 3. Correct answer: 4.",
-      "as": "3 ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ 4 ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: 4।"
+      "en": "Dividing by the prime powers that are not complete triples leaves only cube exponents. 108 = 2^2 x 3^3; 108 / 4 = 27 = 3^3. Dividing by 8 would leave 13.5, which is not a whole cube. Check: \"3^3 = 27; 27 x 4 = 108\".",
+      "as": "সম্পূৰ্ণ তিনিৰ দল নোহোৱা মৌলিক ঘাতেৰে হৰণ কৰিলে কেৱল ঘন ঘাত থাকে। 108 = 2^2 x 3^3; 108 / 4 = 27 = 3^3। 8 ৰে হৰণ কৰিলে 13.5 থাকে, যি পূৰ্ণ ঘন নহয়। পৰীক্ষা: \"3^3 = 27; 27 x 4 = 108\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4542,18 +4542,18 @@
         "as": "255"
       },
       {
-        "en": "258",
-        "as": "258"
-      },
-      {
         "en": "256",
         "as": "256"
+      },
+      {
+        "en": "258",
+        "as": "258"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The largest cube below 3000 is 14^3 = 2744; subtract 256. Correct answer: 256.",
-      "as": "3000 তকৈ সৰু সৰ্বাধিক পূৰ্ণঘন 14^3 = 2744; 256 বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: 256।"
+      "en": "The largest cube below the number gives the least amount to be taken away. 14^3 = 2744; 3000 - 2744 = 256. Using the next cube up (375) would need an addition instead. Check: \"3000 - 256 = 2744 = 14^3\".",
+      "as": "সংখ্যাটোৰ তলৰ আটাইতকৈ ডাঙৰ ঘনই বাদ দিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 14^3 = 2744; 3000 - 2744 = 256। ওপৰৰ ঘন ললে (375) যোগ কৰিব লাগিব। পৰীক্ষা: \"3000 - 256 = 2744 = 14^3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4592,8 +4592,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "49^2 = 2401, so √2401 = 49. Correct answer: 49.",
-      "as": "49^2 = 2401, সেয়ে √2401 = 49। শুদ্ধ উত্তৰ: 49।"
+      "en": "The square root of a perfect square is the number whose square it is. 49 x 49 = 2401; √2401 = 49. One more than the root (50) squares past the given number. Check: \"49 x 49 = 2401\".",
+      "as": "পূৰ্ণ বৰ্গৰ বৰ্গমূল = যি সংখ্যাৰ বৰ্গ সেয়া। 49 x 49 = 2401; √2401 = 49। মূলতকৈ এটা বেছি ললে (50) দিয়া সংখ্যাৰ পৰা ওপৰলৈ যায়। পৰীক্ষা: \"49 x 49 = 2401\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -4609,31 +4609,31 @@
   },
   {
     "q": {
-      "en": "What is the least number by which 180 must be divided so that the quotient is a perfect cube?",
-      "as": "180 ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
+      "en": "What is the least number by which 192 must be divided so that the quotient is a perfect cube?",
+      "as": "192 ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণ ঘন হব?"
     },
     "options": [
       {
-        "en": "179",
-        "as": "179"
+        "en": "3",
+        "as": "3"
       },
       {
-        "en": "360",
-        "as": "360"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "180",
-        "as": "180"
+        "en": "4",
+        "as": "4"
       },
       {
-        "en": "181",
-        "as": "181"
+        "en": "6",
+        "as": "6"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Divide by 180 to remove the prime powers not divisible by 3. Correct answer: 180.",
-      "as": "3 ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ 180 ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: 180।"
+      "en": "Dividing by the prime powers that are not complete triples leaves only cube exponents. 192 = 2^6 x 3^1; 192 / 3 = 64 = 4^3. Dividing by 8 would leave 24, which is not a whole cube. Check: \"4^3 = 64; 64 x 3 = 192\".",
+      "as": "সম্পূৰ্ণ তিনিৰ দল নোহোৱা মৌলিক ঘাতেৰে হৰণ কৰিলে কেৱল ঘন ঘাত থাকে। 192 = 2^6 x 3^1; 192 / 3 = 64 = 4^3। 8 ৰে হৰণ কৰিলে 24 থাকে, যি পূৰ্ণ ঘন নহয়। পৰীক্ষা: \"4^3 = 64; 64 x 3 = 192\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4643,7 +4643,7 @@
     ],
     "_kind": "div_cube",
     "_args": [
-      180
+      192
     ],
     "id": "square-cube-roots-071"
   },
@@ -4658,22 +4658,22 @@
         "as": "86"
       },
       {
-        "en": "89",
-        "as": "89"
-      },
-      {
         "en": "87",
         "as": "87"
+      },
+      {
+        "en": "89",
+        "as": "89"
       },
       {
         "en": "88",
         "as": "88"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The largest cube below 5000 is 17^3 = 4913; subtract 87. Correct answer: 87.",
-      "as": "5000 তকৈ সৰু সৰ্বাধিক পূৰ্ণঘন 17^3 = 4913; 87 বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: 87।"
+      "en": "The largest cube below the number gives the least amount to be taken away. 17^3 = 4913; 5000 - 4913 = 87. Using the next cube up (832) would need an addition instead. Check: \"5000 - 87 = 4913 = 17^3\".",
+      "as": "সংখ্যাটোৰ তলৰ আটাইতকৈ ডাঙৰ ঘনই বাদ দিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 17^3 = 4913; 5000 - 4913 = 87। ওপৰৰ ঘন ললে (832) যোগ কৰিব লাগিব। পৰীক্ষা: \"5000 - 87 = 4913 = 17^3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4712,8 +4712,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "64^2 = 4096, so √4096 = 64. Correct answer: 64.",
-      "as": "64^2 = 4096, সেয়ে √4096 = 64। শুদ্ধ উত্তৰ: 64।"
+      "en": "The square root of a perfect square is the number whose square it is. 64 x 64 = 4096; √4096 = 64. One more than the root (65) squares past the given number. Check: \"64 x 64 = 4096\".",
+      "as": "পূৰ্ণ বৰ্গৰ বৰ্গমূল = যি সংখ্যাৰ বৰ্গ সেয়া। 64 x 64 = 4096; √4096 = 64। মূলতকৈ এটা বেছি ললে (65) দিয়া সংখ্যাৰ পৰা ওপৰলৈ যায়। পৰীক্ষা: \"64 x 64 = 4096\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
@@ -4729,31 +4729,31 @@
   },
   {
     "q": {
-      "en": "What is the least number by which 252 must be divided so that the quotient is a perfect cube?",
-      "as": "252 ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
+      "en": "What is the least number by which 200 must be divided so that the quotient is a perfect cube?",
+      "as": "200 ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণ ঘন হব?"
     },
     "options": [
       {
-        "en": "504",
-        "as": "504"
+        "en": "24",
+        "as": "24"
       },
       {
-        "en": "252",
-        "as": "252"
+        "en": "26",
+        "as": "26"
       },
       {
-        "en": "253",
-        "as": "253"
+        "en": "28",
+        "as": "28"
       },
       {
-        "en": "251",
-        "as": "251"
+        "en": "25",
+        "as": "25"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Divide by 252 to remove the prime powers not divisible by 3. Correct answer: 252.",
-      "as": "3 ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ 252 ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: 252।"
+      "en": "Dividing by the prime powers that are not complete triples leaves only cube exponents. 200 = 2^3 x 5^2; 200 / 25 = 8 = 2^3. Dividing by 8 would leave 25, which is not a whole cube. Check: \"2^3 = 8; 8 x 25 = 200\".",
+      "as": "সম্পূৰ্ণ তিনিৰ দল নোহোৱা মৌলিক ঘাতেৰে হৰণ কৰিলে কেৱল ঘন ঘাত থাকে। 200 = 2^3 x 5^2; 200 / 25 = 8 = 2^3। 8 ৰে হৰণ কৰিলে 25 থাকে, যি পূৰ্ণ ঘন নহয়। পৰীক্ষা: \"2^3 = 8; 8 x 25 = 200\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4763,7 +4763,7 @@
     ],
     "_kind": "div_cube",
     "_args": [
-      252
+      200
     ],
     "id": "square-cube-roots-072"
   },
@@ -4774,12 +4774,12 @@
     },
     "options": [
       {
-        "en": "143",
-        "as": "143"
-      },
-      {
         "en": "141",
         "as": "141"
+      },
+      {
+        "en": "143",
+        "as": "143"
       },
       {
         "en": "142",
@@ -4790,10 +4790,10 @@
         "as": "140"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The largest cube below 7000 is 19^3 = 6859; subtract 141. Correct answer: 141.",
-      "as": "7000 তকৈ সৰু সৰ্বাধিক পূৰ্ণঘন 19^3 = 6859; 141 বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: 141।"
+      "en": "The largest cube below the number gives the least amount to be taken away. 19^3 = 6859; 7000 - 6859 = 141. Using the next cube up (1000) would need an addition instead. Check: \"7000 - 141 = 6859 = 19^3\".",
+      "as": "সংখ্যাটোৰ তলৰ আটাইতকৈ ডাঙৰ ঘনই বাদ দিবলগীয়া আটাইতকৈ কম সংখ্যা দিয়ে। 19^3 = 6859; 7000 - 6859 = 141। ওপৰৰ ঘন ললে (1000) যোগ কৰিব লাগিব। পৰীক্ষা: \"7000 - 141 = 6859 = 19^3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4832,8 +4832,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "75^2 = 5625, so √5625 = 75. Correct answer: 75.",
-      "as": "75^2 = 5625, সেয়ে √5625 = 75। শুদ্ধ উত্তৰ: 75।"
+      "en": "The square root of a perfect square is the number whose square it is. 75 x 75 = 5625; √5625 = 75. One more than the root (76) squares past the given number. Check: \"75 x 75 = 5625\".",
+      "as": "পূৰ্ণ বৰ্গৰ বৰ্গমূল = যি সংখ্যাৰ বৰ্গ সেয়া। 75 x 75 = 5625; √5625 = 75। মূলতকৈ এটা বেছি ললে (76) দিয়া সংখ্যাৰ পৰা ওপৰলৈ যায়। পৰীক্ষা: \"75 x 75 = 5625\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Square_root",
     "difficulty": "hard",
