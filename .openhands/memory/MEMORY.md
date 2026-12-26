@@ -268,3 +268,10 @@ non-zero when a hard test fires. Do not start a batch without running it.
   Choudhury) are wrong keys, not weak sources. as.wikipedia is good for Assamese book lists.
 - Contested "first X" titles (Kaniyar Kirtan 1861 vs Ram Navami 1857 for the first Assamese drama)
   must leave the stem, not be explained away.
+
+## Session 2026-12-25 (late) — batches 963, 964
+- 963 government-schemes 206 q: 18 duplicate rows repaired in place (R59), 2 unverifiable amounts
+  replaced by page-settled facts, 3 answer-in-stem stems. 224 corrections.
+- 964 awards-honours 112 q: 1 duplicate, 1 loose stem, 2 answer-in-stem. 116 corrections.
+- Push counter still 5/100 (wrong answers) — neither file had a wrong key.
+- Reusable: close_NNN.py must be checked for P and VER paths after the sed copy (cost two reruns).
