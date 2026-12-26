@@ -1,0 +1,631 @@
+{
+ "batch": 984,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/syllogism/question-001.json",
+ "date": "2026-12-25",
+ "count": 36,
+ "confirmed": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  }
+ ],
+ "confirmed_by_page": [],
+ "confirmed_by_rule": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  }
+ ],
+ "summary": {
+  "count": 36,
+  "by_page": 0,
+  "by_rule": 36
+ },
+ "rows": [
+  {
+   "q": "Statements: All pens are books. All books are papers. Conclusions: I. All pens are papers. II. Some papers are pens. Which conclusion follows?",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All pens are books. All books are papers. Conclusions: I. All pens are papers. II. Some papers are pens. Which conclusion follows\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All cats are animals. All animals are living things. Conclusions: I. All cats are living things. II. Some living things are cats.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All cats are animals. All animals are living things. Conclusions: I. All cats are living things. II. Some living things are cats.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All roses are flowers. No flowers are stones. Conclusions: I. No roses are stones. II. Some stones are roses.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: All roses are flowers. No flowers are stones. Conclusions: I. No roses are stones. II. Some stones are roses.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All dogs are mammals. Some mammals are pets. Conclusions: I. Some dogs are pets. II. Some pets are dogs.",
+   "answer": "Neither follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks no conclusion, while I, II can be broken in a world that still satisfies the statements; the row reads \"Statements: All dogs are mammals. Some mammals are pets. Conclusions: I. Some dogs are pets. II. Some pets are dogs.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: Some boys are players. All players are strong. Conclusions: I. Some boys are strong. II. All strong are players.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: Some boys are players. All players are strong. Conclusions: I. Some boys are strong. II. All strong are players.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All books are papers. Some papers are old. Conclusions: I. Some books are old. II. All papers are books.",
+   "answer": "Neither follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks no conclusion, while I, II can be broken in a world that still satisfies the statements; the row reads \"Statements: All books are papers. Some papers are old. Conclusions: I. Some books are old. II. All papers are books.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: No man is a bird. All birds can fly. Conclusions: I. No man can fly. II. Some birds are men.",
+   "answer": "Neither follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks no conclusion, while I, II can be broken in a world that still satisfies the statements; the row reads \"Statements: No man is a bird. All birds can fly. Conclusions: I. No man can fly. II. Some birds are men.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All apples are fruits. All fruits are sweet. Conclusions: I. All apples are sweet. II. Some sweet things are apples.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All apples are fruits. All fruits are sweet. Conclusions: I. All apples are sweet. II. Some sweet things are apples.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: Some pens are red. All red things are costly. Conclusions: I. Some pens are costly. II. All costly things are pens.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: Some pens are red. All red things are costly. Conclusions: I. Some pens are costly. II. All costly things are pens.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All teachers are graduates. Some graduates are rich. Conclusions: I. Some teachers are rich. II. Some rich are graduates.",
+   "answer": "Only II follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks II, while I can be broken in a world that still satisfies the statements; the row reads \"Statements: All teachers are graduates. Some graduates are rich. Conclusions: I. Some teachers are rich. II. Some rich are graduates.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All doors are windows. All windows are walls. Conclusions: I. All doors are walls. II. Some walls are doors.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All doors are windows. All windows are walls. Conclusions: I. All doors are walls. II. Some walls are doors.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: No cat is a dog. Some dogs are pets. Conclusions: I. Some pets are not cats. II. No pet is a cat.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: No cat is a dog. Some dogs are pets. Conclusions: I. Some pets are not cats. II. No pet is a cat.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All squares are rectangles. All rectangles are shapes. Conclusions: I. All squares are shapes. II. Some shapes are squares.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All squares are rectangles. All rectangles are shapes. Conclusions: I. All squares are shapes. II. Some shapes are squares.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: Some books are novels. Some novels are thick. Conclusions: I. Some books are thick. II. Some thick are books.",
+   "answer": "Neither follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks no conclusion, while I, II can be broken in a world that still satisfies the statements; the row reads \"Statements: Some books are novels. Some novels are thick. Conclusions: I. Some books are thick. II. Some thick are books.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All flowers are beautiful. Some beautiful things are costly. Conclusions: I. Some flowers are costly. II. Some costly things are flowers.",
+   "answer": "Neither follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks no conclusion, while I, II can be broken in a world that still satisfies the statements; the row reads \"Statements: All flowers are beautiful. Some beautiful things are costly. Conclusions: I. Some flowers are costly. II. Some costly things are flowers.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All keys are metals. No metal is wood. Conclusions: I. No key is wood. II. Some wood are keys.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: All keys are metals. No metal is wood. Conclusions: I. No key is wood. II. Some wood are keys.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All students are intelligent. All intelligent are hardworking. Conclusions: I. All students are hardworking. II. Some hardworking are students.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All students are intelligent. All intelligent are hardworking. Conclusions: I. All students are hardworking. II. Some hardworking are students.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: Some tables are chairs. No chair is a bench. Conclusions: I. Some tables are not benches. II. No table is a bench.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: Some tables are chairs. No chair is a bench. Conclusions: I. Some tables are not benches. II. No table is a bench.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All doctors are educated. Some educated are famous. Conclusions: I. Some doctors are famous. II. All famous are doctors.",
+   "answer": "Neither follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks no conclusion, while I, II can be broken in a world that still satisfies the statements; the row reads \"Statements: All doctors are educated. Some educated are famous. Conclusions: I. Some doctors are famous. II. All famous are doctors.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All mangoes are fruits. Some fruits are yellow. Conclusions: I. Some mangoes are yellow. II. Some yellow things are fruits.",
+   "answer": "Only II follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks II, while I can be broken in a world that still satisfies the statements; the row reads \"Statements: All mangoes are fruits. Some fruits are yellow. Conclusions: I. Some mangoes are yellow. II. Some yellow things are fruits.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: No pen is a pencil. All pencils are instruments. Conclusions: I. Some instruments are not pens. II. All instruments are pencils.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: No pen is a pencil. All pencils are instruments. Conclusions: I. Some instruments are not pens. II. All instruments are pencils.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All birds have wings. All sparrows are birds. Conclusions: I. All sparrows have wings. II. Some birds are sparrows.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All birds have wings. All sparrows are birds. Conclusions: I. All sparrows have wings. II. Some birds are sparrows.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: Some men are honest. All honest are respected. Conclusions: I. Some men are respected. II. Some respected are men.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: Some men are honest. All honest are respected. Conclusions: I. Some men are respected. II. Some respected are men.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All rivers are water bodies. Some water bodies are polluted. Conclusions: I. Some rivers are polluted. II. Some polluted are rivers.",
+   "answer": "Neither follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks no conclusion, while I, II can be broken in a world that still satisfies the statements; the row reads \"Statements: All rivers are water bodies. Some water bodies are polluted. Conclusions: I. Some rivers are polluted. II. Some polluted are rivers.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All coins are round. All round things roll. Conclusions: I. All coins roll. II. Some things that roll are coins.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All coins are round. All round things roll. Conclusions: I. All coins roll. II. Some things that roll are coins.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: Some trees are tall. All tall things are green. Conclusions: I. Some trees are green. II. All green things are trees.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: Some trees are tall. All tall things are green. Conclusions: I. Some trees are green. II. All green things are trees.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: No human is immortal. All gods are immortal. Conclusions: I. No human is a god. II. Some gods are humans.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: No human is immortal. All gods are immortal. Conclusions: I. No human is a god. II. Some gods are humans.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All chairs are furniture. Some furniture are expensive. Conclusions: I. Some chairs are expensive. II. Some expensive are furniture.",
+   "answer": "Only II follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks II, while I can be broken in a world that still satisfies the statements; the row reads \"Statements: All chairs are furniture. Some furniture are expensive. Conclusions: I. Some chairs are expensive. II. Some expensive are furniture.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All metals are good conductors. Some good conductors are copper. Conclusions: I. Some metals are copper. II. All copper are good conductors.",
+   "answer": "Neither follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks no conclusion, while I, II can be broken in a world that still satisfies the statements; the row reads \"Statements: All metals are good conductors. Some good conductors are copper. Conclusions: I. Some metals are copper. II. All copper are good conductors.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All parents are caring. All caring are loving. Conclusions: I. All parents are loving. II. All loving are parents.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: All parents are caring. All caring are loving. Conclusions: I. All parents are loving. II. All loving are parents.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: Some flowers are red. All red things are attractive. Conclusions: I. Some flowers are attractive. II. Some attractive things are flowers.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: Some flowers are red. All red things are attractive. Conclusions: I. Some flowers are attractive. II. Some attractive things are flowers.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: No student is lazy. Some lazy are intelligent. Conclusions: I. Some intelligent are not students. II. No intelligent is a student.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: No student is lazy. Some lazy are intelligent. Conclusions: I. Some intelligent are not students. II. No intelligent is a student.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All clocks show time. All watches are clocks. Conclusions: I. All watches show time. II. Some clocks are watches.",
+   "answer": "Both I and II follow",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, II, while none can be broken in a world that still satisfies the statements; the row reads \"Statements: All clocks show time. All watches are clocks. Conclusions: I. All watches show time. II. Some clocks are watches.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All politicians are leaders. Some leaders are honest. Conclusions: I. Some politicians are honest. II. Some honest are leaders.",
+   "answer": "Only II follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks II, while I can be broken in a world that still satisfies the statements; the row reads \"Statements: All politicians are leaders. Some leaders are honest. Conclusions: I. Some politicians are honest. II. Some honest are leaders.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All cups are utensils. No utensil is a toy. Conclusions: I. No cup is a toy. II. Some toys are cups.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: All cups are utensils. No utensil is a toy. Conclusions: I. No cup is a toy. II. Some toys are cups.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Statements: All roses are flowers. Some roses are red. Conclusions: I. Some flowers are red. II. All red things are roses.",
+   "answer": "Only I follows",
+   "rule": "no arrangement of the terms satisfies the statements and breaks I, while II can be broken in a world that still satisfies the statements; the row reads \"Statements: All roses are flowers. Some roses are red. Conclusions: I. Some flowers are red. II. All red things are roses.\"",
+   "source": {
+    "title": "Small-model search in audit/syl984.py",
+    "url": "audit/syl984.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "note": "A conclusion is accepted only if no arrangement of the terms satisfies the statements and breaks it. Every arrangement over a three element world is tried, with the usual exam convention that the terms of the statements are not empty, which is what makes \"some papers are pens\" follow once all pens are books and all books are papers. All 36 answers matched the printed key, so no key was changed."
+}
