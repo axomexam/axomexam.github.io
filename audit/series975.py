@@ -31,6 +31,11 @@ def letter_values(t):
     return [ord(c) - 64 for c in t] if t.isalpha() else None
 
 
+def nxt_side(terms):
+    """The parity of the index the answer will take."""
+    return len(terms) % 2
+
+
 def num_rules(terms):
     """Every numeric rule that fits every drawn term, with the value it predicts next."""
     out = []
@@ -62,6 +67,22 @@ def num_rules(terms):
                     out.append(part[-1] + dd.pop())
     if n >= 4 and all(terms[i] == terms[i - 1] + terms[i - 2] for i in range(2, n)):
         out.append(terms[-1] + terms[-2])
+    if len(d) >= 3 and all(x != 0 for x in d[:-1]) and len({round(d[i + 1] / d[i], 6)
+                                                              for i in range(len(d) - 1)}) == 1:
+        out.append(terms[-1] + round(d[-1] * d[-1] / d[-2]))
+    r = [terms[i + 1] / terms[i] for i in range(n - 1)] if all(terms[:-1]) else []
+    if len(r) >= 3 and all(float(x).is_integer() for x in r):
+        r = [int(x) for x in r]
+        rd = [r[i + 1] - r[i] for i in range(len(r) - 1)]
+        if len(set(rd)) == 1:
+            out.append(terms[-1] * (r[-1] + rd[0]))
+    for period in (2, 3):
+        if len(d) >= 2 * period and all(d[i] == d[i - period] for i in range(period, len(d))):
+            out.append(terms[-1] + d[len(d) % period])
+    for parity in (0, 1):
+        part = terms[parity::2]
+        if nxt_side(terms) == parity and len(part) >= 2:
+            out.extend(fit_component(part))
     if all(t > 1 for t in terms) and all(all(t % p for p in range(2, int(t ** 0.5) + 1))
                                          for t in terms):
         p = max(terms) + 1
@@ -81,6 +102,92 @@ def letter_rules(runs):
     return out
 
 
+
+
+# ---- letter and mixed runs -------------------------------------------------
+def tokens(term):
+    """A term cut into components: every letter becomes its alphabet value, every number its value."""
+    out = []
+    for part in re.findall(r'[A-Za-z]+|\d+', term):
+        if part.isdigit():
+            out.append(int(part))
+        else:
+            out.extend(ord(c.upper()) - 64 for c in part)
+    return out
+
+
+def letter(v):
+    return chr(64 + ((v - 1) % 26) + 1)
+
+
+def fit_component(vals):
+    """The value a constant step or a constant second step predicts."""
+    out = []
+    if len(vals) < 2:
+        return out
+    d = [vals[i + 1] - vals[i] for i in range(len(vals) - 1)]
+    if len(set(d)) == 1:
+        out.append(vals[-1] + d[0])
+    if len(d) >= 2 and len({d[i + 1] - d[i] for i in range(len(d) - 1)}) == 1:
+        out.append(vals[-1] + d[-1] + (d[-1] - d[-2]))
+    for period in (2, 3):
+        if len(d) >= 2 * period and all(d[i] == d[i - period] for i in range(period, len(d))):
+            out.append(vals[-1] + d[len(d) % period])
+    return out
+
+
+def parity_predict(runs, nxt):
+    """Two interleaved runs: the run that owns the next index predicts it."""
+    part = runs[nxt % 2]
+    return fit_component(part)
+
+
+def terminal_rules(terms):
+    """Predictions for a run of letters or of mixed letter and number terms."""
+    toks = [tokens(t) for t in terms]
+    out = []
+    widths = {len(t) for t in toks}
+    if len(widths) == 1 and widths.pop() > 0:
+        preds = [set(fit_component([t[i] for t in toks])) for i in range(len(toks[0]))]
+        if all(preds):
+            for combo in __import__('itertools').product(*preds):
+                out.append(show(combo, terms))
+    for parity in (0, 1):
+        runs = []
+        for i in (0, 1):
+            seq = [t for j, t in enumerate(toks) if j % 2 == i]
+            runs.append(seq)
+        if len({len(t) for t in toks}) == 1:
+            break
+    if len({len(t) for t in toks}) != 1:
+        runs = [[t for j, t in enumerate(toks) if j % 2 == i] for i in (0, 1)]
+        vals = [[t[0] for t in run] for run in runs]
+        for pred in parity_predict(vals, len(toks)):
+            out.append(str(pred))
+    else:
+        runs = [[t for j, t in enumerate(toks) if j % 2 == i] for i in (0, 1)]
+        if all(len([t for t in run]) >= 2 for run in runs):
+            vals = [[t[0] for t in run] for run in runs]
+            owner = [t for j, t in enumerate(terms) if j % 2 == len(toks) % 2]
+            face = 'letter' if all(t.isalpha() for t in owner) else 'number'
+            for pred in parity_predict(vals, len(toks)):
+                out.append(letter(pred) if face == 'letter' else str(pred))
+    return out
+
+
+def show(combo, terms):
+    """The predicted tuple written the way the stem writes its terms."""
+    sample = [c for c in re.findall(r'[A-Za-z]+|\d+', terms[-1])]
+    if len(sample) == len(combo):
+        out = ''
+        for kind, v in zip(sample, combo):
+            out += letter(v) if kind[0].isalpha() else str(v)
+        return out
+    if len(combo) == 1:
+        return letter(combo[0]) if terms[-1].isalpha() else str(combo[0])
+    return ''.join(letter(v) for v in combo)
+
+
 def main():
     qs = json.load(open(P, encoding='utf8'))
     bad, multi, thin = [], [], []
@@ -92,11 +199,7 @@ def main():
             preds = num_rules(nums)
             opts = [as_int(o['en']) for o in q['options']]
         else:
-            flat = [letter_values(t) for t in terms]
-            if all(f and len(f) == 1 for f in flat):
-                preds = letter_rules([f[0] for f in flat])
-            else:
-                preds = []
+            preds = terminal_rules(terms)
             opts = None
         if not preds:
             thin.append(i)
@@ -105,9 +208,9 @@ def main():
             hits = [j for j, o in enumerate(opts) if o in preds]
         else:
             hits = []
+            want = {str(p).upper() for p in preds}
             for j, o in enumerate(q['options']):
-                vals = letter_values(o['en'].strip()) or []
-                if len(vals) == 1 and vals[0] in preds:
+                if o['en'].strip().upper() in want:
                     hits.append(j)
         if q['correct'] not in hits:
             bad.append((i, preds, q['correct'], hits))
