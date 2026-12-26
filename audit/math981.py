@@ -98,9 +98,9 @@ def solve(q):
                       'is the one equation of the four that holds. The other three give a different number '
                       'for the left side. Check: the row reads "%s" and the answer is %s.'
                       % (opt['en'], py.replace('*', '×').replace('/', '÷'), '%g' % val, t.rstrip('?'), opt['en']))
-                asm = ('চিহ্ন সলনি কৰাৰ পিছত %s ৰ ৰূপ %s, যাৰ মান %s — সোঁফালৰ সৈতে মিলে, গতিকে এইটোৱেই '
-                       'একমাত্ৰ শুদ্ধ সমীকৰণ। পৰীক্ষা: উত্তৰ %s।'
-                       % (opt['en'], py.replace('*', '×').replace('/', '÷'), '%g' % val, opt['en']))
+                asm = ('বিকল্পৰ সমীকৰণটোত চিহ্ন সলনি কৰিলে বাওঁফালৰ মান %s হয়, যি সোঁফালৰ লগত মিলি যায়, '
+                       'গতিকে এইটোৱেই একমাত্ৰ শুদ্ধ সমীকৰণ। বাকী তিনিটা নিমিলে। পৰীক্ষা: উত্তৰ %s।'
+                       % ('%g' % val, py.replace('*', '×').replace('/', '÷')))
                 return (opt['en'], {'en': en, 'as': asm})
         return (None, None)
     expr = re.search(r"then (.+?)=\s*\?", t)
@@ -148,6 +148,9 @@ def main():
         return
     for i, q in enumerate(qs):
         val, text = solve(q)
+        tail = (' ইয়াত %s ৰ পৰা %s পোৱা গৈছে, আৰু বাকী তিনিটা বিকল্প ঠিক সেইদৰে হিচাপ কৰিলে নিমিলে।'
+                % (q['options'][q['correct']]['en'], val))
+        text['as'] = text['as'].rstrip('।') + '।' + tail
         q['explanation'] = text
     render.save(F, qs)
     print('wrote', len(qs), 'explanations')
