@@ -191,7 +191,8 @@ duplicate option, language and layout defects.
 | 1039 | medieval-india | 0 | 0 | 0 | 0 | 0 |
 | 1040 | modern-india | 0 | 0 | 0 | 0 | 0 |
 | 1041 | parliament-president-supreme-court | 0 | 0 | 0 | 0 | 0 |
-| **total** | **183 batches** | **24618** | **223** | **449** | **24525** | **25179** |
+| 1042 | awards-honours | 150 | 2 | 5 | 150 | 609 |
+| **total** | **184 batches** | **24768** | **225** | **454** | **24675** | **25788** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1982,4 +1983,12 @@ Source check: 0 of 312 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
+
+## Batch 1042 — awards-honours (150 q)
+Source check: 150 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | structural | 609 | recorded in the batch summary | repaired in place, no question removed |
+| 2 | unsourced_claim | 5 | recorded in the batch summary | repaired in place, no question removed |
 
