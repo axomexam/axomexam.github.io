@@ -370,11 +370,7 @@ def grid_holds(grid, text):
     if 'in each column the shape is the same' in t or 'each column repeats the same shape' in t:
         return all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
     if 'dot position shifts' in t:
-        pos = [[dot_place(at(r, c)) for c in range(3)] for r in range(3)]
-        if any(None in row for row in pos):
-            return False
-        return all(len(set(row)) == 3 for row in pos) and \
-            all(len({pos[r][c] for r in range(3)}) == 3 for c in range(3))
+        return grid_turns(grid, dot_side, SIDES)
     if 'exactly two figures are shaded' in t:
         return all(sum(darks[r]) == 2 for r in range(3)) and \
             all(sum(darks[r][c] for r in range(3)) == 2 for c in range(3))
@@ -385,18 +381,99 @@ def grid_holds(grid, text):
         return all(evenly(dots[r]) for r in range(3)) and \
             all(evenly([dots[r][c] for r in range(3)]) for c in range(3))
     if 'turns' in t:
-        way = [[facing(at(r, c)) for c in range(3)] for r in range(3)]
-        if any(None in row for row in way):
-            return False
-        return all(len(set(row)) == 3 for row in way) and \
-            all(len({way[r][c] for r in range(3)}) == 3 for c in range(3))
+        return grid_turns(grid, facing, TURNS)
     return False
+
+
+SIDES = ['top', 'right', 'bottom', 'left']
+TURNS = ['up', 'right', 'down', 'left']
+
+
+def dot_side(group):
+    dots = [e for e in group if e['k'] == 'circle']
+    box = [e for e in group if e['k'] == 'rect']
+    if len(dots) != 1 or not box:
+        return None
+    cx, cy = dots[0]['c']
+    x, y, w, h = box[0]['box'][0][0], box[0]['box'][0][1], box[0]['w'], box[0]['h']
+    dx, dy = cx - (x + w / 2), cy - (y + h / 2)
+    if abs(dy) >= abs(dx):
+        return 'top' if dy < 0 else 'bottom'
+    return 'left' if dx < 0 else 'right'
+
+
+def clockwise(triples, order):
+    """Does every row and column step one place round the order?"""
+    for seq in triples:
+        if any(v is None for v in seq):
+            return False
+        for a, b in zip(seq, seq[1:]):
+            if order[(order.index(a) + 1) % len(order)] != b:
+                return False
+    return True
+
+
+def grid_turns(grid, reader, order):
+    at = lambda r, c: grid[(r, c)]
+    if len(grid) != 9:
+        return False
+    rows = [[reader(at(r, c)) for c in range(3)] for r in range(3)]
+    cols = [[rows[r][c] for r in range(3)] for c in range(3)]
+    return clockwise(rows, order) and clockwise(cols, order)
 
 
 def question_slot(svg):
     for e in parse(svg):
         if e['k'] == 'text' and e['txt'] == '?':
             return e['c']
+    return None
+
+
+
+
+TURN = {'up': 'right', 'right': 'down', 'down': 'left', 'left': 'up'}
+OPP = {'up': 'down', 'down': 'up', 'left': 'right', 'right': 'left'}
+
+
+def figure_step(text, groups, opt, OPTS=None):
+    """Does this card follow the step the row names, for a run of single figures?"""
+    t = text.lower()
+    last = groups[-1]
+    lastp, optp = counted(last), counted(opt)
+    if 'sides' in t or 'heptagon' in t:
+        return optp['corners'] == lastp['corners'] + 1 and optp['poly'] == 1
+    if 'turns' in t:
+        f = facing(last)
+        return f is not None and facing(opt) == TURN[f]
+    if 'arrow' in t and 'alternate' in t:
+        f = facing(last)
+        return f is not None and facing(opt) == OPP[f]
+    if 'unshaded circle and shaded square' in t:
+        return item_kind(opt) == ('c' if item_kind(last) == 'r' else 'r') and \
+            bool(optp['dark']) != bool(lastp['dark'])
+    if 'circle and the square alternate' in t:
+        return item_kind(opt) == ('c' if item_kind(last) == 'r' else 'r')
+    if 'unshaded and shaded circles alternate' in t:
+        return bool(optp['dark']) != bool(lastp['dark'])
+    if 'size grows small-medium-large' in t:
+        stem = sorted({counted(g)['size'] for g in groups})
+        cards = sorted({counted(o)['size'] for o in (OPTS or [])})
+        if len(stem) < 2 or len(cards) < 2:
+            return False
+        want = (stem.index(lastp['size']) + 1) % len(stem)
+        rank = min(range(len(cards)), key=lambda i: abs(cards[i] - optp['size']))
+        scale = len(stem) / len(cards)
+        return abs(rank * scale - want) < 0.6
+    if 'dot moves clockwise by one side' in t or 'dot position' in t:
+        d = dot_side(last)
+        return d is not None and dot_side(opt) == SIDES[(SIDES.index(d) + 1) % 4]
+    if 'group' in t and 'repeats' in t:
+        kinds = [item_kind(g) for g in groups]
+        for period in (2, 3):
+            if len(kinds) > period and all(kinds[i] == kinds[i + period]
+                                           for i in range(len(kinds) - period)):
+                return item_kind(opt) == kinds[-period]
+        return False
     return None
 
 
@@ -417,7 +494,9 @@ def main():
             elif len(hits) > 1:
                 multi.append((i, q['correct'], hits))
             continue
-        if ('row' in text and 'column' in text) or 'each column' in text:
+        if ('row' in text and 'column' in text) or 'each column' in text \
+                or ('each row' in text and question_slot(q['fig']) is not None \
+                    and len([e for e in els if e['k'] != 'text']) >= 8):
             grid, centres = grid_map([e for e in parse(q['fig']) if e['k'] != 'text'])
             mark = question_slot(q['fig'])
             if grid and mark:
@@ -448,8 +527,16 @@ def main():
                 got = [j for j, o in enumerate(opts) if o[key] in pred]
                 if len(got) == 1:
                     hits = hits if hits is not None and set(hits) == set(got) else got
-        # an alternating run, read from the last item
         groups = last_items(els)
+        if groups and len(groups) >= 2:
+            got = [j for j, o in enumerate(q['options'])
+                   if figure_step(q['explanation']['en'], groups,
+                                  [e for e in parse(o['fig']) if e['k'] != 'text'],
+                                  [[e for e in parse(q['options'][k]['fig']) if e['k'] != 'text']
+                                   for k in range(4)])]
+            if got:
+                hits = got
+        # an alternating run, read from the last item
         if hits is None and len(groups) >= 2:
             last, prev = groups[-1], groups[-2]
             kind_last, kind_prev = item_kind(last), item_kind(prev)
