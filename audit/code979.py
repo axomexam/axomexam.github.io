@@ -24,7 +24,8 @@ def apply(word, n):
 def solve(q):
     t = q['q']['en']
     quoted = re.findall(r"'([A-Z]+)'", t)
-    m = re.search(r'mov(?:ed|ing) (?:each letter )?(\w+) steps? (forward|backward)', t, re.I)
+    odd = 'odd places are moved one step forward' in t or 'even places one step backward' in t
+    m = None if odd else re.search(r'mov(?:ed|ing) (?:each letter )?(\w+) steps? (forward|backward)', t, re.I)
     atbash = bool(re.search(r'reverse alphabet|A ?= ?Z|A is coded as Z', t, re.I))
     if m:
         raw, way = m.groups()
@@ -39,7 +40,12 @@ def solve(q):
         return (out, 'the alphabet is turned back to front, so A goes to Z, B to Y and %s goes to %s'
                 % (target, out))
     sm = re.search(r'letter values? of \'([A-Z]+)\'', t)
-    if sm and ('sum' in t.lower()):
+    if 'adding the values' in t.lower():
+        w = quoted[-1]
+        vals = [ord(c) - 64 for c in w]
+        return (str(sum(vals)), 'the letters of %s are worth %s under A=1, which adds to %d'
+                % (w, ' + '.join(map(str, vals)), sum(vals)))
+    if sm and 'sum' in t.lower():
         w = sm.group(1)
         back = bool(re.search(r'A ?= ?26|A=26', t))
         vals = [(26 - (ord(c) - 65)) if back else (ord(c) - 64) for c in w]
@@ -50,15 +56,69 @@ def solve(q):
         target = quoted[-1]
         return (target[::-1], 'the word is written from the last letter to the first, so %s reads %s'
                 % (target, target[::-1]))
-    if 'first and the last letters' in t:
+    if re.search(r'first and (?:the )?last letters', t):
         target = quoted[-1]
         got = target[-1] + target[1:-1] + target[0]
         return (got, 'the outer letters swap places while the middle stays put, so %s becomes %s'
                 % (target, got))
-    if 'first letter is moved to the end' in t:
+    if re.search(r'first letter(?: of a word)? is moved to the end', t):
         target = quoted[-1]
         got = target[1:] + target[0]
         return (got, 'the first letter travels to the end and the rest move up one place, so %s becomes %s'
+                % (target, got))
+    pos = re.search(r'position numbers', t)
+    if pos:
+        target = quoted[-1]
+        back = bool(re.search(r'A ?= ?26|A=26', t))
+        nums = [(26 - (ord(c) - 65)) if back else (ord(c) - 64) for c in target]
+        return ('-'.join(map(str, nums)), 'each letter is replaced by its place in the alphabet, so %s '
+                'reads %s' % (target, '-'.join(map(str, nums))))
+    sym = re.findall(r'([A-Z])(?: is)?(?: written| coded)? as (\S+?)(?=[,\s]|$)', t)
+    if sym and 'How is' in t:
+        table = dict(sym)
+        target = quoted[-1]
+        got = ''.join(table.get(c, c) for c in target)
+        rev = ', '.join('%s as %s' % (k, v) for k, v in sym)
+        return (got, 'the stem gives a fixed symbol for each letter (%s), so %s is written %s'
+                % (rev, target, got))
+    called = re.findall(r"'([a-z]+)' is called '([a-z]+)'", t)
+    if called:
+        chain = dict(called)
+        thing = None
+        for word in ('water', 'sea', 'blue'):
+            if word in ('water',) and 'drink' in t:
+                thing = 'water'
+            if word == 'sea' and 'fish live' in t:
+                thing = 'sea'
+            if word == 'blue' and 'colour of the sky' in t:
+                thing = 'blue'
+        if thing:
+            got = chain.get(thing, thing)
+            return (got, 'the real thing asked for is %s, and the stem renames it %s, so the answer is %s'
+                    % (thing, got, got))
+    if 'odd places are moved one step forward' in t or 'even places one step backward' in t:
+        target = quoted[-1]
+        got = ''.join(apply(c, 1 if i % 2 == 0 else -1) for i, c in enumerate(target))
+        return (got, 'letters in the odd places step one place forward and letters in the even places '
+                'step one place back, so %s becomes %s' % (target, got))
+    posn = re.search(r'first, second and third letters are moved (\d+), (\d+) and (\d+) steps forward', t)
+    if posn:
+        steps = [int(x) for x in posn.groups()]
+        target = quoted[-1]
+        got = ''.join(apply(c, steps[i] if i < len(steps) else 0) for i, c in enumerate(target))
+        return (got, 'the letters are pushed %s steps forward in turn, so %s becomes %s'
+                % (', '.join(map(str, steps)), target, got))
+    if 'vowel is coded as its previous letter' in t:
+        target = quoted[-1]
+        got = ''.join(apply(c, -1 if c in 'AEIOU' else 1) for c in target)
+        return (got, 'each vowel steps one place back and each consonant one place forward, so %s becomes '
+                '%s' % (target, got))
+    halves = re.search(r'halves', t, re.I)
+    if halves:
+        target = quoted[-1]
+        h = len(target) // 2
+        got = target[h:] + target[:h]
+        return (got, 'the word is cut in two equal halves and the halves trade places, so %s becomes %s'
                 % (target, got))
     if len(quoted) >= 3:
         src, out, target = quoted[0], quoted[1], quoted[-1]
