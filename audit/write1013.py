@@ -113,7 +113,7 @@ def work(kind, args, key, stem):
         return ((f'Use a2 + b2 = (a + b)2 - 2ab, so {s}2 - 2 x {p} = {s * s} - {2 * p} = {r}.',
                  f'Squaring the sum alone gives {s * s}, which leaves out the -2ab correction of {2 * p}.',
                  f'{s * s} - {2 * p} = {r}'),
-                (f'a2 + b2 = (a + b)2 - 2ab ব্যৱহাৰ কৰিলে {s}2 - 2 x {p} = {s * s} - {2 * p} = {r}।',
+                (f'(a + b) x (a + b) - 2ab ব্যৱহাৰ কৰিলে {s} x {s} - 2 x {p} = {s * s} - {2 * p} = {r}।',
                  f'কেৱল যোগফলৰ বৰ্গ ললে {s * s} হয়, যত -2ab ৰ সংশোধনী {2 * p} বাদ পৰে।',
                  f'{s * s} - {2 * p} = {r}'))
     if kind == 'alg_diff_square':
@@ -121,7 +121,7 @@ def work(kind, args, key, stem):
         return ((f'a2 - b2 = (a + b)(a - b) = {s} x {d} = {r}.',
                  f'Squaring each number and subtracting gives {s * s} - {d * d} = {s * s - d * d}, a much larger figure.',
                  f'{s} x {d} = {r}'),
-                (f'a2 - b2 = (a + b)(a - b) = {s} x {d} = {r}।',
+                (f'({s} + {d}) x ({s} - {d}) = {s} x {d} = {r}।',
                  f'প্ৰতিটো সংখ্যাৰ বৰ্গ লৈ বিয়োগ কৰিলে {s * s} - {d * d} = {s * s - d * d} হয়, যিটো বহুত ডাঙৰ।',
                  f'{s} x {d} = {r}'))
     if kind == 'alg_simplify':
@@ -137,7 +137,7 @@ def work(kind, args, key, stem):
         return ((f'Expand: (x + {p})(x + {q}) = x2 + {p + q}x + {r}, so the constant term is {r}.',
                  f'Adding {p} and {q} gives {p + q}, which is the coefficient of x and not the constant term.',
                  f'{p} x {q} = {r}'),
-                (f'মেলিলে (x + {p})(x + {q}) = x2 + {p + q}x + {r}, গতিকে ধ্ৰুৱক পদটো {r}।',
+                (f'মেলিলে (x + {p})(x + {q}) = x² + {p + q}x + {r}, গতিকে ধ্ৰুৱক পদটো {r}।',
                  f'{p} আৰু {q} যোগ কৰিলে {p + q} হয়, যিটো x ৰ সহগ, ধ্ৰুৱক পদ নহয়।',
                  f'{p} x {q} = {r}'))
     if kind == 'alg_ratio':
