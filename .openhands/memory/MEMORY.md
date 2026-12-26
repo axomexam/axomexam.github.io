@@ -275,3 +275,9 @@ non-zero when a hard test fires. Do not start a batch without running it.
 - 964 awards-honours 112 q: 1 duplicate, 1 loose stem, 2 answer-in-stem. 116 corrections.
 - Push counter still 5/100 (wrong answers) — neither file had a wrong key.
 - Reusable: close_NNN.py must be checked for P and VER paths after the sed copy (cost two reruns).
+
+- Figure banks (974 pattern-completion, closed 25 Dec 2026): the rule matcher reads the explanation
+  wording, so text and matcher must change together. One item per drawn figure; dots join the shape
+  that encloses them, loose dots cluster in 2D at 16 px. `audit/gate.sh <file> <base> <batch>`.
+- Writing the explanation and the proof must stay in lockstep: produce text by template that contains
+  the exact words the matcher tests, then verify with the checker, then rebuild the scan.
