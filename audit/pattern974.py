@@ -130,6 +130,21 @@ def item_kind(group):
     return '?'
 
 
+def facing(group):
+    """The direction an arrow points, from the vertex farthest from the middle of its points."""
+    for e in group:
+        if e['k'] == 'poly' and e['corners'] >= 3:
+            v = e['pts']
+            cx = sum(p[0] for p in v) / len(v)
+            cy = sum(p[1] for p in v) / len(v)
+            far = max(v, key=lambda p: (p[0] - cx) ** 2 + (p[1] - cy) ** 2)
+            dx, dy = far[0] - cx, far[1] - cy
+            if abs(dx) > abs(dy):
+                return 'right' if dx > 0 else 'left'
+            return 'down' if dy > 0 else 'up'
+    return None
+
+
 def apex_of(group):
     for e in group:
         if e['k'] == 'poly' and e['corners'] == 3:
@@ -338,14 +353,22 @@ def grid_holds(grid, text):
     if len(grid) != 9:
         return False
     at = lambda r, c: grid[(r, c)]
-    shapes = [[item_kind(at(r, c)) for c in range(3)] for r in range(3)]
+    def sig(cell):
+        for e in cell:
+            if e['k'] == 'poly':
+                return ('p', e['corners'])
+            if e['k'] in ('circle', 'rect', 'line'):
+                return (e['k'], 0)
+        return ('?', 0)
+
+    shapes = [[sig(at(r, c)) for c in range(3)] for r in range(3)]
     darks = [[counted(at(r, c))['dark'] for c in range(3)] for r in range(3)]
     dots = [[counted(at(r, c))['circle'] for c in range(3)] for r in range(3)]
+    if 'third row is unshaded like the first' in t or 'unshaded like the first' in t:
+        return darks[2] == darks[0] and \
+            all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
     if 'in each column the shape is the same' in t or 'each column repeats the same shape' in t:
         return all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
-    if 'third row is unshaded like the first' in t or 'unshaded like the first' in t:
-        return darks[2] == darks[0] and len({shapes[r][c] for r in range(3)}) == 1 \
-            and all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
     if 'dot position shifts' in t:
         pos = [[dot_place(at(r, c)) for c in range(3)] for r in range(3)]
         if any(None in row for row in pos):
@@ -362,8 +385,11 @@ def grid_holds(grid, text):
         return all(evenly(dots[r]) for r in range(3)) and \
             all(evenly([dots[r][c] for r in range(3)]) for c in range(3))
     if 'turns' in t:
-        apexes = [[apex_of(at(r, c)) for c in range(3)] for r in range(3)]
-        return all(None not in row and len(set(row)) > 1 for row in apexes)
+        way = [[facing(at(r, c)) for c in range(3)] for r in range(3)]
+        if any(None in row for row in way):
+            return False
+        return all(len(set(row)) == 3 for row in way) and \
+            all(len({way[r][c] for r in range(3)}) == 3 for c in range(3))
     return False
 
 
