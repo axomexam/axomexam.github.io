@@ -261,6 +261,9 @@ def audit_question(q, allow_five=False):
             # ".mp3", a sample password - not a sentence that needs translating.
             if ' ' not in o and re.search(r'\d', o):
                 continue
+            # A printed equation - "9 ÷ 3 = 12" - is arithmetic data, not untranslated prose.
+            if re.fullmatch(r'[0-9+\-−×÷=×\s()./]+', o):
+                continue
             # A key chord - "Ctrl + C", "Alt + F4", "Shift + Tab" - is data too.
             if '+' in o:
                 continue

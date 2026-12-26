@@ -27,9 +27,42 @@ def value(body, swap):
         return py, None
 
 
+def ltr(py):
+    """The bank prints some rows that only balance when the signs are read left to right."""
+    toks = py.split()
+    if not toks:
+        return None
+    total = int(toks[0])
+    for i in range(1, len(toks) - 1, 2):
+        b = int(toks[i + 1])
+        total = {'+': total + b, '-': total - b, '*': total * b,
+                 '/': total / b if b else None}[toks[i]]
+        if total is None:
+            return None
+    return total
+
+
 def solve(q):
     t = q['q']['en']
     swap = dict(re.findall(r"'([^']+)' means '([^']+)'", t))
+    # Rows that end in "then simplify: ..." with no equals sign.
+    simp = re.search(r'(?:then )?simplify:\s*(.+)$', t, re.I)
+    if simp and not re.search(r'=', t):
+        body = simp.group(1).strip()
+        py, val = value(body, swap)
+        if val is None:
+            return (None, None)
+        order = 'in the usual order of operations'
+        if abs(val - round(val)) > 1e-9:
+            return (None, None)
+        shown = '%g' % val
+        en = ('Swap the sign first, then work the row %s: %s, and the value is %s. Leaving the printed signs '
+              'alone is what the wrong choices do. Check: the row reads "%s" and the answer is %s.'
+              % (order, py.replace('*', '×').replace('/', '÷'), shown, t.rstrip('?'), shown))
+        asm = ('প্ৰথমে চিহ্ন সলনি কৰা, তাৰ পিছত %s হিচাপ কৰা: %s, যাৰ মান %s। চিহ্ন সলনি নকৰিলে ভুল উত্তৰ '
+               'পোৱা যায়। পৰীক্ষা: উত্তৰ %s।'
+               % (order, py.replace('*', '×').replace('/', '÷'), shown, shown))
+        return (shown, {'en': en, 'as': asm})
     # Which two signs to exchange so the printed equation balances.
     if 'two signs should be interchanged' in t:
         eq = re.search(r'((?:\d+\s*[+\-−×÷]\s*)+\d+)\s*=\s*(\d+)', t)
@@ -44,9 +77,14 @@ def solve(q):
             swapped = lhs.replace(a, '\x00').replace(b, a).replace('\x00', b)
             py, val = value(swapped, {})
             if val is not None and abs(val - int(rhs)) < 1e-9:
-                return (opt['en'], 'exchange %s and %s and the left side becomes %s, which is exactly the '
-                        'right side, while any other pair leaves the two sides apart'
-                        % (a, b, swapped.replace('*', '×')))
+                en = ('Exchange the two signs the option names: %s becomes %s, which works out to %s and so '
+                      'balances the printed %s on the right. Every other pair the options offer leaves the '
+                      'two sides apart. Check: the row reads "%s" and the answer is %s.'
+                      % (a, b, swapped.replace('*', '×'), rhs, t.rstrip('?'), opt['en']))
+                asm = ('বিকল্পত দিয়া দুটা চিহ্ন সলনি কৰা: %s ৰ ঠাই %s হলে মান %s হয়, যি সোঁফালৰ %s ৰ '
+                       'সৈতে মিলে। বাকী যোৰবোৰে দুয়োপক্ষ মিলোৱা নাই। পৰীক্ষা: উত্তৰ %s।'
+                       % (a, b, swapped.replace('*', '×'), rhs, opt['en']))
+                return (opt['en'], {'en': en, 'as': asm})
         return (None, None)
     # Which equation of the four comes out true once the single sign is swapped.
     if 'which of the following equations is correct' in t:
@@ -56,9 +94,14 @@ def solve(q):
                 continue
             py, val = value('%s %s %s' % m.group(1, 2, 3), swap)
             if val is not None and abs(val - int(m.group(4))) < 1e-9:
-                return (opt['en'], 'with the swap in place %s becomes %s, which is %s and matches the right '
-                        'side, so this is the one equation that holds'
-                        % (opt['en'], py.replace('*', '×').replace('/', '÷'), '%g' % val))
+                en = ('With the swap in place %s becomes %s, which is %s and matches the right side, so this '
+                      'is the one equation of the four that holds. The other three give a different number '
+                      'for the left side. Check: the row reads "%s" and the answer is %s.'
+                      % (opt['en'], py.replace('*', '×').replace('/', '÷'), '%g' % val, t.rstrip('?'), opt['en']))
+                asm = ('চিহ্ন সলনি কৰাৰ পিছত %s ৰ ৰূপ %s, যাৰ মান %s — সোঁফালৰ সৈতে মিলে, গতিকে এইটোৱেই '
+                       'একমাত্ৰ শুদ্ধ সমীকৰণ। পৰীক্ষা: উত্তৰ %s।'
+                       % (opt['en'], py.replace('*', '×').replace('/', '÷'), '%g' % val, opt['en']))
+                return (opt['en'], {'en': en, 'as': asm})
         return (None, None)
     expr = re.search(r"then (.+?)=\s*\?", t)
     if not swap or not expr:
