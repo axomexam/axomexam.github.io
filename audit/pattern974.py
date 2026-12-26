@@ -255,55 +255,103 @@ def mirror_half_ok(stem_svg, opt_svg):
 
 
 
-def row_columns(els, k=3):
-    """Cut the elements into k rows and, inside each row, into k cells, at the widest gaps."""
-    def split(values, k):
-        values = sorted(values)
-        if len(values) <= k:
-            return [[v] for v in values]
-        gaps = sorted(range(len(values) - 1), key=lambda i: values[i + 1] - values[i],
-                      reverse=True)[:k - 1]
-        bounds, start, out = sorted(gaps), 0, []
-        for g in bounds:
-            out.append(values[start:g + 1])
-            start = g + 1
-        out.append(values[start:])
-        return out
+def spacing(values):
+    """The usual distance between neighbours: gaps much wider than this separate two cells."""
+    gaps = sorted(b - a for a, b in zip(sorted(values), sorted(values)[1:]) if b - a > 0.6)
+    if not gaps:
+        return 1.0
+    return gaps[0]
 
-    ys = [e['c'][1] for e in els]
-    rows = split(ys, k)
-    out = []
-    for band in rows:
-        lo, hi = min(band) - 1, max(band) + 1
-        row = [e for e in els if lo <= e['c'][1] <= hi]
-        xs = [e['c'][0] for e in row]
-        cols = split(xs, k)
-        cells = []
-        for cb in cols:
-            clo, chi = min(cb) - 1, max(cb) + 1
-            cells.append([e for e in row if clo <= e['c'][0] <= chi])
-        out.append(cells)
+
+def cluster(values, thr):
+    values = sorted(values)
+    out, cur = [], [values[0]] if values else []
+    for v in values[1:]:
+        if v - cur[-1] > thr:
+            out.append(cur)
+            cur = [v]
+        else:
+            cur.append(v)
+    if cur:
+        out.append(cur)
     return out
 
 
-def grid_slots(svg):
-    els = [e for e in parse(svg) if e['k'] != 'text']
-    if len(els) < 6:
+def split_at_widest(values, k):
+    """Cut sorted values into k bands at the widest gaps between them."""
+    values = sorted(values)
+    if len(values) < k:
         return None
-    grid = row_columns(els)
-    if len(grid) != 3 or any(len(r) != 3 for r in grid):
-        return None
-    return grid
+    gaps = sorted(range(len(values) - 1), key=lambda i: values[i + 1] - values[i], reverse=True)
+    cuts = sorted(gaps[:k - 1])
+    out, start = [], 0
+    for cut in cuts:
+        out.append((values[start], values[cut]))
+        start = cut + 1
+    out.append((values[start], values[-1]))
+    return out
+
+
+def grid_map(els):
+    """A 3 by 3 slot map of the drawn cells, keyed (row, column), with the empty slot left out."""
+    ys = sorted({round(e['c'][1], 1) for e in els})
+    bands = split_at_widest(ys, 3)
+    if not bands:
+        return None, None
+    cells = []
+    for lo, hi in bands:
+        row = [e for e in els if lo - 0.5 <= e['c'][1] <= hi + 0.5]
+        xs = sorted({round(e['c'][0], 1) for e in row})
+        # the drawing keeps dots inside one cell at most 18 apart and puts cells at least 28 apart
+        small = 9.2
+        groups, cur = [], [xs[0]]
+        for v in xs[1:]:
+            if v - cur[-1] > 2.4 * small:
+                groups.append(cur)
+                cur = [v]
+            else:
+                cur.append(v)
+        groups.append(cur)
+        for g in groups:
+            cell = [e for e in row if g[0] - 0.5 <= e['c'][0] <= g[-1] + 0.5]
+            cells.append(((lo + hi) / 2, sum(e['c'][0] for e in cell) / len(cell), cell))
+    if not 8 <= len(cells) <= 9:
+        return None, None
+    cols = split_at_widest(sorted({round(c[1], 1) for c in cells}), 3)
+    if not cols:
+        return None, None
+    centres = [(a + b) / 2 for a, b in cols]
+    slot = {}
+    rowc = [(a + b) / 2 for a, b in bands]
+    for y, x, cell in cells:
+        r = min(range(3), key=lambda i: abs(rowc[i] - y))
+        c = min(range(3), key=lambda i: abs(centres[i] - x))
+        slot[(r, c)] = cell
+    if len(slot) != len(cells):
+        return None, None
+    return slot, centres
 
 
 def grid_holds(grid, text):
     """The rule of the row, tested on the whole grid with the missing cell already filled in."""
     t = text.lower()
-    shapes = [[item_kind(c) for c in row] for row in grid]
-    darks = [[counted(c)['dark'] for c in row] for row in grid]
-    dots = [[counted(c)['circle'] for c in row] for row in grid]
+    if len(grid) != 9:
+        return False
+    at = lambda r, c: grid[(r, c)]
+    shapes = [[item_kind(at(r, c)) for c in range(3)] for r in range(3)]
+    darks = [[counted(at(r, c))['dark'] for c in range(3)] for r in range(3)]
+    dots = [[counted(at(r, c))['circle'] for c in range(3)] for r in range(3)]
     if 'in each column the shape is the same' in t or 'each column repeats the same shape' in t:
         return all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
+    if 'third row is unshaded like the first' in t or 'unshaded like the first' in t:
+        return darks[2] == darks[0] and len({shapes[r][c] for r in range(3)}) == 1 \
+            and all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
+    if 'dot position shifts' in t:
+        pos = [[dot_place(at(r, c)) for c in range(3)] for r in range(3)]
+        if any(None in row for row in pos):
+            return False
+        return all(len(set(row)) == 3 for row in pos) and \
+            all(len({pos[r][c] for r in range(3)}) == 3 for c in range(3))
     if 'exactly two figures are shaded' in t:
         return all(sum(darks[r]) == 2 for r in range(3)) and \
             all(sum(darks[r][c] for r in range(3)) == 2 for c in range(3))
@@ -314,7 +362,7 @@ def grid_holds(grid, text):
         return all(evenly(dots[r]) for r in range(3)) and \
             all(evenly([dots[r][c] for r in range(3)]) for c in range(3))
     if 'turns' in t:
-        apexes = [[apex_of(c) for c in row] for row in grid]
+        apexes = [[apex_of(at(r, c)) for c in range(3)] for r in range(3)]
         return all(None not in row and len(set(row)) > 1 for row in apexes)
     return False
 
@@ -344,28 +392,21 @@ def main():
                 multi.append((i, q['correct'], hits))
             continue
         if ('row' in text and 'column' in text) or 'each column' in text:
-            grid = grid_slots(q['fig'])
-            slot = question_slot(q['fig'])
-            if grid and slot:
-                rows_y = sorted({round(c[0]['c'][1]) if c else 0 for row in grid for c in row})
+            grid, centres = grid_map([e for e in parse(q['fig']) if e['k'] != 'text'])
+            mark = question_slot(q['fig'])
+            if grid and mark:
+                empty = [(r, c) for r in range(3) for c in range(3) if (r, c) not in grid]
+                rows_at = {r: min((abs(e['c'][1] - mark[1]), e['c'][1]) for (rr, _), cell in grid.items()
+                                  for e in cell if rr == r)[1] for r in range(3)}
+                best = min(empty, key=lambda rc: abs(centres[rc[1]] - mark[0])
+                           + abs(rows_at[rc[0]] - mark[1])) if empty else None
                 good = []
-                for j, o in enumerate(q['options']):
-                    trial = [[list(c) for c in row] for row in grid]
-                    # the empty cell is the one nearest the question mark
-                    best, dist = None, 1e9
-                    for r in range(3):
-                        for c in range(3):
-                            if not trial[r][c]:
-                                cy = sum(e['c'][1] for e in grid[r][0]) / max(1, len(grid[r][0]))
-                                cx = sum(e['c'][0] for e in grid[r][0]) / max(1, len(grid[r][0]))
-                                d = abs(cx - slot[0]) + abs(cy - slot[1])
-                                if d < dist:
-                                    best, dist = (r, c), d
-                    if best is None:
-                        break
-                    trial[best[0]][best[1]] = [e for e in parse(o['fig']) if e['k'] != 'text']
-                    if grid_holds(trial, q['explanation']['en']):
-                        good.append(j)
+                if best is not None:
+                    for j, o in enumerate(q['options']):
+                        trial = dict(grid)
+                        trial[best] = [e for e in parse(o['fig']) if e['k'] != 'text']
+                        if grid_holds(trial, q['explanation']['en']):
+                            good.append(j)
                 hits = good
             if hits is None:
                 hits = []
