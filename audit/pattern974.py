@@ -159,7 +159,7 @@ def apex_of(group):
 def dot_place(group):
     dots = [e for e in group if e['k'] == 'circle']
     box = [e for e in group if e['k'] == 'rect']
-    if len(dots) != 1 or not box:
+    if not dots or not box:
         return None
     c = dots[0]['c']
     x, y, w, h = box[0]['box'][0][0], box[0]['box'][0][1], box[0]['w'], box[0]['h']
@@ -392,7 +392,7 @@ TURNS = ['up', 'right', 'down', 'left']
 def dot_side(group):
     dots = [e for e in group if e['k'] == 'circle']
     box = [e for e in group if e['k'] == 'rect']
-    if len(dots) != 1 or not box:
+    if not dots or not box:
         return None
     cx, cy = dots[0]['c']
     x, y, w, h = box[0]['box'][0][0], box[0]['box'][0][1], box[0]['w'], box[0]['h']
@@ -501,8 +501,24 @@ def bbox(group):
     return min(xs), min(ys), max(xs), max(ys)
 
 
+def extent(e):
+    if e['k'] == 'rect':
+        x, y = e['box'][0][0], e['box'][0][1]
+        return x, y, x + e.get('w', 0), y + e.get('h', 0)
+    if e['k'] == 'circle':
+        r = e.get('r', 0)
+        return e['c'][0] - r, e['c'][1] - r, e['c'][0] + r, e['c'][1] + r
+    if e['box']:
+        xs = [q[0] for q in e['box']]
+        ys = [q[1] for q in e['box']]
+        return min(xs), min(ys), max(xs), max(ys)
+    return e['c'][0], e['c'][1], e['c'][0], e['c'][1]
+
+
 def inside(e, group, pad=4.0):
-    x0, y0, x1, y1 = bbox(group)
+    boxes = [extent(g) for g in group]
+    x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes)
+    x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
     return x0 - pad <= e['c'][0] <= x1 + pad and y0 - pad <= e['c'][1] <= y1 + pad
 
 
@@ -514,22 +530,22 @@ def items_of(svg):
     big = [e for e in els if e not in dots]
     cells = [[e] for e in big]
     loose = []
+    cells_loose = []
     for dot in dots:
         host = next((c for c in cells if inside(dot, c)), None)
         (host.append(dot) if host else loose.append(dot))
     if loose:
-        loose.sort(key=lambda e: e['c'][0])
-        xs = [e['c'][0] for e in loose]
-        gaps = sorted(b - a for a, b in zip(xs, xs[1:]))
-        thr = 1.6 * gaps[len(gaps) // 2] if gaps else 10.0
-        group = [loose[0]]
-        for e in loose[1:]:
-            if e['c'][0] - group[-1]['c'][0] > thr:
-                cells.append(group)
-                group = [e]
+        loose.sort(key=lambda e: (e['c'][0], e['c'][1]))
+        # a dot sits at most 12 from its neighbour inside one cell, the next cell is 20 or more away
+        for e in loose:
+            host = next((g for g in cells_loose
+                         if abs(sum(d['c'][0] for d in g) / len(g) - e['c'][0]) <= 16
+                         and abs(sum(d['c'][1] for d in g) / len(g) - e['c'][1]) <= 16), None)
+            if host is None:
+                cells_loose.append([e])
             else:
-                group.append(e)
-        cells.append(group)
+                host.append(e)
+        cells.extend(cells_loose)
     return cells
 
 
@@ -556,12 +572,15 @@ def holds_with(text, run, opt, OPTS=None):
     seq[k] = opt
     prof = [counted(g) for g in seq]
     if 'dots increase by one' in t:
-        n = len(seq)
-        return prof[k]['circle'] == n and sum(x['circle'] for x in prof) == n * (n + 1) // 2
+        drawn = [prof[i]['circle'] for i in range(len(prof)) if i != k]
+        m = max(drawn) if drawn else 0
+        return m > 0 and m * (m + 1) // 2 - sum(drawn) == prof[k]['circle']
     if 'dots decrease by one' in t:
         n = len(seq)
         return sum(x['circle'] for x in prof) == n * (2 * n + 1) // 2 - 3 * n
     if 'unshaded and shaded circles alternate' in t:
+        if not all(item_kind(g) == 'c' for g in seq):
+            return False
         darks = [x['dark'] for x in prof]
         return all(darks[i] != darks[i + 1] for i in range(len(darks) - 1))
     if 'unshaded circle and shaded square alternate' in t:
@@ -578,21 +597,35 @@ def holds_with(text, run, opt, OPTS=None):
         return False
     if 'size grows small-medium-large' in t:
         rad = [radius_of(g) for g in seq]
-        cards = [radius_of(o) for o in (OPTS or [opt])]
-        order = sorted(set(rad))
-        if len(order) < 3:
+        kind = item_kind(opt)
+        cards = sorted({radius_of(o) for o in (OPTS or [opt]) if item_kind(o) == kind})
+        stem = sorted({r for i, r in enumerate(rad) if run[i] is not None})
+        if len(cards) < 3 or len(stem) < 3:
             return False
-        rank = [min(range(len(cards)), key=lambda i: abs(cards[i] - r)) for r in rad]
-        return all((rank[i + 1] - rank[i]) % len(cards) == 1 for i in range(len(rank) - 1))
+        def near(vals, r):
+            return min(range(len(vals)), key=lambda i: abs(vals[i] - r))
+        ranks = [near(stem, r) if run[i] is not None else near(cards, r) for i, r in enumerate(rad)]
+        want = []
+        for i, r in enumerate(rad):
+            if run[i] is None:
+                prev = near(stem, rad[i - 1]) if i else 0
+                step = (prev + 1) % len(stem)
+            else:
+                step = near(stem, r)
+            want.append(round(step * (len(cards) - 1) / (len(stem) - 1)))
+        return ranks == want
     if 'sides increases by one' in t or 'heptagon' in t:
         return all(prof[i + 1]['corners'] - prof[i]['corners'] == 1 for i in range(len(prof) - 1))
-    if 'turns 90 degrees clockwise' in t:
+    if 'clockwise' in t and ('arrow' in t or 'turn' in t) and 'dot' not in t:
         way = [facing(g) for g in seq]
         return None not in way and all(TURN[way[i]] == way[i + 1] for i in range(len(way) - 1))
     if 'arrow up and down alternate' in t or ('arrow' in t and 'alternate' in t):
         way = [facing(g) for g in seq]
-        return None not in way and all(way[i] != way[i + 1] for i in range(len(way) - 1))
-    if 'dot moves clockwise by one side' in t:
+        if None in way:
+            return False
+        return all(w in ('up', 'down') for w in way) and \
+            all(way[i] != way[i + 1] for i in range(len(way) - 1))
+    if 'dot moves clockwise by one side' in t or ('dot' in t and 'clockwise' in t):
         side = [dot_side(g) for g in seq]
         return None not in side and all(SIDES[(SIDES.index(side[i]) + 1) % 4] == side[i + 1]
                                         for i in range(len(side) - 1))
