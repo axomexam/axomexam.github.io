@@ -188,7 +188,8 @@ duplicate option, language and layout defects.
 | 1036 | rivers-mountains-crops | 210 | 0 | 0 | 210 | 639 |
 | 1037 | ancient-india | 312 | 0 | 0 | 312 | 949 |
 | 1038 | indian-constitution | 312 | 1 | 0 | 312 | 1567 |
-| **total** | **180 batches** | **24618** | **223** | **449** | **24525** | **25179** |
+| 1039 | medieval-india | 0 | 0 | 0 | 0 | 0 |
+| **total** | **181 batches** | **24618** | **223** | **449** | **24525** | **25179** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1964,4 +1965,9 @@ Source check: 0 of 312 confirmed on an article.
 | 6 | wrong_script_character | 6 | None | None |
 | 7 | wrong_key | 1 | None | None |
 | 8 | stem_ambiguity | 1 | None | None |
+
+## Batch 1039 — medieval-india (0 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
 
