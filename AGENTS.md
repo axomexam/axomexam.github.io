@@ -16869,6 +16869,11 @@ described drawings that no longer exist and has been deleted; `audit/embedfig.py
 - **Batch pipeline, one command:** `./audit/batch.sh <batch> <data-file> <base-snapshot> [checker]` runs checker → facts → writer → verified → deep scan → ledger → digits → report → every gate (`./audit/gate.sh`), and exits non-zero on the first failure. Steps whose script does not exist are skipped, so it can drive a batch from the first day. Committing stays manual on purpose.
 
 ## GK rows and Wikipedia (owner instruction, 25 Dec 2026)
+Wikipedia is used **only where the answer rests on a real-world fact** - a general-knowledge row, a name,
+a place, a date, a work of literature, a plant or animal class. A row that is settled by pure logic or
+arithmetic (syllogism, ranking, series, coding) gets no quote: there is no article to cite and a citation
+would be decoration. "Only when it is actually needed" is the owner's wording, and the ledger must say on
+every batch which side of the line it fell.
 A knowledge row is not finished on the strength of a written class alone. For every GK-row, general-knowledge
 bank the verified sheet must carry a real Wikipedia citation: `source: {title: "Wikipedia: <article>",
 url: "https://en.wikipedia.org/wiki/<Article>", quote: "<verbatim sentence from that article>"}` and
