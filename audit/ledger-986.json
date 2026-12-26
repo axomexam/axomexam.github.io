@@ -1,0 +1,126 @@
+{
+ "batch": 986,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/word-formation-dictionary/question-001.json",
+ "date": "2026-12-26",
+ "mode": "Every key recomputed from the row itself, then every sentence rewritten to name the rule, the rejected options and a check line in both languages.",
+ "summary": {
+  "scanned": 57,
+  "confirmed_on_article": 0,
+  "no_article_found": 0,
+  "confirmed_by_rule": 57,
+  "explanations_rebuilt": 57,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 3,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "explanation_rewrites": 57,
+  "total_corrections": 61,
+  "gate": "audit_file PASS 57/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "57/57 keys recomputed",
+  "positions": "PASS - A15 B14 C14 D14",
+  "removal": "57->57 questions, 228->228 options, none removed",
+  "verifier": "audit/word986.py, which decides all 57 rows"
+ },
+ "word_scope": {
+  "lists": [
+   "/tmp/words_common.txt (10k)",
+   "/tmp/words_alpha.txt (370k)"
+  ],
+  "excluded": {
+   "ENT": "an abbreviation and a suffix, not a word on its own",
+   "PTA": "an abbreviation of parent-teacher association",
+   "ETA": "an abbreviation of estimated time of arrival",
+   "TAE": "a Scottish form, not standard English",
+   "AET": "an abbreviation of aetas, not an English word",
+   "TRA": "an abbreviation, not a word",
+   "LWO": "an ISO language code"
+  },
+  "why": "no single list reproduces the bank: the 10k list lacks OWL, NIP and BROTHER, the 370k list carries LWO and TRA, and Wiktionary has entries for ent, pta and lwo, so an entry cannot decide the scope"
+ },
+ "defects": [
+  {
+   "type": "impossible_stem",
+   "rows": [
+    23
+   ],
+   "detail": "the letters were given as R H E T O B, one R, while BROTHER needs two, so no option could be built; the letters now read B E H O R R T in both languages"
+  },
+  {
+   "type": "answer_printed_in_stem",
+   "rows": [
+    0,
+    6,
+    7
+   ],
+   "detail": "the four words in the stem were already in dictionary order, so the answer was the stem itself; the lists are now shuffled and the key unchanged"
+  },
+  {
+   "type": "untranslated_options",
+   "rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+   ],
+   "detail": "every option was Latin only; each word now carries an Assamese reading written by hand in audit/tr986.py, because a rule-based transliterator turned PRISON into পৰিচোন and had to be thrown away"
+  }
+ ],
+ "notes": [
+  "No key was changed: all 57 answers agree with the recomputation."
+ ],
+ "final_state": "57 rows, every answer recomputed, every sentence rebuilt."
+}
