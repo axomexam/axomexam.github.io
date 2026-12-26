@@ -192,7 +192,8 @@ duplicate option, language and layout defects.
 | 1040 | modern-india | 0 | 0 | 0 | 0 | 0 |
 | 1041 | parliament-president-supreme-court | 0 | 0 | 0 | 0 | 0 |
 | 1042 | awards-honours | 150 | 2 | 5 | 150 | 609 |
-| **total** | **184 batches** | **24768** | **225** | **454** | **24675** | **25788** |
+| 1043 | books-authors | 150 | 0 | 1 | 150 | 600 |
+| **total** | **185 batches** | **24918** | **225** | **455** | **24825** | **26388** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1991,4 +1992,15 @@ Source check: 150 of 150 confirmed on an article.
 |---|---|---|---|---|
 | 1 | structural | 609 | recorded in the batch summary | repaired in place, no question removed |
 | 2 | unsourced_claim | 5 | recorded in the batch summary | repaired in place, no question removed |
+
+## Batch 1043 — books-authors (150 q)
+Source check: 149 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer_explanation | 150 | None | None |
+| 2 | explanation_too_short | 150 | None | None |
+| 3 | assamese_stub | 150 | None | None |
+| 4 | untranslated_option | 150 | None | None |
+| 5 | unsourced_claim | 1 | None | None |
 
