@@ -61,10 +61,14 @@ def parse(svg):
                         'box': [a, b], 'corners': 0, 'dark': False})
         else:
             n = [float(v) for v in NUM.findall(attr(tag, 'd') or '')]
+            d = attr(tag, 'd') or ''
             pts = [(n[i], n[i + 1]) for i in range(0, len(n) - 1, 2)]
+            arc = re.search(r'A\s*([\d.]+)\s+([\d.]+)\s+[\d.]+\s+([01])\s+([01])', d)
             out.append({'k': 'path', 'c': (sum(p[0] for p in pts) / len(pts) if pts else 0,
                                            sum(p[1] for p in pts) / len(pts) if pts else 0),
-                        'box': pts, 'corners': 0, 'dark': False})
+                        'box': pts, 'corners': 0, 'dark': False,
+                        'arc': (round(float(arc.group(1)) / float(arc.group(2)), 2),
+                                int(arc.group(4))) if arc else None})
     return out
 
 
@@ -181,6 +185,147 @@ def mirror_ok(stem, opt):
     return all(abs(a - b) <= 1.5 for a, b in zip(sizes(left), sizes(right)))
 
 
+
+
+def shape_points(svg):
+    """The drawn figure of a picture: its polygons, its arcs, without the frame or the question mark."""
+    out = []
+    for e in parse(svg):
+        if e['k'] == 'path' and e.get('arc'):
+            xs = [p[0] for p in e['box']]
+            ys = [p[1] for p in e['box']]
+            w, h = max(xs) - min(xs), max(ys) - min(ys)
+            out.append(('arc', round(w / h, 2), e['arc'][1]))
+        elif e['k'] in ('poly', 'path') and e['box']:
+            out.append(('poly', normalise(e['box'])))
+    return out
+
+
+def fold_line(svg):
+    for e in parse(svg):
+        if e['k'] == 'line':
+            (x1, y1), (x2, y2) = e['box']
+            if abs(x1 - x2) < 0.5:
+                return x1
+    return None
+
+
+def normalise(points):
+    """A point set brought to the unit box, so two drawings can be compared at different scales."""
+    xs = [p[0] for p in points]
+    ys = [p[1] for p in points]
+    w, h = max(xs) - min(xs), max(ys) - min(ys)
+    span = max(w, h) or 1.0
+    return sorted((round((x - min(xs)) / span, 3), round((y - min(ys)) / span, 3))
+                  for x, y in points)
+
+
+def same_shape(a, b, tol=0.06):
+    if len(a) != len(b):
+        return False
+    left = list(b)
+    for p in a:
+        hit = next((q for q in left if abs(p[0] - q[0]) <= tol and abs(p[1] - q[1]) <= tol), None)
+        if hit is None:
+            return False
+        left.remove(hit)
+    return True
+
+
+def mirror_half_ok(stem_svg, opt_svg):
+    """Is the card the mirror of the half the stem draws, across the drawn fold line?"""
+    fx = fold_line(stem_svg)
+    halves = shape_points(stem_svg)
+    cards = shape_points(opt_svg)
+    if fx is None or not halves or not cards:
+        return False
+    for half in halves:
+        if half[0] == 'arc':
+            # an arc reversed across the fold keeps its box and swaps its bulge
+            for card in cards:
+                if card[0] == 'arc' and card[1] == half[1] and card[2] != half[2]:
+                    return True
+            continue
+        mirrored = normalise([(2 * fx - x, y) for x, y in half[1]])
+        for card in cards:
+            if card[0] == 'poly' and same_shape(mirrored, card[1]):
+                return True
+    return False
+
+
+
+
+def row_columns(els, k=3):
+    """Cut the elements into k rows and, inside each row, into k cells, at the widest gaps."""
+    def split(values, k):
+        values = sorted(values)
+        if len(values) <= k:
+            return [[v] for v in values]
+        gaps = sorted(range(len(values) - 1), key=lambda i: values[i + 1] - values[i],
+                      reverse=True)[:k - 1]
+        bounds, start, out = sorted(gaps), 0, []
+        for g in bounds:
+            out.append(values[start:g + 1])
+            start = g + 1
+        out.append(values[start:])
+        return out
+
+    ys = [e['c'][1] for e in els]
+    rows = split(ys, k)
+    out = []
+    for band in rows:
+        lo, hi = min(band) - 1, max(band) + 1
+        row = [e for e in els if lo <= e['c'][1] <= hi]
+        xs = [e['c'][0] for e in row]
+        cols = split(xs, k)
+        cells = []
+        for cb in cols:
+            clo, chi = min(cb) - 1, max(cb) + 1
+            cells.append([e for e in row if clo <= e['c'][0] <= chi])
+        out.append(cells)
+    return out
+
+
+def grid_slots(svg):
+    els = [e for e in parse(svg) if e['k'] != 'text']
+    if len(els) < 6:
+        return None
+    grid = row_columns(els)
+    if len(grid) != 3 or any(len(r) != 3 for r in grid):
+        return None
+    return grid
+
+
+def grid_holds(grid, text):
+    """The rule of the row, tested on the whole grid with the missing cell already filled in."""
+    t = text.lower()
+    shapes = [[item_kind(c) for c in row] for row in grid]
+    darks = [[counted(c)['dark'] for c in row] for row in grid]
+    dots = [[counted(c)['circle'] for c in row] for row in grid]
+    if 'in each column the shape is the same' in t or 'each column repeats the same shape' in t:
+        return all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
+    if 'exactly two figures are shaded' in t:
+        return all(sum(darks[r]) == 2 for r in range(3)) and \
+            all(sum(darks[r][c] for r in range(3)) == 2 for c in range(3))
+    if 'dots' in t:
+        def evenly(seq):
+            d = [seq[i + 1] - seq[i] for i in range(len(seq) - 1)]
+            return len(set(d)) == 1 and d[0] != 0
+        return all(evenly(dots[r]) for r in range(3)) and \
+            all(evenly([dots[r][c] for r in range(3)]) for c in range(3))
+    if 'turns' in t:
+        apexes = [[apex_of(c) for c in row] for row in grid]
+        return all(None not in row and len(set(row)) > 1 for row in apexes)
+    return False
+
+
+def question_slot(svg):
+    for e in parse(svg):
+        if e['k'] == 'text' and e['txt'] == '?':
+            return e['c']
+    return None
+
+
 def main():
     qs = json.load(open(P, encoding='utf8'))
     bad, multi, thin = [], [], []
@@ -188,7 +333,47 @@ def main():
         els = parse(q['fig'])
         stem = counted(els)
         opts = [counted(parse(o['fig'])) for o in q['options']]
+        text = q['explanation']['en'].lower()
         hits = None
+        if 'right half must' in text or 'mirror image of the left half' in text:
+            hits = [j for j, o in enumerate(q['options'])
+                    if mirror_half_ok(q['fig'], o['fig'])]
+            if q['correct'] not in hits:
+                bad.append((i, q['correct'], hits))
+            elif len(hits) > 1:
+                multi.append((i, q['correct'], hits))
+            continue
+        if ('row' in text and 'column' in text) or 'each column' in text:
+            grid = grid_slots(q['fig'])
+            slot = question_slot(q['fig'])
+            if grid and slot:
+                rows_y = sorted({round(c[0]['c'][1]) if c else 0 for row in grid for c in row})
+                good = []
+                for j, o in enumerate(q['options']):
+                    trial = [[list(c) for c in row] for row in grid]
+                    # the empty cell is the one nearest the question mark
+                    best, dist = None, 1e9
+                    for r in range(3):
+                        for c in range(3):
+                            if not trial[r][c]:
+                                cy = sum(e['c'][1] for e in grid[r][0]) / max(1, len(grid[r][0]))
+                                cx = sum(e['c'][0] for e in grid[r][0]) / max(1, len(grid[r][0]))
+                                d = abs(cx - slot[0]) + abs(cy - slot[1])
+                                if d < dist:
+                                    best, dist = (r, c), d
+                    if best is None:
+                        break
+                    trial[best[0]][best[1]] = [e for e in parse(o['fig']) if e['k'] != 'text']
+                    if grid_holds(trial, q['explanation']['en']):
+                        good.append(j)
+                hits = good
+            if hits is None:
+                hits = []
+            if q['correct'] not in hits:
+                bad.append((i, q['correct'], hits))
+            elif len(hits) > 1:
+                multi.append((i, q['correct'], hits))
+            continue
         # a counted run: dots, lines or sides
         for key in ('circle', 'line', 'corners'):
             if stem[key] >= 6 and all(o[key] > 0 for o in opts):
@@ -251,7 +436,7 @@ def main():
                 hits = good
             else:
                 hits = [j for j, o in enumerate(q['options'])
-                        if mirror_ok(els, parse(o['fig']))]
+                        if mirror_half_ok(q['fig'], o['fig'])]
         if hits is None:
             thin.append(i)
             continue
