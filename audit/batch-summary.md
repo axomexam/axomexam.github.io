@@ -187,7 +187,8 @@ duplicate option, language and layout defects.
 | 1035 | five-year-plans-niti-aayog | 210 | 0 | 0 | 210 | 636 |
 | 1036 | rivers-mountains-crops | 210 | 0 | 0 | 210 | 639 |
 | 1037 | ancient-india | 312 | 0 | 0 | 312 | 949 |
-| **total** | **179 batches** | **24306** | **222** | **449** | **24213** | **23612** |
+| 1038 | indian-constitution | 312 | 1 | 0 | 312 | 1567 |
+| **total** | **180 batches** | **24618** | **223** | **449** | **24525** | **25179** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1949,4 +1950,18 @@ Source check: 0 of 312 confirmed on an article.
 | 6 | answer_printed_in_stem | 3 | None | None |
 | 7 | wrong_script_character | 1 | None | None |
 | 8 | fact_text_confusion | 1 | None | None |
+
+## Batch 1038 — indian-constitution (312 q)
+Source check: 0 of 312 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer_explanation | 312 | None | None |
+| 2 | explanation_too_short | 312 | None | None |
+| 3 | assamese_stub | 312 | None | None |
+| 4 | restated_answer_explanation | 312 | None | None |
+| 5 | assamese_stub | 312 | None | None |
+| 6 | wrong_script_character | 6 | None | None |
+| 7 | wrong_key | 1 | None | None |
+| 8 | stem_ambiguity | 1 | None | None |
 
