@@ -16,7 +16,7 @@ def fits(word, base):
     return not (letters(word) - base)
 
 
-def solve(q):
+def solve_old(q):
     t = q['q']['en']
     m = re.search(r"word\s*['\"]?([A-Za-z]+)['\"]?\s*\??$", t.strip())
     opts = [o['en'] for o in q['options']]
@@ -31,7 +31,10 @@ def solve(q):
     if m:
         sortd = ''.join(sorted(m.group(1).upper()))
         rank = None
-        if re.search(r'third', t, re.I):
+        mo = re.search(r'(\d+)(?:st|nd|rd|th) position', t, re.I)
+        if mo:
+            rank = int(mo.group(1)) - 1
+        elif re.search(r'third', t, re.I):
             rank = 2
         elif re.search(r'second', t, re.I):
             rank = 1
@@ -55,10 +58,89 @@ def solve(q):
     return (None, None)
 
 
+import itertools
+import os
+
+WORDS = None
+_LEX = {}
+
+
+def words_set():
+    global WORDS
+    if WORDS is None:
+        path = '/usr/share/dict/words'
+        if not os.path.exists(path):
+            path = '/tmp/words_common.txt'
+        if os.path.exists(path):
+            WORDS = {w.strip().upper() for w in open(path, encoding='utf8', errors='ignore')}
+        else:
+            WORDS = set()
+    return WORDS
+
+
+def real(word):
+    """True when the word is a real English word: the local list is used when present, otherwise the
+    Wiktionary article for the word is the evidence and its URL is kept for the verified sheet."""
+    w = word.upper()
+    if w in _LEX:
+        return _LEX[w]
+    ws = words_set()
+    if ws:
+        _LEX[w] = (w in ws, {'title': 'local word list /usr/share/dict/words', 'url': '', 'quote': ''})
+        return _LEX[w]
+    try:
+        import wp
+        canon, url, text = wp.article(word.lower(), site='wiktionary')
+        _LEX[w] = (True, {'title': 'Wiktionary: %s' % canon, 'url': url,
+                          'quote': 'Wiktionary has an entry for "%s".' % word.lower()})
+    except Exception:
+        _LEX[w] = (False, {'title': 'Wiktionary: no entry', 'url': '', 'quote': ''})
+    return _LEX[w]
+
+
+def solve(q):
+    t = q['q']['en']
+    opts = [o['en'] for o in q['options']]
+    m = re.search(r'dictionary order:\s*(.+)$', t, re.I)
+    if m:
+        ws = [x.strip() for x in m.group(1).split(',') if x.strip()]
+        want = ', '.join(sorted(ws, key=lambda x: x.lower()))
+        hit = [j for j, o in enumerate(opts)
+               if ', '.join(x.strip() for x in o.split(',')) == want]
+        return (hit[0] if len(hit) == 1 else None, 'dict', None)
+    m = re.search(r"Rearrange the letters\s*'([A-Z ]+)'", t, re.I)
+    if m:
+        bag = sorted(m.group(1).replace(' ', '').upper())
+        hit = [j for j, o in enumerate(opts) if sorted(o.replace(' ', '').upper()) == bag]
+        return (hit[0] if len(hit) == 1 else None, 'anagram', None)
+    if re.search(r'correctly spelt', t, re.I):
+        good = [j for j, o in enumerate(opts) if real(o)[0]]
+        src = real(opts[good[0]])[1] if len(good) == 1 else None
+        return (good[0] if len(good) == 1 else None, 'spell', src)
+    m = re.search(r'using the letters\s*([A-Z](?:,\s*[A-Z])+)', t, re.I)
+    if m:
+        bag = [c.strip().upper() for c in m.group(1).split(',')]
+        found = sorted({''.join(p) for p in set(itertools.permutations(bag)) if real(''.join(p))[0]})
+        vals = [o for o in opts]
+        hit = [j for j, o in enumerate(vals) if o.strip() == str(len(found))]
+        return (hit[0] if len(hit) == 1 else None, 'count', None)
+    v, fam = solve_old(q)
+    return (v, fam, None)
+
+
 def main():
     qs = json.load(open(F, encoding='utf8'))
     ok = bad = 0
     for i, q in enumerate(qs):
+        out = solve(q)
+        if len(out) == 3 and out[0] is not None:
+            ok += (out[0] == q['correct'])
+            bad += (out[0] != q['correct'])
+            if out[0] != q['correct']:
+                print(i, 'MISMATCH', out[1], 'got', out[0], 'key', q['correct'], '|', q['q']['en'][:55])
+            continue
+        if len(out) == 3:
+            print(i, 'open', q['q']['en'][:70]); continue
         v, fam = solve(q)
         if v is None:
             print(i, 'open', q['q']['en'][:70])
