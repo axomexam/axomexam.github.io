@@ -125,7 +125,69 @@ duplicate option, language and layout defects.
 | 973 | paper-folding-cutting | 36 | 0 | 0 | 36 | 40 |
 | 974 | pattern-completion | 30 | 0 | 0 | 30 | 35 |
 | 975 | number-alphabet-series | 52 | 0 | 0 | 52 | 53 |
-| **total** | **117 batches** | **14470** | **222** | **449** | **14377** | **13364** |
+| 976 | analogy | 84 | 0 | 0 | 84 | 84 |
+| 977 | blood-relations | 48 | 0 | 0 | 48 | 48 |
+| 978 | clock-calendar | 79 | 0 | 0 | 79 | 79 |
+| 979 | coding-decoding | 51 | 0 | 0 | 51 | 51 |
+| 980 | direction-distance | 50 | 0 | 0 | 50 | 50 |
+| 981 | mathematical-operations | 58 | 0 | 0 | 58 | 58 |
+| 982 | odd-one-out | 60 | 0 | 0 | 60 | 60 |
+| 983 | ranking-order | 45 | 0 | 0 | 45 | 45 |
+| 984 | syllogism | 36 | 0 | 0 | 36 | 36 |
+| 985 | venn-diagrams | 46 | 0 | 0 | 46 | 48 |
+| 986 | word-formation-dictionary | 57 | 0 | 0 | 57 | 60 |
+| 987 | environment-pollution | 185 | 0 | 0 | 185 | 6 |
+| 988 | indian-assam-economy | 165 | 0 | 0 | 165 | 6 |
+| 989 | indian-history | 629 | 0 | 0 | 629 | 6 |
+| 990 | constitution-preamble-rights | 179 | 0 | 0 | 179 | 6 |
+| 991 | panchayati-raj | 172 | 0 | 0 | 172 | 6 |
+| 992 | bihu-ethnic-festivals | 150 | 0 | 0 | 150 | 6 |
+| 993 | folk-dances | 150 | 0 | 0 | 150 | 6 |
+| 994 | literature-awardees | 150 | 0 | 0 | 150 | 6 |
+| 995 | sankardeva-madhabdeva | 150 | 0 | 0 | 150 | 6 |
+| 996 | satriya-culture | 150 | 0 | 0 | 150 | 6 |
+| 997 | brahmaputra-barak | 200 | 0 | 0 | 200 | 6 |
+| 998 | climate-soil-vegetation | 200 | 0 | 0 | 200 | 6 |
+| 999 | minerals-natural-resources | 200 | 0 | 0 | 200 | 6 |
+| 1000 | national-parks-sanctuaries | 200 | 0 | 0 | 200 | 6 |
+| 1001 | physiography | 200 | 0 | 0 | 200 | 6 |
+| 1002 | transport-demography | 200 | 0 | 0 | 200 | 6 |
+| 1003 | ahom-kingdom | 200 | 0 | 0 | 200 | 6 |
+| 1004 | ancient-kamarupa | 200 | 0 | 0 | 200 | 6 |
+| 1005 | assam-freedom-movement | 200 | 0 | 0 | 200 | 6 |
+| 1006 | koch-kachari-kingdoms | 200 | 0 | 0 | 200 | 6 |
+| 1007 | peasant-uprisings | 200 | 0 | 0 | 200 | 6 |
+| 1008 | treaty-of-yandabo | 200 | 0 | 0 | 200 | 6 |
+| 1009 | government-schemes-budget | 200 | 0 | 0 | 200 | 6 |
+| 1010 | legislature-executive | 200 | 0 | 0 | 200 | 6 |
+| 1011 | panchayati-raj-autonomous-councils | 200 | 0 | 0 | 200 | 6 |
+| 1012 | tea-oil-silk | 200 | 0 | 0 | 200 | 6 |
+| 1013 | algebra-data-interpretation | 120 | 0 | 0 | 120 | 128 |
+| 1014 | area-perimeter-2d | 120 | 0 | 0 | 120 | 120 |
+| 1015 | boats-streams | 120 | 0 | 0 | 120 | 120 |
+| 1016 | discount | 120 | 0 | 0 | 120 | 259 |
+| 1017 | fractions-decimals | 120 | 0 | 0 | 120 | 129 |
+| 1018 | hcf-lcm | 120 | 0 | 0 | 120 | 245 |
+| 1019 | mixture-alligation | 120 | 0 | 0 | 120 | 261 |
+| 1020 | partnership | 120 | 0 | 0 | 120 | 131 |
+| 1021 | percentage | 120 | 0 | 0 | 120 | 254 |
+| 1022 | pipes-cisterns | 120 | 0 | 0 | 120 | 131 |
+| 1023 | problems-on-ages | 120 | 0 | 0 | 120 | 260 |
+| 1024 | profit-loss | 120 | 0 | 0 | 120 | 255 |
+| 1025 | ratio-proportion | 120 | 0 | 0 | 120 | 139 |
+| 1026 | simple-compound-interest | 120 | 0 | 0 | 120 | 158 |
+| 1027 | square-cube-roots | 120 | 0 | 0 | 120 | 253 |
+| 1028 | surds-indices | 120 | 0 | 0 | 120 | 168 |
+| 1029 | surface-area-volume-3d | 120 | 0 | 0 | 120 | 369 |
+| 1030 | time-speed-distance | 120 | 0 | 0 | 120 | 373 |
+| 1031 | work-wages | 120 | 0 | 0 | 120 | 373 |
+| 1032 | biology-human-body-nutrition | 310 | 0 | 0 | 310 | 933 |
+| 1033 | chemistry-acids-bases-metals | 310 | 0 | 0 | 310 | 1241 |
+| 1034 | physics-light-sound-electricity | 310 | 0 | 0 | 310 | 949 |
+| 1035 | five-year-plans-niti-aayog | 210 | 0 | 0 | 210 | 636 |
+| 1036 | rivers-mountains-crops | 210 | 0 | 0 | 210 | 639 |
+| 1037 | ancient-india | 312 | 0 | 0 | 312 | 949 |
+| **total** | **179 batches** | **24306** | **222** | **449** | **24213** | **23612** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1308,4 +1370,583 @@ Source check: 0 of 52 confirmed on an article.
 |---|---|---|---|---|
 | 1 | missing_check_line | 52 | None | None |
 | 2 | gate_exemption_missing | 1 | None | None |
+
+## Batch 976 — analogy (84 q)
+Source check: 0 of 84 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 84 | None | None |
+
+## Batch 977 — blood-relations (48 q)
+Source check: 0 of 48 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 48 | None | None |
+
+## Batch 978 — clock-calendar (79 q)
+Source check: 0 of 79 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 79 | None | None |
+
+## Batch 979 — coding-decoding (51 q)
+Source check: 0 of 51 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 51 | None | None |
+
+## Batch 980 — direction-distance (50 q)
+Source check: 0 of 50 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 50 | None | None |
+
+## Batch 981 — mathematical-operations (58 q)
+Source check: 0 of 58 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 58 | None | None |
+
+## Batch 982 — odd-one-out (60 q)
+Source check: 60 of 60 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 60 | None | None |
+
+## Batch 983 — ranking-order (45 q)
+Source check: 0 of 45 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 45 | None | None |
+
+## Batch 984 — syllogism (36 q)
+Source check: 0 of 36 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 36 | None | None |
+
+## Batch 985 — venn-diagrams (46 q)
+Source check: 0 of 46 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 46 | None | None |
+| 2 | substring_trap | 2 | None | None |
+
+## Batch 986 — word-formation-dictionary (57 q)
+Source check: 0 of 57 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 56 | None | None |
+| 2 | answer_printed_in_stem | 3 | None | None |
+| 3 | impossible_stem | 1 | None | None |
+
+## Batch 987 — environment-pollution (185 q)
+Source check: 184 of 185 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 988 — indian-assam-economy (165 q)
+Source check: 154 of 165 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 989 — indian-history (629 q)
+Source check: 605 of 629 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 990 — constitution-preamble-rights (179 q)
+Source check: 139 of 179 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 991 — panchayati-raj (172 q)
+Source check: 157 of 172 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 992 — bihu-ethnic-festivals (150 q)
+Source check: 142 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 993 — folk-dances (150 q)
+Source check: 107 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 994 — literature-awardees (150 q)
+Source check: 0 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 995 — sankardeva-madhabdeva (150 q)
+Source check: 0 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 996 — satriya-culture (150 q)
+Source check: 1 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 997 — brahmaputra-barak (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 998 — climate-soil-vegetation (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 999 — minerals-natural-resources (200 q)
+Source check: 2 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1000 — national-parks-sanctuaries (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1001 — physiography (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1002 — transport-demography (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1003 — ahom-kingdom (200 q)
+Source check: 1 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1004 — ancient-kamarupa (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1005 — assam-freedom-movement (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1006 — koch-kachari-kingdoms (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1007 — peasant-uprisings (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1008 — treaty-of-yandabo (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1009 — government-schemes-budget (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1010 — legislature-executive (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1011 — panchayati-raj-autonomous-councils (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1012 — tea-oil-silk (200 q)
+Source check: 1 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 3 | None | None |
+| 2 | explanation_named_other_answer | 2 | None | None |
+| 3 | stray_matra | 1 | None | None |
+
+## Batch 1013 — algebra-data-interpretation (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_rebuilt_from_numbers | 120 | None | None |
+| 2 | options_without_the_variable | 6 | None | None |
+| 3 | percent_option_written_as_an_improper_fraction | 2 | None | None |
+
+## Batch 1014 — area-perimeter-2d (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_rebuilt_from_numbers | 120 | None | None |
+
+## Batch 1015 — boats-streams (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_rebuilt_from_numbers | 120 | None | None |
+
+## Batch 1016 — discount (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | rupee_option_without_assamese | 120 | None | None |
+| 2 | explanation_rebuilt_from_numbers | 120 | None | None |
+| 3 | fraction_option_text | 18 | None | None |
+| 4 | answer_year_collision | 1 | None | None |
+
+## Batch 1017 — fractions-decimals (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_rebuilt_from_numbers | 120 | None | None |
+| 2 | impossible_distractor | 5 | None | None |
+| 3 | malformed_mixed_number | 3 | None | None |
+| 4 | option_argument_order | 1 | None | None |
+
+## Batch 1018 — hcf-lcm (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_unit | 120 | None | None |
+| 2 | explanation_rebuilt_from_numbers | 120 | None | None |
+| 3 | missing_space_in_option | 3 | None | None |
+| 4 | wrong_shortfall_assumed | 2 | None | None |
+
+## Batch 1019 — mixture-alligation (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | fraction_percentage_and_rupee_options | 120 | None | None |
+| 2 | explanation_rebuilt_from_numbers | 120 | None | None |
+| 3 | tautological_check_line | 12 | None | None |
+| 4 | reversed_cheat_ratio_wording | 6 | None | None |
+| 5 | check_line_carried_a_four_digit_total | 3 | None | None |
+
+## Batch 1020 — partnership (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_rebuilt_from_numbers | 120 | None | None |
+| 2 | zero_period_rows | 6 | None | None |
+| 3 | answer_printed_in_stem | 5 | None | None |
+
+## Batch 1021 — percentage (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | english_sentences_in_assamese | 120 | None | None |
+| 2 | explanation_rebuilt_from_numbers | 120 | None | None |
+| 3 | cheat_style_check_lines | 8 | None | None |
+| 4 | fraction_percentage_options | 6 | None | None |
+
+## Batch 1022 — pipes-cisterns (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | english_inside_assamese | 120 | None | None |
+| 2 | two_tanks_used_total_water | 6 | None | None |
+| 3 | improper_fraction_options | 2 | None | None |
+| 4 | root_rounding_error | 2 | None | None |
+| 5 | alternate_hours_ignored_partial_hour | 1 | None | None |
+
+## Batch 1023 — problems-on-ages (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | assamese_option_missing_unit | 120 | None | None |
+| 2 | english_working_line | 120 | None | None |
+| 3 | inverted_ratio_constant | 12 | None | None |
+| 4 | answer_printed_in_stem | 8 | None | None |
+
+## Batch 1024 — profit-loss (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | assamese_option_missing_currency | 120 | None | None |
+| 2 | english_working_line | 120 | None | None |
+| 3 | fraction_answers | 14 | None | None |
+| 4 | year_shaped_cost_price | 1 | None | None |
+
+## Batch 1025 — ratio-proportion (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | english_working_line | 120 | None | None |
+| 2 | answer_printed_in_stem | 6 | None | None |
+| 3 | wrong_ratio_rate_sign | 6 | None | None |
+| 4 | untranslated_option_words | 6 | None | None |
+| 5 | triplicate_row_answered_as_square | 1 | None | None |
+
+## Batch 1026 — simple-compound-interest (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | english_working_line | 120 | None | None |
+| 2 | six_decimal_amounts | 14 | None | None |
+| 3 | fraction_answer | 12 | None | None |
+| 4 | float_noise_in_key | 6 | None | None |
+| 5 | wrong_two_year_ratio | 6 | None | None |
+
+## Batch 1027 — square-cube-roots (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer | 120 | None | None |
+| 2 | english_working_line | 120 | None | None |
+| 3 | ceiling_root_used_as_floor | 7 | None | None |
+| 4 | untranslated_option | 4 | None | None |
+| 5 | division_by_the_number_itself | 2 | None | None |
+
+## Batch 1028 — surds-indices (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | english_working_line | 120 | None | None |
+| 2 | float_powers | 16 | None | None |
+| 3 | wrong_conjugate_denominator | 8 | None | None |
+| 4 | explanation_named_a_wrong_answer | 8 | None | None |
+| 5 | summed_conjugate_fraction | 4 | None | None |
+| 6 | missing_unit_space | 4 | None | None |
+| 7 | hint_in_stem | 4 | None | None |
+| 8 | untranslated_option | 4 | None | None |
+
+## Batch 1029 — surface-area-volume-3d (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | assamese_option_missing_unit | 120 | None | None |
+| 2 | restated_answer | 120 | None | None |
+| 3 | english_working_line | 120 | None | None |
+| 4 | explanation_named_a_wrong_answer | 6 | None | None |
+| 5 | capacity_answer_read_as_a_year | 3 | None | None |
+
+## Batch 1030 — time-speed-distance (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | option_without_unit | 120 | None | None |
+| 2 | restated_or_bare_explanation | 120 | None | None |
+| 3 | english_working_line | 120 | None | None |
+| 4 | fraction_answer | 12 | None | None |
+| 5 | answer_printed_in_stem | 1 | None | None |
+
+## Batch 1031 — work-wages (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | option_without_unit | 120 | None | None |
+| 2 | english_working_line | 120 | None | None |
+| 3 | bare_explanation | 120 | None | None |
+| 4 | answer_printed_in_stem | 6 | None | None |
+| 5 | improper_fraction_traps | 6 | None | None |
+| 6 | duplicate_option | 1 | None | None |
+
+## Batch 1032 — biology-human-body-nutrition (310 q)
+Source check: 0 of 310 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer_explanation | 310 | None | None |
+| 2 | explanation_too_short | 310 | None | None |
+| 3 | assamese_stub | 310 | None | None |
+| 4 | untranslated_option | 2 | None | None |
+| 5 | assamese_digits | 1 | None | None |
+
+## Batch 1033 — chemistry-acids-bases-metals (310 q)
+Source check: 0 of 310 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer_explanation | 310 | None | None |
+| 2 | explanation_too_short | 310 | None | None |
+| 3 | assamese_stub | 310 | None | None |
+| 4 | untranslated_option | 310 | None | None |
+| 5 | assamese_digits | 1 | None | None |
+
+## Batch 1034 — physics-light-sound-electricity (310 q)
+Source check: 0 of 310 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer_explanation | 310 | None | None |
+| 2 | explanation_too_short | 310 | None | None |
+| 3 | assamese_stub | 310 | None | None |
+| 4 | untranslated_option | 16 | None | None |
+| 5 | assamese_digits | 2 | None | None |
+| 6 | answer_printed_in_stem | 1 | None | None |
+
+## Batch 1035 — five-year-plans-niti-aayog (210 q)
+Source check: 0 of 210 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer_explanation | 210 | None | None |
+| 2 | explanation_too_short | 210 | None | None |
+| 3 | assamese_stub | 210 | None | None |
+| 4 | answer_printed_in_stem | 4 | None | None |
+| 5 | untranslated_option | 2 | None | None |
+
+## Batch 1036 — rivers-mountains-crops (210 q)
+Source check: 0 of 210 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer_explanation | 210 | None | None |
+| 2 | explanation_too_short | 210 | None | None |
+| 3 | assamese_stub | 210 | None | None |
+| 4 | options_did_not_answer_the_stem | 8 | None | None |
+| 5 | answer_printed_in_stem | 1 | None | None |
+
+## Batch 1037 — ancient-india (312 q)
+Source check: 0 of 312 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | restated_answer_explanation | 312 | None | None |
+| 2 | explanation_too_short | 312 | None | None |
+| 3 | assamese_stub | 312 | None | None |
+| 4 | options_did_not_answer_the_stem | 4 | None | None |
+| 5 | stem_ambiguity | 4 | None | None |
+| 6 | answer_printed_in_stem | 3 | None | None |
+| 7 | wrong_script_character | 1 | None | None |
+| 8 | fact_text_confusion | 1 | None | None |
 
