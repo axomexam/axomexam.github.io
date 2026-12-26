@@ -110,7 +110,8 @@ duplicate option, language and layout defects.
 | 958 | ancient-assam | 150 | 2 | 0 | 150 | 3 |
 | 959 | assam-folk-culture | 150 | 0 | 0 | 150 | 2 |
 | 960 | assam-freedom-struggle | 106 | 0 | 0 | 106 | 2 |
-| **total** | **102 batches** | **12739** | **221** | **449** | **12646** | **13112** |
+| 961 | yandabo-british-rule | 184 | 1 | 0 | 184 | 1 |
+| **total** | **103 batches** | **12923** | **222** | **449** | **12830** | **13113** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1159,4 +1160,13 @@ Source check: 8 of 106 confirmed on an article.
 | 1 | explanation_stub | 106 | None | None |
 | 2 | unverifiable_stem | 1 | None | None |
 | 3 | ambiguous_figure | 1 | None | None |
+
+## Batch 961 — yandabo-british-rule (184 q)
+Source check: 49 of 184 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 184 | None | None |
+| 2 | wrong_key | 1 | None | None |
+| 3 | unverifiable_stem | 1 | None | None |
 
