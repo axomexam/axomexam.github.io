@@ -477,6 +477,91 @@ def figure_step(text, groups, opt, OPTS=None):
     return None
 
 
+
+
+def radius_of(group):
+    rs = [e.get('r', 0) for e in group if e['k'] == 'circle']
+    return max(rs) if rs else 0.0
+
+
+def width_of(e):
+    if e['k'] == 'rect':
+        return e.get('w', 0)
+    if e['k'] == 'circle':
+        return 2 * e.get('r', 0)
+    if e['box']:
+        xs = [p[0] for p in e['box']]
+        return max(xs) - min(xs)
+    return 0
+
+
+def run_with_gap(svg):
+    """The drawn items in reading order, with None standing where the question mark sits."""
+    els = [e for e in parse(svg) if e['k'] != 'text' and width_of(e) < 150]
+    mark = [e['c'][0] for e in parse(svg) if e['k'] == 'text']
+    items = last_items(els)
+    got = [(sum(e['c'][0] for e in g) / len(g), g) for g in items]
+    if mark:
+        got.append((mark[0], None))
+    got.sort(key=lambda t: t[0])
+    return [g for _, g in got]
+
+
+def radii_of(svg):
+    return [float(m) for m in re.findall(r'r="([\d.]+)"', svg)]
+
+
+def holds_with(text, run, opt, OPTS=None):
+    """Insert the card where the question mark sits and test the rule the row names on the whole run."""
+    t = text.lower()
+    k = run.index(None) if None in run else len(run)
+    seq = list(run)
+    seq[k] = opt
+    prof = [counted(g) for g in seq]
+    if 'dots increase by one' in t:
+        n = len(seq)
+        return prof[k]['circle'] == n and sum(x['circle'] for x in prof) == n * (n + 1) // 2
+    if 'dots decrease by one' in t:
+        n = len(seq)
+        return sum(x['circle'] for x in prof) == n * (2 * n + 1) // 2 - 3 * n
+    if 'unshaded and shaded circles alternate' in t:
+        darks = [x['dark'] for x in prof]
+        return all(darks[i] != darks[i + 1] for i in range(len(darks) - 1))
+    if 'unshaded circle and shaded square alternate' in t:
+        kinds = [item_kind(g) for g in seq]
+        darks = [x['dark'] for x in prof]
+        return all(kinds[i] != kinds[i + 1] for i in range(len(kinds) - 1)) and \
+            all(darks[i] != darks[i + 1] for i in range(len(darks) - 1))
+    if 'group' in t and 'repeats' in t:
+        kinds = [item_kind(g) for g in seq]
+        for period in (2, 3):
+            if len(kinds) % period == 0 and all(kinds[i] == kinds[i % period]
+                                                for i in range(len(kinds))):
+                return True
+        return False
+    if 'size grows small-medium-large' in t:
+        rad = [radius_of(g) for g in seq]
+        cards = [radius_of(o) for o in (OPTS or [opt])]
+        order = sorted(set(rad))
+        if len(order) < 3:
+            return False
+        rank = [min(range(len(cards)), key=lambda i: abs(cards[i] - r)) for r in rad]
+        return all((rank[i + 1] - rank[i]) % len(cards) == 1 for i in range(len(rank) - 1))
+    if 'sides increases by one' in t or 'heptagon' in t:
+        return all(prof[i + 1]['corners'] - prof[i]['corners'] == 1 for i in range(len(prof) - 1))
+    if 'turns 90 degrees clockwise' in t:
+        way = [facing(g) for g in seq]
+        return None not in way and all(TURN[way[i]] == way[i + 1] for i in range(len(way) - 1))
+    if 'arrow up and down alternate' in t or ('arrow' in t and 'alternate' in t):
+        way = [facing(g) for g in seq]
+        return None not in way and all(way[i] != way[i + 1] for i in range(len(way) - 1))
+    if 'dot moves clockwise by one side' in t:
+        side = [dot_side(g) for g in seq]
+        return None not in side and all(SIDES[(SIDES.index(side[i]) + 1) % 4] == side[i + 1]
+                                        for i in range(len(side) - 1))
+    return None
+
+
 def main():
     qs = json.load(open(P, encoding='utf8'))
     bad, multi, thin = [], [], []
@@ -520,6 +605,7 @@ def main():
             elif len(hits) > 1:
                 multi.append((i, q['correct'], hits))
             continue
+        groups = last_items(els)
         # a counted run: dots, lines or sides
         for key in ('circle', 'line', 'corners'):
             if stem[key] >= 6 and all(o[key] > 0 for o in opts):
@@ -527,13 +613,11 @@ def main():
                 got = [j for j, o in enumerate(opts) if o[key] in pred]
                 if len(got) == 1:
                     hits = hits if hits is not None and set(hits) == set(got) else got
-        groups = last_items(els)
-        if groups and len(groups) >= 2:
-            got = [j for j, o in enumerate(q['options'])
-                   if figure_step(q['explanation']['en'], groups,
-                                  [e for e in parse(o['fig']) if e['k'] != 'text'],
-                                  [[e for e in parse(q['options'][k]['fig']) if e['k'] != 'text']
-                                   for k in range(4)])]
+        run = run_with_gap(q['fig'])
+        OPTS = [[e for e in parse(q['options'][k]['fig']) if e['k'] != 'text'] for k in range(4)]
+        if None in run:
+            got = [j for j, opt in enumerate(OPTS)
+                   if holds_with(q['explanation']['en'], run, opt, OPTS)]
             if got:
                 hits = got
         # an alternating run, read from the last item
