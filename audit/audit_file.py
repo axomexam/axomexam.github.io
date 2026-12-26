@@ -177,6 +177,9 @@ def audit_question(q, allow_five=False):
     # Letter-series odd-one-out options (A, KLM, AA) are data, not untranslated text.
     letter_series = (q.get('type') in ('letter', 'letter_shift', 'reverse', 'word_code', 'jumbled', 'reverse_position')
                      and bool(opts_en) and all(re.fullmatch(r'[A-Z]+', x) for x in opts_en))
+    # A cipher row offers code tokens (DBO, QFO, NVNCBJ) as options. A code reads the same in every
+    # language, so the token is data and the row is left exactly as it stands (R59).
+    code_word = bool(opts_en) and all(re.fullmatch(r'[A-Z]{2,}', x) for x in opts_en)
     # A word-formation or dictionary row offers English words as the material of the puzzle - "RATIONAL" cannot be
     # translated without destroying the question - so the option text is data and is left in one language.
     word_puzzle = bool(re.search(r'can be formed|in the dictionary|alphabetical order',
@@ -240,7 +243,8 @@ def audit_question(q, allow_five=False):
             if ans_as and idx < len(opts_as) and opts_as[idx] and norm(opts_as[idx]) != norm(ans_as):
                 issues.append('STRUCT.answer_as_ne_option')
         for i, o in enumerate(opts_as):
-            if letter_series or word_puzzle or inequality or not o or ASSAMESE.search(o) or o != opts_en[i]:
+            if (letter_series or word_puzzle or inequality or code_word or not o
+                    or ASSAMESE.search(o) or o != opts_en[i]):
                 continue
             # A single Latin letter is an option label, not untranslated prose.
             if re.fullmatch(r'[A-Z]', o):

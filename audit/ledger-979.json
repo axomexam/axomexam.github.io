@@ -1,0 +1,38 @@
+{
+ "batch": 979,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/coding-decoding/question-001.json",
+ "date": "2026-12-25",
+ "mode": "Rule-first rebuild: the transformation was read off each worked example and applied, then the sentence was written from that computation.",
+ "summary": {
+  "scanned": 51,
+  "confirmed_on_article": 0,
+  "no_article_found": 0,
+  "confirmed_by_rule": 51,
+  "explanations_rebuilt": 51,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 51,
+  "total_corrections": 51,
+  "gate": "audit_file PASS 51/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "51/51 keys recomputed by the transformation",
+  "positions": "PASS - A13 B13 C13 D12",
+  "removal": "51->51 questions, 204->204 options, none removed",
+  "answer_types": "shift codes, reverse alphabet, reversal, outer swap, first letter to the end, halves interchange, odd and even place shifts, positional push, vowel and consonant steps, letter value sums, position numbers, symbol table and renamed words",
+  "verifier": "audit/code979.py, which recomputes all 51 answers"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": 51,
+   "detail": "every sentence named the key alone, with no rule read off the example, no rejected word and no check line"
+  }
+ ],
+ "notes": [
+  "The transformation is the source here, so nothing is quoted (R55) and no key needed changing."
+ ],
+ "final_state": "51 rows, every rule read off its example and applied, every sentence rebuilt."
+}
