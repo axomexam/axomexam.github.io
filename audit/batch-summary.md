@@ -111,7 +111,8 @@ duplicate option, language and layout defects.
 | 959 | assam-folk-culture | 150 | 0 | 0 | 150 | 2 |
 | 960 | assam-freedom-struggle | 106 | 0 | 0 | 106 | 2 |
 | 961 | yandabo-british-rule | 184 | 1 | 0 | 184 | 1 |
-| **total** | **103 batches** | **12923** | **222** | **449** | **12830** | **13113** |
+| 962 | assam-india-current-affairs | 271 | 0 | 0 | 271 | 12 |
+| **total** | **104 batches** | **13194** | **222** | **449** | **13101** | **13125** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1169,4 +1170,16 @@ Source check: 49 of 184 confirmed on an article.
 | 1 | explanation_stub | 184 | None | None |
 | 2 | wrong_key | 1 | None | None |
 | 3 | unverifiable_stem | 1 | None | None |
+
+## Batch 962 — assam-india-current-affairs (271 q)
+Source check: 36 of 271 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 271 | None | None |
+| 2 | answer_in_stem | 4 | None | None |
+| 3 | stale_officeholder | 3 | None | None |
+| 4 | stale_figure | 2 | None | None |
+| 5 | false_premise | 2 | None | None |
+| 6 | unsourceable_stem | 1 | None | None |
 
