@@ -64,17 +64,31 @@ import os
 WORDS = None
 _LEX = {}
 
+# Not counted as meaningful English words: abbreviations, codes and non-English forms. Each entry is
+# written out with its reason in audit/ledger-986.json rather than left as an unexplained filter.
+EXCLUDE = {
+    'ENT': 'an abbreviation and a suffix, not a word on its own',
+    'PTA': 'an abbreviation of parent-teacher association',
+    'ETA': 'an abbreviation of estimated time of arrival',
+    'TAE': 'a Scottish form, not standard English',
+    'AET': 'an abbreviation of aetas, not an English word',
+    'TRA': 'an abbreviation, not a word',
+    'LWO': 'an ISO language code',
+}
+
+
+def _load(path):
+    return {w.strip().upper() for w in open(path, encoding='utf8', errors='ignore') if w.strip()}
+
 
 def words_set():
     global WORDS
     if WORDS is None:
-        path = '/usr/share/dict/words'
-        if not os.path.exists(path):
-            path = '/tmp/words_common.txt'
-        if os.path.exists(path):
-            WORDS = {w.strip().upper() for w in open(path, encoding='utf8', errors='ignore')}
-        else:
-            WORDS = set()
+        WORDS = set()
+        for path in ('/usr/share/dict/words', '/tmp/words_common.txt', '/tmp/words_alpha.txt'):
+            if os.path.exists(path):
+                WORDS |= _load(path)
+        WORDS -= set(EXCLUDE)
     return WORDS
 
 
