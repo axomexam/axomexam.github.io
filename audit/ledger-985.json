@@ -1,0 +1,44 @@
+{
+ "batch": 985,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/venn-diagrams/question-001.json",
+ "date": "2026-12-25",
+ "mode": "Geometry-first rebuild: circle centres and text positions were read from each SVG, the region of every number computed, and the sentence written from that map.",
+ "summary": {
+  "scanned": 46,
+  "confirmed_on_article": 0,
+  "no_article_found": 0,
+  "confirmed_by_rule": 46,
+  "explanations_rebuilt": 46,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 46,
+  "total_corrections": 46,
+  "gate": "audit_file PASS 46/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "46/46 keys recomputed from the figures",
+  "positions": "PASS - A13 B16 C10 D7",
+  "removal": "46->46 questions, 184->184 options, none removed",
+  "answer_types": "counts read off two and three circle figures, numbered region rows, and 16 rows asking which picture shows a nesting, a pair inside a third, a three way overlap or a nested pair with a third apart",
+  "verifier": "audit/venn985.py, which decides all 46 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": 46,
+   "detail": "every sentence named the number alone, with no region map, no rejected option and no check line"
+  },
+  {
+   "type": "substring_trap",
+   "rows": 2,
+   "detail": "rows 26 and 27: \"A and C only (not B)\" was being caught by a plain \"c only\" test and answered with region 3 instead of 5; now the specific patterns are tried first and word boundaries are used"
+  }
+ ],
+ "notes": [
+  "No key needed changing: all 46 answers agree with the geometry.",
+  "Rows 30 to 45 state a real world relation (Sparrows inside Birds inside Animals), but the answer is decided by which drawing matches that relation, so the verdict here is the rule rather than an article; the GK rule asks for a quote only where the fact itself is the answer."
+ ],
+ "final_state": "46 rows, every answer read from its figure, every sentence rebuilt."
+}
