@@ -23,9 +23,9 @@ def main():
                      'source': {'title': 'Compass arithmetic by audit/dir980.py',
                                 'url': 'audit/dir980.py', 'quote': ''},
                      'verdict': 'confirmed_by_rule'})
-        lines.append('| %d | %s | %s | %s, which gives %s, so the row asks for %s and the compass '
+        lines.append('| %d | %s | %s | %s, which gives %s; the row is worded "%s" and the compass '
                      'settles it | %s | rule fit |'
-                     % (i, q['q']['en'], key, fact, val, key, wrong))
+                     % (i, q['q']['en'], key, fact, val, q['q']['en'].rstrip('?'), wrong))
     doc = {'batch': 980, 'file': dir980.F, 'date': '2026-12-25', 'count': len(qs),
            'confirmed': [{'q': i} for i in range(len(qs))], 'confirmed_by_page': [],
            'confirmed_by_rule': [{'q': i} for i in range(len(qs))],
