@@ -112,7 +112,8 @@ duplicate option, language and layout defects.
 | 960 | assam-freedom-struggle | 106 | 0 | 0 | 106 | 2 |
 | 961 | yandabo-british-rule | 184 | 1 | 0 | 184 | 1 |
 | 962 | assam-india-current-affairs | 271 | 0 | 0 | 271 | 12 |
-| **total** | **104 batches** | **13194** | **222** | **449** | **13101** | **13125** |
+| 963 | government-schemes | 206 | 0 | 0 | 206 | 21 |
+| **total** | **105 batches** | **13400** | **222** | **449** | **13307** | **13146** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1182,4 +1183,14 @@ Source check: 36 of 271 confirmed on an article.
 | 4 | stale_figure | 2 | None | None |
 | 5 | false_premise | 2 | None | None |
 | 6 | unsourceable_stem | 1 | None | None |
+
+## Batch 963 — government-schemes (206 q)
+Source check: 18 of 206 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 206 | None | None |
+| 2 | duplicate_question | 16 | None | None |
+| 3 | answer_in_stem | 3 | None | None |
+| 4 | unverifiable_figure | 2 | None | None |
 
