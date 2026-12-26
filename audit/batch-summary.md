@@ -113,7 +113,19 @@ duplicate option, language and layout defects.
 | 961 | yandabo-british-rule | 184 | 1 | 0 | 184 | 1 |
 | 962 | assam-india-current-affairs | 271 | 0 | 0 | 271 | 12 |
 | 963 | government-schemes | 206 | 0 | 0 | 206 | 21 |
-| **total** | **105 batches** | **13400** | **222** | **449** | **13307** | **13146** |
+| 964 | awards-honours | 112 | 0 | 0 | 112 | 4 |
+| 965 | important-days-dates | 170 | 0 | 0 | 170 | 1 |
+| 966 | india-rivers-mountains-states | 279 | 0 | 0 | 279 | 11 |
+| 967 | sports | 165 | 0 | 0 | 165 | 1 |
+| 968 | embedded-figures | 63 | 0 | 0 | 63 | 12 |
+| 969 | figure-analogy | 43 | 0 | 0 | 43 | 12 |
+| 970 | figure-classification | 36 | 0 | 0 | 36 | 3 |
+| 971 | figure-series | 42 | 0 | 0 | 42 | 2 |
+| 972 | mirror-water-image | 42 | 0 | 0 | 42 | 44 |
+| 973 | paper-folding-cutting | 36 | 0 | 0 | 36 | 40 |
+| 974 | pattern-completion | 30 | 0 | 0 | 30 | 35 |
+| 975 | number-alphabet-series | 52 | 0 | 0 | 52 | 53 |
+| **total** | **117 batches** | **14470** | **222** | **449** | **14377** | **13364** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1193,4 +1205,107 @@ Source check: 18 of 206 confirmed on an article.
 | 2 | duplicate_question | 16 | None | None |
 | 3 | answer_in_stem | 3 | None | None |
 | 4 | unverifiable_figure | 2 | None | None |
+
+## Batch 964 — awards-honours (112 q)
+Source check: 19 of 112 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 112 | None | None |
+| 2 | answer_in_stem | 2 | None | None |
+| 3 | duplicate_question | 1 | None | None |
+| 4 | loose_stem | 1 | None | None |
+
+## Batch 965 — important-days-dates (170 q)
+Source check: 15 of 170 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 170 | None | None |
+| 2 | moving_date_given_as_fixed | 1 | None | None |
+
+## Batch 966 — india-rivers-mountains-states (279 q)
+Source check: 8 of 279 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 279 | None | None |
+| 2 | loose_stem | 5 | None | None |
+| 3 | duplicate_question | 4 | None | None |
+| 4 | disputed_key | 1 | None | None |
+| 5 | answer_in_stem | 1 | None | None |
+
+## Batch 967 — sports (165 q)
+Source check: 12 of 165 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 165 | None | None |
+| 2 | tied_key | 1 | None | None |
+
+## Batch 968 — embedded-figures (63 q)
+Source check: 0 of 63 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 63 | None | None |
+| 2 | ambiguous_options | 7 | None | None |
+| 3 | dead_key | 5 | None | None |
+
+## Batch 969 — figure-analogy (43 q)
+Source check: 0 of 43 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 43 | None | None |
+| 2 | guard_needed | 12 | None | None |
+
+## Batch 970 — figure-classification (36 q)
+Source check: 0 of 36 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 36 | None | None |
+| 2 | guard_needed | 3 | None | None |
+
+## Batch 971 — figure-series (42 q)
+Source check: 0 of 42 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 42 | None | None |
+| 2 | ambiguous_options | 2 | None | None |
+
+## Batch 972 — mirror-water-image (42 q)
+Source check: 0 of 42 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | missing_check_line | 42 | None | None |
+| 2 | duplicate_question | 2 | None | None |
+
+## Batch 973 — paper-folding-cutting (36 q)
+Source check: 0 of 36 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | missing_check_line | 36 | None | None |
+| 2 | ambiguous_options | 4 | None | None |
+
+## Batch 974 — pattern-completion (30 q)
+Source check: 0 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 30 | None | None |
+| 2 | explanation_named_wrong_direction | 3 | None | None |
+| 3 | drawing_defect | 2 | None | None |
+
+## Batch 975 — number-alphabet-series (52 q)
+Source check: 0 of 52 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | missing_check_line | 52 | None | None |
+| 2 | gate_exemption_missing | 1 | None | None |
 

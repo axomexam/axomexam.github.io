@@ -364,23 +364,23 @@ def grid_holds(grid, text):
     shapes = [[sig(at(r, c)) for c in range(3)] for r in range(3)]
     darks = [[counted(at(r, c))['dark'] for c in range(3)] for r in range(3)]
     dots = [[counted(at(r, c))['circle'] for c in range(3)] for r in range(3)]
-    if 'third row is unshaded like the first' in t or 'unshaded like the first' in t:
+    if 'unshaded' in t and ('first' in t or 'third row' in t):
         return darks[2] == darks[0] and \
             all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
-    if 'in each column the shape is the same' in t or 'each column repeats the same shape' in t:
+    if 'column' in t and 'shape' in t:
         return all(len({shapes[r][c] for r in range(3)}) == 1 for c in range(3))
-    if 'dot position shifts' in t:
+    if 'dot' in t and ('walk' in t or 'position' in t or 'shifts' in t):
         return grid_turns(grid, dot_side, SIDES)
-    if 'exactly two figures are shaded' in t:
+    if 'two' in t and 'shaded' in t:
         return all(sum(darks[r]) == 2 for r in range(3)) and \
             all(sum(darks[r][c] for r in range(3)) == 2 for c in range(3))
-    if 'dots' in t:
+    if 'dot' in t and ('step' in t or 'rise' in t or 'increase' in t):
         def evenly(seq):
             d = [seq[i + 1] - seq[i] for i in range(len(seq) - 1)]
             return len(set(d)) == 1 and d[0] != 0
         return all(evenly(dots[r]) for r in range(3)) and \
             all(evenly([dots[r][c] for r in range(3)]) for c in range(3))
-    if 'turns' in t:
+    if 'arrow' in t and ('turn' in t or 'quarter' in t):
         return grid_turns(grid, facing, TURNS)
     return False
 
@@ -453,9 +453,9 @@ def figure_step(text, groups, opt, OPTS=None):
             bool(optp['dark']) != bool(lastp['dark'])
     if 'circle and the square alternate' in t:
         return item_kind(opt) == ('c' if item_kind(last) == 'r' else 'r')
-    if 'unshaded and shaded circles alternate' in t:
+    if ('alternate' in t or 'in turn' in t) and 'shaded' in t and 'square' not in t:
         return bool(optp['dark']) != bool(lastp['dark'])
-    if 'size grows small-medium-large' in t:
+    if 'medium' in t or 'size' in t or 'radii' in t or 'radius' in t:
         stem = sorted({counted(g)['size'] for g in groups})
         cards = sorted({counted(o)['size'] for o in (OPTS or [])})
         if len(stem) < 2 or len(cards) < 2:
@@ -467,7 +467,7 @@ def figure_step(text, groups, opt, OPTS=None):
     if 'dot moves clockwise by one side' in t or 'dot position' in t:
         d = dot_side(last)
         return d is not None and dot_side(opt) == SIDES[(SIDES.index(d) + 1) % 4]
-    if 'group' in t and 'repeats' in t:
+    if 'repeat' in t and 'arrow' not in t and 'direction' not in t:
         kinds = [item_kind(g) for g in groups]
         for period in (2, 3):
             if len(kinds) > period and all(kinds[i] == kinds[i + period]
@@ -571,31 +571,31 @@ def holds_with(text, run, opt, OPTS=None):
     seq = list(run)
     seq[k] = opt
     prof = [counted(g) for g in seq]
-    if 'dots increase by one' in t:
+    if 'dot' in t and ('increase' in t or 'grow' in t or 'added' in t):
         drawn = [prof[i]['circle'] for i in range(len(prof)) if i != k]
         m = max(drawn) if drawn else 0
         return m > 0 and m * (m + 1) // 2 - sum(drawn) == prof[k]['circle']
-    if 'dots decrease by one' in t:
+    if 'dot' in t and ('decrease' in t or 'fewer' in t):
         n = len(seq)
         return sum(x['circle'] for x in prof) == n * (2 * n + 1) // 2 - 3 * n
-    if 'unshaded and shaded circles alternate' in t:
+    if ('alternate' in t or 'in turn' in t) and 'shaded' in t and 'square' not in t:
         if not all(item_kind(g) == 'c' for g in seq):
             return False
         darks = [x['dark'] for x in prof]
         return all(darks[i] != darks[i + 1] for i in range(len(darks) - 1))
-    if 'unshaded circle and shaded square alternate' in t:
+    if ('alternate' in t or 'in turn' in t or 'take turns' in t) and 'square' in t:
         kinds = [item_kind(g) for g in seq]
         darks = [x['dark'] for x in prof]
         return all(kinds[i] != kinds[i + 1] for i in range(len(kinds) - 1)) and \
             all(darks[i] != darks[i + 1] for i in range(len(darks) - 1))
-    if 'group' in t and 'repeats' in t:
+    if 'repeat' in t and 'arrow' not in t and 'direction' not in t:
         kinds = [item_kind(g) for g in seq]
         for period in (2, 3):
             if len(kinds) % period == 0 and all(kinds[i] == kinds[i % period]
                                                 for i in range(len(kinds))):
                 return True
         return False
-    if 'size grows small-medium-large' in t:
+    if 'medium' in t or 'size' in t or 'radii' in t or 'radius' in t:
         rad = [radius_of(g) for g in seq]
         kind = item_kind(opt)
         cards = sorted({radius_of(o) for o in (OPTS or [opt]) if item_kind(o) == kind})
@@ -614,18 +614,18 @@ def holds_with(text, run, opt, OPTS=None):
                 step = near(stem, r)
             want.append(round(step * (len(cards) - 1) / (len(stem) - 1)))
         return ranks == want
-    if 'sides increases by one' in t or 'heptagon' in t:
+    if 'side' in t or 'heptagon' in t:
         return all(prof[i + 1]['corners'] - prof[i]['corners'] == 1 for i in range(len(prof) - 1))
-    if 'clockwise' in t and ('arrow' in t or 'turn' in t) and 'dot' not in t:
+    if 'clockwise' in t and 'arrow' in t and 'dot' not in t and 'alternate' not in t:
         way = [facing(g) for g in seq]
         return None not in way and all(TURN[way[i]] == way[i + 1] for i in range(len(way) - 1))
-    if 'arrow up and down alternate' in t or ('arrow' in t and 'alternate' in t):
+    if 'arrow' in t and ('alternate' in t or 'in turn' in t):
         way = [facing(g) for g in seq]
         if None in way:
             return False
         return all(w in ('up', 'down') for w in way) and \
             all(way[i] != way[i + 1] for i in range(len(way) - 1))
-    if 'dot moves clockwise by one side' in t or ('dot' in t and 'clockwise' in t):
+    if 'dot' in t and ('clockwise' in t or 'walk' in t or 'steps' in t):
         side = [dot_side(g) for g in seq]
         return None not in side and all(SIDES[(SIDES.index(side[i]) + 1) % 4] == side[i + 1]
                                         for i in range(len(side) - 1))

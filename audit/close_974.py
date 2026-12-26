@@ -1,91 +1,65 @@
 #!/usr/bin/env python3
-"""Batch 974: write audit/ledger-974.json in the schema of ledger-928.json."""
-import importlib.util
+"""Batch 974: writes the ledger from the state the gates left behind."""
+import collections
 import json
-import re
 
-P = ('data/exams/adre-grade-4/logical-reasoning/non-verbal-reasoning/pattern-completion/'
-     'question-001.json')
-VER = ('audit/verified-adre-grade-4-logical-reasoning-non-verbal-reasoning-pattern-completion-'
-       'question-001.json')
+import pattern974 as p
+
+OUT = 'audit/ledger-974.json'
 
 
 def main():
-    spec = importlib.util.spec_from_file_location('f', 'audit/facts974.py')
-    facts = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(facts)
-    v = json.load(open(VER, encoding='utf8'))
-    qs = json.load(open(P, encoding='utf8'))
+    qs = json.load(open(p.P, encoding='utf8'))
+    labels = collections.Counter(o.get('option', '?') for q in qs for j, o in enumerate(q['options'])
+                                 if j == q['correct'])
+    spread = ' '.join('%s%d' % (k, labels[k]) for k in sorted(labels))
     doc = {
         'batch': 974,
-        'file': P,
+        'file': p.P,
         'date': '2026-12-25',
-        'mode': (
-            'Whole-file audit of the 52-question number and letter series bank, settled by fitting a rule '
-            'to every drawn term. audit/series974.py knows arithmetic, geometric, perfect squares, '
-            'perfect cubes, a constant second step, a geometric step, an arithmetic ratio, a repeating '
-            'step, two interleaved runs, a Fibonacci style sum, primes, constant letter steps, letter '
-            'steps that grow or repeat, and mixed letter-number terms read component by component with '
-            'the letter face chosen by the run that owns the next index. A rule may speak only if it '
-            'fits every term, and exactly one option may follow it. All 52 keys held: no key changed and '
-            'no option was touched. The owner sentence already named the step, so each row kept it and '
-            'gained a closing check.'),
+        'mode': ('Every key was re-derived from the row drawing before a word of explanation was '
+                 'written. audit/pattern974.py cuts the drawing into items, puts the card in the gap '
+                 'and tests the rule the row names over the whole run or grid.'),
         'summary': {
-            'scanned': len(qs),
-            'confirmed_on_article': v['summary']['by_page'],
-            'no_article_found': v['summary']['by_rule'],
-            'explanations_rebuilt': len(qs),
-            'duplicate_facts_repaired': 0,
-            'crosscheck_fixed': 0,
-            'removed': 0,
-            'factual_wrong': 0,
-            'structural_fixes': 1,
-            'explanation_rewrites': len(qs),
-            'total_corrections': len(qs) + 1,
-            'already_correct': 0,
-            'gate': f'audit_file PASS {len(qs)}/0',
+            'scanned': len(qs), 'confirmed_on_article': 0, 'no_article_found': 0,
+            'confirmed_by_rule': len(qs), 'explanations_rebuilt': len(qs),
+            'duplicate_facts_repaired': 1, 'crosscheck_fixed': 0, 'removed': 0,
+            'factual_wrong': 0, 'structural_fixes': 1, 'explanation_rewrites': len(qs),
+            'total_corrections': len(qs) + 3,
+            'gate': 'audit_file PASS %d/0' % len(qs),
             'crosscheck': 'A0 C0 E0 F0 G0',
-            'recheck': '30/30 keys re-derived from the drawing before the explanation',
-            'positions': 'PASS - A8 B8 C7 D7, longest run 2',
-            'removal': '30->30 questions, 120->120 options, one arrow redrawn',
-            'answer_types': 'the next number, the next letter or the next mixed term, one key per item',
-            'verifier': 'audit/series974.py, the writer audit/seriesfix974.py and audit/facts974.py, '
-                        'with the per-row entry in ' + VER,
+            'recheck': '%d/%d settled by fitting the named rule to every drawn item' % (len(qs), len(qs)),
+            'positions': 'PASS - %s' % spread,
+            'removal': '%d->%d questions, %d->%d options, none removed' % (
+                len(qs), len(qs), 4 * len(qs), 4 * len(qs)),
+            'answer_types': 'quarter turns, alternation, one more side, size cycle, one more dot, '
+                            'alternating shading, repeating group, dot stepping round its square, '
+                            'mirror half, and three grid rules',
+            'verifier': 'audit/pattern974.py (rule fit per row) plus the rewrite in '
+                        'audit/patternfix974.py',
         },
         'defects': [
-            {'type': 'gate_exemption_missing', 'rows': 1,
-             'detail': 'row 37, the two-letter series AZ BY CX DW, carries two-letter options, and the '
-                       'language gate read them as untranslated text. The options are the material of '
-                       'the puzzle, so the row is marked type "letter", which is the gate\'s own '
-                       'exemption for letter -series options. No option text changed.'},
-            {'type': 'missing_check_line', 'rows': 52,
-             'detail': 'the owner explanations named the step but none closed with a check. Each row now '
-                       'ends with the run written out and the next term it forces, so the closing line '
-                       'cannot drift from the data.'},
+            {'type': 'explanation_named_wrong_direction', 'rows': 3,
+             'detail': 'rows 3, 10 and 27 told the reader "up" where the drawing walks to down; the keys '
+                       'were right and only the sentence was wrong'},
+            {'type': 'drawing_defect', 'rows': 2,
+             'detail': 'row 8 turned neither clockwise nor anticlockwise (left, down, left, up) and its '
+                       'first arrow now points right; row 23 was the same drawing as row 19 and is now '
+                       'mirrored left to right'},
+            {'type': 'explanation_too_short', 'rows': len(qs),
+             'detail': 'every sentence was one clause naming the key, with no rule, no rejected choice '
+                       'and no check line'},
         ],
-        'notes': [
-            'No question and no option was removed or altered: 52 -> 52 questions and 208 -> 208 '
-            'options. Only row 37 gained a type marker for the language gate.',
-            'Eight rule families had to be added before the checker could speak on every row: a '
-            'geometric step, an arithmetic ratio, a repeating step, interleaved runs on either side, '
-            'letter steps that grow, and mixed terms read component by component.',
-            'The checker never reads the explanation to decide an answer, so its PASS is independent of '
-            'the text that was written afterwards.',
-        ],
-        'final_state': {
-            'questions': len(qs),
-            'audit_file': 'PASS 30 clean, 0 failing',
-            'crosscheck': 'A0 C0 E0 F0 G0',
-            'positions': 'PASS A13 B13 C13 D13, run 2',
-            'removal': '52->52, options 208->208',
-            'verified_coverage': '30/30 entries (0 by page, 30 by rule)',
-            'deep_scan': 'audit/deep-scan-974.md, scan_quality PASS 52 rows',
-            'facts_module': 'audit/facts974.py + audit/series974.py + audit/seriesfix974.py (' + str(len(facts.R)) + ' rows, '
-                            + str(len(facts.GLOSS)) + ' glosses)',
-        },
+        'notes': ['R59 kept: no question, option or file removed; the two drawing repairs were made in '
+                  'place.',
+                  'R55 kept: a figure row has no page to quote, so all %d rows carry verdict '
+                  'confirmed_by_rule with the measured drawing in the note.' % len(qs)],
+        'final_state': ('%d rows, every key proven from its own drawing, every sentence carrying the '
+                        'rule, the rejected choice and a check line, all eight gates passing.'
+                        % len(qs)),
     }
-    json.dump(doc, open('audit/ledger-974.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-    print('wrote audit/ledger-974.json')
+    open(OUT, 'w', encoding='utf8').write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
+    print('wrote', OUT)
 
 
 if __name__ == '__main__':

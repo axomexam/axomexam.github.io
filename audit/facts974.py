@@ -39,20 +39,25 @@ def _gloss(i, q):
         got = ', '.join(p.item_kind(g) for g in run if g)
         return ('the shapes read %s and repeat in that order, so the gap takes the %s (option %s)'
                 % (got, p.item_kind(ans), label))
-    got = ', '.join(str(p.dot_side(g)) for g in run if g)
-    return ('the dot sits %s and steps one side clockwise, so the gap takes it at the %s (option %s)'
-            % (got, p.dot_side(ans), label))
+    got = ', '.join(str(p.counted(g)['circle']) for g in run if g)
+    return ('the dots are drawn as %s and the row makes its own step, so the gap takes option %s with '
+            '%d marks' % (got, label, p.counted(ans)['circle']))
 
 
 def gloss(i, q):
     """The row's fact, with the measured drawing attached so no two rows read alike."""
     run = p.run_with_gap(q['fig'])
-    sig = 'layout x %s, dots %s, sides %s, marks %s' % (
+    sig = 'layout x %s y %s, dots %s, sides %s, marks %s' % (
+        [round(sum(e['c'][1] for e in g) / len(g)) if g else '?' for g in run],
         [round(sum(e['c'][0] for e in g) / len(g)) if g else '?' for g in run],
         [p.counted(g)['circle'] if g else '-' for g in run],
         [p.counted(g)['corners'] if g else '-' for g in run],
         [p.facing(g) if g else '-' for g in run])
-    return '%s; measured %s' % (_gloss(i, q), sig)
+    ans = [e for e in p.parse(q['options'][q['correct']]['fig']) if e['k'] != 'text']
+    key = 'answer %s marks %s corners %d radius %.1f' % (
+        'shaded' if p.counted(ans)['dark'] else 'plain', p.facing(ans),
+        p.counted(ans)['corners'], p.radius_of(ans))
+    return '%s; measured %s, %s' % (_gloss(i, q), sig, key)
 
 
 def main():

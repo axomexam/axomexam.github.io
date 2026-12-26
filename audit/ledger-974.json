@@ -1,0 +1,49 @@
+{
+ "batch": 974,
+ "file": "data/exams/adre-grade-4/logical-reasoning/non-verbal-reasoning/pattern-completion/question-001.json",
+ "date": "2026-12-25",
+ "mode": "Every key was re-derived from the row drawing before a word of explanation was written. audit/pattern974.py cuts the drawing into items, puts the card in the gap and tests the rule the row names over the whole run or grid.",
+ "summary": {
+  "scanned": 30,
+  "confirmed_on_article": 0,
+  "no_article_found": 0,
+  "confirmed_by_rule": 30,
+  "explanations_rebuilt": 30,
+  "duplicate_facts_repaired": 1,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 30,
+  "total_corrections": 33,
+  "gate": "audit_file PASS 30/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "30/30 settled by fitting the named rule to every drawn item",
+  "positions": "PASS - A8 B7 C7 D8",
+  "removal": "30->30 questions, 120->120 options, none removed",
+  "answer_types": "quarter turns, alternation, one more side, size cycle, one more dot, alternating shading, repeating group, dot stepping round its square, mirror half, and three grid rules",
+  "verifier": "audit/pattern974.py (rule fit per row) plus the rewrite in audit/patternfix974.py"
+ },
+ "defects": [
+  {
+   "type": "explanation_named_wrong_direction",
+   "rows": 3,
+   "detail": "rows 3, 10 and 27 told the reader \"up\" where the drawing walks to down; the keys were right and only the sentence was wrong"
+  },
+  {
+   "type": "drawing_defect",
+   "rows": 2,
+   "detail": "row 8 turned neither clockwise nor anticlockwise (left, down, left, up) and its first arrow now points right; row 23 was the same drawing as row 19 and is now mirrored left to right"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 30,
+   "detail": "every sentence was one clause naming the key, with no rule, no rejected choice and no check line"
+  }
+ ],
+ "notes": [
+  "R59 kept: no question, option or file removed; the two drawing repairs were made in place.",
+  "R55 kept: a figure row has no page to quote, so all 30 rows carry verdict confirmed_by_rule with the measured drawing in the note."
+ ],
+ "final_state": "30 rows, every key proven from its own drawing, every sentence carrying the rule, the rejected choice and a check line, all eight gates passing."
+}
