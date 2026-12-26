@@ -189,7 +189,8 @@ duplicate option, language and layout defects.
 | 1037 | ancient-india | 312 | 0 | 0 | 312 | 949 |
 | 1038 | indian-constitution | 312 | 1 | 0 | 312 | 1567 |
 | 1039 | medieval-india | 0 | 0 | 0 | 0 | 0 |
-| **total** | **181 batches** | **24618** | **223** | **449** | **24525** | **25179** |
+| 1040 | modern-india | 0 | 0 | 0 | 0 | 0 |
+| **total** | **182 batches** | **24618** | **223** | **449** | **24525** | **25179** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -1967,6 +1968,11 @@ Source check: 0 of 312 confirmed on an article.
 | 8 | stem_ambiguity | 1 | None | None |
 
 ## Batch 1039 — medieval-india (0 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1040 — modern-india (0 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
