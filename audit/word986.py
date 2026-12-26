@@ -111,7 +111,8 @@ def solve(q):
     m = re.search(r"Rearrange the letters\s*'([A-Z ]+)'", t, re.I)
     if m:
         bag = sorted(m.group(1).replace(' ', '').upper())
-        hit = [j for j, o in enumerate(opts) if sorted(o.replace(' ', '').upper()) == bag]
+        hit = [j for j, o in enumerate(opts)
+               if sorted(o.replace(' ', '').upper()) == bag and real(o)[0]]
         return (hit[0] if len(hit) == 1 else None, 'anagram', None)
     if re.search(r'correctly spelt', t, re.I):
         good = [j for j, o in enumerate(opts) if real(o)[0]]
