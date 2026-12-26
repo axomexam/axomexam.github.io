@@ -16866,3 +16866,12 @@ described drawings that no longer exist and has been deleted; `audit/embedfig.py
 - **Three rows whose explanation names the wrong direction** (the keys agree with the drawing, the text does not): row 3 clockwise from right lands on the *down* arrow, not up; row 10 alternating from up lands on *down*, not up; row 27 the gap is an *upward* arrow, not downward. Only the explanation has to change.
 - **Row 8 is a drawing defect:** its four arrows point left, down, left, up, which is not a 90 degree turn in either direction. Rotating the first arrow to point right makes the row read right, down, left, up, which turns clockwise and lands on the right-pointing card the key names (R59: redraw in place).
 - **Batch pipeline, one command:** `./audit/batch.sh <batch> <data-file> <base-snapshot> [checker]` runs checker → facts → writer → verified → deep scan → ledger → digits → report → every gate (`./audit/gate.sh`), and exits non-zero on the first failure. Steps whose script does not exist are skipped, so it can drive a batch from the first day. Committing stays manual on purpose.
+
+## GK rows and Wikipedia (owner instruction, 25 Dec 2026)
+A knowledge row is not finished on the strength of a written class alone. For every GK-row, general-knowledge
+bank the verified sheet must carry a real Wikipedia citation: `source: {title: "Wikipedia: <article>",
+url: "https://en.wikipedia.org/wiki/<Article>", quote: "<verbatim sentence from that article>"}` and
+`verdict: "confirmed_by_article"`. Fetch with `python3 audit/wp.py "<article>" --grep <term>`; a quote that
+carries wikitext crud (`]]`, `thumb`, `|`) is rejected, not trimmed by hand, and a row that finds no clean
+sentence keeps `confirmed_by_rule` and is counted as such in the ledger. Never invent a quote (R55).
+Batch 982 was brought up to this standard after it closed: 60 of 60 rows carry a quote.
