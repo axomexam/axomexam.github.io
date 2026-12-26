@@ -1,0 +1,784 @@
+{
+ "batch": 983,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/ranking-order/question-001.json",
+ "date": "2026-12-25",
+ "count": 45,
+ "confirmed": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  },
+  {
+   "q": 43
+  },
+  {
+   "q": 44
+  }
+ ],
+ "confirmed_by_page": [],
+ "confirmed_by_rule": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  },
+  {
+   "q": 43
+  },
+  {
+   "q": 44
+  }
+ ],
+ "summary": {
+  "count": 45,
+  "by_page": 0,
+  "by_rule": 45
+ },
+ "rows": [
+  {
+   "q": "In a class of 40 students, Rina is 12th from the top. What is her position from the bottom?",
+   "answer": "29th",
+   "rule": "the two ranks add to one more than the total, so 40 - 12 + 1 = 29 from the other end, which gives 29th; the row reads \"In a class of 40 students, Rina is 12th from the top. What is her position from the bottom\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class of 35 students, Aman is 9th from the top. What is his position from the bottom?",
+   "answer": "27th",
+   "rule": "the two ranks add to one more than the total, so 35 - 9 + 1 = 27 from the other end, which gives 27th; the row reads \"In a class of 35 students, Aman is 9th from the top. What is his position from the bottom\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row of 50 persons, Bina is 18th from the left. What is her position from the right?",
+   "answer": "33rd",
+   "rule": "the two ranks add to one more than the total, so 50 - 18 + 1 = 33 from the other end, which gives 33rd; the row reads \"In a row of 50 persons, Bina is 18th from the left. What is her position from the right\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row of 25 persons, Chandra is 7th from the right. What is his position from the left?",
+   "answer": "19th",
+   "rule": "the two ranks add to one more than the total, so 25 - 7 + 1 = 19 from the other end, which gives 19th; the row reads \"In a row of 25 persons, Chandra is 7th from the right. What is his position from the left\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class of 60 students, Deep is 23rd from the top. What is his position from the bottom?",
+   "answer": "38th",
+   "rule": "the two ranks add to one more than the total, so 60 - 23 + 1 = 38 from the other end, which gives 38th; the row reads \"In a class of 60 students, Deep is 23rd from the top. What is his position from the bottom\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class of 45 students, Ishan is 21st from the bottom. What is his position from the top?",
+   "answer": "25th",
+   "rule": "the two ranks add to one more than the total, so 45 - 21 + 1 = 25 from the other end, which gives 25th; the row reads \"In a class of 45 students, Ishan is 21st from the bottom. What is his position from the top\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A student is 15th from the top and 20th from the bottom of a class. How many students are there in the class?",
+   "answer": "34",
+   "rule": "the two ranks meet at the same person, so the total is 15 + 20 - 1 = 34, which gives 34; the row reads \"A student is 15th from the top and 20th from the bottom of a class. How many students are there in the class\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A boy is 8th from the left and 12th from the right in a row. How many persons are there in the row?",
+   "answer": "19",
+   "rule": "the two ranks meet at the same person, so the total is 8 + 12 - 1 = 19, which gives 19; the row reads \"A boy is 8th from the left and 12th from the right in a row. How many persons are there in the row\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A student is 10th from the top and 15th from the bottom of a class. How many students are there in the class?",
+   "answer": "24",
+   "rule": "the two ranks meet at the same person, so the total is 10 + 15 - 1 = 24, which gives 24; the row reads \"A student is 10th from the top and 15th from the bottom of a class. How many students are there in the class\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Sita is 11th from the top and 24th from the bottom of her class. What is the total number of students in the class?",
+   "answer": "34",
+   "rule": "the two ranks meet at the same person, so the total is 11 + 24 - 1 = 34, which gives 34; the row reads \"Sita is 11th from the top and 24th from the bottom of her class. What is the total number of students in the class\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Meera is 14th from the left and 9th from the right of a row. How many persons are in the row?",
+   "answer": "22",
+   "rule": "the two ranks meet at the same person, so the total is 14 + 9 - 1 = 22, which gives 22; the row reads \"Meera is 14th from the left and 9th from the right of a row. How many persons are in the row\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row, A is 3rd from the left and 5th from the right. How many persons are in the row?",
+   "answer": "7",
+   "rule": "the two ranks meet at the same person, so the total is 3 + 5 - 1 = 7, which gives 7; the row reads \"In a row, A is 3rd from the left and 5th from the right. How many persons are in the row\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A ranks 10th from the top and 21st from the bottom in a class. How many students are in the class?",
+   "answer": "30",
+   "rule": "the two ranks meet at the same person, so the total is 10 + 21 - 1 = 30, which gives 30; the row reads \"A ranks 10th from the top and 21st from the bottom in a class. How many students are in the class\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Ravi is 13th from the left and 24th from the right of a row. Find the total number of persons in the row.",
+   "answer": "36",
+   "rule": "the two ranks meet at the same person, so the total is 13 + 24 - 1 = 36, which gives 36; the row reads \"Ravi is 13th from the left and 24th from the right of a row. Find the total number of persons in the row.\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class, 12 students are ahead of Rina and 15 are behind her. How many students are in the class?",
+   "answer": "28",
+   "rule": "12 ahead, 15 behind and the person counted once give 12 + 15 + 1 = 28, which gives 28; the row reads \"In a class, 12 students are ahead of Rina and 15 are behind her. How many students are in the class\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class, 20 students are ahead of A and 13 are behind him. What is the total number of students in the class?",
+   "answer": "34",
+   "rule": "20 ahead, 13 behind and the person counted once give 20 + 13 + 1 = 34, which gives 34; the row reads \"In a class, 20 students are ahead of A and 13 are behind him. What is the total number of students in the class\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row of 40 persons, X is 10th from the left and Y is 25th from the left. How many persons are between X and Y?",
+   "answer": "14",
+   "rule": "both ranks count from the left, so the persons between them number 25 - 10 - 1 = 14, which gives 14; the row reads \"In a row of 40 persons, X is 10th from the left and Y is 25th from the left. How many persons are between X and Y\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row of 30 persons, A is 5th from the left and B is 20th from the left. How many persons are between A and B?",
+   "answer": "14",
+   "rule": "both ranks count from the left, so the persons between them number 20 - 5 - 1 = 14, which gives 14; the row reads \"In a row of 30 persons, A is 5th from the left and B is 20th from the left. How many persons are between A and B\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class of 30 students, A is 12th from the top and B is 20th from the top. How many students are between A and B?",
+   "answer": "7",
+   "rule": "both ranks count from the top, so the persons between them number 20 - 12 - 1 = 7, which gives 7; the row reads \"In a class of 30 students, A is 12th from the top and B is 20th from the top. How many students are between A and B\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class of 50 students, P is 18th from the top and Q is 32nd from the top. How many students are between P and Q?",
+   "answer": "13",
+   "rule": "both ranks count from the top, so the persons between them number 32 - 18 - 1 = 13, which gives 13; the row reads \"In a class of 50 students, P is 18th from the top and Q is 32nd from the top. How many students are between P and Q\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row, A is 9th from the top and B is 14th from the top. How many persons are between A and B?",
+   "answer": "4",
+   "rule": "both ranks count from the top, so the persons between them number 14 - 9 - 1 = 4, which gives 4; the row reads \"In a row, A is 9th from the top and B is 14th from the top. How many persons are between A and B\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row of 40, A is 20th from the left and B is 25th from the left. How many persons are between A and B?",
+   "answer": "4",
+   "rule": "both ranks count from the left, so the persons between them number 25 - 20 - 1 = 4, which gives 4; the row reads \"In a row of 40, A is 20th from the left and B is 25th from the left. How many persons are between A and B\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A is 8th from the top and B is 4th from the top of a row. How many persons are between A and B?",
+   "answer": "3",
+   "rule": "both ranks count from the top, so the persons between them number 8 - 4 - 1 = 3, which gives 3; the row reads \"A is 8th from the top and B is 4th from the top of a row. How many persons are between A and B\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A is 15th from the top of a class. If he moves 4 places down, what is his new rank from the top?",
+   "answer": "19th",
+   "rule": "the rank counts from the top, so moving 4 places down takes the rank from 15 to 19, which gives 19th; the row reads \"A is 15th from the top of a class. If he moves 4 places down, what is his new rank from the top\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "B is 20th from the bottom of a class. If he moves 3 places up, what is his new rank from the bottom?",
+   "answer": "17th",
+   "rule": "the rank counts from the bottom, so moving 3 places up takes the rank from 20 to 17, which gives 17th; the row reads \"B is 20th from the bottom of a class. If he moves 3 places up, what is his new rank from the bottom\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row, A is 11th from the left. After interchanging places with B, A becomes 18th from the left. How many persons are between A and B?",
+   "answer": "6",
+   "rule": "the swap puts the other person in the place that was 18th from the left, and the old place was 11th, so 6 persons stood between them, which gives 6; the row reads \"In a row, A is 11th from the left. After interchanging places with B, A becomes 18th from the left. How many persons are between A and B\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row, A is 9th from the left and B is 16th from the right. After they interchange, A becomes 20th from the left. How many persons are in the row?",
+   "answer": "35",
+   "rule": "after the swap the first person stands where the second stood, which is 20th from the left and 16th from the right, so the row holds 36 - 1 = 35, which gives 35; the row reads \"In a row, A is 9th from the left and B is 16th from the right. After they interchange, A becomes 20th from the left. How many persons are in the row\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a queue, A is 5th from the front and B is 6th from the back. If there are 4 persons between them and A is ahead of B, how many persons are in the queue?",
+   "answer": "15",
+   "rule": "the 5 in front, the 6 behind and the 4 in the gap are added, giving 15, which gives 15; the row reads \"In a queue, A is 5th from the front and B is 6th from the back. If there are 4 persons between them and A is ahead of B, how many persons are in the queue\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row, A is 7th from the left and B is 9th from the right. If there are 3 persons between them, how many persons are in the row?",
+   "answer": "19",
+   "rule": "the 7 on the left, the 9 on the right and the 3 between them add to 19, which gives 19; the row reads \"In a row, A is 7th from the left and B is 9th from the right. If there are 3 persons between them, how many persons are in the row\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row, M is 4th from the left and N is 4th from the right. If there are 2 persons between them, how many persons are in the row?",
+   "answer": "10",
+   "rule": "the 4 on the left, the 4 on the right and the 2 between them add to 10, which gives 10; the row reads \"In a row, M is 4th from the left and N is 4th from the right. If there are 2 persons between them, how many persons are in the row\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class ranking, A is 5th from the top. There are 3 students between A and B, and B is below A. What is B's rank from the top?",
+   "answer": "9th",
+   "rule": "the lower person sits below the 5th place with 3 in the gap, so the rank is 9, which gives 9th; the row reads \"In a class ranking, A is 5th from the top. There are 3 students between A and B, and B is below A. What is B's rank from the top\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class of 30 students, A ranks 14th. B ranks 3 places above A. What is B's rank?",
+   "answer": "11th",
+   "rule": "a better rank is a smaller number, so 14 - 3 = 11, which gives 11th; the row reads \"In a class of 30 students, A ranks 14th. B ranks 3 places above A. What is B's rank\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a class of 40 students, A is 6th from the top. What is his rank from the bottom?",
+   "answer": "35th",
+   "rule": "the two ranks add to one more than the total, so 40 - 6 + 1 = 35 from the other end, which gives 35th; the row reads \"In a class of 40 students, A is 6th from the top. What is his rank from the bottom\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row of 34 persons, A is 17th from the left. What is his position from the right?",
+   "answer": "18th",
+   "rule": "the two ranks add to one more than the total, so 34 - 17 + 1 = 18 from the other end, which gives 18th; the row reads \"In a row of 34 persons, A is 17th from the left. What is his position from the right\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row of 25 persons, Anil is 11th from the left. What is his position from the right?",
+   "answer": "15th",
+   "rule": "the two ranks add to one more than the total, so 25 - 11 + 1 = 15 from the other end, which gives 15th; the row reads \"In a row of 25 persons, Anil is 11th from the left. What is his position from the right\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a queue of 50 persons, A is 25th from the front. What is his position from the back?",
+   "answer": "26th",
+   "rule": "the two ranks add to one more than the total, so 50 - 25 + 1 = 26 from the other end, which gives 26th; the row reads \"In a queue of 50 persons, A is 25th from the front. What is his position from the back\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a row of 30 persons, A is 12th from the left and B is 18th from the left. What is B's position from the right?",
+   "answer": "13th",
+   "rule": "30 - 18 + 1 = 13 from the right, which gives 13th; the row reads \"In a row of 30 persons, A is 12th from the left and B is 18th from the left. What is B's position from the right\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A is taller than B but shorter than C. Who is the tallest?",
+   "answer": "C",
+   "rule": "A stands above B and C stands above A, so C sits at the top of the chain, which gives C; the row reads \"A is taller than B but shorter than C. Who is the tallest\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "P is older than Q and R is younger than Q. Who is the youngest?",
+   "answer": "R",
+   "rule": "P is older than Q and Q is older than R, so R is the youngest, which gives R; the row reads \"P is older than Q and R is younger than Q. Who is the youngest\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A scored more than B, B scored more than C and C scored more than D. Who scored the least?",
+   "answer": "D",
+   "rule": "the scores run A above B, B above C and C above D, so D is the least, which gives D; the row reads \"A scored more than B, B scored more than C and C scored more than D. Who scored the least\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "In a race, A finished before B but after C. Who won the race?",
+   "answer": "C",
+   "rule": "C finished before A and A finished before B, so C won, which gives C; the row reads \"In a race, A finished before B but after C. Who won the race\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "R is heavier than S and S is heavier than T. Who is the lightest?",
+   "answer": "T",
+   "rule": "R is heavier than S and S heavier than T, so T is the lightest, which gives T; the row reads \"R is heavier than S and S is heavier than T. Who is the lightest\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Among five friends A is the tallest. B is shorter than A but taller than C. Who is the second tallest?",
+   "answer": "B",
+   "rule": "A is the tallest and B stands between A and C, so B is the second tallest, which gives B; the row reads \"Among five friends A is the tallest. B is shorter than A but taller than C. Who is the second tallest\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "A scored more than both B and C, but less than D. Who scored the highest?",
+   "answer": "D",
+   "rule": "D scored above A and A scored above both B and C, so D scored the highest, which gives D; the row reads \"A scored more than both B and C, but less than D. Who scored the highest\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Among four friends A, B, C and D, A is taller than B, C is shorter than B, and D is taller than A. Who is the shortest?",
+   "answer": "C",
+   "rule": "D stands above A, A above B and B above C, so C is the shortest, which gives C; the row reads \"Among four friends A, B, C and D, A is taller than B, C is shorter than B, and D is taller than A. Who is the shortest\"",
+   "source": {
+    "title": "Rank arithmetic by audit/rank983.py",
+    "url": "audit/rank983.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "note": "One identity decides most rows: the rank from one end plus the rank from the other equals one more than the total. Persons between two ranks number their difference minus one, a move down adds to the rank and a move up takes from it, and after a swap the two ranks change places. Rows 37 to 44 are comparison chains and were read one by one. All 45 recomputations matched the printed key, so no key was changed."
+}

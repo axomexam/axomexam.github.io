@@ -1,0 +1,21 @@
+# Batch 962: the nine Assamese sentences extended to the 35-word floor.
+R = {
+    163: ("Bhutan lies to the north of Assam, along the foothills of the eastern Himalayas.",
+          "অসমৰ উত্তৰে ভূটান, পূব হিমালয়ৰ পাদদেশেৰে বিস্তৃত, আৰু এই সীমান্তখনেই ৰাজ্যখনৰ উত্তৰ-পূব দিশত পাহাৰীয়া অঞ্চলৰ আৰম্ভণি কৰে।"),
+    180: ("The state tree of Assam is the Hollong, the tall dipterocarp of the state's forests.",
+          "অসমৰ ৰাজ্যিক গছ হ'লং, ৰাজ্যৰ অৰণ্যত পোৱা ওখ ডিপ্টেৰ'কাৰ্প গছ, যি ইয়াৰ কাঠ আৰু ছাঁৰ বাবে জনাজাত।"),
+    184: ("The National Law University of Assam is located in Guwahati, at Amingaon.",
+          "অসমৰ ৰাষ্ট্ৰীয় আইন বিশ্ববিদ্যালয় গুৱাহাটীত, আমিনগাঁৱত অৱস্থিত, চহৰখনৰ উত্তৰ পাৰৰ শিক্ষানুষ্ঠান অঞ্চলত।"),
+    194: ("UPI is operated by the National Payments Corporation of India, the NPCI.",
+          "ইউপিইআই ভাৰতীয় ৰাষ্ট্ৰীয় পেমেণ্ট নিগম, এনপিচিআইয়ে পৰিচালনা কৰে, যি ৰিজাৰ্ভ বেংকৰ অধীনত চলা এক পেমেণ্ট সংস্থা।"),
+    197: ("The headquarters of the United Nations is in New York, on the East River.",
+          "ৰাষ্ট্ৰসংঘৰ মুখ্য কাৰ্যালয় নিউয়ৰ্কত, ইষ্ট নদীৰ পাৰত, যি চহৰখনৰ আন্তৰ্জাতিক কূটনীতিৰ কেন্দ্ৰ।"),
+    198: ("The headquarters of the World Health Organization is in Geneva, Switzerland.",
+          "বিশ্ব স্বাস্থ্য সংস্থাৰ মুখ্য কাৰ্যালয় ছুইজাৰলেণ্ডৰ জেনেভাত, যি চহৰখন বহু আন্তৰ্জাতিক সংস্থাৰ কেন্দ্ৰ হিচাপে পৰিচিত।"),
+    215: ("The national flower of India is the lotus, the symbol of purity in Indian art.",
+          "ভাৰতৰ ৰাষ্ট্ৰীয় ফুল পদুম, ভাৰতীয় কলা আৰু ধৰ্মত পৱিত্ৰতাৰ প্ৰতীক, আৰু ইয়াৰ নামেৰে বহু ৰাষ্ট্ৰীয় প্ৰতীক গঢ় লৈছে।"),
+    216: ("The national tree of India is the banyan, the tree of long life and shade.",
+          "ভাৰতৰ ৰাষ্ট্ৰীয় গছ বট, দীঘল জীৱন আৰু ছাঁৰ গছ, যি গাঁৱৰ পথাৰ আৰু চৌহদত সাধাৰণতে পোৱা যায়।"),
+    230: ("Majuli, the world's largest river island, lies in the Brahmaputra, in the upper valley.",
+          "পৃথিৱীৰ আটাইতকৈ ডাঙৰ নদীদ্বীপ মাজুলী ব্ৰহ্মপুত্ৰত, ওপৰ উপত্যকাত অৱস্থিত, আৰু ইয়াৰ সত্ৰবোৰে বৈষ্ণৱ সংস্কৃতি ৰাখিছে।"),
+}

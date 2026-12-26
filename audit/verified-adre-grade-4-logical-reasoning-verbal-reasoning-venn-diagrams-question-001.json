@@ -1,0 +1,801 @@
+{
+ "batch": 985,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/venn-diagrams/question-001.json",
+ "date": "2026-12-25",
+ "count": 46,
+ "confirmed": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  },
+  {
+   "q": 43
+  },
+  {
+   "q": 44
+  },
+  {
+   "q": 45
+  }
+ ],
+ "confirmed_by_page": [],
+ "confirmed_by_rule": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  },
+  {
+   "q": 43
+  },
+  {
+   "q": 44
+  },
+  {
+   "q": 45
+  }
+ ],
+ "summary": {
+  "count": 46,
+  "by_page": 0,
+  "by_rule": 46
+ },
+ "rows": [
+  {
+   "q": "In the Venn diagram, how many belong to A only?",
+   "answer": "18",
+   "rule": "the figure draws region 1 holds 18, region 1+2 holds 7, region 2 holds 12, so the region the row names gives 18 and only option A carries it; the row reads \"In the Venn diagram, how many belong to A only\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to both A and B?",
+   "answer": "9",
+   "rule": "the figure draws region 1 holds 15, region 1+2 holds 9, region 2 holds 11, so the region the row names gives 9 and only option B carries it; the row reads \"How many belong to both A and B\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to A (either part)?",
+   "answer": "28",
+   "rule": "the figure draws region 1 holds 20, region 1+2 holds 8, region 2 holds 14, so the region the row names gives 28 and only option C carries it; the row reads \"How many belong to A (either part)\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to exactly one of the two sets?",
+   "answer": "26",
+   "rule": "the figure draws region 1 holds 16, region 1+2 holds 6, region 2 holds 10, so the region the row names gives 26 and only option D carries it; the row reads \"How many belong to exactly one of the two sets\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to at least one of A or B?",
+   "answer": "30",
+   "rule": "the figure draws region 1 holds 12, region 1+2 holds 5, region 2 holds 13, so the region the row names gives 30 and only option A carries it; the row reads \"How many belong to at least one of A or B\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to neither A nor B?",
+   "answer": "5",
+   "rule": "the figure draws region outside holds 5, region 1 holds 22, region 1+2 holds 8, region 2 holds 15, so the region the row names gives 5 and only option B carries it; the row reads \"How many belong to neither A nor B\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "What is the total number of elements shown?",
+   "answer": "35",
+   "rule": "the figure draws region outside holds 4, region 1 holds 14, region 1+2 holds 6, region 2 holds 11, so the region the row names gives 35 and only option C carries it; the row reads \"What is the total number of elements shown\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many do NOT belong to A?",
+   "answer": "15",
+   "rule": "the figure draws region outside holds 3, region 1 holds 18, region 1+2 holds 7, region 2 holds 12, so the region the row names gives 15 and only option D carries it; the row reads \"How many do NOT belong to A\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to A only?",
+   "answer": "8",
+   "rule": "the figure draws region outside holds 3, region 1 holds 8, region 1+2 holds 4, region 1+2+3 holds 1, region 1+3 holds 3, region 2 holds 6, region 2+3 holds 2, region 3 holds 5, so the region the row names gives 8 and only option C carries it; the row reads \"How many belong to A only\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to A and B but not C?",
+   "answer": "5",
+   "rule": "the figure draws region outside holds 4, region 1 holds 6, region 1+2 holds 5, region 1+2+3 holds 1, region 1+3 holds 2, region 2 holds 7, region 2+3 holds 3, region 3 holds 5, so the region the row names gives 5 and only option D carries it; the row reads \"How many belong to A and B but not C\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to all three sets?",
+   "answer": "2",
+   "rule": "the figure draws region outside holds 5, region 1 holds 5, region 1+2 holds 3, region 1+2+3 holds 2, region 1+3 holds 4, region 2 holds 4, region 2+3 holds 2, region 3 holds 6, so the region the row names gives 2 and only option A carries it; the row reads \"How many belong to all three sets\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to C only?",
+   "answer": "7",
+   "rule": "the figure draws region outside holds 6, region 1 holds 9, region 1+2 holds 2, region 1+2+3 holds 1, region 1+3 holds 3, region 2 holds 5, region 2+3 holds 4, region 3 holds 7, so the region the row names gives 7 and only option B carries it; the row reads \"How many belong to C only\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to exactly two sets?",
+   "answer": "9",
+   "rule": "the figure draws region outside holds 3, region 1 holds 6, region 1+2 holds 4, region 1+2+3 holds 1, region 1+3 holds 3, region 2 holds 5, region 2+3 holds 2, region 3 holds 4, so the region the row names gives 9 and only option C carries it; the row reads \"How many belong to exactly two sets\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to A and C but not B?",
+   "answer": "4",
+   "rule": "the figure draws region outside holds 4, region 1 holds 7, region 1+2 holds 3, region 1+2+3 holds 1, region 1+3 holds 4, region 2 holds 6, region 2+3 holds 2, region 3 holds 5, so the region the row names gives 4 and only option D carries it; the row reads \"How many belong to A and C but not B\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to A?",
+   "answer": "14",
+   "rule": "the figure draws region outside holds 5, region 1 holds 8, region 1+2 holds 3, region 1+2+3 holds 1, region 1+3 holds 2, region 2 holds 5, region 2+3 holds 4, region 3 holds 6, so the region the row names gives 14 and only option A carries it; the row reads \"How many belong to A\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "How many belong to none of the three sets?",
+   "answer": "7",
+   "rule": "the figure draws region outside holds 7, region 1 holds 6, region 1+2 holds 4, region 1+2+3 holds 1, region 1+3 holds 3, region 2 holds 8, region 2+3 holds 2, region 3 holds 5, so the region the row names gives 7 and only option B carries it; the row reads \"How many belong to none of the three sets\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which numbered region represents A only?",
+   "answer": "1",
+   "rule": "the figure draws region outside holds 4, region 1 holds 1, region 1+2 holds 2, region 2 holds 3, so the region the row names gives 1 and only option A carries it; the row reads \"Which numbered region represents A only\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which numbered region represents both A and B?",
+   "answer": "2",
+   "rule": "the figure draws region outside holds 4, region 1 holds 1, region 1+2 holds 2, region 2 holds 3, so the region the row names gives 2 and only option B carries it; the row reads \"Which numbered region represents both A and B\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which numbered region represents B only?",
+   "answer": "3",
+   "rule": "the figure draws region outside holds 4, region 1 holds 1, region 1+2 holds 2, region 2 holds 3, so the region the row names gives 3 and only option C carries it; the row reads \"Which numbered region represents B only\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which numbered region represents A but not B?",
+   "answer": "1",
+   "rule": "the figure draws region outside holds 4, region 1 holds 1, region 1+2 holds 2, region 2 holds 3, so the region the row names gives 1 and only option D carries it; the row reads \"Which numbered region represents A but not B\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which numbered region represents neither A nor B?",
+   "answer": "4",
+   "rule": "the figure draws region outside holds 4, region 1 holds 1, region 1+2 holds 2, region 2 holds 3, so the region the row names gives 4 and only option A carries it; the row reads \"Which numbered region represents neither A nor B\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which numbered region represents B but not A?",
+   "answer": "3",
+   "rule": "the figure draws region outside holds 4, region 1 holds 1, region 1+2 holds 2, region 2 holds 3, so the region the row names gives 3 and only option B carries it; the row reads \"Which numbered region represents B but not A\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which region represents A only?",
+   "answer": "1",
+   "rule": "the figure draws region outside holds 8, region 1 holds 1, region 1+2 holds 4, region 1+2+3 holds 7, region 1+3 holds 5, region 2 holds 2, region 2+3 holds 6, region 3 holds 3, so the region the row names gives 1 and only option B carries it; the row reads \"Which region represents A only\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which region represents A and B only (not C)?",
+   "answer": "4",
+   "rule": "the figure draws region outside holds 8, region 1 holds 1, region 1+2 holds 4, region 1+2+3 holds 7, region 1+3 holds 5, region 2 holds 2, region 2+3 holds 6, region 3 holds 3, so the region the row names gives 4 and only option C carries it; the row reads \"Which region represents A and B only (not C)\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which region represents all three sets?",
+   "answer": "7",
+   "rule": "the figure draws region outside holds 8, region 1 holds 1, region 1+2 holds 4, region 1+2+3 holds 7, region 1+3 holds 5, region 2 holds 2, region 2+3 holds 6, region 3 holds 3, so the region the row names gives 7 and only option D carries it; the row reads \"Which region represents all three sets\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which region represents C only?",
+   "answer": "3",
+   "rule": "the figure draws region outside holds 8, region 1 holds 1, region 1+2 holds 4, region 1+2+3 holds 7, region 1+3 holds 5, region 2 holds 2, region 2+3 holds 6, region 3 holds 3, so the region the row names gives 3 and only option A carries it; the row reads \"Which region represents C only\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which region represents A and C only (not B)?",
+   "answer": "5",
+   "rule": "the figure draws region outside holds 8, region 1 holds 1, region 1+2 holds 4, region 1+2+3 holds 7, region 1+3 holds 5, region 2 holds 2, region 2+3 holds 6, region 3 holds 3, so the region the row names gives 5 and only option B carries it; the row reads \"Which region represents A and C only (not B)\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which region represents B and C only (not A)?",
+   "answer": "6",
+   "rule": "the figure draws region outside holds 8, region 1 holds 1, region 1+2 holds 4, region 1+2+3 holds 7, region 1+3 holds 5, region 2 holds 2, region 2+3 holds 6, region 3 holds 3, so the region the row names gives 6 and only option C carries it; the row reads \"Which region represents B and C only (not A)\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which region represents B only?",
+   "answer": "2",
+   "rule": "the figure draws region outside holds 8, region 1 holds 1, region 1+2 holds 4, region 1+2+3 holds 7, region 1+3 holds 5, region 2 holds 2, region 2+3 holds 6, region 3 holds 3, so the region the row names gives 2 and only option D carries it; the row reads \"Which region represents B only\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which region represents none of the three sets?",
+   "answer": "8",
+   "rule": "the figure draws region outside holds 8, region 1 holds 1, region 1+2 holds 4, region 1+2+3 holds 7, region 1+3 holds 5, region 2 holds 2, region 2+3 holds 6, region 3 holds 3, so the region the row names gives 8 and only option A carries it; the row reads \"Which region represents none of the three sets\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Sparrows, Birds, Animals?",
+   "answer": "B",
+   "rule": "the three items stand in the relation \"each of the three sets sits inside the next, so the circles form a single chain\", and only option B draws it ((3, 0, 0)); the row reads \"Which Venn diagram best represents the relationship among Sparrows, Birds, Animals\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Apples, Oranges, Fruits?",
+   "answer": "C",
+   "rule": "the three items stand in the relation \"two separate groups lie inside the third, so two small circles sit inside one big one\", and only option C draws it ((2, 0, 1)); the row reads \"Which Venn diagram best represents the relationship among Apples, Oranges, Fruits\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Doctors, Men, Fathers?",
+   "answer": "A",
+   "rule": "the three items stand in the relation \"all three sets overlap one another, so the circles cut through each other\", and only option A draws it ((0, 3, 0)); the row reads \"Which Venn diagram best represents the relationship among Doctors, Men, Fathers\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Table, Chair, Furniture?",
+   "answer": "B",
+   "rule": "the three items stand in the relation \"two separate groups lie inside the third, so two small circles sit inside one big one\", and only option B draws it ((2, 0, 1)); the row reads \"Which Venn diagram best represents the relationship among Table, Chair, Furniture\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Earth, Planet, Sun?",
+   "answer": "B",
+   "rule": "the three items stand in the relation \"one set lies inside another while the third stands well apart\", and only option B draws it ((1, 0, 2)); the row reads \"Which Venn diagram best represents the relationship among Earth, Planet, Sun\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Cow, Dog, Animal?",
+   "answer": "A",
+   "rule": "the three items stand in the relation \"two separate groups lie inside the third, so two small circles sit inside one big one\", and only option A draws it ((2, 0, 1)); the row reads \"Which Venn diagram best represents the relationship among Cow, Dog, Animal\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Pen, Pencil, Stationery?",
+   "answer": "C",
+   "rule": "the three items stand in the relation \"two separate groups lie inside the third, so two small circles sit inside one big one\", and only option C draws it ((2, 0, 1)); the row reads \"Which Venn diagram best represents the relationship among Pen, Pencil, Stationery\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Men, Fathers, Brothers?",
+   "answer": "C",
+   "rule": "the three items stand in the relation \"all three sets overlap one another, so the circles cut through each other\", and only option C draws it ((0, 3, 0)); the row reads \"Which Venn diagram best represents the relationship among Men, Fathers, Brothers\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among India, Asia, World?",
+   "answer": "B",
+   "rule": "the three items stand in the relation \"each of the three sets sits inside the next, so the circles form a single chain\", and only option B draws it ((3, 0, 0)); the row reads \"Which Venn diagram best represents the relationship among India, Asia, World\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Rose, Lotus, Flower?",
+   "answer": "B",
+   "rule": "the three items stand in the relation \"two separate groups lie inside the third, so two small circles sit inside one big one\", and only option B draws it ((2, 0, 1)); the row reads \"Which Venn diagram best represents the relationship among Rose, Lotus, Flower\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Cricket, Football, Game?",
+   "answer": "A",
+   "rule": "the three items stand in the relation \"two separate groups lie inside the third, so two small circles sit inside one big one\", and only option A draws it ((2, 0, 1)); the row reads \"Which Venn diagram best represents the relationship among Cricket, Football, Game\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Animal, Bird, Sparrow?",
+   "answer": "B",
+   "rule": "the three items stand in the relation \"each of the three sets sits inside the next, so the circles form a single chain\", and only option B draws it ((3, 0, 0)); the row reads \"Which Venn diagram best represents the relationship among Animal, Bird, Sparrow\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Metal, Gold, Silver?",
+   "answer": "B",
+   "rule": "the three items stand in the relation \"two separate groups lie inside the third, so two small circles sit inside one big one\", and only option B draws it ((2, 0, 1)); the row reads \"Which Venn diagram best represents the relationship among Metal, Gold, Silver\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Plant, Tree, Living being?",
+   "answer": "B",
+   "rule": "the three items stand in the relation \"each of the three sets sits inside the next, so the circles form a single chain\", and only option B draws it ((3, 0, 0)); the row reads \"Which Venn diagram best represents the relationship among Plant, Tree, Living being\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Number, Even, Odd?",
+   "answer": "A",
+   "rule": "the three items stand in the relation \"two separate groups lie inside the third, so two small circles sit inside one big one\", and only option A draws it ((2, 0, 1)); the row reads \"Which Venn diagram best represents the relationship among Number, Even, Odd\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": "Which Venn diagram best represents the relationship among Sentence, Word, Letter?",
+   "answer": "A",
+   "rule": "the three items stand in the relation \"each of the three sets sits inside the next, so the circles form a single chain\", and only option A draws it ((3, 0, 0)); the row reads \"Which Venn diagram best represents the relationship among Sentence, Word, Letter\"",
+   "source": {
+    "title": "Figure geometry read by audit/venn985.py",
+    "url": "audit/venn985.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "note": "The numbers are drawn inside the figures, so every answer was read from the geometry: each text position was matched to the circles that contain it, and the region the row names was taken from that map. Rows 16 to 29 ask which numbered region represents a part, so the label at that part is the answer. Rows 30 to 45 ask which picture shows a relation, so every pair of circles was classed as containing, overlapping or apart, and only one option matched the relation the three items really have. All 46 keys held."
+}

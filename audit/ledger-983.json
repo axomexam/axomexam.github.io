@@ -1,0 +1,39 @@
+{
+ "batch": 983,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/ranking-order/question-001.json",
+ "date": "2026-12-25",
+ "mode": "Rank-first rebuild: the rank identity was applied to each row, then the sentence written from that arithmetic.",
+ "summary": {
+  "scanned": 45,
+  "confirmed_on_article": 0,
+  "no_article_found": 0,
+  "confirmed_by_rule": 45,
+  "explanations_rebuilt": 45,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 45,
+  "total_corrections": 45,
+  "gate": "audit_file PASS 45/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "45/45 keys recomputed from the rank identities",
+  "positions": "PASS - A12 B11 C11 D11",
+  "removal": "45->45 questions, 180->180 options, none removed",
+  "answer_types": "rank from the other end, total from two ranks, students ahead and behind, persons between two ranks, moves up and down, swaps of place, gaps given on both sides, and eight comparison chains",
+  "verifier": "audit/rank983.py, which recomputes all 45 answers"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": 45,
+   "detail": "every sentence named the rank alone, with no identity shown, no rejected value and no check line"
+  }
+ ],
+ "notes": [
+  "The rank identity is the source, so nothing is quoted (R55) and no key needed changing.",
+  "Rows 37 to 44 carry a chain instead of numbers; each chain was read and written into audit/rank983.py by hand, and the writer refuses to skip a row."
+ ],
+ "final_state": "45 rows, every rank recomputed, every sentence rebuilt."
+}

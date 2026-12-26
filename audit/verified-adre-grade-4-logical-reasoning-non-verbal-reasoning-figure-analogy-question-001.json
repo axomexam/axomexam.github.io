@@ -1,0 +1,922 @@
+{
+ "batch": 969,
+ "file": "data/exams/adre-grade-4/logical-reasoning/non-verbal-reasoning/figure-analogy/question-001.json",
+ "date": "2026-12-25",
+ "count": 43,
+ "confirmed": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  }
+ ],
+ "confirmed_by_page": [],
+ "confirmed_by_rule": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  }
+ ],
+ "summary": {
+  "count": 43,
+  "by_page": 0,
+  "by_rule": 43
+ },
+ "rows": [
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a figure of 3 strokes pointing at 51, 129, 270 degrees and B is a figure of 3 strokes pointing at 0, 141, 219 degrees, so the rule is turning the figure 90 degrees clockwise; applied to the stem figure a figure of 3 strokes pointing at 90, 231, 309 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a figure of 3 strokes pointing at 0, 141, 219 degrees and B is a figure of 3 strokes pointing at 90, 231, 309 degrees, so the rule is turning the figure 90 degrees clockwise; applied to the stem figure a figure of 3 strokes pointing at 39, 180, 321 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a figure of 3 strokes pointing at 90, 231, 309 degrees and B is a figure of 3 strokes pointing at 39, 180, 321 degrees, so the rule is turning the figure 90 degrees clockwise; applied to the stem figure a figure of 3 strokes pointing at 51, 129, 270 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a figure of 3 strokes pointing at 51, 129, 270 degrees and B is a figure of 3 strokes pointing at 39, 180, 321 degrees, so the rule is turning the figure 90 degrees anticlockwise; applied to the stem figure a figure of 3 strokes pointing at 0, 141, 219 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option A",
+   "rule": "A is a figure of 3 strokes pointing at 0, 141, 219 degrees and B is a figure of 3 strokes pointing at 51, 129, 270 degrees, so the rule is turning the figure 90 degrees anticlockwise; applied to the stem figure a figure of 3 strokes pointing at 90, 231, 309 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a figure of 3 strokes pointing at 39, 180, 321 degrees and B is a figure of 3 strokes pointing at 90, 231, 309 degrees, so the rule is turning the figure 90 degrees anticlockwise; applied to the stem figure a figure of 3 strokes pointing at 51, 129, 270 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a figure of 3 strokes pointing at 51, 129, 270 degrees and B is a figure of 3 strokes pointing at 90, 231, 309 degrees, so the rule is turning the figure 180 degrees; applied to the stem figure a figure of 3 strokes pointing at 0, 141, 219 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option A",
+   "rule": "A is a figure of 3 strokes pointing at 0, 141, 219 degrees and B is a figure of 3 strokes pointing at 39, 180, 321 degrees, so the rule is turning the figure 180 degrees; applied to the stem figure a figure of 3 strokes pointing at 90, 231, 309 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option A",
+   "rule": "A is a figure of 3 strokes pointing at 90, 231, 309 degrees and B is a figure of 3 strokes pointing at 51, 129, 270 degrees, so the rule is turning the figure 180 degrees; applied to the stem figure a figure of 3 strokes pointing at 39, 180, 321 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a square, with a dot inside at the top left and B is a square, with a dot inside at the top right, so the rule is mirroring the dot in the left-right axis; applied to the stem figure a square, with a dot inside at the bottom left it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a square, with a dot inside at the top right and B is a square, with a dot inside at the top left, so the rule is mirroring the dot in the left-right axis; applied to the stem figure a square, with a dot inside at the bottom right it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a square, with a dot inside at the top left and B is a square, with a dot inside at the top right, so the rule is mirroring the dot in the left-right axis; applied to the stem figure a square, with a dot inside at the bottom right it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a square, with a dot inside at the top left and B is a square, with a dot inside at the bottom left, so the rule is mirroring the dot in the top-bottom axis; applied to the stem figure a square, with a dot inside at the top right it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a square, with a dot inside at the bottom left and B is a square, with a dot inside at the top left, so the rule is mirroring the dot in the top-bottom axis; applied to the stem figure a square, with a dot inside at the bottom right it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a square, with a dot inside at the top left and B is a square, with a dot inside at the bottom left, so the rule is mirroring the dot in the top-bottom axis; applied to the stem figure a square, with a dot inside at the bottom right it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a triangle and B is a square, so the rule is adding one side to the figure; applied to the stem figure a pentagon, drawn large it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a square and B is a pentagon, drawn large, so the rule is adding one side to the figure; applied to the stem figure a triangle it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a pentagon, drawn large and B is a hexagon, drawn large, so the rule is adding one side to the figure; applied to the stem figure a square it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a pentagon, drawn large and B is a square, so the rule is removing one side from the figure; applied to the stem figure a hexagon, drawn large it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a hexagon, drawn large and B is a pentagon, drawn large, so the rule is removing one side from the figure; applied to the stem figure a square it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a square and B is a triangle, so the rule is removing one side from the figure; applied to the stem figure a pentagon, drawn large it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a circle, filled in and B is a circle, so the rule is reversing the shading, filled to empty; applied to the stem figure a triangle, filled in it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option A",
+   "rule": "A is a square, filled in and B is a square, so the rule is reversing the shading, filled to empty; applied to the stem figure a circle, filled in it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a triangle and B is a triangle, filled in, so the rule is reversing the shading, filled to empty; applied to the stem figure a circle it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a circle and B is a circle, so the rule is drawing the same shape larger; applied to the stem figure a square it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option A",
+   "rule": "A is a triangle and B is a triangle, so the rule is drawing the same shape larger; applied to the stem figure a pentagon it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a square and B is a square, so the rule is drawing the same shape larger; applied to the stem figure a circle it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a square and B is a square, with a dot at the centre, so the rule is adding one dot inside the figure; applied to the stem figure a circle it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a triangle and B is a triangle, with a dot at the centre, so the rule is adding one dot inside the figure; applied to the stem figure a pentagon, drawn large it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a circle and B is a circle, with a dot at the centre, so the rule is adding one dot inside the figure; applied to the stem figure a square it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a square, with a dot at the centre and B is a square, with a dot outside at the top right, so the rule is moving the dot from inside to outside; applied to the stem figure a circle, with a dot at the centre it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a circle, with a dot at the centre and B is a circle, with a dot outside at the top right, so the rule is moving the dot from inside to outside; applied to the stem figure a triangle, with a dot at the centre it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a pentagon, drawn large, with a dot at the centre and B is a pentagon, drawn large, with a dot outside at the top right, so the rule is moving the dot from inside to outside; applied to the stem figure a square, with a dot at the centre it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a figure of 1 stroke pointing at 0 degrees and B is a figure of 2 strokes pointing at 0, 0 degrees, so the rule is adding one more stroke to the figure; applied to the stem figure a figure of 1 stroke pointing at 90 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option B",
+   "rule": "A is a figure of 2 strokes pointing at 0, 0 degrees and B is a figure of 3 strokes pointing at 0, 0, 0 degrees, so the rule is adding one more stroke to the figure; applied to the stem figure a figure of 2 strokes pointing at 90, 90 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option A",
+   "rule": "A is a figure of 1 stroke pointing at 0 degrees and B is a figure of 2 strokes pointing at 0, 0 degrees, so the rule is adding one more stroke to the figure; applied to the stem figure a figure of 2 strokes pointing at 90, 90 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a figure of 3 strokes pointing at 180, 240, 300 degrees and B is a figure of 4 strokes pointing at 180, 225, 270, 315 degrees, so the rule is adding one more stroke to the figure; applied to the stem figure a figure of 5 strokes pointing at 180, 216, 252, 288, 324 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a figure of 4 strokes pointing at 180, 225, 270, 315 degrees and B is a figure of 5 strokes pointing at 180, 216, 252, 288, 324 degrees, so the rule is adding one more stroke to the figure; applied to the stem figure a figure of 3 strokes pointing at 180, 240, 300 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a figure of 5 strokes pointing at 180, 216, 252, 288, 324 degrees and B is a figure of 6 strokes pointing at 180, 210, 240, 270, 300, 330 degrees, so the rule is adding one more stroke to the figure; applied to the stem figure a figure of 4 strokes pointing at 180, 225, 270, 315 degrees it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a square and B is a square, with a smaller copy inside, so the rule is adding a smaller copy of the same shape inside; applied to the stem figure a circle it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option C",
+   "rule": "A is a circle and B is a circle, with a smaller copy inside, so the rule is adding a smaller copy of the same shape inside; applied to the stem figure a triangle it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a circle, with the top half shaded and B is a circle, with the right half shaded, so the rule is turning the shaded half 90 degrees clockwise; applied to the stem figure a circle, with the left half shaded it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  },
+  {
+   "q": "In the figure analogy below, A is related to B in a certain way. Following the same rule, which figure should replace the question mark?",
+   "answer": "option D",
+   "rule": "A is a circle, with the right half shaded and B is a circle, with the bottom half shaded, so the rule is turning the shaded half 90 degrees clockwise; applied to the stem figure a circle, with the top half shaded it gives only this outline",
+   "source": {
+    "title": "Geometry of the pair and the stem, checked by audit/analogy969.py",
+    "url": "audit/analogy969.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_follows_rule": true,
+    "wrong_options_fail": true
+   }
+  }
+ ],
+ "note": "A figure pair has no page to quote, so each row is settled by its own drawing: the rule shown by A and B is applied to the stem figure C, the key must follow it, and all three wrong outlines must break it. Every one of the 43 keys held, so no key was moved and no option was touched. All 43 explanations were one line long and are rewritten to name A, B, the rule, C, the answer and the three outlines that break the rule."
+}

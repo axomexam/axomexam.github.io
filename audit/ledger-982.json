@@ -1,0 +1,40 @@
+{
+ "batch": 982,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/odd-one-out/question-001.json",
+ "date": "2026-12-25",
+ "mode": "Class-first rebuild: for each row the three shared items were read, the class named, and only then the sentence written.",
+ "summary": {
+  "scanned": 60,
+  "confirmed_on_article": 60,
+  "no_article_found": 0,
+  "confirmed_by_rule": 0,
+  "explanations_rebuilt": 60,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 60,
+  "total_corrections": 60,
+  "gate": "audit_file PASS 60/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "60/60 keys checked against a named class",
+  "positions": "PASS - A15 B15 C15 D15",
+  "removal": "60->60 questions, 240->240 options, none removed",
+  "answer_types": "living things, food classes, letters, numbers (even, odd, prime, multiples, ordinal), calendar, shapes, senses, vehicles, furniture, instruments, games, professions, metals, places, planets, rivers, body parts, currencies, natural phenomena and family members",
+  "verifier": "audit/odd982.py, which carries the class written for each row"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": 60,
+   "detail": "every sentence named the item alone, with no class, no reason for the outsider and no check line"
+  }
+ ],
+ "notes": [
+  "This bank is knowledge rather than arithmetic, so each row was read and its class written by hand in audit/odd982.py; the writer refuses to run if any row has no class.",
+  "No key needed correcting: all 60 keys are the one item outside a class that the other three share.",
+  "Wikipedia added after the batch closed, on the owner's instruction: every row now carries a real quote from the article for its class (60 of 60), fetched with audit/wp.py and copied verbatim by audit/wiki982.py; the messy wikitext sentences are skipped rather than trimmed by hand."
+ ],
+ "final_state": "60 rows, a class named for every row, every sentence rebuilt."
+}

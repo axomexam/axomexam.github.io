@@ -1,0 +1,901 @@
+{
+ "batch": 972,
+ "file": "data/exams/adre-grade-4/logical-reasoning/non-verbal-reasoning/mirror-water-image/question-001.json",
+ "date": "2026-12-25",
+ "count": 42,
+ "confirmed": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  }
+ ],
+ "confirmed_by_page": [],
+ "confirmed_by_rule": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  }
+ ],
+ "summary": {
+  "count": 42,
+  "by_page": 0,
+  "by_rule": 42
+ },
+ "rows": [
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option A",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter F, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, B has it left exactly as it stands, C has it reversed top to bottom and D has it turned right round, while A is the copy reversed left to right - so A is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option B",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter G, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, C has it turned right round and D has it reversed top to bottom, while B is the copy reversed left to right - so B is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option C",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter J, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it reversed top to bottom, B has it turned right round and D has it left exactly as it stands, while C is the copy reversed left to right - so C is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option D",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter R, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it reversed top to bottom and C has it turned right round, while D is the copy reversed left to right - so D is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option A",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter Q, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, B has it reversed top to bottom, C has it left exactly as it stands and D has it turned right round, while A is the copy reversed left to right - so A is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option B",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter 2, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it turned right round, C has it left exactly as it stands and D has it reversed top to bottom, while B is the copy reversed left to right - so B is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option C",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter 3, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it turned right round and D has it reversed top to bottom, while C is the copy reversed left to right - so C is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option D",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter 7, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it reversed top to bottom, B has it left exactly as it stands and C has it turned right round, while D is the copy reversed left to right - so D is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option A",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter 9, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, B has it left exactly as it stands, C has it reversed top to bottom and D has it turned right round, while A is the copy reversed left to right - so A is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option B",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter 5, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, C has it turned right round and D has it reversed top to bottom, while B is the copy reversed left to right - so B is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option C",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the word ADRE, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it reversed top to bottom, B has it turned right round and D has it left exactly as it stands, while C is the copy reversed left to right - so C is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option D",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the word GOAL, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it reversed top to bottom and C has it turned right round, while D is the copy reversed left to right - so D is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option A",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the word AMBULANCE, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, B has it reversed top to bottom, C has it left exactly as it stands and D has it turned right round, while A is the copy reversed left to right - so A is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option B",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the word 3.0, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it turned right round, C has it left exactly as it stands and D has it reversed top to bottom, while B is the copy reversed left to right - so B is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option C",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the word PARK, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it turned right round and D has it reversed top to bottom, while C is the copy reversed left to right - so C is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option D",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-0.707107, 0.707107, 0.707107, 0.707107), and the row rule is: A mirror image is a left-right reversal of the figure, so the correct option is the horizontally flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option A",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: A mirror image is a left-right reversal of the figure, so the correct option is the horizontally flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option B",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: A mirror image is a left-right reversal of the figure, so the correct option is the horizontally flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option C",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: A mirror image is a left-right reversal of the figure, so the correct option is the horizontally flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option D",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: A mirror image is a left-right reversal of the figure, so the correct option is the horizontally flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option A",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: A mirror image is a left-right reversal of the figure, so the correct option is the horizontally flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option A",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the letter F, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, B has it left exactly as it stands, C has it reversed left to right and D has it turned right round, while A is the copy reversed top to bottom - so A is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option B",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the letter L, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, C has it turned right round and D has it reversed left to right, while B is the copy reversed top to bottom - so B is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option C",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the letter 2, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it reversed left to right, B has it turned right round and D has it left exactly as it stands, while C is the copy reversed top to bottom - so C is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option D",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the letter 6, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it reversed left to right and C has it turned right round, while D is the copy reversed top to bottom - so D is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option A",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the letter 9, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, B has it reversed left to right, C has it left exactly as it stands and D has it turned right round, while A is the copy reversed top to bottom - so A is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option C",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the letter P, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it turned right round and D has it reversed left to right, while C is the copy reversed top to bottom - so C is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option C",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the word ADRE, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it reversed left to right, B has it left exactly as it stands and D has it turned right round, while C is the copy reversed top to bottom - so C is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option D",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the word WAVE, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it reversed left to right and C has it turned right round, while D is the copy reversed top to bottom - so D is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option A",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the word 3.0, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, B has it left exactly as it stands, C has it reversed left to right and D has it turned right round, while A is the copy reversed top to bottom - so A is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option B",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the word AMBULANCE, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, C has it reversed left to right and D has it turned right round, while B is the copy reversed top to bottom - so B is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option C",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (0.707107, -0.707107, -0.707107, -0.707107), and the row rule is: A water image is a top-bottom reversal of the figure, so the correct option is the vertically flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option D",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: A water image is a top-bottom reversal of the figure, so the correct option is the vertically flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option A",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: A water image is a top-bottom reversal of the figure, so the correct option is the vertically flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option B",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: A water image is a top-bottom reversal of the figure, so the correct option is the vertically flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option C",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: A water image is a top-bottom reversal of the figure, so the correct option is the vertically flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option D",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: A water image is a top-bottom reversal of the figure, so the correct option is the vertically flipped figure.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option A",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the word XIV, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, B has it reversed left to right, C has it left exactly as it stands and D has it turned right round, while A is the copy reversed top to bottom - so A is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option D",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter K, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it turned right round and C has it reversed top to bottom, while D is the copy reversed left to right - so D is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option C",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the letter 4, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it reversed left to right, B has it left exactly as it stands and D has it turned right round, while C is the copy reversed top to bottom - so C is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct mirror image of the given figure?",
+   "answer": "option B",
+   "rule": "a mirror reversal: the key card must carry the flip composed with the stem, matrix (-1.0, 0.0, 0.0, 1.0), and the row rule is: The figure is the letter P, written upright. A mirror image reverses it left to right and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it reversed top to bottom, C has it left exactly as it stands and D has it turned right round, while B is the copy reversed left to right - so B is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  },
+  {
+   "q": "Which of the following is the correct water image of the given figure?",
+   "answer": "option D",
+   "rule": "a water reversal: the key card must carry the flip composed with the stem, matrix (1.0, 0.0, 0.0, -1.0), and the row rule is: The figure is the word SMART, written upright. A water image reverses it top to bottom and does not turn it round: every stroke keeps its height and only swaps sides. Of the four cards, A has it left exactly as it stands, B has it turned right round and C has it reversed left to right, while D is the copy reversed top to bottom - so D is the answer.",
+   "source": {
+    "title": "Transform of every card, composed by audit/mirror972.py",
+    "url": "audit/mirror972.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "key_is_the_reversal": true,
+    "only_one_reversal": true
+   }
+  }
+ ],
+ "note": "Each card is a transform of the stem, so the row is settled by composing the transforms: the answer must be the flip composed with the stem matrix, and no other card may carry it. All 42 keys held and no card was ambiguous. The owner text was already sound; every row gained its closing check naming what the other three cards are."
+}

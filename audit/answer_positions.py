@@ -147,9 +147,10 @@ def main():
     for path in args.files:
         doc = json.load(open(path, encoding='utf8'))
         if args.rebalance:
-            before = [correct_index(q) for q in doc['questions']]
-            moved = rebalance(doc, seed_extra=path)
-            after = [correct_index(q) for q in doc['questions']]
+            qs = doc['questions'] if isinstance(doc, dict) else doc
+            before = [correct_index(q) for q in qs]
+            moved = rebalance(qs, seed_extra=path)
+            after = [correct_index(q) for q in qs]
             print(f'{path}: {moved} questions moved')
             if not args.dry_run:
                 sys.path.insert(0, 'audit')

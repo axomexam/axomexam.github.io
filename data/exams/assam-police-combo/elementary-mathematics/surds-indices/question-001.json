@@ -1,17 +1,17 @@
 [
   {
     "q": {
-      "en": "If x = 2 + √3 and (2 + √3)(2 - √3) = 1, find x + 1/x.",
-      "as": "যদি x = 2 + √3 আৰু (2 + √3)(2 - √3) = 1, তেন্তে x + 1/x নিৰ্ণয় কৰা।"
+      "en": "If x = 2 + √3, find the value of x + 1/x.",
+      "as": "যদি x = 2 + √3 হয়, তেন্তে x + 1/x ৰ মান উলিয়াওক।"
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "3",
@@ -22,10 +22,10 @@
         "as": "2"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "1/x = 2 - √3; adding gives 4. Correct answer: 4.",
-      "as": "1/x = 2 - √3; যোগ কৰিলে 4 পোৱা যায়। শুদ্ধ উত্তৰ: 4।"
+      "en": "The conjugate of x multiplies to one, so one over x is the conjugate itself. (2 + √3)(2 - √3) = 4 - 3 = 1; 2 + √3 + 2 - √3 = 4. Reading one over x as the original surd (2 + √3) doubles the surd instead of cancelling it. Check: \"2 - √3 + 2 + √3 = 4\".",
+      "as": "x ৰ যুগ্ম ৰাশিৰ পূৰণফল এক, গতিকে 1/x = সেই যুগ্ম ৰাশি। (2 + √3)(2 - √3) = 4 - 3 = 1; 2 + √3 + 2 - √3 = 4। 1/x ক মূল ৰাশি (2 + √3) ধৰিলে কৰণি দুগুণ হয়, বাতিল নহয়। পৰীক্ষা: \"2 - √3 + 2 + √3 = 4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -47,26 +47,26 @@
     },
     "options": [
       {
-        "en": "√3",
-        "as": "√3"
+        "en": "2/(3 - 1)",
+        "as": "2/(3 - 1)"
       },
       {
         "en": "√3/3",
         "as": "√3/3"
       },
       {
-        "en": "2/(3 - 1)",
-        "as": "2/(3 - 1)"
+        "en": "√3",
+        "as": "√3"
       },
       {
         "en": "√3/2",
         "as": "√3/2"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Common denominator gives 2√3/(3-1). Correct answer: √3.",
-      "as": "সাধাৰণ হৰ লৈ 2√3/(3-1) পোৱা যায়। শুদ্ধ উত্তৰ: √3।"
+      "en": "The two denominators are conjugates, so their product is the difference of the radicands. (3 - 1) = 2; (√3 - 1 + √3 + 1) / 2 = √3. Adding the two numerators over the product (2√3/2) leaves the sum half taken. Check: \"√3 x √3 = 3\".",
+      "as": "দুয়োটা হৰ যুগ্ম, গতিকে গুণফল = কৰণি দুটাৰ পাৰ্থক্য। (3 - 1) = 2; (√3 - 1 + √3 + 1) / 2 = √3। গুণফলৰ ওপৰত যোগ কৰিলে (2√3/2) যোগফল আধা উলিওৱা নহয়। পৰীক্ষা: \"√3 x √3 = 3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -87,8 +87,8 @@
     },
     "options": [
       {
-        "en": "7",
-        "as": "7"
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "5",
@@ -99,14 +99,14 @@
         "as": "2"
       },
       {
-        "en": "11",
-        "as": "11"
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "(√2+√3)^2 = 5 + 2√6, so p+q = 5+2 = 7. Correct answer: 7.",
-      "as": "(√2+√3)^2 = 5 + 2√6, সেয়ে p+q = 5+2 = 7। শুদ্ধ উত্তৰ: 7।"
+      "en": "Squaring the sum gives whole part x + y and the surd 2√(xy), so p is the whole part and q the coefficient. 2 + 3 = 5; 2 x 3 = 6; 5 + 2√6; p + q = 5 + 2 = 7. Reading q as the radicand (6) instead of the coefficient would give 11. Check: \"5 + 2 = 7\".",
+      "as": "যোগফলৰ বৰ্গত পূৰ্ণ অংশ আৰু কৰণি 2√(গুণফল) থাকে, গতিকে p = পূৰ্ণ অংশ, q = গুণাংক। 2 + 3 = 5; 2 x 3 = 6; 5 + 2√6; p + q = 5 + 2 = 7। q ক কৰণি (6) ধৰিলে 11 পোৱা যায়। পৰীক্ষা: \"5 + 2 = 7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -146,8 +146,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Multiply by the conjugate (√6 - √2); the denominator becomes 4. Correct answer: (√6 - √2)/4.",
-      "as": "সংযুক্ত (√6 - √2) ৰে গুণ কৰিলে হৰ 4 হয়। শুদ্ধ উত্তৰ: (√6 - √2)/4।"
+      "en": "Multiplying by the conjugate turns the denominator into the difference of the two radicands. (6 - 2) = 4; (√6 - √2) / 4. Keeping the plus sign in the numerator ((√6 + √2)/4) repeats the surd that was meant to be removed. Check: \"(6 - 2) / 4 = 1\".",
+      "as": "যুগ্ম ৰাশিৰে পূৰণ কৰিলে হৰ = কৰণি দুটাৰ পাৰ্থক্য। (6 - 2) = 4; (√6 - √2) / 4। লৱত যোগ চিহ্ন ৰাখিলে ((√6 + √2)/4) আঁতৰাব খোজা কৰণি পুনৰ থাকে। পৰীক্ষা: \"(6 - 2) / 4 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -169,12 +169,12 @@
     },
     "options": [
       {
-        "en": "(√6 + √2)/4",
-        "as": "(√6 + √2)/4"
-      },
-      {
         "en": "(√6 - √2)/4",
         "as": "(√6 - √2)/4"
+      },
+      {
+        "en": "(√6 + √2)/4",
+        "as": "(√6 + √2)/4"
       },
       {
         "en": "1/(√6 + √2)",
@@ -185,10 +185,10 @@
         "as": "(√6 + √2)/8"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply by the conjugate (√6 + √2); the denominator becomes 4. Correct answer: (√6 + √2)/4.",
-      "as": "সংযুক্ত (√6 + √2) ৰে গুণ কৰিলে হৰ 4 হয়। শুদ্ধ উত্তৰ: (√6 + √2)/4।"
+      "en": "The conjugate of a difference is the same two roots with a plus sign. (6 - 2) = 4; (√6 + √2) / 4. Using the minus sign again ((√6 - √2)/4) leaves the denominator irrational. Check: \"(6 - 2) / 4 = 1\".",
+      "as": "পাৰ্থক্যৰ যুগ্ম ৰাশি = একেই দুটা মূল যোগ চিহ্নৰে। (6 - 2) = 4; (√6 + √2) / 4। পুনৰ বিয়োগ চিহ্ন ললে ((√6 - √2)/4) হৰ অমূলদ হৈয়ে থাকে। পৰীক্ষা: \"(6 - 2) / 4 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -210,26 +210,26 @@
     },
     "options": [
       {
-        "en": "6",
-        "as": "6"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "7",
         "as": "7"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "12",
         "as": "12"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "8^(2/3) = 4 and 4^(1/2) = 2; sum = 6. Correct answer: 6.",
-      "as": "8^2/3 = 4 আৰু 4^1/2 = 2; যোগফল = 6। শুদ্ধ উত্তৰ: 6।"
+      "en": "A fractional power is a root first and a power second, so each part is taken on its own. 8^(1/3) = 2; 2^2 = 4; 4^(1/2) = 2; 4 + 2 = 6. Multiplying the two powers instead of adding them (8) treats the sum as a product. Check: \"4 + 2 = 6\".",
+      "as": "ভগ্নাংশ ঘাতত প্ৰথমে মূল, পিছত ঘাত লোৱা হয়, গতিকে প্ৰতিটো অংশ সুকীয়াকৈ লোৱা হয়। 8^(1/3) = 2; 2^2 = 4; 4^(1/2) = 2; 4 + 2 = 6। দুয়োটা ঘাত যোগ নকৰি পূৰণ কৰিলে (8) যোগফলক গুণফল ধৰা হয়। পৰীক্ষা: \"4 + 2 = 6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -255,8 +255,8 @@
     },
     "options": [
       {
-        "en": "14",
-        "as": "14"
+        "en": "15",
+        "as": "15"
       },
       {
         "en": "16",
@@ -267,14 +267,14 @@
         "as": "12"
       },
       {
-        "en": "15",
-        "as": "15"
+        "en": "14",
+        "as": "14"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "x^2 + 1/x^2 = (x + 1/x)^2 - 2 = 16 - 2 = 14. Correct answer: 14.",
-      "as": "x^2 + 1/x^2 = (x + 1/x)^2 - 2 = 16 - 2 = 14। শুদ্ধ উত্তৰ: 14।"
+      "en": "Squaring the given sum produces the wanted expression plus two, because the middle term is 2. 4^2 = 16; 16 - 2 = 14. Adding the two (18) instead of taking them away counts the middle term the wrong way. Check: \"14 + 2 = 16\".",
+      "as": "দিয়া যোগফলৰ বৰ্গত মধ্যপদ 2 হয়, গতিকে বিচৰা ৰাশিৰ লগত 2 বেছি থাকে। 4^2 = 16; 16 - 2 = 14। 2 যোগ কৰিলে (18) মধ্যপদ ওলোটা দিশে গণা হয়। পৰীক্ষা: \"14 + 2 = 16\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -313,8 +313,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "16^(3/4) = 8, so the negative power is 1/8. Correct answer: 1/8.",
-      "as": "16^3/4 = 8, সেয়ে ঋণাত্মক ঘাত 1/8। শুদ্ধ উত্তৰ: 1/8।"
+      "en": "A negative power turns the number upside down, and the fraction in the exponent is the root first. 16^(1/4) = 2; 2^3 = 8; 1/8 = 1/8. Keeping the minus sign in the answer (-1/8) is the usual slip, but a negative power never gives a negative number. Check: \"1/8 x 8 = 1\".",
+      "as": "ঋণাত্মক ঘাতত সংখ্যা ওলোটা হয়, আৰু ঘাতৰ ভগ্নাংশই প্ৰথমে মূল লয়। 16^(1/4) = 2; 2^3 = 8; 1/8 = 1/8। উত্তৰত বিয়োগ চিহ্ন ৰখিলে (-1/8) ভুল হয়, ঋণাত্মক ঘাতে ঋণাত্মক সংখ্যা নিদিয়ে। পৰীক্ষা: \"1/8 x 8 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -337,12 +337,12 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "6",
@@ -353,10 +353,10 @@
         "as": "4"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The expression is (√9 + √4)^2 = (3+2)^2, so the root is 5. Correct answer: 5.",
-      "as": "প্ৰকাশটো (√9 + √4)^2, সেয়ে মূল 5। শুদ্ধ উত্তৰ: 5।"
+      "en": "The two squares add to the whole part and their roots multiply to the surd, so the root is the sum of the roots. 9 + 4 = 13; 9 x 4 = 36; √9 + √4 = 5. Taking the root of the whole part alone (0) leaves the surd out. Check: \"5^2 = 25\".",
+      "as": "দুটা বৰ্গ যোগ কৰিলে পূৰ্ণ অংশ আৰু মূলৰ গুণফলে কৰণি দিয়ে, গতিকে মূল = মূলৰ যোগফল। 9 + 4 = 13; 9 x 4 = 36; √9 + √4 = 5। কেৱল পূৰ্ণ অংশৰ মূল ললে (0) কৰণি বাদ পৰে। পৰীক্ষা: \"5^2 = 25\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -378,26 +378,26 @@
     },
     "options": [
       {
-        "en": "5 sq m",
-        "as": "5 sq m"
+        "en": "10 sq m",
+        "as": "10 বৰ্গ মিটাৰ"
       },
       {
         "en": "√5 sq m",
-        "as": "√5 sq m"
+        "as": "√5 বৰ্গ মিটাৰ"
       },
       {
-        "en": "10 sq m",
-        "as": "10 sq m"
+        "en": "5 sq m",
+        "as": "5 বৰ্গ মিটাৰ"
       },
       {
-        "en": "6sq m",
-        "as": "6sq m"
+        "en": "6 sq m",
+        "as": "6 বৰ্গ মিটাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Area = (√5)^2 = 5 sq m. Correct answer: 5 sq m.",
-      "as": "কালি = (√5)^2 = 5 বৰ্গ মি। শুদ্ধ উত্তৰ: 5 sq m।"
+      "en": "The area of a square is the side multiplied by itself, and squaring a surd removes the root. (√5)^2 = 5. Halving the radicand (√5) is not what squaring a surd does. Check: \"√5 x √5 = 5\".",
+      "as": "বৰ্গৰ কালি = বাহু x বাহু, আৰু কৰণিৰ বৰ্গ কৰিলে মূল আঁতৰে। (√5)^2 = 5। কৰণি আধা কৰিলে (√5) বৰ্গ কৰাৰ ফল নহয়। পৰীক্ষা: \"√5 x √5 = 5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -418,8 +418,8 @@
     },
     "options": [
       {
-        "en": "16",
-        "as": "16"
+        "en": "2048",
+        "as": "2048"
       },
       {
         "en": "4096",
@@ -430,14 +430,14 @@
         "as": "0.015625"
       },
       {
-        "en": "2048",
-        "as": "2048"
+        "en": "16",
+        "as": "16"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Add and subtract exponents: 2^3+5-4 = 2^4 = 16. Correct answer: 16.",
-      "as": "ঘাত যোগ আৰু বিয়োগ কৰা: 2^3+5-4 = 2^4 = 16। শুদ্ধ উত্তৰ: 16।"
+      "en": "Powers of the same base add in a product and subtract in a division. 3 + 5 - 4 = 4; 2^4 = 16. Multiplying the exponents (11) would answer 2048. Check: \"2^8 / 2^4 = 16\".",
+      "as": "একেই ভিত্তিৰ ঘাত পূৰণত যোগ আৰু হৰণত বাদ হয়। 3 + 5 - 4 = 4; 2^4 = 16। ঘাত পূৰণ কৰিলে (11) 2048 পোৱা যায়। পৰীক্ষা: \"2^8 / 2^4 = 16\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -479,8 +479,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Square each surd and compare: 3√2 < 2√5 < 4√2. Correct answer: 3√2 < 2√5 < 4√2.",
-      "as": "প্ৰতিটো কৰণীৰ বৰ্গ কৰি তুলনা কৰিলে 3√2 < 2√5 < 4√2। শুদ্ধ উত্তৰ: 3√2 < 2√5 < 4√2।"
+      "en": "Surds are compared by squaring them, because the square keeps the order of positive numbers. 3 x 9 = 18, 2 x 4 = 20, 4 x 16 = 32; 3√2 < 2√5 < 4√2. Comparing the coefficients alone (3, 2, 4) ignores the radicand behind each one. Check: \"18 < 20 < 32\".",
+      "as": "কৰণিৰ তুলনা বৰ্গ কৰি কৰা হয়, কাৰণ ধনাত্মক সংখ্যাত বৰ্গই ক্ৰম ৰাখে। 3 x 9 = 18, 2 x 4 = 20, 4 x 16 = 32; 3√2 < 2√5 < 4√2। কেৱল গুণাংক তুলনা কৰিলে (3, 2, 4) কৰণি পাহৰি যায়। পৰীক্ষা: \"18 < 20 < 32\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -506,12 +506,12 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "3",
@@ -522,10 +522,10 @@
         "as": "8"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "8^(2/3) = (8^0.3333333333333333)^2 = 4. Correct answer: 4.",
-      "as": "8^2/3 = (8^1/3)^2 = 4। শুদ্ধ উত্তৰ: 4।"
+      "en": "A fractional power takes the root named by the denominator first, then the power named by the numerator. 8^(1/3) = 2; 2^2 = 4. Taking the numerator first (8^2 = 64) gives a figure whose root is not a whole number. Check: \"2 x 2 x 2 = 8\".",
+      "as": "ভগ্নাংশ ঘাতত হৰে কোৱা মূল প্ৰথমে লোৱা হয়, পিছত লৱে কোৱা ঘাত। 8^(1/3) = 2; 2^2 = 4। প্ৰথমে লৱ ললে (8^2 = 64) এনে সংখ্যা আহে যাৰ মূল পূৰ্ণ নহয়। পৰীক্ষা: \"2 x 2 x 2 = 8\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -548,26 +548,26 @@
     },
     "options": [
       {
-        "en": "<",
-        "as": "<"
+        "en": "=",
+        "as": "="
       },
       {
         "en": ">",
         "as": ">"
       },
       {
-        "en": "=",
-        "as": "="
+        "en": "<",
+        "as": "<"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Square both: 12 < 18, so <. Correct answer: <.",
-      "as": "দুয়োটাৰ বৰ্গ কৰিলে 12 < 18, সেয়ে <। শুদ্ধ উত্তৰ: <।"
+      "en": "Squaring both surds compares the numbers under the roots without any approximation. 2 x 2 = 12; 3 x 3 = 18; 12 < 18. Comparing the coefficients (2 with 3) would point the other way, because the radicands differ. Check: \"12 < 18\".",
+      "as": "দুয়োটা কৰণিৰ বৰ্গ কৰিলে আসন্ন মান নোহোৱাকৈয়ে তুলনা হয়। 2 x 2 = 12; 3 x 3 = 18; 12 < 18। গুণাংক তুলনা কৰিলে (2 ৰ লগত 3) ওলোটা দিশ দেখুৱায়, কাৰণ কৰণি বেলেগ। পৰীক্ষা: \"12 < 18\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -591,8 +591,8 @@
     },
     "options": [
       {
-        "en": "1024",
-        "as": "1024"
+        "en": "16777216",
+        "as": "16777216"
       },
       {
         "en": "4",
@@ -603,14 +603,14 @@
         "as": "512"
       },
       {
-        "en": "16777216",
-        "as": "16777216"
+        "en": "1024",
+        "as": "1024"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply then add exponents: 2^6+4 = 2^10 = 1024. Correct answer: 1024.",
-      "as": "ঘাত গুণি তাৰ পিছত যোগ কৰা: 2^6+4 = 2^10 = 1024। শুদ্ধ উত্তৰ: 1024।"
+      "en": "A power of a power multiplies the exponents, and the result then joins the product by addition. 3 x 2 = 6; 6 + 4 = 10; 2^10 = 1024. Adding the inner exponent without multiplying (9) gives 512 instead. Check: \"2^10 = 1024\".",
+      "as": "ঘাতৰ ঘাতত ঘাতবোৰ পূৰণ হয়, আৰু তাৰ পিছত পূৰণফলত যোগ হয়। 3 x 2 = 6; 6 + 4 = 10; 2^10 = 1024। ভিতৰৰ ঘাত পূৰণ নকৰি যোগ কৰিলে (9) 512 পোৱা যায়। পৰীক্ষা: \"2^10 = 1024\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -652,8 +652,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "32 = 2^5, so x = 5. Correct answer: 5.",
-      "as": "32 = 2^5, সেয়ে x = 5। শুদ্ধ উত্তৰ: 5।"
+      "en": "Both sides are written as powers of the same base, and then the exponents must be equal. 32 = 2^5; x = 5. Reading the power as the base (2) confuses the exponent with the number it produces. Check: \"2^5 = 32\".",
+      "as": "দুয়োপক্ষক একেই ভিত্তিৰ ঘাত হিচাপে লিখি ঘাতবোৰ সমান ধৰা হয়। 32 = 2^5; x = 5। ঘাতক ভিত্তি ধৰিলে (2) ঘাত আৰু উৎপন্ন সংখ্যা মিলাই পেলোৱা হয়। পৰীক্ষা: \"2^5 = 32\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -675,12 +675,12 @@
     },
     "options": [
       {
-        "en": "4√3",
-        "as": "4√3"
-      },
-      {
         "en": "√48",
         "as": "√48"
+      },
+      {
+        "en": "4√3",
+        "as": "4√3"
       },
       {
         "en": "5√3",
@@ -691,10 +691,10 @@
         "as": "4√6"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "√48 = 4√3. Correct answer: 4√3.",
-      "as": "√48 = 4√3। শুদ্ধ উত্তৰ: 4√3।"
+      "en": "The largest square inside the radicand is taken out and written in front as its root. 48 = 16 x 3; √48 = 4√3. Leaving the whole radicand (√48) is the unsimplified form. Check: \"4√3 x 4√3 = 48\".",
+      "as": "কৰণিৰ ভিতৰৰ আটাইতকৈ ডাঙৰ বৰ্গ বাহিৰ কৰি তাৰ মূল আগত লিখা হয়। 48 = 16 x 3; √48 = 4√3। গোটেই কৰণি এৰিলে (√48) সৰল ৰূপ নহয়। পৰীক্ষা: \"4√3 x 4√3 = 48\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -710,8 +710,8 @@
   },
   {
     "q": {
-      "en": "If x = 3 + √8 and (3 + √8)(3 - √8) = 1, find x + 1/x.",
-      "as": "যদি x = 3 + √8 আৰু (3 + √8)(3 - √8) = 1, তেন্তে x + 1/x নিৰ্ণয় কৰা।"
+      "en": "If x = 3 + √8, find the value of x + 1/x.",
+      "as": "যদি x = 3 + √8 হয়, তেন্তে x + 1/x ৰ মান উলিয়াওক।"
     },
     "options": [
       {
@@ -723,18 +723,18 @@
         "as": "5"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "6",
         "as": "6"
+      },
+      {
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "1/x = 3 - √8; adding gives 6. Correct answer: 6.",
-      "as": "1/x = 3 - √8; যোগ কৰিলে 6 পোৱা যায়। শুদ্ধ উত্তৰ: 6।"
+      "en": "The conjugate of x multiplies to one, so one over x is the conjugate itself. (3 + √8)(3 - √8) = 9 - 8 = 1; 3 + √8 + 3 - √8 = 6. Reading one over x as the original surd (3 + √8) doubles the surd instead of cancelling it. Check: \"3 - √8 + 3 + √8 = 6\".",
+      "as": "x ৰ যুগ্ম ৰাশিৰ পূৰণফল এক, গতিকে 1/x = সেই যুগ্ম ৰাশি। (3 + √8)(3 - √8) = 9 - 8 = 1; 3 + √8 + 3 - √8 = 6। 1/x ক মূল ৰাশি (3 + √8) ধৰিলে কৰণি দুগুণ হয়, বাতিল নহয়। পৰীক্ষা: \"3 - √8 + 3 + √8 = 6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -774,8 +774,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Common denominator gives 2√5/(5-1). Correct answer: √5/2.",
-      "as": "সাধাৰণ হৰ লৈ 2√5/(5-1) পোৱা যায়। শুদ্ধ উত্তৰ: √5/2।"
+      "en": "The two denominators are conjugates, so their product is the difference of the radicands. (5 - 1) = 4; (√5 - 1 + √5 + 1) / 4 = √5/2. Adding the two numerators over the product (2√5/4) leaves the sum half taken. Check: \"√5 x √5 = 5\".",
+      "as": "দুয়োটা হৰ যুগ্ম, গতিকে গুণফল = কৰণি দুটাৰ পাৰ্থক্য। (5 - 1) = 4; (√5 - 1 + √5 + 1) / 4 = √5/2। গুণফলৰ ওপৰত যোগ কৰিলে (2√5/4) যোগফল আধা উলিওৱা নহয়। পৰীক্ষা: \"√5 x √5 = 5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -796,8 +796,8 @@
     },
     "options": [
       {
-        "en": "8",
-        "as": "8"
+        "en": "10",
+        "as": "10"
       },
       {
         "en": "2",
@@ -808,14 +808,14 @@
         "as": "23"
       },
       {
-        "en": "10",
-        "as": "10"
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "(√3+√5)^2 = 8 + 2√15, so p+q = 8+2 = 10. Correct answer: 10.",
-      "as": "(√3+√5)^2 = 8 + 2√15, সেয়ে p+q = 8+2 = 10। শুদ্ধ উত্তৰ: 10।"
+      "en": "Squaring the sum gives whole part x + y and the surd 2√(xy), so p is the whole part and q the coefficient. 3 + 5 = 8; 3 x 5 = 15; 8 + 2√15; p + q = 8 + 2 = 10. Reading q as the radicand (15) instead of the coefficient would give 23. Check: \"8 + 2 = 10\".",
+      "as": "যোগফলৰ বৰ্গত পূৰ্ণ অংশ আৰু কৰণি 2√(গুণফল) থাকে, গতিকে p = পূৰ্ণ অংশ, q = গুণাংক। 3 + 5 = 8; 3 x 5 = 15; 8 + 2√15; p + q = 8 + 2 = 10। q ক কৰণি (15) ধৰিলে 23 পোৱা যায়। পৰীক্ষা: \"8 + 2 = 10\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -841,22 +841,22 @@
         "as": "(√7 + √3)/4"
       },
       {
-        "en": "1/(√7 - √3)",
-        "as": "1/(√7 - √3)"
+        "en": "(√7 - √3)/4",
+        "as": "(√7 - √3)/4"
       },
       {
         "en": "(√7 - √3)/10",
         "as": "(√7 - √3)/10"
       },
       {
-        "en": "(√7 - √3)/4",
-        "as": "(√7 - √3)/4"
+        "en": "1/(√7 - √3)",
+        "as": "1/(√7 - √3)"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply by the conjugate (√7 - √3); the denominator becomes 4. Correct answer: (√7 - √3)/4.",
-      "as": "সংযুক্ত (√7 - √3) ৰে গুণ কৰিলে হৰ 4 হয়। শুদ্ধ উত্তৰ: (√7 - √3)/4।"
+      "en": "Multiplying by the conjugate turns the denominator into the difference of the two radicands. (7 - 3) = 4; (√7 - √3) / 4. Keeping the plus sign in the numerator ((√7 + √3)/4) repeats the surd that was meant to be removed. Check: \"(7 - 3) / 4 = 1\".",
+      "as": "যুগ্ম ৰাশিৰে পূৰণ কৰিলে হৰ = কৰণি দুটাৰ পাৰ্থক্য। (7 - 3) = 4; (√7 - √3) / 4। লৱত যোগ চিহ্ন ৰাখিলে ((√7 + √3)/4) আঁতৰাব খোজা কৰণি পুনৰ থাকে। পৰীক্ষা: \"(7 - 3) / 4 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -886,18 +886,18 @@
         "as": "1/(√7 + √3)"
       },
       {
-        "en": "(√7 + √3)/10",
-        "as": "(√7 + √3)/10"
-      },
-      {
         "en": "(√7 + √3)/4",
         "as": "(√7 + √3)/4"
+      },
+      {
+        "en": "(√7 + √3)/10",
+        "as": "(√7 + √3)/10"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply by the conjugate (√7 + √3); the denominator becomes 4. Correct answer: (√7 + √3)/4.",
-      "as": "সংযুক্ত (√7 + √3) ৰে গুণ কৰিলে হৰ 4 হয়। শুদ্ধ উত্তৰ: (√7 + √3)/4।"
+      "en": "The conjugate of a difference is the same two roots with a plus sign. (7 - 3) = 4; (√7 + √3) / 4. Using the minus sign again ((√7 - √3)/4) leaves the denominator irrational. Check: \"(7 - 3) / 4 = 1\".",
+      "as": "পাৰ্থক্যৰ যুগ্ম ৰাশি = একেই দুটা মূল যোগ চিহ্নৰে। (7 - 3) = 4; (√7 + √3) / 4। পুনৰ বিয়োগ চিহ্ন ললে ((√7 - √3)/4) হৰ অমূলদ হৈয়ে থাকে। পৰীক্ষা: \"(7 - 3) / 4 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -937,8 +937,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "27^(2/3) = 9 and 16^(1/2) = 4; sum = 13. Correct answer: 13.",
-      "as": "27^2/3 = 9 আৰু 16^1/2 = 4; যোগফল = 13। শুদ্ধ উত্তৰ: 13।"
+      "en": "A fractional power is a root first and a power second, so each part is taken on its own. 27^(1/3) = 3; 3^2 = 9; 16^(1/2) = 4; 9 + 4 = 13. Multiplying the two powers instead of adding them (36) treats the sum as a product. Check: \"9 + 4 = 13\".",
+      "as": "ভগ্নাংশ ঘাতত প্ৰথমে মূল, পিছত ঘাত লোৱা হয়, গতিকে প্ৰতিটো অংশ সুকীয়াকৈ লোৱা হয়। 27^(1/3) = 3; 3^2 = 9; 16^(1/2) = 4; 9 + 4 = 13। দুয়োটা ঘাত যোগ নকৰি পূৰণ কৰিলে (36) যোগফলক গুণফল ধৰা হয়। পৰীক্ষা: \"9 + 4 = 13\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -964,8 +964,8 @@
     },
     "options": [
       {
-        "en": "36",
-        "as": "36"
+        "en": "34",
+        "as": "34"
       },
       {
         "en": "32",
@@ -976,14 +976,14 @@
         "as": "35"
       },
       {
-        "en": "34",
-        "as": "34"
+        "en": "36",
+        "as": "36"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "x^2 + 1/x^2 = (x + 1/x)^2 - 2 = 36 - 2 = 34. Correct answer: 34.",
-      "as": "x^2 + 1/x^2 = (x + 1/x)^2 - 2 = 36 - 2 = 34। শুদ্ধ উত্তৰ: 34।"
+      "en": "Squaring the given sum produces the wanted expression plus two, because the middle term is 2. 6^2 = 36; 36 - 2 = 34. Adding the two (38) instead of taking them away counts the middle term the wrong way. Check: \"34 + 2 = 36\".",
+      "as": "দিয়া যোগফলৰ বৰ্গত মধ্যপদ 2 হয়, গতিকে বিচৰা ৰাশিৰ লগত 2 বেছি থাকে। 6^2 = 36; 36 - 2 = 34। 2 যোগ কৰিলে (38) মধ্যপদ ওলোটা দিশে গণা হয়। পৰীক্ষা: \"34 + 2 = 36\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1008,22 +1008,22 @@
         "as": "-1/9"
       },
       {
-        "en": "9",
-        "as": "9"
+        "en": "1/9",
+        "as": "1/9"
       },
       {
         "en": "1/729",
         "as": "1/729"
       },
       {
-        "en": "1/9",
-        "as": "1/9"
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "27^(2/3) = 9, so the negative power is 1/9. Correct answer: 1/9.",
-      "as": "27^2/3 = 9, সেয়ে ঋণাত্মক ঘাত 1/9। শুদ্ধ উত্তৰ: 1/9।"
+      "en": "A negative power turns the number upside down, and the fraction in the exponent is the root first. 27^(1/3) = 3; 3^2 = 9; 1/9 = 1/9. Keeping the minus sign in the answer (-1/9) is the usual slip, but a negative power never gives a negative number. Check: \"1/9 x 9 = 1\".",
+      "as": "ঋণাত্মক ঘাতত সংখ্যা ওলোটা হয়, আৰু ঘাতৰ ভগ্নাংশই প্ৰথমে মূল লয়। 27^(1/3) = 3; 3^2 = 9; 1/9 = 1/9। উত্তৰত বিয়োগ চিহ্ন ৰখিলে (-1/9) ভুল হয়, ঋণাত্মক ঘাতে ঋণাত্মক সংখ্যা নিদিয়ে। পৰীক্ষা: \"1/9 x 9 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1054,18 +1054,18 @@
         "as": "8"
       },
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "7",
         "as": "7"
+      },
+      {
+        "en": "12",
+        "as": "12"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The expression is (√16 + √9)^2 = (4+3)^2, so the root is 7. Correct answer: 7.",
-      "as": "প্ৰকাশটো (√16 + √9)^2, সেয়ে মূল 7। শুদ্ধ উত্তৰ: 7।"
+      "en": "The two squares add to the whole part and their roots multiply to the surd, so the root is the sum of the roots. 16 + 9 = 25; 16 x 9 = 144; √16 + √9 = 7. Taking the root of the whole part alone (5) leaves the surd out. Check: \"7^2 = 49\".",
+      "as": "দুটা বৰ্গ যোগ কৰিলে পূৰ্ণ অংশ আৰু মূলৰ গুণফলে কৰণি দিয়ে, গতিকে মূল = মূলৰ যোগফল। 16 + 9 = 25; 16 x 9 = 144; √16 + √9 = 7। কেৱল পূৰ্ণ অংশৰ মূল ললে (5) কৰণি বাদ পৰে। পৰীক্ষা: \"7^2 = 49\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1088,25 +1088,25 @@
     "options": [
       {
         "en": "√7 sq m",
-        "as": "√7 sq m"
+        "as": "√7 বৰ্গ মিটাৰ"
       },
       {
         "en": "14 sq m",
-        "as": "14 sq m"
+        "as": "14 বৰ্গ মিটাৰ"
       },
       {
-        "en": "8sq m",
-        "as": "8sq m"
+        "en": "8 sq m",
+        "as": "8 বৰ্গ মিটাৰ"
       },
       {
         "en": "7 sq m",
-        "as": "7 sq m"
+        "as": "7 বৰ্গ মিটাৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Area = (√7)^2 = 7 sq m. Correct answer: 7 sq m.",
-      "as": "কালি = (√7)^2 = 7 বৰ্গ মি। শুদ্ধ উত্তৰ: 7 sq m।"
+      "en": "The area of a square is the side multiplied by itself, and squaring a surd removes the root. (√7)^2 = 7. Halving the radicand (√7) is not what squaring a surd does. Check: \"√7 x √7 = 7\".",
+      "as": "বৰ্গৰ কালি = বাহু x বাহু, আৰু কৰণিৰ বৰ্গ কৰিলে মূল আঁতৰে। (√7)^2 = 7। কৰণি আধা কৰিলে (√7) বৰ্গ কৰাৰ ফল নহয়। পৰীক্ষা: \"√7 x √7 = 7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1127,8 +1127,8 @@
     },
     "options": [
       {
-        "en": "19683",
-        "as": "19683"
+        "en": "27",
+        "as": "27"
       },
       {
         "en": "0.00411522633744856",
@@ -1139,14 +1139,14 @@
         "as": "243"
       },
       {
-        "en": "27",
-        "as": "27"
+        "en": "19683",
+        "as": "19683"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Add and subtract exponents: 3^2+4-3 = 3^3 = 27. Correct answer: 27.",
-      "as": "ঘাত যোগ আৰু বিয়োগ কৰা: 3^2+4-3 = 3^3 = 27। শুদ্ধ উত্তৰ: 27।"
+      "en": "Powers of the same base add in a product and subtract in a division. 2 + 4 - 3 = 3; 3^3 = 27. Multiplying the exponents (5) would answer 243. Check: \"3^6 / 3^3 = 27\".",
+      "as": "একেই ভিত্তিৰ ঘাত পূৰণত যোগ আৰু হৰণত বাদ হয়। 2 + 4 - 3 = 3; 3^3 = 27। ঘাত পূৰণ কৰিলে (5) 243 পোৱা যায়। পৰীক্ষা: \"3^6 / 3^3 = 27\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1174,22 +1174,22 @@
         "as": "5√3 < 4√5 < 3√7"
       },
       {
-        "en": "5√3 < 3√7 < 4√5",
-        "as": "5√3 < 3√7 < 4√5"
+        "en": "3√7 < 5√3 < 4√5",
+        "as": "3√7 < 5√3 < 4√5"
       },
       {
         "en": "4√5 < 5√3 < 3√7",
         "as": "4√5 < 5√3 < 3√7"
       },
       {
-        "en": "3√7 < 5√3 < 4√5",
-        "as": "3√7 < 5√3 < 4√5"
+        "en": "5√3 < 3√7 < 4√5",
+        "as": "5√3 < 3√7 < 4√5"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Square each surd and compare: 3√7 < 5√3 < 4√5. Correct answer: 3√7 < 5√3 < 4√5.",
-      "as": "প্ৰতিটো কৰণীৰ বৰ্গ কৰি তুলনা কৰিলে 3√7 < 5√3 < 4√5। শুদ্ধ উত্তৰ: 3√7 < 5√3 < 4√5।"
+      "en": "Surds are compared by squaring them, because the square keeps the order of positive numbers. 3 x 9 = 63, 5 x 25 = 75, 4 x 16 = 80; 3√7 < 5√3 < 4√5. Comparing the coefficients alone (5, 4, 3) ignores the radicand behind each one. Check: \"63 < 75 < 80\".",
+      "as": "কৰণিৰ তুলনা বৰ্গ কৰি কৰা হয়, কাৰণ ধনাত্মক সংখ্যাত বৰ্গই ক্ৰম ৰাখে। 3 x 9 = 63, 5 x 25 = 75, 4 x 16 = 80; 3√7 < 5√3 < 4√5। কেৱল গুণাংক তুলনা কৰিলে (5, 4, 3) কৰণি পাহৰি যায়। পৰীক্ষা: \"63 < 75 < 80\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1223,18 +1223,18 @@
         "as": "7"
       },
       {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "16",
+        "as": "16"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "16^(3/4) = (16^0.25)^3 = 8. Correct answer: 8.",
-      "as": "16^3/4 = (16^1/4)^3 = 8। শুদ্ধ উত্তৰ: 8।"
+      "en": "A fractional power takes the root named by the denominator first, then the power named by the numerator. 16^(1/4) = 2; 2^3 = 8. Taking the numerator first (16^3 = 4096) gives a figure whose root is not a whole number. Check: \"2 x 2 x 2 = 16\".",
+      "as": "ভগ্নাংশ ঘাতত হৰে কোৱা মূল প্ৰথমে লোৱা হয়, পিছত লৱে কোৱা ঘাত। 16^(1/4) = 2; 2^3 = 8। প্ৰথমে লৱ ললে (16^3 = 4096) এনে সংখ্যা আহে যাৰ মূল পূৰ্ণ নহয়। পৰীক্ষা: \"2 x 2 x 2 = 16\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1266,7 +1266,7 @@
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
@@ -1275,8 +1275,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Square both: 45 < 75, so <. Correct answer: <.",
-      "as": "দুয়োটাৰ বৰ্গ কৰিলে 45 < 75, সেয়ে <। শুদ্ধ উত্তৰ: <।"
+      "en": "Squaring both surds compares the numbers under the roots without any approximation. 3 x 3 = 45; 5 x 5 = 75; 45 < 75. Comparing the coefficients (3 with 5) would point the other way, because the radicands differ. Check: \"45 < 75\".",
+      "as": "দুয়োটা কৰণিৰ বৰ্গ কৰিলে আসন্ন মান নোহোৱাকৈয়ে তুলনা হয়। 3 x 3 = 45; 5 x 5 = 75; 45 < 75। গুণাংক তুলনা কৰিলে (3 ৰ লগত 5) ওলোটা দিশ দেখুৱায়, কাৰণ কৰণি বেলেগ। পৰীক্ষা: \"45 < 75\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1300,8 +1300,8 @@
     },
     "options": [
       {
-        "en": "81",
-        "as": "81"
+        "en": "6561",
+        "as": "6561"
       },
       {
         "en": "2187",
@@ -1312,14 +1312,14 @@
         "as": "531441"
       },
       {
-        "en": "6561",
-        "as": "6561"
+        "en": "81",
+        "as": "81"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply then add exponents: 3^6+2 = 3^8 = 6561. Correct answer: 6561.",
-      "as": "ঘাত গুণি তাৰ পিছত যোগ কৰা: 3^6+2 = 3^8 = 6561। শুদ্ধ উত্তৰ: 6561।"
+      "en": "A power of a power multiplies the exponents, and the result then joins the product by addition. 2 x 3 = 6; 6 + 2 = 8; 3^8 = 6561. Adding the inner exponent without multiplying (7) gives 2187 instead. Check: \"3^8 = 6561\".",
+      "as": "ঘাতৰ ঘাতত ঘাতবোৰ পূৰণ হয়, আৰু তাৰ পিছত পূৰণফলত যোগ হয়। 2 x 3 = 6; 6 + 2 = 8; 3^8 = 6561। ভিতৰৰ ঘাত পূৰণ নকৰি যোগ কৰিলে (7) 2187 পোৱা যায়। পৰীক্ষা: \"3^8 = 6561\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1347,22 +1347,22 @@
         "as": "5"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "6",
         "as": "6"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "81 = 3^4, so x = 4. Correct answer: 4.",
-      "as": "81 = 3^4, সেয়ে x = 4। শুদ্ধ উত্তৰ: 4।"
+      "en": "Both sides are written as powers of the same base, and then the exponents must be equal. 81 = 3^4; x = 4. Reading the power as the base (3) confuses the exponent with the number it produces. Check: \"3^4 = 81\".",
+      "as": "দুয়োপক্ষক একেই ভিত্তিৰ ঘাত হিচাপে লিখি ঘাতবোৰ সমান ধৰা হয়। 81 = 3^4; x = 4। ঘাতক ভিত্তি ধৰিলে (3) ঘাত আৰু উৎপন্ন সংখ্যা মিলাই পেলোৱা হয়। পৰীক্ষা: \"3^4 = 81\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1392,18 +1392,18 @@
         "as": "6√3"
       },
       {
-        "en": "5√6",
-        "as": "5√6"
-      },
-      {
         "en": "5√3",
         "as": "5√3"
+      },
+      {
+        "en": "5√6",
+        "as": "5√6"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "√75 = 5√3. Correct answer: 5√3.",
-      "as": "√75 = 5√3। শুদ্ধ উত্তৰ: 5√3।"
+      "en": "The largest square inside the radicand is taken out and written in front as its root. 75 = 25 x 3; √75 = 5√3. Leaving the whole radicand (√75) is the unsimplified form. Check: \"5√3 x 5√3 = 75\".",
+      "as": "কৰণিৰ ভিতৰৰ আটাইতকৈ ডাঙৰ বৰ্গ বাহিৰ কৰি তাৰ মূল আগত লিখা হয়। 75 = 25 x 3; √75 = 5√3। গোটেই কৰণি এৰিলে (√75) সৰল ৰূপ নহয়। পৰীক্ষা: \"5√3 x 5√3 = 75\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1419,8 +1419,8 @@
   },
   {
     "q": {
-      "en": "If x = 4 + √15 and (4 + √15)(4 - √15) = 1, find x + 1/x.",
-      "as": "যদি x = 4 + √15 আৰু (4 + √15)(4 - √15) = 1, তেন্তে x + 1/x নিৰ্ণয় কৰা।"
+      "en": "If x = 4 + √15, find the value of x + 1/x.",
+      "as": "যদি x = 4 + √15 হয়, তেন্তে x + 1/x ৰ মান উলিয়াওক।"
     },
     "options": [
       {
@@ -1432,18 +1432,18 @@
         "as": "4"
       },
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "1/x = 4 - √15; adding gives 8. Correct answer: 8.",
-      "as": "1/x = 4 - √15; যোগ কৰিলে 8 পোৱা যায়। শুদ্ধ উত্তৰ: 8।"
+      "en": "The conjugate of x multiplies to one, so one over x is the conjugate itself. (4 + √15)(4 - √15) = 16 - 15 = 1; 4 + √15 + 4 - √15 = 8. Reading one over x as the original surd (4 + √15) doubles the surd instead of cancelling it. Check: \"4 - √15 + 4 + √15 = 8\".",
+      "as": "x ৰ যুগ্ম ৰাশিৰ পূৰণফল এক, গতিকে 1/x = সেই যুগ্ম ৰাশি। (4 + √15)(4 - √15) = 16 - 15 = 1; 4 + √15 + 4 - √15 = 8। 1/x ক মূল ৰাশি (4 + √15) ধৰিলে কৰণি দুগুণ হয়, বাতিল নহয়। পৰীক্ষা: \"4 - √15 + 4 + √15 = 8\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1465,26 +1465,26 @@
     },
     "options": [
       {
-        "en": "2/(6 - 1)",
-        "as": "2/(6 - 1)"
+        "en": "2√6/5",
+        "as": "2√6/5"
       },
       {
         "en": "√6/5",
         "as": "√6/5"
       },
       {
-        "en": "2√6/5",
-        "as": "2√6/5"
+        "en": "2/(6 - 1)",
+        "as": "2/(6 - 1)"
       },
       {
         "en": "2√6/7",
         "as": "2√6/7"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Common denominator gives 2√6/(6-1). Correct answer: 2√6/5.",
-      "as": "সাধাৰণ হৰ লৈ 2√6/(6-1) পোৱা যায়। শুদ্ধ উত্তৰ: 2√6/5।"
+      "en": "The two denominators are conjugates, so their product is the difference of the radicands. (6 - 1) = 5; (√6 - 1 + √6 + 1) / 5 = 2√6/5. Adding the two numerators over the product (2√6/5) leaves the sum half taken. Check: \"√6 x √6 = 6\".",
+      "as": "দুয়োটা হৰ যুগ্ম, গতিকে গুণফল = কৰণি দুটাৰ পাৰ্থক্য। (6 - 1) = 5; (√6 - 1 + √6 + 1) / 5 = 2√6/5। গুণফলৰ ওপৰত যোগ কৰিলে (2√6/5) যোগফল আধা উলিওৱা নহয়। পৰীক্ষা: \"√6 x √6 = 6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1509,22 +1509,22 @@
         "as": "2"
       },
       {
-        "en": "47",
-        "as": "47"
-      },
-      {
         "en": "14",
         "as": "14"
+      },
+      {
+        "en": "47",
+        "as": "47"
       },
       {
         "en": "12",
         "as": "12"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "(√5+√7)^2 = 12 + 2√35, so p+q = 12+2 = 14. Correct answer: 14.",
-      "as": "(√5+√7)^2 = 12 + 2√35, সেয়ে p+q = 12+2 = 14। শুদ্ধ উত্তৰ: 14।"
+      "en": "Squaring the sum gives whole part x + y and the surd 2√(xy), so p is the whole part and q the coefficient. 5 + 7 = 12; 5 x 7 = 35; 12 + 2√35; p + q = 12 + 2 = 14. Reading q as the radicand (35) instead of the coefficient would give 47. Check: \"12 + 2 = 14\".",
+      "as": "যোগফলৰ বৰ্গত পূৰ্ণ অংশ আৰু কৰণি 2√(গুণফল) থাকে, গতিকে p = পূৰ্ণ অংশ, q = গুণাংক। 5 + 7 = 12; 5 x 7 = 35; 12 + 2√35; p + q = 12 + 2 = 14। q ক কৰণি (35) ধৰিলে 47 পোৱা যায়। পৰীক্ষা: \"12 + 2 = 14\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1564,8 +1564,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply by the conjugate (√8 - √5); the denominator becomes 3. Correct answer: (√8 - √5)/3.",
-      "as": "সংযুক্ত (√8 - √5) ৰে গুণ কৰিলে হৰ 3 হয়। শুদ্ধ উত্তৰ: (√8 - √5)/3।"
+      "en": "Multiplying by the conjugate turns the denominator into the difference of the two radicands. (8 - 5) = 3; (√8 - √5) / 3. Keeping the plus sign in the numerator ((√8 + √5)/3) repeats the surd that was meant to be removed. Check: \"(8 - 5) / 3 = 1\".",
+      "as": "যুগ্ম ৰাশিৰে পূৰণ কৰিলে হৰ = কৰণি দুটাৰ পাৰ্থক্য। (8 - 5) = 3; (√8 - √5) / 3। লৱত যোগ চিহ্ন ৰাখিলে ((√8 + √5)/3) আঁতৰাব খোজা কৰণি পুনৰ থাকে। পৰীক্ষা: \"(8 - 5) / 3 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1595,18 +1595,18 @@
         "as": "(√8 + √5)/13"
       },
       {
-        "en": "(√8 + √5)/3",
-        "as": "(√8 + √5)/3"
-      },
-      {
         "en": "(√8 - √5)/3",
         "as": "(√8 - √5)/3"
+      },
+      {
+        "en": "(√8 + √5)/3",
+        "as": "(√8 + √5)/3"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply by the conjugate (√8 + √5); the denominator becomes 3. Correct answer: (√8 + √5)/3.",
-      "as": "সংযুক্ত (√8 + √5) ৰে গুণ কৰিলে হৰ 3 হয়। শুদ্ধ উত্তৰ: (√8 + √5)/3।"
+      "en": "The conjugate of a difference is the same two roots with a plus sign. (8 - 5) = 3; (√8 + √5) / 3. Using the minus sign again ((√8 - √5)/3) leaves the denominator irrational. Check: \"(8 - 5) / 3 = 1\".",
+      "as": "পাৰ্থক্যৰ যুগ্ম ৰাশি = একেই দুটা মূল যোগ চিহ্নৰে। (8 - 5) = 3; (√8 + √5) / 3। পুনৰ বিয়োগ চিহ্ন ললে ((√8 - √5)/3) হৰ অমূলদ হৈয়ে থাকে। পৰীক্ষা: \"(8 - 5) / 3 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1628,26 +1628,26 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
+        "en": "13",
+        "as": "13"
       },
       {
         "en": "26",
         "as": "26"
       },
       {
-        "en": "13",
-        "as": "13"
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "14",
         "as": "14"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "16^(3/4) = 8 and 25^(1/2) = 5; sum = 13. Correct answer: 13.",
-      "as": "16^3/4 = 8 আৰু 25^1/2 = 5; যোগফল = 13। শুদ্ধ উত্তৰ: 13।"
+      "en": "A fractional power is a root first and a power second, so each part is taken on its own. 16^(1/4) = 2; 2^3 = 8; 25^(1/2) = 5; 8 + 5 = 13. Multiplying the two powers instead of adding them (40) treats the sum as a product. Check: \"8 + 5 = 13\".",
+      "as": "ভগ্নাংশ ঘাতত প্ৰথমে মূল, পিছত ঘাত লোৱা হয়, গতিকে প্ৰতিটো অংশ সুকীয়াকৈ লোৱা হয়। 16^(1/4) = 2; 2^3 = 8; 25^(1/2) = 5; 8 + 5 = 13। দুয়োটা ঘাত যোগ নকৰি পূৰণ কৰিলে (40) যোগফলক গুণফল ধৰা হয়। পৰীক্ষা: \"8 + 5 = 13\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1677,22 +1677,22 @@
         "as": "60"
       },
       {
-        "en": "63",
-        "as": "63"
-      },
-      {
         "en": "62",
         "as": "62"
+      },
+      {
+        "en": "63",
+        "as": "63"
       },
       {
         "en": "64",
         "as": "64"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "x^2 + 1/x^2 = (x + 1/x)^2 - 2 = 64 - 2 = 62. Correct answer: 62.",
-      "as": "x^2 + 1/x^2 = (x + 1/x)^2 - 2 = 64 - 2 = 62। শুদ্ধ উত্তৰ: 62।"
+      "en": "Squaring the given sum produces the wanted expression plus two, because the middle term is 2. 8^2 = 64; 64 - 2 = 62. Adding the two (66) instead of taking them away counts the middle term the wrong way. Check: \"62 + 2 = 64\".",
+      "as": "দিয়া যোগফলৰ বৰ্গত মধ্যপদ 2 হয়, গতিকে বিচৰা ৰাশিৰ লগত 2 বেছি থাকে। 8^2 = 64; 64 - 2 = 62। 2 যোগ কৰিলে (66) মধ্যপদ ওলোটা দিশে গণা হয়। পৰীক্ষা: \"62 + 2 = 64\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1731,8 +1731,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "25^(3/2) = 125, so the negative power is 1/125. Correct answer: 1/125.",
-      "as": "25^3/2 = 125, সেয়ে ঋণাত্মক ঘাত 1/125। শুদ্ধ উত্তৰ: 1/125।"
+      "en": "A negative power turns the number upside down, and the fraction in the exponent is the root first. 25^(1/2) = 5; 5^3 = 125; 1/125 = 1/125. Keeping the minus sign in the answer (-1/125) is the usual slip, but a negative power never gives a negative number. Check: \"1/125 x 125 = 1\".",
+      "as": "ঋণাত্মক ঘাতত সংখ্যা ওলোটা হয়, আৰু ঘাতৰ ভগ্নাংশই প্ৰথমে মূল লয়। 25^(1/2) = 5; 5^3 = 125; 1/125 = 1/125। উত্তৰত বিয়োগ চিহ্ন ৰখিলে (-1/125) ভুল হয়, ঋণাত্মক ঘাতে ঋণাত্মক সংখ্যা নিদিয়ে। পৰীক্ষা: \"1/125 x 125 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1763,18 +1763,18 @@
         "as": "20"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The expression is (√25 + √16)^2 = (5+4)^2, so the root is 9. Correct answer: 9.",
-      "as": "প্ৰকাশটো (√25 + √16)^2, সেয়ে মূল 9। শুদ্ধ উত্তৰ: 9।"
+      "en": "The two squares add to the whole part and their roots multiply to the surd, so the root is the sum of the roots. 25 + 16 = 41; 25 x 16 = 400; √25 + √16 = 9. Taking the root of the whole part alone (0) leaves the surd out. Check: \"9^2 = 81\".",
+      "as": "দুটা বৰ্গ যোগ কৰিলে পূৰ্ণ অংশ আৰু মূলৰ গুণফলে কৰণি দিয়ে, গতিকে মূল = মূলৰ যোগফল। 25 + 16 = 41; 25 x 16 = 400; √25 + √16 = 9। কেৱল পূৰ্ণ অংশৰ মূল ললে (0) কৰণি বাদ পৰে। পৰীক্ষা: \"9^2 = 81\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1796,26 +1796,26 @@
     },
     "options": [
       {
-        "en": "22 sq m",
-        "as": "22 sq m"
-      },
-      {
-        "en": "12sq m",
-        "as": "12sq m"
-      },
-      {
         "en": "11 sq m",
-        "as": "11 sq m"
+        "as": "11 বৰ্গ মিটাৰ"
+      },
+      {
+        "en": "12 sq m",
+        "as": "12 বৰ্গ মিটাৰ"
+      },
+      {
+        "en": "22 sq m",
+        "as": "22 বৰ্গ মিটাৰ"
       },
       {
         "en": "√11 sq m",
-        "as": "√11 sq m"
+        "as": "√11 বৰ্গ মিটাৰ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Area = (√11)^2 = 11 sq m. Correct answer: 11 sq m.",
-      "as": "কালি = (√11)^2 = 11 বৰ্গ মি। শুদ্ধ উত্তৰ: 11 sq m।"
+      "en": "The area of a square is the side multiplied by itself, and squaring a surd removes the root. (√11)^2 = 11. Halving the radicand (√11) is not what squaring a surd does. Check: \"√11 x √11 = 11\".",
+      "as": "বৰ্গৰ কালি = বাহু x বাহু, আৰু কৰণিৰ বৰ্গ কৰিলে মূল আঁতৰে। (√11)^2 = 11। কৰণি আধা কৰিলে (√11) বৰ্গ কৰাৰ ফল নহয়। পৰীক্ষা: \"√11 x √11 = 11\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1840,22 +1840,22 @@
         "as": "0.008"
       },
       {
-        "en": "25",
-        "as": "25"
-      },
-      {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "1953125",
         "as": "1953125"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Add and subtract exponents: 5^3+2-4 = 5^1 = 5. Correct answer: 5.",
-      "as": "ঘাত যোগ আৰু বিয়োগ কৰা: 5^3+2-4 = 5^1 = 5। শুদ্ধ উত্তৰ: 5।"
+      "en": "Powers of the same base add in a product and subtract in a division. 3 + 2 - 4 = 1; 5^1 = 5. Multiplying the exponents (2) would answer 25. Check: \"5^5 / 5^4 = 5\".",
+      "as": "একেই ভিত্তিৰ ঘাত পূৰণত যোগ আৰু হৰণত বাদ হয়। 3 + 2 - 4 = 1; 5^1 = 5। ঘাত পূৰণ কৰিলে (2) 25 পোৱা যায়। পৰীক্ষা: \"5^5 / 5^4 = 5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1897,8 +1897,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Square each surd and compare: 3√3 < 2√7 < 4√2. Correct answer: 3√3 < 2√7 < 4√2.",
-      "as": "প্ৰতিটো কৰণীৰ বৰ্গ কৰি তুলনা কৰিলে 3√3 < 2√7 < 4√2। শুদ্ধ উত্তৰ: 3√3 < 2√7 < 4√2।"
+      "en": "Surds are compared by squaring them, because the square keeps the order of positive numbers. 3 x 9 = 27, 2 x 4 = 28, 4 x 16 = 32; 3√3 < 2√7 < 4√2. Comparing the coefficients alone (2, 3, 4) ignores the radicand behind each one. Check: \"27 < 28 < 32\".",
+      "as": "কৰণিৰ তুলনা বৰ্গ কৰি কৰা হয়, কাৰণ ধনাত্মক সংখ্যাত বৰ্গই ক্ৰম ৰাখে। 3 x 9 = 27, 2 x 4 = 28, 4 x 16 = 32; 3√3 < 2√7 < 4√2। কেৱল গুণাংক তুলনা কৰিলে (2, 3, 4) কৰণি পাহৰি যায়। পৰীক্ষা: \"27 < 28 < 32\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1932,18 +1932,18 @@
         "as": "18"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "10",
         "as": "10"
+      },
+      {
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "27^(2/3) = (27^0.3333333333333333)^2 = 9. Correct answer: 9.",
-      "as": "27^2/3 = (27^1/3)^2 = 9। শুদ্ধ উত্তৰ: 9।"
+      "en": "A fractional power takes the root named by the denominator first, then the power named by the numerator. 27^(1/3) = 3; 3^2 = 9. Taking the numerator first (27^2 = 729) gives a figure whose root is not a whole number. Check: \"3 x 3 x 3 = 27\".",
+      "as": "ভগ্নাংশ ঘাতত হৰে কোৱা মূল প্ৰথমে লোৱা হয়, পিছত লৱে কোৱা ঘাত। 27^(1/3) = 3; 3^2 = 9। প্ৰথমে লৱ ললে (27^2 = 729) এনে সংখ্যা আহে যাৰ মূল পূৰ্ণ নহয়। পৰীক্ষা: \"3 x 3 x 3 = 27\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -1966,26 +1966,26 @@
     },
     "options": [
       {
-        "en": "=",
-        "as": "="
+        "en": "<",
+        "as": "<"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "<",
-        "as": "<"
+        "en": "=",
+        "as": "="
       },
       {
         "en": ">",
         "as": ">"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Square both: 32 < 63, so <. Correct answer: <.",
-      "as": "দুয়োটাৰ বৰ্গ কৰিলে 32 < 63, সেয়ে <। শুদ্ধ উত্তৰ: <।"
+      "en": "Squaring both surds compares the numbers under the roots without any approximation. 4 x 4 = 32; 3 x 3 = 63; 32 < 63. Comparing the coefficients (4 with 3) would point the other way, because the radicands differ. Check: \"32 < 63\".",
+      "as": "দুয়োটা কৰণিৰ বৰ্গ কৰিলে আসন্ন মান নোহোৱাকৈয়ে তুলনা হয়। 4 x 4 = 32; 3 x 3 = 63; 32 < 63। গুণাংক তুলনা কৰিলে (4 ৰ লগত 3) ওলোটা দিশ দেখুৱায়, কাৰণ কৰণি বেলেগ। পৰীক্ষা: \"32 < 63\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2013,22 +2013,22 @@
         "as": "244140625"
       },
       {
-        "en": "78126",
-        "as": "78126"
-      },
-      {
         "en": "78125",
         "as": "78125"
+      },
+      {
+        "en": "78126",
+        "as": "78126"
       },
       {
         "en": "5",
         "as": "5"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply then add exponents: 5^4+3 = 5^7 = 78125. Correct answer: 78125.",
-      "as": "ঘাত গুণি তাৰ পিছত যোগ কৰা: 5^4+3 = 5^7 = 78125। শুদ্ধ উত্তৰ: 78125।"
+      "en": "A power of a power multiplies the exponents, and the result then joins the product by addition. 2 x 2 = 4; 4 + 3 = 7; 5^7 = 78125. Adding the inner exponent without multiplying (7) gives 78125 instead. Check: \"5^7 = 78125\".",
+      "as": "ঘাতৰ ঘাতত ঘাতবোৰ পূৰণ হয়, আৰু তাৰ পিছত পূৰণফলত যোগ হয়। 2 x 2 = 4; 4 + 3 = 7; 5^7 = 78125। ভিতৰৰ ঘাত পূৰণ নকৰি যোগ কৰিলে (7) 78125 পোৱা যায়। পৰীক্ষা: \"5^7 = 78125\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2070,8 +2070,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "125 = 5^3, so x = 3. Correct answer: 3.",
-      "as": "125 = 5^3, সেয়ে x = 3। শুদ্ধ উত্তৰ: 3।"
+      "en": "Both sides are written as powers of the same base, and then the exponents must be equal. 125 = 5^3; x = 3. Reading the power as the base (5) confuses the exponent with the number it produces. Check: \"5^3 = 125\".",
+      "as": "দুয়োপক্ষক একেই ভিত্তিৰ ঘাত হিচাপে লিখি ঘাতবোৰ সমান ধৰা হয়। 125 = 5^3; x = 3। ঘাতক ভিত্তি ধৰিলে (5) ঘাত আৰু উৎপন্ন সংখ্যা মিলাই পেলোৱা হয়। পৰীক্ষা: \"5^3 = 125\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2101,18 +2101,18 @@
         "as": "6√6"
       },
       {
-        "en": "6√3",
-        "as": "6√3"
-      },
-      {
         "en": "√108",
         "as": "√108"
+      },
+      {
+        "en": "6√3",
+        "as": "6√3"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "√108 = 6√3. Correct answer: 6√3.",
-      "as": "√108 = 6√3। শুদ্ধ উত্তৰ: 6√3।"
+      "en": "The largest square inside the radicand is taken out and written in front as its root. 108 = 36 x 3; √108 = 6√3. Leaving the whole radicand (√108) is the unsimplified form. Check: \"6√3 x 6√3 = 108\".",
+      "as": "কৰণিৰ ভিতৰৰ আটাইতকৈ ডাঙৰ বৰ্গ বাহিৰ কৰি তাৰ মূল আগত লিখা হয়। 108 = 36 x 3; √108 = 6√3। গোটেই কৰণি এৰিলে (√108) সৰল ৰূপ নহয়। পৰীক্ষা: \"6√3 x 6√3 = 108\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2128,17 +2128,17 @@
   },
   {
     "q": {
-      "en": "If x = 5 + √24 and (5 + √24)(5 - √24) = 1, find x + 1/x.",
-      "as": "যদি x = 5 + √24 আৰু (5 + √24)(5 - √24) = 1, তেন্তে x + 1/x নিৰ্ণয় কৰা।"
+      "en": "If x = 5 + √24, find the value of x + 1/x.",
+      "as": "যদি x = 5 + √24 হয়, তেন্তে x + 1/x ৰ মান উলিয়াওক।"
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "10",
         "as": "10"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "11",
@@ -2149,10 +2149,10 @@
         "as": "9"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "1/x = 5 - √24; adding gives 10. Correct answer: 10.",
-      "as": "1/x = 5 - √24; যোগ কৰিলে 10 পোৱা যায়। শুদ্ধ উত্তৰ: 10।"
+      "en": "The conjugate of x multiplies to one, so one over x is the conjugate itself. (5 + √24)(5 - √24) = 25 - 24 = 1; 5 + √24 + 5 - √24 = 10. Reading one over x as the original surd (5 + √24) doubles the surd instead of cancelling it. Check: \"5 - √24 + 5 + √24 = 10\".",
+      "as": "x ৰ যুগ্ম ৰাশিৰ পূৰণফল এক, গতিকে 1/x = সেই যুগ্ম ৰাশি। (5 + √24)(5 - √24) = 25 - 24 = 1; 5 + √24 + 5 - √24 = 10। 1/x ক মূল ৰাশি (5 + √24) ধৰিলে কৰণি দুগুণ হয়, বাতিল নহয়। পৰীক্ষা: \"5 - √24 + 5 + √24 = 10\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2192,8 +2192,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Common denominator gives 2√7/(7-1). Correct answer: √7/3.",
-      "as": "সাধাৰণ হৰ লৈ 2√7/(7-1) পোৱা যায়। শুদ্ধ উত্তৰ: √7/3।"
+      "en": "The two denominators are conjugates, so their product is the difference of the radicands. (7 - 1) = 6; (√7 - 1 + √7 + 1) / 6 = √7/3. Adding the two numerators over the product (2√7/6) leaves the sum half taken. Check: \"√7 x √7 = 7\".",
+      "as": "দুয়োটা হৰ যুগ্ম, গতিকে গুণফল = কৰণি দুটাৰ পাৰ্থক্য। (7 - 1) = 6; (√7 - 1 + √7 + 1) / 6 = √7/3। গুণফলৰ ওপৰত যোগ কৰিলে (2√7/6) যোগফল আধা উলিওৱা নহয়। পৰীক্ষা: \"√7 x √7 = 7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2218,22 +2218,22 @@
         "as": "95"
       },
       {
-        "en": "20",
-        "as": "20"
-      },
-      {
         "en": "18",
         "as": "18"
+      },
+      {
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "(√7+√11)^2 = 18 + 2√77, so p+q = 18+2 = 20. Correct answer: 20.",
-      "as": "(√7+√11)^2 = 18 + 2√77, সেয়ে p+q = 18+2 = 20। শুদ্ধ উত্তৰ: 20।"
+      "en": "Squaring the sum gives whole part x + y and the surd 2√(xy), so p is the whole part and q the coefficient. 7 + 11 = 18; 7 x 11 = 77; 18 + 2√77; p + q = 18 + 2 = 20. Reading q as the radicand (77) instead of the coefficient would give 95. Check: \"18 + 2 = 20\".",
+      "as": "যোগফলৰ বৰ্গত পূৰ্ণ অংশ আৰু কৰণি 2√(গুণফল) থাকে, গতিকে p = পূৰ্ণ অংশ, q = গুণাংক। 7 + 11 = 18; 7 x 11 = 77; 18 + 2√77; p + q = 18 + 2 = 20। q ক কৰণি (77) ধৰিলে 95 পোৱা যায়। পৰীক্ষা: \"18 + 2 = 20\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2259,22 +2259,22 @@
         "as": "(√11 - √7)/18"
       },
       {
-        "en": "(√11 - √7)/4",
-        "as": "(√11 - √7)/4"
+        "en": "1/(√11 - √7)",
+        "as": "1/(√11 - √7)"
       },
       {
         "en": "(√11 + √7)/4",
         "as": "(√11 + √7)/4"
       },
       {
-        "en": "1/(√11 - √7)",
-        "as": "1/(√11 - √7)"
+        "en": "(√11 - √7)/4",
+        "as": "(√11 - √7)/4"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply by the conjugate (√11 - √7); the denominator becomes 4. Correct answer: (√11 - √7)/4.",
-      "as": "সংযুক্ত (√11 - √7) ৰে গুণ কৰিলে হৰ 4 হয়। শুদ্ধ উত্তৰ: (√11 - √7)/4।"
+      "en": "Multiplying by the conjugate turns the denominator into the difference of the two radicands. (11 - 7) = 4; (√11 - √7) / 4. Keeping the plus sign in the numerator ((√11 + √7)/4) repeats the surd that was meant to be removed. Check: \"(11 - 7) / 4 = 1\".",
+      "as": "যুগ্ম ৰাশিৰে পূৰণ কৰিলে হৰ = কৰণি দুটাৰ পাৰ্থক্য। (11 - 7) = 4; (√11 - √7) / 4। লৱত যোগ চিহ্ন ৰাখিলে ((√11 + √7)/4) আঁতৰাব খোজা কৰণি পুনৰ থাকে। পৰীক্ষা: \"(11 - 7) / 4 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2296,12 +2296,12 @@
     },
     "options": [
       {
-        "en": "(√10 + √7)/17",
-        "as": "(√10 + √7)/17"
-      },
-      {
         "en": "(√10 + √7)/3",
         "as": "(√10 + √7)/3"
+      },
+      {
+        "en": "(√10 + √7)/17",
+        "as": "(√10 + √7)/17"
       },
       {
         "en": "(√10 - √7)/3",
@@ -2312,10 +2312,10 @@
         "as": "1/(√10 + √7)"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply by the conjugate (√10 + √7); the denominator becomes 3. Correct answer: (√10 + √7)/3.",
-      "as": "সংযুক্ত (√10 + √7) ৰে গুণ কৰিলে হৰ 3 হয়। শুদ্ধ উত্তৰ: (√10 + √7)/3।"
+      "en": "The conjugate of a difference is the same two roots with a plus sign. (10 - 7) = 3; (√10 + √7) / 3. Using the minus sign again ((√10 - √7)/3) leaves the denominator irrational. Check: \"(10 - 7) / 3 = 1\".",
+      "as": "পাৰ্থক্যৰ যুগ্ম ৰাশি = একেই দুটা মূল যোগ চিহ্নৰে। (10 - 7) = 3; (√10 + √7) / 3। পুনৰ বিয়োগ চিহ্ন ললে ((√10 - √7)/3) হৰ অমূলদ হৈয়ে থাকে। পৰীক্ষা: \"(10 - 7) / 3 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2355,8 +2355,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "32^(2/5) = 4 and 9^(1/2) = 3; sum = 7. Correct answer: 7.",
-      "as": "32^2/5 = 4 আৰু 9^1/2 = 3; যোগফল = 7। শুদ্ধ উত্তৰ: 7।"
+      "en": "A fractional power is a root first and a power second, so each part is taken on its own. 32^(1/5) = 2; 2^2 = 4; 9^(1/2) = 3; 4 + 3 = 7. Multiplying the two powers instead of adding them (12) treats the sum as a product. Check: \"4 + 3 = 7\".",
+      "as": "ভগ্নাংশ ঘাতত প্ৰথমে মূল, পিছত ঘাত লোৱা হয়, গতিকে প্ৰতিটো অংশ সুকীয়াকৈ লোৱা হয়। 32^(1/5) = 2; 2^2 = 4; 9^(1/2) = 3; 4 + 3 = 7। দুয়োটা ঘাত যোগ নকৰি পূৰণ কৰিলে (12) যোগফলক গুণফল ধৰা হয়। পৰীক্ষা: \"4 + 3 = 7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2386,22 +2386,22 @@
         "as": "99"
       },
       {
-        "en": "98",
-        "as": "98"
-      },
-      {
         "en": "100",
         "as": "100"
+      },
+      {
+        "en": "98",
+        "as": "98"
       },
       {
         "en": "96",
         "as": "96"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "x^2 + 1/x^2 = (x + 1/x)^2 - 2 = 100 - 2 = 98. Correct answer: 98.",
-      "as": "x^2 + 1/x^2 = (x + 1/x)^2 - 2 = 100 - 2 = 98। শুদ্ধ উত্তৰ: 98।"
+      "en": "Squaring the given sum produces the wanted expression plus two, because the middle term is 2. 10^2 = 100; 100 - 2 = 98. Adding the two (102) instead of taking them away counts the middle term the wrong way. Check: \"98 + 2 = 100\".",
+      "as": "দিয়া যোগফলৰ বৰ্গত মধ্যপদ 2 হয়, গতিকে বিচৰা ৰাশিৰ লগত 2 বেছি থাকে। 10^2 = 100; 100 - 2 = 98। 2 যোগ কৰিলে (102) মধ্যপদ ওলোটা দিশে গণা হয়। পৰীক্ষা: \"98 + 2 = 100\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2426,22 +2426,22 @@
         "as": "1/64"
       },
       {
-        "en": "1/4",
-        "as": "1/4"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "-1/4",
         "as": "-1/4"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "1/4",
+        "as": "1/4"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "8^(2/3) = 4, so the negative power is 1/4. Correct answer: 1/4.",
-      "as": "8^2/3 = 4, সেয়ে ঋণাত্মক ঘাত 1/4। শুদ্ধ উত্তৰ: 1/4।"
+      "en": "A negative power turns the number upside down, and the fraction in the exponent is the root first. 8^(1/3) = 2; 2^2 = 4; 1/4 = 1/4. Keeping the minus sign in the answer (-1/4) is the usual slip, but a negative power never gives a negative number. Check: \"1/4 x 4 = 1\".",
+      "as": "ঋণাত্মক ঘাতত সংখ্যা ওলোটা হয়, আৰু ঘাতৰ ভগ্নাংশই প্ৰথমে মূল লয়। 8^(1/3) = 2; 2^2 = 4; 1/4 = 1/4। উত্তৰত বিয়োগ চিহ্ন ৰখিলে (-1/4) ভুল হয়, ঋণাত্মক ঘাতে ঋণাত্মক সংখ্যা নিদিয়ে। পৰীক্ষা: \"1/4 x 4 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2464,12 +2464,12 @@
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
-      },
-      {
         "en": "11",
         "as": "11"
+      },
+      {
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "1",
@@ -2480,10 +2480,10 @@
         "as": "12"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The expression is (√36 + √25)^2 = (6+5)^2, so the root is 11. Correct answer: 11.",
-      "as": "প্ৰকাশটো (√36 + √25)^2, সেয়ে মূল 11। শুদ্ধ উত্তৰ: 11।"
+      "en": "The two squares add to the whole part and their roots multiply to the surd, so the root is the sum of the roots. 36 + 25 = 61; 36 x 25 = 900; √36 + √25 = 11. Taking the root of the whole part alone (0) leaves the surd out. Check: \"11^2 = 121\".",
+      "as": "দুটা বৰ্গ যোগ কৰিলে পূৰ্ণ অংশ আৰু মূলৰ গুণফলে কৰণি দিয়ে, গতিকে মূল = মূলৰ যোগফল। 36 + 25 = 61; 36 x 25 = 900; √36 + √25 = 11। কেৱল পূৰ্ণ অংশৰ মূল ললে (0) কৰণি বাদ পৰে। পৰীক্ষা: \"11^2 = 121\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2505,26 +2505,26 @@
     },
     "options": [
       {
-        "en": "14sq m",
-        "as": "14sq m"
+        "en": "14 sq m",
+        "as": "14 বৰ্গ মিটাৰ"
       },
       {
         "en": "13 sq m",
-        "as": "13 sq m"
+        "as": "13 বৰ্গ মিটাৰ"
       },
       {
         "en": "√13 sq m",
-        "as": "√13 sq m"
+        "as": "√13 বৰ্গ মিটাৰ"
       },
       {
         "en": "26 sq m",
-        "as": "26 sq m"
+        "as": "26 বৰ্গ মিটাৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Area = (√13)^2 = 13 sq m. Correct answer: 13 sq m.",
-      "as": "কালি = (√13)^2 = 13 বৰ্গ মি। শুদ্ধ উত্তৰ: 13 sq m।"
+      "en": "The area of a square is the side multiplied by itself, and squaring a surd removes the root. (√13)^2 = 13. Halving the radicand (√13) is not what squaring a surd does. Check: \"√13 x √13 = 13\".",
+      "as": "বৰ্গৰ কালি = বাহু x বাহু, আৰু কৰণিৰ বৰ্গ কৰিলে মূল আঁতৰে। (√13)^2 = 13। কৰণি আধা কৰিলে (√13) বৰ্গ কৰাৰ ফল নহয়। পৰীক্ষা: \"√13 x √13 = 13\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2549,22 +2549,22 @@
         "as": "2401"
       },
       {
-        "en": "343",
-        "as": "343"
-      },
-      {
         "en": "823543",
         "as": "823543"
+      },
+      {
+        "en": "343",
+        "as": "343"
       },
       {
         "en": "0.0029154518950437317",
         "as": "0.0029154518950437317"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Add and subtract exponents: 7^2+3-2 = 7^3 = 343. Correct answer: 343.",
-      "as": "ঘাত যোগ আৰু বিয়োগ কৰা: 7^2+3-2 = 7^3 = 343। শুদ্ধ উত্তৰ: 343।"
+      "en": "Powers of the same base add in a product and subtract in a division. 2 + 3 - 2 = 3; 7^3 = 343. Multiplying the exponents (4) would answer 2401. Check: \"7^5 / 7^2 = 343\".",
+      "as": "একেই ভিত্তিৰ ঘাত পূৰণত যোগ আৰু হৰণত বাদ হয়। 2 + 3 - 2 = 3; 7^3 = 343। ঘাত পূৰণ কৰিলে (4) 2401 পোৱা যায়। পৰীক্ষা: \"7^5 / 7^2 = 343\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2592,22 +2592,22 @@
         "as": "5√3 < 4√5 < 6√2"
       },
       {
-        "en": "6√2 < 5√3 < 4√5",
-        "as": "6√2 < 5√3 < 4√5"
+        "en": "5√3 < 6√2 < 4√5",
+        "as": "5√3 < 6√2 < 4√5"
       },
       {
         "en": "6√2 < 4√5 < 5√3",
         "as": "6√2 < 4√5 < 5√3"
       },
       {
-        "en": "5√3 < 6√2 < 4√5",
-        "as": "5√3 < 6√2 < 4√5"
+        "en": "6√2 < 5√3 < 4√5",
+        "as": "6√2 < 5√3 < 4√5"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Square each surd and compare: 6√2 < 5√3 < 4√5. Correct answer: 6√2 < 5√3 < 4√5.",
-      "as": "প্ৰতিটো কৰণীৰ বৰ্গ কৰি তুলনা কৰিলে 6√2 < 5√3 < 4√5। শুদ্ধ উত্তৰ: 6√2 < 5√3 < 4√5।"
+      "en": "Surds are compared by squaring them, because the square keeps the order of positive numbers. 6 x 36 = 72, 5 x 25 = 75, 4 x 16 = 80; 6√2 < 5√3 < 4√5. Comparing the coefficients alone (6, 5, 4) ignores the radicand behind each one. Check: \"72 < 75 < 80\".",
+      "as": "কৰণিৰ তুলনা বৰ্গ কৰি কৰা হয়, কাৰণ ধনাত্মক সংখ্যাত বৰ্গই ক্ৰম ৰাখে। 6 x 36 = 72, 5 x 25 = 75, 4 x 16 = 80; 6√2 < 5√3 < 4√5। কেৱল গুণাংক তুলনা কৰিলে (6, 5, 4) কৰণি পাহৰি যায়। পৰীক্ষা: \"72 < 75 < 80\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2633,12 +2633,12 @@
     },
     "options": [
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "5",
@@ -2649,10 +2649,10 @@
         "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "32^(2/5) = (32^0.2)^2 = 4. Correct answer: 4.",
-      "as": "32^2/5 = (32^1/5)^2 = 4। শুদ্ধ উত্তৰ: 4।"
+      "en": "A fractional power takes the root named by the denominator first, then the power named by the numerator. 32^(1/5) = 2; 2^2 = 4. Taking the numerator first (32^2 = 1024) gives a figure whose root is not a whole number. Check: \"2 x 2 x 2 = 32\".",
+      "as": "ভগ্নাংশ ঘাতত হৰে কোৱা মূল প্ৰথমে লোৱা হয়, পিছত লৱে কোৱা ঘাত। 32^(1/5) = 2; 2^2 = 4। প্ৰথমে লৱ ললে (32^2 = 1024) এনে সংখ্যা আহে যাৰ মূল পূৰ্ণ নহয়। পৰীক্ষা: \"2 x 2 x 2 = 32\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2676,7 +2676,7 @@
     "options": [
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
@@ -2693,8 +2693,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Square both: 75 < 80, so <. Correct answer: <.",
-      "as": "দুয়োটাৰ বৰ্গ কৰিলে 75 < 80, সেয়ে <। শুদ্ধ উত্তৰ: <।"
+      "en": "Squaring both surds compares the numbers under the roots without any approximation. 5 x 5 = 75; 4 x 4 = 80; 75 < 80. Comparing the coefficients (5 with 4) would point the other way, because the radicands differ. Check: \"75 < 80\".",
+      "as": "দুয়োটা কৰণিৰ বৰ্গ কৰিলে আসন্ন মান নোহোৱাকৈয়ে তুলনা হয়। 5 x 5 = 75; 4 x 4 = 80; 75 < 80। গুণাংক তুলনা কৰিলে (5 ৰ লগত 4) ওলোটা দিশ দেখুৱায়, কাৰণ কৰণি বেলেগ। পৰীক্ষা: \"75 < 80\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2722,22 +2722,22 @@
         "as": "13841287201"
       },
       {
-        "en": "5764801",
-        "as": "5764801"
-      },
-      {
         "en": "2401",
         "as": "2401"
+      },
+      {
+        "en": "5764801",
+        "as": "5764801"
       },
       {
         "en": "823543",
         "as": "823543"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply then add exponents: 7^6+2 = 7^8 = 5764801. Correct answer: 5764801.",
-      "as": "ঘাত গুণি তাৰ পিছত যোগ কৰা: 7^6+2 = 7^8 = 5764801। শুদ্ধ উত্তৰ: 5764801।"
+      "en": "A power of a power multiplies the exponents, and the result then joins the product by addition. 2 x 3 = 6; 6 + 2 = 8; 7^8 = 5764801. Adding the inner exponent without multiplying (7) gives 823543 instead. Check: \"7^8 = 5764801\".",
+      "as": "ঘাতৰ ঘাতত ঘাতবোৰ পূৰণ হয়, আৰু তাৰ পিছত পূৰণফলত যোগ হয়। 2 x 3 = 6; 6 + 2 = 8; 7^8 = 5764801। ভিতৰৰ ঘাত পূৰণ নকৰি যোগ কৰিলে (7) 823543 পোৱা যায়। পৰীক্ষা: \"7^8 = 5764801\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2765,22 +2765,22 @@
         "as": "9"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "8",
         "as": "8"
       },
       {
-        "en": "6",
-        "as": "6"
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "128 = 2^7, so x = 7. Correct answer: 7.",
-      "as": "128 = 2^7, সেয়ে x = 7। শুদ্ধ উত্তৰ: 7।"
+      "en": "Both sides are written as powers of the same base, and then the exponents must be equal. 128 = 2^7; x = 7. Reading the power as the base (2) confuses the exponent with the number it produces. Check: \"2^7 = 128\".",
+      "as": "দুয়োপক্ষক একেই ভিত্তিৰ ঘাত হিচাপে লিখি ঘাতবোৰ সমান ধৰা হয়। 128 = 2^7; x = 7। ঘাতক ভিত্তি ধৰিলে (2) ঘাত আৰু উৎপন্ন সংখ্যা মিলাই পেলোৱা হয়। পৰীক্ষা: \"2^7 = 128\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2802,12 +2802,12 @@
     },
     "options": [
       {
-        "en": "6√10",
-        "as": "6√10"
-      },
-      {
         "en": "6√5",
         "as": "6√5"
+      },
+      {
+        "en": "6√10",
+        "as": "6√10"
       },
       {
         "en": "√180",
@@ -2818,10 +2818,10 @@
         "as": "7√5"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "√180 = 6√5. Correct answer: 6√5.",
-      "as": "√180 = 6√5। শুদ্ধ উত্তৰ: 6√5।"
+      "en": "The largest square inside the radicand is taken out and written in front as its root. 180 = 36 x 5; √180 = 6√5. Leaving the whole radicand (√180) is the unsimplified form. Check: \"6√5 x 6√5 = 180\".",
+      "as": "কৰণিৰ ভিতৰৰ আটাইতকৈ ডাঙৰ বৰ্গ বাহিৰ কৰি তাৰ মূল আগত লিখা হয়। 180 = 36 x 5; √180 = 6√5। গোটেই কৰণি এৰিলে (√180) সৰল ৰূপ নহয়। পৰীক্ষা: \"6√5 x 6√5 = 180\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2842,12 +2842,12 @@
     },
     "options": [
       {
-        "en": "21",
-        "as": "21"
-      },
-      {
         "en": "29",
         "as": "29"
+      },
+      {
+        "en": "21",
+        "as": "21"
       },
       {
         "en": "-21",
@@ -2858,10 +2858,10 @@
         "as": "100"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "(x+y)(x-y) = x^2 - y^2 = 25 - 4 = 21. Correct answer: 21.",
-      "as": "(x+y)(x-y) = x^2 - y^2 = 25 - 4 = 21। শুদ্ধ উত্তৰ: 21।"
+      "en": "A sum times its difference is the difference of the two squares, so both roots disappear. (5 + 2)(5 - 2) = 25 - 4 = 21. Adding the squares (29) belongs to the square of a sum, not to this product. Check: \"5 + 2 = 7; 5 + -2 = 3\".",
+      "as": "যোগফল x পাৰ্থক্য = বৰ্গ দুটাৰ পাৰ্থক্য, গতিকে দুয়োটা মূল আঁতৰে। (5 + 2)(5 - 2) = 25 - 4 = 21। বৰ্গ যোগ কৰিলে (29) যোগফলৰ বৰ্গৰ নিয়ম, এই পূৰণফলৰ নহয়। পৰীক্ষা: \"5 + 2 = 7; 5 + -2 = 3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2891,18 +2891,18 @@
         "as": "6√3"
       },
       {
-        "en": "√3/6",
-        "as": "√3/6"
-      },
-      {
         "en": "2√3",
         "as": "2√3"
+      },
+      {
+        "en": "√3/6",
+        "as": "√3/6"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply numerator and denominator by √3: 6/√3 = 6√3/(√3 x √3) = 6√3/3, and 6√3/3 simplifies to 2√3. The division 6/3 = 2 is not the answer, because √3 is about 1.732 and dividing by that gives 3.464. So the answer is 2√3.",
-      "as": "লৱ আৰু হৰ √3 ৰে পূৰণ কৰা হয়: 6/√3 = 6√3/(√3 x √3) = 6√3/3, আৰু সেয়া সৰল হৈ 2√3 হয়। 6/3 = 2 উত্তৰ নহয়, কাৰণ √3 প্ৰায় 1.732 আৰু তাৰে হৰণ কৰিলে 3.464 পোৱা যায়। গতিকে উত্তৰটো 2√3।"
+      "en": "Multiplying top and bottom by the single surd clears the denominator, and the fraction is then reduced. 6/√3 x √3/√3 = 6√3/3 = 2√3. Dropping the surd and answering 2 is the usual slip, but the surd stays in the answer. Check: \"2√3 x 2√3 = 12\".",
+      "as": "ওপৰ-তল কৰণিৰে পূৰণ কৰিলে হৰ পৰিষ্কাৰ হয়, তাৰ পিছত ভগ্নাংশ সৰল হয়। 6/√3 x √3/√3 = 6√3/3 = 2√3। কৰণি এৰি 2 উত্তৰ দিয়াটো সাধাৰণ ভুল, কৰণি উত্তৰত থাকে। পৰীক্ষা: \"2√3 x 2√3 = 12\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2924,8 +2924,8 @@
     },
     "options": [
       {
-        "en": "25",
-        "as": "25"
+        "en": "144",
+        "as": "144"
       },
       {
         "en": "26",
@@ -2936,14 +2936,14 @@
         "as": "24"
       },
       {
-        "en": "144",
-        "as": "144"
+        "en": "25",
+        "as": "25"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "2^4 = 16 and 3^2 = 9; sum = 25. Correct answer: 25.",
-      "as": "2^4 = 16 আৰু 3^2 = 9; যোগফল = 25। শুদ্ধ উত্তৰ: 25।"
+      "en": "Each power is worked out on its own and only then are the two results added. 2^4 = 16; 3^2 = 9; 16 + 9 = 25. Adding the exponents first (6) would answer 25. Check: \"16 + 9 = 25\".",
+      "as": "প্ৰতিটো ঘাত সুকীয়াকৈ উলিয়াই তাৰ পিছত দুয়োটা যোগ কৰা হয়। 2^4 = 16; 3^2 = 9; 16 + 9 = 25। প্ৰথমে ঘাত যোগ কৰিলে (6) 25 পোৱা যায়। পৰীক্ষা: \"16 + 9 = 25\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -2985,8 +2985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 52. Correct answer: 52.",
-      "as": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 52। শুদ্ধ উত্তৰ: 52।"
+      "en": "The cube of the sum carries three copies of the sum, so three times it is taken away. 4^3 = 64; 3 x 4 = 12; 64 - 12 = 52. Cubing the sum alone (64) leaves the three middle terms in the answer. Check: \"52 + 12 = 64\".",
+      "as": "যোগফলৰ ঘনত যোগফলৰ তিনি কপি থাকে, গতিকে তিনি গুণ বাদ দিয়া হয়। 4^3 = 64; 3 x 4 = 12; 64 - 12 = 52। কেৱল যোগফলৰ ঘন ললে (64) তিনি মধ্যপদ উত্তৰত থাকি যায়। পৰীক্ষা: \"52 + 12 = 64\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3007,12 +3007,12 @@
     },
     "options": [
       {
-        "en": "1/8",
-        "as": "1/8"
-      },
-      {
         "en": "-8",
         "as": "-8"
+      },
+      {
+        "en": "1/8",
+        "as": "1/8"
       },
       {
         "en": "8",
@@ -3023,10 +3023,10 @@
         "as": "1/16"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "a^(-n) = 1/a^n, so 2^(-3) = 1/8. Correct answer: 1/8.",
-      "as": "a^(-n) = 1/a^n, সেয়ে 2^-3 = 1/8। শুদ্ধ উত্তৰ: 1/8।"
+      "en": "A negative exponent means one over the same power, so the value is a unit fraction. 2^3 = 8; 2^(- 3) = 1/8. Keeping the minus sign (-8) treats a negative power as a negative number. Check: \"1/8 x 8 = 1\".",
+      "as": "ঋণাত্মক ঘাত মানে সেই ঘাতৰ ওপৰত এক, গতিকে উত্তৰ ভগ্নাংশ। 2^3 = 8; 2^(- 3) = 1/8। বিয়োগ চিহ্ন ৰাখিলে (-8) ঋণাত্মক ঘাতক ঋণাত্মক সংখ্যা ধৰা হয়। পৰীক্ষা: \"1/8 x 8 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3048,26 +3048,26 @@
     },
     "options": [
       {
-        "en": "64",
-        "as": "64"
+        "en": "66",
+        "as": "66"
       },
       {
         "en": "32",
         "as": "32"
       },
       {
-        "en": "66",
-        "as": "66"
+        "en": "64",
+        "as": "64"
       },
       {
         "en": "16",
         "as": "16"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply the exponents: 2^3 x 2 = 2^6 = 64. Correct answer: 64.",
-      "as": "ঘাত গুণ কৰা: 2^3 x 2 = 2^6 = 64। শুদ্ধ উত্তৰ: 64।"
+      "en": "A power of a power multiplies the two exponents, it does not add them. 3 x 2 = 6; 2^6 = 64. Adding the exponents (5) gives 32 instead. Check: \"2^6 = 64\".",
+      "as": "ঘাতৰ ঘাতত দুয়োটা ঘাত পূৰণ হয়, যোগ নহয়। 3 x 2 = 6; 2^6 = 64। ঘাত যোগ কৰিলে (5) 32 পোৱা যায়। পৰীক্ষা: \"2^6 = 64\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3090,8 +3090,8 @@
     },
     "options": [
       {
-        "en": "6√15",
-        "as": "6√15"
+        "en": "7√15",
+        "as": "7√15"
       },
       {
         "en": "6√8",
@@ -3102,14 +3102,14 @@
         "as": "5√15"
       },
       {
-        "en": "7√15",
-        "as": "7√15"
+        "en": "6√15",
+        "as": "6√15"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply coefficients and radicands, then simplify: 6√15. Correct answer: 6√15.",
-      "as": "সহগ আৰু কৰণী গুণ কৰি সৰল কৰিলে 6√15 পোৱা যায়। শুদ্ধ উত্তৰ: 6√15।"
+      "en": "Coefficients multiply with coefficients and radicands with radicands, then the radicand is simplified. 2 x 3 = 6; 3 x 5 = 15; 6√15 = 6√15. Adding the radicands (8) is the mistake that turns √8 into a different surd. Check: \"6√15 x 6√15 = 540\".",
+      "as": "গুণাংকৰ লগত গুণাংক আৰু কৰণিৰ লগত কৰণি পূৰণ হয়, তাৰ পিছত কৰণি সৰল কৰা হয়। 2 x 3 = 6; 3 x 5 = 15; 6√15 = 6√15। কৰণি যোগ কৰিলে (8) √8  বেলেগ কৰণি হৈ যায়। পৰীক্ষা: \"6√15 x 6√15 = 540\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3133,8 +3133,8 @@
     },
     "options": [
       {
-        "en": "25",
-        "as": "25"
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "-7",
@@ -3145,14 +3145,14 @@
         "as": "144"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "25",
+        "as": "25"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "(x+y)(x-y) = x^2 - y^2 = 16 - 9 = 7. Correct answer: 7.",
-      "as": "(x+y)(x-y) = x^2 - y^2 = 16 - 9 = 7। শুদ্ধ উত্তৰ: 7।"
+      "en": "A sum times its difference is the difference of the two squares, so both roots disappear. (4 + 3)(4 - 3) = 16 - 9 = 7. Adding the squares (25) belongs to the square of a sum, not to this product. Check: \"4 + 3 = 7; 4 + -3 = 1\".",
+      "as": "যোগফল x পাৰ্থক্য = বৰ্গ দুটাৰ পাৰ্থক্য, গতিকে দুয়োটা মূল আঁতৰে। (4 + 3)(4 - 3) = 16 - 9 = 7। বৰ্গ যোগ কৰিলে (25) যোগফলৰ বৰ্গৰ নিয়ম, এই পূৰণফলৰ নহয়। পৰীক্ষা: \"4 + 3 = 7; 4 + -3 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3178,22 +3178,22 @@
         "as": "10√5"
       },
       {
-        "en": "√5/10",
-        "as": "√5/10"
-      },
-      {
         "en": "2√5",
         "as": "2√5"
+      },
+      {
+        "en": "√5/10",
+        "as": "√5/10"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply numerator and denominator by √5: 10/√5 = 10√5/(√5 x √5) = 10√5/5, and 10√5/5 simplifies to 2√5. The division 10/5 = 2 is not the answer, because √5 is about 2.236 and dividing by that gives 4.472. So the answer is 2√5.",
-      "as": "লৱ আৰু হৰ √5 ৰে পূৰণ কৰা হয়: 10/√5 = 10√5/(√5 x √5) = 10√5/5, আৰু সেয়া সৰল হৈ 2√5 হয়। 10/5 = 2 উত্তৰ নহয়, কাৰণ √5 প্ৰায় 2.236 আৰু তাৰে হৰণ কৰিলে 4.472 পোৱা যায়। গতিকে উত্তৰটো 2√5।"
+      "en": "Multiplying top and bottom by the single surd clears the denominator, and the fraction is then reduced. 10/√5 x √5/√5 = 10√5/5 = 2√5. Dropping the surd and answering 2 is the usual slip, but the surd stays in the answer. Check: \"2√5 x 2√5 = 20\".",
+      "as": "ওপৰ-তল কৰণিৰে পূৰণ কৰিলে হৰ পৰিষ্কাৰ হয়, তাৰ পিছত ভগ্নাংশ সৰল হয়। 10/√5 x √5/√5 = 10√5/5 = 2√5। কৰণি এৰি 2 উত্তৰ দিয়াটো সাধাৰণ ভুল, কৰণি উত্তৰত থাকে। পৰীক্ষা: \"2√5 x 2√5 = 20\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3223,18 +3223,18 @@
         "as": "42"
       },
       {
-        "en": "432",
-        "as": "432"
-      },
-      {
         "en": "43",
         "as": "43"
+      },
+      {
+        "en": "432",
+        "as": "432"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "3^3 = 27 and 2^4 = 16; sum = 43. Correct answer: 43.",
-      "as": "3^3 = 27 আৰু 2^4 = 16; যোগফল = 43। শুদ্ধ উত্তৰ: 43।"
+      "en": "Each power is worked out on its own and only then are the two results added. 3^3 = 27; 2^4 = 16; 27 + 16 = 43. Adding the exponents first (7) would answer 43. Check: \"27 + 16 = 43\".",
+      "as": "প্ৰতিটো ঘাত সুকীয়াকৈ উলিয়াই তাৰ পিছত দুয়োটা যোগ কৰা হয়। 3^3 = 27; 2^4 = 16; 27 + 16 = 43। প্ৰথমে ঘাত যোগ কৰিলে (7) 43 পোৱা যায়। পৰীক্ষা: \"27 + 16 = 43\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3276,8 +3276,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 198. Correct answer: 198.",
-      "as": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 198। শুদ্ধ উত্তৰ: 198।"
+      "en": "The cube of the sum carries three copies of the sum, so three times it is taken away. 6^3 = 216; 3 x 6 = 18; 216 - 18 = 198. Cubing the sum alone (216) leaves the three middle terms in the answer. Check: \"198 + 18 = 216\".",
+      "as": "যোগফলৰ ঘনত যোগফলৰ তিনি কপি থাকে, গতিকে তিনি গুণ বাদ দিয়া হয়। 6^3 = 216; 3 x 6 = 18; 216 - 18 = 198। কেৱল যোগফলৰ ঘন ললে (216) তিনি মধ্যপদ উত্তৰত থাকি যায়। পৰীক্ষা: \"198 + 18 = 216\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3298,8 +3298,8 @@
     },
     "options": [
       {
-        "en": "-9",
-        "as": "-9"
+        "en": "1/9",
+        "as": "1/9"
       },
       {
         "en": "9",
@@ -3310,14 +3310,14 @@
         "as": "1/27"
       },
       {
-        "en": "1/9",
-        "as": "1/9"
+        "en": "-9",
+        "as": "-9"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "a^(-n) = 1/a^n, so 3^(-2) = 1/9. Correct answer: 1/9.",
-      "as": "a^(-n) = 1/a^n, সেয়ে 3^-2 = 1/9। শুদ্ধ উত্তৰ: 1/9।"
+      "en": "A negative exponent means one over the same power, so the value is a unit fraction. 3^2 = 9; 3^(- 2) = 1/9. Keeping the minus sign (-9) treats a negative power as a negative number. Check: \"1/9 x 9 = 1\".",
+      "as": "ঋণাত্মক ঘাত মানে সেই ঘাতৰ ওপৰত এক, গতিকে উত্তৰ ভগ্নাংশ। 3^2 = 9; 3^(- 2) = 1/9। বিয়োগ চিহ্ন ৰাখিলে (-9) ঋণাত্মক ঘাতক ঋণাত্মক সংখ্যা ধৰা হয়। পৰীক্ষা: \"1/9 x 9 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3343,22 +3343,22 @@
         "as": "243"
       },
       {
-        "en": "732",
-        "as": "732"
+        "en": "729",
+        "as": "729"
       },
       {
         "en": "27",
         "as": "27"
       },
       {
-        "en": "729",
-        "as": "729"
+        "en": "732",
+        "as": "732"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply the exponents: 3^2 x 3 = 3^6 = 729. Correct answer: 729.",
-      "as": "ঘাত গুণ কৰা: 3^2 x 3 = 3^6 = 729। শুদ্ধ উত্তৰ: 729।"
+      "en": "A power of a power multiplies the two exponents, it does not add them. 2 x 3 = 6; 3^6 = 729. Adding the exponents (5) gives 243 instead. Check: \"3^6 = 729\".",
+      "as": "ঘাতৰ ঘাতত দুয়োটা ঘাত পূৰণ হয়, যোগ নহয়। 2 x 3 = 6; 3^6 = 729। ঘাত যোগ কৰিলে (5) 243 পোৱা যায়। পৰীক্ষা: \"3^6 = 729\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3389,18 +3389,18 @@
         "as": "9√6"
       },
       {
-        "en": "21√6",
-        "as": "21√6"
-      },
-      {
         "en": "20√6",
         "as": "20√6"
+      },
+      {
+        "en": "21√6",
+        "as": "21√6"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply coefficients and radicands, then simplify: 20√6. Correct answer: 20√6.",
-      "as": "সহগ আৰু কৰণী গুণ কৰি সৰল কৰিলে 20√6 পোৱা যায়। শুদ্ধ উত্তৰ: 20√6।"
+      "en": "Coefficients multiply with coefficients and radicands with radicands, then the radicand is simplified. 4 x 5 = 20; 2 x 3 = 6; 20√6 = 20√6. Adding the radicands (5) is the mistake that turns √5 into a different surd. Check: \"20√6 x 20√6 = 2400\".",
+      "as": "গুণাংকৰ লগত গুণাংক আৰু কৰণিৰ লগত কৰণি পূৰণ হয়, তাৰ পিছত কৰণি সৰল কৰা হয়। 4 x 5 = 20; 2 x 3 = 6; 20√6 = 20√6। কৰণি যোগ কৰিলে (5) √5  বেলেগ কৰণি হৈ যায়। পৰীক্ষা: \"20√6 x 20√6 = 2400\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3432,18 +3432,18 @@
         "as": "784"
       },
       {
-        "en": "33",
-        "as": "33"
-      },
-      {
         "en": "65",
         "as": "65"
+      },
+      {
+        "en": "33",
+        "as": "33"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "(x+y)(x-y) = x^2 - y^2 = 49 - 16 = 33. Correct answer: 33.",
-      "as": "(x+y)(x-y) = x^2 - y^2 = 49 - 16 = 33। শুদ্ধ উত্তৰ: 33।"
+      "en": "A sum times its difference is the difference of the two squares, so both roots disappear. (7 + 4)(7 - 4) = 49 - 16 = 33. Adding the squares (65) belongs to the square of a sum, not to this product. Check: \"7 + 4 = 11; 7 + -4 = 3\".",
+      "as": "যোগফল x পাৰ্থক্য = বৰ্গ দুটাৰ পাৰ্থক্য, গতিকে দুয়োটা মূল আঁতৰে। (7 + 4)(7 - 4) = 49 - 16 = 33। বৰ্গ যোগ কৰিলে (65) যোগফলৰ বৰ্গৰ নিয়ম, এই পূৰণফলৰ নহয়। পৰীক্ষা: \"7 + 4 = 11; 7 + -4 = 3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3465,12 +3465,12 @@
     },
     "options": [
       {
-        "en": "√2/8",
-        "as": "√2/8"
-      },
-      {
         "en": "4√2",
         "as": "4√2"
+      },
+      {
+        "en": "√2/8",
+        "as": "√2/8"
       },
       {
         "en": "4",
@@ -3481,10 +3481,10 @@
         "as": "8√2"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply numerator and denominator by √2: 8/√2 = 8√2/(√2 x √2) = 8√2/2, and 8√2/2 simplifies to 4√2. The division 8/2 = 4 is not the answer, because √2 is about 1.414 and dividing by that gives 5.657. So the answer is 4√2.",
-      "as": "লৱ আৰু হৰ √2 ৰে পূৰণ কৰা হয়: 8/√2 = 8√2/(√2 x √2) = 8√2/2, আৰু সেয়া সৰল হৈ 4√2 হয়। 8/2 = 4 উত্তৰ নহয়, কাৰণ √2 প্ৰায় 1.414 আৰু তাৰে হৰণ কৰিলে 5.657 পোৱা যায়। গতিকে উত্তৰটো 4√2।"
+      "en": "Multiplying top and bottom by the single surd clears the denominator, and the fraction is then reduced. 8/√2 x √2/√2 = 8√2/2 = 4√2. Dropping the surd and answering 4 is the usual slip, but the surd stays in the answer. Check: \"4√2 x 4√2 = 32\".",
+      "as": "ওপৰ-তল কৰণিৰে পূৰণ কৰিলে হৰ পৰিষ্কাৰ হয়, তাৰ পিছত ভগ্নাংশ সৰল হয়। 8/√2 x √2/√2 = 8√2/2 = 4√2। কৰণি এৰি 4 উত্তৰ দিয়াটো সাধাৰণ ভুল, কৰণি উত্তৰত থাকে। পৰীক্ষা: \"4√2 x 4√2 = 32\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3510,22 +3510,22 @@
         "as": "56"
       },
       {
-        "en": "800",
-        "as": "800"
-      },
-      {
         "en": "57",
         "as": "57"
+      },
+      {
+        "en": "800",
+        "as": "800"
       },
       {
         "en": "58",
         "as": "58"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "5^2 = 25 and 2^5 = 32; sum = 57. Correct answer: 57.",
-      "as": "5^2 = 25 আৰু 2^5 = 32; যোগফল = 57। শুদ্ধ উত্তৰ: 57।"
+      "en": "Each power is worked out on its own and only then are the two results added. 5^2 = 25; 2^5 = 32; 25 + 32 = 57. Adding the exponents first (7) would answer 57. Check: \"25 + 32 = 57\".",
+      "as": "প্ৰতিটো ঘাত সুকীয়াকৈ উলিয়াই তাৰ পিছত দুয়োটা যোগ কৰা হয়। 5^2 = 25; 2^5 = 32; 25 + 32 = 57। প্ৰথমে ঘাত যোগ কৰিলে (7) 57 পোৱা যায়। পৰীক্ষা: \"25 + 32 = 57\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3567,8 +3567,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 488. Correct answer: 488.",
-      "as": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 488। শুদ্ধ উত্তৰ: 488।"
+      "en": "The cube of the sum carries three copies of the sum, so three times it is taken away. 8^3 = 512; 3 x 8 = 24; 512 - 24 = 488. Cubing the sum alone (512) leaves the three middle terms in the answer. Check: \"488 + 24 = 512\".",
+      "as": "যোগফলৰ ঘনত যোগফলৰ তিনি কপি থাকে, গতিকে তিনি গুণ বাদ দিয়া হয়। 8^3 = 512; 3 x 8 = 24; 512 - 24 = 488। কেৱল যোগফলৰ ঘন ললে (512) তিনি মধ্যপদ উত্তৰত থাকি যায়। পৰীক্ষা: \"488 + 24 = 512\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3597,18 +3597,18 @@
         "as": "1/125"
       },
       {
-        "en": "1/25",
-        "as": "1/25"
-      },
-      {
         "en": "-25",
         "as": "-25"
+      },
+      {
+        "en": "1/25",
+        "as": "1/25"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "a^(-n) = 1/a^n, so 5^(-2) = 1/25. Correct answer: 1/25.",
-      "as": "a^(-n) = 1/a^n, সেয়ে 5^-2 = 1/25। শুদ্ধ উত্তৰ: 1/25।"
+      "en": "A negative exponent means one over the same power, so the value is a unit fraction. 5^2 = 25; 5^(- 2) = 1/25. Keeping the minus sign (-25) treats a negative power as a negative number. Check: \"1/25 x 25 = 1\".",
+      "as": "ঋণাত্মক ঘাত মানে সেই ঘাতৰ ওপৰত এক, গতিকে উত্তৰ ভগ্নাংশ। 5^2 = 25; 5^(- 2) = 1/25। বিয়োগ চিহ্ন ৰাখিলে (-25) ঋণাত্মক ঘাতক ঋণাত্মক সংখ্যা ধৰা হয়। পৰীক্ষা: \"1/25 x 25 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3630,26 +3630,26 @@
     },
     "options": [
       {
-        "en": "50",
-        "as": "50"
+        "en": "625",
+        "as": "625"
       },
       {
         "en": "626",
         "as": "626"
       },
       {
-        "en": "625",
-        "as": "625"
+        "en": "50",
+        "as": "50"
       },
       {
         "en": "630",
         "as": "630"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply the exponents: 5^2 x 2 = 5^4 = 625. Correct answer: 625.",
-      "as": "ঘাত গুণ কৰা: 5^2 x 2 = 5^4 = 625। শুদ্ধ উত্তৰ: 625।"
+      "en": "A power of a power multiplies the two exponents, it does not add them. 2 x 2 = 4; 5^4 = 625. Adding the exponents (4) gives 625 instead. Check: \"5^4 = 625\".",
+      "as": "ঘাতৰ ঘাতত দুয়োটা ঘাত পূৰণ হয়, যোগ নহয়। 2 x 2 = 4; 5^4 = 625। ঘাত যোগ কৰিলে (4) 625 পোৱা যায়। পৰীক্ষা: \"5^4 = 625\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3676,22 +3676,22 @@
         "as": "6√16"
       },
       {
-        "en": "5√60",
-        "as": "5√60"
-      },
-      {
         "en": "12√15",
         "as": "12√15"
+      },
+      {
+        "en": "5√60",
+        "as": "5√60"
       },
       {
         "en": "6√60",
         "as": "6√60"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply coefficients and radicands, then simplify: 12√15. Correct answer: 12√15.",
-      "as": "সহগ আৰু কৰণী গুণ কৰি সৰল কৰিলে 12√15 পোৱা যায়। শুদ্ধ উত্তৰ: 12√15।"
+      "en": "Coefficients multiply with coefficients and radicands with radicands, then the radicand is simplified. 3 x 2 = 6; 6 x 10 = 60; 6√60 = 12√15. Adding the radicands (16) is the mistake that turns √16 into a different surd. Check: \"12√15 x 12√15 = 2160\".",
+      "as": "গুণাংকৰ লগত গুণাংক আৰু কৰণিৰ লগত কৰণি পূৰণ হয়, তাৰ পিছত কৰণি সৰল কৰা হয়। 3 x 2 = 6; 6 x 10 = 60; 6√60 = 12√15। কৰণি যোগ কৰিলে (16) √16  বেলেগ কৰণি হৈ যায়। পৰীক্ষা: \"12√15 x 12√15 = 2160\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3719,22 +3719,22 @@
         "as": "900"
       },
       {
-        "en": "11",
-        "as": "11"
-      },
-      {
         "en": "61",
         "as": "61"
+      },
+      {
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "-11",
         "as": "-11"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "(x+y)(x-y) = x^2 - y^2 = 36 - 25 = 11. Correct answer: 11.",
-      "as": "(x+y)(x-y) = x^2 - y^2 = 36 - 25 = 11। শুদ্ধ উত্তৰ: 11।"
+      "en": "A sum times its difference is the difference of the two squares, so both roots disappear. (6 + 5)(6 - 5) = 36 - 25 = 11. Adding the squares (61) belongs to the square of a sum, not to this product. Check: \"6 + 5 = 11; 6 + -5 = 1\".",
+      "as": "যোগফল x পাৰ্থক্য = বৰ্গ দুটাৰ পাৰ্থক্য, গতিকে দুয়োটা মূল আঁতৰে। (6 + 5)(6 - 5) = 36 - 25 = 11। বৰ্গ যোগ কৰিলে (61) যোগফলৰ বৰ্গৰ নিয়ম, এই পূৰণফলৰ নহয়। পৰীক্ষা: \"6 + 5 = 11; 6 + -5 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3756,8 +3756,8 @@
     },
     "options": [
       {
-        "en": "2√6",
-        "as": "2√6"
+        "en": "√6/12",
+        "as": "√6/12"
       },
       {
         "en": "2",
@@ -3768,14 +3768,14 @@
         "as": "12√6"
       },
       {
-        "en": "√6/12",
-        "as": "√6/12"
+        "en": "2√6",
+        "as": "2√6"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply numerator and denominator by √6: 12/√6 = 12√6/(√6 x √6) = 12√6/6, and 12√6/6 simplifies to 2√6. The division 12/6 = 2 is not the answer, because √6 is about 2.449 and dividing by that gives 4.899. So the answer is 2√6.",
-      "as": "লৱ আৰু হৰ √6 ৰে পূৰণ কৰা হয়: 12/√6 = 12√6/(√6 x √6) = 12√6/6, আৰু সেয়া সৰল হৈ 2√6 হয়। 12/6 = 2 উত্তৰ নহয়, কাৰণ √6 প্ৰায় 2.449 আৰু তাৰে হৰণ কৰিলে 4.899 পোৱা যায়। গতিকে উত্তৰটো 2√6।"
+      "en": "Multiplying top and bottom by the single surd clears the denominator, and the fraction is then reduced. 12/√6 x √6/√6 = 12√6/6 = 2√6. Dropping the surd and answering 2 is the usual slip, but the surd stays in the answer. Check: \"2√6 x 2√6 = 24\".",
+      "as": "ওপৰ-তল কৰণিৰে পূৰণ কৰিলে হৰ পৰিষ্কাৰ হয়, তাৰ পিছত ভগ্নাংশ সৰল হয়। 12/√6 x √6/√6 = 12√6/6 = 2√6। কৰণি এৰি 2 উত্তৰ দিয়াটো সাধাৰণ ভুল, কৰণি উত্তৰত থাকে। পৰীক্ষা: \"2√6 x 2√6 = 24\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3797,12 +3797,12 @@
     },
     "options": [
       {
-        "en": "1323",
-        "as": "1323"
-      },
-      {
         "en": "76",
         "as": "76"
+      },
+      {
+        "en": "1323",
+        "as": "1323"
       },
       {
         "en": "77",
@@ -3813,10 +3813,10 @@
         "as": "75"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "7^2 = 49 and 3^3 = 27; sum = 76. Correct answer: 76.",
-      "as": "7^2 = 49 আৰু 3^3 = 27; যোগফল = 76। শুদ্ধ উত্তৰ: 76।"
+      "en": "Each power is worked out on its own and only then are the two results added. 7^2 = 49; 3^3 = 27; 49 + 27 = 76. Adding the exponents first (5) would answer 76. Check: \"49 + 27 = 76\".",
+      "as": "প্ৰতিটো ঘাত সুকীয়াকৈ উলিয়াই তাৰ পিছত দুয়োটা যোগ কৰা হয়। 7^2 = 49; 3^3 = 27; 49 + 27 = 76। প্ৰথমে ঘাত যোগ কৰিলে (5) 76 পোৱা যায়। পৰীক্ষা: \"49 + 27 = 76\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3858,8 +3858,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 970. Correct answer: 970.",
-      "as": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 970। শুদ্ধ উত্তৰ: 970।"
+      "en": "The cube of the sum carries three copies of the sum, so three times it is taken away. 10^3 = 1000; 3 x 10 = 30; 1000 - 30 = 970. Cubing the sum alone (1000) leaves the three middle terms in the answer. Check: \"970 + 30 = 1000\".",
+      "as": "যোগফলৰ ঘনত যোগফলৰ তিনি কপি থাকে, গতিকে তিনি গুণ বাদ দিয়া হয়। 10^3 = 1000; 3 x 10 = 30; 1000 - 30 = 970। কেৱল যোগফলৰ ঘন ললে (1000) তিনি মধ্যপদ উত্তৰত থাকি যায়। পৰীক্ষা: \"970 + 30 = 1000\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3884,22 +3884,22 @@
         "as": "1/64"
       },
       {
-        "en": "1/32",
-        "as": "1/32"
-      },
-      {
         "en": "-32",
         "as": "-32"
+      },
+      {
+        "en": "1/32",
+        "as": "1/32"
       },
       {
         "en": "32",
         "as": "32"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "a^(-n) = 1/a^n, so 2^(-5) = 1/32. Correct answer: 1/32.",
-      "as": "a^(-n) = 1/a^n, সেয়ে 2^-5 = 1/32। শুদ্ধ উত্তৰ: 1/32।"
+      "en": "A negative exponent means one over the same power, so the value is a unit fraction. 2^5 = 32; 2^(- 5) = 1/32. Keeping the minus sign (-32) treats a negative power as a negative number. Check: \"1/32 x 32 = 1\".",
+      "as": "ঋণাত্মক ঘাত মানে সেই ঘাতৰ ওপৰত এক, গতিকে উত্তৰ ভগ্নাংশ। 2^5 = 32; 2^(- 5) = 1/32। বিয়োগ চিহ্ন ৰাখিলে (-32) ঋণাত্মক ঘাতক ঋণাত্মক সংখ্যা ধৰা হয়। পৰীক্ষা: \"1/32 x 32 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3925,22 +3925,22 @@
         "as": "147"
       },
       {
-        "en": "117649",
-        "as": "117649"
+        "en": "117656",
+        "as": "117656"
       },
       {
         "en": "16807",
         "as": "16807"
       },
       {
-        "en": "117656",
-        "as": "117656"
+        "en": "117649",
+        "as": "117649"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply the exponents: 7^2 x 3 = 7^6 = 117649. Correct answer: 117649.",
-      "as": "ঘাত গুণ কৰা: 7^2 x 3 = 7^6 = 117649। শুদ্ধ উত্তৰ: 117649।"
+      "en": "A power of a power multiplies the two exponents, it does not add them. 2 x 3 = 6; 7^6 = 117649. Adding the exponents (5) gives 16807 instead. Check: \"7^6 = 117649\".",
+      "as": "ঘাতৰ ঘাতত দুয়োটা ঘাত পূৰণ হয়, যোগ নহয়। 2 x 3 = 6; 7^6 = 117649। ঘাত যোগ কৰিলে (5) 16807 পোৱা যায়। পৰীক্ষা: \"7^6 = 117649\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -3963,12 +3963,12 @@
     },
     "options": [
       {
-        "en": "11√21",
-        "as": "11√21"
-      },
-      {
         "en": "10√21",
         "as": "10√21"
+      },
+      {
+        "en": "11√21",
+        "as": "11√21"
       },
       {
         "en": "10√10",
@@ -3979,10 +3979,10 @@
         "as": "7√21"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply coefficients and radicands, then simplify: 10√21. Correct answer: 10√21.",
-      "as": "সহগ আৰু কৰণী গুণ কৰি সৰল কৰিলে 10√21 পোৱা যায়। শুদ্ধ উত্তৰ: 10√21।"
+      "en": "Coefficients multiply with coefficients and radicands with radicands, then the radicand is simplified. 5 x 2 = 10; 3 x 7 = 21; 10√21 = 10√21. Adding the radicands (10) is the mistake that turns √10 into a different surd. Check: \"10√21 x 10√21 = 2100\".",
+      "as": "গুণাংকৰ লগত গুণাংক আৰু কৰণিৰ লগত কৰণি পূৰণ হয়, তাৰ পিছত কৰণি সৰল কৰা হয়। 5 x 2 = 10; 3 x 7 = 21; 10√21 = 10√21। কৰণি যোগ কৰিলে (10) √10  বেলেগ কৰণি হৈ যায়। পৰীক্ষা: \"10√21 x 10√21 = 2100\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4006,12 +4006,12 @@
     },
     "options": [
       {
-        "en": "8√2",
-        "as": "8√2"
-      },
-      {
         "en": "15√2",
         "as": "15√2"
+      },
+      {
+        "en": "8√2",
+        "as": "8√2"
       },
       {
         "en": "8√4",
@@ -4022,10 +4022,10 @@
         "as": "9√2"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Add coefficients: (3+5)√2 = 8√2. Correct answer: 8√2.",
-      "as": "সহগ যোগ কৰা: (3+5)√2 = 8√2। শুদ্ধ উত্তৰ: 8√2।"
+      "en": "Like surds share the radicand, so only the coefficients are added. (3 + 5)√2 = 8√2. Multiplying the coefficients (15) squares the surd instead of adding it. Check: \"8√2 x 8√2 = 128\".",
+      "as": "সদৃশ কৰণিত কৰণি একেই, গতিকে কেৱল গুণাংক যোগ হয়। (3 + 5)√2 = 8√2। গুণাংক পূৰণ কৰিলে (15) কৰণি যোগ নহৈ বৰ্গ হয়। পৰীক্ষা: \"8√2 x 8√2 = 128\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4048,26 +4048,26 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "0",
         "as": "0"
       },
       {
-        "en": "12",
-        "as": "12"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Any non-zero number to the power 0 is 1, so the sum is 2. Correct answer: 2.",
-      "as": "শূন্য নহয় যিকোনো সংখ্যাৰ ঘাত 0 হ'লে মান 1, সেয়ে যোগফল 2। শুদ্ধ উত্তৰ: 2।"
+      "en": "Any non-zero number to the power zero is one, so two ones are added. 5^0 = 1; 7^0 = 1; 1 + 1 = 2. Answering zero treats the power as multiplying by nothing, but the rule gives one. Check: \"1 + 1 = 2\".",
+      "as": "শূন্য নোহোৱা যিকোনো সংখ্যাৰ শূন্য ঘাত এক, গতিকে উত্তৰ দুটা একৰ যোগফল। 5^0 = 1; 7^0 = 1; 1 + 1 = 2। শূন্য উত্তৰ দিলে ঘাতক একো নোহোৱা বুলি ধৰা হয়, কিন্তু নিয়মে এক দিয়ে। পৰীক্ষা: \"1 + 1 = 2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4089,8 +4089,8 @@
     },
     "options": [
       {
-        "en": "128",
-        "as": "128"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "4096",
@@ -4101,14 +4101,14 @@
         "as": "0.5"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "128",
+        "as": "128"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Add the exponents: 2^3+4 = 2^7 = 128. Correct answer: 128.",
-      "as": "ঘাত যোগ কৰা: 2^3+4 = 2^7 = 128। শুদ্ধ উত্তৰ: 128।"
+      "en": "Powers of the same base add their exponents when they are multiplied. 3 + 4 = 7; 2^7 = 128. Multiplying the exponents (12) would answer 4096. Check: \"2^7 = 128\".",
+      "as": "একেই ভিত্তিৰ ঘাত পূৰণ কৰিলে ঘাতবোৰ যোগ হয়। 3 + 4 = 7; 2^7 = 128। ঘাত পূৰণ কৰিলে (12) 4096 পোৱা যায়। পৰীক্ষা: \"2^7 = 128\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4131,8 +4131,8 @@
     },
     "options": [
       {
-        "en": "24√3",
-        "as": "24√3"
+        "en": "10√3",
+        "as": "10√3"
       },
       {
         "en": "10√6",
@@ -4143,14 +4143,14 @@
         "as": "11√3"
       },
       {
-        "en": "10√3",
-        "as": "10√3"
+        "en": "24√3",
+        "as": "24√3"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Add coefficients: (4+6)√3 = 10√3. Correct answer: 10√3.",
-      "as": "সহগ যোগ কৰা: (4+6)√3 = 10√3। শুদ্ধ উত্তৰ: 10√3।"
+      "en": "Like surds share the radicand, so only the coefficients are added. (4 + 6)√3 = 10√3. Multiplying the coefficients (24) squares the surd instead of adding it. Check: \"10√3 x 10√3 = 300\".",
+      "as": "সদৃশ কৰণিত কৰণি একেই, গতিকে কেৱল গুণাংক যোগ হয়। (4 + 6)√3 = 10√3। গুণাংক পূৰণ কৰিলে (24) কৰণি যোগ নহৈ বৰ্গ হয়। পৰীক্ষা: \"10√3 x 10√3 = 300\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4177,22 +4177,22 @@
         "as": "0"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "20",
+        "as": "20"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Any non-zero number to the power 0 is 1, so the sum is 2. Correct answer: 2.",
-      "as": "শূন্য নহয় যিকোনো সংখ্যাৰ ঘাত 0 হ'লে মান 1, সেয়ে যোগফল 2। শুদ্ধ উত্তৰ: 2।"
+      "en": "Any non-zero number to the power zero is one, so two ones are added. 5^0 = 1; 7^0 = 1; 1 + 1 = 2. Answering zero treats the power as multiplying by nothing, but the rule gives one. Check: \"1 + 1 = 2\".",
+      "as": "শূন্য নোহোৱা যিকোনো সংখ্যাৰ শূন্য ঘাত এক, গতিকে উত্তৰ দুটা একৰ যোগফল। 5^0 = 1; 7^0 = 1; 1 + 1 = 2। শূন্য উত্তৰ দিলে ঘাতক একো নোহোৱা বুলি ধৰা হয়, কিন্তু নিয়মে এক দিয়ে। পৰীক্ষা: \"1 + 1 = 2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4222,18 +4222,18 @@
         "as": "0.037037037037037035"
       },
       {
-        "en": "252",
-        "as": "252"
-      },
-      {
         "en": "2187",
         "as": "2187"
+      },
+      {
+        "en": "252",
+        "as": "252"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Add the exponents: 3^2+5 = 3^7 = 2187. Correct answer: 2187.",
-      "as": "ঘাত যোগ কৰা: 3^2+5 = 3^7 = 2187। শুদ্ধ উত্তৰ: 2187।"
+      "en": "Powers of the same base add their exponents when they are multiplied. 2 + 5 = 7; 3^7 = 2187. Multiplying the exponents (10) would answer 59049. Check: \"3^7 = 2187\".",
+      "as": "একেই ভিত্তিৰ ঘাত পূৰণ কৰিলে ঘাতবোৰ যোগ হয়। 2 + 5 = 7; 3^7 = 2187। ঘাত পূৰণ কৰিলে (10) 59049 পোৱা যায়। পৰীক্ষা: \"3^7 = 2187\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4264,18 +4264,18 @@
         "as": "13√5"
       },
       {
-        "en": "12√5",
-        "as": "12√5"
-      },
-      {
         "en": "35√5",
         "as": "35√5"
+      },
+      {
+        "en": "12√5",
+        "as": "12√5"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Add coefficients: (5+7)√5 = 12√5. Correct answer: 12√5.",
-      "as": "সহগ যোগ কৰা: (5+7)√5 = 12√5। শুদ্ধ উত্তৰ: 12√5।"
+      "en": "Like surds share the radicand, so only the coefficients are added. (5 + 7)√5 = 12√5. Multiplying the coefficients (35) squares the surd instead of adding it. Check: \"12√5 x 12√5 = 720\".",
+      "as": "সদৃশ কৰণিত কৰণি একেই, গতিকে কেৱল গুণাংক যোগ হয়। (5 + 7)√5 = 12√5। গুণাংক পূৰণ কৰিলে (35) কৰণি যোগ নহৈ বৰ্গ হয়। পৰীক্ষা: \"12√5 x 12√5 = 720\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4298,26 +4298,26 @@
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "0",
         "as": "0"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Any non-zero number to the power 0 is 1, so the sum is 2. Correct answer: 2.",
-      "as": "শূন্য নহয় যিকোনো সংখ্যাৰ ঘাত 0 হ'লে মান 1, সেয়ে যোগফল 2। শুদ্ধ উত্তৰ: 2।"
+      "en": "Any non-zero number to the power zero is one, so two ones are added. 5^0 = 1; 7^0 = 1; 1 + 1 = 2. Answering zero treats the power as multiplying by nothing, but the rule gives one. Check: \"1 + 1 = 2\".",
+      "as": "শূন্য নোহোৱা যিকোনো সংখ্যাৰ শূন্য ঘাত এক, গতিকে উত্তৰ দুটা একৰ যোগফল। 5^0 = 1; 7^0 = 1; 1 + 1 = 2। শূন্য উত্তৰ দিলে ঘাতক একো নোহোৱা বুলি ধৰা হয়, কিন্তু নিয়মে এক দিয়ে। পৰীক্ষা: \"1 + 1 = 2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4343,22 +4343,22 @@
         "as": "5"
       },
       {
-        "en": "150",
-        "as": "150"
-      },
-      {
         "en": "3125",
         "as": "3125"
+      },
+      {
+        "en": "150",
+        "as": "150"
       },
       {
         "en": "15625",
         "as": "15625"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Add the exponents: 5^3+2 = 5^5 = 3125. Correct answer: 3125.",
-      "as": "ঘাত যোগ কৰা: 5^3+2 = 5^5 = 3125। শুদ্ধ উত্তৰ: 3125।"
+      "en": "Powers of the same base add their exponents when they are multiplied. 3 + 2 = 5; 5^5 = 3125. Multiplying the exponents (6) would answer 15625. Check: \"5^5 = 3125\".",
+      "as": "একেই ভিত্তিৰ ঘাত পূৰণ কৰিলে ঘাতবোৰ যোগ হয়। 3 + 2 = 5; 5^5 = 3125। ঘাত পূৰণ কৰিলে (6) 15625 পোৱা যায়। পৰীক্ষা: \"5^5 = 3125\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4385,22 +4385,22 @@
         "as": "16√7"
       },
       {
-        "en": "15√7",
-        "as": "15√7"
-      },
-      {
         "en": "54√7",
         "as": "54√7"
+      },
+      {
+        "en": "15√7",
+        "as": "15√7"
       },
       {
         "en": "15√14",
         "as": "15√14"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Add coefficients: (6+9)√7 = 15√7. Correct answer: 15√7.",
-      "as": "সহগ যোগ কৰা: (6+9)√7 = 15√7। শুদ্ধ উত্তৰ: 15√7।"
+      "en": "Like surds share the radicand, so only the coefficients are added. (6 + 9)√7 = 15√7. Multiplying the coefficients (54) squares the surd instead of adding it. Check: \"15√7 x 15√7 = 1575\".",
+      "as": "সদৃশ কৰণিত কৰণি একেই, গতিকে কেৱল গুণাংক যোগ হয়। (6 + 9)√7 = 15√7। গুণাংক পূৰণ কৰিলে (54) কৰণি যোগ নহৈ বৰ্গ হয়। পৰীক্ষা: \"15√7 x 15√7 = 1575\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4427,22 +4427,22 @@
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "42",
+        "as": "42"
       },
       {
         "en": "0",
         "as": "0"
       },
       {
-        "en": "42",
-        "as": "42"
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Any non-zero number to the power 0 is 1, so the sum is 2. Correct answer: 2.",
-      "as": "শূন্য নহয় যিকোনো সংখ্যাৰ ঘাত 0 হ'লে মান 1, সেয়ে যোগফল 2। শুদ্ধ উত্তৰ: 2।"
+      "en": "Any non-zero number to the power zero is one, so two ones are added. 5^0 = 1; 7^0 = 1; 1 + 1 = 2. Answering zero treats the power as multiplying by nothing, but the rule gives one. Check: \"1 + 1 = 2\".",
+      "as": "শূন্য নোহোৱা যিকোনো সংখ্যাৰ শূন্য ঘাত এক, গতিকে উত্তৰ দুটা একৰ যোগফল। 5^0 = 1; 7^0 = 1; 1 + 1 = 2। শূন্য উত্তৰ দিলে ঘাতক একো নোহোৱা বুলি ধৰা হয়, কিন্তু নিয়মে এক দিয়ে। পৰীক্ষা: \"1 + 1 = 2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4464,12 +4464,12 @@
     },
     "options": [
       {
-        "en": "2450",
-        "as": "2450"
-      },
-      {
         "en": "117649",
         "as": "117649"
+      },
+      {
+        "en": "2450",
+        "as": "2450"
       },
       {
         "en": "5764801",
@@ -4480,10 +4480,10 @@
         "as": "0.02040816326530612"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Add the exponents: 7^2+4 = 7^6 = 117649. Correct answer: 117649.",
-      "as": "ঘাত যোগ কৰা: 7^2+4 = 7^6 = 117649। শুদ্ধ উত্তৰ: 117649।"
+      "en": "Powers of the same base add their exponents when they are multiplied. 2 + 4 = 6; 7^6 = 117649. Multiplying the exponents (8) would answer 5764801. Check: \"7^6 = 117649\".",
+      "as": "একেই ভিত্তিৰ ঘাত পূৰণ কৰিলে ঘাতবোৰ যোগ হয়। 2 + 4 = 6; 7^6 = 117649। ঘাত পূৰণ কৰিলে (8) 5764801 পোৱা যায়। পৰীক্ষা: \"7^6 = 117649\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4506,12 +4506,12 @@
     },
     "options": [
       {
-        "en": "5√3",
-        "as": "5√3"
-      },
-      {
         "en": "13√3",
         "as": "13√3"
+      },
+      {
+        "en": "5√3",
+        "as": "5√3"
       },
       {
         "en": "5√6",
@@ -4522,10 +4522,10 @@
         "as": "6√3"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Subtract coefficients: (9-4)√3 = 5√3. Correct answer: 5√3.",
-      "as": "সহগ বিয়োগ কৰা: (9-4)√3 = 5√3। শুদ্ধ উত্তৰ: 5√3।"
+      "en": "Like surds keep the same radicand, so their coefficients are subtracted. (9 - 4)√3 = 5√3. Adding the coefficients (13) answers the opposite question. Check: \"5√3 + 4√3 = 9√3\".",
+      "as": "সদৃশ কৰণিত কৰণি একেই, গতিকে গুণাংক বাদ দিয়া হয়। (9 - 4)√3 = 5√3। গুণাংক যোগ কৰিলে (13) ওলোটা প্ৰশ্নৰ উত্তৰ আহে। পৰীক্ষা: \"5√3 + 4√3 = 9√3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4556,18 +4556,18 @@
         "as": "6√4"
       },
       {
-        "en": "7√2",
-        "as": "7√2"
-      },
-      {
         "en": "6√2",
         "as": "6√2"
+      },
+      {
+        "en": "7√2",
+        "as": "7√2"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Subtract coefficients: (11-5)√2 = 6√2. Correct answer: 6√2.",
-      "as": "সহগ বিয়োগ কৰা: (11-5)√2 = 6√2। শুদ্ধ উত্তৰ: 6√2।"
+      "en": "Like surds keep the same radicand, so their coefficients are subtracted. (11 - 5)√2 = 6√2. Adding the coefficients (16) answers the opposite question. Check: \"6√2 + 5√2 = 11√2\".",
+      "as": "সদৃশ কৰণিত কৰণি একেই, গতিকে গুণাংক বাদ দিয়া হয়। (11 - 5)√2 = 6√2। গুণাংক যোগ কৰিলে (16) ওলোটা প্ৰশ্নৰ উত্তৰ আহে। পৰীক্ষা: \"6√2 + 5√2 = 11√2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4598,18 +4598,18 @@
         "as": "8√5"
       },
       {
-        "en": "7√5",
-        "as": "7√5"
-      },
-      {
         "en": "19√5",
         "as": "19√5"
+      },
+      {
+        "en": "7√5",
+        "as": "7√5"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Subtract coefficients: (13-6)√5 = 7√5. Correct answer: 7√5.",
-      "as": "সহগ বিয়োগ কৰা: (13-6)√5 = 7√5। শুদ্ধ উত্তৰ: 7√5।"
+      "en": "Like surds keep the same radicand, so their coefficients are subtracted. (13 - 6)√5 = 7√5. Adding the coefficients (19) answers the opposite question. Check: \"7√5 + 6√5 = 13√5\".",
+      "as": "সদৃশ কৰণিত কৰণি একেই, গতিকে গুণাংক বাদ দিয়া হয়। (13 - 6)√5 = 7√5। গুণাংক যোগ কৰিলে (19) ওলোটা প্ৰশ্নৰ উত্তৰ আহে। পৰীক্ষা: \"7√5 + 6√5 = 13√5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4632,12 +4632,12 @@
     },
     "options": [
       {
-        "en": "9√6",
-        "as": "9√6"
-      },
-      {
         "en": "8√6",
         "as": "8√6"
+      },
+      {
+        "en": "9√6",
+        "as": "9√6"
       },
       {
         "en": "22√6",
@@ -4648,10 +4648,10 @@
         "as": "8√12"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Subtract coefficients: (15-7)√6 = 8√6. Correct answer: 8√6.",
-      "as": "সহগ বিয়োগ কৰা: (15-7)√6 = 8√6। শুদ্ধ উত্তৰ: 8√6।"
+      "en": "Like surds keep the same radicand, so their coefficients are subtracted. (15 - 7)√6 = 8√6. Adding the coefficients (22) answers the opposite question. Check: \"8√6 + 7√6 = 15√6\".",
+      "as": "সদৃশ কৰণিত কৰণি একেই, গতিকে গুণাংক বাদ দিয়া হয়। (15 - 7)√6 = 8√6। গুণাংক যোগ কৰিলে (22) ওলোটা প্ৰশ্নৰ উত্তৰ আহে। পৰীক্ষা: \"8√6 + 7√6 = 15√6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4674,12 +4674,12 @@
     },
     "options": [
       {
-        "en": "2√3",
-        "as": "2√3"
-      },
-      {
         "en": "18√3",
         "as": "18√3"
+      },
+      {
+        "en": "2√3",
+        "as": "2√3"
       },
       {
         "en": "6√3",
@@ -4690,10 +4690,10 @@
         "as": "6/3√75"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Divide coefficients and radicands, then simplify: 2√3. Correct answer: 2√3.",
-      "as": "সহগ আৰু কৰণী ভাগ কৰি সৰল কৰিলে 2√3 পোৱা যায়। শুদ্ধ উত্তৰ: 2√3।"
+      "en": "Coefficients divide with coefficients and radicands with radicands, then the surd is simplified. 6 / 3 = 2; 15 / 5 = 3; √3 = √3. Dividing only the radicands (6√3) leaves the coefficients untouched. Check: \"2√3 x 3√5 = 6√15\".",
+      "as": "গুণাংকৰ লগত গুণাংক আৰু কৰণিৰ লগত কৰণি হৰণ হয়, তাৰ পিছত কৰণি সৰল হয়। 6 / 3 = 2; 15 / 5 = 3; √3 = √3। কেৱল কৰণি হৰণ কৰিলে (6√3) গুণাংক স্পৰ্শ নহয়। পৰীক্ষা: \"2√3 x 3√5 = 6√15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4725,18 +4725,18 @@
         "as": "10√3"
       },
       {
-        "en": "10/5√12",
-        "as": "10/5√12"
-      },
-      {
         "en": "2√3",
         "as": "2√3"
+      },
+      {
+        "en": "10/5√12",
+        "as": "10/5√12"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Divide coefficients and radicands, then simplify: 2√3. Correct answer: 2√3.",
-      "as": "সহগ আৰু কৰণী ভাগ কৰি সৰল কৰিলে 2√3 পোৱা যায়। শুদ্ধ উত্তৰ: 2√3।"
+      "en": "Coefficients divide with coefficients and radicands with radicands, then the surd is simplified. 10 / 5 = 2; 6 / 2 = 3; √3 = √3. Dividing only the radicands (10√3) leaves the coefficients untouched. Check: \"2√3 x 5√2 = 10√6\".",
+      "as": "গুণাংকৰ লগত গুণাংক আৰু কৰণিৰ লগত কৰণি হৰণ হয়, তাৰ পিছত কৰণি সৰল হয়। 10 / 5 = 2; 6 / 2 = 3; √3 = √3। কেৱল কৰণি হৰণ কৰিলে (10√3) গুণাংক স্পৰ্শ নহয়। পৰীক্ষা: \"2√3 x 5√2 = 10√6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4768,18 +4768,18 @@
         "as": "8/4√36"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "32√4",
         "as": "32√4"
+      },
+      {
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Divide coefficients and radicands, then simplify: 4. Correct answer: 4.",
-      "as": "সহগ আৰু কৰণী ভাগ কৰি সৰল কৰিলে 4 পোৱা যায়। শুদ্ধ উত্তৰ: 4।"
+      "en": "Coefficients divide with coefficients and radicands with radicands, then the surd is simplified. 8 / 4 = 2; 12 / 3 = 4; √4 = 2. Dividing only the radicands (8√4) leaves the coefficients untouched. Check: \"4√1 x 4√3 = 8√12\".",
+      "as": "গুণাংকৰ লগত গুণাংক আৰু কৰণিৰ লগত কৰণি হৰণ হয়, তাৰ পিছত কৰণি সৰল হয়। 8 / 4 = 2; 12 / 3 = 4; √4 = 2। কেৱল কৰণি হৰণ কৰিলে (8√4) গুণাংক স্পৰ্শ নহয়। পৰীক্ষা: \"4√1 x 4√3 = 8√12\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4803,12 +4803,12 @@
     },
     "options": [
       {
-        "en": "12/3√36",
-        "as": "12/3√36"
-      },
-      {
         "en": "12",
         "as": "12"
+      },
+      {
+        "en": "12/3√36",
+        "as": "12/3√36"
       },
       {
         "en": "36√9",
@@ -4819,10 +4819,10 @@
         "as": "12√9"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Divide coefficients and radicands, then simplify: 12. Correct answer: 12.",
-      "as": "সহগ আৰু কৰণী ভাগ কৰি সৰল কৰিলে 12 পোৱা যায়। শুদ্ধ উত্তৰ: 12।"
+      "en": "Coefficients divide with coefficients and radicands with radicands, then the surd is simplified. 12 / 3 = 4; 18 / 2 = 9; √9 = 3. Dividing only the radicands (12√9) leaves the coefficients untouched. Check: \"12√1 x 3√2 = 12√18\".",
+      "as": "গুণাংকৰ লগত গুণাংক আৰু কৰণিৰ লগত কৰণি হৰণ হয়, তাৰ পিছত কৰণি সৰল হয়। 12 / 3 = 4; 18 / 2 = 9; √9 = 3। কেৱল কৰণি হৰণ কৰিলে (12√9) গুণাংক স্পৰ্শ নহয়। পৰীক্ষা: \"12√1 x 3√2 = 12√18\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4846,12 +4846,12 @@
     },
     "options": [
       {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "1024",
         "as": "1024"
+      },
+      {
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "0.0625",
@@ -4862,10 +4862,10 @@
         "as": "2097152"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Subtract the exponents: 2^7-3 = 2^4 = 16. Correct answer: 16.",
-      "as": "ঘাত বিয়োগ কৰা: 2^7-3 = 2^4 = 16। শুদ্ধ উত্তৰ: 16।"
+      "en": "Powers of the same base subtract their exponents when they are divided. 7 - 3 = 4; 2^4 = 16. Adding the exponents (10) would answer 1024. Check: \"2^4 x 2^3 = 128\".",
+      "as": "একেই ভিত্তিৰ ঘাত হৰণ কৰিলে ঘাতবোৰ বাদ যায়। 7 - 3 = 4; 2^4 = 16। ঘাত যোগ কৰিলে (10) 1024 পোৱা যায়। পৰীক্ষা: \"2^4 x 2^3 = 128\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4896,18 +4896,18 @@
         "as": "0.012345679012345678"
       },
       {
-        "en": "531441",
-        "as": "531441"
-      },
-      {
         "en": "81",
         "as": "81"
+      },
+      {
+        "en": "531441",
+        "as": "531441"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Subtract the exponents: 3^6-2 = 3^4 = 81. Correct answer: 81.",
-      "as": "ঘাত বিয়োগ কৰা: 3^6-2 = 3^4 = 81। শুদ্ধ উত্তৰ: 81।"
+      "en": "Powers of the same base subtract their exponents when they are divided. 6 - 2 = 4; 3^4 = 81. Adding the exponents (8) would answer 6561. Check: \"3^4 x 3^2 = 729\".",
+      "as": "একেই ভিত্তিৰ ঘাত হৰণ কৰিলে ঘাতবোৰ বাদ যায়। 6 - 2 = 4; 3^4 = 81। ঘাত যোগ কৰিলে (8) 6561 পোৱা যায়। পৰীক্ষা: \"3^4 x 3^2 = 729\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4938,18 +4938,18 @@
         "as": "9765625"
       },
       {
-        "en": "125",
-        "as": "125"
-      },
-      {
         "en": "78125",
         "as": "78125"
+      },
+      {
+        "en": "125",
+        "as": "125"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Subtract the exponents: 5^5-2 = 5^3 = 125. Correct answer: 125.",
-      "as": "ঘাত বিয়োগ কৰা: 5^5-2 = 5^3 = 125। শুদ্ধ উত্তৰ: 125।"
+      "en": "Powers of the same base subtract their exponents when they are divided. 5 - 2 = 3; 5^3 = 125. Adding the exponents (7) would answer 78125. Check: \"5^3 x 5^2 = 3125\".",
+      "as": "একেই ভিত্তিৰ ঘাত হৰণ কৰিলে ঘাতবোৰ বাদ যায়। 5 - 2 = 3; 5^3 = 125। ঘাত যোগ কৰিলে (7) 78125 পোৱা যায়। পৰীক্ষা: \"5^3 x 5^2 = 3125\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",
@@ -4972,12 +4972,12 @@
     },
     "options": [
       {
-        "en": "191581231380566414401",
-        "as": "191581231380566414401"
-      },
-      {
         "en": "16807",
         "as": "16807"
+      },
+      {
+        "en": "191581231380566414401",
+        "as": "191581231380566414401"
       },
       {
         "en": "1977326743",
@@ -4988,10 +4988,10 @@
         "as": "5.9499018266198606e-05"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Subtract the exponents: 7^8-3 = 7^5 = 16807. Correct answer: 16807.",
-      "as": "ঘাত বিয়োগ কৰা: 7^8-3 = 7^5 = 16807। শুদ্ধ উত্তৰ: 16807।"
+      "en": "Powers of the same base subtract their exponents when they are divided. 8 - 3 = 5; 7^5 = 16807. Adding the exponents (11) would answer 1977326743. Check: \"7^5 x 7^3 = 5764801\".",
+      "as": "একেই ভিত্তিৰ ঘাত হৰণ কৰিলে ঘাতবোৰ বাদ যায়। 8 - 3 = 5; 7^5 = 16807। ঘাত যোগ কৰিলে (11) 1977326743 পোৱা যায়। পৰীক্ষা: \"7^5 x 7^3 = 5764801\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Exponentiation",
     "difficulty": "hard",

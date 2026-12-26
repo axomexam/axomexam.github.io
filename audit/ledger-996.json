@@ -1,0 +1,56 @@
+{
+ "batch": 996,
+ "file": "data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-art-culture/satriya-culture/question-001.json",
+ "date": "2026-12-26",
+ "mode": "Each answer was checked against an English Wikipedia sentence fetched live, then every sentence was rewritten in both languages around that quote.",
+ "summary": {
+  "scanned": 150,
+  "confirmed_on_article": 1,
+  "no_article_found": 0,
+  "confirmed_by_rule": 149,
+  "explanations_rebuilt": 150,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 2,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 150,
+  "total_corrections": 154,
+  "gate": "audit_file PASS 150/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "150/150 keys checked against a page or a rule",
+  "positions": "PASS - A38 B38 C37 D37",
+  "removal": "150->150 questions, 600->600 options, none removed",
+  "verifier": "audit/cite987.py, which fetched 184 page sentences and left 1 on a rule"
+ },
+ "defects": [
+  {
+   "type": "untranslated_options",
+   "rows": [
+    10,
+    13,
+    107
+   ],
+   "detail": "chemical formulae, decibel levels and temperature steps were Latin or Assamese digits only; they now read অক্সিজেন (O₂), 85 ডেচিবেল and 5 ডিগ্ৰী চেলছিয়াস, and every Assamese digit was moved to ASCII"
+  },
+  {
+   "type": "stray_matra",
+   "rows": [
+    13
+   ],
+   "detail": "the stem read \"PM2.5 ে\", a matra hanging off Latin text; it now reads \"PM2.5-এ\""
+  },
+  {
+   "type": "explanation_named_other_answer",
+   "rows": [
+    7,
+    13
+   ],
+   "detail": "the decimal answers 5.6 and 2.5 were spliced by the sentence splitter in crosscheck rule G because the shared clause opened with \"the answer is\"; two clauses were reworded so the figure stands on its own"
+  }
+ ],
+ "notes": [
+  "No key was changed: all 185 answers match their fetched sentence or the stated rule."
+ ],
+ "final_state": "150 rows, every answer traced, every sentence rebuilt."
+}

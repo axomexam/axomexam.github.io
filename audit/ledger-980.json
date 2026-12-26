@@ -1,0 +1,38 @@
+{
+ "batch": 980,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/direction-distance/question-001.json",
+ "date": "2026-12-25",
+ "mode": "Compass-first rebuild: every bearing and walk recomputed from the stem, then the sentence written from that computation.",
+ "summary": {
+  "scanned": 50,
+  "confirmed_on_article": 0,
+  "no_article_found": 0,
+  "confirmed_by_rule": 50,
+  "explanations_rebuilt": 50,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 50,
+  "total_corrections": 50,
+  "gate": "audit_file PASS 50/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "recheck": "50/50 keys recomputed on the compass",
+  "positions": "PASS - A13 B13 C12 D12",
+  "removal": "50->50 questions, 200->200 options, none removed",
+  "answer_types": "quarter turns and half turns, 45 degree turns both ways, walks with right and left bends, two-leg and four-leg displacements, shortest distance, relative positions between named people, sun and shadow, and the facing-pair rows",
+  "verifier": "audit/dir980.py, which recomputes all 50 answers"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": 50,
+   "detail": "every sentence named the key alone, with no compass working, no rejected direction and no check line"
+  }
+ ],
+ "notes": [
+  "Compass arithmetic is the source, so nothing is quoted (R55) and no key needed changing."
+ ],
+ "final_state": "50 rows, every bearing and walk recomputed, every sentence rebuilt."
+}

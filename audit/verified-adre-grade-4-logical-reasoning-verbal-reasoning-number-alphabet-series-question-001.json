@@ -1,0 +1,1111 @@
+{
+ "batch": 975,
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/number-alphabet-series/question-001.json",
+ "date": "2026-12-25",
+ "count": 52,
+ "confirmed": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  },
+  {
+   "q": 43
+  },
+  {
+   "q": 44
+  },
+  {
+   "q": 45
+  },
+  {
+   "q": 46
+  },
+  {
+   "q": 47
+  },
+  {
+   "q": 48
+  },
+  {
+   "q": 49
+  },
+  {
+   "q": 50
+  },
+  {
+   "q": 51
+  }
+ ],
+ "confirmed_by_page": [],
+ "confirmed_by_rule": [
+  {
+   "q": 0
+  },
+  {
+   "q": 1
+  },
+  {
+   "q": 2
+  },
+  {
+   "q": 3
+  },
+  {
+   "q": 4
+  },
+  {
+   "q": 5
+  },
+  {
+   "q": 6
+  },
+  {
+   "q": 7
+  },
+  {
+   "q": 8
+  },
+  {
+   "q": 9
+  },
+  {
+   "q": 10
+  },
+  {
+   "q": 11
+  },
+  {
+   "q": 12
+  },
+  {
+   "q": 13
+  },
+  {
+   "q": 14
+  },
+  {
+   "q": 15
+  },
+  {
+   "q": 16
+  },
+  {
+   "q": 17
+  },
+  {
+   "q": 18
+  },
+  {
+   "q": 19
+  },
+  {
+   "q": 20
+  },
+  {
+   "q": 21
+  },
+  {
+   "q": 22
+  },
+  {
+   "q": 23
+  },
+  {
+   "q": 24
+  },
+  {
+   "q": 25
+  },
+  {
+   "q": 26
+  },
+  {
+   "q": 27
+  },
+  {
+   "q": 28
+  },
+  {
+   "q": 29
+  },
+  {
+   "q": 30
+  },
+  {
+   "q": 31
+  },
+  {
+   "q": 32
+  },
+  {
+   "q": 33
+  },
+  {
+   "q": 34
+  },
+  {
+   "q": 35
+  },
+  {
+   "q": 36
+  },
+  {
+   "q": 37
+  },
+  {
+   "q": 38
+  },
+  {
+   "q": 39
+  },
+  {
+   "q": 40
+  },
+  {
+   "q": 41
+  },
+  {
+   "q": 42
+  },
+  {
+   "q": 43
+  },
+  {
+   "q": 44
+  },
+  {
+   "q": 45
+  },
+  {
+   "q": 46
+  },
+  {
+   "q": 47
+  },
+  {
+   "q": 48
+  },
+  {
+   "q": 49
+  },
+  {
+   "q": 50
+  },
+  {
+   "q": 51
+  }
+ ],
+ "summary": {
+  "count": 52,
+  "by_page": 0,
+  "by_rule": 52
+ },
+ "rows": [
+  {
+   "q": "Find the next number in the series: 3, 6, 9, 12, 15, ?",
+   "answer": "18",
+   "rule": "the step fitted on [3, 6, 9, 12, 15] gives [18, 21]; the row rule is: The series increases by 3 each time, so 15 + 3 = 18.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 5, 10, 20, 40, ?",
+   "answer": "80",
+   "rule": "the step fitted on [5, 10, 20, 40] gives [35, 80]; the row rule is: Each term is doubled, so 40 x 2 = 80.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 2, 4, 8, 16, 32, ?",
+   "answer": "64",
+   "rule": "the step fitted on [2, 4, 8, 16, 32] gives [28, 64]; the row rule is: Each term is doubled, so 32 x 2 = 64.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 1, 4, 9, 16, 25, ?",
+   "answer": "36",
+   "rule": "the step fitted on [1, 4, 9, 16, 25] gives [28, 36]; the row rule is: These are perfect squares (1², 2², 3², 4², 5²), so the next is 6² = 36.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 1, 8, 27, 64, ?",
+   "answer": "125",
+   "rule": "the step fitted on [1, 8, 27, 64] gives [53, 125]; the row rule is: These are perfect cubes (1³, 2³, 3³, 4³), so the next is 5³ = 125.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 2, 5, 10, 17, 26, ?",
+   "answer": "37",
+   "rule": "the step fitted on [2, 5, 10, 17, 26] gives [29, 37]; the row rule is: The terms are n² + 1: 1²+1, 2²+1, 3²+1 ... so the next is 6² + 1 = 37.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 0, 3, 8, 15, 24, ?",
+   "answer": "35",
+   "rule": "the step fitted on [0, 3, 8, 15, 24] gives [27, 35]; the row rule is: The terms are n² - 1: 1²-1, 2²-1, 3²-1 ... so the next is 6² - 1 = 35.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 1, 3, 6, 10, 15, ?",
+   "answer": "21",
+   "rule": "the step fitted on [1, 3, 6, 10, 15] gives [17, 21]; the row rule is: These are triangular numbers; differences 2, 3, 4, 5, so next difference 6 gives 15 + 6 = 21.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 2, 3, 5, 7, 11, ?",
+   "answer": "13",
+   "rule": "the step fitted on [2, 3, 5, 7, 11] gives [11, 13]; the row rule is: These are prime numbers, so the next prime after 11 is 13.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 4, 6, 9, 13, 18, ?",
+   "answer": "24",
+   "rule": "the step fitted on [4, 6, 9, 13, 18] gives [20, 24]; the row rule is: Differences are 2, 3, 4, 5, so the next difference 6 gives 18 + 6 = 24.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 1, 2, 4, 7, 11, ?",
+   "answer": "16",
+   "rule": "the step fitted on [1, 2, 4, 7, 11] gives [12, 16]; the row rule is: Differences are 1, 2, 3, 4, so the next difference 5 gives 11 + 5 = 16.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 3, 6, 11, 18, 27, ?",
+   "answer": "38",
+   "rule": "the step fitted on [3, 6, 11, 18, 27] gives [30, 38]; the row rule is: The terms are n² + 2: 1²+2, 2²+2, 3²+2 ... so the next is 6² + 2 = 38.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 1, 4, 10, 22, 46, ?",
+   "answer": "94",
+   "rule": "the step fitted on [1, 4, 10, 22, 46] gives [40, 94]; the row rule is: Each term is doubled and then 2 is added, so 46 x 2 + 2 = 94.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 3, 5, 9, 17, 33, ?",
+   "answer": "65",
+   "rule": "the step fitted on [3, 5, 9, 17, 33] gives [29, 65]; the row rule is: Each term is doubled and then 1 is subtracted, so 33 x 2 - 1 = 65.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 2, 7, 17, 37, 77, ?",
+   "answer": "157",
+   "rule": "the step fitted on [2, 7, 17, 37, 77] gives [67, 157]; the row rule is: Each term is doubled and then 3 is added, so 77 x 2 + 3 = 157.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 48, 24, 12, 6, ?",
+   "answer": "3",
+   "rule": "the step fitted on [48, 24, 12, 6] gives [-24, 3]; the row rule is: Each term is halved, so 6 ÷ 2 = 3.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 100, 81, 64, 49, ?",
+   "answer": "36",
+   "rule": "the step fitted on [100, 81, 64, 49] gives [28, 36]; the row rule is: These are squares in descending order (10², 9², 8², 7²), so the next is 6² = 36.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 1, 1, 2, 3, 5, 8, ?",
+   "answer": "13",
+   "rule": "the step fitted on [1, 1, 2, 3, 5, 8] gives [10, 13]; the row rule is: Each term is the sum of the previous two, so 5 + 8 = 13.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 2, 3, 5, 8, 12, ?",
+   "answer": "17",
+   "rule": "the step fitted on [2, 3, 5, 8, 12] gives [13, 17]; the row rule is: Differences are 1, 2, 3, 4, so the next difference 5 gives 12 + 5 = 17.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 6, 11, 21, 41, 81, ?",
+   "answer": "161",
+   "rule": "the step fitted on [6, 11, 21, 41, 81] gives [71, 161]; the row rule is: Each term follows x2 - 1, so 81 x 2 - 1 = 161.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 4, 9, 16, 25, 36, ?",
+   "answer": "49",
+   "rule": "the step fitted on [4, 9, 16, 25, 36] gives [41, 49]; the row rule is: These are perfect squares (2², 3², 4², 5², 6²), so the next is 7² = 49.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 5, 11, 23, 47, 95, ?",
+   "answer": "191",
+   "rule": "the step fitted on [5, 11, 23, 47, 95] gives [83, 191]; the row rule is: Each term follows x2 + 1, so 95 x 2 + 1 = 191.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 1, 2, 6, 24, 120, ?",
+   "answer": "720",
+   "rule": "the step fitted on [1, 2, 6, 24, 120] gives [46, 720]; the row rule is: These are factorials (1!, 2!, 3!, 4!, 5!), so the next is 6! = 720.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 3, 4, 6, 9, 13, ?",
+   "answer": "18",
+   "rule": "the step fitted on [3, 4, 6, 9, 13] gives [14, 18]; the row rule is: Differences are 1, 2, 3, 4, so the next difference 5 gives 13 + 5 = 18.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 2, 4, 12, 48, 240, ?",
+   "answer": "1440",
+   "rule": "the step fitted on [2, 4, 12, 48, 240] gives [92, 1440]; the row rule is: Multiply by 2, then 3, then 4, then 5, then 6: 240 x 6 = 1440.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next number in the series: 8, 6, 9, 7, 10, ?",
+   "answer": "8",
+   "rule": "the step fitted on [8, 6, 9, 7, 10] gives [8, 11]; the row rule is: The pattern alternates -2, +3, -2, +3, so 10 - 2 = 8.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, C, E, G, ?",
+   "answer": "I",
+   "rule": "the letter or mixed run ['A', 'C', 'E', 'G'] continues to ['I']; the row rule is: One letter is skipped each time (difference +2), so after G comes I.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: Z, X, V, T, ?",
+   "answer": "R",
+   "rule": "the letter or mixed run ['Z', 'X', 'V', 'T'] continues to ['R']; the row rule is: The letters move two steps backward each time, so after T comes R.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, D, G, J, ?",
+   "answer": "M",
+   "rule": "the letter or mixed run ['A', 'D', 'G', 'J'] continues to ['M']; the row rule is: The letters move three steps forward each time, so after J comes M.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: C, F, I, L, ?",
+   "answer": "O",
+   "rule": "the letter or mixed run ['C', 'F', 'I', 'L'] continues to ['O']; the row rule is: The letters move three steps forward each time, so after L comes O.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, B, D, G, K, ?",
+   "answer": "P",
+   "rule": "the letter or mixed run ['A', 'B', 'D', 'G', 'K'] continues to ['L', 'P']; the row rule is: The gaps increase by one (+1, +2, +3, +4, +5), so K + 5 = P.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: Z, Y, W, T, P, ?",
+   "answer": "K",
+   "rule": "the letter or mixed run ['Z', 'Y', 'W', 'T', 'P'] continues to ['K', 'O']; the row rule is: The gaps backward increase by one (-1, -2, -3, -4, -5), so P - 5 = K.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: B, D, G, K, P, ?",
+   "answer": "V",
+   "rule": "the letter or mixed run ['B', 'D', 'G', 'K', 'P'] continues to ['R', 'V']; the row rule is: The gaps increase as +2, +3, +4, +5, +6, so P + 6 = V.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, E, I, M, ?",
+   "answer": "Q",
+   "rule": "the letter or mixed run ['A', 'E', 'I', 'M'] continues to ['Q']; the row rule is: The letters move four steps forward each time, so after M comes Q.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: Z, W, T, Q, ?",
+   "answer": "N",
+   "rule": "the letter or mixed run ['Z', 'W', 'T', 'Q'] continues to ['N']; the row rule is: The letters move three steps backward each time, so after Q comes N.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, Z, B, Y, C, ?",
+   "answer": "X",
+   "rule": "the letter or mixed run ['A', 'Z', 'B', 'Y', 'C'] continues to ['X']; the row rule is: Two series are mixed: A, B, C ... and Z, Y, X ..., so after C comes X.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, C, F, J, O, ?",
+   "answer": "U",
+   "rule": "the letter or mixed run ['A', 'C', 'F', 'J', 'O'] continues to ['Q', 'U']; the row rule is: The gaps increase by one (+2, +3, +4, +5, +6), so O + 6 = U.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next term in the series: AZ, BY, CX, DW, ?",
+   "answer": "EV",
+   "rule": "the letter or mixed run ['AZ', 'BY', 'CX', 'DW'] continues to ['E', 'EV']; the row rule is: First letters run A, B, C, D, E and second letters run Z, Y, X, W, V, so the next pair is EV.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, D, H, M, S, ?",
+   "answer": "Z",
+   "rule": "the letter or mixed run ['A', 'D', 'H', 'M', 'S'] continues to ['V', 'Z']; the row rule is: The gaps increase by one (+3, +4, +5, +6, +7), so S + 7 = Z.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: Z, V, R, N, ?",
+   "answer": "J",
+   "rule": "the letter or mixed run ['Z', 'V', 'R', 'N'] continues to ['J']; the row rule is: The letters move four steps backward each time, so after N comes J.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: K, M, P, T, ?",
+   "answer": "Y",
+   "rule": "the letter or mixed run ['K', 'M', 'P', 'T'] continues to ['U', 'Y']; the row rule is: The gaps increase as +2, +3, +4, +5, so T + 5 = Y.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, K, B, L, C, ?",
+   "answer": "M",
+   "rule": "the letter or mixed run ['A', 'K', 'B', 'L', 'C'] continues to ['M']; the row rule is: Two series are mixed: A, B, C ... and K, L, M ..., so after C comes M.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: C, J, D, K, E, ?",
+   "answer": "L",
+   "rule": "the letter or mixed run ['C', 'J', 'D', 'K', 'E'] continues to ['L']; the row rule is: Two series are mixed: C, D, E ... and J, K, L ..., so after E comes L.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, B, C, E, F, G, I, ?",
+   "answer": "J",
+   "rule": "the letter or mixed run ['A', 'B', 'C', 'E', 'F', 'G', 'I'] continues to ['H', 'J']; the row rule is: Groups of three consecutive letters with one letter skipped in between, so after I comes J.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, F, K, P, ?",
+   "answer": "U",
+   "rule": "the letter or mixed run ['A', 'F', 'K', 'P'] continues to ['U']; the row rule is: The letters move five steps forward each time, so P + 5 = U.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, D, I, P, ?",
+   "answer": "Y",
+   "rule": "the letter or mixed run ['A', 'D', 'I', 'P'] continues to ['Q', 'Y']; the row rule is: The gaps are +3, +5, +7, +9 (odd numbers), so P + 9 = Y.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: Z, A, Y, B, X, C, ?",
+   "answer": "W",
+   "rule": "the letter or mixed run ['Z', 'A', 'Y', 'B', 'X', 'C'] continues to ['W']; the row rule is: Two series are mixed: Z, Y, X, W ... and A, B, C ..., so after C comes W.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next letter in the series: A, C, B, D, C, E, ?",
+   "answer": "D",
+   "rule": "the letter or mixed run ['A', 'C', 'B', 'D', 'C', 'E'] continues to ['D']; the row rule is: The pattern alternates +2, -1, +2, -1 ..., so E - 1 = D.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next term in the series: A1, B2, C3, ?",
+   "answer": "D4",
+   "rule": "the letter or mixed run ['A1', 'B2', 'C3'] continues to ['D4']; the row rule is: Each term is the next letter with its position number: A1, B2, C3, so next is D4.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next term in the series: 1A, 2B, 3C, ?",
+   "answer": "4D",
+   "rule": "the letter or mixed run ['1A', '2B', '3C'] continues to ['4D']; the row rule is: Number first, then letter: 1A, 2B, 3C, so next is 4D.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next term in the series: A, 1, B, 2, C, ?",
+   "answer": "3",
+   "rule": "the letter or mixed run ['A', '1', 'B', '2', 'C'] continues to ['3', 'C']; the row rule is: The series alternates a letter and a number, so after C comes 3.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  },
+  {
+   "q": "Find the next term in the series: Z1, Y2, X3, ?",
+   "answer": "W4",
+   "rule": "the letter or mixed run ['Z1', 'Y2', 'X3'] continues to ['W4']; the row rule is: The letter decreases and the number increases: Z1, Y2, X3, so next is W4.",
+   "source": {
+    "title": "Rule fitted on every drawn term by audit/series975.py",
+    "url": "audit/series975.py",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "checks": {
+    "rule_fits_every_term": true,
+    "only_one_option_follows": true
+   }
+  }
+ ],
+ "note": "A series has no page to quote, so each row is settled by fitting a rule to every drawn term: arithmetic, geometric, squares, cubes, a constant second step, a geometric step, an arithmetic ratio, a repeating step, two interleaved runs, a Fibonacci style sum, primes, constant letter steps, letter steps that grow, and mixed letter-number terms read component by component. A rule may speak only if it fits every term, and exactly one option may follow it. All 52 keys held; no key changed and no option was touched."
+}

@@ -7,25 +7,25 @@
     "options": [
       {
         "en": "Rs 480",
-        "as": "Rs 480"
+        "as": "480 টকা"
       },
       {
         "en": "Rs 481",
-        "as": "Rs 481"
+        "as": "481 টকা"
       },
       {
         "en": "Rs 479",
-        "as": "Rs 479"
+        "as": "479 টকা"
       },
       {
         "en": "Rs 960",
-        "as": "Rs 960"
+        "as": "960 টকা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Remaining = 1200 x (1 - 2/5) x (1 - 1/3) = Rs 480. Correct answer: Rs 480.",
-      "as": "বাকী = 1200 x (1 - 2/5) x (1 - 1/3) = 480 টকা। শুদ্ধ উত্তৰ: Rs 480।"
+      "en": "The first share is taken from the whole and the second only from what is left. Money left = 1200 x (1 - 2/5) x (1 - 1/3) = Rs 480. Taking both fractions of the original 1200 would leave Rs 320, which double-counts the first share. Check: \"Rs 1200 x 3/5 x 2/3 = Rs 480\".",
+      "as": "প্ৰথম অংশ গোটেই ধনৰ পৰা, দ্বিতীয় অংশ কেৱল বাকী থকা ধনৰ পৰা লোৱা হয়। Money left = 1200 x (1 - 2/5) x (1 - 1/3) = Rs 480। দুয়োটা ভগ্নাংশ মূল 1200 ৰ পৰাই ললে Rs 320 থাকে, তেতিয়া প্ৰথম অংশ দুবাৰ গণা হয়। পৰীক্ষা: \"Rs 1200 x 3/5 x 2/3 = Rs 480\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -50,12 +50,12 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "1",
@@ -66,10 +66,10 @@
         "as": "1/2"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Invert the divisors and multiply: 2. Correct answer: 2.",
-      "as": "ভাজকবোৰ ওলোটা কৰি গুণ কৰিলে 2 পোৱা যায়। শুদ্ধ উত্তৰ: 2।"
+      "en": "Each division by a fraction is a multiplication by its reciprocal. (3/4) / (9/16) / (2/3) = 3/4 x 16/9 x 3/2 = 2. Multiplying by 9/16 instead of inverting it gives the wrong chain altogether. Check: \"3/4 x 16/9 x 3/2 = 2\".",
+      "as": "ভগ্নাংশেৰে হৰণ কৰা মানে তাৰ ওলোটা ভগ্নাংশেৰে পূৰণ কৰা। (3/4) / (9/16) / (2/3) = 3/4 x 16/9 x 3/2 = 2। 9/16 ৰে গুণ কৰিলে (ওলোটা নকৰি) শৃংখলটোৱেই ভুল হয়। পৰীক্ষা: \"3/4 x 16/9 x 3/2 = 2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -95,26 +95,26 @@
     },
     "options": [
       {
-        "en": "4/9",
-        "as": "4/9"
+        "en": "2/9",
+        "as": "2/9"
       },
       {
         "en": "8/9",
         "as": "8/9"
       },
       {
-        "en": "2/9",
-        "as": "2/9"
+        "en": "4/9",
+        "as": "4/9"
       },
       {
         "en": "13/9",
         "as": "13/9"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply numerators and denominators, then cancel: 4/9. Correct answer: 4/9.",
-      "as": "লব আৰু হৰ গুণ কৰি কাটি দিলে 4/9 পোৱা যায়। শুদ্ধ উত্তৰ: 4/9।"
+      "en": "Numerators multiply together and denominators multiply together before cancelling. 3/5 x 10/9 x 2/3 = 60/135 = 4/9. Adding the numerators over a common denominator answers a different question. Check: \"3/5 x 10/9 x 2/3 = 4/9\".",
+      "as": "প্ৰথমে লৱবোৰ লগত আৰু হৰবোৰ লগত পূৰণ হয়, তাৰ পিছত কটা হয়। 3/5 x 10/9 x 2/3 = 60/135 = 4/9। সাধাৰণ হৰত লৱবোৰ যোগ কৰিলে আন প্ৰশ্নৰ উত্তৰ হয়। পৰীক্ষা: \"3/5 x 10/9 x 2/3 = 4/9\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -140,26 +140,26 @@
     },
     "options": [
       {
-        "en": "Rs 720",
-        "as": "Rs 720"
+        "en": "Rs 820",
+        "as": "Rs 820 টকা"
       },
       {
         "en": "Rs 480",
-        "as": "Rs 480"
+        "as": "Rs 480 টকা"
       },
       {
-        "en": "Rs 0",
-        "as": "Rs 0"
+        "en": "Rs 600",
+        "as": "Rs 600 টকা"
       },
       {
-        "en": "Rs 820",
-        "as": "Rs 820"
+        "en": "Rs 720",
+        "as": "Rs 720 টকা"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "B's share = 1200 x 3/(2+3) = Rs 720. Correct answer: Rs 720.",
-      "as": "B ৰ অংশ = 1200 x 3/(2+3) = 720 টকা। শুদ্ধ উত্তৰ: Rs 720।"
+      "en": "A ratio divides the sum into equal parts, and B holds 3 of the 5 parts. B's share = 1200 x 3/5 = Rs 720. Giving B the smaller number of parts would hand the larger share to A instead. Check: \"Rs 1200 x 3/5 = Rs 720\".",
+      "as": "অনুপাতে ধনখন সমান ভাগত ভাগ কৰে, আৰু B য়ে 5 টা ভাগৰ 3 টা পায়। B's share = 1200 x 3/5 = Rs 720। B ক সৰু সংখ্যক ভাগ দিলে ডাঙৰ অংশ A লৈ যায়। পৰীক্ষা: \"Rs 1200 x 3/5 = Rs 720\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -202,8 +202,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "3/8 has a denominator with only 2 and 5 as prime factors, so it terminates. Correct answer: 3/8.",
-      "as": "3/8 ৰ হৰত কেৱল 2 আৰু 5 মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়। শুদ্ধ উত্তৰ: 3/8।"
+      "en": "A fraction has a terminating decimal only when its denominator is built from 2s and 5s alone. 3/8 is the only choice whose denominator 8 has no other prime factor. The denominators in 5/12 (12), 7/15 (15), 2/9 (9) all carry a factor of 3, so their decimals repeat. Check: \"3/8 = 0.375\".",
+      "as": "ভগ্নাংশৰ দশমিক সীমাবদ্ধ হয় কেৱল যেতিয়া হৰত কেৱল 2 আৰু 5 থাকে। 3/8 is the only choice whose denominator 8 has no other prime factor। 5/12 (12), 7/15 (15), 2/9 (9) ৰ হৰবোৰত 3 ৰ উৎপাদক আছে, গতিকে সিহঁতৰ দশমিক পুনৰাবৃত্তি হয়। পৰীক্ষা: \"3/8 = 0.375\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -231,12 +231,12 @@
     },
     "options": [
       {
-        "en": "17/24",
-        "as": "17/24"
-      },
-      {
         "en": "17/30",
         "as": "17/30"
+      },
+      {
+        "en": "17/24",
+        "as": "17/24"
       },
       {
         "en": "17/20",
@@ -247,10 +247,10 @@
         "as": "17/6"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The midpoint is (2/3 + 3/4)/2 = 17/24. Correct answer: 17/24.",
-      "as": "মধ্যবিন্দু = (2/3 + 3/4)/2 = 17/24। শুদ্ধ উত্তৰ: 17/24।"
+      "en": "A fraction between two others is found by halving their sum, which always lands inside. (2/3 + 3/4)/2 = 17/24. The other choices sit outside the pair, so averaging cannot produce them. Check: \"2/3 < 17/24 < 3/4\".",
+      "as": "দুই ভগ্নাংশৰ মাজৰ ভগ্নাংশ সিহঁতৰ যোগফলৰ আধাৰে পোৱা যায়, যি সদায় মাজত পৰে। (2/3 + 3/4)/2 = 17/24। বাকী বিকল্পবোৰ যোৰটোৰ বাহিৰত পৰে, গতিকে গড় লৈ সিহঁত পোৱা নাযায়। পৰীক্ষা: \"2/3 < 17/24 < 3/4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -274,26 +274,26 @@
     },
     "options": [
       {
-        "en": "1/3",
-        "as": "1/3"
+        "en": "1/30",
+        "as": "1/30"
       },
       {
         "en": "3/10",
         "as": "3/10"
       },
       {
-        "en": "1/30",
-        "as": "1/30"
+        "en": "1/3",
+        "as": "1/3"
       },
       {
         "en": "4/3",
         "as": "4/3"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Let x = 0.3...; then 10^1x - x gives 1/3. Correct answer: 1/3.",
-      "as": "x = 0.3... ধৰি 10^1x - x কৰিলে 1/3 পোৱা যায়। শুদ্ধ উত্তৰ: 1/3।"
+      "en": "A purely repeating block is that block over as many 9s as it has digits. 0.3... = 3/9 = 1/3. Writing it over 10 treats the decimal as terminating and gives a smaller value. Check: \"1/3 x 9 = 3\".",
+      "as": "কেৱল পুনৰাবৃত্তি হোৱা খণ্ডক সিমানটা 9 ৰ ওপৰত লিখা হয় যিমান অংক আছে। 0.3... = 3/9 = 1/3। 10 ৰ ওপৰত লিখিলে দশমিক সীমাবদ্ধ বুলি ধৰা হয় আৰু সৰু মান আহে। পৰীক্ষা: \"1/3 x 9 = 3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -314,8 +314,8 @@
     },
     "options": [
       {
-        "en": "5/13",
-        "as": "5/13"
+        "en": "18/13",
+        "as": "18/13"
       },
       {
         "en": "13/5",
@@ -326,14 +326,14 @@
         "as": "-13/5"
       },
       {
-        "en": "18/13",
-        "as": "18/13"
+        "en": "5/13",
+        "as": "5/13"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "2 3/5 = 13/5; reciprocal = 5/13. Correct answer: 5/13.",
-      "as": "2 3/5 = 13/5; প্ৰতিলোম = 5/13। শুদ্ধ উত্তৰ: 5/13।"
+      "en": "A mixed number is first turned into a single fraction, then turned upside down. 2 3/5 = 13/5 and its reciprocal is 5/13. Leaving it as 2 and 3/5 separately, or negating it, does not give a reciprocal. Check: \"13/5 x 5/13 = 1\".",
+      "as": "মিশ্ৰ সংখ্যাক প্ৰথমে এটা ভগ্নাংশলৈ পৰিণত কৰি ওলোটাকৈ দিয়া হয়। 2 3/5 = 13/5 and its reciprocal is 5/13। 2 আৰু 3/5 বেলেগে ৰাখিলে বা ঋণাত্মক কৰিলে ওলোটা ভগ্নাংশ নহয়। পৰীক্ষা: \"13/5 x 5/13 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -374,8 +374,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Long division repeats the digit 3, so the decimal is 0.3.... Correct answer: 0.3....",
-      "as": "দীঘল বিভাজনত 3 পুনৰাবৃত্তি হয়, সেয়ে দশমিক 0.3...। শুদ্ধ উত্তৰ: 0.3...।"
+      "en": "Long division repeats as soon as the same remainder comes back. 1/3 = 0.3... and the remainder repeats for ever. A second digit after the first repeat, as in 0.33..., suggests the wrong period. Check: \"0.3... x 3 = 1\".",
+      "as": "একেৰাহে হৰণত একেই ভাগশেষ ঘূৰি আহিলেই অংক পুনৰাবৃত্তি হয়। 1/3 = 0.3... and the remainder repeats for ever। প্ৰথম পুনৰাবৃত্তিৰ পিছত দ্বিতীয় অংক দিলে ভুল পৰ্যায় দেখুৱায়। পৰীক্ষা: \"0.3... x 3 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -398,12 +398,12 @@
     },
     "options": [
       {
-        "en": "3/8",
-        "as": "3/8"
-      },
-      {
         "en": "19/50",
         "as": "19/50"
+      },
+      {
+        "en": "3/8",
+        "as": "3/8"
       },
       {
         "en": "11/8",
@@ -414,10 +414,10 @@
         "as": "-5/8"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Write over 10^3 and cancel: 3/8. Correct answer: 3/8.",
-      "as": "10^3 ৰ ওপৰত লিখি কাটি দিলে 3/8 পোৱা যায়। শুদ্ধ উত্তৰ: 3/8।"
+      "en": "A terminating decimal is written over the matching power of ten and then reduced. 0.375 = 3/8. Writing it over 100 instead of 1000 shifts the value by a factor of ten. Check: \"3/8 x 8 = 0.375\".",
+      "as": "সীমাবদ্ধ দশমিকক 10 ৰ উপযুক্ত ঘাতেৰে লিখি সৰল কৰা হয়। 0.375 = 3/8। 1000 ৰ সলনি 100 ৰ ওপৰত লিখিলে মান দহগুণ সলনি হয়। পৰীক্ষা: \"3/8 x 8 = 0.375\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -438,26 +438,26 @@
     },
     "options": [
       {
-        "en": "5/6",
-        "as": "5/6"
+        "en": "-1/6",
+        "as": "-1/6"
       },
       {
         "en": "11/6",
         "as": "11/6"
       },
       {
-        "en": "-1/6",
-        "as": "-1/6"
+        "en": "5/6",
+        "as": "5/6"
       },
       {
         "en": "8/15",
         "as": "8/15"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Cross-multiply: x = (2/3) x (5/4) = 5/6. Correct answer: 5/6.",
-      "as": "ক্ৰছ-গুণ কৰিলে x = (2/3) x (5/4) = 5/6। শুদ্ধ উত্তৰ: 5/6।"
+      "en": "In a proportion the cross products are equal, so x is the first fraction times the reciprocal of the second. x = 2/3 x 5/4 = 5/6. Multiplying by 4/5 instead of 5/4 inverts the second fraction wrongly. Check: \"2/3 x 5/4 = 5/6\".",
+      "as": "অনুপাতত ক্ৰছ গুণফল সমান, গতিকে x = প্ৰথম ভগ্নাংশ x দ্বিতীয়ৰ ওলোটা। x = 2/3 x 5/4 = 5/6। 5/4 ৰ সলনি 4/5 ৰে পূৰণ কৰিলে দ্বিতীয় ভগ্নাংশ ভুলভাৱে ওলোটা হয়। পৰীক্ষা: \"2/3 x 5/4 = 5/6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -481,8 +481,8 @@
     },
     "options": [
       {
-        "en": "5/24",
-        "as": "5/24"
+        "en": "9/11",
+        "as": "9/11"
       },
       {
         "en": "29/24",
@@ -493,14 +493,14 @@
         "as": "-19/24"
       },
       {
-        "en": "9/11",
-        "as": "9/11"
+        "en": "5/24",
+        "as": "5/24"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "x = 7/8 - 2/3 = 5/24. Correct answer: 5/24.",
-      "as": "x = 7/8 - 2/3 = 5/24। শুদ্ধ উত্তৰ: 5/24।"
+      "en": "One fraction is moved across the equals sign, so it changes sign. x = 7/8 - 2/3 = 5/24. Adding the two fractions instead gives 37/24, which solves x - a = b and not x + a = b. Check: \"2/3 + 5/24 = 7/8\".",
+      "as": "এটা ভগ্নাংশ সমান চিহ্নৰ আনফালে গলে চিহ্ন সলনি হয়। x = 7/8 - 2/3 = 5/24। দুয়োটা ভগ্নাংশ যোগ কৰিলে 37/24 হয়, যি x - a = b ৰ উত্তৰ। পৰীক্ষা: \"2/3 + 5/24 = 7/8\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -542,8 +542,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Align the decimal points and compute: 17. Correct answer: 17.",
-      "as": "দশমিক বিন্দু মিলাই হিচাপ কৰিলে 17 পোৱা যায়। শুদ্ধ উত্তৰ: 17।"
+      "en": "Decimal points are lined up column by column before adding and subtracting. 12.45 + 7.8 - 3.25 = 17. Multiplying instead of adding, or dropping a decimal place, gives the other choices. Check: \"12.45 + 7.8 = 20.25 and 20.25 - 3.25 = 17\".",
+      "as": "যোগ-বিয়োগৰ আগে দশমিক বিন্দু স্তম্ভ অনুসৰি পোনকৈ ৰখা হয়। 12.45 + 7.8 - 3.25 = 17। যোগৰ সলনি পূৰণ কৰিলে বা দশমিক স্থান হেৰুৱালে বাকী বিকল্পবোৰ আহে। পৰীক্ষা: \"12.45 + 7.8 = 20.25 and 20.25 - 3.25 = 17\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -566,12 +566,12 @@
     },
     "options": [
       {
-        "en": "1/2",
-        "as": "1/2"
-      },
-      {
         "en": "3/2",
         "as": "3/2"
+      },
+      {
+        "en": "1/2",
+        "as": "1/2"
       },
       {
         "en": "-1/2",
@@ -582,10 +582,10 @@
         "as": "5/7"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply the two fractions: 1/2. Correct answer: 1/2.",
-      "as": "দুয়োটা ভগ্নাংশ গুণ কৰিলে 1/2 পোৱা যায়। শুদ্ধ উত্তৰ: 1/2।"
+      "en": "\"Of\" between two fractions means multiplication, and taking a part of a part must shrink the result. 2/3 x 3/4 = 1/2. Adding the fractions gives 17/12, which answers a different question. Check: \"2/3 x 3/4 = 1/2\".",
+      "as": "দুই ভগ্নাংশৰ মাজৰ \"of\" মানে পূৰণ, আৰু অংশৰ অংশ ললে ফলাফল সৰু হবই লাগে। 2/3 x 3/4 = 1/2। ভগ্নাংশবোৰ যোগ কৰিলে 17/12 হয়, যি আন প্ৰশ্নৰ উত্তৰ। পৰীক্ষা: \"2/3 x 3/4 = 1/2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -609,26 +609,26 @@
     },
     "options": [
       {
-        "en": "0.29 < 0.3 < 0.301",
-        "as": "0.29 < 0.3 < 0.301"
+        "en": "0.3 < 0.301 < 0.29",
+        "as": "0.3 < 0.301 < 0.29"
       },
       {
         "en": "0.3 < 0.29 < 0.301",
         "as": "0.3 < 0.29 < 0.301"
       },
       {
-        "en": "0.3 < 0.301 < 0.29",
-        "as": "0.3 < 0.301 < 0.29"
+        "en": "0.29 < 0.3 < 0.301",
+        "as": "0.29 < 0.3 < 0.301"
       },
       {
         "en": "0.29 < 0.301 < 0.3",
         "as": "0.29 < 0.301 < 0.3"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Compare place values; ascending order is 0.29 < 0.3 < 0.301. Correct answer: 0.29 < 0.3 < 0.301.",
-      "as": "স্থানীয় মান তুলনা কৰিলে ঊৰ্ধ্বক্ৰম 0.29 < 0.3 < 0.301। শুদ্ধ উত্তৰ: 0.29 < 0.3 < 0.301।"
+      "en": "Decimals are compared place by place, and a shorter number is padded with zeros. 0.29 < 0.3 < 0.301 is the true ascending order. Ordering by the digits after the point alone treats 0.3 as smaller than 0.29. Check: \"0.29 < 0.3 < 0.301\".",
+      "as": "দশমিক স্থান অনুসৰি তুলনা কৰা হয়, আৰু চুটি সংখ্যাত শূন্য যোগ কৰা হয়। 0.29 < 0.3 < 0.301 is the true ascending order। বিন্দুৰ পিছৰ অংকৰেহে সজালে 0.3 ক 0.29 তকৈ সৰু ধৰা হয়। পৰীক্ষা: \"0.29 < 0.3 < 0.301\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -651,8 +651,8 @@
     },
     "options": [
       {
-        "en": "4.2",
-        "as": "4.2"
+        "en": "4.3",
+        "as": "4.3"
       },
       {
         "en": "3",
@@ -663,14 +663,14 @@
         "as": "4.5"
       },
       {
-        "en": "4.3",
-        "as": "4.3"
+        "en": "4.2",
+        "as": "4.2"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply first, then add: 4.2. Correct answer: 4.2.",
-      "as": "প্ৰথম গুণ কৰি তাৰ পিছত যোগ কৰিলে 4.2 পোৱা যায়। শুদ্ধ উত্তৰ: 4.2।"
+      "en": "Multiplication comes before addition, so the product is formed first. 1.5 x 2.4 + 0.6 = 3.6 + 0.6 = 4.2. Adding first gives a different total, which is the usual order-of-operations slip. Check: \"1.5 + 2.4 = 3.9, then x 2.4 = 9.36\".",
+      "as": "যোগৰ আগে পূৰণ হয়, গতিকে প্ৰথমে গুণফল উলিওৱা হয়। 1.5 x 2.4 + 0.6 = 3.6 + 0.6 = 4.2। প্ৰথমে যোগ কৰিলে বেলেগ মুঠ আহে, যিটো ক্ৰিয়া-ক্ৰমৰ সাধাৰণ ভুল। পৰীক্ষা: \"1.5 + 2.4 = 3.9, then x 2.4 = 9.36\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -711,8 +711,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Shift the decimal point in both numbers and divide: 5. Correct answer: 5.",
-      "as": "দুয়োটা সংখ্যাত দশমিক বিন্দু স্থানান্তৰ কৰি ভাগ কৰিলে 5 পোৱা যায়। শুদ্ধ উত্তৰ: 5।"
+      "en": "Both numbers are scaled by the same power of ten so the divisor becomes whole. 4.5 / 0.9 = 5. Multiplying the two decimals instead of dividing gives 4.05. Check: \"5 x 0.9 = 4.5\".",
+      "as": "দুয়োটা সংখ্যাক একেই দশৰ ঘাতেৰে গুণি হৰক পূৰ্ণসংখ্যা কৰা হয়। 4.5 / 0.9 = 5। হৰণৰ সলনি দুয়োটা দশমিক পূৰণ কৰিলে 4.05 হয়। পৰীক্ষা: \"5 x 0.9 = 4.5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -734,12 +734,12 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "40",
         "as": "40"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "0.4",
@@ -750,10 +750,10 @@
         "as": "4.1"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply ignoring the decimal, then place the decimal point: 4. Correct answer: 4.",
-      "as": "দশমিক নধৰি গুণ কৰি পিছত দশমিক বিন্দু স্থাপন কৰিলে 4 পোৱা যায়। শুদ্ধ উত্তৰ: 4।"
+      "en": "The digits are multiplied as whole numbers and the decimal places are counted afterwards. 2.5 x 1.6 = 4. Multiplying by ten too many or too few gives a figure ten times off. Check: \"1.6 x 10 = 16\".",
+      "as": "অংকবোৰ পূৰ্ণসংখ্যা বুলি পূৰণ কৰি দশমিক স্থান পিছত গণা হয়। 2.5 x 1.6 = 4। দহৰ ঘাত বেছি বা কম ললে সংখ্যা দহগুণ সলনি হয়। পৰীক্ষা: \"1.6 x 10 = 16\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -775,26 +775,26 @@
     },
     "options": [
       {
-        "en": "3/5 < 5/8 < 2/3",
-        "as": "3/5 < 5/8 < 2/3"
+        "en": "2/3 < 5/8 < 3/5",
+        "as": "2/3 < 5/8 < 3/5"
       },
       {
         "en": "2/3 < 3/5 < 5/8",
         "as": "2/3 < 3/5 < 5/8"
       },
       {
-        "en": "2/3 < 5/8 < 3/5",
-        "as": "2/3 < 5/8 < 3/5"
+        "en": "3/5 < 5/8 < 2/3",
+        "as": "3/5 < 5/8 < 2/3"
       },
       {
         "en": "3/5 < 2/3 < 5/8",
         "as": "3/5 < 2/3 < 5/8"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Convert to decimals or like fractions; ascending order is 3/5 < 5/8 < 2/3. Correct answer: 3/5 < 5/8 < 2/3.",
-      "as": "দশমিক বা সমান হৰলৈ ৰূপান্তৰ কৰিলে ঊৰ্ধ্বক্ৰম 3/5 < 5/8 < 2/3। শুদ্ধ উত্তৰ: 3/5 < 5/8 < 2/3।"
+      "en": "Fractions are compared by their decimal values or over a common denominator. 2/3, 3/5, 5/8 in decimals is 0.6, 0.625, 0.666667, so the order is 3/5 < 5/8 < 2/3. Comparing numerators alone ignores that the denominators differ. Check: \"3/5 < 5/8 < 2/3\".",
+      "as": "ভগ্নাংশ দশমিক মানেৰে বা সাধাৰণ হৰত তুলনা কৰা হয়। 2/3, 3/5, 5/8 in decimals is 0.6, 0.625, 0.666667, so the order is 3/5 < 5/8 < 2/3। কেৱল লৱবোৰ তুলনা কৰিলে হৰবোৰ বেলেগ বুলি পাহৰি যায়। পৰীক্ষা: \"3/5 < 5/8 < 2/3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -820,8 +820,8 @@
     },
     "options": [
       {
-        "en": ">",
-        "as": ">"
+        "en": "Cannot be determined",
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
@@ -832,14 +832,14 @@
         "as": "="
       },
       {
-        "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "en": ">",
+        "as": ">"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Cross-multiply: 3 x 7 > 5 x 4, so >. Correct answer: >.",
-      "as": "ক্ৰছ-গুণ কৰিলে 3 x 7 > 5 x 4, সেয়ে >। শুদ্ধ উত্তৰ: >।"
+      "en": "Cross multiplication puts both fractions over the same denominator without changing them. 3 x 7 = 21 and 5 x 4 = 20, so 3/4 > 5/7. Comparing the numerators alone would say 5/7 is larger, which is not true here. Check: \"21 > 20\".",
+      "as": "ক্ৰছ গুণনে দুয়োটা ভগ্নাংশ একেই হৰলৈ আনে, মান নসলোৱাকৈ। 3 x 7 = 21 and 5 x 4 = 20, so 3/4 > 5/7। কেৱল লৱ তুলনা কৰিলে 5/7 ডাঙৰ বুলি ভুল হয়। পৰীক্ষা: \"21 > 20\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -876,13 +876,13 @@
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Compare digit by digit; the correct relation is >. Correct answer: >.",
-      "as": "অংক অনুসৰি তুলনা কৰিলে শুদ্ধ সম্পৰ্ক >। শুদ্ধ উত্তৰ: >।"
+      "en": "The shorter decimal is padded with a zero so both have the same number of places. 0.7 = 0.7 and 0.7 > 0.68. Reading the digits after the point as a whole number makes 0.68 look larger. Check: \"0.7 > 0.68\".",
+      "as": "চুটিটো দশমিকত শূন্য যোগ দি দুয়োটাকে একে স্থানলৈ অনা হয়। 0.7 = 0.7 and 0.7 > 0.68। বিন্দুৰ পিছৰ অংকবোৰক পূৰ্ণ সংখ্যা বুলি পঢ়িলে 0.68 ডাঙৰ যেন লাগে। পৰীক্ষা: \"0.7 > 0.68\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -905,25 +905,25 @@
     "options": [
       {
         "en": "Rs 601",
-        "as": "Rs 601"
-      },
-      {
-        "en": "Rs 599",
-        "as": "Rs 599"
-      },
-      {
-        "en": "Rs 1200",
-        "as": "Rs 1200"
+        "as": "601 টকা"
       },
       {
         "en": "Rs 600",
-        "as": "Rs 600"
+        "as": "600 টকা"
+      },
+      {
+        "en": "Rs 1200",
+        "as": "1200 টকা"
+      },
+      {
+        "en": "Rs 599",
+        "as": "599 টকা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Remaining = 2100 x (1 - 3/7) x (1 - 1/2) = Rs 600. Correct answer: Rs 600.",
-      "as": "বাকী = 2100 x (1 - 3/7) x (1 - 1/2) = 600 টকা। শুদ্ধ উত্তৰ: Rs 600।"
+      "en": "The first share is taken from the whole and the second only from what is left. Money left = 2100 x (1 - 3/7) x (1 - 1/2) = Rs 600. Taking both fractions of the original 2100 would leave Rs 150, which double-counts the first share. Check: \"Rs 2100 x 3/5 x 2/3 = Rs 600\".",
+      "as": "প্ৰথম অংশ গোটেই ধনৰ পৰা, দ্বিতীয় অংশ কেৱল বাকী থকা ধনৰ পৰা লোৱা হয়। Money left = 2100 x (1 - 3/7) x (1 - 1/2) = Rs 600। দুয়োটা ভগ্নাংশ মূল 2100 ৰ পৰাই ললে Rs 150 থাকে, তেতিয়া প্ৰথম অংশ দুবাৰ গণা হয়। পৰীক্ষা: \"Rs 2100 x 3/5 x 2/3 = Rs 600\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -956,18 +956,18 @@
         "as": "9/8"
       },
       {
-        "en": "4/9",
-        "as": "4/9"
-      },
-      {
         "en": "9/4",
         "as": "9/4"
+      },
+      {
+        "en": "4/9",
+        "as": "4/9"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Invert the divisors and multiply: 9/4. Correct answer: 9/4.",
-      "as": "ভাজকবোৰ ওলোটা কৰি গুণ কৰিলে 9/4 পোৱা যায়। শুদ্ধ উত্তৰ: 9/4।"
+      "en": "Each division by a fraction is a multiplication by its reciprocal. (5/6) / (10/21) / (7/9) = 5/6 x 21/10 x 9/7 = 9/4. Multiplying by 10/21 instead of inverting it gives the wrong chain altogether. Check: \"5/6 x 21/10 x 9/7 = 9/4\".",
+      "as": "ভগ্নাংশেৰে হৰণ কৰা মানে তাৰ ওলোটা ভগ্নাংশেৰে পূৰণ কৰা। (5/6) / (10/21) / (7/9) = 5/6 x 21/10 x 9/7 = 9/4। 10/21 ৰে গুণ কৰিলে (ওলোটা নকৰি) শৃংখলটোৱেই ভুল হয়। পৰীক্ষা: \"5/6 x 21/10 x 9/7 = 9/4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1011,8 +1011,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Multiply numerators and denominators, then cancel: 5/4. Correct answer: 5/4.",
-      "as": "লব আৰু হৰ গুণ কৰি কাটি দিলে 5/4 পোৱা যায়। শুদ্ধ উত্তৰ: 5/4।"
+      "en": "Numerators multiply together and denominators multiply together before cancelling. 4/7 x 21/8 x 5/6 = 420/336 = 5/4. Adding the numerators over a common denominator answers a different question. Check: \"4/7 x 21/8 x 5/6 = 5/4\".",
+      "as": "প্ৰথমে লৱবোৰ লগত আৰু হৰবোৰ লগত পূৰণ হয়, তাৰ পিছত কটা হয়। 4/7 x 21/8 x 5/6 = 420/336 = 5/4। সাধাৰণ হৰত লৱবোৰ যোগ কৰিলে আন প্ৰশ্নৰ উত্তৰ হয়। পৰীক্ষা: \"4/7 x 21/8 x 5/6 = 5/4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1038,26 +1038,26 @@
     },
     "options": [
       {
-        "en": "Rs 900",
-        "as": "Rs 900"
+        "en": "Rs 1200",
+        "as": "Rs 1200 টকা"
       },
       {
-        "en": "Rs 0",
-        "as": "Rs 0"
+        "en": "Rs 750",
+        "as": "Rs 750 টকা"
       },
       {
         "en": "Rs 1300",
-        "as": "Rs 1300"
+        "as": "Rs 1300 টকা"
       },
       {
-        "en": "Rs 1200",
-        "as": "Rs 1200"
+        "en": "Rs 900",
+        "as": "Rs 900 টকা"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "B's share = 2100 x 4/(3+4) = Rs 1200. Correct answer: Rs 1200.",
-      "as": "B ৰ অংশ = 2100 x 4/(3+4) = 1200 টকা। শুদ্ধ উত্তৰ: Rs 1200।"
+      "en": "A ratio divides the sum into equal parts, and B holds 4 of the 7 parts. B's share = 2100 x 4/7 = Rs 1200. Giving B the smaller number of parts would hand the larger share to A instead. Check: \"Rs 2100 x 4/7 = Rs 1200\".",
+      "as": "অনুপাতে ধনখন সমান ভাগত ভাগ কৰে, আৰু B য়ে 7 টা ভাগৰ 4 টা পায়। B's share = 2100 x 4/7 = Rs 1200। B ক সৰু সংখ্যক ভাগ দিলে ডাঙৰ অংশ A লৈ যায়। পৰীক্ষা: \"Rs 2100 x 4/7 = Rs 1200\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1086,22 +1086,22 @@
         "as": "5/6"
       },
       {
-        "en": "4/9",
-        "as": "4/9"
+        "en": "7/16",
+        "as": "7/16"
       },
       {
         "en": "11/15",
         "as": "11/15"
       },
       {
-        "en": "7/16",
-        "as": "7/16"
+        "en": "4/9",
+        "as": "4/9"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "7/16 has a denominator with only 2 and 5 as prime factors, so it terminates. Correct answer: 7/16.",
-      "as": "7/16 ৰ হৰত কেৱল 2 আৰু 5 মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়। শুদ্ধ উত্তৰ: 7/16।"
+      "en": "A fraction has a terminating decimal only when its denominator is built from 2s and 5s alone. 7/16 is the only choice whose denominator 16 has no other prime factor. The denominators in 5/6 (6), 4/9 (9), 11/15 (15) all carry a factor of 3, so their decimals repeat. Check: \"7/16 = 0.4375\".",
+      "as": "ভগ্নাংশৰ দশমিক সীমাবদ্ধ হয় কেৱল যেতিয়া হৰত কেৱল 2 আৰু 5 থাকে। 7/16 is the only choice whose denominator 16 has no other prime factor। 5/6 (6), 4/9 (9), 11/15 (15) ৰ হৰবোৰত 3 ৰ উৎপাদক আছে, গতিকে সিহঁতৰ দশমিক পুনৰাবৃত্তি হয়। পৰীক্ষা: \"7/16 = 0.4375\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1137,18 +1137,18 @@
         "as": "23/30"
       },
       {
-        "en": "38/15",
-        "as": "38/15"
-      },
-      {
         "en": "19/30",
         "as": "19/30"
+      },
+      {
+        "en": "38/15",
+        "as": "38/15"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The midpoint is (3/5 + 2/3)/2 = 19/30. Correct answer: 19/30.",
-      "as": "মধ্যবিন্দু = (3/5 + 2/3)/2 = 19/30। শুদ্ধ উত্তৰ: 19/30।"
+      "en": "A fraction between two others is found by halving their sum, which always lands inside. (3/5 + 2/3)/2 = 19/30. The other choices sit outside the pair, so averaging cannot produce them. Check: \"3/5 < 19/30 < 2/3\".",
+      "as": "দুই ভগ্নাংশৰ মাজৰ ভগ্নাংশ সিহঁতৰ যোগফলৰ আধাৰে পোৱা যায়, যি সদায় মাজত পৰে। (3/5 + 2/3)/2 = 19/30। বাকী বিকল্পবোৰ যোৰটোৰ বাহিৰত পৰে, গতিকে গড় লৈ সিহঁত পোৱা নাযায়। পৰীক্ষা: \"3/5 < 19/30 < 2/3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1190,8 +1190,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Let x = 0.6...; then 10^1x - x gives 2/3. Correct answer: 2/3.",
-      "as": "x = 0.6... ধৰি 10^1x - x কৰিলে 2/3 পোৱা যায়। শুদ্ধ উত্তৰ: 2/3।"
+      "en": "A purely repeating block is that block over as many 9s as it has digits. 0.6... = 6/9 = 2/3. Writing it over 10 treats the decimal as terminating and gives a smaller value. Check: \"2/3 x 9 = 6\".",
+      "as": "কেৱল পুনৰাবৃত্তি হোৱা খণ্ডক সিমানটা 9 ৰ ওপৰত লিখা হয় যিমান অংক আছে। 0.6... = 6/9 = 2/3। 10 ৰ ওপৰত লিখিলে দশমিক সীমাবদ্ধ বুলি ধৰা হয় আৰু সৰু মান আহে। পৰীক্ষা: \"2/3 x 9 = 6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1212,8 +1212,8 @@
     },
     "options": [
       {
-        "en": "23/7",
-        "as": "23/7"
+        "en": "7/23",
+        "as": "7/23"
       },
       {
         "en": "-23/7",
@@ -1224,14 +1224,14 @@
         "as": "30/23"
       },
       {
-        "en": "7/23",
-        "as": "7/23"
+        "en": "23/7",
+        "as": "23/7"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "3 2/7 = 23/7; reciprocal = 7/23. Correct answer: 7/23.",
-      "as": "3 2/7 = 23/7; প্ৰতিলোম = 7/23। শুদ্ধ উত্তৰ: 7/23।"
+      "en": "A mixed number is first turned into a single fraction, then turned upside down. 3 2/7 = 23/7 and its reciprocal is 7/23. Leaving it as 3 and 2/7 separately, or negating it, does not give a reciprocal. Check: \"23/7 x 7/23 = 1\".",
+      "as": "মিশ্ৰ সংখ্যাক প্ৰথমে এটা ভগ্নাংশলৈ পৰিণত কৰি ওলোটাকৈ দিয়া হয়। 3 2/7 = 23/7 and its reciprocal is 7/23। 3 আৰু 2/7 বেলেগে ৰাখিলে বা ঋণাত্মক কৰিলে ওলোটা ভগ্নাংশ নহয়। পৰীক্ষা: \"23/7 x 7/23 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1258,22 +1258,22 @@
         "as": "0.66..."
       },
       {
-        "en": "0.7...",
-        "as": "0.7..."
+        "en": "0.6...",
+        "as": "0.6..."
       },
       {
         "en": "0.65...",
         "as": "0.65..."
       },
       {
-        "en": "0.6...",
-        "as": "0.6..."
+        "en": "0.7...",
+        "as": "0.7..."
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Long division repeats the digit 6, so the decimal is 0.6.... Correct answer: 0.6....",
-      "as": "দীঘল বিভাজনত 6 পুনৰাবৃত্তি হয়, সেয়ে দশমিক 0.6...। শুদ্ধ উত্তৰ: 0.6...।"
+      "en": "Long division repeats as soon as the same remainder comes back. 2/3 = 0.6... and the remainder repeats for ever. A second digit after the first repeat, as in 0.33..., suggests the wrong period. Check: \"0.6... x 3 = 2\".",
+      "as": "একেৰাহে হৰণত একেই ভাগশেষ ঘূৰি আহিলেই অংক পুনৰাবৃত্তি হয়। 2/3 = 0.6... and the remainder repeats for ever। প্ৰথম পুনৰাবৃত্তিৰ পিছত দ্বিতীয় অংক দিলে ভুল পৰ্যায় দেখুৱায়। পৰীক্ষা: \"0.6... x 3 = 2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1304,18 +1304,18 @@
         "as": "13/8"
       },
       {
-        "en": "-3/8",
-        "as": "-3/8"
-      },
-      {
         "en": "5/8",
         "as": "5/8"
+      },
+      {
+        "en": "-3/8",
+        "as": "-3/8"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Write over 10^3 and cancel: 5/8. Correct answer: 5/8.",
-      "as": "10^3 ৰ ওপৰত লিখি কাটি দিলে 5/8 পোৱা যায়। শুদ্ধ উত্তৰ: 5/8।"
+      "en": "A terminating decimal is written over the matching power of ten and then reduced. 0.625 = 5/8. Writing it over 100 instead of 1000 shifts the value by a factor of ten. Check: \"5/8 x 8 = 0.625\".",
+      "as": "সীমাবদ্ধ দশমিকক 10 ৰ উপযুক্ত ঘাতেৰে লিখি সৰল কৰা হয়। 0.625 = 5/8। 1000 ৰ সলনি 100 ৰ ওপৰত লিখিলে মান দহগুণ সলনি হয়। পৰীক্ষা: \"5/8 x 8 = 0.625\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1354,8 +1354,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Cross-multiply: x = (3/5) x (7/6) = 7/10. Correct answer: 7/10.",
-      "as": "ক্ৰছ-গুণ কৰিলে x = (3/5) x (7/6) = 7/10। শুদ্ধ উত্তৰ: 7/10।"
+      "en": "In a proportion the cross products are equal, so x is the first fraction times the reciprocal of the second. x = 3/5 x 7/6 = 7/10. Multiplying by 6/7 instead of 7/6 inverts the second fraction wrongly. Check: \"3/5 x 7/6 = 7/10\".",
+      "as": "অনুপাতত ক্ৰছ গুণফল সমান, গতিকে x = প্ৰথম ভগ্নাংশ x দ্বিতীয়ৰ ওলোটা। x = 3/5 x 7/6 = 7/10। 7/6 ৰ সলনি 6/7 ৰে পূৰণ কৰিলে দ্বিতীয় ভগ্নাংশ ভুলভাৱে ওলোটা হয়। পৰীক্ষা: \"3/5 x 7/6 = 7/10\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1379,8 +1379,8 @@
     },
     "options": [
       {
-        "en": "13/10",
-        "as": "13/10"
+        "en": "3/10",
+        "as": "3/10"
       },
       {
         "en": "-7/10",
@@ -1391,14 +1391,14 @@
         "as": "4/5"
       },
       {
-        "en": "3/10",
-        "as": "3/10"
+        "en": "13/10",
+        "as": "13/10"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "x = 9/10 - 3/5 = 3/10. Correct answer: 3/10.",
-      "as": "x = 9/10 - 3/5 = 3/10। শুদ্ধ উত্তৰ: 3/10।"
+      "en": "One fraction is moved across the equals sign, so it changes sign. x = 9/10 - 3/5 = 3/10. Adding the two fractions instead gives 3/2, which solves x - a = b and not x + a = b. Check: \"3/5 + 3/10 = 9/10\".",
+      "as": "এটা ভগ্নাংশ সমান চিহ্নৰ আনফালে গলে চিহ্ন সলনি হয়। x = 9/10 - 3/5 = 3/10। দুয়োটা ভগ্নাংশ যোগ কৰিলে 3/2 হয়, যি x - a = b ৰ উত্তৰ। পৰীক্ষা: \"3/5 + 3/10 = 9/10\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1426,22 +1426,22 @@
         "as": "15.92"
       },
       {
-        "en": "2.2",
-        "as": "2.2"
+        "en": "11.6",
+        "as": "11.6"
       },
       {
         "en": "11.7",
         "as": "11.7"
       },
       {
-        "en": "11.6",
-        "as": "11.6"
+        "en": "2.2",
+        "as": "2.2"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Align the decimal points and compute: 11.6. Correct answer: 11.6.",
-      "as": "দশমিক বিন্দু মিলাই হিচাপ কৰিলে 11.6 পোৱা যায়। শুদ্ধ উত্তৰ: 11.6।"
+      "en": "Decimal points are lined up column by column before adding and subtracting. 9.06 + 4.7 - 2.16 = 11.6. Multiplying instead of adding, or dropping a decimal place, gives the other choices. Check: \"9.06 + 4.7 = 13.76 and 13.76 - 2.16 = 11.6\".",
+      "as": "যোগ-বিয়োগৰ আগে দশমিক বিন্দু স্তম্ভ অনুসৰি পোনকৈ ৰখা হয়। 9.06 + 4.7 - 2.16 = 11.6। যোগৰ সলনি পূৰণ কৰিলে বা দশমিক স্থান হেৰুৱালে বাকী বিকল্পবোৰ আহে। পৰীক্ষা: \"9.06 + 4.7 = 13.76 and 13.76 - 2.16 = 11.6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -1472,18 +1472,18 @@
         "as": "-1/2"
       },
       {
-        "en": "8/11",
-        "as": "8/11"
-      },
-      {
         "en": "1/2",
         "as": "1/2"
+      },
+      {
+        "en": "8/11",
+        "as": "8/11"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply the two fractions: 1/2. Correct answer: 1/2.",
-      "as": "দুয়োটা ভগ্নাংশ গুণ কৰিলে 1/2 পোৱা যায়। শুদ্ধ উত্তৰ: 1/2।"
+      "en": "\"Of\" between two fractions means multiplication, and taking a part of a part must shrink the result. 3/5 x 5/6 = 1/2. Adding the fractions gives 43/30, which answers a different question. Check: \"3/5 x 5/6 = 1/2\".",
+      "as": "দুই ভগ্নাংশৰ মাজৰ \"of\" মানে পূৰণ, আৰু অংশৰ অংশ ললে ফলাফল সৰু হবই লাগে। 3/5 x 5/6 = 1/2। ভগ্নাংশবোৰ যোগ কৰিলে 43/30 হয়, যি আন প্ৰশ্নৰ উত্তৰ। পৰীক্ষা: \"3/5 x 5/6 = 1/2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1525,8 +1525,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Compare place values; ascending order is 0.405 < 0.45 < 0.5. Correct answer: 0.405 < 0.45 < 0.5.",
-      "as": "স্থানীয় মান তুলনা কৰিলে ঊৰ্ধ্বক্ৰম 0.405 < 0.45 < 0.5। শুদ্ধ উত্তৰ: 0.405 < 0.45 < 0.5।"
+      "en": "Decimals are compared place by place, and a shorter number is padded with zeros. 0.405 < 0.45 < 0.5 is the true ascending order. Ordering by the digits after the point alone treats 0.3 as smaller than 0.29. Check: \"0.405 < 0.45 < 0.5\".",
+      "as": "দশমিক স্থান অনুসৰি তুলনা কৰা হয়, আৰু চুটি সংখ্যাত শূন্য যোগ কৰা হয়। 0.405 < 0.45 < 0.5 is the true ascending order। বিন্দুৰ পিছৰ অংকৰেহে সজালে 0.3 ক 0.29 তকৈ সৰু ধৰা হয়। পৰীক্ষা: \"0.405 < 0.45 < 0.5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -1549,8 +1549,8 @@
     },
     "options": [
       {
-        "en": "2.8",
-        "as": "2.8"
+        "en": "4.4",
+        "as": "4.4"
       },
       {
         "en": "4.65",
@@ -1561,14 +1561,14 @@
         "as": "4.5"
       },
       {
-        "en": "4.4",
-        "as": "4.4"
+        "en": "2.8",
+        "as": "2.8"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply first, then add: 4.4. Correct answer: 4.4.",
-      "as": "প্ৰথম গুণ কৰি তাৰ পিছত যোগ কৰিলে 4.4 পোৱা যায়। শুদ্ধ উত্তৰ: 4.4।"
+      "en": "Multiplication comes before addition, so the product is formed first. 2.25 x 1.6 + 0.8 = 3.6 + 0.8 = 4.4. Adding first gives a different total, which is the usual order-of-operations slip. Check: \"2.25 + 1.6 = 3.85, then x 1.6 = 6.16\".",
+      "as": "যোগৰ আগে পূৰণ হয়, গতিকে প্ৰথমে গুণফল উলিওৱা হয়। 2.25 x 1.6 + 0.8 = 3.6 + 0.8 = 4.4। প্ৰথমে যোগ কৰিলে বেলেগ মুঠ আহে, যিটো ক্ৰিয়া-ক্ৰমৰ সাধাৰণ ভুল। পৰীক্ষা: \"2.25 + 1.6 = 3.85, then x 1.6 = 6.16\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -1595,22 +1595,22 @@
         "as": "5.76"
       },
       {
-        "en": "0.1111111111",
-        "as": "0.1111111111"
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "9.1",
         "as": "9.1"
       },
       {
-        "en": "9",
-        "as": "9"
+        "en": "0.1111111111",
+        "as": "0.1111111111"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Shift the decimal point in both numbers and divide: 9. Correct answer: 9.",
-      "as": "দুয়োটা সংখ্যাত দশমিক বিন্দু স্থানান্তৰ কৰি ভাগ কৰিলে 9 পোৱা যায়। শুদ্ধ উত্তৰ: 9।"
+      "en": "Both numbers are scaled by the same power of ten so the divisor becomes whole. 7.2 / 0.8 = 9. Multiplying the two decimals instead of dividing gives 5.76. Check: \"9 x 0.8 = 7.2\".",
+      "as": "দুয়োটা সংখ্যাক একেই দশৰ ঘাতেৰে গুণি হৰক পূৰ্ণসংখ্যা কৰা হয়। 7.2 / 0.8 = 9। হৰণৰ সলনি দুয়োটা দশমিক পূৰণ কৰিলে 5.76 হয়। পৰীক্ষা: \"9 x 0.8 = 7.2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -1640,18 +1640,18 @@
         "as": "0.03"
       },
       {
-        "en": "1.15",
-        "as": "1.15"
-      },
-      {
         "en": "0.3",
         "as": "0.3"
+      },
+      {
+        "en": "1.15",
+        "as": "1.15"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply ignoring the decimal, then place the decimal point: 0.3. Correct answer: 0.3.",
-      "as": "দশমিক নধৰি গুণ কৰি পিছত দশমিক বিন্দু স্থাপন কৰিলে 0.3 পোৱা যায়। শুদ্ধ উত্তৰ: 0.3।"
+      "en": "The digits are multiplied as whole numbers and the decimal places are counted afterwards. 0.75 x 0.4 = 0.3. Multiplying by ten too many or too few gives a figure ten times off. Check: \"0.4 x 10 = 4\".",
+      "as": "অংকবোৰ পূৰ্ণসংখ্যা বুলি পূৰণ কৰি দশমিক স্থান পিছত গণা হয়। 0.75 x 0.4 = 0.3। দহৰ ঘাত বেছি বা কম ললে সংখ্যা দহগুণ সলনি হয়। পৰীক্ষা: \"0.4 x 10 = 4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -1691,8 +1691,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Convert to decimals or like fractions; ascending order is 3/4 < 7/9 < 4/5. Correct answer: 3/4 < 7/9 < 4/5.",
-      "as": "দশমিক বা সমান হৰলৈ ৰূপান্তৰ কৰিলে ঊৰ্ধ্বক্ৰম 3/4 < 7/9 < 4/5। শুদ্ধ উত্তৰ: 3/4 < 7/9 < 4/5।"
+      "en": "Fractions are compared by their decimal values or over a common denominator. 3/4, 4/5, 7/9 in decimals is 0.75, 0.777778, 0.8, so the order is 3/4 < 7/9 < 4/5. Comparing numerators alone ignores that the denominators differ. Check: \"3/4 < 7/9 < 4/5\".",
+      "as": "ভগ্নাংশ দশমিক মানেৰে বা সাধাৰণ হৰত তুলনা কৰা হয়। 3/4, 4/5, 7/9 in decimals is 0.75, 0.777778, 0.8, so the order is 3/4 < 7/9 < 4/5। কেৱল লৱবোৰ তুলনা কৰিলে হৰবোৰ বেলেগ বুলি পাহৰি যায়। পৰীক্ষা: \"3/4 < 7/9 < 4/5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1718,8 +1718,8 @@
     },
     "options": [
       {
-        "en": ">",
-        "as": ">"
+        "en": "<",
+        "as": "<"
       },
       {
         "en": "=",
@@ -1727,17 +1727,17 @@
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "<",
-        "as": "<"
+        "en": ">",
+        "as": ">"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Cross-multiply: 7 x 6 < 5 x 9, so <. Correct answer: <.",
-      "as": "ক্ৰছ-গুণ কৰিলে 7 x 6 < 5 x 9, সেয়ে <। শুদ্ধ উত্তৰ: <।"
+      "en": "Cross multiplication puts both fractions over the same denominator without changing them. 7 x 6 = 42 and 5 x 9 = 45, so 7/9 < 5/6. Comparing the numerators alone would say 5/6 is larger, which is not true here. Check: \"42 < 45\".",
+      "as": "ক্ৰছ গুণনে দুয়োটা ভগ্নাংশ একেই হৰলৈ আনে, মান নসলোৱাকৈ। 7 x 6 = 42 and 5 x 9 = 45, so 7/9 < 5/6। কেৱল লৱ তুলনা কৰিলে 5/6 ডাঙৰ বুলি ভুল হয়। পৰীক্ষা: \"42 < 45\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1765,22 +1765,22 @@
         "as": ">"
       },
       {
-        "en": "=",
-        "as": "="
+        "en": "<",
+        "as": "<"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "<",
-        "as": "<"
+        "en": "=",
+        "as": "="
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Compare digit by digit; the correct relation is <. Correct answer: <.",
-      "as": "অংক অনুসৰি তুলনা কৰিলে শুদ্ধ সম্পৰ্ক <। শুদ্ধ উত্তৰ: <।"
+      "en": "The shorter decimal is padded with a zero so both have the same number of places. 0.45 = 0.45 and 0.45 < 0.5. Reading the digits after the point as a whole number makes 0.68 look larger. Check: \"0.45 < 0.5\".",
+      "as": "চুটিটো দশমিকত শূন্য যোগ দি দুয়োটাকে একে স্থানলৈ অনা হয়। 0.45 = 0.45 and 0.45 < 0.5। বিন্দুৰ পিছৰ অংকবোৰক পূৰ্ণ সংখ্যা বুলি পঢ়িলে 0.68 ডাঙৰ যেন লাগে। পৰীক্ষা: \"0.45 < 0.5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -1803,25 +1803,25 @@
     "options": [
       {
         "en": "Rs 449",
-        "as": "Rs 449"
+        "as": "449 টকা"
       },
       {
         "en": "Rs 900",
-        "as": "Rs 900"
+        "as": "900 টকা"
       },
       {
         "en": "Rs 450",
-        "as": "Rs 450"
+        "as": "450 টকা"
       },
       {
         "en": "Rs 451",
-        "as": "Rs 451"
+        "as": "451 টকা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Remaining = 1800 x (1 - 1/4) x (1 - 2/3) = Rs 450. Correct answer: Rs 450.",
-      "as": "বাকী = 1800 x (1 - 1/4) x (1 - 2/3) = 450 টকা। শুদ্ধ উত্তৰ: Rs 450।"
+      "en": "The first share is taken from the whole and the second only from what is left. Money left = 1800 x (1 - 1/4) x (1 - 2/3) = Rs 450. Taking both fractions of the original 1800 would leave Rs 150, which double-counts the first share. Check: \"Rs 1800 x 3/5 x 2/3 = Rs 450\".",
+      "as": "প্ৰথম অংশ গোটেই ধনৰ পৰা, দ্বিতীয় অংশ কেৱল বাকী থকা ধনৰ পৰা লোৱা হয়। Money left = 1800 x (1 - 1/4) x (1 - 2/3) = Rs 450। দুয়োটা ভগ্নাংশ মূল 1800 ৰ পৰাই ললে Rs 150 থাকে, তেতিয়া প্ৰথম অংশ দুবাৰ গণা হয়। পৰীক্ষা: \"Rs 1800 x 3/5 x 2/3 = Rs 450\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1854,18 +1854,18 @@
         "as": "16/25"
       },
       {
-        "en": "25/16",
-        "as": "25/16"
-      },
-      {
         "en": "25/8",
         "as": "25/8"
+      },
+      {
+        "en": "25/16",
+        "as": "25/16"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Invert the divisors and multiply: 25/16. Correct answer: 25/16.",
-      "as": "ভাজকবোৰ ওলোটা কৰি গুণ কৰিলে 25/16 পোৱা যায়। শুদ্ধ উত্তৰ: 25/16।"
+      "en": "Each division by a fraction is a multiplication by its reciprocal. (2/3) / (4/5) / (8/15) = 2/3 x 5/4 x 15/8 = 25/16. Multiplying by 4/5 instead of inverting it gives the wrong chain altogether. Check: \"2/3 x 5/4 x 15/8 = 25/16\".",
+      "as": "ভগ্নাংশেৰে হৰণ কৰা মানে তাৰ ওলোটা ভগ্নাংশেৰে পূৰণ কৰা। (2/3) / (4/5) / (8/15) = 2/3 x 5/4 x 15/8 = 25/16। 4/5 ৰে গুণ কৰিলে (ওলোটা নকৰি) শৃংখলটোৱেই ভুল হয়। পৰীক্ষা: \"2/3 x 5/4 x 15/8 = 25/16\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1891,26 +1891,26 @@
     },
     "options": [
       {
-        "en": "3/16",
-        "as": "3/16"
+        "en": "3/8",
+        "as": "3/8"
       },
       {
         "en": "11/8",
         "as": "11/8"
       },
       {
-        "en": "3/8",
-        "as": "3/8"
+        "en": "3/16",
+        "as": "3/16"
       },
       {
         "en": "3/4",
         "as": "3/4"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply numerators and denominators, then cancel: 3/8. Correct answer: 3/8.",
-      "as": "লব আৰু হৰ গুণ কৰি কাটি দিলে 3/8 পোৱা যায়। শুদ্ধ উত্তৰ: 3/8।"
+      "en": "Numerators multiply together and denominators multiply together before cancelling. 5/8 x 12/15 x 3/4 = 180/480 = 3/8. Adding the numerators over a common denominator answers a different question. Check: \"5/8 x 12/15 x 3/4 = 3/8\".",
+      "as": "প্ৰথমে লৱবোৰ লগত আৰু হৰবোৰ লগত পূৰণ হয়, তাৰ পিছত কটা হয়। 5/8 x 12/15 x 3/4 = 180/480 = 3/8। সাধাৰণ হৰত লৱবোৰ যোগ কৰিলে আন প্ৰশ্নৰ উত্তৰ হয়। পৰীক্ষা: \"5/8 x 12/15 x 3/4 = 3/8\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -1936,26 +1936,26 @@
     },
     "options": [
       {
-        "en": "Rs 0",
-        "as": "Rs 0"
-      },
-      {
-        "en": "Rs 1450",
-        "as": "Rs 1450"
+        "en": "Rs 600",
+        "as": "Rs 600 টকা"
       },
       {
         "en": "Rs 1350",
-        "as": "Rs 1350"
+        "as": "Rs 1350 টকা"
+      },
+      {
+        "en": "Rs 1450",
+        "as": "Rs 1450 টকা"
       },
       {
         "en": "Rs 450",
-        "as": "Rs 450"
+        "as": "Rs 450 টকা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "B's share = 1800 x 3/(1+3) = Rs 1350. Correct answer: Rs 1350.",
-      "as": "B ৰ অংশ = 1800 x 3/(1+3) = 1350 টকা। শুদ্ধ উত্তৰ: Rs 1350।"
+      "en": "A ratio divides the sum into equal parts, and B holds 3 of the 4 parts. B's share = 1800 x 3/4 = Rs 1350. Giving B the smaller number of parts would hand the larger share to A instead. Check: \"Rs 1800 x 3/4 = Rs 1350\".",
+      "as": "অনুপাতে ধনখন সমান ভাগত ভাগ কৰে, আৰু B য়ে 4 টা ভাগৰ 3 টা পায়। B's share = 1800 x 3/4 = Rs 1350। B ক সৰু সংখ্যক ভাগ দিলে ডাঙৰ অংশ A লৈ যায়। পৰীক্ষা: \"Rs 1800 x 3/4 = Rs 1350\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -1998,8 +1998,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "3/20 has a denominator with only 2 and 5 as prime factors, so it terminates. Correct answer: 3/20.",
-      "as": "3/20 ৰ হৰত কেৱল 2 আৰু 5 মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়। শুদ্ধ উত্তৰ: 3/20।"
+      "en": "A fraction has a terminating decimal only when its denominator is built from 2s and 5s alone. 3/20 is the only choice whose denominator 20 has no other prime factor. The denominators in 5/9 (9), 7/12 (12), 2/7 (7) all carry a factor of 3, so their decimals repeat. Check: \"3/20 = 0.15\".",
+      "as": "ভগ্নাংশৰ দশমিক সীমাবদ্ধ হয় কেৱল যেতিয়া হৰত কেৱল 2 আৰু 5 থাকে। 3/20 is the only choice whose denominator 20 has no other prime factor। 5/9 (9), 7/12 (12), 2/7 (7) ৰ হৰবোৰত 3 ৰ উৎপাদক আছে, গতিকে সিহঁতৰ দশমিক পুনৰাবৃত্তি হয়। পৰীক্ষা: \"3/20 = 0.15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2035,18 +2035,18 @@
         "as": "11/4"
       },
       {
-        "en": "11/16",
-        "as": "11/16"
-      },
-      {
         "en": "21/40",
         "as": "21/40"
+      },
+      {
+        "en": "11/16",
+        "as": "11/16"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The midpoint is (5/8 + 3/4)/2 = 11/16. Correct answer: 11/16.",
-      "as": "মধ্যবিন্দু = (5/8 + 3/4)/2 = 11/16। শুদ্ধ উত্তৰ: 11/16।"
+      "en": "A fraction between two others is found by halving their sum, which always lands inside. (5/8 + 3/4)/2 = 11/16. The other choices sit outside the pair, so averaging cannot produce them. Check: \"5/8 < 11/16 < 3/4\".",
+      "as": "দুই ভগ্নাংশৰ মাজৰ ভগ্নাংশ সিহঁতৰ যোগফলৰ আধাৰে পোৱা যায়, যি সদায় মাজত পৰে। (5/8 + 3/4)/2 = 11/16। বাকী বিকল্পবোৰ যোৰটোৰ বাহিৰত পৰে, গতিকে গড় লৈ সিহঁত পোৱা নাযায়। পৰীক্ষা: \"5/8 < 11/16 < 3/4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2070,26 +2070,26 @@
     },
     "options": [
       {
-        "en": "3/100",
-        "as": "3/100"
+        "en": "3/11",
+        "as": "3/11"
       },
       {
         "en": "14/11",
         "as": "14/11"
       },
       {
-        "en": "3/11",
-        "as": "3/11"
+        "en": "3/100",
+        "as": "3/100"
       },
       {
         "en": "27/100",
         "as": "27/100"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Let x = 0.27...; then 10^2x - x gives 3/11. Correct answer: 3/11.",
-      "as": "x = 0.27... ধৰি 10^2x - x কৰিলে 3/11 পোৱা যায়। শুদ্ধ উত্তৰ: 3/11।"
+      "en": "A purely repeating block is that block over as many 9s as it has digits. 0.27... = 27/99 = 3/11. Writing it over 100 treats the decimal as terminating and gives a smaller value. Check: \"3/11 x 99 = 27\".",
+      "as": "কেৱল পুনৰাবৃত্তি হোৱা খণ্ডক সিমানটা 9 ৰ ওপৰত লিখা হয় যিমান অংক আছে। 0.27... = 27/99 = 3/11। 100 ৰ ওপৰত লিখিলে দশমিক সীমাবদ্ধ বুলি ধৰা হয় আৰু সৰু মান আহে। পৰীক্ষা: \"3/11 x 99 = 27\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2114,22 +2114,22 @@
         "as": "-41/9"
       },
       {
-        "en": "50/41",
-        "as": "50/41"
-      },
-      {
         "en": "9/41",
         "as": "9/41"
+      },
+      {
+        "en": "50/41",
+        "as": "50/41"
       },
       {
         "en": "41/9",
         "as": "41/9"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "4 5/9 = 41/9; reciprocal = 9/41. Correct answer: 9/41.",
-      "as": "4 5/9 = 41/9; প্ৰতিলোম = 9/41। শুদ্ধ উত্তৰ: 9/41।"
+      "en": "A mixed number is first turned into a single fraction, then turned upside down. 4 5/9 = 41/9 and its reciprocal is 9/41. Leaving it as 4 and 5/9 separately, or negating it, does not give a reciprocal. Check: \"41/9 x 9/41 = 1\".",
+      "as": "মিশ্ৰ সংখ্যাক প্ৰথমে এটা ভগ্নাংশলৈ পৰিণত কৰি ওলোটাকৈ দিয়া হয়। 4 5/9 = 41/9 and its reciprocal is 9/41। 4 আৰু 5/9 বেলেগে ৰাখিলে বা ঋণাত্মক কৰিলে ওলোটা ভগ্নাংশ নহয়। পৰীক্ষা: \"41/9 x 9/41 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2170,8 +2170,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Long division repeats the digit 142857, so the decimal is 0.142857.... Correct answer: 0.142857....",
-      "as": "দীঘল বিভাজনত 142857 পুনৰাবৃত্তি হয়, সেয়ে দশমিক 0.142857...। শুদ্ধ উত্তৰ: 0.142857...।"
+      "en": "Long division repeats as soon as the same remainder comes back. 1/7 = 0.142857... and the remainder repeats for ever. A second digit after the first repeat, as in 0.33..., suggests the wrong period. Check: \"0.142857... x 7 = 1\".",
+      "as": "একেৰাহে হৰণত একেই ভাগশেষ ঘূৰি আহিলেই অংক পুনৰাবৃত্তি হয়। 1/7 = 0.142857... and the remainder repeats for ever। প্ৰথম পুনৰাবৃত্তিৰ পিছত দ্বিতীয় অংক দিলে ভুল পৰ্যায় দেখুৱায়। পৰীক্ষা: \"0.142857... x 7 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2202,18 +2202,18 @@
         "as": "-13/16"
       },
       {
-        "en": "3/16",
-        "as": "3/16"
-      },
-      {
         "en": "19/100",
         "as": "19/100"
+      },
+      {
+        "en": "3/16",
+        "as": "3/16"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Write over 10^4 and cancel: 3/16. Correct answer: 3/16.",
-      "as": "10^4 ৰ ওপৰত লিখি কাটি দিলে 3/16 পোৱা যায়। শুদ্ধ উত্তৰ: 3/16।"
+      "en": "A terminating decimal is written over the matching power of ten and then reduced. 0.1875 = 3/16. Writing it over 100 instead of 1000 shifts the value by a factor of ten. Check: \"3/16 x 16 = 0.1875\".",
+      "as": "সীমাবদ্ধ দশমিকক 10 ৰ উপযুক্ত ঘাতেৰে লিখি সৰল কৰা হয়। 0.1875 = 3/16। 1000 ৰ সলনি 100 ৰ ওপৰত লিখিলে মান দহগুণ সলনি হয়। পৰীক্ষা: \"3/16 x 16 = 0.1875\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2234,26 +2234,26 @@
     },
     "options": [
       {
-        "en": "-7/16",
-        "as": "-7/16"
+        "en": "9/16",
+        "as": "9/16"
       },
       {
         "en": "25/36",
         "as": "25/36"
       },
       {
-        "en": "9/16",
-        "as": "9/16"
+        "en": "-7/16",
+        "as": "-7/16"
       },
       {
         "en": "25/16",
         "as": "25/16"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Cross-multiply: x = (5/8) x (9/10) = 9/16. Correct answer: 9/16.",
-      "as": "ক্ৰছ-গুণ কৰিলে x = (5/8) x (9/10) = 9/16। শুদ্ধ উত্তৰ: 9/16।"
+      "en": "In a proportion the cross products are equal, so x is the first fraction times the reciprocal of the second. x = 5/8 x 9/10 = 9/16. Multiplying by 10/9 instead of 9/10 inverts the second fraction wrongly. Check: \"5/8 x 9/10 = 9/16\".",
+      "as": "অনুপাতত ক্ৰছ গুণফল সমান, গতিকে x = প্ৰথম ভগ্নাংশ x দ্বিতীয়ৰ ওলোটা। x = 5/8 x 9/10 = 9/16। 9/10 ৰ সলনি 10/9 ৰে পূৰণ কৰিলে দ্বিতীয় ভগ্নাংশ ভুলভাৱে ওলোটা হয়। পৰীক্ষা: \"5/8 x 9/10 = 9/16\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2281,22 +2281,22 @@
         "as": "-11/12"
       },
       {
-        "en": "8/9",
-        "as": "8/9"
-      },
-      {
         "en": "1/12",
         "as": "1/12"
+      },
+      {
+        "en": "8/9",
+        "as": "8/9"
       },
       {
         "en": "13/12",
         "as": "13/12"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "x = 11/12 - 5/6 = 1/12. Correct answer: 1/12.",
-      "as": "x = 11/12 - 5/6 = 1/12। শুদ্ধ উত্তৰ: 1/12।"
+      "en": "One fraction is moved across the equals sign, so it changes sign. x = 11/12 - 5/6 = 1/12. Adding the two fractions instead gives 7/4, which solves x - a = b and not x + a = b. Check: \"5/6 + 1/12 = 11/12\".",
+      "as": "এটা ভগ্নাংশ সমান চিহ্নৰ আনফালে গলে চিহ্ন সলনি হয়। x = 11/12 - 5/6 = 1/12। দুয়োটা ভগ্নাংশ যোগ কৰিলে 7/4 হয়, যি x - a = b ৰ উত্তৰ। পৰীক্ষা: \"5/6 + 1/12 = 11/12\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2338,8 +2338,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Align the decimal points and compute: 20. Correct answer: 20.",
-      "as": "দশমিক বিন্দু মিলাই হিচাপ কৰিলে 20 পোৱা যায়। শুদ্ধ উত্তৰ: 20।"
+      "en": "Decimal points are lined up column by column before adding and subtracting. 15.75 + 8.9 - 4.65 = 20. Multiplying instead of adding, or dropping a decimal place, gives the other choices. Check: \"15.75 + 8.9 = 24.65 and 24.65 - 4.65 = 20\".",
+      "as": "যোগ-বিয়োগৰ আগে দশমিক বিন্দু স্তম্ভ অনুসৰি পোনকৈ ৰখা হয়। 15.75 + 8.9 - 4.65 = 20। যোগৰ সলনি পূৰণ কৰিলে বা দশমিক স্থান হেৰুৱালে বাকী বিকল্পবোৰ আহে। পৰীক্ষা: \"15.75 + 8.9 = 24.65 and 24.65 - 4.65 = 20\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -2370,18 +2370,18 @@
         "as": "11/15"
       },
       {
-        "en": "1/2",
-        "as": "1/2"
-      },
-      {
         "en": "3/2",
         "as": "3/2"
+      },
+      {
+        "en": "1/2",
+        "as": "1/2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply the two fractions: 1/2. Correct answer: 1/2.",
-      "as": "দুয়োটা ভগ্নাংশ গুণ কৰিলে 1/2 পোৱা যায়। শুদ্ধ উত্তৰ: 1/2।"
+      "en": "\"Of\" between two fractions means multiplication, and taking a part of a part must shrink the result. 4/7 x 7/8 = 1/2. Adding the fractions gives 81/56, which answers a different question. Check: \"4/7 x 7/8 = 1/2\".",
+      "as": "দুই ভগ্নাংশৰ মাজৰ \"of\" মানে পূৰণ, আৰু অংশৰ অংশ ললে ফলাফল সৰু হবই লাগে। 4/7 x 7/8 = 1/2। ভগ্নাংশবোৰ যোগ কৰিলে 81/56 হয়, যি আন প্ৰশ্নৰ উত্তৰ। পৰীক্ষা: \"4/7 x 7/8 = 1/2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2405,26 +2405,26 @@
     },
     "options": [
       {
-        "en": "1.2 < 1.201 < 1.19",
-        "as": "1.2 < 1.201 < 1.19"
+        "en": "1.19 < 1.2 < 1.201",
+        "as": "1.19 < 1.2 < 1.201"
       },
       {
         "en": "1.19 < 1.201 < 1.2",
         "as": "1.19 < 1.201 < 1.2"
       },
       {
-        "en": "1.19 < 1.2 < 1.201",
-        "as": "1.19 < 1.2 < 1.201"
+        "en": "1.2 < 1.201 < 1.19",
+        "as": "1.2 < 1.201 < 1.19"
       },
       {
         "en": "1.2 < 1.19 < 1.201",
         "as": "1.2 < 1.19 < 1.201"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Compare place values; ascending order is 1.19 < 1.2 < 1.201. Correct answer: 1.19 < 1.2 < 1.201.",
-      "as": "স্থানীয় মান তুলনা কৰিলে ঊৰ্ধ্বক্ৰম 1.19 < 1.2 < 1.201। শুদ্ধ উত্তৰ: 1.19 < 1.2 < 1.201।"
+      "en": "Decimals are compared place by place, and a shorter number is padded with zeros. 1.19 < 1.2 < 1.201 is the true ascending order. Ordering by the digits after the point alone treats 0.3 as smaller than 0.29. Check: \"1.19 < 1.2 < 1.201\".",
+      "as": "দশমিক স্থান অনুসৰি তুলনা কৰা হয়, আৰু চুটি সংখ্যাত শূন্য যোগ কৰা হয়। 1.19 < 1.2 < 1.201 is the true ascending order। বিন্দুৰ পিছৰ অংকৰেহে সজালে 0.3 ক 0.29 তকৈ সৰু ধৰা হয়। পৰীক্ষা: \"1.19 < 1.2 < 1.201\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -2451,22 +2451,22 @@
         "as": "5.35"
       },
       {
-        "en": "3.9",
-        "as": "3.9"
-      },
-      {
         "en": "3.8",
         "as": "3.8"
+      },
+      {
+        "en": "3.9",
+        "as": "3.9"
       },
       {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Multiply first, then add: 3.8. Correct answer: 3.8.",
-      "as": "প্ৰথম গুণ কৰি তাৰ পিছত যোগ কৰিলে 3.8 পোৱা যায়। শুদ্ধ উত্তৰ: 3.8।"
+      "en": "Multiplication comes before addition, so the product is formed first. 3.2 x 0.75 + 1.4 = 2.4 + 1.4 = 3.8. Adding first gives a different total, which is the usual order-of-operations slip. Check: \"3.2 + 0.75 = 3.95, then x 0.75 = 2.9625\".",
+      "as": "যোগৰ আগে পূৰণ হয়, গতিকে প্ৰথমে গুণফল উলিওৱা হয়। 3.2 x 0.75 + 1.4 = 2.4 + 1.4 = 3.8। প্ৰথমে যোগ কৰিলে বেলেগ মুঠ আহে, যিটো ক্ৰিয়া-ক্ৰমৰ সাধাৰণ ভুল। পৰীক্ষা: \"3.2 + 0.75 = 3.95, then x 0.75 = 2.9625\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -2507,8 +2507,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Shift the decimal point in both numbers and divide: 2.5. Correct answer: 2.5.",
-      "as": "দুয়োটা সংখ্যাত দশমিক বিন্দু স্থানান্তৰ কৰি ভাগ কৰিলে 2.5 পোৱা যায়। শুদ্ধ উত্তৰ: 2.5।"
+      "en": "Both numbers are scaled by the same power of ten so the divisor becomes whole. 6.25 / 2.5 = 2.5. Multiplying the two decimals instead of dividing gives 15.625. Check: \"2.5 x 2.5 = 6.25\".",
+      "as": "দুয়োটা সংখ্যাক একেই দশৰ ঘাতেৰে গুণি হৰক পূৰ্ণসংখ্যা কৰা হয়। 6.25 / 2.5 = 2.5। হৰণৰ সলনি দুয়োটা দশমিক পূৰণ কৰিলে 15.625 হয়। পৰীক্ষা: \"2.5 x 2.5 = 6.25\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -2538,18 +2538,18 @@
         "as": "5.45"
       },
       {
-        "en": "7.2",
-        "as": "7.2"
-      },
-      {
         "en": "72",
         "as": "72"
+      },
+      {
+        "en": "7.2",
+        "as": "7.2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply ignoring the decimal, then place the decimal point: 7.2. Correct answer: 7.2.",
-      "as": "দশমিক নধৰি গুণ কৰি পিছত দশমিক বিন্দু স্থাপন কৰিলে 7.2 পোৱা যায়। শুদ্ধ উত্তৰ: 7.2।"
+      "en": "The digits are multiplied as whole numbers and the decimal places are counted afterwards. 3.2 x 2.25 = 7.2. Multiplying by ten too many or too few gives a figure ten times off. Check: \"2.25 x 10 = 22.5\".",
+      "as": "অংকবোৰ পূৰ্ণসংখ্যা বুলি পূৰণ কৰি দশমিক স্থান পিছত গণা হয়। 3.2 x 2.25 = 7.2। দহৰ ঘাত বেছি বা কম ললে সংখ্যা দহগুণ সলনি হয়। পৰীক্ষা: \"2.25 x 10 = 22.5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -2571,26 +2571,26 @@
     },
     "options": [
       {
-        "en": "5/6 < 8/11 < 7/9",
-        "as": "5/6 < 8/11 < 7/9"
+        "en": "8/11 < 7/9 < 5/6",
+        "as": "8/11 < 7/9 < 5/6"
       },
       {
         "en": "7/9 < 5/6 < 8/11",
         "as": "7/9 < 5/6 < 8/11"
       },
       {
-        "en": "8/11 < 7/9 < 5/6",
-        "as": "8/11 < 7/9 < 5/6"
+        "en": "5/6 < 8/11 < 7/9",
+        "as": "5/6 < 8/11 < 7/9"
       },
       {
         "en": "5/6 < 7/9 < 8/11",
         "as": "5/6 < 7/9 < 8/11"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Convert to decimals or like fractions; ascending order is 8/11 < 7/9 < 5/6. Correct answer: 8/11 < 7/9 < 5/6.",
-      "as": "দশমিক বা সমান হৰলৈ ৰূপান্তৰ কৰিলে ঊৰ্ধ্বক্ৰম 8/11 < 7/9 < 5/6। শুদ্ধ উত্তৰ: 8/11 < 7/9 < 5/6।"
+      "en": "Fractions are compared by their decimal values or over a common denominator. 5/6, 7/9, 8/11 in decimals is 0.727273, 0.777778, 0.833333, so the order is 8/11 < 7/9 < 5/6. Comparing numerators alone ignores that the denominators differ. Check: \"8/11 < 7/9 < 5/6\".",
+      "as": "ভগ্নাংশ দশমিক মানেৰে বা সাধাৰণ হৰত তুলনা কৰা হয়। 5/6, 7/9, 8/11 in decimals is 0.727273, 0.777778, 0.833333, so the order is 8/11 < 7/9 < 5/6। কেৱল লৱবোৰ তুলনা কৰিলে হৰবোৰ বেলেগ বুলি পাহৰি যায়। পৰীক্ষা: \"8/11 < 7/9 < 5/6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2620,22 +2620,22 @@
         "as": "="
       },
       {
-        "en": "Cannot be determined",
-        "as": "Cannot be determined"
-      },
-      {
         "en": ">",
         "as": ">"
+      },
+      {
+        "en": "Cannot be determined",
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
         "as": "<"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Cross-multiply: 8 x 10 > 7 x 11, so >. Correct answer: >.",
-      "as": "ক্ৰছ-গুণ কৰিলে 8 x 10 > 7 x 11, সেয়ে >। শুদ্ধ উত্তৰ: >।"
+      "en": "Cross multiplication puts both fractions over the same denominator without changing them. 8 x 10 = 80 and 7 x 11 = 77, so 8/11 > 7/10. Comparing the numerators alone would say 7/10 is larger, which is not true here. Check: \"80 > 77\".",
+      "as": "ক্ৰছ গুণনে দুয়োটা ভগ্নাংশ একেই হৰলৈ আনে, মান নসলোৱাকৈ। 8 x 10 = 80 and 7 x 11 = 77, so 8/11 > 7/10। কেৱল লৱ তুলনা কৰিলে 7/10 ডাঙৰ বুলি ভুল হয়। পৰীক্ষা: \"80 > 77\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2664,7 +2664,7 @@
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
@@ -2677,8 +2677,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Compare digit by digit; the correct relation is <. Correct answer: <.",
-      "as": "অংক অনুসৰি তুলনা কৰিলে শুদ্ধ সম্পৰ্ক <। শুদ্ধ উত্তৰ: <।"
+      "en": "The shorter decimal is padded with a zero so both have the same number of places. 1.09 = 1.09 and 1.09 < 1.1. Reading the digits after the point as a whole number makes 0.68 look larger. Check: \"1.09 < 1.1\".",
+      "as": "চুটিটো দশমিকত শূন্য যোগ দি দুয়োটাকে একে স্থানলৈ অনা হয়। 1.09 = 1.09 and 1.09 < 1.1। বিন্দুৰ পিছৰ অংকবোৰক পূৰ্ণ সংখ্যা বুলি পঢ়িলে 0.68 ডাঙৰ যেন লাগে। পৰীক্ষা: \"1.09 < 1.1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -2701,25 +2701,25 @@
     "options": [
       {
         "en": "Rs 1200",
-        "as": "Rs 1200"
-      },
-      {
-        "en": "Rs 600",
-        "as": "Rs 600"
-      },
-      {
-        "en": "Rs 601",
-        "as": "Rs 601"
+        "as": "1200 টকা"
       },
       {
         "en": "Rs 599",
-        "as": "Rs 599"
+        "as": "599 টকা"
+      },
+      {
+        "en": "Rs 601",
+        "as": "601 টকা"
+      },
+      {
+        "en": "Rs 600",
+        "as": "600 টকা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Remaining = 2400 x (1 - 2/3) x (1 - 1/4) = Rs 600. Correct answer: Rs 600.",
-      "as": "বাকী = 2400 x (1 - 2/3) x (1 - 1/4) = 600 টকা। শুদ্ধ উত্তৰ: Rs 600।"
+      "en": "The first share is taken from the whole and the second only from what is left. Money left = 2400 x (1 - 2/3) x (1 - 1/4) = Rs 600. Taking both fractions of the original 2400 would leave Rs 200, which double-counts the first share. Check: \"Rs 2400 x 3/5 x 2/3 = Rs 600\".",
+      "as": "প্ৰথম অংশ গোটেই ধনৰ পৰা, দ্বিতীয় অংশ কেৱল বাকী থকা ধনৰ পৰা লোৱা হয়। Money left = 2400 x (1 - 2/3) x (1 - 1/4) = Rs 600। দুয়োটা ভগ্নাংশ মূল 2400 ৰ পৰাই ললে Rs 200 থাকে, তেতিয়া প্ৰথম অংশ দুবাৰ গণা হয়। পৰীক্ষা: \"Rs 2400 x 3/5 x 2/3 = Rs 600\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2744,12 +2744,12 @@
     },
     "options": [
       {
-        "en": "4/5",
-        "as": "4/5"
-      },
-      {
         "en": "5/4",
         "as": "5/4"
+      },
+      {
+        "en": "4/5",
+        "as": "4/5"
       },
       {
         "en": "5/2",
@@ -2760,10 +2760,10 @@
         "as": "5/8"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Invert the divisors and multiply: 5/4. Correct answer: 5/4.",
-      "as": "ভাজকবোৰ ওলোটা কৰি গুণ কৰিলে 5/4 পোৱা যায়। শুদ্ধ উত্তৰ: 5/4।"
+      "en": "Each division by a fraction is a multiplication by its reciprocal. (7/8) / (14/15) / (3/4) = 7/8 x 15/14 x 4/3 = 5/4. Multiplying by 14/15 instead of inverting it gives the wrong chain altogether. Check: \"7/8 x 15/14 x 4/3 = 5/4\".",
+      "as": "ভগ্নাংশেৰে হৰণ কৰা মানে তাৰ ওলোটা ভগ্নাংশেৰে পূৰণ কৰা। (7/8) / (14/15) / (3/4) = 7/8 x 15/14 x 4/3 = 5/4। 14/15 ৰে গুণ কৰিলে (ওলোটা নকৰি) শৃংখলটোৱেই ভুল হয়। পৰীক্ষা: \"7/8 x 15/14 x 4/3 = 5/4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2807,8 +2807,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Multiply numerators and denominators, then cancel: 4/15. Correct answer: 4/15.",
-      "as": "লব আৰু হৰ গুণ কৰি কাটি দিলে 4/15 পোৱা যায়। শুদ্ধ উত্তৰ: 4/15।"
+      "en": "Numerators multiply together and denominators multiply together before cancelling. 7/9 x 18/21 x 2/5 = 252/945 = 4/15. Adding the numerators over a common denominator answers a different question. Check: \"7/9 x 18/21 x 2/5 = 4/15\".",
+      "as": "প্ৰথমে লৱবোৰ লগত আৰু হৰবোৰ লগত পূৰণ হয়, তাৰ পিছত কটা হয়। 7/9 x 18/21 x 2/5 = 252/945 = 4/15। সাধাৰণ হৰত লৱবোৰ যোগ কৰিলে আন প্ৰশ্নৰ উত্তৰ হয়। পৰীক্ষা: \"7/9 x 18/21 x 2/5 = 4/15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2835,25 +2835,25 @@
     "options": [
       {
         "en": "Rs 1500",
-        "as": "Rs 1500"
-      },
-      {
-        "en": "Rs 1400",
-        "as": "Rs 1400"
+        "as": "Rs 1500 টকা"
       },
       {
         "en": "Rs 1000",
-        "as": "Rs 1000"
+        "as": "Rs 1000 টকা"
       },
       {
-        "en": "Rs 0",
-        "as": "Rs 0"
+        "en": "Rs 1400",
+        "as": "Rs 1400 টকা"
+      },
+      {
+        "en": "Rs 1700",
+        "as": "Rs 1700 টকা"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "B's share = 2400 x 7/(5+7) = Rs 1400. Correct answer: Rs 1400.",
-      "as": "B ৰ অংশ = 2400 x 7/(5+7) = 1400 টকা। শুদ্ধ উত্তৰ: Rs 1400।"
+      "en": "A ratio divides the sum into equal parts, and B holds 7 of the 12 parts. B's share = 2400 x 7/12 = Rs 1400. Giving B the smaller number of parts would hand the larger share to A instead. Check: \"Rs 2400 x 7/12 = Rs 1400\".",
+      "as": "অনুপাতে ধনখন সমান ভাগত ভাগ কৰে, আৰু B য়ে 12 টা ভাগৰ 7 টা পায়। B's share = 2400 x 7/12 = Rs 1400। B ক সৰু সংখ্যক ভাগ দিলে ডাঙৰ অংশ A লৈ যায়। পৰীক্ষা: \"Rs 2400 x 7/12 = Rs 1400\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2882,22 +2882,22 @@
         "as": "7/15"
       },
       {
-        "en": "9/25",
-        "as": "9/25"
+        "en": "3/14",
+        "as": "3/14"
       },
       {
         "en": "5/18",
         "as": "5/18"
       },
       {
-        "en": "3/14",
-        "as": "3/14"
+        "en": "9/25",
+        "as": "9/25"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "9/25 has a denominator with only 2 and 5 as prime factors, so it terminates. Correct answer: 9/25.",
-      "as": "9/25 ৰ হৰত কেৱল 2 আৰু 5 মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়। শুদ্ধ উত্তৰ: 9/25।"
+      "en": "A fraction has a terminating decimal only when its denominator is built from 2s and 5s alone. 9/25 is the only choice whose denominator 25 has no other prime factor. The denominators in 7/15 (15), 5/18 (18), 3/14 (14) all carry a factor of 3, so their decimals repeat. Check: \"9/25 = 0.36\".",
+      "as": "ভগ্নাংশৰ দশমিক সীমাবদ্ধ হয় কেৱল যেতিয়া হৰত কেৱল 2 আৰু 5 থাকে। 9/25 is the only choice whose denominator 25 has no other prime factor। 7/15 (15), 5/18 (18), 3/14 (14) ৰ হৰবোৰত 3 ৰ উৎপাদক আছে, গতিকে সিহঁতৰ দশমিক পুনৰাবৃত্তি হয়। পৰীক্ষা: \"9/25 = 0.36\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -2925,12 +2925,12 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "3/4",
         "as": "3/4"
+      },
+      {
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "3/5",
@@ -2941,10 +2941,10 @@
         "as": "9/10"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The midpoint is (7/10 + 4/5)/2 = 3/4. Correct answer: 3/4.",
-      "as": "মধ্যবিন্দু = (7/10 + 4/5)/2 = 3/4। শুদ্ধ উত্তৰ: 3/4।"
+      "en": "A fraction between two others is found by halving their sum, which always lands inside. (7/10 + 4/5)/2 = 3/4. The other choices sit outside the pair, so averaging cannot produce them. Check: \"7/10 < 3/4 < 4/5\".",
+      "as": "দুই ভগ্নাংশৰ মাজৰ ভগ্নাংশ সিহঁতৰ যোগফলৰ আধাৰে পোৱা যায়, যি সদায় মাজত পৰে। (7/10 + 4/5)/2 = 3/4। বাকী বিকল্পবোৰ যোৰটোৰ বাহিৰত পৰে, গতিকে গড় লৈ সিহঁত পোৱা নাযায়। পৰীক্ষা: \"7/10 < 3/4 < 4/5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -2986,8 +2986,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Let x = 0.45...; then 10^2x - x gives 5/11. Correct answer: 5/11.",
-      "as": "x = 0.45... ধৰি 10^2x - x কৰিলে 5/11 পোৱা যায়। শুদ্ধ উত্তৰ: 5/11।"
+      "en": "A purely repeating block is that block over as many 9s as it has digits. 0.45... = 45/99 = 5/11. Writing it over 100 treats the decimal as terminating and gives a smaller value. Check: \"5/11 x 99 = 45\".",
+      "as": "কেৱল পুনৰাবৃত্তি হোৱা খণ্ডক সিমানটা 9 ৰ ওপৰত লিখা হয় যিমান অংক আছে। 0.45... = 45/99 = 5/11। 100 ৰ ওপৰত লিখিলে দশমিক সীমাবদ্ধ বুলি ধৰা হয় আৰু সৰু মান আহে। পৰীক্ষা: \"5/11 x 99 = 45\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3012,22 +3012,22 @@
         "as": "37/31"
       },
       {
-        "en": "6/31",
-        "as": "6/31"
-      },
-      {
         "en": "31/6",
         "as": "31/6"
+      },
+      {
+        "en": "6/31",
+        "as": "6/31"
       },
       {
         "en": "-31/6",
         "as": "-31/6"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "5 1/6 = 31/6; reciprocal = 6/31. Correct answer: 6/31.",
-      "as": "5 1/6 = 31/6; প্ৰতিলোম = 6/31। শুদ্ধ উত্তৰ: 6/31।"
+      "en": "A mixed number is first turned into a single fraction, then turned upside down. 5 1/6 = 31/6 and its reciprocal is 6/31. Leaving it as 5 and 1/6 separately, or negating it, does not give a reciprocal. Check: \"31/6 x 6/31 = 1\".",
+      "as": "মিশ্ৰ সংখ্যাক প্ৰথমে এটা ভগ্নাংশলৈ পৰিণত কৰি ওলোটাকৈ দিয়া হয়। 5 1/6 = 31/6 and its reciprocal is 6/31। 5 আৰু 1/6 বেলেগে ৰাখিলে বা ঋণাত্মক কৰিলে ওলোটা ভগ্নাংশ নহয়। পৰীক্ষা: \"31/6 x 6/31 = 1\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -3054,22 +3054,22 @@
         "as": "0.455..."
       },
       {
-        "en": "0.45...",
-        "as": "0.45..."
+        "en": "0.46...",
+        "as": "0.46..."
       },
       {
         "en": "0.4545...",
         "as": "0.4545..."
       },
       {
-        "en": "0.46...",
-        "as": "0.46..."
+        "en": "0.45...",
+        "as": "0.45..."
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Long division repeats the digit 45, so the decimal is 0.45.... Correct answer: 0.45....",
-      "as": "দীঘল বিভাজনত 45 পুনৰাবৃত্তি হয়, সেয়ে দশমিক 0.45...। শুদ্ধ উত্তৰ: 0.45...।"
+      "en": "Long division repeats as soon as the same remainder comes back. 5/11 = 0.45... and the remainder repeats for ever. A second digit after the first repeat, as in 0.33..., suggests the wrong period. Check: \"0.45... x 11 = 5\".",
+      "as": "একেৰাহে হৰণত একেই ভাগশেষ ঘূৰি আহিলেই অংক পুনৰাবৃত্তি হয়। 5/11 = 0.45... and the remainder repeats for ever। প্ৰথম পুনৰাবৃত্তিৰ পিছত দ্বিতীয় অংক দিলে ভুল পৰ্যায় দেখুৱায়। পৰীক্ষা: \"0.45... x 11 = 5\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3092,12 +3092,12 @@
     },
     "options": [
       {
-        "en": "11/2",
-        "as": "11/2"
-      },
-      {
         "en": "11/4",
         "as": "11/4"
+      },
+      {
+        "en": "11/2",
+        "as": "11/2"
       },
       {
         "en": "15/4",
@@ -3108,10 +3108,10 @@
         "as": "7/4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Write over 10^2 and cancel: 11/4. Correct answer: 11/4.",
-      "as": "10^2 ৰ ওপৰত লিখি কাটি দিলে 11/4 পোৱা যায়। শুদ্ধ উত্তৰ: 11/4।"
+      "en": "A terminating decimal is written over the matching power of ten and then reduced. 2.75 = 11/4. Writing it over 100 instead of 1000 shifts the value by a factor of ten. Check: \"11/4 x 4 = 2.75\".",
+      "as": "সীমাবদ্ধ দশমিকক 10 ৰ উপযুক্ত ঘাতেৰে লিখি সৰল কৰা হয়। 2.75 = 11/4। 1000 ৰ সলনি 100 ৰ ওপৰত লিখিলে মান দহগুণ সলনি হয়। পৰীক্ষা: \"11/4 x 4 = 2.75\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3150,8 +3150,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Cross-multiply: x = (7/9) x (15/14) = 5/6. Correct answer: 5/6.",
-      "as": "ক্ৰছ-গুণ কৰিলে x = (7/9) x (15/14) = 5/6। শুদ্ধ উত্তৰ: 5/6।"
+      "en": "In a proportion the cross products are equal, so x is the first fraction times the reciprocal of the second. x = 7/9 x 15/14 = 5/6. Multiplying by 14/15 instead of 15/14 inverts the second fraction wrongly. Check: \"7/9 x 15/14 = 5/6\".",
+      "as": "অনুপাতত ক্ৰছ গুণফল সমান, গতিকে x = প্ৰথম ভগ্নাংশ x দ্বিতীয়ৰ ওলোটা। x = 7/9 x 15/14 = 5/6। 15/14 ৰ সলনি 14/15 ৰে পূৰণ কৰিলে দ্বিতীয় ভগ্নাংশ ভুলভাৱে ওলোটা হয়। পৰীক্ষা: \"7/9 x 15/14 = 5/6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3179,22 +3179,22 @@
         "as": "5/6"
       },
       {
-        "en": "4/45",
-        "as": "4/45"
-      },
-      {
         "en": "49/45",
         "as": "49/45"
+      },
+      {
+        "en": "4/45",
+        "as": "4/45"
       },
       {
         "en": "-41/45",
         "as": "-41/45"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "x = 13/15 - 7/9 = 4/45. Correct answer: 4/45.",
-      "as": "x = 13/15 - 7/9 = 4/45। শুদ্ধ উত্তৰ: 4/45।"
+      "en": "One fraction is moved across the equals sign, so it changes sign. x = 13/15 - 7/9 = 4/45. Adding the two fractions instead gives 74/45, which solves x - a = b and not x + a = b. Check: \"7/9 + 4/45 = 13/15\".",
+      "as": "এটা ভগ্নাংশ সমান চিহ্নৰ আনফালে গলে চিহ্ন সলনি হয়। x = 13/15 - 7/9 = 4/45। দুয়োটা ভগ্নাংশ যোগ কৰিলে 74/45 হয়, যি x - a = b ৰ উত্তৰ। পৰীক্ষা: \"7/9 + 4/45 = 13/15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3222,22 +3222,22 @@
         "as": "29.8"
       },
       {
-        "en": "29.7",
-        "as": "29.7"
+        "en": "17.5",
+        "as": "17.5"
       },
       {
         "en": "42.6",
         "as": "42.6"
       },
       {
-        "en": "0",
-        "as": "0"
+        "en": "29.7",
+        "as": "29.7"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Align the decimal points and compute: 29.7. Correct answer: 29.7.",
-      "as": "দশমিক বিন্দু মিলাই হিচাপ কৰিলে 29.7 পোৱা যায়। শুদ্ধ উত্তৰ: 29.7।"
+      "en": "Decimal points are lined up column by column before adding and subtracting. 21.3 + 14.85 - 6.45 = 29.7. Multiplying instead of adding, or dropping a decimal place, gives the other choices. Check: \"21.3 + 14.85 = 36.15 and 36.15 - 6.45 = 29.7\".",
+      "as": "যোগ-বিয়োগৰ আগে দশমিক বিন্দু স্তম্ভ অনুসৰি পোনকৈ ৰখা হয়। 21.3 + 14.85 - 6.45 = 29.7। যোগৰ সলনি পূৰণ কৰিলে বা দশমিক স্থান হেৰুৱালে বাকী বিকল্পবোৰ আহে। পৰীক্ষা: \"21.3 + 14.85 = 36.15 and 36.15 - 6.45 = 29.7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -3260,12 +3260,12 @@
     },
     "options": [
       {
-        "en": "14/19",
-        "as": "14/19"
-      },
-      {
         "en": "1/2",
         "as": "1/2"
+      },
+      {
+        "en": "14/19",
+        "as": "14/19"
       },
       {
         "en": "3/2",
@@ -3276,10 +3276,10 @@
         "as": "-1/2"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply the two fractions: 1/2. Correct answer: 1/2.",
-      "as": "দুয়োটা ভগ্নাংশ গুণ কৰিলে 1/2 পোৱা যায়। শুদ্ধ উত্তৰ: 1/2।"
+      "en": "\"Of\" between two fractions means multiplication, and taking a part of a part must shrink the result. 5/9 x 9/10 = 1/2. Adding the fractions gives 131/90, which answers a different question. Check: \"5/9 x 9/10 = 1/2\".",
+      "as": "দুই ভগ্নাংশৰ মাজৰ \"of\" মানে পূৰণ, আৰু অংশৰ অংশ ললে ফলাফল সৰু হবই লাগে। 5/9 x 9/10 = 1/2। ভগ্নাংশবোৰ যোগ কৰিলে 131/90 হয়, যি আন প্ৰশ্নৰ উত্তৰ। পৰীক্ষা: \"5/9 x 9/10 = 1/2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3321,8 +3321,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Compare place values; ascending order is 0.007 < 0.07 < 0.7. Correct answer: 0.007 < 0.07 < 0.7.",
-      "as": "স্থানীয় মান তুলনা কৰিলে ঊৰ্ধ্বক্ৰম 0.007 < 0.07 < 0.7। শুদ্ধ উত্তৰ: 0.007 < 0.07 < 0.7।"
+      "en": "Decimals are compared place by place, and a shorter number is padded with zeros. 0.007 < 0.07 < 0.7 is the true ascending order. Ordering by the digits after the point alone treats 0.3 as smaller than 0.29. Check: \"0.007 < 0.07 < 0.7\".",
+      "as": "দশমিক স্থান অনুসৰি তুলনা কৰা হয়, আৰু চুটি সংখ্যাত শূন্য যোগ কৰা হয়। 0.007 < 0.07 < 0.7 is the true ascending order। বিন্দুৰ পিছৰ অংকৰেহে সজালে 0.3 ক 0.29 তকৈ সৰু ধৰা হয়। পৰীক্ষা: \"0.007 < 0.07 < 0.7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -3349,22 +3349,22 @@
         "as": "8.2"
       },
       {
-        "en": "8.1",
-        "as": "8.1"
-      },
-      {
         "en": "2.7",
         "as": "2.7"
+      },
+      {
+        "en": "8.1",
+        "as": "8.1"
       },
       {
         "en": "8.4",
         "as": "8.4"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Multiply first, then add: 8.1. Correct answer: 8.1.",
-      "as": "প্ৰথম গুণ কৰি তাৰ পিছত যোগ কৰিলে 8.1 পোৱা যায়। শুদ্ধ উত্তৰ: 8.1।"
+      "en": "Multiplication comes before addition, so the product is formed first. 4.5 x 1.2 + 2.7 = 5.4 + 2.7 = 8.1. Adding first gives a different total, which is the usual order-of-operations slip. Check: \"4.5 + 1.2 = 5.7, then x 1.2 = 6.84\".",
+      "as": "যোগৰ আগে পূৰণ হয়, গতিকে প্ৰথমে গুণফল উলিওৱা হয়। 4.5 x 1.2 + 2.7 = 5.4 + 2.7 = 8.1। প্ৰথমে যোগ কৰিলে বেলেগ মুঠ আহে, যিটো ক্ৰিয়া-ক্ৰমৰ সাধাৰণ ভুল। পৰীক্ষা: \"4.5 + 1.2 = 5.7, then x 1.2 = 6.84\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -3391,22 +3391,22 @@
         "as": "8.1"
       },
       {
-        "en": "8",
-        "as": "8"
+        "en": "0.125",
+        "as": "0.125"
       },
       {
         "en": "11.52",
         "as": "11.52"
       },
       {
-        "en": "0.125",
-        "as": "0.125"
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Shift the decimal point in both numbers and divide: 8. Correct answer: 8.",
-      "as": "দুয়োটা সংখ্যাত দশমিক বিন্দু স্থানান্তৰ কৰি ভাগ কৰিলে 8 পোৱা যায়। শুদ্ধ উত্তৰ: 8।"
+      "en": "Both numbers are scaled by the same power of ten so the divisor becomes whole. 9.6 / 1.2 = 8. Multiplying the two decimals instead of dividing gives 11.52. Check: \"8 x 1.2 = 9.6\".",
+      "as": "দুয়োটা সংখ্যাক একেই দশৰ ঘাতেৰে গুণি হৰক পূৰ্ণসংখ্যা কৰা হয়। 9.6 / 1.2 = 8। হৰণৰ সলনি দুয়োটা দশমিক পূৰণ কৰিলে 11.52 হয়। পৰীক্ষা: \"8 x 1.2 = 9.6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -3428,12 +3428,12 @@
     },
     "options": [
       {
-        "en": "1.33",
-        "as": "1.33"
-      },
-      {
         "en": "0.1",
         "as": "0.1"
+      },
+      {
+        "en": "1.33",
+        "as": "1.33"
       },
       {
         "en": "1",
@@ -3444,10 +3444,10 @@
         "as": "0.01"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Multiply ignoring the decimal, then place the decimal point: 0.1. Correct answer: 0.1.",
-      "as": "দশমিক নধৰি গুণ কৰি পিছত দশমিক বিন্দু স্থাপন কৰিলে 0.1 পোৱা যায়। শুদ্ধ উত্তৰ: 0.1।"
+      "en": "The digits are multiplied as whole numbers and the decimal places are counted afterwards. 1.25 x 0.08 = 0.1. Multiplying by ten too many or too few gives a figure ten times off. Check: \"0.08 x 10 = 0.8\".",
+      "as": "অংকবোৰ পূৰ্ণসংখ্যা বুলি পূৰণ কৰি দশমিক স্থান পিছত গণা হয়। 1.25 x 0.08 = 0.1। দহৰ ঘাত বেছি বা কম ললে সংখ্যা দহগুণ সলনি হয়। পৰীক্ষা: \"0.08 x 10 = 0.8\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -3487,8 +3487,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Convert to decimals or like fractions; ascending order is 11/13 < 7/8 < 9/10. Correct answer: 11/13 < 7/8 < 9/10.",
-      "as": "দশমিক বা সমান হৰলৈ ৰূপান্তৰ কৰিলে ঊৰ্ধ্বক্ৰম 11/13 < 7/8 < 9/10। শুদ্ধ উত্তৰ: 11/13 < 7/8 < 9/10।"
+      "en": "Fractions are compared by their decimal values or over a common denominator. 7/8, 9/10, 11/13 in decimals is 0.846154, 0.875, 0.9, so the order is 11/13 < 7/8 < 9/10. Comparing numerators alone ignores that the denominators differ. Check: \"11/13 < 7/8 < 9/10\".",
+      "as": "ভগ্নাংশ দশমিক মানেৰে বা সাধাৰণ হৰত তুলনা কৰা হয়। 7/8, 9/10, 11/13 in decimals is 0.846154, 0.875, 0.9, so the order is 11/13 < 7/8 < 9/10। কেৱল লৱবোৰ তুলনা কৰিলে হৰবোৰ বেলেগ বুলি পাহৰি যায়। পৰীক্ষা: \"11/13 < 7/8 < 9/10\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3515,25 +3515,25 @@
     "options": [
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
-      },
-      {
-        "en": ">",
-        "as": ">"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "<",
         "as": "<"
       },
       {
+        "en": ">",
+        "as": ">"
+      },
+      {
         "en": "=",
         "as": "="
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Cross-multiply: 11 x 11 > 9 x 13, so >. Correct answer: >.",
-      "as": "ক্ৰছ-গুণ কৰিলে 11 x 11 > 9 x 13, সেয়ে >। শুদ্ধ উত্তৰ: >।"
+      "en": "Cross multiplication puts both fractions over the same denominator without changing them. 11 x 11 = 121 and 9 x 13 = 117, so 11/13 > 9/11. Comparing the numerators alone would say 9/11 is larger, which is not true here. Check: \"121 > 117\".",
+      "as": "ক্ৰছ গুণনে দুয়োটা ভগ্নাংশ একেই হৰলৈ আনে, মান নসলোৱাকৈ। 11 x 11 = 121 and 9 x 13 = 117, so 11/13 > 9/11। কেৱল লৱ তুলনা কৰিলে 9/11 ডাঙৰ বুলি ভুল হয়। পৰীক্ষা: \"121 > 117\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3558,25 +3558,25 @@
     "options": [
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "<",
-        "as": "<"
+        "en": "=",
+        "as": "="
       },
       {
         "en": ">",
         "as": ">"
       },
       {
-        "en": "=",
-        "as": "="
+        "en": "<",
+        "as": "<"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Compare digit by digit; the correct relation is <. Correct answer: <.",
-      "as": "অংক অনুসৰি তুলনা কৰিলে শুদ্ধ সম্পৰ্ক <। শুদ্ধ উত্তৰ: <।"
+      "en": "The shorter decimal is padded with a zero so both have the same number of places. 0.303 = 0.303 and 0.303 < 0.33. Reading the digits after the point as a whole number makes 0.68 look larger. Check: \"0.303 < 0.33\".",
+      "as": "চুটিটো দশমিকত শূন্য যোগ দি দুয়োটাকে একে স্থানলৈ অনা হয়। 0.303 = 0.303 and 0.303 < 0.33। বিন্দুৰ পিছৰ অংকবোৰক পূৰ্ণ সংখ্যা বুলি পঢ়িলে 0.68 ডাঙৰ যেন লাগে। পৰীক্ষা: \"0.303 < 0.33\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -3616,8 +3616,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "First add the numerator, then multiply by the reciprocal: 10/3. Correct answer: 10/3.",
-      "as": "প্ৰথম লব যোগ কৰি তাৰ পিছত ওলোটা হৰৰে গুণ কৰিলে 10/3 পোৱা যায়। শুদ্ধ উত্তৰ: 10/3।"
+      "en": "The numerator is added first, then multiplied by the reciprocal of the denominator. (1/2 + 1/3) / (1/4) = 5/6 x 4/1 = 10/3. Dividing by 1/4 instead of multiplying by 1/4 leaves the answer inverted. Check: \"5/6 x 4/1 = 10/3\".",
+      "as": "প্ৰথমে লৱ যোগ কৰি হৰৰ ওলোটা ভগ্নাংশেৰে পূৰণ কৰা হয়। (1/2 + 1/3) / (1/4) = 5/6 x 4/1 = 10/3। 1/4 ৰে হৰণ কৰিলে (4/1 ৰে পূৰণৰ সলনি) উত্তৰ ওলোটাকৈ যায়। পৰীক্ষা: \"5/6 x 4/1 = 10/3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3643,12 +3643,12 @@
     },
     "options": [
       {
-        "en": "1/6",
-        "as": "1/6"
-      },
-      {
         "en": "4/25",
         "as": "4/25"
+      },
+      {
+        "en": "1/6",
+        "as": "1/6"
       },
       {
         "en": "7/6",
@@ -3659,10 +3659,10 @@
         "as": "-5/6"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Subtract the non-repeating part and divide by 9s and 0s: 1/6. Correct answer: 1/6.",
-      "as": "অপুনৰাবৃত্তি অংশ বিয়োগ কৰি 9 আৰু 0 ৰে হৰ কৰিলে 1/6 পোৱা যায়। শুদ্ধ উত্তৰ: 1/6।"
+      "en": "The non-repeating part is subtracted and the result is divided by as many 9s as the block is long, followed by as many 0s as the prefix is long. 0.16... = (16 - 1)/90 = 1/6. Dividing by 99 would treat the prefix digits as repeating too and change the value. Check: \"1/6 x 90 = 15\".",
+      "as": "ন-পুনৰাবৃত্ত অংশ বিয়োগ কৰি, খণ্ডৰ দৈৰ্ঘৰ সমান 9 আৰু আগছোৱাৰ দৈৰ্ঘৰ সমান 0 ৰে হৰণ কৰা হয়। 0.16... = (16 - 1)/90 = 1/6। 99 ৰে হৰণ কৰিলে আগছোৱাৰ অংকবোৰো পুনৰাবৃত্তি বুলি ধৰা হয় আৰু মান সলনি হয়। পৰীক্ষা: \"1/6 x 90 = 15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3684,26 +3684,26 @@
     },
     "options": [
       {
-        "en": "0.375",
-        "as": "0.375"
+        "en": "0.275",
+        "as": "0.275"
       },
       {
         "en": "0.475",
         "as": "0.475"
       },
       {
-        "en": "0.275",
-        "as": "0.275"
+        "en": "0.375",
+        "as": "0.375"
       },
       {
         "en": "0.75",
         "as": "0.75"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Divide 3 by 8 to get 0.375. Correct answer: 0.375.",
-      "as": "3 ক 8 ৰে ভাগ কৰিলে 0.375 পোৱা যায়। শুদ্ধ উত্তৰ: 0.375।"
+      "en": "A fraction becomes a decimal by dividing the numerator by the denominator. 3 / 8 = 0.375. Shifting the decimal point or the digits gives one of the other choices. Check: \"0.375 x 8 = 3\".",
+      "as": "লৱক হৰেৰে হৰণ কৰিলে ভগ্নাংশ দশমিক হয়। 3 / 8 = 0.375। দশমিক বিন্দু বা অংক সৰকাই দিলে বাকী বিকল্পবোৰৰ এটা আহে। পৰীক্ষা: \"0.375 x 8 = 3\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -3725,8 +3725,8 @@
     },
     "options": [
       {
-        "en": "150",
-        "as": "150"
+        "en": "50/3",
+        "as": "50/3"
       },
       {
         "en": "151",
@@ -3737,14 +3737,14 @@
         "as": "149"
       },
       {
-        "en": "50/3",
-        "as": "50/3"
+        "en": "150",
+        "as": "150"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "(3/5) x 250 = 150. Correct answer: 150.",
-      "as": "(3/5) x 250 = 150। শুদ্ধ উত্তৰ: 150।"
+      "en": "\"Of\" a number means multiplying the number by the fraction, and a fraction below one always leaves a smaller number. 250 x 3/5 = 150. Dividing by the fraction instead gives 1250/3, the reverse operation. Check: \"250 x 3/5 = 150\".",
+      "as": "সংখ্যাৰ \"of\" মানে সংখ্যাটোক ভগ্নাংশেৰে পূৰণ কৰা, আৰু একতকৈ সৰু ভগ্নাংশই সদায় সৰু সংখ্যা এৰি যায়। 250 x 3/5 = 150। ভগ্নাংশেৰে হৰণ কৰিলে 1250/3 হয়, যিটো ওলোটা ক্ৰিয়া। পৰীক্ষা: \"250 x 3/5 = 150\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3767,8 +3767,8 @@
     },
     "options": [
       {
-        "en": "17/5",
-        "as": "17/5"
+        "en": "17/10",
+        "as": "17/10"
       },
       {
         "en": "17/20",
@@ -3779,14 +3779,14 @@
         "as": "27/10"
       },
       {
-        "en": "17/10",
-        "as": "17/10"
+        "en": "17/5",
+        "as": "17/5"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "First add the numerator, then multiply by the reciprocal: 17/10. Correct answer: 17/10.",
-      "as": "প্ৰথম লব যোগ কৰি তাৰ পিছত ওলোটা হৰৰে গুণ কৰিলে 17/10 পোৱা যায়। শুদ্ধ উত্তৰ: 17/10।"
+      "en": "The numerator is added first, then multiplied by the reciprocal of the denominator. (2/3 + 3/4) / (5/6) = 17/12 x 6/5 = 17/10. Dividing by 5/6 instead of multiplying by 5/6 leaves the answer inverted. Check: \"17/12 x 6/5 = 17/10\".",
+      "as": "প্ৰথমে লৱ যোগ কৰি হৰৰ ওলোটা ভগ্নাংশেৰে পূৰণ কৰা হয়। (2/3 + 3/4) / (5/6) = 17/12 x 6/5 = 17/10। 5/6 ৰে হৰণ কৰিলে (6/5 ৰে পূৰণৰ সলনি) উত্তৰ ওলোটাকৈ যায়। পৰীক্ষা: \"17/12 x 6/5 = 17/10\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3816,22 +3816,22 @@
         "as": "23/100"
       },
       {
-        "en": "37/30",
-        "as": "37/30"
+        "en": "7/30",
+        "as": "7/30"
       },
       {
         "en": "-23/30",
         "as": "-23/30"
       },
       {
-        "en": "7/30",
-        "as": "7/30"
+        "en": "37/30",
+        "as": "37/30"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Subtract the non-repeating part and divide by 9s and 0s: 7/30. Correct answer: 7/30.",
-      "as": "অপুনৰাবৃত্তি অংশ বিয়োগ কৰি 9 আৰু 0 ৰে হৰ কৰিলে 7/30 পোৱা যায়। শুদ্ধ উত্তৰ: 7/30।"
+      "en": "The non-repeating part is subtracted and the result is divided by as many 9s as the block is long, followed by as many 0s as the prefix is long. 0.23... = (23 - 2)/90 = 7/30. Dividing by 99 would treat the prefix digits as repeating too and change the value. Check: \"7/30 x 90 = 21\".",
+      "as": "ন-পুনৰাবৃত্ত অংশ বিয়োগ কৰি, খণ্ডৰ দৈৰ্ঘৰ সমান 9 আৰু আগছোৱাৰ দৈৰ্ঘৰ সমান 0 ৰে হৰণ কৰা হয়। 0.23... = (23 - 2)/90 = 7/30। 99 ৰে হৰণ কৰিলে আগছোৱাৰ অংকবোৰো পুনৰাবৃত্তি বুলি ধৰা হয় আৰু মান সলনি হয়। পৰীক্ষা: \"7/30 x 90 = 21\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3861,18 +3861,18 @@
         "as": "0.4625"
       },
       {
-        "en": "1.125",
-        "as": "1.125"
-      },
-      {
         "en": "0.5625",
         "as": "0.5625"
+      },
+      {
+        "en": "1.125",
+        "as": "1.125"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Divide 9 by 16 to get 0.5625. Correct answer: 0.5625.",
-      "as": "9 ক 16 ৰে ভাগ কৰিলে 0.5625 পোৱা যায়। শুদ্ধ উত্তৰ: 0.5625।"
+      "en": "A fraction becomes a decimal by dividing the numerator by the denominator. 9 / 16 = 0.5625. Shifting the decimal point or the digits gives one of the other choices. Check: \"0.5625 x 16 = 9\".",
+      "as": "লৱক হৰেৰে হৰণ কৰিলে ভগ্নাংশ দশমিক হয়। 9 / 16 = 0.5625। দশমিক বিন্দু বা অংক সৰকাই দিলে বাকী বিকল্পবোৰৰ এটা আহে। পৰীক্ষা: \"0.5625 x 16 = 9\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -3912,8 +3912,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "(4/7) x 420 = 240. Correct answer: 240.",
-      "as": "(4/7) x 420 = 240। শুদ্ধ উত্তৰ: 240।"
+      "en": "\"Of\" a number means multiplying the number by the fraction, and a fraction below one always leaves a smaller number. 420 x 4/7 = 240. Dividing by the fraction instead gives 735, the reverse operation. Check: \"420 x 4/7 = 240\".",
+      "as": "সংখ্যাৰ \"of\" মানে সংখ্যাটোক ভগ্নাংশেৰে পূৰণ কৰা, আৰু একতকৈ সৰু ভগ্নাংশই সদায় সৰু সংখ্যা এৰি যায়। 420 x 4/7 = 240। ভগ্নাংশেৰে হৰণ কৰিলে 735 হয়, যিটো ওলোটা ক্ৰিয়া। পৰীক্ষা: \"420 x 4/7 = 240\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3936,26 +3936,26 @@
     },
     "options": [
       {
-        "en": "13/8",
-        "as": "13/8"
+        "en": "13/4",
+        "as": "13/4"
       },
       {
         "en": "17/4",
         "as": "17/4"
       },
       {
-        "en": "13/4",
-        "as": "13/4"
+        "en": "13/8",
+        "as": "13/8"
       },
       {
         "en": "13/2",
         "as": "13/2"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "First add the numerator, then multiply by the reciprocal: 13/4. Correct answer: 13/4.",
-      "as": "প্ৰথম লব যোগ কৰি তাৰ পিছত ওলোটা হৰৰে গুণ কৰিলে 13/4 পোৱা যায়। শুদ্ধ উত্তৰ: 13/4।"
+      "en": "The numerator is added first, then multiplied by the reciprocal of the denominator. (3/5 + 7/10) / (2/5) = 13/10 x 5/2 = 13/4. Dividing by 2/5 instead of multiplying by 2/5 leaves the answer inverted. Check: \"13/10 x 5/2 = 13/4\".",
+      "as": "প্ৰথমে লৱ যোগ কৰি হৰৰ ওলোটা ভগ্নাংশেৰে পূৰণ কৰা হয়। (3/5 + 7/10) / (2/5) = 13/10 x 5/2 = 13/4। 2/5 ৰে হৰণ কৰিলে (5/2 ৰে পূৰণৰ সলনি) উত্তৰ ওলোটাকৈ যায়। পৰীক্ষা: \"13/10 x 5/2 = 13/4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -3985,22 +3985,22 @@
         "as": "113/110"
       },
       {
-        "en": "-107/110",
-        "as": "-107/110"
-      },
-      {
         "en": "3/110",
         "as": "3/110"
+      },
+      {
+        "en": "-107/110",
+        "as": "-107/110"
       },
       {
         "en": "27/1000",
         "as": "27/1000"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Subtract the non-repeating part and divide by 9s and 0s: 3/110. Correct answer: 3/110.",
-      "as": "অপুনৰাবৃত্তি অংশ বিয়োগ কৰি 9 আৰু 0 ৰে হৰ কৰিলে 3/110 পোৱা যায়। শুদ্ধ উত্তৰ: 3/110।"
+      "en": "The non-repeating part is subtracted and the result is divided by as many 9s as the block is long, followed by as many 0s as the prefix is long. 0.027... = (027 - 0)/990 = 3/110. Dividing by 999 would treat the prefix digits as repeating too and change the value. Check: \"3/110 x 990 = 27\".",
+      "as": "ন-পুনৰাবৃত্ত অংশ বিয়োগ কৰি, খণ্ডৰ দৈৰ্ঘৰ সমান 9 আৰু আগছোৱাৰ দৈৰ্ঘৰ সমান 0 ৰে হৰণ কৰা হয়। 0.027... = (027 - 0)/990 = 3/110। 999 ৰে হৰণ কৰিলে আগছোৱাৰ অংকবোৰো পুনৰাবৃত্তি বুলি ধৰা হয় আৰু মান সলনি হয়। পৰীক্ষা: \"3/110 x 990 = 27\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4040,8 +4040,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Divide 7 by 20 to get 0.35. Correct answer: 0.35.",
-      "as": "7 ক 20 ৰে ভাগ কৰিলে 0.35 পোৱা যায়। শুদ্ধ উত্তৰ: 0.35।"
+      "en": "A fraction becomes a decimal by dividing the numerator by the denominator. 7 / 20 = 0.35. Shifting the decimal point or the digits gives one of the other choices. Check: \"0.35 x 20 = 7\".",
+      "as": "লৱক হৰেৰে হৰণ কৰিলে ভগ্নাংশ দশমিক হয়। 7 / 20 = 0.35। দশমিক বিন্দু বা অংক সৰকাই দিলে বাকী বিকল্পবোৰৰ এটা আহে। পৰীক্ষা: \"0.35 x 20 = 7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -4071,18 +4071,18 @@
         "as": "16"
       },
       {
-        "en": "400",
-        "as": "400"
-      },
-      {
         "en": "401",
         "as": "401"
+      },
+      {
+        "en": "400",
+        "as": "400"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "(5/8) x 640 = 400. Correct answer: 400.",
-      "as": "(5/8) x 640 = 400। শুদ্ধ উত্তৰ: 400।"
+      "en": "\"Of\" a number means multiplying the number by the fraction, and a fraction below one always leaves a smaller number. 640 x 5/8 = 400. Dividing by the fraction instead gives 1024, the reverse operation. Check: \"640 x 5/8 = 400\".",
+      "as": "সংখ্যাৰ \"of\" মানে সংখ্যাটোক ভগ্নাংশেৰে পূৰণ কৰা, আৰু একতকৈ সৰু ভগ্নাংশই সদায় সৰু সংখ্যা এৰি যায়। 640 x 5/8 = 400। ভগ্নাংশেৰে হৰণ কৰিলে 1024 হয়, যিটো ওলোটা ক্ৰিয়া। পৰীক্ষা: \"640 x 5/8 = 400\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4105,12 +4105,12 @@
     },
     "options": [
       {
-        "en": "26/9",
-        "as": "26/9"
-      },
-      {
         "en": "17/9",
         "as": "17/9"
+      },
+      {
+        "en": "26/9",
+        "as": "26/9"
       },
       {
         "en": "34/9",
@@ -4121,10 +4121,10 @@
         "as": "17/18"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "First add the numerator, then multiply by the reciprocal: 17/9. Correct answer: 17/9.",
-      "as": "প্ৰথম লব যোগ কৰি তাৰ পিছত ওলোটা হৰৰে গুণ কৰিলে 17/9 পোৱা যায়। শুদ্ধ উত্তৰ: 17/9।"
+      "en": "The numerator is added first, then multiplied by the reciprocal of the denominator. (5/6 + 7/12) / (3/4) = 17/12 x 4/3 = 17/9. Dividing by 3/4 instead of multiplying by 3/4 leaves the answer inverted. Check: \"17/12 x 4/3 = 17/9\".",
+      "as": "প্ৰথমে লৱ যোগ কৰি হৰৰ ওলোটা ভগ্নাংশেৰে পূৰণ কৰা হয়। (5/6 + 7/12) / (3/4) = 17/12 x 4/3 = 17/9। 3/4 ৰে হৰণ কৰিলে (4/3 ৰে পূৰণৰ সলনি) উত্তৰ ওলোটাকৈ যায়। পৰীক্ষা: \"17/12 x 4/3 = 17/9\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4168,8 +4168,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Subtract the non-repeating part and divide by 9s and 0s: 8/55. Correct answer: 8/55.",
-      "as": "অপুনৰাবৃত্তি অংশ বিয়োগ কৰি 9 আৰু 0 ৰে হৰ কৰিলে 8/55 পোৱা যায়। শুদ্ধ উত্তৰ: 8/55।"
+      "en": "The non-repeating part is subtracted and the result is divided by as many 9s as the block is long, followed by as many 0s as the prefix is long. 0.145... = (145 - 1)/990 = 8/55. Dividing by 999 would treat the prefix digits as repeating too and change the value. Check: \"8/55 x 990 = 144\".",
+      "as": "ন-পুনৰাবৃত্ত অংশ বিয়োগ কৰি, খণ্ডৰ দৈৰ্ঘৰ সমান 9 আৰু আগছোৱাৰ দৈৰ্ঘৰ সমান 0 ৰে হৰণ কৰা হয়। 0.145... = (145 - 1)/990 = 8/55। 999 ৰে হৰণ কৰিলে আগছোৱাৰ অংকবোৰো পুনৰাবৃত্তি বুলি ধৰা হয় আৰু মান সলনি হয়। পৰীক্ষা: \"8/55 x 990 = 144\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4195,22 +4195,22 @@
         "as": "0.88"
       },
       {
-        "en": "0.44",
-        "as": "0.44"
-      },
-      {
         "en": "0.54",
         "as": "0.54"
+      },
+      {
+        "en": "0.44",
+        "as": "0.44"
       },
       {
         "en": "0.34",
         "as": "0.34"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Divide 11 by 25 to get 0.44. Correct answer: 0.44.",
-      "as": "11 ক 25 ৰে ভাগ কৰিলে 0.44 পোৱা যায়। শুদ্ধ উত্তৰ: 0.44।"
+      "en": "A fraction becomes a decimal by dividing the numerator by the denominator. 11 / 25 = 0.44. Shifting the decimal point or the digits gives one of the other choices. Check: \"0.44 x 25 = 11\".",
+      "as": "লৱক হৰেৰে হৰণ কৰিলে ভগ্নাংশ দশমিক হয়। 11 / 25 = 0.44। দশমিক বিন্দু বা অংক সৰকাই দিলে বাকী বিকল্পবোৰৰ এটা আহে। পৰীক্ষা: \"0.44 x 25 = 11\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Decimal",
     "difficulty": "hard",
@@ -4236,22 +4236,22 @@
         "as": "60/7"
       },
       {
-        "en": "420",
-        "as": "420"
+        "en": "419",
+        "as": "419"
       },
       {
         "en": "421",
         "as": "421"
       },
       {
-        "en": "419",
-        "as": "419"
+        "en": "420",
+        "as": "420"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "(7/12) x 720 = 420. Correct answer: 420.",
-      "as": "(7/12) x 720 = 420। শুদ্ধ উত্তৰ: 420।"
+      "en": "\"Of\" a number means multiplying the number by the fraction, and a fraction below one always leaves a smaller number. 720 x 7/12 = 420. Dividing by the fraction instead gives 8640/7, the reverse operation. Check: \"720 x 7/12 = 420\".",
+      "as": "সংখ্যাৰ \"of\" মানে সংখ্যাটোক ভগ্নাংশেৰে পূৰণ কৰা, আৰু একতকৈ সৰু ভগ্নাংশই সদায় সৰু সংখ্যা এৰি যায়। 720 x 7/12 = 420। ভগ্নাংশেৰে হৰণ কৰিলে 8640/7 হয়, যিটো ওলোটা ক্ৰিয়া। পৰীক্ষা: \"720 x 7/12 = 420\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4292,8 +4292,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Take the LCM of the denominators and add: 23/12. Correct answer: 23/12.",
-      "as": "হৰসমূহৰ ল.সা.গু. লৈ যোগ কৰিলে 23/12 পোৱা যায়। শুদ্ধ উত্তৰ: 23/12।"
+      "en": "A common denominator is taken first, and only the numerators are then combined. 1/2 + 2/3 + 3/4 = 23/12. Adding numerators and denominators straight across (3/5) is the usual mistake. Check: \"1/2 + 2/3 + 3/4 = 23/12\".",
+      "as": "প্ৰথমে সাধাৰণ হৰ লোৱা হয়, তাৰ পিছত কেৱল লৱবোৰ একত্ৰ কৰা হয়। 1/2 + 2/3 + 3/4 = 23/12। লৱ আৰু হৰ পোনে পোনে যোগ কৰিলে (3/5) সাধাৰণ ভুল হয়। পৰীক্ষা: \"1/2 + 2/3 + 3/4 = 23/12\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4319,12 +4319,12 @@
     },
     "options": [
       {
-        "en": "0.875",
-        "as": "0.875"
-      },
-      {
         "en": "0.975",
         "as": "0.975"
+      },
+      {
+        "en": "0.875",
+        "as": "0.875"
       },
       {
         "en": "0.775",
@@ -4335,10 +4335,10 @@
         "as": "1.75"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Divide 7 by 8 to get 0.875. Correct answer: 0.875.",
-      "as": "7 ক 8 ৰে ভাগ কৰিলে 0.875 পোৱা যায়। শুদ্ধ উত্তৰ: 0.875।"
+      "en": "A fraction becomes a decimal by dividing the numerator by the denominator. 7 / 8 = 0.875. Shifting the decimal point or the digits gives one of the other choices. Check: \"0.875 x 8 = 7\".",
+      "as": "লৱক হৰেৰে হৰণ কৰিলে ভগ্নাংশ দশমিক হয়। 7 / 8 = 0.875। দশমিক বিন্দু বা অংক সৰকাই দিলে বাকী বিকল্পবোৰৰ এটা আহে। পৰীক্ষা: \"0.875 x 8 = 7\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4368,18 +4368,18 @@
         "as": "35/24"
       },
       {
-        "en": "59/12",
-        "as": "59/12"
-      },
-      {
         "en": "59/24",
         "as": "59/24"
+      },
+      {
+        "en": "59/12",
+        "as": "59/12"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Take the LCM of the denominators and add: 59/24. Correct answer: 59/24.",
-      "as": "হৰসমূহৰ ল.সা.গু. লৈ যোগ কৰিলে 59/24 পোৱা যায়। শুদ্ধ উত্তৰ: 59/24।"
+      "en": "A common denominator is taken first, and only the numerators are then combined. 3/4 + 5/6 + 7/8 = 59/24. Adding numerators and denominators straight across (8/10) is the usual mistake. Check: \"3/4 + 5/6 + 7/8 = 59/24\".",
+      "as": "প্ৰথমে সাধাৰণ হৰ লোৱা হয়, তাৰ পিছত কেৱল লৱবোৰ একত্ৰ কৰা হয়। 3/4 + 5/6 + 7/8 = 59/24। লৱ আৰু হৰ পোনে পোনে যোগ কৰিলে (8/10) সাধাৰণ ভুল হয়। পৰীক্ষা: \"3/4 + 5/6 + 7/8 = 59/24\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4423,8 +4423,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Divide 13 by 16 to get 0.8125. Correct answer: 0.8125.",
-      "as": "13 ক 16 ৰে ভাগ কৰিলে 0.8125 পোৱা যায়। শুদ্ধ উত্তৰ: 0.8125।"
+      "en": "A fraction becomes a decimal by dividing the numerator by the denominator. 13 / 16 = 0.8125. Shifting the decimal point or the digits gives one of the other choices. Check: \"0.8125 x 16 = 13\".",
+      "as": "লৱক হৰেৰে হৰণ কৰিলে ভগ্নাংশ দশমিক হয়। 13 / 16 = 0.8125। দশমিক বিন্দু বা অংক সৰকাই দিলে বাকী বিকল্পবোৰৰ এটা আহে। পৰীক্ষা: \"0.8125 x 16 = 13\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4446,26 +4446,26 @@
     },
     "options": [
       {
-        "en": "13/10",
-        "as": "13/10"
+        "en": "23/10",
+        "as": "23/10"
       },
       {
         "en": "23/5",
         "as": "23/5"
       },
       {
-        "en": "23/10",
-        "as": "23/10"
+        "en": "13/10",
+        "as": "13/10"
       },
       {
         "en": "33/10",
         "as": "33/10"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Take the LCM of the denominators and add: 23/10. Correct answer: 23/10.",
-      "as": "হৰসমূহৰ ল.সা.গু. লৈ যোগ কৰিলে 23/10 পোৱা যায়। শুদ্ধ উত্তৰ: 23/10।"
+      "en": "A common denominator is taken first, and only the numerators are then combined. 2/3 + 4/5 + 5/6 = 23/10. Adding numerators and denominators straight across (6/8) is the usual mistake. Check: \"2/3 + 4/5 + 5/6 = 23/10\".",
+      "as": "প্ৰথমে সাধাৰণ হৰ লোৱা হয়, তাৰ পিছত কেৱল লৱবোৰ একত্ৰ কৰা হয়। 2/3 + 4/5 + 5/6 = 23/10। লৱ আৰু হৰ পোনে পোনে যোগ কৰিলে (6/8) সাধাৰণ ভুল হয়। পৰীক্ষা: \"2/3 + 4/5 + 5/6 = 23/10\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4495,22 +4495,22 @@
         "as": "0.125"
       },
       {
-        "en": "0.45",
-        "as": "0.45"
-      },
-      {
         "en": "0.225",
         "as": "0.225"
+      },
+      {
+        "en": "0.45",
+        "as": "0.45"
       },
       {
         "en": "0.325",
         "as": "0.325"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Divide 9 by 40 to get 0.225. Correct answer: 0.225.",
-      "as": "9 ক 40 ৰে ভাগ কৰিলে 0.225 পোৱা যায়। শুদ্ধ উত্তৰ: 0.225।"
+      "en": "A fraction becomes a decimal by dividing the numerator by the denominator. 9 / 40 = 0.225. Shifting the decimal point or the digits gives one of the other choices. Check: \"0.225 x 40 = 9\".",
+      "as": "লৱক হৰেৰে হৰণ কৰিলে ভগ্নাংশ দশমিক হয়। 9 / 40 = 0.225। দশমিক বিন্দু বা অংক সৰকাই দিলে বাকী বিকল্পবোৰৰ এটা আহে। পৰীক্ষা: \"0.225 x 40 = 9\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4536,22 +4536,22 @@
         "as": "40/9"
       },
       {
-        "en": "20/9",
-        "as": "20/9"
-      },
-      {
         "en": "29/9",
         "as": "29/9"
+      },
+      {
+        "en": "20/9",
+        "as": "20/9"
       },
       {
         "en": "11/9",
         "as": "11/9"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Take the LCM of the denominators and add: 20/9. Correct answer: 20/9.",
-      "as": "হৰসমূহৰ ল.সা.গু. লৈ যোগ কৰিলে 20/9 পোৱা যায়। শুদ্ধ উত্তৰ: 20/9।"
+      "en": "A common denominator is taken first, and only the numerators are then combined. 5/6 + 7/9 + 11/18 = 20/9. Adding numerators and denominators straight across (12/15) is the usual mistake. Check: \"5/6 + 7/9 + 11/18 = 20/9\".",
+      "as": "প্ৰথমে সাধাৰণ হৰ লোৱা হয়, তাৰ পিছত কেৱল লৱবোৰ একত্ৰ কৰা হয়। 5/6 + 7/9 + 11/18 = 20/9। লৱ আৰু হৰ পোনে পোনে যোগ কৰিলে (12/15) সাধাৰণ ভুল হয়। পৰীক্ষা: \"5/6 + 7/9 + 11/18 = 20/9\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4581,22 +4581,22 @@
         "as": "1.36"
       },
       {
-        "en": "0.68",
-        "as": "0.68"
+        "en": "0.58",
+        "as": "0.58"
       },
       {
         "en": "0.78",
         "as": "0.78"
       },
       {
-        "en": "0.58",
-        "as": "0.58"
+        "en": "0.68",
+        "as": "0.68"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Divide 17 by 25 to get 0.68. Correct answer: 0.68.",
-      "as": "17 ক 25 ৰে ভাগ কৰিলে 0.68 পোৱা যায়। শুদ্ধ উত্তৰ: 0.68।"
+      "en": "A fraction becomes a decimal by dividing the numerator by the denominator. 17 / 25 = 0.68. Shifting the decimal point or the digits gives one of the other choices. Check: \"0.68 x 25 = 17\".",
+      "as": "লৱক হৰেৰে হৰণ কৰিলে ভগ্নাংশ দশমিক হয়। 17 / 25 = 0.68। দশমিক বিন্দু বা অংক সৰকাই দিলে বাকী বিকল্পবোৰৰ এটা আহে। পৰীক্ষা: \"0.68 x 25 = 17\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4636,8 +4636,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Take the LCM of the denominators and subtract: 11/40. Correct answer: 11/40.",
-      "as": "হৰসমূহৰ ল.সা.গু. লৈ বিয়োগ কৰিলে 11/40 পোৱা যায়। শুদ্ধ উত্তৰ: 11/40।"
+      "en": "A common denominator is taken first, and only the numerators are then combined. 7/8 - 3/5 = 59/40. Adding numerators and denominators straight across (10/13) is the usual mistake. Check: \"7/8 - 3/5 = 59/40\".",
+      "as": "প্ৰথমে সাধাৰণ হৰ লোৱা হয়, তাৰ পিছত কেৱল লৱবোৰ একত্ৰ কৰা হয়। 7/8 - 3/5 = 59/40। লৱ আৰু হৰ পোনে পোনে যোগ কৰিলে (10/13) সাধাৰণ ভুল হয়। পৰীক্ষা: \"7/8 - 3/5 = 59/40\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4665,22 +4665,22 @@
         "as": "16/15"
       },
       {
-        "en": "-14/15",
-        "as": "-14/15"
+        "en": "1/15",
+        "as": "1/15"
       },
       {
         "en": "-1/15",
         "as": "-1/15"
       },
       {
-        "en": "1/15",
-        "as": "1/15"
+        "en": "-14/15",
+        "as": "-14/15"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Take the LCM of the denominators and subtract: 1/15. Correct answer: 1/15.",
-      "as": "হৰসমূহৰ ল.সা.গু. লৈ বিয়োগ কৰিলে 1/15 পোৱা যায়। শুদ্ধ উত্তৰ: 1/15।"
+      "en": "A common denominator is taken first, and only the numerators are then combined. 9/10 - 5/6 = 26/15. Adding numerators and denominators straight across (14/16) is the usual mistake. Check: \"9/10 - 5/6 = 26/15\".",
+      "as": "প্ৰথমে সাধাৰণ হৰ লোৱা হয়, তাৰ পিছত কেৱল লৱবোৰ একত্ৰ কৰা হয়। 9/10 - 5/6 = 26/15। লৱ আৰু হৰ পোনে পোনে যোগ কৰিলে (14/16) সাধাৰণ ভুল হয়। পৰীক্ষা: \"9/10 - 5/6 = 26/15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4722,8 +4722,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Take the LCM of the denominators and subtract: 5/36. Correct answer: 5/36.",
-      "as": "হৰসমূহৰ ল.সা.গু. লৈ বিয়োগ কৰিলে 5/36 পোৱা যায়। শুদ্ধ উত্তৰ: 5/36।"
+      "en": "A common denominator is taken first, and only the numerators are then combined. 11/12 - 7/9 = 61/36. Adding numerators and denominators straight across (18/21) is the usual mistake. Check: \"11/12 - 7/9 = 61/36\".",
+      "as": "প্ৰথমে সাধাৰণ হৰ লোৱা হয়, তাৰ পিছত কেৱল লৱবোৰ একত্ৰ কৰা হয়। 11/12 - 7/9 = 61/36। লৱ আৰু হৰ পোনে পোনে যোগ কৰিলে (18/21) সাধাৰণ ভুল হয়। পৰীক্ষা: \"11/12 - 7/9 = 61/36\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4751,22 +4751,22 @@
         "as": "-16/105"
       },
       {
-        "en": "16/105",
-        "as": "16/105"
+        "en": "-89/105",
+        "as": "-89/105"
       },
       {
         "en": "121/105",
         "as": "121/105"
       },
       {
-        "en": "-89/105",
-        "as": "-89/105"
+        "en": "16/105",
+        "as": "16/105"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Take the LCM of the denominators and subtract: 16/105. Correct answer: 16/105.",
-      "as": "হৰসমূহৰ ল.সা.গু. লৈ বিয়োগ কৰিলে 16/105 পোৱা যায়। শুদ্ধ উত্তৰ: 16/105।"
+      "en": "A common denominator is taken first, and only the numerators are then combined. 13/15 - 5/7 = 166/105. Adding numerators and denominators straight across (18/22) is the usual mistake. Check: \"13/15 - 5/7 = 166/105\".",
+      "as": "প্ৰথমে সাধাৰণ হৰ লোৱা হয়, তাৰ পিছত কেৱল লৱবোৰ একত্ৰ কৰা হয়। 13/15 - 5/7 = 166/105। লৱ আৰু হৰ পোনে পোনে যোগ কৰিলে (18/22) সাধাৰণ ভুল হয়। পৰীক্ষা: \"13/15 - 5/7 = 166/105\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Fraction",
     "difficulty": "hard",
@@ -4785,8 +4785,8 @@
   },
   {
     "q": {
-      "en": "Simplify: 2 3/1 + 5 1/2.",
-      "as": "সৰল কৰা: 2 3/1 + 5 1/2।"
+      "en": "Simplify: 5 + 5 1/2.",
+      "as": "সৰল কৰা: 5 + 5 1/2।"
     },
     "options": [
       {
@@ -4808,8 +4808,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Convert to improper fractions and add: 21/2. Correct answer: 21/2.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি যোগ কৰিলে 21/2 পোৱা যায়। শুদ্ধ উত্তৰ: 21/2।"
+      "en": "Each mixed number is turned into a single fraction before the operation. 5 + 5 1/2 = 5 + 11/2 = 21/2. Operating on the whole parts and the fractional parts separately loses the carry. Check: \"5 + 11/2 = 21/2\".",
+      "as": "ক্ৰিয়াৰ আগে প্ৰতিটো মিশ্ৰ সংখ্যাক এটা ভগ্নাংশলৈ পৰিণত কৰা হয়। 5 + 5 1/2 = 5 + 11/2 = 21/2। পূৰ্ণ অংশ আৰু ভগ্নাংশ বেলেগে হিচাপিলে হস্তান্তৰ হেৰায়। পৰীক্ষা: \"5 + 11/2 = 21/2\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4819,10 +4819,10 @@
     ],
     "_kind": "mixed_op",
     "_args": [
-      2,
-      3,
       5,
+      0,
       1,
+      5,
       1,
       2
     ],
@@ -4830,8 +4830,8 @@
   },
   {
     "q": {
-      "en": "Simplify: 3 2/2 + 7 3/4.",
-      "as": "সৰল কৰা: 3 2/2 + 7 3/4।"
+      "en": "Simplify: 4 + 7 3/4.",
+      "as": "সৰল কৰা: 4 + 7 3/4।"
     },
     "options": [
       {
@@ -4839,22 +4839,22 @@
         "as": "51/4"
       },
       {
-        "en": "43/4",
-        "as": "43/4"
+        "en": "47/4",
+        "as": "47/4"
       },
       {
         "en": "47/2",
         "as": "47/2"
       },
       {
-        "en": "47/4",
-        "as": "47/4"
+        "en": "43/4",
+        "as": "43/4"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Convert to improper fractions and add: 47/4. Correct answer: 47/4.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি যোগ কৰিলে 47/4 পোৱা যায়। শুদ্ধ উত্তৰ: 47/4।"
+      "en": "Each mixed number is turned into a single fraction before the operation. 4 + 7 3/4 = 4 + 31/4 = 47/4. Operating on the whole parts and the fractional parts separately loses the carry. Check: \"4 + 31/4 = 47/4\".",
+      "as": "ক্ৰিয়াৰ আগে প্ৰতিটো মিশ্ৰ সংখ্যাক এটা ভগ্নাংশলৈ পৰিণত কৰা হয়। 4 + 7 3/4 = 4 + 31/4 = 47/4। পূৰ্ণ অংশ আৰু ভগ্নাংশ বেলেগে হিচাপিলে হস্তান্তৰ হেৰায়। পৰীক্ষা: \"4 + 31/4 = 47/4\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4864,10 +4864,10 @@
     ],
     "_kind": "mixed_op",
     "_args": [
-      3,
-      2,
+      4,
+      0,
+      1,
       7,
-      2,
       3,
       4
     ],
@@ -4875,8 +4875,8 @@
   },
   {
     "q": {
-      "en": "Simplify: 4 5/3 + 9 1/3.",
-      "as": "সৰল কৰা: 4 5/3 + 9 1/3।"
+      "en": "Simplify: 5 2/3 + 9 1/3.",
+      "as": "সৰল কৰা: 5 2/3 + 9 1/3।"
     },
     "options": [
       {
@@ -4898,8 +4898,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Convert to improper fractions and add: 15. Correct answer: 15.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি যোগ কৰিলে 15 পোৱা যায়। শুদ্ধ উত্তৰ: 15।"
+      "en": "Each mixed number is turned into a single fraction before the operation. 5 2/3 + 9 1/3 = 17/3 + 28/3 = 15. Operating on the whole parts and the fractional parts separately loses the carry. Check: \"17/3 + 28/3 = 15\".",
+      "as": "ক্ৰিয়াৰ আগে প্ৰতিটো মিশ্ৰ সংখ্যাক এটা ভগ্নাংশলৈ পৰিণত কৰা হয়। 5 2/3 + 9 1/3 = 17/3 + 28/3 = 15। পূৰ্ণ অংশ আৰু ভগ্নাংশ বেলেগে হিচাপিলে হস্তান্তৰ হেৰায়। পৰীক্ষা: \"17/3 + 28/3 = 15\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4909,10 +4909,10 @@
     ],
     "_kind": "mixed_op",
     "_args": [
-      4,
       5,
-      9,
+      2,
       3,
+      9,
       1,
       3
     ],
@@ -4929,22 +4929,22 @@
         "as": "97/4"
       },
       {
-        "en": "97/8",
-        "as": "97/8"
+        "en": "89/8",
+        "as": "89/8"
       },
       {
         "en": "105/8",
         "as": "105/8"
       },
       {
-        "en": "89/8",
-        "as": "89/8"
+        "en": "97/8",
+        "as": "97/8"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Convert to improper fractions and add: 97/8. Correct answer: 97/8.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি যোগ কৰিলে 97/8 পোৱা যায়। শুদ্ধ উত্তৰ: 97/8।"
+      "en": "Each mixed number is turned into a single fraction before the operation. 5 1/2 + 6 5/8 = 11/2 + 53/8 = 97/8. Operating on the whole parts and the fractional parts separately loses the carry. Check: \"11/2 + 53/8 = 97/8\".",
+      "as": "ক্ৰিয়াৰ আগে প্ৰতিটো মিশ্ৰ সংখ্যাক এটা ভগ্নাংশলৈ পৰিণত কৰা হয়। 5 1/2 + 6 5/8 = 11/2 + 53/8 = 97/8। পূৰ্ণ অংশ আৰু ভগ্নাংশ বেলেগে হিচাপিলে হস্তান্তৰ হেৰায়। পৰীক্ষা: \"11/2 + 53/8 = 97/8\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -4956,8 +4956,8 @@
     "_args": [
       5,
       1,
-      6,
       2,
+      6,
       5,
       8
     ],
@@ -4988,8 +4988,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Convert to improper fractions and subtract: 41/12. Correct answer: 41/12.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি বিয়োগ কৰিলে 41/12 পোৱা যায়। শুদ্ধ উত্তৰ: 41/12।"
+      "en": "Each mixed number is turned into a single fraction before the operation. 5 2/3 - 2 1/4 = 17/3 - 9/4 = 41/12. Operating on the whole parts and the fractional parts separately loses the carry. Check: \"17/3 - 9/4 = 41/12\".",
+      "as": "ক্ৰিয়াৰ আগে প্ৰতিটো মিশ্ৰ সংখ্যাক এটা ভগ্নাংশলৈ পৰিণত কৰা হয়। 5 2/3 - 2 1/4 = 17/3 - 9/4 = 41/12। পূৰ্ণ অংশ আৰু ভগ্নাংশ বেলেগে হিচাপিলে হস্তান্তৰ হেৰায়। পৰীক্ষা: \"17/3 - 9/4 = 41/12\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -5019,22 +5019,22 @@
         "as": "51/10"
       },
       {
-        "en": "31/10",
-        "as": "31/10"
+        "en": "41/10",
+        "as": "41/10"
       },
       {
         "en": "41/5",
         "as": "41/5"
       },
       {
-        "en": "41/10",
-        "as": "41/10"
+        "en": "31/10",
+        "as": "31/10"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Convert to improper fractions and subtract: 41/10. Correct answer: 41/10.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি বিয়োগ কৰিলে 41/10 পোৱা যায়। শুদ্ধ উত্তৰ: 41/10।"
+      "en": "Each mixed number is turned into a single fraction before the operation. 7 3/5 - 3 1/2 = 38/5 - 7/2 = 41/10. Operating on the whole parts and the fractional parts separately loses the carry. Check: \"38/5 - 7/2 = 41/10\".",
+      "as": "ক্ৰিয়াৰ আগে প্ৰতিটো মিশ্ৰ সংখ্যাক এটা ভগ্নাংশলৈ পৰিণত কৰা হয়। 7 3/5 - 3 1/2 = 38/5 - 7/2 = 41/10। পূৰ্ণ অংশ আৰু ভগ্নাংশ বেলেগে হিচাপিলে হস্তান্তৰ হেৰায়। পৰীক্ষা: \"38/5 - 7/2 = 41/10\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -5078,8 +5078,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Convert to improper fractions and subtract: 25/6. Correct answer: 25/6.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি বিয়োগ কৰিলে 25/6 পোৱা যায়। শুদ্ধ উত্তৰ: 25/6।"
+      "en": "Each mixed number is turned into a single fraction before the operation. 8 5/6 - 4 2/3 = 53/6 - 14/3 = 25/6. Operating on the whole parts and the fractional parts separately loses the carry. Check: \"53/6 - 14/3 = 25/6\".",
+      "as": "ক্ৰিয়াৰ আগে প্ৰতিটো মিশ্ৰ সংখ্যাক এটা ভগ্নাংশলৈ পৰিণত কৰা হয়। 8 5/6 - 4 2/3 = 53/6 - 14/3 = 25/6। পূৰ্ণ অংশ আৰু ভগ্নাংশ বেলেগে হিচাপিলে হস্তান্তৰ হেৰায়। পৰীক্ষা: \"53/6 - 14/3 = 25/6\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
@@ -5109,22 +5109,22 @@
         "as": "31/4"
       },
       {
-        "en": "31/8",
-        "as": "31/8"
+        "en": "23/8",
+        "as": "23/8"
       },
       {
         "en": "39/8",
         "as": "39/8"
       },
       {
-        "en": "23/8",
-        "as": "23/8"
+        "en": "31/8",
+        "as": "31/8"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Convert to improper fractions and subtract: 31/8. Correct answer: 31/8.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি বিয়োগ কৰিলে 31/8 পোৱা যায়। শুদ্ধ উত্তৰ: 31/8।"
+      "en": "Each mixed number is turned into a single fraction before the operation. 9 1/4 - 5 3/8 = 37/4 - 43/8 = 31/8. Operating on the whole parts and the fractional parts separately loses the carry. Check: \"37/4 - 43/8 = 31/8\".",
+      "as": "ক্ৰিয়াৰ আগে প্ৰতিটো মিশ্ৰ সংখ্যাক এটা ভগ্নাংশলৈ পৰিণত কৰা হয়। 9 1/4 - 5 3/8 = 37/4 - 43/8 = 31/8। পূৰ্ণ অংশ আৰু ভগ্নাংশ বেলেগে হিচাপিলে হস্তান্তৰ হেৰায়। পৰীক্ষা: \"37/4 - 43/8 = 31/8\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
     },
     "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
     "difficulty": "hard",
