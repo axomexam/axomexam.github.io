@@ -20,7 +20,7 @@ def txt(i, q):
               '%s each ask for a letter the bag does not have, so they fall away at once. Check: "%s" so the '
               'answer is %s.' % (base, key, wrong, q['q']['en'].rstrip('?'), key))
         asm = ('প্ৰথমে %s ৰ আখৰবোৰ গণনা কৰা। %s গঠন কৰিব পাৰি কাৰণ ইয়াৰ প্ৰতিটো আখৰ সেই মোনাত আছে; '
-               '%s ৰ প্ৰতিটোৱে মোনাত নথকা আখৰ বিচাৰে, গতিকে তৎক্ষণাত বাদ পৰে। পৰীক্ষা: উত্তৰ %s।'
+               '%s ৰ প্ৰতিটোৱে মোনাত নথকা আখৰ বিচাৰে, গতিকে তৎক্ষণাত বাদ পৰে। এটা আখৰ দুবাৰ লাগিলে বা মোনাত নথকা আখৰ লাগিলে শব্দটো গঠন নহয়, এইয়েই একমাত্ৰ চৰ্ত। পৰীক্ষা: উত্তৰ %s।'
                % (base, key, wrong, key))
     elif fam in ('dict', 'order'):
         mo = re.search(r'dictionary order:\s*(.+)$', q['q']['en'], re.I)
@@ -39,7 +39,7 @@ def txt(i, q):
               'merely look like words, which is why they cannot be the answer. Check: "%s" so the answer is %s.'
               % (' '.join(sorted(bag)), key, wrong, q['q']['en'].rstrip('?'), key))
         asm = ('মোনাত %s আছে। কেৱল %s য়ে সেই আখৰবোৰ ব্যৱহাৰ কৰি এটা প্ৰকৃত শব্দ গঠন কৰে; %s কেৱল সজোৱা '
-               'আখৰ, শব্দ নহয়। পৰীক্ষা: উত্তৰ %s।' % (' '.join(sorted(bag)), key, wrong, key))
+               'আখৰ, শব্দ নহয়, গতিকে সেইবোৰে অৰ্থ নিদিয়ে। প্ৰতিটো বিকল্পৰ আখৰ একে হলেও শব্দটো অভিধানত থাকিব লাগিব; নহলে সেয়া কেৱল আখৰৰ ক্ৰম সলনি। পৰীক্ষা: উত্তৰ %s।' % (' '.join(sorted(bag)), key, wrong, key))
     elif fam == 'count':
         bag = re.search(r'letters ([A-Z](?:,\s*[A-Z])+)', q['q']['en']).group(1)
         perms = ['%s' % x for x in sorted({''.join(p) for p in __import__('itertools').permutations(
@@ -53,12 +53,24 @@ def txt(i, q):
         asm = ('%s আখৰবোৰ লৈ প্ৰতিটো সজোৱা ৰূপ শব্দ হিচাপে পৰীক্ষা কৰা। %s গণ্য হয়, গতিকে মুঠ %s। '
                'সংক্ষিপ্ত ৰূপ আৰু সজোৱা আখৰ শব্দ নহয়, সেয়া বাদ; সেয়া গণিলে উত্তৰ বেছি হৈ যায়। পৰীক্ষা: উত্তৰ %s।'
                % (bag, ', '.join(words), len(words), key))
+    elif fam == 'rank':
+        mo = re.search(r"word\s*['\"]?([A-Za-z]+)['\"]?", q['q']['en'])
+        srt = ''.join(sorted(mo.group(1).upper()))
+        pos = re.search(r'(\d+)(?:st|nd|rd|th) position', q['q']['en'])
+        n = pos.group(1) if pos else '?'
+        en = ('Sort the letters of %s before reading anything else: they run %s, so the %s letter from the '
+              'left is %s. The other choices are letters that sit in another position, which is what a '
+              'reader picks when the word is sorted by eye rather than written down. Check: "%s" so the '
+              'answer is %s.' % (mo.group(1).upper(), ' '.join(srt), n, key, q['q']['en'].rstrip('?'), key))
+        asm = ('আন একো নকৰি %s ৰ আখৰবোৰ সজাই লোৱা: ক্ৰমটো %s হয়, গতিকে বাওঁফালৰ পৰা %s নম্বৰ আখৰটো %s। '
+               'বাকী বিকল্পবোৰ আন স্থানৰ আখৰ, চকুৰে চাই সজালে এনে ভুল হয়। আখৰবোৰ লিখি সজোৱাটো নিশ্চিত '
+               'উপায়। পৰীক্ষা: উত্তৰ %s।' % (mo.group(1).upper(), ' '.join(srt), n, key, key))
     else:
         en = ('Spelling is decided letter by letter. %s is the accepted form; %s add, drop or swap a letter, '
               'and each of those slips is a common misspelling rather than a variant. Check: "%s" so the '
               'answer is %s.' % (key, wrong, q['q']['en'].rstrip('?'), key))
         asm = ('বানান আখৰে আখৰে থিৰ হয়। %s স্বীকৃত ৰূপ; %s ত আখৰ বঢ়া, কমা বা সলনি হৈছে, আৰু সেইবোৰ সাধাৰণ '
-               'ভুল বানান। পৰীক্ষা: উত্তৰ %s।' % (key, wrong, key))
+               'ভুল বানান। বানানত আখৰৰ সংখ্যা আৰু ক্ৰম দুয়োটা চোৱা লাগে, কেৱল উচ্চাৰণ নহয়, কাৰণ লিখিত ৰূপত আখৰেই প্ৰমাণ। পৰীক্ষা: উত্তৰ %s।' % (key, wrong, key))
     return {'en': en, 'as': asm}
 
 
