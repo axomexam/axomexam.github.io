@@ -495,12 +495,49 @@ def width_of(e):
     return 0
 
 
+def bbox(group):
+    xs = [e['c'][0] for e in group]
+    ys = [e['c'][1] for e in group]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def inside(e, group, pad=4.0):
+    x0, y0, x1, y1 = bbox(group)
+    return x0 - pad <= e['c'][0] <= x1 + pad and y0 - pad <= e['c'][1] <= y1 + pad
+
+
+def items_of(svg):
+    """Every drawn figure as its own item: small dots join the shape that encloses them, dots with no
+    shape group into one cell, and a shape never swallows a neighbour that merely sits close."""
+    els = [e for e in parse(svg) if e['k'] != 'text' and width_of(e) < 150]
+    dots = [e for e in els if e['k'] == 'circle' and e.get('r', 0) < 6]
+    big = [e for e in els if e not in dots]
+    cells = [[e] for e in big]
+    loose = []
+    for dot in dots:
+        host = next((c for c in cells if inside(dot, c)), None)
+        (host.append(dot) if host else loose.append(dot))
+    if loose:
+        loose.sort(key=lambda e: e['c'][0])
+        xs = [e['c'][0] for e in loose]
+        gaps = sorted(b - a for a, b in zip(xs, xs[1:]))
+        thr = 1.6 * gaps[len(gaps) // 2] if gaps else 10.0
+        group = [loose[0]]
+        for e in loose[1:]:
+            if e['c'][0] - group[-1]['c'][0] > thr:
+                cells.append(group)
+                group = [e]
+            else:
+                group.append(e)
+        cells.append(group)
+    return cells
+
+
 def run_with_gap(svg):
     """The drawn items in reading order, with None standing where the question mark sits."""
-    els = [e for e in parse(svg) if e['k'] != 'text' and width_of(e) < 150]
+    cells = items_of(svg)
+    got = [(sum(e['c'][0] for e in c) / len(c), c) for c in cells]
     mark = [e['c'][0] for e in parse(svg) if e['k'] == 'text']
-    items = last_items(els)
-    got = [(sum(e['c'][0] for e in g) / len(g), g) for g in items]
     if mark:
         got.append((mark[0], None))
     got.sort(key=lambda t: t[0])
