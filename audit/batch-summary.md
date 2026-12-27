@@ -200,7 +200,8 @@ duplicate option, language and layout defects.
 | 1048 | articles | 120 | 0 | 0 | 120 | 175 |
 | 1049 | direct-indirect-speech | 120 | 0 | 0 | 120 | 240 |
 | 1050 | parts-of-speech | 120 | 0 | 0 | 120 | 126 |
-| **total** | **192 batches** | **25998** | **263** | **478** | **25905** | **27743** |
+| 1051 | subject-verb-agreement | 120 | 0 | 0 | 120 | 240 |
+| **total** | **193 batches** | **26118** | **263** | **478** | **26025** | **27983** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2085,4 +2086,12 @@ Source check: 0 of 120 confirmed on an article.
 |---|---|---|---|---|
 | 1 | tautology | 120 | None | None |
 | 2 | ambiguous_stem | 6 | None | None |
+
+## Batch 1051 — subject-verb-agreement (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 120 | None | None |
+| 2 | tautology | 120 | None | None |
 
