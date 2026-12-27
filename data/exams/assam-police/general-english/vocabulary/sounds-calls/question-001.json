@@ -1,1262 +1,1892 @@
 [
   {
     "id": "sounds-calls-001",
-    "q": { "en": "What is the sound made by a lion called?", "as": "সিংহই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a lion called?",
+      "as": "সিংহই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Roar", "as": "গৰ্জন" },
+      { "en": "Roar", "as": "গৰ্জন — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A lion roars; its sound is called a roar.", "as": "সিংহই গৰ্জন কৰে; ইয়াৰ শব্দক roar বোলা হয়।" }
+    "explanation": {
+      "en": "The lion makes a roar. 'Bark' is the sound of the dog, so it answers a question about the dog. Check: 'a lion' makes a 'roar'.",
+      "as": "সিংহৰ মাত 'Roar' (গৰ্জন)। 'Bark' (ভৌ-ভৌ) কুকুৰৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: সিংহৰ মাত 'Roar'।"
+    }
   },
   {
     "id": "sounds-calls-002",
-    "q": { "en": "What is the sound made by a tiger called?", "as": "বাঘে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a tiger called?",
+      "as": "বাঘে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Growl", "as": "গোঁ-গোঁ" },
+      { "en": "Growl", "as": "গোঁ-গোঁ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 1,
-    "explanation": { "en": "A tiger growls; its sound is called a growl.", "as": "বাঘে গোঁ-গোঁ কৰে; ইয়াৰ শব্দক growl বোলা হয়।" }
+    "explanation": {
+      "en": "The tiger makes a growl. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a tiger' makes a 'growl'.",
+      "as": "বাঘৰ মাত 'Growl' (গোঁ-গোঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বাঘৰ মাত 'Growl'।"
+    }
   },
   {
     "id": "sounds-calls-003",
-    "q": { "en": "What is the sound made by a bear called?", "as": "ভালুকে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a bear called?",
+      "as": "ভালুকে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
-      { "en": "Growl", "as": "গোঁ-গোঁ" },
+      { "en": "Growl", "as": "গোঁ-গোঁ — শুদ্ধ" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A bear growls; its sound is called a growl.", "as": "ভালুকে গোঁ-গোঁ কৰে; ইয়াৰ শব্দক growl বোলা হয়।" }
+    "explanation": {
+      "en": "The bear makes a growl. 'Buzz' is the sound of the bee, so it answers a question about the bee. Check: 'a bear' makes a 'growl'.",
+      "as": "ভালুকৰ মাত 'Growl' (গোঁ-গোঁ)। 'Buzz' (ভোঁ-ভোঁ) মৌমাখিয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভালুকৰ মাত 'Growl'।"
+    }
   },
   {
     "id": "sounds-calls-004",
-    "q": { "en": "What is the sound made by a wolf called?", "as": "কুকুৰনেচীয়া বাঘে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a wolf called?",
+      "as": "কুকুৰনেচীয়া বাঘে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Cluck", "as": "কট-কট" },
       { "en": "Croak", "as": "তৰ-তৰ" },
-      { "en": "Howl", "as": "হুকহুকনি" }
+      { "en": "Howl", "as": "হুকহুকনি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A wolf howls; its sound is called a howl.", "as": "কুকুৰনেচীয়া বাঘে হুকহুকনি কৰে; ইয়াৰ শব্দক howl বোলা হয়।" }
+    "explanation": {
+      "en": "The wolf makes a howl. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a wolf' makes a 'howl'.",
+      "as": "কুকুৰনেচীয়া বাঘৰ মাত 'Howl' (হুকহুকনি)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰনেচীয়া বাঘৰ মাত 'Howl'।"
+    }
   },
   {
     "id": "sounds-calls-005",
-    "q": { "en": "What is the sound made by a fox called?", "as": "শিয়ালে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a fox called?",
+      "as": "শিয়ালে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Yelp", "as": "কেঁকনি" },
+      { "en": "Yelp", "as": "কেঁকনি — শুদ্ধ" },
       { "en": "Hoot", "as": "হু-হু" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A fox yelps; its sound is called a yelp.", "as": "শিয়ালে কেঁকনি কৰে; ইয়াৰ শব্দক yelp বোলা হয়।" }
+    "explanation": {
+      "en": "The fox makes a yelp. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a fox' makes a 'yelp'.",
+      "as": "শিয়ালৰ মাত 'Yelp' (কেঁকনি)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শিয়ালৰ মাত 'Yelp'।"
+    }
   },
   {
     "id": "sounds-calls-006",
-    "q": { "en": "What is the sound made by a dog called?", "as": "কুকুৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a dog called?",
+      "as": "কুকুৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
-      { "en": "Bark", "as": "ভৌ-ভৌ" },
+      { "en": "Bark", "as": "ভৌ-ভৌ — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 1,
-    "explanation": { "en": "A dog barks; its sound is called a bark.", "as": "কুকুৰে ভৌ-ভৌ কৰে; ইয়াৰ শব্দক bark বোলা হয়।" }
+    "explanation": {
+      "en": "The dog makes a bark. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a dog' makes a 'bark'.",
+      "as": "কুকুৰৰ মাত 'Bark' (ভৌ-ভৌ)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰৰ মাত 'Bark'।"
+    }
   },
   {
     "id": "sounds-calls-007",
-    "q": { "en": "What is the sound made by a puppy called?", "as": "কুকুৰৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a puppy called?",
+      "as": "কুকুৰৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Caw", "as": "কা-কা" },
-      { "en": "Yelp", "as": "কেঁকনি" },
+      { "en": "Yelp", "as": "কেঁকনি — শুদ্ধ" },
       { "en": "Quack", "as": "কোৱাক" }
     ],
     "correct": 2,
-    "explanation": { "en": "A puppy yelps; its sound is called a yelp.", "as": "কুকুৰৰ পোৱালিয়ে কেঁকনি কৰে; ইয়াৰ শব্দক yelp বোলা হয়।" }
+    "explanation": {
+      "en": "The puppy makes a yelp. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a puppy' makes a 'yelp'.",
+      "as": "কুকুৰৰ পোৱালিয়ৰ মাত 'Yelp' (কেঁকনি)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰৰ পোৱালিয়ৰ মাত 'Yelp'।"
+    }
   },
   {
     "id": "sounds-calls-008",
-    "q": { "en": "What is the sound made by a cat called?", "as": "মেকুৰীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a cat called?",
+      "as": "মেকুৰীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hoot", "as": "হু-হু" },
       { "en": "Grunt", "as": "ঘোঁৰ" },
-      { "en": "Meow", "as": "মিউ-মিউ" }
+      { "en": "Meow", "as": "মিউ-মিউ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A cat meows; its sound is called a meow.", "as": "মেকুৰীয়ে মিউ-মিউ কৰে; ইয়াৰ শব্দক meow বোলা হয়।" }
+    "explanation": {
+      "en": "The cat makes a meow. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a cat' makes a 'meow'.",
+      "as": "মেকুৰীয়ৰ মাত 'Meow' (মিউ-মিউ)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মেকুৰীয়ৰ মাত 'Meow'।"
+    }
   },
   {
     "id": "sounds-calls-009",
-    "q": { "en": "What is the sound made by a kitten called?", "as": "মেকুৰীৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a kitten called?",
+      "as": "মেকুৰীৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Mew", "as": "মিউ-মিউ" },
+      { "en": "Mew", "as": "মিউ-মিউ — শুদ্ধ" },
       { "en": "Howl", "as": "হুকহুকনি" },
       { "en": "Caw", "as": "কা-কা" },
       { "en": "Neigh", "as": "হ্ৰেষ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A kitten mews; its sound is called a mew.", "as": "মেকুৰীৰ পোৱালিয়ে মিউ-মিউ কৰে; ইয়াৰ শব্দক mew বোলা হয়।" }
+    "explanation": {
+      "en": "The kitten makes a mew. 'Neigh' is the sound of the horse, so it answers a question about the horse. Check: 'a kitten' makes a 'mew'.",
+      "as": "মেকুৰীৰ পোৱালিয়ৰ মাত 'Mew' (মিউ-মিউ)। 'Neigh' (হ্ৰেষ) ঘোঁৰাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মেকুৰীৰ পোৱালিয়ৰ মাত 'Mew'।"
+    }
   },
   {
     "id": "sounds-calls-010",
-    "q": { "en": "What is the sound made by a cow called?", "as": "গৰুৱে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a cow called?",
+      "as": "গৰুৱে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Moo", "as": "হাম্বা" },
+      { "en": "Moo", "as": "হাম্বা — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 1,
-    "explanation": { "en": "A cow moos; its sound is called a moo.", "as": "গৰুৱে হাম্বা-হাম্বা কৰে; ইয়াৰ শব্দক moo বোলা হয়।" }
+    "explanation": {
+      "en": "The cow makes a moo. 'Bark' is the sound of the dog, so it answers a question about the dog. Check: 'a cow' makes a 'moo'.",
+      "as": "গৰুৰ মাত 'Moo' (হাম্বা)। 'Bark' (ভৌ-ভৌ) কুকুৰৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গৰুৰ মাত 'Moo'।"
+    }
   },
   {
     "id": "sounds-calls-011",
-    "q": { "en": "What is the sound made by an ox called?", "as": "বলদে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by an ox called?",
+      "as": "বলদে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Meow", "as": "মিউ-মিউ" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Bellow", "as": "ৰাৱ" },
+      { "en": "Bellow", "as": "ৰাৱ — শুদ্ধ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 2,
-    "explanation": { "en": "An ox bellows; its sound is called a bellow.", "as": "বলদে ৰাৱ কৰে; ইয়াৰ শব্দক bellow বোলা হয়।" }
+    "explanation": {
+      "en": "The ox makes a bellow. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a ox' makes a 'bellow'.",
+      "as": "বলদৰ মাত 'Bellow' (ৰাৱ)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বলদৰ মাত 'Bellow'।"
+    }
   },
   {
     "id": "sounds-calls-012",
-    "q": { "en": "What is the sound made by a sheep called?", "as": "ভেড়াই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a sheep called?",
+      "as": "ভেড়াই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Bleat", "as": "ব্যা-ব্যা" }
+      { "en": "Bleat", "as": "ব্যা-ব্যা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A sheep bleats; its sound is called a bleat.", "as": "ভেড়াই ব্যা-ব্যা কৰে; ইয়াৰ শব্দক bleat বোলা হয়।" }
+    "explanation": {
+      "en": "The sheep makes a bleat. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a sheep' makes a 'bleat'.",
+      "as": "ভেড়াৰ মাত 'Bleat' (ব্যা-ব্যা)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভেড়াৰ মাত 'Bleat'।"
+    }
   },
   {
     "id": "sounds-calls-013",
-    "q": { "en": "What is the sound made by a goat called?", "as": "ছাগলীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a goat called?",
+      "as": "ছাগলীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Bleat", "as": "ব্যা-ব্যা" },
+      { "en": "Bleat", "as": "ব্যা-ব্যা — শুদ্ধ" },
       { "en": "Howl", "as": "হুকহুকনি" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
       { "en": "Caw", "as": "কা-কা" }
     ],
     "correct": 0,
-    "explanation": { "en": "A goat bleats; its sound is called a bleat.", "as": "ছাগলীয়ে ব্যা-ব্যা কৰে; ইয়াৰ শব্দক bleat বোলা হয়।" }
+    "explanation": {
+      "en": "The goat makes a bleat. 'Howl' is the sound of the wolf, so it answers a question about the wolf. Check: 'a goat' makes a 'bleat'.",
+      "as": "ছাগলীয়ৰ মাত 'Bleat' (ব্যা-ব্যা)। 'Howl' (হুকহুকনি) কুকুৰনেচীয়া বাঘৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ছাগলীয়ৰ মাত 'Bleat'।"
+    }
   },
   {
     "id": "sounds-calls-014",
-    "q": { "en": "What is the sound made by a lamb called?", "as": "ভেড়াৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a lamb called?",
+      "as": "ভেড়াৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Hoot", "as": "হু-হু" },
-      { "en": "Bleat", "as": "ব্যা-ব্যা" },
+      { "en": "Bleat", "as": "ব্যা-ব্যা — শুদ্ধ" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A lamb bleats; its sound is called a bleat.", "as": "ভেড়াৰ পোৱালিয়ে ব্যা-ব্যা কৰে; ইয়াৰ শব্দক bleat বোলা হয়।" }
+    "explanation": {
+      "en": "The lamb makes a bleat. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a lamb' makes a 'bleat'.",
+      "as": "ভেড়াৰ পোৱালিয়ৰ মাত 'Bleat' (ব্যা-ব্যা)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভেড়াৰ পোৱালিয়ৰ মাত 'Bleat'।"
+    }
   },
   {
     "id": "sounds-calls-015",
-    "q": { "en": "What is the sound made by a horse called?", "as": "ঘোঁৰাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a horse called?",
+      "as": "ঘোঁৰাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
-      { "en": "Neigh", "as": "হ্ৰেষ" },
+      { "en": "Neigh", "as": "হ্ৰেষ — শুদ্ধ" },
       { "en": "Grunt", "as": "ঘোঁৰ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A horse neighs; its sound is called a neigh.", "as": "ঘোঁৰাই হ্ৰেষ কৰে; ইয়াৰ শব্দক neigh বোলা হয়।" }
+    "explanation": {
+      "en": "The horse makes a neigh. 'Grunt' is the sound of the pig, so it answers a question about the pig. Check: 'a horse' makes a 'neigh'.",
+      "as": "ঘোঁৰাৰ মাত 'Neigh' (হ্ৰেষ)। 'Grunt' (ঘোঁৰ) গাহৰিয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঘোঁৰাৰ মাত 'Neigh'।"
+    }
   },
   {
     "id": "sounds-calls-016",
-    "q": { "en": "What is the sound made by a donkey called?", "as": "গাধে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a donkey called?",
+      "as": "গাধে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hoot", "as": "হু-হু" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
-      { "en": "Bray", "as": "হ্ৰেঁ-হ্ৰেঁ" }
+      { "en": "Bray", "as": "হ্ৰেঁ-হ্ৰেঁ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A donkey brays; its sound is called a bray.", "as": "গাধে হ্ৰেঁ-হ্ৰেঁ কৰে; ইয়াৰ শব্দক bray বোলা হয়।" }
+    "explanation": {
+      "en": "The donkey makes a bray. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a donkey' makes a 'bray'.",
+      "as": "গাধৰ মাত 'Bray' (হ্ৰেঁ-হ্ৰেঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গাধৰ মাত 'Bray'।"
+    }
   },
   {
     "id": "sounds-calls-017",
-    "q": { "en": "What is the sound made by a pig called?", "as": "গাহৰিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a pig called?",
+      "as": "গাহৰিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Grunt", "as": "ঘোঁৰ" },
+      { "en": "Grunt", "as": "ঘোঁৰ — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Caw", "as": "কা-কা" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A pig grunts; its sound is called a grunt.", "as": "গাহৰিয়ে ঘোঁৰ-ঘোঁৰ কৰে; ইয়াৰ শব্দক grunt বোলা হয়।" }
+    "explanation": {
+      "en": "The pig makes a grunt. 'Caw' is the sound of the crow, so it answers a question about the crow. Check: 'a pig' makes a 'grunt'.",
+      "as": "গাহৰিয়ৰ মাত 'Grunt' (ঘোঁৰ)। 'Caw' (কা-কা) কাউৰীয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গাহৰিয়ৰ মাত 'Grunt'।"
+    }
   },
   {
     "id": "sounds-calls-018",
-    "q": { "en": "What is the sound made by an elephant called?", "as": "হাতীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by an elephant called?",
+      "as": "হাতীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
-      { "en": "Trumpet", "as": "পেঁ-পেঁ" },
+      { "en": "Trumpet", "as": "পেঁ-পেঁ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 1,
-    "explanation": { "en": "An elephant trumpets; its sound is called a trumpet.", "as": "হাতীয়ে পেঁ-পেঁ কৰে; ইয়াৰ শব্দক trumpet বোলা হয়।" }
+    "explanation": {
+      "en": "The elephant makes a trumpet. 'Hiss' is the sound of the snake, so it answers a question about the snake. Check: 'a elephant' makes a 'trumpet'.",
+      "as": "হাতীয়ৰ মাত 'Trumpet' (পেঁ-পেঁ)। 'Hiss' (ফোঁচ) সাপৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হাতীয়ৰ মাত 'Trumpet'।"
+    }
   },
   {
     "id": "sounds-calls-019",
-    "q": { "en": "What is the sound made by a monkey called?", "as": "বান্দৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a monkey called?",
+      "as": "বান্দৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Chatter", "as": "কিচি-কিচি" },
+      { "en": "Chatter", "as": "কিচি-কিচি — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" }
     ],
     "correct": 2,
-    "explanation": { "en": "A monkey chatters; its sound is called a chatter.", "as": "বান্দৰে কিচি-কিচি কৰে; ইয়াৰ শব্দক chatter বোলা হয়।" }
+    "explanation": {
+      "en": "The monkey makes a chatter. 'Roar' is the sound of the lion, so it answers a question about the lion. Check: 'a monkey' makes a 'chatter'.",
+      "as": "বান্দৰৰ মাত 'Chatter' (কিচি-কিচি)। 'Roar' (গৰ্জন) সিংহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বান্দৰৰ মাত 'Chatter'।"
+    }
   },
   {
     "id": "sounds-calls-020",
-    "q": { "en": "What is the sound made by a snake called?", "as": "সাপে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a snake called?",
+      "as": "সাপে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hoot", "as": "হু-হু" },
-      { "en": "Hiss", "as": "ফোঁচ" }
+      { "en": "Hiss", "as": "ফোঁচ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A snake hisses; its sound is called a hiss.", "as": "সাপে ফোঁচ কৰে; ইয়াৰ শব্দক hiss বোলা হয়।" }
+    "explanation": {
+      "en": "The snake makes a hiss. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a snake' makes a 'hiss'.",
+      "as": "সাপৰ মাত 'Hiss' (ফোঁচ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: সাপৰ মাত 'Hiss'।"
+    }
   },
   {
     "id": "sounds-calls-021",
-    "q": { "en": "What is the sound made by a bee called?", "as": "মৌমাখিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a bee called?",
+      "as": "মৌমাখিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
+      { "en": "Buzz", "as": "ভোঁ-ভোঁ — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 0,
-    "explanation": { "en": "A bee buzzes; its sound is called a buzz.", "as": "মৌমাখিয়ে ভোঁ-ভোঁ কৰে; ইয়াৰ শব্দক buzz বোলা হয়।" }
+    "explanation": {
+      "en": "The bee makes a buzz. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a bee' makes a 'buzz'.",
+      "as": "মৌমাখিয়ৰ মাত 'Buzz' (ভোঁ-ভোঁ)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মৌমাখিয়ৰ মাত 'Buzz'।"
+    }
   },
   {
     "id": "sounds-calls-022",
-    "q": { "en": "What is the sound made by a fly called?", "as": "মাখিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a fly called?",
+      "as": "মাখিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
+      { "en": "Buzz", "as": "ভোঁ-ভোঁ — শুদ্ধ" },
       { "en": "Caw", "as": "কা-কা" },
       { "en": "Neigh", "as": "হ্ৰেষ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A fly buzzes; its sound is called a buzz.", "as": "মাখিয়ে ভোঁ-ভোঁ কৰে; ইয়াৰ শব্দক buzz বোলা হয়।" }
+    "explanation": {
+      "en": "The fly makes a buzz. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a fly' makes a 'buzz'.",
+      "as": "মাখিয়ৰ মাত 'Buzz' (ভোঁ-ভোঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মাখিয়ৰ মাত 'Buzz'।"
+    }
   },
   {
     "id": "sounds-calls-023",
-    "q": { "en": "What is the sound made by a mosquito called?", "as": "মহে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a mosquito called?",
+      "as": "মহে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Cluck", "as": "কট-কট" },
-      { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
+      { "en": "Buzz", "as": "ভোঁ-ভোঁ — শুদ্ধ" },
       { "en": "Croak", "as": "তৰ-তৰ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A mosquito buzzes; its sound is called a buzz.", "as": "মহে ভোঁ-ভোঁ কৰে; ইয়াৰ শব্দক buzz বোলা হয়।" }
+    "explanation": {
+      "en": "The mosquito makes a buzz. 'Cluck' is the sound of the hen, so it answers a question about the hen. Check: 'a mosquito' makes a 'buzz'.",
+      "as": "মহৰ মাত 'Buzz' (ভোঁ-ভোঁ)। 'Cluck' (কট-কট) কুকুৰীয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মহৰ মাত 'Buzz'।"
+    }
   },
   {
     "id": "sounds-calls-024",
-    "q": { "en": "What is the sound made by a wasp called?", "as": "বৰলে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a wasp called?",
+      "as": "বৰলে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hoot", "as": "হু-হু" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
-      { "en": "Buzz", "as": "ভোঁ-ভোঁ" }
+      { "en": "Buzz", "as": "ভোঁ-ভোঁ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A wasp buzzes; its sound is called a buzz.", "as": "বৰলে ভোঁ-ভোঁ কৰে; ইয়াৰ শব্দক buzz বোলা হয়।" }
+    "explanation": {
+      "en": "The wasp makes a buzz. 'Bleat' is the sound of the sheep, so it answers a question about the sheep. Check: 'a wasp' makes a 'buzz'.",
+      "as": "বৰলৰ মাত 'Buzz' (ভোঁ-ভোঁ)। 'Bleat' (ব্যা-ব্যা) ভেড়াৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বৰলৰ মাত 'Buzz'।"
+    }
   },
   {
     "id": "sounds-calls-025",
-    "q": { "en": "What is the sound made by a frog called?", "as": "ভেকুলীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a frog called?",
+      "as": "ভেকুলীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Croak", "as": "তৰ-তৰ" },
+      { "en": "Croak", "as": "তৰ-তৰ — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 0,
-    "explanation": { "en": "A frog croaks; its sound is called a croak.", "as": "ভেকুলীয়ে তৰ-তৰ কৰে; ইয়াৰ শব্দক croak বোলা হয়।" }
+    "explanation": {
+      "en": "The frog makes a croak. 'Roar' is the sound of the lion, so it answers a question about the lion. Check: 'a frog' makes a 'croak'.",
+      "as": "ভেকুলীয়ৰ মাত 'Croak' (তৰ-তৰ)। 'Roar' (গৰ্জন) সিংহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভেকুলীয়ৰ মাত 'Croak'।"
+    }
   },
   {
     "id": "sounds-calls-026",
-    "q": { "en": "What is the sound made by a toad called?", "as": "ভেঁকুলীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a toad called?",
+      "as": "ভেঁকুলীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Croak", "as": "তৰ-তৰ" },
+      { "en": "Croak", "as": "তৰ-তৰ — শুদ্ধ" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" }
     ],
     "correct": 1,
-    "explanation": { "en": "A toad croaks; its sound is called a croak.", "as": "ভেঁকুলীয়ে তৰ-তৰ কৰে; ইয়াৰ শব্দক croak বোলা হয়।" }
+    "explanation": {
+      "en": "The toad makes a croak. 'Buzz' is the sound of the bee, so it answers a question about the bee. Check: 'a toad' makes a 'croak'.",
+      "as": "ভেঁকুলীয়ৰ মাত 'Croak' (তৰ-তৰ)। 'Buzz' (ভোঁ-ভোঁ) মৌমাখিয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভেঁকুলীয়ৰ মাত 'Croak'।"
+    }
   },
   {
     "id": "sounds-calls-027",
-    "q": { "en": "What is the sound made by a crow called?", "as": "কাউৰীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a crow called?",
+      "as": "কাউৰীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Caw", "as": "কা-কা" },
+      { "en": "Caw", "as": "কা-কা — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A crow caws; its sound is called a caw.", "as": "কাউৰীয়ে কা-কা কৰে; ইয়াৰ শব্দক caw বোলা হয়।" }
+    "explanation": {
+      "en": "The crow makes a caw. 'Hiss' is the sound of the snake, so it answers a question about the snake. Check: 'a crow' makes a 'caw'.",
+      "as": "কাউৰীয়ৰ মাত 'Caw' (কা-কা)। 'Hiss' (ফোঁচ) সাপৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কাউৰীয়ৰ মাত 'Caw'।"
+    }
   },
   {
     "id": "sounds-calls-028",
-    "q": { "en": "What is the sound made by a raven called?", "as": "ডাঙৰ কাউৰীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a raven called?",
+      "as": "ডাঙৰ কাউৰীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Neigh", "as": "হ্ৰেষ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
-      { "en": "Croak", "as": "তৰ-তৰ" }
+      { "en": "Croak", "as": "তৰ-তৰ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A raven croaks; its sound is called a croak.", "as": "ডাঙৰ কাউৰীয়ে তৰ-তৰ কৰে; ইয়াৰ শব্দক croak বোলা হয়।" }
+    "explanation": {
+      "en": "The raven makes a croak. 'Neigh' is the sound of the horse, so it answers a question about the horse. Check: 'a raven' makes a 'croak'.",
+      "as": "ডাঙৰ কাউৰীয়ৰ মাত 'Croak' (তৰ-তৰ)। 'Neigh' (হ্ৰেষ) ঘোঁৰাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ডাঙৰ কাউৰীয়ৰ মাত 'Croak'।"
+    }
   },
   {
     "id": "sounds-calls-029",
-    "q": { "en": "What is the sound made by a duck called?", "as": "হাঁহে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a duck called?",
+      "as": "হাঁহে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Quack", "as": "কোৱাক" },
+      { "en": "Quack", "as": "কোৱাক — শুদ্ধ" },
       { "en": "Croak", "as": "তৰ-তৰ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A duck quacks; its sound is called a quack.", "as": "হাঁহে কোৱাক-কোৱাক কৰে; ইয়াৰ শব্দক quack বোলা হয়।" }
+    "explanation": {
+      "en": "The duck makes a quack. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a duck' makes a 'quack'.",
+      "as": "হাঁহৰ মাত 'Quack' (কোৱাক)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হাঁহৰ মাত 'Quack'।"
+    }
   },
   {
     "id": "sounds-calls-030",
-    "q": { "en": "What is the sound made by a goose called?", "as": "ৰাজহাঁহে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a goose called?",
+      "as": "ৰাজহাঁহে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Honk", "as": "হোঁ-হোঁ" },
+      { "en": "Honk", "as": "হোঁ-হোঁ — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Croak", "as": "তৰ-তৰ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A goose honks; its sound is called a honk.", "as": "ৰাজহাঁহে হোঁ-হোঁ কৰে; ইয়াৰ শব্দক honk বোলা হয়।" }
+    "explanation": {
+      "en": "The goose makes a honk. 'Croak' is the sound of the frog, so it answers a question about the frog. Check: 'a goose' makes a 'honk'.",
+      "as": "ৰাজহাঁহৰ মাত 'Honk' (হোঁ-হোঁ)। 'Croak' (তৰ-তৰ) ভেকুলীয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ৰাজহাঁহৰ মাত 'Honk'।"
+    }
   },
   {
     "id": "sounds-calls-031",
-    "q": { "en": "What is the sound made by a hen called?", "as": "কুকুৰীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a hen called?",
+      "as": "কুকুৰীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Howl", "as": "হুকহুকনি" },
       { "en": "Hiss", "as": "ফোঁচ" },
-      { "en": "Cluck", "as": "কট-কট" },
+      { "en": "Cluck", "as": "কট-কট — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" }
     ],
     "correct": 2,
-    "explanation": { "en": "A hen clucks; its sound is called a cluck.", "as": "কুকুৰীয়ে কট-কট কৰে; ইয়াৰ শব্দক cluck বোলা হয়।" }
+    "explanation": {
+      "en": "The hen makes a cluck. 'Howl' is the sound of the wolf, so it answers a question about the wolf. Check: 'a hen' makes a 'cluck'.",
+      "as": "কুকুৰীয়ৰ মাত 'Cluck' (কট-কট)। 'Howl' (হুকহুকনি) কুকুৰনেচীয়া বাঘৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰীয়ৰ মাত 'Cluck'।"
+    }
   },
   {
     "id": "sounds-calls-032",
-    "q": { "en": "What is the sound made by a rooster called?", "as": "মতা কুকুৰাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a rooster called?",
+      "as": "মতা কুকুৰাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
-      { "en": "Crow", "as": "কুকুৰা-কোঁ" }
+      { "en": "Crow", "as": "কুকুৰা-কোঁ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A rooster crows; its sound is called a crow.", "as": "মতা কুকুৰাই কুকুৰা-কোঁ কৰে; ইয়াৰ শব্দক crow বোলা হয়।" }
+    "explanation": {
+      "en": "The rooster makes a crow. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a rooster' makes a 'crow'.",
+      "as": "মতা কুকুৰাৰ মাত 'Crow' (কুকুৰা-কোঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মতা কুকুৰাৰ মাত 'Crow'।"
+    }
   },
   {
     "id": "sounds-calls-033",
-    "q": { "en": "What is the sound made by a chick called?", "as": "কুকুৰা পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a chick called?",
+      "as": "কুকুৰা পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Cheep", "as": "চি-চি" },
+      { "en": "Cheep", "as": "চি-চি — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Howl", "as": "হুকহুকনি" },
       { "en": "Moo", "as": "হাম্বা" }
     ],
     "correct": 0,
-    "explanation": { "en": "A chick cheeps; its sound is called a cheep.", "as": "কুকুৰা পোৱালিয়ে চি-চি কৰে; ইয়াৰ শব্দক cheep বোলা হয়।" }
+    "explanation": {
+      "en": "The chick makes a cheep. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a chick' makes a 'cheep'.",
+      "as": "কুকুৰা পোৱালিয়ৰ মাত 'Cheep' (চি-চি)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰা পোৱালিয়ৰ মাত 'Cheep'।"
+    }
   },
   {
     "id": "sounds-calls-034",
-    "q": { "en": "What is the sound made by a turkey called?", "as": "টাৰ্কিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a turkey called?",
+      "as": "টাৰ্কিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Gobble", "as": "গবল-গবল" },
+      { "en": "Gobble", "as": "গবল-গবল — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A turkey gobbles; its sound is called a gobble.", "as": "টাৰ্কিয়ে গবল-গবল কৰে; ইয়াৰ শব্দক gobble বোলা হয়।" }
+    "explanation": {
+      "en": "The turkey makes a gobble. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a turkey' makes a 'gobble'.",
+      "as": "টাৰ্কিয়ৰ মাত 'Gobble' (গবল-গবল)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: টাৰ্কিয়ৰ মাত 'Gobble'।"
+    }
   },
   {
     "id": "sounds-calls-035",
-    "q": { "en": "What is the sound made by an owl called?", "as": "ফেঁচাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by an owl called?",
+      "as": "ফেঁচাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Hoot", "as": "হু-হু" },
+      { "en": "Hoot", "as": "হু-হু — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" }
     ],
     "correct": 2,
-    "explanation": { "en": "An owl hoots; its sound is called a hoot.", "as": "ফেঁচাই হু-হু কৰে; ইয়াৰ শব্দক hoot বোলা হয়।" }
+    "explanation": {
+      "en": "The owl makes a hoot. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a owl' makes a 'hoot'.",
+      "as": "ফেঁচাৰ মাত 'Hoot' (হু-হু)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ফেঁচাৰ মাত 'Hoot'।"
+    }
   },
   {
     "id": "sounds-calls-036",
-    "q": { "en": "What is the sound made by a dove called?", "as": "পাৰ চৰাইয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a dove called?",
+      "as": "পাৰ চৰাইয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Caw", "as": "কা-কা" },
-      { "en": "Coo", "as": "কু-কু" }
+      { "en": "Coo", "as": "কু-কু — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A dove coos; its sound is called a coo.", "as": "পাৰ চৰাইয়ে কু-কু কৰে; ইয়াৰ শব্দক coo বোলা হয়।" }
+    "explanation": {
+      "en": "The dove makes a coo. 'Caw' is the sound of the crow, so it answers a question about the crow. Check: 'a dove' makes a 'coo'.",
+      "as": "পাৰ চৰাইয়ৰ মাত 'Coo' (কু-কু)। 'Caw' (কা-কা) কাউৰীয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পাৰ চৰাইয়ৰ মাত 'Coo'।"
+    }
   },
   {
     "id": "sounds-calls-037",
-    "q": { "en": "What is the sound made by a pigeon called?", "as": "পাৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a pigeon called?",
+      "as": "পাৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Coo", "as": "কু-কু" },
+      { "en": "Coo", "as": "কু-কু — শুদ্ধ" },
       { "en": "Howl", "as": "হুকহুকনি" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A pigeon coos; its sound is called a coo.", "as": "পাৰে কু-কু কৰে; ইয়াৰ শব্দক coo বোলা হয়।" }
+    "explanation": {
+      "en": "The pigeon makes a coo. 'Howl' is the sound of the wolf, so it answers a question about the wolf. Check: 'a pigeon' makes a 'coo'.",
+      "as": "পাৰৰ মাত 'Coo' (কু-কু)। 'Howl' (হুকহুকনি) কুকুৰনেচীয়া বাঘৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পাৰৰ মাত 'Coo'।"
+    }
   },
   {
     "id": "sounds-calls-038",
-    "q": { "en": "What is the sound made by a cuckoo called?", "as": "কুকুৱে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a cuckoo called?",
+      "as": "কুকুৱে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Cuckoo", "as": "কুকু" },
+      { "en": "Coo", "as": "কু-কু মাত — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A cuckoo cuckoos; its sound is called a cuckoo.", "as": "কুকুৱে কুকু-কুকু কৰে; ইয়াৰ শব্দক cuckoo বোলা হয়।" }
+    "explanation": {
+      "en": "The cuckoo makes a coo. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a cuckoo' makes a 'coo'.",
+      "as": "কুকুৰ মাত 'Coo' (কু-কু মাত)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰ মাত 'Coo'।"
+    }
   },
   {
     "id": "sounds-calls-039",
-    "q": { "en": "What is the sound made by a sparrow called?", "as": "ঘৰচিৰিকাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a sparrow called?",
+      "as": "ঘৰচিৰিকাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Hiss", "as": "ফোঁচ" },
-      { "en": "Chirp", "as": "চিৰ-চিৰ" },
+      { "en": "Chirp", "as": "চিৰ-চিৰ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" }
     ],
     "correct": 2,
-    "explanation": { "en": "A sparrow chirps; its sound is called a chirp.", "as": "ঘৰচিৰিকাই চিৰ-চিৰ কৰে; ইয়াৰ শব্দক chirp বোলা হয়।" }
+    "explanation": {
+      "en": "The sparrow makes a chirp. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a sparrow' makes a 'chirp'.",
+      "as": "ঘৰচিৰিকাৰ মাত 'Chirp' (চিৰ-চিৰ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঘৰচিৰিকাৰ মাত 'Chirp'।"
+    }
   },
   {
     "id": "sounds-calls-040",
-    "q": { "en": "What is the sound made by a parrot called?", "as": "ভাটৌৱে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a parrot called?",
+      "as": "ভাটৌৱে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
       { "en": "Hiss", "as": "ফোঁচ" },
-      { "en": "Squawk", "as": "ক্ৰেঁ-ক্ৰেঁ" }
+      { "en": "Squawk", "as": "ক্ৰেঁ-ক্ৰেঁ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A parrot squawks; its sound is called a squawk.", "as": "ভাটৌৱে ক্ৰেঁ-ক্ৰেঁ কৰে; ইয়াৰ শব্দক squawk বোলা হয়।" }
+    "explanation": {
+      "en": "The parrot makes a squawk. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a parrot' makes a 'squawk'.",
+      "as": "ভাটৌৰ মাত 'Squawk' (ক্ৰেঁ-ক্ৰেঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভাটৌৰ মাত 'Squawk'।"
+    }
   },
   {
     "id": "sounds-calls-041",
-    "q": { "en": "What is the sound made by a penguin called?", "as": "পেংগুইনে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a penguin called?",
+      "as": "পেংগুইনে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Squawk", "as": "ক্ৰেঁ-ক্ৰেঁ" },
+      { "en": "Squawk", "as": "ক্ৰেঁ-ক্ৰেঁ — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" }
     ],
     "correct": 0,
-    "explanation": { "en": "A penguin squawks; its sound is called a squawk.", "as": "পেংগুইনে ক্ৰেঁ-ক্ৰেঁ কৰে; ইয়াৰ শব্দক squawk বোলা হয়।" }
+    "explanation": {
+      "en": "The penguin makes a squawk. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a penguin' makes a 'squawk'.",
+      "as": "পেংগুইনৰ মাত 'Squawk' (ক্ৰেঁ-ক্ৰেঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পেংগুইনৰ মাত 'Squawk'।"
+    }
   },
   {
     "id": "sounds-calls-042",
-    "q": { "en": "What is the sound made by a hyena called?", "as": "হায়েনাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a hyena called?",
+      "as": "হায়েনাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Laugh", "as": "হাঁহি" },
+      { "en": "Laugh", "as": "হাঁহি — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 1,
-    "explanation": { "en": "A hyena laughs; its sound is called a laugh.", "as": "হায়েনাই হাঁহি মাৰে; ইয়াৰ শব্দক laugh বোলা হয়।" }
+    "explanation": {
+      "en": "The hyena makes a laugh. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a hyena' makes a 'laugh'.",
+      "as": "হায়েনাৰ মাত 'Laugh' (হাঁহি)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হায়েনাৰ মাত 'Laugh'।"
+    }
   },
   {
     "id": "sounds-calls-043",
-    "q": { "en": "What is the sound made by a whale called?", "as": "তিমিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a whale called?",
+      "as": "তিমিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hiss", "as": "ফোঁচ" },
-      { "en": "Song", "as": "গীত" },
+      { "en": "Song", "as": "গীত — শুদ্ধ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" }
     ],
     "correct": 2,
-    "explanation": { "en": "A whale sings; its sound is called a song.", "as": "তিমিয়ে গীত গায়; ইয়াৰ শব্দক song বোলা হয়।" }
+    "explanation": {
+      "en": "The whale makes a song. 'Bark' is the sound of the dog, so it answers a question about the dog. Check: 'a whale' makes a 'song'.",
+      "as": "তিমিয়ৰ মাত 'Song' (গীত)। 'Bark' (ভৌ-ভৌ) কুকুৰৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: তিমিয়ৰ মাত 'Song'।"
+    }
   },
   {
     "id": "sounds-calls-044",
-    "q": { "en": "What is the sound made by a cicada called?", "as": "চিকাডাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a cicada called?",
+      "as": "চিকাডাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Song", "as": "গীত" }
+      { "en": "Song", "as": "গীত — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A cicada sings; its sound is called a song.", "as": "চিকাডাই গীত গায়; ইয়াৰ শব্দক song বোলা হয়।" }
+    "explanation": {
+      "en": "The cicada makes a song. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a cicada' makes a 'song'.",
+      "as": "চিকাডাৰ মাত 'Song' (গীত)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চিকাডাৰ মাত 'Song'।"
+    }
   },
   {
     "id": "sounds-calls-045",
-    "q": { "en": "What is the sound made by a dolphin called?", "as": "ডলফিনে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a dolphin called?",
+      "as": "ডলফিনে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Click", "as": "টিক-টিক" },
+      { "en": "Click", "as": "টিক-টিক — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 0,
-    "explanation": { "en": "A dolphin clicks; its sound is called a click.", "as": "ডলফিনে টিক-টিক কৰে; ইয়াৰ শব্দক click বোলা হয়।" }
+    "explanation": {
+      "en": "The dolphin makes a click. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a dolphin' makes a 'click'.",
+      "as": "ডলফিনৰ মাত 'Click' (টিক-টিক)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ডলফিনৰ মাত 'Click'।"
+    }
   },
   {
     "id": "sounds-calls-046",
-    "q": { "en": "What is the sound made by a seal called?", "as": "ছীলে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a seal called?",
+      "as": "ছীলে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Bark", "as": "ভৌ-ভৌ" },
+      { "en": "Bark", "as": "ভৌ-ভৌ — শুদ্ধ" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" }
     ],
     "correct": 1,
-    "explanation": { "en": "A seal barks; its sound is called a bark.", "as": "ছীলে ভৌ-ভৌ কৰে; ইয়াৰ শব্দক bark বোলা হয়।" }
+    "explanation": {
+      "en": "The seal makes a bark. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a seal' makes a 'bark'.",
+      "as": "ছীলৰ মাত 'Bark' (ভৌ-ভৌ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ছীলৰ মাত 'Bark'।"
+    }
   },
   {
     "id": "sounds-calls-047",
-    "q": { "en": "What is the sound made by a mouse called?", "as": "নিগনিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a mouse called?",
+      "as": "নিগনিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Squeak", "as": "চিঁ-চিঁ" },
+      { "en": "Squeak", "as": "চিঁ-চিঁ — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A mouse squeaks; its sound is called a squeak.", "as": "নিগনিয়ে চিঁ-চিঁ কৰে; ইয়াৰ শব্দক squeak বোলা হয়।" }
+    "explanation": {
+      "en": "The mouse makes a squeak. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a mouse' makes a 'squeak'.",
+      "as": "নিগনিয়ৰ মাত 'Squeak' (চিঁ-চিঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: নিগনিয়ৰ মাত 'Squeak'।"
+    }
   },
   {
     "id": "sounds-calls-048",
-    "q": { "en": "What is the sound made by a rat called?", "as": "এন্দুৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a rat called?",
+      "as": "এন্দুৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Howl", "as": "হুকহুকনি" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
-      { "en": "Squeak", "as": "চিঁ-চিঁ" }
+      { "en": "Squeak", "as": "চিঁ-চিঁ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A rat squeaks; its sound is called a squeak.", "as": "এন্দুৰে চিঁ-চিঁ কৰে; ইয়াৰ শব্দক squeak বোলা হয়।" }
+    "explanation": {
+      "en": "The rat makes a squeak. 'Buzz' is the sound of the bee, so it answers a question about the bee. Check: 'a rat' makes a 'squeak'.",
+      "as": "এন্দুৰৰ মাত 'Squeak' (চিঁ-চিঁ)। 'Buzz' (ভোঁ-ভোঁ) মৌমাখিয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: এন্দুৰৰ মাত 'Squeak'।"
+    }
   },
   {
     "id": "sounds-calls-049",
-    "q": { "en": "What is the sound made by a rabbit called?", "as": "শশকে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a rabbit called?",
+      "as": "শশকে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Squeak", "as": "চিঁ-চিঁ" },
+      { "en": "Squeak", "as": "চিঁ-চিঁ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A rabbit squeaks; its sound is called a squeak.", "as": "শশকে চিঁ-চিঁ কৰে; ইয়াৰ শব্দক squeak বোলা হয়।" }
+    "explanation": {
+      "en": "The rabbit makes a squeak. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a rabbit' makes a 'squeak'.",
+      "as": "শশকৰ মাত 'Squeak' (চিঁ-চিঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শশকৰ মাত 'Squeak'।"
+    }
   },
   {
     "id": "sounds-calls-050",
-    "q": { "en": "What is the sound made by a squirrel called?", "as": "কেৰ্কেটুৱাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a squirrel called?",
+      "as": "কেৰ্কেটুৱাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
-      { "en": "Chatter", "as": "কিচি-কিচি" },
+      { "en": "Chatter", "as": "কিচি-কিচি — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" }
     ],
     "correct": 1,
-    "explanation": { "en": "A squirrel chatters; its sound is called a chatter.", "as": "কেৰ্কেটুৱাই কিচি-কিচি কৰে; ইয়াৰ শব্দক chatter বোলা হয়।" }
+    "explanation": {
+      "en": "The squirrel makes a chatter. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a squirrel' makes a 'chatter'.",
+      "as": "কেৰ্কেটুৱাৰ মাত 'Chatter' (কিচি-কিচি)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কেৰ্কেটুৱাৰ মাত 'Chatter'।"
+    }
   },
   {
     "id": "sounds-calls-051",
-    "q": { "en": "What is the sound made by a magpie called?", "as": "মেগপাইয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a magpie called?",
+      "as": "মেগপাইয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Chatter", "as": "কিচি-কিচি" },
+      { "en": "Chatter", "as": "কিচি-কিচি — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A magpie chatters; its sound is called a chatter.", "as": "মেগপাইয়ে কিচি-কিচি কৰে; ইয়াৰ শব্দক chatter বোলা হয়।" }
+    "explanation": {
+      "en": "The magpie makes a chatter. 'Hiss' is the sound of the snake, so it answers a question about the snake. Check: 'a magpie' makes a 'chatter'.",
+      "as": "মেগপাইয়ৰ মাত 'Chatter' (কিচি-কিচি)। 'Hiss' (ফোঁচ) সাপৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মেগপাইয়ৰ মাত 'Chatter'।"
+    }
   },
   {
     "id": "sounds-calls-052",
-    "q": { "en": "What is the sound made by a chimpanzee called?", "as": "চিম্পাঞ্জীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a chimpanzee called?",
+      "as": "চিম্পাঞ্জীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
-      { "en": "Hoot", "as": "হু-হু" }
+      { "en": "Hoot", "as": "হু-হু — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A chimpanzee hoots; its sound is called a hoot.", "as": "চিম্পাঞ্জীয়ে হু-হু কৰে; ইয়াৰ শব্দক hoot বোলা হয়।" }
+    "explanation": {
+      "en": "The chimpanzee makes a hoot. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a chimpanzee' makes a 'hoot'.",
+      "as": "চিম্পাঞ্জীয়ৰ মাত 'Hoot' (হু-হু)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চিম্পাঞ্জীয়ৰ মাত 'Hoot'।"
+    }
   },
   {
     "id": "sounds-calls-053",
-    "q": { "en": "What is the sound made by a gorilla called?", "as": "গৰিলাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a gorilla called?",
+      "as": "গৰিলাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Growl", "as": "গোঁ-গোঁ" },
+      { "en": "Growl", "as": "গোঁ-গোঁ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Quack", "as": "কোৱাক" }
     ],
     "correct": 0,
-    "explanation": { "en": "A gorilla growls; its sound is called a growl.", "as": "গৰিলাই গোঁ-গোঁ কৰে; ইয়াৰ শব্দক growl বোলা হয়।" }
+    "explanation": {
+      "en": "The gorilla makes a growl. 'Hiss' is the sound of the snake, so it answers a question about the snake. Check: 'a gorilla' makes a 'growl'.",
+      "as": "গৰিলাৰ মাত 'Growl' (গোঁ-গোঁ)। 'Hiss' (ফোঁচ) সাপৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গৰিলাৰ মাত 'Growl'।"
+    }
   },
   {
     "id": "sounds-calls-054",
-    "q": { "en": "What is the sound made by a deer called?", "as": "হৰিণে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a deer called?",
+      "as": "হৰিণে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Bellow", "as": "ৰাৱ" },
+      { "en": "Bellow", "as": "ৰাৱ — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Quack", "as": "কোৱাক" }
     ],
     "correct": 1,
-    "explanation": { "en": "A deer bellows; its sound is called a bellow.", "as": "হৰিণে ৰাৱ কৰে; ইয়াৰ শব্দক bellow বোলা হয়।" }
+    "explanation": {
+      "en": "The deer makes a bellow. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a deer' makes a 'bellow'.",
+      "as": "হৰিণৰ মাত 'Bellow' (ৰাৱ)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হৰিণৰ মাত 'Bellow'।"
+    }
   },
   {
     "id": "sounds-calls-055",
-    "q": { "en": "What is the sound made by a buffalo called?", "as": "ম'হে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a buffalo called?",
+      "as": "ম'হে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
-      { "en": "Bellow", "as": "ৰাৱ" },
+      { "en": "Bellow", "as": "ৰাৱ — শুদ্ধ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 2,
-    "explanation": { "en": "A buffalo bellows; its sound is called a bellow.", "as": "ম'হে ৰাৱ কৰে; ইয়াৰ শব্দক bellow বোলা হয়।" }
+    "explanation": {
+      "en": "The buffalo makes a bellow. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a buffalo' makes a 'bellow'.",
+      "as": "ম'হৰ মাত 'Bellow' (ৰাৱ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ম'হৰ মাত 'Bellow'।"
+    }
   },
   {
     "id": "sounds-calls-056",
-    "q": { "en": "What is the sound made by a bison called?", "as": "বাইছনে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a bison called?",
+      "as": "বাইছনে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Caw", "as": "কা-কা" },
-      { "en": "Bellow", "as": "ৰাৱ" }
+      { "en": "Bellow", "as": "ৰাৱ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A bison bellows; its sound is called a bellow.", "as": "বাইছনে ৰাৱ কৰে; ইয়াৰ শব্দক bellow বোলা হয়।" }
+    "explanation": {
+      "en": "The bison makes a bellow. 'Hiss' is the sound of the snake, so it answers a question about the snake. Check: 'a bison' makes a 'bellow'.",
+      "as": "বাইছনৰ মাত 'Bellow' (ৰাৱ)। 'Hiss' (ফোঁচ) সাপৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বাইছনৰ মাত 'Bellow'।"
+    }
   },
   {
     "id": "sounds-calls-057",
-    "q": { "en": "What is the sound made by an alligator called?", "as": "এলিগেটৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by an alligator called?",
+      "as": "এলিগেটৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Bellow", "as": "ৰাৱ" },
+      { "en": "Bellow", "as": "ৰাৱ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Hiss", "as": "ফোঁচ" }
+      { "en": "Neigh", "as": "হ্ৰেষা মাত" }
     ],
     "correct": 0,
-    "explanation": { "en": "An alligator bellows; its sound is called a bellow.", "as": "এলিগেটৰে ৰাৱ কৰে; ইয়াৰ শব্দক bellow বোলা হয়।" }
+    "explanation": {
+      "en": "The alligator makes a bellow. 'Neigh' is the sound of the horse, so it answers a question about the horse. Check: 'a alligator' makes a 'bellow'.",
+      "as": "এলিগেটৰৰ মাত 'Bellow' (ৰাৱ)। 'Neigh' (হ্ৰেষা মাত) ঘোঁৰাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: এলিগেটৰৰ মাত 'Bellow'।"
+    }
   },
   {
     "id": "sounds-calls-058",
-    "q": { "en": "What is the sound made by a crocodile called?", "as": "কুম্ভীৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a crocodile called?",
+      "as": "কুম্ভীৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Bellow", "as": "ৰাৱ" },
+      { "en": "Bellow", "as": "ৰাৱ — শুদ্ধ" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A crocodile bellows; its sound is called a bellow.", "as": "কুম্ভীৰে ৰাৱ কৰে; ইয়াৰ শব্দক bellow বোলা হয়।" }
+    "explanation": {
+      "en": "The crocodile makes a bellow. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a crocodile' makes a 'bellow'.",
+      "as": "কুম্ভীৰৰ মাত 'Bellow' (ৰাৱ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুম্ভীৰৰ মাত 'Bellow'।"
+    }
   },
   {
     "id": "sounds-calls-059",
-    "q": { "en": "What is the sound made by a camel called?", "as": "উটে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a camel called?",
+      "as": "উটে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Hiss", "as": "ফোঁচ" },
-      { "en": "Grunt", "as": "ঘোঁৰ" },
+      { "en": "Grunt", "as": "ঘোঁৰ — শুদ্ধ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 2,
-    "explanation": { "en": "A camel grunts; its sound is called a grunt.", "as": "উটে ঘোঁৰ-ঘোঁৰ কৰে; ইয়াৰ শব্দক grunt বোলা হয়।" }
+    "explanation": {
+      "en": "The camel makes a grunt. 'Hiss' is the sound of the snake, so it answers a question about the snake. Check: 'a camel' makes a 'grunt'.",
+      "as": "উটৰ মাত 'Grunt' (ঘোঁৰ)। 'Hiss' (ফোঁচ) সাপৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: উটৰ মাত 'Grunt'।"
+    }
   },
   {
     "id": "sounds-calls-060",
-    "q": { "en": "What is the sound made by a hippopotamus called?", "as": "জলহস্তীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a hippopotamus called?",
+      "as": "জলহস্তীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Grunt", "as": "ঘোঁৰ" }
+      { "en": "Grunt", "as": "ঘোঁৰ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A hippopotamus grunts; its sound is called a grunt.", "as": "জলহস্তীয়ে ঘোঁৰ-ঘোঁৰ কৰে; ইয়াৰ শব্দক grunt বোলা হয়।" }
+    "explanation": {
+      "en": "The hippopotamus makes a grunt. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a hippopotamus' makes a 'grunt'.",
+      "as": "জলহস্তীয়ৰ মাত 'Grunt' (ঘোঁৰ)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: জলহস্তীয়ৰ মাত 'Grunt'।"
+    }
   },
   {
     "id": "sounds-calls-061",
-    "q": { "en": "What is the sound made by a llama called?", "as": "লামাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a llama called?",
+      "as": "লামাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Hum", "as": "গুণগুণ" },
+      { "en": "Hum", "as": "গুণগুণ — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Moo", "as": "হাম্বা" }
     ],
     "correct": 0,
-    "explanation": { "en": "A llama hums; its sound is called a hum.", "as": "লামাই গুণগুণ কৰে; ইয়াৰ শব্দক hum বোলা হয়।" }
+    "explanation": {
+      "en": "The llama makes a hum. 'Roar' is the sound of the lion, so it answers a question about the lion. Check: 'a llama' makes a 'hum'.",
+      "as": "লামাৰ মাত 'Hum' (গুণগুণ)। 'Roar' (গৰ্জন) সিংহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: লামাৰ মাত 'Hum'।"
+    }
   },
   {
     "id": "sounds-calls-062",
-    "q": { "en": "What is the sound made by a grasshopper called?", "as": "ঘাঁহফৰিঙে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a grasshopper called?",
+      "as": "ঘাঁহফৰিঙে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Chirp", "as": "চিৰ-চিৰ" },
+      { "en": "Chirp", "as": "চিৰ-চিৰ — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A grasshopper chirps; its sound is called a chirp.", "as": "ঘাঁহফৰিঙে চিৰ-চিৰ কৰে; ইয়াৰ শব্দক chirp বোলা হয়।" }
+    "explanation": {
+      "en": "The grasshopper makes a chirp. 'Bark' is the sound of the dog, so it answers a question about the dog. Check: 'a grasshopper' makes a 'chirp'.",
+      "as": "ঘাঁহফৰিঙৰ মাত 'Chirp' (চিৰ-চিৰ)। 'Bark' (ভৌ-ভৌ) কুকুৰৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঘাঁহফৰিঙৰ মাত 'Chirp'।"
+    }
   },
   {
     "id": "sounds-calls-063",
-    "q": { "en": "What is the sound made by a cricket called?", "as": "চিৰিঙে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a cricket called?",
+      "as": "চিৰিঙে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Chirp", "as": "চিৰ-চিৰ" },
+      { "en": "Chirp", "as": "চিৰ-চিৰ — শুদ্ধ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 2,
-    "explanation": { "en": "A cricket chirps; its sound is called a chirp.", "as": "চিৰিঙে চিৰ-চিৰ কৰে; ইয়াৰ শব্দক chirp বোলা হয়।" }
+    "explanation": {
+      "en": "The cricket makes a chirp. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a cricket' makes a 'chirp'.",
+      "as": "চিৰিঙৰ মাত 'Chirp' (চিৰ-চিৰ)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চিৰিঙৰ মাত 'Chirp'।"
+    }
   },
   {
     "id": "sounds-calls-064",
-    "q": { "en": "What is the sound made by a leopard called?", "as": "নাহৰফুটুকীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a leopard called?",
+      "as": "নাহৰফুটুকীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" },
-      { "en": "Growl", "as": "গোঁ-গোঁ" }
+      { "en": "Growl", "as": "গোঁ-গোঁ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A leopard growls; its sound is called a growl.", "as": "নাহৰফুটুকীয়ে গোঁ-গোঁ কৰে; ইয়াৰ শব্দক growl বোলা হয়।" }
+    "explanation": {
+      "en": "The leopard makes a growl. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a leopard' makes a 'growl'.",
+      "as": "নাহৰফুটুকীয়ৰ মাত 'Growl' (গোঁ-গোঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: নাহৰফুটুকীয়ৰ মাত 'Growl'।"
+    }
   },
   {
     "id": "sounds-calls-065",
-    "q": { "en": "What is the sound made by a jaguar called?", "as": "জাগুৱাৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a jaguar called?",
+      "as": "জাগুৱাৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Growl", "as": "গোঁ-গোঁ" },
+      { "en": "Growl", "as": "গোঁ-গোঁ — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A jaguar growls; its sound is called a growl.", "as": "জাগুৱাৰে গোঁ-গোঁ কৰে; ইয়াৰ শব্দক growl বোলা হয়।" }
+    "explanation": {
+      "en": "The jaguar makes a growl. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a jaguar' makes a 'growl'.",
+      "as": "জাগুৱাৰৰ মাত 'Growl' (গোঁ-গোঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: জাগুৱাৰৰ মাত 'Growl'।"
+    }
   },
   {
     "id": "sounds-calls-066",
-    "q": { "en": "What is the sound made by a panther called?", "as": "পেন্থাৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a panther called?",
+      "as": "পেন্থাৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Growl", "as": "গোঁ-গোঁ" },
+      { "en": "Growl", "as": "গোঁ-গোঁ — শুদ্ধ" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 1,
-    "explanation": { "en": "A panther growls; its sound is called a growl.", "as": "পেন্থাৰে গোঁ-গোঁ কৰে; ইয়াৰ শব্দক growl বোলা হয়।" }
+    "explanation": {
+      "en": "The panther makes a growl. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a panther' makes a 'growl'.",
+      "as": "পেন্থাৰৰ মাত 'Growl' (গোঁ-গোঁ)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পেন্থাৰৰ মাত 'Growl'।"
+    }
   },
   {
     "id": "sounds-calls-067",
-    "q": { "en": "What is the sound made by a cheetah called?", "as": "চিতাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a cheetah called?",
+      "as": "চিতাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Chirp", "as": "চিৰ-চিৰ" },
+      { "en": "Chirp", "as": "চিৰ-চিৰ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" }
     ],
     "correct": 2,
-    "explanation": { "en": "A cheetah chirps; its sound is called a chirp.", "as": "চিতাই চিৰ-চিৰ কৰে; ইয়াৰ শব্দক chirp বোলা হয়।" }
+    "explanation": {
+      "en": "The cheetah makes a chirp. 'Roar' is the sound of the lion, so it answers a question about the lion. Check: 'a cheetah' makes a 'chirp'.",
+      "as": "চিতাৰ মাত 'Chirp' (চিৰ-চিৰ)। 'Roar' (গৰ্জন) সিংহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চিতাৰ মাত 'Chirp'।"
+    }
   },
   {
     "id": "sounds-calls-068",
-    "q": { "en": "What is the sound made by a zebra called?", "as": "জেব্ৰাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a zebra called?",
+      "as": "জেব্ৰাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Bray", "as": "হ্ৰেঁ-হ্ৰেঁ" }
+      { "en": "Bray", "as": "হ্ৰেঁ-হ্ৰেঁ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A zebra brays; its sound is called a bray.", "as": "জেব্ৰাই হ্ৰেঁ-হ্ৰেঁ কৰে; ইয়াৰ শব্দক bray বোলা হয়।" }
+    "explanation": {
+      "en": "The zebra makes a bray. 'Hiss' is the sound of the snake, so it answers a question about the snake. Check: 'a zebra' makes a 'bray'.",
+      "as": "জেব্ৰাৰ মাত 'Bray' (হ্ৰেঁ-হ্ৰেঁ)। 'Hiss' (ফোঁচ) সাপৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: জেব্ৰাৰ মাত 'Bray'।"
+    }
   },
   {
     "id": "sounds-calls-069",
-    "q": { "en": "What is the sound made by a hawk called?", "as": "চিলনীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a hawk called?",
+      "as": "চিলনীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Screech", "as": "কৰ্কশ চিঞৰ" },
+      { "en": "Screech", "as": "কৰ্কশ চিঞৰ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" }
     ],
     "correct": 0,
-    "explanation": { "en": "A hawk screeches; its sound is called a screech.", "as": "চিলনীয়ে কৰ্কশ চিঞৰ মাৰে; ইয়াৰ শব্দক screech বোলা হয়।" }
+    "explanation": {
+      "en": "The hawk makes a screech. 'Bleat' is the sound of the sheep, so it answers a question about the sheep. Check: 'a hawk' makes a 'screech'.",
+      "as": "চিলনীয়ৰ মাত 'Screech' (কৰ্কশ চিঞৰ)। 'Bleat' (ব্যা-ব্যা) ভেড়াৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চিলনীয়ৰ মাত 'Screech'।"
+    }
   },
   {
     "id": "sounds-calls-070",
-    "q": { "en": "What is the sound made by an eagle called?", "as": "ঈগলে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by an eagle called?",
+      "as": "ঈগলে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Screech", "as": "কৰ্কশ চিঞৰ" },
+      { "en": "Screech", "as": "কৰ্কশ চিঞৰ — শুদ্ধ" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 1,
-    "explanation": { "en": "An eagle screeches; its sound is called a screech.", "as": "ঈগলে কৰ্কশ চিঞৰ মাৰে; ইয়াৰ শব্দক screech বোলা হয়।" }
+    "explanation": {
+      "en": "The eagle makes a screech. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a eagle' makes a 'screech'.",
+      "as": "ঈগলৰ মাত 'Screech' (কৰ্কশ চিঞৰ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঈগলৰ মাত 'Screech'।"
+    }
   },
   {
     "id": "sounds-calls-071",
-    "q": { "en": "What is the sound made by a falcon called?", "as": "ফেলকনে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a falcon called?",
+      "as": "ফেলকনে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Screech", "as": "কৰ্কশ চিঞৰ" },
+      { "en": "Screech", "as": "কৰ্কশ চিঞৰ — শুদ্ধ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 2,
-    "explanation": { "en": "A falcon screeches; its sound is called a screech.", "as": "ফেলকনে কৰ্কশ চিঞৰ মাৰে; ইয়াৰ শব্দক screech বোলা হয়।" }
+    "explanation": {
+      "en": "The falcon makes a screech. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a falcon' makes a 'screech'.",
+      "as": "ফেলকনৰ মাত 'Screech' (কৰ্কশ চিঞৰ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ফেলকনৰ মাত 'Screech'।"
+    }
   },
   {
     "id": "sounds-calls-072",
-    "q": { "en": "What is the sound made by a vulture called?", "as": "শগুনে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a vulture called?",
+      "as": "শগুনে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
-      { "en": "Hiss", "as": "ফোঁচ" }
+      { "en": "Hiss", "as": "ফোঁচ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A vulture hisses; its sound is called a hiss.", "as": "শগুনে ফোঁচ কৰে; ইয়াৰ শব্দক hiss বোলা হয়।" }
+    "explanation": {
+      "en": "The vulture makes a hiss. 'Bleat' is the sound of the sheep, so it answers a question about the sheep. Check: 'a vulture' makes a 'hiss'.",
+      "as": "শগুনৰ মাত 'Hiss' (ফোঁচ)। 'Bleat' (ব্যা-ব্যা) ভেড়াৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শগুনৰ মাত 'Hiss'।"
+    }
   },
   {
     "id": "sounds-calls-073",
-    "q": { "en": "What is the sound made by a peacock called?", "as": "ময়ূৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a peacock called?",
+      "as": "ময়ূৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Scream", "as": "চিঞৰ" },
+      { "en": "Scream", "as": "চিঞৰ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Quack", "as": "কোৱাক" }
     ],
     "correct": 0,
-    "explanation": { "en": "A peacock screams; its sound is called a scream.", "as": "ময়ূৰে চিঞৰ মাৰে; ইয়াৰ শব্দক scream বোলা হয়।" }
+    "explanation": {
+      "en": "The peacock makes a scream. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a peacock' makes a 'scream'.",
+      "as": "ময়ূৰৰ মাত 'Scream' (চিঞৰ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ময়ূৰৰ মাত 'Scream'।"
+    }
   },
   {
     "id": "sounds-calls-074",
-    "q": { "en": "What is the sound made by a swan called?", "as": "হংসই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a swan called?",
+      "as": "হংসই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
-      { "en": "Honk", "as": "হোঁ-হোঁ" },
+      { "en": "Honk", "as": "হোঁ-হোঁ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A swan honks; its sound is called a honk.", "as": "হংসই হোঁ-হোঁ কৰে; ইয়াৰ শব্দক honk বোলা হয়।" }
+    "explanation": {
+      "en": "The swan makes a honk. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a swan' makes a 'honk'.",
+      "as": "হংসৰ মাত 'Honk' (হোঁ-হোঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হংসৰ মাত 'Honk'।"
+    }
   },
   {
     "id": "sounds-calls-075",
-    "q": { "en": "What is the sound made by a flamingo called?", "as": "ফ্লেমিংগে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a flamingo called?",
+      "as": "ফ্লেমিংগে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Honk", "as": "হোঁ-হোঁ" },
+      { "en": "Honk", "as": "হোঁ-হোঁ — শুদ্ধ" },
       { "en": "Croak", "as": "তৰ-তৰ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A flamingo honks; its sound is called a honk.", "as": "ফ্লেমিংগে হোঁ-হোঁ কৰে; ইয়াৰ শব্দক honk বোলা হয়।" }
+    "explanation": {
+      "en": "The flamingo makes a honk. 'Croak' is the sound of the frog, so it answers a question about the frog. Check: 'a flamingo' makes a 'honk'.",
+      "as": "ফ্লেমিংগৰ মাত 'Honk' (হোঁ-হোঁ)। 'Croak' (তৰ-তৰ) ভেকুলীয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ফ্লেমিংগৰ মাত 'Honk'।"
+    }
   },
   {
     "id": "sounds-calls-076",
-    "q": { "en": "What is the soft vibrating sound made by a cat called?", "as": "মেকুৰীয়ে কৰা কোমল কম্পনশীল শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the soft vibrating sound made by a cat called?",
+      "as": "মেকুৰীয়ে কৰা কোমল কম্পনশীল শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hoot", "as": "হু-হু" },
       { "en": "Croak", "as": "তৰ-তৰ" },
-      { "en": "Purr", "as": "গুণগুণ" }
+      { "en": "Purr", "as": "গুণগুণ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A cat purrs; its sound is called a purr.", "as": "মেকুৰীয়ে গুণগুণ শব্দ কৰে; ইয়াৰ শব্দক purr বোলা হয়।" }
+    "explanation": {
+      "en": "The cat makes a purr. 'Bark' is the sound of the dog, so it answers a question about the dog. Check: 'a cat' makes a 'purr'.",
+      "as": "মেকুৰীয়ৰ মাত 'Purr' (গুণগুণ)। 'Bark' (ভৌ-ভৌ) কুকুৰৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মেকুৰীয়ৰ মাত 'Purr'।"
+    }
   },
   {
     "id": "sounds-calls-077",
-    "q": { "en": "What is the low warning sound made by a dog called?", "as": "কুকুৰে কৰা নিম্ন সতৰ্কবাণী শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the low warning sound made by a dog called?",
+      "as": "কুকুৰে কৰা নিম্ন সতৰ্কবাণী শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Growl", "as": "গোঁ-গোঁ" },
+      { "en": "Growl", "as": "গোঁ-গোঁ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A dog growls; its sound is called a growl.", "as": "কুকুৰে গোঁ-গোঁ কৰে; ইয়াৰ শব্দক growl বোলা হয়।" }
+    "explanation": {
+      "en": "The dog makes a growl. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a dog' makes a 'growl'.",
+      "as": "কুকুৰৰ মাত 'Growl' (গোঁ-গোঁ)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰৰ মাত 'Growl'।"
+    }
   },
   {
     "id": "sounds-calls-078",
-    "q": { "en": "What is the sad crying sound made by a dog called?", "as": "কুকুৰে কৰা দুখজনক কেঁকনি শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sad crying sound made by a dog called?",
+      "as": "কুকুৰে কৰা দুখজনক কেঁকনি শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Whine", "as": "কেঁকনি" },
+      { "en": "Whine", "as": "কেঁকনি — শুদ্ধ" },
       { "en": "Hoot", "as": "হু-হু" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A dog whines; its sound is called a whine.", "as": "কুকুৰে কেঁকনি কৰে; ইয়াৰ শব্দক whine বোলা হয়।" }
+    "explanation": {
+      "en": "The dog makes a whine. 'Buzz' is the sound of the bee, so it answers a question about the bee. Check: 'a dog' makes a 'whine'.",
+      "as": "কুকুৰৰ মাত 'Whine' (কেঁকনি)। 'Buzz' (ভোঁ-ভোঁ) মৌমাখিয়ৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰৰ মাত 'Whine'।"
+    }
   },
   {
     "id": "sounds-calls-079",
-    "q": { "en": "What is the soft high-pitched sound made by a horse called?", "as": "ঘোঁৰাই কৰা কোমল উচ্চ শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the soft high-pitched sound made by a horse called?",
+      "as": "ঘোঁৰাই কৰা কোমল উচ্চ শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Whinny", "as": "হেঁ-হেঁ" },
+      { "en": "Whinny", "as": "হেঁ-হেঁ — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A horse whinnies; its sound is called a whinny.", "as": "ঘোঁৰাই হেঁ-হেঁ কৰে; ইয়াৰ শব্দক whinny বোলা হয়।" }
+    "explanation": {
+      "en": "The horse makes a whinny. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a horse' makes a 'whinny'.",
+      "as": "ঘোঁৰাৰ মাত 'Whinny' (হেঁ-হেঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঘোঁৰাৰ মাত 'Whinny'।"
+    }
   },
   {
     "id": "sounds-calls-080",
-    "q": { "en": "What is the sound made by a coyote called?", "as": "কয়োটে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a coyote called?",
+      "as": "কয়োটে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Croak", "as": "তৰ-তৰ" },
-      { "en": "Howl", "as": "হুকহুকনি" }
+      { "en": "Howl", "as": "হুকহুকনি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A coyote howls; its sound is called a howl.", "as": "কয়োটে হুকহুকনি কৰে; ইয়াৰ শব্দক howl বোলা হয়।" }
+    "explanation": {
+      "en": "The coyote makes a howl. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a coyote' makes a 'howl'.",
+      "as": "কয়োটৰ মাত 'Howl' (হুকহুকনি)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কয়োটৰ মাত 'Howl'।"
+    }
   },
   {
     "id": "sounds-calls-081",
-    "q": { "en": "What is the sound made by a baboon called?", "as": "বেবুনে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a baboon called?",
+      "as": "বেবুনে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Bark", "as": "ভৌ-ভৌ" },
+      { "en": "Bark", "as": "ভৌ-ভৌ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 0,
-    "explanation": { "en": "A baboon barks; its sound is called a bark.", "as": "বেবুনে ভৌ-ভৌ কৰে; ইয়াৰ শব্দক bark বোলা হয়।" }
+    "explanation": {
+      "en": "The baboon makes a bark. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a baboon' makes a 'bark'.",
+      "as": "বেবুনৰ মাত 'Bark' (ভৌ-ভৌ)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বেবুনৰ মাত 'Bark'।"
+    }
   },
   {
     "id": "sounds-calls-082",
-    "q": { "en": "What is the sound made by a bat called?", "as": "বাদুলীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a bat called?",
+      "as": "বাদুলীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Screech", "as": "কৰ্কশ চিঞৰ" },
+      { "en": "Screech", "as": "কৰ্কশ চিঞৰ — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" }
     ],
     "correct": 1,
-    "explanation": { "en": "A bat screeches; its sound is called a screech.", "as": "বাদুলীয়ে কৰ্কশ চিঞৰ মাৰে; ইয়াৰ শব্দক screech বোলা হয়।" }
+    "explanation": {
+      "en": "The bat makes a screech. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a bat' makes a 'screech'.",
+      "as": "বাদুলীয়ৰ মাত 'Screech' (কৰ্কশ চিঞৰ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বাদুলীয়ৰ মাত 'Screech'।"
+    }
   },
   {
     "id": "sounds-calls-083",
-    "q": { "en": "What is the sound made by a sea lion called?", "as": "ছী লায়নে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a sea lion called?",
+      "as": "ছী লায়নে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Bark", "as": "ভৌ-ভৌ" },
+      { "en": "Bark", "as": "ভৌ-ভৌ — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A sea lion barks; its sound is called a bark.", "as": "ছী লায়নে ভৌ-ভৌ কৰে; ইয়াৰ শব্দক bark বোলা হয়।" }
+    "explanation": {
+      "en": "The sea lion makes a bark. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a sea lion' makes a 'bark'.",
+      "as": "ছী লায়নৰ মাত 'Bark' (ভৌ-ভৌ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ছী লায়নৰ মাত 'Bark'।"
+    }
   },
   {
     "id": "sounds-calls-084",
-    "q": { "en": "What is the sound made by a koala called?", "as": "কোৱালাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a koala called?",
+      "as": "কোৱালাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Bellow", "as": "ৰাৱ" }
+      { "en": "Bellow", "as": "ৰাৱ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A koala bellows; its sound is called a bellow.", "as": "কোৱালাই ৰাৱ কৰে; ইয়াৰ শব্দক bellow বোলা হয়।" }
+    "explanation": {
+      "en": "The koala makes a bellow. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a koala' makes a 'bellow'.",
+      "as": "কোৱালাৰ মাত 'Bellow' (ৰাৱ)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কোৱালাৰ মাত 'Bellow'।"
+    }
   },
   {
     "id": "sounds-calls-085",
-    "q": { "en": "What is the sound made by a panda called?", "as": "পান্ডাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a panda called?",
+      "as": "পান্ডাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Bleat", "as": "ব্যা-ব্যা" },
+      { "en": "Bleat", "as": "ব্যা-ব্যা — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A panda bleats; its sound is called a bleat.", "as": "পান্ডাই ব্যা-ব্যা কৰে; ইয়াৰ শব্দক bleat বোলা হয়।" }
+    "explanation": {
+      "en": "The panda makes a bleat. 'Roar' is the sound of the lion, so it answers a question about the lion. Check: 'a panda' makes a 'bleat'.",
+      "as": "পান্ডাৰ মাত 'Bleat' (ব্যা-ব্যা)। 'Roar' (গৰ্জন) সিংহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পান্ডাৰ মাত 'Bleat'।"
+    }
   },
   {
     "id": "sounds-calls-086",
-    "q": { "en": "What is the sound made by a moose called?", "as": "মুছে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a moose called?",
+      "as": "মুছে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Bellow", "as": "ৰাৱ" },
+      { "en": "Bellow", "as": "ৰাৱ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 1,
-    "explanation": { "en": "A moose bellows; its sound is called a bellow.", "as": "মুছে ৰাৱ কৰে; ইয়াৰ শব্দক bellow বোলা হয়।" }
+    "explanation": {
+      "en": "The moose makes a bellow. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a moose' makes a 'bellow'.",
+      "as": "মুছৰ মাত 'Bellow' (ৰাৱ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মুছৰ মাত 'Bellow'।"
+    }
   },
   {
     "id": "sounds-calls-087",
-    "q": { "en": "What is the sound made by a rhinoceros called?", "as": "গণ্ডাৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a rhinoceros called?",
+      "as": "গণ্ডাৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Snort", "as": "ফোঁচ" },
+      { "en": "Snort", "as": "ফোঁচ — শুদ্ধ" },
       { "en": "Howl", "as": "হুকহুকনি" }
     ],
     "correct": 2,
-    "explanation": { "en": "A rhinoceros snorts; its sound is called a snort.", "as": "গণ্ডাৰে ফোঁচ কৰে; ইয়াৰ শব্দক snort বোলা হয়।" }
+    "explanation": {
+      "en": "The rhinoceros makes a snort. 'Howl' is the sound of the wolf, so it answers a question about the wolf. Check: 'a rhinoceros' makes a 'snort'.",
+      "as": "গণ্ডাৰৰ মাত 'Snort' (ফোঁচ)। 'Howl' (হুকহুকনি) কুকুৰনেচীয়া বাঘৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গণ্ডাৰৰ মাত 'Snort'।"
+    }
   },
   {
     "id": "sounds-calls-088",
-    "q": { "en": "What is the sound made by a seagull called?", "as": "ছী গালে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a seagull called?",
+      "as": "ছী গালে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Screech", "as": "কৰ্কশ চিঞৰ" }
+      { "en": "Screech", "as": "কৰ্কশ চিঞৰ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A seagull screeches; its sound is called a screech.", "as": "ছী গালে কৰ্কশ চিঞৰ মাৰে; ইয়াৰ শব্দক screech বোলা হয়।" }
+    "explanation": {
+      "en": "The seagull makes a screech. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a seagull' makes a 'screech'.",
+      "as": "ছী গালৰ মাত 'Screech' (কৰ্কশ চিঞৰ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ছী গালৰ মাত 'Screech'।"
+    }
   },
   {
     "id": "sounds-calls-089",
-    "q": { "en": "What is the sound made by a canary called?", "as": "কেনেৰীয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a canary called?",
+      "as": "কেনেৰীয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Chirp", "as": "চিৰ-চিৰ" },
+      { "en": "Chirp", "as": "চিৰ-চিৰ — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A canary chirps; its sound is called a chirp.", "as": "কেনেৰীয়ে চিৰ-চিৰ কৰে; ইয়াৰ শব্দক chirp বোলা হয়।" }
+    "explanation": {
+      "en": "The canary makes a chirp. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a canary' makes a 'chirp'.",
+      "as": "কেনেৰীয়ৰ মাত 'Chirp' (চিৰ-চিৰ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কেনেৰীয়ৰ মাত 'Chirp'।"
+    }
   },
   {
     "id": "sounds-calls-090",
-    "q": { "en": "What is the sound made by a raccoon called?", "as": "ৰেকুনে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a raccoon called?",
+      "as": "ৰেকুনে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Chatter", "as": "কিচি-কিচি" },
+      { "en": "Chatter", "as": "কিচি-কিচি — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 1,
-    "explanation": { "en": "A raccoon chatters; its sound is called a chatter.", "as": "ৰেকুনে কিচি-কিচি কৰে; ইয়াৰ শব্দক chatter বোলা হয়।" }
+    "explanation": {
+      "en": "The raccoon makes a chatter. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a raccoon' makes a 'chatter'.",
+      "as": "ৰেকুনৰ মাত 'Chatter' (কিচি-কিচি)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ৰেকুনৰ মাত 'Chatter'।"
+    }
   },
   {
     "id": "sounds-calls-091",
-    "q": { "en": "What is the sound made by a skunk called?", "as": "স্কাংকে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a skunk called?",
+      "as": "স্কাংকে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Hiss", "as": "ফোঁচ" },
+      { "en": "Hiss", "as": "ফোঁচ — শুদ্ধ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" }
     ],
     "correct": 2,
-    "explanation": { "en": "A skunk hisses; its sound is called a hiss.", "as": "স্কাংকে ফোঁচ কৰে; ইয়াৰ শব্দক hiss বোলা হয়।" }
+    "explanation": {
+      "en": "The skunk makes a hiss. 'Roar' is the sound of the lion, so it answers a question about the lion. Check: 'a skunk' makes a 'hiss'.",
+      "as": "স্কাংকৰ মাত 'Hiss' (ফোঁচ)। 'Roar' (গৰ্জন) সিংহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: স্কাংকৰ মাত 'Hiss'।"
+    }
   },
   {
     "id": "sounds-calls-092",
-    "q": { "en": "What is the sound made by a mule called?", "as": "খচ্চৰে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a mule called?",
+      "as": "খচ্চৰে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Hiss", "as": "ফোঁচ" },
-      { "en": "Bray", "as": "হ্ৰেঁ-হ্ৰেঁ" }
+      { "en": "Bray", "as": "হ্ৰেঁ-হ্ৰেঁ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A mule brays; its sound is called a bray.", "as": "খচ্চৰে হ্ৰেঁ-হ্ৰেঁ কৰে; ইয়াৰ শব্দক bray বোলা হয়।" }
+    "explanation": {
+      "en": "The mule makes a bray. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a mule' makes a 'bray'.",
+      "as": "খচ্চৰৰ মাত 'Bray' (হ্ৰেঁ-হ্ৰেঁ)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: খচ্চৰৰ মাত 'Bray'।"
+    }
   },
   {
     "id": "sounds-calls-093",
-    "q": { "en": "What is the sound made by a ewe called?", "as": "মাইকী ভেড়াই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a ewe called?",
+      "as": "মাইকী ভেড়াই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Bleat", "as": "ব্যা-ব্যা" },
+      { "en": "Bleat", "as": "ব্যা-ব্যা — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 0,
-    "explanation": { "en": "A ewe bleats; its sound is called a bleat.", "as": "মাইকী ভেড়াই ব্যা-ব্যা কৰে; ইয়াৰ শব্দক bleat বোলা হয়।" }
+    "explanation": {
+      "en": "The ewe makes a bleat. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a ewe' makes a 'bleat'.",
+      "as": "মাইকী ভেড়াৰ মাত 'Bleat' (ব্যা-ব্যা)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মাইকী ভেড়াৰ মাত 'Bleat'।"
+    }
   },
   {
     "id": "sounds-calls-094",
-    "q": { "en": "What is the sound made by a kid called?", "as": "ছাগলীৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a kid called?",
+      "as": "ছাগলীৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Bleat", "as": "ব্যা-ব্যা" },
+      { "en": "Bleat", "as": "ব্যা-ব্যা — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Croak", "as": "তৰ-তৰ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A kid bleats; its sound is called a bleat.", "as": "ছাগলীৰ পোৱালিয়ে ব্যা-ব্যা কৰে; ইয়াৰ শব্দক bleat বোলা হয়।" }
+    "explanation": {
+      "en": "The kid makes a bleat. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a kid' makes a 'bleat'.",
+      "as": "ছাগলীৰ পোৱালিয়ৰ মাত 'Bleat' (ব্যা-ব্যা)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ছাগলীৰ পোৱালিয়ৰ মাত 'Bleat'।"
+    }
   },
   {
     "id": "sounds-calls-095",
-    "q": { "en": "What is the sound made by a foal called?", "as": "ঘোঁৰাৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a foal called?",
+      "as": "ঘোঁৰাৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
-      { "en": "Neigh", "as": "হ্ৰেষ" },
+      { "en": "Neigh", "as": "হ্ৰেষ — শুদ্ধ" },
       { "en": "Buzz", "as": "ভোঁ-ভোঁ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A foal neighs; its sound is called a neigh.", "as": "ঘোঁৰাৰ পোৱালিয়ে হ্ৰেষ কৰে; ইয়াৰ শব্দক neigh বোলা হয়।" }
+    "explanation": {
+      "en": "The foal makes a neigh. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a foal' makes a 'neigh'.",
+      "as": "ঘোঁৰাৰ পোৱালিয়ৰ মাত 'Neigh' (হ্ৰেষ)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঘোঁৰাৰ পোৱালিয়ৰ মাত 'Neigh'।"
+    }
   },
   {
     "id": "sounds-calls-096",
-    "q": { "en": "What is the sound made by a calf called?", "as": "গৰুৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a calf called?",
+      "as": "গৰুৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hiss", "as": "ফোঁচ" },
       { "en": "Hoot", "as": "হু-হু" },
-      { "en": "Moo", "as": "হাম্বা" }
+      { "en": "Moo", "as": "হাম্বা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A calf moos; its sound is called a moo.", "as": "গৰুৰ পোৱালিয়ে হাম্বা-হাম্বা কৰে; ইয়াৰ শব্দক moo বোলা হয়।" }
+    "explanation": {
+      "en": "The calf makes a moo. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a calf' makes a 'moo'.",
+      "as": "গৰুৰ পোৱালিয়ৰ মাত 'Moo' (হাম্বা)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গৰুৰ পোৱালিয়ৰ মাত 'Moo'।"
+    }
   },
   {
     "id": "sounds-calls-097",
-    "q": { "en": "What is the sound made by a duckling called?", "as": "হাঁহৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a duckling called?",
+      "as": "হাঁহৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Quack", "as": "কোৱাক" },
+      { "en": "Quack", "as": "কোৱাক — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A duckling quacks; its sound is called a quack.", "as": "হাঁহৰ পোৱালিয়ে কোৱাক-কোৱাক কৰে; ইয়াৰ শব্দক quack বোলা হয়।" }
+    "explanation": {
+      "en": "The duckling makes a quack. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a duckling' makes a 'quack'.",
+      "as": "হাঁহৰ পোৱালিয়ৰ মাত 'Quack' (কোৱাক)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হাঁহৰ পোৱালিয়ৰ মাত 'Quack'।"
+    }
   },
   {
     "id": "sounds-calls-098",
-    "q": { "en": "What is the sound made by a gosling called?", "as": "ৰাজহাঁহৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a gosling called?",
+      "as": "ৰাজহাঁহৰ পোৱালিয়ে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Honk", "as": "হোঁ-হোঁ" },
+      { "en": "Honk", "as": "হোঁ-হোঁ — শুদ্ধ" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Croak", "as": "তৰ-তৰ" }
     ],
     "correct": 1,
-    "explanation": { "en": "A gosling honks; its sound is called a honk.", "as": "ৰাজহাঁহৰ পোৱালিয়ে হোঁ-হোঁ কৰে; ইয়াৰ শব্দক honk বোলা হয়।" }
+    "explanation": {
+      "en": "The gosling makes a honk. 'Quack' is the sound of the duck, so it answers a question about the duck. Check: 'a gosling' makes a 'honk'.",
+      "as": "ৰাজহাঁহৰ পোৱালিয়ৰ মাত 'Honk' (হোঁ-হোঁ)। 'Quack' (কোৱাক) হাঁহৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ৰাজহাঁহৰ পোৱালিয়ৰ মাত 'Honk'।"
+    }
   },
   {
     "id": "sounds-calls-099",
-    "q": { "en": "What is the sound made by a gander called?", "as": "মতা ৰাজহাঁহে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a gander called?",
+      "as": "মতা ৰাজহাঁহে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Honk", "as": "হোঁ-হোঁ" },
+      { "en": "Honk", "as": "হোঁ-হোঁ — শুদ্ধ" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 2,
-    "explanation": { "en": "A gander honks; its sound is called a honk.", "as": "মতা ৰাজহাঁহে হোঁ-হোঁ কৰে; ইয়াৰ শব্দক honk বোলা হয়।" }
+    "explanation": {
+      "en": "The gander makes a honk. 'Hiss' is the sound of the snake, so it answers a question about the snake. Check: 'a gander' makes a 'honk'.",
+      "as": "মতা ৰাজহাঁহৰ মাত 'Honk' (হোঁ-হোঁ)। 'Hiss' (ফোঁচ) সাপৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মতা ৰাজহাঁহৰ মাত 'Honk'।"
+    }
   },
   {
     "id": "sounds-calls-100",
-    "q": { "en": "What is the sound made by a cockroach called?", "as": "পঁইতাচোৰাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a cockroach called?",
+      "as": "পঁইতাচোৰাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" },
-      { "en": "Hiss", "as": "ফোঁচ" }
+      { "en": "Hiss", "as": "ফোঁচ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A cockroach hisses; its sound is called a hiss.", "as": "পঁইতাচোৰাই ফোঁচ কৰে; ইয়াৰ শব্দক hiss বোলা হয়।" }
+    "explanation": {
+      "en": "The cockroach makes a hiss. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a cockroach' makes a 'hiss'.",
+      "as": "পঁইতাচোৰাৰ মাত 'Hiss' (ফোঁচ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পঁইতাচোৰাৰ মাত 'Hiss'।"
+    }
   },
   {
     "id": "sounds-calls-101",
-    "q": { "en": "What is the sound made by a locust called?", "as": "ফৰিঙে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a locust called?",
+      "as": "ফৰিঙে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Chirp", "as": "চিৰ-চিৰ" },
+      { "en": "Chirp", "as": "চিৰ-চিৰ — শুদ্ধ" },
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" }
     ],
     "correct": 0,
-    "explanation": { "en": "A locust chirps; its sound is called a chirp.", "as": "ফৰিঙে চিৰ-চিৰ কৰে; ইয়াৰ শব্দক chirp বোলা হয়।" }
+    "explanation": {
+      "en": "The locust makes a chirp. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a locust' makes a 'chirp'.",
+      "as": "ফৰিঙৰ মাত 'Chirp' (চিৰ-চিৰ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ফৰিঙৰ মাত 'Chirp'।"
+    }
   },
   {
     "id": "sounds-calls-102",
-    "q": { "en": "What is the sound made by a parakeet called?", "as": "টিয়াই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a parakeet called?",
+      "as": "টিয়াই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
-      { "en": "Squawk", "as": "ক্ৰেঁ-ক্ৰেঁ" },
+      { "en": "Squawk", "as": "ক্ৰেঁ-ক্ৰেঁ — শুদ্ধ" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
       { "en": "Hoot", "as": "হু-হু" }
     ],
     "correct": 1,
-    "explanation": { "en": "A parakeet squawks; its sound is called a squawk.", "as": "টিয়াই ক্ৰেঁ-ক্ৰেঁ কৰে; ইয়াৰ শব্দক squawk বোলা হয়।" }
+    "explanation": {
+      "en": "The parakeet makes a squawk. 'Hoot' is the sound of the owl, so it answers a question about the owl. Check: 'a parakeet' makes a 'squawk'.",
+      "as": "টিয়াৰ মাত 'Squawk' (ক্ৰেঁ-ক্ৰেঁ)। 'Hoot' (হু-হু) ফেঁচাৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: টিয়াৰ মাত 'Squawk'।"
+    }
   },
   {
     "id": "sounds-calls-103",
-    "q": { "en": "What is the sound made by a macaw called?", "as": "মেকাওৱে কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a macaw called?",
+      "as": "মেকাওৱে কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Hiss", "as": "ফোঁচ" },
-      { "en": "Squawk", "as": "ক্ৰেঁ-ক্ৰেঁ" },
+      { "en": "Squawk", "as": "ক্ৰেঁ-ক্ৰেঁ — শুদ্ধ" },
       { "en": "Quack", "as": "কোৱাক" }
     ],
     "correct": 2,
-    "explanation": { "en": "A macaw squawks; its sound is called a squawk.", "as": "মেকাওৱে ক্ৰেঁ-ক্ৰেঁ কৰে; ইয়াৰ শব্দক squawk বোলা হয়।" }
+    "explanation": {
+      "en": "The macaw makes a squawk. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a macaw' makes a 'squawk'.",
+      "as": "মেকাওৰ মাত 'Squawk' (ক্ৰেঁ-ক্ৰেঁ)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মেকাওৰ মাত 'Squawk'।"
+    }
   },
   {
     "id": "sounds-calls-104",
-    "q": { "en": "What is the sound made by a myna called?", "as": "শালিকাই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a myna called?",
+      "as": "শালিকাই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
       { "en": "Roar", "as": "গৰ্জন" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Bark", "as": "ভৌ-ভৌ" },
-      { "en": "Chatter", "as": "কিচি-কিচি" }
+      { "en": "Chatter", "as": "কিচি-কিচি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "A myna chatters; its sound is called a chatter.", "as": "শালিকাই কিচি-কিচি কৰে; ইয়াৰ শব্দক chatter বোলা হয়।" }
+    "explanation": {
+      "en": "The myna makes a chatter. 'Moo' is the sound of the cow, so it answers a question about the cow. Check: 'a myna' makes a 'chatter'.",
+      "as": "শালিকাৰ মাত 'Chatter' (কিচি-কিচি)। 'Moo' (হাম্বা) গৰুৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শালিকাৰ মাত 'Chatter'।"
+    }
   },
   {
     "id": "sounds-calls-105",
-    "q": { "en": "What is the sound made by a tortoise called?", "as": "কাছই কৰা শব্দক কি বোলা হয়?" },
+    "q": {
+      "en": "What is the sound made by a tortoise called?",
+      "as": "কাছই কৰা শব্দক কি বোলা হয়?"
+    },
     "options": [
-      { "en": "Hiss", "as": "ফোঁচ" },
+      { "en": "Hiss", "as": "ফোঁচ — শুদ্ধ" },
       { "en": "Moo", "as": "হাম্বা" },
       { "en": "Quack", "as": "কোৱাক" },
       { "en": "Bleat", "as": "ব্যা-ব্যা" }
     ],
     "correct": 0,
-    "explanation": { "en": "A tortoise hisses; its sound is called a hiss.", "as": "কাছই ফোঁচ কৰে; ইয়াৰ শব্দক hiss বোলা হয়।" }
+    "explanation": {
+      "en": "The tortoise makes a hiss. 'Bleat' is the sound of the sheep, so it answers a question about the sheep. Check: 'a tortoise' makes a 'hiss'.",
+      "as": "কাছৰ মাত 'Hiss' (ফোঁচ)। 'Bleat' (ব্যা-ব্যা) ভেড়াৰ মাত, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কাছৰ মাত 'Hiss'।"
+    }
   }
 ]

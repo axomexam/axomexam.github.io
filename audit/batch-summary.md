@@ -271,7 +271,8 @@ duplicate option, language and layout defects.
 | 1119 | collective-nouns | 122 | 0 | 0 | 122 | 374 |
 | 1120 | gender | 115 | 1 | 0 | 115 | 232 |
 | 1121 | homes-habitats | 119 | 0 | 0 | 119 | 247 |
-| **total** | **263 batches** | **33934** | **278** | **478** | **33769** | **36473** |
+| 1122 | sounds-calls | 105 | 0 | 0 | 105 | 212 |
+| **total** | **264 batches** | **34039** | **278** | **478** | **33874** | **36685** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2737,4 +2738,13 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | options_untranslated | 119 | None | None |
 | 3 | second_correct_answer | 8 | None | None |
 | 4 | format | 1 | None | None |
+
+## Batch 1122 — sounds-calls (105 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 105 | None | None |
+| 2 | options_untranslated | 105 | None | None |
+| 3 | answer_in_stem | 1 | None | None |
+| 4 | second_correct_answer | 1 | None | None |
 
