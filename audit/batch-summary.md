@@ -253,7 +253,8 @@ duplicate option, language and layout defects.
 | 1101 | profit-loss | 28 | 0 | 0 | 28 | 29 |
 | 1102 | ratio-proportion | 28 | 0 | 0 | 28 | 32 |
 | 1103 | simple-compound-interest | 28 | 0 | 0 | 28 | 28 |
-| **total** | **245 batches** | **32437** | **276** | **478** | **32272** | **33551** |
+| 1104 | simplification-fractions | 28 | 0 | 0 | 28 | 28 |
+| **total** | **246 batches** | **32465** | **276** | **478** | **32300** | **33579** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2574,6 +2575,12 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | broken_variable_in_stem | 4 | None | None |
 
 ## Batch 1103 — simple-compound-interest (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+
+## Batch 1104 — simplification-fractions (28 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
