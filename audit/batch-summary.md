@@ -201,7 +201,8 @@ duplicate option, language and layout defects.
 | 1049 | direct-indirect-speech | 120 | 0 | 0 | 120 | 240 |
 | 1050 | parts-of-speech | 120 | 0 | 0 | 120 | 126 |
 | 1051 | subject-verb-agreement | 120 | 0 | 0 | 120 | 240 |
-| **total** | **193 batches** | **26118** | **263** | **478** | **26025** | **27983** |
+| 1052 | tenses | 120 | 0 | 0 | 120 | 255 |
+| **total** | **194 batches** | **26238** | **263** | **478** | **26145** | **28238** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2094,4 +2095,13 @@ Source check: 0 of 120 confirmed on an article.
 |---|---|---|---|---|
 | 1 | untranslated_option | 120 | None | None |
 | 2 | tautology | 120 | None | None |
+
+## Batch 1052 — tenses (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 120 | None | None |
+| 2 | tautology | 120 | None | None |
+| 3 | ambiguous_stem | 15 | None | None |
 
