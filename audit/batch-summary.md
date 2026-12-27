@@ -290,7 +290,8 @@ duplicate option, language and layout defects.
 | 1138 | blood-relations | 65 | 0 | 0 | 65 | 13 |
 | 1139 | clock-calendar | 92 | 0 | 0 | 92 | 3 |
 | 1140 | coding-decoding | 73 | 1 | 0 | 1 | 6 |
-| **total** | **282 batches** | **36237** | **290** | **478** | **35927** | **38655** |
+| 1141 | direction-distance | 65 | 0 | 0 | 65 | 10 |
+| **total** | **283 batches** | **36302** | **290** | **478** | **35992** | **38665** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2914,4 +2915,11 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | rule_sentence_wrong | 6 | None | None |
 | 2 | wrong_key | 1 | None | None |
 | 3 | explanation_stub | 1 | None | None |
+
+## Batch 1141 — direction-distance (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | answer_printed_in_stem | 9 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
 
