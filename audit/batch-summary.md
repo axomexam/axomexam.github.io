@@ -199,7 +199,8 @@ duplicate option, language and layout defects.
 | 1047 | active-passive-voice | 120 | 0 | 0 | 120 | 240 |
 | 1048 | articles | 120 | 0 | 0 | 120 | 175 |
 | 1049 | direct-indirect-speech | 120 | 0 | 0 | 120 | 240 |
-| **total** | **191 batches** | **25878** | **263** | **478** | **25785** | **27617** |
+| 1050 | parts-of-speech | 120 | 0 | 0 | 120 | 126 |
+| **total** | **192 batches** | **25998** | **263** | **478** | **25905** | **27743** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2076,4 +2077,12 @@ Source check: 0 of 120 confirmed on an article.
 |---|---|---|---|---|
 | 1 | untranslated_option | 120 | None | None |
 | 2 | tautology | 120 | None | None |
+
+## Batch 1050 — parts-of-speech (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | tautology | 120 | None | None |
+| 2 | ambiguous_stem | 6 | None | None |
 
