@@ -5,10 +5,14 @@ import json
 
 
 def fact_of(explanation):
+    """the sentences up to and including the one that names the answer, so the cell is that row's own reasoning"""
     parts = explanation.split('. ')
     out = parts[0].rstrip('.')
     i = 1
     while len(out.split()) < 6 and i < len(parts):
+        out = (out + '. ' + parts[i]).rstrip('.')
+        i += 1
+    while 'option' not in out.lower() and i < len(parts):
         out = (out + '. ' + parts[i]).rstrip('.')
         i += 1
     return out

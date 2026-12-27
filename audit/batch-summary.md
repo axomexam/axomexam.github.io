@@ -283,7 +283,8 @@ duplicate option, language and layout defects.
 | 1131 | figure-analogy | 49 | 6 | 0 | 49 | 6 |
 | 1132 | figure-classification | 45 | 0 | 0 | 45 | 14 |
 | 1133 | figure-series | 44 | 0 | 0 | 8 | 6 |
-| **total** | **275 batches** | **35782** | **289** | **478** | **35581** | **38612** |
+| 1134 | mirror-water-image | 56 | 0 | 0 | 56 | 2 |
+| **total** | **276 batches** | **35838** | **289** | **478** | **35637** | **38614** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2851,4 +2852,11 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_stub | 8 | None | None |
 | 2 | vague_rule | 6 | None | None |
+
+## Batch 1134 — mirror-water-image (56 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 56 | None | None |
+| 2 | unverifiable_claim | 2 | None | None |
 
