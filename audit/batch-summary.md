@@ -273,7 +273,8 @@ duplicate option, language and layout defects.
 | 1121 | homes-habitats | 119 | 0 | 0 | 119 | 247 |
 | 1122 | sounds-calls | 105 | 0 | 0 | 105 | 212 |
 | 1123 | synonyms-antonyms | 180 | 0 | 0 | 180 | 360 |
-| **total** | **265 batches** | **34219** | **278** | **478** | **34054** | **37045** |
+| 1124 | young-ones | 118 | 0 | 0 | 118 | 248 |
+| **total** | **266 batches** | **34337** | **278** | **478** | **34172** | **37293** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2755,4 +2756,13 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_tautology | 180 | None | None |
 | 2 | options_untranslated | 180 | None | None |
+
+## Batch 1124 — young-ones (118 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 118 | None | None |
+| 2 | options_untranslated | 118 | None | None |
+| 3 | second_correct_answer | 11 | None | None |
+| 4 | format | 1 | None | None |
 
