@@ -1,0 +1,4172 @@
+{
+ "batch": 1111,
+ "file": "data/exams/assam-police/general-english/grammar/parts-of-speech/question-001.json",
+ "date": "2026-12-27",
+ "count": 160,
+ "mode": "the label is computed from the word's position (exclamation mark, joining word with a clause after it, preposition with a noun phrase after it, noun before an adjective, linking verb, -ly, auxiliary, naming word) against a reference lexicon, and must equal the key",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Identify the part of speech of the word 'dog' in the sentence: The dog barked loudly.",
+   "answer": "Noun",
+   "rule": "'dog' in 'The dog barked loudly.' is Noun: prev 'the', next 'barked'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The dog barked loudly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'dog' as Noun"
+  },
+  {
+   "q": 1,
+   "question": "Identify the part of speech of the word 'Honesty' in the sentence: Honesty is the best policy.",
+   "answer": "Noun",
+   "rule": "'Honesty' in 'Honesty is the best policy.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Honesty is the best policy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Honesty' as Noun"
+  },
+  {
+   "q": 2,
+   "question": "Identify the part of speech of the word 'crowd' in the sentence: The crowd cheered the players.",
+   "answer": "Noun",
+   "rule": "'crowd' in 'The crowd cheered the players.' is Noun: prev 'the', next 'cheered'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The crowd cheered the players."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'crowd' as Noun"
+  },
+  {
+   "q": 3,
+   "question": "Identify the part of speech of the word 'Delhi' in the sentence: Delhi is a big city.",
+   "answer": "Noun",
+   "rule": "'Delhi' in 'Delhi is a big city.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Delhi is a big city."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Delhi' as Noun"
+  },
+  {
+   "q": 4,
+   "question": "Identify the part of speech of the word 'Sugar' in the sentence: Sugar is sweet.",
+   "answer": "Noun",
+   "rule": "'Sugar' in 'Sugar is sweet.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Sugar is sweet."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Sugar' as Noun"
+  },
+  {
+   "q": 5,
+   "question": "Identify the part of speech of the word 'bunch' in the sentence: He bought a bunch of grapes.",
+   "answer": "Noun",
+   "rule": "'bunch' in 'He bought a bunch of grapes.' is Noun: prev 'a', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He bought a bunch of grapes."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'bunch' as Noun"
+  },
+  {
+   "q": 6,
+   "question": "Identify the part of speech of the word 'Kindness' in the sentence: Kindness costs nothing.",
+   "answer": "Noun",
+   "rule": "'Kindness' in 'Kindness costs nothing.' is Noun: prev '', next 'costs'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Kindness costs nothing."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Kindness' as Noun"
+  },
+  {
+   "q": 7,
+   "question": "Identify the part of speech of the word 'children' in the sentence: The children are playing outside.",
+   "answer": "Noun",
+   "rule": "'children' in 'The children are playing outside.' is Noun: prev 'the', next 'are'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The children are playing outside."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'children' as Noun"
+  },
+  {
+   "q": 8,
+   "question": "Identify the part of speech of the word 'Gold' in the sentence: Gold is a precious metal.",
+   "answer": "Noun",
+   "rule": "'Gold' in 'Gold is a precious metal.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Gold is a precious metal."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Gold' as Noun"
+  },
+  {
+   "q": 9,
+   "question": "Identify the part of speech of the word 'childhood' in the sentence: My childhood was very happy.",
+   "answer": "Noun",
+   "rule": "'childhood' in 'My childhood was very happy.' is Noun: prev 'my', next 'was'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "My childhood was very happy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'childhood' as Noun"
+  },
+  {
+   "q": 10,
+   "question": "Identify the part of speech of the word 'courage' in the sentence: She has great courage.",
+   "answer": "Noun",
+   "rule": "'courage' in 'She has great courage.' is Noun: prev 'great', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She has great courage."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'courage' as Noun"
+  },
+  {
+   "q": 11,
+   "question": "Identify the part of speech of the word 'flock' in the sentence: The flock of sheep grazed in the field.",
+   "answer": "Noun",
+   "rule": "'flock' in 'The flock of sheep grazed in the field.' is Noun: prev 'the', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The flock of sheep grazed in the field."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'flock' as Noun"
+  },
+  {
+   "q": 12,
+   "question": "Identify the part of speech of the word 'India' in the sentence: India is my country.",
+   "answer": "Noun",
+   "rule": "'India' in 'India is my country.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "India is my country."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'India' as Noun"
+  },
+  {
+   "q": 13,
+   "question": "Identify the part of speech of the word 'river' in the sentence: A river flows through the town.",
+   "answer": "Noun",
+   "rule": "'river' in 'A river flows through the town.' is Noun: prev 'a', next 'flows'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "A river flows through the town."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'river' as Noun"
+  },
+  {
+   "q": 14,
+   "question": "Identify the part of speech of the word 'jury' in the sentence: The jury gave its verdict.",
+   "answer": "Noun",
+   "rule": "'jury' in 'The jury gave its verdict.' is Noun: prev 'the', next 'gave'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The jury gave its verdict."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'jury' as Noun"
+  },
+  {
+   "q": 15,
+   "question": "Identify the part of speech of the word 'laughter' in the sentence: His laughter filled the room.",
+   "answer": "Noun",
+   "rule": "'laughter' in 'His laughter filled the room.' is Noun: prev 'his', next 'filled'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "His laughter filled the room."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'laughter' as Noun"
+  },
+  {
+   "q": 16,
+   "question": "Identify the part of speech of the word 'team' in the sentence: The team won the trophy.",
+   "answer": "Noun",
+   "rule": "'team' in 'The team won the trophy.' is Noun: prev 'the', next 'won'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The team won the trophy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'team' as Noun"
+  },
+  {
+   "q": 17,
+   "question": "Identify the part of speech of the word 'herd' in the sentence: We saw a herd of elephants.",
+   "answer": "Noun",
+   "rule": "'herd' in 'We saw a herd of elephants.' is Noun: prev 'a', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We saw a herd of elephants."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'herd' as Noun"
+  },
+  {
+   "q": 18,
+   "question": "Identify the part of speech of the word 'Beauty' in the sentence: Beauty needs no ornament.",
+   "answer": "Noun",
+   "rule": "'Beauty' in 'Beauty needs no ornament.' is Noun: prev '', next 'needs'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Beauty needs no ornament."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Beauty' as Noun"
+  },
+  {
+   "q": 19,
+   "question": "Identify the part of speech of the word 'teacher' in the sentence: The teacher praised the student.",
+   "answer": "Noun",
+   "rule": "'teacher' in 'The teacher praised the student.' is Noun: prev 'the', next 'praised'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The teacher praised the student."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'teacher' as Noun"
+  },
+  {
+   "q": 20,
+   "question": "Identify the part of speech of the word 'She' in the sentence: She is my sister.",
+   "answer": "Pronoun",
+   "rule": "'She' in 'She is my sister.' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is my sister."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'She' as Pronoun"
+  },
+  {
+   "q": 21,
+   "question": "Identify the part of speech of the word 'They' in the sentence: They are playing football.",
+   "answer": "Pronoun",
+   "rule": "'They' in 'They are playing football.' is Pronoun: prev '', next 'are'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They are playing football."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'They' as Pronoun"
+  },
+  {
+   "q": 22,
+   "question": "Identify the part of speech of the word 'It' in the sentence: It is raining heavily.",
+   "answer": "Pronoun",
+   "rule": "'It' in 'It is raining heavily.' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "It is raining heavily."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'It' as Pronoun"
+  },
+  {
+   "q": 23,
+   "question": "Identify the part of speech of the word 'This' in the sentence: This is my book.",
+   "answer": "Pronoun",
+   "rule": "'This' in 'This is my book.' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "This is my book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'This' as Pronoun"
+  },
+  {
+   "q": 24,
+   "question": "Identify the part of speech of the word 'him' in the sentence: I gave him a gift.",
+   "answer": "Pronoun",
+   "rule": "'him' in 'I gave him a gift.' is Pronoun: prev 'gave', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I gave him a gift."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'him' as Pronoun"
+  },
+  {
+   "q": 25,
+   "question": "Identify the part of speech of the word 'We' in the sentence: We should help others.",
+   "answer": "Pronoun",
+   "rule": "'We' in 'We should help others.' is Pronoun: prev '', next 'should'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We should help others."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'We' as Pronoun"
+  },
+  {
+   "q": 26,
+   "question": "Identify the part of speech of the word 'That' in the sentence: That is a beautiful house.",
+   "answer": "Pronoun",
+   "rule": "'That' in 'That is a beautiful house.' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "That is a beautiful house."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'That' as Pronoun"
+  },
+  {
+   "q": 27,
+   "question": "Identify the part of speech of the word 'himself' in the sentence: He hurt himself while playing.",
+   "answer": "Pronoun",
+   "rule": "'himself' in 'He hurt himself while playing.' is Pronoun: prev 'hurt', next 'while'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He hurt himself while playing."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'himself' as Pronoun"
+  },
+  {
+   "q": 28,
+   "question": "Identify the part of speech of the word 'Who' in the sentence: Who is at the door?",
+   "answer": "Pronoun",
+   "rule": "'Who' in 'Who is at the door?' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Who is at the door?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Who' as Pronoun"
+  },
+  {
+   "q": 29,
+   "question": "Identify the part of speech of the word 'which' in the sentence: The book which I bought is new.",
+   "answer": "Pronoun",
+   "rule": "'which' in 'The book which I bought is new.' is Pronoun: prev 'book', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The book which I bought is new."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'which' as Pronoun"
+  },
+  {
+   "q": 30,
+   "question": "Identify the part of speech of the word 'Someone' in the sentence: Someone has taken my pen.",
+   "answer": "Pronoun",
+   "rule": "'Someone' in 'Someone has taken my pen.' is Pronoun: prev '', next 'has'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Someone has taken my pen."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Someone' as Pronoun"
+  },
+  {
+   "q": 31,
+   "question": "Identify the part of speech of the word 'Everything' in the sentence: Everything was destroyed in the fire.",
+   "answer": "Pronoun",
+   "rule": "'Everything' in 'Everything was destroyed in the fire.' is Pronoun: prev '', next 'was'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Everything was destroyed in the fire."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Everything' as Pronoun"
+  },
+  {
+   "q": 32,
+   "question": "Identify the part of speech of the word 'Each' in the sentence: Each of them got a prize.",
+   "answer": "Pronoun",
+   "rule": "'Each' in 'Each of them got a prize.' is Pronoun: prev '', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Each of them got a prize."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Each' as Pronoun"
+  },
+  {
+   "q": 33,
+   "question": "Identify the part of speech of the word 'Nobody' in the sentence: Nobody knows the truth.",
+   "answer": "Pronoun",
+   "rule": "'Nobody' in 'Nobody knows the truth.' is Pronoun: prev '', next 'knows'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Nobody knows the truth."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Nobody' as Pronoun"
+  },
+  {
+   "q": 34,
+   "question": "Identify the part of speech of the word 'You' in the sentence: You and I must work together.",
+   "answer": "Pronoun",
+   "rule": "'You' in 'You and I must work together.' is Pronoun: prev '', next 'and'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "You and I must work together."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'You' as Pronoun"
+  },
+  {
+   "q": 35,
+   "question": "Identify the part of speech of the word 'me' in the sentence: My brother is taller than me.",
+   "answer": "Pronoun",
+   "rule": "'me' in 'My brother is taller than me.' is Pronoun: prev 'than', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "My brother is taller than me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'me' as Pronoun"
+  },
+  {
+   "q": 36,
+   "question": "Identify the part of speech of the word 'These' in the sentence: These are my books.",
+   "answer": "Pronoun",
+   "rule": "'These' in 'These are my books.' is Pronoun: prev '', next 'are'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "These are my books."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'These' as Pronoun"
+  },
+  {
+   "q": 37,
+   "question": "Identify the part of speech of the word 'who' in the sentence: The girl who won the race is my friend.",
+   "answer": "Pronoun",
+   "rule": "'who' in 'The girl who won the race is my friend.' is Pronoun: prev 'girl', next 'won'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The girl who won the race is my friend."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'who' as Pronoun"
+  },
+  {
+   "q": 38,
+   "question": "Identify the part of speech of the word 'Whose' in the sentence: Whose bag is this?",
+   "answer": "Adjective",
+   "rule": "'Whose' in 'Whose bag is this?' is Adjective: prev '', next 'bag'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Whose bag is this?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Whose' as Adjective"
+  },
+  {
+   "q": 39,
+   "question": "Identify the part of speech of the word 'None' in the sentence: None of them came to the party.",
+   "answer": "Pronoun",
+   "rule": "'None' in 'None of them came to the party.' is Pronoun: prev '', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "None of them came to the party."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'None' as Pronoun"
+  },
+  {
+   "q": 40,
+   "question": "Identify the part of speech of the word 'beautiful' in the sentence: She is a beautiful girl.",
+   "answer": "Adjective",
+   "rule": "'beautiful' in 'She is a beautiful girl.' is Adjective: prev 'a', next 'girl'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is a beautiful girl."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'beautiful' as Adjective"
+  },
+  {
+   "q": 41,
+   "question": "Identify the part of speech of the word 'tall' in the sentence: He is tall and strong.",
+   "answer": "Adjective",
+   "rule": "'tall' in 'He is tall and strong.' is Adjective: prev 'is', next 'and'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is tall and strong."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'tall' as Adjective"
+  },
+  {
+   "q": 42,
+   "question": "Identify the part of speech of the word 'wooden' in the sentence: This is a wooden table.",
+   "answer": "Adjective",
+   "rule": "'wooden' in 'This is a wooden table.' is Adjective: prev 'a', next 'table'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "This is a wooden table."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'wooden' as Adjective"
+  },
+  {
+   "q": 43,
+   "question": "Identify the part of speech of the word 'three' in the sentence: I have three pencils.",
+   "answer": "Adjective",
+   "rule": "'three' in 'I have three pencils.' is Adjective: prev 'have', next 'pencils'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I have three pencils."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'three' as Adjective"
+  },
+  {
+   "q": 44,
+   "question": "Identify the part of speech of the word 'Which' in the sentence: Which book do you want?",
+   "answer": "Adjective",
+   "rule": "'Which' in 'Which book do you want?' is Adjective: prev '', next 'book'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Which book do you want?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Which' as Adjective"
+  },
+  {
+   "q": 45,
+   "question": "Identify the part of speech of the word 'ripe' in the sentence: Those mangoes are ripe.",
+   "answer": "Adjective",
+   "rule": "'ripe' in 'Those mangoes are ripe.' is Adjective: prev 'are', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Those mangoes are ripe."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'ripe' as Adjective"
+  },
+  {
+   "q": 46,
+   "question": "Identify the part of speech of the word 'honest' in the sentence: He is an honest man.",
+   "answer": "Adjective",
+   "rule": "'honest' in 'He is an honest man.' is Adjective: prev 'an', next 'man'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is an honest man."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'honest' as Adjective"
+  },
+  {
+   "q": 47,
+   "question": "Identify the part of speech of the word 'sunny' in the sentence: It was a sunny day.",
+   "answer": "Adjective",
+   "rule": "'sunny' in 'It was a sunny day.' is Adjective: prev 'a', next 'day'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "It was a sunny day."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'sunny' as Adjective"
+  },
+  {
+   "q": 48,
+   "question": "Identify the part of speech of the word 'Some' in the sentence: Some students were absent today.",
+   "answer": "Adjective",
+   "rule": "'Some' in 'Some students were absent today.' is Adjective: prev '', next 'students'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Some students were absent today."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Some' as Adjective"
+  },
+  {
+   "q": 49,
+   "question": "Identify the part of speech of the word 'silk' in the sentence: She wore a silk saree.",
+   "answer": "Adjective",
+   "rule": "'silk' in 'She wore a silk saree.' is Adjective: prev 'a', next 'saree'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She wore a silk saree."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'silk' as Adjective"
+  },
+  {
+   "q": 50,
+   "question": "Identify the part of speech of the word 'kind' in the sentence: My father is a kind person.",
+   "answer": "Adjective",
+   "rule": "'kind' in 'My father is a kind person.' is Adjective: prev 'a', next 'person'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "My father is a kind person."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'kind' as Adjective"
+  },
+  {
+   "q": 51,
+   "question": "Identify the part of speech of the word 'clever' in the sentence: That boy is very clever.",
+   "answer": "Adjective",
+   "rule": "'clever' in 'That boy is very clever.' is Adjective: prev 'very', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "That boy is very clever."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'clever' as Adjective"
+  },
+  {
+   "q": 52,
+   "question": "Identify the part of speech of the word 'Many' in the sentence: Many people attended the meeting.",
+   "answer": "Adjective",
+   "rule": "'Many' in 'Many people attended the meeting.' is Adjective: prev '', next 'people'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Many people attended the meeting."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Many' as Adjective"
+  },
+  {
+   "q": 53,
+   "question": "Identify the part of speech of the word 'difficult' in the sentence: This is a difficult question.",
+   "answer": "Adjective",
+   "rule": "'difficult' in 'This is a difficult question.' is Adjective: prev 'a', next 'question'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "This is a difficult question."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'difficult' as Adjective"
+  },
+  {
+   "q": 54,
+   "question": "Identify the part of speech of the word 'brave' in the sentence: The brave soldier fought well.",
+   "answer": "Adjective",
+   "rule": "'brave' in 'The brave soldier fought well.' is Adjective: prev 'the', next 'soldier'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The brave soldier fought well."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'brave' as Adjective"
+  },
+  {
+   "q": 55,
+   "question": "Identify the part of speech of the word 'little' in the sentence: I have little time to spare.",
+   "answer": "Adjective",
+   "rule": "'little' in 'I have little time to spare.' is Adjective: prev 'have', next 'time'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I have little time to spare."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'little' as Adjective"
+  },
+  {
+   "q": 56,
+   "question": "Identify the part of speech of the word 'best' in the sentence: He is the best player in the team.",
+   "answer": "Adjective",
+   "rule": "'best' in 'He is the best player in the team.' is Adjective: prev 'the', next 'player'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is the best player in the team."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'best' as Adjective"
+  },
+  {
+   "q": 57,
+   "question": "Identify the part of speech of the word 'expensive' in the sentence: Her dress is very expensive.",
+   "answer": "Adjective",
+   "rule": "'expensive' in 'Her dress is very expensive.' is Adjective: prev 'very', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Her dress is very expensive."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'expensive' as Adjective"
+  },
+  {
+   "q": 58,
+   "question": "Identify the part of speech of the word 'huge' in the sentence: We saw a huge building.",
+   "answer": "Adjective",
+   "rule": "'huge' in 'We saw a huge building.' is Adjective: prev 'a', next 'building'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We saw a huge building."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'huge' as Adjective"
+  },
+  {
+   "q": 59,
+   "question": "Identify the part of speech of the word 'Few' in the sentence: Few men were present at the meeting.",
+   "answer": "Adjective",
+   "rule": "'Few' in 'Few men were present at the meeting.' is Adjective: prev '', next 'men'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Few men were present at the meeting."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Few' as Adjective"
+  },
+  {
+   "q": 60,
+   "question": "Identify the part of speech of the word 'play' in the sentence: The children play in the park.",
+   "answer": "Verb",
+   "rule": "'play' in 'The children play in the park.' is Verb: prev 'children', next 'in'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The children play in the park."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'play' as Verb"
+  },
+  {
+   "q": 61,
+   "question": "Identify the part of speech of the word 'writes' in the sentence: She writes a letter every week.",
+   "answer": "Verb",
+   "rule": "'writes' in 'She writes a letter every week.' is Verb: prev 'she', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She writes a letter every week."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'writes' as Verb"
+  },
+  {
+   "q": 62,
+   "question": "Identify the part of speech of the word 'finished' in the sentence: He has finished his homework.",
+   "answer": "Verb",
+   "rule": "'finished' in 'He has finished his homework.' is Verb: prev 'has', next 'his'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He has finished his homework."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'finished' as Verb"
+  },
+  {
+   "q": 63,
+   "question": "Identify the part of speech of the word 'singing' in the sentence: They were singing a song.",
+   "answer": "Verb",
+   "rule": "'singing' in 'They were singing a song.' is Verb: prev 'were', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They were singing a song."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'singing' as Verb"
+  },
+  {
+   "q": 64,
+   "question": "Identify the part of speech of the word 'sleeps' in the sentence: The baby sleeps peacefully.",
+   "answer": "Verb",
+   "rule": "'sleeps' in 'The baby sleeps peacefully.' is Verb: prev 'baby', next 'peacefully'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The baby sleeps peacefully."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'sleeps' as Verb"
+  },
+  {
+   "q": 65,
+   "question": "Identify the part of speech of the word 'solve' in the sentence: I can solve this problem.",
+   "answer": "Verb",
+   "rule": "'solve' in 'I can solve this problem.' is Verb: prev 'can', next 'this'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I can solve this problem."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'solve' as Verb"
+  },
+  {
+   "q": 66,
+   "question": "Identify the part of speech of the word 'runs' in the sentence: She runs very fast.",
+   "answer": "Verb",
+   "rule": "'runs' in 'She runs very fast.' is Verb: prev 'she', next 'very'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She runs very fast."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'runs' as Verb"
+  },
+  {
+   "q": 67,
+   "question": "Identify the part of speech of the word 'barked' in the sentence: The dog barked at the stranger.",
+   "answer": "Verb",
+   "rule": "'barked' in 'The dog barked at the stranger.' is Verb: prev 'dog', next 'at'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The dog barked at the stranger."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'barked' as Verb"
+  },
+  {
+   "q": 68,
+   "question": "Identify the part of speech of the word 'meet' in the sentence: We will meet tomorrow.",
+   "answer": "Verb",
+   "rule": "'meet' in 'We will meet tomorrow.' is Verb: prev 'will', next 'tomorrow'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We will meet tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'meet' as Verb"
+  },
+  {
+   "q": 69,
+   "question": "Identify the part of speech of the word 'does' in the sentence: He does his work sincerely.",
+   "answer": "Verb",
+   "rule": "'does' in 'He does his work sincerely.' is Verb: prev 'he', next 'his'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He does his work sincerely."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'does' as Verb"
+  },
+  {
+   "q": 70,
+   "question": "Identify the part of speech of the word 'rises' in the sentence: The sun rises in the east.",
+   "answer": "Verb",
+   "rule": "'rises' in 'The sun rises in the east.' is Verb: prev 'sun', next 'in'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The sun rises in the east."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'rises' as Verb"
+  },
+  {
+   "q": 71,
+   "question": "Identify the part of speech of the word 'open' in the sentence: Please open the door.",
+   "answer": "Verb",
+   "rule": "'open' in 'Please open the door.' is Verb: prev 'please', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Please open the door."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'open' as Verb"
+  },
+  {
+   "q": 72,
+   "question": "Identify the part of speech of the word 'has' in the sentence: She has a beautiful voice.",
+   "answer": "Verb",
+   "rule": "'has' in 'She has a beautiful voice.' is Verb: prev 'she', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She has a beautiful voice."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'has' as Verb"
+  },
+  {
+   "q": 73,
+   "question": "Identify the part of speech of the word 'are' in the sentence: They are happy today.",
+   "answer": "Verb",
+   "rule": "'are' in 'They are happy today.' is Verb: prev 'they', next 'happy'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They are happy today."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'are' as Verb"
+  },
+  {
+   "q": 74,
+   "question": "Identify the part of speech of the word 'reading' in the sentence: I am reading a novel.",
+   "answer": "Verb",
+   "rule": "'reading' in 'I am reading a novel.' is Verb: prev 'am', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I am reading a novel."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'reading' as Verb"
+  },
+  {
+   "q": 75,
+   "question": "Identify the part of speech of the word 'arrived' in the sentence: The train arrived late.",
+   "answer": "Verb",
+   "rule": "'arrived' in 'The train arrived late.' is Verb: prev 'train', next 'late'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The train arrived late."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'arrived' as Verb"
+  },
+  {
+   "q": 76,
+   "question": "Identify the part of speech of the word 'obey' in the sentence: He must obey his parents.",
+   "answer": "Verb",
+   "rule": "'obey' in 'He must obey his parents.' is Verb: prev 'must', next 'his'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He must obey his parents."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'obey' as Verb"
+  },
+  {
+   "q": 77,
+   "question": "Identify the part of speech of the word 'became' in the sentence: She became a doctor.",
+   "answer": "Verb",
+   "rule": "'became' in 'She became a doctor.' is Verb: prev 'she', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She became a doctor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'became' as Verb"
+  },
+  {
+   "q": 78,
+   "question": "Identify the part of speech of the word 'blew' in the sentence: The wind blew strongly.",
+   "answer": "Verb",
+   "rule": "'blew' in 'The wind blew strongly.' is Verb: prev 'wind', next 'strongly'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The wind blew strongly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'blew' as Verb"
+  },
+  {
+   "q": 79,
+   "question": "Identify the part of speech of the word 'respect' in the sentence: We should respect our elders.",
+   "answer": "Verb",
+   "rule": "'respect' in 'We should respect our elders.' is Verb: prev 'should', next 'our'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We should respect our elders."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'respect' as Verb"
+  },
+  {
+   "q": 80,
+   "question": "Identify the part of speech of the word 'beautifully' in the sentence: She sings beautifully.",
+   "answer": "Adverb",
+   "rule": "'beautifully' in 'She sings beautifully.' is Adverb: prev 'sings', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She sings beautifully."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'beautifully' as Adverb"
+  },
+  {
+   "q": 81,
+   "question": "Identify the part of speech of the word 'fast' in the sentence: He runs fast.",
+   "answer": "Adverb",
+   "rule": "'fast' in 'He runs fast.' is Adverb: prev 'runs', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He runs fast."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'fast' as Adverb"
+  },
+  {
+   "q": 82,
+   "question": "Identify the part of speech of the word 'late' in the sentence: They arrived late.",
+   "answer": "Adverb",
+   "rule": "'late' in 'They arrived late.' is Adverb: prev 'arrived', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They arrived late."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'late' as Adverb"
+  },
+  {
+   "q": 83,
+   "question": "Identify the part of speech of the word 'always' in the sentence: She always speaks the truth.",
+   "answer": "Adverb",
+   "rule": "'always' in 'She always speaks the truth.' is Adverb: prev 'she', next 'speaks'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She always speaks the truth."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'always' as Adverb"
+  },
+  {
+   "q": 84,
+   "question": "Identify the part of speech of the word 'hard' in the sentence: He works hard.",
+   "answer": "Adverb",
+   "rule": "'hard' in 'He works hard.' is Adverb: prev 'works', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He works hard."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'hard' as Adverb"
+  },
+  {
+   "q": 85,
+   "question": "Identify the part of speech of the word 'here' in the sentence: Please come here.",
+   "answer": "Adverb",
+   "rule": "'here' in 'Please come here.' is Adverb: prev 'come', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Please come here."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'here' as Adverb"
+  },
+  {
+   "q": 86,
+   "question": "Identify the part of speech of the word 'tomorrow' in the sentence: I will meet you tomorrow.",
+   "answer": "Adverb",
+   "rule": "'tomorrow' in 'I will meet you tomorrow.' is Adverb: prev 'you', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I will meet you tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'tomorrow' as Adverb"
+  },
+  {
+   "q": 87,
+   "question": "Identify the part of speech of the word 'quite' in the sentence: She speaks quite softly.",
+   "answer": "Adverb",
+   "rule": "'quite' in 'She speaks quite softly.' is Adverb: prev 'speaks', next 'softly'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She speaks quite softly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'quite' as Adverb"
+  },
+  {
+   "q": 88,
+   "question": "Identify the part of speech of the word 'rarely' in the sentence: He rarely visits us.",
+   "answer": "Adverb",
+   "rule": "'rarely' in 'He rarely visits us.' is Adverb: prev 'he', next 'visits'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He rarely visits us."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'rarely' as Adverb"
+  },
+  {
+   "q": 89,
+   "question": "Identify the part of speech of the word 'quickly' in the sentence: The boy ran quickly.",
+   "answer": "Adverb",
+   "rule": "'quickly' in 'The boy ran quickly.' is Adverb: prev 'ran', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The boy ran quickly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'quickly' as Adverb"
+  },
+  {
+   "q": 90,
+   "question": "Identify the part of speech of the word 'very' in the sentence: She is very intelligent.",
+   "answer": "Adverb",
+   "rule": "'very' in 'She is very intelligent.' is Adverb: prev 'is', next 'intelligent'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is very intelligent."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'very' as Adverb"
+  },
+  {
+   "q": 91,
+   "question": "Identify the part of speech of the word 'nearby' in the sentence: They live nearby.",
+   "answer": "Adverb",
+   "rule": "'nearby' in 'They live nearby.' is Adverb: prev 'live', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They live nearby."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'nearby' as Adverb"
+  },
+  {
+   "q": 92,
+   "question": "Identify the part of speech of the word 'politely' in the sentence: He answered politely.",
+   "answer": "Adverb",
+   "rule": "'politely' in 'He answered politely.' is Adverb: prev 'answered', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He answered politely."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'politely' as Adverb"
+  },
+  {
+   "q": 93,
+   "question": "Identify the part of speech of the word 'before' in the sentence: I have seen this film before.",
+   "answer": "Adverb",
+   "rule": "'before' in 'I have seen this film before.' is Adverb: prev 'film', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I have seen this film before."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'before' as Adverb"
+  },
+  {
+   "q": 94,
+   "question": "Identify the part of speech of the word 'hardly' in the sentence: She hardly ever complains.",
+   "answer": "Adverb",
+   "rule": "'hardly' in 'She hardly ever complains.' is Adverb: prev 'she', next 'ever'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She hardly ever complains."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'hardly' as Adverb"
+  },
+  {
+   "q": 95,
+   "question": "Identify the part of speech of the word 'loudly' in the sentence: He spoke loudly in the hall.",
+   "answer": "Adverb",
+   "rule": "'loudly' in 'He spoke loudly in the hall.' is Adverb: prev 'spoke', next 'in'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He spoke loudly in the hall."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'loudly' as Adverb"
+  },
+  {
+   "q": 96,
+   "question": "Identify the part of speech of the word 'bravely' in the sentence: The soldiers fought bravely.",
+   "answer": "Adverb",
+   "rule": "'bravely' in 'The soldiers fought bravely.' is Adverb: prev 'fought', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The soldiers fought bravely."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'bravely' as Adverb"
+  },
+  {
+   "q": 97,
+   "question": "Identify the part of speech of the word 'soon' in the sentence: We will start soon.",
+   "answer": "Adverb",
+   "rule": "'soon' in 'We will start soon.' is Adverb: prev 'start', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We will start soon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'soon' as Adverb"
+  },
+  {
+   "q": 98,
+   "question": "Identify the part of speech of the word 'seldom' in the sentence: She seldom makes mistakes.",
+   "answer": "Adverb",
+   "rule": "'seldom' in 'She seldom makes mistakes.' is Adverb: prev 'she', next 'makes'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She seldom makes mistakes."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'seldom' as Adverb"
+  },
+  {
+   "q": 99,
+   "question": "Identify the part of speech of the word 'everywhere' in the sentence: He looked everywhere for his keys.",
+   "answer": "Adverb",
+   "rule": "'everywhere' in 'He looked everywhere for his keys.' is Adverb: prev 'looked', next 'for'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He looked everywhere for his keys."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'everywhere' as Adverb"
+  },
+  {
+   "q": 100,
+   "question": "Identify the part of speech of the word 'on' in the sentence: The book is on the table.",
+   "answer": "Preposition",
+   "rule": "'on' in 'The book is on the table.' is Preposition: prev 'is', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The book is on the table."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'on' as Preposition"
+  },
+  {
+   "q": 101,
+   "question": "Identify the part of speech of the word 'in' in the sentence: She lives in Delhi.",
+   "answer": "Preposition",
+   "rule": "'in' in 'She lives in Delhi.' is Preposition: prev 'lives', next 'delhi'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She lives in Delhi."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'in' as Preposition"
+  },
+  {
+   "q": 102,
+   "question": "Identify the part of speech of the word 'of' in the sentence: He is fond of music.",
+   "answer": "Preposition",
+   "rule": "'of' in 'He is fond of music.' is Preposition: prev 'fond', next 'music'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is fond of music."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'of' as Preposition"
+  },
+  {
+   "q": 103,
+   "question": "Identify the part of speech of the word 'over' in the sentence: The cat jumped over the fence.",
+   "answer": "Preposition",
+   "rule": "'over' in 'The cat jumped over the fence.' is Preposition: prev 'jumped', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The cat jumped over the fence."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'over' as Preposition"
+  },
+  {
+   "q": 104,
+   "question": "Identify the part of speech of the word 'for' in the sentence: I waited for an hour.",
+   "answer": "Preposition",
+   "rule": "'for' in 'I waited for an hour.' is Preposition: prev 'waited', next 'an'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I waited for an hour."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'for' as Preposition"
+  },
+  {
+   "q": 105,
+   "question": "Identify the part of speech of the word 'under' in the sentence: The pen is under the chair.",
+   "answer": "Preposition",
+   "rule": "'under' in 'The pen is under the chair.' is Preposition: prev 'is', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The pen is under the chair."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'under' as Preposition"
+  },
+  {
+   "q": 106,
+   "question": "Identify the part of speech of the word 'from' in the sentence: She came from London.",
+   "answer": "Preposition",
+   "rule": "'from' in 'She came from London.' is Preposition: prev 'came', next 'london'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She came from London."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'from' as Preposition"
+  },
+  {
+   "q": 107,
+   "question": "Identify the part of speech of the word 'along' in the sentence: He walked along the road.",
+   "answer": "Preposition",
+   "rule": "'along' in 'He walked along the road.' is Preposition: prev 'walked', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He walked along the road."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'along' as Preposition"
+  },
+  {
+   "q": 108,
+   "question": "Identify the part of speech of the word 'into' in the sentence: The bird flew into the room.",
+   "answer": "Preposition",
+   "rule": "'into' in 'The bird flew into the room.' is Preposition: prev 'flew', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The bird flew into the room."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'into' as Preposition"
+  },
+  {
+   "q": 109,
+   "question": "Identify the part of speech of the word 'beside' in the sentence: We sat beside the river.",
+   "answer": "Preposition",
+   "rule": "'beside' in 'We sat beside the river.' is Preposition: prev 'sat', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We sat beside the river."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'beside' as Preposition"
+  },
+  {
+   "q": 110,
+   "question": "Identify the part of speech of the word 'by' in the sentence: He was punished by the teacher.",
+   "answer": "Preposition",
+   "rule": "'by' in 'He was punished by the teacher.' is Preposition: prev 'punished', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He was punished by the teacher."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'by' as Preposition"
+  },
+  {
+   "q": 111,
+   "question": "Identify the part of speech of the word 'for' in the sentence: The gift is for you.",
+   "answer": "Preposition",
+   "rule": "'for' in 'The gift is for you.' is Preposition: prev 'is', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The gift is for you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'for' as Preposition"
+  },
+  {
+   "q": 112,
+   "question": "Identify the part of speech of the word 'at' in the sentence: She is good at mathematics.",
+   "answer": "Preposition",
+   "rule": "'at' in 'She is good at mathematics.' is Preposition: prev 'good', next 'mathematics'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is good at mathematics."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'at' as Preposition"
+  },
+  {
+   "q": 113,
+   "question": "Identify the part of speech of the word 'near' in the sentence: The shop is near my house.",
+   "answer": "Preposition",
+   "rule": "'near' in 'The shop is near my house.' is Preposition: prev 'is', next 'my'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The shop is near my house."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'near' as Preposition"
+  },
+  {
+   "q": 114,
+   "question": "Identify the part of speech of the word 'of' in the sentence: He died of cholera.",
+   "answer": "Preposition",
+   "rule": "'of' in 'He died of cholera.' is Preposition: prev 'died', next 'cholera'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He died of cholera."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'of' as Preposition"
+  },
+  {
+   "q": 115,
+   "question": "Identify the part of speech of the word 'through' in the sentence: The train passed through the tunnel.",
+   "answer": "Preposition",
+   "rule": "'through' in 'The train passed through the tunnel.' is Preposition: prev 'passed', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The train passed through the tunnel."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'through' as Preposition"
+  },
+  {
+   "q": 116,
+   "question": "Identify the part of speech of the word 'in' in the sentence: She put the keys in her bag.",
+   "answer": "Preposition",
+   "rule": "'in' in 'She put the keys in her bag.' is Preposition: prev 'keys', next 'her'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She put the keys in her bag."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'in' as Preposition"
+  },
+  {
+   "q": 117,
+   "question": "Identify the part of speech of the word 'up' in the sentence: He climbed up the hill.",
+   "answer": "Preposition",
+   "rule": "'up' in 'He climbed up the hill.' is Preposition: prev 'climbed', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He climbed up the hill."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'up' as Preposition"
+  },
+  {
+   "q": 118,
+   "question": "Identify the part of speech of the word 'across' in the sentence: The children ran across the field.",
+   "answer": "Preposition",
+   "rule": "'across' in 'The children ran across the field.' is Preposition: prev 'ran', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The children ran across the field."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'across' as Preposition"
+  },
+  {
+   "q": 119,
+   "question": "Identify the part of speech of the word 'within' in the sentence: I will return within an hour.",
+   "answer": "Preposition",
+   "rule": "'within' in 'I will return within an hour.' is Preposition: prev 'return', next 'an'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I will return within an hour."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'within' as Preposition"
+  },
+  {
+   "q": 120,
+   "question": "Identify the part of speech of the word 'but' in the sentence: He is poor but honest.",
+   "answer": "Conjunction",
+   "rule": "'but' in 'He is poor but honest.' is Conjunction: prev 'poor', next 'honest'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is poor but honest."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'but' as Conjunction"
+  },
+  {
+   "q": 121,
+   "question": "Identify the part of speech of the word 'and' in the sentence: I like tea and coffee.",
+   "answer": "Conjunction",
+   "rule": "'and' in 'I like tea and coffee.' is Conjunction: prev 'tea', next 'coffee'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I like tea and coffee."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'and' as Conjunction"
+  },
+  {
+   "q": 122,
+   "question": "Identify the part of speech of the word 'so' in the sentence: She was tired, so she went to bed.",
+   "answer": "Conjunction",
+   "rule": "'so' in 'She was tired, so she went to bed.' is Conjunction: prev 'tired', next 'she'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She was tired, so she went to bed."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'so' as Conjunction"
+  },
+  {
+   "q": 123,
+   "question": "Identify the part of speech of the word 'or' in the sentence: You must hurry or you will miss the train.",
+   "answer": "Conjunction",
+   "rule": "'or' in 'You must hurry or you will miss the train.' is Conjunction: prev 'hurry', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "You must hurry or you will miss the train."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'or' as Conjunction"
+  },
+  {
+   "q": 124,
+   "question": "Identify the part of speech of the word 'because' in the sentence: He ran because he was late.",
+   "answer": "Conjunction",
+   "rule": "'because' in 'He ran because he was late.' is Conjunction: prev 'ran', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He ran because he was late."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'because' as Conjunction"
+  },
+  {
+   "q": 125,
+   "question": "Identify the part of speech of the word 'Although' in the sentence: Although it was raining, we went out.",
+   "answer": "Conjunction",
+   "rule": "'Although' in 'Although it was raining, we went out.' is Conjunction: prev '', next 'it'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Although it was raining, we went out."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Although' as Conjunction"
+  },
+  {
+   "q": 126,
+   "question": "Identify the part of speech of the word 'nor' in the sentence: She is neither rich nor famous.",
+   "answer": "Conjunction",
+   "rule": "'nor' in 'She is neither rich nor famous.' is Conjunction: prev 'rich', next 'famous'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is neither rich nor famous."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'nor' as Conjunction"
+  },
+  {
+   "q": 127,
+   "question": "Identify the part of speech of the word 'until' in the sentence: I will wait until you return.",
+   "answer": "Conjunction",
+   "rule": "'until' in 'I will wait until you return.' is Conjunction: prev 'wait', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I will wait until you return."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'until' as Conjunction"
+  },
+  {
+   "q": 128,
+   "question": "Identify the part of speech of the word 'after' in the sentence: He came after the meeting was over.",
+   "answer": "Conjunction",
+   "rule": "'after' in 'He came after the meeting was over.' is Conjunction: prev 'came', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He came after the meeting was over."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'after' as Conjunction"
+  },
+  {
+   "q": 129,
+   "question": "Identify the part of speech of the word 'since' in the sentence: We stayed at home since it was raining.",
+   "answer": "Conjunction",
+   "rule": "'since' in 'We stayed at home since it was raining.' is Conjunction: prev 'home', next 'it'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We stayed at home since it was raining."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'since' as Conjunction"
+  },
+  {
+   "q": 130,
+   "question": "Identify the part of speech of the word 'and' in the sentence: Both Ravi and Meena came to the party.",
+   "answer": "Conjunction",
+   "rule": "'and' in 'Both Ravi and Meena came to the party.' is Conjunction: prev 'ravi', next 'meena'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Both Ravi and Meena came to the party."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'and' as Conjunction"
+  },
+  {
+   "q": 131,
+   "question": "Identify the part of speech of the word 'or' in the sentence: Either you or your brother must go.",
+   "answer": "Conjunction",
+   "rule": "'or' in 'Either you or your brother must go.' is Conjunction: prev 'you', next 'your'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Either you or your brother must go."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'or' as Conjunction"
+  },
+  {
+   "q": 132,
+   "question": "Identify the part of speech of the word 'yet' in the sentence: She was ill, yet she attended the class.",
+   "answer": "Conjunction",
+   "rule": "'yet' in 'She was ill, yet she attended the class.' is Conjunction: prev 'ill', next 'she'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She was ill, yet she attended the class."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'yet' as Conjunction"
+  },
+  {
+   "q": 133,
+   "question": "Identify the part of speech of the word 'whether' in the sentence: I do not know whether he will come.",
+   "answer": "Conjunction",
+   "rule": "'whether' in 'I do not know whether he will come.' is Conjunction: prev 'know', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I do not know whether he will come."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'whether' as Conjunction"
+  },
+  {
+   "q": 134,
+   "question": "Identify the part of speech of the word 'so that' in the sentence: He works hard so that he may succeed.",
+   "answer": "Conjunction",
+   "rule": "'so that' in 'He works hard so that he may succeed.' is Conjunction: prev 'hard', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He works hard so that he may succeed."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'so that' as Conjunction"
+  },
+  {
+   "q": 135,
+   "question": "Identify the part of speech of the word 'As soon as' in the sentence: As soon as he arrived, it began to rain.",
+   "answer": "Conjunction",
+   "rule": "'As soon as' in 'As soon as he arrived, it began to rain.' is Conjunction: prev '', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "As soon as he arrived, it began to rain."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'As soon as' as Conjunction"
+  },
+  {
+   "q": 136,
+   "question": "Identify the part of speech of the word 'till' in the sentence: Wait here till I come back.",
+   "answer": "Conjunction",
+   "rule": "'till' in 'Wait here till I come back.' is Conjunction: prev 'here', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Wait here till I come back."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'till' as Conjunction"
+  },
+  {
+   "q": 137,
+   "question": "Identify the part of speech of the word 'unless' in the sentence: He will not come unless you call him.",
+   "answer": "Conjunction",
+   "rule": "'unless' in 'He will not come unless you call him.' is Conjunction: prev 'come', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He will not come unless you call him."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'unless' as Conjunction"
+  },
+  {
+   "q": 138,
+   "question": "Identify the part of speech of the word 'that' in the sentence: I know that he is honest.",
+   "answer": "Conjunction",
+   "rule": "'that' in 'I know that he is honest.' is Conjunction: prev 'know', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I know that he is honest."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'that' as Conjunction"
+  },
+  {
+   "q": 139,
+   "question": "Identify the part of speech of the word 'and' in the sentence: She both sings and dances.",
+   "answer": "Conjunction",
+   "rule": "'and' in 'She both sings and dances.' is Conjunction: prev 'sings', next 'dances'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She both sings and dances."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'and' as Conjunction"
+  },
+  {
+   "q": 140,
+   "question": "Identify the part of speech of the word 'Hurrah' in the sentence: Hurrah! We won the match.",
+   "answer": "Interjection",
+   "rule": "'Hurrah' in 'Hurrah! We won the match.' is Interjection: prev '', next 'we'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hurrah! We won the match."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hurrah' as Interjection"
+  },
+  {
+   "q": 141,
+   "question": "Identify the part of speech of the word 'Alas' in the sentence: Alas! He failed the exam.",
+   "answer": "Interjection",
+   "rule": "'Alas' in 'Alas! He failed the exam.' is Interjection: prev '', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Alas! He failed the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Alas' as Interjection"
+  },
+  {
+   "q": 142,
+   "question": "Identify the part of speech of the word 'Wow' in the sentence: Wow! What a beautiful scenery.",
+   "answer": "Interjection",
+   "rule": "'Wow' in 'Wow! What a beautiful scenery.' is Interjection: prev '', next 'what'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Wow! What a beautiful scenery."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Wow' as Interjection"
+  },
+  {
+   "q": 143,
+   "question": "Identify the part of speech of the word 'Oh' in the sentence: Oh! I forgot my keys.",
+   "answer": "Interjection",
+   "rule": "'Oh' in 'Oh! I forgot my keys.' is Interjection: prev '', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Oh! I forgot my keys."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Oh' as Interjection"
+  },
+  {
+   "q": 144,
+   "question": "Identify the part of speech of the word 'Bravo' in the sentence: Bravo! You played well.",
+   "answer": "Interjection",
+   "rule": "'Bravo' in 'Bravo! You played well.' is Interjection: prev '', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Bravo! You played well."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Bravo' as Interjection"
+  },
+  {
+   "q": 145,
+   "question": "Identify the part of speech of the word 'Hush' in the sentence: Hush! The baby is sleeping.",
+   "answer": "Interjection",
+   "rule": "'Hush' in 'Hush! The baby is sleeping.' is Interjection: prev '', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hush! The baby is sleeping."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hush' as Interjection"
+  },
+  {
+   "q": 146,
+   "question": "Identify the part of speech of the word 'Hello' in the sentence: Hello! How are you?",
+   "answer": "Interjection",
+   "rule": "'Hello' in 'Hello! How are you?' is Interjection: prev '', next 'how'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hello! How are you?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hello' as Interjection"
+  },
+  {
+   "q": 147,
+   "question": "Identify the part of speech of the word 'Ah' in the sentence: Ah! Now I understand.",
+   "answer": "Interjection",
+   "rule": "'Ah' in 'Ah! Now I understand.' is Interjection: prev '', next 'now'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Ah! Now I understand."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Ah' as Interjection"
+  },
+  {
+   "q": 148,
+   "question": "Identify the part of speech of the word 'Pooh' in the sentence: Pooh! What a bad smell.",
+   "answer": "Interjection",
+   "rule": "'Pooh' in 'Pooh! What a bad smell.' is Interjection: prev '', next 'what'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Pooh! What a bad smell."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Pooh' as Interjection"
+  },
+  {
+   "q": 149,
+   "question": "Identify the part of speech of the word 'Aha' in the sentence: Aha! I caught you at last.",
+   "answer": "Interjection",
+   "rule": "'Aha' in 'Aha! I caught you at last.' is Interjection: prev '', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Aha! I caught you at last."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Aha' as Interjection"
+  },
+  {
+   "q": 150,
+   "question": "Identify the part of speech of the word 'Hurray' in the sentence: Hurray! Tomorrow is a holiday.",
+   "answer": "Interjection",
+   "rule": "'Hurray' in 'Hurray! Tomorrow is a holiday.' is Interjection: prev '', next 'tomorrow'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hurray! Tomorrow is a holiday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hurray' as Interjection"
+  },
+  {
+   "q": 151,
+   "question": "Identify the part of speech of the word 'Fie' in the sentence: Fie! You are a coward.",
+   "answer": "Interjection",
+   "rule": "'Fie' in 'Fie! You are a coward.' is Interjection: prev '', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Fie! You are a coward."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Fie' as Interjection"
+  },
+  {
+   "q": 152,
+   "question": "Identify the part of speech of the word 'Well done' in the sentence: Well done! You have passed.",
+   "answer": "Interjection",
+   "rule": "'Well done' in 'Well done! You have passed.' is Interjection: prev '', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Well done! You have passed."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Well done' as Interjection"
+  },
+  {
+   "q": 153,
+   "question": "Identify the part of speech of the word 'Ha' in the sentence: Ha! I have found it.",
+   "answer": "Interjection",
+   "rule": "'Ha' in 'Ha! I have found it.' is Interjection: prev '', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Ha! I have found it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Ha' as Interjection"
+  },
+  {
+   "q": 154,
+   "question": "Identify the part of speech of the word 'Ugh' in the sentence: Ugh! This medicine is bitter.",
+   "answer": "Interjection",
+   "rule": "'Ugh' in 'Ugh! This medicine is bitter.' is Interjection: prev '', next 'this'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Ugh! This medicine is bitter."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Ugh' as Interjection"
+  },
+  {
+   "q": 155,
+   "question": "Identify the part of speech of the word 'Dear me' in the sentence: Dear me! What a mess you have made.",
+   "answer": "Interjection",
+   "rule": "'Dear me' in 'Dear me! What a mess you have made.' is Interjection: prev '', next 'what'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Dear me! What a mess you have made."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Dear me' as Interjection"
+  },
+  {
+   "q": 156,
+   "question": "Identify the part of speech of the word 'Good gracious' in the sentence: Good gracious! What happened here?",
+   "answer": "Interjection",
+   "rule": "'Good gracious' in 'Good gracious! What happened here?' is Interjection: prev '', next 'what'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Good gracious! What happened here?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Good gracious' as Interjection"
+  },
+  {
+   "q": 157,
+   "question": "Identify the part of speech of the word 'Tsk' in the sentence: Tsk! That was careless of you.",
+   "answer": "Interjection",
+   "rule": "'Tsk' in 'Tsk! That was careless of you.' is Interjection: prev '', next 'that'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Tsk! That was careless of you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Tsk' as Interjection"
+  },
+  {
+   "q": 158,
+   "question": "Identify the part of speech of the word 'Hey' in the sentence: Hey! Look out for the car.",
+   "answer": "Interjection",
+   "rule": "'Hey' in 'Hey! Look out for the car.' is Interjection: prev '', next 'look'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hey! Look out for the car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hey' as Interjection"
+  },
+  {
+   "q": 159,
+   "question": "Identify the part of speech of the word 'Shh' in the sentence: Shh! Keep quiet in the library.",
+   "answer": "Interjection",
+   "rule": "'Shh' in 'Shh! Keep quiet in the library.' is Interjection: prev '', next 'keep'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Shh! Keep quiet in the library."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Shh' as Interjection"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Identify the part of speech of the word 'dog' in the sentence: The dog barked loudly.",
+   "answer": "Noun",
+   "rule": "'dog' in 'The dog barked loudly.' is Noun: prev 'the', next 'barked'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The dog barked loudly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'dog' as Noun"
+  },
+  {
+   "q": 1,
+   "question": "Identify the part of speech of the word 'Honesty' in the sentence: Honesty is the best policy.",
+   "answer": "Noun",
+   "rule": "'Honesty' in 'Honesty is the best policy.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Honesty is the best policy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Honesty' as Noun"
+  },
+  {
+   "q": 2,
+   "question": "Identify the part of speech of the word 'crowd' in the sentence: The crowd cheered the players.",
+   "answer": "Noun",
+   "rule": "'crowd' in 'The crowd cheered the players.' is Noun: prev 'the', next 'cheered'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The crowd cheered the players."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'crowd' as Noun"
+  },
+  {
+   "q": 3,
+   "question": "Identify the part of speech of the word 'Delhi' in the sentence: Delhi is a big city.",
+   "answer": "Noun",
+   "rule": "'Delhi' in 'Delhi is a big city.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Delhi is a big city."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Delhi' as Noun"
+  },
+  {
+   "q": 4,
+   "question": "Identify the part of speech of the word 'Sugar' in the sentence: Sugar is sweet.",
+   "answer": "Noun",
+   "rule": "'Sugar' in 'Sugar is sweet.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Sugar is sweet."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Sugar' as Noun"
+  },
+  {
+   "q": 5,
+   "question": "Identify the part of speech of the word 'bunch' in the sentence: He bought a bunch of grapes.",
+   "answer": "Noun",
+   "rule": "'bunch' in 'He bought a bunch of grapes.' is Noun: prev 'a', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He bought a bunch of grapes."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'bunch' as Noun"
+  },
+  {
+   "q": 6,
+   "question": "Identify the part of speech of the word 'Kindness' in the sentence: Kindness costs nothing.",
+   "answer": "Noun",
+   "rule": "'Kindness' in 'Kindness costs nothing.' is Noun: prev '', next 'costs'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Kindness costs nothing."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Kindness' as Noun"
+  },
+  {
+   "q": 7,
+   "question": "Identify the part of speech of the word 'children' in the sentence: The children are playing outside.",
+   "answer": "Noun",
+   "rule": "'children' in 'The children are playing outside.' is Noun: prev 'the', next 'are'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The children are playing outside."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'children' as Noun"
+  },
+  {
+   "q": 8,
+   "question": "Identify the part of speech of the word 'Gold' in the sentence: Gold is a precious metal.",
+   "answer": "Noun",
+   "rule": "'Gold' in 'Gold is a precious metal.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Gold is a precious metal."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Gold' as Noun"
+  },
+  {
+   "q": 9,
+   "question": "Identify the part of speech of the word 'childhood' in the sentence: My childhood was very happy.",
+   "answer": "Noun",
+   "rule": "'childhood' in 'My childhood was very happy.' is Noun: prev 'my', next 'was'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "My childhood was very happy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'childhood' as Noun"
+  },
+  {
+   "q": 10,
+   "question": "Identify the part of speech of the word 'courage' in the sentence: She has great courage.",
+   "answer": "Noun",
+   "rule": "'courage' in 'She has great courage.' is Noun: prev 'great', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She has great courage."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'courage' as Noun"
+  },
+  {
+   "q": 11,
+   "question": "Identify the part of speech of the word 'flock' in the sentence: The flock of sheep grazed in the field.",
+   "answer": "Noun",
+   "rule": "'flock' in 'The flock of sheep grazed in the field.' is Noun: prev 'the', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The flock of sheep grazed in the field."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'flock' as Noun"
+  },
+  {
+   "q": 12,
+   "question": "Identify the part of speech of the word 'India' in the sentence: India is my country.",
+   "answer": "Noun",
+   "rule": "'India' in 'India is my country.' is Noun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "India is my country."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'India' as Noun"
+  },
+  {
+   "q": 13,
+   "question": "Identify the part of speech of the word 'river' in the sentence: A river flows through the town.",
+   "answer": "Noun",
+   "rule": "'river' in 'A river flows through the town.' is Noun: prev 'a', next 'flows'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "A river flows through the town."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'river' as Noun"
+  },
+  {
+   "q": 14,
+   "question": "Identify the part of speech of the word 'jury' in the sentence: The jury gave its verdict.",
+   "answer": "Noun",
+   "rule": "'jury' in 'The jury gave its verdict.' is Noun: prev 'the', next 'gave'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The jury gave its verdict."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'jury' as Noun"
+  },
+  {
+   "q": 15,
+   "question": "Identify the part of speech of the word 'laughter' in the sentence: His laughter filled the room.",
+   "answer": "Noun",
+   "rule": "'laughter' in 'His laughter filled the room.' is Noun: prev 'his', next 'filled'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "His laughter filled the room."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'laughter' as Noun"
+  },
+  {
+   "q": 16,
+   "question": "Identify the part of speech of the word 'team' in the sentence: The team won the trophy.",
+   "answer": "Noun",
+   "rule": "'team' in 'The team won the trophy.' is Noun: prev 'the', next 'won'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The team won the trophy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'team' as Noun"
+  },
+  {
+   "q": 17,
+   "question": "Identify the part of speech of the word 'herd' in the sentence: We saw a herd of elephants.",
+   "answer": "Noun",
+   "rule": "'herd' in 'We saw a herd of elephants.' is Noun: prev 'a', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We saw a herd of elephants."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'herd' as Noun"
+  },
+  {
+   "q": 18,
+   "question": "Identify the part of speech of the word 'Beauty' in the sentence: Beauty needs no ornament.",
+   "answer": "Noun",
+   "rule": "'Beauty' in 'Beauty needs no ornament.' is Noun: prev '', next 'needs'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Beauty needs no ornament."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Beauty' as Noun"
+  },
+  {
+   "q": 19,
+   "question": "Identify the part of speech of the word 'teacher' in the sentence: The teacher praised the student.",
+   "answer": "Noun",
+   "rule": "'teacher' in 'The teacher praised the student.' is Noun: prev 'the', next 'praised'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The teacher praised the student."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'teacher' as Noun"
+  },
+  {
+   "q": 20,
+   "question": "Identify the part of speech of the word 'She' in the sentence: She is my sister.",
+   "answer": "Pronoun",
+   "rule": "'She' in 'She is my sister.' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is my sister."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'She' as Pronoun"
+  },
+  {
+   "q": 21,
+   "question": "Identify the part of speech of the word 'They' in the sentence: They are playing football.",
+   "answer": "Pronoun",
+   "rule": "'They' in 'They are playing football.' is Pronoun: prev '', next 'are'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They are playing football."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'They' as Pronoun"
+  },
+  {
+   "q": 22,
+   "question": "Identify the part of speech of the word 'It' in the sentence: It is raining heavily.",
+   "answer": "Pronoun",
+   "rule": "'It' in 'It is raining heavily.' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "It is raining heavily."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'It' as Pronoun"
+  },
+  {
+   "q": 23,
+   "question": "Identify the part of speech of the word 'This' in the sentence: This is my book.",
+   "answer": "Pronoun",
+   "rule": "'This' in 'This is my book.' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "This is my book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'This' as Pronoun"
+  },
+  {
+   "q": 24,
+   "question": "Identify the part of speech of the word 'him' in the sentence: I gave him a gift.",
+   "answer": "Pronoun",
+   "rule": "'him' in 'I gave him a gift.' is Pronoun: prev 'gave', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I gave him a gift."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'him' as Pronoun"
+  },
+  {
+   "q": 25,
+   "question": "Identify the part of speech of the word 'We' in the sentence: We should help others.",
+   "answer": "Pronoun",
+   "rule": "'We' in 'We should help others.' is Pronoun: prev '', next 'should'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We should help others."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'We' as Pronoun"
+  },
+  {
+   "q": 26,
+   "question": "Identify the part of speech of the word 'That' in the sentence: That is a beautiful house.",
+   "answer": "Pronoun",
+   "rule": "'That' in 'That is a beautiful house.' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "That is a beautiful house."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'That' as Pronoun"
+  },
+  {
+   "q": 27,
+   "question": "Identify the part of speech of the word 'himself' in the sentence: He hurt himself while playing.",
+   "answer": "Pronoun",
+   "rule": "'himself' in 'He hurt himself while playing.' is Pronoun: prev 'hurt', next 'while'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He hurt himself while playing."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'himself' as Pronoun"
+  },
+  {
+   "q": 28,
+   "question": "Identify the part of speech of the word 'Who' in the sentence: Who is at the door?",
+   "answer": "Pronoun",
+   "rule": "'Who' in 'Who is at the door?' is Pronoun: prev '', next 'is'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Who is at the door?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Who' as Pronoun"
+  },
+  {
+   "q": 29,
+   "question": "Identify the part of speech of the word 'which' in the sentence: The book which I bought is new.",
+   "answer": "Pronoun",
+   "rule": "'which' in 'The book which I bought is new.' is Pronoun: prev 'book', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The book which I bought is new."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'which' as Pronoun"
+  },
+  {
+   "q": 30,
+   "question": "Identify the part of speech of the word 'Someone' in the sentence: Someone has taken my pen.",
+   "answer": "Pronoun",
+   "rule": "'Someone' in 'Someone has taken my pen.' is Pronoun: prev '', next 'has'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Someone has taken my pen."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Someone' as Pronoun"
+  },
+  {
+   "q": 31,
+   "question": "Identify the part of speech of the word 'Everything' in the sentence: Everything was destroyed in the fire.",
+   "answer": "Pronoun",
+   "rule": "'Everything' in 'Everything was destroyed in the fire.' is Pronoun: prev '', next 'was'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Everything was destroyed in the fire."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Everything' as Pronoun"
+  },
+  {
+   "q": 32,
+   "question": "Identify the part of speech of the word 'Each' in the sentence: Each of them got a prize.",
+   "answer": "Pronoun",
+   "rule": "'Each' in 'Each of them got a prize.' is Pronoun: prev '', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Each of them got a prize."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Each' as Pronoun"
+  },
+  {
+   "q": 33,
+   "question": "Identify the part of speech of the word 'Nobody' in the sentence: Nobody knows the truth.",
+   "answer": "Pronoun",
+   "rule": "'Nobody' in 'Nobody knows the truth.' is Pronoun: prev '', next 'knows'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Nobody knows the truth."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Nobody' as Pronoun"
+  },
+  {
+   "q": 34,
+   "question": "Identify the part of speech of the word 'You' in the sentence: You and I must work together.",
+   "answer": "Pronoun",
+   "rule": "'You' in 'You and I must work together.' is Pronoun: prev '', next 'and'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "You and I must work together."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'You' as Pronoun"
+  },
+  {
+   "q": 35,
+   "question": "Identify the part of speech of the word 'me' in the sentence: My brother is taller than me.",
+   "answer": "Pronoun",
+   "rule": "'me' in 'My brother is taller than me.' is Pronoun: prev 'than', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "My brother is taller than me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'me' as Pronoun"
+  },
+  {
+   "q": 36,
+   "question": "Identify the part of speech of the word 'These' in the sentence: These are my books.",
+   "answer": "Pronoun",
+   "rule": "'These' in 'These are my books.' is Pronoun: prev '', next 'are'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "These are my books."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'These' as Pronoun"
+  },
+  {
+   "q": 37,
+   "question": "Identify the part of speech of the word 'who' in the sentence: The girl who won the race is my friend.",
+   "answer": "Pronoun",
+   "rule": "'who' in 'The girl who won the race is my friend.' is Pronoun: prev 'girl', next 'won'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The girl who won the race is my friend."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'who' as Pronoun"
+  },
+  {
+   "q": 38,
+   "question": "Identify the part of speech of the word 'Whose' in the sentence: Whose bag is this?",
+   "answer": "Adjective",
+   "rule": "'Whose' in 'Whose bag is this?' is Adjective: prev '', next 'bag'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Whose bag is this?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Whose' as Adjective"
+  },
+  {
+   "q": 39,
+   "question": "Identify the part of speech of the word 'None' in the sentence: None of them came to the party.",
+   "answer": "Pronoun",
+   "rule": "'None' in 'None of them came to the party.' is Pronoun: prev '', next 'of'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "None of them came to the party."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'None' as Pronoun"
+  },
+  {
+   "q": 40,
+   "question": "Identify the part of speech of the word 'beautiful' in the sentence: She is a beautiful girl.",
+   "answer": "Adjective",
+   "rule": "'beautiful' in 'She is a beautiful girl.' is Adjective: prev 'a', next 'girl'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is a beautiful girl."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'beautiful' as Adjective"
+  },
+  {
+   "q": 41,
+   "question": "Identify the part of speech of the word 'tall' in the sentence: He is tall and strong.",
+   "answer": "Adjective",
+   "rule": "'tall' in 'He is tall and strong.' is Adjective: prev 'is', next 'and'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is tall and strong."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'tall' as Adjective"
+  },
+  {
+   "q": 42,
+   "question": "Identify the part of speech of the word 'wooden' in the sentence: This is a wooden table.",
+   "answer": "Adjective",
+   "rule": "'wooden' in 'This is a wooden table.' is Adjective: prev 'a', next 'table'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "This is a wooden table."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'wooden' as Adjective"
+  },
+  {
+   "q": 43,
+   "question": "Identify the part of speech of the word 'three' in the sentence: I have three pencils.",
+   "answer": "Adjective",
+   "rule": "'three' in 'I have three pencils.' is Adjective: prev 'have', next 'pencils'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I have three pencils."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'three' as Adjective"
+  },
+  {
+   "q": 44,
+   "question": "Identify the part of speech of the word 'Which' in the sentence: Which book do you want?",
+   "answer": "Adjective",
+   "rule": "'Which' in 'Which book do you want?' is Adjective: prev '', next 'book'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Which book do you want?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Which' as Adjective"
+  },
+  {
+   "q": 45,
+   "question": "Identify the part of speech of the word 'ripe' in the sentence: Those mangoes are ripe.",
+   "answer": "Adjective",
+   "rule": "'ripe' in 'Those mangoes are ripe.' is Adjective: prev 'are', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Those mangoes are ripe."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'ripe' as Adjective"
+  },
+  {
+   "q": 46,
+   "question": "Identify the part of speech of the word 'honest' in the sentence: He is an honest man.",
+   "answer": "Adjective",
+   "rule": "'honest' in 'He is an honest man.' is Adjective: prev 'an', next 'man'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is an honest man."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'honest' as Adjective"
+  },
+  {
+   "q": 47,
+   "question": "Identify the part of speech of the word 'sunny' in the sentence: It was a sunny day.",
+   "answer": "Adjective",
+   "rule": "'sunny' in 'It was a sunny day.' is Adjective: prev 'a', next 'day'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "It was a sunny day."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'sunny' as Adjective"
+  },
+  {
+   "q": 48,
+   "question": "Identify the part of speech of the word 'Some' in the sentence: Some students were absent today.",
+   "answer": "Adjective",
+   "rule": "'Some' in 'Some students were absent today.' is Adjective: prev '', next 'students'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Some students were absent today."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Some' as Adjective"
+  },
+  {
+   "q": 49,
+   "question": "Identify the part of speech of the word 'silk' in the sentence: She wore a silk saree.",
+   "answer": "Adjective",
+   "rule": "'silk' in 'She wore a silk saree.' is Adjective: prev 'a', next 'saree'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She wore a silk saree."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'silk' as Adjective"
+  },
+  {
+   "q": 50,
+   "question": "Identify the part of speech of the word 'kind' in the sentence: My father is a kind person.",
+   "answer": "Adjective",
+   "rule": "'kind' in 'My father is a kind person.' is Adjective: prev 'a', next 'person'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "My father is a kind person."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'kind' as Adjective"
+  },
+  {
+   "q": 51,
+   "question": "Identify the part of speech of the word 'clever' in the sentence: That boy is very clever.",
+   "answer": "Adjective",
+   "rule": "'clever' in 'That boy is very clever.' is Adjective: prev 'very', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "That boy is very clever."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'clever' as Adjective"
+  },
+  {
+   "q": 52,
+   "question": "Identify the part of speech of the word 'Many' in the sentence: Many people attended the meeting.",
+   "answer": "Adjective",
+   "rule": "'Many' in 'Many people attended the meeting.' is Adjective: prev '', next 'people'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Many people attended the meeting."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Many' as Adjective"
+  },
+  {
+   "q": 53,
+   "question": "Identify the part of speech of the word 'difficult' in the sentence: This is a difficult question.",
+   "answer": "Adjective",
+   "rule": "'difficult' in 'This is a difficult question.' is Adjective: prev 'a', next 'question'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "This is a difficult question."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'difficult' as Adjective"
+  },
+  {
+   "q": 54,
+   "question": "Identify the part of speech of the word 'brave' in the sentence: The brave soldier fought well.",
+   "answer": "Adjective",
+   "rule": "'brave' in 'The brave soldier fought well.' is Adjective: prev 'the', next 'soldier'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The brave soldier fought well."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'brave' as Adjective"
+  },
+  {
+   "q": 55,
+   "question": "Identify the part of speech of the word 'little' in the sentence: I have little time to spare.",
+   "answer": "Adjective",
+   "rule": "'little' in 'I have little time to spare.' is Adjective: prev 'have', next 'time'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I have little time to spare."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'little' as Adjective"
+  },
+  {
+   "q": 56,
+   "question": "Identify the part of speech of the word 'best' in the sentence: He is the best player in the team.",
+   "answer": "Adjective",
+   "rule": "'best' in 'He is the best player in the team.' is Adjective: prev 'the', next 'player'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is the best player in the team."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'best' as Adjective"
+  },
+  {
+   "q": 57,
+   "question": "Identify the part of speech of the word 'expensive' in the sentence: Her dress is very expensive.",
+   "answer": "Adjective",
+   "rule": "'expensive' in 'Her dress is very expensive.' is Adjective: prev 'very', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Her dress is very expensive."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'expensive' as Adjective"
+  },
+  {
+   "q": 58,
+   "question": "Identify the part of speech of the word 'huge' in the sentence: We saw a huge building.",
+   "answer": "Adjective",
+   "rule": "'huge' in 'We saw a huge building.' is Adjective: prev 'a', next 'building'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We saw a huge building."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'huge' as Adjective"
+  },
+  {
+   "q": 59,
+   "question": "Identify the part of speech of the word 'Few' in the sentence: Few men were present at the meeting.",
+   "answer": "Adjective",
+   "rule": "'Few' in 'Few men were present at the meeting.' is Adjective: prev '', next 'men'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Few men were present at the meeting."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Few' as Adjective"
+  },
+  {
+   "q": 60,
+   "question": "Identify the part of speech of the word 'play' in the sentence: The children play in the park.",
+   "answer": "Verb",
+   "rule": "'play' in 'The children play in the park.' is Verb: prev 'children', next 'in'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The children play in the park."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'play' as Verb"
+  },
+  {
+   "q": 61,
+   "question": "Identify the part of speech of the word 'writes' in the sentence: She writes a letter every week.",
+   "answer": "Verb",
+   "rule": "'writes' in 'She writes a letter every week.' is Verb: prev 'she', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She writes a letter every week."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'writes' as Verb"
+  },
+  {
+   "q": 62,
+   "question": "Identify the part of speech of the word 'finished' in the sentence: He has finished his homework.",
+   "answer": "Verb",
+   "rule": "'finished' in 'He has finished his homework.' is Verb: prev 'has', next 'his'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He has finished his homework."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'finished' as Verb"
+  },
+  {
+   "q": 63,
+   "question": "Identify the part of speech of the word 'singing' in the sentence: They were singing a song.",
+   "answer": "Verb",
+   "rule": "'singing' in 'They were singing a song.' is Verb: prev 'were', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They were singing a song."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'singing' as Verb"
+  },
+  {
+   "q": 64,
+   "question": "Identify the part of speech of the word 'sleeps' in the sentence: The baby sleeps peacefully.",
+   "answer": "Verb",
+   "rule": "'sleeps' in 'The baby sleeps peacefully.' is Verb: prev 'baby', next 'peacefully'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The baby sleeps peacefully."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'sleeps' as Verb"
+  },
+  {
+   "q": 65,
+   "question": "Identify the part of speech of the word 'solve' in the sentence: I can solve this problem.",
+   "answer": "Verb",
+   "rule": "'solve' in 'I can solve this problem.' is Verb: prev 'can', next 'this'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I can solve this problem."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'solve' as Verb"
+  },
+  {
+   "q": 66,
+   "question": "Identify the part of speech of the word 'runs' in the sentence: She runs very fast.",
+   "answer": "Verb",
+   "rule": "'runs' in 'She runs very fast.' is Verb: prev 'she', next 'very'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She runs very fast."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'runs' as Verb"
+  },
+  {
+   "q": 67,
+   "question": "Identify the part of speech of the word 'barked' in the sentence: The dog barked at the stranger.",
+   "answer": "Verb",
+   "rule": "'barked' in 'The dog barked at the stranger.' is Verb: prev 'dog', next 'at'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The dog barked at the stranger."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'barked' as Verb"
+  },
+  {
+   "q": 68,
+   "question": "Identify the part of speech of the word 'meet' in the sentence: We will meet tomorrow.",
+   "answer": "Verb",
+   "rule": "'meet' in 'We will meet tomorrow.' is Verb: prev 'will', next 'tomorrow'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We will meet tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'meet' as Verb"
+  },
+  {
+   "q": 69,
+   "question": "Identify the part of speech of the word 'does' in the sentence: He does his work sincerely.",
+   "answer": "Verb",
+   "rule": "'does' in 'He does his work sincerely.' is Verb: prev 'he', next 'his'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He does his work sincerely."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'does' as Verb"
+  },
+  {
+   "q": 70,
+   "question": "Identify the part of speech of the word 'rises' in the sentence: The sun rises in the east.",
+   "answer": "Verb",
+   "rule": "'rises' in 'The sun rises in the east.' is Verb: prev 'sun', next 'in'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The sun rises in the east."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'rises' as Verb"
+  },
+  {
+   "q": 71,
+   "question": "Identify the part of speech of the word 'open' in the sentence: Please open the door.",
+   "answer": "Verb",
+   "rule": "'open' in 'Please open the door.' is Verb: prev 'please', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Please open the door."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'open' as Verb"
+  },
+  {
+   "q": 72,
+   "question": "Identify the part of speech of the word 'has' in the sentence: She has a beautiful voice.",
+   "answer": "Verb",
+   "rule": "'has' in 'She has a beautiful voice.' is Verb: prev 'she', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She has a beautiful voice."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'has' as Verb"
+  },
+  {
+   "q": 73,
+   "question": "Identify the part of speech of the word 'are' in the sentence: They are happy today.",
+   "answer": "Verb",
+   "rule": "'are' in 'They are happy today.' is Verb: prev 'they', next 'happy'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They are happy today."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'are' as Verb"
+  },
+  {
+   "q": 74,
+   "question": "Identify the part of speech of the word 'reading' in the sentence: I am reading a novel.",
+   "answer": "Verb",
+   "rule": "'reading' in 'I am reading a novel.' is Verb: prev 'am', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I am reading a novel."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'reading' as Verb"
+  },
+  {
+   "q": 75,
+   "question": "Identify the part of speech of the word 'arrived' in the sentence: The train arrived late.",
+   "answer": "Verb",
+   "rule": "'arrived' in 'The train arrived late.' is Verb: prev 'train', next 'late'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The train arrived late."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'arrived' as Verb"
+  },
+  {
+   "q": 76,
+   "question": "Identify the part of speech of the word 'obey' in the sentence: He must obey his parents.",
+   "answer": "Verb",
+   "rule": "'obey' in 'He must obey his parents.' is Verb: prev 'must', next 'his'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He must obey his parents."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'obey' as Verb"
+  },
+  {
+   "q": 77,
+   "question": "Identify the part of speech of the word 'became' in the sentence: She became a doctor.",
+   "answer": "Verb",
+   "rule": "'became' in 'She became a doctor.' is Verb: prev 'she', next 'a'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She became a doctor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'became' as Verb"
+  },
+  {
+   "q": 78,
+   "question": "Identify the part of speech of the word 'blew' in the sentence: The wind blew strongly.",
+   "answer": "Verb",
+   "rule": "'blew' in 'The wind blew strongly.' is Verb: prev 'wind', next 'strongly'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The wind blew strongly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'blew' as Verb"
+  },
+  {
+   "q": 79,
+   "question": "Identify the part of speech of the word 'respect' in the sentence: We should respect our elders.",
+   "answer": "Verb",
+   "rule": "'respect' in 'We should respect our elders.' is Verb: prev 'should', next 'our'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We should respect our elders."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'respect' as Verb"
+  },
+  {
+   "q": 80,
+   "question": "Identify the part of speech of the word 'beautifully' in the sentence: She sings beautifully.",
+   "answer": "Adverb",
+   "rule": "'beautifully' in 'She sings beautifully.' is Adverb: prev 'sings', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She sings beautifully."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'beautifully' as Adverb"
+  },
+  {
+   "q": 81,
+   "question": "Identify the part of speech of the word 'fast' in the sentence: He runs fast.",
+   "answer": "Adverb",
+   "rule": "'fast' in 'He runs fast.' is Adverb: prev 'runs', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He runs fast."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'fast' as Adverb"
+  },
+  {
+   "q": 82,
+   "question": "Identify the part of speech of the word 'late' in the sentence: They arrived late.",
+   "answer": "Adverb",
+   "rule": "'late' in 'They arrived late.' is Adverb: prev 'arrived', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They arrived late."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'late' as Adverb"
+  },
+  {
+   "q": 83,
+   "question": "Identify the part of speech of the word 'always' in the sentence: She always speaks the truth.",
+   "answer": "Adverb",
+   "rule": "'always' in 'She always speaks the truth.' is Adverb: prev 'she', next 'speaks'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She always speaks the truth."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'always' as Adverb"
+  },
+  {
+   "q": 84,
+   "question": "Identify the part of speech of the word 'hard' in the sentence: He works hard.",
+   "answer": "Adverb",
+   "rule": "'hard' in 'He works hard.' is Adverb: prev 'works', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He works hard."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'hard' as Adverb"
+  },
+  {
+   "q": 85,
+   "question": "Identify the part of speech of the word 'here' in the sentence: Please come here.",
+   "answer": "Adverb",
+   "rule": "'here' in 'Please come here.' is Adverb: prev 'come', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Please come here."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'here' as Adverb"
+  },
+  {
+   "q": 86,
+   "question": "Identify the part of speech of the word 'tomorrow' in the sentence: I will meet you tomorrow.",
+   "answer": "Adverb",
+   "rule": "'tomorrow' in 'I will meet you tomorrow.' is Adverb: prev 'you', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I will meet you tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'tomorrow' as Adverb"
+  },
+  {
+   "q": 87,
+   "question": "Identify the part of speech of the word 'quite' in the sentence: She speaks quite softly.",
+   "answer": "Adverb",
+   "rule": "'quite' in 'She speaks quite softly.' is Adverb: prev 'speaks', next 'softly'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She speaks quite softly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'quite' as Adverb"
+  },
+  {
+   "q": 88,
+   "question": "Identify the part of speech of the word 'rarely' in the sentence: He rarely visits us.",
+   "answer": "Adverb",
+   "rule": "'rarely' in 'He rarely visits us.' is Adverb: prev 'he', next 'visits'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He rarely visits us."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'rarely' as Adverb"
+  },
+  {
+   "q": 89,
+   "question": "Identify the part of speech of the word 'quickly' in the sentence: The boy ran quickly.",
+   "answer": "Adverb",
+   "rule": "'quickly' in 'The boy ran quickly.' is Adverb: prev 'ran', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The boy ran quickly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'quickly' as Adverb"
+  },
+  {
+   "q": 90,
+   "question": "Identify the part of speech of the word 'very' in the sentence: She is very intelligent.",
+   "answer": "Adverb",
+   "rule": "'very' in 'She is very intelligent.' is Adverb: prev 'is', next 'intelligent'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is very intelligent."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'very' as Adverb"
+  },
+  {
+   "q": 91,
+   "question": "Identify the part of speech of the word 'nearby' in the sentence: They live nearby.",
+   "answer": "Adverb",
+   "rule": "'nearby' in 'They live nearby.' is Adverb: prev 'live', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "They live nearby."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'nearby' as Adverb"
+  },
+  {
+   "q": 92,
+   "question": "Identify the part of speech of the word 'politely' in the sentence: He answered politely.",
+   "answer": "Adverb",
+   "rule": "'politely' in 'He answered politely.' is Adverb: prev 'answered', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He answered politely."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'politely' as Adverb"
+  },
+  {
+   "q": 93,
+   "question": "Identify the part of speech of the word 'before' in the sentence: I have seen this film before.",
+   "answer": "Adverb",
+   "rule": "'before' in 'I have seen this film before.' is Adverb: prev 'film', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I have seen this film before."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'before' as Adverb"
+  },
+  {
+   "q": 94,
+   "question": "Identify the part of speech of the word 'hardly' in the sentence: She hardly ever complains.",
+   "answer": "Adverb",
+   "rule": "'hardly' in 'She hardly ever complains.' is Adverb: prev 'she', next 'ever'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She hardly ever complains."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'hardly' as Adverb"
+  },
+  {
+   "q": 95,
+   "question": "Identify the part of speech of the word 'loudly' in the sentence: He spoke loudly in the hall.",
+   "answer": "Adverb",
+   "rule": "'loudly' in 'He spoke loudly in the hall.' is Adverb: prev 'spoke', next 'in'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He spoke loudly in the hall."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'loudly' as Adverb"
+  },
+  {
+   "q": 96,
+   "question": "Identify the part of speech of the word 'bravely' in the sentence: The soldiers fought bravely.",
+   "answer": "Adverb",
+   "rule": "'bravely' in 'The soldiers fought bravely.' is Adverb: prev 'fought', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The soldiers fought bravely."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'bravely' as Adverb"
+  },
+  {
+   "q": 97,
+   "question": "Identify the part of speech of the word 'soon' in the sentence: We will start soon.",
+   "answer": "Adverb",
+   "rule": "'soon' in 'We will start soon.' is Adverb: prev 'start', next ''",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We will start soon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'soon' as Adverb"
+  },
+  {
+   "q": 98,
+   "question": "Identify the part of speech of the word 'seldom' in the sentence: She seldom makes mistakes.",
+   "answer": "Adverb",
+   "rule": "'seldom' in 'She seldom makes mistakes.' is Adverb: prev 'she', next 'makes'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She seldom makes mistakes."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'seldom' as Adverb"
+  },
+  {
+   "q": 99,
+   "question": "Identify the part of speech of the word 'everywhere' in the sentence: He looked everywhere for his keys.",
+   "answer": "Adverb",
+   "rule": "'everywhere' in 'He looked everywhere for his keys.' is Adverb: prev 'looked', next 'for'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He looked everywhere for his keys."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'everywhere' as Adverb"
+  },
+  {
+   "q": 100,
+   "question": "Identify the part of speech of the word 'on' in the sentence: The book is on the table.",
+   "answer": "Preposition",
+   "rule": "'on' in 'The book is on the table.' is Preposition: prev 'is', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The book is on the table."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'on' as Preposition"
+  },
+  {
+   "q": 101,
+   "question": "Identify the part of speech of the word 'in' in the sentence: She lives in Delhi.",
+   "answer": "Preposition",
+   "rule": "'in' in 'She lives in Delhi.' is Preposition: prev 'lives', next 'delhi'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She lives in Delhi."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'in' as Preposition"
+  },
+  {
+   "q": 102,
+   "question": "Identify the part of speech of the word 'of' in the sentence: He is fond of music.",
+   "answer": "Preposition",
+   "rule": "'of' in 'He is fond of music.' is Preposition: prev 'fond', next 'music'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is fond of music."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'of' as Preposition"
+  },
+  {
+   "q": 103,
+   "question": "Identify the part of speech of the word 'over' in the sentence: The cat jumped over the fence.",
+   "answer": "Preposition",
+   "rule": "'over' in 'The cat jumped over the fence.' is Preposition: prev 'jumped', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The cat jumped over the fence."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'over' as Preposition"
+  },
+  {
+   "q": 104,
+   "question": "Identify the part of speech of the word 'for' in the sentence: I waited for an hour.",
+   "answer": "Preposition",
+   "rule": "'for' in 'I waited for an hour.' is Preposition: prev 'waited', next 'an'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I waited for an hour."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'for' as Preposition"
+  },
+  {
+   "q": 105,
+   "question": "Identify the part of speech of the word 'under' in the sentence: The pen is under the chair.",
+   "answer": "Preposition",
+   "rule": "'under' in 'The pen is under the chair.' is Preposition: prev 'is', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The pen is under the chair."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'under' as Preposition"
+  },
+  {
+   "q": 106,
+   "question": "Identify the part of speech of the word 'from' in the sentence: She came from London.",
+   "answer": "Preposition",
+   "rule": "'from' in 'She came from London.' is Preposition: prev 'came', next 'london'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She came from London."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'from' as Preposition"
+  },
+  {
+   "q": 107,
+   "question": "Identify the part of speech of the word 'along' in the sentence: He walked along the road.",
+   "answer": "Preposition",
+   "rule": "'along' in 'He walked along the road.' is Preposition: prev 'walked', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He walked along the road."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'along' as Preposition"
+  },
+  {
+   "q": 108,
+   "question": "Identify the part of speech of the word 'into' in the sentence: The bird flew into the room.",
+   "answer": "Preposition",
+   "rule": "'into' in 'The bird flew into the room.' is Preposition: prev 'flew', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The bird flew into the room."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'into' as Preposition"
+  },
+  {
+   "q": 109,
+   "question": "Identify the part of speech of the word 'beside' in the sentence: We sat beside the river.",
+   "answer": "Preposition",
+   "rule": "'beside' in 'We sat beside the river.' is Preposition: prev 'sat', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We sat beside the river."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'beside' as Preposition"
+  },
+  {
+   "q": 110,
+   "question": "Identify the part of speech of the word 'by' in the sentence: He was punished by the teacher.",
+   "answer": "Preposition",
+   "rule": "'by' in 'He was punished by the teacher.' is Preposition: prev 'punished', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He was punished by the teacher."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'by' as Preposition"
+  },
+  {
+   "q": 111,
+   "question": "Identify the part of speech of the word 'for' in the sentence: The gift is for you.",
+   "answer": "Preposition",
+   "rule": "'for' in 'The gift is for you.' is Preposition: prev 'is', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The gift is for you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'for' as Preposition"
+  },
+  {
+   "q": 112,
+   "question": "Identify the part of speech of the word 'at' in the sentence: She is good at mathematics.",
+   "answer": "Preposition",
+   "rule": "'at' in 'She is good at mathematics.' is Preposition: prev 'good', next 'mathematics'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is good at mathematics."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'at' as Preposition"
+  },
+  {
+   "q": 113,
+   "question": "Identify the part of speech of the word 'near' in the sentence: The shop is near my house.",
+   "answer": "Preposition",
+   "rule": "'near' in 'The shop is near my house.' is Preposition: prev 'is', next 'my'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The shop is near my house."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'near' as Preposition"
+  },
+  {
+   "q": 114,
+   "question": "Identify the part of speech of the word 'of' in the sentence: He died of cholera.",
+   "answer": "Preposition",
+   "rule": "'of' in 'He died of cholera.' is Preposition: prev 'died', next 'cholera'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He died of cholera."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'of' as Preposition"
+  },
+  {
+   "q": 115,
+   "question": "Identify the part of speech of the word 'through' in the sentence: The train passed through the tunnel.",
+   "answer": "Preposition",
+   "rule": "'through' in 'The train passed through the tunnel.' is Preposition: prev 'passed', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The train passed through the tunnel."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'through' as Preposition"
+  },
+  {
+   "q": 116,
+   "question": "Identify the part of speech of the word 'in' in the sentence: She put the keys in her bag.",
+   "answer": "Preposition",
+   "rule": "'in' in 'She put the keys in her bag.' is Preposition: prev 'keys', next 'her'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She put the keys in her bag."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'in' as Preposition"
+  },
+  {
+   "q": 117,
+   "question": "Identify the part of speech of the word 'up' in the sentence: He climbed up the hill.",
+   "answer": "Preposition",
+   "rule": "'up' in 'He climbed up the hill.' is Preposition: prev 'climbed', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He climbed up the hill."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'up' as Preposition"
+  },
+  {
+   "q": 118,
+   "question": "Identify the part of speech of the word 'across' in the sentence: The children ran across the field.",
+   "answer": "Preposition",
+   "rule": "'across' in 'The children ran across the field.' is Preposition: prev 'ran', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "The children ran across the field."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'across' as Preposition"
+  },
+  {
+   "q": 119,
+   "question": "Identify the part of speech of the word 'within' in the sentence: I will return within an hour.",
+   "answer": "Preposition",
+   "rule": "'within' in 'I will return within an hour.' is Preposition: prev 'return', next 'an'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I will return within an hour."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'within' as Preposition"
+  },
+  {
+   "q": 120,
+   "question": "Identify the part of speech of the word 'but' in the sentence: He is poor but honest.",
+   "answer": "Conjunction",
+   "rule": "'but' in 'He is poor but honest.' is Conjunction: prev 'poor', next 'honest'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He is poor but honest."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'but' as Conjunction"
+  },
+  {
+   "q": 121,
+   "question": "Identify the part of speech of the word 'and' in the sentence: I like tea and coffee.",
+   "answer": "Conjunction",
+   "rule": "'and' in 'I like tea and coffee.' is Conjunction: prev 'tea', next 'coffee'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I like tea and coffee."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'and' as Conjunction"
+  },
+  {
+   "q": 122,
+   "question": "Identify the part of speech of the word 'so' in the sentence: She was tired, so she went to bed.",
+   "answer": "Conjunction",
+   "rule": "'so' in 'She was tired, so she went to bed.' is Conjunction: prev 'tired', next 'she'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She was tired, so she went to bed."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'so' as Conjunction"
+  },
+  {
+   "q": 123,
+   "question": "Identify the part of speech of the word 'or' in the sentence: You must hurry or you will miss the train.",
+   "answer": "Conjunction",
+   "rule": "'or' in 'You must hurry or you will miss the train.' is Conjunction: prev 'hurry', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "You must hurry or you will miss the train."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'or' as Conjunction"
+  },
+  {
+   "q": 124,
+   "question": "Identify the part of speech of the word 'because' in the sentence: He ran because he was late.",
+   "answer": "Conjunction",
+   "rule": "'because' in 'He ran because he was late.' is Conjunction: prev 'ran', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He ran because he was late."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'because' as Conjunction"
+  },
+  {
+   "q": 125,
+   "question": "Identify the part of speech of the word 'Although' in the sentence: Although it was raining, we went out.",
+   "answer": "Conjunction",
+   "rule": "'Although' in 'Although it was raining, we went out.' is Conjunction: prev '', next 'it'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Although it was raining, we went out."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Although' as Conjunction"
+  },
+  {
+   "q": 126,
+   "question": "Identify the part of speech of the word 'nor' in the sentence: She is neither rich nor famous.",
+   "answer": "Conjunction",
+   "rule": "'nor' in 'She is neither rich nor famous.' is Conjunction: prev 'rich', next 'famous'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She is neither rich nor famous."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'nor' as Conjunction"
+  },
+  {
+   "q": 127,
+   "question": "Identify the part of speech of the word 'until' in the sentence: I will wait until you return.",
+   "answer": "Conjunction",
+   "rule": "'until' in 'I will wait until you return.' is Conjunction: prev 'wait', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I will wait until you return."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'until' as Conjunction"
+  },
+  {
+   "q": 128,
+   "question": "Identify the part of speech of the word 'after' in the sentence: He came after the meeting was over.",
+   "answer": "Conjunction",
+   "rule": "'after' in 'He came after the meeting was over.' is Conjunction: prev 'came', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He came after the meeting was over."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'after' as Conjunction"
+  },
+  {
+   "q": 129,
+   "question": "Identify the part of speech of the word 'since' in the sentence: We stayed at home since it was raining.",
+   "answer": "Conjunction",
+   "rule": "'since' in 'We stayed at home since it was raining.' is Conjunction: prev 'home', next 'it'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "We stayed at home since it was raining."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'since' as Conjunction"
+  },
+  {
+   "q": 130,
+   "question": "Identify the part of speech of the word 'and' in the sentence: Both Ravi and Meena came to the party.",
+   "answer": "Conjunction",
+   "rule": "'and' in 'Both Ravi and Meena came to the party.' is Conjunction: prev 'ravi', next 'meena'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Both Ravi and Meena came to the party."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'and' as Conjunction"
+  },
+  {
+   "q": 131,
+   "question": "Identify the part of speech of the word 'or' in the sentence: Either you or your brother must go.",
+   "answer": "Conjunction",
+   "rule": "'or' in 'Either you or your brother must go.' is Conjunction: prev 'you', next 'your'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Either you or your brother must go."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'or' as Conjunction"
+  },
+  {
+   "q": 132,
+   "question": "Identify the part of speech of the word 'yet' in the sentence: She was ill, yet she attended the class.",
+   "answer": "Conjunction",
+   "rule": "'yet' in 'She was ill, yet she attended the class.' is Conjunction: prev 'ill', next 'she'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She was ill, yet she attended the class."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'yet' as Conjunction"
+  },
+  {
+   "q": 133,
+   "question": "Identify the part of speech of the word 'whether' in the sentence: I do not know whether he will come.",
+   "answer": "Conjunction",
+   "rule": "'whether' in 'I do not know whether he will come.' is Conjunction: prev 'know', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I do not know whether he will come."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'whether' as Conjunction"
+  },
+  {
+   "q": 134,
+   "question": "Identify the part of speech of the word 'so that' in the sentence: He works hard so that he may succeed.",
+   "answer": "Conjunction",
+   "rule": "'so that' in 'He works hard so that he may succeed.' is Conjunction: prev 'hard', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He works hard so that he may succeed."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'so that' as Conjunction"
+  },
+  {
+   "q": 135,
+   "question": "Identify the part of speech of the word 'As soon as' in the sentence: As soon as he arrived, it began to rain.",
+   "answer": "Conjunction",
+   "rule": "'As soon as' in 'As soon as he arrived, it began to rain.' is Conjunction: prev '', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "As soon as he arrived, it began to rain."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'As soon as' as Conjunction"
+  },
+  {
+   "q": 136,
+   "question": "Identify the part of speech of the word 'till' in the sentence: Wait here till I come back.",
+   "answer": "Conjunction",
+   "rule": "'till' in 'Wait here till I come back.' is Conjunction: prev 'here', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Wait here till I come back."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'till' as Conjunction"
+  },
+  {
+   "q": 137,
+   "question": "Identify the part of speech of the word 'unless' in the sentence: He will not come unless you call him.",
+   "answer": "Conjunction",
+   "rule": "'unless' in 'He will not come unless you call him.' is Conjunction: prev 'come', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "He will not come unless you call him."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'unless' as Conjunction"
+  },
+  {
+   "q": 138,
+   "question": "Identify the part of speech of the word 'that' in the sentence: I know that he is honest.",
+   "answer": "Conjunction",
+   "rule": "'that' in 'I know that he is honest.' is Conjunction: prev 'know', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "I know that he is honest."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'that' as Conjunction"
+  },
+  {
+   "q": 139,
+   "question": "Identify the part of speech of the word 'and' in the sentence: She both sings and dances.",
+   "answer": "Conjunction",
+   "rule": "'and' in 'She both sings and dances.' is Conjunction: prev 'sings', next 'dances'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "She both sings and dances."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'and' as Conjunction"
+  },
+  {
+   "q": 140,
+   "question": "Identify the part of speech of the word 'Hurrah' in the sentence: Hurrah! We won the match.",
+   "answer": "Interjection",
+   "rule": "'Hurrah' in 'Hurrah! We won the match.' is Interjection: prev '', next 'we'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hurrah! We won the match."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hurrah' as Interjection"
+  },
+  {
+   "q": 141,
+   "question": "Identify the part of speech of the word 'Alas' in the sentence: Alas! He failed the exam.",
+   "answer": "Interjection",
+   "rule": "'Alas' in 'Alas! He failed the exam.' is Interjection: prev '', next 'he'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Alas! He failed the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Alas' as Interjection"
+  },
+  {
+   "q": 142,
+   "question": "Identify the part of speech of the word 'Wow' in the sentence: Wow! What a beautiful scenery.",
+   "answer": "Interjection",
+   "rule": "'Wow' in 'Wow! What a beautiful scenery.' is Interjection: prev '', next 'what'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Wow! What a beautiful scenery."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Wow' as Interjection"
+  },
+  {
+   "q": 143,
+   "question": "Identify the part of speech of the word 'Oh' in the sentence: Oh! I forgot my keys.",
+   "answer": "Interjection",
+   "rule": "'Oh' in 'Oh! I forgot my keys.' is Interjection: prev '', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Oh! I forgot my keys."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Oh' as Interjection"
+  },
+  {
+   "q": 144,
+   "question": "Identify the part of speech of the word 'Bravo' in the sentence: Bravo! You played well.",
+   "answer": "Interjection",
+   "rule": "'Bravo' in 'Bravo! You played well.' is Interjection: prev '', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Bravo! You played well."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Bravo' as Interjection"
+  },
+  {
+   "q": 145,
+   "question": "Identify the part of speech of the word 'Hush' in the sentence: Hush! The baby is sleeping.",
+   "answer": "Interjection",
+   "rule": "'Hush' in 'Hush! The baby is sleeping.' is Interjection: prev '', next 'the'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hush! The baby is sleeping."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hush' as Interjection"
+  },
+  {
+   "q": 146,
+   "question": "Identify the part of speech of the word 'Hello' in the sentence: Hello! How are you?",
+   "answer": "Interjection",
+   "rule": "'Hello' in 'Hello! How are you?' is Interjection: prev '', next 'how'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hello! How are you?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hello' as Interjection"
+  },
+  {
+   "q": 147,
+   "question": "Identify the part of speech of the word 'Ah' in the sentence: Ah! Now I understand.",
+   "answer": "Interjection",
+   "rule": "'Ah' in 'Ah! Now I understand.' is Interjection: prev '', next 'now'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Ah! Now I understand."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Ah' as Interjection"
+  },
+  {
+   "q": 148,
+   "question": "Identify the part of speech of the word 'Pooh' in the sentence: Pooh! What a bad smell.",
+   "answer": "Interjection",
+   "rule": "'Pooh' in 'Pooh! What a bad smell.' is Interjection: prev '', next 'what'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Pooh! What a bad smell."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Pooh' as Interjection"
+  },
+  {
+   "q": 149,
+   "question": "Identify the part of speech of the word 'Aha' in the sentence: Aha! I caught you at last.",
+   "answer": "Interjection",
+   "rule": "'Aha' in 'Aha! I caught you at last.' is Interjection: prev '', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Aha! I caught you at last."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Aha' as Interjection"
+  },
+  {
+   "q": 150,
+   "question": "Identify the part of speech of the word 'Hurray' in the sentence: Hurray! Tomorrow is a holiday.",
+   "answer": "Interjection",
+   "rule": "'Hurray' in 'Hurray! Tomorrow is a holiday.' is Interjection: prev '', next 'tomorrow'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hurray! Tomorrow is a holiday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hurray' as Interjection"
+  },
+  {
+   "q": 151,
+   "question": "Identify the part of speech of the word 'Fie' in the sentence: Fie! You are a coward.",
+   "answer": "Interjection",
+   "rule": "'Fie' in 'Fie! You are a coward.' is Interjection: prev '', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Fie! You are a coward."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Fie' as Interjection"
+  },
+  {
+   "q": 152,
+   "question": "Identify the part of speech of the word 'Well done' in the sentence: Well done! You have passed.",
+   "answer": "Interjection",
+   "rule": "'Well done' in 'Well done! You have passed.' is Interjection: prev '', next 'you'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Well done! You have passed."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Well done' as Interjection"
+  },
+  {
+   "q": 153,
+   "question": "Identify the part of speech of the word 'Ha' in the sentence: Ha! I have found it.",
+   "answer": "Interjection",
+   "rule": "'Ha' in 'Ha! I have found it.' is Interjection: prev '', next 'i'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Ha! I have found it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Ha' as Interjection"
+  },
+  {
+   "q": 154,
+   "question": "Identify the part of speech of the word 'Ugh' in the sentence: Ugh! This medicine is bitter.",
+   "answer": "Interjection",
+   "rule": "'Ugh' in 'Ugh! This medicine is bitter.' is Interjection: prev '', next 'this'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Ugh! This medicine is bitter."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Ugh' as Interjection"
+  },
+  {
+   "q": 155,
+   "question": "Identify the part of speech of the word 'Dear me' in the sentence: Dear me! What a mess you have made.",
+   "answer": "Interjection",
+   "rule": "'Dear me' in 'Dear me! What a mess you have made.' is Interjection: prev '', next 'what'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Dear me! What a mess you have made."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Dear me' as Interjection"
+  },
+  {
+   "q": 156,
+   "question": "Identify the part of speech of the word 'Good gracious' in the sentence: Good gracious! What happened here?",
+   "answer": "Interjection",
+   "rule": "'Good gracious' in 'Good gracious! What happened here?' is Interjection: prev '', next 'what'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Good gracious! What happened here?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Good gracious' as Interjection"
+  },
+  {
+   "q": 157,
+   "question": "Identify the part of speech of the word 'Tsk' in the sentence: Tsk! That was careless of you.",
+   "answer": "Interjection",
+   "rule": "'Tsk' in 'Tsk! That was careless of you.' is Interjection: prev '', next 'that'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Tsk! That was careless of you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Tsk' as Interjection"
+  },
+  {
+   "q": 158,
+   "question": "Identify the part of speech of the word 'Hey' in the sentence: Hey! Look out for the car.",
+   "answer": "Interjection",
+   "rule": "'Hey' in 'Hey! Look out for the car.' is Interjection: prev '', next 'look'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Hey! Look out for the car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Hey' as Interjection"
+  },
+  {
+   "q": 159,
+   "question": "Identify the part of speech of the word 'Shh' in the sentence: Shh! Keep quiet in the library.",
+   "answer": "Interjection",
+   "rule": "'Shh' in 'Shh! Keep quiet in the library.' is Interjection: prev '', next 'keep'",
+   "source": {
+    "title": "rule check: audit/verify1111.py (position test)",
+    "url": "",
+    "quote": "Shh! Keep quiet in the library."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the position test reads 'Shh' as Interjection"
+  }
+ ]
+}
