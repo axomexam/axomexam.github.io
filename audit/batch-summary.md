@@ -269,7 +269,8 @@ duplicate option, language and layout defects.
 | 1117 | one-word-substitution | 120 | 0 | 0 | 120 | 241 |
 | 1118 | sentence-rearrangement | 65 | 0 | 0 | 65 | 133 |
 | 1119 | collective-nouns | 122 | 0 | 0 | 122 | 374 |
-| **total** | **261 batches** | **33700** | **277** | **478** | **33535** | **35994** |
+| 1120 | gender | 115 | 1 | 0 | 115 | 232 |
+| **total** | **262 batches** | **33815** | **278** | **478** | **33650** | **36226** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2717,4 +2718,13 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | explanation_tautology | 122 | None | None |
 | 3 | options_untranslated | 122 | None | None |
 | 4 | duplicate_option_text | 8 | None | None |
+
+## Batch 1120 — gender (115 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 115 | None | None |
+| 2 | options_untranslated | 115 | None | None |
+| 3 | second_correct_answer | 2 | None | None |
+| 4 | wrong_key | 1 | None | None |
 
