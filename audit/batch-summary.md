@@ -280,7 +280,8 @@ duplicate option, language and layout defects.
 | 1128 | indian-history-polity-economy | 450 | 0 | 0 | 450 | 452 |
 | 1129 | sports-awards | 165 | 2 | 0 | 165 | 175 |
 | 1130 | embedded-figures | 46 | 0 | 0 | 46 | 1 |
-| **total** | **272 batches** | **35644** | **283** | **478** | **35479** | **38586** |
+| 1131 | figure-analogy | 49 | 6 | 0 | 49 | 6 |
+| **total** | **273 batches** | **35693** | **289** | **478** | **35528** | **38592** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2822,4 +2823,13 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_stub | 46 | None | None |
 | 2 | two_right_answers | 1 | None | None |
+
+## Batch 1131 — figure-analogy (49 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 49 | None | None |
+| 2 | wrong_key | 6 | None | None |
+| 3 | missing_third_box | 5 | None | None |
+| 4 | empty_first_box | 1 | None | None |
 
