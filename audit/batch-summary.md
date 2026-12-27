@@ -266,7 +266,8 @@ duplicate option, language and layout defects.
 | 1114 | tenses-rules | 65 | 0 | 0 | 65 | 139 |
 | 1115 | voice-change | 65 | 0 | 0 | 65 | 130 |
 | 1116 | idioms-phrases | 173 | 0 | 0 | 173 | 174 |
-| **total** | **258 batches** | **33393** | **277** | **478** | **33228** | **35246** |
+| 1117 | one-word-substitution | 120 | 0 | 0 | 120 | 241 |
+| **total** | **259 batches** | **33513** | **277** | **478** | **33348** | **35487** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2689,4 +2690,12 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_tautology | 173 | None | None |
 | 2 | second_correct_answer | 1 | None | None |
+
+## Batch 1117 — one-word-substitution (120 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 120 | None | None |
+| 2 | options_untranslated | 120 | None | None |
+| 3 | second_correct_answer | 1 | None | None |
 
