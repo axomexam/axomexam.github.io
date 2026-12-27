@@ -247,7 +247,8 @@ duplicate option, language and layout defects.
 | 1095 | verbal-reasoning | 200 | 0 | 0 | 200 | 216 |
 | 1096 | assam-culture | 170 | 0 | 0 | 170 | 174 |
 | 1097 | assam-geography | 253 | 1 | 0 | 253 | 261 |
-| **total** | **239 batches** | **32271** | **276** | **478** | **32106** | **33380** |
+| 1098 | average | 28 | 0 | 0 | 28 | 28 |
+| **total** | **240 batches** | **32299** | **276** | **478** | **32134** | **33408** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2534,4 +2535,10 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | answer_printed_in_stem | 6 | None | None |
 | 3 | question_not_answerable_as_written | 2 | None | None |
 | 4 | wrong_key | 1 | None | None |
+
+## Batch 1098 — average (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
 

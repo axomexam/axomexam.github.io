@@ -25,8 +25,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Sum = 5 + 10 + 15 + 20 + 25 = 75. Average = Sum / Count = 75 / 5 = 15.",
-      "as": "যোগফল = 5 + 10 + 15 + 20 + 25 = 75। গৰ = যোগফল / সংখ্যা = 75 / 5 = 15।"
+      "en": "The five numbers total 5 + 10 + 15 + 20 + 25 = 75, and 75 divided by 5 gives 15. 12, 13, 17 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 15.",
+      "as": "পাঁচটা সংখ্যাৰ যোগফল 5 + 10 + 15 + 20 + 25 = 75, আৰু 75 ক 5 ৰে হৰণ কৰিলে 15 ওলায়। 12 আৰু 13 আৰু 17 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 15 ওলায়।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Sum of first n natural numbers = n(n+1)/2 = 10 × 11 / 2 = 55. Average = 55 / 10 = 5.5.",
-      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ যোগফল = n(n+1)/2 = 10 × 11 / 2 = 55। গৰ = 55 / 10 = 5.5।"
+      "en": "The first 10 natural numbers add up to 10 × 11 / 2 = 55, so the average is 5.5. 5, 6, 6.5 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 5.5.",
+      "as": "প্ৰথম 10 টা স্বাভাৱিক সংখ্যাৰ যোগফল 10 × 11 / 2 = 55, সেয়ে গড় 5.5। 5 আৰু 6 আৰু 6.5 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 5.5 ওলায়।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "First 5 even numbers are 2, 4, 6, 8, 10. Sum = 30. Average = 30 / 5 = 6.",
-      "as": "প্ৰথম 5 টা যুগ্ম সংখ্যা হ'ল 2, 4, 6, 8, 10। যোগফল = 30। গৰ = 30 / 5 = 6।"
+      "en": "The first five even numbers are 2, 4, 6, 8 and 10, adding to 30, so the average is 6. 7, 8, 10 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 6.",
+      "as": "প্ৰথম পাঁচটা যুগ্ম সংখ্যা 2, 4, 6, 8 আৰু 10, যোগফল 30, সেয়ে গড় 6। 7 আৰু 8 আৰু 10 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 6 ওলায়।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "First 5 odd numbers are 1, 3, 5, 7, 9. Sum = 25. Average = 25 / 5 = 5.",
-      "as": "প্ৰথম 5 টা অযুগ্ম সংখ্যা হ'ল 1, 3, 5, 7, 9। যোগফল = 25। গৰ = 25 / 5 = 5।"
+      "en": "The first five odd numbers are 1, 3, 5, 7 and 9, adding to 25, so the average is 5. 2, 3, 4 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 5.",
+      "as": "প্ৰথম পাঁচটা অযুগ্ম সংখ্যা 1, 3, 5, 7 আৰু 9, যোগফল 25, সেয়ে গড় 5। 2 আৰু 3 আৰু 4 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 5 ওলায়।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average of first n natural numbers = (n + 1) / 2 = 15, so n + 1 = 30 and n = 29.",
-      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ গৰ = (n + 1) / 2 = 15, গতিকে n + 1 = 30 আৰু n = 29।"
+      "en": "For the first n natural numbers the average is (n + 1)/2, so (n + 1)/2 = 15 gives n = 29. 25, 27, 31 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 29.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ গড় (n + 1)/2, সেয়ে (n + 1)/2 = 15 ৰ পৰা n = 29। 25 আৰু 27 আৰু 31 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 29 ওলায়।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Sum of squares = n(n+1)(2n+1)/6 = 10 × 11 × 21 / 6 = 385. Average = 385 / 10 = 38.5.",
-      "as": "বৰ্গৰ যোগফল = n(n+1)(2n+1)/6 = 10 × 11 × 21 / 6 = 385। গৰ = 385 / 10 = 38.5।"
+      "en": "The squares 1 to 100 add to 10 × 11 × 21 / 6 = 385, and 385 divided by 10 gives 38.5. 35, 40, 42 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 38.5.",
+      "as": "1 ৰ পৰা 100 লৈ বৰ্গৰ যোগফল 10 × 11 × 21 / 6 = 385, আৰু 385 ক 10 ৰে হৰণ কৰিলে 38.5। 35 আৰু 40 আৰু 42 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 38.5 ওলায়।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Average of consecutive numbers from 1 to n = (1 + n) / 2 = (1 + 20) / 2 = 10.5.",
-      "as": "1 ৰ পৰা n লৈকে ক্ৰমিক সংখ্যাৰ গৰ = (1 + n) / 2 = (1 + 20) / 2 = 10.5।"
+      "en": "For consecutive numbers from 1 to n the average is (1 + n)/2, here (1 + 20)/2 = 10.5. 11, 11.5, 12 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 10.5.",
+      "as": "1 ৰ পৰা n লৈ ক্ৰমিক সংখ্যাৰ গড় (1 + n)/2, ইয়াত (1 + 20)/2 = 10.5। 11 আৰু 11.5 আৰু 12 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 10.5 ওলায়।"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Average of first n even numbers = n + 1 = 10 + 1 = 11. Also (2 + 20) / 2 = 11.",
-      "as": "প্ৰথম n টা যুগ্ম সংখ্যাৰ গৰ = n + 1 = 10 + 1 = 11। আকৌ (2 + 20) / 2 = 11।"
+      "en": "The first n even numbers average n + 1, so ten of them average 11, the same as (2 + 20)/2. 8, 9, 10 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 11.",
+      "as": "প্ৰথম n টা যুগ্ম সংখ্যাৰ গড় n + 1, সেয়ে দহটাৰ গড় 11, অৰ্থাৎ (2 + 20)/2। 8 আৰু 9 আৰু 10 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 11 ওলায়।"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total age of 10 students = 10 × 15 = 150. Total of 11 students = 11 × 15.5 = 170.5. Age of new student = 170.5 - 150 = 20.5 years.",
-      "as": "10 জন ছাত্ৰৰ মুঠ বয়স = 10 × 15 = 150। 11 জন ছাত্ৰৰ মুঠ = 11 × 15.5 = 170.5। নতুন ছাত্ৰজনৰ বয়স = 170.5 - 150 = 20.5 বছৰ।"
+      "en": "Ten students at 15 years hold 150 years together, and eleven at 15.5 hold 170.5, so the newcomer brings 20.5. 20, 21, 22 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 20.5.",
+      "as": "15 বছৰ গড়ৰ দহজন ছাত্ৰৰ মুঠ 150 বছৰ, 15.5 গড়ৰ এঘাৰজনৰ 170.5, সেয়ে নতুনজনে 20.5 বছৰ আনে। 20 আৰু 21 আৰু 22 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 20.5 ওলায়।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 11 × 30 = 330. After removing 40, remaining total = 330 - 40 = 290 and count = 10. New average = 290 / 10 = 29.",
-      "as": "মুঠ = 11 × 30 = 330। 40 বাদ দিয়াৰ পিছত বাকী যোগফল = 330 - 40 = 290, আৰু সংখ্যা = 10। নতুন গৰ = 290 / 10 = 29।"
+      "en": "Eleven numbers at 30 total 330, and after taking away 40 the ten left total 290, averaging 29. 29.5, 30, 30.5 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 29.",
+      "as": "30 গড়ৰ এঘাৰটা সংখ্যাৰ মুঠ 330, 40 বাদ দিলে বাকী দহটাৰ মুঠ 290, গড় 29। 29.5 আৰু 30 আৰু 30.5 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 29 ওলায়।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Runs in 10 innings = 10 × 45 = 450. Total after next innings = 450 + 67 = 517. New average = 517 / 11 = 47.",
-      "as": "10 টা ইনিংছত ৰান = 10 × 45 = 450। পৰৱৰ্তী ইনিংছৰ পিছত মুঠ = 450 + 67 = 517। নতুন গৰ = 517 / 11 = 47।"
+      "en": "Ten innings at 45 make 450 runs, and 67 more make 517 in 11 innings, an average of 47. 45, 46, 48 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 47.",
+      "as": "45 গড়ৰ দহ ইনিংছত 450 ৰান, 67 যোগ হৈ এঘাৰ ইনিংছত 517, গড় 47। 45 আৰু 46 আৰু 48 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 47 ওলায়।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Required total for 11 innings = 11 × 35 = 385. Current total = 10 × 30 = 300. Required runs = 385 - 300 = 85.",
-      "as": "11 টা ইনিংছৰ প্ৰয়োজনীয় মুঠ = 11 × 35 = 385। বৰ্তমান মুঠ = 10 × 30 = 300। প্ৰয়োজনীয় ৰান = 385 - 300 = 85।"
+      "en": "Eleven innings at 35 need 385 runs, and he already has 300, so he needs 85 more. 70, 75, 80 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 85.",
+      "as": "35 গড়ৰ এঘাৰ ইনিংছৰ বাবে 385 ৰান লাগে, তেওঁৰ আছে 300, সেয়ে আৰু 85 লাগে। 70 আৰু 75 আৰু 80 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 85 ওলায়।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total = 5 × 18 = 90. Total of remaining 4 = 4 × 16 = 64. Excluded number = 90 - 64 = 26.",
-      "as": "মুঠ = 5 × 18 = 90। বাকী 4 টাৰ মুঠ = 4 × 16 = 64। বাদ দিয়া সংখ্যা = 90 - 64 = 26।"
+      "en": "Five numbers at 18 total 90, and the four left at 16 total 64, so the number taken out is 26. 24, 28, 30 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 26.",
+      "as": "18 গড়ৰ পাঁচটা সংখ্যাৰ মুঠ 90, 16 গড়ৰ বাকী চাৰিটাৰ মুঠ 64, সেয়ে বাদ দিয়া সংখ্যা 26। 24 আৰু 28 আৰু 30 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 26 ওলায়।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total marks = 20 × 60 + 30 × 70 = 1200 + 2100 = 3300. Total students = 50. Average = 3300 / 50 = 66.",
-      "as": "মুঠ নম্বৰ = 20 × 60 + 30 × 70 = 1200 + 2100 = 3300। মুঠ ছাত্ৰ-ছাত্ৰী = 50। গৰ = 3300 / 50 = 66।"
+      "en": "20 boys at 60 give 1200 marks and 30 girls at 70 give 2100, so 3300 over 50 students averages 66. 64, 68, 70 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 66.",
+      "as": "60 গড়ৰ 20 টা ল’ৰাৰ 1200 নম্বৰ, 70 গড়ৰ 30 টা ছোৱালীৰ 2100, সেয়ে 50 জনত 3300 ৰ গড় 66। 64 আৰু 68 আৰু 70 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 66 ওলায়।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Time = 60/30 + 60/60 = 2 + 1 = 3 hours. Total distance = 120 km. Average speed = 120 / 3 = 40 km/h.",
-      "as": "সময় = 60/30 + 60/60 = 2 + 1 = 3 ঘণ্টা। মুঠ দুৰত্ব = 120 কিমি। গৰ বেগ = 120 / 3 = 40 কিমি/ঘণ্টা।"
+      "en": "The 60 km at 30 km/h takes 2 hours and the next 60 km at 60 km/h takes 1, so 120 km in 3 hours is 40 km/h. 34, 36, 38 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 40.",
+      "as": "30 কিমি/ঘণ্টাত 60 কিমি যাবলৈ 2 ঘণ্টা, 60 কিমি/ঘণ্টাত 1 ঘণ্টা, সেয়ে 3 ঘণ্টাত 120 কিমি, গড় 40 কিমি/ঘণ্টা। 34 আৰু 36 আৰু 38 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 40 ওলায়।"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "When every number is increased by 5, the average also increases by 5. New average = 25 + 5 = 30.",
-      "as": "প্ৰতিটো সংখ্যা 5 ৰে বৃদ্ধি কৰিলে গৰও 5 ৰে বৃদ্ধি হয়। নতুন গৰ = 25 + 5 = 30।"
+      "en": "Adding 5 to every number adds 5 to the total and therefore 5 to the average, giving 30. 25, 35, 40 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 30.",
+      "as": "প্ৰতিটো সংখ্যাত 5 যোগ কৰিলে মুঠলৈও 5 যোগ হয়, সেয়ে গড়তো 5 বাঢ়ি 30 হয়। 25 আৰু 35 আৰু 40 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 30 ওলায়।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "When every number is multiplied by 3, the average is also multiplied by 3. New average = 12 × 3 = 36.",
-      "as": "প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰিলে গৰও 3 ৰে পূৰণ হয়। নতুন গৰ = 12 × 3 = 36।"
+      "en": "Multiplying every number by 3 multiplies the total and the average by 3, giving 36. 12, 24, 48 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 36.",
+      "as": "প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰিলে মুঠ আৰু গড়ও 3 গুণ হয়, সেয়ে 36। 12 আৰু 24 আৰু 48 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 36 ওলায়।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For consecutive numbers the average is the middle number, so the numbers are 19, 20, 21. The largest is 21.",
-      "as": "ক্ৰমিক সংখ্যাৰ ক্ষেত্ৰত গৰটোওই মাজৰ সংখ্যা, গতিকে সংখ্যাকৈটা 19, 20, 21। আটাইতকৈ ডাঙৰটো 21।"
+      "en": "Three consecutive numbers average to the middle one, so 19, 20 and 21 leave 20 in the middle and 21 largest. 20, 22, 23 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 21.",
+      "as": "তিনিটা ক্ৰমিক সংখ্যাৰ গড় মাজৰ সংখ্যাটোৱেই, সেয়ে 19, 20, 21 ত মাজত 20 আৰু ডাঙৰটো 21। 20 আৰু 22 আৰু 23 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 21 ওলায়।"
     }
   },
   {
@@ -565,8 +565,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The average is the middle number, so the numbers are 20, 22, 24, 26, 28. The largest is 28.",
-      "as": "গৰটোওই মাজৰ সংখ্যা, গতিকে সংখ্যাকৈটা 20, 22, 24, 26, 28। আটাইতকৈ ডাঙৰটো 28।"
+      "en": "Five consecutive even numbers average to the middle one, so 20, 22, 24, 26, 28 make 24 the middle and 28 the largest. 20, 22, 26 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 28.",
+      "as": "পাঁচটা ক্ৰমিক যুগ্ম সংখ্যাৰ গড় মাজৰটোৱেই, সেয়ে 20, 22, 24, 26, 28 ত মাজত 24 আৰু ডাঙৰটো 28। 20 আৰু 22 আৰু 26 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 28 ওলায়।"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total of 11 = 11 × 30 = 330. Sum of first 6 = 6 × 28 = 168 and last 6 = 6 × 32 = 192, together 360. The 6th result is counted twice, so it is 360 - 330 = 30.",
-      "as": "11 টাৰ মুঠ = 11 × 30 = 330। প্ৰথম 6 টাৰ যোগফল = 6 × 28 = 168 আৰু শেষৰ 6 টাৰ = 6 × 32 = 192, একেলগে 360। 6 নম্বৰ ফলাফল দুবাৰ গণনা হয়, গতিকে ই 360 - 330 = 30।"
+      "en": "The eleven results total 330, while the first six and last six together give 168 + 192 = 360, and the sixth is counted twice: 360 - 330 = 30. 26, 28, 32 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 30.",
+      "as": "এঘাৰটা ফলৰ মুঠ 330, প্ৰথম ছয় আৰু শেষ ছয়ৰ যোগ 168 + 192 = 360, ষষ্ঠটো দুবাৰ গণনা হৈছে: 360 - 330 = 30। 26 আৰু 28 আৰু 32 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 30 ওলায়।"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total weight of 8 = 8 × 56 = 448. Total of 9 = 9 × 57 = 513. Weight of new person = 513 - 448 = 65 kg.",
-      "as": "8 জনৰ মুঠ ওজন = 8 × 56 = 448। 9 জনৰ মুঠ = 9 × 57 = 513। নতুন ব্যক্তিজনৰ ওজন = 513 - 448 = 65 কিলোগ্ৰাম।"
+      "en": "Eight persons at 56 kg weigh 448 kg, and nine at 57 kg weigh 513, so the new person weighs 65 kg. 60, 62, 68 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 65.",
+      "as": "56 কিলো গড়ৰ আঠজনৰ ওজন 448 কিলো, 57 কিলো গড়ৰ নজনৰ 513, সেয়ে নতুনজনে 65 কিলো। 60 আৰু 62 আৰু 68 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 65 ওলায়।"
     }
   },
   {
@@ -655,8 +655,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total = 20 × 12 = 240. Sum of first 10 = 10 × 10 = 100. Sum of remaining 10 = 240 - 100 = 140. Average = 140 / 10 = 14.",
-      "as": "মুঠ = 20 × 12 = 240। প্ৰথম 10 টাৰ যোগফল = 10 × 10 = 100। বাকী 10 টাৰ যোগফল = 240 - 100 = 140। গৰ = 140 / 10 = 14।"
+      "en": "Twenty numbers at 12 total 240, the first ten at 10 total 100, so the last ten share 140 and average 14. 12, 15, 16 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 14.",
+      "as": "12 গড়ৰ বিশটা সংখ্যাৰ মুঠ 240, 10 গড়ৰ প্ৰথম দহটাৰ 100, সেয়ে শেষ দহটাই 140 ভাগ কৰি গড় 14। 12 আৰু 15 আৰু 16 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 14 ওলায়।"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Total of 5 subjects = 5 × 72 = 360. Total of 6 subjects = 360 + 84 = 444. New average = 444 / 6 = 74.",
-      "as": "5 টা বিষয়ৰ মুঠ = 5 × 72 = 360। 6 টা বিষয়ৰ মুঠ = 360 + 84 = 444। নতুন গৰ = 444 / 6 = 74।"
+      "en": "Five subjects at 72 give 360 marks, and 84 more gives 444 over six subjects, an average of 74. 70, 72, 73 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 74.",
+      "as": "72 গড়ৰ পাঁচ বিষয়ত 360 নম্বৰ, 84 যোগ হৈ ছয় বিষয়ত 444, গড় 74। 70 আৰু 72 আৰু 73 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 74 ওলায়।"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total of 7 = 7 × 40 = 280. Sum of first 4 = 4 × 35 = 140 and last 4 = 4 × 45 = 180, together 320. The 4th number is counted twice, so it is 320 - 280 = 40.",
-      "as": "7 টাৰ মুঠ = 7 × 40 = 280। প্ৰথম 4 টাৰ যোগফল = 4 × 35 = 140 আৰু শেষৰ 4 টাৰ = 4 × 45 = 180, একেলগে 320। 4 নম্বৰ সংখ্যা দুবাৰ গণনা হয়, গতিকে ই 320 - 280 = 40।"
+      "en": "Seven numbers at 40 total 280, while the first four and last four give 140 + 180 = 320, so the fourth is 320 - 280 = 40. 35, 45, 50 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 40.",
+      "as": "40 গড়ৰ সাতটা সংখ্যাৰ মুঠ 280, প্ৰথম চাৰি আৰু শেষ চাৰিৰ যোগ 140 + 180 = 320, সেয়ে চতুৰ্থটো 320 - 280 = 40। 35 আৰু 45 আৰু 50 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 40 ওলায়।"
     }
   },
   {
@@ -745,8 +745,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Wrong total = 10 × 15 = 150. Correct total = 150 - 53 + 35 = 132. Correct average = 132 / 10 = 13.2.",
-      "as": "ভুল মুঠ = 10 × 15 = 150। শুদ্ধ মুঠ = 150 - 53 + 35 = 132। শুদ্ধ গৰ = 132 / 10 = 13.2।"
+      "en": "The wrong total is 150, and replacing 53 by 35 leaves 132, so the correct average is 132/10 = 13.2. 13.5, 13, 14 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 13.2.",
+      "as": "ভুল মুঠ 150, 53 ৰ ঠাইত 35 বহুৱালে 132 থাকে, সেয়ে শুদ্ধ গড় 132/10 = 13.2। 13.5 আৰু 13 আৰু 14 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 13.2 ওলায়।"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average of numbers from 1 to n = (1 + n) / 2 = (1 + 100) / 2 = 50.5.",
-      "as": "1 ৰ পৰা n লৈকে সংখ্যাৰ গৰ = (1 + n) / 2 = (1 + 100) / 2 = 50.5।"
+      "en": "The numbers 1 to 100 pair to 101, and (1 + 100)/2 gives 50.5. 50, 51, 55 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 50.5.",
+      "as": "1 ৰ পৰা 100 লৈ সংখ্যাবোৰে 101 ৰ যোৰ পাতে, (1 + 100)/2 ৰ পৰা 50.5। 50 আৰু 51 আৰু 55 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 50.5 ওলায়।"
     }
   },
   {
@@ -805,8 +805,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 5 × 27 = 135. Total of remaining 4 = 4 × 25 = 100. Excluded number = 135 - 100 = 35.",
-      "as": "মুঠ = 5 × 27 = 135। বাকী 4 টাৰ মুঠ = 4 × 25 = 100। বাদ দিয়া সংখ্যা = 135 - 100 = 35।"
+      "en": "Five numbers at 27 total 135, the four left at 25 total 100, so the number excluded is 35. 30, 33, 40 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 35.",
+      "as": "27 গড়ৰ পাঁচটা সংখ্যাৰ মুঠ 135, 25 গড়ৰ বাকী চাৰিটাৰ 100, সেয়ে বাদ দিয়া সংখ্যা 35। 30 আৰু 33 আৰু 40 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 35 ওলায়।"
     }
   },
   {
@@ -835,8 +835,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Average of first n natural numbers = (n + 1) / 2 = (20 + 1) / 2 = 21 / 2 = 10.5.",
-      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ গৰ = (n + 1) / 2 = (20 + 1) / 2 = 21 / 2 = 10.5।"
+      "en": "For the first n natural numbers the average is (n + 1)/2, so for 20 numbers it is 21/2 = 10.5. 10, 10.2, 11 come from dropping a step of that sum, so they cannot be the average of these numbers. Check: the sum divides by the count to give 10.5.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ গড় (n + 1)/2, সেয়ে 20 টাৰ বাবে 21/2 = 10.5। 10 আৰু 10.2 আৰু 11 এই যোগৰ কোনো স্তৰ বাদ দি পোৱা মান, সেয়ে এই সংখ্যাবোৰৰ গড় হ’ব নোৱাৰে। পৰীক্ষা: যোগফলক গণনাৰে হৰণ কৰিলে 10.5 ওলায়।"
     }
   }
 ]
