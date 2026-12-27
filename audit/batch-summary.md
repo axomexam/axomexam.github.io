@@ -193,7 +193,8 @@ duplicate option, language and layout defects.
 | 1041 | parliament-president-supreme-court | 0 | 0 | 0 | 0 | 0 |
 | 1042 | awards-honours | 150 | 2 | 5 | 150 | 609 |
 | 1043 | books-authors | 150 | 0 | 1 | 150 | 600 |
-| **total** | **185 batches** | **24918** | **225** | **455** | **24825** | **26388** |
+| 1044 | important-days | 150 | 0 | 0 | 150 | 57 |
+| **total** | **186 batches** | **25068** | **225** | **455** | **24975** | **26445** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2003,4 +2004,14 @@ Source check: 149 of 150 confirmed on an article.
 | 3 | assamese_stub | 150 | None | None |
 | 4 | untranslated_option | 150 | None | None |
 | 5 | unsourced_claim | 1 | None | None |
+
+## Batch 1044 — important-days (150 q)
+Source check: 137 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | advice_instead_of_fact | 25 | None | None |
+| 2 | template_explanation | 25 | None | None |
+| 3 | mixed_script_option | 6 | None | None |
+| 4 | wrong_fact_none | 1 | None | None |
 
