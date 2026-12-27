@@ -212,7 +212,8 @@ duplicate option, language and layout defects.
 | 1060 | puzzles | 120 | 0 | 0 | 120 | 240 |
 | 1061 | seating-arrangement | 120 | 0 | 0 | 120 | 240 |
 | 1062 | statement-conclusion | 120 | 0 | 0 | 120 | 121 |
-| **total** | **204 batches** | **27708** | **264** | **478** | **27615** | **31001** |
+| 1063 | syllogism | 100 | 0 | 0 | 100 | 101 |
+| **total** | **205 batches** | **27808** | **264** | **478** | **27715** | **31102** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2194,5 +2195,13 @@ Source check: 0 of 120 confirmed on an article.
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 | 1 | tautology | 120 | None | None |
+| 2 | untranslated_option | 1 | None | None |
+
+## Batch 1063 — syllogism (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | tautology | 100 | None | None |
 | 2 | untranslated_option | 1 | None | None |
 

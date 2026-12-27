@@ -46,6 +46,15 @@ def closure(st):
         for k, x, y in list(s):
             if k == 'some' and ('some', y, x) not in s:
                 s.add(('some', y, x)); changed = True
+        # some(a, b) with b disjoint from c puts some of a outside c
+        for k, a, b in list(s):
+            if k == 'some':
+                for k2, c, d in list(s):
+                    if k2 == 'no':
+                        if c == b and ('somenot', a, d) not in s:
+                            s.add(('somenot', a, d)); changed = True
+                        if d == b and ('somenot', a, c) not in s:
+                            s.add(('somenot', a, c)); changed = True
         # "No X are Y" converts: "No Y are X"
         for k, x, y in list(s):
             if k == 'no' and ('no', y, x) not in s:
