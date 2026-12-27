@@ -195,7 +195,8 @@ duplicate option, language and layout defects.
 | 1043 | books-authors | 150 | 0 | 1 | 150 | 600 |
 | 1044 | important-days | 150 | 0 | 0 | 150 | 57 |
 | 1045 | national-international-current-affairs | 300 | 26 | 23 | 300 | 349 |
-| **total** | **187 batches** | **25368** | **251** | **478** | **25275** | **26794** |
+| 1046 | sports | 150 | 12 | 0 | 150 | 168 |
+| **total** | **188 batches** | **25518** | **263** | **478** | **25425** | **26962** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2037,4 +2038,14 @@ Source check: 259 of 300 confirmed on an article.
 | 14 | wrong_key | 1 | 30 July 2026 | 3 August 2026 |
 | 15 | wrong_key | 1 | 30 July 2026 | 3 August 2026 |
 | 16 | wrong_key | 1 | July 2026 | August 2026 |
+
+## Batch 1046 — sports (150 q)
+Source check: 134 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 113 | None | None |
+| 2 | template_explanation | 55 | None | None |
+| 3 | wrong_figure | 11 | None | None |
+| 4 | wrong_key | 1 | August 2026 | July 2026 |
 
