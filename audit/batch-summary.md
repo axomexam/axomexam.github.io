@@ -194,7 +194,8 @@ duplicate option, language and layout defects.
 | 1042 | awards-honours | 150 | 2 | 5 | 150 | 609 |
 | 1043 | books-authors | 150 | 0 | 1 | 150 | 600 |
 | 1044 | important-days | 150 | 0 | 0 | 150 | 57 |
-| **total** | **186 batches** | **25068** | **225** | **455** | **24975** | **26445** |
+| 1045 | national-international-current-affairs | 300 | 26 | 23 | 300 | 349 |
+| **total** | **187 batches** | **25368** | **251** | **478** | **25275** | **26794** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2014,4 +2015,26 @@ Source check: 137 of 150 confirmed on an article.
 | 2 | template_explanation | 25 | None | None |
 | 3 | mixed_script_option | 6 | None | None |
 | 4 | wrong_fact_none | 1 | None | None |
+
+## Batch 1045 — national-international-current-affairs (300 q)
+Source check: 259 of 300 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 251 | None | None |
+| 2 | template_explanation | 78 | None | None |
+| 3 | unsourced_claim | 23 | None | None |
+| 4 | answer_in_stem | 20 | None | None |
+| 5 | imprecise_claim | 15 | None | None |
+| 6 | wrong_key | 1 | 29 April 2026 | 4 May 2026 |
+| 7 | wrong_key | 1 | 29 April 2026 | 4 May 2026 |
+| 8 | wrong_key | 1 | 29 April 2026 | 4 May 2026 |
+| 9 | wrong_key | 1 | 27 April 2026 | 28 April 2026 |
+| 10 | wrong_key | 1 | 27 April 2026 | 28 April 2026 |
+| 11 | wrong_key | 1 | 27 April 2026 | 28 April 2026 |
+| 12 | wrong_key | 1 | 30 July 2026 | 3 August 2026 |
+| 13 | wrong_key | 1 | 30 July 2026 | 3 August 2026 |
+| 14 | wrong_key | 1 | 30 July 2026 | 3 August 2026 |
+| 15 | wrong_key | 1 | 30 July 2026 | 3 August 2026 |
+| 16 | wrong_key | 1 | July 2026 | August 2026 |
 
