@@ -1,0 +1,1832 @@
+{
+ "batch": 1107,
+ "file": "data/exams/assam-police/general-english/error-detection/question-001.json",
+ "date": "2026-12-27",
+ "count": 70,
+ "mode": "each marked word tested against the grammar rule it breaks; no external quotation is needed",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Find the error in the sentence: He do not like tea.",
+   "answer": "do",
+   "rule": "'He' is third person singular, so the auxiliary takes the -es form, 'does'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "He do not like tea."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'He' is third person singular, so the auxiliary takes the -es form, 'does'; corrected sentence 'He does not like tea.'"
+  },
+  {
+   "q": 1,
+   "question": "Find the error in the sentence: She have a new car.",
+   "answer": "have",
+   "rule": "'She' is third person singular, so 'have' becomes 'has'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "She have a new car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'She' is third person singular, so 'have' becomes 'has'; corrected sentence 'She has a new car.'"
+  },
+  {
+   "q": 2,
+   "question": "Find the error in the sentence: They was late for school.",
+   "answer": "was",
+   "rule": "The plural subject 'they' takes 'were', not 'was'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "They was late for school."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'they' takes 'were', not 'was'; corrected sentence 'They were late for school.'"
+  },
+  {
+   "q": 3,
+   "question": "Find the error in the sentence: I is a student.",
+   "answer": "is",
+   "rule": "The first person subject 'I' is the one subject that takes 'am'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "I is a student."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The first person subject 'I' is the one subject that takes 'am'; corrected sentence 'I am a student.'"
+  },
+  {
+   "q": 4,
+   "question": "Find the error in the sentence: The boys is playing football.",
+   "answer": "is",
+   "rule": "The plural subject 'boys' takes the plural auxiliary 'are'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "The boys is playing football."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'boys' takes the plural auxiliary 'are'; corrected sentence 'The boys are playing football.'"
+  },
+  {
+   "q": 5,
+   "question": "Find the error in the sentence: He don't know the answer.",
+   "answer": "don't",
+   "rule": "'He' needs the singular negative 'does not', shortened to 'doesn't'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "He don't know the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'He' needs the singular negative 'does not', shortened to 'doesn't'; corrected sentence \"He doesn't know the answer.\""
+  },
+  {
+   "q": 6,
+   "question": "Find the error in the sentence: One of my friend is here.",
+   "answer": "friend",
+   "rule": "'One of' is followed by a plural noun, so 'friend' becomes 'friends'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "One of my friend is here."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'One of' is followed by a plural noun, so 'friend' becomes 'friends'; corrected sentence 'One of my friends is here.'"
+  },
+  {
+   "q": 7,
+   "question": "Find the error in the sentence: Each of the boys have a pen.",
+   "answer": "have",
+   "rule": "'Each' is singular, so the verb stays singular as 'has'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Each of the boys have a pen."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Each' is singular, so the verb stays singular as 'has'; corrected sentence 'Each of the boys has a pen.'"
+  },
+  {
+   "q": 8,
+   "question": "Find the error in the sentence: Neither of them are ready.",
+   "answer": "are",
+   "rule": "'Neither' stands alone as a singular subject and takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Neither of them are ready."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Neither' stands alone as a singular subject and takes 'is'; corrected sentence 'Neither of them is ready.'"
+  },
+  {
+   "q": 9,
+   "question": "Find the error in the sentence: The number of students are large.",
+   "answer": "are",
+   "rule": "'The number of' is the subject and is singular, unlike 'a number of'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "The number of students are large."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'The number of' is the subject and is singular, unlike 'a number of'; corrected sentence 'The number of students is large.'"
+  },
+  {
+   "q": 10,
+   "question": "Find the error in the sentence: Mathematics are my favourite subject.",
+   "answer": "are",
+   "rule": "Names of subjects such as mathematics behave as a singular subject",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Mathematics are my favourite subject."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Names of subjects such as mathematics behave as a singular subject; corrected sentence 'Mathematics is my favourite subject.'"
+  },
+  {
+   "q": 11,
+   "question": "Find the error in the sentence: Ten years are a long time.",
+   "answer": "are",
+   "rule": "A span of time is thought of as one block, so it takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Ten years are a long time."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A span of time is thought of as one block, so it takes 'is'; corrected sentence 'Ten years is a long time.'"
+  },
+  {
+   "q": 12,
+   "question": "Find the error in the sentence: My hair are black.",
+   "answer": "are",
+   "rule": "'Hair' meaning the mass on the head is uncountable and takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "My hair are black."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Hair' meaning the mass on the head is uncountable and takes 'is'; corrected sentence 'My hair is black.'"
+  },
+  {
+   "q": 13,
+   "question": "Find the error in the sentence: He gave me many informations.",
+   "answer": "informations",
+   "rule": "'Information' is uncountable and has no plural '-s'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He gave me many informations."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Information' is uncountable and has no plural '-s'; corrected sentence 'He gave me many information.'"
+  },
+  {
+   "q": 14,
+   "question": "Find the error in the sentence: She is more taller than me.",
+   "answer": "more",
+   "rule": "'Taller' already marks the comparative, so 'more' must be dropped",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She is more taller than me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Taller' already marks the comparative, so 'more' must be dropped; corrected sentence 'She is taller than me.'"
+  },
+  {
+   "q": 15,
+   "question": "Find the error in the sentence: He is the most tallest boy.",
+   "answer": "most",
+   "rule": "'Tallest' already marks the superlative, so 'most' must be dropped",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He is the most tallest boy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Tallest' already marks the superlative, so 'most' must be dropped; corrected sentence 'He is the tallest boy.'"
+  },
+  {
+   "q": 16,
+   "question": "Find the error in the sentence: This is the bestest book.",
+   "answer": "bestest",
+   "rule": "'Best' is already the superlative of 'good', so no '-est' is added to it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "This is the bestest book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Best' is already the superlative of 'good', so no '-est' is added to it; corrected sentence 'This is the best book.'"
+  },
+  {
+   "q": 17,
+   "question": "Find the error in the sentence: He runs very fastly.",
+   "answer": "fastly",
+   "rule": "'Fast' is itself an adverb, and 'fastly' is not an English word",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He runs very fastly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Fast' is itself an adverb, and 'fastly' is not an English word; corrected sentence 'He runs very fast.'"
+  },
+  {
+   "q": 18,
+   "question": "Find the error in the sentence: She sings very good.",
+   "answer": "good",
+   "rule": "A verb is modified by the adverb 'well', not by the adjective 'good'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She sings very good."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A verb is modified by the adverb 'well', not by the adjective 'good'; corrected sentence 'She sings very well.'"
+  },
+  {
+   "q": 19,
+   "question": "Find the error in the sentence: He is senior than me.",
+   "answer": "than",
+   "rule": "'Senior' takes 'to' and not 'than' in the comparison",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is senior than me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Senior' takes 'to' and not 'than' in the comparison; corrected sentence 'He is senior to me.'"
+  },
+  {
+   "q": 20,
+   "question": "Find the error in the sentence: She is interested on painting.",
+   "answer": "on",
+   "rule": "The fixed pair is 'interested in', so 'on' cannot follow it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "She is interested on painting."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The fixed pair is 'interested in', so 'on' cannot follow it; corrected sentence 'She is interested in painting.'"
+  },
+  {
+   "q": 21,
+   "question": "Find the error in the sentence: I prefer coffee than tea.",
+   "answer": "than",
+   "rule": "'Prefer' takes 'to' for the second choice, not 'than'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "I prefer coffee than tea."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Prefer' takes 'to' for the second choice, not 'than'; corrected sentence 'I prefer coffee to tea.'"
+  },
+  {
+   "q": 22,
+   "question": "Find the error in the sentence: He is married with a doctor.",
+   "answer": "with",
+   "rule": "The fixed pair is 'married to' a person",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is married with a doctor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The fixed pair is 'married to' a person; corrected sentence 'He is married to a doctor.'"
+  },
+  {
+   "q": 23,
+   "question": "Find the error in the sentence: She is angry on me.",
+   "answer": "on",
+   "rule": "'Angry' takes 'with' or 'at' before a person, never 'on'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "She is angry on me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Angry' takes 'with' or 'at' before a person, never 'on'; corrected sentence 'She is angry with me.'"
+  },
+  {
+   "q": 24,
+   "question": "Find the error in the sentence: He is capable to solve the problem.",
+   "answer": "to",
+   "rule": "'Capable' takes 'of' and a gerund: capable of solving",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is capable to solve the problem."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Capable' takes 'of' and a gerund: capable of solving; corrected sentence 'He is capable of solve the problem.'"
+  },
+  {
+   "q": 25,
+   "question": "Find the error in the sentence: He is afraid from dogs.",
+   "answer": "from",
+   "rule": "The fixed pair is 'afraid of'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is afraid from dogs."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The fixed pair is 'afraid of'; corrected sentence 'He is afraid of dogs.'"
+  },
+  {
+   "q": 26,
+   "question": "Find the error in the sentence: He is suffering with fever.",
+   "answer": "with",
+   "rule": "The fixed pair is 'suffering from' an illness",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is suffering with fever."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The fixed pair is 'suffering from' an illness; corrected sentence 'He is suffering from fever.'"
+  },
+  {
+   "q": 27,
+   "question": "Find the error in the sentence: I am used to get up early.",
+   "answer": "get",
+   "rule": "'Used to' meaning accustomed takes a gerund, 'getting'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I am used to get up early."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Used to' meaning accustomed takes a gerund, 'getting'; corrected sentence 'I am used to getting up early.'"
+  },
+  {
+   "q": 28,
+   "question": "Find the error in the sentence: He is looking forward to meet you.",
+   "answer": "meet",
+   "rule": "The 'to' of 'look forward to' is a preposition, so a gerund follows",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He is looking forward to meet you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The 'to' of 'look forward to' is a preposition, so a gerund follows; corrected sentence 'He is looking forward to meeting you.'"
+  },
+  {
+   "q": 29,
+   "question": "Find the error in the sentence: He avoided to answer the question.",
+   "answer": "to",
+   "rule": "'Avoid' takes a gerund, so 'answering' follows it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He avoided to answer the question."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Avoid' takes a gerund, so 'answering' follows it; corrected sentence 'He avoided answering answer the question.'"
+  },
+  {
+   "q": 30,
+   "question": "Find the error in the sentence: I have been living here since five years.",
+   "answer": "since",
+   "rule": "'Since' marks a point of time, and a length of time takes 'for'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "I have been living here since five years."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Since' marks a point of time, and a length of time takes 'for'; corrected sentence 'I have been living here for five years.'"
+  },
+  {
+   "q": 31,
+   "question": "Find the error in the sentence: He has been working here for 2010.",
+   "answer": "for",
+   "rule": "A point of time such as a year takes 'since'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He has been working here for 2010."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A point of time such as a year takes 'since'; corrected sentence 'He has been working here since 2010.'"
+  },
+  {
+   "q": 32,
+   "question": "Find the error in the sentence: She returned back from Delhi.",
+   "answer": "back",
+   "rule": "'Return' already means to come back, so 'back' repeats it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She returned back from Delhi."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Return' already means to come back, so 'back' repeats it; corrected sentence 'She returned from Delhi.'"
+  },
+  {
+   "q": 33,
+   "question": "Find the error in the sentence: Please repeat again the question.",
+   "answer": "again",
+   "rule": "'Repeat' already carries the sense of doing it again",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "Please repeat again the question."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Repeat' already carries the sense of doing it again; corrected sentence 'Please repeat the question.'"
+  },
+  {
+   "q": 34,
+   "question": "Find the error in the sentence: He entered into the room.",
+   "answer": "into",
+   "rule": "'Enter' takes its object directly and needs no 'into' for a place",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He entered into the room."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Enter' takes its object directly and needs no 'into' for a place; corrected sentence 'He entered the room.'"
+  },
+  {
+   "q": 35,
+   "question": "Find the error in the sentence: Let us discuss about the matter.",
+   "answer": "about",
+   "rule": "'Discuss' takes its object directly, so 'about' must go",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "Let us discuss about the matter."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Discuss' takes its object directly, so 'about' must go; corrected sentence 'Let us discuss the matter.'"
+  },
+  {
+   "q": 36,
+   "question": "Find the error in the sentence: I ordered for a pizza.",
+   "answer": "for",
+   "rule": "'Order' takes the thing ordered without 'for'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I ordered for a pizza."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Order' takes the thing ordered without 'for'; corrected sentence 'I ordered a pizza.'"
+  },
+  {
+   "q": 37,
+   "question": "Find the error in the sentence: He resembles to his father.",
+   "answer": "to",
+   "rule": "'Resemble' is a transitive verb and needs no preposition",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He resembles to his father."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Resemble' is a transitive verb and needs no preposition; corrected sentence 'He resembles his father.'"
+  },
+  {
+   "q": 38,
+   "question": "Find the error in the sentence: I am going to home.",
+   "answer": "to",
+   "rule": "'Home' after a verb of motion needs no preposition before it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I am going to home."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Home' after a verb of motion needs no preposition before it; corrected sentence 'I am going home.'"
+  },
+  {
+   "q": 39,
+   "question": "Find the error in the sentence: She has gone to abroad.",
+   "answer": "to",
+   "rule": "'Abroad' is an adverb of place and takes no preposition",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She has gone to abroad."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Abroad' is an adverb of place and takes no preposition; corrected sentence 'She has gone abroad.'"
+  },
+  {
+   "q": 40,
+   "question": "Find the error in the sentence: I have less books than him.",
+   "answer": "less",
+   "rule": "Countable 'books' takes 'fewer', and 'less' belongs to uncountable nouns",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I have less books than him."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Countable 'books' takes 'fewer', and 'less' belongs to uncountable nouns; corrected sentence 'I have fewer books than him.'"
+  },
+  {
+   "q": 41,
+   "question": "Find the error in the sentence: She gave me some advices.",
+   "answer": "advices",
+   "rule": "'Advice' is uncountable and keeps one form",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She gave me some advices."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Advice' is uncountable and keeps one form; corrected sentence 'She gave me some advice.'"
+  },
+  {
+   "q": 42,
+   "question": "Find the error in the sentence: There is many people in the park.",
+   "answer": "is",
+   "rule": "The real subject after 'there' is the plural 'many people', which takes 'are'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "There is many people in the park."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The real subject after 'there' is the plural 'many people', which takes 'are'; corrected sentence 'There are many people in the park.'"
+  },
+  {
+   "q": 43,
+   "question": "Find the error in the sentence: There are a book on the table.",
+   "answer": "are",
+   "rule": "The real subject after 'there' is the singular 'a book', which takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "There are a book on the table."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The real subject after 'there' is the singular 'a book', which takes 'is'; corrected sentence 'There is a book on the table.'"
+  },
+  {
+   "q": 44,
+   "question": "Find the error in the sentence: He do his homework daily.",
+   "answer": "do",
+   "rule": "The main verb with a third person singular subject takes '-es', 'does'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "He do his homework daily."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The main verb with a third person singular subject takes '-es', 'does'; corrected sentence 'He does his homework daily.'"
+  },
+  {
+   "q": 45,
+   "question": "Find the error in the sentence: She have been waiting for you.",
+   "answer": "have",
+   "rule": "The perfect auxiliary with 'she' is 'has'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "She have been waiting for you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The perfect auxiliary with 'she' is 'has'; corrected sentence 'She has been waiting for you.'"
+  },
+  {
+   "q": 46,
+   "question": "Find the error in the sentence: They has finished the work.",
+   "answer": "has",
+   "rule": "The plural subject 'they' takes the auxiliary 'have'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "They has finished the work."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'they' takes the auxiliary 'have'; corrected sentence 'They have finished the work.'"
+  },
+  {
+   "q": 47,
+   "question": "Find the error in the sentence: I has two brothers.",
+   "answer": "has",
+   "rule": "The subject 'I' takes 'have' both as a main verb and as an auxiliary",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "I has two brothers."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The subject 'I' takes 'have' both as a main verb and as an auxiliary; corrected sentence 'I have two brothers.'"
+  },
+  {
+   "q": 48,
+   "question": "Find the error in the sentence: He can plays the guitar.",
+   "answer": "plays",
+   "rule": "A modal such as 'can' is followed by the bare infinitive 'play'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He can plays the guitar."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A modal such as 'can' is followed by the bare infinitive 'play'; corrected sentence 'He can play the guitar.'"
+  },
+  {
+   "q": 49,
+   "question": "Find the error in the sentence: She must goes to school.",
+   "answer": "goes",
+   "rule": "After 'must' the verb stays in its base form 'go'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She must goes to school."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: After 'must' the verb stays in its base form 'go'; corrected sentence 'She must go to school.'"
+  },
+  {
+   "q": 50,
+   "question": "Find the error in the sentence: He did not went to the market.",
+   "answer": "went",
+   "rule": "After 'did not' the verb returns to its base form 'go'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He did not went to the market."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: After 'did not' the verb returns to its base form 'go'; corrected sentence 'He did not go to the market.'"
+  },
+  {
+   "q": 51,
+   "question": "Find the error in the sentence: I have saw that film.",
+   "answer": "saw",
+   "rule": "The perfect tense needs the past participle 'seen'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I have saw that film."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The perfect tense needs the past participle 'seen'; corrected sentence 'I have seen that film.'"
+  },
+  {
+   "q": 52,
+   "question": "Find the error in the sentence: He has ate his lunch.",
+   "answer": "ate",
+   "rule": "The perfect tense needs the past participle 'eaten'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He has ate his lunch."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The perfect tense needs the past participle 'eaten'; corrected sentence 'He has eaten his lunch.'"
+  },
+  {
+   "q": 53,
+   "question": "Find the error in the sentence: She has wrote a letter.",
+   "answer": "wrote",
+   "rule": "The perfect tense needs the past participle 'written'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She has wrote a letter."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The perfect tense needs the past participle 'written'; corrected sentence 'She has written a letter.'"
+  },
+  {
+   "q": 54,
+   "question": "Find the error in the sentence: He had went home before I arrived.",
+   "answer": "went",
+   "rule": "The past perfect is 'had gone', not 'had went'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He had went home before I arrived."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The past perfect is 'had gone', not 'had went'; corrected sentence 'He had gone home before I arrived.'"
+  },
+  {
+   "q": 55,
+   "question": "Find the error in the sentence: I am knowing the truth.",
+   "answer": "knowing",
+   "rule": "'Know' is a state verb and is not used in the continuous form",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I am knowing the truth."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Know' is a state verb and is not used in the continuous form; corrected sentence 'I am know the truth.'"
+  },
+  {
+   "q": 56,
+   "question": "Find the error in the sentence: She is having two cars.",
+   "answer": "having",
+   "rule": "Possession is stated with the simple present 'has', not 'is having'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She is having two cars."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Possession is stated with the simple present 'has', not 'is having'; corrected sentence 'She has two cars.'"
+  },
+  {
+   "q": 57,
+   "question": "Find the error in the sentence: We was watching a movie.",
+   "answer": "was",
+   "rule": "The plural subject 'we' takes 'were'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "We was watching a movie."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'we' takes 'were'; corrected sentence 'We were watching a movie.'"
+  },
+  {
+   "q": 58,
+   "question": "Find the error in the sentence: The flowers is beautiful.",
+   "answer": "is",
+   "rule": "The plural subject 'flowers' takes 'are'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "The flowers is beautiful."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'flowers' takes 'are'; corrected sentence 'The flowers are beautiful.'"
+  },
+  {
+   "q": 59,
+   "question": "Find the error in the sentence: He have a lot of money.",
+   "answer": "have",
+   "rule": "The third person singular 'he' takes 'has'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "He have a lot of money."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The third person singular 'he' takes 'has'; corrected sentence 'He has a lot of money.'"
+  },
+  {
+   "q": 60,
+   "question": "Find the error in the sentence: She don't like coffee.",
+   "answer": "don't",
+   "rule": "The negative with 'she' is 'does not', shortened to 'doesn't'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "She don't like coffee."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The negative with 'she' is 'does not', shortened to 'doesn't'; corrected sentence \"She doesn't like coffee.\""
+  },
+  {
+   "q": 61,
+   "question": "Find the error in the sentence: I doesn't know his name.",
+   "answer": "doesn't",
+   "rule": "The negative with 'I' is 'do not', shortened to 'don't'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "I doesn't know his name."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The negative with 'I' is 'do not', shortened to 'don't'; corrected sentence \"I don't know his name.\""
+  },
+  {
+   "q": 62,
+   "question": "Find the error in the sentence: They doesn't play cricket.",
+   "answer": "doesn't",
+   "rule": "The negative with 'they' is 'do not', shortened to 'don't'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "They doesn't play cricket."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The negative with 'they' is 'do not', shortened to 'don't'; corrected sentence \"They don't play cricket.\""
+  },
+  {
+   "q": 63,
+   "question": "Find the error in the sentence: My hairs are very long.",
+   "answer": "hairs",
+   "rule": "'Hair' is uncountable, so it has no plural 'hairs' here",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "My hairs are very long."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Hair' is uncountable, so it has no plural 'hairs' here; corrected sentence 'My hair are very long.'"
+  },
+  {
+   "q": 64,
+   "question": "Find the error in the sentence: She gave me many information.",
+   "answer": "many",
+   "rule": "Uncountable 'information' takes 'much', not the countable 'many'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She gave me many information."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Uncountable 'information' takes 'much', not the countable 'many'; corrected sentence 'She gave me much information.'"
+  },
+  {
+   "q": 65,
+   "question": "Find the error in the sentence: Neither he nor his friends was present.",
+   "answer": "was",
+   "rule": "With 'neither ... nor' the verb agrees with the nearer subject 'friends'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Neither he nor his friends was present."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: With 'neither ... nor' the verb agrees with the nearer subject 'friends'; corrected sentence 'Neither he nor his friends were present.'"
+  },
+  {
+   "q": 66,
+   "question": "Find the error in the sentence: This is more worse than that.",
+   "answer": "more",
+   "rule": "'Worse' is already comparative, so 'more' must be dropped",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "This is more worse than that."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Worse' is already comparative, so 'more' must be dropped; corrected sentence 'This is worse than that.'"
+  },
+  {
+   "q": 67,
+   "question": "Find the error in the sentence: He is the eldest of the two brothers.",
+   "answer": "eldest",
+   "rule": "Only two persons are compared, and that takes 'elder', not 'eldest'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He is the eldest of the two brothers."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Only two persons are compared, and that takes 'elder', not 'eldest'; corrected sentence 'He is the elder of the two brothers.'"
+  },
+  {
+   "q": 68,
+   "question": "Find the error in the sentence: I have been ill since two days.",
+   "answer": "since",
+   "rule": "A length of time such as two days takes 'for'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "I have been ill since two days."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A length of time such as two days takes 'for'; corrected sentence 'I have been ill for two days.'"
+  },
+  {
+   "q": 69,
+   "question": "Find the error in the sentence: He did not came to the party.",
+   "answer": "came",
+   "rule": "After 'did not' the verb stays in the base form 'come'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He did not came to the party."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: After 'did not' the verb stays in the base form 'come'; corrected sentence 'He did not come to the party.'"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Find the error in the sentence: He do not like tea.",
+   "answer": "do",
+   "rule": "'He' is third person singular, so the auxiliary takes the -es form, 'does'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "He do not like tea."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'He' is third person singular, so the auxiliary takes the -es form, 'does'; corrected sentence 'He does not like tea.'"
+  },
+  {
+   "q": 1,
+   "question": "Find the error in the sentence: She have a new car.",
+   "answer": "have",
+   "rule": "'She' is third person singular, so 'have' becomes 'has'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "She have a new car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'She' is third person singular, so 'have' becomes 'has'; corrected sentence 'She has a new car.'"
+  },
+  {
+   "q": 2,
+   "question": "Find the error in the sentence: They was late for school.",
+   "answer": "was",
+   "rule": "The plural subject 'they' takes 'were', not 'was'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "They was late for school."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'they' takes 'were', not 'was'; corrected sentence 'They were late for school.'"
+  },
+  {
+   "q": 3,
+   "question": "Find the error in the sentence: I is a student.",
+   "answer": "is",
+   "rule": "The first person subject 'I' is the one subject that takes 'am'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "I is a student."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The first person subject 'I' is the one subject that takes 'am'; corrected sentence 'I am a student.'"
+  },
+  {
+   "q": 4,
+   "question": "Find the error in the sentence: The boys is playing football.",
+   "answer": "is",
+   "rule": "The plural subject 'boys' takes the plural auxiliary 'are'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "The boys is playing football."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'boys' takes the plural auxiliary 'are'; corrected sentence 'The boys are playing football.'"
+  },
+  {
+   "q": 5,
+   "question": "Find the error in the sentence: He don't know the answer.",
+   "answer": "don't",
+   "rule": "'He' needs the singular negative 'does not', shortened to 'doesn't'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "He don't know the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'He' needs the singular negative 'does not', shortened to 'doesn't'; corrected sentence \"He doesn't know the answer.\""
+  },
+  {
+   "q": 6,
+   "question": "Find the error in the sentence: One of my friend is here.",
+   "answer": "friend",
+   "rule": "'One of' is followed by a plural noun, so 'friend' becomes 'friends'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "One of my friend is here."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'One of' is followed by a plural noun, so 'friend' becomes 'friends'; corrected sentence 'One of my friends is here.'"
+  },
+  {
+   "q": 7,
+   "question": "Find the error in the sentence: Each of the boys have a pen.",
+   "answer": "have",
+   "rule": "'Each' is singular, so the verb stays singular as 'has'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Each of the boys have a pen."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Each' is singular, so the verb stays singular as 'has'; corrected sentence 'Each of the boys has a pen.'"
+  },
+  {
+   "q": 8,
+   "question": "Find the error in the sentence: Neither of them are ready.",
+   "answer": "are",
+   "rule": "'Neither' stands alone as a singular subject and takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Neither of them are ready."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Neither' stands alone as a singular subject and takes 'is'; corrected sentence 'Neither of them is ready.'"
+  },
+  {
+   "q": 9,
+   "question": "Find the error in the sentence: The number of students are large.",
+   "answer": "are",
+   "rule": "'The number of' is the subject and is singular, unlike 'a number of'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "The number of students are large."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'The number of' is the subject and is singular, unlike 'a number of'; corrected sentence 'The number of students is large.'"
+  },
+  {
+   "q": 10,
+   "question": "Find the error in the sentence: Mathematics are my favourite subject.",
+   "answer": "are",
+   "rule": "Names of subjects such as mathematics behave as a singular subject",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Mathematics are my favourite subject."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Names of subjects such as mathematics behave as a singular subject; corrected sentence 'Mathematics is my favourite subject.'"
+  },
+  {
+   "q": 11,
+   "question": "Find the error in the sentence: Ten years are a long time.",
+   "answer": "are",
+   "rule": "A span of time is thought of as one block, so it takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Ten years are a long time."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A span of time is thought of as one block, so it takes 'is'; corrected sentence 'Ten years is a long time.'"
+  },
+  {
+   "q": 12,
+   "question": "Find the error in the sentence: My hair are black.",
+   "answer": "are",
+   "rule": "'Hair' meaning the mass on the head is uncountable and takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "My hair are black."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Hair' meaning the mass on the head is uncountable and takes 'is'; corrected sentence 'My hair is black.'"
+  },
+  {
+   "q": 13,
+   "question": "Find the error in the sentence: He gave me many informations.",
+   "answer": "informations",
+   "rule": "'Information' is uncountable and has no plural '-s'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He gave me many informations."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Information' is uncountable and has no plural '-s'; corrected sentence 'He gave me many information.'"
+  },
+  {
+   "q": 14,
+   "question": "Find the error in the sentence: She is more taller than me.",
+   "answer": "more",
+   "rule": "'Taller' already marks the comparative, so 'more' must be dropped",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She is more taller than me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Taller' already marks the comparative, so 'more' must be dropped; corrected sentence 'She is taller than me.'"
+  },
+  {
+   "q": 15,
+   "question": "Find the error in the sentence: He is the most tallest boy.",
+   "answer": "most",
+   "rule": "'Tallest' already marks the superlative, so 'most' must be dropped",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He is the most tallest boy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Tallest' already marks the superlative, so 'most' must be dropped; corrected sentence 'He is the tallest boy.'"
+  },
+  {
+   "q": 16,
+   "question": "Find the error in the sentence: This is the bestest book.",
+   "answer": "bestest",
+   "rule": "'Best' is already the superlative of 'good', so no '-est' is added to it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "This is the bestest book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Best' is already the superlative of 'good', so no '-est' is added to it; corrected sentence 'This is the best book.'"
+  },
+  {
+   "q": 17,
+   "question": "Find the error in the sentence: He runs very fastly.",
+   "answer": "fastly",
+   "rule": "'Fast' is itself an adverb, and 'fastly' is not an English word",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He runs very fastly."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Fast' is itself an adverb, and 'fastly' is not an English word; corrected sentence 'He runs very fast.'"
+  },
+  {
+   "q": 18,
+   "question": "Find the error in the sentence: She sings very good.",
+   "answer": "good",
+   "rule": "A verb is modified by the adverb 'well', not by the adjective 'good'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She sings very good."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A verb is modified by the adverb 'well', not by the adjective 'good'; corrected sentence 'She sings very well.'"
+  },
+  {
+   "q": 19,
+   "question": "Find the error in the sentence: He is senior than me.",
+   "answer": "than",
+   "rule": "'Senior' takes 'to' and not 'than' in the comparison",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is senior than me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Senior' takes 'to' and not 'than' in the comparison; corrected sentence 'He is senior to me.'"
+  },
+  {
+   "q": 20,
+   "question": "Find the error in the sentence: She is interested on painting.",
+   "answer": "on",
+   "rule": "The fixed pair is 'interested in', so 'on' cannot follow it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "She is interested on painting."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The fixed pair is 'interested in', so 'on' cannot follow it; corrected sentence 'She is interested in painting.'"
+  },
+  {
+   "q": 21,
+   "question": "Find the error in the sentence: I prefer coffee than tea.",
+   "answer": "than",
+   "rule": "'Prefer' takes 'to' for the second choice, not 'than'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "I prefer coffee than tea."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Prefer' takes 'to' for the second choice, not 'than'; corrected sentence 'I prefer coffee to tea.'"
+  },
+  {
+   "q": 22,
+   "question": "Find the error in the sentence: He is married with a doctor.",
+   "answer": "with",
+   "rule": "The fixed pair is 'married to' a person",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is married with a doctor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The fixed pair is 'married to' a person; corrected sentence 'He is married to a doctor.'"
+  },
+  {
+   "q": 23,
+   "question": "Find the error in the sentence: She is angry on me.",
+   "answer": "on",
+   "rule": "'Angry' takes 'with' or 'at' before a person, never 'on'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "She is angry on me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Angry' takes 'with' or 'at' before a person, never 'on'; corrected sentence 'She is angry with me.'"
+  },
+  {
+   "q": 24,
+   "question": "Find the error in the sentence: He is capable to solve the problem.",
+   "answer": "to",
+   "rule": "'Capable' takes 'of' and a gerund: capable of solving",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is capable to solve the problem."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Capable' takes 'of' and a gerund: capable of solving; corrected sentence 'He is capable of solve the problem.'"
+  },
+  {
+   "q": 25,
+   "question": "Find the error in the sentence: He is afraid from dogs.",
+   "answer": "from",
+   "rule": "The fixed pair is 'afraid of'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is afraid from dogs."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The fixed pair is 'afraid of'; corrected sentence 'He is afraid of dogs.'"
+  },
+  {
+   "q": 26,
+   "question": "Find the error in the sentence: He is suffering with fever.",
+   "answer": "with",
+   "rule": "The fixed pair is 'suffering from' an illness",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He is suffering with fever."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The fixed pair is 'suffering from' an illness; corrected sentence 'He is suffering from fever.'"
+  },
+  {
+   "q": 27,
+   "question": "Find the error in the sentence: I am used to get up early.",
+   "answer": "get",
+   "rule": "'Used to' meaning accustomed takes a gerund, 'getting'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I am used to get up early."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Used to' meaning accustomed takes a gerund, 'getting'; corrected sentence 'I am used to getting up early.'"
+  },
+  {
+   "q": 28,
+   "question": "Find the error in the sentence: He is looking forward to meet you.",
+   "answer": "meet",
+   "rule": "The 'to' of 'look forward to' is a preposition, so a gerund follows",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He is looking forward to meet you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The 'to' of 'look forward to' is a preposition, so a gerund follows; corrected sentence 'He is looking forward to meeting you.'"
+  },
+  {
+   "q": 29,
+   "question": "Find the error in the sentence: He avoided to answer the question.",
+   "answer": "to",
+   "rule": "'Avoid' takes a gerund, so 'answering' follows it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He avoided to answer the question."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Avoid' takes a gerund, so 'answering' follows it; corrected sentence 'He avoided answering answer the question.'"
+  },
+  {
+   "q": 30,
+   "question": "Find the error in the sentence: I have been living here since five years.",
+   "answer": "since",
+   "rule": "'Since' marks a point of time, and a length of time takes 'for'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "I have been living here since five years."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Since' marks a point of time, and a length of time takes 'for'; corrected sentence 'I have been living here for five years.'"
+  },
+  {
+   "q": 31,
+   "question": "Find the error in the sentence: He has been working here for 2010.",
+   "answer": "for",
+   "rule": "A point of time such as a year takes 'since'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "He has been working here for 2010."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A point of time such as a year takes 'since'; corrected sentence 'He has been working here since 2010.'"
+  },
+  {
+   "q": 32,
+   "question": "Find the error in the sentence: She returned back from Delhi.",
+   "answer": "back",
+   "rule": "'Return' already means to come back, so 'back' repeats it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She returned back from Delhi."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Return' already means to come back, so 'back' repeats it; corrected sentence 'She returned from Delhi.'"
+  },
+  {
+   "q": 33,
+   "question": "Find the error in the sentence: Please repeat again the question.",
+   "answer": "again",
+   "rule": "'Repeat' already carries the sense of doing it again",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "Please repeat again the question."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Repeat' already carries the sense of doing it again; corrected sentence 'Please repeat the question.'"
+  },
+  {
+   "q": 34,
+   "question": "Find the error in the sentence: He entered into the room.",
+   "answer": "into",
+   "rule": "'Enter' takes its object directly and needs no 'into' for a place",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He entered into the room."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Enter' takes its object directly and needs no 'into' for a place; corrected sentence 'He entered the room.'"
+  },
+  {
+   "q": 35,
+   "question": "Find the error in the sentence: Let us discuss about the matter.",
+   "answer": "about",
+   "rule": "'Discuss' takes its object directly, so 'about' must go",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "Let us discuss about the matter."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Discuss' takes its object directly, so 'about' must go; corrected sentence 'Let us discuss the matter.'"
+  },
+  {
+   "q": 36,
+   "question": "Find the error in the sentence: I ordered for a pizza.",
+   "answer": "for",
+   "rule": "'Order' takes the thing ordered without 'for'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I ordered for a pizza."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Order' takes the thing ordered without 'for'; corrected sentence 'I ordered a pizza.'"
+  },
+  {
+   "q": 37,
+   "question": "Find the error in the sentence: He resembles to his father.",
+   "answer": "to",
+   "rule": "'Resemble' is a transitive verb and needs no preposition",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He resembles to his father."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Resemble' is a transitive verb and needs no preposition; corrected sentence 'He resembles his father.'"
+  },
+  {
+   "q": 38,
+   "question": "Find the error in the sentence: I am going to home.",
+   "answer": "to",
+   "rule": "'Home' after a verb of motion needs no preposition before it",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I am going to home."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Home' after a verb of motion needs no preposition before it; corrected sentence 'I am going home.'"
+  },
+  {
+   "q": 39,
+   "question": "Find the error in the sentence: She has gone to abroad.",
+   "answer": "to",
+   "rule": "'Abroad' is an adverb of place and takes no preposition",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She has gone to abroad."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Abroad' is an adverb of place and takes no preposition; corrected sentence 'She has gone abroad.'"
+  },
+  {
+   "q": 40,
+   "question": "Find the error in the sentence: I have less books than him.",
+   "answer": "less",
+   "rule": "Countable 'books' takes 'fewer', and 'less' belongs to uncountable nouns",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I have less books than him."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Countable 'books' takes 'fewer', and 'less' belongs to uncountable nouns; corrected sentence 'I have fewer books than him.'"
+  },
+  {
+   "q": 41,
+   "question": "Find the error in the sentence: She gave me some advices.",
+   "answer": "advices",
+   "rule": "'Advice' is uncountable and keeps one form",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She gave me some advices."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Advice' is uncountable and keeps one form; corrected sentence 'She gave me some advice.'"
+  },
+  {
+   "q": 42,
+   "question": "Find the error in the sentence: There is many people in the park.",
+   "answer": "is",
+   "rule": "The real subject after 'there' is the plural 'many people', which takes 'are'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "There is many people in the park."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The real subject after 'there' is the plural 'many people', which takes 'are'; corrected sentence 'There are many people in the park.'"
+  },
+  {
+   "q": 43,
+   "question": "Find the error in the sentence: There are a book on the table.",
+   "answer": "are",
+   "rule": "The real subject after 'there' is the singular 'a book', which takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "There are a book on the table."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The real subject after 'there' is the singular 'a book', which takes 'is'; corrected sentence 'There is a book on the table.'"
+  },
+  {
+   "q": 44,
+   "question": "Find the error in the sentence: He do his homework daily.",
+   "answer": "do",
+   "rule": "The main verb with a third person singular subject takes '-es', 'does'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "He do his homework daily."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The main verb with a third person singular subject takes '-es', 'does'; corrected sentence 'He does his homework daily.'"
+  },
+  {
+   "q": 45,
+   "question": "Find the error in the sentence: She have been waiting for you.",
+   "answer": "have",
+   "rule": "The perfect auxiliary with 'she' is 'has'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "She have been waiting for you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The perfect auxiliary with 'she' is 'has'; corrected sentence 'She has been waiting for you.'"
+  },
+  {
+   "q": 46,
+   "question": "Find the error in the sentence: They has finished the work.",
+   "answer": "has",
+   "rule": "The plural subject 'they' takes the auxiliary 'have'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "They has finished the work."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'they' takes the auxiliary 'have'; corrected sentence 'They have finished the work.'"
+  },
+  {
+   "q": 47,
+   "question": "Find the error in the sentence: I has two brothers.",
+   "answer": "has",
+   "rule": "The subject 'I' takes 'have' both as a main verb and as an auxiliary",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "I has two brothers."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The subject 'I' takes 'have' both as a main verb and as an auxiliary; corrected sentence 'I have two brothers.'"
+  },
+  {
+   "q": 48,
+   "question": "Find the error in the sentence: He can plays the guitar.",
+   "answer": "plays",
+   "rule": "A modal such as 'can' is followed by the bare infinitive 'play'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He can plays the guitar."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A modal such as 'can' is followed by the bare infinitive 'play'; corrected sentence 'He can play the guitar.'"
+  },
+  {
+   "q": 49,
+   "question": "Find the error in the sentence: She must goes to school.",
+   "answer": "goes",
+   "rule": "After 'must' the verb stays in its base form 'go'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She must goes to school."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: After 'must' the verb stays in its base form 'go'; corrected sentence 'She must go to school.'"
+  },
+  {
+   "q": 50,
+   "question": "Find the error in the sentence: He did not went to the market.",
+   "answer": "went",
+   "rule": "After 'did not' the verb returns to its base form 'go'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He did not went to the market."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: After 'did not' the verb returns to its base form 'go'; corrected sentence 'He did not go to the market.'"
+  },
+  {
+   "q": 51,
+   "question": "Find the error in the sentence: I have saw that film.",
+   "answer": "saw",
+   "rule": "The perfect tense needs the past participle 'seen'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I have saw that film."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The perfect tense needs the past participle 'seen'; corrected sentence 'I have seen that film.'"
+  },
+  {
+   "q": 52,
+   "question": "Find the error in the sentence: He has ate his lunch.",
+   "answer": "ate",
+   "rule": "The perfect tense needs the past participle 'eaten'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He has ate his lunch."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The perfect tense needs the past participle 'eaten'; corrected sentence 'He has eaten his lunch.'"
+  },
+  {
+   "q": 53,
+   "question": "Find the error in the sentence: She has wrote a letter.",
+   "answer": "wrote",
+   "rule": "The perfect tense needs the past participle 'written'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She has wrote a letter."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The perfect tense needs the past participle 'written'; corrected sentence 'She has written a letter.'"
+  },
+  {
+   "q": 54,
+   "question": "Find the error in the sentence: He had went home before I arrived.",
+   "answer": "went",
+   "rule": "The past perfect is 'had gone', not 'had went'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He had went home before I arrived."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The past perfect is 'had gone', not 'had went'; corrected sentence 'He had gone home before I arrived.'"
+  },
+  {
+   "q": 55,
+   "question": "Find the error in the sentence: I am knowing the truth.",
+   "answer": "knowing",
+   "rule": "'Know' is a state verb and is not used in the continuous form",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "I am knowing the truth."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Know' is a state verb and is not used in the continuous form; corrected sentence 'I am know the truth.'"
+  },
+  {
+   "q": 56,
+   "question": "Find the error in the sentence: She is having two cars.",
+   "answer": "having",
+   "rule": "Possession is stated with the simple present 'has', not 'is having'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She is having two cars."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Possession is stated with the simple present 'has', not 'is having'; corrected sentence 'She has two cars.'"
+  },
+  {
+   "q": 57,
+   "question": "Find the error in the sentence: We was watching a movie.",
+   "answer": "was",
+   "rule": "The plural subject 'we' takes 'were'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "We was watching a movie."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'we' takes 'were'; corrected sentence 'We were watching a movie.'"
+  },
+  {
+   "q": 58,
+   "question": "Find the error in the sentence: The flowers is beautiful.",
+   "answer": "is",
+   "rule": "The plural subject 'flowers' takes 'are'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "The flowers is beautiful."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The plural subject 'flowers' takes 'are'; corrected sentence 'The flowers are beautiful.'"
+  },
+  {
+   "q": 59,
+   "question": "Find the error in the sentence: He have a lot of money.",
+   "answer": "have",
+   "rule": "The third person singular 'he' takes 'has'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "He have a lot of money."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The third person singular 'he' takes 'has'; corrected sentence 'He has a lot of money.'"
+  },
+  {
+   "q": 60,
+   "question": "Find the error in the sentence: She don't like coffee.",
+   "answer": "don't",
+   "rule": "The negative with 'she' is 'does not', shortened to 'doesn't'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "She don't like coffee."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The negative with 'she' is 'does not', shortened to 'doesn't'; corrected sentence \"She doesn't like coffee.\""
+  },
+  {
+   "q": 61,
+   "question": "Find the error in the sentence: I doesn't know his name.",
+   "answer": "doesn't",
+   "rule": "The negative with 'I' is 'do not', shortened to 'don't'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "I doesn't know his name."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The negative with 'I' is 'do not', shortened to 'don't'; corrected sentence \"I don't know his name.\""
+  },
+  {
+   "q": 62,
+   "question": "Find the error in the sentence: They doesn't play cricket.",
+   "answer": "doesn't",
+   "rule": "The negative with 'they' is 'do not', shortened to 'don't'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "They doesn't play cricket."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: The negative with 'they' is 'do not', shortened to 'don't'; corrected sentence \"They don't play cricket.\""
+  },
+  {
+   "q": 63,
+   "question": "Find the error in the sentence: My hairs are very long.",
+   "answer": "hairs",
+   "rule": "'Hair' is uncountable, so it has no plural 'hairs' here",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "My hairs are very long."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Hair' is uncountable, so it has no plural 'hairs' here; corrected sentence 'My hair are very long.'"
+  },
+  {
+   "q": 64,
+   "question": "Find the error in the sentence: She gave me many information.",
+   "answer": "many",
+   "rule": "Uncountable 'information' takes 'much', not the countable 'many'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "She gave me many information."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Uncountable 'information' takes 'much', not the countable 'many'; corrected sentence 'She gave me much information.'"
+  },
+  {
+   "q": 65,
+   "question": "Find the error in the sentence: Neither he nor his friends was present.",
+   "answer": "was",
+   "rule": "With 'neither ... nor' the verb agrees with the nearer subject 'friends'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (agreement row)",
+    "url": "",
+    "quote": "Neither he nor his friends was present."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: With 'neither ... nor' the verb agrees with the nearer subject 'friends'; corrected sentence 'Neither he nor his friends were present.'"
+  },
+  {
+   "q": 66,
+   "question": "Find the error in the sentence: This is more worse than that.",
+   "answer": "more",
+   "rule": "'Worse' is already comparative, so 'more' must be dropped",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "This is more worse than that."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: 'Worse' is already comparative, so 'more' must be dropped; corrected sentence 'This is worse than that.'"
+  },
+  {
+   "q": 67,
+   "question": "Find the error in the sentence: He is the eldest of the two brothers.",
+   "answer": "eldest",
+   "rule": "Only two persons are compared, and that takes 'elder', not 'eldest'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He is the eldest of the two brothers."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: Only two persons are compared, and that takes 'elder', not 'eldest'; corrected sentence 'He is the elder of the two brothers.'"
+  },
+  {
+   "q": 68,
+   "question": "Find the error in the sentence: I have been ill since two days.",
+   "answer": "since",
+   "rule": "A length of time such as two days takes 'for'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (pair row)",
+    "url": "",
+    "quote": "I have been ill since two days."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: A length of time such as two days takes 'for'; corrected sentence 'I have been ill for two days.'"
+  },
+  {
+   "q": 69,
+   "question": "Find the error in the sentence: He did not came to the party.",
+   "answer": "came",
+   "rule": "After 'did not' the verb stays in the base form 'come'",
+   "source": {
+    "title": "rule check: audit/verify1107.py (form row)",
+    "url": "",
+    "quote": "He did not came to the party."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the keyed word must change: After 'did not' the verb stays in the base form 'come'; corrected sentence 'He did not come to the party.'"
+  }
+ ]
+}

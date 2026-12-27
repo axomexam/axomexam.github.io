@@ -1,0 +1,2066 @@
+{
+ "batch": 1108,
+ "file": "data/exams/assam-police/general-english/fill-in-the-blanks/question-001.json",
+ "date": "2026-12-27",
+ "count": 79,
+ "mode": "each blank tested against the rule that fills it; time, article, agreement and quantity computed from the words beside the blank, collocations checked for a unique standard phrase",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Fill in the blank: She has been living here ___ 2010.",
+   "answer": "since",
+   "rule": "'Since' marks the point a period starts from, so a year takes it",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "She has been living here ___ 2010."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Since' marks the point a period starts from, so a year takes it; the filled sentence is 'She has been living here since 2010.'"
+  },
+  {
+   "q": 1,
+   "question": "Fill in the blank: He has been working in this office ___ five years.",
+   "answer": "for",
+   "rule": "A length of time takes 'for', so five years takes it",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "He has been working in this office ___ five years."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A length of time takes 'for', so five years takes it; the filled sentence is 'He has been working in this office for five years.'"
+  },
+  {
+   "q": 2,
+   "question": "Fill in the blank: We will meet ___ Monday.",
+   "answer": "on",
+   "rule": "A weekday takes 'on'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "We will meet ___ Monday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A weekday takes 'on'; the filled sentence is 'We will meet on Monday.'"
+  },
+  {
+   "q": 3,
+   "question": "Fill in the blank: The train arrives ___ 6 o'clock.",
+   "answer": "at",
+   "rule": "A clock time takes 'at'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "The train arrives ___ 6 o'clock."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A clock time takes 'at'; the filled sentence is \"The train arrives at 6 o'clock.\""
+  },
+  {
+   "q": 4,
+   "question": "Fill in the blank: He was born ___ 1995.",
+   "answer": "in",
+   "rule": "A year takes 'in' when no period is being measured from it",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "He was born ___ 1995."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A year takes 'in' when no period is being measured from it; the filled sentence is 'He was born in 1995.'"
+  },
+  {
+   "q": 5,
+   "question": "Fill in the blank: ___ Ganga is a holy river.",
+   "answer": "The",
+   "rule": "A river's name takes the definite article 'the'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (article row)",
+    "url": "",
+    "quote": "___ Ganga is a holy river."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A river's name takes the definite article 'the'; the filled sentence is 'The Ganga is a holy river.'"
+  },
+  {
+   "q": 6,
+   "question": "Fill in the blank: She is ___ honest girl.",
+   "answer": "an",
+   "rule": "'Honest' begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (article row)",
+    "url": "",
+    "quote": "She is ___ honest girl."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Honest' begins with a vowel sound, so it takes 'an'; the filled sentence is 'She is an honest girl.'"
+  },
+  {
+   "q": 7,
+   "question": "Fill in the blank: He is ___ university student.",
+   "answer": "a",
+   "rule": "'University' begins with the consonant sound 'yu', so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (article row)",
+    "url": "",
+    "quote": "He is ___ university student."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'University' begins with the consonant sound 'yu', so it takes 'a'; the filled sentence is 'He is a university student.'"
+  },
+  {
+   "q": 8,
+   "question": "Fill in the blank: ___ sun rises in the east.",
+   "answer": "The",
+   "rule": "There is one sun in the context, so it takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (article row)",
+    "url": "",
+    "quote": "___ sun rises in the east."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "There is one sun in the context, so it takes 'the'; the filled sentence is 'The sun rises in the east.'"
+  },
+  {
+   "q": 9,
+   "question": "Fill in the blank: Neither of the boys ___ present.",
+   "answer": "is",
+   "rule": "'Neither of' is a singular subject and takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Neither of the boys ___ present."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Neither of' is a singular subject and takes 'is'; the filled sentence is 'Neither of the boys is present.'"
+  },
+  {
+   "q": 10,
+   "question": "Fill in the blank: The police ___ investigating the case.",
+   "answer": "are",
+   "rule": "'Police' is treated as a plural noun and takes 'are'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "The police ___ investigating the case."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Police' is treated as a plural noun and takes 'are'; the filled sentence is 'The police are investigating the case.'"
+  },
+  {
+   "q": 11,
+   "question": "Fill in the blank: Each of the students ___ a book.",
+   "answer": "has",
+   "rule": "'Each of' is singular and takes 'has'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Each of the students ___ a book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Each of' is singular and takes 'has'; the filled sentence is 'Each of the students has a book.'"
+  },
+  {
+   "q": 12,
+   "question": "Fill in the blank: Both the sisters ___ passed the exam.",
+   "answer": "have",
+   "rule": "'Both' makes the subject plural, and the perfect takes 'have'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Both the sisters ___ passed the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Both' makes the subject plural, and the perfect takes 'have'; the filled sentence is 'Both the sisters have passed the exam.'"
+  },
+  {
+   "q": 13,
+   "question": "Fill in the blank: One of my friends ___ a doctor.",
+   "answer": "is",
+   "rule": "'One of' takes a plural noun but a singular verb, 'is'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "One of my friends ___ a doctor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'One of' takes a plural noun but a singular verb, 'is'; the filled sentence is 'One of my friends is a doctor.'"
+  },
+  {
+   "q": 14,
+   "question": "Fill in the blank: Many people ___ injured in the accident.",
+   "answer": "were",
+   "rule": "'Many people' is plural, and the past passive takes 'were'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Many people ___ injured in the accident."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Many people' is plural, and the past passive takes 'were'; the filled sentence is 'Many people were injured in the accident.'"
+  },
+  {
+   "q": 15,
+   "question": "Fill in the blank: I ___ swim when I was five years old.",
+   "answer": "could",
+   "rule": "The ability belongs to a past time, which 'could' marks",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "I ___ swim when I was five years old."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The ability belongs to a past time, which 'could' marks; the filled sentence is 'I could swim when I was five years old.'"
+  },
+  {
+   "q": 16,
+   "question": "Fill in the blank: You ___ obey the traffic rules.",
+   "answer": "must",
+   "rule": "A rule that binds everyone is stated with 'must'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "You ___ obey the traffic rules."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A rule that binds everyone is stated with 'must'; the filled sentence is 'You must obey the traffic rules.'"
+  },
+  {
+   "q": 17,
+   "question": "Fill in the blank: You ___ consult a doctor if the pain continues.",
+   "answer": "should",
+   "rule": "Advice about what is advisable takes 'should'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "You ___ consult a doctor if the pain continues."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Advice about what is advisable takes 'should'; the filled sentence is 'You should consult a doctor if the pain continues.'"
+  },
+  {
+   "q": 18,
+   "question": "Fill in the blank: You ___ not smoke here.",
+   "answer": "must",
+   "rule": "A prohibition put on the person addressed takes 'must'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "You ___ not smoke here."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A prohibition put on the person addressed takes 'must'; the filled sentence is 'You must not smoke here.'"
+  },
+  {
+   "q": 19,
+   "question": "Fill in the blank: If I were you, I ___ accept the offer.",
+   "answer": "would",
+   "rule": "An unreal condition in the present is answered with 'would'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "If I were you, I ___ accept the offer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An unreal condition in the present is answered with 'would'; the filled sentence is 'If I were you, I would accept the offer.'"
+  },
+  {
+   "q": 20,
+   "question": "Fill in the blank: He could not attend the meeting ___ he was ill.",
+   "answer": "because",
+   "rule": "The second clause gives the reason, which 'because' marks",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "He could not attend the meeting ___ he was ill."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The second clause gives the reason, which 'because' marks; the filled sentence is 'He could not attend the meeting because he was ill.'"
+  },
+  {
+   "q": 21,
+   "question": "Fill in the blank: ___ he is poor, he is honest.",
+   "answer": "Although",
+   "rule": "The two clauses are in contrast, which 'although' marks",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "___ he is poor, he is honest."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The two clauses are in contrast, which 'although' marks; the filled sentence is 'Although he is poor, he is honest.'"
+  },
+  {
+   "q": 22,
+   "question": "Fill in the blank: He is rich ___ unhappy.",
+   "answer": "but",
+   "rule": "Two qualities of one person are set against each other by 'but'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "He is rich ___ unhappy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Two qualities of one person are set against each other by 'but'; the filled sentence is 'He is rich but unhappy.'"
+  },
+  {
+   "q": 23,
+   "question": "Fill in the blank: Would you like tea ___ coffee?",
+   "answer": "or",
+   "rule": "A choice between two things is offered with 'or'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "Would you like tea ___ coffee?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A choice between two things is offered with 'or'; the filled sentence is 'Would you like tea or coffee?'"
+  },
+  {
+   "q": 24,
+   "question": "Fill in the blank: She sings ___ dances well.",
+   "answer": "and",
+   "rule": "Two things both done are joined by 'and'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "She sings ___ dances well."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Two things both done are joined by 'and'; the filled sentence is 'She sings and dances well.'"
+  },
+  {
+   "q": 25,
+   "question": "Fill in the blank: He is taller ___ his brother.",
+   "answer": "than",
+   "rule": "A comparison of unequals takes 'than'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is taller ___ his brother."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A comparison of unequals takes 'than'; the filled sentence is 'He is taller than his brother.'"
+  },
+  {
+   "q": 26,
+   "question": "Fill in the blank: She is senior ___ me.",
+   "answer": "to",
+   "rule": "'Senior' takes 'to' and not 'than'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "She is senior ___ me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Senior' takes 'to' and not 'than'; the filled sentence is 'She is senior to me.'"
+  },
+  {
+   "q": 27,
+   "question": "Fill in the blank: He is afraid ___ dogs.",
+   "answer": "of",
+   "rule": "The fixed pair is 'afraid of'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is afraid ___ dogs."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The fixed pair is 'afraid of'; the filled sentence is 'He is afraid of dogs.'"
+  },
+  {
+   "q": 28,
+   "question": "Fill in the blank: He is interested ___ music.",
+   "answer": "in",
+   "rule": "The fixed pair is 'interested in'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is interested ___ music."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The fixed pair is 'interested in'; the filled sentence is 'He is interested in music.'"
+  },
+  {
+   "q": 29,
+   "question": "Fill in the blank: She is good ___ mathematics.",
+   "answer": "at",
+   "rule": "The fixed pair is 'good at' a subject",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "She is good ___ mathematics."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The fixed pair is 'good at' a subject; the filled sentence is 'She is good at mathematics.'"
+  },
+  {
+   "q": 30,
+   "question": "Fill in the blank: I am angry ___ him for his behaviour.",
+   "answer": "with",
+   "rule": "'Angry with' a person is the fixed pair",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "I am angry ___ him for his behaviour."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Angry with' a person is the fixed pair; the filled sentence is 'I am angry with him for his behaviour.'"
+  },
+  {
+   "q": 31,
+   "question": "Fill in the blank: Thank you ___ your help.",
+   "answer": "for",
+   "rule": "Thanks are given 'for' the thing received",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "Thank you ___ your help."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Thanks are given 'for' the thing received; the filled sentence is 'Thank you for your help.'"
+  },
+  {
+   "q": 32,
+   "question": "Fill in the blank: He is suffering ___ fever.",
+   "answer": "from",
+   "rule": "Illness is suffered 'from', so the pair is 'suffering from'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is suffering ___ fever."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Illness is suffered 'from', so the pair is 'suffering from'; the filled sentence is 'He is suffering from fever.'"
+  },
+  {
+   "q": 33,
+   "question": "Fill in the blank: The book is ___ the table.",
+   "answer": "on",
+   "rule": "A thing resting on a surface is 'on' it",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "The book is ___ the table."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A thing resting on a surface is 'on' it; the filled sentence is 'The book is on the table.'"
+  },
+  {
+   "q": 34,
+   "question": "Fill in the blank: This novel was written ___ R.K. Narayan.",
+   "answer": "by",
+   "rule": "The doer of a passive verb is marked by 'by'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "This novel was written ___ R.K. Narayan."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The doer of a passive verb is marked by 'by'; the filled sentence is 'This novel was written by R.K. Narayan.'"
+  },
+  {
+   "q": 35,
+   "question": "Fill in the blank: The frog jumped ___ the pond.",
+   "answer": "into",
+   "rule": "Movement to the inside of something takes 'into'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "The frog jumped ___ the pond."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Movement to the inside of something takes 'into'; the filled sentence is 'The frog jumped into the pond.'"
+  },
+  {
+   "q": 36,
+   "question": "Fill in the blank: How ___ books do you have?",
+   "answer": "many",
+   "rule": "Countable 'books' takes 'many'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "How ___ books do you have?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Countable 'books' takes 'many'; the filled sentence is 'How many books do you have?'"
+  },
+  {
+   "q": 37,
+   "question": "Fill in the blank: How ___ money do you need?",
+   "answer": "much",
+   "rule": "Uncountable 'money' takes 'much'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "How ___ money do you need?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'money' takes 'much'; the filled sentence is 'How much money do you need?'"
+  },
+  {
+   "q": 38,
+   "question": "Fill in the blank: He has ___ money, so he cannot buy the car.",
+   "answer": "little",
+   "rule": "Uncountable money that is short takes 'little'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "He has ___ money, so he cannot buy the car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable money that is short takes 'little'; the filled sentence is 'He has little money, so he cannot buy the car.'"
+  },
+  {
+   "q": 39,
+   "question": "Fill in the blank: Would you like ___ sugar in your tea?",
+   "answer": "some",
+   "rule": "An offer of something takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "Would you like ___ sugar in your tea?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An offer of something takes 'some'; the filled sentence is 'Would you like some sugar in your tea?'"
+  },
+  {
+   "q": 40,
+   "question": "Fill in the blank: I don't have ___ money.",
+   "answer": "any",
+   "rule": "A negative sentence takes 'any'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "I don't have ___ money."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A negative sentence takes 'any'; the filled sentence is \"I don't have any money.\""
+  },
+  {
+   "q": 41,
+   "question": "Fill in the blank: He comes here ___ day.",
+   "answer": "every",
+   "rule": "A repeated routine is stated with 'every day'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "He comes here ___ day."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A repeated routine is stated with 'every day'; the filled sentence is 'He comes here every day.'"
+  },
+  {
+   "q": 42,
+   "question": "Fill in the blank: This is the boy ___ father is a doctor.",
+   "answer": "whose",
+   "rule": "Possession before a noun is marked by 'whose'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "This is the boy ___ father is a doctor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Possession before a noun is marked by 'whose'; the filled sentence is 'This is the boy whose father is a doctor.'"
+  },
+  {
+   "q": 43,
+   "question": "Fill in the blank: The man ___ I met yesterday was very kind.",
+   "answer": "whom",
+   "rule": "The object of the verb 'met' takes 'whom'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "The man ___ I met yesterday was very kind."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The object of the verb 'met' takes 'whom'; the filled sentence is 'The man whom I met yesterday was very kind.'"
+  },
+  {
+   "q": 44,
+   "question": "Fill in the blank: This is the book ___ I bought yesterday.",
+   "answer": "which",
+   "rule": "A thing, not a person, is referred to by 'which'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "This is the book ___ I bought yesterday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A thing, not a person, is referred to by 'which'; the filled sentence is 'This is the book which I bought yesterday.'"
+  },
+  {
+   "q": 45,
+   "question": "Fill in the blank: The girl ___ is singing is my sister.",
+   "answer": "who",
+   "rule": "The subject of 'is singing' takes 'who'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "The girl ___ is singing is my sister."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The subject of 'is singing' takes 'who'; the filled sentence is 'The girl who is singing is my sister.'"
+  },
+  {
+   "q": 46,
+   "question": "Fill in the blank: This is the house ___ he was born.",
+   "answer": "where",
+   "rule": "A place is referred to by 'where'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "This is the house ___ he was born."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A place is referred to by 'where'; the filled sentence is 'This is the house where he was born.'"
+  },
+  {
+   "q": 47,
+   "question": "Fill in the blank: I still remember the day ___ we first met.",
+   "answer": "when",
+   "rule": "A point of time is referred to by 'when'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "I still remember the day ___ we first met."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A point of time is referred to by 'when'; the filled sentence is 'I still remember the day when we first met.'"
+  },
+  {
+   "q": 48,
+   "question": "Fill in the blank: He failed ___ his carelessness.",
+   "answer": "because of",
+   "rule": "A noun phrase gives the reason, so the compound 'because of' is needed",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "He failed ___ his carelessness."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A noun phrase gives the reason, so the compound 'because of' is needed; the filled sentence is 'He failed because of his carelessness.'"
+  },
+  {
+   "q": 49,
+   "question": "Fill in the blank: He is different ___ his brother.",
+   "answer": "from",
+   "rule": "The fixed pair is 'different from'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is different ___ his brother."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The fixed pair is 'different from'; the filled sentence is 'He is different from his brother.'"
+  },
+  {
+   "q": 50,
+   "question": "Fill in the blank: He was charged ___ theft.",
+   "answer": "with",
+   "rule": "A charge laid on a person takes 'with'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He was charged ___ theft."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A charge laid on a person takes 'with'; the filled sentence is 'He was charged with theft.'"
+  },
+  {
+   "q": 51,
+   "question": "Fill in the blank: He was accused ___ theft.",
+   "answer": "of",
+   "rule": "An accusation laid on a person takes 'of'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He was accused ___ theft."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An accusation laid on a person takes 'of'; the filled sentence is 'He was accused of theft.'"
+  },
+  {
+   "q": 52,
+   "question": "Fill in the blank: I look forward ___ meeting you.",
+   "answer": "to",
+   "rule": "The 'to' of 'look forward to' is a preposition and takes a gerund",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "I look forward ___ meeting you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The 'to' of 'look forward to' is a preposition and takes a gerund; the filled sentence is 'I look forward to meeting you.'"
+  },
+  {
+   "q": 53,
+   "question": "Fill in the blank: She excels ___ mathematics.",
+   "answer": "in",
+   "rule": "Excellence in a subject is stated with 'excel in'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "She excels ___ mathematics."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Excellence in a subject is stated with 'excel in'; the filled sentence is 'She excels in mathematics.'"
+  },
+  {
+   "q": 54,
+   "question": "Fill in the blank: He gave ___ smoking last year.",
+   "answer": "up",
+   "rule": "Abandoning a habit is 'giving it up'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (phrase row)",
+    "url": "",
+    "quote": "He gave ___ smoking last year."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Abandoning a habit is 'giving it up'; the filled sentence is 'He gave up smoking last year.'"
+  },
+  {
+   "q": 55,
+   "question": "Fill in the blank: The meeting was called ___ due to the strike.",
+   "answer": "off",
+   "rule": "A cancelled event is 'called off'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (phrase row)",
+    "url": "",
+    "quote": "The meeting was called ___ due to the strike."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A cancelled event is 'called off'; the filled sentence is 'The meeting was called off due to the strike.'"
+  },
+  {
+   "q": 56,
+   "question": "Fill in the blank: Please carry ___ with your work.",
+   "answer": "on",
+   "rule": "Continuing is 'carrying on'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (phrase row)",
+    "url": "",
+    "quote": "Please carry ___ with your work."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Continuing is 'carrying on'; the filled sentence is 'Please carry on with your work.'"
+  },
+  {
+   "q": 57,
+   "question": "Fill in the blank: The fire broke ___ last night.",
+   "answer": "out",
+   "rule": "A fire starting suddenly 'breaks out'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (phrase row)",
+    "url": "",
+    "quote": "The fire broke ___ last night."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A fire starting suddenly 'breaks out'; the filled sentence is 'The fire broke out last night.'"
+  },
+  {
+   "q": 58,
+   "question": "Fill in the blank: The car crashed ___ a tree.",
+   "answer": "into",
+   "rule": "A collision with something takes 'into'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "The car crashed ___ a tree."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A collision with something takes 'into'; the filled sentence is 'The car crashed into a tree.'"
+  },
+  {
+   "q": 59,
+   "question": "Fill in the blank: ___ it rains, we will stay at home.",
+   "answer": "If",
+   "rule": "An open condition is introduced by 'if'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "___ it rains, we will stay at home."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An open condition is introduced by 'if'; the filled sentence is 'If it rains, we will stay at home.'"
+  },
+  {
+   "q": 60,
+   "question": "Fill in the blank: You will fail ___ you work hard.",
+   "answer": "unless",
+   "rule": "A condition that must be met is introduced by 'unless'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "You will fail ___ you work hard."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A condition that must be met is introduced by 'unless'; the filled sentence is 'You will fail unless you work hard.'"
+  },
+  {
+   "q": 61,
+   "question": "Fill in the blank: It was raining, ___ we cancelled the picnic.",
+   "answer": "so",
+   "rule": "The second clause gives the result, marked by 'so'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "It was raining, ___ we cancelled the picnic."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The second clause gives the result, marked by 'so'; the filled sentence is 'It was raining, so we cancelled the picnic.'"
+  },
+  {
+   "q": 62,
+   "question": "Fill in the blank: He is old ___ to drive a car.",
+   "answer": "enough",
+   "rule": "'Enough' follows the adjective and introduces the infinitive",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "He is old ___ to drive a car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Enough' follows the adjective and introduces the infinitive; the filled sentence is 'He is old enough to drive a car.'"
+  },
+  {
+   "q": 63,
+   "question": "Fill in the blank: The tea is ___ hot to drink.",
+   "answer": "too",
+   "rule": "'Too' sits before the adjective and means more than can be borne",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "The tea is ___ hot to drink."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Too' sits before the adjective and means more than can be borne; the filled sentence is 'The tea is too hot to drink.'"
+  },
+  {
+   "q": 64,
+   "question": "Fill in the blank: She is ___ beautiful.",
+   "answer": "very",
+   "rule": "A plain degree with no excess is 'very'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "She is ___ beautiful."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A plain degree with no excess is 'very'; the filled sentence is 'She is very beautiful.'"
+  },
+  {
+   "q": 65,
+   "question": "Fill in the blank: He is as tall ___ his father.",
+   "answer": "as",
+   "rule": "Equality in a comparison is stated with 'as ... as'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is as tall ___ his father."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Equality in a comparison is stated with 'as ... as'; the filled sentence is 'He is as tall as his father.'"
+  },
+  {
+   "q": 66,
+   "question": "Fill in the blank: She is the tallest ___ the class.",
+   "answer": "in",
+   "rule": "A superlative inside a group takes 'in'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "She is the tallest ___ the class."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A superlative inside a group takes 'in'; the filled sentence is 'She is the tallest in the class.'"
+  },
+  {
+   "q": 67,
+   "question": "Fill in the blank: There ___ many books on the shelf.",
+   "answer": "are",
+   "rule": "The real subject after 'there' is the plural 'many books'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "There ___ many books on the shelf."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The real subject after 'there' is the plural 'many books'; the filled sentence is 'There are many books on the shelf.'"
+  },
+  {
+   "q": 68,
+   "question": "Fill in the blank: Not only he but also his friends ___ guilty.",
+   "answer": "are",
+   "rule": "With 'not only ... but also' the verb agrees with the nearer subject 'friends'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Not only he but also his friends ___ guilty."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "With 'not only ... but also' the verb agrees with the nearer subject 'friends'; the filled sentence is 'Not only he but also his friends are guilty.'"
+  },
+  {
+   "q": 69,
+   "question": "Fill in the blank: The quality of the mangoes ___ good.",
+   "answer": "is",
+   "rule": "The subject is 'the quality', singular, and the mangoes is only its complement",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "The quality of the mangoes ___ good."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The subject is 'the quality', singular, and the mangoes is only its complement; the filled sentence is 'The quality of the mangoes is good.'"
+  },
+  {
+   "q": 70,
+   "question": "Fill in the blank: Mathematics ___ my favourite subject.",
+   "answer": "is",
+   "rule": "A subject name such as mathematics is singular",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Mathematics ___ my favourite subject."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A subject name such as mathematics is singular; the filled sentence is 'Mathematics is my favourite subject.'"
+  },
+  {
+   "q": 71,
+   "question": "Fill in the blank: Either of the two candidates ___ eligible.",
+   "answer": "is",
+   "rule": "'Either of' is a singular subject and takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Either of the two candidates ___ eligible."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Either of' is a singular subject and takes 'is'; the filled sentence is 'Either of the two candidates is eligible.'"
+  },
+  {
+   "q": 72,
+   "question": "Fill in the blank: Hardly had he arrived ___ the meeting started.",
+   "answer": "when",
+   "rule": "'Hardly' is followed by 'when' and not by 'than'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "Hardly had he arrived ___ the meeting started."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Hardly' is followed by 'when' and not by 'than'; the filled sentence is 'Hardly had he arrived when the meeting started.'"
+  },
+  {
+   "q": 73,
+   "question": "Fill in the blank: No sooner did he see the police ___ he ran away.",
+   "answer": "than",
+   "rule": "'No sooner' is followed by 'than'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "No sooner did he see the police ___ he ran away."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'No sooner' is followed by 'than'; the filled sentence is 'No sooner did he see the police than he ran away.'"
+  },
+  {
+   "q": 74,
+   "question": "Fill in the blank: If I ___ rich, I would help the poor.",
+   "answer": "were",
+   "rule": "An unreal present condition uses 'were' for every subject",
+   "source": {
+    "title": "rule check: audit/verify1108.py (subj row)",
+    "url": "",
+    "quote": "If I ___ rich, I would help the poor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An unreal present condition uses 'were' for every subject; the filled sentence is 'If I were rich, I would help the poor.'"
+  },
+  {
+   "q": 75,
+   "question": "Fill in the blank: He behaves as if he ___ a king.",
+   "answer": "were",
+   "rule": "'As if' describing something untrue takes 'were'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (subj row)",
+    "url": "",
+    "quote": "He behaves as if he ___ a king."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'As if' describing something untrue takes 'were'; the filled sentence is 'He behaves as if he were a king.'"
+  },
+  {
+   "q": 76,
+   "question": "Fill in the blank: I wish I ___ a bird.",
+   "answer": "were",
+   "rule": "A wish about an unreal present takes 'were'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (subj row)",
+    "url": "",
+    "quote": "I wish I ___ a bird."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A wish about an unreal present takes 'were'; the filled sentence is 'I wish I were a bird.'"
+  },
+  {
+   "q": 77,
+   "question": "Fill in the blank: Each boy and each girl ___ present.",
+   "answer": "was",
+   "rule": "'Each ... and each ...' stays singular and takes 'was'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Each boy and each girl ___ present."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Each ... and each ...' stays singular and takes 'was'; the filled sentence is 'Each boy and each girl was present.'"
+  },
+  {
+   "q": 78,
+   "question": "Fill in the blank: It is high time we ___ the truth.",
+   "answer": "told",
+   "rule": "'It is high time' is followed by the past form 'told'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (subj row)",
+    "url": "",
+    "quote": "It is high time we ___ the truth."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'It is high time' is followed by the past form 'told'; the filled sentence is 'It is high time we told the truth.'"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Fill in the blank: She has been living here ___ 2010.",
+   "answer": "since",
+   "rule": "'Since' marks the point a period starts from, so a year takes it",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "She has been living here ___ 2010."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Since' marks the point a period starts from, so a year takes it; the filled sentence is 'She has been living here since 2010.'"
+  },
+  {
+   "q": 1,
+   "question": "Fill in the blank: He has been working in this office ___ five years.",
+   "answer": "for",
+   "rule": "A length of time takes 'for', so five years takes it",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "He has been working in this office ___ five years."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A length of time takes 'for', so five years takes it; the filled sentence is 'He has been working in this office for five years.'"
+  },
+  {
+   "q": 2,
+   "question": "Fill in the blank: We will meet ___ Monday.",
+   "answer": "on",
+   "rule": "A weekday takes 'on'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "We will meet ___ Monday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A weekday takes 'on'; the filled sentence is 'We will meet on Monday.'"
+  },
+  {
+   "q": 3,
+   "question": "Fill in the blank: The train arrives ___ 6 o'clock.",
+   "answer": "at",
+   "rule": "A clock time takes 'at'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "The train arrives ___ 6 o'clock."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A clock time takes 'at'; the filled sentence is \"The train arrives at 6 o'clock.\""
+  },
+  {
+   "q": 4,
+   "question": "Fill in the blank: He was born ___ 1995.",
+   "answer": "in",
+   "rule": "A year takes 'in' when no period is being measured from it",
+   "source": {
+    "title": "rule check: audit/verify1108.py (time row)",
+    "url": "",
+    "quote": "He was born ___ 1995."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A year takes 'in' when no period is being measured from it; the filled sentence is 'He was born in 1995.'"
+  },
+  {
+   "q": 5,
+   "question": "Fill in the blank: ___ Ganga is a holy river.",
+   "answer": "The",
+   "rule": "A river's name takes the definite article 'the'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (article row)",
+    "url": "",
+    "quote": "___ Ganga is a holy river."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A river's name takes the definite article 'the'; the filled sentence is 'The Ganga is a holy river.'"
+  },
+  {
+   "q": 6,
+   "question": "Fill in the blank: She is ___ honest girl.",
+   "answer": "an",
+   "rule": "'Honest' begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (article row)",
+    "url": "",
+    "quote": "She is ___ honest girl."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Honest' begins with a vowel sound, so it takes 'an'; the filled sentence is 'She is an honest girl.'"
+  },
+  {
+   "q": 7,
+   "question": "Fill in the blank: He is ___ university student.",
+   "answer": "a",
+   "rule": "'University' begins with the consonant sound 'yu', so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (article row)",
+    "url": "",
+    "quote": "He is ___ university student."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'University' begins with the consonant sound 'yu', so it takes 'a'; the filled sentence is 'He is a university student.'"
+  },
+  {
+   "q": 8,
+   "question": "Fill in the blank: ___ sun rises in the east.",
+   "answer": "The",
+   "rule": "There is one sun in the context, so it takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (article row)",
+    "url": "",
+    "quote": "___ sun rises in the east."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "There is one sun in the context, so it takes 'the'; the filled sentence is 'The sun rises in the east.'"
+  },
+  {
+   "q": 9,
+   "question": "Fill in the blank: Neither of the boys ___ present.",
+   "answer": "is",
+   "rule": "'Neither of' is a singular subject and takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Neither of the boys ___ present."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Neither of' is a singular subject and takes 'is'; the filled sentence is 'Neither of the boys is present.'"
+  },
+  {
+   "q": 10,
+   "question": "Fill in the blank: The police ___ investigating the case.",
+   "answer": "are",
+   "rule": "'Police' is treated as a plural noun and takes 'are'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "The police ___ investigating the case."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Police' is treated as a plural noun and takes 'are'; the filled sentence is 'The police are investigating the case.'"
+  },
+  {
+   "q": 11,
+   "question": "Fill in the blank: Each of the students ___ a book.",
+   "answer": "has",
+   "rule": "'Each of' is singular and takes 'has'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Each of the students ___ a book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Each of' is singular and takes 'has'; the filled sentence is 'Each of the students has a book.'"
+  },
+  {
+   "q": 12,
+   "question": "Fill in the blank: Both the sisters ___ passed the exam.",
+   "answer": "have",
+   "rule": "'Both' makes the subject plural, and the perfect takes 'have'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Both the sisters ___ passed the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Both' makes the subject plural, and the perfect takes 'have'; the filled sentence is 'Both the sisters have passed the exam.'"
+  },
+  {
+   "q": 13,
+   "question": "Fill in the blank: One of my friends ___ a doctor.",
+   "answer": "is",
+   "rule": "'One of' takes a plural noun but a singular verb, 'is'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "One of my friends ___ a doctor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'One of' takes a plural noun but a singular verb, 'is'; the filled sentence is 'One of my friends is a doctor.'"
+  },
+  {
+   "q": 14,
+   "question": "Fill in the blank: Many people ___ injured in the accident.",
+   "answer": "were",
+   "rule": "'Many people' is plural, and the past passive takes 'were'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Many people ___ injured in the accident."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Many people' is plural, and the past passive takes 'were'; the filled sentence is 'Many people were injured in the accident.'"
+  },
+  {
+   "q": 15,
+   "question": "Fill in the blank: I ___ swim when I was five years old.",
+   "answer": "could",
+   "rule": "The ability belongs to a past time, which 'could' marks",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "I ___ swim when I was five years old."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The ability belongs to a past time, which 'could' marks; the filled sentence is 'I could swim when I was five years old.'"
+  },
+  {
+   "q": 16,
+   "question": "Fill in the blank: You ___ obey the traffic rules.",
+   "answer": "must",
+   "rule": "A rule that binds everyone is stated with 'must'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "You ___ obey the traffic rules."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A rule that binds everyone is stated with 'must'; the filled sentence is 'You must obey the traffic rules.'"
+  },
+  {
+   "q": 17,
+   "question": "Fill in the blank: You ___ consult a doctor if the pain continues.",
+   "answer": "should",
+   "rule": "Advice about what is advisable takes 'should'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "You ___ consult a doctor if the pain continues."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Advice about what is advisable takes 'should'; the filled sentence is 'You should consult a doctor if the pain continues.'"
+  },
+  {
+   "q": 18,
+   "question": "Fill in the blank: You ___ not smoke here.",
+   "answer": "must",
+   "rule": "A prohibition put on the person addressed takes 'must'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "You ___ not smoke here."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A prohibition put on the person addressed takes 'must'; the filled sentence is 'You must not smoke here.'"
+  },
+  {
+   "q": 19,
+   "question": "Fill in the blank: If I were you, I ___ accept the offer.",
+   "answer": "would",
+   "rule": "An unreal condition in the present is answered with 'would'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (modal row)",
+    "url": "",
+    "quote": "If I were you, I ___ accept the offer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An unreal condition in the present is answered with 'would'; the filled sentence is 'If I were you, I would accept the offer.'"
+  },
+  {
+   "q": 20,
+   "question": "Fill in the blank: He could not attend the meeting ___ he was ill.",
+   "answer": "because",
+   "rule": "The second clause gives the reason, which 'because' marks",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "He could not attend the meeting ___ he was ill."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The second clause gives the reason, which 'because' marks; the filled sentence is 'He could not attend the meeting because he was ill.'"
+  },
+  {
+   "q": 21,
+   "question": "Fill in the blank: ___ he is poor, he is honest.",
+   "answer": "Although",
+   "rule": "The two clauses are in contrast, which 'although' marks",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "___ he is poor, he is honest."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The two clauses are in contrast, which 'although' marks; the filled sentence is 'Although he is poor, he is honest.'"
+  },
+  {
+   "q": 22,
+   "question": "Fill in the blank: He is rich ___ unhappy.",
+   "answer": "but",
+   "rule": "Two qualities of one person are set against each other by 'but'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "He is rich ___ unhappy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Two qualities of one person are set against each other by 'but'; the filled sentence is 'He is rich but unhappy.'"
+  },
+  {
+   "q": 23,
+   "question": "Fill in the blank: Would you like tea ___ coffee?",
+   "answer": "or",
+   "rule": "A choice between two things is offered with 'or'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "Would you like tea ___ coffee?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A choice between two things is offered with 'or'; the filled sentence is 'Would you like tea or coffee?'"
+  },
+  {
+   "q": 24,
+   "question": "Fill in the blank: She sings ___ dances well.",
+   "answer": "and",
+   "rule": "Two things both done are joined by 'and'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "She sings ___ dances well."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Two things both done are joined by 'and'; the filled sentence is 'She sings and dances well.'"
+  },
+  {
+   "q": 25,
+   "question": "Fill in the blank: He is taller ___ his brother.",
+   "answer": "than",
+   "rule": "A comparison of unequals takes 'than'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is taller ___ his brother."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A comparison of unequals takes 'than'; the filled sentence is 'He is taller than his brother.'"
+  },
+  {
+   "q": 26,
+   "question": "Fill in the blank: She is senior ___ me.",
+   "answer": "to",
+   "rule": "'Senior' takes 'to' and not 'than'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "She is senior ___ me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Senior' takes 'to' and not 'than'; the filled sentence is 'She is senior to me.'"
+  },
+  {
+   "q": 27,
+   "question": "Fill in the blank: He is afraid ___ dogs.",
+   "answer": "of",
+   "rule": "The fixed pair is 'afraid of'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is afraid ___ dogs."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The fixed pair is 'afraid of'; the filled sentence is 'He is afraid of dogs.'"
+  },
+  {
+   "q": 28,
+   "question": "Fill in the blank: He is interested ___ music.",
+   "answer": "in",
+   "rule": "The fixed pair is 'interested in'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is interested ___ music."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The fixed pair is 'interested in'; the filled sentence is 'He is interested in music.'"
+  },
+  {
+   "q": 29,
+   "question": "Fill in the blank: She is good ___ mathematics.",
+   "answer": "at",
+   "rule": "The fixed pair is 'good at' a subject",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "She is good ___ mathematics."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The fixed pair is 'good at' a subject; the filled sentence is 'She is good at mathematics.'"
+  },
+  {
+   "q": 30,
+   "question": "Fill in the blank: I am angry ___ him for his behaviour.",
+   "answer": "with",
+   "rule": "'Angry with' a person is the fixed pair",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "I am angry ___ him for his behaviour."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Angry with' a person is the fixed pair; the filled sentence is 'I am angry with him for his behaviour.'"
+  },
+  {
+   "q": 31,
+   "question": "Fill in the blank: Thank you ___ your help.",
+   "answer": "for",
+   "rule": "Thanks are given 'for' the thing received",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "Thank you ___ your help."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Thanks are given 'for' the thing received; the filled sentence is 'Thank you for your help.'"
+  },
+  {
+   "q": 32,
+   "question": "Fill in the blank: He is suffering ___ fever.",
+   "answer": "from",
+   "rule": "Illness is suffered 'from', so the pair is 'suffering from'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is suffering ___ fever."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Illness is suffered 'from', so the pair is 'suffering from'; the filled sentence is 'He is suffering from fever.'"
+  },
+  {
+   "q": 33,
+   "question": "Fill in the blank: The book is ___ the table.",
+   "answer": "on",
+   "rule": "A thing resting on a surface is 'on' it",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "The book is ___ the table."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A thing resting on a surface is 'on' it; the filled sentence is 'The book is on the table.'"
+  },
+  {
+   "q": 34,
+   "question": "Fill in the blank: This novel was written ___ R.K. Narayan.",
+   "answer": "by",
+   "rule": "The doer of a passive verb is marked by 'by'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "This novel was written ___ R.K. Narayan."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The doer of a passive verb is marked by 'by'; the filled sentence is 'This novel was written by R.K. Narayan.'"
+  },
+  {
+   "q": 35,
+   "question": "Fill in the blank: The frog jumped ___ the pond.",
+   "answer": "into",
+   "rule": "Movement to the inside of something takes 'into'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "The frog jumped ___ the pond."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Movement to the inside of something takes 'into'; the filled sentence is 'The frog jumped into the pond.'"
+  },
+  {
+   "q": 36,
+   "question": "Fill in the blank: How ___ books do you have?",
+   "answer": "many",
+   "rule": "Countable 'books' takes 'many'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "How ___ books do you have?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Countable 'books' takes 'many'; the filled sentence is 'How many books do you have?'"
+  },
+  {
+   "q": 37,
+   "question": "Fill in the blank: How ___ money do you need?",
+   "answer": "much",
+   "rule": "Uncountable 'money' takes 'much'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "How ___ money do you need?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'money' takes 'much'; the filled sentence is 'How much money do you need?'"
+  },
+  {
+   "q": 38,
+   "question": "Fill in the blank: He has ___ money, so he cannot buy the car.",
+   "answer": "little",
+   "rule": "Uncountable money that is short takes 'little'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "He has ___ money, so he cannot buy the car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable money that is short takes 'little'; the filled sentence is 'He has little money, so he cannot buy the car.'"
+  },
+  {
+   "q": 39,
+   "question": "Fill in the blank: Would you like ___ sugar in your tea?",
+   "answer": "some",
+   "rule": "An offer of something takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "Would you like ___ sugar in your tea?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An offer of something takes 'some'; the filled sentence is 'Would you like some sugar in your tea?'"
+  },
+  {
+   "q": 40,
+   "question": "Fill in the blank: I don't have ___ money.",
+   "answer": "any",
+   "rule": "A negative sentence takes 'any'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "I don't have ___ money."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A negative sentence takes 'any'; the filled sentence is \"I don't have any money.\""
+  },
+  {
+   "q": 41,
+   "question": "Fill in the blank: He comes here ___ day.",
+   "answer": "every",
+   "rule": "A repeated routine is stated with 'every day'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "He comes here ___ day."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A repeated routine is stated with 'every day'; the filled sentence is 'He comes here every day.'"
+  },
+  {
+   "q": 42,
+   "question": "Fill in the blank: This is the boy ___ father is a doctor.",
+   "answer": "whose",
+   "rule": "Possession before a noun is marked by 'whose'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "This is the boy ___ father is a doctor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Possession before a noun is marked by 'whose'; the filled sentence is 'This is the boy whose father is a doctor.'"
+  },
+  {
+   "q": 43,
+   "question": "Fill in the blank: The man ___ I met yesterday was very kind.",
+   "answer": "whom",
+   "rule": "The object of the verb 'met' takes 'whom'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "The man ___ I met yesterday was very kind."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The object of the verb 'met' takes 'whom'; the filled sentence is 'The man whom I met yesterday was very kind.'"
+  },
+  {
+   "q": 44,
+   "question": "Fill in the blank: This is the book ___ I bought yesterday.",
+   "answer": "which",
+   "rule": "A thing, not a person, is referred to by 'which'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "This is the book ___ I bought yesterday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A thing, not a person, is referred to by 'which'; the filled sentence is 'This is the book which I bought yesterday.'"
+  },
+  {
+   "q": 45,
+   "question": "Fill in the blank: The girl ___ is singing is my sister.",
+   "answer": "who",
+   "rule": "The subject of 'is singing' takes 'who'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "The girl ___ is singing is my sister."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The subject of 'is singing' takes 'who'; the filled sentence is 'The girl who is singing is my sister.'"
+  },
+  {
+   "q": 46,
+   "question": "Fill in the blank: This is the house ___ he was born.",
+   "answer": "where",
+   "rule": "A place is referred to by 'where'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "This is the house ___ he was born."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A place is referred to by 'where'; the filled sentence is 'This is the house where he was born.'"
+  },
+  {
+   "q": 47,
+   "question": "Fill in the blank: I still remember the day ___ we first met.",
+   "answer": "when",
+   "rule": "A point of time is referred to by 'when'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (rel row)",
+    "url": "",
+    "quote": "I still remember the day ___ we first met."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A point of time is referred to by 'when'; the filled sentence is 'I still remember the day when we first met.'"
+  },
+  {
+   "q": 48,
+   "question": "Fill in the blank: He failed ___ his carelessness.",
+   "answer": "because of",
+   "rule": "A noun phrase gives the reason, so the compound 'because of' is needed",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "He failed ___ his carelessness."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A noun phrase gives the reason, so the compound 'because of' is needed; the filled sentence is 'He failed because of his carelessness.'"
+  },
+  {
+   "q": 49,
+   "question": "Fill in the blank: He is different ___ his brother.",
+   "answer": "from",
+   "rule": "The fixed pair is 'different from'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is different ___ his brother."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The fixed pair is 'different from'; the filled sentence is 'He is different from his brother.'"
+  },
+  {
+   "q": 50,
+   "question": "Fill in the blank: He was charged ___ theft.",
+   "answer": "with",
+   "rule": "A charge laid on a person takes 'with'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He was charged ___ theft."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A charge laid on a person takes 'with'; the filled sentence is 'He was charged with theft.'"
+  },
+  {
+   "q": 51,
+   "question": "Fill in the blank: He was accused ___ theft.",
+   "answer": "of",
+   "rule": "An accusation laid on a person takes 'of'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He was accused ___ theft."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An accusation laid on a person takes 'of'; the filled sentence is 'He was accused of theft.'"
+  },
+  {
+   "q": 52,
+   "question": "Fill in the blank: I look forward ___ meeting you.",
+   "answer": "to",
+   "rule": "The 'to' of 'look forward to' is a preposition and takes a gerund",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "I look forward ___ meeting you."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The 'to' of 'look forward to' is a preposition and takes a gerund; the filled sentence is 'I look forward to meeting you.'"
+  },
+  {
+   "q": 53,
+   "question": "Fill in the blank: She excels ___ mathematics.",
+   "answer": "in",
+   "rule": "Excellence in a subject is stated with 'excel in'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "She excels ___ mathematics."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Excellence in a subject is stated with 'excel in'; the filled sentence is 'She excels in mathematics.'"
+  },
+  {
+   "q": 54,
+   "question": "Fill in the blank: He gave ___ smoking last year.",
+   "answer": "up",
+   "rule": "Abandoning a habit is 'giving it up'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (phrase row)",
+    "url": "",
+    "quote": "He gave ___ smoking last year."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Abandoning a habit is 'giving it up'; the filled sentence is 'He gave up smoking last year.'"
+  },
+  {
+   "q": 55,
+   "question": "Fill in the blank: The meeting was called ___ due to the strike.",
+   "answer": "off",
+   "rule": "A cancelled event is 'called off'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (phrase row)",
+    "url": "",
+    "quote": "The meeting was called ___ due to the strike."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A cancelled event is 'called off'; the filled sentence is 'The meeting was called off due to the strike.'"
+  },
+  {
+   "q": 56,
+   "question": "Fill in the blank: Please carry ___ with your work.",
+   "answer": "on",
+   "rule": "Continuing is 'carrying on'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (phrase row)",
+    "url": "",
+    "quote": "Please carry ___ with your work."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Continuing is 'carrying on'; the filled sentence is 'Please carry on with your work.'"
+  },
+  {
+   "q": 57,
+   "question": "Fill in the blank: The fire broke ___ last night.",
+   "answer": "out",
+   "rule": "A fire starting suddenly 'breaks out'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (phrase row)",
+    "url": "",
+    "quote": "The fire broke ___ last night."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A fire starting suddenly 'breaks out'; the filled sentence is 'The fire broke out last night.'"
+  },
+  {
+   "q": 58,
+   "question": "Fill in the blank: The car crashed ___ a tree.",
+   "answer": "into",
+   "rule": "A collision with something takes 'into'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "The car crashed ___ a tree."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A collision with something takes 'into'; the filled sentence is 'The car crashed into a tree.'"
+  },
+  {
+   "q": 59,
+   "question": "Fill in the blank: ___ it rains, we will stay at home.",
+   "answer": "If",
+   "rule": "An open condition is introduced by 'if'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "___ it rains, we will stay at home."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An open condition is introduced by 'if'; the filled sentence is 'If it rains, we will stay at home.'"
+  },
+  {
+   "q": 60,
+   "question": "Fill in the blank: You will fail ___ you work hard.",
+   "answer": "unless",
+   "rule": "A condition that must be met is introduced by 'unless'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "You will fail ___ you work hard."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A condition that must be met is introduced by 'unless'; the filled sentence is 'You will fail unless you work hard.'"
+  },
+  {
+   "q": 61,
+   "question": "Fill in the blank: It was raining, ___ we cancelled the picnic.",
+   "answer": "so",
+   "rule": "The second clause gives the result, marked by 'so'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (conj row)",
+    "url": "",
+    "quote": "It was raining, ___ we cancelled the picnic."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The second clause gives the result, marked by 'so'; the filled sentence is 'It was raining, so we cancelled the picnic.'"
+  },
+  {
+   "q": 62,
+   "question": "Fill in the blank: He is old ___ to drive a car.",
+   "answer": "enough",
+   "rule": "'Enough' follows the adjective and introduces the infinitive",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "He is old ___ to drive a car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Enough' follows the adjective and introduces the infinitive; the filled sentence is 'He is old enough to drive a car.'"
+  },
+  {
+   "q": 63,
+   "question": "Fill in the blank: The tea is ___ hot to drink.",
+   "answer": "too",
+   "rule": "'Too' sits before the adjective and means more than can be borne",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "The tea is ___ hot to drink."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Too' sits before the adjective and means more than can be borne; the filled sentence is 'The tea is too hot to drink.'"
+  },
+  {
+   "q": 64,
+   "question": "Fill in the blank: She is ___ beautiful.",
+   "answer": "very",
+   "rule": "A plain degree with no excess is 'very'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (quant row)",
+    "url": "",
+    "quote": "She is ___ beautiful."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A plain degree with no excess is 'very'; the filled sentence is 'She is very beautiful.'"
+  },
+  {
+   "q": 65,
+   "question": "Fill in the blank: He is as tall ___ his father.",
+   "answer": "as",
+   "rule": "Equality in a comparison is stated with 'as ... as'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "He is as tall ___ his father."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Equality in a comparison is stated with 'as ... as'; the filled sentence is 'He is as tall as his father.'"
+  },
+  {
+   "q": 66,
+   "question": "Fill in the blank: She is the tallest ___ the class.",
+   "answer": "in",
+   "rule": "A superlative inside a group takes 'in'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "She is the tallest ___ the class."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A superlative inside a group takes 'in'; the filled sentence is 'She is the tallest in the class.'"
+  },
+  {
+   "q": 67,
+   "question": "Fill in the blank: There ___ many books on the shelf.",
+   "answer": "are",
+   "rule": "The real subject after 'there' is the plural 'many books'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "There ___ many books on the shelf."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The real subject after 'there' is the plural 'many books'; the filled sentence is 'There are many books on the shelf.'"
+  },
+  {
+   "q": 68,
+   "question": "Fill in the blank: Not only he but also his friends ___ guilty.",
+   "answer": "are",
+   "rule": "With 'not only ... but also' the verb agrees with the nearer subject 'friends'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Not only he but also his friends ___ guilty."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "With 'not only ... but also' the verb agrees with the nearer subject 'friends'; the filled sentence is 'Not only he but also his friends are guilty.'"
+  },
+  {
+   "q": 69,
+   "question": "Fill in the blank: The quality of the mangoes ___ good.",
+   "answer": "is",
+   "rule": "The subject is 'the quality', singular, and the mangoes is only its complement",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "The quality of the mangoes ___ good."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The subject is 'the quality', singular, and the mangoes is only its complement; the filled sentence is 'The quality of the mangoes is good.'"
+  },
+  {
+   "q": 70,
+   "question": "Fill in the blank: Mathematics ___ my favourite subject.",
+   "answer": "is",
+   "rule": "A subject name such as mathematics is singular",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Mathematics ___ my favourite subject."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A subject name such as mathematics is singular; the filled sentence is 'Mathematics is my favourite subject.'"
+  },
+  {
+   "q": 71,
+   "question": "Fill in the blank: Either of the two candidates ___ eligible.",
+   "answer": "is",
+   "rule": "'Either of' is a singular subject and takes 'is'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Either of the two candidates ___ eligible."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Either of' is a singular subject and takes 'is'; the filled sentence is 'Either of the two candidates is eligible.'"
+  },
+  {
+   "q": 72,
+   "question": "Fill in the blank: Hardly had he arrived ___ the meeting started.",
+   "answer": "when",
+   "rule": "'Hardly' is followed by 'when' and not by 'than'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "Hardly had he arrived ___ the meeting started."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Hardly' is followed by 'when' and not by 'than'; the filled sentence is 'Hardly had he arrived when the meeting started.'"
+  },
+  {
+   "q": 73,
+   "question": "Fill in the blank: No sooner did he see the police ___ he ran away.",
+   "answer": "than",
+   "rule": "'No sooner' is followed by 'than'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (pair row)",
+    "url": "",
+    "quote": "No sooner did he see the police ___ he ran away."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'No sooner' is followed by 'than'; the filled sentence is 'No sooner did he see the police than he ran away.'"
+  },
+  {
+   "q": 74,
+   "question": "Fill in the blank: If I ___ rich, I would help the poor.",
+   "answer": "were",
+   "rule": "An unreal present condition uses 'were' for every subject",
+   "source": {
+    "title": "rule check: audit/verify1108.py (subj row)",
+    "url": "",
+    "quote": "If I ___ rich, I would help the poor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An unreal present condition uses 'were' for every subject; the filled sentence is 'If I were rich, I would help the poor.'"
+  },
+  {
+   "q": 75,
+   "question": "Fill in the blank: He behaves as if he ___ a king.",
+   "answer": "were",
+   "rule": "'As if' describing something untrue takes 'were'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (subj row)",
+    "url": "",
+    "quote": "He behaves as if he ___ a king."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'As if' describing something untrue takes 'were'; the filled sentence is 'He behaves as if he were a king.'"
+  },
+  {
+   "q": 76,
+   "question": "Fill in the blank: I wish I ___ a bird.",
+   "answer": "were",
+   "rule": "A wish about an unreal present takes 'were'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (subj row)",
+    "url": "",
+    "quote": "I wish I ___ a bird."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A wish about an unreal present takes 'were'; the filled sentence is 'I wish I were a bird.'"
+  },
+  {
+   "q": 77,
+   "question": "Fill in the blank: Each boy and each girl ___ present.",
+   "answer": "was",
+   "rule": "'Each ... and each ...' stays singular and takes 'was'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (agreement row)",
+    "url": "",
+    "quote": "Each boy and each girl ___ present."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Each ... and each ...' stays singular and takes 'was'; the filled sentence is 'Each boy and each girl was present.'"
+  },
+  {
+   "q": 78,
+   "question": "Fill in the blank: It is high time we ___ the truth.",
+   "answer": "told",
+   "rule": "'It is high time' is followed by the past form 'told'",
+   "source": {
+    "title": "rule check: audit/verify1108.py (subj row)",
+    "url": "",
+    "quote": "It is high time we ___ the truth."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'It is high time' is followed by the past form 'told'; the filled sentence is 'It is high time we told the truth.'"
+  }
+ ]
+}

@@ -6,15 +6,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I am tired.\""
     },
     "options": [
-      { "en": "He said that I am tired.", "as": "He said that I am tired." },
-      { "en": "He says that he is tired.", "as": "He says that he is tired." },
-      { "en": "He said that he is tired.", "as": "He said that he is tired." },
-      { "en": "He said that he was tired.", "as": "He said that he was tired." }
+      { "en": "He said that I am tired.", "as": "তেওঁ ক'লে যে মই ভাগৰি আছোঁ।" },
+      { "en": "He says that he is tired.", "as": "তেওঁ কয় যে তেওঁ ভাগৰি আছে।" },
+      { "en": "He said that he is tired.", "as": "তেওঁ ক'লে যে তেওঁ ভাগৰি আছে।" },
+      { "en": "He said that he was tired.", "as": "তেওঁ ক'লে যে তেওঁ ভাগৰি আছিল।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "In indirect speech the present 'am' changes to the past 'was' and 'I' changes to 'he'.",
-      "as": "Indirect speech ত present 'am' এ past 'was' লৈ সলনি হয় আৰু 'I' এ 'he' লৈ সলনি হয়।"
+      "en": "'I am' becomes 'that he was': the pronoun moves to the third person and the present becomes the past. Reading 'He said that I am tired.' would not work here: that rendering would keep the speaker's 'I' in the reported clause, which the move to reported speech forbids. Check: 'He said that he was tired.'.",
+      "as": "'I am' ৰ ঠাইত 'that he was': সৰ্বনাম তৃতীয় পুৰুষলৈ যায় আৰু বৰ্তমান কালে অতীত লয়। 'He said that I am tired.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ 'I' reported খণ্ডত ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ ভাগৰি আছিল।\"।"
     }
   },
   {
@@ -24,15 +24,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I will come tomorrow.\""
     },
     "options": [
-      { "en": "She said that she will come tomorrow.", "as": "She said that she will come tomorrow." },
-      { "en": "She said that she would come the next day.", "as": "She said that she would come the next day." },
-      { "en": "She said that I would come the next day.", "as": "She said that I would come the next day." },
-      { "en": "She says that she would come tomorrow.", "as": "She says that she would come tomorrow." }
+      { "en": "She said that she will come tomorrow.", "as": "তাই ক'লে যে তাই কাইলৈ আহিব।" },
+      { "en": "She said that she would come the next day.", "as": "তাই ক'লে যে তাই পৰদিনা আহিব।" },
+      { "en": "She said that I would come the next day.", "as": "তাই ক'লে যে মই পৰদিনা আহিম।" },
+      { "en": "She says that she would come tomorrow.", "as": "তাই কয় যে তাই কাইলৈ আহিব।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Will' changes to 'would', and 'tomorrow' changes to 'the next day'.",
-      "as": "'Will' এ 'would' লৈ সলনি হয়, আৰু 'tomorrow' এ 'the next day' লৈ সলনি হয়।"
+      "en": "'I will come tomorrow' becomes 'she would come the next day': will to would, and tomorrow to the next day. Reading 'She said that she will come tomorrow.' would not work here: that rendering would keep the speaker's own 'tomorrow', which the move to reported speech forbids. Check: 'She said that she would come the next day.'.",
+      "as": "'I will come tomorrow' ৰ ঠাইত 'she would come the next day': will → would, tomorrow → the next day। 'She said that she will come tomorrow.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"tomorrow\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই ক'লে যে তাই পৰদিনা আহিব।\"।"
     }
   },
   {
@@ -42,15 +42,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I am reading a book now.\""
     },
     "options": [
-      { "en": "He said that he is reading a book now.", "as": "He said that he is reading a book now." },
-      { "en": "He said that I was reading a book then.", "as": "He said that I was reading a book then." },
-      { "en": "He said that he was reading a book then.", "as": "He said that he was reading a book then." },
-      { "en": "He says that he was reading a book then.", "as": "He says that he was reading a book then." }
+      { "en": "He said that he is reading a book now.", "as": "তেওঁ ক'লে যে তেওঁ এতিয়া কিতাপ পঢ়ি আছে।" },
+      { "en": "He said that I was reading a book then.", "as": "তেওঁ ক'লে যে মই তেতিয়া কিতাপ পঢ়ি আছিলোঁ।" },
+      { "en": "He said that he was reading a book then.", "as": "তেওঁ ক'লে যে তেওঁ তেতিয়া কিতাপ পঢ়ি আছিল।" },
+      { "en": "He says that he was reading a book then.", "as": "তেওঁ কয় যে তেওঁ তেতিয়া কিতাপ পঢ়ি আছিল।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Am reading' changes to 'was reading', and 'now' changes to 'then'.",
-      "as": "'Am reading' এ 'was reading' লৈ সলনি হয়, আৰু 'now' এ 'then' লৈ সলনি হয়।"
+      "en": "'I am reading now' becomes 'he was reading then': the continuous shifts back and now becomes then. Reading 'He said that he is reading a book now.' would not work here: that rendering would keep the speaker's own 'now', which the move to reported speech forbids. Check: 'He said that he was reading a book then.'.",
+      "as": "'I am reading now' ৰ ঠাইত 'he was reading then': continuous পিছলৈ যায়, now → then। 'He said that he is reading a book now.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"now\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ তেতিয়া কিতাপ পঢ়ি আছিল।\"।"
     }
   },
   {
@@ -60,15 +60,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The teacher said, \"The earth revolves around the sun.\""
     },
     "options": [
-      { "en": "The teacher said that the earth revolved around the sun.", "as": "The teacher said that the earth revolved around the sun." },
-      { "en": "The teacher said that the earth revolves around the sun.", "as": "The teacher said that the earth revolves around the sun." },
-      { "en": "The teacher says that the earth revolved around the sun.", "as": "The teacher says that the earth revolved around the sun." },
-      { "en": "The teacher said that earth revolve around the sun.", "as": "The teacher said that earth revolve around the sun." }
+      { "en": "The teacher said that the earth revolved around the sun.", "as": "শিক্ষকে ক'লে যে পৃথিৱী সূৰ্যৰ চাৰিওফালে ঘূৰিছিল।" },
+      { "en": "The teacher said that the earth revolves around the sun.", "as": "শিক্ষকে ক'লে যে পৃথিৱী সূৰ্যৰ চাৰিওফালে ঘূৰে।" },
+      { "en": "The teacher says that the earth revolved around the sun.", "as": "শিক্ষকে কয় যে পৃথিৱী সূৰ্যৰ চাৰিওফালে ঘূৰিছিল।" },
+      { "en": "The teacher said that earth revolve around the sun.", "as": "শিক্ষকে ক'লে যে earth revolve around the sun (ক্ৰিয়াৰ ভুল ৰূপ)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Universal truths remain in the present tense even in indirect speech.",
-      "as": "সাৰ্বজনীন সত্য indirect speech তো present tense তেই থাকে।"
+      "en": "A universal truth keeps its present tense, so 'revolves' stays and only the reporting verb is past. Reading 'The teacher said that the earth revolved around the sun.' would not work here: that rendering would shift a universal truth into the past, which the move to reported speech forbids. Check: 'The teacher said that the earth revolves around the sun.'.",
+      "as": "সাৰ্বজনীন সত্যৰ বৰ্তমান কাল সলনি নহয়, সেয়ে 'revolves' থাকে, কেৱল reporting verb অতীত হয়। 'The teacher said that the earth revolved around the sun.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে সাৰ্বজনীন সত্যক অতীতলৈ নিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"শিক্ষকে ক'লে যে পৃথিৱী সূৰ্যৰ চাৰিওফালে ঘূৰে।\"।"
     }
   },
   {
@@ -78,15 +78,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said to me, \"Where do you live?\""
     },
     "options": [
-      { "en": "He asked me where I lived.", "as": "He asked me where I lived." },
-      { "en": "He asked me where did I live.", "as": "He asked me where did I live." },
-      { "en": "He said me where I lived.", "as": "He said me where I lived." },
-      { "en": "He asked me where do you live.", "as": "He asked me where do you live." }
+      { "en": "He asked me where I lived.", "as": "তেওঁ মোক সুধিলে যে মই ক'ত থাকোঁ।" },
+      { "en": "He asked me where did I live.", "as": "তেওঁ মোক সুধিলে যে মই ক'ত থাকিছিলোঁ (did I live — ভুল ক্ৰম)।" },
+      { "en": "He said me where I lived.", "as": "তেওঁ মোক ক'লে যে মই ক'ত থাকোঁ (said me — ভুল)।" },
+      { "en": "He asked me where do you live.", "as": "তেওঁ মোক সুধিলে যে তুমি ক'ত থাকা (do you live — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Said to' becomes 'asked'; in indirect questions the word order is subject + verb and no 'do' is used.",
-      "as": "'Said to' এ 'asked' লৈ সলনি হয়; indirect question ত শব্দ ক্ৰম subject + verb হয় আৰু 'do' ব্যৱহাৰ নহয়।"
+      "en": "A question becomes 'asked' and the words go back to statement order: 'where I lived', not 'where did I live'. Reading 'He asked me where did I live.' would not work here: that rendering would keep the question order of subject and verb, which the move to reported speech forbids. Check: 'He asked me where I lived.'.",
+      "as": "প্ৰশ্ন 'asked' হয় আৰু শব্দই বিবৃতিৰ ক্ৰম লয়: 'where I lived', 'where did I live' নহয়। 'He asked me where did I live.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে কৰ্তা-ক্ৰিয়াৰ প্ৰশ্ন ক্ৰম ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ মোক সুধিলে যে মই ক'ত থাকোঁ।\"।"
     }
   },
   {
@@ -96,15 +96,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"Do you like tea?\""
     },
     "options": [
-      { "en": "She asked if did I like tea.", "as": "She asked if did I like tea." },
-      { "en": "She asked if I liked tea.", "as": "She asked if I liked tea." },
-      { "en": "She asked that I liked tea.", "as": "She asked that I liked tea." },
-      { "en": "She said if I like tea.", "as": "She said if I like tea." }
+      { "en": "She asked if did I like tea.", "as": "তাই সুধিলে যে মই চাহ ভাল পাওঁ নে নাই (did I like — ভুল ক্ৰম)।" },
+      { "en": "She asked if I liked tea.", "as": "তাই সুধিলে যে মই চাহ ভাল পাইছিলোঁ।" },
+      { "en": "She asked that I liked tea.", "as": "তাই ক'লে যে মই চাহ ভাল পাওঁ (that — ভুল সংযোগী)।" },
+      { "en": "She said if I like tea.", "as": "তাই ক'লে যে মই চাহ ভাল পাওঁ (said if — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Yes/no questions are joined with 'if' or 'whether', and the tense shifts back.",
-      "as": "Yes/no প্ৰশ্ন 'if' বা 'whether' ৰে সংযোগ কৰা হয়, আৰু tense পিছলৈ সলনি হয়।"
+      "en": "A yes-or-no question takes 'if', and 'do you like' becomes 'I liked' in statement order. Reading 'She asked if did I like tea.' would not work here: that rendering would keep the question order of subject and verb, which the move to reported speech forbids. Check: 'She asked if I liked tea.'.",
+      "as": "হয়-নহয় প্ৰশ্নত 'if' লাগে, 'do you like' → 'I liked' বিবৃতি ক্ৰমত। 'She asked if did I like tea.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে কৰ্তা-ক্ৰিয়াৰ প্ৰশ্ন ক্ৰম ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তাই সুধিলে যে মই চাহ ভাল পাইছিলোঁ।'।"
     }
   },
   {
@@ -114,15 +114,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said to her, \"Please help me.\""
     },
     "options": [
-      { "en": "He said her to help him.", "as": "He said her to help him." },
-      { "en": "He asked her that she help him.", "as": "He asked her that she help him." },
-      { "en": "He requested her to help me.", "as": "He requested her to help me." },
-      { "en": "He requested her to help him.", "as": "He requested her to help him." }
+      { "en": "He said her to help him.", "as": "তেওঁ তাইক ক'লে যে তাই তেওঁক সহায় কৰক (said her — ভুল)।" },
+      { "en": "He asked her that she help him.", "as": "তেওঁ তাইক অনুৰোধ কৰিলে যে তাই তেওঁক সহায় কৰক (that — ভুল)।" },
+      { "en": "He requested her to help me.", "as": "তেওঁ তাইক অনুৰোধ কৰিলে যে তাই মোক সহায় কৰক (me — ভুল সৰ্বনাম)।" },
+      { "en": "He requested her to help him.", "as": "তেওঁ তাইক অনুৰোধ কৰিলে যে তাই তেওঁক সহায় কৰক।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Requests with 'please' use 'requested' + object + 'to' + verb, and 'me' changes to 'him'.",
-      "as": "'Please' ৰ অনুৰোধত 'requested' + object + 'to' + verb ব্যৱহাৰ হয়, আৰু 'me' এ 'him' লৈ সলনি হয়।"
+      "en": "'Please help me' is a request: 'requested her to help him', and the first person moves to the speaker. Reading 'He said her to help him.' would not work here: that rendering would use 'said' where the verb needs 'told' or 'asked' plus the person, which the move to reported speech forbids. Check: 'He requested her to help him.'.",
+      "as": "'Please help me' অনুৰোধ: 'requested her to help him', প্ৰথম পুৰুষ বক্তালৈ যায়। 'He said her to help him.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'said' ৰ লগত ব্যক্তি নিদিয়াকৈ ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ তাইক অনুৰোধ কৰিলে যে তাই তেওঁক সহায় কৰক।'।"
     }
   },
   {
@@ -132,15 +132,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The officer said, \"Go away at once!\""
     },
     "options": [
-      { "en": "The officer said us to go away at once.", "as": "The officer said us to go away at once." },
-      { "en": "The officer ordered us to go away at once.", "as": "The officer ordered us to go away at once." },
-      { "en": "The officer requested us to go away at once.", "as": "The officer requested us to go away at once." },
-      { "en": "The officer told that we go away at once.", "as": "The officer told that we go away at once." }
+      { "en": "The officer said us to go away at once.", "as": "তেওঁ আমাক ক'লে যে আমি ততাতৈয়াকৈ যাওক (said us — ভুল)।" },
+      { "en": "The officer ordered us to go away at once.", "as": "তেওঁ আমাক আদেশ দিলে যে আমি ততাতৈয়াকৈ যাওঁ।" },
+      { "en": "The officer requested us to go away at once.", "as": "তেওঁ আমাক অনুৰোধ কৰিলে যে আমি ততাতৈয়াকৈ যাওঁ (আদেশ নহয়)।" },
+      { "en": "The officer told that we go away at once.", "as": "তেওঁ ক'লে যে আমি যাওঁ (told that — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Commands use 'ordered' + object + 'to' + verb.",
-      "as": "আদেশত 'ordered' + object + 'to' + verb ব্যৱহাৰ কৰা হয়।"
+      "en": "An order becomes 'ordered us to' with the imperative turned into a to-infinitive. Reading 'The officer said us to go away at once.' would not work here: that rendering would use 'said' where the verb needs 'told' or 'asked' plus the person, which the move to reported speech forbids. Check: 'The officer ordered us to go away at once.'.",
+      "as": "আদেশ 'ordered us to' হয়, imperative টো to-infinitive লয়। 'The officer said us to go away at once.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'said' ৰ লগত ব্যক্তি নিদিয়াকৈ ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ আমাক আদেশ দিলে যে আমি ততাতৈয়াকৈ যাওঁ।'।"
     }
   },
   {
@@ -150,15 +150,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"What a beautiful garden!\""
     },
     "options": [
-      { "en": "He exclaimed that the garden was very beautiful.", "as": "He exclaimed that the garden was very beautiful." },
-      { "en": "He said that what a beautiful garden.", "as": "He said that what a beautiful garden." },
-      { "en": "He asked what a beautiful garden it was.", "as": "He asked what a beautiful garden it was." },
-      { "en": "He exclaimed that what a beautiful garden.", "as": "He exclaimed that what a beautiful garden." }
+      { "en": "He exclaimed that the garden was very beautiful.", "as": "তেওঁ আচৰিত হৈ ক'লে যে বাগানটো বৰ ধুনীয়া আছিল।" },
+      { "en": "He said that what a beautiful garden.", "as": "তেওঁ ক'লে যে কি ধুনীয়া বাগান (what a — পোনপটীয়া থাকে)।" },
+      { "en": "He asked what a beautiful garden it was.", "as": "তেওঁ সুধিলে যে বাগানটো কিমান ধুনীয়া আছিল (asked — ভুল)।" },
+      { "en": "He exclaimed that what a beautiful garden.", "as": "তেওঁ আচৰিত হৈ ক'লে যে কি ধুনীয়া বাগান (what a — থাকে)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Exclamatory sentences use 'exclaimed' and become statements, with 'what a' changing to 'very'.",
-      "as": "বিস্ময়বোধক বাক্যত 'exclaimed' ব্যৱহাৰ হয় আৰু ই বিবৃতিত পৰিণত হয়, 'what a' এ 'very' লৈ সলনি হয়।"
+      "en": "An exclamation 'What a ...!' becomes 'exclaimed that' with 'very' before the adjective. Reading 'He said that what a beautiful garden.' would not work here: that rendering would use a reporting verb that is not an exclamation, which the move to reported speech forbids. Check: 'He exclaimed that the garden was very beautiful.'.",
+      "as": "আশ্চৰ্যসূচক 'What a ...!' → 'exclaimed that', বিশেষণৰ আগত 'very'। 'He said that what a beautiful garden.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে আশ্চৰ্যসূচক ক্ৰিয়া নহয় অন্য ক্ৰিয়া লয়, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ আচৰিত হৈ ক'লে যে বাগানটো বৰ ধুনীয়া আছিল।\"।"
     }
   },
   {
@@ -168,15 +168,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"Hurrah! We have won the match.\""
     },
     "options": [
-      { "en": "He exclaimed with joy that they had won the match.", "as": "He exclaimed with joy that they had won the match." },
-      { "en": "He said with joy that we have won the match.", "as": "He said with joy that we have won the match." },
-      { "en": "He exclaimed with sorrow that they had won the match.", "as": "He exclaimed with sorrow that they had won the match." },
-      { "en": "He asked joyfully if they had won the match.", "as": "He asked joyfully if they had won the match." }
+      { "en": "He exclaimed with joy that they had won the match.", "as": "তেওঁ আনন্দেৰে ক'লে যে তেওঁলোকে মেচখন জিকিছে।" },
+      { "en": "He said with joy that we have won the match.", "as": "তেওঁ আনন্দেৰে ক'লে যে আমি মেচখন জিকিছোঁ (we have — সলনি নহয়)।" },
+      { "en": "He exclaimed with sorrow that they had won the match.", "as": "তেওঁ দুখেৰে ক'লে যে তেওঁলোকে মেচখন জিকিছিল (sorrow — ভুল ভাব)।" },
+      { "en": "He asked joyfully if they had won the match.", "as": "তেওঁ সুধিলে যে তেওঁলোকে মেচখন জিকিছিল নে নাই (asked — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Hurrah' shows joy, so 'exclaimed with joy' is used; 'have won' becomes 'had won'.",
-      "as": "'Hurrah' এ আনন্দ প্ৰকাশ কৰে, গতিকে 'exclaimed with joy' ব্যৱহাৰ হয়; 'have won' এ 'had won' লৈ সলনি হয়।"
+      "en": "'Hurrah!' is joy, so the reporting verb is 'exclaimed with joy' and 'we have won' becomes 'they had won'. Reading 'He said with joy that we have won the match.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'He exclaimed with joy that they had won the match.'.",
+      "as": "'Hurrah!' আনন্দ, সেয়ে 'exclaimed with joy', 'we have won' → 'they had won'। 'He said with joy that we have won the match.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ আনন্দেৰে ক'লে যে তেওঁলোকে মেচখন জিকিছে।\"।"
     }
   },
   {
@@ -186,15 +186,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"Alas! I failed the exam.\""
     },
     "options": [
-      { "en": "She exclaimed with joy that she had failed the exam.", "as": "She exclaimed with joy that she had failed the exam." },
-      { "en": "She said sadly that I failed the exam.", "as": "She said sadly that I failed the exam." },
-      { "en": "She exclaimed with sorrow that she had failed the exam.", "as": "She exclaimed with sorrow that she had failed the exam." },
-      { "en": "She asked with sorrow if she had failed the exam.", "as": "She asked with sorrow if she had failed the exam." }
+      { "en": "She exclaimed with joy that she had failed the exam.", "as": "তাই আনন্দেৰে ক'লে যে তাই পৰীক্ষাত অনুত্তীৰ্ণ হৈছিল (joy — ভুল)।" },
+      { "en": "She said sadly that I failed the exam.", "as": "তাই দুখেৰে ক'লে যে মই পৰীক্ষাত অনুত্তীৰ্ণ হৈছোঁ (I — ভুল সৰ্বনাম)।" },
+      { "en": "She exclaimed with sorrow that she had failed the exam.", "as": "তাই দুখেৰে ক'লে যে তাই পৰীক্ষাত অনুত্তীৰ্ণ হৈছিল।" },
+      { "en": "She asked with sorrow if she had failed the exam.", "as": "তাই দুখেৰে সুধিলে যে তাই অনুত্তীৰ্ণ হৈছিল নে নাই (asked — ভুল)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Alas' expresses sorrow, so 'exclaimed with sorrow' is used.",
-      "as": "'Alas' এ দুখ প্ৰকাশ কৰে, গতিকে 'exclaimed with sorrow' ব্যৱহাৰ হয়।"
+      "en": "'Alas!' is sorrow, so 'exclaimed with sorrow', and 'I failed' becomes 'she had failed'. Reading 'She exclaimed with joy that she had failed the exam.' would not work here: that rendering would name the wrong feeling, which the move to reported speech forbids. Check: 'She exclaimed with sorrow that she had failed the exam.'.",
+      "as": "'Alas!' দুখ, সেয়ে 'exclaimed with sorrow', 'I failed' → 'she had failed'। 'She exclaimed with joy that she had failed the exam.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে ভুল ভাৱ (আনন্দ/দুখ) কয়, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই দুখেৰে ক'লে যে তাই পৰীক্ষাত অনুত্তীৰ্ণ হৈছিল।\"।"
     }
   },
   {
@@ -204,15 +204,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I was ill yesterday.\""
     },
     "options": [
-      { "en": "He said that he was ill yesterday.", "as": "He said that he was ill yesterday." },
-      { "en": "He said that I had been ill the previous day.", "as": "He said that I had been ill the previous day." },
-      { "en": "He said that he had been ill the previous day.", "as": "He said that he had been ill the previous day." },
-      { "en": "He says that he had been ill yesterday.", "as": "He says that he had been ill yesterday." }
+      { "en": "He said that he was ill yesterday.", "as": "তেওঁ ক'লে যে তেওঁ যোৱাকালি অসুস্থ আছিল (yesterday — সলনি নহয়)।" },
+      { "en": "He said that I had been ill the previous day.", "as": "তেওঁ ক'লে যে মই আগৰ দিনা অসুস্থ আছিলোঁ (I — ভুল সৰ্বনাম)।" },
+      { "en": "He said that he had been ill the previous day.", "as": "তেওঁ ক'লে যে তেওঁ আগৰ দিনা অসুস্থ আছিল।" },
+      { "en": "He says that he had been ill yesterday.", "as": "তেওঁ কয় যে তেওঁ আগৰ দিনা অসুস্থ আছিল (says — ভুল reporting verb)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Past simple 'was' becomes past perfect 'had been', and 'yesterday' becomes 'the previous day'.",
-      "as": "Past simple 'was' এ past perfect 'had been' লৈ সলনি হয়, আৰু 'yesterday' এ 'the previous day' লৈ সলনি হয়।"
+      "en": "'I was ill yesterday' becomes 'he had been ill the previous day': past to past perfect, and yesterday to the previous day. Reading 'He said that he was ill yesterday.' would not work here: that rendering would keep the speaker's own 'yesterday', which the move to reported speech forbids. Check: 'He said that he had been ill the previous day.'.",
+      "as": "'I was ill yesterday' → 'he had been ill the previous day': past → past perfect, yesterday → the previous day। 'He said that he was ill yesterday.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"yesterday\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ আগৰ দিনা অসুস্থ আছিল।\"।"
     }
   },
   {
@@ -222,15 +222,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: Mother said to me, \"Don't touch the wire.\""
     },
     "options": [
-      { "en": "Mother said me don't touch the wire.", "as": "Mother said me don't touch the wire." },
-      { "en": "Mother warned me not to touch the wire.", "as": "Mother warned me not to touch the wire." },
-      { "en": "Mother requested me to not touch the wire.", "as": "Mother requested me to not touch the wire." },
-      { "en": "Mother ordered me don't touch the wire.", "as": "Mother ordered me don't touch the wire." }
+      { "en": "Mother said me don't touch the wire.", "as": "মাকে মোক ক'লে যে মোৰ তাঁৰটো নুচুব (said me — ভুল)।" },
+      { "en": "Mother warned me not to touch the wire.", "as": "মাকে মোক সতৰ্ক কৰিলে যে মই তাঁৰটো নুচুব।" },
+      { "en": "Mother requested me to not touch the wire.", "as": "মাকে মোক অনুৰোধ কৰিলে যে মই তাঁৰটো নুচুব (requested — ভুল ভাব)।" },
+      { "en": "Mother ordered me don't touch the wire.", "as": "মাকে মোক আদেশ দিলে যে মই তাঁৰটো নুচুব (don't — imperative থাকে)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Negative commands use 'warned/ordered' + object + 'not to' + verb.",
-      "as": "নেতিবাচক আদেশত 'warned/ordered' + object + 'not to' + verb ব্যৱহাৰ কৰা হয়।"
+      "en": "'Don't touch' is a warning: 'warned me not to touch', and the negative goes before the infinitive. Reading \"Mother said me don't touch the wire.\" would not work here: that rendering would use 'said' where the verb needs 'told' or 'asked' plus the person, which the move to reported speech forbids. Check: 'Mother warned me not to touch the wire.'.",
+      "as": "'Don't touch' সতৰ্কবাণী: 'warned me not to touch', negation infinitive ৰ আগত। \"Mother said me don't touch the wire.\" বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'said' ৰ লগত ব্যক্তি নিদিয়াকৈ ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'মাকে মোক সতৰ্ক কৰিলে যে মই তাঁৰটো নুচুব।'।"
     }
   },
   {
@@ -240,15 +240,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I can solve this problem.\""
     },
     "options": [
-      { "en": "He said that he can solve this problem.", "as": "He said that he can solve this problem." },
-      { "en": "He said that he could solve that problem.", "as": "He said that he could solve that problem." },
-      { "en": "He said that I could solve that problem.", "as": "He said that I could solve that problem." },
-      { "en": "He says that he could solve this problem.", "as": "He says that he could solve this problem." }
+      { "en": "He said that he can solve this problem.", "as": "তেওঁ ক'লে যে তেওঁ এই সমস্যাটো সমাধান কৰিব পাৰে (can/this — সলনি নহয়)।" },
+      { "en": "He said that he could solve that problem.", "as": "তেওঁ ক'লে যে তেওঁ সেই সমস্যাটো সমাধান কৰিব পাৰিছিল।" },
+      { "en": "He said that I could solve that problem.", "as": "তেওঁ ক'লে যে মই সেই সমস্যাটো সমাধান কৰিব পাৰিছিলোঁ (I — ভুল সৰ্বনাম)।" },
+      { "en": "He says that he could solve this problem.", "as": "তেওঁ কয় যে তেওঁ সেই সমস্যাটো সমাধান কৰিব পাৰিছিল (says — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Can' becomes 'could' and 'this' becomes 'that' in indirect speech.",
-      "as": "'Can' এ 'could' লৈ আৰু 'this' এ 'that' লৈ সলনি হয়।"
+      "en": "'I can solve this problem' becomes 'he could solve that problem': can to could, and this to that. Reading 'He said that he can solve this problem.' would not work here: that rendering would leave 'can' unshifted, which the move to reported speech forbids. Check: 'He said that he could solve that problem.'.",
+      "as": "'I can solve this problem' → 'he could solve that problem': can → could, this → that। 'He said that he can solve this problem.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'can' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ সেই সমস্যাটো সমাধান কৰিব পাৰিছিল।\"।"
     }
   },
   {
@@ -258,15 +258,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I may go to Delhi.\""
     },
     "options": [
-      { "en": "She said that she may go to Delhi.", "as": "She said that she may go to Delhi." },
-      { "en": "She said that I might go to Delhi.", "as": "She said that I might go to Delhi." },
-      { "en": "She says that she might go to Delhi.", "as": "She says that she might go to Delhi." },
-      { "en": "She said that she might go to Delhi.", "as": "She said that she might go to Delhi." }
+      { "en": "She said that she may go to Delhi.", "as": "তাই ক'লে যে তাই দিল্লীলৈ যাব পাৰে (may — সলনি নহয়)।" },
+      { "en": "She said that I might go to Delhi.", "as": "তাই ক'লে যে মই দিল্লীলৈ যাব পাৰোঁ (I — ভুল সৰ্বনাম)।" },
+      { "en": "She says that she might go to Delhi.", "as": "তাই কয় যে তাই দিল্লীলৈ যাব পাৰে (says — ভুল)।" },
+      { "en": "She said that she might go to Delhi.", "as": "তাই ক'লে যে তাই দিল্লীলৈ যাব পাৰে (might)।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'May' changes to 'might' in indirect speech.",
-      "as": "Indirect speech ত 'May' এ 'might' লৈ সলনি হয়।"
+      "en": "'I may go' becomes 'she might go': may turns to might in the reported clause. Reading 'She said that she may go to Delhi.' would not work here: that rendering would leave 'may' unshifted, which the move to reported speech forbids. Check: 'She said that she might go to Delhi.'.",
+      "as": "'I may go' → 'she might go': reported খণ্ডত may → might। 'She said that she may go to Delhi.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'may' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই ক'লে যে তাই দিল্লীলৈ যাব পাৰে (might)।\"।"
     }
   },
   {
@@ -276,15 +276,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I must finish this work today.\""
     },
     "options": [
-      { "en": "He said that he must finish this work today.", "as": "He said that he must finish this work today." },
-      { "en": "He said that I had to finish that work that day.", "as": "He said that I had to finish that work that day." },
-      { "en": "He said that he had to finish that work that day.", "as": "He said that he had to finish that work that day." },
-      { "en": "He said that he must finished that work today.", "as": "He said that he must finished that work today." }
+      { "en": "He said that he must finish this work today.", "as": "তেওঁ ক'লে যে তেওঁ এই কামটো আজি শেষ কৰিব লাগিব (this/today — সলনি নহয়)।" },
+      { "en": "He said that I had to finish that work that day.", "as": "তেওঁ ক'লে যে মই সেই কামটো সেইদিনা শেষ কৰিব লাগিছিল (I — ভুল)।" },
+      { "en": "He said that he had to finish that work that day.", "as": "তেওঁ ক'লে যে তেওঁ সেই কামটো সেইদিনা শেষ কৰিব লাগিছিল।" },
+      { "en": "He said that he must finished that work today.", "as": "তেওঁ ক'লে যে তেওঁ সেই কামটো আজি শেষ কৰিব লাগিব (must finished — ভুল ৰূপ)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Must' changes to 'had to', 'this' to 'that', and 'today' to 'that day'.",
-      "as": "'Must' এ 'had to' লৈ, 'this' এ 'that' লৈ, আৰু 'today' এ 'that day' লৈ সলনি হয়।"
+      "en": "'I must finish this work today' becomes 'he had to finish that work that day': must to had to, and both time words shift. Reading 'He said that he must finish this work today.' would not work here: that rendering would keep the speaker's own 'today', which the move to reported speech forbids. Check: 'He said that he had to finish that work that day.'.",
+      "as": "'I must finish this work today' → 'he had to finish that work that day': must → had to, দুয়োটা কাল-শব্দ সলনি। 'He said that he must finish this work today.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"today\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ সেই কামটো সেইদিনা শেষ কৰিব লাগিছিল।\"।"
     }
   },
   {
@@ -294,15 +294,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The boy said, \"I have a headache.\""
     },
     "options": [
-      { "en": "The boy said that he has a headache.", "as": "The boy said that he has a headache." },
-      { "en": "The boy said that I had a headache.", "as": "The boy said that I had a headache." },
-      { "en": "The boy says that he had a headache.", "as": "The boy says that he had a headache." },
-      { "en": "The boy said that he had a headache.", "as": "The boy said that he had a headache." }
+      { "en": "The boy said that he has a headache.", "as": "ল'ৰাটোৱে ক'লে যে তাৰ মূৰৰ বিষ আছে (has — সলনি নহয়)।" },
+      { "en": "The boy said that I had a headache.", "as": "ল'ৰাটোৱে ক'লে যে মোৰ মূৰৰ বিষ আছিল (I — ভুল সৰ্বনাম)।" },
+      { "en": "The boy says that he had a headache.", "as": "ল'ৰাটোৱে কয় যে তাৰ মূৰৰ বিষ আছিল (says — ভুল)।" },
+      { "en": "The boy said that he had a headache.", "as": "ল'ৰাটোৱে ক'লে যে তাৰ মূৰৰ বিষ আছিল।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Present simple 'have' becomes past simple 'had'.",
-      "as": "Present simple 'have' এ past simple 'had' লৈ সলনি হয়।"
+      "en": "'I have a headache' becomes 'he had a headache': the simple present goes to the simple past. Reading 'The boy said that he has a headache.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'The boy said that he had a headache.'.",
+      "as": "'I have a headache' → 'he had a headache': simple present → simple past। 'The boy said that he has a headache.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"ল'ৰাটোৱে ক'লে যে তাৰ মূৰৰ বিষ আছিল।\"।"
     }
   },
   {
@@ -312,15 +312,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said to me, \"Are you coming to the party?\""
     },
     "options": [
-      { "en": "He asked me if I was coming to the party.", "as": "He asked me if I was coming to the party." },
-      { "en": "He asked me if are you coming to the party.", "as": "He asked me if are you coming to the party." },
-      { "en": "He asked me was I coming to the party.", "as": "He asked me was I coming to the party." },
-      { "en": "He said to me if I was coming to the party.", "as": "He said to me if I was coming to the party." }
+      { "en": "He asked me if I was coming to the party.", "as": "তেওঁ মোক সুধিলে যে মই বিয়াখনলৈ আহিছিলোঁ নে নাই।" },
+      { "en": "He asked me if are you coming to the party.", "as": "তেওঁ মোক সুধিলে যে are you coming (ক্ৰম আৰু কাল সলনি নহয় — ভুল)।" },
+      { "en": "He asked me was I coming to the party.", "as": "তেওঁ মোক সুধিলে যে was I coming (প্ৰশ্নৰ ক্ৰম — ভুল)।" },
+      { "en": "He said to me if I was coming to the party.", "as": "তেওঁ মোক ক'লে যে মই আহিছিলোঁ নে নাই (said to me — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The auxiliary 'are' moves after the subject and becomes 'was'.",
-      "as": "Sahayak 'are' subject ৰ পিছত আহে আৰু 'was' লৈ সলনি হয়।"
+      "en": "A yes-or-no question takes 'if' and statement order: 'if I was coming', not 'if are you coming'. Reading 'He asked me if are you coming to the party.' would not work here: that rendering would keep the listener's 'you' in the reported clause, which the move to reported speech forbids. Check: 'He asked me if I was coming to the party.'.",
+      "as": "হয়-নহয় প্ৰশ্নত 'if' আৰু বিবৃতিৰ ক্ৰম: 'if I was coming'। 'He asked me if are you coming to the party.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে শ্ৰোতাৰ 'you' ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ মোক সুধিলে যে মই বিয়াখনলৈ আহিছিলোঁ নে নাই।'।"
     }
   },
   {
@@ -330,15 +330,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I had already eaten.\""
     },
     "options": [
-      { "en": "She said that she has already eaten.", "as": "She said that she has already eaten." },
-      { "en": "She said that I had already eaten.", "as": "She said that I had already eaten." },
-      { "en": "She said that she had already eaten.", "as": "She said that she had already eaten." },
-      { "en": "She said that she already eats.", "as": "She said that she already eats." }
+      { "en": "She said that she has already eaten.", "as": "তাই ক'লে যে তাই আগেই খাইছিল (has — ভুল কাল)।" },
+      { "en": "She said that I had already eaten.", "as": "তাই ক'লে যে মই আগেই খাইছিলোঁ (I — ভুল সৰ্বনাম)।" },
+      { "en": "She said that she had already eaten.", "as": "তাই ক'লে যে তাই আগেই খাইছিল।" },
+      { "en": "She said that she already eats.", "as": "তাই ক'লে যে তাই আগেই খায় (eats — ভুল কাল)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Past perfect tense does not change in indirect speech.",
-      "as": "Past perfect tense indirect speech ত সলনি নহয়।"
+      "en": "'I had already eaten' is already past perfect, so it stays 'had already eaten' with the pronoun shifted. Reading 'She said that she has already eaten.' would not work here: that rendering would drop the past perfect the speaker used, which the move to reported speech forbids. Check: 'She said that she had already eaten.'.",
+      "as": "'I had already eaten' আগেই past perfect, সেয়ে 'had already eaten' থাকি যায়, কেৱল সৰ্বনাম সলনি। 'She said that she has already eaten.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ past perfect বাদ দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই ক'লে যে তাই আগেই খাইছিল।\"।"
     }
   },
   {
@@ -348,15 +348,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I will be late.\""
     },
     "options": [
-      { "en": "He said that he would be late.", "as": "He said that he would be late." },
-      { "en": "He said that he will be late.", "as": "He said that he will be late." },
-      { "en": "He said that I would be late.", "as": "He said that I would be late." },
-      { "en": "He says that he would be late.", "as": "He says that he would be late." }
+      { "en": "He said that he would be late.", "as": "তেওঁ ক'লে যে তেওঁ দেৰি হ'ব।" },
+      { "en": "He said that he will be late.", "as": "তেওঁ ক'লে যে তেওঁ দেৰি হ'ব (will — সলনি নহয়)।" },
+      { "en": "He said that I would be late.", "as": "তেওঁ ক'লে যে মই দেৰি হ'ম (I — ভুল সৰ্বনাম)।" },
+      { "en": "He says that he would be late.", "as": "তেওঁ কয় যে তেওঁ দেৰি হ'ব (says — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Will' changes to 'would' in indirect speech.",
-      "as": "Indirect speech ত 'Will' এ 'would' লৈ সলনি হয়।"
+      "en": "'I will be late' becomes 'he would be late': will turns to would. Reading 'He said that he will be late.' would not work here: that rendering would leave 'will' unshifted, which the move to reported speech forbids. Check: 'He said that he would be late.'.",
+      "as": "'I will be late' → 'he would be late': will → would। 'He said that he will be late.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'will' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ দেৰি হ'ব।\"।"
     }
   },
   {
@@ -366,15 +366,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The teacher said to the students, \"Open your books.\""
     },
     "options": [
-      { "en": "The teacher said the students to open their books.", "as": "The teacher said the students to open their books." },
-      { "en": "The teacher asked the students that they open their books.", "as": "The teacher asked the students that they open their books." },
-      { "en": "The teacher requested the students open your books.", "as": "The teacher requested the students open your books." },
-      { "en": "The teacher told the students to open their books.", "as": "The teacher told the students to open their books." }
+      { "en": "The teacher said the students to open their books.", "as": "শিক্ষকে ছাত্ৰ-ছাত্ৰীক ক'লে যে তেওঁলোকে কিতাপ খোলক (said the students — ভুল)।" },
+      { "en": "The teacher asked the students that they open their books.", "as": "শিক্ষকে ছাত্ৰ-ছাত্ৰীক সুধিলে যে তেওঁলোকে কিতাপ খোলক (asked that — ভুল)।" },
+      { "en": "The teacher requested the students open your books.", "as": "শিক্ষকে ছাত্ৰ-ছাত্ৰীক অনুৰোধ কৰিলে যে তোমালোকে কিতাপ খোলক (your — ভুল)।" },
+      { "en": "The teacher told the students to open their books.", "as": "শিক্ষকে ছাত্ৰ-ছাত্ৰীক ক'লে যে তেওঁলোকে কিতাপ খোলক (told ... to open)।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Commands use 'told' + object + 'to' + verb, and 'your' changes to 'their'.",
-      "as": "আদেশত 'told' + object + 'to' + verb ব্যৱহাৰ হয়, আৰু 'your' এ 'their' লৈ সলনি হয়।"
+      "en": "An order to a group becomes 'told the students to open': 'your' becomes 'their'. Reading 'The teacher said the students to open their books.' would not work here: that rendering would use a reporting verb that does not match the command, which the move to reported speech forbids. Check: 'The teacher told the students to open their books.'.",
+      "as": "দলক দিয়া আদেশ 'told the students to open' হয়: 'your' → 'their'। 'The teacher said the students to open their books.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে আদেশৰ লগত নিমিলা ক্ৰিয়া লয়, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"শিক্ষকে ছাত্ৰ-ছাত্ৰীক ক'লে যে তেওঁলোকে কিতাপ খোলক (told ... to open)।\"।"
     }
   },
   {
@@ -384,15 +384,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"Where is my pen?\""
     },
     "options": [
-      { "en": "He asked where was his pen.", "as": "He asked where was his pen." },
-      { "en": "He asked where my pen was.", "as": "He asked where my pen was." },
-      { "en": "He asked where his pen was.", "as": "He asked where his pen was." },
-      { "en": "He said where his pen was.", "as": "He said where his pen was." }
+      { "en": "He asked where was his pen.", "as": "তেওঁ সুধিলে যে তেওঁৰ কলমটো ক'ত আছিল (ক্ৰম ভুল)।" },
+      { "en": "He asked where my pen was.", "as": "তেওঁ সুধিলে যে মোৰ কলমটো ক'ত আছিল (my — ভুল সৰ্বনাম)।" },
+      { "en": "He asked where his pen was.", "as": "তেওঁ সুধিলে যে তেওঁৰ কলমটো ক'ত আছিল।" },
+      { "en": "He said where his pen was.", "as": "তেওঁ ক'লে যে তেওঁৰ কলমটো ক'ত আছিল (said — ভুল ক্ৰিয়া)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "In indirect questions the verb comes after the subject and 'my' changes to 'his'.",
-      "as": "Indirect question ত ক্ৰিয়া subject ৰ পিছত আহে আৰু 'my' এ 'his' লৈ সলনি হয়।"
+      "en": "A wh-question takes 'asked' and statement order: 'where his pen was', not 'where was his pen'. Reading 'He asked where was his pen.' would not work here: that rendering would keep the question order of subject and verb, which the move to reported speech forbids. Check: 'He asked where his pen was.'.",
+      "as": "wh-প্ৰশ্ন 'asked' লয় আৰু বিবৃতিৰ ক্ৰম: 'where his pen was'। 'He asked where was his pen.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে কৰ্তা-ক্ৰিয়াৰ প্ৰশ্ন ক্ৰম ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ সুধিলে যে তেওঁৰ কলমটো ক'ত আছিল।\"।"
     }
   },
   {
@@ -402,15 +402,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I saw him here.\""
     },
     "options": [
-      { "en": "She said that she saw him here.", "as": "She said that she saw him here." },
-      { "en": "She said that she had seen him there.", "as": "She said that she had seen him there." },
-      { "en": "She said that I had seen him there.", "as": "She said that I had seen him there." },
-      { "en": "She says that she had seen him here.", "as": "She says that she had seen him here." }
+      { "en": "She said that she saw him here.", "as": "তাই ক'লে যে তাই তেওঁক ইয়াত দেখিছিল (here — সলনি নহয়)।" },
+      { "en": "She said that she had seen him there.", "as": "তাই ক'লে যে তাই তেওঁক তাত দেখিছিল।" },
+      { "en": "She said that I had seen him there.", "as": "তাই ক'লে যে মই তেওঁক তাত দেখিছিলোঁ (I — ভুল সৰ্বনাম)।" },
+      { "en": "She says that she had seen him here.", "as": "তাই কয় যে তাই তেওঁক ইয়াত দেখিছিল (says/here — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Past simple 'saw' becomes past perfect 'had seen', and 'here' becomes 'there'.",
-      "as": "Past simple 'saw' এ past perfect 'had seen' লৈ, আৰু 'here' এ 'there' লৈ সলনি হয়।"
+      "en": "'I saw him here' becomes 'she had seen him there': past to past perfect, and here to there. Reading 'She said that she saw him here.' would not work here: that rendering would keep the speaker's own 'here', which the move to reported speech forbids. Check: 'She said that she had seen him there.'.",
+      "as": "'I saw him here' → 'she had seen him there': past → past perfect, here → there। 'She said that she saw him here.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"here\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই ক'লে যে তাই তেওঁক তাত দেখিছিল।\"।"
     }
   },
   {
@@ -420,15 +420,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"Do not waste your time.\""
     },
     "options": [
-      { "en": "He said not to waste your time.", "as": "He said not to waste your time." },
-      { "en": "He advised to not waste your time.", "as": "He advised to not waste your time." },
-      { "en": "He advised not to waste time.", "as": "He advised not to waste time." },
-      { "en": "He told that do not waste time.", "as": "He told that do not waste time." }
+      { "en": "He said not to waste your time.", "as": "তেওঁ ক'লে যে সময় নষ্ট নকৰিব (said not to — ভুল)।" },
+      { "en": "He advised to not waste your time.", "as": "তেওঁ পৰামৰ্শ দিলে যে সময় নষ্ট নকৰিব।" },
+      { "en": "He advised not to waste time.", "as": "তেওঁ পৰামৰ্শ দিলে যে সময় নষ্ট নকৰিব (to not — ক্ৰম ভুল)।" },
+      { "en": "He told that do not waste time.", "as": "তেওঁ ক'লে যে সময় নষ্ট নকৰিবা (told that — ভুল)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Advice in negative form uses 'advised' + 'not to' + verb.",
-      "as": "নেতিবাচক পৰামৰ্শত 'advised' + 'not to' + verb ব্যৱহাৰ কৰা হয়।"
+      "en": "A negative imperative is reported with 'advised not to', and 'your' is dropped as the listener is the person advised. Reading 'He said not to waste your time.' would not work here: that rendering would keep the listener's 'your' in the reported clause, which the move to reported speech forbids. Check: 'He advised not to waste time.'.",
+      "as": "নঞৰ্থক imperative 'advised not to' ৰে কোৱা হয়, শ্ৰোতাই নিজে পৰামৰ্শ পোৱাত 'your' বাদ পৰে। 'He said not to waste your time.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে শ্ৰোতাৰ 'your' ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ পৰামৰ্শ দিলে যে সময় নষ্ট নকৰিব (to not — ক্ৰম ভুল)।'।"
     }
   },
   {
@@ -438,15 +438,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I shall return next week.\""
     },
     "options": [
-      { "en": "He said that he would return next week.", "as": "He said that he would return next week." },
-      { "en": "He said that he would return the following week.", "as": "He said that he would return the following week." },
-      { "en": "He said that I should return the following week.", "as": "He said that I should return the following week." },
-      { "en": "He says that he would return next week.", "as": "He says that he would return next week." }
+      { "en": "He said that he would return next week.", "as": "তেওঁ ক'লে যে তেওঁ অহা সপ্তাহত ঘূৰি আহিব (next week — সলনি নহয়)।" },
+      { "en": "He said that he would return the following week.", "as": "তেওঁ ক'লে যে তেওঁ পিছৰ সপ্তাহত ঘূৰি আহিব।" },
+      { "en": "He said that I should return the following week.", "as": "তেওঁ ক'লে যে মই পিছৰ সপ্তাহত ঘূৰি আহিম (I/should — ভুল)।" },
+      { "en": "He says that he would return next week.", "as": "তেওঁ কয় যে তেওঁ অহা সপ্তাহত ঘূৰি আহিব (says — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Next week' changes to 'the following week' in indirect speech.",
-      "as": "Indirect speech ত 'Next week' এ 'the following week' লৈ সলনি হয়।"
+      "en": "'Next week' becomes 'the following week', and shall becomes would. Reading 'He said that he would return next week.' would not work here: that rendering would keep the speaker's own 'next week', which the move to reported speech forbids. Check: 'He said that he would return the following week.'.",
+      "as": "'Next week' → 'the following week', shall → would। 'He said that he would return next week.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"next week\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ পিছৰ সপ্তাহত ঘূৰি আহিব।\"।"
     }
   },
   {
@@ -456,15 +456,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I shall be there.\""
     },
     "options": [
-      { "en": "He said that he would be there.", "as": "He said that he would be there." },
-      { "en": "He said that he shall be there.", "as": "He said that he shall be there." },
-      { "en": "He said that I would be there.", "as": "He said that I would be there." },
-      { "en": "He said that he will be there.", "as": "He said that he will be there." }
+      { "en": "He said that he would be there.", "as": "তেওঁ ক'লে যে তেওঁ তাত থাকিব।" },
+      { "en": "He said that he shall be there.", "as": "তেওঁ ক'লে যে তেওঁ তাত থাকিব (shall — সলনি নহয়)।" },
+      { "en": "He said that I would be there.", "as": "তেওঁ ক'লে যে মই তাত থাকিম (I — ভুল সৰ্বনাম)।" },
+      { "en": "He said that he will be there.", "as": "তেওঁ ক'লে যে তেওঁ তাত থাকিব (will — ভুল কাল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Shall' becomes 'would' when the reporting verb is in the past.",
-      "as": "Reporting verb past ত থাকিলে 'Shall' এ 'would' লৈ সলনি হয়।"
+      "en": "'I shall be there' becomes 'he would be there': shall turns to would and the pronoun to the third person. Reading 'He said that he shall be there.' would not work here: that rendering would leave 'shall' unshifted, which the move to reported speech forbids. Check: 'He said that he would be there.'.",
+      "as": "'I shall be there' → 'he would be there': shall → would, সৰ্বনাম তৃতীয় পুৰুষলৈ। 'He said that he shall be there.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'shall' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ তাত থাকিব।\"।"
     }
   },
   {
@@ -474,15 +474,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"What are you doing?\""
     },
     "options": [
-      { "en": "She asked what was I doing.", "as": "She asked what was I doing." },
-      { "en": "She asked what are you doing.", "as": "She asked what are you doing." },
-      { "en": "She asked what I was doing.", "as": "She asked what I was doing." },
-      { "en": "She said what I was doing.", "as": "She said what I was doing." }
+      { "en": "She asked what was I doing.", "as": "তাই সুধিলে যে মই কি কৰি আছিলোঁ (প্ৰশ্নৰ ক্ৰম — ভুল)।" },
+      { "en": "She asked what are you doing.", "as": "তাই সুধিলে যে what are you doing (কাল সলনি নহয় — ভুল)।" },
+      { "en": "She asked what I was doing.", "as": "তাই সুধিলে যে মই কি কৰি আছিলোঁ।" },
+      { "en": "She said what I was doing.", "as": "তাই ক'লে যে মই কি কৰি আছিলোঁ (said — ভুল ক্ৰিয়া)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The auxiliary 'are' moves after the subject and becomes 'was'.",
-      "as": "Sahayak 'are' subject ৰ পিছত আহে আৰু 'was' লৈ সলনি হয়।"
+      "en": "A wh-question takes 'asked' and statement order: 'what I was doing'. Reading 'She asked what was I doing.' would not work here: that rendering would keep the question order of subject and verb, which the move to reported speech forbids. Check: 'She asked what I was doing.'.",
+      "as": "wh-প্ৰশ্ন 'asked' আৰু বিবৃতিৰ ক্ৰম লয়: 'what I was doing'। 'She asked what was I doing.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে কৰ্তা-ক্ৰিয়াৰ প্ৰশ্ন ক্ৰম ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তাই সুধিলে যে মই কি কৰি আছিলোঁ।'।"
     }
   },
   {
@@ -492,15 +492,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The doctor said to me, \"Take rest for two days.\""
     },
     "options": [
-      { "en": "The doctor said me to take rest for two days.", "as": "The doctor said me to take rest for two days." },
-      { "en": "The doctor advised me to take rest for two days.", "as": "The doctor advised me to take rest for two days." },
-      { "en": "The doctor advised me that take rest for two days.", "as": "The doctor advised me that take rest for two days." },
-      { "en": "The doctor ordered me take rest for two days.", "as": "The doctor ordered me take rest for two days." }
+      { "en": "The doctor said me to take rest for two days.", "as": "ডাক্তৰে মোক ক'লে যে মই জিৰণি লওঁ (said me — ভুল)।" },
+      { "en": "The doctor advised me to take rest for two days.", "as": "ডাক্তৰে মোক পৰামৰ্শ দিলে যে মই দুদিন জিৰণি লওঁ।" },
+      { "en": "The doctor advised me that take rest for two days.", "as": "ডাক্তৰে মোক পৰামৰ্শ দিলে যে take rest (that — ভুল সংযোগী)।" },
+      { "en": "The doctor ordered me take rest for two days.", "as": "ডাক্তৰে মোক আদেশ দিলে যে (ordered me take — to বাদ, ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Advice uses 'advised' + object + 'to' + verb.",
-      "as": "পৰামৰ্শত 'advised' + object + 'to' + verb ব্যৱহাৰ কৰা হয়।"
+      "en": "A piece of advice becomes 'advised me to take rest', the imperative turning into a to-infinitive. Reading 'The doctor said me to take rest for two days.' would not work here: that rendering would use 'said' where the verb needs 'told' or 'asked' plus the person, which the move to reported speech forbids. Check: 'The doctor advised me to take rest for two days.'.",
+      "as": "উপদেশ 'advised me to take rest' ৰূপ লয়, imperative টো to-infinitive হয়। 'The doctor said me to take rest for two days.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'said' ৰ লগত ব্যক্তি নিদিয়াকৈ ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'ডাক্তৰে মোক পৰামৰ্শ দিলে যে মই দুদিন জিৰণি লওঁ।'।"
     }
   },
   {
@@ -510,15 +510,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I am not feeling well.\""
     },
     "options": [
-      { "en": "He said that he is not feeling well.", "as": "He said that he is not feeling well." },
-      { "en": "He said that I was not feeling well.", "as": "He said that I was not feeling well." },
-      { "en": "He says that he was not feeling well.", "as": "He says that he was not feeling well." },
-      { "en": "He said that he was not feeling well.", "as": "He said that he was not feeling well." }
+      { "en": "He said that he is not feeling well.", "as": "তেওঁ ক'লে যে তেওঁ অসুস্থ অনুভৱ কৰি থকা নাই (is — সলনি নহয়)।" },
+      { "en": "He said that I was not feeling well.", "as": "তেওঁ ক'লে যে মই অসুস্থ অনুভৱ কৰি থকা নাই (I — ভুল সৰ্বনাম)।" },
+      { "en": "He says that he was not feeling well.", "as": "তেওঁ কয় যে তেওঁ অসুস্থ অনুভৱ কৰি থকা নাছিল (says — ভুল)।" },
+      { "en": "He said that he was not feeling well.", "as": "তেওঁ ক'লে যে তেওঁ অসুস্থ অনুভৱ কৰি থকা নাছিল।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Present continuous 'am not feeling' becomes past continuous 'was not feeling'.",
-      "as": "Present continuous 'am not feeling' এ past continuous 'was not feeling' লৈ সলনি হয়।"
+      "en": "'I am not feeling well' becomes 'he was not feeling well': the continuous shifts back. Reading 'He said that he is not feeling well.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'He said that he was not feeling well.'.",
+      "as": "'I am not feeling well' → 'he was not feeling well': continuous পিছলৈ যায়। 'He said that he is not feeling well.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ অসুস্থ অনুভৱ কৰি থকা নাছিল।\"।"
     }
   },
   {
@@ -528,15 +528,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"Let us go for a walk.\""
     },
     "options": [
-      { "en": "He suggested that they should go for a walk.", "as": "He suggested that they should go for a walk." },
-      { "en": "He said that let us go for a walk.", "as": "He said that let us go for a walk." },
-      { "en": "He ordered them to go for a walk.", "as": "He ordered them to go for a walk." },
-      { "en": "He asked that we should go for a walk.", "as": "He asked that we should go for a walk." }
+      { "en": "He suggested that they should go for a walk.", "as": "তেওঁ প্ৰস্তাৱ দিলে যে তেওঁলোকে সৈৰ কৰিবলৈ যোৱা উচিত।" },
+      { "en": "He said that let us go for a walk.", "as": "তেওঁ ক'লে যে let us go for a walk (পোনপটীয়া থাকে — ভুল)।" },
+      { "en": "He ordered them to go for a walk.", "as": "তেওঁ তেওঁলোকক আদেশ দিলে যে সৈৰ কৰিবলৈ যাওক (ordered — ভুল ভাব)।" },
+      { "en": "He asked that we should go for a walk.", "as": "তেওঁ সুধিলে যে আমি সৈৰ কৰিবলৈ যোৱা উচিত নে নাই (asked — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Let us' expresses suggestion, so 'suggested' + 'that' + subject + 'should' is used.",
-      "as": "'Let us' এ পৰামৰ্শ প্ৰকাশ কৰে, গতিকে 'suggested' + 'that' + subject + 'should' ব্যৱহাৰ হয়।"
+      "en": "'Let us' is a suggestion, reported with 'suggested that they should'. Reading 'He said that let us go for a walk.' would not work here: that rendering would report a suggestion without 'suggested', which the move to reported speech forbids. Check: 'He suggested that they should go for a walk.'.",
+      "as": "'Let us' প্ৰস্তাৱ, 'suggested that they should' ৰে কোৱা হয়। 'He said that let us go for a walk.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে প্ৰস্তাৱত 'suggested' নিদিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ প্ৰস্তাৱ দিলে যে তেওঁলোকে সৈৰ কৰিবলৈ যোৱা উচিত।'।"
     }
   },
   {
@@ -546,15 +546,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The captain said, \"Bravo! You played well.\""
     },
     "options": [
-      { "en": "The captain exclaimed with joy that you played well.", "as": "The captain exclaimed with joy that you played well." },
-      { "en": "The captain applauded them, saying that they had played well.", "as": "The captain applauded them, saying that they had played well." },
-      { "en": "The captain said bravo that they played well.", "as": "The captain said bravo that they played well." },
-      { "en": "The captain asked if they had played well.", "as": "The captain asked if they had played well." }
+      { "en": "The captain exclaimed with joy that you played well.", "as": "কেপ্তাইনে আনন্দেৰে ক'লে যে তোমালোকে ভাল খেলিছা (you — সলনি নহয়)।" },
+      { "en": "The captain applauded them, saying that they had played well.", "as": "কেপ্তাইনে প্ৰশংসা কৰি ক'লে যে তেওঁলোকে ভাল খেলিছিল।" },
+      { "en": "The captain said bravo that they played well.", "as": "কেপ্তাইনে ক'লে যে bravo তেওঁলোকে ভাল খেলিছিল (bravo — থাকে)।" },
+      { "en": "The captain asked if they had played well.", "as": "কেপ্তাইনে সুধিলে যে তেওঁলোকে ভাল খেলিছিল নে নাই (asked — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Bravo' shows applause, so 'applauded' is used and the tense shifts back.",
-      "as": "'Bravo' এ প্ৰশংসা প্ৰকাশ কৰে, গতিকে 'applauded' ব্যৱহাৰ হয় আৰু tense পিছলৈ সলনি হয়।"
+      "en": "'Bravo!' is praise, reported with 'applauded them, saying that'. Reading 'The captain exclaimed with joy that you played well.' would not work here: that rendering would keep the listener's 'you' in the reported clause, which the move to reported speech forbids. Check: 'The captain applauded them, saying that they had played well.'.",
+      "as": "'Bravo!' প্ৰশংসা, 'applauded them, saying that' ৰে কোৱা হয়। 'The captain exclaimed with joy that you played well.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে শ্ৰোতাৰ 'you' ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"কেপ্তাইনে প্ৰশংসা কৰি ক'লে যে তেওঁলোকে ভাল খেলিছিল।\"।"
     }
   },
   {
@@ -564,15 +564,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I do not know the answer.\""
     },
     "options": [
-      { "en": "She said that she does not know the answer.", "as": "She said that she does not know the answer." },
-      { "en": "She said that she did not know the answer.", "as": "She said that she did not know the answer." },
-      { "en": "She said that I did not know the answer.", "as": "She said that I did not know the answer." },
-      { "en": "She says that she did not know the answer.", "as": "She says that she did not know the answer." }
+      { "en": "She said that she does not know the answer.", "as": "তাই ক'লে যে তাই উত্তৰটো নাজানে (does not — সলনি নহয়)।" },
+      { "en": "She said that she did not know the answer.", "as": "তাই ক'লে যে তাই উত্তৰটো জনা নাছিল।" },
+      { "en": "She said that I did not know the answer.", "as": "তাই ক'লে যে মই উত্তৰটো জনা নাছিলোঁ (I — ভুল সৰ্বনাম)।" },
+      { "en": "She says that she did not know the answer.", "as": "তাই কয় যে তাই উত্তৰটো জনা নাছিল (says — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Do not know' becomes 'did not know' in indirect speech.",
-      "as": "Indirect speech ত 'Do not know' এ 'did not know' লৈ সলনি হয়।"
+      "en": "'I do not know' becomes 'she did not know': the simple present negative goes to the past. Reading 'She said that she does not know the answer.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'She said that she did not know the answer.'.",
+      "as": "'I do not know' → 'she did not know': simple present নঞৰ্থক → অতীত। 'She said that she does not know the answer.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই ক'লে যে তাই উত্তৰটো জনা নাছিল।\"।"
     }
   },
   {
@@ -582,15 +582,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I have been waiting since morning.\""
     },
     "options": [
-      { "en": "He said that he had been waiting since morning.", "as": "He said that he had been waiting since morning." },
-      { "en": "He said that he has been waiting since morning.", "as": "He said that he has been waiting since morning." },
-      { "en": "He said that I had been waiting since morning.", "as": "He said that I had been waiting since morning." },
-      { "en": "He says that he had been waiting since morning.", "as": "He says that he had been waiting since morning." }
+      { "en": "He said that he had been waiting since morning.", "as": "তেওঁ ক'লে যে তেওঁ ৰাতিপুৱাৰ পৰা অপেক্ষা কৰি আছে (has been — সলনি নহয়)।" },
+      { "en": "He said that he has been waiting since morning.", "as": "তেওঁ ক'লে যে মই ৰাতিপুৱাৰ পৰা অপেক্ষা কৰি আছিলোঁ (I — ভুল সৰ্বনাম)।" },
+      { "en": "He said that I had been waiting since morning.", "as": "তেওঁ কয় যে তেওঁ ৰাতিপুৱাৰ পৰা অপেক্ষা কৰি আছিল (says — ভুল)।" },
+      { "en": "He says that he had been waiting since morning.", "as": "তেওঁ ক'লে যে তেওঁ ৰাতিপুৱাৰ পৰা অপেক্ষা কৰি আছিল।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Present perfect continuous 'have been waiting' becomes past perfect continuous 'had been waiting'.",
-      "as": "Present perfect continuous 'have been waiting' এ past perfect continuous 'had been waiting' লৈ সলনি হয়।"
+      "en": "'Have been waiting since morning' becomes 'had been waiting since morning': present perfect continuous to past perfect continuous. Reading 'He said that he has been waiting since morning.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'He said that he had been waiting since morning.'.",
+      "as": "'Have been waiting since morning' → 'had been waiting since morning': present perfect continuous → past perfect continuous। 'He said that he has been waiting since morning.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ ৰাতিপুৱাৰ পৰা অপেক্ষা কৰি আছে (has been — সলনি নহয়)।\"।"
     }
   },
   {
@@ -600,15 +600,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said to her, \"What can I do for you?\""
     },
     "options": [
-      { "en": "He asked her what could he do for her.", "as": "He asked her what could he do for her." },
-      { "en": "He asked her what he can do for you.", "as": "He asked her what he can do for you." },
-      { "en": "He said her what he could do for her.", "as": "He said her what he could do for her." },
-      { "en": "He asked her what he could do for her.", "as": "He asked her what he could do for her." }
+      { "en": "He asked her what could he do for her.", "as": "তেওঁ তাইক সুধিলে যে তেওঁ তাইৰ বাবে কি কৰিব পাৰিছিল (প্ৰশ্নৰ ক্ৰম — ভুল)।" },
+      { "en": "He asked her what he can do for you.", "as": "তেওঁ তাইক সুধিলে যে what he can do for you (কাল/সৰ্বনাম সলনি নহয় — ভুল)।" },
+      { "en": "He said her what he could do for her.", "as": "তেওঁ তাইক ক'লে যে তেওঁ তাইৰ বাবে কি কৰিব পাৰিছিল (said her — ভুল)।" },
+      { "en": "He asked her what he could do for her.", "as": "তেওঁ তাইক সুধিলে যে তেওঁ তাইৰ বাবে কি কৰিব পাৰিছিল।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "In indirect questions the verb follows the subject; 'can' becomes 'could' and 'you' becomes 'her'.",
-      "as": "Indirect question ত ক্ৰিয়া subject ৰ পিছত আহে; 'can' এ 'could' লৈ আৰু 'you' এ 'her' লৈ সলনি হয়।"
+      "en": "A wh-question with a modal takes 'asked' and statement order: 'what he could do'. Reading 'He asked her what could he do for her.' would not work here: that rendering would keep the question order of subject and verb, which the move to reported speech forbids. Check: 'He asked her what he could do for her.'.",
+      "as": "modal থকা wh-প্ৰশ্নত 'asked' আৰু বিবৃতিৰ ক্ৰম: 'what he could do'। 'He asked her what could he do for her.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে কৰ্তা-ক্ৰিয়াৰ প্ৰশ্ন ক্ৰম ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ তাইক সুধিলে যে তেওঁ তাইৰ বাবে কি কৰিব পাৰিছিল।'।"
     }
   },
   {
@@ -618,15 +618,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: Father said to me, \"Bring me a glass of water.\""
     },
     "options": [
-      { "en": "Father ordered me to bring him a glass of water.", "as": "Father ordered me to bring him a glass of water." },
-      { "en": "Father said me to bring him a glass of water.", "as": "Father said me to bring him a glass of water." },
-      { "en": "Father ordered me to bring me a glass of water.", "as": "Father ordered me to bring me a glass of water." },
-      { "en": "Father asked me that I bring him a glass of water.", "as": "Father asked me that I bring him a glass of water." }
+      { "en": "Father ordered me to bring him a glass of water.", "as": "দেউতাই মোক ক'লে যে তেওঁৰ বাবে পানী এগিলাচ আনিব (said me — ভুল)।" },
+      { "en": "Father said me to bring him a glass of water.", "as": "দেউতাই মোক আদেশ দিলে যে তেওঁৰ বাবে পানী এগিলাচ আনো।" },
+      { "en": "Father ordered me to bring me a glass of water.", "as": "দেউতাই মোক আদেশ দিলে যে মোৰ বাবে পানী এগিলাচ আনো (me — ভুল সৰ্বনাম)।" },
+      { "en": "Father asked me that I bring him a glass of water.", "as": "দেউতাই মোক সুধিলে যে পানী এগিলাচ আনিম নে নাই (asked that — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Commands use 'ordered' + object + 'to' + verb, and 'me' (the speaker) becomes 'him'.",
-      "as": "আদেশত 'ordered' + object + 'to' + verb ব্যৱহাৰ হয়, আৰু 'me' (বক্তা) এ 'him' লৈ সলনি হয়।"
+      "en": "An order becomes 'ordered me to bring him', and 'me' turns to 'him'. Reading 'Father said me to bring him a glass of water.' would not work here: that rendering would use 'said' where the verb needs 'told' or 'asked' plus the person, which the move to reported speech forbids. Check: 'Father ordered me to bring him a glass of water.'.",
+      "as": "আদেশ 'ordered me to bring him' হয়, 'me' → 'him'। 'Father said me to bring him a glass of water.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'said' ৰ লগত ব্যক্তি নিদিয়াকৈ ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"দেউতাই মোক ক'লে যে তেওঁৰ বাবে পানী এগিলাচ আনিব (said me — ভুল)।\"।"
     }
   },
   {
@@ -636,15 +636,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I bought a new car last month.\""
     },
     "options": [
-      { "en": "He said that he bought a new car last month.", "as": "He said that he bought a new car last month." },
-      { "en": "He said that I had bought a new car the previous month.", "as": "He said that I had bought a new car the previous month." },
-      { "en": "He says that he had bought a new car last month.", "as": "He says that he had bought a new car last month." },
-      { "en": "He said that he had bought a new car the previous month.", "as": "He said that he had bought a new car the previous month." }
+      { "en": "He said that he bought a new car last month.", "as": "তেওঁ ক'লে যে তেওঁ যোৱা মাহত এখন নতুন গাড়ী কিনিছিল (past — সলনি নহয়)।" },
+      { "en": "He said that I had bought a new car the previous month.", "as": "তেওঁ ক'লে যে মই আগৰ মাহত এখন নতুন গাড়ী কিনিছিলোঁ (I — ভুল)।" },
+      { "en": "He says that he had bought a new car last month.", "as": "তেওঁ কয় যে তেওঁ যোৱা মাহত এখন নতুন গাড়ী কিনিছিল (says — ভুল)।" },
+      { "en": "He said that he had bought a new car the previous month.", "as": "তেওঁ ক'লে যে তেওঁ আগৰ মাহত এখন নতুন গাড়ী কিনিছিল।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Bought' becomes 'had bought', and 'last month' becomes 'the previous month'.",
-      "as": "'Bought' এ 'had bought' লৈ, আৰু 'last month' এ 'the previous month' লৈ সলনি হয়।"
+      "en": "'I bought last month' becomes 'he had bought the previous month'. Reading 'He said that he bought a new car last month.' would not work here: that rendering would keep the speaker's own 'last month', which the move to reported speech forbids. Check: 'He said that he had bought a new car the previous month.'.",
+      "as": "'I bought last month' → 'he had bought the previous month'। 'He said that he bought a new car last month.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"last month\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ আগৰ মাহত এখন নতুন গাড়ী কিনিছিল।\"।"
     }
   },
   {
@@ -654,15 +654,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I shall have finished the work by evening.\""
     },
     "options": [
-      { "en": "She said that she will have finished the work by evening.", "as": "She said that she will have finished the work by evening." },
-      { "en": "She said that I would have finished the work by evening.", "as": "She said that I would have finished the work by evening." },
-      { "en": "She said that she would have finished the work by evening.", "as": "She said that she would have finished the work by evening." },
-      { "en": "She says that she would have finished the work by evening.", "as": "She says that she would have finished the work by evening." }
+      { "en": "She said that she will have finished the work by evening.", "as": "তাই ক'লে যে তাই সন্ধিয়াৰ ভিতৰত কামটো শেষ কৰি থ'ব (will — সলনি নহয়)।" },
+      { "en": "She said that I would have finished the work by evening.", "as": "তাই ক'লে যে মই সন্ধিয়াৰ ভিতৰত কামটো শেষ কৰি থ'ম (I — ভুল)।" },
+      { "en": "She said that she would have finished the work by evening.", "as": "তাই কয় যে তাই সন্ধিয়াৰ ভিতৰত কামটো শেষ কৰি থ'ব (says — ভুল)।" },
+      { "en": "She says that she would have finished the work by evening.", "as": "তাই ক'লে যে তাই সন্ধিয়াৰ ভিতৰত কামটো শেষ কৰি থ'ব (would have finished)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Shall have finished' becomes 'would have finished'.",
-      "as": "'Shall have finished' এ 'would have finished' লৈ সলনি হয়।"
+      "en": "'Shall have finished by evening' becomes 'would have finished by evening'. Reading 'She said that she will have finished the work by evening.' would not work here: that rendering would leave 'shall' unshifted, which the move to reported speech forbids. Check: 'She said that she would have finished the work by evening.'.",
+      "as": "'Shall have finished by evening' → 'would have finished by evening'। 'She said that she will have finished the work by evening.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'shall' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই কয় যে তাই সন্ধিয়াৰ ভিতৰত কামটো শেষ কৰি থ'ব (says — ভুল)।\"।"
     }
   },
   {
@@ -672,15 +672,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said to me, \"You should work hard.\""
     },
     "options": [
-      { "en": "He advised me to work hard.", "as": "He advised me to work hard." },
-      { "en": "He said me that I should work hard.", "as": "He said me that I should work hard." },
-      { "en": "He advised me that work hard.", "as": "He advised me that work hard." },
-      { "en": "He ordered me work hard.", "as": "He ordered me work hard." }
+      { "en": "He advised me to work hard.", "as": "তেওঁ মোক পৰামৰ্শ দিলে যে কঠোৰ পৰিশ্ৰম কৰা।" },
+      { "en": "He said me that I should work hard.", "as": "তেওঁ মোক ক'লে যে মই কঠোৰ পৰিশ্ৰম কৰা উচিত (said me that — ভুল)।" },
+      { "en": "He advised me that work hard.", "as": "তেওঁ মোক পৰামৰ্শ দিলে যে কঠোৰ পৰিশ্ৰম কৰা (that — ভুল সংযোগী)।" },
+      { "en": "He ordered me work hard.", "as": "তেওঁ মোক আদেশ দিলে যে কঠোৰ পৰিশ্ৰম কৰা (ordered — ভুল ভাব)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Should' expressing advice becomes 'advised' + object + 'to' + verb.",
-      "as": "পৰামৰ্শমূলক 'Should' এ 'advised' + object + 'to' + verb লৈ সলনি হয়।"
+      "en": "'You should work hard' is advice, reported with 'advised me to work hard'. Reading 'He said me that I should work hard.' would not work here: that rendering would use 'said' where the verb needs 'told' or 'asked' plus the person, which the move to reported speech forbids. Check: 'He advised me to work hard.'.",
+      "as": "'You should work hard' উপদেশ, 'advised me to work hard' ৰে কোৱা হয়। 'He said me that I should work hard.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'said' ৰ লগত ব্যক্তি নিদিয়াকৈ ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ মোক পৰামৰ্শ দিলে যে কঠোৰ পৰিশ্ৰম কৰা।'।"
     }
   },
   {
@@ -690,15 +690,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I wish I were rich.\""
     },
     "options": [
-      { "en": "He said that he wishes he were rich.", "as": "He said that he wishes he were rich." },
-      { "en": "He wished that I had been rich.", "as": "He wished that I had been rich." },
-      { "en": "He wished that he had been rich.", "as": "He wished that he had been rich." },
-      { "en": "He says that he wished he were rich.", "as": "He says that he wished he were rich." }
+      { "en": "He said that he wishes he were rich.", "as": "তেওঁ ক'লে যে তেওঁ ইচ্ছা কৰে তেওঁ ধনী হ'লহেঁতেন (wishes — সলনি নহয়)।" },
+      { "en": "He wished that I had been rich.", "as": "তেওঁ ইচ্ছা কৰিলে যে মই ধনী হ'লোঁহেঁতেন (I — ভুল সৰ্বনাম)।" },
+      { "en": "He wished that he had been rich.", "as": "তেওঁ ইচ্ছা কৰিলে যে তেওঁ ধনী হ'লহেঁতেন (had been)।" },
+      { "en": "He says that he wished he were rich.", "as": "তেওঁ কয় যে তেওঁ ইচ্ছা কৰিছিল তেওঁ ধনী হ'লহেঁতেন (says — ভুল)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A wish starting with 'I wish' uses 'wished that' and the verb shifts to the past perfect.",
-      "as": "'I wish' ৰে আৰম্ভ হোৱা ইচ্ছাত 'wished that' ব্যৱহাৰ হয় আৰু ক্ৰিয়া past perfect লৈ সলনি হয়।"
+      "en": "'I wish I were rich' becomes 'he wished that he had been rich': the wish and its unreal form both move back. Reading 'He said that he wishes he were rich.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'He wished that he had been rich.'.",
+      "as": "'I wish I were rich' → 'he wished that he had been rich': ইচ্ছা আৰু তাৰ অবাস্তৱ ৰূপ দুয়ো পিছলৈ যায়। 'He said that he wishes he were rich.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ইচ্ছা কৰিলে যে তেওঁ ধনী হ'লহেঁতেন (had been)।\"।"
     }
   },
   {
@@ -708,15 +708,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"May you live long!\""
     },
     "options": [
-      { "en": "He prayed that I might live long.", "as": "He prayed that I might live long." },
-      { "en": "He said that I may live long.", "as": "He said that I may live long." },
-      { "en": "He wished that you may live long.", "as": "He wished that you may live long." },
-      { "en": "He prayed that I may live long.", "as": "He prayed that I may live long." }
+      { "en": "He prayed that I might live long.", "as": "তেওঁ প্ৰাৰ্থনা কৰিলে যে মই দীৰ্ঘজীৱী হওঁ।" },
+      { "en": "He said that I may live long.", "as": "তেওঁ ক'লে যে মই দীৰ্ঘজীৱী হওঁ (may — সলনি নহয়)।" },
+      { "en": "He wished that you may live long.", "as": "তেওঁ ইচ্ছা কৰিলে যে তুমি দীৰ্ঘজীৱী হোৱা (you/may — ভুল)।" },
+      { "en": "He prayed that I may live long.", "as": "তেওঁ প্ৰাৰ্থনা কৰিলে যে মই দীৰ্ঘজীৱী হওঁ (may — সলনি নহয়)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Optative sentences use 'prayed' or 'wished' and 'may' shifts to 'might'.",
-      "as": "Optative বাক্যত 'prayed' বা 'wished' ব্যৱহাৰ হয় আৰু 'may' এ 'might' লৈ সলনি হয়।"
+      "en": "'May you live long!' is a blessing, reported with 'prayed that I might live long'. Reading 'He said that I may live long.' would not work here: that rendering would leave 'may' unshifted, which the move to reported speech forbids. Check: 'He prayed that I might live long.'.",
+      "as": "'May you live long!' আশীৰ্বাদ, 'prayed that I might live long' ৰে কোৱা হয়। 'He said that I may live long.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'may' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ প্ৰাৰ্থনা কৰিলে যে মই দীৰ্ঘজীৱী হওঁ।'।"
     }
   },
   {
@@ -726,15 +726,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The stranger said to me, \"Who are you?\""
     },
     "options": [
-      { "en": "The stranger asked me who I was.", "as": "The stranger asked me who I was." },
-      { "en": "The stranger asked me who was I.", "as": "The stranger asked me who was I." },
-      { "en": "The stranger asked me who are you.", "as": "The stranger asked me who are you." },
-      { "en": "The stranger asked to me who I was.", "as": "The stranger asked to me who I was." }
+      { "en": "The stranger asked me who I was.", "as": "অচিনাকি মানুহজনে মোক সুধিলে যে মই কোন।" },
+      { "en": "The stranger asked me who was I.", "as": "অচিনাকি মানুহজনে মোক সুধিলে যে who was I (প্ৰশ্নৰ ক্ৰম — ভুল)।" },
+      { "en": "The stranger asked me who are you.", "as": "অচিনাকি মানুহজনে মোক সুধিলে যে who are you (সলনি নহয় — ভুল)।" },
+      { "en": "The stranger asked to me who I was.", "as": "অচিনাকি মানুহজনে মোক সুধিলে যে মই কোন (asked to me — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "In indirect questions the verb follows the subject, and 'are' becomes 'was'.",
-      "as": "Indirect question ত ক্ৰিয়া subject ৰ পিছত আহে, আৰু 'are' এ 'was' লৈ সলনি হয়।"
+      "en": "A wh-question takes 'asked me' and statement order: 'who I was'. Reading 'The stranger asked me who was I.' would not work here: that rendering would keep the question order of subject and verb, which the move to reported speech forbids. Check: 'The stranger asked me who I was.'.",
+      "as": "wh-প্ৰশ্নত 'asked me' আৰু বিবৃতিৰ ক্ৰম: 'who I was'। 'The stranger asked me who was I.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে কৰ্তা-ক্ৰিয়াৰ প্ৰশ্ন ক্ৰম ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'অচিনাকি মানুহজনে মোক সুধিলে যে মই কোন।'।"
     }
   },
   {
@@ -744,15 +744,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I cannot help you.\""
     },
     "options": [
-      { "en": "He said that he could not help me.", "as": "He said that he could not help me." },
-      { "en": "He said that he cannot help me.", "as": "He said that he cannot help me." },
-      { "en": "He said that I could not help you.", "as": "He said that I could not help you." },
-      { "en": "He says that he could not help me.", "as": "He says that he could not help me." }
+      { "en": "He said that he could not help me.", "as": "তেওঁ ক'লে যে তেওঁ মোক সহায় কৰিব নোৱাৰে (cannot — সলনি নহয়)।" },
+      { "en": "He said that he cannot help me.", "as": "তেওঁ ক'লে যে তেওঁ মোক সহায় কৰিব নোৱাৰিছিল।" },
+      { "en": "He said that I could not help you.", "as": "তেওঁ ক'লে যে মই তোমাক সহায় কৰিব নোৱাৰিছিলোঁ (I/you — ভুল)।" },
+      { "en": "He says that he could not help me.", "as": "তেওঁ কয় যে তেওঁ মোক সহায় কৰিব নোৱাৰিছিল (says — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Cannot' becomes 'could not', and 'you' changes according to the listener (me).",
-      "as": "'Cannot' এ 'could not' লৈ সলনি হয়, আৰু 'you' শ্ৰোতা অনুসৰি (me) সলনি হয়।"
+      "en": "'I cannot help you' becomes 'he could not help me': cannot to could not, and you to me. Reading 'He said that he cannot help me.' would not work here: that rendering would leave 'can' unshifted, which the move to reported speech forbids. Check: 'He said that he could not help me.'.",
+      "as": "'I cannot help you' → 'he could not help me': cannot → could not, you → me। 'He said that he cannot help me.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'can' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ মোক সহায় কৰিব নোৱাৰে (cannot — সলনি নহয়)।\"।"
     }
   },
   {
@@ -762,15 +762,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I have finished my homework.\""
     },
     "options": [
-      { "en": "She said that she has finished her homework.", "as": "She said that she has finished her homework." },
-      { "en": "She said that I had finished my homework.", "as": "She said that I had finished my homework." },
-      { "en": "She says that she had finished her homework.", "as": "She says that she had finished her homework." },
-      { "en": "She said that she had finished her homework.", "as": "She said that she had finished her homework." }
+      { "en": "She said that she has finished her homework.", "as": "তাই ক'লে যে তাই তাইৰ গৃহকৰ্ম শেষ কৰিছে (has — সলনি নহয়)।" },
+      { "en": "She said that I had finished my homework.", "as": "তাই ক'লে যে মই মোৰ গৃহকৰ্ম শেষ কৰিছোঁ (I/my — ভুল)।" },
+      { "en": "She says that she had finished her homework.", "as": "তাই কয় যে তাই তাইৰ গৃহকৰ্ম শেষ কৰিছিল (says — ভুল)।" },
+      { "en": "She said that she had finished her homework.", "as": "তাই ক'লে যে তাই তাইৰ গৃহকৰ্ম শেষ কৰিছিল।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Present perfect 'have finished' becomes past perfect 'had finished', and 'my' becomes 'her'.",
-      "as": "Present perfect 'have finished' এ past perfect 'had finished' লৈ, আৰু 'my' এ 'her' লৈ সলনি হয়।"
+      "en": "'I have finished my homework' becomes 'she had finished her homework': both the tense and the possessive shift. Reading 'She said that she has finished her homework.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'She said that she had finished her homework.'.",
+      "as": "'I have finished my homework' → 'she had finished her homework': কাল আৰু অধিকাৰ দুয়ো সলনি। 'She said that she has finished her homework.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই ক'লে যে তাই তাইৰ গৃহকৰ্ম শেষ কৰিছিল।\"।"
     }
   },
   {
@@ -780,15 +780,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I did not see her yesterday.\""
     },
     "options": [
-      { "en": "He said that he did not see her yesterday.", "as": "He said that he did not see her yesterday." },
-      { "en": "He said that he had not seen her the day before.", "as": "He said that he had not seen her the day before." },
-      { "en": "He said that I had not seen her the day before.", "as": "He said that I had not seen her the day before." },
-      { "en": "He says that he had not seen her yesterday.", "as": "He says that he had not seen her yesterday." }
+      { "en": "He said that he did not see her yesterday.", "as": "তেওঁ ক'লে যে তেওঁ তাইক যোৱাকালি দেখা নাছিল (did not/yesterday — সলনি নহয়)।" },
+      { "en": "He said that he had not seen her the day before.", "as": "তেওঁ ক'লে যে তেওঁ তাইক আগৰ দিনা দেখা নাছিল।" },
+      { "en": "He said that I had not seen her the day before.", "as": "তেওঁ ক'লে যে মই তাইক আগৰ দিনা দেখা নাছিলোঁ (I — ভুল)।" },
+      { "en": "He says that he had not seen her yesterday.", "as": "তেওঁ কয় যে তেওঁ তাইক যোৱাকালি দেখা নাছিল (says — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Did not see' becomes 'had not seen', and 'yesterday' becomes 'the day before'.",
-      "as": "'Did not see' এ 'had not seen' লৈ, আৰু 'yesterday' এ 'the day before' লৈ সলনি হয়।"
+      "en": "'I did not see her yesterday' becomes 'he had not seen her the day before'. Reading 'He said that he did not see her yesterday.' would not work here: that rendering would keep the speaker's own 'yesterday', which the move to reported speech forbids. Check: 'He said that he had not seen her the day before.'.",
+      "as": "'I did not see her yesterday' → 'he had not seen her the day before'। 'He said that he did not see her yesterday.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"yesterday\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ তাইক আগৰ দিনা দেখা নাছিল।\"।"
     }
   },
   {
@@ -798,15 +798,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said to me, \"Wait here till I return.\""
     },
     "options": [
-      { "en": "He told me to wait here till I return.", "as": "He told me to wait here till I return." },
-      { "en": "He said me to wait there till he returned.", "as": "He said me to wait there till he returned." },
-      { "en": "He ordered me wait there till he returned.", "as": "He ordered me wait there till he returned." },
-      { "en": "He told me to wait there till he returned.", "as": "He told me to wait there till he returned." }
+      { "en": "He told me to wait here till I return.", "as": "তেওঁ মোক ক'লে যে মই ইয়াত অপেক্ষা কৰোঁ যেতিয়ালৈকে তেওঁ ঘূৰি নাহে (here — সলনি নহয়)।" },
+      { "en": "He said me to wait there till he returned.", "as": "তেওঁ মোক ক'লে যে মই তাত অপেক্ষা কৰোঁ যেতিয়ালৈকে তেওঁ ঘূৰি নাহে (said me — ভুল)।" },
+      { "en": "He ordered me wait there till he returned.", "as": "তেওঁ মোক আদেশ দিলে যে মই তাত অপেক্ষা কৰোঁ যেতিয়ালৈকে তেওঁ ঘূৰি নাহে (ordered me wait — to বাদ)।" },
+      { "en": "He told me to wait there till he returned.", "as": "তেওঁ মোক ক'লে যে মই তাত অপেক্ষা কৰোঁ যেতিয়ালৈকে তেওঁ ঘূৰি নাহে।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Commands use 'told' + object + 'to' + verb; 'here' becomes 'there' and the verb shifts back.",
-      "as": "আদেশত 'told' + object + 'to' + verb ব্যৱহাৰ হয়; 'here' এ 'there' লৈ সলনি হয় আৰু ক্ৰিয়া পিছলৈ সলনি হয়।"
+      "en": "'Wait here till I return' becomes 'told me to wait there till he returned': here to there, and the present goes back. Reading 'He told me to wait here till I return.' would not work here: that rendering would keep the speaker's own 'here', which the move to reported speech forbids. Check: 'He told me to wait there till he returned.'.",
+      "as": "'Wait here till I return' → 'told me to wait there till he returned': here → there, বৰ্তমান অতীতলৈ। 'He told me to wait here till I return.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"here\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ মোক ক'লে যে মই তাত অপেক্ষা কৰোঁ যেতিয়ালৈকে তেওঁ ঘূৰি নাহে।\"।"
     }
   },
   {
@@ -816,15 +816,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The teacher said, \"Water boils at 100 degrees Celsius.\""
     },
     "options": [
-      { "en": "The teacher said that water boiled at 100 degrees Celsius.", "as": "The teacher said that water boiled at 100 degrees Celsius." },
-      { "en": "The teacher says that water boiled at 100 degrees Celsius.", "as": "The teacher says that water boiled at 100 degrees Celsius." },
-      { "en": "The teacher said that water boils at 100 degrees Celsius.", "as": "The teacher said that water boils at 100 degrees Celsius." },
-      { "en": "The teacher said that water boil at 100 degrees Celsius.", "as": "The teacher said that water boil at 100 degrees Celsius." }
+      { "en": "The teacher said that water boiled at 100 degrees Celsius.", "as": "শিক্ষকে ক'লে যে পানী 100 ডিগ্ৰী চেলছিয়াছত উতলিছিল (boiled — ভুল)।" },
+      { "en": "The teacher says that water boiled at 100 degrees Celsius.", "as": "শিক্ষকে কয় যে পানী উতলিছিল (says/boiled — ভুল)।" },
+      { "en": "The teacher said that water boils at 100 degrees Celsius.", "as": "শিক্ষকে ক'লে যে পানী 100 ডিগ্ৰী চেলছিয়াছত উতলে।" },
+      { "en": "The teacher said that water boil at 100 degrees Celsius.", "as": "শিক্ষকে ক'লে যে পানী উতলে (water boil — ক্ৰিয়াৰ ভুল ৰূপ)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Universal truths keep the present tense in indirect speech.",
-      "as": "সাৰ্বজনীন সত্য indirect speech ত present tense তেই থাকে।"
+      "en": "A scientific truth keeps its present tense, so 'boils' stays after a past reporting verb. Reading 'The teacher said that water boiled at 100 degrees Celsius.' would not work here: that rendering would shift a universal truth into the past, which the move to reported speech forbids. Check: 'The teacher said that water boils at 100 degrees Celsius.'.",
+      "as": "বিজ্ঞানৰ সত্যৰ বৰ্তমান কাল সলনি নহয়, সেয়ে অতীত reporting verb ৰ পিছতো 'boils' থাকে। 'The teacher said that water boiled at 100 degrees Celsius.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে সাৰ্বজনীন সত্যক অতীতলৈ নিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"শিক্ষকে ক'লে যে পানী 100 ডিগ্ৰী চেলছিয়াছত উতলে।\"।"
     }
   },
   {
@@ -834,15 +834,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I am going to Delhi tomorrow.\""
     },
     "options": [
-      { "en": "He said that he was going to Delhi the next day.", "as": "He said that he was going to Delhi the next day." },
-      { "en": "He said that he is going to Delhi tomorrow.", "as": "He said that he is going to Delhi tomorrow." },
-      { "en": "He said that I was going to Delhi the next day.", "as": "He said that I was going to Delhi the next day." },
-      { "en": "He says that he was going to Delhi tomorrow.", "as": "He says that he was going to Delhi tomorrow." }
+      { "en": "He said that he was going to Delhi the next day.", "as": "তেওঁ ক'লে যে তেওঁ কাইলৈ দিল্লীলৈ যাই আছে (is/tomorrow — সলনি নহয়)।" },
+      { "en": "He said that he is going to Delhi tomorrow.", "as": "তেওঁ ক'লে যে তেওঁ পৰদিনা দিল্লীলৈ যাই আছিল।" },
+      { "en": "He said that I was going to Delhi the next day.", "as": "তেওঁ ক'লে যে মই পৰদিনা দিল্লীলৈ যাই আছিলোঁ (I — ভুল)।" },
+      { "en": "He says that he was going to Delhi tomorrow.", "as": "তেওঁ কয় যে তেওঁ কাইলৈ দিল্লীলৈ যাই আছিল (says — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Am going' becomes 'was going', and 'tomorrow' becomes 'the next day'.",
-      "as": "'Am going' এ 'was going' লৈ, আৰু 'tomorrow' এ 'the next day' লৈ সলনি হয়।"
+      "en": "'I am going tomorrow' becomes 'he was going the next day': the continuous shifts back and tomorrow becomes the next day. Reading 'He said that he is going to Delhi tomorrow.' would not work here: that rendering would keep the speaker's own 'tomorrow', which the move to reported speech forbids. Check: 'He said that he was going to Delhi the next day.'.",
+      "as": "'I am going tomorrow' → 'he was going the next day': continuous পিছলৈ যায়, tomorrow → the next day। 'He said that he is going to Delhi tomorrow.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"tomorrow\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ কাইলৈ দিল্লীলৈ যাই আছে (is/tomorrow — সলনি নহয়)।\"।"
     }
   },
   {
@@ -852,15 +852,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said to him, \"Will you help me?\""
     },
     "options": [
-      { "en": "She asked him if will he help her.", "as": "She asked him if will he help her." },
-      { "en": "She asked him if he will help me.", "as": "She asked him if he will help me." },
-      { "en": "She asked him if he would help her.", "as": "She asked him if he would help her." },
-      { "en": "She said him if he would help her.", "as": "She said him if he would help her." }
+      { "en": "She asked him if will he help her.", "as": "তাই তেওঁক সুধিলে যে will he help her (প্ৰশ্নৰ ক্ৰম — ভুল)।" },
+      { "en": "She asked him if he will help me.", "as": "তাই তেওঁক সুধিলে যে if he will help me (কাল/সৰ্বনাম — ভুল)।" },
+      { "en": "She asked him if he would help her.", "as": "তাই তেওঁক সুধিলে যে তেওঁ তাইক সহায় কৰিব নে নাই।" },
+      { "en": "She said him if he would help her.", "as": "তাই তেওঁক ক'লে যে তেওঁ তাইক সহায় কৰিব নে নাই (said him — ভুল)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Will' becomes 'would' and 'me' (the speaker) becomes 'her'.",
-      "as": "'Will' এ 'would' লৈ আৰু 'me' (বক্তা) এ 'her' লৈ সলনি হয়।"
+      "en": "A yes-or-no question takes 'if' and statement order: 'if he would help her'. Reading 'She asked him if will he help her.' would not work here: that rendering would leave 'will' unshifted, which the move to reported speech forbids. Check: 'She asked him if he would help her.'.",
+      "as": "হয়-নহয় প্ৰশ্নত 'if' আৰু বিবৃতিৰ ক্ৰম: 'if he would help her'। 'She asked him if will he help her.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'will' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তাই তেওঁক সুধিলে যে তেওঁ তাইক সহায় কৰিব নে নাই।'।"
     }
   },
   {
@@ -870,15 +870,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I would rather die than beg.\""
     },
     "options": [
-      { "en": "He said that he would rather die than beg.", "as": "He said that he would rather die than beg." },
-      { "en": "He said that he will rather die than beg.", "as": "He said that he will rather die than beg." },
-      { "en": "He said that I would rather die than beg.", "as": "He said that I would rather die than beg." },
-      { "en": "He says that he would rather die than beg.", "as": "He says that he would rather die than beg." }
+      { "en": "He said that he would rather die than beg.", "as": "তেওঁ ক'লে যে তেওঁ ভিক্ষা কৰাতকৈ মৰিবলৈ ৰাজী।" },
+      { "en": "He said that he will rather die than beg.", "as": "তেওঁ ক'লে যে তেওঁ will rather (will — ভুল ৰূপ)।" },
+      { "en": "He said that I would rather die than beg.", "as": "তেওঁ ক'লে যে মই ভিক্ষা কৰাতকৈ মৰিবলৈ ৰাজী (I — ভুল সৰ্বনাম)।" },
+      { "en": "He says that he would rather die than beg.", "as": "তেওঁ কয় যে তেওঁ ভিক্ষা কৰাতকৈ মৰিবলৈ ৰাজী (says — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Would rather' does not change in indirect speech.",
-      "as": "'Would rather' indirect speech ত সলনি নহয়।"
+      "en": "'I would rather' keeps its form, so only the pronoun and the linker change. Reading 'He said that he will rather die than beg.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'He said that he would rather die than beg.'.",
+      "as": "'I would rather' ৰ ৰূপ একেই থাকে, কেৱল সৰ্বনাম আৰু সংযোগী সলনি হয়। 'He said that he will rather die than beg.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ ভিক্ষা কৰাতকৈ মৰিবলৈ ৰাজী।\"।"
     }
   },
   {
@@ -888,15 +888,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"How clever you are!\""
     },
     "options": [
-      { "en": "He asked how clever I was.", "as": "He asked how clever I was." },
-      { "en": "He said that how clever you are.", "as": "He said that how clever you are." },
-      { "en": "He exclaimed that I was very clever.", "as": "He exclaimed that I was very clever." },
-      { "en": "He exclaimed that you are very clever.", "as": "He exclaimed that you are very clever." }
+      { "en": "He asked how clever I was.", "as": "তেওঁ সুধিলে যে মই কিমান চতুৰ আছিলোঁ (asked — ভুল)।" },
+      { "en": "He said that how clever you are.", "as": "তেওঁ ক'লে যে how clever you are (পোনপটীয়া থাকে — ভুল)।" },
+      { "en": "He exclaimed that I was very clever.", "as": "তেওঁ আচৰিত হৈ ক'লে যে মই বৰ চতুৰ আছিলোঁ।" },
+      { "en": "He exclaimed that you are very clever.", "as": "তেওঁ আচৰিত হৈ ক'লে যে তুমি বৰ চতুৰ (you/are — সলনি নহয়)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "In exclamations 'how' + adjective changes to 'very' + adjective, and the verb shifts back.",
-      "as": "বিস্ময়বোধকত 'how' + adjective এ 'very' + adjective লৈ সলনি হয়, আৰু ক্ৰিয়া পিছলৈ সলনি হয়।"
+      "en": "'How clever you are!' becomes 'exclaimed that I was very clever': the exclamation turns into 'very' plus a statement. Reading 'He asked how clever I was.' would not work here: that rendering would use a reporting verb that is not an exclamation, which the move to reported speech forbids. Check: 'He exclaimed that I was very clever.'.",
+      "as": "'How clever you are!' → 'exclaimed that I was very clever': আশ্চৰ্য 'very' আৰু বিবৃতিলৈ বদলি হয়। 'He asked how clever I was.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে আশ্চৰ্যসূচক ক্ৰিয়া নহয় অন্য ক্ৰিয়া লয়, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ আচৰিত হৈ ক'লে যে মই বৰ চতুৰ আছিলোঁ।\"।"
     }
   },
   {
@@ -906,15 +906,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The judge said to the witness, \"Tell the truth.\""
     },
     "options": [
-      { "en": "The judge ordered the witness to tell the truth.", "as": "The judge ordered the witness to tell the truth." },
-      { "en": "The judge said the witness to tell the truth.", "as": "The judge said the witness to tell the truth." },
-      { "en": "The judge requested the witness tell the truth.", "as": "The judge requested the witness tell the truth." },
-      { "en": "The judge asked that witness tell the truth.", "as": "The judge asked that witness tell the truth." }
+      { "en": "The judge ordered the witness to tell the truth.", "as": "বিচাৰপতিয়ে সাক্ষীক আদেশ দিলে যে সঁচা কথা কওক।" },
+      { "en": "The judge said the witness to tell the truth.", "as": "বিচাৰপতিয়ে সাক্ষীক ক'লে যে সঁচা কথা কওক (said the witness — ভুল)।" },
+      { "en": "The judge requested the witness tell the truth.", "as": "বিচাৰপতিয়ে সাক্ষীক অনুৰোধ কৰিলে যে সঁচা কথা কওক (requested — ভুল ভাব)।" },
+      { "en": "The judge asked that witness tell the truth.", "as": "বিচাৰপতিয়ে সাক্ষীক সুধিলে যে সঁচা কথা ক'ব নে নাই (asked that — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A command from an authority uses 'ordered' + object + 'to' + verb.",
-      "as": "কৰ্তৃপক্ষৰ আদেশত 'ordered' + object + 'to' + verb ব্যৱহাৰ কৰা হয়।"
+      "en": "An order becomes 'ordered the witness to tell the truth'. Reading 'The judge said the witness to tell the truth.' would not work here: that rendering would use a reporting verb that does not match the command, which the move to reported speech forbids. Check: 'The judge ordered the witness to tell the truth.'.",
+      "as": "আদেশ 'ordered the witness to tell the truth' ৰূপ লয়। 'The judge said the witness to tell the truth.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে আদেশৰ লগত নিমিলা ক্ৰিয়া লয়, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'বিচাৰপতিয়ে সাক্ষীক আদেশ দিলে যে সঁচা কথা কওক।'।"
     }
   },
   {
@@ -924,15 +924,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I was watching TV when the phone rang.\""
     },
     "options": [
-      { "en": "He said that he was watching TV when the phone rang.", "as": "He said that he was watching TV when the phone rang." },
-      { "en": "He said that I had been watching TV when the phone rang.", "as": "He said that I had been watching TV when the phone rang." },
-      { "en": "He says that he had been watching TV when the phone rang.", "as": "He says that he had been watching TV when the phone rang." },
-      { "en": "He said that he had been watching TV when the phone rang.", "as": "He said that he had been watching TV when the phone rang." }
+      { "en": "He said that he was watching TV when the phone rang.", "as": "তেওঁ ক'লে যে তেওঁ টিভি চাই আছিল যেতিয়া ফোনটো বাজিছিল (past continuous — সলনি নহয়)।" },
+      { "en": "He said that I had been watching TV when the phone rang.", "as": "তেওঁ ক'লে যে মই টিভি চাই আছিলোঁ যেতিয়া ফোনটো বাজিছিল (I — ভুল)।" },
+      { "en": "He says that he had been watching TV when the phone rang.", "as": "তেওঁ কয় যে তেওঁ টিভি চাই আছিল (says — ভুল)।" },
+      { "en": "He said that he had been watching TV when the phone rang.", "as": "তেওঁ ক'লে যে তেওঁ টিভি চাই আছিল যেতিয়া ফোনটো বাজিছিল (had been watching)।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Past continuous 'was watching' becomes past perfect continuous 'had been watching'.",
-      "as": "Past continuous 'was watching' এ past perfect continuous 'had been watching' লৈ সলনি হয়।"
+      "en": "'I was watching when the phone rang' becomes 'had been watching when the phone rang'. Reading 'He said that he was watching TV when the phone rang.' would not work here: that rendering would leave the continuous form unshifted, which the move to reported speech forbids. Check: 'He said that he had been watching TV when the phone rang.'.",
+      "as": "'I was watching when the phone rang' → 'had been watching when the phone rang'। 'He said that he was watching TV when the phone rang.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে continuous ৰূপ পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ টিভি চাই আছিল যেতিয়া ফোনটো বাজিছিল (had been watching)।\"।"
     }
   },
   {
@@ -942,15 +942,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I have never been to London.\""
     },
     "options": [
-      { "en": "She said that she has never been to London.", "as": "She said that she has never been to London." },
-      { "en": "She said that she had never been to London.", "as": "She said that she had never been to London." },
-      { "en": "She said that I had never been to London.", "as": "She said that I had never been to London." },
-      { "en": "She says that she had never been to London.", "as": "She says that she had never been to London." }
+      { "en": "She said that she has never been to London.", "as": "তাই ক'লে যে তাই কেতিয়াও লণ্ডনলৈ যোৱা নাই (has — সলনি নহয়)।" },
+      { "en": "She said that she had never been to London.", "as": "তাই ক'লে যে তাই কেতিয়াও লণ্ডনলৈ যোৱা নাছিল।" },
+      { "en": "She said that I had never been to London.", "as": "তাই ক'লে যে মই কেতিয়াও লণ্ডনলৈ যোৱা নাছিলোঁ (I — ভুল)।" },
+      { "en": "She says that she had never been to London.", "as": "তাই কয় যে তাই কেতিয়াও লণ্ডনলৈ যোৱা নাছিল (says — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Have never been' becomes 'had never been'.",
-      "as": "'Have never been' এ 'had never been' লৈ সলনি হয়।"
+      "en": "'I have never been' becomes 'she had never been': the present perfect goes to the past perfect. Reading 'She said that she has never been to London.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'She said that she had never been to London.'.",
+      "as": "'I have never been' → 'she had never been': present perfect → past perfect। 'She said that she has never been to London.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই ক'লে যে তাই কেতিয়াও লণ্ডনলৈ যোৱা নাছিল।\"।"
     }
   },
   {
@@ -960,15 +960,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said to me, \"Do sit down.\""
     },
     "options": [
-      { "en": "He said me to sit down.", "as": "He said me to sit down." },
-      { "en": "He asked me that do sit down.", "as": "He asked me that do sit down." },
-      { "en": "He ordered me that I sit down.", "as": "He ordered me that I sit down." },
-      { "en": "He asked me to sit down.", "as": "He asked me to sit down." }
+      { "en": "He said me to sit down.", "as": "তেওঁ মোক ক'লে যে মই বহোঁ (said me — ভুল)।" },
+      { "en": "He asked me that do sit down.", "as": "তেওঁ মোক সুধিলে যে do sit down (that — ভুল সংযোগী)।" },
+      { "en": "He ordered me that I sit down.", "as": "তেওঁ মোক আদেশ দিলে যে মই বহোঁ (ordered that — ভুল ভাব)।" },
+      { "en": "He asked me to sit down.", "as": "তেওঁ মোক অনুৰোধ কৰিলে যে মই বহোঁ (asked me to sit down)।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The emphatic 'do' in a request is dropped, and 'asked' + object + 'to' + verb is used.",
-      "as": "অনুৰোধত ৱাচক 'do' বাদ পৰে, আৰু 'asked' + object + 'to' + verb ব্যৱহাৰ হয়।"
+      "en": "An emphatic request 'Do sit down' becomes 'asked me to sit down'. Reading 'He said me to sit down.' would not work here: that rendering would use 'said' where the verb needs 'told' or 'asked' plus the person, which the move to reported speech forbids. Check: 'He asked me to sit down.'.",
+      "as": "জোৰ দিয়া অনুৰোধ 'Do sit down' → 'asked me to sit down'। 'He said me to sit down.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'said' ৰ লগত ব্যক্তি নিদিয়াকৈ ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ মোক অনুৰোধ কৰিলে যে মই বহোঁ (asked me to sit down)।'।"
     }
   },
   {
@@ -978,15 +978,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I met her two days ago.\""
     },
     "options": [
-      { "en": "He said that he met her two days ago.", "as": "He said that he met her two days ago." },
-      { "en": "He said that I had met her two days before.", "as": "He said that I had met her two days before." },
-      { "en": "He said that he had met her two days before.", "as": "He said that he had met her two days before." },
-      { "en": "He says that he had met her two days ago.", "as": "He says that he had met her two days ago." }
+      { "en": "He said that he met her two days ago.", "as": "তেওঁ ক'লে যে তেওঁ তাইক দুদিন পূৰ্বে লগ পাইছিল (ago — সলনি নহয়)।" },
+      { "en": "He said that I had met her two days before.", "as": "তেওঁ ক'লে যে মই তাইক দুদিন পূৰ্বে লগ পাইছিলোঁ (I — ভুল)।" },
+      { "en": "He said that he had met her two days before.", "as": "তেওঁ ক'লে যে তেওঁ তাইক দুদিন পূৰ্বে লগ পাইছিল।" },
+      { "en": "He says that he had met her two days ago.", "as": "তেওঁ কয় যে তেওঁ তাইক দুদিন পূৰ্বে লগ পাইছিল (says — ভুল)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Met' becomes 'had met', and 'ago' becomes 'before'.",
-      "as": "'Met' এ 'had met' লৈ, আৰু 'ago' এ 'before' লৈ সলনি হয়।"
+      "en": "'Two days ago' becomes 'two days before', and the past goes to the past perfect. Reading 'He said that he met her two days ago.' would not work here: that rendering would keep the speaker's own 'ago', which the move to reported speech forbids. Check: 'He said that he had met her two days before.'.",
+      "as": "'Two days ago' → 'two days before', অতীতৰ পৰা past perfect লৈ। 'He said that he met her two days ago.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"ago\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ তাইক দুদিন পূৰ্বে লগ পাইছিল।\"।"
     }
   },
   {
@@ -996,15 +996,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I shall see you here tomorrow.\""
     },
     "options": [
-      { "en": "He said that he would see you here tomorrow.", "as": "He said that he would see you here tomorrow." },
-      { "en": "He said that he would see me there the next day.", "as": "He said that he would see me there the next day." },
-      { "en": "He said that he shall see me there the next day.", "as": "He said that he shall see me there the next day." },
-      { "en": "He says that he would see me there tomorrow.", "as": "He says that he would see me there tomorrow." }
+      { "en": "He said that he would see you here tomorrow.", "as": "তেওঁ ক'লে যে তেওঁ মোক ইয়াত কাইলৈ লগ পাব (here/tomorrow — সলনি নহয়)।" },
+      { "en": "He said that he would see me there the next day.", "as": "তেওঁ ক'লে যে তেওঁ মোক তাত পৰদিনা লগ পাব।" },
+      { "en": "He said that he shall see me there the next day.", "as": "তেওঁ ক'লে যে তেওঁ আমাক তাত পৰদিনা লগ পাব (shall — সলনি নহয়)।" },
+      { "en": "He says that he would see me there tomorrow.", "as": "তেওঁ কয় যে তেওঁ মোক তাত কাইলৈ লগ পাব (says — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Shall' becomes 'would', 'you' becomes 'me', 'here' becomes 'there', and 'tomorrow' becomes 'the next day'.",
-      "as": "'Shall' এ 'would' লৈ, 'you' এ 'me' লৈ, 'here' এ 'there' লৈ, আৰু 'tomorrow' এ 'the next day' লৈ সলনি হয়।"
+      "en": "'Here tomorrow' becomes 'there the next day', and you becomes me. Reading 'He said that he would see you here tomorrow.' would not work here: that rendering would keep the speaker's own 'tomorrow', which the move to reported speech forbids. Check: 'He said that he would see me there the next day.'.",
+      "as": "'Here tomorrow' → 'there the next day', you → me। 'He said that he would see you here tomorrow.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ নিজৰ কাল-শব্দ \"tomorrow\" ৰাখি দিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ মোক তাত পৰদিনা লগ পাব।\"।"
     }
   },
   {
@@ -1014,15 +1014,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The teacher said to him, \"Why are you late?\""
     },
     "options": [
-      { "en": "The teacher asked him why was he late.", "as": "The teacher asked him why was he late." },
-      { "en": "The teacher asked him why are you late.", "as": "The teacher asked him why are you late." },
-      { "en": "The teacher said him why he was late.", "as": "The teacher said him why he was late." },
-      { "en": "The teacher asked him why he was late.", "as": "The teacher asked him why he was late." }
+      { "en": "The teacher asked him why was he late.", "as": "শিক্ষকে তেওঁক সুধিলে যে why was he late (প্ৰশ্নৰ ক্ৰম — ভুল)।" },
+      { "en": "The teacher asked him why are you late.", "as": "শিক্ষকে তেওঁক সুধিলে যে why are you late (সলনি নহয় — ভুল)।" },
+      { "en": "The teacher said him why he was late.", "as": "শিক্ষকে তেওঁক ক'লে যে তেওঁ কিয় দেৰি হৈছিল (said him — ভুল)।" },
+      { "en": "The teacher asked him why he was late.", "as": "শিক্ষকে তেওঁক সুধিলে যে তেওঁ কিয় দেৰি হৈছিল।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "In indirect questions the verb follows the subject, and 'you' becomes 'he'.",
-      "as": "Indirect question ত ক্ৰিয়া subject ৰ পিছত আহে, আৰু 'you' এ 'he' লৈ সলনি হয়।"
+      "en": "A wh-question takes 'asked him' and statement order: 'why he was late'. Reading 'The teacher asked him why was he late.' would not work here: that rendering would keep the question order of subject and verb, which the move to reported speech forbids. Check: 'The teacher asked him why he was late.'.",
+      "as": "wh-প্ৰশ্নত 'asked him' আৰু বিবৃতিৰ ক্ৰম: 'why he was late'। 'The teacher asked him why was he late.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে কৰ্তা-ক্ৰিয়াৰ প্ৰশ্ন ক্ৰম ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'শিক্ষকে তেওঁক সুধিলে যে তেওঁ কিয় দেৰি হৈছিল।'।"
     }
   },
   {
@@ -1032,15 +1032,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I need not go there.\""
     },
     "options": [
-      { "en": "He said that he need not go there.", "as": "He said that he need not go there." },
-      { "en": "He said that I did not need to go there.", "as": "He said that I did not need to go there." },
-      { "en": "He said that he did not need to go there.", "as": "He said that he did not need to go there." },
-      { "en": "He says that he did not need to go there.", "as": "He says that he did not need to go there." }
+      { "en": "He said that he need not go there.", "as": "তেওঁ ক'লে যে তেওঁ তালৈ যোৱাৰ প্ৰয়োজন নাই (need not — সলনি নহয়)।" },
+      { "en": "He said that I did not need to go there.", "as": "তেওঁ ক'লে যে মই তালৈ যোৱাৰ প্ৰয়োজন নাছিল (I — ভুল)।" },
+      { "en": "He said that he did not need to go there.", "as": "তেওঁ ক'লে যে তেওঁ তালৈ যোৱাৰ প্ৰয়োজন নাছিল।" },
+      { "en": "He says that he did not need to go there.", "as": "তেওঁ কয় যে তেওঁ তালৈ যোৱাৰ প্ৰয়োজন নাছিল (says — ভুল)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Need not' becomes 'did not need to', and 'there' stays 'there'.",
-      "as": "'Need not' এ 'did not need to' লৈ সলনি হয়, আৰু 'there' 'there' হৈয়ে থাকে।"
+      "en": "'I need not go' becomes 'he did not need to go': the modal turns into 'did not need to'. Reading 'He said that he need not go there.' would not work here: that rendering would leave 'need not' unshifted, which the move to reported speech forbids. Check: 'He said that he did not need to go there.'.",
+      "as": "'I need not go' → 'he did not need to go': modal 'did not need to' ৰূপ লয়। 'He said that he need not go there.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'need not' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ তালৈ যোৱাৰ প্ৰয়োজন নাছিল।\"।"
     }
   },
   {
@@ -1050,15 +1050,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I am doing my duty.\""
     },
     "options": [
-      { "en": "He said that he is doing his duty.", "as": "He said that he is doing his duty." },
-      { "en": "He said that he was doing his duty.", "as": "He said that he was doing his duty." },
-      { "en": "He said that I was doing my duty.", "as": "He said that I was doing my duty." },
-      { "en": "He says that he was doing his duty.", "as": "He says that he was doing his duty." }
+      { "en": "He said that he is doing his duty.", "as": "তেওঁ ক'লে যে তেওঁ তেওঁৰ কৰ্তব্য কৰি আছে (is — সলনি নহয়)।" },
+      { "en": "He said that he was doing his duty.", "as": "তেওঁ ক'লে যে তেওঁ তেওঁৰ কৰ্তব্য কৰি আছিল।" },
+      { "en": "He said that I was doing my duty.", "as": "তেওঁ ক'লে যে মই মোৰ কৰ্তব্য কৰি আছিলোঁ (I/my — ভুল)।" },
+      { "en": "He says that he was doing his duty.", "as": "তেওঁ কয় যে তেওঁ তেওঁৰ কৰ্তব্য কৰি আছিল (says — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Present continuous 'am doing' becomes past continuous 'was doing', and 'my' becomes 'his'.",
-      "as": "Present continuous 'am doing' এ past continuous 'was doing' লৈ, আৰু 'my' এ 'his' লৈ সলনি হয়।"
+      "en": "'I am doing my duty' becomes 'he was doing his duty': the continuous shifts back and my becomes his. Reading 'He said that he is doing his duty.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'He said that he was doing his duty.'.",
+      "as": "'I am doing my duty' → 'he was doing his duty': continuous পিছলৈ যায়, my → his। 'He said that he is doing his duty.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ তেওঁৰ কৰ্তব্য কৰি আছিল।\"।"
     }
   },
   {
@@ -1068,15 +1068,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said to me, \"Let me go home.\""
     },
     "options": [
-      { "en": "He said to let me go home.", "as": "He said to let me go home." },
-      { "en": "He ordered me let him go home.", "as": "He ordered me let him go home." },
-      { "en": "He requested that I go home.", "as": "He requested that I go home." },
-      { "en": "He asked me to let him go home.", "as": "He asked me to let him go home." }
+      { "en": "He said to let me go home.", "as": "তেওঁ মোক ক'লে যে মোক ঘৰলৈ যাবলৈ দিয়ক (said to let — ভুল)।" },
+      { "en": "He ordered me let him go home.", "as": "তেওঁ মোক আদেশ দিলে যে তেওঁক ঘৰলৈ যাবলৈ দিয়ক (ordered — ভুল ভাব)।" },
+      { "en": "He requested that I go home.", "as": "তেওঁ অনুৰোধ কৰিলে যে মই ঘৰলৈ যাওঁ (মই — ভুল সৰ্বনাম)।" },
+      { "en": "He asked me to let him go home.", "as": "তেওঁ মোক অনুৰোধ কৰিলে যে তেওঁক ঘৰলৈ যাবলৈ দিয়ক (asked me to let him)।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Let me' expresses a request for permission, so 'asked' + 'to let' + object + verb is used.",
-      "as": "'Let me' এ অনুমতিৰ অনুৰোধ প্ৰকাশ কৰে, গতিকে 'asked' + 'to let' + object + verb ব্যৱহাৰ হয়।"
+      "en": "'Let me go home' is a request for permission, reported with 'asked me to let him go'. Reading 'He said to let me go home.' would not work here: that rendering would keep the speaker's 'me' in the reported clause, which the move to reported speech forbids. Check: 'He asked me to let him go home.'.",
+      "as": "'Let me go home' অনুমতিৰ অনুৰোধ, 'asked me to let him go' ৰে কোৱা হয়। 'He said to let me go home.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে বক্তাৰ 'me' ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ মোক অনুৰোধ কৰিলে যে তেওঁক ঘৰলৈ যাবলৈ দিয়ক (asked me to let him)।'।"
     }
   },
   {
@@ -1086,15 +1086,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: She said, \"I have a lot of work to do.\""
     },
     "options": [
-      { "en": "She said that she had a lot of work to do.", "as": "She said that she had a lot of work to do." },
-      { "en": "She said that she has a lot of work to do.", "as": "She said that she has a lot of work to do." },
-      { "en": "She said that I had a lot of work to do.", "as": "She said that I had a lot of work to do." },
-      { "en": "She says that she had a lot of work to do.", "as": "She says that she had a lot of work to do." }
+      { "en": "She said that she had a lot of work to do.", "as": "তাই ক'লে যে তাইৰ বহুত কাম আছে (has — সলনি নহয়)।" },
+      { "en": "She said that she has a lot of work to do.", "as": "তাই ক'লে যে তাইৰ বহুত কাম আছিল।" },
+      { "en": "She said that I had a lot of work to do.", "as": "তাই ক'লে যে মোৰ বহুত কাম আছিল (I — ভুল সৰ্বনাম)।" },
+      { "en": "She says that she had a lot of work to do.", "as": "তাই কয় যে তাইৰ বহুত কাম আছিল (says — ভুল)।" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Present simple 'have' becomes past simple 'had'.",
-      "as": "Present simple 'have' এ past simple 'had' লৈ সলনি হয়।"
+      "en": "'I have a lot of work' becomes 'she had a lot of work': the present goes to the past. Reading 'She said that she has a lot of work to do.' would not work here: that rendering would keep a present auxiliary after a past reporting verb, which the move to reported speech forbids. Check: 'She said that she had a lot of work to do.'.",
+      "as": "'I have a lot of work' → 'she had a lot of work': বৰ্তমান অতীতলৈ। 'She said that she has a lot of work to do.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে অতীত reporting verb ৰ পিছতো present সহায়ক ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তাই ক'লে যে তাইৰ বহুত কাম আছে (has — সলনি নহয়)।\"।"
     }
   },
   {
@@ -1104,15 +1104,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"Are you ready?\""
     },
     "options": [
-      { "en": "He asked if are you ready.", "as": "He asked if are you ready." },
-      { "en": "He asked if I was ready.", "as": "He asked if I was ready." },
-      { "en": "He asked that I was ready.", "as": "He asked that I was ready." },
-      { "en": "He said if I was ready.", "as": "He said if I was ready." }
+      { "en": "He asked if are you ready.", "as": "তেওঁ সুধিলে যে are you ready (সলনি নহয় — ভুল)।" },
+      { "en": "He asked if I was ready.", "as": "তেওঁ সুধিলে যে মই সাজু আছিলোঁ নে নাই।" },
+      { "en": "He asked that I was ready.", "as": "তেওঁ ক'লে যে মই সাজু আছিলোঁ (that — ভুল সংযোগী)।" },
+      { "en": "He said if I was ready.", "as": "তেওঁ ক'লে যে মই সাজু আছিলোঁ নে নাই (said if — ভুল)।" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Yes/no questions are reported with 'if' and a changed word order.",
-      "as": "Yes/no প্ৰশ্ন 'if' ৰ সৈতে আৰু সলনি হোৱা শব্দ ক্ৰমেৰে প্ৰকাশ কৰা হয়।"
+      "en": "A yes-or-no question takes 'if' and statement order: 'if I was ready'. Reading 'He asked if are you ready.' would not work here: that rendering would keep the listener's 'you' in the reported clause, which the move to reported speech forbids. Check: 'He asked if I was ready.'.",
+      "as": "হয়-নহয় প্ৰশ্নত 'if' আৰু বিবৃতিৰ ক্ৰম: 'if I was ready'। 'He asked if are you ready.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে শ্ৰোতাৰ 'you' ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: 'তেওঁ সুধিলে যে মই সাজু আছিলোঁ নে নাই।'।"
     }
   },
   {
@@ -1122,15 +1122,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I shall not forgive him.\""
     },
     "options": [
-      { "en": "He said that he shall not forgive him.", "as": "He said that he shall not forgive him." },
-      { "en": "He said that I would not forgive him.", "as": "He said that I would not forgive him." },
-      { "en": "He says that he would not forgive him.", "as": "He says that he would not forgive him." },
-      { "en": "He said that he would not forgive him.", "as": "He said that he would not forgive him." }
+      { "en": "He said that he shall not forgive him.", "as": "তেওঁ ক'লে যে তেওঁ তেওঁক ক্ষমা নকৰিব (shall — সলনি নহয়)।" },
+      { "en": "He said that I would not forgive him.", "as": "তেওঁ ক'লে যে মই তেওঁক ক্ষমা নকৰিম (I — ভুল সৰ্বনাম)।" },
+      { "en": "He says that he would not forgive him.", "as": "তেওঁ কয় যে তেওঁ তেওঁক ক্ষমা নকৰিব (says — ভুল)।" },
+      { "en": "He said that he would not forgive him.", "as": "তেওঁ ক'লে যে তেওঁ তেওঁক ক্ষমা নকৰিব (would not forgive)।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Shall not' becomes 'would not' in indirect speech.",
-      "as": "Indirect speech ত 'Shall not' এ 'would not' লৈ সলনি হয়।"
+      "en": "'I shall not forgive him' becomes 'he would not forgive him': shall not turns to would not. Reading 'He said that he shall not forgive him.' would not work here: that rendering would leave 'shall' unshifted, which the move to reported speech forbids. Check: 'He said that he would not forgive him.'.",
+      "as": "'I shall not forgive him' → 'he would not forgive him': shall not → would not। 'He said that he shall not forgive him.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে 'shall' পিছলৈ নিনিয়ে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ তেওঁক ক্ষমা নকৰিব (would not forgive)।\"।"
     }
   },
   {
@@ -1140,15 +1140,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: The teacher said, \"You must obey your parents.\""
     },
     "options": [
-      { "en": "The teacher said that you must obey your parents.", "as": "The teacher said that you must obey your parents." },
-      { "en": "The teacher said that they must obey their parents.", "as": "The teacher said that they must obey their parents." },
-      { "en": "The teacher said that we had to obeyed our parents.", "as": "The teacher said that we had to obeyed our parents." },
-      { "en": "The teacher said that we must obey our parents.", "as": "The teacher said that we must obey our parents." }
+      { "en": "The teacher said that you must obey your parents.", "as": "শিক্ষকে ক'লে যে must obey your parents (you/your — সলনি নহয়)।" },
+      { "en": "The teacher said that we must obeyed our parents.", "as": "শিক্ষকে ক'লে যে they must obeyed (ক্ৰিয়াৰ ভুল ৰূপ)।" },
+      { "en": "The teacher said that we had to obeyed our parents.", "as": "শিক্ষকে ক'লে যে had to obeyed (ক্ৰিয়াৰ ভুল ৰূপ)।" },
+      { "en": "The teacher said that we must obey our parents.", "as": "শিক্ষকে ক'লে যে আমি আমাৰ পিতৃ-মাতৃক মানি চলিব লাগে।" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Must' expressing a permanent rule may stay 'must'; 'you' becomes 'we' and 'your' becomes 'our'.",
-      "as": "চিৰস্থায়ী নিয়ম বুজোৱা 'must' 'must' হৈয়ে থাকিব পাৰে; 'you' এ 'we' লৈ আৰু 'your' এ 'our' লৈ সলনি হয়।"
+      "en": "'You must obey your parents' is reported with must kept and the pronouns matching the people addressed. Reading 'The teacher said that you must obey your parents.' would not work here: that rendering would keep the listener's 'you' in the reported clause, which the move to reported speech forbids. Check: 'The teacher said that we must obey our parents.'.",
+      "as": "'You must obey your parents' ত must থাকে আৰু সৰ্বনামে সম্বোধন কৰা লোকসকলক বুজায়। 'The teacher said that you must obey your parents.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে শ্ৰোতাৰ 'you' ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"শিক্ষকে ক'লে যে আমি আমাৰ পিতৃ-মাতৃক মানি চলিব লাগে।\"।"
     }
   },
   {
@@ -1158,15 +1158,15 @@
       "as": "Indirect speech লৈ সলনি কৰক: He said, \"I hope you will pass.\""
     },
     "options": [
-      { "en": "He said that he hope you will pass.", "as": "He said that he hope you will pass." },
-      { "en": "He said that he hoped you will pass.", "as": "He said that he hoped you will pass." },
-      { "en": "He said that he hoped I would pass.", "as": "He said that he hoped I would pass." },
-      { "en": "He says that he hoped I would pass.", "as": "He says that he hoped I would pass." }
+      { "en": "He said that he hope you will pass.", "as": "তেওঁ ক'লে যে তেওঁ আশা কৰে তুমি উত্তীৰ্ণ হ'বা (hope/you — সলনি নহয়)।" },
+      { "en": "He said that he hoped you will pass.", "as": "তেওঁ ক'লে যে তেওঁ আশা কৰিছিল তুমি উত্তীৰ্ণ হ'বা (you — ভুল)।" },
+      { "en": "He said that he hoped I would pass.", "as": "তেওঁ ক'লে যে তেওঁ আশা কৰিছিল মই উত্তীৰ্ণ হ'ম।" },
+      { "en": "He says that he hoped I would pass.", "as": "তেওঁ কয় যে তেওঁ আশা কৰিছিল মই উত্তীৰ্ণ হ'ম (says — ভুল)।" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Hope' becomes 'hoped', 'you' becomes 'I', and 'will' becomes 'would'.",
-      "as": "'Hope' এ 'hoped' লৈ, 'you' এ 'I' লৈ, আৰু 'will' এ 'would' লৈ সলনি হয়।"
+      "en": "'I hope you will pass' becomes 'he hoped I would pass': hope shifts back and will becomes would. Reading 'He said that he hope you will pass.' would not work here: that rendering would keep the listener's 'you' in the reported clause, which the move to reported speech forbids. Check: 'He said that he hoped I would pass.'.",
+      "as": "'I hope you will pass' → 'he hoped I would pass': hope পিছলৈ, will → would। 'He said that he hope you will pass.' বাছনি কৰিলে হ’ব নোৱাৰে: সেই ৰূপে শ্ৰোতাৰ 'you' ৰাখে, যিটো reported speech লৈ যাওঁতে চলিব নহয়। পৰীক্ষা: \"তেওঁ ক'লে যে তেওঁ আশা কৰিছিল মই উত্তীৰ্ণ হ'ম।\"।"
     }
   }
 ]

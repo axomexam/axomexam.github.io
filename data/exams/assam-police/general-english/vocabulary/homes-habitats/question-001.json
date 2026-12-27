@@ -1,1430 +1,2144 @@
 [
   {
     "id": "homes-habitats-001",
-    "q": { "en": "Where does a bee live?", "as": "মৌমাখি ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a bee live?",
+      "as": "মৌমাখি ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Hive", "as": "মৌচাক" },
+      { "en": "Hive", "as": "মৌচাক — শুদ্ধ" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Bees live in a hive.", "as": "মৌমাখিবোৰে মৌচাকত (hive) বাস কৰে।" }
+    "explanation": {
+      "en": "The bee lives in a hive. 'Den' is the home of the lion, so it answers a question about the lion. Check: 'a bee' lives in 'hive'.",
+      "as": "মৌমাখিৰ ঘৰ 'Hive' (মৌচাক)। 'Den' (গুহা) সিংহৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মৌমাখিৰ ঘৰ 'Hive'।"
+    }
   },
   {
     "id": "homes-habitats-002",
-    "q": { "en": "Where does an ant live?", "as": "পৰুৱা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an ant live?",
+      "as": "পৰুৱা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Anthill", "as": "পৰুৱাৰ বাহ" },
+      { "en": "Anthill", "as": "পৰুৱাৰ বাহ — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Nest", "as": "বাহ" }
+      { "en": "Kennel", "as": "কুকুৰৰ ঘৰ" }
     ],
     "correct": 1,
-    "explanation": { "en": "Ants live in an anthill.", "as": "পৰুৱাবোৰে পৰুৱাৰ বাহত (anthill) বাস কৰে।" }
+    "explanation": {
+      "en": "The ant lives in an anthill. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a ant' lives in 'anthill'.",
+      "as": "পৰুৱাৰ ঘৰ 'Anthill' (পৰুৱাৰ বাহ)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পৰুৱাৰ ঘৰ 'Anthill'।"
+    }
   },
   {
     "id": "homes-habitats-003",
-    "q": { "en": "Where does a bird live?", "as": "চৰাই ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a bird live?",
+      "as": "চৰাই ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Den", "as": "গুহা" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 2,
-    "explanation": { "en": "Birds live in a nest.", "as": "চৰাইবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The bird lives in a nest. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a bird' lives in 'nest'.",
+      "as": "চৰাইৰ ঘৰ 'Nest' (বাহ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চৰাইৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-004",
-    "q": { "en": "Where does a spider live?", "as": "মকৰা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a spider live?",
+      "as": "মকৰা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Web", "as": "মকৰাজাল" }
+      { "en": "Web", "as": "মকৰাজাল — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Spiders live in a web.", "as": "মকৰাবোৰে মকৰাজালত (web) বাস কৰে।" }
+    "explanation": {
+      "en": "The spider lives in a web. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a spider' lives in 'web'.",
+      "as": "মকৰাৰ ঘৰ 'Web' (মকৰাজাল)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মকৰাৰ ঘৰ 'Web'।"
+    }
   },
   {
     "id": "homes-habitats-005",
-    "q": { "en": "Where does a fish live?", "as": "মাছ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a fish live?",
+      "as": "মাছ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Water", "as": "পানী" },
+      { "en": "Water", "as": "পানী — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Fish live in water.", "as": "মাছবোৰে পানীত (water) বাস কৰে।" }
+    "explanation": {
+      "en": "The fish lives in a water. 'Den' is the home of the lion, so it answers a question about the lion. Check: 'a fish' lives in 'water'.",
+      "as": "মাছৰ ঘৰ 'Water' (পানী)। 'Den' (গুহা) সিংহৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মাছৰ ঘৰ 'Water'।"
+    }
   },
   {
     "id": "homes-habitats-006",
-    "q": { "en": "Where does a lion live?", "as": "সিংহ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a lion live?",
+      "as": "সিংহ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Den", "as": "গুহা" },
+      { "en": "Den", "as": "গুহা — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Lions live in a den.", "as": "সিংহবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The lion lives in a den. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a lion' lives in 'den'.",
+      "as": "সিংহৰ ঘৰ 'Den' (গুহা)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: সিংহৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-007",
-    "q": { "en": "Where does a tiger live?", "as": "বাঘ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a tiger live?",
+      "as": "বাঘ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Den", "as": "গুহা" },
+      { "en": "Den", "as": "গুহা — শুদ্ধ" },
       { "en": "Stable", "as": "আস্তাবল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Tigers live in a den.", "as": "বাঘবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The tiger lives in a den. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a tiger' lives in 'den'.",
+      "as": "বাঘৰ ঘৰ 'Den' (গুহা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বাঘৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-008",
-    "q": { "en": "Where does a bear live?", "as": "ভালুক ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a bear live?",
+      "as": "ভালুক ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Den", "as": "গুহা" }
+      { "en": "Den", "as": "গুহা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Bears live in a den.", "as": "ভালুকবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The bear lives in a den. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a bear' lives in 'den'.",
+      "as": "ভালুকৰ ঘৰ 'Den' (গুহা)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভালুকৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-009",
-    "q": { "en": "Where does a fox live?", "as": "শিয়াল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a fox live?",
+      "as": "শিয়াল ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Den", "as": "গুহা" },
+      { "en": "Den", "as": "গুহা — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Foxes live in a den.", "as": "শিয়ালবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The fox lives in a den. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a fox' lives in 'den'.",
+      "as": "শিয়ালৰ ঘৰ 'Den' (গুহা)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শিয়ালৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-010",
-    "q": { "en": "Where does a rabbit live?", "as": "শশক ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a rabbit live?",
+      "as": "শশক ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Byre", "as": "গোহালি" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Rabbits live in a burrow.", "as": "শশকবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The rabbit lives in a burrow. 'Byre' is the home of the cow, so it answers a question about the cow. Check: 'a rabbit' lives in 'burrow'.",
+      "as": "শশকৰ ঘৰ 'Burrow' (গাঁত)। 'Byre' (গোহালি) গৰুৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শশকৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-011",
-    "q": { "en": "Where does a mole live?", "as": "ম'ল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a mole live?",
+      "as": "ম'ল ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" }
     ],
     "correct": 2,
-    "explanation": { "en": "Moles live in a burrow.", "as": "ম'লবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The mole lives in a burrow. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a mole' lives in 'burrow'.",
+      "as": "ম'লৰ ঘৰ 'Burrow' (গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ম'লৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-012",
-    "q": { "en": "Where does a mouse live?", "as": "নিগনি ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a mouse live?",
+      "as": "নিগনি ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Nest", "as": "বাহ" },
-      { "en": "Burrow", "as": "গাঁত" }
+      { "en": "Sty", "as": "গাহৰিৰ ঘৰ" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Mice live in a burrow.", "as": "নিগনিবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The mouse lives in a burrow. 'Sty' is the home of the pig, so it answers a question about the pig. Check: 'a mouse' lives in 'burrow'.",
+      "as": "নিগনিৰ ঘৰ 'Burrow' (গাঁত)। 'Sty' (গাহৰিৰ ঘৰ) গাহৰিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: নিগনিৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-013",
-    "q": { "en": "Where does a rat live?", "as": "এন্দুৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a rat live?",
+      "as": "এন্দুৰ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
+      { "en": "Coop", "as": "কুকুৰাৰ ঘৰ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Rats live in a burrow.", "as": "এন্দুৰবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The rat lives in a burrow. 'Coop' is the home of the hen, so it answers a question about the hen. Check: 'a rat' lives in 'burrow'.",
+      "as": "এন্দুৰৰ ঘৰ 'Burrow' (গাঁত)। 'Coop' (কুকুৰাৰ ঘৰ) কুকুৰীৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: এন্দুৰৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-014",
-    "q": { "en": "Where does a dog live?", "as": "কুকুৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a dog live?",
+      "as": "কুকুৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Kennel", "as": "কুকুৰৰ ঘৰ" },
+      { "en": "Kennel", "as": "কুকুৰৰ ঘৰ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Dogs live in a kennel.", "as": "কুকুৰবোৰে কুকুৰৰ ঘৰত (kennel) বাস কৰে।" }
+    "explanation": {
+      "en": "The dog lives in a kennel. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a dog' lives in 'kennel'.",
+      "as": "কুকুৰৰ ঘৰ 'Kennel' (কুকুৰৰ ঘৰ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰৰ ঘৰ 'Kennel'।"
+    }
   },
   {
     "id": "homes-habitats-015",
-    "q": { "en": "Where does a horse live?", "as": "ঘোঁৰা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a horse live?",
+      "as": "ঘোঁৰা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Stable", "as": "আস্তাবল" },
+      { "en": "Stable", "as": "আস্তাবল — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Horses live in a stable.", "as": "ঘোঁৰাবোৰে আস্তাবলত (stable) বাস কৰে।" }
+    "explanation": {
+      "en": "The horse lives in a stable. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a horse' lives in 'stable'.",
+      "as": "ঘোঁৰাৰ ঘৰ 'Stable' (আস্তাবল)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঘোঁৰাৰ ঘৰ 'Stable'।"
+    }
   },
   {
     "id": "homes-habitats-016",
-    "q": { "en": "Where does a cow live?", "as": "গৰু ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a cow live?",
+      "as": "গৰু ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Byre", "as": "গোহালি" }
+      { "en": "Byre", "as": "গোহালি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Cows live in a byre.", "as": "গৰুবোৰে গোহালিত (byre) বাস কৰে।" }
+    "explanation": {
+      "en": "The cow lives in a byre. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a cow' lives in 'byre'.",
+      "as": "গৰুৰ ঘৰ 'Byre' (গোহালি)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গৰুৰ ঘৰ 'Byre'।"
+    }
   },
   {
     "id": "homes-habitats-017",
-    "q": { "en": "Where does a pig live?", "as": "গাহৰি ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a pig live?",
+      "as": "গাহৰি ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Sty", "as": "গাহৰিৰ ঘৰ" },
+      { "en": "Sty", "as": "গাহৰিৰ ঘৰ — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Pigs live in a sty.", "as": "গাহৰিবোৰে গাহৰিৰ ঘৰত (sty) বাস কৰে।" }
+    "explanation": {
+      "en": "The pig lives in a sty. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a pig' lives in 'sty'.",
+      "as": "গাহৰিৰ ঘৰ 'Sty' (গাহৰিৰ ঘৰ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গাহৰিৰ ঘৰ 'Sty'।"
+    }
   },
   {
     "id": "homes-habitats-018",
-    "q": { "en": "Where does a hen live?", "as": "কুকুৰী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a hen live?",
+      "as": "কুকুৰী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Coop", "as": "কুকুৰাৰ ঘৰ" },
+      { "en": "Coop", "as": "কুকুৰাৰ ঘৰ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Hens live in a coop.", "as": "কুকুৰীবোৰে কুকুৰাৰ ঘৰত (coop) বাস কৰে।" }
+    "explanation": {
+      "en": "The hen lives in a coop. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a hen' lives in 'coop'.",
+      "as": "কুকুৰীৰ ঘৰ 'Coop' (কুকুৰাৰ ঘৰ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰীৰ ঘৰ 'Coop'।"
+    }
   },
   {
     "id": "homes-habitats-019",
-    "q": { "en": "Where does a sheep live?", "as": "ভেড়া ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a sheep live?",
+      "as": "ভেড়া ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Fold", "as": "ভেড়াৰ শালা" },
+      { "en": "Fold", "as": "ভেড়াৰ শালা — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" }
     ],
     "correct": 2,
-    "explanation": { "en": "Sheep live in a fold.", "as": "ভেড়াবোৰে ভেড়াৰ শালাত (fold) বাস কৰে।" }
+    "explanation": {
+      "en": "The sheep lives in a fold. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a sheep' lives in 'fold'.",
+      "as": "ভেড়াৰ ঘৰ 'Fold' (ভেড়াৰ শালা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভেড়াৰ ঘৰ 'Fold'।"
+    }
   },
   {
     "id": "homes-habitats-020",
-    "q": { "en": "Where does a goat live?", "as": "ছাগলী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a goat live?",
+      "as": "ছাগলী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Shed", "as": "শালা" }
+      { "en": "Shed", "as": "শালা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Goats live in a shed.", "as": "ছাগলীবোৰে শালাত (shed) বাস কৰে।" }
+    "explanation": {
+      "en": "The goat lives in a shed. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a goat' lives in 'shed'.",
+      "as": "ছাগলীৰ ঘৰ 'Shed' (শালা)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ছাগলীৰ ঘৰ 'Shed'।"
+    }
   },
   {
     "id": "homes-habitats-021",
-    "q": { "en": "Where does a duck live?", "as": "হাঁহ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a duck live?",
+      "as": "হাঁহ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Pond", "as": "পুখুৰী" },
+      { "en": "Pond", "as": "পুখুৰী — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Ducks live in a pond.", "as": "হাঁহবোৰে পুখুৰীত (pond) বাস কৰে।" }
+    "explanation": {
+      "en": "The duck lives in a pond. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a duck' lives in 'pond'.",
+      "as": "হাঁহৰ ঘৰ 'Pond' (পুখুৰী)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হাঁহৰ ঘৰ 'Pond'।"
+    }
   },
   {
     "id": "homes-habitats-022",
-    "q": { "en": "Where does a frog live?", "as": "ভেকুলী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a frog live?",
+      "as": "ভেকুলী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Pond", "as": "পুখুৰী" },
+      { "en": "Pond", "as": "পুখুৰী — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Frogs live in a pond.", "as": "ভেকুলীবোৰে পুখুৰীত (pond) বাস কৰে।" }
+    "explanation": {
+      "en": "The frog lives in a pond. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a frog' lives in 'pond'.",
+      "as": "ভেকুলীৰ ঘৰ 'Pond' (পুখুৰী)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভেকুলীৰ ঘৰ 'Pond'।"
+    }
   },
   {
     "id": "homes-habitats-023",
-    "q": { "en": "Where does a snake live?", "as": "সাপ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a snake live?",
+      "as": "সাপ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Snakes live in a burrow.", "as": "সাপবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The snake lives in a burrow. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a snake' lives in 'burrow'.",
+      "as": "সাপৰ ঘৰ 'Burrow' (গাঁত)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: সাপৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-024",
-    "q": { "en": "Where does an earthworm live?", "as": "কেঁচু ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an earthworm live?",
+      "as": "কেঁচু ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Soil", "as": "মাটি" }
+      { "en": "Soil", "as": "মাটি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Earthworms live in the soil.", "as": "কেঁচুবোৰে মাটিত (soil) বাস কৰে।" }
+    "explanation": {
+      "en": "The earthworm lives in a soil. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a earthworm' lives in 'soil'.",
+      "as": "কেঁচুৰ ঘৰ 'Soil' (মাটি)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কেঁচুৰ ঘৰ 'Soil'।"
+    }
   },
   {
     "id": "homes-habitats-025",
-    "q": { "en": "Where does an eagle live?", "as": "ঈগল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an eagle live?",
+      "as": "ঈগল ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Eyrie", "as": "ঈগলৰ বাহ" },
+      { "en": "Eyrie", "as": "ঈগলৰ বাহ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
       { "en": "Den", "as": "গুহা" }
     ],
     "correct": 0,
-    "explanation": { "en": "Eagles live in an eyrie.", "as": "ঈগলবোৰে ঈগলৰ বাহত (eyrie) বাস কৰে।" }
+    "explanation": {
+      "en": "The eagle lives in an eyrie. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a eagle' lives in 'eyrie'.",
+      "as": "ঈগলৰ ঘৰ 'Eyrie' (ঈগলৰ বাহ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঈগলৰ ঘৰ 'Eyrie'।"
+    }
   },
   {
     "id": "homes-habitats-026",
-    "q": { "en": "Where does a hawk live?", "as": "চিলনী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a hawk live?",
+      "as": "চিলনী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Eyrie", "as": "ঈগলৰ বাহ" },
+      { "en": "Eyrie", "as": "ঈগলৰ বাহ — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" },
       { "en": "Den", "as": "গুহা" }
     ],
     "correct": 1,
-    "explanation": { "en": "Hawks live in an eyrie.", "as": "চিলনীবোৰে ঈগলৰ বাহত (eyrie) বাস কৰে।" }
+    "explanation": {
+      "en": "The hawk lives in an eyrie. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a hawk' lives in 'eyrie'.",
+      "as": "চিলনীৰ ঘৰ 'Eyrie' (ঈগলৰ বাহ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চিলনীৰ ঘৰ 'Eyrie'।"
+    }
   },
   {
     "id": "homes-habitats-027",
-    "q": { "en": "Where does an owl live?", "as": "ফেঁচা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an owl live?",
+      "as": "ফেঁচা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Owlery", "as": "ফেঁচাৰ বাহ" },
+      { "en": "Owlery", "as": "ফেঁচাৰ বাহ — শুদ্ধ" },
       { "en": "Den", "as": "গুহা" }
     ],
     "correct": 2,
-    "explanation": { "en": "Owls live in an owlery.", "as": "ফেঁচাবোৰে ফেঁচাৰ বাহত (owlery) বাস কৰে।" }
+    "explanation": {
+      "en": "The owl lives in an owlery. 'Den' is the home of the lion, so it answers a question about the lion. Check: 'a owl' lives in 'owlery'.",
+      "as": "ফেঁচাৰ ঘৰ 'Owlery' (ফেঁচাৰ বাহ)। 'Den' (গুহা) সিংহৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ফেঁচাৰ ঘৰ 'Owlery'।"
+    }
   },
   {
     "id": "homes-habitats-028",
-    "q": { "en": "Where does a bat live?", "as": "বাদুলী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a bat live?",
+      "as": "বাদুলী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Den", "as": "গুহা" }
+      { "en": "Den", "as": "গুহা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Bats live in a den.", "as": "বাদুলীবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The bat lives in a den. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a bat' lives in 'den'.",
+      "as": "বাদুলীৰ ঘৰ 'Den' (গুহা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বাদুলীৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-029",
-    "q": { "en": "Where does a monkey live?", "as": "বান্দৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a monkey live?",
+      "as": "বান্দৰ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Tree", "as": "গছ" },
+      { "en": "Tree", "as": "গছ — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Monkeys live in trees.", "as": "বান্দৰবোৰে গছত (tree) বাস কৰে।" }
+    "explanation": {
+      "en": "The monkey lives in a tree. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a monkey' lives in 'tree'.",
+      "as": "বান্দৰৰ ঘৰ 'Tree' (গছ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বান্দৰৰ ঘৰ 'Tree'।"
+    }
   },
   {
     "id": "homes-habitats-030",
-    "q": { "en": "Where does a squirrel live?", "as": "কেৰ্কেটুৱা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a squirrel live?",
+      "as": "কেৰ্কেটুৱা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Drey", "as": "কেৰ্কেটুৱাৰ বাহ" },
+      { "en": "Drey", "as": "কেৰ্কেটুৱাৰ বাহ — শুদ্ধ" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Squirrels live in a drey.", "as": "কেৰ্কেটুৱাবোৰে কেৰ্কেটুৱাৰ বাহত (drey) বাস কৰে।" }
+    "explanation": {
+      "en": "The squirrel lives in a drey. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a squirrel' lives in 'drey'.",
+      "as": "কেৰ্কেটুৱাৰ ঘৰ 'Drey' (কেৰ্কেটুৱাৰ বাহ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কেৰ্কেটুৱাৰ ঘৰ 'Drey'।"
+    }
   },
   {
     "id": "homes-habitats-031",
-    "q": { "en": "Where does a beaver live?", "as": "বিভাৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a beaver live?",
+      "as": "বিভাৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Lodge", "as": "বিভাৰৰ ঘৰ" },
+      { "en": "Lodge", "as": "বিভাৰৰ ঘৰ — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Beavers live in a lodge.", "as": "বিভাৰবোৰে বিভাৰৰ ঘৰত (lodge) বাস কৰে।" }
+    "explanation": {
+      "en": "The beaver lives in a lodge. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a beaver' lives in 'lodge'.",
+      "as": "বিভাৰৰ ঘৰ 'Lodge' (বিভাৰৰ ঘৰ)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বিভাৰৰ ঘৰ 'Lodge'।"
+    }
   },
   {
     "id": "homes-habitats-032",
-    "q": { "en": "Where does an otter live?", "as": "উদ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an otter live?",
+      "as": "উদ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Holt", "as": "উদৰ গাঁত" }
+      { "en": "Holt", "as": "উদৰ গাঁত — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Otters live in a holt.", "as": "উদবোৰে উদৰ গাঁতত (holt) বাস কৰে।" }
+    "explanation": {
+      "en": "The otter lives in a holt. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a otter' lives in 'holt'.",
+      "as": "উদৰ ঘৰ 'Holt' (উদৰ গাঁত)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: উদৰ ঘৰ 'Holt'।"
+    }
   },
   {
     "id": "homes-habitats-033",
-    "q": { "en": "Where does a badger live?", "as": "বেজাৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a badger live?",
+      "as": "বেজাৰ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Sett", "as": "বেজাৰ গাঁত" },
+      { "en": "Sett", "as": "বেজাৰ গাঁত — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Badgers live in a sett.", "as": "বেজাৰবোৰে বেজাৰ গাঁতত (sett) বাস কৰে।" }
+    "explanation": {
+      "en": "The badger lives in a sett. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a badger' lives in 'sett'.",
+      "as": "বেজাৰৰ ঘৰ 'Sett' (বেজাৰ গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বেজাৰৰ ঘৰ 'Sett'।"
+    }
   },
   {
     "id": "homes-habitats-034",
-    "q": { "en": "Where does a deer live?", "as": "হৰিণ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a deer live?",
+      "as": "হৰিণ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Forest", "as": "হাবি" },
+      { "en": "Forest", "as": "হাবি — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Deer live in forests.", "as": "হৰিণবোৰে হাবিত (forest) বাস কৰে।" }
+    "explanation": {
+      "en": "The deer lives in a forest. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a deer' lives in 'forest'.",
+      "as": "হৰিণৰ ঘৰ 'Forest' (হাবি)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হৰিণৰ ঘৰ 'Forest'।"
+    }
   },
   {
     "id": "homes-habitats-035",
-    "q": { "en": "Where does an elephant live?", "as": "হাতী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an elephant live?",
+      "as": "হাতী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Forest", "as": "হাবি" },
+      { "en": "Forest", "as": "হাবি — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Elephants live in forests.", "as": "হাতীবোৰে হাবিত (forest) বাস কৰে।" }
+    "explanation": {
+      "en": "The elephant lives in a forest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a elephant' lives in 'forest'.",
+      "as": "হাতীৰ ঘৰ 'Forest' (হাবি)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হাতীৰ ঘৰ 'Forest'।"
+    }
   },
   {
     "id": "homes-habitats-036",
-    "q": { "en": "Where does a camel live?", "as": "উট ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a camel live?",
+      "as": "উট ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Desert", "as": "মৰুভূমি" }
+      { "en": "Desert", "as": "মৰুভূমি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Camels live in deserts.", "as": "উটবোৰে মৰুভূমিত (desert) বাস কৰে।" }
+    "explanation": {
+      "en": "The camel lives in a desert. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a camel' lives in 'desert'.",
+      "as": "উটৰ ঘৰ 'Desert' (মৰুভূমি)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: উটৰ ঘৰ 'Desert'।"
+    }
   },
   {
     "id": "homes-habitats-037",
-    "q": { "en": "Where does a whale live?", "as": "তিমি ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a whale live?",
+      "as": "তিমি ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Ocean", "as": "সাগৰ" },
+      { "en": "Ocean", "as": "সাগৰ — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Whales live in the ocean.", "as": "তিমিবোৰে সাগৰত (ocean) বাস কৰে।" }
+    "explanation": {
+      "en": "The whale lives in an ocean. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a whale' lives in 'ocean'.",
+      "as": "তিমিৰ ঘৰ 'Ocean' (সাগৰ)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: তিমিৰ ঘৰ 'Ocean'।"
+    }
   },
   {
     "id": "homes-habitats-038",
-    "q": { "en": "Where does a dolphin live?", "as": "ডলফিন ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a dolphin live?",
+      "as": "ডলফিন ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Ocean", "as": "সাগৰ" },
+      { "en": "Ocean", "as": "সাগৰ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Dolphins live in the ocean.", "as": "ডলফিনবোৰে সাগৰত (ocean) বাস কৰে।" }
+    "explanation": {
+      "en": "The dolphin lives in an ocean. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a dolphin' lives in 'ocean'.",
+      "as": "ডলফিনৰ ঘৰ 'Ocean' (সাগৰ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ডলফিনৰ ঘৰ 'Ocean'।"
+    }
   },
   {
     "id": "homes-habitats-039",
-    "q": { "en": "Where does a seal live?", "as": "ছীল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a seal live?",
+      "as": "ছীল ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Ocean", "as": "সাগৰ" },
+      { "en": "Ocean", "as": "সাগৰ — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 2,
-    "explanation": { "en": "Seals live in the ocean.", "as": "ছীলবোৰে সাগৰত (ocean) বাস কৰে।" }
+    "explanation": {
+      "en": "The seal lives in an ocean. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a seal' lives in 'ocean'.",
+      "as": "ছীলৰ ঘৰ 'Ocean' (সাগৰ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ছীলৰ ঘৰ 'Ocean'।"
+    }
   },
   {
     "id": "homes-habitats-040",
-    "q": { "en": "Where does a crocodile live?", "as": "কুম্ভীৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a crocodile live?",
+      "as": "কুম্ভীৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "River", "as": "নদী" }
+      { "en": "River", "as": "নদী — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Crocodiles live in rivers.", "as": "কুম্ভীৰবোৰে নদীত (river) বাস কৰে।" }
+    "explanation": {
+      "en": "The crocodile lives in a river. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a crocodile' lives in 'river'.",
+      "as": "কুম্ভীৰৰ ঘৰ 'River' (নদী)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুম্ভীৰৰ ঘৰ 'River'।"
+    }
   },
   {
     "id": "homes-habitats-041",
-    "q": { "en": "Where does a turtle live?", "as": "কাছ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a turtle live?",
+      "as": "কাছ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Ocean", "as": "সাগৰ" },
+      { "en": "Ocean", "as": "সাগৰ — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Turtles live in the ocean.", "as": "কাছবোৰে সাগৰত (ocean) বাস কৰে।" }
+    "explanation": {
+      "en": "The turtle lives in an ocean. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a turtle' lives in 'ocean'.",
+      "as": "কাছৰ ঘৰ 'Ocean' (সাগৰ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কাছৰ ঘৰ 'Ocean'।"
+    }
   },
   {
     "id": "homes-habitats-042",
-    "q": { "en": "Where does a snail live?", "as": "শামুক ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a snail live?",
+      "as": "শামুক ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Shell", "as": "খোলা" },
+      { "en": "Shell", "as": "খোলা — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Snails live in a shell.", "as": "শামুকবোৰে খোলাত (shell) বাস কৰে।" }
+    "explanation": {
+      "en": "The snail lives in a shell. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a snail' lives in 'shell'.",
+      "as": "শামুকৰ ঘৰ 'Shell' (খোলা)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শামুকৰ ঘৰ 'Shell'।"
+    }
   },
   {
     "id": "homes-habitats-043",
-    "q": { "en": "Where does a tortoise live?", "as": "কাছ (tortoise) ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a tortoise live?",
+      "as": "কাছ (tortoise) ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Shell", "as": "খোলা" },
+      { "en": "Shell", "as": "খোলা — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Tortoises live in a shell.", "as": "তৰ্কইছবোৰে খোলাত (shell) বাস কৰে।" }
+    "explanation": {
+      "en": "The tortoise lives in a shell. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a tortoise' lives in 'shell'.",
+      "as": "কাছ (tortoise)ৰ ঘৰ 'Shell' (খোলা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কাছ (tortoise)ৰ ঘৰ 'Shell'।"
+    }
   },
   {
     "id": "homes-habitats-044",
-    "q": { "en": "Where does a butterfly live?", "as": "পখিলা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a butterfly live?",
+      "as": "পখিলা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Garden", "as": "বাগান" }
+      { "en": "Garden", "as": "বাগান — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Butterflies live in gardens.", "as": "পখিলাবোৰে বাগানত (garden) বাস কৰে।" }
+    "explanation": {
+      "en": "The butterfly lives in a garden. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a butterfly' lives in 'garden'.",
+      "as": "পখিলাৰ ঘৰ 'Garden' (বাগান)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পখিলাৰ ঘৰ 'Garden'।"
+    }
   },
   {
     "id": "homes-habitats-045",
-    "q": { "en": "Where does a termite live?", "as": "উই ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a termite live?",
+      "as": "উই ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Mound", "as": "উইমাৰ" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Mound", "as": "উইমাৰ — শুদ্ধ" },
+      { "en": "Eyrie", "as": "ঈগলৰ বাহ" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Hive", "as": "মৌচাক" }
     ],
     "correct": 0,
-    "explanation": { "en": "Termites live in a mound.", "as": "উইবোৰে উইমাৰত (mound) বাস কৰে।" }
+    "explanation": {
+      "en": "The termite lives in a mound. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a termite' lives in 'mound'.",
+      "as": "উইৰ ঘৰ 'Mound' (উইমাৰ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: উইৰ ঘৰ 'Mound'।"
+    }
   },
   {
     "id": "homes-habitats-046",
-    "q": { "en": "Where does a wasp live?", "as": "বৰল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a wasp live?",
+      "as": "বৰল ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" },
       { "en": "Den", "as": "গুহা" }
     ],
     "correct": 1,
-    "explanation": { "en": "Wasps live in a nest.", "as": "বৰলবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The wasp lives in a nest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a wasp' lives in 'nest'.",
+      "as": "বৰলৰ ঘৰ 'Nest' (বাহ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বৰলৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-047",
-    "q": { "en": "Where does a sparrow live?", "as": "ঘৰচিৰিকা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a sparrow live?",
+      "as": "ঘৰচিৰিকা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 2,
-    "explanation": { "en": "Sparrows live in a nest.", "as": "ঘৰচিৰিকাবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The sparrow lives in a nest. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a sparrow' lives in 'nest'.",
+      "as": "ঘৰচিৰিকাৰ ঘৰ 'Nest' (বাহ)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ঘৰচিৰিকাৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-048",
-    "q": { "en": "Where does a crow live?", "as": "কাউৰী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a crow live?",
+      "as": "কাউৰী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Nest", "as": "বাহ" }
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Crows live in a nest.", "as": "কাউৰীবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The crow lives in a nest. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a crow' lives in 'nest'.",
+      "as": "কাউৰীৰ ঘৰ 'Nest' (বাহ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কাউৰীৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-049",
-    "q": { "en": "Where does a pigeon live?", "as": "পাৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a pigeon live?",
+      "as": "পাৰ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Pigeons live in a nest.", "as": "পাৰবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The pigeon lives in a nest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a pigeon' lives in 'nest'.",
+      "as": "পাৰৰ ঘৰ 'Nest' (বাহ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পাৰৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-050",
-    "q": { "en": "Where does a peacock live?", "as": "ময়ূৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a peacock live?",
+      "as": "ময়ূৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Peacocks live in a nest.", "as": "ময়ূৰবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The peacock lives in a nest. 'Den' is the home of the lion, so it answers a question about the lion. Check: 'a peacock' lives in 'nest'.",
+      "as": "ময়ূৰৰ ঘৰ 'Nest' (বাহ)। 'Den' (গুহা) সিংহৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ময়ূৰৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-051",
-    "q": { "en": "Where does a parrot live?", "as": "ভাটৌ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a parrot live?",
+      "as": "ভাটৌ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Den", "as": "গুহা" }
     ],
     "correct": 2,
-    "explanation": { "en": "Parrots live in a nest.", "as": "ভাটৌবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The parrot lives in a nest. 'Den' is the home of the lion, so it answers a question about the lion. Check: 'a parrot' lives in 'nest'.",
+      "as": "ভাটৌৰ ঘৰ 'Nest' (বাহ)। 'Den' (গুহা) সিংহৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভাটৌৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-052",
-    "q": { "en": "Where does a woodpecker live?", "as": "কাঠৰোকা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a woodpecker live?",
+      "as": "কাঠৰোকা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Nest", "as": "বাহ" }
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Woodpeckers live in a nest.", "as": "কাঠৰোকাবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The woodpecker lives in a nest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a woodpecker' lives in 'nest'.",
+      "as": "কাঠৰোকাৰ ঘৰ 'Nest' (বাহ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কাঠৰোকাৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-053",
-    "q": { "en": "Where does a stork live?", "as": "বগলী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a stork live?",
+      "as": "বগলী ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Storks live in a nest.", "as": "বগলীবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The stork lives in a nest. 'Den' is the home of the lion, so it answers a question about the lion. Check: 'a stork' lives in 'nest'.",
+      "as": "বগলীৰ ঘৰ 'Nest' (বাহ)। 'Den' (গুহা) সিংহৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বগলীৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-054",
-    "q": { "en": "Where does a flamingo live?", "as": "ফ্লেমিংগ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a flamingo live?",
+      "as": "ফ্লেমিংগ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Flamingos live in a nest.", "as": "ফ্লেমিংগবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The flamingo lives in a nest. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a flamingo' lives in 'nest'.",
+      "as": "ফ্লেমিংগৰ ঘৰ 'Nest' (বাহ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ফ্লেমিংগৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-055",
-    "q": { "en": "Where does a hare live?", "as": "শহা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a hare live?",
+      "as": "শহা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Hares live in a burrow.", "as": "শহাবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The hare lives in a burrow. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a hare' lives in 'burrow'.",
+      "as": "শহাৰ ঘৰ 'Burrow' (গাঁত)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শহাৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-056",
-    "q": { "en": "Where does a buffalo live?", "as": "ম'হ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a buffalo live?",
+      "as": "ম'হ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Shed", "as": "শালা" }
+      { "en": "Shed", "as": "শালা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Buffaloes live in a shed.", "as": "ম'হবোৰে শালাত (shed) বাস কৰে।" }
+    "explanation": {
+      "en": "The buffalo lives in a shed. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a buffalo' lives in 'shed'.",
+      "as": "ম'হৰ ঘৰ 'Shed' (শালা)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ম'হৰ ঘৰ 'Shed'।"
+    }
   },
   {
     "id": "homes-habitats-057",
-    "q": { "en": "Where does a donkey live?", "as": "গাধ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a donkey live?",
+      "as": "গাধ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Stable", "as": "আস্তাবল" },
+      { "en": "Stable", "as": "আস্তাবল — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Donkeys live in a stable.", "as": "গাধবোৰে আস্তাবলত (stable) বাস কৰে।" }
+    "explanation": {
+      "en": "The donkey lives in a stable. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a donkey' lives in 'stable'.",
+      "as": "গাধৰ ঘৰ 'Stable' (আস্তাবল)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গাধৰ ঘৰ 'Stable'।"
+    }
   },
   {
     "id": "homes-habitats-058",
-    "q": { "en": "Where does a rhinoceros live?", "as": "গণ্ডাৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a rhinoceros live?",
+      "as": "গণ্ডাৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Forest", "as": "হাবি" },
+      { "en": "Forest", "as": "হাবি — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Rhinoceroses live in forests.", "as": "গণ্ডাৰবোৰে হাবিত (forest) বাস কৰে।" }
+    "explanation": {
+      "en": "The rhinoceros lives in a forest. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a rhinoceros' lives in 'forest'.",
+      "as": "গণ্ডাৰৰ ঘৰ 'Forest' (হাবি)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গণ্ডাৰৰ ঘৰ 'Forest'।"
+    }
   },
   {
     "id": "homes-habitats-059",
-    "q": { "en": "Where does a hippopotamus live?", "as": "জলহস্তী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a hippopotamus live?",
+      "as": "জলহস্তী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "River", "as": "নদী" },
+      { "en": "River", "as": "নদী — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 2,
-    "explanation": { "en": "Hippopotamuses live in rivers.", "as": "জলহস্তীবোৰে নদীত (river) বাস কৰে।" }
+    "explanation": {
+      "en": "The hippopotamus lives in a river. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a hippopotamus' lives in 'river'.",
+      "as": "জলহস্তীৰ ঘৰ 'River' (নদী)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: জলহস্তীৰ ঘৰ 'River'।"
+    }
   },
   {
     "id": "homes-habitats-060",
-    "q": { "en": "Where does a giraffe live?", "as": "জিৰাফ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a giraffe live?",
+      "as": "জিৰাফ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Savanna", "as": "তৃণভূমি" }
+      { "en": "Savanna", "as": "তৃণভূমি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Giraffes live in the savanna.", "as": "জিৰাফবোৰে তৃণভূমিত (savanna) বাস কৰে।" }
+    "explanation": {
+      "en": "The giraffe lives in a savanna. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a giraffe' lives in 'savanna'.",
+      "as": "জিৰাফৰ ঘৰ 'Savanna' (তৃণভূমি)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: জিৰাফৰ ঘৰ 'Savanna'।"
+    }
   },
   {
     "id": "homes-habitats-061",
-    "q": { "en": "Where does a zebra live?", "as": "জেব্ৰা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a zebra live?",
+      "as": "জেব্ৰা ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Savanna", "as": "তৃণভূমি" },
+      { "en": "Savanna", "as": "তৃণভূমি — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Zebras live in the savanna.", "as": "জেব্ৰাবোৰে তৃণভূমিত (savanna) বাস কৰে।" }
+    "explanation": {
+      "en": "The zebra lives in a savanna. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a zebra' lives in 'savanna'.",
+      "as": "জেব্ৰাৰ ঘৰ 'Savanna' (তৃণভূমি)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: জেব্ৰাৰ ঘৰ 'Savanna'।"
+    }
   },
   {
     "id": "homes-habitats-062",
-    "q": { "en": "Where does a cheetah live?", "as": "চিতা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a cheetah live?",
+      "as": "চিতা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Den", "as": "গুহা" },
+      { "en": "Den", "as": "গুহা — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Cheetahs live in a den.", "as": "চিতাবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The cheetah lives in a den. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a cheetah' lives in 'den'.",
+      "as": "চিতাৰ ঘৰ 'Den' (গুহা)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চিতাৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-063",
-    "q": { "en": "Where does a leopard live?", "as": "নাহৰফুটুকী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a leopard live?",
+      "as": "নাহৰফুটুকী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Den", "as": "গুহা" },
+      { "en": "Den", "as": "গুহা — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 2,
-    "explanation": { "en": "Leopards live in a den.", "as": "নাহৰফুটুকীবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The leopard lives in a den. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a leopard' lives in 'den'.",
+      "as": "নাহৰফুটুকীৰ ঘৰ 'Den' (গুহা)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: নাহৰফুটুকীৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-064",
-    "q": { "en": "Where does a wolf live?", "as": "কুকুৰনেচীয়া বাঘ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a wolf live?",
+      "as": "কুকুৰনেচীয়া বাঘ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Den", "as": "গুহা" }
+      { "en": "Den", "as": "গুহা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Wolves live in a den.", "as": "কুকুৰনেচীয়া বাঘবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The wolf lives in a den. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a wolf' lives in 'den'.",
+      "as": "কুকুৰনেচীয়া বাঘৰ ঘৰ 'Den' (গুহা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰনেচীয়া বাঘৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-065",
-    "q": { "en": "Where does a coyote live?", "as": "কয়োট ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a coyote live?",
+      "as": "কয়োট ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Den", "as": "গুহা" },
+      { "en": "Den", "as": "গুহা — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Coyotes live in a den.", "as": "কয়োটবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The coyote lives in a den. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a coyote' lives in 'den'.",
+      "as": "কয়োটৰ ঘৰ 'Den' (গুহা)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কয়োটৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-066",
-    "q": { "en": "Where does a hyena live?", "as": "হায়েনা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a hyena live?",
+      "as": "হায়েনা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Den", "as": "গুহা" },
+      { "en": "Den", "as": "গুহা — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Hyenas live in a den.", "as": "হায়েনাবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The hyena lives in a den. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a hyena' lives in 'den'.",
+      "as": "হায়েনাৰ ঘৰ 'Den' (গুহা)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হায়েনাৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-067",
-    "q": { "en": "Where does a meerkat live?", "as": "মিৰকেট ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a meerkat live?",
+      "as": "মিৰকেট ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Meerkats live in a burrow.", "as": "মিৰকেটবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The meerkat lives in a burrow. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a meerkat' lives in 'burrow'.",
+      "as": "মিৰকেটৰ ঘৰ 'Burrow' (গাঁত)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মিৰকেটৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-068",
-    "q": { "en": "Where does a prairie dog live?", "as": "প্ৰেৰী কুকুৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a prairie dog live?",
+      "as": "প্ৰেৰী কুকুৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Burrow", "as": "গাঁত" }
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Prairie dogs live in a burrow.", "as": "প্ৰেৰী কুকুৰবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The prairie dog lives in a burrow. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a prairie dog' lives in 'burrow'.",
+      "as": "প্ৰেৰী কুকুৰৰ ঘৰ 'Burrow' (গাঁত)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: প্ৰেৰী কুকুৰৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-069",
-    "q": { "en": "Where does a groundhog live?", "as": "গ্ৰাউণ্ডহগ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a groundhog live?",
+      "as": "গ্ৰাউণ্ডহগ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Groundhogs live in a burrow.", "as": "গ্ৰাউণ্ডহগবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The groundhog lives in a burrow. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a groundhog' lives in 'burrow'.",
+      "as": "গ্ৰাউণ্ডহগৰ ঘৰ 'Burrow' (গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গ্ৰাউণ্ডহগৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-070",
-    "q": { "en": "Where does a hamster live?", "as": "হামষ্টাৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a hamster live?",
+      "as": "হামষ্টাৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Cage", "as": "খাঁচা" },
+      { "en": "Cage", "as": "খাঁচা — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Hamsters live in a cage.", "as": "হামষ্টাৰবোৰে খাঁচাত (cage) বাস কৰে।" }
+    "explanation": {
+      "en": "The hamster lives in a cage. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a hamster' lives in 'cage'.",
+      "as": "হামষ্টাৰৰ ঘৰ 'Cage' (খাঁচা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হামষ্টাৰৰ ঘৰ 'Cage'।"
+    }
   },
   {
     "id": "homes-habitats-071",
-    "q": { "en": "Where does a guinea pig live?", "as": "গিনিপিগ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a guinea pig live?",
+      "as": "গিনিপিগ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Cage", "as": "খাঁচা" },
+      { "en": "Cage", "as": "খাঁচা — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Guinea pigs live in a cage.", "as": "গিনিপিগবোৰে খাঁচাত (cage) বাস কৰে।" }
+    "explanation": {
+      "en": "The guinea pig lives in a cage. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a guinea pig' lives in 'cage'.",
+      "as": "গিনিপিগৰ ঘৰ 'Cage' (খাঁচা)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গিনিপিগৰ ঘৰ 'Cage'।"
+    }
   },
   {
     "id": "homes-habitats-072",
-    "q": { "en": "Where does a goldfish live?", "as": "গোল্ডফিছ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a goldfish live?",
+      "as": "গোল্ডফিছ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Aquarium", "as": "একুৱেৰিয়াম" }
+      { "en": "Aquarium", "as": "একুৱেৰিয়াম — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Goldfish live in an aquarium.", "as": "গোল্ডফিছবোৰে একুৱেৰিয়ামত (aquarium) বাস কৰে।" }
+    "explanation": {
+      "en": "The goldfish lives in an aquarium. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a goldfish' lives in 'aquarium'.",
+      "as": "গোল্ডফিছৰ ঘৰ 'Aquarium' (একুৱেৰিয়াম)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গোল্ডফিছৰ ঘৰ 'Aquarium'।"
+    }
   },
   {
     "id": "homes-habitats-073",
-    "q": { "en": "Where does a lizard live?", "as": "জেতুকা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a lizard live?",
+      "as": "জেতুকা ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Lizards live in a burrow.", "as": "জেতুকাবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The lizard lives in a burrow. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a lizard' lives in 'burrow'.",
+      "as": "জেতুকাৰ ঘৰ 'Burrow' (গাঁত)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: জেতুকাৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-074",
-    "q": { "en": "Where does a scorpion live?", "as": "বিছা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a scorpion live?",
+      "as": "বিছা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Scorpions live in a burrow.", "as": "বিছাবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The scorpion lives in a burrow. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a scorpion' lives in 'burrow'.",
+      "as": "বিছাৰ ঘৰ 'Burrow' (গাঁত)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বিছাৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-075",
-    "q": { "en": "Where does a crab live?", "as": "কেঁকোৰা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a crab live?",
+      "as": "কেঁকোৰা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Crabs live in a burrow.", "as": "কেঁকোৰাবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The crab lives in a burrow. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a crab' lives in 'burrow'.",
+      "as": "কেঁকোৰাৰ ঘৰ 'Burrow' (গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কেঁকোৰাৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-076",
-    "q": { "en": "Where does a lobster live?", "as": "লবষ্টাৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a lobster live?",
+      "as": "লবষ্টাৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Ocean", "as": "সাগৰ" }
+      { "en": "Ocean", "as": "সাগৰ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Lobsters live in the ocean.", "as": "লবষ্টাৰবোৰে সাগৰত (ocean) বাস কৰে।" }
+    "explanation": {
+      "en": "The lobster lives in an ocean. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a lobster' lives in 'ocean'.",
+      "as": "লবষ্টাৰৰ ঘৰ 'Ocean' (সাগৰ)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: লবষ্টাৰৰ ঘৰ 'Ocean'।"
+    }
   },
   {
     "id": "homes-habitats-077",
-    "q": { "en": "Where does an oyster live?", "as": "ষ্টাৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an oyster live?",
+      "as": "ষ্টাৰ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Ocean", "as": "সাগৰ" },
+      { "en": "Ocean", "as": "সাগৰ — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Oysters live in the ocean.", "as": "ষ্টাৰবোৰে সাগৰত (ocean) বাস কৰে।" }
+    "explanation": {
+      "en": "The oyster lives in an ocean. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a oyster' lives in 'ocean'.",
+      "as": "ষ্টাৰৰ ঘৰ 'Ocean' (সাগৰ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ষ্টাৰৰ ঘৰ 'Ocean'।"
+    }
   },
   {
     "id": "homes-habitats-078",
-    "q": { "en": "Where does a toad live?", "as": "ভেঁকুলী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a toad live?",
+      "as": "ভেঁকুলী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Toads live in a burrow.", "as": "ভেঁকুলীবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The toad lives in a burrow. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a toad' lives in 'burrow'.",
+      "as": "ভেঁকুলীৰ ঘৰ 'Burrow' (গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ভেঁকুলীৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-079",
-    "q": { "en": "Where does a newt live?", "as": "নিউট ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a newt live?",
+      "as": "নিউট ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Pond", "as": "পুখুৰী" },
+      { "en": "Pond", "as": "পুখুৰী — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 2,
-    "explanation": { "en": "Newts live in a pond.", "as": "নিউটবোৰে পুখুৰীত (pond) বাস কৰে।" }
+    "explanation": {
+      "en": "The newt lives in a pond. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a newt' lives in 'pond'.",
+      "as": "নিউটৰ ঘৰ 'Pond' (পুখুৰী)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: নিউটৰ ঘৰ 'Pond'।"
+    }
   },
   {
     "id": "homes-habitats-080",
-    "q": { "en": "Where does a salamander live?", "as": "ছালামেণ্ডাৰ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a salamander live?",
+      "as": "ছালামেণ্ডাৰ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Burrow", "as": "গাঁত" }
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Salamanders live in a burrow.", "as": "ছালামেণ্ডাৰবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The salamander lives in a burrow. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a salamander' lives in 'burrow'.",
+      "as": "ছালামেণ্ডাৰৰ ঘৰ 'Burrow' (গাঁত)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ছালামেণ্ডাৰৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-081",
-    "q": { "en": "Where does a gorilla live?", "as": "গৰিলা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a gorilla live?",
+      "as": "গৰিলা ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Gorillas live in a nest.", "as": "গৰিলাবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The gorilla lives in a nest. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a gorilla' lives in 'nest'.",
+      "as": "গৰিলাৰ ঘৰ 'Nest' (বাহ)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গৰিলাৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-082",
-    "q": { "en": "Where does a chimpanzee live?", "as": "চিম্পাঞ্জী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a chimpanzee live?",
+      "as": "চিম্পাঞ্জী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Chimpanzees live in a nest.", "as": "চিম্পাঞ্জীবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The chimpanzee lives in a nest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a chimpanzee' lives in 'nest'.",
+      "as": "চিম্পাঞ্জীৰ ঘৰ 'Nest' (বাহ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: চিম্পাঞ্জীৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-083",
-    "q": { "en": "Where does an orangutan live?", "as": "ওৰাংগুটান ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an orangutan live?",
+      "as": "ওৰাংগুটান ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Den", "as": "গুহা" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 2,
-    "explanation": { "en": "Orangutans live in a nest.", "as": "ওৰাংগুটানবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The orangutan lives in a nest. 'Den' is the home of the lion, so it answers a question about the lion. Check: 'a orangutan' lives in 'nest'.",
+      "as": "ওৰাংগুটানৰ ঘৰ 'Nest' (বাহ)। 'Den' (গুহা) সিংহৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ওৰাংগুটানৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-084",
-    "q": { "en": "Where does a swan live?", "as": "হংস ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a swan live?",
+      "as": "হংস ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Nest", "as": "বাহ" }
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Swans live in a nest.", "as": "হংসবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The swan lives in a nest. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a swan' lives in 'nest'.",
+      "as": "হংসৰ ঘৰ 'Nest' (বাহ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হংসৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-085",
-    "q": { "en": "Where does a goose live?", "as": "ৰাজহাঁহ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a goose live?",
+      "as": "ৰাজহাঁহ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Geese live in a nest.", "as": "ৰাজহাঁহবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The goose lives in a nest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a goose' lives in 'nest'.",
+      "as": "ৰাজহাঁহৰ ঘৰ 'Nest' (বাহ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ৰাজহাঁহৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-086",
-    "q": { "en": "Where does a turkey live?", "as": "টাৰ্কি ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a turkey live?",
+      "as": "টাৰ্কি ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Coop", "as": "কুকুৰাৰ ঘৰ" },
+      { "en": "Coop", "as": "কুকুৰাৰ ঘৰ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Turkeys live in a coop.", "as": "টাৰ্কিবোৰে কুকুৰাৰ ঘৰত (coop) বাস কৰে।" }
+    "explanation": {
+      "en": "The turkey lives in a coop. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a turkey' lives in 'coop'.",
+      "as": "টাৰ্কিৰ ঘৰ 'Coop' (কুকুৰাৰ ঘৰ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: টাৰ্কিৰ ঘৰ 'Coop'।"
+    }
   },
   {
     "id": "homes-habitats-087",
-    "q": { "en": "Where does a quail live?", "as": "কুৱাইল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a quail live?",
+      "as": "কুৱাইল ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 2,
-    "explanation": { "en": "Quails live in a nest.", "as": "কুৱাইলবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The quail lives in a nest. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a quail' lives in 'nest'.",
+      "as": "কুৱাইলৰ ঘৰ 'Nest' (বাহ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুৱাইলৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-088",
-    "q": { "en": "Where does a raccoon live?", "as": "ৰেকুন ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a raccoon live?",
+      "as": "ৰেকুন ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Den", "as": "গুহা" }
+      { "en": "Den", "as": "গুহা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Raccoons live in a den.", "as": "ৰেকুনবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The raccoon lives in a den. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a raccoon' lives in 'den'.",
+      "as": "ৰেকুনৰ ঘৰ 'Den' (গুহা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ৰেকুনৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-089",
-    "q": { "en": "Where does a skunk live?", "as": "স্কাংক ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a skunk live?",
+      "as": "স্কাংক ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Skunks live in a burrow.", "as": "স্কাংকবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The skunk lives in a burrow. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a skunk' lives in 'burrow'.",
+      "as": "স্কাংকৰ ঘৰ 'Burrow' (গাঁত)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: স্কাংকৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-090",
-    "q": { "en": "Where does a porcupine live?", "as": "শজাৰু ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a porcupine live?",
+      "as": "শজাৰু ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Porcupines live in a burrow.", "as": "শজাৰুবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The porcupine lives in a burrow. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a porcupine' lives in 'burrow'.",
+      "as": "শজাৰুৰ ঘৰ 'Burrow' (গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: শজাৰুৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-091",
-    "q": { "en": "Where does an armadillo live?", "as": "আৰ্মাডিলো ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an armadillo live?",
+      "as": "আৰ্মাডিলো ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Armadillos live in a burrow.", "as": "আৰ্মাডিলোবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The armadillo lives in a burrow. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a armadillo' lives in 'burrow'.",
+      "as": "আৰ্মাডিলোৰ ঘৰ 'Burrow' (গাঁত)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: আৰ্মাডিলোৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-092",
-    "q": { "en": "Where does an opossum live?", "as": "অপচাম ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an opossum live?",
+      "as": "অপচাম ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Tree", "as": "গছ" }
+      { "en": "Tree", "as": "গছ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Opossums live in trees.", "as": "অপচামবোৰে গছত (tree) বাস কৰে।" }
+    "explanation": {
+      "en": "The opossum lives in a tree. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a opossum' lives in 'tree'.",
+      "as": "অপচামৰ ঘৰ 'Tree' (গছ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: অপচামৰ ঘৰ 'Tree'।"
+    }
   },
   {
     "id": "homes-habitats-093",
-    "q": { "en": "Where does a koala live?", "as": "কোৱালা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a koala live?",
+      "as": "কোৱালা ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Tree", "as": "গছ" },
+      { "en": "Tree", "as": "গছ — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Koalas live in trees.", "as": "কোৱালাবোৰে গছত (tree) বাস কৰে।" }
+    "explanation": {
+      "en": "The koala lives in a tree. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a koala' lives in 'tree'.",
+      "as": "কোৱালাৰ ঘৰ 'Tree' (গছ)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কোৱালাৰ ঘৰ 'Tree'।"
+    }
   },
   {
     "id": "homes-habitats-094",
-    "q": { "en": "Where does a wombat live?", "as": "ৱম্বাট ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a wombat live?",
+      "as": "ৱম্বাট ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Wombats live in a burrow.", "as": "ৱম্বাটবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The wombat lives in a burrow. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a wombat' lives in 'burrow'.",
+      "as": "ৱম্বাটৰ ঘৰ 'Burrow' (গাঁত)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ৱম্বাটৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-095",
-    "q": { "en": "Where does a platypus live?", "as": "প্লেটিপাছ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a platypus live?",
+      "as": "প্লেটিপাছ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Platypuses live in a burrow.", "as": "প্লেটিপাছবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The platypus lives in a burrow. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a platypus' lives in 'burrow'.",
+      "as": "প্লেটিপাছৰ ঘৰ 'Burrow' (গাঁত)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: প্লেটিপাছৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-096",
-    "q": { "en": "Where does an echidna live?", "as": "একিডনা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an echidna live?",
+      "as": "একিডনা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Burrow", "as": "গাঁত" }
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Echidnas live in a burrow.", "as": "একিডনাবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The echidna lives in a burrow. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a echidna' lives in 'burrow'.",
+      "as": "একিডনাৰ ঘৰ 'Burrow' (গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: একিডনাৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-097",
-    "q": { "en": "Where does a hedgehog live?", "as": "হেজহগ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a hedgehog live?",
+      "as": "হেজহগ ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Burrow", "as": "গাঁত" }
+      { "en": "Kennel", "as": "কুকুৰৰ ঘৰ" }
     ],
     "correct": 0,
-    "explanation": { "en": "Hedgehogs live in a nest.", "as": "হেজহগবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The hedgehog lives in a nest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a hedgehog' lives in 'nest'.",
+      "as": "হেজহগৰ ঘৰ 'Nest' (বাহ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: হেজহগৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-098",
-    "q": { "en": "Where does a mongoose live?", "as": "নেউল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a mongoose live?",
+      "as": "নেউল ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Mongooses live in a burrow.", "as": "নেউলবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The mongoose lives in a burrow. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a mongoose' lives in 'burrow'.",
+      "as": "নেউলৰ ঘৰ 'Burrow' (গাঁত)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: নেউলৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-099",
-    "q": { "en": "Where does a weasel live?", "as": "ৱিজেল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a weasel live?",
+      "as": "ৱিজেল ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Weasels live in a burrow.", "as": "ৱিজেলবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The weasel lives in a burrow. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a weasel' lives in 'burrow'.",
+      "as": "ৱিজেলৰ ঘৰ 'Burrow' (গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ৱিজেলৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-100",
-    "q": { "en": "Where does a ferret live?", "as": "ফেৰেট ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a ferret live?",
+      "as": "ফেৰেট ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Cage", "as": "খাঁচা" }
+      { "en": "Cage", "as": "খাঁচা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Ferrets live in a cage.", "as": "ফেৰেটবোৰে খাঁচাত (cage) বাস কৰে।" }
+    "explanation": {
+      "en": "The ferret lives in a cage. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a ferret' lives in 'cage'.",
+      "as": "ফেৰেটৰ ঘৰ 'Cage' (খাঁচা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ফেৰেটৰ ঘৰ 'Cage'।"
+    }
   },
   {
     "id": "homes-habitats-101",
-    "q": { "en": "Where does a llama live?", "as": "লামা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a llama live?",
+      "as": "লামা ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Shed", "as": "শালা" },
+      { "en": "Shed", "as": "শালা — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Llamas live in a shed.", "as": "লামাবোৰে শালাত (shed) বাস কৰে।" }
+    "explanation": {
+      "en": "The llama lives in a shed. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a llama' lives in 'shed'.",
+      "as": "লামাৰ ঘৰ 'Shed' (শালা)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: লামাৰ ঘৰ 'Shed'।"
+    }
   },
   {
     "id": "homes-habitats-102",
-    "q": { "en": "Where does an alpaca live?", "as": "আলপাকা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an alpaca live?",
+      "as": "আলপাকা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Shed", "as": "শালা" },
+      { "en": "Shed", "as": "শালা — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Alpacas live in a shed.", "as": "আলপাকাবোৰে শালাত (shed) বাস কৰে।" }
+    "explanation": {
+      "en": "The alpaca lives in a shed. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a alpaca' lives in 'shed'.",
+      "as": "আলপাকাৰ ঘৰ 'Shed' (শালা)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: আলপাকাৰ ঘৰ 'Shed'।"
+    }
   },
   {
     "id": "homes-habitats-103",
-    "q": { "en": "Where does a bison live?", "as": "বাইছন ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a bison live?",
+      "as": "বাইছন ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Forest", "as": "হাবি" },
+      { "en": "Forest", "as": "হাবি — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Bison live in forests.", "as": "বাইছনবোৰে হাবিত (forest) বাস কৰে।" }
+    "explanation": {
+      "en": "The bison lives in a forest. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a bison' lives in 'forest'.",
+      "as": "বাইছনৰ ঘৰ 'Forest' (হাবি)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বাইছনৰ ঘৰ 'Forest'।"
+    }
   },
   {
     "id": "homes-habitats-104",
-    "q": { "en": "Where does a moose live?", "as": "মুছ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a moose live?",
+      "as": "মুছ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Forest", "as": "হাবি" }
+      { "en": "Forest", "as": "হাবি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Moose live in forests.", "as": "মুছবোৰে হাবিত (forest) বাস কৰে।" }
+    "explanation": {
+      "en": "The moose lives in a forest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a moose' lives in 'forest'.",
+      "as": "মুছৰ ঘৰ 'Forest' (হাবি)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মুছৰ ঘৰ 'Forest'।"
+    }
   },
   {
     "id": "homes-habitats-105",
-    "q": { "en": "Where does an elk live?", "as": "এল্ক ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an elk live?",
+      "as": "এল্ক ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Forest", "as": "হাবি" },
+      { "en": "Forest", "as": "হাবি — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Elks live in forests.", "as": "এল্কবোৰে হাবিত (forest) বাস কৰে।" }
+    "explanation": {
+      "en": "The elk lives in a forest. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a elk' lives in 'forest'.",
+      "as": "এল্কৰ ঘৰ 'Forest' (হাবি)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: এল্কৰ ঘৰ 'Forest'।"
+    }
   },
   {
     "id": "homes-habitats-106",
-    "q": { "en": "Where does an antelope live?", "as": "এণ্টিল'প ক'ত থাকে?" },
+    "q": {
+      "en": "Where does an antelope live?",
+      "as": "এণ্টিল'প ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Savanna", "as": "তৃণভূমি" },
+      { "en": "Savanna", "as": "তৃণভূমি — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Antelopes live in the savanna.", "as": "এণ্টিল'পবোৰে তৃণভূমিত (savanna) বাস কৰে।" }
+    "explanation": {
+      "en": "The antelope lives in a savanna. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a antelope' lives in 'savanna'.",
+      "as": "এণ্টিল'পৰ ঘৰ 'Savanna' (তৃণভূমি)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: এণ্টিল'পৰ ঘৰ 'Savanna'।"
+    }
   },
   {
     "id": "homes-habitats-107",
-    "q": { "en": "Where does a gazelle live?", "as": "গজেল ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a gazelle live?",
+      "as": "গজেল ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Savanna", "as": "তৃণভূমি" },
+      { "en": "Savanna", "as": "তৃণভূমি — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Gazelles live in the savanna.", "as": "গজেলবোৰে তৃণভূমিত (savanna) বাস কৰে।" }
+    "explanation": {
+      "en": "The gazelle lives in a savanna. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a gazelle' lives in 'savanna'.",
+      "as": "গজেলৰ ঘৰ 'Savanna' (তৃণভূমি)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: গজেলৰ ঘৰ 'Savanna'।"
+    }
   },
   {
     "id": "homes-habitats-108",
-    "q": { "en": "Where does a boar live?", "as": "বৰাহ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a boar live?",
+      "as": "বৰাহ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Forest", "as": "হাবি" }
+      { "en": "Forest", "as": "হাবি — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Boars live in forests.", "as": "বৰাহবোৰে হাবিত (forest) বাস কৰে।" }
+    "explanation": {
+      "en": "The boar lives in a forest. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a boar' lives in 'forest'.",
+      "as": "বৰাহৰ ঘৰ 'Forest' (হাবি)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বৰাহৰ ঘৰ 'Forest'।"
+    }
   },
   {
     "id": "homes-habitats-109",
-    "q": { "en": "Where does a yak live?", "as": "ইয়াক ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a yak live?",
+      "as": "ইয়াক ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Shed", "as": "শালা" },
+      { "en": "Shed", "as": "শালা — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Yaks live in a shed.", "as": "ইয়াকবোৰে শালাত (shed) বাস কৰে।" }
+    "explanation": {
+      "en": "The yak lives in a shed. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a yak' lives in 'shed'.",
+      "as": "ইয়াকৰ ঘৰ 'Shed' (শালা)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ইয়াকৰ ঘৰ 'Shed'।"
+    }
   },
   {
     "id": "homes-habitats-110",
-    "q": { "en": "Where does a polar bear live?", "as": "ধ্ৰুৱীয় ভালুক ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a polar bear live?",
+      "as": "ধ্ৰুৱীয় ভালুক ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
-      { "en": "Den", "as": "গুহা" },
+      { "en": "Den", "as": "গুহা — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Polar bears live in a den.", "as": "ধ্ৰুৱীয় ভালুকবোৰে গুহাত (den) বাস কৰে।" }
+    "explanation": {
+      "en": "The polar bear lives in a den. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a polar bear' lives in 'den'.",
+      "as": "ধ্ৰুৱীয় ভালুকৰ ঘৰ 'Den' (গুহা)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: ধ্ৰুৱীয় ভালুকৰ ঘৰ 'Den'।"
+    }
   },
   {
     "id": "homes-habitats-111",
-    "q": { "en": "Where does a panda live?", "as": "পান্ডা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a panda live?",
+      "as": "পান্ডা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Forest", "as": "হাবি" },
+      { "en": "Forest", "as": "হাবি — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Pandas live in forests.", "as": "পান্ডাবোৰে হাবিত (forest) বাস কৰে।" }
+    "explanation": {
+      "en": "The panda lives in a forest. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a panda' lives in 'forest'.",
+      "as": "পান্ডাৰ ঘৰ 'Forest' (হাবি)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পান্ডাৰ ঘৰ 'Forest'।"
+    }
   },
   {
     "id": "homes-habitats-112",
-    "q": { "en": "Where does a sloth live?", "as": "স্লথ ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a sloth live?",
+      "as": "স্লথ ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Burrow", "as": "গাঁত" },
-      { "en": "Tree", "as": "গছ" }
+      { "en": "Tree", "as": "গছ — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Sloths live in trees.", "as": "স্লথবোৰে গছত (tree) বাস কৰে।" }
+    "explanation": {
+      "en": "The sloth lives in a tree. 'Nest' is the home of the bird, so it answers a question about the bird. Check: 'a sloth' lives in 'tree'.",
+      "as": "স্লথৰ ঘৰ 'Tree' (গছ)। 'Nest' (বাহ) চৰাইৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: স্লথৰ ঘৰ 'Tree'।"
+    }
   },
   {
     "id": "homes-habitats-113",
-    "q": { "en": "Where does a baboon live?", "as": "বেবুন ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a baboon live?",
+      "as": "বেবুন ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Tree", "as": "গছ" },
+      { "en": "Tree", "as": "গছ — শুদ্ধ" },
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 0,
-    "explanation": { "en": "Baboons live in trees.", "as": "বেবুনবোৰে গছত (tree) বাস কৰে।" }
+    "explanation": {
+      "en": "The baboon lives in a tree. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a baboon' lives in 'tree'.",
+      "as": "বেবুনৰ ঘৰ 'Tree' (গছ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বেবুনৰ ঘৰ 'Tree'।"
+    }
   },
   {
     "id": "homes-habitats-114",
-    "q": { "en": "Where does a kingfisher live?", "as": "মাছৰোকা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a kingfisher live?",
+      "as": "মাছৰোকা ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Byre", "as": "গোহালি" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 1,
-    "explanation": { "en": "Kingfishers live in a burrow.", "as": "মাছৰোকাবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The kingfisher lives in a burrow. 'Web' is the home of the spider, so it answers a question about the spider. Check: 'a kingfisher' lives in 'burrow'.",
+      "as": "মাছৰোকাৰ ঘৰ 'Burrow' (গাঁত)। 'Web' (মকৰাজাল) মকৰাৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: মাছৰোকাৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-115",
-    "q": { "en": "Where does a puffin live?", "as": "পাফিন ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a puffin live?",
+      "as": "পাফিন ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Sty", "as": "গাহৰিৰ ঘৰ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Burrow", "as": "গাঁত" },
+      { "en": "Burrow", "as": "গাঁত — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Puffins live in a burrow.", "as": "পাফিনবোৰে গাঁতত (burrow) বাস কৰে।" }
+    "explanation": {
+      "en": "The puffin lives in a burrow. 'Sty' is the home of the pig, so it answers a question about the pig. Check: 'a puffin' lives in 'burrow'.",
+      "as": "পাফিনৰ ঘৰ 'Burrow' (গাঁত)। 'Sty' (গাহৰিৰ ঘৰ) গাহৰিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পাফিনৰ ঘৰ 'Burrow'।"
+    }
   },
   {
     "id": "homes-habitats-116",
-    "q": { "en": "Where does a canary live?", "as": "কেনেৰী ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a canary live?",
+      "as": "কেনেৰী ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
-      { "en": "Cage", "as": "খাঁচা" }
+      { "en": "Cage", "as": "খাঁচা — শুদ্ধ" }
     ],
     "correct": 3,
-    "explanation": { "en": "Canaries live in a cage.", "as": "কেনেৰীবোৰে খাঁচাত (cage) বাস কৰে।" }
+    "explanation": {
+      "en": "The canary lives in a cage. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a canary' lives in 'cage'.",
+      "as": "কেনেৰীৰ ঘৰ 'Cage' (খাঁচা)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কেনেৰীৰ ঘৰ 'Cage'।"
+    }
   },
   {
     "id": "homes-habitats-117",
-    "q": { "en": "Where does a pelican live?", "as": "পেলিকান ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a pelican live?",
+      "as": "পেলিকান ক'ত থাকে?"
+    },
     "options": [
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Hive", "as": "মৌচাক" },
       { "en": "Web", "as": "মকৰাজাল" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 0,
-    "explanation": { "en": "Pelicans live in a nest.", "as": "পেলিকানবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The pelican lives in a nest. 'Burrow' is the home of the rabbit, so it answers a question about the rabbit. Check: 'a pelican' lives in 'nest'.",
+      "as": "পেলিকানৰ ঘৰ 'Nest' (বাহ)। 'Burrow' (গাঁত) শশকৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: পেলিকানৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-118",
-    "q": { "en": "Where does a heron live?", "as": "বগলী (heron) ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a heron live?",
+      "as": "বগলী (heron) ক'ত থাকে?"
+    },
     "options": [
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Nest", "as": "বাহ" },
+      { "en": "Nest", "as": "বাহ — শুদ্ধ" },
       { "en": "Den", "as": "গুহা" },
       { "en": "Burrow", "as": "গাঁত" }
     ],
     "correct": 1,
-    "explanation": { "en": "Herons live in a nest.", "as": "বগলীবোৰে বাহত (nest) বাস কৰে।" }
+    "explanation": {
+      "en": "The heron lives in a nest. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a heron' lives in 'nest'.",
+      "as": "বগলী (heron)ৰ ঘৰ 'Nest' (বাহ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: বগলী (heron)ৰ ঘৰ 'Nest'।"
+    }
   },
   {
     "id": "homes-habitats-119",
-    "q": { "en": "Where does a chicken live?", "as": "কুকুৰা ক'ত থাকে?" },
+    "q": {
+      "en": "Where does a chicken live?",
+      "as": "কুকুৰা ক'ত থাকে?"
+    },
     "options": [
       { "en": "Nest", "as": "বাহ" },
       { "en": "Hive", "as": "মৌচাক" },
-      { "en": "Coop", "as": "কুকুৰাৰ ঘৰ" },
+      { "en": "Coop", "as": "কুকুৰাৰ ঘৰ — শুদ্ধ" },
       { "en": "Web", "as": "মকৰাজাল" }
     ],
     "correct": 2,
-    "explanation": { "en": "Chickens live in a coop.", "as": "কুকুৰাবোৰে কুকুৰাৰ ঘৰত (coop) বাস কৰে।" }
+    "explanation": {
+      "en": "The chicken lives in a coop. 'Hive' is the home of the bee, so it answers a question about the bee. Check: 'a chicken' lives in 'coop'.",
+      "as": "কুকুৰাৰ ঘৰ 'Coop' (কুকুৰাৰ ঘৰ)। 'Hive' (মৌচাক) মৌমাখিৰ ঘৰ, সেয়ে সি সেই প্ৰশ্নৰহে উত্তৰ। পৰীক্ষা: কুকুৰাৰ ঘৰ 'Coop'।"
+    }
   }
 ]

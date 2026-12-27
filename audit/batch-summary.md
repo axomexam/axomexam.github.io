@@ -251,7 +251,32 @@ duplicate option, language and layout defects.
 | 1099 | lcm-hcf | 28 | 0 | 0 | 28 | 28 |
 | 1100 | number-system | 26 | 0 | 0 | 26 | 26 |
 | 1101 | profit-loss | 28 | 0 | 0 | 28 | 29 |
-| **total** | **243 batches** | **32381** | **276** | **478** | **32216** | **33491** |
+| 1102 | ratio-proportion | 28 | 0 | 0 | 28 | 32 |
+| 1103 | simple-compound-interest | 28 | 0 | 0 | 28 | 28 |
+| 1104 | simplification-fractions | 28 | 0 | 0 | 28 | 28 |
+| 1105 | time-speed-distance | 28 | 0 | 0 | 28 | 29 |
+| 1106 | time-work | 28 | 0 | 0 | 28 | 29 |
+| 1107 | error-detection | 70 | 0 | 0 | 70 | 142 |
+| 1108 | fill-in-the-blanks | 79 | 0 | 0 | 79 | 163 |
+| 1109 | articles-determiners | 65 | 0 | 0 | 65 | 133 |
+| 1110 | narration | 65 | 0 | 0 | 65 | 131 |
+| 1111 | parts-of-speech | 160 | 1 | 0 | 160 | 320 |
+| 1112 | prepositions | 65 | 0 | 0 | 65 | 143 |
+| 1113 | subject-verb-agreement | 65 | 0 | 0 | 65 | 134 |
+| 1114 | tenses-rules | 65 | 0 | 0 | 65 | 139 |
+| 1115 | voice-change | 65 | 0 | 0 | 65 | 130 |
+| 1116 | idioms-phrases | 173 | 0 | 0 | 173 | 174 |
+| 1117 | one-word-substitution | 120 | 0 | 0 | 120 | 241 |
+| 1118 | sentence-rearrangement | 65 | 0 | 0 | 65 | 133 |
+| 1119 | collective-nouns | 122 | 0 | 0 | 122 | 374 |
+| 1120 | gender | 115 | 1 | 0 | 115 | 232 |
+| 1121 | homes-habitats | 119 | 0 | 0 | 119 | 247 |
+| 1122 | sounds-calls | 105 | 0 | 0 | 105 | 212 |
+| 1123 | synonyms-antonyms | 180 | 0 | 0 | 180 | 360 |
+| 1124 | young-ones | 118 | 0 | 0 | 118 | 248 |
+| 1125 | current-affairs | 210 | 2 | 0 | 210 | 216 |
+| 1126 | general-science | 150 | 0 | 0 | 150 | 162 |
+| **total** | **268 batches** | **34697** | **280** | **478** | **34532** | **37671** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2563,4 +2588,202 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_too_short_and_tautology | 28 | None | None |
 | 2 | typo_in_explanation | 1 | None | None |
+
+## Batch 1102 — ratio-proportion (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+| 2 | broken_variable_in_stem | 4 | None | None |
+
+## Batch 1103 — simple-compound-interest (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+
+## Batch 1104 — simplification-fractions (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+
+## Batch 1105 — time-speed-distance (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+| 2 | typo_in_explanation | 1 | None | None |
+
+## Batch 1106 — time-work (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+| 2 | typo_in_explanation | 1 | None | None |
+
+## Batch 1107 — error-detection (70 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | options_untranslated | 70 | None | None |
+| 2 | explanation_too_short_and_tautology | 70 | None | None |
+| 3 | key_on_accepted_usage | 2 | None | None |
+
+## Batch 1108 — fill-in-the-blanks (79 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 79 | None | None |
+| 2 | options_untranslated | 79 | None | None |
+| 3 | second_correct_answer | 5 | None | None |
+
+## Batch 1109 — articles-determiners (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 3 | None | None |
+
+## Batch 1110 — narration (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | options_untranslated | 65 | None | None |
+| 2 | explanation_too_short | 65 | None | None |
+| 3 | second_correct_answer | 1 | None | None |
+
+## Batch 1111 — parts-of-speech (160 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | options_untranslated | 160 | None | None |
+| 2 | explanation_tautology | 160 | None | None |
+| 3 | wrong_key | 1 | None | None |
+
+## Batch 1112 — prepositions (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 13 | None | None |
+
+## Batch 1113 — subject-verb-agreement (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 4 | None | None |
+
+## Batch 1114 — tenses-rules (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 9 | None | None |
+
+## Batch 1115 — voice-change (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+
+## Batch 1116 — idioms-phrases (173 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 173 | None | None |
+| 2 | second_correct_answer | 1 | None | None |
+
+## Batch 1117 — one-word-substitution (120 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 120 | None | None |
+| 2 | options_untranslated | 120 | None | None |
+| 3 | second_correct_answer | 1 | None | None |
+
+## Batch 1118 — sentence-rearrangement (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 3 | None | None |
+
+## Batch 1119 — collective-nouns (122 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_correct_answer | 122 | None | None |
+| 2 | explanation_tautology | 122 | None | None |
+| 3 | options_untranslated | 122 | None | None |
+| 4 | duplicate_option_text | 8 | None | None |
+
+## Batch 1120 — gender (115 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 115 | None | None |
+| 2 | options_untranslated | 115 | None | None |
+| 3 | second_correct_answer | 2 | None | None |
+| 4 | wrong_key | 1 | None | None |
+
+## Batch 1121 — homes-habitats (119 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 119 | None | None |
+| 2 | options_untranslated | 119 | None | None |
+| 3 | second_correct_answer | 8 | None | None |
+| 4 | format | 1 | None | None |
+
+## Batch 1122 — sounds-calls (105 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 105 | None | None |
+| 2 | options_untranslated | 105 | None | None |
+| 3 | answer_in_stem | 1 | None | None |
+| 4 | second_correct_answer | 1 | None | None |
+
+## Batch 1123 — synonyms-antonyms (180 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 180 | None | None |
+| 2 | options_untranslated | 180 | None | None |
+
+## Batch 1124 — young-ones (118 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 118 | None | None |
+| 2 | options_untranslated | 118 | None | None |
+| 3 | second_correct_answer | 11 | None | None |
+| 4 | format | 1 | None | None |
+
+## Batch 1125 — current-affairs (210 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 210 | None | None |
+| 2 | second_correct_answer | 3 | None | None |
+| 3 | wrong_key | 2 | None | None |
+| 4 | false_stem | 1 | None | None |
+| 5 | unverifiable_epithet | 1 | None | None |
+| 6 | format | 1 | None | None |
+
+## Batch 1126 — general-science (150 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 150 | None | None |
+| 2 | options_untranslated | 11 | None | None |
+| 3 | format | 1 | None | None |
 

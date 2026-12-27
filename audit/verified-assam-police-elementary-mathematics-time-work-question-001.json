@@ -1,0 +1,740 @@
+{
+ "batch": 1106,
+ "file": "data/exams/assam-police/elementary-mathematics/time-work/question-001.json",
+ "date": "2026-12-27",
+ "count": 28,
+ "mode": "arithmetic recomputed for every row",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "A can complete a work in 10 days and B can complete the same work in 15 days. Working together, in how many days will they finish the work?",
+   "answer": "6 days",
+   "rule": "Their rates add to 1/10 + 1/15 = 5/30, so together they take 30/5 = 6 days. 8 days, 7 days, 5 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 6 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 6.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 1,
+   "question": "A alone can do a piece of work in 12 days and B alone in 18 days. If they work together, in how many days will the work be completed?",
+   "answer": "7.2 days",
+   "rule": "The combined rate is 5/36 of the work a day, so the work takes 36/5 = 7.2 days. 6.5 days, 8 days, 7 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 7.2 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 36/5 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 2,
+   "question": "A and B together can complete a work in 6 days. If A alone can do it in 10 days, in how many days can B alone complete it?",
+   "answer": "15 days",
+   "rule": "B's rate is the difference, 1/6 − 1/10 = 2/30, so B alone needs 15 days. 20 days, 18 days, 12 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 3,
+   "question": "A can do a work in 20 days and B in 30 days. They work together for 6 days. What fraction of the work is left?",
+   "answer": "1/2",
+   "rule": "Together they finish 1/12 a day, six days is half the work, so half is left. 1/3, 3/4, 1/4 come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 1/2.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 1/2 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 4,
+   "question": "15 men can complete a work in 20 days. In how many days can 20 men complete the same work?",
+   "answer": "15 days",
+   "rule": "The work is 15 × 20 = 300 man-days, and twenty men take 300 ÷ 20 = 15 days. 16 days, 18 days, 12 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 5,
+   "question": "If 12 men can finish a work in 15 days, how many men are needed to finish the same work in 10 days?",
+   "answer": "18 men",
+   "rule": "The work is 180 man-days, so ten days needs 180 ÷ 10 = 18 men. 16 men, 15 men, 20 men come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 18 men.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 18.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 6,
+   "question": "A is twice as efficient as B. Working together they finish a work in 12 days. In how many days can A alone finish it?",
+   "answer": "18 days",
+   "rule": "Together they work at three times B's rate, so B's rate is 1/36 and A's double that, giving 18 days. 36 days, 12 days, 24 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 18 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 18.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 7,
+   "question": "The efficiencies of A and B are in the ratio 3 : 2. Together they finish a work in 10 days. In how many days can B alone finish it?",
+   "answer": "25 days",
+   "rule": "The five parts of the ratio fill 1/10 a day, so one part is 1/50 and B's two parts take 25 days. 30 days, 20 days, 15 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 25 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 25.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 8,
+   "question": "Pipe A can fill a tank in 6 hours and pipe B in 4 hours. If both pipes are opened together, in how much time will the tank be full?",
+   "answer": "2 h 24 min",
+   "rule": "The pipes add to 5/12 a tank an hour, so the tank fills in 12/5 hours, that is 2 hours 24 minutes. 2 h 12 min, 2 h 30 min, 2 h 20 min come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 2 h 24 min.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 12/5 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 9,
+   "question": "Pipe A fills a tank in 10 hours while pipe B empties it in 15 hours. If both are opened together, in how many hours will the tank be filled?",
+   "answer": "30 hours",
+   "rule": "The filling and emptying rates differ by 1/30, so the tank needs 30 hours with both open. 20 hours, 25 hours, 35 hours come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 30 hours.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 30.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 10,
+   "question": "A can do 1/3 of a work in 5 days. In how many days can A complete the whole work?",
+   "answer": "15 days",
+   "rule": "A third of the work takes 5 days, so the whole takes three times as long, 15 days. 18 days, 12 days, 10 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 11,
+   "question": "A and B together can do a work in 12 days, B and C in 15 days, and A and C in 20 days. In how many days can A, B and C together finish it?",
+   "answer": "10 days",
+   "rule": "The three pairs add to twice the rate of all three, so their sum 1/5 gives 1/10 a day and 10 days. 8 days, 12 days, 9 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 10 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 10.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 12,
+   "question": "A, B and C can do a work in 12, 15 and 20 days respectively. Working together, in how many days will they finish the work?",
+   "answer": "5 days",
+   "rule": "The three rates add to 12/60 of the work a day, so the work takes 5 days. 4 days, 6 days, 7 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 5 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 5.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 13,
+   "question": "A can do a work in 6 days and B in 9 days. Working together they earn Rs 750. What is B's share?",
+   "answer": "Rs 300",
+   "rule": "Wages follow the work done, and 1/6 to 1/9 reduces to 3 : 2, so B takes two fifths of 750, which is 300. Rs 450, Rs 250, Rs 350 come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives Rs 300.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 300.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 14,
+   "question": "24 men can complete a work in 16 days. They work for 4 days and then 8 men leave. In how many more days will the remaining work be finished?",
+   "answer": "18 days",
+   "rule": "The work is 384 man-days, 96 are done in four days, and the 288 left take sixteen men eighteen days. 15 days, 16 days, 20 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 18 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 18.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 15,
+   "question": "A can do a work in 15 days. He works for 5 days and then B joins him; the remaining work is finished in 6 more days. In how many days can B alone do the whole work?",
+   "answer": "22.5 days",
+   "rule": "Two thirds left, done by both in six days at 1/9 a day, so B's rate 1/9 − 1/15 = 2/45 takes 22.5 days. 20 days, 25 days, 30 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 22.5 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 45/2 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 16,
+   "question": "Two pipes can fill a tank in 12 minutes and 15 minutes respectively, while a third pipe can empty it in 20 minutes. If all three are opened together, in how many minutes will the tank be full?",
+   "answer": "10 minutes",
+   "rule": "Filling rates add and the emptying pipe subtracts, leaving 6/60 a minute, so the tank fills in 10 minutes. 12 minutes, 15 minutes, 8 minutes come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 10 minutes.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 10.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 17,
+   "question": "A can do a work in 25 days and B in 20 days. They work together for 5 days, then A leaves. In how many days will B finish the remaining work?",
+   "answer": "11 days",
+   "rule": "Five days together finish 9/20, the 11/20 left is eleven days of B's own work at 1/20. 10 days, 12 days, 9 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 11 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 11.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 18,
+   "question": "A is 25% more efficient than B. If B alone can do a work in 25 days, in how many days can A alone do it?",
+   "answer": "20 days",
+   "rule": "Time falls as efficiency rises, so a quarter more efficiency means 25 ÷ 1.25 = 20 days. 30 days, 22 days, 18 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 20 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 20.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 19,
+   "question": "A can do a work in 12 days and B in 18 days. They work on alternate days, starting with A. In how many days will the work be completed?",
+   "answer": "15 days",
+   "rule": "A pair of days finishes 5/36, seven pairs reach 35/36 in fourteen days, and A's fifteenth day completes it. 16 days, 13.5 days, 14 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 20,
+   "question": "A and B together can do a work in 8 days, B and C in 12 days, and A, B and C together in 6 days. In how many days can C alone do the work?",
+   "answer": "24 days",
+   "rule": "C's rate is all three minus A and B, 1/6 − 1/8 = 1/24, so C alone takes 24 days. 36 days, 20 days, 30 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 24 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 24.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 21,
+   "question": "If 20 men can complete a work in 30 days, how many men are required to complete the same work in 12 days?",
+   "answer": "50 men",
+   "rule": "The work is 600 man-days, so twelve days needs 600 ÷ 12 = 50 men. 45 men, 40 men, 60 men come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 50 men.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 50.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 22,
+   "question": "A and B together can do a work in 12 days and A alone in 20 days. In how many days can B alone do the work?",
+   "answer": "30 days",
+   "rule": "B's rate is 1/12 − 1/20 = 2/60, so B alone needs 30 days. 24 days, 36 days, 15 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 30 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 30.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 23,
+   "question": "Pipe A can fill a tank in 20 minutes and pipe B in 30 minutes. Both are opened for 6 minutes, then A is closed. In how many more minutes will B fill the remaining tank?",
+   "answer": "15 minutes",
+   "rule": "Six minutes at 1/12 fills half the tank, and the other half at 1/30 a minute takes 15 minutes. 20 minutes, 12 minutes, 18 minutes come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 minutes.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 24,
+   "question": "A and B together can do a work in 10 days and B alone in 15 days. They work together for 4 days, then B leaves. In how many days will A alone finish the remaining work?",
+   "answer": "18 days",
+   "rule": "A's rate is 1/30, four days of the pair finish 2/5, and the 3/5 left takes A 18 days. 15 days, 24 days, 20 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 18 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 18.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 25,
+   "question": "A can do 2/5 of a work in 8 days. In how many days can A complete the whole work?",
+   "answer": "20 days",
+   "rule": "Two fifths take 8 days, so a fifth takes 4 and the whole takes 20 days. 16 days, 24 days, 25 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 20 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 20.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 26,
+   "question": "8 men can complete a work in 12 days. In how many days can 6 men complete the same work?",
+   "answer": "16 days",
+   "rule": "The work is 96 man-days, and six men take 96 ÷ 6 = 16 days. 20 days, 18 days, 14 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 16 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 16.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 27,
+   "question": "A can do a work in 12 days, B in 24 days and C in 8 days. A and B work together for 2 days, then C joins them. In how many more days will the work be completed?",
+   "answer": "3 days",
+   "rule": "Two days of A and B finish 1/4, and the 3/4 left at the rate of all three, 1/4 a day, takes 3 days. 5 days, 4 days, 6 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 3 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 3.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "A can complete a work in 10 days and B can complete the same work in 15 days. Working together, in how many days will they finish the work?",
+   "answer": "6 days",
+   "rule": "Their rates add to 1/10 + 1/15 = 5/30, so together they take 30/5 = 6 days. 8 days, 7 days, 5 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 6 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 6.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 1,
+   "question": "A alone can do a piece of work in 12 days and B alone in 18 days. If they work together, in how many days will the work be completed?",
+   "answer": "7.2 days",
+   "rule": "The combined rate is 5/36 of the work a day, so the work takes 36/5 = 7.2 days. 6.5 days, 8 days, 7 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 7.2 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 36/5 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 2,
+   "question": "A and B together can complete a work in 6 days. If A alone can do it in 10 days, in how many days can B alone complete it?",
+   "answer": "15 days",
+   "rule": "B's rate is the difference, 1/6 − 1/10 = 2/30, so B alone needs 15 days. 20 days, 18 days, 12 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 3,
+   "question": "A can do a work in 20 days and B in 30 days. They work together for 6 days. What fraction of the work is left?",
+   "answer": "1/2",
+   "rule": "Together they finish 1/12 a day, six days is half the work, so half is left. 1/3, 3/4, 1/4 come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 1/2.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 1/2 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 4,
+   "question": "15 men can complete a work in 20 days. In how many days can 20 men complete the same work?",
+   "answer": "15 days",
+   "rule": "The work is 15 × 20 = 300 man-days, and twenty men take 300 ÷ 20 = 15 days. 16 days, 18 days, 12 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 5,
+   "question": "If 12 men can finish a work in 15 days, how many men are needed to finish the same work in 10 days?",
+   "answer": "18 men",
+   "rule": "The work is 180 man-days, so ten days needs 180 ÷ 10 = 18 men. 16 men, 15 men, 20 men come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 18 men.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 18.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 6,
+   "question": "A is twice as efficient as B. Working together they finish a work in 12 days. In how many days can A alone finish it?",
+   "answer": "18 days",
+   "rule": "Together they work at three times B's rate, so B's rate is 1/36 and A's double that, giving 18 days. 36 days, 12 days, 24 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 18 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 18.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 7,
+   "question": "The efficiencies of A and B are in the ratio 3 : 2. Together they finish a work in 10 days. In how many days can B alone finish it?",
+   "answer": "25 days",
+   "rule": "The five parts of the ratio fill 1/10 a day, so one part is 1/50 and B's two parts take 25 days. 30 days, 20 days, 15 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 25 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 25.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 8,
+   "question": "Pipe A can fill a tank in 6 hours and pipe B in 4 hours. If both pipes are opened together, in how much time will the tank be full?",
+   "answer": "2 h 24 min",
+   "rule": "The pipes add to 5/12 a tank an hour, so the tank fills in 12/5 hours, that is 2 hours 24 minutes. 2 h 12 min, 2 h 30 min, 2 h 20 min come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 2 h 24 min.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 12/5 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 9,
+   "question": "Pipe A fills a tank in 10 hours while pipe B empties it in 15 hours. If both are opened together, in how many hours will the tank be filled?",
+   "answer": "30 hours",
+   "rule": "The filling and emptying rates differ by 1/30, so the tank needs 30 hours with both open. 20 hours, 25 hours, 35 hours come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 30 hours.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 30.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 10,
+   "question": "A can do 1/3 of a work in 5 days. In how many days can A complete the whole work?",
+   "answer": "15 days",
+   "rule": "A third of the work takes 5 days, so the whole takes three times as long, 15 days. 18 days, 12 days, 10 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 11,
+   "question": "A and B together can do a work in 12 days, B and C in 15 days, and A and C in 20 days. In how many days can A, B and C together finish it?",
+   "answer": "10 days",
+   "rule": "The three pairs add to twice the rate of all three, so their sum 1/5 gives 1/10 a day and 10 days. 8 days, 12 days, 9 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 10 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 10.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 12,
+   "question": "A, B and C can do a work in 12, 15 and 20 days respectively. Working together, in how many days will they finish the work?",
+   "answer": "5 days",
+   "rule": "The three rates add to 12/60 of the work a day, so the work takes 5 days. 4 days, 6 days, 7 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 5 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 5.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 13,
+   "question": "A can do a work in 6 days and B in 9 days. Working together they earn Rs 750. What is B's share?",
+   "answer": "Rs 300",
+   "rule": "Wages follow the work done, and 1/6 to 1/9 reduces to 3 : 2, so B takes two fifths of 750, which is 300. Rs 450, Rs 250, Rs 350 come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives Rs 300.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 300.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 14,
+   "question": "24 men can complete a work in 16 days. They work for 4 days and then 8 men leave. In how many more days will the remaining work be finished?",
+   "answer": "18 days",
+   "rule": "The work is 384 man-days, 96 are done in four days, and the 288 left take sixteen men eighteen days. 15 days, 16 days, 20 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 18 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 18.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 15,
+   "question": "A can do a work in 15 days. He works for 5 days and then B joins him; the remaining work is finished in 6 more days. In how many days can B alone do the whole work?",
+   "answer": "22.5 days",
+   "rule": "Two thirds left, done by both in six days at 1/9 a day, so B's rate 1/9 − 1/15 = 2/45 takes 22.5 days. 20 days, 25 days, 30 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 22.5 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 45/2 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 16,
+   "question": "Two pipes can fill a tank in 12 minutes and 15 minutes respectively, while a third pipe can empty it in 20 minutes. If all three are opened together, in how many minutes will the tank be full?",
+   "answer": "10 minutes",
+   "rule": "Filling rates add and the emptying pipe subtracts, leaving 6/60 a minute, so the tank fills in 10 minutes. 12 minutes, 15 minutes, 8 minutes come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 10 minutes.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 10.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 17,
+   "question": "A can do a work in 25 days and B in 20 days. They work together for 5 days, then A leaves. In how many days will B finish the remaining work?",
+   "answer": "11 days",
+   "rule": "Five days together finish 9/20, the 11/20 left is eleven days of B's own work at 1/20. 10 days, 12 days, 9 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 11 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 11.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 18,
+   "question": "A is 25% more efficient than B. If B alone can do a work in 25 days, in how many days can A alone do it?",
+   "answer": "20 days",
+   "rule": "Time falls as efficiency rises, so a quarter more efficiency means 25 ÷ 1.25 = 20 days. 30 days, 22 days, 18 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 20 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 20.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 19,
+   "question": "A can do a work in 12 days and B in 18 days. They work on alternate days, starting with A. In how many days will the work be completed?",
+   "answer": "15 days",
+   "rule": "A pair of days finishes 5/36, seven pairs reach 35/36 in fourteen days, and A's fifteenth day completes it. 16 days, 13.5 days, 14 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 20,
+   "question": "A and B together can do a work in 8 days, B and C in 12 days, and A, B and C together in 6 days. In how many days can C alone do the work?",
+   "answer": "24 days",
+   "rule": "C's rate is all three minus A and B, 1/6 − 1/8 = 1/24, so C alone takes 24 days. 36 days, 20 days, 30 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 24 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 24.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 21,
+   "question": "If 20 men can complete a work in 30 days, how many men are required to complete the same work in 12 days?",
+   "answer": "50 men",
+   "rule": "The work is 600 man-days, so twelve days needs 600 ÷ 12 = 50 men. 45 men, 40 men, 60 men come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 50 men.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 50.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 22,
+   "question": "A and B together can do a work in 12 days and A alone in 20 days. In how many days can B alone do the work?",
+   "answer": "30 days",
+   "rule": "B's rate is 1/12 − 1/20 = 2/60, so B alone needs 30 days. 24 days, 36 days, 15 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 30 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 30.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 23,
+   "question": "Pipe A can fill a tank in 20 minutes and pipe B in 30 minutes. Both are opened for 6 minutes, then A is closed. In how many more minutes will B fill the remaining tank?",
+   "answer": "15 minutes",
+   "rule": "Six minutes at 1/12 fills half the tank, and the other half at 1/30 a minute takes 15 minutes. 20 minutes, 12 minutes, 18 minutes come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 15 minutes.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 15.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 24,
+   "question": "A and B together can do a work in 10 days and B alone in 15 days. They work together for 4 days, then B leaves. In how many days will A alone finish the remaining work?",
+   "answer": "18 days",
+   "rule": "A's rate is 1/30, four days of the pair finish 2/5, and the 3/5 left takes A 18 days. 15 days, 24 days, 20 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 18 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 18.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 25,
+   "question": "A can do 2/5 of a work in 8 days. In how many days can A complete the whole work?",
+   "answer": "20 days",
+   "rule": "Two fifths take 8 days, so a fifth takes 4 and the whole takes 20 days. 16 days, 24 days, 25 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 20 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 20.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 26,
+   "question": "8 men can complete a work in 12 days. In how many days can 6 men complete the same work?",
+   "answer": "16 days",
+   "rule": "The work is 96 man-days, and six men take 96 ÷ 6 = 16 days. 20 days, 18 days, 14 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 16 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 16.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  },
+  {
+   "q": 27,
+   "question": "A can do a work in 12 days, B in 24 days and C in 8 days. A and B work together for 2 days, then C joins them. In how many more days will the work be completed?",
+   "answer": "3 days",
+   "rule": "Two days of A and B finish 1/4, and the 3/4 left at the rate of all three, 1/4 a day, takes 3 days. 5 days, 4 days, 6 days come from adding times instead of rates: a day of each worker is a rate, and rates are what add, not days. Check: the rate working above gives 3 days.",
+   "source": {
+    "title": "recomputation: audit/verify1106.py",
+    "url": "",
+    "quote": "the rate working gives 3.0 from the figures in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the rates are added as fractions and inverted, or the man-days are divided, from the stem figures"
+  }
+ ]
+}

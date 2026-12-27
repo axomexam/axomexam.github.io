@@ -1,0 +1,1702 @@
+{
+ "batch": 1109,
+ "file": "data/exams/assam-police/general-english/grammar/articles-determiners/question-001.json",
+ "date": "2026-12-27",
+ "count": 65,
+ "mode": "each blank tested against the rule that fills it; 26 rows computed from the sound of the next word or the countability of the next noun, 39 declared from meaning (the river, the superlative, the class adjective, either/neither/every/both)",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Fill in the blank: I saw ___ elephant at the zoo.",
+   "answer": "an",
+   "rule": "'Elephant' begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I saw ___ elephant at the zoo."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Elephant' begins with a vowel sound, so it takes 'an'; the filled sentence is 'I saw an elephant at the zoo.'"
+  },
+  {
+   "q": 1,
+   "question": "Fill in the blank: He is ___ honest man.",
+   "answer": "an",
+   "rule": "'Honest' is spelt with h but begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ honest man."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Honest' is spelt with h but begins with a vowel sound, so it takes 'an'; the filled sentence is 'He is an honest man.'"
+  },
+  {
+   "q": 2,
+   "question": "Fill in the blank: She bought ___ umbrella yesterday.",
+   "answer": "an",
+   "rule": "'Umbrella' begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She bought ___ umbrella yesterday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Umbrella' begins with a vowel sound, so it takes 'an'; the filled sentence is 'She bought an umbrella yesterday.'"
+  },
+  {
+   "q": 3,
+   "question": "Fill in the blank: Ram is ___ university student.",
+   "answer": "a",
+   "rule": "'University' begins with the consonant sound yu, so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "Ram is ___ university student."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'University' begins with the consonant sound yu, so it takes 'a'; the filled sentence is 'Ram is a university student.'"
+  },
+  {
+   "q": 4,
+   "question": "Fill in the blank: It took me ___ hour to finish the work.",
+   "answer": "an",
+   "rule": "'Hour' is read 'our', so the vowel sound takes 'an' in a time expression",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "It took me ___ hour to finish the work."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Hour' is read 'our', so the vowel sound takes 'an' in a time expression; the filled sentence is 'It took me an hour to finish the work.'"
+  },
+  {
+   "q": 5,
+   "question": "Fill in the blank: Please give me ___ glass of water.",
+   "answer": "a",
+   "rule": "A countable singular in a general request takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "Please give me ___ glass of water."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A countable singular in a general request takes 'a'; the filled sentence is 'Please give me a glass of water.'"
+  },
+  {
+   "q": 6,
+   "question": "Fill in the blank: Dispur is ___ capital of Assam.",
+   "answer": "the",
+   "rule": "A thing already identified by 'of Assam' takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "Dispur is ___ capital of Assam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A thing already identified by 'of Assam' takes 'the'; the filled sentence is 'Dispur is the capital of Assam.'"
+  },
+  {
+   "q": 7,
+   "question": "Fill in the blank: ___ Ganga is a holy river.",
+   "answer": "The",
+   "rule": "A river's name takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ Ganga is a holy river."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A river's name takes 'the'; the filled sentence is 'The Ganga is a holy river.'"
+  },
+  {
+   "q": 8,
+   "question": "Fill in the blank: He plays ___ guitar very well.",
+   "answer": "the",
+   "rule": "Musical instruments take 'the' after 'play'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He plays ___ guitar very well."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Musical instruments take 'the' after 'play'; the filled sentence is 'He plays the guitar very well.'"
+  },
+  {
+   "q": 9,
+   "question": "Fill in the blank: She goes to ___ school every morning.",
+   "answer": "no article",
+   "rule": "'Go to school' means attending it for study and takes no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She goes to ___ school every morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Go to school' means attending it for study and takes no article; the filled sentence is 'She goes to no article school every morning.'"
+  },
+  {
+   "q": 10,
+   "question": "Fill in the blank: The police caught ___ thief last night.",
+   "answer": "a",
+   "rule": "A thief mentioned for the first time takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "The police caught ___ thief last night."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A thief mentioned for the first time takes 'a'; the filled sentence is 'The police caught a thief last night.'"
+  },
+  {
+   "q": 11,
+   "question": "Fill in the blank: He is ___ best player in the team.",
+   "answer": "the",
+   "rule": "The best of a group is a superlative and takes 'the' before it",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ best player in the team."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The best of a group is a superlative and takes 'the' before it; the filled sentence is 'He is the best player in the team.'"
+  },
+  {
+   "q": 12,
+   "question": "Fill in the blank: I have ___ apple and ___ orange.",
+   "answer": "an, an",
+   "rule": "'Apple' and 'orange' both begin with a vowel sound, so both take 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I have ___ apple and ___ orange."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Apple' and 'orange' both begin with a vowel sound, so both take 'an'; the filled sentence is 'I have an, an apple and an, an orange.'"
+  },
+  {
+   "q": 13,
+   "question": "Fill in the blank: ___ Himalayas lie to the north of India.",
+   "answer": "The",
+   "rule": "A range of mountains takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ Himalayas lie to the north of India."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A range of mountains takes 'the'; the filled sentence is 'The Himalayas lie to the north of India.'"
+  },
+  {
+   "q": 14,
+   "question": "Fill in the blank: He is ___ M.A. in English.",
+   "answer": "an",
+   "rule": "'M.A.' is read with a vowel sound at the start, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ M.A. in English."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'M.A.' is read with a vowel sound at the start, so it takes 'an'; the filled sentence is 'He is an M.A. in English.'"
+  },
+  {
+   "q": 15,
+   "question": "Fill in the blank: Would you like ___ cup of tea?",
+   "answer": "a",
+   "rule": "An offer of one cup takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "Would you like ___ cup of tea?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An offer of one cup takes 'a'; the filled sentence is 'Would you like a cup of tea?'"
+  },
+  {
+   "q": 16,
+   "question": "Fill in the blank: I have ___ money, so I cannot buy the book.",
+   "answer": "little",
+   "rule": "Uncountable 'money' that is short takes 'little', and the 'cannot buy' confirms the negative sense",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I have ___ money, so I cannot buy the book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'money' that is short takes 'little', and the 'cannot buy' confirms the negative sense; the filled sentence is 'I have little money, so I cannot buy the book.'"
+  },
+  {
+   "q": 17,
+   "question": "Fill in the blank: There are only ___ students present in the class.",
+   "answer": "a few",
+   "rule": "A small countable number takes 'a few'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "There are only ___ students present in the class."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A small countable number takes 'a few'; the filled sentence is 'There are only a few students present in the class.'"
+  },
+  {
+   "q": 18,
+   "question": "Fill in the blank: How ___ sugar do you need?",
+   "answer": "much",
+   "rule": "Uncountable 'sugar' takes 'much' in a question",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "How ___ sugar do you need?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'sugar' takes 'much' in a question; the filled sentence is 'How much sugar do you need?'"
+  },
+  {
+   "q": 19,
+   "question": "Fill in the blank: How ___ books did you read?",
+   "answer": "many",
+   "rule": "Countable 'books' takes 'many' in a question",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "How ___ books did you read?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Countable 'books' takes 'many' in a question; the filled sentence is 'How many books did you read?'"
+  },
+  {
+   "q": 20,
+   "question": "Fill in the blank: I don't have ___ pen to write with.",
+   "answer": "any",
+   "rule": "A negative sentence takes 'any'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I don't have ___ pen to write with."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A negative sentence takes 'any'; the filled sentence is \"I don't have any pen to write with.\""
+  },
+  {
+   "q": 21,
+   "question": "Fill in the blank: Would you like ___ more rice?",
+   "answer": "some",
+   "rule": "An offer of more takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "Would you like ___ more rice?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An offer of more takes 'some'; the filled sentence is 'Would you like some more rice?'"
+  },
+  {
+   "q": 22,
+   "question": "Fill in the blank: ___ of the two boys is guilty.",
+   "answer": "Either",
+   "rule": "One of two, taken singly, is 'either'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of the two boys is guilty."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "One of two, taken singly, is 'either'; the filled sentence is 'Either of the two boys is guilty.'"
+  },
+  {
+   "q": 23,
+   "question": "Fill in the blank: ___ of the two answers is correct.",
+   "answer": "Neither",
+   "rule": "Neither of two means not one and not the other",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of the two answers is correct."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Neither of two means not one and not the other; the filled sentence is 'Neither of the two answers is correct.'"
+  },
+  {
+   "q": 24,
+   "question": "Fill in the blank: ___ student must carry an identity card.",
+   "answer": "Every",
+   "rule": "Each member taken singly in a rule is 'every'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ student must carry an identity card."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Each member taken singly in a rule is 'every'; the filled sentence is 'Every student must carry an identity card.'"
+  },
+  {
+   "q": 25,
+   "question": "Fill in the blank: I have ___ friends in Delhi.",
+   "answer": "many",
+   "rule": "Countable 'friends' takes 'many'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I have ___ friends in Delhi."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Countable 'friends' takes 'many'; the filled sentence is 'I have many friends in Delhi.'"
+  },
+  {
+   "q": 26,
+   "question": "Fill in the blank: He has ___ patience.",
+   "answer": "much",
+   "rule": "Uncountable 'patience' takes 'much'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "He has ___ patience."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'patience' takes 'much'; the filled sentence is 'He has much patience.'"
+  },
+  {
+   "q": 27,
+   "question": "Fill in the blank: ___ children were playing in the field.",
+   "answer": "Some",
+   "rule": "A plural countable subject takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "___ children were playing in the field."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A plural countable subject takes 'some'; the filled sentence is 'Some children were playing in the field.'"
+  },
+  {
+   "q": 28,
+   "question": "Fill in the blank: This is ___ unique opportunity for us.",
+   "answer": "a",
+   "rule": "'Unique' begins with the consonant sound yu, so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "This is ___ unique opportunity for us."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Unique' begins with the consonant sound yu, so it takes 'a'; the filled sentence is 'This is a unique opportunity for us.'"
+  },
+  {
+   "q": 29,
+   "question": "Fill in the blank: The sun rises in ___ east.",
+   "answer": "the",
+   "rule": "The one east of the compass takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "The sun rises in ___ east."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The one east of the compass takes 'the'; the filled sentence is 'The sun rises in the east.'"
+  },
+  {
+   "q": 30,
+   "question": "Fill in the blank: We had ___ lunch at 2 p.m.",
+   "answer": "no article",
+   "rule": "Meals taken in the ordinary way take no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "We had ___ lunch at 2 p.m."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Meals taken in the ordinary way take no article; the filled sentence is 'We had no article lunch at 2 p.m.'"
+  },
+  {
+   "q": 31,
+   "question": "Fill in the blank: He is ___ European tourist.",
+   "answer": "a",
+   "rule": "'European' begins with the consonant sound yu, so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ European tourist."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'European' begins with the consonant sound yu, so it takes 'a'; the filled sentence is 'He is a European tourist.'"
+  },
+  {
+   "q": 32,
+   "question": "Fill in the blank: ___ rich should help the poor.",
+   "answer": "The",
+   "rule": "An adjective used as a class of people takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ rich should help the poor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An adjective used as a class of people takes 'the'; the filled sentence is 'The rich should help the poor.'"
+  },
+  {
+   "q": 33,
+   "question": "Fill in the blank: I bought ___ new mobile phone.",
+   "answer": "a",
+   "rule": "A singular countable mentioned for the first time takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I bought ___ new mobile phone."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A singular countable mentioned for the first time takes 'a'; the filled sentence is 'I bought a new mobile phone.'"
+  },
+  {
+   "q": 34,
+   "question": "Fill in the blank: She is ___ tallest girl in the class.",
+   "answer": "the",
+   "rule": "A superlative adjective before a noun is preceded by 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She is ___ tallest girl in the class."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A superlative adjective before a noun is preceded by 'the'; the filled sentence is 'She is the tallest girl in the class.'"
+  },
+  {
+   "q": 35,
+   "question": "Fill in the blank: ___ of the students passed the exam.",
+   "answer": "All",
+   "rule": "'All of' with a plural noun and a plural verb covers the whole group",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of the students passed the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'All of' with a plural noun and a plural verb covers the whole group; the filled sentence is 'All of the students passed the exam.'"
+  },
+  {
+   "q": 36,
+   "question": "Fill in the blank: ___ of my shoes is torn.",
+   "answer": "Each",
+   "rule": "'Each of' with a singular verb takes the members one by one",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of my shoes is torn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Each of' with a singular verb takes the members one by one; the filled sentence is 'Each of my shoes is torn.'"
+  },
+  {
+   "q": 37,
+   "question": "Fill in the blank: I have read ___ book you gave me.",
+   "answer": "the",
+   "rule": "A book already named by the relative clause takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I have read ___ book you gave me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A book already named by the relative clause takes 'the'; the filled sentence is 'I have read the book you gave me.'"
+  },
+  {
+   "q": 38,
+   "question": "Fill in the blank: There is ___ water in the bottle.",
+   "answer": "a little",
+   "rule": "Uncountable 'water' takes 'a little' for a small amount",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "There is ___ water in the bottle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'water' takes 'a little' for a small amount; the filled sentence is 'There is a little water in the bottle.'"
+  },
+  {
+   "q": 39,
+   "question": "Fill in the blank: He is ___ first person to arrive.",
+   "answer": "the",
+   "rule": "An ordinal takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ first person to arrive."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An ordinal takes 'the'; the filled sentence is 'He is the first person to arrive.'"
+  },
+  {
+   "q": 40,
+   "question": "Fill in the blank: He gave me ___ advice.",
+   "answer": "some",
+   "rule": "Uncountable 'advice' takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "He gave me ___ advice."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'advice' takes 'some'; the filled sentence is 'He gave me some advice.'"
+  },
+  {
+   "q": 41,
+   "question": "Fill in the blank: She has ___ long hair and a beautiful smile.",
+   "answer": "no article",
+   "rule": "Uncountable 'hair' as a mass takes no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She has ___ long hair and a beautiful smile."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'hair' as a mass takes no article; the filled sentence is 'She has no article long hair and a beautiful smile.'"
+  },
+  {
+   "q": 42,
+   "question": "Fill in the blank: I met ___ old friend of mine.",
+   "answer": "an",
+   "rule": "'Old' begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I met ___ old friend of mine."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Old' begins with a vowel sound, so it takes 'an'; the filled sentence is 'I met an old friend of mine.'"
+  },
+  {
+   "q": 43,
+   "question": "Fill in the blank: ___ Everest is the highest peak in the world.",
+   "answer": "no article",
+   "rule": "A single peak named by its own name takes no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ Everest is the highest peak in the world."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A single peak named by its own name takes no article; the filled sentence is 'no article Everest is the highest peak in the world.'"
+  },
+  {
+   "q": 44,
+   "question": "Fill in the blank: He is ___ NCC cadet.",
+   "answer": "an",
+   "rule": "'NCC' is read with a vowel sound at the start, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ NCC cadet."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'NCC' is read with a vowel sound at the start, so it takes 'an'; the filled sentence is 'He is an NCC cadet.'"
+  },
+  {
+   "q": 45,
+   "question": "Fill in the blank: I need ___ information about the exam.",
+   "answer": "some",
+   "rule": "Uncountable 'information' takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I need ___ information about the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'information' takes 'some'; the filled sentence is 'I need some information about the exam.'"
+  },
+  {
+   "q": 46,
+   "question": "Fill in the blank: ___ of the two roads leads to the temple.",
+   "answer": "Either",
+   "rule": "One of two roads takes 'either'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of the two roads leads to the temple."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "One of two roads takes 'either'; the filled sentence is 'Either of the two roads leads to the temple.'"
+  },
+  {
+   "q": 47,
+   "question": "Fill in the blank: There are ___ people in the hall.",
+   "answer": "many",
+   "rule": "Countable 'people' takes 'many'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "There are ___ people in the hall."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Countable 'people' takes 'many'; the filled sentence is 'There are many people in the hall.'"
+  },
+  {
+   "q": 48,
+   "question": "Fill in the blank: She gave me ___ useful suggestion.",
+   "answer": "a",
+   "rule": "'Useful' begins with the consonant sound yu, so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She gave me ___ useful suggestion."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Useful' begins with the consonant sound yu, so it takes 'a'; the filled sentence is 'She gave me a useful suggestion.'"
+  },
+  {
+   "q": 49,
+   "question": "Fill in the blank: I like ___ flowers in your garden.",
+   "answer": "the",
+   "rule": "Flowers already pointed at by 'in your garden' take 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I like ___ flowers in your garden."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Flowers already pointed at by 'in your garden' take 'the'; the filled sentence is 'I like the flowers in your garden.'"
+  },
+  {
+   "q": 50,
+   "question": "Fill in the blank: He did not have ___ difficulty in the exam.",
+   "answer": "much",
+   "rule": "Uncountable 'difficulty' in a negative takes 'much'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "He did not have ___ difficulty in the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'difficulty' in a negative takes 'much'; the filled sentence is 'He did not have much difficulty in the exam.'"
+  },
+  {
+   "q": 51,
+   "question": "Fill in the blank: ___ boy in the class has a book.",
+   "answer": "Every",
+   "rule": "Every single member of a class is 'every'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ boy in the class has a book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Every single member of a class is 'every'; the filled sentence is 'Every boy in the class has a book.'"
+  },
+  {
+   "q": 52,
+   "question": "Fill in the blank: I have ___ money to buy a car.",
+   "answer": "enough",
+   "rule": "Enough of something for a purpose is 'enough'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I have ___ money to buy a car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Enough of something for a purpose is 'enough'; the filled sentence is 'I have enough money to buy a car.'"
+  },
+  {
+   "q": 53,
+   "question": "Fill in the blank: ___ of them were present at the meeting.",
+   "answer": "Both",
+   "rule": "Both members of a pair take a plural verb",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of them were present at the meeting."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Both members of a pair take a plural verb; the filled sentence is 'Both of them were present at the meeting.'"
+  },
+  {
+   "q": 54,
+   "question": "Fill in the blank: This is ___ same book I lost.",
+   "answer": "the",
+   "rule": "'Same' always takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "This is ___ same book I lost."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Same' always takes 'the'; the filled sentence is 'This is the same book I lost.'"
+  },
+  {
+   "q": 55,
+   "question": "Fill in the blank: He earns ___ money but spends little.",
+   "answer": "much",
+   "rule": "Uncountable 'money' in an affirmative takes 'much'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "He earns ___ money but spends little."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'money' in an affirmative takes 'much'; the filled sentence is 'He earns much money but spends little.'"
+  },
+  {
+   "q": 56,
+   "question": "Fill in the blank: I waited for ___ hour at the bus stop.",
+   "answer": "an",
+   "rule": "In 'waited for an hour' the h of 'hour' is silent, so the article is 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I waited for ___ hour at the bus stop."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "In 'waited for an hour' the h of 'hour' is silent, so the article is 'an'; the filled sentence is 'I waited for an hour at the bus stop.'"
+  },
+  {
+   "q": 57,
+   "question": "Fill in the blank: ___ Assam is known for its tea gardens.",
+   "answer": "no article",
+   "rule": "A state named by its own name takes no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ Assam is known for its tea gardens."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A state named by its own name takes no article; the filled sentence is 'no article Assam is known for its tea gardens.'"
+  },
+  {
+   "q": 58,
+   "question": "Fill in the blank: I do not know ___ about the new rule.",
+   "answer": "anything",
+   "rule": "A negative sentence with 'know' takes 'anything'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "I do not know ___ about the new rule."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A negative sentence with 'know' takes 'anything'; the filled sentence is 'I do not know anything about the new rule.'"
+  },
+  {
+   "q": 59,
+   "question": "Fill in the blank: She is ___ better singer than her sister.",
+   "answer": "a",
+   "rule": "A comparative before a noun in the affirmative takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She is ___ better singer than her sister."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A comparative before a noun in the affirmative takes 'a'; the filled sentence is 'She is a better singer than her sister.'"
+  },
+  {
+   "q": 60,
+   "question": "Fill in the blank: He is ___ MLA from this constituency.",
+   "answer": "an",
+   "rule": "'MLA' is read with a vowel sound at the start, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ MLA from this constituency."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'MLA' is read with a vowel sound at the start, so it takes 'an'; the filled sentence is 'He is an MLA from this constituency.'"
+  },
+  {
+   "q": 61,
+   "question": "Fill in the blank: ___ of the milk was wasted.",
+   "answer": "Some",
+   "rule": "Uncountable 'milk' takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "___ of the milk was wasted."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'milk' takes 'some'; the filled sentence is 'Some of the milk was wasted.'"
+  },
+  {
+   "q": 62,
+   "question": "Fill in the blank: I have ___ idea about this topic.",
+   "answer": "no",
+   "rule": "'No' before a noun states the absence outright",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "I have ___ idea about this topic."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'No' before a noun states the absence outright; the filled sentence is 'I have no idea about this topic.'"
+  },
+  {
+   "q": 63,
+   "question": "Fill in the blank: ___ are my books; please return them.",
+   "answer": "These",
+   "rule": "'Books' is plural, so the demonstrative is 'these'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ are my books; please return them."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Books' is plural, so the demonstrative is 'these'; the filled sentence is 'These are my books; please return them.'"
+  },
+  {
+   "q": 64,
+   "question": "Fill in the blank: He is ___ only son of his parents.",
+   "answer": "the",
+   "rule": "'Only' with a singular noun takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ only son of his parents."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Only' with a singular noun takes 'the'; the filled sentence is 'He is the only son of his parents.'"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Fill in the blank: I saw ___ elephant at the zoo.",
+   "answer": "an",
+   "rule": "'Elephant' begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I saw ___ elephant at the zoo."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Elephant' begins with a vowel sound, so it takes 'an'; the filled sentence is 'I saw an elephant at the zoo.'"
+  },
+  {
+   "q": 1,
+   "question": "Fill in the blank: He is ___ honest man.",
+   "answer": "an",
+   "rule": "'Honest' is spelt with h but begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ honest man."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Honest' is spelt with h but begins with a vowel sound, so it takes 'an'; the filled sentence is 'He is an honest man.'"
+  },
+  {
+   "q": 2,
+   "question": "Fill in the blank: She bought ___ umbrella yesterday.",
+   "answer": "an",
+   "rule": "'Umbrella' begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She bought ___ umbrella yesterday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Umbrella' begins with a vowel sound, so it takes 'an'; the filled sentence is 'She bought an umbrella yesterday.'"
+  },
+  {
+   "q": 3,
+   "question": "Fill in the blank: Ram is ___ university student.",
+   "answer": "a",
+   "rule": "'University' begins with the consonant sound yu, so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "Ram is ___ university student."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'University' begins with the consonant sound yu, so it takes 'a'; the filled sentence is 'Ram is a university student.'"
+  },
+  {
+   "q": 4,
+   "question": "Fill in the blank: It took me ___ hour to finish the work.",
+   "answer": "an",
+   "rule": "'Hour' is read 'our', so the vowel sound takes 'an' in a time expression",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "It took me ___ hour to finish the work."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Hour' is read 'our', so the vowel sound takes 'an' in a time expression; the filled sentence is 'It took me an hour to finish the work.'"
+  },
+  {
+   "q": 5,
+   "question": "Fill in the blank: Please give me ___ glass of water.",
+   "answer": "a",
+   "rule": "A countable singular in a general request takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "Please give me ___ glass of water."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A countable singular in a general request takes 'a'; the filled sentence is 'Please give me a glass of water.'"
+  },
+  {
+   "q": 6,
+   "question": "Fill in the blank: Dispur is ___ capital of Assam.",
+   "answer": "the",
+   "rule": "A thing already identified by 'of Assam' takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "Dispur is ___ capital of Assam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A thing already identified by 'of Assam' takes 'the'; the filled sentence is 'Dispur is the capital of Assam.'"
+  },
+  {
+   "q": 7,
+   "question": "Fill in the blank: ___ Ganga is a holy river.",
+   "answer": "The",
+   "rule": "A river's name takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ Ganga is a holy river."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A river's name takes 'the'; the filled sentence is 'The Ganga is a holy river.'"
+  },
+  {
+   "q": 8,
+   "question": "Fill in the blank: He plays ___ guitar very well.",
+   "answer": "the",
+   "rule": "Musical instruments take 'the' after 'play'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He plays ___ guitar very well."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Musical instruments take 'the' after 'play'; the filled sentence is 'He plays the guitar very well.'"
+  },
+  {
+   "q": 9,
+   "question": "Fill in the blank: She goes to ___ school every morning.",
+   "answer": "no article",
+   "rule": "'Go to school' means attending it for study and takes no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She goes to ___ school every morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Go to school' means attending it for study and takes no article; the filled sentence is 'She goes to no article school every morning.'"
+  },
+  {
+   "q": 10,
+   "question": "Fill in the blank: The police caught ___ thief last night.",
+   "answer": "a",
+   "rule": "A thief mentioned for the first time takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "The police caught ___ thief last night."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A thief mentioned for the first time takes 'a'; the filled sentence is 'The police caught a thief last night.'"
+  },
+  {
+   "q": 11,
+   "question": "Fill in the blank: He is ___ best player in the team.",
+   "answer": "the",
+   "rule": "The best of a group is a superlative and takes 'the' before it",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ best player in the team."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The best of a group is a superlative and takes 'the' before it; the filled sentence is 'He is the best player in the team.'"
+  },
+  {
+   "q": 12,
+   "question": "Fill in the blank: I have ___ apple and ___ orange.",
+   "answer": "an, an",
+   "rule": "'Apple' and 'orange' both begin with a vowel sound, so both take 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I have ___ apple and ___ orange."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Apple' and 'orange' both begin with a vowel sound, so both take 'an'; the filled sentence is 'I have an, an apple and an, an orange.'"
+  },
+  {
+   "q": 13,
+   "question": "Fill in the blank: ___ Himalayas lie to the north of India.",
+   "answer": "The",
+   "rule": "A range of mountains takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ Himalayas lie to the north of India."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A range of mountains takes 'the'; the filled sentence is 'The Himalayas lie to the north of India.'"
+  },
+  {
+   "q": 14,
+   "question": "Fill in the blank: He is ___ M.A. in English.",
+   "answer": "an",
+   "rule": "'M.A.' is read with a vowel sound at the start, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ M.A. in English."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'M.A.' is read with a vowel sound at the start, so it takes 'an'; the filled sentence is 'He is an M.A. in English.'"
+  },
+  {
+   "q": 15,
+   "question": "Fill in the blank: Would you like ___ cup of tea?",
+   "answer": "a",
+   "rule": "An offer of one cup takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "Would you like ___ cup of tea?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An offer of one cup takes 'a'; the filled sentence is 'Would you like a cup of tea?'"
+  },
+  {
+   "q": 16,
+   "question": "Fill in the blank: I have ___ money, so I cannot buy the book.",
+   "answer": "little",
+   "rule": "Uncountable 'money' that is short takes 'little', and the 'cannot buy' confirms the negative sense",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I have ___ money, so I cannot buy the book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'money' that is short takes 'little', and the 'cannot buy' confirms the negative sense; the filled sentence is 'I have little money, so I cannot buy the book.'"
+  },
+  {
+   "q": 17,
+   "question": "Fill in the blank: There are only ___ students present in the class.",
+   "answer": "a few",
+   "rule": "A small countable number takes 'a few'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "There are only ___ students present in the class."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A small countable number takes 'a few'; the filled sentence is 'There are only a few students present in the class.'"
+  },
+  {
+   "q": 18,
+   "question": "Fill in the blank: How ___ sugar do you need?",
+   "answer": "much",
+   "rule": "Uncountable 'sugar' takes 'much' in a question",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "How ___ sugar do you need?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'sugar' takes 'much' in a question; the filled sentence is 'How much sugar do you need?'"
+  },
+  {
+   "q": 19,
+   "question": "Fill in the blank: How ___ books did you read?",
+   "answer": "many",
+   "rule": "Countable 'books' takes 'many' in a question",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "How ___ books did you read?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Countable 'books' takes 'many' in a question; the filled sentence is 'How many books did you read?'"
+  },
+  {
+   "q": 20,
+   "question": "Fill in the blank: I don't have ___ pen to write with.",
+   "answer": "any",
+   "rule": "A negative sentence takes 'any'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I don't have ___ pen to write with."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A negative sentence takes 'any'; the filled sentence is \"I don't have any pen to write with.\""
+  },
+  {
+   "q": 21,
+   "question": "Fill in the blank: Would you like ___ more rice?",
+   "answer": "some",
+   "rule": "An offer of more takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "Would you like ___ more rice?"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An offer of more takes 'some'; the filled sentence is 'Would you like some more rice?'"
+  },
+  {
+   "q": 22,
+   "question": "Fill in the blank: ___ of the two boys is guilty.",
+   "answer": "Either",
+   "rule": "One of two, taken singly, is 'either'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of the two boys is guilty."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "One of two, taken singly, is 'either'; the filled sentence is 'Either of the two boys is guilty.'"
+  },
+  {
+   "q": 23,
+   "question": "Fill in the blank: ___ of the two answers is correct.",
+   "answer": "Neither",
+   "rule": "Neither of two means not one and not the other",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of the two answers is correct."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Neither of two means not one and not the other; the filled sentence is 'Neither of the two answers is correct.'"
+  },
+  {
+   "q": 24,
+   "question": "Fill in the blank: ___ student must carry an identity card.",
+   "answer": "Every",
+   "rule": "Each member taken singly in a rule is 'every'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ student must carry an identity card."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Each member taken singly in a rule is 'every'; the filled sentence is 'Every student must carry an identity card.'"
+  },
+  {
+   "q": 25,
+   "question": "Fill in the blank: I have ___ friends in Delhi.",
+   "answer": "many",
+   "rule": "Countable 'friends' takes 'many'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I have ___ friends in Delhi."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Countable 'friends' takes 'many'; the filled sentence is 'I have many friends in Delhi.'"
+  },
+  {
+   "q": 26,
+   "question": "Fill in the blank: He has ___ patience.",
+   "answer": "much",
+   "rule": "Uncountable 'patience' takes 'much'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "He has ___ patience."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'patience' takes 'much'; the filled sentence is 'He has much patience.'"
+  },
+  {
+   "q": 27,
+   "question": "Fill in the blank: ___ children were playing in the field.",
+   "answer": "Some",
+   "rule": "A plural countable subject takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "___ children were playing in the field."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A plural countable subject takes 'some'; the filled sentence is 'Some children were playing in the field.'"
+  },
+  {
+   "q": 28,
+   "question": "Fill in the blank: This is ___ unique opportunity for us.",
+   "answer": "a",
+   "rule": "'Unique' begins with the consonant sound yu, so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "This is ___ unique opportunity for us."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Unique' begins with the consonant sound yu, so it takes 'a'; the filled sentence is 'This is a unique opportunity for us.'"
+  },
+  {
+   "q": 29,
+   "question": "Fill in the blank: The sun rises in ___ east.",
+   "answer": "the",
+   "rule": "The one east of the compass takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "The sun rises in ___ east."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The one east of the compass takes 'the'; the filled sentence is 'The sun rises in the east.'"
+  },
+  {
+   "q": 30,
+   "question": "Fill in the blank: We had ___ lunch at 2 p.m.",
+   "answer": "no article",
+   "rule": "Meals taken in the ordinary way take no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "We had ___ lunch at 2 p.m."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Meals taken in the ordinary way take no article; the filled sentence is 'We had no article lunch at 2 p.m.'"
+  },
+  {
+   "q": 31,
+   "question": "Fill in the blank: He is ___ European tourist.",
+   "answer": "a",
+   "rule": "'European' begins with the consonant sound yu, so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ European tourist."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'European' begins with the consonant sound yu, so it takes 'a'; the filled sentence is 'He is a European tourist.'"
+  },
+  {
+   "q": 32,
+   "question": "Fill in the blank: ___ rich should help the poor.",
+   "answer": "The",
+   "rule": "An adjective used as a class of people takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ rich should help the poor."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An adjective used as a class of people takes 'the'; the filled sentence is 'The rich should help the poor.'"
+  },
+  {
+   "q": 33,
+   "question": "Fill in the blank: I bought ___ new mobile phone.",
+   "answer": "a",
+   "rule": "A singular countable mentioned for the first time takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I bought ___ new mobile phone."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A singular countable mentioned for the first time takes 'a'; the filled sentence is 'I bought a new mobile phone.'"
+  },
+  {
+   "q": 34,
+   "question": "Fill in the blank: She is ___ tallest girl in the class.",
+   "answer": "the",
+   "rule": "A superlative adjective before a noun is preceded by 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She is ___ tallest girl in the class."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A superlative adjective before a noun is preceded by 'the'; the filled sentence is 'She is the tallest girl in the class.'"
+  },
+  {
+   "q": 35,
+   "question": "Fill in the blank: ___ of the students passed the exam.",
+   "answer": "All",
+   "rule": "'All of' with a plural noun and a plural verb covers the whole group",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of the students passed the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'All of' with a plural noun and a plural verb covers the whole group; the filled sentence is 'All of the students passed the exam.'"
+  },
+  {
+   "q": 36,
+   "question": "Fill in the blank: ___ of my shoes is torn.",
+   "answer": "Each",
+   "rule": "'Each of' with a singular verb takes the members one by one",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of my shoes is torn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Each of' with a singular verb takes the members one by one; the filled sentence is 'Each of my shoes is torn.'"
+  },
+  {
+   "q": 37,
+   "question": "Fill in the blank: I have read ___ book you gave me.",
+   "answer": "the",
+   "rule": "A book already named by the relative clause takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I have read ___ book you gave me."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A book already named by the relative clause takes 'the'; the filled sentence is 'I have read the book you gave me.'"
+  },
+  {
+   "q": 38,
+   "question": "Fill in the blank: There is ___ water in the bottle.",
+   "answer": "a little",
+   "rule": "Uncountable 'water' takes 'a little' for a small amount",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "There is ___ water in the bottle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'water' takes 'a little' for a small amount; the filled sentence is 'There is a little water in the bottle.'"
+  },
+  {
+   "q": 39,
+   "question": "Fill in the blank: He is ___ first person to arrive.",
+   "answer": "the",
+   "rule": "An ordinal takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ first person to arrive."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An ordinal takes 'the'; the filled sentence is 'He is the first person to arrive.'"
+  },
+  {
+   "q": 40,
+   "question": "Fill in the blank: He gave me ___ advice.",
+   "answer": "some",
+   "rule": "Uncountable 'advice' takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "He gave me ___ advice."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'advice' takes 'some'; the filled sentence is 'He gave me some advice.'"
+  },
+  {
+   "q": 41,
+   "question": "Fill in the blank: She has ___ long hair and a beautiful smile.",
+   "answer": "no article",
+   "rule": "Uncountable 'hair' as a mass takes no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She has ___ long hair and a beautiful smile."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'hair' as a mass takes no article; the filled sentence is 'She has no article long hair and a beautiful smile.'"
+  },
+  {
+   "q": 42,
+   "question": "Fill in the blank: I met ___ old friend of mine.",
+   "answer": "an",
+   "rule": "'Old' begins with a vowel sound, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I met ___ old friend of mine."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Old' begins with a vowel sound, so it takes 'an'; the filled sentence is 'I met an old friend of mine.'"
+  },
+  {
+   "q": 43,
+   "question": "Fill in the blank: ___ Everest is the highest peak in the world.",
+   "answer": "no article",
+   "rule": "A single peak named by its own name takes no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ Everest is the highest peak in the world."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A single peak named by its own name takes no article; the filled sentence is 'no article Everest is the highest peak in the world.'"
+  },
+  {
+   "q": 44,
+   "question": "Fill in the blank: He is ___ NCC cadet.",
+   "answer": "an",
+   "rule": "'NCC' is read with a vowel sound at the start, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ NCC cadet."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'NCC' is read with a vowel sound at the start, so it takes 'an'; the filled sentence is 'He is an NCC cadet.'"
+  },
+  {
+   "q": 45,
+   "question": "Fill in the blank: I need ___ information about the exam.",
+   "answer": "some",
+   "rule": "Uncountable 'information' takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I need ___ information about the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'information' takes 'some'; the filled sentence is 'I need some information about the exam.'"
+  },
+  {
+   "q": 46,
+   "question": "Fill in the blank: ___ of the two roads leads to the temple.",
+   "answer": "Either",
+   "rule": "One of two roads takes 'either'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of the two roads leads to the temple."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "One of two roads takes 'either'; the filled sentence is 'Either of the two roads leads to the temple.'"
+  },
+  {
+   "q": 47,
+   "question": "Fill in the blank: There are ___ people in the hall.",
+   "answer": "many",
+   "rule": "Countable 'people' takes 'many'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "There are ___ people in the hall."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Countable 'people' takes 'many'; the filled sentence is 'There are many people in the hall.'"
+  },
+  {
+   "q": 48,
+   "question": "Fill in the blank: She gave me ___ useful suggestion.",
+   "answer": "a",
+   "rule": "'Useful' begins with the consonant sound yu, so it takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She gave me ___ useful suggestion."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Useful' begins with the consonant sound yu, so it takes 'a'; the filled sentence is 'She gave me a useful suggestion.'"
+  },
+  {
+   "q": 49,
+   "question": "Fill in the blank: I like ___ flowers in your garden.",
+   "answer": "the",
+   "rule": "Flowers already pointed at by 'in your garden' take 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I like ___ flowers in your garden."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Flowers already pointed at by 'in your garden' take 'the'; the filled sentence is 'I like the flowers in your garden.'"
+  },
+  {
+   "q": 50,
+   "question": "Fill in the blank: He did not have ___ difficulty in the exam.",
+   "answer": "much",
+   "rule": "Uncountable 'difficulty' in a negative takes 'much'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "He did not have ___ difficulty in the exam."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'difficulty' in a negative takes 'much'; the filled sentence is 'He did not have much difficulty in the exam.'"
+  },
+  {
+   "q": 51,
+   "question": "Fill in the blank: ___ boy in the class has a book.",
+   "answer": "Every",
+   "rule": "Every single member of a class is 'every'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ boy in the class has a book."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Every single member of a class is 'every'; the filled sentence is 'Every boy in the class has a book.'"
+  },
+  {
+   "q": 52,
+   "question": "Fill in the blank: I have ___ money to buy a car.",
+   "answer": "enough",
+   "rule": "Enough of something for a purpose is 'enough'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "I have ___ money to buy a car."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Enough of something for a purpose is 'enough'; the filled sentence is 'I have enough money to buy a car.'"
+  },
+  {
+   "q": 53,
+   "question": "Fill in the blank: ___ of them were present at the meeting.",
+   "answer": "Both",
+   "rule": "Both members of a pair take a plural verb",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ of them were present at the meeting."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Both members of a pair take a plural verb; the filled sentence is 'Both of them were present at the meeting.'"
+  },
+  {
+   "q": 54,
+   "question": "Fill in the blank: This is ___ same book I lost.",
+   "answer": "the",
+   "rule": "'Same' always takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "This is ___ same book I lost."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Same' always takes 'the'; the filled sentence is 'This is the same book I lost.'"
+  },
+  {
+   "q": 55,
+   "question": "Fill in the blank: He earns ___ money but spends little.",
+   "answer": "much",
+   "rule": "Uncountable 'money' in an affirmative takes 'much'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "He earns ___ money but spends little."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'money' in an affirmative takes 'much'; the filled sentence is 'He earns much money but spends little.'"
+  },
+  {
+   "q": 56,
+   "question": "Fill in the blank: I waited for ___ hour at the bus stop.",
+   "answer": "an",
+   "rule": "In 'waited for an hour' the h of 'hour' is silent, so the article is 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "I waited for ___ hour at the bus stop."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "In 'waited for an hour' the h of 'hour' is silent, so the article is 'an'; the filled sentence is 'I waited for an hour at the bus stop.'"
+  },
+  {
+   "q": 57,
+   "question": "Fill in the blank: ___ Assam is known for its tea gardens.",
+   "answer": "no article",
+   "rule": "A state named by its own name takes no article",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "___ Assam is known for its tea gardens."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A state named by its own name takes no article; the filled sentence is 'no article Assam is known for its tea gardens.'"
+  },
+  {
+   "q": 58,
+   "question": "Fill in the blank: I do not know ___ about the new rule.",
+   "answer": "anything",
+   "rule": "A negative sentence with 'know' takes 'anything'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "I do not know ___ about the new rule."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A negative sentence with 'know' takes 'anything'; the filled sentence is 'I do not know anything about the new rule.'"
+  },
+  {
+   "q": 59,
+   "question": "Fill in the blank: She is ___ better singer than her sister.",
+   "answer": "a",
+   "rule": "A comparative before a noun in the affirmative takes 'a'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "She is ___ better singer than her sister."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A comparative before a noun in the affirmative takes 'a'; the filled sentence is 'She is a better singer than her sister.'"
+  },
+  {
+   "q": 60,
+   "question": "Fill in the blank: He is ___ MLA from this constituency.",
+   "answer": "an",
+   "rule": "'MLA' is read with a vowel sound at the start, so it takes 'an'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ MLA from this constituency."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'MLA' is read with a vowel sound at the start, so it takes 'an'; the filled sentence is 'He is an MLA from this constituency.'"
+  },
+  {
+   "q": 61,
+   "question": "Fill in the blank: ___ of the milk was wasted.",
+   "answer": "Some",
+   "rule": "Uncountable 'milk' takes 'some'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (quant row)",
+    "url": "",
+    "quote": "___ of the milk was wasted."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Uncountable 'milk' takes 'some'; the filled sentence is 'Some of the milk was wasted.'"
+  },
+  {
+   "q": 62,
+   "question": "Fill in the blank: I have ___ idea about this topic.",
+   "answer": "no",
+   "rule": "'No' before a noun states the absence outright",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "I have ___ idea about this topic."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'No' before a noun states the absence outright; the filled sentence is 'I have no idea about this topic.'"
+  },
+  {
+   "q": 63,
+   "question": "Fill in the blank: ___ are my books; please return them.",
+   "answer": "These",
+   "rule": "'Books' is plural, so the demonstrative is 'these'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (det row)",
+    "url": "",
+    "quote": "___ are my books; please return them."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Books' is plural, so the demonstrative is 'these'; the filled sentence is 'These are my books; please return them.'"
+  },
+  {
+   "q": 64,
+   "question": "Fill in the blank: He is ___ only son of his parents.",
+   "answer": "the",
+   "rule": "'Only' with a singular noun takes 'the'",
+   "source": {
+    "title": "rule check: audit/verify1109.py (article row)",
+    "url": "",
+    "quote": "He is ___ only son of his parents."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "'Only' with a singular noun takes 'the'; the filled sentence is 'He is the only son of his parents.'"
+  }
+ ]
+}
