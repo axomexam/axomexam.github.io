@@ -17,7 +17,7 @@ def main():
                      'source': {'title': "the row's own SVG figure (field fig)", 'url': '',
                                 'quote': q['fig'][:300]},
                      'verdict': 'confirmed_by_rule',
-                     'note': 'the key is recomputed from the drawing by audit/pp1072/svg.py and audit/pp1072/fix.py'})
+                     'note': 'the key is recomputed from the grid by audit/pp1072/pc.py'})
     doc = {'batch': 1072, 'file': F, 'date': '2026-12-27', 'count': len(rows), 'mode': 'rule',
            'confirmed': rows, 'corrected': [], 'questions': rows}
     open(OUT, 'w', encoding='utf8').write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
