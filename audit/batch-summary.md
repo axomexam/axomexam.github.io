@@ -285,7 +285,8 @@ duplicate option, language and layout defects.
 | 1133 | figure-series | 44 | 0 | 0 | 8 | 6 |
 | 1134 | mirror-water-image | 56 | 0 | 0 | 56 | 2 |
 | 1135 | paper-folding-cutting | 54 | 0 | 0 | 54 | 7 |
-| **total** | **277 batches** | **35892** | **289** | **478** | **35691** | **38621** |
+| 1136 | pattern-completion | 45 | 0 | 0 | 8 | 3 |
+| **total** | **278 batches** | **35937** | **289** | **478** | **35699** | **38624** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2869,4 +2870,12 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | assamese_stub | 1 | None | None |
 | 3 | wrong_hole_count | 1 | None | None |
 | 4 | wrong_fold_axis | 1 | None | None |
+
+## Batch 1136 — pattern-completion (45 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 8 | None | None |
+| 2 | wrong_rule_named | 2 | None | None |
+| 3 | fill_ignored | 1 | None | None |
 

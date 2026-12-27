@@ -1,0 +1,88 @@
+{
+ "batch": 1136,
+ "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/pattern-completion/question-001.json",
+ "date": "2026-12-27",
+ "questions": 45,
+ "explanation_rewrites": 45,
+ "wrong_keys": [],
+ "subject": "A 3x3 grid with one empty cell; the pattern has to say what goes in it.",
+ "key_check": "audit/grid1136.py reads the nine cells, finds the gap, and applies every rule that fits all eight visible cells: a fixed shift wrapping round the grid, a figure that follows the row, the column, the parity of row+column or the anti-diagonal, a count that grows by one along each row and column, and a quarter turn from cell to cell. The key must be the single option that every fitting rule allows; all 45 rows pass, and no row has two identical options.",
+ "structural_fixes": [
+  "no key changed: every key is what the grid demands"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 36,
+   "note": "the middle row of the grid is hollow while the other two are filled, so the answer is the hollow pentagon and the filled pentagon among the options is the trap"
+  },
+  {
+   "row": 39,
+   "note": "the rule is a count, not a repetition: the marks grow by one along every row and column, so the cell takes three dots"
+  },
+  {
+   "row": 42,
+   "note": "the rule is a quarter turn clockwise from cell to cell; the answer is the left arrow"
+  },
+  {
+   "row": 9,
+   "note": "the figures repeat one row down and two columns across, not down a column"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 45/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A11 B11 C12 D11",
+  "no_removal": "PASS 45->45, 180->180",
+  "verified_coverage": "PASS 45/45",
+  "digits": "PASS",
+  "scan_quality": "PASS 45 rows",
+  "grid": "PASS 45/45, one option per row and it is the key; 0 rows with two identical options"
+ },
+ "summary": {
+  "scanned": 45,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 45,
+  "already_correct": 45,
+  "removed": 0,
+  "positions": "PASS - A11 B11 C12 D11",
+  "removal": "45->45 questions, 180->180 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "explanation_stub",
+   "rows": [
+    15,
+    17,
+    19,
+    21,
+    35,
+    36,
+    37,
+    41
+   ],
+   "detail": "one line that only said \"each column shows the same figure\", with no cell, no rule and no figure named"
+  },
+  {
+   "type": "wrong_rule_named",
+   "rows": [
+    39,
+    42
+   ],
+   "detail": "row 39 follows a growing count and row 42 a quarter turn, but both were described as \"the figures repeat along the diagonals\""
+  },
+  {
+   "type": "fill_ignored",
+   "rows": [
+    36
+   ],
+   "detail": "the sentence called for the pentagon but did not say it must be the hollow one, which is what separates the key from the filled pentagon among the options"
+  }
+ ],
+ "notes": "The keys were all sound. The work was to read every grid, prove the key with the rule the grid actually follows, and write both languages so the rule, the cell and the figure are all named.",
+ "final_state": "45 rows carry a key that every rule fitting their grid agrees on, and two explanations that name the cell, the rule and the figure that goes in it.",
+ "repairs": {
+  "sources": "audit/grid1136.py (grid solve), audit/write1136.py (text), audit/close_1136.py (sheet)"
+ }
+}
