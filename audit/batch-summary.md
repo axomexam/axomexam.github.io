@@ -275,7 +275,8 @@ duplicate option, language and layout defects.
 | 1123 | synonyms-antonyms | 180 | 0 | 0 | 180 | 360 |
 | 1124 | young-ones | 118 | 0 | 0 | 118 | 248 |
 | 1125 | current-affairs | 210 | 2 | 0 | 210 | 216 |
-| **total** | **267 batches** | **34547** | **280** | **478** | **34382** | **37509** |
+| 1126 | general-science | 150 | 0 | 0 | 150 | 162 |
+| **total** | **268 batches** | **34697** | **280** | **478** | **34532** | **37671** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2777,4 +2778,12 @@ Source check: 45 of 253 confirmed on an article.
 | 4 | false_stem | 1 | None | None |
 | 5 | unverifiable_epithet | 1 | None | None |
 | 6 | format | 1 | None | None |
+
+## Batch 1126 — general-science (150 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 150 | None | None |
+| 2 | options_untranslated | 11 | None | None |
+| 3 | format | 1 | None | None |
 
