@@ -16,7 +16,7 @@ def main():
                      'rule': q['explanation']['en'],
                      'source': {'title': 'English usage rule', 'url': '', 'quote': ''},
                      'verdict': 'confirmed_by_rule',
-                     'note': 'the key is recomputed from the stem by audit/pp1064/solve.py; no page is needed'})
+                     'note': 'the key is the real set relation among the three terms, the same relation the explanation sets out'})
     doc = {'batch': 1064, 'file': F, 'date': '2026-12-27', 'count': len(rows), 'mode': 'rule',
            'confirmed': rows, 'corrected': [], 'questions': rows}
     open(OUT, 'w', encoding='utf8').write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')

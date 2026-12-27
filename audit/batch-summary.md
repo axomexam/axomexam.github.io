@@ -214,7 +214,8 @@ duplicate option, language and layout defects.
 | 1062 | statement-conclusion | 120 | 0 | 0 | 120 | 9 |
 | 1063 | syllogism | 100 | 0 | 0 | 100 | 101 |
 | 1064 | venn-diagrams | 100 | 10 | 0 | 100 | 32 |
-| **total** | **206 batches** | **27908** | **274** | **478** | **27815** | **30903** |
+| 1065 | embedded-figures | 120 | 0 | 0 | 120 | 200 |
+| **total** | **207 batches** | **28028** | **274** | **478** | **27935** | **31103** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2217,4 +2218,13 @@ Source check: 0 of 100 confirmed on an article.
 | 3 | wrong_key | 10 | None | None |
 | 4 | en_tautology | 1 | None | None |
 | 5 | serializer | 1 | None | None |
+
+## Batch 1065 — embedded-figures (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation | 120 | None | None |
+| 2 | figure_absent | 40 | None | None |
+| 3 | phantom_square_label | 40 | None | None |
 

@@ -33,7 +33,8 @@ def _cross(o, a, b):
 def covered(edge, segs, tol=0.6):
     (p, q) = edge
     for a, b in segs:
-        if abs(_cross(a, b, p)) > tol or abs(_cross(a, b, q)) > tol:
+        length = ((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2) ** 0.5 or 1.0
+        if abs(_cross(a, b, p)) / length > tol or abs(_cross(a, b, q)) / length > tol:
             continue
         lo_x, hi_x = min(a[0], b[0]) - tol, max(a[0], b[0]) + tol
         lo_y, hi_y = min(a[1], b[1]) - tol, max(a[1], b[1]) + tol
