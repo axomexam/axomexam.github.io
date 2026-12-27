@@ -267,7 +267,8 @@ duplicate option, language and layout defects.
 | 1115 | voice-change | 65 | 0 | 0 | 65 | 130 |
 | 1116 | idioms-phrases | 173 | 0 | 0 | 173 | 174 |
 | 1117 | one-word-substitution | 120 | 0 | 0 | 120 | 241 |
-| **total** | **259 batches** | **33513** | **277** | **478** | **33348** | **35487** |
+| 1118 | sentence-rearrangement | 65 | 0 | 0 | 65 | 133 |
+| **total** | **260 batches** | **33578** | **277** | **478** | **33413** | **35620** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2698,4 +2699,12 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | explanation_tautology | 120 | None | None |
 | 2 | options_untranslated | 120 | None | None |
 | 3 | second_correct_answer | 1 | None | None |
+
+## Batch 1118 — sentence-rearrangement (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 3 | None | None |
 
