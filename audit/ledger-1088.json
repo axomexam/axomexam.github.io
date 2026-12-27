@@ -1,0 +1,90 @@
+{
+ "batch": 1088,
+ "file": "data/exams/assam-police-si/elementary-mathematics/time-speed-distance/question-001.json",
+ "date": "2026-12-27",
+ "questions": 23,
+ "explanation_rewrites": 23,
+ "wrong_keys": [],
+ "subject": "Time, speed and distance: speed and time from distance, m/s to km/h conversion, a train crossing a pole, a bridge and another train, boat and stream problems, average speed over equal distances, relative speed, a quadratic speed problem, a mixed train-and-car journey and a two-leg boat journey.",
+ "key_check": "All 23 answers were recomputed from the standard formula and checked back, not read off the option list. Every key held. Each verified row in audit/verified-assam-police-si-elementary-mathematics-time-speed-distance-question-001.json carries the working, the arithmetic check and the verdict confirmed_by_recomputation.",
+ "structural_fixes": [
+  "no stem, option or key was changed; the arithmetic was checked row by row and every key is right",
+  "all 23 explanations were one-line restatements of the formula and were rewritten as working, rejected options and an arithmetic check in both languages"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 2,
+   "note": "a train crossing a bridge covers its own length plus the bridge; the wrong options come from counting only the bridge"
+  },
+  {
+   "row": 7,
+   "note": "equal distances give the harmonic mean 2xy/(x+y), not the plain average, because the slower leg takes longer"
+  },
+  {
+   "row": 17,
+   "note": "two trains in opposite directions add their speeds and both lengths"
+  },
+  {
+   "row": 19,
+   "note": "the mixed journey solves 3x + 4(600 - x) = 2040, which gives 360 km by train"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 23/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A4 B6 C8 D5",
+  "no_removal": "PASS 23->23, 92->92 (base /tmp/b1088.json)",
+  "verified_coverage": "PASS 23/23",
+  "digits": "PASS",
+  "scan_quality": "PASS 23 rows",
+  "format": "PASS, file round-trips through audit/render.py"
+ },
+ "summary": {
+  "scanned": 23,
+  "confirmed_on_article": 0,
+  "confirmed_by_recomputation": 23,
+  "wrong_key": 0,
+  "factual_wrong": 0,
+  "structural": 0,
+  "explanation_rewrites": 23,
+  "positions": "PASS - A4 B6 C8 D5",
+  "removal": "23->23 questions, 92->92 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "detail": "one-line formula restatements, 19 of them under the length floor"
+  }
+ ],
+ "notes": "This is an arithmetic batch, so nothing rests on a citation: every answer was recomputed and then checked back from the other side, which is why the verdict is confirmed_by_recomputation rather than a source quote. No key was wrong.",
+ "final_state": "23 rows explained in both languages with the working, the rejected options and the arithmetic check.",
+ "repairs": {
+  "sources": "none needed; the verified sheet records the recomputation"
+ }
+}

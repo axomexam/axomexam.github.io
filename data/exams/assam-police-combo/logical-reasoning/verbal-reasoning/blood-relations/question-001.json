@@ -2,301 +2,341 @@
   {
     "id": "blood-relations-001",
     "q": {
-      "en": "In a family, A is the father of B. B is the sister of C. How is A related to C?",
+      "en": "In a family, A is the father of C. C is the mother of B. How is A related to B?",
       "as": "এখন পৰিয়ালত, A হৈছে B ৰ পিতৃ। B হৈছে C ৰ ভগ্নী। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "uncle",
-        "as": "খুৰা/মামা"
-      },
-      {
-        "en": "brother",
-        "as": "ভাই"
-      },
-      {
+        "option": "A",
         "en": "grandfather",
         "as": "ককা"
       },
       {
-        "en": "father",
-        "as": "পিতৃ"
+        "option": "B",
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "option": "C",
+        "en": "uncle",
+        "as": "খুৰা"
+      },
+      {
+        "option": "D",
+        "en": "brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "B is C's sister, so both are children of A. Therefore A is C's father.",
-      "as": "B হৈছে C ৰ ভগ্নী, সেয়ে দুয়ো A ৰ সন্তান। সেয়ে A হৈছে C ৰ পিতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: A is the father of C; C is the mother of B. Following the links from B onwards, the chain ends at A, so A is B's grandfather. The other three names — grandmother, uncle, brother — each need a link the statements never give. Check: \"A is B's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A C ৰ দেউতা; C B ৰ মা। B ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে A পোৱা যায়, সেয়ে A হ'ল B ৰ ককা। বাকী তিনিটা নাম — আইতা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"A B ৰ ককা\"।"
     }
   },
   {
     "id": "blood-relations-002",
     "q": {
-      "en": "In a family, P is the mother of Q. Q is the sister of R. How is P related to R?",
+      "en": "In a family, P is the mother of R. R is the father of Q. How is P related to Q?",
       "as": "এখন পৰিয়ালত, P হৈছে Q ৰ মাতৃ। Q হৈছে R ৰ ভগ্নী। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "mother",
-        "as": "মাতৃ"
+        "option": "A",
+        "en": "grandfather",
+        "as": "ককা"
       },
       {
-        "en": "aunt",
-        "as": "পেহী/মাহী"
-      },
-      {
-        "en": "sister",
-        "as": "ভগ্নী"
-      },
-      {
+        "option": "B",
         "en": "grandmother",
         "as": "আইতা"
+      },
+      {
+        "option": "C",
+        "en": "uncle",
+        "as": "খুৰা"
+      },
+      {
+        "option": "D",
+        "en": "brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Q is R's sister, so both are children of P. Therefore P is R's mother.",
-      "as": "Q হৈছে R ৰ ভগ্নী, সেয়ে দুয়ো P ৰ সন্তান। সেয়ে P হৈছে R ৰ মাতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: P is the mother of R; R is the father of Q. Following the links from Q onwards, the chain ends at P, so P is Q's grandmother. The other three names — grandfather, uncle, brother — each need a link the statements never give. Check: \"P is Q's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P R ৰ মা; R Q ৰ দেউতা। Q ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে P পোৱা যায়, সেয়ে P হ'ল Q ৰ আইতা। বাকী তিনিটা নাম — ককা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"P Q ৰ আইতা\"।"
     }
   },
   {
     "id": "blood-relations-003",
     "q": {
-      "en": "In a family, X is the father of Y. Y is the brother of Z. How is X related to Z?",
+      "en": "In a family, X is the father of Z. Z is the mother of Y. How is X related to Y?",
       "as": "এখন পৰিয়ালত, X হৈছে Y ৰ পিতৃ। Y হৈছে Z ৰ ভাই। X ৰ সৈতে Z ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
+        "option": "A",
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "option": "B",
         "en": "uncle",
-        "as": "খুৰা/মামা"
+        "as": "খুৰা"
       },
       {
-        "en": "father",
-        "as": "পিতৃ"
-      },
-      {
-        "en": "brother",
-        "as": "ভাই"
-      },
-      {
+        "option": "C",
         "en": "grandfather",
         "as": "ককা"
+      },
+      {
+        "option": "D",
+        "en": "brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Y is Z's brother, so both are children of X. Therefore X is Z's father.",
-      "as": "Y হৈছে Z ৰ ভাই, সেয়ে দুয়ো X ৰ সন্তান। সেয়ে X হৈছে Z ৰ পিতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: X is the father of Z; Z is the mother of Y. Following the links from Y onwards, the chain ends at X, so X is Y's grandfather. The other three names — grandmother, uncle, brother — each need a link the statements never give. Check: \"X is Y's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Z ৰ দেউতা; Z Y ৰ মা। Y ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে X পোৱা যায়, সেয়ে X হ'ল Y ৰ ককা। বাকী তিনিটা নাম — আইতা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"X Y ৰ ককা\"।"
     }
   },
   {
     "id": "blood-relations-004",
     "q": {
-      "en": "In a family, M is the mother of N. N is the brother of O. How is M related to O?",
+      "en": "In a family, M is the mother of O. O is the father of N. How is M related to N?",
       "as": "এখন পৰিয়ালত, M হৈছে N ৰ মাতৃ। N হৈছে O ৰ ভাই। M ৰ সৈতে O ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "aunt",
-        "as": "পেহী/মাহী"
+        "option": "A",
+        "en": "grandfather",
+        "as": "ককা"
       },
       {
-        "en": "sister",
-        "as": "ভগ্নী"
+        "option": "B",
+        "en": "uncle",
+        "as": "খুৰা"
       },
       {
+        "option": "C",
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "option": "D",
         "en": "grandmother",
         "as": "আইতা"
-      },
-      {
-        "en": "mother",
-        "as": "মাতৃ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "N is O's brother, so both are children of M. Therefore M is O's mother.",
-      "as": "N হৈছে O ৰ ভাই, সেয়ে দুয়ো M ৰ সন্তান। সেয়ে M হৈছে O ৰ মাতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: M is the mother of O; O is the father of N. Following the links from N onwards, the chain ends at M, so M is N's grandmother. The other three names — grandfather, uncle, brother — each need a link the statements never give. Check: \"M is N's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M O ৰ মা; O N ৰ দেউতা। N ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে M পোৱা যায়, সেয়ে M হ'ল N ৰ আইতা। বাকী তিনিটা নাম — ককা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"M N ৰ আইতা\"।"
     }
   },
   {
     "id": "blood-relations-005",
     "q": {
-      "en": "In a family, D is the father of E. E is the sister of F. How is D related to F?",
+      "en": "In a family, D is the father of F. F is the mother of E. How is D related to E?",
       "as": "এখন পৰিয়ালত, D হৈছে E ৰ পিতৃ। E হৈছে F ৰ ভগ্নী। D ৰ সৈতে F ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "father",
-        "as": "পিতৃ"
-      },
-      {
-        "en": "uncle",
-        "as": "খুৰা/মামা"
-      },
-      {
-        "en": "brother",
-        "as": "ভাই"
-      },
-      {
+        "option": "A",
         "en": "grandfather",
         "as": "ককা"
+      },
+      {
+        "option": "B",
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "option": "C",
+        "en": "uncle",
+        "as": "খুৰা"
+      },
+      {
+        "option": "D",
+        "en": "brother",
+        "as": "ভাই"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "E is F's sister, so both are children of D. Therefore D is F's father.",
-      "as": "E হৈছে F ৰ ভগ্নী, সেয়ে দুয়ো D ৰ সন্তান। সেয়ে D হৈছে F ৰ পিতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: D is the father of F; F is the mother of E. Following the links from E onwards, the chain ends at D, so D is E's grandfather. The other three names — grandmother, uncle, brother — each need a link the statements never give. Check: \"D is E's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D F ৰ দেউতা; F E ৰ মা। E ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল E ৰ ককা। বাকী তিনিটা নাম — আইতা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D E ৰ ককা\"।"
     }
   },
   {
     "id": "blood-relations-006",
     "q": {
-      "en": "In a family, J is the mother of K. K is the sister of L. How is J related to L?",
+      "en": "In a family, J is the mother of L. L is the father of K. How is J related to K?",
       "as": "এখন পৰিয়ালত, J হৈছে K ৰ মাতৃ। K হৈছে L ৰ ভগ্নী। J ৰ সৈতে L ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "aunt",
-        "as": "পেহী/মাহী"
+        "option": "A",
+        "en": "grandfather",
+        "as": "ককা"
       },
       {
-        "en": "sister",
-        "as": "ভগ্নী"
-      },
-      {
-        "en": "mother",
-        "as": "মাতৃ"
-      },
-      {
+        "option": "B",
         "en": "grandmother",
         "as": "আইতা"
+      },
+      {
+        "option": "C",
+        "en": "uncle",
+        "as": "খুৰা"
+      },
+      {
+        "option": "D",
+        "en": "brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "K is L's sister, so both are children of J. Therefore J is L's mother.",
-      "as": "K হৈছে L ৰ ভগ্নী, সেয়ে দুয়ো J ৰ সন্তান। সেয়ে J হৈছে L ৰ মাতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: J is the mother of L; L is the father of K. Following the links from K onwards, the chain ends at J, so J is K's grandmother. The other three names — grandfather, uncle, brother — each need a link the statements never give. Check: \"J is K's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J L ৰ মা; L K ৰ দেউতা। K ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল K ৰ আইতা। বাকী তিনিটা নাম — ককা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J K ৰ আইতা\"।"
     }
   },
   {
     "id": "blood-relations-007",
     "q": {
-      "en": "In a family, S is the father of T. T is the brother of U. How is S related to U?",
+      "en": "In a family, S is the father of U. U is the mother of T. How is S related to T?",
       "as": "এখন পৰিয়ালত, S হৈছে T ৰ পিতৃ। T হৈছে U ৰ ভাই। S ৰ সৈতে U ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
+        "option": "A",
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "option": "B",
         "en": "uncle",
-        "as": "খুৰা/মামা"
+        "as": "খুৰা"
       },
       {
-        "en": "father",
-        "as": "পিতৃ"
-      },
-      {
-        "en": "brother",
-        "as": "ভাই"
-      },
-      {
+        "option": "C",
         "en": "grandfather",
         "as": "ককা"
+      },
+      {
+        "option": "D",
+        "en": "brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "T is U's brother, so both are children of S. Therefore S is U's father.",
-      "as": "T হৈছে U ৰ ভাই, সেয়ে দুয়ো S ৰ সন্তান। সেয়ে S হৈছে U ৰ পিতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: S is the father of U; U is the mother of T. Following the links from T onwards, the chain ends at S, so S is T's grandfather. The other three names — grandmother, uncle, brother — each need a link the statements never give. Check: \"S is T's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S U ৰ দেউতা; U T ৰ মা। T ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে S পোৱা যায়, সেয়ে S হ'ল T ৰ ককা। বাকী তিনিটা নাম — আইতা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"S T ৰ ককা\"।"
     }
   },
   {
     "id": "blood-relations-008",
     "q": {
-      "en": "In a family, G is the mother of H. H is the brother of I. How is G related to I?",
+      "en": "In a family, G is the mother of I. I is the father of H. How is G related to H?",
       "as": "এখন পৰিয়ালত, G হৈছে H ৰ মাতৃ। H হৈছে I ৰ ভাই। G ৰ সৈতে I ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "mother",
-        "as": "মাতৃ"
+        "option": "A",
+        "en": "grandfather",
+        "as": "ককা"
       },
       {
-        "en": "aunt",
-        "as": "পেহী/মাহী"
+        "option": "B",
+        "en": "uncle",
+        "as": "খুৰা"
       },
       {
-        "en": "sister",
-        "as": "ভগ্নী"
+        "option": "C",
+        "en": "brother",
+        "as": "ভাই"
       },
       {
+        "option": "D",
         "en": "grandmother",
         "as": "আইতা"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "H is I's brother, so both are children of G. Therefore G is I's mother.",
-      "as": "H হৈছে I ৰ ভাই, সেয়ে দুয়ো G ৰ সন্তান। সেয়ে G হৈছে I ৰ মাতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: G is the mother of I; I is the father of H. Following the links from H onwards, the chain ends at G, so G is H's grandmother. The other three names — grandfather, uncle, brother — each need a link the statements never give. Check: \"G is H's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G I ৰ মা; I H ৰ দেউতা। H ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে G পোৱা যায়, সেয়ে G হ'ল H ৰ আইতা। বাকী তিনিটা নাম — ককা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"G H ৰ আইতা\"।"
     }
   },
   {
     "id": "blood-relations-009",
     "q": {
-      "en": "In a family, V is the father of W. W is the sister of X. How is V related to X?",
+      "en": "In a family, V is the father of X. X is the mother of W. How is V related to W?",
       "as": "এখন পৰিয়ালত, V হৈছে W ৰ পিতৃ। W হৈছে X ৰ ভগ্নী। V ৰ সৈতে X ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "father",
-        "as": "পিতৃ"
-      },
-      {
-        "en": "uncle",
-        "as": "খুৰা/মামা"
-      },
-      {
-        "en": "brother",
-        "as": "ভাই"
-      },
-      {
+        "option": "A",
         "en": "grandfather",
         "as": "ককা"
+      },
+      {
+        "option": "B",
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "option": "C",
+        "en": "uncle",
+        "as": "খুৰা"
+      },
+      {
+        "option": "D",
+        "en": "brother",
+        "as": "ভাই"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "W is X's sister, so both are children of V. Therefore V is X's father.",
-      "as": "W হৈছে X ৰ ভগ্নী, সেয়ে দুয়ো V ৰ সন্তান। সেয়ে V হৈছে X ৰ পিতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: V is the father of X; X is the mother of W. Following the links from W onwards, the chain ends at V, so V is W's grandfather. The other three names — grandmother, uncle, brother — each need a link the statements never give. Check: \"V is W's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V X ৰ দেউতা; X W ৰ মা। W ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল W ৰ ককা। বাকী তিনিটা নাম — আইতা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V W ৰ ককা\"।"
     }
   },
   {
     "id": "blood-relations-010",
     "q": {
-      "en": "In a family, B is the mother of C. C is the sister of D. How is B related to D?",
+      "en": "In a family, B is the mother of D. D is the father of C. How is B related to C?",
       "as": "এখন পৰিয়ালত, B হৈছে C ৰ মাতৃ। C হৈছে D ৰ ভগ্নী। B ৰ সৈতে D ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "aunt",
-        "as": "পেহী/মাহী"
+        "option": "A",
+        "en": "grandfather",
+        "as": "ককা"
       },
       {
-        "en": "mother",
-        "as": "মাতৃ"
-      },
-      {
-        "en": "sister",
-        "as": "ভগ্নী"
-      },
-      {
+        "option": "B",
         "en": "grandmother",
         "as": "আইতা"
+      },
+      {
+        "option": "C",
+        "en": "uncle",
+        "as": "খুৰা"
+      },
+      {
+        "option": "D",
+        "en": "brother",
+        "as": "ভাই"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "C is D's sister, so both are children of B. Therefore B is D's mother.",
-      "as": "C হৈছে D ৰ ভগ্নী, সেয়ে দুয়ো B ৰ সন্তান। সেয়ে B হৈছে D ৰ মাতৃ।"
+      "en": "The 2 statements have to be read together as one family tree: B is the mother of D; D is the father of C. Following the links from C onwards, the chain ends at B, so B is C's grandmother. The other three names — grandfather, uncle, brother — each need a link the statements never give. Check: \"B is C's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B D ৰ মা; D C ৰ দেউতা। C ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে B পোৱা যায়, সেয়ে B হ'ল C ৰ আইতা। বাকী তিনিটা নাম — ককা, খুৰা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"B C ৰ আইতা\"।"
     }
   },
   {
@@ -325,8 +365,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A is B's father and B is C's father, so A is C's grandfather.",
-      "as": "A হৈছে B ৰ পিতৃ আৰু B হৈছে C ৰ পিতৃ, সেয়ে A হৈছে C ৰ ককা।"
+      "en": "The 2 statements have to be read together as one family tree: A is the father of B; B is the father of C. Following the links from C onwards, the chain ends at A, so A is C's grandfather. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"A is C's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ দেউতা; B C ৰ দেউতা। C ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে A পোৱা যায়, সেয়ে A হ'ল C ৰ ককা। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"A C ৰ ককা\"।"
     }
   },
   {
@@ -355,8 +395,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P is Q's mother and Q is R's father, so P is R's grandmother.",
-      "as": "P হৈছে Q ৰ মাতৃ আৰু Q হৈছে R ৰ পিতৃ, সেয়ে P হৈছে R ৰ আইতা।"
+      "en": "The 2 statements have to be read together as one family tree: P is the mother of Q; Q is the father of R. Following the links from R onwards, the chain ends at P, so P is R's grandmother. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"P is R's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ মা; Q R ৰ দেউতা। R ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে P পোৱা যায়, সেয়ে P হ'ল R ৰ আইতা। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"P R ৰ আইতা\"।"
     }
   },
   {
@@ -385,8 +425,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "X is Y's father and Y is Z's mother, so X is Z's grandfather.",
-      "as": "X হৈছে Y ৰ পিতৃ আৰু Y হৈছে Z ৰ মাতৃ, সেয়ে X হৈছে Z ৰ ককা।"
+      "en": "The 2 statements have to be read together as one family tree: X is the father of Y; Y is the mother of Z. Following the links from Z onwards, the chain ends at X, so X is Z's grandfather. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"X is Z's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ দেউতা; Y Z ৰ মা। Z ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে X পোৱা যায়, সেয়ে X হ'ল Z ৰ ককা। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"X Z ৰ ককা\"।"
     }
   },
   {
@@ -415,8 +455,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "M is N's mother and N is O's mother, so M is O's grandmother.",
-      "as": "M হৈছে N ৰ মাতৃ আৰু N হৈছে O ৰ মাতৃ, সেয়ে M হৈছে O ৰ আইতা।"
+      "en": "The 2 statements have to be read together as one family tree: M is the mother of N; N is the mother of O. Following the links from O onwards, the chain ends at M, so M is O's grandmother. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"M is O's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ মা; N O ৰ মা। O ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে M পোৱা যায়, সেয়ে M হ'ল O ৰ আইতা। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"M O ৰ আইতা\"।"
     }
   },
   {
@@ -445,8 +485,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "D is E's father and E is F's father, so D is F's grandfather.",
-      "as": "D হৈছে E ৰ পিতৃ আৰু E হৈছে F ৰ পিতৃ, সেয়ে D হৈছে F ৰ ককা।"
+      "en": "The 2 statements have to be read together as one family tree: D is the father of E; E is the father of F. Following the links from F onwards, the chain ends at D, so D is F's grandfather. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"D is F's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ দেউতা; E F ৰ দেউতা। F ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল F ৰ ককা। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D F ৰ ককা\"।"
     }
   },
   {
@@ -475,8 +515,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "J is K's mother and K is L's father, so J is L's grandmother.",
-      "as": "J হৈছে K ৰ মাতৃ আৰু K হৈছে L ৰ পিতৃ, সেয়ে J হৈছে L ৰ আইতা।"
+      "en": "The 2 statements have to be read together as one family tree: J is the mother of K; K is the father of L. Following the links from L onwards, the chain ends at J, so J is L's grandmother. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"J is L's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ মা; K L ৰ দেউতা। L ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল L ৰ আইতা। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J L ৰ আইতা\"।"
     }
   },
   {
@@ -505,8 +545,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "S is T's father and T is U's mother, so S is U's grandfather.",
-      "as": "S হৈছে T ৰ পিতৃ আৰু T হৈছে U ৰ মাতৃ, সেয়ে S হৈছে U ৰ ককা।"
+      "en": "The 2 statements have to be read together as one family tree: S is the father of T; T is the mother of U. Following the links from U onwards, the chain ends at S, so S is U's grandfather. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"S is U's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ দেউতা; T U ৰ মা। U ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে S পোৱা যায়, সেয়ে S হ'ল U ৰ ককা। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"S U ৰ ককা\"।"
     }
   },
   {
@@ -535,8 +575,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "G is H's mother and H is I's mother, so G is I's grandmother.",
-      "as": "G হৈছে H ৰ মাতৃ আৰু H হৈছে I ৰ মাতৃ, সেয়ে G হৈছে I ৰ আইতা।"
+      "en": "The 2 statements have to be read together as one family tree: G is the mother of H; H is the mother of I. Following the links from I onwards, the chain ends at G, so G is I's grandmother. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"G is I's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ মা; H I ৰ মা। I ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে G পোৱা যায়, সেয়ে G হ'ল I ৰ আইতা। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"G I ৰ আইতা\"।"
     }
   },
   {
@@ -565,8 +605,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "V is W's father and W is X's father, so V is X's grandfather.",
-      "as": "V হৈছে W ৰ পিতৃ আৰু W হৈছে X ৰ পিতৃ, সেয়ে V হৈছে X ৰ ককা।"
+      "en": "The 2 statements have to be read together as one family tree: V is the father of W; W is the father of X. Following the links from X onwards, the chain ends at V, so V is X's grandfather. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"V is X's grandfather\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ দেউতা; W X ৰ দেউতা। X ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল X ৰ ককা। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V X ৰ ককা\"।"
     }
   },
   {
@@ -595,8 +635,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "B is C's mother and C is D's father, so B is D's grandmother.",
-      "as": "B হৈছে C ৰ মাতৃ আৰু C হৈছে D ৰ পিতৃ, সেয়ে B হৈছে D ৰ আইতা।"
+      "en": "The 2 statements have to be read together as one family tree: B is the mother of C; C is the father of D. Following the links from D onwards, the chain ends at B, so B is D's grandmother. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"B is D's grandmother\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ মা; C D ৰ দেউতা। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে B পোৱা যায়, সেয়ে B হ'ল D ৰ আইতা। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"B D ৰ আইতা\"।"
     }
   },
   {
@@ -625,8 +665,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A and C are both children of B, so A is C's brother.",
-      "as": "A আৰু C দুয়ো B ৰ সন্তান, সেয়ে A হৈছে C ৰ ভাই।"
+      "en": "The 3 statements have to be read together as one family tree: A is the son of B; B is the mother of C; C is the daughter of B. Following the links from C onwards, the chain ends at A, so A is C's brother. The other three names — cousin, uncle, father — each need a link the statements never give. Check: \"A is C's brother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ পুত্ৰ; B C ৰ মা; C B ৰ জীয়ৰী। C ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে A পোৱা যায়, সেয়ে A হ'ল C ৰ ভাই। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, খুৰা/মামা, পিতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"A C ৰ ভাই\"।"
     }
   },
   {
@@ -655,8 +695,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P and R are both children of Q, so P is R's sister.",
-      "as": "P আৰু R দুয়ো Q ৰ সন্তান, সেয়ে P হৈছে R ৰ ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: P is the daughter of Q; Q is the father of R; R is the son of Q. Following the links from R onwards, the chain ends at P, so P is R's sister. The other three names — cousin, aunt, mother — each need a link the statements never give. Check: \"P is R's sister\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ জীয়ৰী; Q R ৰ দেউতা; R Q ৰ পুত্ৰ। R ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে P পোৱা যায়, সেয়ে P হ'ল R ৰ ভনী। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, পেহী/মাহী, মাতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"P R ৰ ভনী\"।"
     }
   },
   {
@@ -685,8 +725,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "X and Z are both children of Y, so X is Z's brother.",
-      "as": "X আৰু Z দুয়ো Y ৰ সন্তান, সেয়ে X হৈছে Z ৰ ভাই।"
+      "en": "The 3 statements have to be read together as one family tree: X is the son of Y; Y is the father of Z; Z is the daughter of Y. Following the links from Z onwards, the chain ends at X, so X is Z's brother. The other three names — cousin, uncle, father — each need a link the statements never give. Check: \"X is Z's brother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ পুত্ৰ; Y Z ৰ দেউতা; Z Y ৰ জীয়ৰী। Z ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে X পোৱা যায়, সেয়ে X হ'ল Z ৰ ভাই। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, খুৰা/মামা, পিতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"X Z ৰ ভাই\"।"
     }
   },
   {
@@ -715,8 +755,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "M and O are both children of N, so M is O's sister.",
-      "as": "M আৰু O দুয়ো N ৰ সন্তান, সেয়ে M হৈছে O ৰ ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: M is the daughter of N; N is the mother of O; O is the son of N. Following the links from O onwards, the chain ends at M, so M is O's sister. The other three names — cousin, aunt, mother — each need a link the statements never give. Check: \"M is O's sister\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ জীয়ৰী; N O ৰ মা; O N ৰ পুত্ৰ। O ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে M পোৱা যায়, সেয়ে M হ'ল O ৰ ভনী। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, পেহী/মাহী, মাতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"M O ৰ ভনী\"।"
     }
   },
   {
@@ -745,8 +785,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "D and F are both children of E, so D is F's brother.",
-      "as": "D আৰু F দুয়ো E ৰ সন্তান, সেয়ে D হৈছে F ৰ ভাই।"
+      "en": "The 3 statements have to be read together as one family tree: D is the son of E; E is the father of F; F is the daughter of E. Following the links from F onwards, the chain ends at D, so D is F's brother. The other three names — cousin, uncle, father — each need a link the statements never give. Check: \"D is F's brother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ পুত্ৰ; E F ৰ দেউতা; F E ৰ জীয়ৰী। F ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল F ৰ ভাই। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, খুৰা/মামা, পিতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D F ৰ ভাই\"।"
     }
   },
   {
@@ -775,8 +815,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "J and L are both children of K, so J is L's sister.",
-      "as": "J আৰু L দুয়ো K ৰ সন্তান, সেয়ে J হৈছে L ৰ ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: J is the daughter of K; K is the father of L; L is the son of K. Following the links from L onwards, the chain ends at J, so J is L's sister. The other three names — cousin, aunt, mother — each need a link the statements never give. Check: \"J is L's sister\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ জীয়ৰী; K L ৰ দেউতা; L K ৰ পুত্ৰ। L ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল L ৰ ভনী। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, পেহী/মাহী, মাতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J L ৰ ভনী\"।"
     }
   },
   {
@@ -805,8 +845,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "S and U are both children of T, so S is U's brother.",
-      "as": "S আৰু U দুয়ো T ৰ সন্তান, সেয়ে S হৈছে U ৰ ভাই।"
+      "en": "The 3 statements have to be read together as one family tree: S is the son of T; T is the mother of U; U is the daughter of T. Following the links from U onwards, the chain ends at S, so S is U's brother. The other three names — cousin, uncle, father — each need a link the statements never give. Check: \"S is U's brother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ পুত্ৰ; T U ৰ মা; U T ৰ জীয়ৰী। U ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে S পোৱা যায়, সেয়ে S হ'ল U ৰ ভাই। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, খুৰা/মামা, পিতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"S U ৰ ভাই\"।"
     }
   },
   {
@@ -835,8 +875,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "G and I are both children of H, so G is I's sister.",
-      "as": "G আৰু I দুয়ো H ৰ সন্তান, সেয়ে G হৈছে I ৰ ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: G is the daughter of H; H is the father of I; I is the son of H. Following the links from I onwards, the chain ends at G, so G is I's sister. The other three names — cousin, aunt, mother — each need a link the statements never give. Check: \"G is I's sister\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ জীয়ৰী; H I ৰ দেউতা; I H ৰ পুত্ৰ। I ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে G পোৱা যায়, সেয়ে G হ'ল I ৰ ভনী। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, পেহী/মাহী, মাতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"G I ৰ ভনী\"।"
     }
   },
   {
@@ -865,8 +905,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "V and X are both children of W, so V is X's brother.",
-      "as": "V আৰু X দুয়ো W ৰ সন্তান, সেয়ে V হৈছে X ৰ ভাই।"
+      "en": "The 3 statements have to be read together as one family tree: V is the son of W; W is the father of X; X is the daughter of W. Following the links from X onwards, the chain ends at V, so V is X's brother. The other three names — cousin, uncle, father — each need a link the statements never give. Check: \"V is X's brother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ পুত্ৰ; W X ৰ দেউতা; X W ৰ জীয়ৰী। X ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল X ৰ ভাই। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, খুৰা/মামা, পিতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V X ৰ ভাই\"।"
     }
   },
   {
@@ -895,8 +935,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "B and D are both children of C, so B is D's sister.",
-      "as": "B আৰু D দুয়ো C ৰ সন্তান, সেয়ে B হৈছে D ৰ ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: B is the daughter of C; C is the mother of D; D is the son of C. Following the links from D onwards, the chain ends at B, so B is D's sister. The other three names — cousin, aunt, mother — each need a link the statements never give. Check: \"B is D's sister\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ জীয়ৰী; C D ৰ মা; D C ৰ পুত্ৰ। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে B পোৱা যায়, সেয়ে B হ'ল D ৰ ভনী। বাকী তিনিটা নাম — সম্পৰ্কীয় ভাই/ভগ্নী, পেহী/মাহী, মাতৃ — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"B D ৰ ভনী\"।"
     }
   },
   {
@@ -925,8 +965,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A is B's brother and B is C's father, so A is C's uncle.",
-      "as": "A হৈছে B ৰ ভাই আৰু B হৈছে C ৰ পিতৃ, সেয়ে A হৈছে C ৰ খুৰা/মামা।"
+      "en": "The 2 statements have to be read together as one family tree: A is the brother of B; B is the father of C. Following the links from C onwards, the chain ends at A, so A is C's uncle. The other three names — father, brother, cousin — each need a link the statements never give. Check: \"A is C's uncle\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ ভাই; B C ৰ দেউতা। C ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে A পোৱা যায়, সেয়ে A হ'ল C ৰ খুৰা। বাকী তিনিটা নাম — পিতৃ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"A C ৰ খুৰা\"।"
     }
   },
   {
@@ -955,8 +995,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P is Q's sister and Q is R's mother, so P is R's aunt.",
-      "as": "P হৈছে Q ৰ ভগ্নী আৰু Q হৈছে R ৰ মাতৃ, সেয়ে P হৈছে R ৰ পেহী/মাহী।"
+      "en": "The 2 statements have to be read together as one family tree: P is the sister of Q; Q is the mother of R. Following the links from R onwards, the chain ends at P, so P is R's aunt. The other three names — mother, sister, cousin — each need a link the statements never give. Check: \"P is R's aunt\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ ভনী; Q R ৰ মা। R ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে P পোৱা যায়, সেয়ে P হ'ল R ৰ পেহী। বাকী তিনিটা নাম — মাতৃ, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"P R ৰ পেহী\"।"
     }
   },
   {
@@ -985,8 +1025,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "X is Y's brother and Y is Z's mother, so X is Z's uncle.",
-      "as": "X হৈছে Y ৰ ভাই আৰু Y হৈছে Z ৰ মাতৃ, সেয়ে X হৈছে Z ৰ খুৰা/মামা।"
+      "en": "The 2 statements have to be read together as one family tree: X is the brother of Y; Y is the mother of Z. Following the links from Z onwards, the chain ends at X, so X is Z's uncle. The other three names — father, brother, cousin — each need a link the statements never give. Check: \"X is Z's uncle\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ ভাই; Y Z ৰ মা। Z ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে X পোৱা যায়, সেয়ে X হ'ল Z ৰ খুৰা। বাকী তিনিটা নাম — পিতৃ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"X Z ৰ খুৰা\"।"
     }
   },
   {
@@ -1015,8 +1055,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "M is N's sister and N is O's father, so M is O's aunt.",
-      "as": "M হৈছে N ৰ ভগ্নী আৰু N হৈছে O ৰ পিতৃ, সেয়ে M হৈছে O ৰ পেহী/মাহী।"
+      "en": "The 2 statements have to be read together as one family tree: M is the sister of N; N is the father of O. Following the links from O onwards, the chain ends at M, so M is O's aunt. The other three names — mother, sister, cousin — each need a link the statements never give. Check: \"M is O's aunt\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ ভনী; N O ৰ দেউতা। O ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে M পোৱা যায়, সেয়ে M হ'ল O ৰ পেহী। বাকী তিনিটা নাম — মাতৃ, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"M O ৰ পেহী\"।"
     }
   },
   {
@@ -1045,8 +1085,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "D is E's brother and E is F's mother, so D is F's uncle.",
-      "as": "D হৈছে E ৰ ভাই আৰু E হৈছে F ৰ মাতৃ, সেয়ে D হৈছে F ৰ খুৰা/মামা।"
+      "en": "The 2 statements have to be read together as one family tree: D is the brother of E; E is the mother of F. Following the links from F onwards, the chain ends at D, so D is F's uncle. The other three names — father, brother, cousin — each need a link the statements never give. Check: \"D is F's uncle\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ ভাই; E F ৰ মা। F ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল F ৰ খুৰা। বাকী তিনিটা নাম — পিতৃ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D F ৰ খুৰা\"।"
     }
   },
   {
@@ -1075,8 +1115,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "J is K's sister and K is L's mother, so J is L's aunt.",
-      "as": "J হৈছে K ৰ ভগ্নী আৰু K হৈছে L ৰ মাতৃ, সেয়ে J হৈছে L ৰ পেহী/মাহী।"
+      "en": "The 2 statements have to be read together as one family tree: J is the sister of K; K is the mother of L. Following the links from L onwards, the chain ends at J, so J is L's aunt. The other three names — mother, sister, cousin — each need a link the statements never give. Check: \"J is L's aunt\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ ভনী; K L ৰ মা। L ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল L ৰ পেহী। বাকী তিনিটা নাম — মাতৃ, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J L ৰ পেহী\"।"
     }
   },
   {
@@ -1105,8 +1145,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "S is T's brother and T is U's father, so S is U's uncle.",
-      "as": "S হৈছে T ৰ ভাই আৰু T হৈছে U ৰ পিতৃ, সেয়ে S হৈছে U ৰ খুৰা/মামা।"
+      "en": "The 2 statements have to be read together as one family tree: S is the brother of T; T is the father of U. Following the links from U onwards, the chain ends at S, so S is U's uncle. The other three names — father, brother, cousin — each need a link the statements never give. Check: \"S is U's uncle\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ ভাই; T U ৰ দেউতা। U ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে S পোৱা যায়, সেয়ে S হ'ল U ৰ খুৰা। বাকী তিনিটা নাম — পিতৃ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"S U ৰ খুৰা\"।"
     }
   },
   {
@@ -1135,8 +1175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "G is H's sister and H is I's mother, so G is I's aunt.",
-      "as": "G হৈছে H ৰ ভগ্নী আৰু H হৈছে I ৰ মাতৃ, সেয়ে G হৈছে I ৰ পেহী/মাহী।"
+      "en": "The 2 statements have to be read together as one family tree: G is the sister of H; H is the mother of I. Following the links from I onwards, the chain ends at G, so G is I's aunt. The other three names — mother, sister, cousin — each need a link the statements never give. Check: \"G is I's aunt\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ ভনী; H I ৰ মা। I ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে G পোৱা যায়, সেয়ে G হ'ল I ৰ পেহী। বাকী তিনিটা নাম — মাতৃ, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"G I ৰ পেহী\"।"
     }
   },
   {
@@ -1165,8 +1205,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "V is W's brother and W is X's mother, so V is X's uncle.",
-      "as": "V হৈছে W ৰ ভাই আৰু W হৈছে X ৰ মাতৃ, সেয়ে V হৈছে X ৰ খুৰা/মামা।"
+      "en": "The 2 statements have to be read together as one family tree: V is the brother of W; W is the mother of X. Following the links from X onwards, the chain ends at V, so V is X's uncle. The other three names — father, brother, cousin — each need a link the statements never give. Check: \"V is X's uncle\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ ভাই; W X ৰ মা। X ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল X ৰ খুৰা। বাকী তিনিটা নাম — পিতৃ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V X ৰ খুৰা\"।"
     }
   },
   {
@@ -1195,8 +1235,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "B is C's sister and C is D's father, so B is D's aunt.",
-      "as": "B হৈছে C ৰ ভগ্নী আৰু C হৈছে D ৰ পিতৃ, সেয়ে B হৈছে D ৰ পেহী/মাহী।"
+      "en": "The 2 statements have to be read together as one family tree: B is the sister of C; C is the father of D. Following the links from D onwards, the chain ends at B, so B is D's aunt. The other three names — mother, sister, cousin — each need a link the statements never give. Check: \"B is D's aunt\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ ভনী; C D ৰ দেউতা। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে B পোৱা যায়, সেয়ে B হ'ল D ৰ পেহী। বাকী তিনিটা নাম — মাতৃ, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"B D ৰ পেহী\"।"
     }
   },
   {
@@ -1225,8 +1265,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A is B's brother and B is C's father, so C is A's nephew.",
-      "as": "A হৈছে B ৰ ভাই আৰু B হৈছে C ৰ পিতৃ, সেয়ে C হৈছে A ৰ ভতিজা/ভাগিনা।"
+      "en": "The 3 statements have to be read together as one family tree: A is the brother of B; B is the father of C; C is the son of B. Following the links from A onwards, the chain ends at C, so C is A's nephew. The other three names — son, brother, cousin — each need a link the statements never give. Check: \"C is A's nephew\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ ভাই; B C ৰ দেউতা; C B ৰ পুত্ৰ। A ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে C পোৱা যায়, সেয়ে C হ'ল A ৰ ভতিজা। বাকী তিনিটা নাম — পুত্ৰ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"C A ৰ ভতিজা\"।"
     }
   },
   {
@@ -1255,8 +1295,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "P is Q's sister and Q is R's mother, so R is P's niece.",
-      "as": "P হৈছে Q ৰ ভগ্নী আৰু Q হৈছে R ৰ মাতৃ, সেয়ে R হৈছে P ৰ ভতিজী/ভাগিনী।"
+      "en": "The 3 statements have to be read together as one family tree: P is the sister of Q; Q is the mother of R; R is the daughter of Q. Following the links from P onwards, the chain ends at R, so R is P's niece. The other three names — daughter, sister, cousin — each need a link the statements never give. Check: \"R is P's niece\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ ভনী; Q R ৰ মা; R Q ৰ জীয়ৰী। P ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে R পোৱা যায়, সেয়ে R হ'ল P ৰ ভতিজী। বাকী তিনিটা নাম — কন্যা, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"R P ৰ ভতিজী\"।"
     }
   },
   {
@@ -1285,8 +1325,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "X is Y's brother and Y is Z's mother, so Z is X's nephew.",
-      "as": "X হৈছে Y ৰ ভাই আৰু Y হৈছে Z ৰ মাতৃ, সেয়ে Z হৈছে X ৰ ভতিজা/ভাগিনা।"
+      "en": "The 3 statements have to be read together as one family tree: X is the brother of Y; Y is the mother of Z; Z is the son of Y. Following the links from X onwards, the chain ends at Z, so Z is X's nephew. The other three names — son, brother, cousin — each need a link the statements never give. Check: \"Z is X's nephew\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ ভাই; Y Z ৰ মা; Z Y ৰ পুত্ৰ। X ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে Z পোৱা যায়, সেয়ে Z হ'ল X ৰ ভতিজা। বাকী তিনিটা নাম — পুত্ৰ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"Z X ৰ ভতিজা\"।"
     }
   },
   {
@@ -1315,8 +1355,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "M is N's sister and N is O's father, so O is M's niece.",
-      "as": "M হৈছে N ৰ ভগ্নী আৰু N হৈছে O ৰ পিতৃ, সেয়ে O হৈছে M ৰ ভতিজী/ভাগিনী।"
+      "en": "The 3 statements have to be read together as one family tree: M is the sister of N; N is the father of O; O is the daughter of N. Following the links from M onwards, the chain ends at O, so O is M's niece. The other three names — daughter, sister, cousin — each need a link the statements never give. Check: \"O is M's niece\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ ভনী; N O ৰ দেউতা; O N ৰ জীয়ৰী। M ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে O পোৱা যায়, সেয়ে O হ'ল M ৰ ভতিজী। বাকী তিনিটা নাম — কন্যা, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"O M ৰ ভতিজী\"।"
     }
   },
   {
@@ -1345,8 +1385,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "D is E's brother and E is F's mother, so F is D's nephew.",
-      "as": "D হৈছে E ৰ ভাই আৰু E হৈছে F ৰ মাতৃ, সেয়ে F হৈছে D ৰ ভতিজা/ভাগিনা।"
+      "en": "The 3 statements have to be read together as one family tree: D is the brother of E; E is the mother of F; F is the son of E. Following the links from D onwards, the chain ends at F, so F is D's nephew. The other three names — son, brother, cousin — each need a link the statements never give. Check: \"F is D's nephew\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ ভাই; E F ৰ মা; F E ৰ পুত্ৰ। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে F পোৱা যায়, সেয়ে F হ'ল D ৰ ভতিজা। বাকী তিনিটা নাম — পুত্ৰ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"F D ৰ ভতিজা\"।"
     }
   },
   {
@@ -1375,8 +1415,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "J is K's sister and K is L's mother, so L is J's niece.",
-      "as": "J হৈছে K ৰ ভগ্নী আৰু K হৈছে L ৰ মাতৃ, সেয়ে L হৈছে J ৰ ভতিজী/ভাগিনী।"
+      "en": "The 3 statements have to be read together as one family tree: J is the sister of K; K is the mother of L; L is the daughter of K. Following the links from J onwards, the chain ends at L, so L is J's niece. The other three names — daughter, sister, cousin — each need a link the statements never give. Check: \"L is J's niece\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ ভনী; K L ৰ মা; L K ৰ জীয়ৰী। J ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে L পোৱা যায়, সেয়ে L হ'ল J ৰ ভতিজী। বাকী তিনিটা নাম — কন্যা, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"L J ৰ ভতিজী\"।"
     }
   },
   {
@@ -1405,8 +1445,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "S is T's brother and T is U's father, so U is S's nephew.",
-      "as": "S হৈছে T ৰ ভাই আৰু T হৈছে U ৰ পিতৃ, সেয়ে U হৈছে S ৰ ভতিজা/ভাগিনা।"
+      "en": "The 3 statements have to be read together as one family tree: S is the brother of T; T is the father of U; U is the son of T. Following the links from S onwards, the chain ends at U, so U is S's nephew. The other three names — son, brother, cousin — each need a link the statements never give. Check: \"U is S's nephew\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ ভাই; T U ৰ দেউতা; U T ৰ পুত্ৰ। S ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে U পোৱা যায়, সেয়ে U হ'ল S ৰ ভতিজা। বাকী তিনিটা নাম — পুত্ৰ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"U S ৰ ভতিজা\"।"
     }
   },
   {
@@ -1435,8 +1475,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "G is H's sister and H is I's mother, so I is G's niece.",
-      "as": "G হৈছে H ৰ ভগ্নী আৰু H হৈছে I ৰ মাতৃ, সেয়ে I হৈছে G ৰ ভতিজী/ভাগিনী।"
+      "en": "The 3 statements have to be read together as one family tree: G is the sister of H; H is the mother of I; I is the daughter of H. Following the links from G onwards, the chain ends at I, so I is G's niece. The other three names — daughter, sister, cousin — each need a link the statements never give. Check: \"I is G's niece\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ ভনী; H I ৰ মা; I H ৰ জীয়ৰী। G ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে I পোৱা যায়, সেয়ে I হ'ল G ৰ ভতিজী। বাকী তিনিটা নাম — কন্যা, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"I G ৰ ভতিজী\"।"
     }
   },
   {
@@ -1465,8 +1505,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "V is W's brother and W is X's mother, so X is V's nephew.",
-      "as": "V হৈছে W ৰ ভাই আৰু W হৈছে X ৰ মাতৃ, সেয়ে X হৈছে V ৰ ভতিজা/ভাগিনা।"
+      "en": "The 3 statements have to be read together as one family tree: V is the brother of W; W is the mother of X; X is the son of W. Following the links from V onwards, the chain ends at X, so X is V's nephew. The other three names — son, brother, cousin — each need a link the statements never give. Check: \"X is V's nephew\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ ভাই; W X ৰ মা; X W ৰ পুত্ৰ। V ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে X পোৱা যায়, সেয়ে X হ'ল V ৰ ভতিজা। বাকী তিনিটা নাম — পুত্ৰ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"X V ৰ ভতিজা\"।"
     }
   },
   {
@@ -1495,8 +1535,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "B is C's sister and C is D's father, so D is B's niece.",
-      "as": "B হৈছে C ৰ ভগ্নী আৰু C হৈছে D ৰ পিতৃ, সেয়ে D হৈছে B ৰ ভতিজী/ভাগিনী।"
+      "en": "The 3 statements have to be read together as one family tree: B is the sister of C; C is the father of D; D is the daughter of C. Following the links from B onwards, the chain ends at D, so D is B's niece. The other three names — daughter, sister, cousin — each need a link the statements never give. Check: \"D is B's niece\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ ভনী; C D ৰ দেউতা; D C ৰ জীয়ৰী। B ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল B ৰ ভতিজী। বাকী তিনিটা নাম — কন্যা, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D B ৰ ভতিজী\"।"
     }
   },
   {
@@ -1525,8 +1565,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A is B's child; B and C are siblings; D is C's child. Therefore A and D are cousins.",
-      "as": "A হৈছে B ৰ সন্তান; B আৰু C ভাই-ভগ্নী; D হৈছে C ৰ সন্তান। সেয়ে A আৰু D সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: A is the son of B; B is the brother of C; C is the father of D. Following the links from D onwards, the chain ends at A, so A is D's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"A is D's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ পুত্ৰ; B C ৰ ভাই; C D ৰ দেউতা। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে A পোৱা যায়, সেয়ে A হ'ল D ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"A D ৰ কাজিন\"।"
     }
   },
   {
@@ -1555,8 +1595,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P is Q's child; Q and R are siblings; S is R's child. Therefore P and S are cousins.",
-      "as": "P হৈছে Q ৰ সন্তান; Q আৰু R ভাই-ভগ্নী; S হৈছে R ৰ সন্তান। সেয়ে P আৰু S সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: P is the daughter of Q; Q is the sister of R; R is the father of S. Following the links from S onwards, the chain ends at P, so P is S's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"P is S's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ জীয়ৰী; Q R ৰ ভনী; R S ৰ দেউতা। S ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে P পোৱা যায়, সেয়ে P হ'ল S ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"P S ৰ কাজিন\"।"
     }
   },
   {
@@ -1585,8 +1625,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "X is Y's child; Y and Z are siblings; W is Z's child. Therefore X and W are cousins.",
-      "as": "X হৈছে Y ৰ সন্তান; Y আৰু Z ভাই-ভগ্নী; W হৈছে Z ৰ সন্তান। সেয়ে X আৰু W সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: X is the son of Y; Y is the sister of Z; Z is the mother of W. Following the links from W onwards, the chain ends at X, so X is W's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"X is W's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ পুত্ৰ; Y Z ৰ ভনী; Z W ৰ মা। W ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে X পোৱা যায়, সেয়ে X হ'ল W ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"X W ৰ কাজিন\"।"
     }
   },
   {
@@ -1615,8 +1655,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "M is N's child; N and O are siblings; K is O's child. Therefore M and K are cousins.",
-      "as": "M হৈছে N ৰ সন্তান; N আৰু O ভাই-ভগ্নী; K হৈছে O ৰ সন্তান। সেয়ে M আৰু K সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: M is the daughter of N; N is the brother of O; O is the mother of K. Following the links from K onwards, the chain ends at M, so M is K's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"M is K's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ জীয়ৰী; N O ৰ ভাই; O K ৰ মা। K ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে M পোৱা যায়, সেয়ে M হ'ল K ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"M K ৰ কাজিন\"।"
     }
   },
   {
@@ -1645,8 +1685,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "D is E's child; E and F are siblings; G is F's child. Therefore D and G are cousins.",
-      "as": "D হৈছে E ৰ সন্তান; E আৰু F ভাই-ভগ্নী; G হৈছে F ৰ সন্তান। সেয়ে D আৰু G সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: D is the son of E; E is the sister of F; F is the father of G. Following the links from G onwards, the chain ends at D, so D is G's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"D is G's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ পুত্ৰ; E F ৰ ভনী; F G ৰ দেউতা। G ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল G ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D G ৰ কাজিন\"।"
     }
   },
   {
@@ -1675,8 +1715,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "J is K's child; K and L are siblings; H is L's child. Therefore J and H are cousins.",
-      "as": "J হৈছে K ৰ সন্তান; K আৰু L ভাই-ভগ্নী; H হৈছে L ৰ সন্তান। সেয়ে J আৰু H সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: J is the daughter of K; K is the sister of L; L is the father of H. Following the links from H onwards, the chain ends at J, so J is H's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"J is H's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ জীয়ৰী; K L ৰ ভনী; L H ৰ দেউতা। H ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল H ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J H ৰ কাজিন\"।"
     }
   },
   {
@@ -1705,8 +1745,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "S is T's child; T and U are siblings; V is U's child. Therefore S and V are cousins.",
-      "as": "S হৈছে T ৰ সন্তান; T আৰু U ভাই-ভগ্নী; V হৈছে U ৰ সন্তান। সেয়ে S আৰু V সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: S is the son of T; T is the brother of U; U is the mother of V. Following the links from V onwards, the chain ends at S, so S is V's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"S is V's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ পুত্ৰ; T U ৰ ভাই; U V ৰ মা। V ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে S পোৱা যায়, সেয়ে S হ'ল V ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"S V ৰ কাজিন\"।"
     }
   },
   {
@@ -1735,8 +1775,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "G is H's child; H and I are siblings; J is I's child. Therefore G and J are cousins.",
-      "as": "G হৈছে H ৰ সন্তান; H আৰু I ভাই-ভগ্নী; J হৈছে I ৰ সন্তান। সেয়ে G আৰু J সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: G is the daughter of H; H is the sister of I; I is the mother of J. Following the links from J onwards, the chain ends at G, so G is J's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"G is J's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ জীয়ৰী; H I ৰ ভনী; I J ৰ মা। J ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে G পোৱা যায়, সেয়ে G হ'ল J ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"G J ৰ কাজিন\"।"
     }
   },
   {
@@ -1765,8 +1805,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "V is W's child; W and X are siblings; Y is X's child. Therefore V and Y are cousins.",
-      "as": "V হৈছে W ৰ সন্তান; W আৰু X ভাই-ভগ্নী; Y হৈছে X ৰ সন্তান। সেয়ে V আৰু Y সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: V is the son of W; W is the sister of X; X is the father of Y. Following the links from Y onwards, the chain ends at V, so V is Y's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"V is Y's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ পুত্ৰ; W X ৰ ভনী; X Y ৰ দেউতা। Y ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল Y ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V Y ৰ কাজিন\"।"
     }
   },
   {
@@ -1795,8 +1835,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "B is C's child; C and D are siblings; E is D's child. Therefore B and E are cousins.",
-      "as": "B হৈছে C ৰ সন্তান; C আৰু D ভাই-ভগ্নী; E হৈছে D ৰ সন্তান। সেয়ে B আৰু E সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: B is the daughter of C; C is the brother of D; D is the father of E. Following the links from E onwards, the chain ends at B, so B is E's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"B is E's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ জীয়ৰী; C D ৰ ভাই; D E ৰ দেউতা। E ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে B পোৱা যায়, সেয়ে B হ'ল E ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"B E ৰ কাজিন\"।"
     }
   },
   {
@@ -1825,8 +1865,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A is B's son and B is C's daughter, so A is C's grandson.",
-      "as": "A হৈছে B ৰ পুত্ৰ আৰু B হৈছে C ৰ কন্যা, সেয়ে A হৈছে C ৰ নাতি।"
+      "en": "The 2 statements have to be read together as one family tree: A is the son of B; B is the daughter of C. Following the links from C onwards, the chain ends at A, so A is C's grandson. The other three names — son, nephew, brother — each need a link the statements never give. Check: \"A is C's grandson\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ পুত্ৰ; B C ৰ জীয়ৰী। C ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে A পোৱা যায়, সেয়ে A হ'ল C ৰ নাতি। বাকী তিনিটা নাম — পুত্ৰ, ভতিজা/ভাগিনা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"A C ৰ নাতি\"।"
     }
   },
   {
@@ -1855,8 +1895,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P is Q's daughter and Q is R's son, so P is R's granddaughter.",
-      "as": "P হৈছে Q ৰ কন্যা আৰু Q হৈছে R ৰ পুত্ৰ, সেয়ে P হৈছে R ৰ নাতিনী।"
+      "en": "The 2 statements have to be read together as one family tree: P is the daughter of Q; Q is the son of R. Following the links from R onwards, the chain ends at P, so P is R's granddaughter. The other three names — daughter, niece, sister — each need a link the statements never give. Check: \"P is R's granddaughter\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ জীয়ৰী; Q R ৰ পুত্ৰ। R ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে P পোৱা যায়, সেয়ে P হ'ল R ৰ নাতিনী। বাকী তিনিটা নাম — কন্যা, ভতিজী/ভাগিনী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"P R ৰ নাতিনী\"।"
     }
   },
   {
@@ -1885,8 +1925,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "X is Y's son and Y is Z's son, so X is Z's grandson.",
-      "as": "X হৈছে Y ৰ পুত্ৰ আৰু Y হৈছে Z ৰ পুত্ৰ, সেয়ে X হৈছে Z ৰ নাতি।"
+      "en": "The 2 statements have to be read together as one family tree: X is the son of Y; Y is the son of Z. Following the links from Z onwards, the chain ends at X, so X is Z's grandson. The other three names — son, nephew, brother — each need a link the statements never give. Check: \"X is Z's grandson\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ পুত্ৰ; Y Z ৰ পুত্ৰ। Z ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে X পোৱা যায়, সেয়ে X হ'ল Z ৰ নাতি। বাকী তিনিটা নাম — পুত্ৰ, ভতিজা/ভাগিনা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"X Z ৰ নাতি\"।"
     }
   },
   {
@@ -1915,8 +1955,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "M is N's daughter and N is O's daughter, so M is O's granddaughter.",
-      "as": "M হৈছে N ৰ কন্যা আৰু N হৈছে O ৰ কন্যা, সেয়ে M হৈছে O ৰ নাতিনী।"
+      "en": "The 2 statements have to be read together as one family tree: M is the daughter of N; N is the daughter of O. Following the links from O onwards, the chain ends at M, so M is O's granddaughter. The other three names — daughter, niece, sister — each need a link the statements never give. Check: \"M is O's granddaughter\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ জীয়ৰী; N O ৰ জীয়ৰী। O ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে M পোৱা যায়, সেয়ে M হ'ল O ৰ নাতিনী। বাকী তিনিটা নাম — কন্যা, ভতিজী/ভাগিনী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"M O ৰ নাতিনী\"।"
     }
   },
   {
@@ -1945,8 +1985,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "D is E's son and E is F's son, so D is F's grandson.",
-      "as": "D হৈছে E ৰ পুত্ৰ আৰু E হৈছে F ৰ পুত্ৰ, সেয়ে D হৈছে F ৰ নাতি।"
+      "en": "The 2 statements have to be read together as one family tree: D is the son of E; E is the son of F. Following the links from F onwards, the chain ends at D, so D is F's grandson. The other three names — son, nephew, brother — each need a link the statements never give. Check: \"D is F's grandson\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ পুত্ৰ; E F ৰ পুত্ৰ। F ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল F ৰ নাতি। বাকী তিনিটা নাম — পুত্ৰ, ভতিজা/ভাগিনা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D F ৰ নাতি\"।"
     }
   },
   {
@@ -1975,8 +2015,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "J is K's daughter and K is L's son, so J is L's granddaughter.",
-      "as": "J হৈছে K ৰ কন্যা আৰু K হৈছে L ৰ পুত্ৰ, সেয়ে J হৈছে L ৰ নাতিনী।"
+      "en": "The 2 statements have to be read together as one family tree: J is the daughter of K; K is the son of L. Following the links from L onwards, the chain ends at J, so J is L's granddaughter. The other three names — daughter, niece, sister — each need a link the statements never give. Check: \"J is L's granddaughter\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ জীয়ৰী; K L ৰ পুত্ৰ। L ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল L ৰ নাতিনী। বাকী তিনিটা নাম — কন্যা, ভতিজী/ভাগিনী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J L ৰ নাতিনী\"।"
     }
   },
   {
@@ -2005,8 +2045,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "S is T's son and T is U's daughter, so S is U's grandson.",
-      "as": "S হৈছে T ৰ পুত্ৰ আৰু T হৈছে U ৰ কন্যা, সেয়ে S হৈছে U ৰ নাতি।"
+      "en": "The 2 statements have to be read together as one family tree: S is the son of T; T is the daughter of U. Following the links from U onwards, the chain ends at S, so S is U's grandson. The other three names — son, nephew, brother — each need a link the statements never give. Check: \"S is U's grandson\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ পুত্ৰ; T U ৰ জীয়ৰী। U ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে S পোৱা যায়, সেয়ে S হ'ল U ৰ নাতি। বাকী তিনিটা নাম — পুত্ৰ, ভতিজা/ভাগিনা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"S U ৰ নাতি\"।"
     }
   },
   {
@@ -2035,8 +2075,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "G is H's daughter and H is I's son, so G is I's granddaughter.",
-      "as": "G হৈছে H ৰ কন্যা আৰু H হৈছে I ৰ পুত্ৰ, সেয়ে G হৈছে I ৰ নাতিনী।"
+      "en": "The 2 statements have to be read together as one family tree: G is the daughter of H; H is the son of I. Following the links from I onwards, the chain ends at G, so G is I's granddaughter. The other three names — daughter, niece, sister — each need a link the statements never give. Check: \"G is I's granddaughter\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ জীয়ৰী; H I ৰ পুত্ৰ। I ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে G পোৱা যায়, সেয়ে G হ'ল I ৰ নাতিনী। বাকী তিনিটা নাম — কন্যা, ভতিজী/ভাগিনী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"G I ৰ নাতিনী\"।"
     }
   },
   {
@@ -2065,8 +2105,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "V is W's son and W is X's son, so V is X's grandson.",
-      "as": "V হৈছে W ৰ পুত্ৰ আৰু W হৈছে X ৰ পুত্ৰ, সেয়ে V হৈছে X ৰ নাতি।"
+      "en": "The 2 statements have to be read together as one family tree: V is the son of W; W is the son of X. Following the links from X onwards, the chain ends at V, so V is X's grandson. The other three names — son, nephew, brother — each need a link the statements never give. Check: \"V is X's grandson\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ পুত্ৰ; W X ৰ পুত্ৰ। X ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল X ৰ নাতি। বাকী তিনিটা নাম — পুত্ৰ, ভতিজা/ভাগিনা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V X ৰ নাতি\"।"
     }
   },
   {
@@ -2095,8 +2135,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "B is C's daughter and C is D's daughter, so B is D's granddaughter.",
-      "as": "B হৈছে C ৰ কন্যা আৰু C হৈছে D ৰ কন্যা, সেয়ে B হৈছে D ৰ নাতিনী।"
+      "en": "The 2 statements have to be read together as one family tree: B is the daughter of C; C is the daughter of D. Following the links from D onwards, the chain ends at B, so B is D's granddaughter. The other three names — daughter, niece, sister — each need a link the statements never give. Check: \"B is D's granddaughter\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ জীয়ৰী; C D ৰ জীয়ৰী। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে B পোৱা যায়, সেয়ে B হ'ল D ৰ নাতিনী। বাকী তিনিটা নাম — কন্যা, ভতিজী/ভাগিনী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"B D ৰ নাতিনী\"।"
     }
   },
   {
@@ -2125,8 +2165,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A is B's husband and B is C's daughter, so A is C's son-in-law.",
-      "as": "A হৈছে B ৰ স্বামী আৰু B হৈছে C ৰ কন্যা, সেয়ে A হৈছে C ৰ জোঁৱাই।"
+      "en": "The 2 statements have to be read together as one family tree: A is the husband of B; B is the daughter of C. Following the links from C onwards, the chain ends at A, so A is C's son-in-law. The other three names — father-in-law, nephew, brother — each need a link the statements never give. Check: \"A is C's son-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ husband; B C ৰ জীয়ৰী। C ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে A পোৱা যায়, সেয়ে A হ'ল C ৰ জোঁৱাই। বাকী তিনিটা নাম — শহুৰ, ভতিজা/ভাগিনা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"A C ৰ জোঁৱাই\"।"
     }
   },
   {
@@ -2155,8 +2195,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "P is Q's husband and Q is R's daughter, so P is R's son-in-law.",
-      "as": "P হৈছে Q ৰ স্বামী আৰু Q হৈছে R ৰ কন্যা, সেয়ে P হৈছে R ৰ জোঁৱাই।"
+      "en": "The 2 statements have to be read together as one family tree: P is the husband of Q; Q is the daughter of R. Following the links from R onwards, the chain ends at P, so P is R's son-in-law. The other three names — father-in-law, nephew, brother — each need a link the statements never give. Check: \"P is R's son-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ husband; Q R ৰ জীয়ৰী। R ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে P পোৱা যায়, সেয়ে P হ'ল R ৰ জোঁৱাই। বাকী তিনিটা নাম — শহুৰ, ভতিজা/ভাগিনা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"P R ৰ জোঁৱাই\"।"
     }
   },
   {
@@ -2185,8 +2225,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "X is Y's husband and Y is Z's daughter, so X is Z's son-in-law.",
-      "as": "X হৈছে Y ৰ স্বামী আৰু Y হৈছে Z ৰ কন্যা, সেয়ে X হৈছে Z ৰ জোঁৱাই।"
+      "en": "The 2 statements have to be read together as one family tree: X is the husband of Y; Y is the daughter of Z. Following the links from Z onwards, the chain ends at X, so X is Z's son-in-law. The other three names — father-in-law, nephew, brother — each need a link the statements never give. Check: \"X is Z's son-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ husband; Y Z ৰ জীয়ৰী। Z ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে X পোৱা যায়, সেয়ে X হ'ল Z ৰ জোঁৱাই। বাকী তিনিটা নাম — শহুৰ, ভতিজা/ভাগিনা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"X Z ৰ জোঁৱাই\"।"
     }
   },
   {
@@ -2215,8 +2255,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "M is N's wife and N is O's son, so M is O's daughter-in-law.",
-      "as": "M হৈছে N ৰ পত্নী আৰু N হৈছে O ৰ পুত্ৰ, সেয়ে M হৈছে O ৰ বোৱাৰী।"
+      "en": "The 2 statements have to be read together as one family tree: M is the wife of N; N is the son of O. Following the links from O onwards, the chain ends at M, so M is O's daughter-in-law. The other three names — mother-in-law, niece, sister — each need a link the statements never give. Check: \"M is O's daughter-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ wife; N O ৰ পুত্ৰ। O ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে M পোৱা যায়, সেয়ে M হ'ল O ৰ বোৱাৰী। বাকী তিনিটা নাম — শাহু, ভতিজী/ভাগিনী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"M O ৰ বোৱাৰী\"।"
     }
   },
   {
@@ -2245,8 +2285,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "D is E's wife and E is F's son, so D is F's daughter-in-law.",
-      "as": "D হৈছে E ৰ পত্নী আৰু E হৈছে F ৰ পুত্ৰ, সেয়ে D হৈছে F ৰ বোৱাৰী।"
+      "en": "The 2 statements have to be read together as one family tree: D is the wife of E; E is the son of F. Following the links from F onwards, the chain ends at D, so D is F's daughter-in-law. The other three names — mother-in-law, niece, sister — each need a link the statements never give. Check: \"D is F's daughter-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ wife; E F ৰ পুত্ৰ। F ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল F ৰ বোৱাৰী। বাকী তিনিটা নাম — শাহু, ভতিজী/ভাগিনী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D F ৰ বোৱাৰী\"।"
     }
   },
   {
@@ -2275,8 +2315,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "J is K's wife and K is L's son, so J is L's daughter-in-law.",
-      "as": "J হৈছে K ৰ পত্নী আৰু K হৈছে L ৰ পুত্ৰ, সেয়ে J হৈছে L ৰ বোৱাৰী।"
+      "en": "The 2 statements have to be read together as one family tree: J is the wife of K; K is the son of L. Following the links from L onwards, the chain ends at J, so J is L's daughter-in-law. The other three names — mother-in-law, niece, sister — each need a link the statements never give. Check: \"J is L's daughter-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ wife; K L ৰ পুত্ৰ। L ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল L ৰ বোৱাৰী। বাকী তিনিটা নাম — শাহু, ভতিজী/ভাগিনী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J L ৰ বোৱাৰী\"।"
     }
   },
   {
@@ -2305,8 +2345,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "S is T's father and T is U's husband, so S is U's father-in-law.",
-      "as": "S হৈছে T ৰ পিতৃ আৰু T হৈছে U ৰ স্বামী, সেয়ে S হৈছে U ৰ শহুৰ।"
+      "en": "The 2 statements have to be read together as one family tree: S is the father of T; T is the husband of U. Following the links from U onwards, the chain ends at S, so S is U's father-in-law. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"S is U's father-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ দেউতা; T U ৰ husband। U ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে S পোৱা যায়, সেয়ে S হ'ল U ৰ শহুৰ। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"S U ৰ শহুৰ\"।"
     }
   },
   {
@@ -2335,8 +2375,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "G is H's father and H is I's husband, so G is I's father-in-law.",
-      "as": "G হৈছে H ৰ পিতৃ আৰু H হৈছে I ৰ স্বামী, সেয়ে G হৈছে I ৰ শহুৰ।"
+      "en": "The 2 statements have to be read together as one family tree: G is the father of H; H is the husband of I. Following the links from I onwards, the chain ends at G, so G is I's father-in-law. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"G is I's father-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ দেউতা; H I ৰ husband। I ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে G পোৱা যায়, সেয়ে G হ'ল I ৰ শহুৰ। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"G I ৰ শহুৰ\"।"
     }
   },
   {
@@ -2365,8 +2405,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "V is W's mother and W is X's wife, so V is X's mother-in-law.",
-      "as": "V হৈছে W ৰ মাতৃ আৰু W হৈছে X ৰ পত্নী, সেয়ে V হৈছে X ৰ শাহু।"
+      "en": "The 2 statements have to be read together as one family tree: V is the mother of W; W is the wife of X. Following the links from X onwards, the chain ends at V, so V is X's mother-in-law. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"V is X's mother-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ মা; W X ৰ wife। X ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল X ৰ শাহু। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V X ৰ শাহু\"।"
     }
   },
   {
@@ -2395,8 +2435,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "B is C's mother and C is D's wife, so B is D's mother-in-law.",
-      "as": "B হৈছে C ৰ মাতৃ আৰু C হৈছে D ৰ পত্নী, সেয়ে B হৈছে D ৰ শাহু।"
+      "en": "The 2 statements have to be read together as one family tree: B is the mother of C; C is the wife of D. Following the links from D onwards, the chain ends at B, so B is D's mother-in-law. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"B is D's mother-in-law\".",
+      "as": "এই 2 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ মা; C D ৰ wife। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে B পোৱা যায়, সেয়ে B হ'ল D ৰ শাহু। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"B D ৰ শাহু\"।"
     }
   },
   {
@@ -2425,8 +2465,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "B is C's daughter and C is D's wife, so D is B's father. Since A is B's brother, D is also A's father.",
-      "as": "B হৈছে C ৰ কন্যা আৰু C হৈছে D ৰ পত্নী, সেয়ে D হৈছে B ৰ পিতৃ। A হৈছে B ৰ ভাই, সেয়ে D হৈছে A ৰো পিতৃ।"
+      "en": "The 3 statements have to be read together as one family tree: A is the brother of B; B is the daughter of C; C is the wife of D. Following the links from A onwards, the chain ends at D, so D is A's father. The other three names — uncle, brother, grandfather — each need a link the statements never give. Check: \"D is A's father\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ ভাই; B C ৰ জীয়ৰী; C D ৰ wife। A ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে D পোৱা যায়, সেয়ে D হ'ল A ৰ দেউতা। বাকী তিনিটা নাম — খুৰা/মামা, ভাই, ককা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"D A ৰ দেউতা\"।"
     }
   },
   {
@@ -2455,8 +2495,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Q is R's son and R is S's husband, so S is Q's mother. Since P is Q's sister, S is also P's mother.",
-      "as": "Q হৈছে R ৰ পুত্ৰ আৰু R হৈছে S ৰ স্বামী, সেয়ে S হৈছে Q ৰ মাতৃ। P হৈছে Q ৰ ভগ্নী, সেয়ে S হৈছে P ৰো মাতৃ।"
+      "en": "The 3 statements have to be read together as one family tree: P is the sister of Q; Q is the son of R; R is the husband of S. Following the links from P onwards, the chain ends at S, so S is P's mother. The other three names — aunt, sister, grandmother — each need a link the statements never give. Check: \"S is P's mother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ ভনী; Q R ৰ পুত্ৰ; R S ৰ husband। P ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে S পোৱা যায়, সেয়ে S হ'ল P ৰ মা। বাকী তিনিটা নাম — পেহী/মাহী, ভগ্নী, আইতা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"S P ৰ মা\"।"
     }
   },
   {
@@ -2485,8 +2525,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Y is Z's daughter and Z is W's wife, so W is Y's father. Since X is Y's brother, W is also X's father.",
-      "as": "Y হৈছে Z ৰ কন্যা আৰু Z হৈছে W ৰ পত্নী, সেয়ে W হৈছে Y ৰ পিতৃ। X হৈছে Y ৰ ভাই, সেয়ে W হৈছে X ৰো পিতৃ।"
+      "en": "The 3 statements have to be read together as one family tree: X is the brother of Y; Y is the daughter of Z; Z is the wife of W. Following the links from X onwards, the chain ends at W, so W is X's father. The other three names — uncle, brother, grandfather — each need a link the statements never give. Check: \"W is X's father\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ ভাই; Y Z ৰ জীয়ৰী; Z W ৰ wife। X ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে W পোৱা যায়, সেয়ে W হ'ল X ৰ দেউতা। বাকী তিনিটা নাম — খুৰা/মামা, ভাই, ককা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"W X ৰ দেউতা\"।"
     }
   },
   {
@@ -2515,14 +2555,14 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "N is O's son and O is K's husband, so K is N's mother. Since M is N's sister, K is also M's mother.",
-      "as": "N হৈছে O ৰ পুত্ৰ আৰু O হৈছে K ৰ স্বামী, সেয়ে K হৈছে N ৰ মাতৃ। M হৈছে N ৰ ভগ্নী, সেয়ে K হৈছে M ৰো মাতৃ।"
+      "en": "The 3 statements have to be read together as one family tree: M is the sister of N; N is the son of O; O is the husband of K. Following the links from M onwards, the chain ends at K, so K is M's mother. The other three names — aunt, sister, grandmother — each need a link the statements never give. Check: \"K is M's mother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ ভনী; N O ৰ পুত্ৰ; O K ৰ husband। M ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে K পোৱা যায়, সেয়ে K হ'ল M ৰ মা। বাকী তিনিটা নাম — পেহী/মাহী, ভগ্নী, আইতা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"K M ৰ মা\"।"
     }
   },
   {
     "id": "blood-relations-085",
     "q": {
-      "en": "In a family, D is the son of E. E is the brother of F. F is the son of G. How is G related to D?",
+      "en": "In a family, D is the son of E. E is the brother of F. G is the father of F. How is G related to D?",
       "as": "এখন পৰিয়ালত, D হৈছে E ৰ পুত্ৰ। E হৈছে F ৰ ভাই। F হৈছে G ৰ পুত্ৰ। D ৰ সৈতে G ৰ সম্পৰ্ক কি?"
     },
     "options": [
@@ -2545,14 +2585,14 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "E and F are siblings; F is G's child, so G is E's parent. Since D is E's child, G is D's grandfather.",
-      "as": "E আৰু F ভাই-ভগ্নী; F হৈছে G ৰ সন্তান, সেয়ে G হৈছে E ৰ পিতৃ-মাতৃ। D হৈছে E ৰ সন্তান, সেয়ে G হৈছে D ৰ ককা।"
+      "en": "The 3 statements have to be read together as one family tree: D is the son of E; E is the brother of F; G is the father of F. Following the links from D onwards, the chain ends at G, so G is D's grandfather. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"G is D's grandfather\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ পুত্ৰ; E F ৰ ভাই; G F ৰ দেউতা। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে G পোৱা যায়, সেয়ে G হ'ল D ৰ ককা। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"G D ৰ ককা\"।"
     }
   },
   {
     "id": "blood-relations-086",
     "q": {
-      "en": "In a family, J is the daughter of K. K is the sister of L. L is the daughter of H. How is H related to J?",
+      "en": "In a family, J is the daughter of K. K is the sister of L. H is the mother of L. How is H related to J?",
       "as": "এখন পৰিয়ালত, J হৈছে K ৰ কন্যা। K হৈছে L ৰ ভগ্নী। L হৈছে H ৰ কন্যা। J ৰ সৈতে H ৰ সম্পৰ্ক কি?"
     },
     "options": [
@@ -2575,14 +2615,14 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "K and L are siblings; L is H's child, so H is K's parent. Since J is K's child, H is J's grandmother.",
-      "as": "K আৰু L ভাই-ভগ্নী; L হৈছে H ৰ সন্তান, সেয়ে H হৈছে K ৰ পিতৃ-মাতৃ। J হৈছে K ৰ সন্তান, সেয়ে H হৈছে J ৰ আইতা।"
+      "en": "The 3 statements have to be read together as one family tree: J is the daughter of K; K is the sister of L; H is the mother of L. Following the links from J onwards, the chain ends at H, so H is J's grandmother. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"H is J's grandmother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ জীয়ৰী; K L ৰ ভনী; H L ৰ মা। J ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে H পোৱা যায়, সেয়ে H হ'ল J ৰ আইতা। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"H J ৰ আইতা\"।"
     }
   },
   {
     "id": "blood-relations-087",
     "q": {
-      "en": "In a family, S is the son of T. T is the brother of U. U is the son of V. How is V related to S?",
+      "en": "In a family, S is the son of T. T is the brother of U. V is the father of U. How is V related to S?",
       "as": "এখন পৰিয়ালত, S হৈছে T ৰ পুত্ৰ। T হৈছে U ৰ ভাই। U হৈছে V ৰ পুত্ৰ। S ৰ সৈতে V ৰ সম্পৰ্ক কি?"
     },
     "options": [
@@ -2605,14 +2645,14 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "T and U are siblings; U is V's child, so V is T's parent. Since S is T's child, V is S's grandfather.",
-      "as": "T আৰু U ভাই-ভগ্নী; U হৈছে V ৰ সন্তান, সেয়ে V হৈছে T ৰ পিতৃ-মাতৃ। S হৈছে T ৰ সন্তান, সেয়ে V হৈছে S ৰ ককা।"
+      "en": "The 3 statements have to be read together as one family tree: S is the son of T; T is the brother of U; V is the father of U. Following the links from S onwards, the chain ends at V, so V is S's grandfather. The other three names — father, uncle, brother — each need a link the statements never give. Check: \"V is S's grandfather\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ পুত্ৰ; T U ৰ ভাই; V U ৰ দেউতা। S ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল S ৰ ককা। বাকী তিনিটা নাম — পিতৃ, খুৰা/মামা, ভাই — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V S ৰ ককা\"।"
     }
   },
   {
     "id": "blood-relations-088",
     "q": {
-      "en": "In a family, G is the daughter of H. H is the sister of I. I is the daughter of J. How is J related to G?",
+      "en": "In a family, G is the daughter of H. H is the sister of I. J is the mother of I. How is J related to G?",
       "as": "এখন পৰিয়ালত, G হৈছে H ৰ কন্যা। H হৈছে I ৰ ভগ্নী। I হৈছে J ৰ কন্যা। G ৰ সৈতে J ৰ সম্পৰ্ক কি?"
     },
     "options": [
@@ -2635,8 +2675,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "H and I are siblings; I is J's child, so J is H's parent. Since G is H's child, J is G's grandmother.",
-      "as": "H আৰু I ভাই-ভগ্নী; I হৈছে J ৰ সন্তান, সেয়ে J হৈছে H ৰ পিতৃ-মাতৃ। G হৈছে H ৰ সন্তান, সেয়ে J হৈছে G ৰ আইতা।"
+      "en": "The 3 statements have to be read together as one family tree: G is the daughter of H; H is the sister of I; J is the mother of I. Following the links from G onwards, the chain ends at J, so J is G's grandmother. The other three names — mother, aunt, sister — each need a link the statements never give. Check: \"J is G's grandmother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ জীয়ৰী; H I ৰ ভনী; J I ৰ মা। G ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল G ৰ আইতা। বাকী তিনিটা নাম — মাতৃ, পেহী/মাহী, ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J G ৰ আইতা\"।"
     }
   },
   {
@@ -2665,8 +2705,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "W is X's daughter and X is Y's wife, so Y is W's father. Since V is W's brother, Y is also V's father.",
-      "as": "W হৈছে X ৰ কন্যা আৰু X হৈছে Y ৰ পত্নী, সেয়ে Y হৈছে W ৰ পিতৃ। V হৈছে W ৰ ভাই, সেয়ে Y হৈছে V ৰো পিতৃ।"
+      "en": "The 3 statements have to be read together as one family tree: V is the brother of W; W is the daughter of X; X is the wife of Y. Following the links from V onwards, the chain ends at Y, so Y is V's father. The other three names — uncle, brother, grandfather — each need a link the statements never give. Check: \"Y is V's father\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ ভাই; W X ৰ জীয়ৰী; X Y ৰ wife। V ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে Y পোৱা যায়, সেয়ে Y হ'ল V ৰ দেউতা। বাকী তিনিটা নাম — খুৰা/মামা, ভাই, ককা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"Y V ৰ দেউতা\"।"
     }
   },
   {
@@ -2695,8 +2735,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "C is D's son and D is E's husband, so E is C's mother. Since B is C's sister, E is also B's mother.",
-      "as": "C হৈছে D ৰ পুত্ৰ আৰু D হৈছে E ৰ স্বামী, সেয়ে E হৈছে C ৰ মাতৃ। B হৈছে C ৰ ভগ্নী, সেয়ে E হৈছে B ৰো মাতৃ।"
+      "en": "The 3 statements have to be read together as one family tree: B is the sister of C; C is the son of D; D is the husband of E. Following the links from B onwards, the chain ends at E, so E is B's mother. The other three names — aunt, sister, grandmother — each need a link the statements never give. Check: \"E is B's mother\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ ভনী; C D ৰ পুত্ৰ; D E ৰ husband। B ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে E পোৱা যায়, সেয়ে E হ'ল B ৰ মা। বাকী তিনিটা নাম — পেহী/মাহী, ভগ্নী, আইতা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"E B ৰ মা\"।"
     }
   },
   {
@@ -2725,8 +2765,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A is B's child; B and C are siblings; therefore C is A's uncle.",
-      "as": "A হৈছে B ৰ সন্তান; B আৰু C ভাই-ভগ্নী; সেয়ে C হৈছে A ৰ খুৰা/মামা।"
+      "en": "The 3 statements have to be read together as one family tree: A is the son of B; B is the sister of C; C is the father of D. Following the links from A onwards, the chain ends at C, so C is A's uncle. The other three names — father, brother, cousin — each need a link the statements never give. Check: \"C is A's uncle\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: A B ৰ পুত্ৰ; B C ৰ ভনী; C D ৰ দেউতা। A ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে C পোৱা যায়, সেয়ে C হ'ল A ৰ খুৰা। বাকী তিনিটা নাম — পিতৃ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"C A ৰ খুৰা\"।"
     }
   },
   {
@@ -2755,8 +2795,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P is Q's child; Q and R are siblings; therefore R is P's aunt.",
-      "as": "P হৈছে Q ৰ সন্তান; Q আৰু R ভাই-ভগ্নী; সেয়ে R হৈছে P ৰ পেহী/মাহী।"
+      "en": "The 3 statements have to be read together as one family tree: P is the daughter of Q; Q is the brother of R; R is the mother of S. Following the links from P onwards, the chain ends at R, so R is P's aunt. The other three names — mother, sister, cousin — each need a link the statements never give. Check: \"R is P's aunt\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: P Q ৰ জীয়ৰী; Q R ৰ ভাই; R S ৰ মা। P ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে R পোৱা যায়, সেয়ে R হ'ল P ৰ পেহী। বাকী তিনিটা নাম — মাতৃ, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"R P ৰ পেহী\"।"
     }
   },
   {
@@ -2785,8 +2825,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "X is Y's child; Y and Z are siblings; therefore Z is X's uncle.",
-      "as": "X হৈছে Y ৰ সন্তান; Y আৰু Z ভাই-ভগ্নী; সেয়ে Z হৈছে X ৰ খুৰা/মামা।"
+      "en": "The 3 statements have to be read together as one family tree: X is the son of Y; Y is the sister of Z; Z is the father of W. Following the links from X onwards, the chain ends at Z, so Z is X's uncle. The other three names — father, brother, cousin — each need a link the statements never give. Check: \"Z is X's uncle\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: X Y ৰ পুত্ৰ; Y Z ৰ ভনী; Z W ৰ দেউতা। X ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে Z পোৱা যায়, সেয়ে Z হ'ল X ৰ খুৰা। বাকী তিনিটা নাম — পিতৃ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"Z X ৰ খুৰা\"।"
     }
   },
   {
@@ -2815,8 +2855,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "M is N's child; N and O are siblings; therefore O is M's aunt.",
-      "as": "M হৈছে N ৰ সন্তান; N আৰু O ভাই-ভগ্নী; সেয়ে O হৈছে M ৰ পেহী/মাহী।"
+      "en": "The 3 statements have to be read together as one family tree: M is the daughter of N; N is the brother of O; O is the mother of K. Following the links from M onwards, the chain ends at O, so O is M's aunt. The other three names — mother, sister, cousin — each need a link the statements never give. Check: \"O is M's aunt\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: M N ৰ জীয়ৰী; N O ৰ ভাই; O K ৰ মা। M ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে O পোৱা যায়, সেয়ে O হ'ল M ৰ পেহী। বাকী তিনিটা নাম — মাতৃ, ভগ্নী, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"O M ৰ পেহী\"।"
     }
   },
   {
@@ -2845,8 +2885,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "D is E's child; E and F are siblings; therefore F is D's uncle.",
-      "as": "D হৈছে E ৰ সন্তান; E আৰু F ভাই-ভগ্নী; সেয়ে F হৈছে D ৰ খুৰা/মামা।"
+      "en": "The 3 statements have to be read together as one family tree: D is the son of E; E is the sister of F; F is the father of G. Following the links from D onwards, the chain ends at F, so F is D's uncle. The other three names — father, brother, cousin — each need a link the statements never give. Check: \"F is D's uncle\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: D E ৰ পুত্ৰ; E F ৰ ভনী; F G ৰ দেউতা। D ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে F পোৱা যায়, সেয়ে F হ'ল D ৰ খুৰা। বাকী তিনিটা নাম — পিতৃ, ভাই, সম্পৰ্কীয় ভাই/ভগ্নী — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"F D ৰ খুৰা\"।"
     }
   },
   {
@@ -2875,8 +2915,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "J is K's child; K and L are siblings; H is L's child. Therefore J and H are cousins.",
-      "as": "J হৈছে K ৰ সন্তান; K আৰু L ভাই-ভগ্নী; H হৈছে L ৰ সন্তান। সেয়ে J আৰু H সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: J is the daughter of K; K is the brother of L; L is the mother of H. Following the links from J onwards, the chain ends at H, so H is J's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"H is J's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: J K ৰ জীয়ৰী; K L ৰ ভাই; L H ৰ মা। J ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে H পোৱা যায়, সেয়ে H হ'ল J ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"H J ৰ কাজিন\"।"
     }
   },
   {
@@ -2905,8 +2945,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "S is T's child; T and U are siblings; V is U's child. Therefore S and V are cousins.",
-      "as": "S হৈছে T ৰ সন্তান; T আৰু U ভাই-ভগ্নী; V হৈছে U ৰ সন্তান। সেয়ে S আৰু V সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: S is the son of T; T is the sister of U; U is the father of V. Following the links from S onwards, the chain ends at V, so V is S's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"V is S's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: S T ৰ পুত্ৰ; T U ৰ ভনী; U V ৰ দেউতা। S ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে V পোৱা যায়, সেয়ে V হ'ল S ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"V S ৰ কাজিন\"।"
     }
   },
   {
@@ -2935,8 +2975,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "G is H's child; H and I are siblings; J is I's child. Therefore G and J are cousins.",
-      "as": "G হৈছে H ৰ সন্তান; H আৰু I ভাই-ভগ্নী; J হৈছে I ৰ সন্তান। সেয়ে G আৰু J সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: G is the daughter of H; H is the brother of I; I is the mother of J. Following the links from G onwards, the chain ends at J, so J is G's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"J is G's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: G H ৰ জীয়ৰী; H I ৰ ভাই; I J ৰ মা। G ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে J পোৱা যায়, সেয়ে J হ'ল G ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"J G ৰ কাজিন\"।"
     }
   },
   {
@@ -2965,8 +3005,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "V is W's child; W and X are siblings; Y is X's child. Therefore V and Y are cousins.",
-      "as": "V হৈছে W ৰ সন্তান; W আৰু X ভাই-ভগ্নী; Y হৈছে X ৰ সন্তান। সেয়ে V আৰু Y সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: V is the son of W; W is the sister of X; X is the father of Y. Following the links from V onwards, the chain ends at Y, so Y is V's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"Y is V's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: V W ৰ পুত্ৰ; W X ৰ ভনী; X Y ৰ দেউতা। V ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে Y পোৱা যায়, সেয়ে Y হ'ল V ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"Y V ৰ কাজিন\"।"
     }
   },
   {
@@ -2995,8 +3035,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "B is C's child; C and D are siblings; E is D's child. Therefore B and E are cousins.",
-      "as": "B হৈছে C ৰ সন্তান; C আৰু D ভাই-ভগ্নী; E হৈছে D ৰ সন্তান। সেয়ে B আৰু E সম্পৰ্কীয় ভাই-ভগ্নী।"
+      "en": "The 3 statements have to be read together as one family tree: B is the daughter of C; C is the brother of D; D is the mother of E. Following the links from B onwards, the chain ends at E, so E is B's cousin. The other three names — brother, sister, uncle — each need a link the statements never give. Check: \"E is B's cousin\".",
+      "as": "এই 3 টা বিবৃতি একেলগে এখন বংশলতিকা হিচাপে পঢ়িব লাগে: B C ৰ জীয়ৰী; C D ৰ ভাই; D E ৰ মা। B ৰ পৰা সংযোগবোৰ অনুসৰণ কৰিলে E পোৱা যায়, সেয়ে E হ'ল B ৰ কাজিন। বাকী তিনিটা নাম — ভাই, ভগ্নী, খুৰা/মামা — ৰ বাবে বিবৃতিত নথকা সংযোগ লাগিব। পৰীক্ষা: \"E B ৰ কাজিন\"।"
     }
   }
 ]

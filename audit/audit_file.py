@@ -182,7 +182,11 @@ def audit_question(q, allow_five=False):
     code_word = bool(opts_en) and all(re.fullmatch(r'[A-Z]{2,}', x) for x in opts_en)
     # A word-formation or dictionary row offers English words as the material of the puzzle - "RATIONAL" cannot be
     # translated without destroying the question - so the option text is data and is left in one language.
-    word_puzzle = bool(re.search(r'can be formed|in the dictionary|alphabetical order',
+    # Batch 1082 showed the wording of a dictionary-order row varies: "in the dictionary", "in an English
+    # dictionary", "in a dictionary", "dictionary order". All of them offer English words as the material of
+    # the puzzle, which cannot be translated without destroying the question, so each is allowed the same
+    # treatment as "can be formed" and "alphabetical order" already had.
+    word_puzzle = bool(re.search(r'can be formed|in (?:the|an|a) (?:\w+ )?dictionary|dictionary order|alphabetical order',
                                  str(q.get('q', {}).get('en', '')), re.I))
     # Inequality options are symbolic expressions such as "P > R" or "Q = S";
     # the symbols are the same in both languages and need no translation.

@@ -1,0 +1,63 @@
+{
+ "batch": 1062,
+ "file": "data/exams/assam-police-combo/logical-reasoning/analytical-reasoning/statement-conclusion/question-001.json",
+ "subject": "Statement-conclusion: 84 categorical syllogism rows (two premises, two conclusions), 24 \"If P then Q\" rows (modus ponens, modus tollens and the two fallacies) and 12 instantiation rows (X is in the group of Y).",
+ "date": "2026-12-27",
+ "questions": 120,
+ "explanation_rewrites": 120,
+ "wrong_keys": [],
+ "structural_fixes": [],
+ "duplicate_facts_repaired": [],
+ "gates": {
+  "audit_file": "PASS 120/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A30 B30 C30 D30",
+  "no_removal": "PASS 120->120, 480->480 (base /tmp/b1062.json)",
+  "verified_coverage": "PASS 120/120 (rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 120 rows"
+ },
+ "summary": {
+  "scanned": 120,
+  "confirmed_on_article": 0,
+  "confirmed_by_rule": 120,
+  "attributed": 0,
+  "explanations_rebuilt": 120,
+  "wrong_key": 0,
+  "factual_wrong": 0,
+  "structural": 0,
+  "explanation_rewrites": 120,
+  "positions": "PASS - A30 B30 C30 D30",
+  "removal": "120->120 questions, 480->480 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "as_tautology",
+   "rows": [
+    8,
+    19,
+    30,
+    32,
+    35,
+    46,
+    49
+   ],
+   "detail": "Assamese explanation was an answer echo under the 100-character floor; rewritten with the chain"
+  },
+  {
+   "type": "crosscheck_rule_c",
+   "rows": [
+    47
+   ],
+   "detail": "a rupees amount (Rs 1800 ... 10% profit -> 1980) was read as a year pair; rule C now exempts stems that price in rupees"
+  },
+  {
+   "type": "serializer",
+   "rows": [],
+   "detail": "FORMAT.serialization_differs cleared by re-rendering"
+  }
+ ],
+ "notes": "Every key was re-decided by audit/pp1062/syl.py (categorical), audit/pp1062/cond.py (if-then) and the instantiation rule, then cross-checked by model enumeration in audit/brute_check.py; the explanations carry the chain in both languages.",
+ "final_state": "120 rows, every conclusion re-decided by the syllogism and conditional engines, every explanation carrying the chain in both languages."
+}

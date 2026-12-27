@@ -1,0 +1,88 @@
+{
+ "batch": 1098,
+ "file": "data/exams/assam-police/elementary-mathematics/average/question-001.json",
+ "date": "2026-12-27",
+ "questions": 28,
+ "explanation_rewrites": 28,
+ "wrong_keys": [],
+ "subject": "Averages: mean of a list, the first n natural, even and odd numbers, mean of squares, missing number from an average, new member joining, batsman averages, weighted class marks, average speed, change of every item, consecutive numbers, overlapping sums, and a misread observation.",
+ "key_check": "Every one of the 28 keys was recomputed in audit/verify1098.py from the numbers in its own stem, using explicit sums and divisions, and all 28 matched the stored key. No key was wrong.",
+ "structural_fixes": [],
+ "facts_needing_care": [
+  {
+   "row": 14,
+   "note": "average speed is total distance over total time (40 km/h), not the mean of 30 and 60"
+  },
+  {
+   "row": 19,
+   "note": "the 6th result is counted twice, so it is 168 + 192 - 330 = 30"
+  },
+  {
+   "row": 24,
+   "note": "the correct total falls by 18 when 53 is replaced by 35, giving 13.2 and not 13.5"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 28/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A8 B7 C6 D7",
+  "no_removal": "PASS 28->28, 112->112",
+  "verified_coverage": "PASS 28/28",
+  "digits": "PASS",
+  "recomputation": "PASS 28/28",
+  "scan_quality": "PASS 28 rows",
+  "format": "PASS through audit/render.py"
+ },
+ "summary": {
+  "scanned": 28,
+  "recomputed": 28,
+  "wrong_key": 0,
+  "factual_wrong": 0,
+  "structural": 0,
+  "explanation_rewrites": 28,
+  "positions": "PASS - A8 B7 C6 D7",
+  "removal": "28->28 questions, 112->112 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short_and_tautology",
+   "rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "detail": "twenty rows failed on length and tautology; every explanation was rewritten in the rule, rejection and check shape"
+  }
+ ],
+ "notes": "A pure computation batch, so no Wikipedia quote is involved and no row is left unverified: each key is reproduced by the script. The three rows that most often go wrong in print (average speed, the overlapping sixth result, the misread observation) are noted above with their arithmetic.",
+ "final_state": "28 rows explained in both languages, all keys confirmed by recomputation, no key or option touched.",
+ "repairs": {
+  "sources": "audit/verify1098.py (recomputation), audit/pp1098/facts.py (per-row arithmetic)"
+ }
+}

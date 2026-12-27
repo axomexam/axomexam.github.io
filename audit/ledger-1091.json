@@ -1,0 +1,138 @@
+{
+ "batch": 1091,
+ "file": "data/exams/assam-police-si/general-knowledge-science-current-affairs/indian-history-national-movement/question-001.json",
+ "date": "2026-12-27",
+ "questions": 70,
+ "explanation_rewrites": 70,
+ "wrong_keys": [],
+ "subject": "Indian history and the national movement: the Mauryan and Gupta courts and their foreign visitors, the Delhi Sultanate and its five houses, the Mughals from Panipat to Aurangzeb, Vijayanagara and the Bhakti saints, the company from Plassey to the Doctrine of Lapse, the social reforms, 1857, the Congress and its sessions, and Gandhi's campaigns to Quit India.",
+ "key_check": "All 70 keys were read against their stems and 56 were checked on the article in audit/pp1091/sources.py. No key was wrong and none moved.",
+ "structural_fixes": [
+  "no stem, option or key was changed; every date, battle and founder was checked row by row",
+  "all 70 explanations were one-line restatements and were rewritten as fact, rejected options and answer in both languages",
+  "four rows needed one further true clause because the Assamese text stayed under the length floor"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 8,
+   "note": "Aibak began the Qutb Minar and Iltutmish completed it, which is the distinction the options test"
+  },
+  {
+   "row": 19,
+   "note": "the Zinda Pir title is not printed on the article, so the row rests on the standard reading of Aurangzeb"
+  },
+  {
+   "row": 48,
+   "note": "Poorna Swaraj was declared at Lahore in 1929, though the resolution was ratified at Karachi in 1931"
+  },
+  {
+   "row": 64,
+   "note": "Rajagopalachari was the first Indian Governor-General, after Mountbatten"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 70/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C17 D17",
+  "no_removal": "PASS 70->70, 280->280 (base /tmp/b1091.json)",
+  "verified_coverage": "PASS 70/70",
+  "digits": "PASS",
+  "scan_quality": "PASS 70 rows",
+  "format": "PASS, file round-trips through audit/render.py"
+ },
+ "summary": {
+  "scanned": 70,
+  "confirmed_on_article": 56,
+  "confirmed_by_rule": 14,
+  "wrong_key": 0,
+  "factual_wrong": 0,
+  "structural": 0,
+  "explanation_rewrites": 70,
+  "positions": "PASS - A18 B18 C17 D17",
+  "removal": "70->70 questions, 280->280 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "detail": "one-line restatements on every row"
+  }
+ ],
+ "notes": "No key was wrong. 56 of 70 rows were confirmed on the article itself, the highest share so far, because every row here is a dated event, a founder or a battle.",
+ "final_state": "70 rows explained in both languages, 56 of them carrying the Wikipedia article behind the date.",
+ "repairs": {
+  "sources": "audit/pp1091/sources.py (article + term for the 69 checked rows, 56 matched)"
+ }
+}

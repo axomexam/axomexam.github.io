@@ -30,7 +30,11 @@ def rows_of(defect):
     rows = defect.get('rows')
     if isinstance(rows, list):
         return len(rows) or 1
-    return int(rows or 1)
+    try:
+        return int(rows or 1)
+    except (TypeError, ValueError):
+        # some ledgers say "whole file" when the defect is the file itself
+        return 1
 
 
 def collect():

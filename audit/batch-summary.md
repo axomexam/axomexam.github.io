@@ -202,16 +202,56 @@ duplicate option, language and layout defects.
 | 1050 | parts-of-speech | 120 | 0 | 0 | 120 | 126 |
 | 1051 | subject-verb-agreement | 120 | 0 | 0 | 120 | 240 |
 | 1052 | tenses | 120 | 0 | 0 | 120 | 255 |
-| 1053 | error-spotting | 120 | 1 | 0 | 120 | 240 |
-| 1054 | fill-in-the-blanks | 120 | 0 | 0 | 120 | 240 |
-| 1055 | reading-comprehension | 200 | 0 | 0 | 200 | 362 |
-| 1056 | sentence-improvement | 200 | 0 | 0 | 200 | 380 |
-| 1057 | sentence-rearrangement | 200 | 0 | 0 | 200 | 400 |
-| 1058 | spelling-correction | 150 | 0 | 0 | 150 | 300 |
-| 1059 | arithmetic-reasoning | 120 | 0 | 0 | 120 | 240 |
-| 1060 | puzzles | 120 | 0 | 0 | 120 | 240 |
-| 1061 | seating-arrangement | 120 | 0 | 0 | 120 | 240 |
-| **total** | **203 batches** | **27588** | **264** | **478** | **27495** | **30880** |
+| 1053 | error-spotting | 120 | 0 | 0 | 120 | 2 |
+| 1054 | fill-in-the-blanks | 120 | 0 | 0 | 120 | 2 |
+| 1055 | reading-comprehension | 200 | 0 | 0 | 200 | 2 |
+| 1056 | sentence-improvement | 200 | 0 | 0 | 200 | 2 |
+| 1057 | sentence-rearrangement | 200 | 0 | 0 | 200 | 2 |
+| 1058 | spelling-correction | 150 | 0 | 0 | 150 | 2 |
+| 1059 | arithmetic-reasoning | 120 | 0 | 0 | 120 | 121 |
+| 1060 | puzzles | 120 | 0 | 0 | 120 | 2 |
+| 1061 | seating-arrangement | 120 | 0 | 0 | 120 | 2 |
+| 1062 | statement-conclusion | 120 | 0 | 0 | 120 | 9 |
+| 1063 | syllogism | 100 | 0 | 0 | 100 | 101 |
+| 1064 | venn-diagrams | 100 | 10 | 0 | 100 | 32 |
+| 1065 | embedded-figures | 120 | 0 | 0 | 120 | 200 |
+| 1066 | figure-analogy | 120 | 0 | 0 | 120 | 173 |
+| 1067 | figure-classification | 120 | 0 | 0 | 120 | 173 |
+| 1068 | figure-matrix | 120 | 0 | 0 | 120 | 243 |
+| 1069 | figure-series | 120 | 0 | 0 | 120 | 46 |
+| 1070 | mirror-water-images | 120 | 0 | 0 | 120 | 199 |
+| 1071 | paper-folding-cutting | 120 | 0 | 0 | 120 | 125 |
+| 1072 | pattern-completion | 120 | 0 | 0 | 120 | 122 |
+| 1073 | analogy | 100 | 0 | 0 | 100 | 130 |
+| 1074 | blood-relations | 100 | 0 | 0 | 100 | 114 |
+| 1075 | classification | 100 | 0 | 0 | 100 | 143 |
+| 1076 | clock-calendar | 120 | 0 | 0 | 120 | 121 |
+| 1077 | coding-decoding | 100 | 0 | 0 | 100 | 120 |
+| 1078 | direction-sense | 100 | 0 | 0 | 100 | 131 |
+| 1079 | mathematical-operations | 120 | 0 | 0 | 120 | 120 |
+| 1080 | number-alphabet-series | 100 | 0 | 0 | 100 | 100 |
+| 1081 | ranking-ordering | 100 | 0 | 0 | 100 | 100 |
+| 1082 | word-formation-dictionary | 120 | 0 | 0 | 120 | 139 |
+| 1083 | world-physical-geography | 150 | 0 | 0 | 150 | 154 |
+| 1084 | world-political-economic-geography | 150 | 0 | 0 | 150 | 153 |
+| 1085 | assam-culture | 128 | 0 | 0 | 128 | 132 |
+| 1086 | assam-geography | 199 | 0 | 0 | 199 | 205 |
+| 1087 | assam-history | 200 | 0 | 0 | 200 | 201 |
+| 1088 | time-speed-distance | 23 | 0 | 0 | 23 | 23 |
+| 1089 | current-affairs | 136 | 2 | 0 | 136 | 142 |
+| 1090 | general-science-technology | 200 | 0 | 0 | 200 | 205 |
+| 1091 | indian-history-national-movement | 70 | 0 | 0 | 70 | 70 |
+| 1092 | indian-history-polity-economy | 200 | 0 | 0 | 200 | 201 |
+| 1093 | static-gk | 191 | 0 | 0 | 191 | 191 |
+| 1094 | non-verbal-reasoning | 73 | 0 | 0 | 1 | 36 |
+| 1095 | verbal-reasoning | 200 | 0 | 0 | 200 | 216 |
+| 1096 | assam-culture | 170 | 0 | 0 | 170 | 174 |
+| 1097 | assam-geography | 253 | 1 | 0 | 253 | 261 |
+| 1098 | average | 28 | 0 | 0 | 28 | 28 |
+| 1099 | lcm-hcf | 28 | 0 | 0 | 28 | 28 |
+| 1100 | number-system | 26 | 0 | 0 | 26 | 26 |
+| 1101 | profit-loss | 28 | 0 | 0 | 28 | 29 |
+| **total** | **243 batches** | **32381** | **276** | **478** | **32216** | **33491** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2119,71 +2159,408 @@ Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
-| 3 | wrong_key | 1 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1054 — fill-in-the-blanks (120 q)
 Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1055 — reading-comprehension (200 q)
 Source check: 0 of 200 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 199 | None | None |
-| 2 | tautology | 163 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1056 — sentence-improvement (200 q)
 Source check: 0 of 200 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 200 | None | None |
-| 2 | tautology | 180 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1057 — sentence-rearrangement (200 q)
 Source check: 0 of 200 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 200 | None | None |
-| 2 | tautology | 200 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1058 — spelling-correction (150 q)
 Source check: 0 of 150 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 150 | None | None |
-| 2 | tautology | 150 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1059 — arithmetic-reasoning (120 q)
 Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
+| 1 | tautology | 120 | None | None |
+| 2 | serializer | 1 | None | None |
 
 ## Batch 1060 — puzzles (120 q)
 Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1061 — seating-arrangement (120 q)
 Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
+
+## Batch 1062 — statement-conclusion (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | as_tautology | 7 | None | None |
+| 2 | crosscheck_rule_c | 1 | None | None |
+| 3 | serializer | 1 | None | None |
+
+## Batch 1063 — syllogism (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | as_tautology | 100 | None | None |
+| 2 | serializer | 1 | None | None |
+
+## Batch 1064 — venn-diagrams (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | false_premise | 16 | None | None |
+| 2 | as_tautology | 14 | None | None |
+| 3 | wrong_key | 10 | None | None |
+| 4 | en_tautology | 1 | None | None |
+| 5 | serializer | 1 | None | None |
+
+## Batch 1065 — embedded-figures (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation | 120 | None | None |
+| 2 | figure_absent | 40 | None | None |
+| 3 | phantom_square_label | 40 | None | None |
+
+## Batch 1066 — figure-analogy (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | duplicate_option_text | 120 | None | None |
+| 2 | empty_option_figure | 23 | None | None |
+| 3 | missing_panels | 18 | None | None |
+| 4 | ambiguous | 8 | None | None |
+| 5 | key_contradicted | 4 | None | None |
+
+## Batch 1067 — figure-classification (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | no_shared_attribute | 91 | None | None |
+| 2 | layout | 45 | None | None |
+| 3 | duplicate_option_text | 28 | None | None |
+| 4 | key_contradicted | 8 | None | None |
+| 5 | ambiguous | 1 | None | None |
+
+## Batch 1068 — figure-matrix (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_false | 120 | None | None |
+| 2 | checker_blind_spot | 120 | None | None |
+| 3 | apex_reading | 3 | None | None |
+
+## Batch 1069 — figure-series (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | no_series | 21 | None | None |
+| 2 | duplicate_option_text | 12 | None | None |
+| 3 | no_correct_option | 8 | None | None |
+| 4 | question_mark_counted | 5 | None | None |
+
+## Batch 1070 — mirror-water-images (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation | 120 | None | None |
+| 2 | no_correct_reflection | 70 | None | None |
+| 3 | ambiguous | 9 | None | None |
+
+## Batch 1071 — paper-folding-cutting (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation | 120 | None | None |
+| 2 | impossible_hole_count | 4 | None | None |
+| 3 | degenerate_punch | 1 | None | None |
+
+## Batch 1072 — pattern-completion (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation | 120 | None | None |
+| 2 | rule_not_uniform | 1 | None | None |
+| 3 | cell_attributes | 1 | None | None |
+
+## Batch 1073 — analogy (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 100 | None | None |
+| 2 | crosscheck_phrase | 30 | None | None |
+
+## Batch 1074 — blood-relations (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 100 | None | None |
+| 2 | answer_printed_in_stem | 10 | None | None |
+| 3 | underdetermined_gender | 4 | None | None |
+
+## Batch 1075 — classification (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 100 | None | None |
+| 2 | assamese_digits | 26 | None | None |
+| 3 | two_answers_possible | 17 | None | None |
+
+## Batch 1076 — clock-calendar (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 120 | None | None |
+| 2 | answer_printed_in_stem | 1 | None | None |
+
+## Batch 1077 — coding-decoding (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 100 | None | None |
+| 2 | option_text_untreated_as_code | 20 | None | None |
+
+## Batch 1078 — direction-sense (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 100 | None | None |
+| 2 | answer_printed_in_stem | 31 | None | None |
+
+## Batch 1079 — mathematical-operations (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 120 | None | None |
+
+## Batch 1080 — number-alphabet-series (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 100 | None | None |
+
+## Batch 1081 — ranking-ordering (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 100 | None | None |
+
+## Batch 1082 — word-formation-dictionary (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 120 | None | None |
+| 2 | option_untranslated_false_positive | 16 | None | None |
+| 3 | answer_printed_in_stem | 3 | None | None |
+
+## Batch 1083 — world-physical-geography (150 q)
+Source check: 102 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_padding | 150 | None | None |
+| 2 | contradiction_between_rows | 2 | None | None |
+| 3 | overclaimed_superlative | 1 | None | None |
+| 4 | format_not_canonical | 1 | None | None |
+
+## Batch 1084 — world-political-economic-geography (150 q)
+Source check: 55 of 150 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_padding | 150 | None | None |
+| 2 | answer_printed_in_stem | 1 | None | None |
+| 3 | ambiguous_superlative | 1 | None | None |
+| 4 | format_not_canonical | 1 | None | None |
+
+## Batch 1085 — assam-culture (128 q)
+Source check: 25 of 128 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 128 | None | None |
+| 2 | answer_printed_in_stem | 3 | None | None |
+| 3 | stem_not_answered_by_key | 1 | None | None |
+
+## Batch 1086 — assam-geography (199 q)
+Source check: 32 of 199 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 199 | None | None |
+| 2 | answer_printed_in_stem | 4 | None | None |
+| 3 | cross_file_contradiction | 1 | None | None |
+| 4 | format_not_canonical | 1 | None | None |
+
+## Batch 1087 — assam-history (200 q)
+Source check: 47 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 200 | None | None |
+| 2 | stem_not_answered_by_key | 1 | None | None |
+
+## Batch 1088 — time-speed-distance (23 q)
+Source check: 0 of 23 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 23 | None | None |
+
+## Batch 1089 — current-affairs (136 q)
+Source check: 30 of 136 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 136 | None | None |
+| 2 | duplicate_pair | 2 | None | None |
+| 3 | wrong_key | 1 | None | None |
+| 4 | wrong_key | 1 | None | None |
+| 5 | unverified_key | 1 | None | None |
+| 6 | stem_not_answerable | 1 | None | None |
+| 7 | overstated_stem | 1 | None | None |
+| 8 | ambiguous_stem | 1 | None | None |
+
+## Batch 1090 — general-science-technology (200 q)
+Source check: 35 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 200 | None | None |
+| 2 | option_untranslated | 5 | None | None |
+
+## Batch 1091 — indian-history-national-movement (70 q)
+Source check: 56 of 70 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 70 | None | None |
+
+## Batch 1092 — indian-history-polity-economy (200 q)
+Source check: 99 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 200 | None | None |
+| 2 | answer_in_stem | 1 | None | None |
+
+## Batch 1093 — static-gk (191 q)
+Source check: 109 of 191 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 191 | None | None |
+
+## Batch 1094 — non-verbal-reasoning (73 q)
+Source check: 0 of 73 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_templated | 34 | None | None |
+| 2 | explanation_too_short | 2 | None | None |
+| 3 | explanation_stub | 1 | None | None |
+
+## Batch 1095 — verbal-reasoning (200 q)
+Source check: 7 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 200 | None | None |
+| 2 | answer_printed_in_stem | 10 | None | None |
+| 3 | rule_contradicts_example | 5 | None | None |
+| 4 | answer_printed_in_stem | 1 | None | None |
+
+## Batch 1096 — assam-culture (170 q)
+Source check: 55 of 170 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 170 | None | None |
+| 2 | answer_printed_in_stem | 3 | None | None |
+| 3 | question_false_as_written | 1 | None | None |
+
+## Batch 1097 — assam-geography (253 q)
+Source check: 45 of 253 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 253 | None | None |
+| 2 | answer_printed_in_stem | 6 | None | None |
+| 3 | question_not_answerable_as_written | 2 | None | None |
+| 4 | wrong_key | 1 | None | None |
+
+## Batch 1098 — average (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+
+## Batch 1099 — lcm-hcf (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+
+## Batch 1100 — number-system (26 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 26 | None | None |
+
+## Batch 1101 — profit-loss (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+| 2 | typo_in_explanation | 1 | None | None |
 
