@@ -245,7 +245,8 @@ duplicate option, language and layout defects.
 | 1093 | static-gk | 191 | 0 | 0 | 191 | 191 |
 | 1094 | non-verbal-reasoning | 73 | 0 | 0 | 1 | 36 |
 | 1095 | verbal-reasoning | 200 | 0 | 0 | 200 | 216 |
-| **total** | **237 batches** | **31848** | **275** | **478** | **31683** | **32945** |
+| 1096 | assam-culture | 170 | 0 | 0 | 170 | 174 |
+| **total** | **238 batches** | **32018** | **275** | **478** | **31853** | **33119** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2513,4 +2514,13 @@ Source check: 7 of 200 confirmed on an article.
 | 2 | answer_printed_in_stem | 10 | None | None |
 | 3 | rule_contradicts_example | 5 | None | None |
 | 4 | answer_printed_in_stem | 1 | None | None |
+
+## Batch 1096 — assam-culture (170 q)
+Source check: 70 of 170 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 170 | None | None |
+| 2 | answer_printed_in_stem | 3 | None | None |
+| 3 | question_false_as_written | 1 | None | None |
 
