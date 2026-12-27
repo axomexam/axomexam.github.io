@@ -277,7 +277,8 @@ duplicate option, language and layout defects.
 | 1125 | current-affairs | 210 | 2 | 0 | 210 | 216 |
 | 1126 | general-science | 150 | 0 | 0 | 150 | 162 |
 | 1127 | important-days-capitals-currencies | 286 | 1 | 0 | 286 | 287 |
-| **total** | **269 batches** | **34983** | **281** | **478** | **34818** | **37958** |
+| 1128 | indian-history-polity-economy | 450 | 0 | 0 | 450 | 452 |
+| **total** | **270 batches** | **35433** | **281** | **478** | **35268** | **38410** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2795,4 +2796,12 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | explanation_tautology | 286 | None | None |
 | 2 | wrong_key | 1 | None | None |
 | 3 | format | 1 | None | None |
+
+## Batch 1128 — indian-history-polity-economy (450 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 450 | None | None |
+| 2 | stem_prints_answer | 1 | None | None |
+| 3 | stem_year_vs_answer | 1 | None | None |
 
