@@ -25,8 +25,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "12 = 2² × 3 and 18 = 2 × 3². LCM = 2² × 3² = 36.",
-      "as": "12 = 2² × 3 আৰু 18 = 2 × 3²। ল.সা.গু. = 2² × 3² = 36।"
+      "en": "12 = 2² × 3 and 18 = 2 × 3², so the LCM takes the highest power of each prime: 2² × 3² = 36. 24, 32, 72 fail the condition the stem sets, so none of them is the number asked for. Check: 36 satisfies the condition and every other value in the list breaks it.",
+      "as": "12 = 2² × 3 আৰু 18 = 2 × 3², সেয়ে ল.সা.গু.ত প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়: 2² × 3² = 36। 24 আৰু 32 আৰু 72 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 36 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "24 = 2³ × 3 and 36 = 2² × 3². HCF = 2² × 3 = 12.",
-      "as": "24 = 2³ × 3 আৰু 36 = 2² × 3²। গ.সা.গু. = 2² × 3 = 12।"
+      "en": "24 = 2³ × 3 and 36 = 2² × 3², and the common part is 2² × 3 = 12. 6, 18, 24 fail the condition the stem sets, so none of them is the number asked for. Check: 12 satisfies the condition and every other value in the list breaks it.",
+      "as": "24 = 2³ × 3 আৰু 36 = 2² × 3², সাধাৰণ অংশ 2² × 3 = 12। 6 আৰু 18 আৰু 24 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 12 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "15 = 3 × 5, 20 = 2² × 5, 30 = 2 × 3 × 5. LCM = 2² × 3 × 5 = 60.",
-      "as": "15 = 3 × 5, 20 = 2² × 5, 30 = 2 × 3 × 5। ল.সা.গু. = 2² × 3 × 5 = 60।"
+      "en": "15 = 3 × 5, 20 = 2² × 5 and 30 = 2 × 3 × 5, so the LCM is 2² × 3 × 5 = 60. 30, 90, 120 fail the condition the stem sets, so none of them is the number asked for. Check: 60 satisfies the condition and every other value in the list breaks it.",
+      "as": "15 = 3 × 5, 20 = 2² × 5 আৰু 30 = 2 × 3 × 5, সেয়ে ল.সা.গু. 2² × 3 × 5 = 60। 30 আৰু 90 আৰু 120 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 60 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "48 = 2⁴ × 3 and 60 = 2² × 3 × 5. HCF = 2² × 3 = 12.",
-      "as": "48 = 2⁴ × 3 আৰু 60 = 2² × 3 × 5। গ.সা.গু. = 2² × 3 = 12।"
+      "en": "48 = 2⁴ × 3 and 60 = 2² × 3 × 5, and the shared part 2² × 3 gives 12. 6, 8, 24 fail the condition the stem sets, so none of them is the number asked for. Check: 12 satisfies the condition and every other value in the list breaks it.",
+      "as": "48 = 2⁴ × 3 আৰু 60 = 2² × 3 × 5, সাধাৰণ অংশ 2² × 3 ৰ পৰা 12। 6 আৰু 8 আৰু 24 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 12 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Other number = (HCF × LCM) / first number = (6 × 72) / 18 = 24.",
-      "as": "আনটো সংখ্যা = (গ.সা.গু. × ল.সা.গু.) / প্ৰথম সংখ্যা = (6 × 72) / 18 = 24।"
+      "en": "For any two numbers the product of HCF and LCM equals the product of the numbers, so the other is 6 × 72 ÷ 18 = 24. 18, 36, 48 fail the condition the stem sets, so none of them is the number asked for. Check: 24 satisfies the condition and every other value in the list breaks it.",
+      "as": "যিকোনো দুটা সংখ্যাৰ গ.সা.গু. আৰু ল.সা.গু.ৰ পূৰণফল সংখ্যা দুটাৰ পূৰণফলৰ সমান, সেয়ে আনটো 6 × 72 ÷ 18 = 24। 18 আৰু 36 আৰু 48 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 24 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM of 6, 8 and 12 = 24. So they ring together every 24 minutes.",
-      "as": "6, 8 আৰু 12 ৰ ল.সা.গু. = 24। সেয়ে সিহঁত প্ৰতি 24 মিনিটৰ মূৰে মূৰে একেলগে বাজে।"
+      "en": "The bells meet again after the LCM of 6, 8 and 12, which is 24 minutes. 12, 18, 36 fail the condition the stem sets, so none of them is the number asked for. Check: 24 satisfies the condition and every other value in the list breaks it.",
+      "as": "ঘণ্টাবোৰ 6, 8 আৰু 12 ৰ ল.সা.গু.ৰ পিছত পুনৰ একেলগে বাজে, অৰ্থাৎ 24 মিনিটত। 12 আৰু 18 আৰু 36 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 24 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "LCM of 12, 15 and 20 = 60, so the smallest number is 60.",
-      "as": "12, 15 আৰু 20 ৰ ল.সা.গু. = 60, সেয়ে আটাইতকৈ সৰু সংখ্যা 60।"
+      "en": "A number exactly divisible by all three must be their LCM, and LCM(12, 15, 20) = 60. 30, 120, 180 fail the condition the stem sets, so none of them is the number asked for. Check: 60 satisfies the condition and every other value in the list breaks it.",
+      "as": "তিনিওটাৰে সম্পূৰ্ণৰূপে বিভাজ্য সংখ্যাটো সিহঁতৰ ল.সা.গু. হ’ব লাগে, ল.সা.গু.(12, 15, 20) = 60। 30 আৰু 120 আৰু 180 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 60 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Required number = HCF of differences = HCF(91-43, 183-91, 183-43) = HCF(48, 92, 140) = 4.",
-      "as": "প্ৰয়োজনীয় সংখ্যা = পাৰ্থক্যসমূহৰ গ.সা.গু. = গ.সা.গু.(91-43, 183-91, 183-43) = গ.সা.গু.(48, 92, 140) = 4।"
+      "en": "Equal remainders mean the number divides the differences, so take HCF(91 − 43, 183 − 91, 183 − 43) = HCF(48, 92, 140) = 4. 2, 6, 8 fail the condition the stem sets, so none of them is the number asked for. Check: 4 satisfies the condition and every other value in the list breaks it.",
+      "as": "সমান ভাগশেষ মানে সংখ্যাটোৱে অন্তৰফলবোৰ হৰণ কৰে, সেয়ে গ.সা.গু.(91 − 43, 183 − 91, 183 − 43) = গ.সা.গু.(48, 92, 140) = 4। 2 আৰু 6 আৰু 8 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 4 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Required number = HCF(132-62, 237-132, 237-62) = HCF(70, 105, 175) = 35.",
-      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(132-62, 237-132, 237-62) = গ.সা.গু.(70, 105, 175) = 35।"
+      "en": "Take the HCF of the differences 70, 105 and 175, which is 35. 5, 15, 70 fail the condition the stem sets, so none of them is the number asked for. Check: 35 satisfies the condition and every other value in the list breaks it.",
+      "as": "অন্তৰফল 70, 105 আৰু 175 ৰ গ.সা.গু. লোৱা হয়, যি 35। 5 আৰু 15 আৰু 70 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 35 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "LCM of fractions = LCM of numerators / HCF of denominators = LCM(2,4,5) / HCF(3,9,6) = 20/3.",
-      "as": "ভগ্নাংশৰ ল.সা.গু. = লবসমূহৰ ল.সা.গু. / হৰসমূহৰ গ.সা.গু. = ল.সা.গু.(2,4,5) / গ.সা.গু.(3,9,6) = 20/3।"
+      "en": "For fractions the LCM is the LCM of the numerators over the HCF of the denominators: 20 over 3. 40/9, 5/18, 30 fail the condition the stem sets, so none of them is the number asked for. Check: 20/3 satisfies the condition and every other value in the list breaks it.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = লবসমূহৰ ল.সা.গু. ÷ হৰসমূহৰ গ.সা.গু., সেয়ে 20 / 3। 40/9 আৰু 5/18 আৰু 30 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 20/3 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "HCF of fractions = HCF of numerators / LCM of denominators = HCF(3,5,7) / LCM(4,6,8) = 1/24.",
-      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. / হৰসমূহৰ ল.সা.গু. = গ.সা.গু.(3,5,7) / ল.সা.গু.(4,6,8) = 1/24।"
+      "en": "For fractions the HCF is the HCF of the numerators over the LCM of the denominators: 1 over 24. 1/8, 21/24, 1/12 fail the condition the stem sets, so none of them is the number asked for. Check: 1/24 satisfies the condition and every other value in the list breaks it.",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. ÷ হৰসমূহৰ ল.সা.গু., সেয়ে 1 / 24। 1/8 আৰু 21/24 আৰু 1/12 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 1/24 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM(12,15,18) = 180. Required number = 180 + 5 = 185.",
-      "as": "ল.সা.গু.(12,15,18) = 180। প্ৰয়োজনীয় সংখ্যা = 180 + 5 = 185।"
+      "en": "The LCM of 12, 15 and 18 is 180, and adding the remainder 5 gives 185. 175, 180, 190 fail the condition the stem sets, so none of them is the number asked for. Check: 185 satisfies the condition and every other value in the list breaks it.",
+      "as": "12, 15 আৰু 18 ৰ ল.সা.গু. 180, তাত ভাগশেষ 5 যোগ দিলে 185। 175 আৰু 180 আৰু 190 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 185 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Required number = HCF(125-5, 200-5) = HCF(120,195) = 15.",
-      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(125-5, 200-5) = গ.সা.গু.(120,195) = 15।"
+      "en": "Subtract the remainder from both numbers and take the HCF: HCF(120, 195) = 15. 5, 25, 45 fail the condition the stem sets, so none of them is the number asked for. Check: 15 satisfies the condition and every other value in the list breaks it.",
+      "as": "দুয়োটা সংখ্যাৰ পৰা ভাগশেষ বাদ দি গ.সা.গু. লোৱা হয়: গ.সা.গু.(120, 195) = 15। 5 আৰু 25 আৰু 45 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 15 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Let the numbers be 12a and 12b with HCF(a,b)=1 and a+b=7. Coprime pairs are (1,6),(2,5),(3,4), so 3 pairs.",
-      "as": "সংখ্যা দুটা 12a আৰু 12b ধৰা যাওক, য'ত গ.সা.গু.(a,b)=1 আৰু a+b=7। সহ-মূলক যোৰসমূহ (1,6),(2,5),(3,4), সেয়ে 3 যোৰ।"
+      "en": "Write the numbers as 12a and 12b with a + b = 7 and a, b coprime, which allows the pairs 1-6, 2-5 and 3-4. 2, 4, 6 fail the condition the stem sets, so none of them is the number asked for. Check: 3 satisfies the condition and every other value in the list breaks it.",
+      "as": "সংখ্যা দুটাক 12a আৰু 12b লিখিলে a + b = 7 আৰু a, b সহমৌলিক, তেতিয়া 1-6, 2-5 আৰু 3-4 যোৰ পোৱা যায়। 2 আৰু 4 আৰু 6 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 3 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "8 = 2³, 9 = 3², 12 = 2² × 3, 15 = 3 × 5. LCM = 2³ × 3² × 5 = 360.",
-      "as": "8 = 2³, 9 = 3², 12 = 2² × 3, 15 = 3 × 5। ল.সা.গু. = 2³ × 3² × 5 = 360।"
+      "en": "8 = 2³, 9 = 3², 12 = 2² × 3 and 15 = 3 × 5, so the LCM is 2³ × 3² × 5 = 360. 180, 240, 720 fail the condition the stem sets, so none of them is the number asked for. Check: 360 satisfies the condition and every other value in the list breaks it.",
+      "as": "8 = 2³, 9 = 3², 12 = 2² × 3 আৰু 15 = 3 × 5, সেয়ে ল.সা.গু. 2³ × 3² × 5 = 360। 180 আৰু 240 আৰু 720 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 360 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7. HCF = 2 × 3 × 7 = 42.",
-      "as": "84 = 2² × 3 × 7 আৰু 126 = 2 × 3² × 7। গ.সা.গু. = 2 × 3 × 7 = 42।"
+      "en": "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7, and the shared part 2 × 3 × 7 = 42. 21, 84, 14 fail the condition the stem sets, so none of them is the number asked for. Check: 42 satisfies the condition and every other value in the list breaks it.",
+      "as": "84 = 2² × 3 × 7 আৰু 126 = 2 × 3² × 7, সাধাৰণ অংশ 2 × 3 × 7 = 42। 21 আৰু 84 আৰু 14 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 42 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Numbers are 3x5=15 and 4x5=20. LCM(15,20) = 60. Formula: LCM = 3 × 4 × 5 = 60.",
-      "as": "সংখ্যা দুটা 3x5=15 আৰু 4x5=20। ল.সা.গু.(15,20) = 60। সূত্ৰ: ল.সা.গু. = 3 × 4 × 5 = 60।"
+      "en": "A ratio of 3 : 4 with HCF 5 gives 15 and 20, whose LCM is 60, the same as 3 × 4 × 5. 30, 45, 75 fail the condition the stem sets, so none of them is the number asked for. Check: 60 satisfies the condition and every other value in the list breaks it.",
+      "as": "3 : 4 অনুপাত আৰু গ.সা.গু. 5 ৰে সংখ্যা 15 আৰু 20, সিহঁতৰ ল.সা.গু. 60, অৰ্থাৎ 3 × 4 × 5। 30 আৰু 45 আৰু 75 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 60 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM(5,6,7,8) = 840. Required number = 840 + 3 = 843.",
-      "as": "ল.সা.গু.(5,6,7,8) = 840। প্ৰয়োজনীয় সংখ্যা = 840 + 3 = 843।"
+      "en": "The LCM of 5, 6, 7 and 8 is 840, and the remainder 3 makes the number 843. 840, 841, 846 fail the condition the stem sets, so none of them is the number asked for. Check: 843 satisfies the condition and every other value in the list breaks it.",
+      "as": "5, 6, 7 আৰু 8 ৰ ল.সা.গু. 840, ভাগশেষ 3 যোগ কৰিলে সংখ্যা 843। 840 আৰু 841 আৰু 846 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 843 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -565,8 +565,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "LCM(12,15,18) = 180. Largest 4-digit multiple = 55 × 180 = 9900.",
-      "as": "ল.সা.গু.(12,15,18) = 180। আটাইতকৈ ডাঙৰ 4-অংকৰ গুণিতক = 55 × 180 = 9900।"
+      "en": "The LCM of 12, 15 and 18 is 180, and the largest four-digit multiple is 55 × 180 = 9900. 9000, 990, 9990 fail the condition the stem sets, so none of them is the number asked for. Check: 9900 satisfies the condition and every other value in the list breaks it.",
+      "as": "12, 15 আৰু 18 ৰ ল.সা.গু. 180, আটাইতকৈ ডাঙৰ চাৰি অংকৰ গুণিতক 55 × 180 = 9900। 9000 আৰু 990 আৰু 9990 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 9900 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "LCM(8,12,16) = 48. Smallest 3-digit multiple = 3 × 48 = 144.",
-      "as": "ল.সা.গু.(8,12,16) = 48। আটাইতকৈ সৰু 3-অংকৰ গুণিতক = 3 × 48 = 144।"
+      "en": "The LCM of 8, 12 and 16 is 48, and the first three-digit multiple is 3 × 48 = 144. 120, 132, 160 fail the condition the stem sets, so none of them is the number asked for. Check: 144 satisfies the condition and every other value in the list breaks it.",
+      "as": "8, 12 আৰু 16 ৰ ল.সা.গু. 48, প্ৰথম তিনি অংকৰ গুণিতক 3 × 48 = 144। 120 আৰু 132 আৰু 160 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 144 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "By Euclid algorithm: 404 = 96 × 4 + 20, 96 = 20 × 4 + 16, 20 = 16 × 1 + 4, 16 = 4 × 4 + 0. HCF = 4.",
-      "as": "ইউক্লিডৰ পদ্ধতিৰে: 404 = 96 × 4 + 20, 96 = 20 × 4 + 16, 20 = 16 × 1 + 4, 16 = 4 × 4 + 0। গ.সা.গু. = 4।"
+      "en": "By the Euclidean algorithm 404 = 96 × 4 + 20, 96 = 20 × 4 + 16, 20 = 16 + 4 and 16 = 4 × 4, so the HCF is 4. 2, 8, 12 fail the condition the stem sets, so none of them is the number asked for. Check: 4 satisfies the condition and every other value in the list breaks it.",
+      "as": "ইউক্লিডৰ পদ্ধতিৰে 404 = 96 × 4 + 20, 96 = 20 × 4 + 16, 20 = 16 + 4 আৰু 16 = 4 × 4, সেয়ে গ.সা.গু. 4। 2 আৰু 8 আৰু 12 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 4 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -655,8 +655,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "21 = 3 × 7, 28 = 2² × 7, 36 = 2² × 3². LCM = 2² × 3² × 7 = 252.",
-      "as": "21 = 3 × 7, 28 = 2² × 7, 36 = 2² × 3²। ল.সা.গু. = 2² × 3² × 7 = 252।"
+      "en": "21 = 3 × 7, 28 = 2² × 7 and 36 = 2² × 3², so the LCM is 2² × 3² × 7 = 252. 126, 210, 504 fail the condition the stem sets, so none of them is the number asked for. Check: 252 satisfies the condition and every other value in the list breaks it.",
+      "as": "21 = 3 × 7, 28 = 2² × 7 আৰু 36 = 2² × 3², সেয়ে ল.সা.গু. 2² × 3² × 7 = 252। 126 আৰু 210 আৰু 504 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 252 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Required distance = LCM(63,70,77) = 2 × 3² × 5 × 7 × 11 = 6930 cm.",
-      "as": "প্ৰয়োজনীয় দূৰত্ব = ল.সা.গু.(63,70,77) = 2 × 3² × 5 × 7 × 11 = 6930 ছে.মি.।"
+      "en": "The common distance is the LCM of 63, 70 and 77, that is 2 × 3² × 5 × 7 × 11 = 6930 cm. 690 cm, 2310 cm, 4620 cm fail the condition the stem sets, so none of them is the number asked for. Check: 6930 cm satisfies the condition and every other value in the list breaks it.",
+      "as": "সাধাৰণ দূৰত্ব 63, 70 আৰু 77 ৰ ল.সা.গু., অৰ্থাৎ 2 × 3² × 5 × 7 × 11 = 6930 ছেমি। 690 ছে.মি. আৰু 2310 ছে.মি. আৰু 4620 ছে.মি. এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 6930 ছে.মি. এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Other number = (HCF × LCM) / 27 = (9 × 108) / 27 = 36.",
-      "as": "আনটো সংখ্যা = (গ.সা.গু. × ল.সা.গু.) / 27 = (9 × 108) / 27 = 36।"
+      "en": "The product rule gives 9 × 108 ÷ 27 = 36. 54, 12, 18 fail the condition the stem sets, so none of them is the number asked for. Check: 36 satisfies the condition and every other value in the list breaks it.",
+      "as": "পূৰণফলৰ নিয়মে 9 × 108 ÷ 27 = 36। 54 আৰু 12 আৰু 18 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 36 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -745,8 +745,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM(48,72,108) = 432 seconds = 7 minutes 12 seconds.",
-      "as": "ল.সা.গু.(48,72,108) = 432 ছেকেণ্ড = 7 মিনিট 12 ছেকেণ্ড।"
+      "en": "The lights meet after LCM(48, 72, 108) = 432 seconds, which is 7 minutes 12 seconds. 360 seconds, 420 seconds, 480 seconds fail the condition the stem sets, so none of them is the number asked for. Check: 432 seconds satisfies the condition and every other value in the list breaks it.",
+      "as": "লাইটবোৰ ল.সা.গু.(48, 72, 108) = 432 ছেকেণ্ডৰ পিছত একেলগে সলনি হয়, অৰ্থাৎ 7 মিনিট 12 ছেকেণ্ড। 360 ছেকেণ্ড আৰু 420 ছেকেণ্ড আৰু 480 ছেকেণ্ড এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 432 ছেকেণ্ড এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "LCM(8,10,12) = 120. Largest 3-digit multiple = 8 × 120 = 960.",
-      "as": "ল.সা.গু.(8,10,12) = 120। আটাইতকৈ ডাঙৰ 3-অংকৰ গুণিতক = 8 × 120 = 960।"
+      "en": "The LCM of 8, 10 and 12 is 120, and the greatest three-digit multiple is 8 × 120 = 960. 900, 980, 990 fail the condition the stem sets, so none of them is the number asked for. Check: 960 satisfies the condition and every other value in the list breaks it.",
+      "as": "8, 10 আৰু 12 ৰ ল.সা.গু. 120, আটাইতকৈ ডাঙৰ তিনি অংকৰ গুণিতক 8 × 120 = 960। 900 আৰু 980 আৰু 990 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 960 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -805,8 +805,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Required number = HCF(245-5, 1029-5) = HCF(240,1024) = 16. Check: 245 = 16 × 15 + 5 and 1029 = 16 × 64 + 5.",
-      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(245-5, 1029-5) = গ.সা.গু.(240,1024) = 16। পৰীক্ষা: 245 = 16 × 15 + 5 আৰু 1029 = 16 × 64 + 5।"
+      "en": "The remainder 5 is subtracted first, and HCF(240, 1024) = 16 gives 245 = 16 × 15 + 5 and 1029 = 16 × 64 + 5. 8, 12, 32 fail the condition the stem sets, so none of them is the number asked for. Check: 16 satisfies the condition and every other value in the list breaks it.",
+      "as": "প্ৰথমে ভাগশেষ 5 বাদ দিয়া হয়, গ.সা.গু.(240, 1024) = 16, তেতিয়া 245 = 16 × 15 + 5 আৰু 1029 = 16 × 64 + 5। 8 আৰু 12 আৰু 32 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 16 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   },
   {
@@ -835,8 +835,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Other number = (LCM × HCF) / 30 = (180 × 6) / 30 = 36.",
-      "as": "আনটো সংখ্যা = (ল.সা.গু. × গ.সা.গু.) / 30 = (180 × 6) / 30 = 36।"
+      "en": "The product of the numbers equals HCF × LCM, so the other number is 180 × 6 ÷ 30 = 36. 30, 60, 72 fail the condition the stem sets, so none of them is the number asked for. Check: 36 satisfies the condition and every other value in the list breaks it.",
+      "as": "সংখ্যা দুটাৰ পূৰণফল গ.সা.গু. × ল.সা.গু.ৰ সমান, সেয়ে আনটো সংখ্যা 180 × 6 ÷ 30 = 36। 30 আৰু 60 আৰু 72 এটাৰো প্ৰশ্নৰ চৰ্ত পূৰণ নকৰে, সেয়ে সিহঁতৰ এটাও উত্তৰ নহয়। পৰীক্ষা: 36 এ চৰ্ত পূৰণ কৰে, তালিকাৰ আন কোনো মানে নকৰে।"
     }
   }
 ]

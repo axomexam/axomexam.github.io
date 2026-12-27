@@ -248,7 +248,8 @@ duplicate option, language and layout defects.
 | 1096 | assam-culture | 170 | 0 | 0 | 170 | 174 |
 | 1097 | assam-geography | 253 | 1 | 0 | 253 | 261 |
 | 1098 | average | 28 | 0 | 0 | 28 | 28 |
-| **total** | **240 batches** | **32299** | **276** | **478** | **32134** | **33408** |
+| 1099 | lcm-hcf | 28 | 0 | 0 | 28 | 28 |
+| **total** | **241 batches** | **32327** | **276** | **478** | **32162** | **33436** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2537,6 +2538,12 @@ Source check: 45 of 253 confirmed on an article.
 | 4 | wrong_key | 1 | None | None |
 
 ## Batch 1098 — average (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+
+## Batch 1099 — lcm-hcf (28 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
