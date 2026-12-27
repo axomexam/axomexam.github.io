@@ -103,8 +103,11 @@ def check_file(path):
             out.append(('A', i, f'answer text is printed in the stem: {a}'))
         # Only a four-digit year in the answer is compared: "500 and 1000 rupee notes" is a correct answer to a stem
         # that mentions 2016, and the digits there are a denomination, not a year.
+        # In a rupees sum a four-digit amount reads as a year to the pattern ("Rs 1800 sold at 10% profit" answers
+        # 1980), so a stem that prices things in rupees is not compared as a year at all.
+        money = bool(re.search(r'\bRs\b', s))
         sy, ay = set(YEAR.findall(s)), {y for y in YEAR.findall(str(a)) if 1900 <= int(y) <= 2100}
-        if sy and ay and not (sy & ay) and 'trap' not in s.lower():
+        if sy and ay and not (sy & ay) and not money and 'trap' not in s.lower():
             out.append(('C', i, f'stem says {sorted(sy)} but answer says {sorted(ay)}: {a}'))
         # Options are compared case-sensitively: in punctuation and capitalisation
         # questions the case is the point, so folding it creates false duplicates.
