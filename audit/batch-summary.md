@@ -287,7 +287,8 @@ duplicate option, language and layout defects.
 | 1135 | paper-folding-cutting | 54 | 0 | 0 | 54 | 7 |
 | 1136 | pattern-completion | 45 | 0 | 0 | 8 | 3 |
 | 1137 | analogy | 70 | 0 | 0 | 70 | 9 |
-| **total** | **279 batches** | **36007** | **289** | **478** | **35769** | **38633** |
+| 1138 | blood-relations | 65 | 0 | 0 | 65 | 13 |
+| **total** | **280 batches** | **36072** | **289** | **478** | **35834** | **38646** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2886,5 +2887,13 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | second_correct_option | 7 | None | None |
 | 2 | assamese_stem_missing | 1 | None | None |
+| 3 | explanation_tautology | 1 | None | None |
+
+## Batch 1138 — blood-relations (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | answer_printed_in_stem | 11 | None | None |
+| 2 | unsound_statement | 1 | None | None |
 | 3 | explanation_tautology | 1 | None | None |
 
