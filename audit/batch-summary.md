@@ -209,7 +209,8 @@ duplicate option, language and layout defects.
 | 1057 | sentence-rearrangement | 200 | 0 | 0 | 200 | 400 |
 | 1058 | spelling-correction | 150 | 0 | 0 | 150 | 300 |
 | 1059 | arithmetic-reasoning | 120 | 0 | 0 | 120 | 240 |
-| **total** | **201 batches** | **27348** | **264** | **478** | **27255** | **30400** |
+| 1060 | puzzles | 120 | 0 | 0 | 120 | 240 |
+| **total** | **202 batches** | **27468** | **264** | **478** | **27375** | **30640** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2162,6 +2163,14 @@ Source check: 0 of 150 confirmed on an article.
 | 2 | tautology | 150 | None | None |
 
 ## Batch 1059 — arithmetic-reasoning (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 120 | None | None |
+| 2 | tautology | 120 | None | None |
+
+## Batch 1060 — puzzles (120 q)
 Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
