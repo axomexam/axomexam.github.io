@@ -291,7 +291,8 @@ duplicate option, language and layout defects.
 | 1139 | clock-calendar | 92 | 0 | 0 | 92 | 3 |
 | 1140 | coding-decoding | 73 | 1 | 0 | 1 | 6 |
 | 1141 | direction-distance | 65 | 0 | 0 | 65 | 10 |
-| **total** | **283 batches** | **36302** | **290** | **478** | **35992** | **38665** |
+| 1142 | mathematical-operations | 62 | 0 | 0 | 62 | 1 |
+| **total** | **284 batches** | **36364** | **290** | **478** | **36054** | **38666** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2922,4 +2923,10 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | answer_printed_in_stem | 9 | None | None |
 | 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1142 — mathematical-operations (62 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 1 | None | None |
 

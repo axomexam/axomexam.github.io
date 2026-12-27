@@ -1,0 +1,62 @@
+{
+ "batch": 1142,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/mathematical-operations/question-001.json",
+ "date": "2026-12-27",
+ "questions": 62,
+ "explanation_rewrites": 62,
+ "wrong_keys": [],
+ "subject": "Mathematical operations: swap the signs once, then obey BODMAS.",
+ "key_check": "audit/ops1142.py reads the swap from the stem, applies it once and left to right (so a swapped sign is never swapped twice), and evaluates the new line by BODMAS with exact fractions; the six missing-number rows are solved for the box; the Simplify rows are plain BODMAS. All 62 rows were recognised and all 62 keys matched, so **no key was wrong**.",
+ "structural_fixes": [],
+ "facts_needing_care": [
+  {
+   "row": 5,
+   "note": "6 / 2 * 4 - 3 + 1 with all four signs swapped reads 6 - 2 + 4 * 3 / 1 = 16; the multiplication and division must be done before the subtraction"
+  },
+  {
+   "row": 22,
+   "note": "8 + 2 - 4 * 2 / 2 reads 8 * 2 / 4 - 2 + 2 = 4"
+  },
+  {
+   "row": 54,
+   "note": "20 / 5 * 3 - 2 reads 20 * 5 - 3 + 2 = 99; the answer is large because the division becomes a multiplication"
+  },
+  {
+   "row": 44,
+   "note": "6 + 4 * 2 - ? = 10 leaves 14 - ? = 10, so the box is 4"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 62/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A16 B16 C15 D15",
+  "no_removal": "PASS 62->62, 248->248",
+  "verified_coverage": "PASS 62/62",
+  "digits": "PASS",
+  "scan_quality": "PASS 62 rows",
+  "solver": "PASS 62/62 recomputed, 0 mismatches"
+ },
+ "summary": {
+  "scanned": 62,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 62,
+  "already_correct": 62,
+  "removed": 0,
+  "positions": "PASS - A16 B16 C15 D15",
+  "removal": "62->62 questions, 248->248 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": "62 rows",
+   "detail": "every explanation only named the answer; each now shows the swap, the new line, every BODMAS step, and rejects the three wrong values with the error that would produce them"
+  }
+ ],
+ "notes": "No wrong key and no leak in this bank. The only defect was that all 62 explanations were one-line stubs, so the working was written from the solver output.",
+ "final_state": "62 rows, each recomputed with the swap applied once and BODMAS obeyed, with the step-by-step working and the three rejected values explained in both languages.",
+ "repairs": {
+  "sources": "audit/ops1142.py (solver), audit/write1142.py (working text), audit/close_1142.py (sheet)"
+ }
+}
