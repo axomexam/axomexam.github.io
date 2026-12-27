@@ -27,7 +27,10 @@ def bucket(kind):
 
 
 def rows_of(defect):
-    return int(defect.get('rows') or 1)
+    rows = defect.get('rows')
+    if isinstance(rows, list):
+        return len(rows) or 1
+    return int(rows or 1)
 
 
 def collect():

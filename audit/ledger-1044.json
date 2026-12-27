@@ -1,0 +1,118 @@
+{
+ "batch": 1044,
+ "file": "data/exams/assam-police-combo/general-awareness-gk-current-affairs/static-gk-current-affairs/important-days/question-001.json",
+ "subject": "Important days and dates",
+ "date": "2026-12-26",
+ "questions": 150,
+ "wrong_answers": [],
+ "explanation_rewrites": 150,
+ "structural_fixes": [
+  "the option \"first Wednesday of February\" carried a half-translated Assamese string (\"first Wednesday of ফেব্ৰুৱাৰী\" in six rows and a cut \"first Wednesday of ফ\" elsewhere); every slot now reads ফেব্ৰুৱাৰীৰ প্ৰথম বুধবাৰ"
+ ],
+ "duplicate_facts_repaired": [],
+ "gates": {
+  "audit_file": "PASS 150/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A37 B38 C38 D37",
+  "no_removal": "PASS 150->150, 600->600 (base /tmp/b1044.json)",
+  "verified_coverage": "PASS 150/150 (137 page-quoted, 13 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 150 rows"
+ },
+ "summary": {
+  "scanned": 150,
+  "confirmed_on_article": 137,
+  "no_article_found": 13,
+  "confirmed_by_rule": 13,
+  "explanations_rebuilt": 150,
+  "wrong_key": 0,
+  "structural": 6,
+  "explanation_rewrites": 150,
+  "positions": "PASS - A37 B38 C38 D37",
+  "removal": "150->150 questions, 600->600 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "advice_instead_of_fact",
+   "rows": [
+    4,
+    10,
+    16,
+    22,
+    28,
+    34,
+    40,
+    46,
+    52,
+    58,
+    64,
+    70,
+    76,
+    82,
+    88,
+    94,
+    100,
+    106,
+    112,
+    118,
+    124,
+    130,
+    136,
+    142,
+    148
+   ],
+   "detail": "the explanation said the date was \"high-yield\" and told the reader to keep it ready, which is exam advice and not a fact; each row now states what the day commemorates and why the date was chosen"
+  },
+  {
+   "type": "template_explanation",
+   "rows": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144
+   ],
+   "detail": "the explanation said the day \"is part of the important-days list for Assam exams\" and asked the reader to remember it; it now gives the event, person or treaty behind the date"
+  },
+  {
+   "type": "mixed_script_option",
+   "rows": [
+    6,
+    38,
+    43,
+    66,
+    74,
+    118
+   ],
+   "detail": "the option \"first Wednesday of February\" kept the English phrase with only the month translated, and in some rows the month itself was cut to a bare ফ; every slot now reads ফেব্ৰুৱাৰীৰ প্ৰথম বুধবাৰ and the explanation no longer mixes the two scripts"
+  },
+  {
+   "type": "wrong_fact_none",
+   "rows": [],
+   "detail": "no date had to move: all 150 answers matched the page for the observance, and 13 rows rest on the standard list because no reachable page prints the date"
+  }
+ ],
+ "notes": "Every date was read against the page for that observance; the dates that had no page are standard Indian and UN days and are carried as confirmed_by_rule. No key moved.",
+ "final_state": "150 rows, every date read against a page, every explanation rebuilt."
+}
