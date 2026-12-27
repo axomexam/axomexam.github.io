@@ -281,7 +281,8 @@ duplicate option, language and layout defects.
 | 1129 | sports-awards | 165 | 2 | 0 | 165 | 175 |
 | 1130 | embedded-figures | 46 | 0 | 0 | 46 | 1 |
 | 1131 | figure-analogy | 49 | 6 | 0 | 49 | 6 |
-| **total** | **273 batches** | **35693** | **289** | **478** | **35528** | **38592** |
+| 1132 | figure-classification | 45 | 0 | 0 | 45 | 14 |
+| **total** | **274 batches** | **35738** | **289** | **478** | **35573** | **38606** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2832,4 +2833,14 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | wrong_key | 6 | None | None |
 | 3 | missing_third_box | 5 | None | None |
 | 4 | empty_first_box | 1 | None | None |
+
+## Batch 1132 — figure-classification (45 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 45 | None | None |
+| 2 | duplicate_row | 6 | None | None |
+| 3 | two_answers | 5 | None | None |
+| 4 | missing_figure | 2 | None | None |
+| 5 | duplicate_option | 1 | None | None |
 

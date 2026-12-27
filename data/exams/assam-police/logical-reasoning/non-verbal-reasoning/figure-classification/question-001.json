@@ -5,7 +5,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"105.0,60.0 41.0,24.0 41.0,96.0\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"175.0,20.0 139.0,84.0 211.0,84.0\" fill=\"#334155\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"285.0,100.0 249.0,36.0 321.0,36.0\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"395.0,20.0 359.0,84.0 431.0,84.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text><polygon points=\"105.0,60.0 41.0,24.0 41.0,96.0\" fill=\"#334155\"/><polygon points=\"215.0,60.0 151.0,24.0 151.0,96.0\" fill=\"#334155\"/><polygon points=\"325.0,60.0 261.0,24.0 261.0,96.0\" fill=\"#334155\"/><polygon points=\"395.0,20.0 359.0,84.0 431.0,84.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -26,8 +26,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are filled, while figure D is empty.",
-      "as": "ABC চিত্ৰবোৰ ভৰা, কিন্তু D চিত্ৰখন ৰিক্ত।"
+      "en": "In this row the three figures A, B and C share one property: they are all filled; figure D is the one that breaks it, because it is an empty outline. Measured on the drawing, it spans 72 by 64 and has 3 corners. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো ভৰা; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া কেৱল ৰেখাৰ পৰিধি। জুখি চালে ইয়াৰ জোখ 72 গুণ 64 আৰু 3 টা কোণ। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -48,17 +48,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"37.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"40.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are empty circles, while figure B is a filled circle.",
-      "as": "ACD চিত্ৰবোৰ ৰিক্ত বৃত্ত, কিন্তু B চিত্ৰখন ভৰা বৃত্ত।"
+      "en": "In this row the three figures A, C and D share one property: they are all empty outlines; figure B is the one that breaks it, because it is a filled figure. Measured on the drawing, it spans 68 by 68 and has no corner. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো কেৱল ৰেখাৰ পৰিধি; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া ভৰা চিত্ৰ। জুখি চালে ইয়াৰ জোখ 68 গুণ 68 আৰু কোণ নাই। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -79,17 +79,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"57.0\" height=\"57.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"60.0\" height=\"60.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are filled squares, while figure A is an empty square.",
-      "as": "BCD চিত্ৰবোৰ ভৰা বৰ্গ, কিন্তু A চিত্ৰখন ৰিক্ত বৰ্গ।"
+      "en": "In this row the three figures B, C and D share one property: they are all filled; figure A is the one that breaks it, because it is an empty outline. Measured on the drawing, it spans 54 by 54 and has 4 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো ভৰা; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া কেৱল ৰেখাৰ পৰিধি। জুখি চালে ইয়াৰ জোখ 54 গুণ 54 আৰু 4 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -106,7 +106,7 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"37.0\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
@@ -114,13 +114,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"40.0\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are circles (curved), while figure C is a square (straight sides).",
-      "as": "ABD চিত্ৰবোৰ বৃত্ত (বক্ৰ), কিন্তু C চিত্ৰখন বৰ্গ (সৰল বাহু)।"
+      "en": "In this row the three figures A, B and D share one property: they are all about 68 long; figure C is the one that breaks it, because it is the one about 54 long. Measured on the drawing, it spans 54 by 54 and has 4 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 68; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 54। জুখি চালে ইয়াৰ জোখ 54 গুণ 54 আৰু 4 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -137,11 +137,11 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"57.0\" height=\"57.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"60.0\" height=\"60.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
@@ -150,8 +150,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are squares, while figure D is a circle.",
-      "as": "ABC চিত্ৰবোৰ বৰ্গ, কিন্তু D চিত্ৰখন বৃত্ত।"
+      "en": "In this row the three figures A, B and C share one property: they are all about 54 long; figure D is the one that breaks it, because it is the one about 68 long. Measured on the drawing, it spans 68 by 68 and has no corner. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 54; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 68। জুখি চালে ইয়াৰ জোখ 68 গুণ 68 আৰু কোণ নাই। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -181,8 +181,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are triangles, while figure B is a pentagon.",
-      "as": "ACD চিত্ৰবোৰ ত্ৰিভুজ, কিন্তু B চিত্ৰখন পঞ্চভুজ।"
+      "en": "In this row the three figures A, C and D share one property: they are all with three sides; figure B is the one that breaks it, because it is the one with five sides. Measured on the drawing, it spans 68 by 65 and has 5 corners. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো তিনি বাহুৰ; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া পাঁচ বাহুৰ। জুখি চালে ইয়াৰ জোখ 68 গুণ 65 আৰু 5 টা কোণ। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -203,17 +203,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,14.0 84.2,38.9 71.2,79.1 28.8,79.1 15.8,38.9\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"82.1,33.7 75.4,75.4 33.7,82.1 14.4,44.3 44.4,14.5\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,14.0 84.2,38.9 71.2,79.1 28.8,79.1 15.8,38.9\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"83.6,37.1 72.6,78.0 30.4,80.2 15.2,40.6 48.1,14.1\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are pentagons (5 sides), while figure A is a hexagon (6 sides).",
-      "as": "BCD চিত্ৰবোৰ পঞ্চভুজ (5 বাহু), কিন্তু A চিত্ৰখন ষড়ভুজ (6 বাহু)।"
+      "en": "In this row the three figures B, C and D share one property: they are all with five sides; figure A is the one that breaks it, because it is the one with six sides. Measured on the drawing, it spans 62 by 72 and has 6 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো পাঁচ বাহুৰ; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া ছয় বাহুৰ। জুখি চালে ইয়াৰ জোখ 62 গুণ 72 আৰু 6 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -230,7 +230,7 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"57.0\" height=\"57.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
@@ -238,13 +238,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"60.0\" height=\"60.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are quadrilaterals, while figure C is a triangle.",
-      "as": "ABD চিত্ৰবোৰ চতুৰ্ভুজ, কিন্তু C চিত্ৰখন ত্ৰিভুজ।"
+      "en": "In this row the three figures A, B and D share one property: they are all with four sides; figure C is the one that breaks it, because it is the one with three sides. Measured on the drawing, it spans 72 by 64 and has 3 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো চাৰি বাহুৰ; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া তিনি বাহুৰ। জুখি চালে ইয়াৰ জোখ 72 গুণ 64 আৰু 3 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -265,17 +265,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,14.0 81.2,32.0 81.2,68.0 50.0,86.0 18.8,68.0 18.8,32.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"86.0,48.1 69.6,80.2 33.7,82.1 14.0,51.9 30.4,19.8 66.3,17.9\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,14.0 81.2,32.0 81.2,68.0 50.0,86.0 18.8,68.0 18.8,32.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"86.0,51.9 66.3,82.1 30.4,80.2 14.0,48.1 33.7,17.9 69.6,19.8\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are hexagons, while figure B is a pentagon.",
-      "as": "ACD চিত্ৰবোৰ ষড়ভুজ, কিন্তু B চিত্ৰখন পঞ্চভুজ।"
+      "en": "In this row the three figures A, C and D share one property: they are all with six sides; figure B is the one that breaks it, because it is the one with five sides. Measured on the drawing, it spans 68 by 65 and has 5 corners. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো ছয় বাহুৰ; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া পাঁচ বাহুৰ। জুখি চালে ইয়াৰ জোখ 68 গুণ 65 আৰু 5 টা কোণ। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -305,8 +305,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are polygons with an even number of sides, while figure C is a triangle (odd number of sides).",
-      "as": "ABD চিত্ৰবোৰ যুগ্ম সংখ্যক বাহুৰ বহুভুজ, কিন্তু C চিত্ৰখন ত্ৰিভুজ (অযুগ্ম সংখ্যক বাহু)।"
+      "en": "In this row the three figures A, B and D share one property: they are all with an even number of sides; figure C is the one that breaks it, because it is the one with an odd number of sides. Measured on the drawing, it spans 62 by 54 and has 3 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো যুগ্ম সংখ্যক বাহুৰ; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া অযুগ্ম সংখ্যক বাহুৰ। জুখি চালে ইয়াৰ জোখ 62 গুণ 54 আৰু 3 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -336,8 +336,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are polygons with an odd number of sides, while figure A is a square (even number of sides).",
-      "as": "BCD চিত্ৰবোৰ অযুগ্ম সংখ্যক বাহুৰ বহুভুজ, কিন্তু A চিত্ৰখন বৰ্গ (যুগ্ম সংখ্যক বাহু)।"
+      "en": "In this row the three figures B, C and D share one property: they are all with an odd number of sides; figure A is the one that breaks it, because it is the one with an even number of sides. Measured on the drawing, it spans 72 by 72 and has 4 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো অযুগ্ম সংখ্যক বাহুৰ; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া যুগ্ম সংখ্যক বাহুৰ। জুখি চালে ইয়াৰ জোখ 72 গুণ 72 আৰু 4 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -367,8 +367,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are figures with a dot inside, while figure D is a figure without a dot.",
-      "as": "ABC চিত্ৰবোৰ ভিতৰত বিন্দু থকা চিত্ৰ, কিন্তু D চিত্ৰখন বিন্দু নথকা চিত্ৰ।"
+      "en": "In this row the three figures A, B and C share one property: they are all with one dots; figure D is the one that breaks it, because it is the one with 0 dots. Measured on the drawing, it spans 68 by 68 and has no corner. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো এক টা বিন্দুৰ; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া 0 টা বিন্দুৰ। জুখি চালে ইয়াৰ জোখ 68 গুণ 68 আৰু কোণ নাই। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -398,8 +398,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are figures without a dot inside, while figure B is a figure with a dot inside.",
-      "as": "ACD চিত্ৰবোৰ বিন্দু নথকা চিত্ৰ, কিন্তু B চিত্ৰখন ভিতৰত বিন্দু থকা চিত্ৰ।"
+      "en": "In this row the three figures A, C and D share one property: they are all with 0 dots; figure B is the one that breaks it, because it is the one with one dots. Measured on the drawing, it spans 68 by 68 and has no corner. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো 0 টা বিন্দুৰ; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া এক টা বিন্দুৰ। জুখি চালে ইয়াৰ জোখ 68 গুণ 68 আৰু কোণ নাই। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -416,11 +416,11 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"41.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"41.0\" cy=\"50.0\" r=\"11.0\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"41.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"41.0\" cy=\"50.0\" r=\"14.0\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
@@ -429,8 +429,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are figures with two dots, while figure D is a figure with three dots.",
-      "as": "ABC চিত্ৰবোৰ দুটা বিন্দু থকা চিত্ৰ, কিন্তু D চিত্ৰখন তিনিটা বিন্দু থকা চিত্ৰ।"
+      "en": "In this row the three figures A, B and C share one property: they are all with two dots; figure D is the one that breaks it, because it is the one with three dots. Measured on the drawing, it holds three dots and has no corner. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো দুই টা বিন্দুৰ; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া তিনি টা বিন্দুৰ। জুখি চালে ইয়াত তিনি টা বিন্দু আছে, কোনো কোণ নাই। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -447,7 +447,7 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"23.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"41.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"77.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"23.0\" cy=\"50.0\" r=\"11.0\" fill=\"#334155\"/><circle cx=\"41.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"77.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
@@ -455,13 +455,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"23.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"41.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"77.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"23.0\" cy=\"50.0\" r=\"14.0\" fill=\"#334155\"/><circle cx=\"41.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"77.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are figures with four dots, while figure C is a figure with three dots.",
-      "as": "ABD চিত্ৰবোৰ চাৰিটা বিন্দু থকা চিত্ৰ, কিন্তু C চিত্ৰখন তিনিটা বিন্দু থকা চিত্ৰ।"
+      "en": "In this row the three figures A, B and D share one property: they are all with four dots; figure C is the one that breaks it, because it is the one with three dots. Measured on the drawing, it holds three dots and has no corner. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো চাৰি টা বিন্দুৰ; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া তিনি টা বিন্দুৰ। জুখি চালে ইয়াত তিনি টা বিন্দু আছে, কোনো কোণ নাই। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -491,8 +491,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are convex polygons, while figure A is a star (concave).",
-      "as": "BCD চিত্ৰবোৰ উত্তল বহুভুজ, কিন্তু A চিত্ৰখন তৰা (অৱতল)।"
+      "en": "In this row the three figures B, C and D share one property: they are all regular; figure A is the one that breaks it, because it is the one that is not regular. Measured on the drawing, it spans 68 by 65 and has 10 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো সুষম; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া সুষম নোহোৱা। জুখি চালে ইয়াৰ জোখ 68 গুণ 65 আৰু 10 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -501,7 +501,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"65\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"148.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"251.0,78.0 275.0,42.0 319.0,42.0 295.0,78.0\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"368.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"38.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"148.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"251.0,78.0 275.0,42.0 319.0,42.0 295.0,78.0\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"368.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
     "options": [
       {
         "option": "A",
@@ -517,13 +517,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"57.0\" height=\"57.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are symmetric figures, while figure C is a parallelogram (no line of symmetry).",
-      "as": "ABD চিত্ৰবোৰ প্ৰতিসম চিত্ৰ, কিন্তু C চিত্ৰখন সামান্তৰিক (প্ৰতিসমতা ৰেখা নাই)।"
+      "en": "In this row the three figures A, B and D share one property: they are all pointing right; figure C is the one that breaks it, because it is the one pointing down-left. Measured on the drawing, it spans 68 by 36 and has 4 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো সোঁফাললৈ মূৰ কৰা; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া তল-বাওঁফাললৈ মূৰ কৰা। জুখি চালে ইয়াৰ জোখ 68 গুণ 36 আৰু 4 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -532,7 +532,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"38.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"175\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"285.0,24.0 316.2,42.0 316.2,78.0 285.0,96.0 253.8,78.0 253.8,42.0\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"373.0,82.0 373.0,38.0 417.0,82.0\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text><rect x=\"38.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><rect x=\"148.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><rect x=\"258.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><polygon points=\"373.0,82.0 373.0,38.0 417.0,82.0\" fill=\"#334155\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -553,8 +553,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are symmetric figures, while figure D is a right-angled triangle (asymmetric).",
-      "as": "ABC চিত্ৰবোৰ প্ৰতিসম চিত্ৰ, কিন্তু D চিত্ৰখন সমকোণী ত্ৰিভুজ (অপ্ৰতিসম)।"
+      "en": "In this row the three figures A, B and C share one property: they are all with four sides; figure D is the one that breaks it, because it is the one with three sides. Measured on the drawing, it spans 44 by 44 and has 3 corners. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো চাৰি বাহুৰ; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া তিনি বাহুৰ। জুখি চালে ইয়াৰ জোখ 44 গুণ 44 আৰু 3 টা কোণ। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -563,7 +563,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"38.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"175\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"285.0,24.0 319.2,48.9 306.2,89.1 263.8,89.1 250.8,48.9\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"395.0,24.0 426.2,78.0 363.8,78.0\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text><rect x=\"38.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><ellipse cx=\"175\" cy=\"60\" rx=\"34\" ry=\"22\" fill=\"#334155\"/><rect x=\"258.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><rect x=\"368.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -571,7 +571,7 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><ellipse cx=\"50\" cy=\"50\" rx=\"34\" ry=\"22\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
@@ -584,8 +584,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are figures with corners, while figure B is a circle (no corners).",
-      "as": "ACD চিত্ৰবোৰ কোণ থকা চিত্ৰ, কিন্তু B চিত্ৰখন বৃত্ত (কোণ নাই)।"
+      "en": "In this row the three figures A, C and D share one property: they are all about 54 long; figure B is the one that breaks it, because it is the one about 68 long. Measured on the drawing, it spans 68 by 44 and has no corner. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 54; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 68। জুখি চালে ইয়াৰ জোখ 68 গুণ 44 আৰু কোণ নাই। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -594,11 +594,11 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"38.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"175\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"285\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"395\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"65.0,33.0 90.7,51.7 80.9,81.8 49.1,81.8 39.3,51.7\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"175\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"285\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"395\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
     "options": [
       {
         "option": "A",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,23.0 75.7,41.7 65.9,71.8 34.1,71.8 24.3,41.7\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "B",
@@ -606,17 +606,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"37.0\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"40.0\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are figures with curved edges, while figure A is a figure with only straight edges.",
-      "as": "BCD চিত্ৰবোৰ বক্ৰ ধাৰ থকা চিত্ৰ, কিন্তু A চিত্ৰখন কেৱল সৰল ধাৰ থকা চিত্ৰ।"
+      "en": "In this row the three figures B, C and D share one property: they are all about 68 long; figure A is the one that breaks it, because it is the one about 51 long. Measured on the drawing, it spans 51 by 49 and has 5 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 68; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 51। জুখি চালে ইয়াৰ জোখ 51 গুণ 49 আৰু 5 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -625,7 +625,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polyline points=\"45.0,42.0 65.0,78.0 85.0,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polyline points=\"155.0,42.0 175.0,78.0 195.0,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"258.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polyline points=\"375.0,42.0 395.0,78.0 415.0,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polyline points=\"45.0,42.0 65.0,78.0 85.0,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polyline points=\"155.0,42.0 175.0,78.0 195.0,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"285.0,30.0 313.5,50.7 302.6,84.3 267.4,84.3 256.5,50.7\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polyline points=\"375.0,42.0 395.0,78.0 415.0,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
     "options": [
       {
         "option": "A",
@@ -633,21 +633,21 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polyline points=\"30.0,32.0 50.0,68.0 70.0,32.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polyline points=\"73.1,40.7 34.9,25.3 42.0,65.9\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,20.0 78.5,40.7 67.6,74.3 32.4,74.3 21.5,40.7\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polyline points=\"30.0,32.0 50.0,68.0 70.0,32.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polyline points=\"73.3,43.2 36.9,23.9 39.8,65.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are open figures, while figure C is a closed figure.",
-      "as": "ABD চিত্ৰবোৰ খুলা চিত্ৰ, কিন্তু C চিত্ৰখন বন্ধ চিত্ৰ।"
+      "en": "In this row the three figures A, B and D share one property: they are all open; figure C is the one that breaks it, because it is the only closed figure. Measured on the drawing, it spans 57 by 54 and has 5 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো খোলা; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া বন্ধ চিত্ৰ। জুখি চালে ইয়াৰ জোখ 57 গুণ 54 আৰু 5 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -656,7 +656,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"65.0,24.0 96.2,78.0 33.8,78.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"148.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"285\" cy=\"60\" r=\"34\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><path d=\"M 367.0 68.0 A 28 28 0 0 1 423.0 68.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text><polygon points=\"65.0,24.0 96.2,78.0 33.8,78.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><polygon points=\"175.0,24.0 206.2,78.0 143.8,78.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><polygon points=\"285.0,24.0 316.2,78.0 253.8,78.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M 367.0 68.0 A 28.0 28.0 0.0 0.0 1.0 423.0 68.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -677,8 +677,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are closed figures, while figure D is an open figure.",
-      "as": "ABC চিত্ৰবোৰ বন্ধ চিত্ৰ, কিন্তু D চিত্ৰখন খুলা চিত্ৰ।"
+      "en": "In this row the three figures A, B and C share one property: they are all about 62 long; figure D is the one that breaks it, because it is the one about 56 long. Measured on the drawing, it spans 56 by 0 and has no corner. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 62; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 56। জুখি চালে ইয়াৰ জোখ 56 গুণ 0 আৰু কোণ নাই। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -699,17 +699,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"50.0\" y1=\"70.0\" x2=\"50.0\" y2=\"48.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"50.0,30.0 63.6,48.0 36.4,48.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"50.0\" y1=\"70.0\" x2=\"50.0\" y2=\"48.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"55.4,52.7 35.2,42.8 59.4,30.5\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"50.0\" y1=\"70.0\" x2=\"50.0\" y2=\"48.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"50.0,30.0 63.6,48.0 36.4,48.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"50.0\" y1=\"70.0\" x2=\"50.0\" y2=\"48.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"54.3,53.2 35.2,41.3 60.5,31.5\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are arrows pointing up, while figure B is an arrow pointing down.",
-      "as": "ACD চিত্ৰবোৰ ওপৰলৈ কাঁড়, কিন্তু B চিত্ৰখন তললৈ কাঁড়।"
+      "en": "In this row the three figures A, C and D share one property: they are all pointing up; figure B is the one that breaks it, because it is the one pointing down. Measured on the drawing, it spans 27 by 18 and has 3 corners. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো ওপৰলৈ মূৰ কৰা; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া তললৈ মূৰ কৰা। জুখি চালে ইয়াৰ জোখ 27 গুণ 18 আৰু 3 টা কোণ। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -730,17 +730,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"70.0\" y1=\"50.0\" x2=\"48.0\" y2=\"50.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"30.0,50.0 48.0,36.4 48.0,63.6\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"70.0\" y1=\"50.0\" x2=\"48.0\" y2=\"50.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"53.6,46.9 39.7,64.7 32.7,38.4\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"70.0\" y1=\"50.0\" x2=\"48.0\" y2=\"50.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"30.0,50.0 48.0,36.4 48.0,63.6\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"70.0\" y1=\"50.0\" x2=\"48.0\" y2=\"50.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"53.9,48.1 38.2,64.4 33.9,37.5\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are arrows pointing left, while figure A is an arrow pointing up.",
-      "as": "BCD চিত্ৰবোৰ বাওঁলৈ কাঁড়, কিন্তু A চিত্ৰখন ওপৰলৈ কাঁড়।"
+      "en": "In this row the three figures B, C and D share one property: they are all pointing left; figure A is the one that breaks it, because it is the one pointing up. Measured on the drawing, it spans 27 by 18 and has 3 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো বাওঁফাললৈ মূৰ কৰা; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া ওপৰলৈ মূৰ কৰা। জুখি চালে ইয়াৰ জোখ 27 গুণ 18 আৰু 3 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -757,11 +757,11 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"30.0\" y1=\"50.0\" x2=\"52.0\" y2=\"50.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"70.0,50.0 52.0,63.6 52.0,36.4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"30.0\" y1=\"50.0\" x2=\"52.0\" y2=\"50.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"46.0,50.6 63.3,36.1 64.7,63.3\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"30.0\" y1=\"50.0\" x2=\"52.0\" y2=\"50.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"70.0,50.0 52.0,63.6 52.0,36.4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"30.0\" y1=\"50.0\" x2=\"52.0\" y2=\"50.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"46.0,49.4 64.7,36.7 63.3,63.9\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
@@ -770,8 +770,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are arrows pointing right, while figure D is an arrow pointing left.",
-      "as": "ABC চিত্ৰবোৰ সোঁলৈ কাঁড়, কিন্তু D চিত্ৰখন বাওঁলৈ কাঁড়।"
+      "en": "In this row the three figures A, B and C share one property: they are all pointing right; figure D is the one that breaks it, because it is the one pointing left. Measured on the drawing, it spans 18 by 27 and has 3 corners. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো সোঁফাললৈ মূৰ কৰা; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া বাওঁফাললৈ মূৰ কৰা। জুখি চালে ইয়াৰ জোখ 18 গুণ 27 আৰু 3 টা কোণ। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -792,17 +792,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,10.0 14.0,74.0 86.0,74.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"43.3,94.8 88.9,37.2 17.8,26.0\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,10.0 14.0,74.0 86.0,74.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"39.0,93.9 90.3,41.4 20.7,22.7\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are triangles pointing up, while figure B is a triangle pointing down.",
-      "as": "ACD চিত্ৰবোৰ ওপৰমুৱা ত্ৰিভুজ, কিন্তু B চিত্ৰখন তলমুৱা ত্ৰিভুজ।"
+      "en": "In this row the three figures A, C and D share one property: they are all pointing down-right; figure B is the one that breaks it, because it is the one pointing up-right. Measured on the drawing, it spans 72 by 64 and has 3 corners. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো তল-সোঁফাললৈ মূৰ কৰা; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া ওপৰ-সোঁফাললৈ মূৰ কৰা। জুখি চালে ইয়াৰ জোখ 72 গুণ 64 আৰু 3 টা কোণ। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -827,13 +827,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"50.0\" y1=\"70.0\" x2=\"50.0\" y2=\"48.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"50.0,30.0 63.6,48.0 36.4,48.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><line x1=\"50.0\" y1=\"70.0\" x2=\"50.0\" y2=\"48.0\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"45.7,53.2 39.5,31.5 64.8,41.3\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are vertical arrows, while figure C is a horizontal arrow.",
-      "as": "ABD চিত্ৰবোৰ উলম্ব কাঁড়, কিন্তু C চিত্ৰখন আনুভূমিক কাঁড়।"
+      "en": "In this row the three figures A, B and D share one property: they are all about 27 across; figure C is the one that breaks it, because it is the one about 18 across. Measured on the drawing, it spans 18 by 27 and has 3 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে প্ৰস্থ প্ৰায় 27; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া প্ৰস্থ প্ৰায় 18। জুখি চালে ইয়াৰ জোখ 18 গুণ 27 আৰু 3 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -854,17 +854,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"23.0\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"26.0\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are small circles, while figure A is a large circle.",
-      "as": "BCD চিত্ৰবোৰ সৰু বৃত্ত, কিন্তু A চিত্ৰখন ডাঙৰ বৃত্ত।"
+      "en": "In this row the three figures B, C and D share one property: they are all about 40 long; figure A is the one that breaks it, because it is the one about 68 long. Measured on the drawing, it spans 68 by 68 and has no corner. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 40; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 68। জুখি চালে ইয়াৰ জোখ 68 গুণ 68 আৰু কোণ নাই। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -885,17 +885,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"35.0\" y=\"35.0\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"35.0\" y=\"35.0\" width=\"33.0\" height=\"33.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"35.0\" y=\"35.0\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"35.0\" y=\"35.0\" width=\"36.0\" height=\"36.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are small squares, while figure B is a large square.",
-      "as": "ACD চিত্ৰবোৰ সৰু বৰ্গ, কিন্তু B চিত্ৰখন ডাঙৰ বৰ্গ।"
+      "en": "In this row the three figures A, C and D share one property: they are all about 30 long; figure B is the one that breaks it, because it is the one about 54 long. Measured on the drawing, it spans 54 by 54 and has 4 corners. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 30; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 54। জুখি চালে ইয়াৰ জোখ 54 গুণ 54 আৰু 4 টা কোণ। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -912,11 +912,11 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"57.0\" height=\"57.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"60.0\" height=\"60.0\" rx=\"4\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
@@ -925,8 +925,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are squares with horizontal and vertical sides, while figure D is a diamond (rotated square).",
-      "as": "ABC চিত্ৰবোৰ আনুভূমিক-উলম্ব বাহুৰ বৰ্গ, কিন্তু D চিত্ৰখন ৰম্বাছ (ঘূৰোৱা বৰ্গ)।"
+      "en": "In this row the three figures A, B and C share one property: they are all pointing right; figure D is the one that breaks it, because it is the one pointing up. Measured on the drawing, it spans 72 by 72 and has 4 corners. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো সোঁফাললৈ মূৰ কৰা; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া ওপৰলৈ মূৰ কৰা। জুখি চালে ইয়াৰ জোখ 72 গুণ 72 আৰু 4 টা কোণ। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -947,17 +947,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,14.0 86.0,50.0 50.0,86.0 14.0,50.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"17.9,66.3 33.7,17.9 82.1,33.7 66.3,82.1\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,14.0 86.0,50.0 50.0,86.0 14.0,50.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"16.4,62.9 37.1,16.4 83.6,37.1 62.9,83.6\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are diamonds, while figure A is a square.",
-      "as": "BCD চিত্ৰবোৰ ৰম্বাছ, কিন্তু A চিত্ৰখন বৰ্গ।"
+      "en": "In this row the three figures B, C and D share one property: they are all pointing up; figure A is the one that breaks it, because it is the one pointing right. Measured on the drawing, it spans 54 by 54 and has 4 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো ওপৰলৈ মূৰ কৰা; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া সোঁফাললৈ মূৰ কৰা। জুখি চালে ইয়াৰ জোখ 54 গুণ 54 আৰু 4 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -987,8 +987,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are arrows of the same length, while figure C is a longer arrow.",
-      "as": "ABD চিত্ৰবোৰ একে দীঘল কাঁড়, কিন্তু C চিত্ৰখন দীঘল কাঁড়।"
+      "en": "In this row the three figures A, B and D share one property: they are all about 18 long; figure C is the one that breaks it, because it is the one about 31 long. Measured on the drawing, it spans 31 by 21 and has 3 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 18; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 31। জুখি চালে ইয়াৰ জোখ 31 গুণ 21 আৰু 3 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1018,8 +1018,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are long arrows, while figure A is a short arrow.",
-      "as": "BCD চিত্ৰবোৰ দীঘল কাঁড়, কিন্তু A চিত্ৰখন চুটি কাঁড়।"
+      "en": "In this row the three figures B, C and D share one property: they are all about 31 long; figure A is the one that breaks it, because it is the one about 18 long. Measured on the drawing, it spans 18 by 12 and has 3 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 31; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 18। জুখি চালে ইয়াৰ জোখ 18 গুণ 12 আৰু 3 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1049,8 +1049,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are regular polygons, while figure B is a parallelogram (not regular).",
-      "as": "ACD চিত্ৰবোৰ নিয়মিত বহুভুজ, কিন্তু B চিত্ৰখন সামান্তৰিক (নিয়মিত নহয়)।"
+      "en": "In this row the three figures A, C and D share one property: they are all with a line of symmetry; figure B is the one that breaks it, because it is the one with no line of symmetry. Measured on the drawing, it spans 68 by 36 and has 4 corners. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে প্ৰতিসম ৰেখা আছে; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া প্ৰতিসম ৰেখা নথকা। জুখি চালে ইয়াৰ জোখ 68 গুণ 36 আৰু 4 টা কোণ। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1067,7 +1067,7 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"16.0,68.0 40.0,32.0 84.0,32.0 60.0,68.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"76.2,78.2 35.2,64.3 23.8,21.8 64.8,35.7\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
@@ -1075,13 +1075,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"16.0,68.0 40.0,32.0 84.0,32.0 60.0,68.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"73.1,80.8 33.8,62.7 26.9,19.2 66.2,37.3\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are parallelograms, while figure C is a trapezium.",
-      "as": "ABD চিত্ৰবোৰ সামান্তৰিক, কিন্তু C চিত্ৰখন ট্ৰেপিজিয়াম।"
+      "en": "In this row the three figures A, B and D share one property: they are all with no line of symmetry; figure C is the one that breaks it, because it is the one with a line of symmetry. Measured on the drawing, it spans 68 by 36 and has 4 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া কাৰো প্ৰতিসম ৰেখা নাই; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া প্ৰতিসম ৰেখা থকা। জুখি চালে ইয়াৰ জোখ 68 গুণ 36 আৰু 4 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1098,11 +1098,11 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"16.0,68.0 34.0,32.0 66.0,32.0 84.0,68.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"69.8,83.0 32.9,66.9 31.2,35.0 66.2,15.1\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"16.0,68.0 34.0,32.0 66.0,32.0 84.0,68.0\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"66.2,84.9 31.2,65.0 32.9,33.1 69.8,17.0\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
@@ -1111,8 +1111,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are trapeziums, while figure D is a parallelogram.",
-      "as": "ABC চিত্ৰবোৰ ট্ৰেপিজিয়াম, কিন্তু D চিত্ৰখন সামান্তৰিক।"
+      "en": "In this row the three figures A, B and C share one property: they are all with a line of symmetry; figure D is the one that breaks it, because it is the one with no line of symmetry. Measured on the drawing, it spans 68 by 36 and has 4 corners. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে প্ৰতিসম ৰেখা আছে; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া প্ৰতিসম ৰেখা নথকা। জুখি চালে ইয়াৰ জোখ 68 গুণ 36 আৰু 4 টা কোণ। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1137,13 +1137,13 @@
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"19.0\" y=\"19.0\" width=\"62\" height=\"62\" rx=\"4\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"19.0\" y=\"19.0\" width=\"62\" height=\"62\" rx=\"4\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"50\" cy=\"50\" r=\"19.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are figures with a shape inside another shape, while figure B is a single shape.",
-      "as": "ACD চিত্ৰবোৰ এটা আকৃতিৰ ভিতৰত আন এটা আকৃতি, কিন্তু B চিত্ৰখন এটা মাত্ৰ আকৃতি।"
+      "en": "In this row the three figures A, C and D share one property: they are all with a shape inside a shape; figure B is the one that breaks it, because it is the one that is a single shape. Measured on the drawing, it spans 68 by 68 and has no corner. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে ভিতৰত আন এটা চিত্ৰ; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া এটাই চিত্ৰ। জুখি চালে ইয়াৰ জোখ 68 গুণ 68 আৰু কোণ নাই। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1173,8 +1173,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are single simple shapes, while figure A is a figure with a shape inside another shape.",
-      "as": "BCD চিত্ৰবোৰ এটা মাত্ৰ আকৃতি, কিন্তু A চিত্ৰখন এটা আকৃতিৰ ভিতৰত আন এটা আকৃতি।"
+      "en": "In this row the three figures B, C and D share one property: they are all a single shape; figure A is the one that breaks it, because it is the one with a shape inside a shape. Measured on the drawing, it spans 32 by 32 and has 4 corners. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো এটাই চিত্ৰ; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া এটা চিত্ৰৰ ভিতৰত আন এটা চিত্ৰ থকা। জুখি চালে ইয়াৰ জোখ 32 গুণ 32 আৰু 4 টা কোণ। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1183,7 +1183,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><ellipse cx=\"65\" cy=\"60\" rx=\"38\" ry=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><path d=\"M 147.0 68.0 A 28 28 0 0 1 203.0 68.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"258.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"395\" cy=\"60\" r=\"34\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text><ellipse cx=\"65.0\" cy=\"60.0\" rx=\"38\" ry=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><ellipse cx=\"175.0\" cy=\"60.0\" rx=\"38\" ry=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><polygon points=\"285.0,30.0 313.5,50.7 302.6,84.3 267.4,84.3 256.5,50.7\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><ellipse cx=\"395.0\" cy=\"60.0\" rx=\"38\" ry=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -1195,17 +1195,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"23.0\" y=\"23.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"50.0,20.0 78.5,40.7 67.6,74.3 32.4,74.3 21.5,40.7\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><ellipse cx=\"50\" cy=\"50\" rx=\"34\" ry=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are figures with curved edges, while figure C is a figure with only straight edges.",
-      "as": "ABD চিত্ৰবোৰ বক্ৰ ধাৰ থকা চিত্ৰ, কিন্তু C চিত্ৰখন কেৱল সৰল ধাৰ থকা চিত্ৰ।"
+      "en": "In this row the three figures A, B and D share one property: they are all about 76 long; figure C is the one that breaks it, because it is the one about 57 long. Measured on the drawing, it spans 57 by 54 and has 5 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 76; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 57। জুখি চালে ইয়াৰ জোখ 57 গুণ 54 আৰু 5 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1214,7 +1214,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"65.0,24.0 96.2,42.0 96.2,78.0 65.0,96.0 33.8,78.0 33.8,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"148.0\" y=\"33.0\" width=\"54\" height=\"54\" rx=\"4\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"285.0,24.0 316.2,78.0 253.8,78.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"395\" cy=\"60\" r=\"34\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text><polygon points=\"65.0,24.0 96.2,42.0 96.2,78.0 65.0,96.0 33.8,78.0 33.8,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><polygon points=\"175.0,24.0 206.2,42.0 206.2,78.0 175.0,96.0 143.8,78.0 143.8,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><polygon points=\"285.0,24.0 316.2,42.0 316.2,78.0 285.0,96.0 253.8,78.0 253.8,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"395.0\" cy=\"60.0\" r=\"34\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -1235,8 +1235,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are figures with only straight edges, while figure D is a figure with a curved edge.",
-      "as": "ABC চিত্ৰবোৰ কেৱল সৰল ধাৰ থকা চিত্ৰ, কিন্তু D চিত্ৰখন বক্ৰ ধাৰ থকা চিত্ৰ।"
+      "en": "In this row the three figures A, B and C share one property: they are all about 72 long; figure D is the one that breaks it, because it is the one about 68 long. Measured on the drawing, it spans 68 by 68 and has no corner. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে জোখ প্ৰায় 72; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া জোখ প্ৰায় 68। জুখি চালে ইয়াৰ জোখ 68 গুণ 68 আৰু কোণ নাই। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1253,11 +1253,11 @@
       },
       {
         "option": "B",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"32.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"68.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"32.0\" r=\"11.0\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"68.0\" r=\"8\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"32.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"68.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"32.0\" r=\"14.0\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"68.0\" r=\"8\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
@@ -1266,8 +1266,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Figures ABC are dots arranged in a vertical line, while figure D is dots arranged in a horizontal line.",
-      "as": "ABC চিত্ৰবোৰ উলম্ব শাৰীত সজোৱা বিন্দু, কিন্তু D চিত্ৰখন আনুভূমিক শাৰীত সজোৱা বিন্দু।"
+      "en": "In this row the three figures A, B and C share one property: they are all with the dots in a vertical line; figure D is the one that breaks it, because it is the one with the dots in a horizontal line. Measured on the drawing, it holds three dots and has no corner. Option D shows exactly that figure, while the other options repeat the figure of A, B and C, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু C নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলোৰে বিন্দু উলম্ব ৰেখাত; D নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া বিন্দুবোৰ অনুভূমিক ৰেখাত। জুখি চালে ইয়াত তিনি টা বিন্দু আছে, কোনো কোণ নাই। বিকল্প D ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু C নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1288,17 +1288,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"11.0\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"14.0\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are figures with a single dot, while figure B is a figure with two dots.",
-      "as": "ACD চিত্ৰবোৰ এটা বিন্দু থকা চিত্ৰ, কিন্তু B চিত্ৰখন দুটা বিন্দু থকা চিত্ৰ।"
+      "en": "In this row the three figures A, C and D share one property: they are all with one dots; figure B is the one that breaks it, because it is the one with two dots. Measured on the drawing, it holds two dots and has no corner. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো এক টা বিন্দুৰ; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া দুই টা বিন্দুৰ। জুখি চালে ইয়াত দুই টা বিন্দু আছে, কোনো কোণ নাই। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1319,17 +1319,17 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"32.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"68.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"41.0\" cy=\"59.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"59.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"32.0\" cy=\"41.0\" r=\"11.0\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"68.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"41.0\" cy=\"59.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"59.0\" r=\"8\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"32.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"68.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"41.0\" cy=\"59.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"59.0\" r=\"8\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"32.0\" cy=\"41.0\" r=\"14.0\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"68.0\" cy=\"41.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"41.0\" cy=\"59.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"59.0\" cy=\"59.0\" r=\"8\" fill=\"#334155\"/></svg>"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Figures BCD are figures with five dots, while figure A is a figure with four dots.",
-      "as": "BCD চিত্ৰবোৰ পাঁচটা বিন্দু থকা চিত্ৰ, কিন্তু A চিত্ৰখন চাৰিটা বিন্দু থকা চিত্ৰ।"
+      "en": "In this row the three figures B, C and D share one property: they are all with five dots; figure A is the one that breaks it, because it is the one with four dots. Measured on the drawing, it holds four dots and has no corner. Option A shows exactly that figure, while the other options repeat the figure of B, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত B, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো পাঁচ টা বিন্দুৰ; A নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া চাৰি টা বিন্দুৰ। জুখি চালে ইয়াত চাৰি টা বিন্দু আছে, কোনো কোণ নাই। বিকল্প A ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ B, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1338,7 +1338,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"65.0,24.0 99.2,48.9 86.2,89.1 43.8,89.1 30.8,48.9\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"175.0,24.0 211.0,60.0 175.0,96.0 139.0,60.0\" fill=\"#334155\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"285.0,24.0 316.2,42.0 316.2,78.0 285.0,96.0 253.8,78.0 253.8,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"395.0,24.0 426.2,42.0 426.2,78.0 395.0,96.0 363.8,78.0 363.8,42.0\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text><polygon points=\"65.0,24.0 99.2,48.9 86.2,89.1 43.8,89.1 30.8,48.9\" fill=\"#334155\"/><polygon points=\"175.0,24.0 209.2,48.9 196.2,89.1 153.8,89.1 140.8,48.9\" fill=\"#334155\"/><polygon points=\"285.0,24.0 316.2,42.0 316.2,78.0 285.0,96.0 253.8,78.0 253.8,42.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\" stroke-linejoin=\"round\"/><polygon points=\"395.0,24.0 429.2,48.9 416.2,89.1 373.8,89.1 360.8,48.9\" fill=\"#334155\"/></svg>",
     "options": [
       {
         "option": "A",
@@ -1359,8 +1359,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Figures ABD are filled polygons, while figure C is an empty polygon.",
-      "as": "ABD চিত্ৰবোৰ ভৰা বহুভুজ, কিন্তু C চিত্ৰখন ৰিক্ত বহুভুজ।"
+      "en": "In this row the three figures A, B and D share one property: they are all filled; figure C is the one that breaks it, because it is an empty outline. Measured on the drawing, it spans 62 by 72 and has 6 corners. Option C shows exactly that figure, while the other options repeat the figure of A, B and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, B আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো ভৰা; C নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া কেৱল ৰেখাৰ পৰিধি। জুখি চালে ইয়াৰ জোখ 62 গুণ 72 আৰু 6 টা কোণ। বিকল্প C ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, B আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   },
   {
@@ -1369,7 +1369,7 @@
       "en": "Find the odd one out among the four figures.",
       "as": "চাৰিখন চিত্ৰৰ মাজৰ অসম চিত্ৰটো বিচাৰি উলিয়াওক।"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><ellipse cx=\"65\" cy=\"60\" rx=\"38\" ry=\"22\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><ellipse cx=\"175\" cy=\"60\" rx=\"38\" ry=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><ellipse cx=\"285\" cy=\"60\" rx=\"38\" ry=\"22\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"395\" cy=\"60\" r=\"34\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 134\" width=\"460\" height=\"134\"><rect x=\"15\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><ellipse cx=\"65\" cy=\"60\" rx=\"38\" ry=\"22\" fill=\"#334155\"/><text x=\"65\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">A</text><rect x=\"125\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><ellipse cx=\"175\" cy=\"60\" rx=\"38\" ry=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"175\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">B</text><rect x=\"235\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><ellipse cx=\"285\" cy=\"60\" rx=\"38\" ry=\"22\" fill=\"#334155\"/><text x=\"285\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">C</text><rect x=\"345\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><ellipse cx=\"395.0\" cy=\"60.0\" rx=\"38\" ry=\"22\" fill=\"#334155\"/><text x=\"395\" y=\"127\" font-size=\"16\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#64748b\">D</text></svg>",
     "options": [
       {
         "option": "A",
@@ -1381,7 +1381,7 @@
       },
       {
         "option": "C",
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><ellipse cx=\"50\" cy=\"50\" rx=\"38\" ry=\"22\" fill=\"#334155\"/></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><ellipse cx=\"50\" cy=\"50\" rx=\"41.0\" ry=\"25.0\" fill=\"#334155\"/></svg>"
       },
       {
         "option": "D",
@@ -1390,8 +1390,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Figures ACD are filled circles/ovals, while figure B is an empty oval.",
-      "as": "ACD চিত্ৰবোৰ ভৰা বৃত্ত/অণ্ডাকৃতি, কিন্তু B চিত্ৰখন ৰিক্ত অণ্ডাকৃতি।"
+      "en": "In this row the three figures A, C and D share one property: they are all filled; figure B is the one that breaks it, because it is an empty outline. Measured on the drawing, it spans 76 by 44 and has no corner. Option B shows exactly that figure, while the other options repeat the figure of A, C and D, so none of them can be the odd one out.",
+      "as": "এই শাৰীত A, C আৰু D নং চিত্ৰ তিনিওটাৰে এটা ধৰ্ম একে: সেয়া সকলো ভৰা; B নং চিত্ৰটোৱেই ইয়াৰ ব্যতিক্ৰম, কাৰণ সেয়া কেৱল ৰেখাৰ পৰিধি। জুখি চালে ইয়াৰ জোখ 76 গুণ 44 আৰু কোণ নাই। বিকল্প B ত সেই চিত্ৰটোৱেই আছে, বাকী বিকল্পবোৰ A, C আৰু D নং চিত্ৰৰ পুনৰাবৃত্তি, সেয়ে সেয়া অসম নহয়।"
     }
   }
 ]
