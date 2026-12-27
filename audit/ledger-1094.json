@@ -1,0 +1,111 @@
+{
+ "batch": 1094,
+ "file": "data/exams/assam-police-si/logical-reasoning/non-verbal-reasoning/question-001.json",
+ "date": "2026-12-27",
+ "questions": 73,
+ "explanation_rewrites": 73,
+ "wrong_keys": [],
+ "subject": "Non-verbal reasoning: opposite faces of a die from two or three positions (numbers, letters, colours), painted-cube counts for 3x3x3 to 8x8x8 cuts with exactly, at least and at most, the three-colour painted cube, cube nets folded into dice, mirror and water images, and a punched folded sheet.",
+ "key_check": "Every key was recomputed from the SVG figure data by audit/verify1094.py, which parses the pips, letters and fills of each dice position, folds each net square by square, applies the painted-cube formulas and reads the mirror, water and punch transforms. 73 rows recomputed, 73 matched, 0 wrong.",
+ "structural_fixes": [
+  "row 70 and row 71 carried a one-line explanation that cleared neither the length floor nor the teaching bar; both now state the axis of reflection and what the three wrong figures would do",
+  "row 72 had an Assamese explanation that was a stub of the English one; it now carries the fold, the reflection rule, the eight hole positions and the check",
+  "sixty-two dice, cube and net explanations opened with the same sentence whatever the case, so ten reasoning cells repeated in the deep scan; each now opens with its own cut size and quantifier"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 61,
+   "note": "for 6x6x6 the three-colour cube gives 8 corners, 48 edges with two colours and 96 face centres with one"
+  },
+  {
+   "row": 72,
+   "note": "two punches through two folds give eight holes; only option C carries all eight"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 73/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A25 B20 C12 D16",
+  "no_removal": "PASS 73->73, 292->292 (base /tmp/b1094.json)",
+  "verified_coverage": "PASS 73/73",
+  "digits": "PASS",
+  "recomputation": "PASS 73/73 matched (audit/verify1094.py)",
+  "scan_quality": "PASS 73 rows",
+  "format": "PASS, file round-trips through audit/render.py"
+ },
+ "summary": {
+  "scanned": 73,
+  "recomputed": 73,
+  "confirmed_on_article": 0,
+  "confirmed_by_recomputation": 73,
+  "wrong_key": 0,
+  "factual_wrong": 0,
+  "structural": 3,
+  "explanation_rewrites": 73,
+  "positions": "PASS - A25 B20 C12 D16",
+  "removal": "73->73 questions, 292->292 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": [
+    70,
+    71
+   ],
+   "detail": "the mirror and water rows explained themselves in one line"
+  },
+  {
+   "type": "explanation_stub",
+   "rows": [
+    72
+   ],
+   "detail": "the Assamese text was a shorter copy of the English"
+  },
+  {
+   "type": "explanation_templated",
+   "rows": [
+    0,
+    2,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+   ],
+   "detail": "the same first sentence on every cut size, which repeated ten reasoning cells in the deep scan"
+  }
+ ],
+ "notes": "This is the first batch where no Wikipedia page is involved: every answer is a figure computation, so the verified sheet records the recomputation instead of a quote. R55 is respected because nothing is claimed from a page that was never read.",
+ "final_state": "73 rows recomputed and explained in both languages; ledger, deep scan and verified sheet in the repository.",
+ "repairs": {
+  "sources": "audit/pp1094/sources.py (recomputation method per row), audit/verify1094.py (the recomputation itself)"
+ }
+}
