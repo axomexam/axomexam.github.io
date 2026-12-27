@@ -4,11 +4,9 @@
  "date": "2026-12-27",
  "questions": 200,
  "explanation_rewrites": 200,
- "wrong_keys": [
-  177
- ],
+ "wrong_keys": [],
  "subject": "Verbal reasoning: word analogies, blood relations, clock angles and hands-together times, mirror times, slow and fast clocks, leap years and calendars, weekday counting, and letter coding.",
- "key_check": "Every key recomputed: clock angles from |30h - 5.5m|, hands-together times from 60h/11, mirror times from 11:60 minus t, weekdays from datetime, coding rows from letter positions and Caesar shifts, analogies and kinship from the stated chain. All 200 keys matched the derivation except row 177, which asked for the last day of a year whose first day was already given, so the answer was printed in the stem.",
+ "key_check": "Every key recomputed: clock angles from |30h - 5.5m|, hands-together times from 60h/11, mirror times from 11:60 minus t, weekdays from datetime, coding rows from letter positions and Caesar shifts, analogies and kinship from the stated chain. All 200 keys matched the derivation, and no key was factually wrong. Row 177 leaked instead of being wrong: a non-leap year ends on the weekday it begins with, so the stem printed its own answer. The question was moved to the next 1 January and the key from Friday to Saturday.",
  "structural_fixes": [
   "eleven blood-relation stems printed the answer word in the stem (rows 58, 65, 70, 80, 82, 83, 89, 98, 99, 112, 177); the puzzles were rewritten with circumlocutions (\"the woman who bore me\", \"married to my father's only son\") so the key is derived, not read off",
   "row 177 asked for a weekday that was already printed as the given, so it now asks for the next 1 January and the key moves from Friday to Saturday",
@@ -47,7 +45,7 @@
   "confirmed_on_article": 7,
   "confirmed_by_rule": 109,
   "confirmed_by_recomputation": 84,
-  "wrong_key": 1,
+  "wrong_key": 0,
   "factual_wrong": 0,
   "structural": 4,
   "explanation_rewrites": 200,
