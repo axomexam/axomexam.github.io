@@ -41,16 +41,26 @@ def creases(fig, box=None):
 
 
 def crease_pos(fig, box):
-    """The crease as a percentage of the given panel box."""
+    """The crease of this panel: a percentage for a straight fold, or the line itself for a corner fold."""
+    x0, y0, w, h = box
     for m in CREASE.finditer(fig):
         x1, y1, x2, y2 = (float(v) for v in m.groups())
-        x0, y0, w, h = box
-        if not (x0 - 2 <= min(x1, x2) <= x0 + w + 2):
+        if max(x1, x2) < x0 - 2 or min(x1, x2) > x0 + w + 2:
             continue
-        if abs(x1 - x2) < 1e-6:
+        if abs(x1 - x2) < 1e-6 and x0 - 2 <= x1 <= x0 + w + 2:
             return 'v', round((x1 - x0) / w * 100)
-        return 'h', round((y1 - y0) / h * 100)
+        if abs(y1 - y2) < 1e-6 and y0 - 2 <= y1 <= y0 + h + 2:
+            return 'h', round((y1 - y0) / h * 100)
+        if abs(x1 - x2) > 1e-6 and abs(y1 - y2) > 1e-6:
+            return 'd', (x1, y1, x2, y2)
     return None
+
+
+def mirror_line(px, py, x1, y1, x2, y2):
+    dx, dy = x2 - x1, y2 - y1
+    t = ((px - x1) * dx + (py - y1) * dy) / float(dx * dx + dy * dy)
+    fx, fy = x1 + t * dx, y1 + t * dy
+    return 2 * fx - px, 2 * fy - py
 
 
 def arrow_dir(fig, box):
@@ -105,9 +115,53 @@ def holes_from(boxes, creases_, dirs, punch, sheet_box=None):
         return holes
     for n in range(len(creases_) - 1, -1, -1):
         axis, at = creases_[n]
-        mirror = [(2 * at - x, y) if axis == 'v' else (x, 2 * at - y) for x, y in holes]
-        holes = sorted({(int(round(a)), int(round(b))) for a, b in holes + mirror})
+        low = dirs[n] in ('left', 'down') if n < len(dirs) and dirs[n] else None
+        if low is None and n < len(boxes) and n >= 1:
+            parent, child = boxes[n], boxes[n + 1]
+            ratio = (child[2] / parent[2] if axis == 'v' else child[3] / parent[3]) * 100
+            low = abs(ratio - at) < abs(ratio - (100 - at))
+        moved = []
+        for x, y in holes:
+            if axis == 'v':
+                px = at * x / 100 if low else at + (100 - at) * x / 100
+                moved.append((px, y))
+            else:
+                py = at * y / 100 if low else at + (100 - at) * y / 100
+                moved.append((x, py))
+        mirror = [(2 * at - x, y) if axis == 'v' else (x, 2 * at - y) for x, y in moved]
+        holes = sorted({(int(round(a)), int(round(b))) for a, b in moved + mirror})
     return holes
+
+
+def diagonal(q):
+    """A corner fold: the sheet is folded along a diagonal, so the punch is mirrored across that line."""
+    boxes = panels(q['fig'])
+    if len(boxes) != 2:
+        return None
+    cp = crease_pos(q['fig'], boxes[0])
+    if not cp or cp[0] != 'd':
+        return None
+    pt = punch_pct(q['fig'], boxes[1])
+    if pt is None:
+        return None
+    x0, y0, w, h = boxes[0]
+    px, py = x0 + pt[0] * w / 100, y0 + pt[1] * h / 100
+    mx, my = mirror_line(px, py, *cp[1])
+    holes = {(round(pt[0]), round(pt[1])),
+             (round((mx - x0) / w * 100), round((my - y0) / h * 100))}
+    return sorted(holes)
+
+
+def diag_hits(q, holes):
+    hits = []
+    for j, o in enumerate(q['options']):
+        count, pos = label_holes(o['en'])
+        if count is not None and count != len(holes):
+            continue
+        if pos and sorted(pos) != sorted(holes):
+            continue
+        hits.append(j)
+    return hits
 
 
 def label_holes(text):
@@ -133,7 +187,7 @@ def read(fig):
             cp = crease_pos(fig, bb)
             if cp:
                 cs.append(cp)
-        ds = [d for d in (arrow_dir(fig, bb) for bb in boxes[:-1]) if d]
+        ds = [arrow_dir(fig, bb) for bb in boxes[:-1]]
         pt = punch_pct(fig, boxes[-1])
     if pt is None or not cs:
         return None
@@ -148,6 +202,9 @@ def mirror_once(holes, axis, at=50):
 
 
 def solve(q):
+    diag = diagonal(q)
+    if diag is not None:
+        return diag, diag_hits(q, diag)
     r = read(q['fig'])
     if not r:
         return None, None
