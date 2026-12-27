@@ -1,0 +1,3132 @@
+{
+ "batch": 1062,
+ "file": "data/exams/assam-police-combo/logical-reasoning/analytical-reasoning/statement-conclusion/question-001.json",
+ "date": "2026-12-27",
+ "count": 120,
+ "mode": "rule",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Read the statements carefully. Statements: All roses are flowers. All flowers are plants. Conclusions: I. All roses are plants. II. No roses are plants. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All roses are flowers, and all flowers are plants; therefore all roses are plants. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 1,
+   "question": "Read the statements carefully. Statements: All dogs are mammals. All mammals are animals. Conclusions: I. All dogs are animals. II. No dogs are animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All dogs are mammals, and all mammals are animals; therefore all dogs are animals. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 2,
+   "question": "Read the statements carefully. Statements: All cars are vehicles. All vehicles are machines. Conclusions: I. All cars are machines. II. No cars are machines. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All cars are vehicles, and all vehicles are machines; therefore all cars are machines. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 3,
+   "question": "Read the statements carefully. Statements: All teachers are graduates. All graduates are citizens. Conclusions: I. All teachers are citizens. II. No teachers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All teachers are graduates, and all graduates are citizens; therefore all teachers are citizens. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 4,
+   "question": "Read the statements carefully. Statements: All pens are stationery. All stationery are tools. Conclusions: I. All pens are tools. II. No pens are tools. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All pens are stationery, and all stationery are tools; therefore all pens are tools. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 5,
+   "question": "Read the statements carefully. Statements: All mangoes are fruits. All fruits are foods. Conclusions: I. All mangoes are foods. II. No mangoes are foods. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All mangoes are fruits, and all fruits are foods; therefore all mangoes are foods. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 6,
+   "question": "Read the statements carefully. Statements: All teachers are graduates. All graduates are citizens. Conclusions: I. No citizens are teachers. II. All teachers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All teachers are citizens; the claim that no citizens are teachers is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 7,
+   "question": "Read the statements carefully. Statements: All pens are stationery. All stationery are tools. Conclusions: I. No tools are pens. II. All pens are tools. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All pens are tools; the claim that no tools are pens is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 8,
+   "question": "Read the statements carefully. Statements: All mangoes are fruits. All fruits are foods. Conclusions: I. No foods are mangoes. II. All mangoes are foods. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Two \"all\" links chain together: mangoes lie inside fruits and fruits lie inside foods, so every mango is a food and conclusion II follows. Conclusion I turns that chain upside down by saying no food is a mango, which cannot hold while mangoes are counted as foods. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 9,
+   "question": "Read the statements carefully. Statements: All singers are artists. All artists are performers. Conclusions: I. No performers are singers. II. All singers are performers. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All singers are performers; the claim that no performers are singers is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 10,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. All graduates are professionals. Conclusions: I. No professionals are lawyers. II. All lawyers are professionals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All lawyers are professionals; the claim that no professionals are lawyers is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 11,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. All graduates are professionals. Conclusions: I. No professionals are doctors. II. All doctors are professionals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All doctors are professionals; the claim that no professionals are doctors is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 12,
+   "question": "Read the statements carefully. Statements: All singers are artists. No artists are performers. Conclusions: I. No singers are performers. II. Some singers are performers. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All singers are artists, and no artists are performers; therefore no singers are performers. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 13,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. No graduates are professionals. Conclusions: I. No lawyers are professionals. II. Some lawyers are professionals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All lawyers are graduates, and no graduates are professionals; therefore no lawyers are professionals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 14,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. No graduates are professionals. Conclusions: I. No doctors are professionals. II. Some doctors are professionals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All doctors are graduates, and no graduates are professionals; therefore no doctors are professionals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 15,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. No graduates are citizens. Conclusions: I. No engineers are citizens. II. Some engineers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All engineers are graduates, and no graduates are citizens; therefore no engineers are citizens. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 16,
+   "question": "Read the statements carefully. Statements: All birds are animals. No animals are living beings. Conclusions: I. No birds are living beings. II. Some birds are living beings. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All birds are animals, and no animals are living beings; therefore no birds are living beings. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 17,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. No furniture are household items. Conclusions: I. No chairs are household items. II. Some chairs are household items. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All chairs are furniture, and no furniture are household items; therefore no chairs are household items. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 18,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. No graduates are citizens. Conclusions: I. Some engineers are citizens. II. No engineers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No engineers can be citizens; the claim that some engineers are citizens is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 19,
+   "question": "Read the statements carefully. Statements: All birds are animals. No animals are living beings. Conclusions: I. Some birds are living beings. II. No birds are living beings. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Birds lie inside animals and no animal is a living being, so nothing inside animals can be a living being: no bird is a living being, which is conclusion II. Conclusion I says some birds are living beings, and that contradicts the second statement instead of following from it. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 20,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. No furniture are household items. Conclusions: I. Some chairs are household items. II. No chairs are household items. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No chairs can be household items; the claim that some chairs are household items is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 21,
+   "question": "Read the statements carefully. Statements: All novels are books. No books are printed works. Conclusions: I. Some novels are printed works. II. No novels are printed works. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No novels can be printed works; the claim that some novels are printed works is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 22,
+   "question": "Read the statements carefully. Statements: All rivers are water bodies. No water bodies are natural resources. Conclusions: I. Some rivers are natural resources. II. No rivers are natural resources. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No rivers can be natural resources; the claim that some rivers are natural resources is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 23,
+   "question": "Read the statements carefully. Statements: All gold ornaments are metal objects. No metal objects are valuable items. Conclusions: I. Some gold ornaments are valuable items. II. No gold ornaments are valuable items. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No gold ornaments can be valuable items; the claim that some gold ornaments are valuable items is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 24,
+   "question": "Read the statements carefully. Statements: No novels are books. All printed works are novels. Conclusions: I. No printed works are books. II. Some printed works are books. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All printed works are novels, and no novels are books; therefore no printed works are books. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 25,
+   "question": "Read the statements carefully. Statements: No rivers are water bodies. All natural resources are rivers. Conclusions: I. No natural resources are water bodies. II. Some natural resources are water bodies. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All natural resources are rivers, and no rivers are water bodies; therefore no natural resources are water bodies. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 26,
+   "question": "Read the statements carefully. Statements: No gold ornaments are metal objects. All valuable items are gold ornaments. Conclusions: I. No valuable items are metal objects. II. Some valuable items are metal objects. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All valuable items are gold ornaments, and no gold ornaments are metal objects; therefore no valuable items are metal objects. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 27,
+   "question": "Read the statements carefully. Statements: No rice plants are cereals. All crops are rice plants. Conclusions: I. No crops are cereals. II. Some crops are cereals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All crops are rice plants, and no rice plants are cereals; therefore no crops are cereals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 28,
+   "question": "Read the statements carefully. Statements: No tigers are animals. All predators are tigers. Conclusions: I. No predators are animals. II. Some predators are animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All predators are tigers, and no tigers are animals; therefore no predators are animals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 29,
+   "question": "Read the statements carefully. Statements: No clouds are vapours. All formations are clouds. Conclusions: I. No formations are vapours. II. Some formations are vapours. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All formations are clouds, and no clouds are vapours; therefore no formations are vapours. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 30,
+   "question": "Read the statements carefully. Statements: No rice plants are cereals. All crops are rice plants. Conclusions: I. Some crops are cereals. II. No crops are cereals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No rice plant is a cereal, and every crop is a rice plant, so a crop can never reach the cereal group: no crop is a cereal, which is conclusion II. Conclusion I claims some crops are cereals, and that would need a crop sitting outside the rice plants. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 31,
+   "question": "Read the statements carefully. Statements: No tigers are animals. All predators are tigers. Conclusions: I. Some predators are animals. II. No predators are animals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No predators can be animals; the claim that some predators are animals is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 32,
+   "question": "Read the statements carefully. Statements: No clouds are vapours. All formations are clouds. Conclusions: I. Some formations are vapours. II. No formations are vapours. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Clouds and vapours are declared disjoint, and every formation is a cloud, so a formation can never be a vapour: conclusion II holds. Conclusion I needs a formation among the vapours, which the first statement rules out. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 33,
+   "question": "Read the statements carefully. Statements: No stars are celestial bodies. All objects are stars. Conclusions: I. Some objects are celestial bodies. II. No objects are celestial bodies. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No objects can be celestial bodies; the claim that some objects are celestial bodies is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 34,
+   "question": "Read the statements carefully. Statements: No islands are land masses. All geographical features are islands. Conclusions: I. Some geographical features are land masses. II. No geographical features are land masses. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No geographical features can be land masses; the claim that some geographical features are land masses is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 35,
+   "question": "Read the statements carefully. Statements: No roses are flowers. All plants are roses. Conclusions: I. Some plants are flowers. II. No plants are flowers. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Roses and flowers are declared disjoint and every plant is a rose, so no plant can be a flower: conclusion II holds. Conclusion I would need a plant among the flowers, which the first statement forbids. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 36,
+   "question": "Read the statements carefully. Statements: Some stars are celestial bodies. All celestial bodies are objects. Conclusions: I. Some stars are objects. II. All stars are objects. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The stars that are celestial bodies are also objects; only some stars are guaranteed to be objects. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 37,
+   "question": "Read the statements carefully. Statements: Some islands are land masses. All land masses are geographical features. Conclusions: I. Some islands are geographical features. II. All islands are geographical features. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The islands that are land masses are also geographical features; only some islands are guaranteed to be geographical features. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 38,
+   "question": "Read the statements carefully. Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some roses are plants. II. All roses are plants. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The roses that are flowers are also plants; only some roses are guaranteed to be plants. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 39,
+   "question": "Read the statements carefully. Statements: Some dogs are mammals. All mammals are animals. Conclusions: I. Some dogs are animals. II. All dogs are animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The dogs that are mammals are also animals; only some dogs are guaranteed to be animals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 40,
+   "question": "Read the statements carefully. Statements: Some cars are vehicles. All vehicles are machines. Conclusions: I. Some cars are machines. II. All cars are machines. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The cars that are vehicles are also machines; only some cars are guaranteed to be machines. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 41,
+   "question": "Read the statements carefully. Statements: Some teachers are graduates. All graduates are citizens. Conclusions: I. Some teachers are citizens. II. All teachers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The teachers that are graduates are also citizens; only some teachers are guaranteed to be citizens. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 42,
+   "question": "Read the statements carefully. Statements: Some dogs are mammals. All mammals are animals. Conclusions: I. All dogs are animals. II. Some dogs are animals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All dogs are not guaranteed to be animals; only the dogs that are mammals are animals. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 43,
+   "question": "Read the statements carefully. Statements: Some cars are vehicles. All vehicles are machines. Conclusions: I. All cars are machines. II. Some cars are machines. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All cars are not guaranteed to be machines; only the cars that are vehicles are machines. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 44,
+   "question": "Read the statements carefully. Statements: Some teachers are graduates. All graduates are citizens. Conclusions: I. All teachers are citizens. II. Some teachers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All teachers are not guaranteed to be citizens; only the teachers that are graduates are citizens. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 45,
+   "question": "Read the statements carefully. Statements: Some pens are stationery. All stationery are tools. Conclusions: I. All pens are tools. II. Some pens are tools. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All pens are not guaranteed to be tools; only the pens that are stationery are tools. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 46,
+   "question": "Read the statements carefully. Statements: Some mangoes are fruits. All fruits are foods. Conclusions: I. All mangoes are foods. II. Some mangoes are foods. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only some mangoes are fruits, and every fruit is a food, so the mangoes that are fruits are foods: some mangoes are foods, which is conclusion II. Conclusion I stretches that to all mangoes, and the ones outside the fruit group are not covered. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 47,
+   "question": "Read the statements carefully. Statements: Some singers are artists. All artists are performers. Conclusions: I. All singers are performers. II. Some singers are performers. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All singers are not guaranteed to be performers; only the singers that are artists are performers. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 48,
+   "question": "Read the statements carefully. Statements: All pens are stationery. Some tools are pens. Conclusions: I. Some tools are stationery. II. All tools are stationery. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The tools that are pens are also stationery; only some tools are guaranteed to be stationery. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 49,
+   "question": "Read the statements carefully. Statements: All mangoes are fruits. Some foods are mangoes. Conclusions: I. Some foods are fruits. II. All foods are fruits. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Every mango is a fruit, and some foods are mangoes, so those foods are fruits: some foods are fruits, which is conclusion I. Conclusion II stretches that to all foods, and the foods outside the mango group give no such guarantee. Check: \"Only conclusion I follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 50,
+   "question": "Read the statements carefully. Statements: All singers are artists. Some performers are singers. Conclusions: I. Some performers are artists. II. All performers are artists. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The performers that are singers are also artists; only some performers are guaranteed to be artists. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 51,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. Some professionals are lawyers. Conclusions: I. Some professionals are graduates. II. All professionals are graduates. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The professionals that are lawyers are also graduates; only some professionals are guaranteed to be graduates. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 52,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. Some professionals are doctors. Conclusions: I. Some professionals are graduates. II. All professionals are graduates. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The professionals that are doctors are also graduates; only some professionals are guaranteed to be graduates. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 53,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. Some citizens are engineers. Conclusions: I. Some citizens are graduates. II. All citizens are graduates. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The citizens that are engineers are also graduates; only some citizens are guaranteed to be graduates. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 54,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. Some professionals are lawyers. Conclusions: I. All professionals are graduates. II. Some professionals are graduates. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the professionals that are lawyers must be graduates; not every professionals is guaranteed to be graduates. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 55,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. Some professionals are doctors. Conclusions: I. All professionals are graduates. II. Some professionals are graduates. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the professionals that are doctors must be graduates; not every professionals is guaranteed to be graduates. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 56,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. Some citizens are engineers. Conclusions: I. All citizens are graduates. II. Some citizens are graduates. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the citizens that are engineers must be graduates; not every citizens is guaranteed to be graduates. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 57,
+   "question": "Read the statements carefully. Statements: All birds are animals. Some living beings are birds. Conclusions: I. All living beings are animals. II. Some living beings are animals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the living beings that are birds must be animals; not every living beings is guaranteed to be animals. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 58,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. Some household items are chairs. Conclusions: I. All household items are furniture. II. Some household items are furniture. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the household items that are chairs must be furniture; not every household items is guaranteed to be furniture. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 59,
+   "question": "Read the statements carefully. Statements: All novels are books. Some printed works are novels. Conclusions: I. All printed works are books. II. Some printed works are books. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the printed works that are novels must be books; not every printed works is guaranteed to be books. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 60,
+   "question": "Read the statements carefully. Statements: Some birds are not animals. All birds are living beings. Conclusions: I. Some living beings are not animals. II. No living beings are animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The birds that are not animals are living beings, so some living beings are not animals; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 61,
+   "question": "Read the statements carefully. Statements: Some chairs are not furniture. All chairs are household items. Conclusions: I. Some household items are not furniture. II. No household items are furniture. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The chairs that are not furniture are household items, so some household items are not furniture; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 62,
+   "question": "Read the statements carefully. Statements: Some novels are not books. All novels are printed works. Conclusions: I. Some printed works are not books. II. No printed works are books. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The novels that are not books are printed works, so some printed works are not books; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 63,
+   "question": "Read the statements carefully. Statements: Some rivers are not water bodies. All rivers are natural resources. Conclusions: I. Some natural resources are not water bodies. II. No natural resources are water bodies. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The rivers that are not water bodies are natural resources, so some natural resources are not water bodies; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 64,
+   "question": "Read the statements carefully. Statements: Some gold ornaments are not metal objects. All gold ornaments are valuable items. Conclusions: I. Some valuable items are not metal objects. II. No valuable items are metal objects. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The gold ornaments that are not metal objects are valuable items, so some valuable items are not metal objects; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 65,
+   "question": "Read the statements carefully. Statements: Some rice plants are not cereals. All rice plants are crops. Conclusions: I. Some crops are not cereals. II. No crops are cereals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The rice plants that are not cereals are crops, so some crops are not cereals; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 66,
+   "question": "Read the statements carefully. Statements: Some rivers are not water bodies. All rivers are natural resources. Conclusions: I. No natural resources are water bodies. II. Some natural resources are not water bodies. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some natural resources are certainly not water bodies; the sweeping claim that no natural resources is water bodies does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 67,
+   "question": "Read the statements carefully. Statements: Some gold ornaments are not metal objects. All gold ornaments are valuable items. Conclusions: I. No valuable items are metal objects. II. Some valuable items are not metal objects. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some valuable items are certainly not metal objects; the sweeping claim that no valuable items is metal objects does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 68,
+   "question": "Read the statements carefully. Statements: Some rice plants are not cereals. All rice plants are crops. Conclusions: I. No crops are cereals. II. Some crops are not cereals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some crops are certainly not cereals; the sweeping claim that no crops is cereals does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 69,
+   "question": "Read the statements carefully. Statements: Some tigers are not animals. All tigers are predators. Conclusions: I. No predators are animals. II. Some predators are not animals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some predators are certainly not animals; the sweeping claim that no predators is animals does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 70,
+   "question": "Read the statements carefully. Statements: Some clouds are not vapours. All clouds are formations. Conclusions: I. No formations are vapours. II. Some formations are not vapours. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some formations are certainly not vapours; the sweeping claim that no formations is vapours does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 71,
+   "question": "Read the statements carefully. Statements: Some stars are not celestial bodies. All stars are objects. Conclusions: I. No objects are celestial bodies. II. Some objects are not celestial bodies. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some objects are certainly not celestial bodies; the sweeping claim that no objects is celestial bodies does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 72,
+   "question": "Read the statements carefully. Statements: No tigers are animals. Conclusions: I. No animals are tigers. II. Some animals are tigers. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No tigers are animals, so no animals can be tigers; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 73,
+   "question": "Read the statements carefully. Statements: No clouds are vapours. Conclusions: I. No vapours are clouds. II. Some vapours are clouds. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No clouds are vapours, so no vapours can be clouds; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 74,
+   "question": "Read the statements carefully. Statements: No stars are celestial bodies. Conclusions: I. No celestial bodies are stars. II. Some celestial bodies are stars. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No stars are celestial bodies, so no celestial bodies can be stars; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 75,
+   "question": "Read the statements carefully. Statements: No islands are land masses. Conclusions: I. No land masses are islands. II. Some land masses are islands. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No islands are land masses, so no land masses can be islands; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 76,
+   "question": "Read the statements carefully. Statements: No roses are flowers. Conclusions: I. No flowers are roses. II. Some flowers are roses. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No roses are flowers, so no flowers can be roses; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 77,
+   "question": "Read the statements carefully. Statements: No dogs are mammals. Conclusions: I. No mammals are dogs. II. Some mammals are dogs. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No dogs are mammals, so no mammals can be dogs; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 78,
+   "question": "Read the statements carefully. Statements: If it rains, then the ground gets wet. It is not true that the ground gets wet. Conclusions: I. It is not true that it rains. II. It rains. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (the ground gets wet) forces the antecedent (it rains) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 79,
+   "question": "Read the statements carefully. Statements: If water is heated to 100°C, then it boils. It is not true that it boils. Conclusions: I. It is not true that water is heated to 100°C. II. Water is heated to 100°C. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (it boils) forces the antecedent (water is heated to 100°C) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 80,
+   "question": "Read the statements carefully. Statements: If a number is divisible by 6, then it is divisible by 3. It is not true that it is divisible by 3. Conclusions: I. It is not true that a number is divisible by 6. II. A number is divisible by 6. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (it is divisible by 3) forces the antecedent (a number is divisible by 6) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 81,
+   "question": "Read the statements carefully. Statements: If a figure is a square, then it has four equal sides. It is not true that it has four equal sides. Conclusions: I. It is not true that a figure is a square. II. A figure is a square. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (it has four equal sides) forces the antecedent (a figure is a square) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 82,
+   "question": "Read the statements carefully. Statements: If a student studies regularly, then the student passes. It is not true that the student passes. Conclusions: I. It is not true that a student studies regularly. II. A student studies regularly. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (the student passes) forces the antecedent (a student studies regularly) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 83,
+   "question": "Read the statements carefully. Statements: If the switch is on, then the lamp glows. It is not true that the lamp glows. Conclusions: I. It is not true that the switch is on. II. The switch is on. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (the lamp glows) forces the antecedent (the switch is on) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 84,
+   "question": "Read the statements carefully. Statements: Some cars are vehicles. Conclusions: I. All vehicles are cars. II. No vehicles are cars. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some cars are vehicles only says part of vehicles overlaps cars; it proves neither that all vehicles are cars nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 85,
+   "question": "Read the statements carefully. Statements: Some teachers are graduates. Conclusions: I. All graduates are teachers. II. No graduates are teachers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some teachers are graduates only says part of graduates overlaps teachers; it proves neither that all graduates are teachers nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 86,
+   "question": "Read the statements carefully. Statements: Some pens are stationery. Conclusions: I. All stationery are pens. II. No stationery are pens. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some pens are stationery only says part of stationery overlaps pens; it proves neither that all stationery are pens nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 87,
+   "question": "Read the statements carefully. Statements: Some mangoes are fruits. Conclusions: I. All fruits are mangoes. II. No fruits are mangoes. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some mangoes are fruits only says part of fruits overlaps mangoes; it proves neither that all fruits are mangoes nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 88,
+   "question": "Read the statements carefully. Statements: Some singers are artists. Conclusions: I. All artists are singers. II. No artists are singers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some singers are artists only says part of artists overlaps singers; it proves neither that all artists are singers nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 89,
+   "question": "Read the statements carefully. Statements: Some lawyers are graduates. Conclusions: I. All graduates are lawyers. II. No graduates are lawyers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some lawyers are graduates only says part of graduates overlaps lawyers; it proves neither that all graduates are lawyers nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 90,
+   "question": "Read the statements carefully. Statements: All mangoes are fruits. No fruits are foods. Conclusions: I. No mangoes are foods. II. No foods are mangoes. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No mangoes are foods, and the negative relation converts: no foods are mangoes. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 91,
+   "question": "Read the statements carefully. Statements: All singers are artists. No artists are performers. Conclusions: I. No singers are performers. II. No performers are singers. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No singers are performers, and the negative relation converts: no performers are singers. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 92,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. No graduates are professionals. Conclusions: I. No lawyers are professionals. II. No professionals are lawyers. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No lawyers are professionals, and the negative relation converts: no professionals are lawyers. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 93,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. No graduates are professionals. Conclusions: I. No doctors are professionals. II. No professionals are doctors. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No doctors are professionals, and the negative relation converts: no professionals are doctors. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 94,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. No graduates are citizens. Conclusions: I. No engineers are citizens. II. No citizens are engineers. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No engineers are citizens, and the negative relation converts: no citizens are engineers. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 95,
+   "question": "Read the statements carefully. Statements: All birds are animals. No animals are living beings. Conclusions: I. No birds are living beings. II. No living beings are birds. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No birds are living beings, and the negative relation converts: no living beings are birds. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 96,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. Some professionals are graduates. Conclusions: I. Some professionals are doctors. II. No professionals are doctors. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The professionals that are graduates need not be doctors; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 97,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. Some citizens are graduates. Conclusions: I. Some citizens are engineers. II. No citizens are engineers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The citizens that are graduates need not be engineers; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 98,
+   "question": "Read the statements carefully. Statements: All birds are animals. Some living beings are animals. Conclusions: I. Some living beings are birds. II. No living beings are birds. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The living beings that are animals need not be birds; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 99,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. Some household items are furniture. Conclusions: I. Some household items are chairs. II. No household items are chairs. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The household items that are furniture need not be chairs; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 100,
+   "question": "Read the statements carefully. Statements: All novels are books. Some printed works are books. Conclusions: I. Some printed works are novels. II. No printed works are novels. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The printed works that are books need not be novels; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 101,
+   "question": "Read the statements carefully. Statements: All rivers are water bodies. Some natural resources are water bodies. Conclusions: I. Some natural resources are rivers. II. No natural resources are rivers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The natural resources that are water bodies need not be rivers; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 102,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. Ravi is in the group of chairs. Conclusions: I. Ravi is in the group of furniture. II. Ravi is not in the group of furniture. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Ravi is in the group of chairs, and all chairs are furniture; therefore Ravi is in the group of furniture. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 103,
+   "question": "Read the statements carefully. Statements: All novels are books. Sita is in the group of novels. Conclusions: I. Sita is in the group of books. II. Sita is not in the group of books. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Sita is in the group of novels, and all novels are books; therefore Sita is in the group of books. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 104,
+   "question": "Read the statements carefully. Statements: All rivers are water bodies. Meena is in the group of rivers. Conclusions: I. Meena is in the group of water bodies. II. Meena is not in the group of water bodies. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Meena is in the group of rivers, and all rivers are water bodies; therefore Meena is in the group of water bodies. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 105,
+   "question": "Read the statements carefully. Statements: All gold ornaments are metal objects. Vikram is in the group of gold ornaments. Conclusions: I. Vikram is in the group of metal objects. II. Vikram is not in the group of metal objects. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Vikram is in the group of gold ornaments, and all gold ornaments are metal objects; therefore Vikram is in the group of metal objects. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 106,
+   "question": "Read the statements carefully. Statements: All rice plants are cereals. Rahul is in the group of rice plants. Conclusions: I. Rahul is in the group of cereals. II. Rahul is not in the group of cereals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Rahul is in the group of rice plants, and all rice plants are cereals; therefore Rahul is in the group of cereals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 107,
+   "question": "Read the statements carefully. Statements: All tigers are animals. Anjali is in the group of tigers. Conclusions: I. Anjali is in the group of animals. II. Anjali is not in the group of animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Anjali is in the group of tigers, and all tigers are animals; therefore Anjali is in the group of animals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 108,
+   "question": "Read the statements carefully. Statements: If it rains, then the ground gets wet. It rains. Conclusions: I. The ground gets wet. II. It is not true that the ground gets wet. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (it rains) makes the consequent (the ground gets wet) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 109,
+   "question": "Read the statements carefully. Statements: If water is heated to 100°C, then it boils. Water is heated to 100°C. Conclusions: I. It boils. II. It is not true that it boils. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (water is heated to 100°C) makes the consequent (it boils) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 110,
+   "question": "Read the statements carefully. Statements: If a number is divisible by 6, then it is divisible by 3. A number is divisible by 6. Conclusions: I. It is divisible by 3. II. It is not true that it is divisible by 3. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (a number is divisible by 6) makes the consequent (it is divisible by 3) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 111,
+   "question": "Read the statements carefully. Statements: If a figure is a square, then it has four equal sides. A figure is a square. Conclusions: I. It has four equal sides. II. It is not true that it has four equal sides. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (a figure is a square) makes the consequent (it has four equal sides) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 112,
+   "question": "Read the statements carefully. Statements: If a student studies regularly, then the student passes. A student studies regularly. Conclusions: I. The student passes. II. It is not true that the student passes. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (a student studies regularly) makes the consequent (the student passes) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 113,
+   "question": "Read the statements carefully. Statements: If the switch is on, then the lamp glows. The switch is on. Conclusions: I. The lamp glows. II. It is not true that the lamp glows. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (the switch is on) makes the consequent (the lamp glows) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 114,
+   "question": "Read the statements carefully. Statements: If it rains, then the ground gets wet. It is not true that it rains. Conclusions: I. It is not true that the ground gets wet. II. The ground gets wet. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (it rains) does not decide the consequent (the ground gets wet); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 115,
+   "question": "Read the statements carefully. Statements: If water is heated to 100°C, then it boils. It is not true that water is heated to 100°C. Conclusions: I. It is not true that it boils. II. It boils. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (water is heated to 100°C) does not decide the consequent (it boils); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 116,
+   "question": "Read the statements carefully. Statements: If a number is divisible by 6, then it is divisible by 3. It is not true that a number is divisible by 6. Conclusions: I. It is not true that it is divisible by 3. II. It is divisible by 3. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (a number is divisible by 6) does not decide the consequent (it is divisible by 3); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 117,
+   "question": "Read the statements carefully. Statements: If a figure is a square, then it has four equal sides. It is not true that a figure is a square. Conclusions: I. It is not true that it has four equal sides. II. It has four equal sides. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (a figure is a square) does not decide the consequent (it has four equal sides); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 118,
+   "question": "Read the statements carefully. Statements: If a student studies regularly, then the student passes. It is not true that a student studies regularly. Conclusions: I. It is not true that the student passes. II. The student passes. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (a student studies regularly) does not decide the consequent (the student passes); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 119,
+   "question": "Read the statements carefully. Statements: If the switch is on, then the lamp glows. It is not true that the switch is on. Conclusions: I. It is not true that the lamp glows. II. The lamp glows. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (the switch is on) does not decide the consequent (the lamp glows); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Read the statements carefully. Statements: All roses are flowers. All flowers are plants. Conclusions: I. All roses are plants. II. No roses are plants. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All roses are flowers, and all flowers are plants; therefore all roses are plants. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 1,
+   "question": "Read the statements carefully. Statements: All dogs are mammals. All mammals are animals. Conclusions: I. All dogs are animals. II. No dogs are animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All dogs are mammals, and all mammals are animals; therefore all dogs are animals. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 2,
+   "question": "Read the statements carefully. Statements: All cars are vehicles. All vehicles are machines. Conclusions: I. All cars are machines. II. No cars are machines. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All cars are vehicles, and all vehicles are machines; therefore all cars are machines. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 3,
+   "question": "Read the statements carefully. Statements: All teachers are graduates. All graduates are citizens. Conclusions: I. All teachers are citizens. II. No teachers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All teachers are graduates, and all graduates are citizens; therefore all teachers are citizens. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 4,
+   "question": "Read the statements carefully. Statements: All pens are stationery. All stationery are tools. Conclusions: I. All pens are tools. II. No pens are tools. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All pens are stationery, and all stationery are tools; therefore all pens are tools. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 5,
+   "question": "Read the statements carefully. Statements: All mangoes are fruits. All fruits are foods. Conclusions: I. All mangoes are foods. II. No mangoes are foods. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All mangoes are fruits, and all fruits are foods; therefore all mangoes are foods. II contradicts this. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 6,
+   "question": "Read the statements carefully. Statements: All teachers are graduates. All graduates are citizens. Conclusions: I. No citizens are teachers. II. All teachers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All teachers are citizens; the claim that no citizens are teachers is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 7,
+   "question": "Read the statements carefully. Statements: All pens are stationery. All stationery are tools. Conclusions: I. No tools are pens. II. All pens are tools. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All pens are tools; the claim that no tools are pens is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 8,
+   "question": "Read the statements carefully. Statements: All mangoes are fruits. All fruits are foods. Conclusions: I. No foods are mangoes. II. All mangoes are foods. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Two \"all\" links chain together: mangoes lie inside fruits and fruits lie inside foods, so every mango is a food and conclusion II follows. Conclusion I turns that chain upside down by saying no food is a mango, which cannot hold while mangoes are counted as foods. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 9,
+   "question": "Read the statements carefully. Statements: All singers are artists. All artists are performers. Conclusions: I. No performers are singers. II. All singers are performers. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All singers are performers; the claim that no performers are singers is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 10,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. All graduates are professionals. Conclusions: I. No professionals are lawyers. II. All lawyers are professionals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All lawyers are professionals; the claim that no professionals are lawyers is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 11,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. All graduates are professionals. Conclusions: I. No professionals are doctors. II. All doctors are professionals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All doctors are professionals; the claim that no professionals are doctors is unsupported. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 12,
+   "question": "Read the statements carefully. Statements: All singers are artists. No artists are performers. Conclusions: I. No singers are performers. II. Some singers are performers. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All singers are artists, and no artists are performers; therefore no singers are performers. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 13,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. No graduates are professionals. Conclusions: I. No lawyers are professionals. II. Some lawyers are professionals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All lawyers are graduates, and no graduates are professionals; therefore no lawyers are professionals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 14,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. No graduates are professionals. Conclusions: I. No doctors are professionals. II. Some doctors are professionals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All doctors are graduates, and no graduates are professionals; therefore no doctors are professionals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 15,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. No graduates are citizens. Conclusions: I. No engineers are citizens. II. Some engineers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All engineers are graduates, and no graduates are citizens; therefore no engineers are citizens. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 16,
+   "question": "Read the statements carefully. Statements: All birds are animals. No animals are living beings. Conclusions: I. No birds are living beings. II. Some birds are living beings. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All birds are animals, and no animals are living beings; therefore no birds are living beings. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 17,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. No furniture are household items. Conclusions: I. No chairs are household items. II. Some chairs are household items. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All chairs are furniture, and no furniture are household items; therefore no chairs are household items. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 18,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. No graduates are citizens. Conclusions: I. Some engineers are citizens. II. No engineers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No engineers can be citizens; the claim that some engineers are citizens is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 19,
+   "question": "Read the statements carefully. Statements: All birds are animals. No animals are living beings. Conclusions: I. Some birds are living beings. II. No birds are living beings. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Birds lie inside animals and no animal is a living being, so nothing inside animals can be a living being: no bird is a living being, which is conclusion II. Conclusion I says some birds are living beings, and that contradicts the second statement instead of following from it. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 20,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. No furniture are household items. Conclusions: I. Some chairs are household items. II. No chairs are household items. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No chairs can be household items; the claim that some chairs are household items is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 21,
+   "question": "Read the statements carefully. Statements: All novels are books. No books are printed works. Conclusions: I. Some novels are printed works. II. No novels are printed works. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No novels can be printed works; the claim that some novels are printed works is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 22,
+   "question": "Read the statements carefully. Statements: All rivers are water bodies. No water bodies are natural resources. Conclusions: I. Some rivers are natural resources. II. No rivers are natural resources. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No rivers can be natural resources; the claim that some rivers are natural resources is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 23,
+   "question": "Read the statements carefully. Statements: All gold ornaments are metal objects. No metal objects are valuable items. Conclusions: I. Some gold ornaments are valuable items. II. No gold ornaments are valuable items. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No gold ornaments can be valuable items; the claim that some gold ornaments are valuable items is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 24,
+   "question": "Read the statements carefully. Statements: No novels are books. All printed works are novels. Conclusions: I. No printed works are books. II. Some printed works are books. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All printed works are novels, and no novels are books; therefore no printed works are books. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 25,
+   "question": "Read the statements carefully. Statements: No rivers are water bodies. All natural resources are rivers. Conclusions: I. No natural resources are water bodies. II. Some natural resources are water bodies. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All natural resources are rivers, and no rivers are water bodies; therefore no natural resources are water bodies. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 26,
+   "question": "Read the statements carefully. Statements: No gold ornaments are metal objects. All valuable items are gold ornaments. Conclusions: I. No valuable items are metal objects. II. Some valuable items are metal objects. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All valuable items are gold ornaments, and no gold ornaments are metal objects; therefore no valuable items are metal objects. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 27,
+   "question": "Read the statements carefully. Statements: No rice plants are cereals. All crops are rice plants. Conclusions: I. No crops are cereals. II. Some crops are cereals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All crops are rice plants, and no rice plants are cereals; therefore no crops are cereals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 28,
+   "question": "Read the statements carefully. Statements: No tigers are animals. All predators are tigers. Conclusions: I. No predators are animals. II. Some predators are animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All predators are tigers, and no tigers are animals; therefore no predators are animals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 29,
+   "question": "Read the statements carefully. Statements: No clouds are vapours. All formations are clouds. Conclusions: I. No formations are vapours. II. Some formations are vapours. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "All formations are clouds, and no clouds are vapours; therefore no formations are vapours. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 30,
+   "question": "Read the statements carefully. Statements: No rice plants are cereals. All crops are rice plants. Conclusions: I. Some crops are cereals. II. No crops are cereals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No rice plant is a cereal, and every crop is a rice plant, so a crop can never reach the cereal group: no crop is a cereal, which is conclusion II. Conclusion I claims some crops are cereals, and that would need a crop sitting outside the rice plants. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 31,
+   "question": "Read the statements carefully. Statements: No tigers are animals. All predators are tigers. Conclusions: I. Some predators are animals. II. No predators are animals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No predators can be animals; the claim that some predators are animals is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 32,
+   "question": "Read the statements carefully. Statements: No clouds are vapours. All formations are clouds. Conclusions: I. Some formations are vapours. II. No formations are vapours. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Clouds and vapours are declared disjoint, and every formation is a cloud, so a formation can never be a vapour: conclusion II holds. Conclusion I needs a formation among the vapours, which the first statement rules out. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 33,
+   "question": "Read the statements carefully. Statements: No stars are celestial bodies. All objects are stars. Conclusions: I. Some objects are celestial bodies. II. No objects are celestial bodies. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No objects can be celestial bodies; the claim that some objects are celestial bodies is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 34,
+   "question": "Read the statements carefully. Statements: No islands are land masses. All geographical features are islands. Conclusions: I. Some geographical features are land masses. II. No geographical features are land masses. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "No geographical features can be land masses; the claim that some geographical features are land masses is false. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 35,
+   "question": "Read the statements carefully. Statements: No roses are flowers. All plants are roses. Conclusions: I. Some plants are flowers. II. No plants are flowers. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Roses and flowers are declared disjoint and every plant is a rose, so no plant can be a flower: conclusion II holds. Conclusion I would need a plant among the flowers, which the first statement forbids. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 36,
+   "question": "Read the statements carefully. Statements: Some stars are celestial bodies. All celestial bodies are objects. Conclusions: I. Some stars are objects. II. All stars are objects. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The stars that are celestial bodies are also objects; only some stars are guaranteed to be objects. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 37,
+   "question": "Read the statements carefully. Statements: Some islands are land masses. All land masses are geographical features. Conclusions: I. Some islands are geographical features. II. All islands are geographical features. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The islands that are land masses are also geographical features; only some islands are guaranteed to be geographical features. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 38,
+   "question": "Read the statements carefully. Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some roses are plants. II. All roses are plants. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The roses that are flowers are also plants; only some roses are guaranteed to be plants. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 39,
+   "question": "Read the statements carefully. Statements: Some dogs are mammals. All mammals are animals. Conclusions: I. Some dogs are animals. II. All dogs are animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The dogs that are mammals are also animals; only some dogs are guaranteed to be animals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 40,
+   "question": "Read the statements carefully. Statements: Some cars are vehicles. All vehicles are machines. Conclusions: I. Some cars are machines. II. All cars are machines. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The cars that are vehicles are also machines; only some cars are guaranteed to be machines. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 41,
+   "question": "Read the statements carefully. Statements: Some teachers are graduates. All graduates are citizens. Conclusions: I. Some teachers are citizens. II. All teachers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The teachers that are graduates are also citizens; only some teachers are guaranteed to be citizens. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 42,
+   "question": "Read the statements carefully. Statements: Some dogs are mammals. All mammals are animals. Conclusions: I. All dogs are animals. II. Some dogs are animals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All dogs are not guaranteed to be animals; only the dogs that are mammals are animals. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 43,
+   "question": "Read the statements carefully. Statements: Some cars are vehicles. All vehicles are machines. Conclusions: I. All cars are machines. II. Some cars are machines. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All cars are not guaranteed to be machines; only the cars that are vehicles are machines. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 44,
+   "question": "Read the statements carefully. Statements: Some teachers are graduates. All graduates are citizens. Conclusions: I. All teachers are citizens. II. Some teachers are citizens. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All teachers are not guaranteed to be citizens; only the teachers that are graduates are citizens. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 45,
+   "question": "Read the statements carefully. Statements: Some pens are stationery. All stationery are tools. Conclusions: I. All pens are tools. II. Some pens are tools. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All pens are not guaranteed to be tools; only the pens that are stationery are tools. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 46,
+   "question": "Read the statements carefully. Statements: Some mangoes are fruits. All fruits are foods. Conclusions: I. All mangoes are foods. II. Some mangoes are foods. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only some mangoes are fruits, and every fruit is a food, so the mangoes that are fruits are foods: some mangoes are foods, which is conclusion II. Conclusion I stretches that to all mangoes, and the ones outside the fruit group are not covered. Check: \"Only conclusion II follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 47,
+   "question": "Read the statements carefully. Statements: Some singers are artists. All artists are performers. Conclusions: I. All singers are performers. II. Some singers are performers. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "All singers are not guaranteed to be performers; only the singers that are artists are performers. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 48,
+   "question": "Read the statements carefully. Statements: All pens are stationery. Some tools are pens. Conclusions: I. Some tools are stationery. II. All tools are stationery. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The tools that are pens are also stationery; only some tools are guaranteed to be stationery. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 49,
+   "question": "Read the statements carefully. Statements: All mangoes are fruits. Some foods are mangoes. Conclusions: I. Some foods are fruits. II. All foods are fruits. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Every mango is a fruit, and some foods are mangoes, so those foods are fruits: some foods are fruits, which is conclusion I. Conclusion II stretches that to all foods, and the foods outside the mango group give no such guarantee. Check: \"Only conclusion I follows.\"",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 50,
+   "question": "Read the statements carefully. Statements: All singers are artists. Some performers are singers. Conclusions: I. Some performers are artists. II. All performers are artists. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The performers that are singers are also artists; only some performers are guaranteed to be artists. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 51,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. Some professionals are lawyers. Conclusions: I. Some professionals are graduates. II. All professionals are graduates. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The professionals that are lawyers are also graduates; only some professionals are guaranteed to be graduates. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 52,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. Some professionals are doctors. Conclusions: I. Some professionals are graduates. II. All professionals are graduates. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The professionals that are doctors are also graduates; only some professionals are guaranteed to be graduates. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 53,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. Some citizens are engineers. Conclusions: I. Some citizens are graduates. II. All citizens are graduates. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The citizens that are engineers are also graduates; only some citizens are guaranteed to be graduates. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 54,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. Some professionals are lawyers. Conclusions: I. All professionals are graduates. II. Some professionals are graduates. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the professionals that are lawyers must be graduates; not every professionals is guaranteed to be graduates. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 55,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. Some professionals are doctors. Conclusions: I. All professionals are graduates. II. Some professionals are graduates. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the professionals that are doctors must be graduates; not every professionals is guaranteed to be graduates. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 56,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. Some citizens are engineers. Conclusions: I. All citizens are graduates. II. Some citizens are graduates. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the citizens that are engineers must be graduates; not every citizens is guaranteed to be graduates. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 57,
+   "question": "Read the statements carefully. Statements: All birds are animals. Some living beings are birds. Conclusions: I. All living beings are animals. II. Some living beings are animals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the living beings that are birds must be animals; not every living beings is guaranteed to be animals. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 58,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. Some household items are chairs. Conclusions: I. All household items are furniture. II. Some household items are furniture. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the household items that are chairs must be furniture; not every household items is guaranteed to be furniture. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 59,
+   "question": "Read the statements carefully. Statements: All novels are books. Some printed works are novels. Conclusions: I. All printed works are books. II. Some printed works are books. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Only the printed works that are novels must be books; not every printed works is guaranteed to be books. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 60,
+   "question": "Read the statements carefully. Statements: Some birds are not animals. All birds are living beings. Conclusions: I. Some living beings are not animals. II. No living beings are animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The birds that are not animals are living beings, so some living beings are not animals; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 61,
+   "question": "Read the statements carefully. Statements: Some chairs are not furniture. All chairs are household items. Conclusions: I. Some household items are not furniture. II. No household items are furniture. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The chairs that are not furniture are household items, so some household items are not furniture; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 62,
+   "question": "Read the statements carefully. Statements: Some novels are not books. All novels are printed works. Conclusions: I. Some printed works are not books. II. No printed works are books. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The novels that are not books are printed works, so some printed works are not books; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 63,
+   "question": "Read the statements carefully. Statements: Some rivers are not water bodies. All rivers are natural resources. Conclusions: I. Some natural resources are not water bodies. II. No natural resources are water bodies. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The rivers that are not water bodies are natural resources, so some natural resources are not water bodies; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 64,
+   "question": "Read the statements carefully. Statements: Some gold ornaments are not metal objects. All gold ornaments are valuable items. Conclusions: I. Some valuable items are not metal objects. II. No valuable items are metal objects. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The gold ornaments that are not metal objects are valuable items, so some valuable items are not metal objects; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 65,
+   "question": "Read the statements carefully. Statements: Some rice plants are not cereals. All rice plants are crops. Conclusions: I. Some crops are not cereals. II. No crops are cereals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "The rice plants that are not cereals are crops, so some crops are not cereals; II is too strong. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 66,
+   "question": "Read the statements carefully. Statements: Some rivers are not water bodies. All rivers are natural resources. Conclusions: I. No natural resources are water bodies. II. Some natural resources are not water bodies. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some natural resources are certainly not water bodies; the sweeping claim that no natural resources is water bodies does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 67,
+   "question": "Read the statements carefully. Statements: Some gold ornaments are not metal objects. All gold ornaments are valuable items. Conclusions: I. No valuable items are metal objects. II. Some valuable items are not metal objects. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some valuable items are certainly not metal objects; the sweeping claim that no valuable items is metal objects does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 68,
+   "question": "Read the statements carefully. Statements: Some rice plants are not cereals. All rice plants are crops. Conclusions: I. No crops are cereals. II. Some crops are not cereals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some crops are certainly not cereals; the sweeping claim that no crops is cereals does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 69,
+   "question": "Read the statements carefully. Statements: Some tigers are not animals. All tigers are predators. Conclusions: I. No predators are animals. II. Some predators are not animals. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some predators are certainly not animals; the sweeping claim that no predators is animals does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 70,
+   "question": "Read the statements carefully. Statements: Some clouds are not vapours. All clouds are formations. Conclusions: I. No formations are vapours. II. Some formations are not vapours. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some formations are certainly not vapours; the sweeping claim that no formations is vapours does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 71,
+   "question": "Read the statements carefully. Statements: Some stars are not celestial bodies. All stars are objects. Conclusions: I. No objects are celestial bodies. II. Some objects are not celestial bodies. Which conclusion follows?",
+   "answer": "Only conclusion II follows.",
+   "rule": "Some objects are certainly not celestial bodies; the sweeping claim that no objects is celestial bodies does not follow. Hence: Only conclusion II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 72,
+   "question": "Read the statements carefully. Statements: No tigers are animals. Conclusions: I. No animals are tigers. II. Some animals are tigers. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No tigers are animals, so no animals can be tigers; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 73,
+   "question": "Read the statements carefully. Statements: No clouds are vapours. Conclusions: I. No vapours are clouds. II. Some vapours are clouds. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No clouds are vapours, so no vapours can be clouds; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 74,
+   "question": "Read the statements carefully. Statements: No stars are celestial bodies. Conclusions: I. No celestial bodies are stars. II. Some celestial bodies are stars. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No stars are celestial bodies, so no celestial bodies can be stars; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 75,
+   "question": "Read the statements carefully. Statements: No islands are land masses. Conclusions: I. No land masses are islands. II. Some land masses are islands. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No islands are land masses, so no land masses can be islands; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 76,
+   "question": "Read the statements carefully. Statements: No roses are flowers. Conclusions: I. No flowers are roses. II. Some flowers are roses. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No roses are flowers, so no flowers can be roses; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 77,
+   "question": "Read the statements carefully. Statements: No dogs are mammals. Conclusions: I. No mammals are dogs. II. Some mammals are dogs. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "No dogs are mammals, so no mammals can be dogs; II contradicts the premise. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 78,
+   "question": "Read the statements carefully. Statements: If it rains, then the ground gets wet. It is not true that the ground gets wet. Conclusions: I. It is not true that it rains. II. It rains. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (the ground gets wet) forces the antecedent (it rains) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 79,
+   "question": "Read the statements carefully. Statements: If water is heated to 100°C, then it boils. It is not true that it boils. Conclusions: I. It is not true that water is heated to 100°C. II. Water is heated to 100°C. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (it boils) forces the antecedent (water is heated to 100°C) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 80,
+   "question": "Read the statements carefully. Statements: If a number is divisible by 6, then it is divisible by 3. It is not true that it is divisible by 3. Conclusions: I. It is not true that a number is divisible by 6. II. A number is divisible by 6. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (it is divisible by 3) forces the antecedent (a number is divisible by 6) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 81,
+   "question": "Read the statements carefully. Statements: If a figure is a square, then it has four equal sides. It is not true that it has four equal sides. Conclusions: I. It is not true that a figure is a square. II. A figure is a square. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (it has four equal sides) forces the antecedent (a figure is a square) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 82,
+   "question": "Read the statements carefully. Statements: If a student studies regularly, then the student passes. It is not true that the student passes. Conclusions: I. It is not true that a student studies regularly. II. A student studies regularly. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (the student passes) forces the antecedent (a student studies regularly) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 83,
+   "question": "Read the statements carefully. Statements: If the switch is on, then the lamp glows. It is not true that the lamp glows. Conclusions: I. It is not true that the switch is on. II. The switch is on. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Denying the consequent (the lamp glows) forces the antecedent (the switch is on) to be false; affirming it is invalid. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 84,
+   "question": "Read the statements carefully. Statements: Some cars are vehicles. Conclusions: I. All vehicles are cars. II. No vehicles are cars. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some cars are vehicles only says part of vehicles overlaps cars; it proves neither that all vehicles are cars nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 85,
+   "question": "Read the statements carefully. Statements: Some teachers are graduates. Conclusions: I. All graduates are teachers. II. No graduates are teachers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some teachers are graduates only says part of graduates overlaps teachers; it proves neither that all graduates are teachers nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 86,
+   "question": "Read the statements carefully. Statements: Some pens are stationery. Conclusions: I. All stationery are pens. II. No stationery are pens. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some pens are stationery only says part of stationery overlaps pens; it proves neither that all stationery are pens nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 87,
+   "question": "Read the statements carefully. Statements: Some mangoes are fruits. Conclusions: I. All fruits are mangoes. II. No fruits are mangoes. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some mangoes are fruits only says part of fruits overlaps mangoes; it proves neither that all fruits are mangoes nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 88,
+   "question": "Read the statements carefully. Statements: Some singers are artists. Conclusions: I. All artists are singers. II. No artists are singers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some singers are artists only says part of artists overlaps singers; it proves neither that all artists are singers nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 89,
+   "question": "Read the statements carefully. Statements: Some lawyers are graduates. Conclusions: I. All graduates are lawyers. II. No graduates are lawyers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Some lawyers are graduates only says part of graduates overlaps lawyers; it proves neither that all graduates are lawyers nor that none are. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 90,
+   "question": "Read the statements carefully. Statements: All mangoes are fruits. No fruits are foods. Conclusions: I. No mangoes are foods. II. No foods are mangoes. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No mangoes are foods, and the negative relation converts: no foods are mangoes. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 91,
+   "question": "Read the statements carefully. Statements: All singers are artists. No artists are performers. Conclusions: I. No singers are performers. II. No performers are singers. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No singers are performers, and the negative relation converts: no performers are singers. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 92,
+   "question": "Read the statements carefully. Statements: All lawyers are graduates. No graduates are professionals. Conclusions: I. No lawyers are professionals. II. No professionals are lawyers. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No lawyers are professionals, and the negative relation converts: no professionals are lawyers. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 93,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. No graduates are professionals. Conclusions: I. No doctors are professionals. II. No professionals are doctors. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No doctors are professionals, and the negative relation converts: no professionals are doctors. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 94,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. No graduates are citizens. Conclusions: I. No engineers are citizens. II. No citizens are engineers. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No engineers are citizens, and the negative relation converts: no citizens are engineers. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 95,
+   "question": "Read the statements carefully. Statements: All birds are animals. No animals are living beings. Conclusions: I. No birds are living beings. II. No living beings are birds. Which conclusion follows?",
+   "answer": "Both conclusions I and II follow.",
+   "rule": "No birds are living beings, and the negative relation converts: no living beings are birds. Both follow. Hence: Both conclusions I and II follow.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 96,
+   "question": "Read the statements carefully. Statements: All doctors are graduates. Some professionals are graduates. Conclusions: I. Some professionals are doctors. II. No professionals are doctors. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The professionals that are graduates need not be doctors; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 97,
+   "question": "Read the statements carefully. Statements: All engineers are graduates. Some citizens are graduates. Conclusions: I. Some citizens are engineers. II. No citizens are engineers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The citizens that are graduates need not be engineers; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 98,
+   "question": "Read the statements carefully. Statements: All birds are animals. Some living beings are animals. Conclusions: I. Some living beings are birds. II. No living beings are birds. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The living beings that are animals need not be birds; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 99,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. Some household items are furniture. Conclusions: I. Some household items are chairs. II. No household items are chairs. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The household items that are furniture need not be chairs; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 100,
+   "question": "Read the statements carefully. Statements: All novels are books. Some printed works are books. Conclusions: I. Some printed works are novels. II. No printed works are novels. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The printed works that are books need not be novels; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 101,
+   "question": "Read the statements carefully. Statements: All rivers are water bodies. Some natural resources are water bodies. Conclusions: I. Some natural resources are rivers. II. No natural resources are rivers. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "The natural resources that are water bodies need not be rivers; neither an overlap nor a total separation is proved. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 102,
+   "question": "Read the statements carefully. Statements: All chairs are furniture. Ravi is in the group of chairs. Conclusions: I. Ravi is in the group of furniture. II. Ravi is not in the group of furniture. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Ravi is in the group of chairs, and all chairs are furniture; therefore Ravi is in the group of furniture. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 103,
+   "question": "Read the statements carefully. Statements: All novels are books. Sita is in the group of novels. Conclusions: I. Sita is in the group of books. II. Sita is not in the group of books. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Sita is in the group of novels, and all novels are books; therefore Sita is in the group of books. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 104,
+   "question": "Read the statements carefully. Statements: All rivers are water bodies. Meena is in the group of rivers. Conclusions: I. Meena is in the group of water bodies. II. Meena is not in the group of water bodies. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Meena is in the group of rivers, and all rivers are water bodies; therefore Meena is in the group of water bodies. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 105,
+   "question": "Read the statements carefully. Statements: All gold ornaments are metal objects. Vikram is in the group of gold ornaments. Conclusions: I. Vikram is in the group of metal objects. II. Vikram is not in the group of metal objects. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Vikram is in the group of gold ornaments, and all gold ornaments are metal objects; therefore Vikram is in the group of metal objects. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 106,
+   "question": "Read the statements carefully. Statements: All rice plants are cereals. Rahul is in the group of rice plants. Conclusions: I. Rahul is in the group of cereals. II. Rahul is not in the group of cereals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Rahul is in the group of rice plants, and all rice plants are cereals; therefore Rahul is in the group of cereals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 107,
+   "question": "Read the statements carefully. Statements: All tigers are animals. Anjali is in the group of tigers. Conclusions: I. Anjali is in the group of animals. II. Anjali is not in the group of animals. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Anjali is in the group of tigers, and all tigers are animals; therefore Anjali is in the group of animals. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 108,
+   "question": "Read the statements carefully. Statements: If it rains, then the ground gets wet. It rains. Conclusions: I. The ground gets wet. II. It is not true that the ground gets wet. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (it rains) makes the consequent (the ground gets wet) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 109,
+   "question": "Read the statements carefully. Statements: If water is heated to 100°C, then it boils. Water is heated to 100°C. Conclusions: I. It boils. II. It is not true that it boils. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (water is heated to 100°C) makes the consequent (it boils) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 110,
+   "question": "Read the statements carefully. Statements: If a number is divisible by 6, then it is divisible by 3. A number is divisible by 6. Conclusions: I. It is divisible by 3. II. It is not true that it is divisible by 3. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (a number is divisible by 6) makes the consequent (it is divisible by 3) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 111,
+   "question": "Read the statements carefully. Statements: If a figure is a square, then it has four equal sides. A figure is a square. Conclusions: I. It has four equal sides. II. It is not true that it has four equal sides. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (a figure is a square) makes the consequent (it has four equal sides) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 112,
+   "question": "Read the statements carefully. Statements: If a student studies regularly, then the student passes. A student studies regularly. Conclusions: I. The student passes. II. It is not true that the student passes. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (a student studies regularly) makes the consequent (the student passes) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 113,
+   "question": "Read the statements carefully. Statements: If the switch is on, then the lamp glows. The switch is on. Conclusions: I. The lamp glows. II. It is not true that the lamp glows. Which conclusion follows?",
+   "answer": "Only conclusion I follows.",
+   "rule": "Affirming the antecedent (the switch is on) makes the consequent (the lamp glows) follow; its negation does not. Hence: Only conclusion I follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 114,
+   "question": "Read the statements carefully. Statements: If it rains, then the ground gets wet. It is not true that it rains. Conclusions: I. It is not true that the ground gets wet. II. The ground gets wet. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (it rains) does not decide the consequent (the ground gets wet); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 115,
+   "question": "Read the statements carefully. Statements: If water is heated to 100°C, then it boils. It is not true that water is heated to 100°C. Conclusions: I. It is not true that it boils. II. It boils. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (water is heated to 100°C) does not decide the consequent (it boils); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 116,
+   "question": "Read the statements carefully. Statements: If a number is divisible by 6, then it is divisible by 3. It is not true that a number is divisible by 6. Conclusions: I. It is not true that it is divisible by 3. II. It is divisible by 3. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (a number is divisible by 6) does not decide the consequent (it is divisible by 3); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 117,
+   "question": "Read the statements carefully. Statements: If a figure is a square, then it has four equal sides. It is not true that a figure is a square. Conclusions: I. It is not true that it has four equal sides. II. It has four equal sides. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (a figure is a square) does not decide the consequent (it has four equal sides); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 118,
+   "question": "Read the statements carefully. Statements: If a student studies regularly, then the student passes. It is not true that a student studies regularly. Conclusions: I. It is not true that the student passes. II. The student passes. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (a student studies regularly) does not decide the consequent (the student passes); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  },
+  {
+   "q": 119,
+   "question": "Read the statements carefully. Statements: If the switch is on, then the lamp glows. It is not true that the switch is on. Conclusions: I. It is not true that the lamp glows. II. The lamp glows. Which conclusion follows?",
+   "answer": "Neither conclusion I nor II follows.",
+   "rule": "Denying the antecedent (the switch is on) does not decide the consequent (the lamp glows); either result remains possible. Hence: Neither conclusion I nor II follows.",
+   "source": {
+    "title": "English usage rule",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the key is recomputed from the stem by audit/pp1062/solve.py; no page is needed"
+  }
+ ]
+}

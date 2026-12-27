@@ -211,7 +211,8 @@ duplicate option, language and layout defects.
 | 1059 | arithmetic-reasoning | 120 | 0 | 0 | 120 | 240 |
 | 1060 | puzzles | 120 | 0 | 0 | 120 | 240 |
 | 1061 | seating-arrangement | 120 | 0 | 0 | 120 | 240 |
-| **total** | **203 batches** | **27588** | **264** | **478** | **27495** | **30880** |
+| 1062 | statement-conclusion | 120 | 0 | 0 | 120 | 121 |
+| **total** | **204 batches** | **27708** | **264** | **478** | **27615** | **31001** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2186,4 +2187,12 @@ Source check: 0 of 120 confirmed on an article.
 |---|---|---|---|---|
 | 1 | untranslated_option | 120 | None | None |
 | 2 | tautology | 120 | None | None |
+
+## Batch 1062 — statement-conclusion (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | tautology | 120 | None | None |
+| 2 | untranslated_option | 1 | None | None |
 
