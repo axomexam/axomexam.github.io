@@ -202,7 +202,8 @@ duplicate option, language and layout defects.
 | 1050 | parts-of-speech | 120 | 0 | 0 | 120 | 126 |
 | 1051 | subject-verb-agreement | 120 | 0 | 0 | 120 | 240 |
 | 1052 | tenses | 120 | 0 | 0 | 120 | 255 |
-| **total** | **194 batches** | **26238** | **263** | **478** | **26145** | **28238** |
+| 1053 | error-spotting | 120 | 1 | 0 | 120 | 240 |
+| **total** | **195 batches** | **26358** | **264** | **478** | **26265** | **28478** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2104,4 +2105,13 @@ Source check: 0 of 120 confirmed on an article.
 | 1 | untranslated_option | 120 | None | None |
 | 2 | tautology | 120 | None | None |
 | 3 | ambiguous_stem | 15 | None | None |
+
+## Batch 1053 — error-spotting (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 120 | None | None |
+| 2 | tautology | 120 | None | None |
+| 3 | wrong_key | 1 | None | None |
 
