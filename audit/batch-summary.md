@@ -288,7 +288,8 @@ duplicate option, language and layout defects.
 | 1136 | pattern-completion | 45 | 0 | 0 | 8 | 3 |
 | 1137 | analogy | 70 | 0 | 0 | 70 | 9 |
 | 1138 | blood-relations | 65 | 0 | 0 | 65 | 13 |
-| **total** | **280 batches** | **36072** | **289** | **478** | **35834** | **38646** |
+| 1139 | clock-calendar | 92 | 0 | 0 | 92 | 3 |
+| **total** | **281 batches** | **36164** | **289** | **478** | **35926** | **38649** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2895,5 +2896,13 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | answer_printed_in_stem | 11 | None | None |
 | 2 | unsound_statement | 1 | None | None |
+| 3 | explanation_tautology | 1 | None | None |
+
+## Batch 1139 — clock-calendar (92 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_true_answer | 1 | None | None |
+| 2 | answer_printed_in_stem | 1 | None | None |
 | 3 | explanation_tautology | 1 | None | None |
 
