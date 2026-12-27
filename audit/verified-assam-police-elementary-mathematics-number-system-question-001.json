@@ -1,0 +1,688 @@
+{
+ "batch": 1100,
+ "file": "data/exams/assam-police/elementary-mathematics/number-system/question-001.json",
+ "date": "2026-12-27",
+ "count": 26,
+ "mode": "arithmetic recomputed, definitions stated",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "What is the smallest prime number?",
+   "answer": "2",
+   "rule": "A prime has exactly two factors, and 2 is the first number with no factor besides 1 and itself. 0, 3, 1 break that rule, so none of them can be the answer. Check: 2 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 2 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 1,
+   "question": "Which of the following is an irrational number?",
+   "answer": "√5",
+   "rule": "√5 cannot be written as a fraction of integers, so its decimal never ends and never repeats. 22/7, 0.5, -3 break that rule, so none of them can be the answer. Check: √5 is the value the rule selects.",
+   "source": {
+    "title": "definition: irrational number",
+    "url": "",
+    "quote": "a number that cannot be written as a ratio of two integers, so its decimal is endless and non-repeating"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 2,
+   "question": "Which of the following is a rational number?",
+   "answer": "0.333...",
+   "rule": "The recurring decimal 0.333... equals 1/3, a fraction of integers, and that is what makes a number rational. √7, π, √2 break that rule, so none of them can be the answer. Check: 0.333... is the value the rule selects.",
+   "source": {
+    "title": "definition: rational number",
+    "url": "",
+    "quote": "a number that can be written as a ratio of two integers, and 0.333... is 1/3"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 3,
+   "question": "The HCF of 12 and 18 is:",
+   "answer": "6",
+   "rule": "The common factors of 12 and 18 are 1, 2, 3 and 6, and the largest of them is 6. 9, 3, 2 break that rule, so none of them can be the answer. Check: 6 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 6 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 4,
+   "question": "The LCM of 12 and 18 is:",
+   "answer": "36",
+   "rule": "LCM = product of the numbers ÷ HCF = (12 × 18) ÷ 6 = 36. 108, 48, 72 break that rule, so none of them can be the answer. Check: 36 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 36 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 5,
+   "question": "The HCF of two numbers is 6 and their LCM is 36. If one number is 12, the other number is:",
+   "answer": "18",
+   "rule": "The product of two numbers equals HCF × LCM, so the other number is (6 × 36) ÷ 12 = 18. 30, 24, 16 break that rule, so none of them can be the answer. Check: 18 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 18 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 6,
+   "question": "How many prime numbers are there between 1 and 20?",
+   "answer": "8",
+   "rule": "Between 1 and 20 the primes are 2, 3, 5, 7, 11, 13, 17 and 19, which is eight numbers. 9, 7, 6 break that rule, so none of them can be the answer. Check: 8 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 8 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 7,
+   "question": "The number 1 is:",
+   "answer": "neither prime nor composite",
+   "rule": "1 divides every number but has only one factor, itself, so it is neither prime nor composite. a prime number, an irrational number, a composite number break that rule, so none of them can be the answer. Check: neither prime nor composite is the value the rule selects.",
+   "source": {
+    "title": "definition: prime and composite",
+    "url": "",
+    "quote": "a prime has exactly two factors and a composite has more than two; 1 has only one"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 8,
+   "question": "The smallest whole number is:",
+   "answer": "0",
+   "rule": "Whole numbers start at 0 and go 0, 1, 2, 3 and on, so nothing smaller than 0 belongs to them. -1, 1, 2 break that rule, so none of them can be the answer. Check: 0 is the value the rule selects.",
+   "source": {
+    "title": "definition: whole numbers",
+    "url": "",
+    "quote": "the whole numbers are 0, 1, 2, 3 and on, so 0 is the smallest"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 9,
+   "question": "The value of 2^10 is:",
+   "answer": "1024",
+   "rule": "2^10 means ten 2s multiplied, which doubles 512 to 1024. 256, 2048, 512 break that rule, so none of them can be the answer. Check: 1024 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 1024 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 10,
+   "question": "The unit digit of 7^25 is:",
+   "answer": "7",
+   "rule": "The unit digits of powers of 7 repeat 7, 9, 3, 1, and 25 leaves remainder 1 on division by 4, so the digit is 7. 1, 3, 9 break that rule, so none of them can be the answer. Check: 7 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 7 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 11,
+   "question": "The unit digit of 3^30 is:",
+   "answer": "9",
+   "rule": "The unit digits of powers of 3 repeat 3, 9, 7, 1, and 30 leaves remainder 2 on division by 4, so the digit is 9. 7, 3, 1 break that rule, so none of them can be the answer. Check: 9 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 9 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 12,
+   "question": "The sum of the first 10 natural numbers is:",
+   "answer": "55",
+   "rule": "The sum of the first n natural numbers is n(n + 1)/2, here 10 × 11 ÷ 2 = 55. 50, 45, 60 break that rule, so none of them can be the answer. Check: 55 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 55 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 13,
+   "question": "The decimal form of 3/4 is:",
+   "answer": "0.75",
+   "rule": "Dividing 3 by 4 gives 0.75, a terminating decimal with two places. 0.25, 0.5, 0.34 break that rule, so none of them can be the answer. Check: 0.75 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 0.75 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 14,
+   "question": "The value of √(0.09) is:",
+   "answer": "0.3",
+   "rule": "The square root of 0.09 is 0.3, since 0.3 × 0.3 = 0.09 and the root of a decimal keeps the same number of places. 0.9, 3, 0.03 break that rule, so none of them can be the answer. Check: 0.3 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 0.3 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 15,
+   "question": "Simplify: 3/4 + 1/2",
+   "answer": "5/4",
+   "rule": "With denominator 4, 3/4 stays and 1/2 becomes 2/4, and the sum is 5/4. 4/6, 1, 1/2 break that rule, so none of them can be the answer. Check: 5/4 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 1.25 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 16,
+   "question": "A number is divisible by 3 if:",
+   "answer": "the sum of its digits is divisible by 3",
+   "rule": "A number is divisible by 3 exactly when the sum of its digits is a multiple of 3. its last digit is 3, it is an even number, its last digit is 0 break that rule, so none of them can be the answer. Check: the sum of its digits is divisible by 3 is the value the rule selects.",
+   "source": {
+    "title": "definition: divisibility by 3",
+    "url": "",
+    "quote": "the digit-sum test: 3 divides the number exactly when 3 divides the sum of its digits"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 17,
+   "question": "The number 12345 is divisible by:",
+   "answer": "3",
+   "rule": "The digits of 12345 add to 15, a multiple of 3, while the last digit rules out 2 and 4 and 15 is not a multiple of 9. 2, 4, 9 break that rule, so none of them can be the answer. Check: 3 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 3 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 18,
+   "question": "The LCM of 8, 12 and 15 is:",
+   "answer": "120",
+   "rule": "8 = 2³, 12 = 2² × 3 and 15 = 3 × 5, so the LCM is 2³ × 3 × 5 = 120. 90, 60, 180 break that rule, so none of them can be the answer. Check: 120 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 120 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 19,
+   "question": "The HCF of 24, 36 and 60 is:",
+   "answer": "12",
+   "rule": "24 = 2³ × 3, 36 = 2² × 3² and 60 = 2² × 3 × 5 share 2² × 3 = 12. 24, 6, 18 break that rule, so none of them can be the answer. Check: 12 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 12 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 20,
+   "question": "The HCF of two coprime numbers is always:",
+   "answer": "1",
+   "rule": "Coprime numbers share no factor except 1, so their highest common factor can only be 1. the larger number, the smaller number, 0 break that rule, so none of them can be the answer. Check: 1 is the value the rule selects.",
+   "source": {
+    "title": "definition: coprime numbers",
+    "url": "",
+    "quote": "coprime numbers share no factor except 1, so their HCF is 1"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 21,
+   "question": "Which of the following is a composite number?",
+   "answer": "4",
+   "rule": "A composite number has a factor other than 1 and itself, and 4 = 2 × 2 is the first such number. 5, 2, 3 break that rule, so none of them can be the answer. Check: 4 is the value the rule selects.",
+   "source": {
+    "title": "definition: composite number",
+    "url": "",
+    "quote": "a composite has a factor other than 1 and itself, and 4 = 2 x 2 is the first"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 22,
+   "question": "The decimal expansion of 1/8 is:",
+   "answer": "0.125",
+   "rule": "1 divided by 8 is 0.125, which stops after three places because 8 = 2³. 0.12, 0.15, 0.18 break that rule, so none of them can be the answer. Check: 0.125 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 0.125 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 23,
+   "question": "0 is a:",
+   "answer": "whole number",
+   "rule": "0 belongs to the whole numbers but not to the natural numbers, which start at 1. natural number, irrational number, prime number break that rule, so none of them can be the answer. Check: whole number is the value the rule selects.",
+   "source": {
+    "title": "definition: whole number",
+    "url": "",
+    "quote": "0 sits in the whole numbers but the natural numbers begin at 1"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 24,
+   "question": "The smallest natural number is:",
+   "answer": "1",
+   "rule": "Natural numbers are the counting numbers 1, 2, 3 and so on, so the smallest of them is 1. 2, -1, 0 break that rule, so none of them can be the answer. Check: 1 is the value the rule selects.",
+   "source": {
+    "title": "definition: natural number",
+    "url": "",
+    "quote": "the natural numbers are the counting numbers, which begin at 1"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 25,
+   "question": "The product of a number and its reciprocal is:",
+   "answer": "1",
+   "rule": "A number multiplied by its reciprocal gives 1, since x × 1/x cancels to 1 for any non-zero x. the number itself, -1, 0 break that rule, so none of them can be the answer. Check: 1 is the value the rule selects.",
+   "source": {
+    "title": "definition: reciprocal",
+    "url": "",
+    "quote": "multiplying a non-zero number by its reciprocal gives 1 by definition"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "What is the smallest prime number?",
+   "answer": "2",
+   "rule": "A prime has exactly two factors, and 2 is the first number with no factor besides 1 and itself. 0, 3, 1 break that rule, so none of them can be the answer. Check: 2 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 2 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 1,
+   "question": "Which of the following is an irrational number?",
+   "answer": "√5",
+   "rule": "√5 cannot be written as a fraction of integers, so its decimal never ends and never repeats. 22/7, 0.5, -3 break that rule, so none of them can be the answer. Check: √5 is the value the rule selects.",
+   "source": {
+    "title": "definition: irrational number",
+    "url": "",
+    "quote": "a number that cannot be written as a ratio of two integers, so its decimal is endless and non-repeating"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 2,
+   "question": "Which of the following is a rational number?",
+   "answer": "0.333...",
+   "rule": "The recurring decimal 0.333... equals 1/3, a fraction of integers, and that is what makes a number rational. √7, π, √2 break that rule, so none of them can be the answer. Check: 0.333... is the value the rule selects.",
+   "source": {
+    "title": "definition: rational number",
+    "url": "",
+    "quote": "a number that can be written as a ratio of two integers, and 0.333... is 1/3"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 3,
+   "question": "The HCF of 12 and 18 is:",
+   "answer": "6",
+   "rule": "The common factors of 12 and 18 are 1, 2, 3 and 6, and the largest of them is 6. 9, 3, 2 break that rule, so none of them can be the answer. Check: 6 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 6 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 4,
+   "question": "The LCM of 12 and 18 is:",
+   "answer": "36",
+   "rule": "LCM = product of the numbers ÷ HCF = (12 × 18) ÷ 6 = 36. 108, 48, 72 break that rule, so none of them can be the answer. Check: 36 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 36 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 5,
+   "question": "The HCF of two numbers is 6 and their LCM is 36. If one number is 12, the other number is:",
+   "answer": "18",
+   "rule": "The product of two numbers equals HCF × LCM, so the other number is (6 × 36) ÷ 12 = 18. 30, 24, 16 break that rule, so none of them can be the answer. Check: 18 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 18 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 6,
+   "question": "How many prime numbers are there between 1 and 20?",
+   "answer": "8",
+   "rule": "Between 1 and 20 the primes are 2, 3, 5, 7, 11, 13, 17 and 19, which is eight numbers. 9, 7, 6 break that rule, so none of them can be the answer. Check: 8 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 8 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 7,
+   "question": "The number 1 is:",
+   "answer": "neither prime nor composite",
+   "rule": "1 divides every number but has only one factor, itself, so it is neither prime nor composite. a prime number, an irrational number, a composite number break that rule, so none of them can be the answer. Check: neither prime nor composite is the value the rule selects.",
+   "source": {
+    "title": "definition: prime and composite",
+    "url": "",
+    "quote": "a prime has exactly two factors and a composite has more than two; 1 has only one"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 8,
+   "question": "The smallest whole number is:",
+   "answer": "0",
+   "rule": "Whole numbers start at 0 and go 0, 1, 2, 3 and on, so nothing smaller than 0 belongs to them. -1, 1, 2 break that rule, so none of them can be the answer. Check: 0 is the value the rule selects.",
+   "source": {
+    "title": "definition: whole numbers",
+    "url": "",
+    "quote": "the whole numbers are 0, 1, 2, 3 and on, so 0 is the smallest"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 9,
+   "question": "The value of 2^10 is:",
+   "answer": "1024",
+   "rule": "2^10 means ten 2s multiplied, which doubles 512 to 1024. 256, 2048, 512 break that rule, so none of them can be the answer. Check: 1024 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 1024 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 10,
+   "question": "The unit digit of 7^25 is:",
+   "answer": "7",
+   "rule": "The unit digits of powers of 7 repeat 7, 9, 3, 1, and 25 leaves remainder 1 on division by 4, so the digit is 7. 1, 3, 9 break that rule, so none of them can be the answer. Check: 7 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 7 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 11,
+   "question": "The unit digit of 3^30 is:",
+   "answer": "9",
+   "rule": "The unit digits of powers of 3 repeat 3, 9, 7, 1, and 30 leaves remainder 2 on division by 4, so the digit is 9. 7, 3, 1 break that rule, so none of them can be the answer. Check: 9 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 9 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 12,
+   "question": "The sum of the first 10 natural numbers is:",
+   "answer": "55",
+   "rule": "The sum of the first n natural numbers is n(n + 1)/2, here 10 × 11 ÷ 2 = 55. 50, 45, 60 break that rule, so none of them can be the answer. Check: 55 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 55 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 13,
+   "question": "The decimal form of 3/4 is:",
+   "answer": "0.75",
+   "rule": "Dividing 3 by 4 gives 0.75, a terminating decimal with two places. 0.25, 0.5, 0.34 break that rule, so none of them can be the answer. Check: 0.75 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 0.75 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 14,
+   "question": "The value of √(0.09) is:",
+   "answer": "0.3",
+   "rule": "The square root of 0.09 is 0.3, since 0.3 × 0.3 = 0.09 and the root of a decimal keeps the same number of places. 0.9, 3, 0.03 break that rule, so none of them can be the answer. Check: 0.3 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 0.3 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 15,
+   "question": "Simplify: 3/4 + 1/2",
+   "answer": "5/4",
+   "rule": "With denominator 4, 3/4 stays and 1/2 becomes 2/4, and the sum is 5/4. 4/6, 1, 1/2 break that rule, so none of them can be the answer. Check: 5/4 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 1.25 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 16,
+   "question": "A number is divisible by 3 if:",
+   "answer": "the sum of its digits is divisible by 3",
+   "rule": "A number is divisible by 3 exactly when the sum of its digits is a multiple of 3. its last digit is 3, it is an even number, its last digit is 0 break that rule, so none of them can be the answer. Check: the sum of its digits is divisible by 3 is the value the rule selects.",
+   "source": {
+    "title": "definition: divisibility by 3",
+    "url": "",
+    "quote": "the digit-sum test: 3 divides the number exactly when 3 divides the sum of its digits"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 17,
+   "question": "The number 12345 is divisible by:",
+   "answer": "3",
+   "rule": "The digits of 12345 add to 15, a multiple of 3, while the last digit rules out 2 and 4 and 15 is not a multiple of 9. 2, 4, 9 break that rule, so none of them can be the answer. Check: 3 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 3 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 18,
+   "question": "The LCM of 8, 12 and 15 is:",
+   "answer": "120",
+   "rule": "8 = 2³, 12 = 2² × 3 and 15 = 3 × 5, so the LCM is 2³ × 3 × 5 = 120. 90, 60, 180 break that rule, so none of them can be the answer. Check: 120 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 120 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 19,
+   "question": "The HCF of 24, 36 and 60 is:",
+   "answer": "12",
+   "rule": "24 = 2³ × 3, 36 = 2² × 3² and 60 = 2² × 3 × 5 share 2² × 3 = 12. 24, 6, 18 break that rule, so none of them can be the answer. Check: 12 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 12 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 20,
+   "question": "The HCF of two coprime numbers is always:",
+   "answer": "1",
+   "rule": "Coprime numbers share no factor except 1, so their highest common factor can only be 1. the larger number, the smaller number, 0 break that rule, so none of them can be the answer. Check: 1 is the value the rule selects.",
+   "source": {
+    "title": "definition: coprime numbers",
+    "url": "",
+    "quote": "coprime numbers share no factor except 1, so their HCF is 1"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 21,
+   "question": "Which of the following is a composite number?",
+   "answer": "4",
+   "rule": "A composite number has a factor other than 1 and itself, and 4 = 2 × 2 is the first such number. 5, 2, 3 break that rule, so none of them can be the answer. Check: 4 is the value the rule selects.",
+   "source": {
+    "title": "definition: composite number",
+    "url": "",
+    "quote": "a composite has a factor other than 1 and itself, and 4 = 2 x 2 is the first"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 22,
+   "question": "The decimal expansion of 1/8 is:",
+   "answer": "0.125",
+   "rule": "1 divided by 8 is 0.125, which stops after three places because 8 = 2³. 0.12, 0.15, 0.18 break that rule, so none of them can be the answer. Check: 0.125 is the value the rule selects.",
+   "source": {
+    "title": "recomputation: audit/verify1100.py",
+    "url": "",
+    "quote": "the rule gives 0.125 from the data in the stem"
+   },
+   "verdict": "confirmed_by_recomputation",
+   "note": "the value is recomputed from the stem, not taken from the option list"
+  },
+  {
+   "q": 23,
+   "question": "0 is a:",
+   "answer": "whole number",
+   "rule": "0 belongs to the whole numbers but not to the natural numbers, which start at 1. natural number, irrational number, prime number break that rule, so none of them can be the answer. Check: whole number is the value the rule selects.",
+   "source": {
+    "title": "definition: whole number",
+    "url": "",
+    "quote": "0 sits in the whole numbers but the natural numbers begin at 1"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 24,
+   "question": "The smallest natural number is:",
+   "answer": "1",
+   "rule": "Natural numbers are the counting numbers 1, 2, 3 and so on, so the smallest of them is 1. 2, -1, 0 break that rule, so none of them can be the answer. Check: 1 is the value the rule selects.",
+   "source": {
+    "title": "definition: natural number",
+    "url": "",
+    "quote": "the natural numbers are the counting numbers, which begin at 1"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  },
+  {
+   "q": 25,
+   "question": "The product of a number and its reciprocal is:",
+   "answer": "1",
+   "rule": "A number multiplied by its reciprocal gives 1, since x × 1/x cancels to 1 for any non-zero x. the number itself, -1, 0 break that rule, so none of them can be the answer. Check: 1 is the value the rule selects.",
+   "source": {
+    "title": "definition: reciprocal",
+    "url": "",
+    "quote": "multiplying a non-zero number by its reciprocal gives 1 by definition"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "a definitional row: the definition itself selects the option, so no page is quoted"
+  }
+ ]
+}
