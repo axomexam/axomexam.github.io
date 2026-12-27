@@ -1,0 +1,91 @@
+{
+ "batch": 1140,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/coding-decoding/question-001.json",
+ "date": "2026-12-27",
+ "questions": 73,
+ "explanation_rewrites": 73,
+ "wrong_keys": [
+  {
+   "row": 71,
+   "was": "72015",
+   "now": "71520",
+   "why": "GO = 7-15 and TO = 20-15, so GOT = 7-15-20 = 71520; the old key 72015 would need the letters G T O in that order"
+  }
+ ],
+ "subject": "Coding and decoding: each row states an example and the rule has to be read off it.",
+ "key_check": "audit/code1140.py reads the example in every row, works out the rule (alphabet position, 26 minus the position, a fixed or growing letter shift, the reverse alphabet, a sum or difference of positions, a letter-digit table, a reversal, a split reversal or a join of positions) and applies it to the target word. 73 rows, all recognised; **one wrong key found (row 71)** and repaired.",
+ "structural_fixes": [
+  "row 71 key corrected",
+  "rows 10-15 rule sentence corrected"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 71,
+   "note": "the code joins the positions in the order of the letters: GOT = 7-15-20, so 71520, not 72015"
+  },
+  {
+   "row": 59,
+   "note": "the example FRIEND -> HUMJTK uses shifts +2,+3,+4,+5,+6,+7, which gives CANDLE -> EDRIRL"
+  },
+  {
+   "row": 60,
+   "note": "COMPUTER -> PMOCRETU reverses each half, so TELEVISION -> VELETNOISI"
+  },
+  {
+   "row": 10,
+   "note": "the example TUB = 6-5-24 is 26 minus the position (T = 6), not the usual A=26 numbering"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 73/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A15 B15 C20 D23",
+  "no_removal": "PASS 73->73, 292->292",
+  "verified_coverage": "PASS 73/73",
+  "digits": "PASS",
+  "scan_quality": "PASS 73 rows",
+  "solver": "PASS 73/73 derived from the example, 0 mismatches after the repair"
+ },
+ "summary": {
+  "scanned": 73,
+  "factual_wrong": 1,
+  "structural_fixes": 6,
+  "explanation_rewrites": 73,
+  "already_correct": 72,
+  "removed": 0,
+  "positions": "PASS - A15 B15 C20 D23",
+  "removal": "73->73 questions, 292->292 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "wrong_key",
+   "rows": [
+    71
+   ],
+   "detail": "GOT was keyed 72015; the positions of G, O, T in that order give 7-15-20 = 71520, which was already the third option"
+  },
+  {
+   "type": "rule_sentence_wrong",
+   "rows": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "detail": "the stems said A=26, B=25, ..., Z=1, but their examples and keys number a letter as 26 minus its position (TUB = 6-5-24); the sentence now states that rule"
+  },
+  {
+   "type": "explanation_stub",
+   "rows": "65 rows",
+   "detail": "one line that named the answer and nothing else; every row now carries the letter-by-letter working and the three rejected options"
+  }
+ ],
+ "notes": "This is the first batch in the pile with a wrong key: row 71 contradicted its own example. The six reverse-numbering stems were not wrong in their answers, only in the rule they printed, so the sentence was corrected rather than the data.",
+ "final_state": "73 rows, each with the rule derived from its own example, the working shown in both languages, and the three wrong options rejected by name.",
+ "repairs": {
+  "sources": "audit/code1140.py (solver), audit/write1140.py (working text), audit/close_1140.py (sheet)"
+ }
+}
