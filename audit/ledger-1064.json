@@ -1,0 +1,206 @@
+{
+ "batch": 1064,
+ "file": "data/exams/assam-police-combo/logical-reasoning/analytical-reasoning/venn-diagrams/question-001.json",
+ "subject": "Venn diagrams: the real set relation among three terms, in ten picture families (three separate, nested chain, nested plus separate, nested plus a third crossing the inner circle, two separate inside a third, two overlapping inside a third, two overlapping plus separate, three mutually overlapping, one circle crossing each of two separate).",
+ "date": "2026-12-27",
+ "questions": 100,
+ "explanation_rewrites": 100,
+ "wrong_keys": [
+  {
+   "row": 30,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 31,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 32,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 33,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 34,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 35,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 36,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 37,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 38,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  },
+  {
+   "row": 39,
+   "was": "One circle inside another, and the third overlaps the outer circle",
+   "now": "One circle inside another, and the third overlaps the inner circle",
+   "why": "the third class reaches the inner circle too"
+  }
+ ],
+ "structural_fixes": [
+  "row 15: Teachers -> Doctors (the keyed picture is only true with the replacement)",
+  "row 25: Teachers -> Doctors (the keyed picture is only true with the replacement)",
+  "row 45: Teachers -> Doctors (the keyed picture is only true with the replacement)",
+  "row 61: Artists -> Dancers (the keyed picture is only true with the replacement)",
+  "row 62: Graduates -> Adults (the keyed picture is only true with the replacement)",
+  "row 63: Workers -> Adults (the keyed picture is only true with the replacement)",
+  "row 65: Poets -> Editors (the keyed picture is only true with the replacement)",
+  "row 66: Workers -> Adults (the keyed picture is only true with the replacement)",
+  "row 67: Researchers -> Adults (the keyed picture is only true with the replacement)",
+  "row 68: Graduates -> Adults (the keyed picture is only true with the replacement)",
+  "row 69: Artists -> Adults (the keyed picture is only true with the replacement)",
+  "row 71: Artists -> Dancers (the keyed picture is only true with the replacement)",
+  "row 76: Poets -> Editors (the keyed picture is only true with the replacement)",
+  "row 81: Performers -> Teachers (the keyed picture is only true with the replacement)",
+  "row 85: Artists -> Teachers (the keyed picture is only true with the replacement)",
+  "row 87: Researchers -> Teachers (the keyed picture is only true with the replacement)"
+ ],
+ "duplicate_facts_repaired": [],
+ "gates": {
+  "audit_file": "PASS 100/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A25 B28 C25 D22",
+  "no_removal": "PASS 100->100, 400->400 (base /tmp/b1064.json)",
+  "verified_coverage": "PASS 100/100 (rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 100 rows"
+ },
+ "summary": {
+  "scanned": 100,
+  "confirmed_on_article": 0,
+  "confirmed_by_rule": 100,
+  "attributed": 0,
+  "explanations_rebuilt": 100,
+  "wrong_key": 10,
+  "factual_wrong": 10,
+  "structural": 16,
+  "explanation_rewrites": 100,
+  "positions": "PASS - A25 B28 C25 D22",
+  "removal": "100->100 questions, 400->400 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "wrong_key",
+   "rows": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "detail": "the key drew the third circle as overlapping only the outer circle, but the third class reaches the inner circle as well (red flowers, yellow fruits, wooden chairs); the true picture was on the card, so the key moved to it"
+  },
+  {
+   "type": "false_premise",
+   "rows": [
+    15,
+    25,
+    45,
+    61,
+    65,
+    71,
+    76,
+    81,
+    85,
+    62,
+    63,
+    66,
+    67,
+    68,
+    69,
+    87
+   ],
+   "detail": "the stem claimed a relation that is not true (teachers inside graduates; singers inside artists drawn as a partial overlap; men or women inside a job class); the offending term was replaced so the keyed picture is literally true, options and picture untouched"
+  },
+  {
+   "type": "as_tautology",
+   "rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "detail": "Assamese explanation was an answer echo under the floor"
+  },
+  {
+   "type": "en_tautology",
+   "rows": [
+    0
+   ],
+   "detail": "the English explanation repeated the answer text"
+  },
+  {
+   "type": "serializer",
+   "rows": [],
+   "detail": "FORMAT.serialization_differs cleared by re-rendering"
+  }
+ ],
+ "notes": "Every key was read against its own passage. The 26 passages are shared by several questions each, so no single row was accepted until the whole passage had been read: a title answer must cover every sentence of its passage, a detail answer must sit in one sentence, and a NOT question must fail in all four sentences. Nine answers that only looked supported were re-checked and left in place, and no key had to move.",
+ "final_state": "100 rows, ten keys moved to the true picture, sixteen stems re-termed, every explanation naming the relation and the reason the rivals fail.",
+ "repairs": {
+  "stem_term_swaps": {
+   "15": "Teachers -> Doctors",
+   "25": "Teachers -> Doctors",
+   "45": "Teachers -> Doctors",
+   "61": "Artists -> Dancers",
+   "62": "Graduates -> Adults",
+   "63": "Workers -> Adults",
+   "65": "Poets -> Editors",
+   "66": "Workers -> Adults",
+   "67": "Researchers -> Adults",
+   "68": "Graduates -> Adults",
+   "69": "Artists -> Adults",
+   "71": "Artists -> Dancers",
+   "76": "Poets -> Editors",
+   "81": "Performers -> Teachers",
+   "85": "Artists -> Teachers",
+   "87": "Researchers -> Teachers"
+  }
+ }
+}

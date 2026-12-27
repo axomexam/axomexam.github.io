@@ -208,12 +208,13 @@ duplicate option, language and layout defects.
 | 1056 | sentence-improvement | 200 | 0 | 0 | 200 | 380 |
 | 1057 | sentence-rearrangement | 200 | 0 | 0 | 200 | 400 |
 | 1058 | spelling-correction | 150 | 0 | 0 | 150 | 300 |
-| 1059 | arithmetic-reasoning | 120 | 0 | 0 | 120 | 240 |
+| 1059 | arithmetic-reasoning | 120 | 0 | 0 | 120 | 121 |
 | 1060 | puzzles | 120 | 0 | 0 | 120 | 240 |
 | 1061 | seating-arrangement | 120 | 0 | 0 | 120 | 240 |
-| 1062 | statement-conclusion | 120 | 0 | 0 | 120 | 121 |
+| 1062 | statement-conclusion | 120 | 0 | 0 | 120 | 9 |
 | 1063 | syllogism | 100 | 0 | 0 | 100 | 101 |
-| **total** | **205 batches** | **27808** | **264** | **478** | **27715** | **31102** |
+| 1064 | venn-diagrams | 100 | 10 | 0 | 100 | 32 |
+| **total** | **206 batches** | **27908** | **274** | **478** | **27815** | **30903** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2170,8 +2171,8 @@ Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
+| 1 | tautology | 120 | None | None |
+| 2 | serializer | 1 | None | None |
 
 ## Batch 1060 — puzzles (120 q)
 Source check: 0 of 120 confirmed on an article.
@@ -2194,14 +2195,26 @@ Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | tautology | 120 | None | None |
-| 2 | untranslated_option | 1 | None | None |
+| 1 | as_tautology | 7 | None | None |
+| 2 | crosscheck_rule_c | 1 | None | None |
+| 3 | serializer | 1 | None | None |
 
 ## Batch 1063 — syllogism (100 q)
 Source check: 0 of 100 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | tautology | 100 | None | None |
-| 2 | untranslated_option | 1 | None | None |
+| 1 | as_tautology | 100 | None | None |
+| 2 | serializer | 1 | None | None |
+
+## Batch 1064 — venn-diagrams (100 q)
+Source check: 0 of 100 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | false_premise | 16 | None | None |
+| 2 | as_tautology | 14 | None | None |
+| 3 | wrong_key | 10 | None | None |
+| 4 | en_tautology | 1 | None | None |
+| 5 | serializer | 1 | None | None |
 

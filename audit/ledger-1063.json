@@ -1,15 +1,12 @@
 {
  "batch": 1063,
  "file": "data/exams/assam-police-combo/logical-reasoning/analytical-reasoning/syllogism/question-001.json",
- "subject": "Reading comprehension across 26 passages: direct detail, main idea, best title, tone, purpose, word meaning in context, true statement and NOT questions about wildlife, silk, tea, solar power, space research, online learning, diet, the Constitution, tourism, the Brahmaputra, discipline, pollution, Bihu, libraries, electricity, reading, newspapers, Kaziranga, farming, exercise, trees, wildlife conservation, mobile phones, sports, hygiene and water",
+ "subject": "Syllogism: two premises and four candidate conclusions; exactly one option is entailed.",
  "date": "2026-12-27",
  "questions": 100,
  "explanation_rewrites": 100,
  "wrong_keys": [],
- "structural_fixes": [
-  "470 option slots in 0 rows held bare English phrases; each now carries a real Assamese gloss, and the 71 answer options that repeated the passage word for word were widened into a paraphrase so rule A clears without touching the passage or the key",
-  "all 200 explanations were stubs of one sentence; each row now quotes the passage sentence that carries the answer, names what the question type requires, why two distractors fail and the Check line"
- ],
+ "structural_fixes": [],
  "duplicate_facts_repaired": [],
  "gates": {
   "audit_file": "PASS 100/0",
@@ -29,19 +26,14 @@
   "explanations_rebuilt": 100,
   "wrong_key": 0,
   "factual_wrong": 0,
-  "structural": 2,
+  "structural": 0,
   "explanation_rewrites": 100,
   "positions": "PASS - A25 B25 C25 D25",
   "removal": "100->100 questions, 400->400 options, none removed"
  },
  "defects": [
   {
-   "type": "untranslated_option",
-   "rows": [],
-   "detail": "470 option slots held bare words; each now carries its Assamese gloss"
-  },
-  {
-   "type": "tautology",
+   "type": "as_tautology",
    "rows": [
     0,
     1,
@@ -144,9 +136,14 @@
     98,
     99
    ],
-   "detail": "the explanations repeated the stem instead of naming the rule and the fixed phrase"
+   "detail": "all 100 Assamese explanations were answer echoes under the floor; each now states the premises, the group chain and why the three rivals fail"
+  },
+  {
+   "type": "serializer",
+   "rows": [],
+   "detail": "FORMAT.serialization_differs cleared by re-rendering"
   }
  ],
  "notes": "Every key was read against its own passage. The 26 passages are shared by several questions each, so no single row was accepted until the whole passage had been read: a title answer must cover every sentence of its passage, a detail answer must sit in one sentence, and a NOT question must fail in all four sentences. Nine answers that only looked supported were re-checked and left in place, and no key had to move.",
- "final_state": "100 rows, Assamese stems carrying the Assamese passage, every option glossed, every explanation quoting its own sentence."
+ "final_state": "100 rows, every answer decided by the syllogism engine, one entailed option per row, both languages complete."
 }
