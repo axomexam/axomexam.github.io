@@ -196,7 +196,8 @@ duplicate option, language and layout defects.
 | 1044 | important-days | 150 | 0 | 0 | 150 | 57 |
 | 1045 | national-international-current-affairs | 300 | 26 | 23 | 300 | 349 |
 | 1046 | sports | 150 | 12 | 0 | 150 | 168 |
-| **total** | **188 batches** | **25518** | **263** | **478** | **25425** | **26962** |
+| 1047 | active-passive-voice | 120 | 0 | 0 | 120 | 240 |
+| **total** | **189 batches** | **25638** | **263** | **478** | **25545** | **27202** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2048,4 +2049,12 @@ Source check: 134 of 150 confirmed on an article.
 | 2 | template_explanation | 55 | None | None |
 | 3 | wrong_figure | 11 | None | None |
 | 4 | wrong_key | 1 | August 2026 | July 2026 |
+
+## Batch 1047 — active-passive-voice (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 120 | None | None |
+| 2 | tautology | 120 | None | None |
 
