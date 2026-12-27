@@ -6,15 +6,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I saw ___ elephant at the zoo."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "an", "as": "an" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Elephant' begins with a vowel sound, so the indefinite article 'an' is used.",
-      "as": "'Elephant' স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে অনিৰ্দিষ্ট article 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Elephant' begins with a vowel sound, so it takes 'an'. Choosing 'a' would give 'I saw a elephant at the zoo.', which the same rule rules out. Check: 'I saw an elephant at the zoo.'.",
+      "as": "'Elephant' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' লাগে। 'a' বাছনি কৰিলে 'I saw a elephant at the zoo.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I saw an elephant at the zoo.'।"
     }
   },
   {
@@ -24,15 +24,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He is ___ honest man."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Honest' begins with a vowel sound because the 'h' is silent, so 'an' is used.",
-      "as": "'Honest' স্বৰধ্বনিৰে আৰম্ভ হয় কাৰণ 'h' উচ্চাৰিত নহয়, গতিকে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Honest' is spelt with h but begins with a vowel sound, so it takes 'an'. Choosing 'the' would give 'He is the honest man.', which the same rule rules out. Check: 'He is an honest man.'.",
+      "as": "'Honest' লিখোতে h থাকিলেও স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an'। 'the' বাছনি কৰিলে 'He is the honest man.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He is an honest man.'।"
     }
   },
   {
@@ -42,15 +42,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: She bought ___ umbrella yesterday."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "an", "as": "an" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Umbrella' begins with the vowel sound /ʌ/, so 'an' is used.",
-      "as": "'Umbrella' /ʌ/ স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Umbrella' begins with a vowel sound, so it takes 'an'. Choosing 'no article' would give 'She bought no article umbrella yesterday.', which the same rule rules out. Check: 'She bought an umbrella yesterday.'.",
+      "as": "'Umbrella' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an'। 'no article' বাছনি কৰিলে 'She bought no article umbrella yesterday.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'She bought an umbrella yesterday.'।"
     }
   },
   {
@@ -60,15 +60,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: Ram is ___ university student."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'University' begins with the consonant sound /j/, so 'a' is used.",
-      "as": "'University' /j/ ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, গতিকে 'a' ব্যৱহাৰ কৰা হয়।"
+      "en": "'University' begins with the consonant sound yu, so it takes 'a'. Choosing 'an' would give 'Ram is an university student.', which the same rule rules out. Check: 'Ram is a university student.'.",
+      "as": "'University' ব্যঞ্জনধ্বনি yu ৰে আৰম্ভ হয়, সেয়ে 'a'। 'an' বাছনি কৰিলে 'Ram is an university student.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Ram is a university student.'।"
     }
   },
   {
@@ -78,15 +78,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: It took me ___ hour to finish the work."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Hour' begins with a vowel sound because 'h' is silent, so 'an' is used.",
-      "as": "'Hour' স্বৰধ্বনিৰে আৰম্ভ হয় কাৰণ 'h' উচ্চাৰিত নহয়, গতিকে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Hour' is read 'our', so the vowel sound takes 'an' in a time expression. Choosing 'the' would give 'It took me the hour to finish the work.', which the same rule rules out. Check: 'It took me an hour to finish the work.'.",
+      "as": "'Hour' ক 'our' হিচাপে পঢ়া হয়, সেয়ে সময়ৰ ৰাশিত স্বৰধ্বনিৰ বাবে 'an'। 'the' বাছনি কৰিলে 'It took me the hour to finish the work.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'It took me an hour to finish the work.'।"
     }
   },
   {
@@ -96,15 +96,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: Please give me ___ glass of water."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Glass' begins with a consonant sound, so 'a' is used.",
-      "as": "'Glass' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, গতিকে 'a' ব্যৱহাৰ কৰা হয়।"
+      "en": "A countable singular in a general request takes 'a'. Choosing 'no article' would give 'Please give me no article glass of water.', which the same rule rules out. Check: 'Please give me a glass of water.'.",
+      "as": "সাধাৰণ অনুৰোধত গণনীয় একবচনৰ সৈতে 'a' লাগে। 'no article' বাছনি কৰিলে 'Please give me no article glass of water.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Please give me a glass of water.'।"
     }
   },
   {
@@ -114,15 +114,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: Dispur is ___ capital of Assam."
     },
     "options": [
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" }
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Dispur is the capital of Assam; with a unique post like this, the definite article 'the' is used.",
-      "as": "Dispur অসমৰ ৰাজধানী; এনে অদ্বিতীয় পদৰ সৈতে নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "A thing already identified by 'of Assam' takes 'the'. Choosing 'no article' would give 'Dispur is no article capital of Assam.', which the same rule rules out. Check: 'Dispur is the capital of Assam.'.",
+      "as": "'of Assam' ৰে চিনোৱা বস্তুৰ সৈতে 'the' লাগে। 'no article' বাছনি কৰিলে 'Dispur is no article capital of Assam.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Dispur is the capital of Assam.'।"
     }
   },
   {
@@ -132,15 +132,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ Ganga is a holy river."
     },
     "options": [
-      { "en": "A", "as": "A" },
-      { "en": "The", "as": "The" },
-      { "en": "An", "as": "An" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "A", "as": "A — এটা (বাক্যৰ আৰম্ভণিত)" },
+      { "en": "The", "as": "The — নিৰ্দিষ্ট article" },
+      { "en": "An", "as": "An — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Names of rivers take the definite article 'the'.",
-      "as": "নদীৰ নামৰ সৈতে নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "A river's name takes 'the'. Choosing 'An' would give 'An Ganga is a holy river.', which the same rule rules out. Check: 'The Ganga is a holy river.'.",
+      "as": "নদীৰ নামৰ সৈতে 'the' লাগে। 'An' বাছনি কৰিলে 'An Ganga is a holy river.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'The Ganga is a holy river.'।"
     }
   },
   {
@@ -150,15 +150,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He plays ___ guitar very well."
     },
     "options": [
-      { "en": "the", "as": "the" },
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The definite article 'the' is used before names of musical instruments.",
-      "as": "বাদ্যযন্ত্ৰৰ নামৰ আগত নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "Musical instruments take 'the' after 'play'. Choosing 'no article' would give 'He plays no article guitar very well.', which the same rule rules out. Check: 'He plays the guitar very well.'.",
+      "as": "'Play' ৰ পিছত বাদ্যযন্ত্ৰৰ সৈতে 'the' লাগে। 'no article' বাছনি কৰিলে 'He plays no article guitar very well.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He plays the guitar very well.'।"
     }
   },
   {
@@ -168,15 +168,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: She goes to ___ school every morning."
     },
     "options": [
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" }
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "When 'school' is used for its primary purpose, no article is used.",
-      "as": "যেতিয়া 'school' তাৰ মূল উদ্দেশ্যত ব্যৱহাৰ হয়, তেতিয়া কোনো article নহয়।"
+      "en": "'Go to school' means attending it for study and takes no article. Choosing 'a' would give 'She goes to a school every morning.', which the same rule rules out. Check: 'She goes to no article school every morning.'.",
+      "as": "পঢ়াৰ অৰ্থত 'go to school' ত article নালাগে। 'a' বাছনি কৰিলে 'She goes to a school every morning.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'She goes to no article school every morning.'।"
     }
   },
   {
@@ -186,15 +186,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: The police caught ___ thief last night."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "a", "as": "a" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "An unspecified singular countable noun takes the indefinite article 'a'.",
-      "as": "অনিৰ্দিষ্ট একবচন গণনাযোগ্য noun ৰ সৈতে অনিৰ্দিষ্ট article 'a' ব্যৱহাৰ কৰা হয়।"
+      "en": "A thief mentioned for the first time takes 'a'. Choosing 'the' would give 'The police caught the thief last night.', which the same rule rules out. Check: 'The police caught a thief last night.'.",
+      "as": "প্ৰথমবাৰ উল্লেখ কৰা চোৰৰ সৈতে 'a' লাগে। 'the' বাছনি কৰিলে 'The police caught the thief last night.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'The police caught a thief last night.'।"
     }
   },
   {
@@ -204,15 +204,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He is ___ best player in the team."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Superlative degree adjectives take the definite article 'the'.",
-      "as": "উত্তমতাৱাচক (superlative) বিশেষণৰ সৈতে নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "The best of a group is a superlative and takes 'the' before it. Choosing 'no article' would give 'He is no article best player in the team.', which the same rule rules out. Check: 'He is the best player in the team.'.",
+      "as": "দলৰ শ্ৰেষ্ঠজনক বুজোৱা অতি উত্তম ৰূপৰ আগত 'the' লাগে। 'no article' বাছনি কৰিলে 'He is no article best player in the team.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He is the best player in the team.'।"
     }
   },
   {
@@ -222,15 +222,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I have ___ apple and ___ orange."
     },
     "options": [
-      { "en": "a, an", "as": "a, an" },
-      { "en": "an, an", "as": "an, an" },
-      { "en": "an, a", "as": "an, a" },
-      { "en": "a, a", "as": "a, a" }
+      { "en": "a, an", "as": "a, an — এটা, এটা (স্বৰধ্বনি)" },
+      { "en": "an, an", "as": "an, an — এটা, এটা (দুয়ো স্বৰধ্বনি)" },
+      { "en": "an, a", "as": "an, a — এটা, এটা" },
+      { "en": "a, a", "as": "a, a — এটা, এটা" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Both 'apple' and 'orange' begin with vowel sounds, so 'an' is used with each.",
-      "as": "'Apple' আৰু 'orange' দুয়োটা স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে দুয়োটাৰে সৈতে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Apple' and 'orange' both begin with a vowel sound, so both take 'an'. Choosing 'a, an' would give 'I have a, an apple and a, an orange.', which the same rule rules out. Check: 'I have an, an apple and an, an orange.'.",
+      "as": "'Apple' আৰু 'orange' দুয়ো স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে দুয়োটাতে 'an'। 'a, an' বাছনি কৰিলে 'I have a, an apple and a, an orange.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I have an, an apple and an, an orange.'।"
     }
   },
   {
@@ -240,15 +240,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ Himalayas lie to the north of India."
     },
     "options": [
-      { "en": "A", "as": "A" },
-      { "en": "The", "as": "The" },
-      { "en": "An", "as": "An" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "A", "as": "A — এটা (বাক্যৰ আৰম্ভণিত)" },
+      { "en": "The", "as": "The — নিৰ্দিষ্ট article" },
+      { "en": "An", "as": "An — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Names of mountain ranges take the definite article 'the'.",
-      "as": "পৰ্বতমালাৰ নামৰ সৈতে নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "A range of mountains takes 'the'. Choosing 'An' would give 'An Himalayas lie to the north of India.', which the same rule rules out. Check: 'The Himalayas lie to the north of India.'.",
+      "as": "পৰ্বতশ্ৰেণীৰ নামৰ সৈতে 'the' লাগে। 'An' বাছনি কৰিলে 'An Himalayas lie to the north of India.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'The Himalayas lie to the north of India.'।"
     }
   },
   {
@@ -258,15 +258,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He is ___ M.A. in English."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "an", "as": "an" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'M' is pronounced /em/, which begins with a vowel sound, so 'an' is used.",
-      "as": "'M' /em/ ৰূপত উচ্চাৰিত হয়, যি স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'M.A.' is read with a vowel sound at the start, so it takes 'an'. Choosing 'no article' would give 'He is no article M.A. in English.', which the same rule rules out. Check: 'He is an M.A. in English.'.",
+      "as": "'M.A.' আৰম্ভণিতে স্বৰধ্বনিৰে পঢ়া হয়, সেয়ে 'an'। 'no article' বাছনি কৰিলে 'He is no article M.A. in English.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He is an M.A. in English.'।"
     }
   },
   {
@@ -276,15 +276,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: Would you like ___ cup of tea?"
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "a", "as": "a" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The indefinite article 'a' is used before a singular countable noun.",
-      "as": "একবচন গণনাযোগ্য noun ৰ আগত অনিৰ্দিষ্ট article 'a' ব্যৱহাৰ কৰা হয়।"
+      "en": "An offer of one cup takes 'a'. Choosing 'an' would give 'Would you like an cup of tea?', which the same rule rules out. Check: 'Would you like a cup of tea?'.",
+      "as": "এক কাপ আগবঢ়োৱাৰ সময়ত 'a' লাগে। 'an' বাছনি কৰিলে 'Would you like an cup of tea?' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Would you like a cup of tea?'।"
     }
   },
   {
@@ -294,15 +294,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I have ___ money, so I cannot buy the book."
     },
     "options": [
-      { "en": "a little", "as": "a little" },
-      { "en": "few", "as": "few" },
-      { "en": "a few", "as": "a few" },
-      { "en": "little", "as": "little" }
+      { "en": "a little", "as": "a little — অলপ (অগণনীয়)" },
+      { "en": "few", "as": "few — কম (গণনীয়)" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" },
+      { "en": "little", "as": "little — কম (অগণনীয়)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Little' means hardly any and has a negative sense, which fits the meaning here. 'Money' is uncountable.",
-      "as": "'Little' ৰ অৰ্থ 'প্ৰায় নাই' আৰু ই নেতিবাচক অৰ্থ দিয়ে, যি ইয়াত খাপ খায়। 'Money' অগণনীয়।"
+      "en": "Uncountable 'money' that is short takes 'little', and the 'cannot buy' confirms the negative sense. Choosing 'few' would give 'I have few money, so I cannot buy the book.', which the same rule rules out. Check: 'I have little money, so I cannot buy the book.'.",
+      "as": "অগণনীয় 'money' কম বুজাবলৈ 'little', 'cannot buy' য়ে নঞৰ্থক অৰ্থ নিশ্চিত কৰে। 'few' বাছনি কৰিলে 'I have few money, so I cannot buy the book.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I have little money, so I cannot buy the book.'।"
     }
   },
   {
@@ -312,15 +312,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: There are only ___ students present in the class."
     },
     "options": [
-      { "en": "a few", "as": "a few" },
-      { "en": "a little", "as": "a little" },
-      { "en": "little", "as": "little" },
-      { "en": "much", "as": "much" }
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" },
+      { "en": "a little", "as": "a little — অলপ (অগণনীয়)" },
+      { "en": "little", "as": "little — কম (অগণনীয়)" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'A few' is used with countable plural nouns and means a small number. 'Students' is countable.",
-      "as": "'A few' গণনাযোগ্য বহুবচন noun ৰ সৈতে ব্যৱহাৰ হয় আৰু অলপ সংখ্যা বুজায়। 'Students' গণনাযোগ্য।"
+      "en": "A small countable number takes 'a few'. Choosing 'much' would give 'There are only much students present in the class.', which the same rule rules out. Check: 'There are only a few students present in the class.'.",
+      "as": "অলপ গণনীয় সংখ্যাৰ বাবে 'a few' লাগে। 'much' বাছনি কৰিলে 'There are only much students present in the class.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'There are only a few students present in the class.'।"
     }
   },
   {
@@ -330,15 +330,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: How ___ sugar do you need?"
     },
     "options": [
-      { "en": "many", "as": "many" },
-      { "en": "few", "as": "few" },
-      { "en": "much", "as": "much" },
-      { "en": "a few", "as": "a few" }
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "few", "as": "few — কম (গণনীয়)" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Much' is used with uncountable nouns like 'sugar'.",
-      "as": "'Sugar' দৰে অগণনীয় noun ৰ সৈতে 'much' ব্যৱহাৰ কৰা হয়।"
+      "en": "Uncountable 'sugar' takes 'much' in a question. Choosing 'many' would give 'How many sugar do you need?', which the same rule rules out. Check: 'How much sugar do you need?'.",
+      "as": "অগণনীয় 'sugar' ৰ প্ৰশ্নত 'much' লাগে। 'many' বাছনি কৰিলে 'How many sugar do you need?' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'How much sugar do you need?'।"
     }
   },
   {
@@ -348,15 +348,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: How ___ books did you read?"
     },
     "options": [
-      { "en": "many", "as": "many" },
-      { "en": "much", "as": "much" },
-      { "en": "little", "as": "little" },
-      { "en": "a little", "as": "a little" }
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "little", "as": "little — কম (অগণনীয়)" },
+      { "en": "a little", "as": "a little — অলপ (অগণনীয়)" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Many' is used with countable plural nouns like 'books'.",
-      "as": "'Books' দৰে গণনাযোগ্য বহুবচন noun ৰ সৈতে 'many' ব্যৱহাৰ কৰা হয়।"
+      "en": "Countable 'books' takes 'many' in a question. Choosing 'little' would give 'How little books did you read?', which the same rule rules out. Check: 'How many books did you read?'.",
+      "as": "গণনীয় 'books' ৰ প্ৰশ্নত 'many' লাগে। 'little' বাছনি কৰিলে 'How little books did you read?' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'How many books did you read?'।"
     }
   },
   {
@@ -366,15 +366,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I don't have ___ pen to write with."
     },
     "options": [
-      { "en": "some", "as": "some" },
-      { "en": "much", "as": "much" },
-      { "en": "a few", "as": "a few" },
-      { "en": "any", "as": "any" }
+      { "en": "some", "as": "some — কিছুমান" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" },
+      { "en": "any", "as": "any — কোনো (নঞৰ্থক)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Any' is used in negative sentences with countable or uncountable nouns.",
-      "as": "নেতিবাচক বাক্যত গণনাযোগ্য বা অগণনীয় noun ৰ সৈতে 'any' ব্যৱহাৰ কৰা হয়।"
+      "en": "A negative sentence takes 'any'. Choosing 'a few' would give \"I don't have a few pen to write with.\", which the same rule rules out. Check: \"I don't have any pen to write with.\".",
+      "as": "নঞৰ্থক বাক্যত 'any' লাগে। 'a few' বাছনি কৰিলে \"I don't have a few pen to write with.\" হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: \"I don't have any pen to write with.\"।"
     }
   },
   {
@@ -384,15 +384,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: Would you like ___ more rice?"
     },
     "options": [
-      { "en": "any", "as": "any" },
-      { "en": "many", "as": "many" },
-      { "en": "some", "as": "some" },
-      { "en": "few", "as": "few" }
+      { "en": "any", "as": "any — কোনো (নঞৰ্থক)" },
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "some", "as": "some — কিছুমান" },
+      { "en": "few", "as": "few — কম (গণনীয়)" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Some' is generally used in offers and requests.",
-      "as": "সাধাৰণতে আগবঢ়োৱা (offer) আৰু অনুৰোধত 'some' ব্যৱহাৰ কৰা হয়।"
+      "en": "An offer of more takes 'some'. Choosing 'any' would give 'Would you like any more rice?', which the same rule rules out. Check: 'Would you like some more rice?'.",
+      "as": "অধিক আগবঢ়োৱাৰ সময়ত 'some' লাগে। 'any' বাছনি কৰিলে 'Would you like any more rice?' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Would you like some more rice?'।"
     }
   },
   {
@@ -402,15 +402,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ of the two boys is guilty."
     },
     "options": [
-      { "en": "Any", "as": "Any" },
-      { "en": "Either", "as": "Either" },
-      { "en": "Some", "as": "Some" },
-      { "en": "All", "as": "All" }
+      { "en": "Any", "as": "Any — কোনো" },
+      { "en": "Either", "as": "Either — দুটাৰ এটা" },
+      { "en": "Some", "as": "Some — কিছুমান" },
+      { "en": "All", "as": "All — সকলো" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Either' means one of two, which fits 'the two boys'.",
-      "as": "'Either' ৰ অৰ্থ দুটাৰ এটা, যি 'the two boys' ৰ সৈতে খাপ খায়।"
+      "en": "One of two, taken singly, is 'either'. Choosing 'Some' would give 'Some of the two boys is guilty.', which the same rule rules out. Check: 'Either of the two boys is guilty.'.",
+      "as": "দুটাৰ ভিতৰত এটাক বুজাবলৈ 'either' লাগে। 'Some' বাছনি কৰিলে 'Some of the two boys is guilty.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Either of the two boys is guilty.'।"
     }
   },
   {
@@ -420,15 +420,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ of the two answers is correct."
     },
     "options": [
-      { "en": "None", "as": "None" },
-      { "en": "Either", "as": "Either" },
-      { "en": "Neither", "as": "Neither" },
-      { "en": "Any", "as": "Any" }
+      { "en": "None", "as": "None — এটাও নহয়" },
+      { "en": "Either", "as": "Either — দুটাৰ এটা" },
+      { "en": "Neither", "as": "Neither — দুটাৰ এটাও নহয়" },
+      { "en": "Any", "as": "Any — কোনো" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Neither' is a negative determiner meaning not either of two.",
-      "as": "'Neither' এটা নেতিবাচক determiner, যাৰ অৰ্থ দুটাৰ এটাও নহয়।"
+      "en": "Neither of two means not one and not the other. Choosing 'Any' would give 'Any of the two answers is correct.', which the same rule rules out. Check: 'Neither of the two answers is correct.'.",
+      "as": "দুটাৰ এটাও নহয় বুজাবলৈ 'neither' লাগে। 'Any' বাছনি কৰিলে 'Any of the two answers is correct.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Neither of the two answers is correct.'।"
     }
   },
   {
@@ -438,15 +438,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ student must carry an identity card."
     },
     "options": [
-      { "en": "All", "as": "All" },
-      { "en": "Every", "as": "Every" },
-      { "en": "Much", "as": "Much" },
-      { "en": "Both", "as": "Both" }
+      { "en": "All", "as": "All — সকলো" },
+      { "en": "Every", "as": "Every — প্ৰতিজন" },
+      { "en": "Much", "as": "Much — বহুত (অগণনীয়)" },
+      { "en": "Both", "as": "Both — দুয়োটা" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Every' is used with a singular countable noun to mean each one without exception.",
-      "as": "'Every' ব্যৱহাৰ হয় একবচন গণনাযোগ্য noun ৰ সৈতে, যাৰ অৰ্থ প্ৰতিজন ব্যতিক্ৰম নোহোৱাকৈ।"
+      "en": "Each member taken singly in a rule is 'every'. Choosing 'All' would give 'All student must carry an identity card.', which the same rule rules out. Check: 'Every student must carry an identity card.'.",
+      "as": "নিয়মত প্ৰতিজন সদস্যক বুজাবলৈ 'every' লাগে। 'All' বাছনি কৰিলে 'All student must carry an identity card.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Every student must carry an identity card.'।"
     }
   },
   {
@@ -456,15 +456,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I have ___ friends in Delhi."
     },
     "options": [
-      { "en": "many", "as": "many" },
-      { "en": "much", "as": "much" },
-      { "en": "little", "as": "little" },
-      { "en": "a little", "as": "a little" }
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "little", "as": "little — কম (অগণনীয়)" },
+      { "en": "a little", "as": "a little — অলপ (অগণনীয়)" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Many' is used with countable plural nouns like 'friends'.",
-      "as": "'Friends' দৰে গণনাযোগ্য বহুবচন noun ৰ সৈতে 'many' ব্যৱহাৰ কৰা হয়।"
+      "en": "Countable 'friends' takes 'many'. Choosing 'little' would give 'I have little friends in Delhi.', which the same rule rules out. Check: 'I have many friends in Delhi.'.",
+      "as": "গণনীয় 'friends' ৰ সৈতে 'many'। 'little' বাছনি কৰিলে 'I have little friends in Delhi.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I have many friends in Delhi.'।"
     }
   },
   {
@@ -474,15 +474,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He has ___ patience."
     },
     "options": [
-      { "en": "many", "as": "many" },
-      { "en": "few", "as": "few" },
-      { "en": "much", "as": "much" },
-      { "en": "a few", "as": "a few" }
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "few", "as": "few — কম (গণনীয়)" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Patience' is uncountable, so 'much' is used.",
-      "as": "'Patience' অগণনীয়, গতিকে 'much' ব্যৱহাৰ কৰা হয়।"
+      "en": "Uncountable 'patience' takes 'much'. Choosing 'a few' would give 'He has a few patience.', which the same rule rules out. Check: 'He has much patience.'.",
+      "as": "অগণনীয় 'patience' ৰ সৈতে 'much'। 'a few' বাছনি কৰিলে 'He has a few patience.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He has much patience.'।"
     }
   },
   {
@@ -492,15 +492,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ children were playing in the field."
     },
     "options": [
-      { "en": "Much", "as": "Much" },
-      { "en": "Some", "as": "Some" },
-      { "en": "A little", "as": "A little" },
-      { "en": "Little", "as": "Little" }
+      { "en": "Much", "as": "Much — বহুত (অগণনীয়)" },
+      { "en": "Some", "as": "Some — কিছুমান" },
+      { "en": "A little", "as": "A little — অলপ (অগণনীয়)" },
+      { "en": "Little", "as": "Little — কম (অগণনীয়)" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Some' can be used with countable plural nouns in affirmative sentences.",
-      "as": "সদৰ্থক বাক্যত গণনাযোগ্য বহুবচন noun ৰ সৈতে 'some' ব্যৱহাৰ কৰিব পাৰি।"
+      "en": "A plural countable subject takes 'some'. Choosing 'Much' would give 'Much children were playing in the field.', which the same rule rules out. Check: 'Some children were playing in the field.'.",
+      "as": "বহুবচন গণনীয় কৰ্তাৰ সৈতে 'some' লাগে। 'Much' বাছনি কৰিলে 'Much children were playing in the field.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Some children were playing in the field.'।"
     }
   },
   {
@@ -510,15 +510,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: This is ___ unique opportunity for us."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "a", "as": "a" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Unique' begins with the consonant sound /j/, so 'a' is used.",
-      "as": "'Unique' /j/ ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, গতিকে 'a' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Unique' begins with the consonant sound yu, so it takes 'a'. Choosing 'the' would give 'This is the unique opportunity for us.', which the same rule rules out. Check: 'This is a unique opportunity for us.'.",
+      "as": "'Unique' ব্যঞ্জনধ্বনি yu ৰে আৰম্ভ হয়, সেয়ে 'a'। 'the' বাছনি কৰিলে 'This is the unique opportunity for us.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'This is a unique opportunity for us.'।"
     }
   },
   {
@@ -528,15 +528,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: The sun rises in ___ east."
     },
     "options": [
-      { "en": "the", "as": "the" },
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The definite article 'the' is used with directions like east, west, north, and south.",
-      "as": "east, west, north, south দৰে দিশৰ সৈতে নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "The one east of the compass takes 'the'. Choosing 'no article' would give 'The sun rises in no article east.', which the same rule rules out. Check: 'The sun rises in the east.'.",
+      "as": "দিশৰ একমাত্ৰ পূবৰ সৈতে 'the' লাগে। 'no article' বাছনি কৰিলে 'The sun rises in no article east.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'The sun rises in the east.'।"
     }
   },
   {
@@ -546,15 +546,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: We had ___ lunch at 2 p.m."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Names of meals taken in the normal sense take no article.",
-      "as": "সাধাৰণ অৰ্থত খোৱা ভোজৰ নামৰ সৈতে কোনো article ব্যৱহাৰ নহয়।"
+      "en": "Meals taken in the ordinary way take no article. Choosing 'a' would give 'We had a lunch at 2 p.m.', which the same rule rules out. Check: 'We had no article lunch at 2 p.m.'.",
+      "as": "সাধাৰণভাৱে খোৱা আহাৰৰ সৈতে article নালাগে। 'a' বাছনি কৰিলে 'We had a lunch at 2 p.m.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'We had no article lunch at 2 p.m.'।"
     }
   },
   {
@@ -564,15 +564,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He is ___ European tourist."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'European' begins with the consonant sound /j/, so 'a' is used.",
-      "as": "'European' /j/ ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, গতিকে 'a' ব্যৱহাৰ কৰা হয়।"
+      "en": "'European' begins with the consonant sound yu, so it takes 'a'. Choosing 'the' would give 'He is the European tourist.', which the same rule rules out. Check: 'He is a European tourist.'.",
+      "as": "'European' ব্যঞ্জনধ্বনি yu ৰে আৰম্ভ হয়, সেয়ে 'a'। 'the' বাছনি কৰিলে 'He is the European tourist.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He is a European tourist.'।"
     }
   },
   {
@@ -582,15 +582,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ rich should help the poor."
     },
     "options": [
-      { "en": "The", "as": "The" },
-      { "en": "A", "as": "A" },
-      { "en": "An", "as": "An" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "The", "as": "The — নিৰ্দিষ্ট article" },
+      { "en": "A", "as": "A — এটা (বাক্যৰ আৰম্ভণিত)" },
+      { "en": "An", "as": "An — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'The' is used with adjectives to refer to a whole class of people, like 'the rich'.",
-      "as": "বিশেষণৰ সৈতে 'the' ব্যৱহাৰ কৰি এটা শ্ৰেণীৰ মানুহ বুজোৱা হয়, যেনে 'the rich'।"
+      "en": "An adjective used as a class of people takes 'the'. Choosing 'no article' would give 'no article rich should help the poor.', which the same rule rules out. Check: 'The rich should help the poor.'.",
+      "as": "শ্ৰেণী বুজোৱা বিশেষণৰ সৈতে 'the' লাগে। 'no article' বাছনি কৰিলে 'no article rich should help the poor.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'The rich should help the poor.'।"
     }
   },
   {
@@ -600,15 +600,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I bought ___ new mobile phone."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "a", "as": "a" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "An indefinite singular countable noun is preceded by 'a' before a consonant sound.",
-      "as": "ব্যঞ্জনধ্বনিৰ আগত অনিৰ্দিষ্ট একবচন গণনাযোগ্য noun ৰ আগত 'a' আহে।"
+      "en": "A singular countable mentioned for the first time takes 'a'. Choosing 'an' would give 'I bought an new mobile phone.', which the same rule rules out. Check: 'I bought a new mobile phone.'.",
+      "as": "প্ৰথমবাৰ উল্লেখ কৰা একবচন গণনীয়ৰ সৈতে 'a' লাগে। 'an' বাছনি কৰিলে 'I bought an new mobile phone.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I bought a new mobile phone.'।"
     }
   },
   {
@@ -618,15 +618,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: She is ___ tallest girl in the class."
     },
     "options": [
-      { "en": "the", "as": "the" },
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Superlative degree adjectives take the definite article 'the'.",
-      "as": "উত্তমতাৱাচক (superlative) বিশেষণৰ সৈতে নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "A superlative adjective before a noun is preceded by 'the'. Choosing 'an' would give 'She is an tallest girl in the class.', which the same rule rules out. Check: 'She is the tallest girl in the class.'.",
+      "as": "বিশেষ্যৰ আগত অহা অতি উত্তম বিশেষণৰ আগে 'the' থাকে। 'an' বাছনি কৰিলে 'She is an tallest girl in the class.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'She is the tallest girl in the class.'।"
     }
   },
   {
@@ -636,15 +636,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ of the students passed the exam."
     },
     "options": [
-      { "en": "Every", "as": "Every" },
-      { "en": "Each", "as": "Each" },
-      { "en": "Either", "as": "Either" },
-      { "en": "All", "as": "All" }
+      { "en": "Every", "as": "Every — প্ৰতিজন" },
+      { "en": "Much", "as": "Much — বহুত (অগণনীয়)" },
+      { "en": "Either", "as": "Either — দুটাৰ এটা" },
+      { "en": "All", "as": "All — সকলো" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'All' is used with a plural noun or pronoun to mean the whole number.",
-      "as": "'All' বহুবচন noun বা pronoun ৰ সৈতে ব্যৱহাৰ হয় আৰু সমগ্ৰ সংখ্যা বুজায়।"
+      "en": "'All of' with a plural noun and a plural verb covers the whole group. Choosing 'Either' would give 'Either of the students passed the exam.', which the same rule rules out. Check: 'All of the students passed the exam.'.",
+      "as": "বহুবচন বিশেষ্য আৰু বহুবচন ক্ৰিয়াৰ সৈতে গোটেই দল বুজাবলৈ 'All of'। 'Either' বাছনি কৰিলে 'Either of the students passed the exam.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'All of the students passed the exam.'।"
     }
   },
   {
@@ -654,15 +654,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ of my shoes is torn."
     },
     "options": [
-      { "en": "All", "as": "All" },
-      { "en": "Many", "as": "Many" },
-      { "en": "Each", "as": "Each" },
-      { "en": "Some", "as": "Some" }
+      { "en": "All", "as": "All — সকলো" },
+      { "en": "Many", "as": "Many — বহুত (গণনীয়)" },
+      { "en": "Each", "as": "Each — প্ৰতিজন (এজন এজনকৈ)" },
+      { "en": "Some", "as": "Some — কিছুমান" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Each' refers to every single one of a group taken separately and takes a singular verb.",
-      "as": "'Each' এটা এটা কৰি গোটৰ প্ৰতিটোকে বুজায় আৰু ইয়াৰ সৈতে একবচন ক্ৰিয়া ব্যৱহাৰ হয়।"
+      "en": "'Each of' with a singular verb takes the members one by one. Choosing 'All' would give 'All of my shoes is torn.', which the same rule rules out. Check: 'Each of my shoes is torn.'.",
+      "as": "একবচন ক্ৰিয়াৰ সৈতে 'Each of' য়ে সদস্যক এজন এজনকৈ লয়। 'All' বাছনি কৰিলে 'All of my shoes is torn.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Each of my shoes is torn.'।"
     }
   },
   {
@@ -672,15 +672,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I have read ___ book you gave me."
     },
     "options": [
-      { "en": "the", "as": "the" },
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The definite article 'the' is used when the noun is made specific by a following clause.",
-      "as": "যেতিয়া পাছৰ clause দ্বাৰা noun নিৰ্দিষ্ট হয়, তেতিয়া নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "A book already named by the relative clause takes 'the'. Choosing 'an' would give 'I have read an book you gave me.', which the same rule rules out. Check: 'I have read the book you gave me.'.",
+      "as": "relative clause য়ে নাম লোৱা কিতাপৰ সৈতে 'the' লাগে। 'an' বাছনি কৰিলে 'I have read an book you gave me.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I have read the book you gave me.'।"
     }
   },
   {
@@ -690,15 +690,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: There is ___ water in the bottle."
     },
     "options": [
-      { "en": "a few", "as": "a few" },
-      { "en": "many", "as": "many" },
-      { "en": "a little", "as": "a little" },
-      { "en": "few", "as": "few" }
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" },
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "a little", "as": "a little — অলপ (অগণনীয়)" },
+      { "en": "few", "as": "few — কম (গণনীয়)" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'A little' means some (a small quantity) and is used with uncountable nouns like 'water'.",
-      "as": "'A little' ৰ অৰ্থ অলপ (সৰু পৰিমাণ) আৰু 'water' দৰে অগণনীয় noun ৰ সৈতে ব্যৱহাৰ হয়।"
+      "en": "Uncountable 'water' takes 'a little' for a small amount. Choosing 'few' would give 'There is few water in the bottle.', which the same rule rules out. Check: 'There is a little water in the bottle.'.",
+      "as": "অগণনীয় 'water' ৰ অলপ পৰিমাণৰ বাবে 'a little'। 'few' বাছনি কৰিলে 'There is few water in the bottle.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'There is a little water in the bottle.'।"
     }
   },
   {
@@ -708,15 +708,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He is ___ first person to arrive."
     },
     "options": [
-      { "en": "the", "as": "the" },
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Ordinal numbers like 'first' take the definite article 'the'.",
-      "as": "'First' দৰে ক্ৰমবাচক সংখ্যাৰ সৈতে নিৰ্দিষ্ট article 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "An ordinal takes 'the'. Choosing 'a' would give 'He is a first person to arrive.', which the same rule rules out. Check: 'He is the first person to arrive.'.",
+      "as": "ক্রমবাচক সংখ্যাৰ সৈতে 'the' লাগে। 'a' বাছনি কৰিলে 'He is a first person to arrive.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He is the first person to arrive.'।"
     }
   },
   {
@@ -726,15 +726,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He gave me ___ advice."
     },
     "options": [
-      { "en": "some", "as": "some" },
-      { "en": "an", "as": "an" },
-      { "en": "many", "as": "many" },
-      { "en": "a few", "as": "a few" }
+      { "en": "some", "as": "some — কিছুমান" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Advice' is uncountable, so 'some' is used instead of 'a' or 'many'.",
-      "as": "'Advice' অগণনীয়, গতিকে 'a' বা 'many' ৰ পৰিৱৰ্তে 'some' ব্যৱহাৰ কৰা হয়।"
+      "en": "Uncountable 'advice' takes 'some'. Choosing 'many' would give 'He gave me many advice.', which the same rule rules out. Check: 'He gave me some advice.'.",
+      "as": "অগণনীয় 'advice' ৰ সৈতে 'some'। 'many' বাছনি কৰিলে 'He gave me many advice.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He gave me some advice.'।"
     }
   },
   {
@@ -744,15 +744,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: She has ___ long hair and a beautiful smile."
     },
     "options": [
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" }
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Hair' is uncountable here, so no article is used before it.",
-      "as": "ইয়াত 'hair' অগণনীয়, গতিকে ইয়াৰ আগত কোনো article ব্যৱহাৰ নহয়।"
+      "en": "Uncountable 'hair' as a mass takes no article. Choosing 'the' would give 'She has the long hair and a beautiful smile.', which the same rule rules out. Check: 'She has no article long hair and a beautiful smile.'.",
+      "as": "গোট হিচাপে অগণনীয় 'hair' ত article নালাগে। 'the' বাছনি কৰিলে 'She has the long hair and a beautiful smile.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'She has no article long hair and a beautiful smile.'।"
     }
   },
   {
@@ -762,15 +762,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I met ___ old friend of mine."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "an", "as": "an" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Old' begins with a vowel sound, so 'an' is used.",
-      "as": "'Old' স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Old' begins with a vowel sound, so it takes 'an'. Choosing 'a' would give 'I met a old friend of mine.', which the same rule rules out. Check: 'I met an old friend of mine.'.",
+      "as": "'Old' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an'। 'a' বাছনি কৰিলে 'I met a old friend of mine.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I met an old friend of mine.'।"
     }
   },
   {
@@ -780,15 +780,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ Everest is the highest peak in the world."
     },
     "options": [
-      { "en": "The", "as": "The" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "A", "as": "A" },
-      { "en": "An", "as": "An" }
+      { "en": "The", "as": "The — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "A", "as": "A — এটা (বাক্যৰ আৰম্ভণিত)" },
+      { "en": "An", "as": "An — এটা (স্বৰধ্বনিৰ আগত)" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Names of individual mountains take no article, so 'Everest' stands alone.",
-      "as": "একক পৰ্বতৰ নামৰ সৈতে কোনো article ব্যৱহাৰ নহয়, গতিকে 'Everest' অকলে থাকে।"
+      "en": "A single peak named by its own name takes no article. Choosing 'A' would give 'A Everest is the highest peak in the world.', which the same rule rules out. Check: 'no article Everest is the highest peak in the world.'.",
+      "as": "নিজ নামেৰে জনা এটা শৃংগৰ সৈতে article নালাগে। 'A' বাছনি কৰিলে 'A Everest is the highest peak in the world.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'no article Everest is the highest peak in the world.'।"
     }
   },
   {
@@ -798,15 +798,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He is ___ NCC cadet."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "an", "as": "an" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'N' is pronounced /en/, beginning with a vowel sound, so 'an' is used.",
-      "as": "'N' /en/ ৰূপত উচ্চাৰিত হয়, যি স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'NCC' is read with a vowel sound at the start, so it takes 'an'. Choosing 'no article' would give 'He is no article NCC cadet.', which the same rule rules out. Check: 'He is an NCC cadet.'.",
+      "as": "'NCC' আৰম্ভণিতে স্বৰধ্বনিৰে পঢ়া হয়, সেয়ে 'an'। 'no article' বাছনি কৰিলে 'He is no article NCC cadet.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He is an NCC cadet.'।"
     }
   },
   {
@@ -816,15 +816,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I need ___ information about the exam."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "many", "as": "many" },
-      { "en": "some", "as": "some" },
-      { "en": "a few", "as": "a few" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "some", "as": "some — কিছুমান" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'Information' is uncountable, so 'some' is correct.",
-      "as": "'Information' অগণনীয়, গতিকে 'some' শুদ্ধ।"
+      "en": "Uncountable 'information' takes 'some'. Choosing 'an' would give 'I need an information about the exam.', which the same rule rules out. Check: 'I need some information about the exam.'.",
+      "as": "অগণনীয় 'information' ৰ সৈতে 'some'। 'an' বাছনি কৰিলে 'I need an information about the exam.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I need some information about the exam.'।"
     }
   },
   {
@@ -834,15 +834,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ of the two roads leads to the temple."
     },
     "options": [
-      { "en": "Either", "as": "Either" },
-      { "en": "Every", "as": "Every" },
-      { "en": "All", "as": "All" },
-      { "en": "Some", "as": "Some" }
+      { "en": "Either", "as": "Either — দুটাৰ এটা" },
+      { "en": "Every", "as": "Every — প্ৰতিজন" },
+      { "en": "All", "as": "All — সকলো" },
+      { "en": "Some", "as": "Some — কিছুমান" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Either' refers to one of two things and takes a singular verb.",
-      "as": "'Either' দুটাৰ এটাক বুজায় আৰু ইয়াৰ সৈতে একবচন ক্ৰিয়া ব্যৱহাৰ হয়।"
+      "en": "One of two roads takes 'either'. Choosing 'All' would give 'All of the two roads leads to the temple.', which the same rule rules out. Check: 'Either of the two roads leads to the temple.'.",
+      "as": "দুই পথৰ এটাক বুজাবলৈ 'either'। 'All' বাছনি কৰিলে 'All of the two roads leads to the temple.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Either of the two roads leads to the temple.'।"
     }
   },
   {
@@ -852,15 +852,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: There are ___ people in the hall."
     },
     "options": [
-      { "en": "much", "as": "much" },
-      { "en": "little", "as": "little" },
-      { "en": "many", "as": "many" },
-      { "en": "a little", "as": "a little" }
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "little", "as": "little — কম (অগণনীয়)" },
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "a little", "as": "a little — অলপ (অগণনীয়)" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'People' is a countable plural noun, so 'many' is used.",
-      "as": "'People' গণনাযোগ্য বহুবচন noun, গতিকে 'many' ব্যৱহাৰ কৰা হয়।"
+      "en": "Countable 'people' takes 'many'. Choosing 'a little' would give 'There are a little people in the hall.', which the same rule rules out. Check: 'There are many people in the hall.'.",
+      "as": "গণনীয় 'people' ৰ সৈতে 'many'। 'a little' বাছনি কৰিলে 'There are a little people in the hall.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'There are many people in the hall.'।"
     }
   },
   {
@@ -870,15 +870,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: She gave me ___ useful suggestion."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Useful' begins with the consonant sound /j/, so 'a' is used.",
-      "as": "'Useful' /j/ ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, গতিকে 'a' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Useful' begins with the consonant sound yu, so it takes 'a'. Choosing 'an' would give 'She gave me an useful suggestion.', which the same rule rules out. Check: 'She gave me a useful suggestion.'.",
+      "as": "'Useful' ব্যঞ্জনধ্বনি yu ৰে আৰম্ভ হয়, সেয়ে 'a'। 'an' বাছনি কৰিলে 'She gave me an useful suggestion.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'She gave me a useful suggestion.'।"
     }
   },
   {
@@ -888,15 +888,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I like ___ flowers in your garden."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'The' is used because the flowers are particular ones in your garden.",
-      "as": "'The' ব্যৱহাৰ কৰা হয় কাৰণ ফুলবোৰ তোমাৰ বাৰীৰ নিৰ্দিষ্ট ফুল।"
+      "en": "Flowers already pointed at by 'in your garden' take 'the'. Choosing 'an' would give 'I like an flowers in your garden.', which the same rule rules out. Check: 'I like the flowers in your garden.'.",
+      "as": "'in your garden' ৰে নিৰ্দিষ্ট কৰা ফুলৰ সৈতে 'the'। 'an' বাছনি কৰিলে 'I like an flowers in your garden.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I like the flowers in your garden.'।"
     }
   },
   {
@@ -906,15 +906,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He did not have ___ difficulty in the exam."
     },
     "options": [
-      { "en": "much", "as": "much" },
-      { "en": "many", "as": "many" },
-      { "en": "few", "as": "few" },
-      { "en": "a few", "as": "a few" }
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "few", "as": "few — কম (গণনীয়)" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'Difficulty' is uncountable here, so 'much' is used.",
-      "as": "ইয়াত 'Difficulty' অগণনীয়, গতিকে 'much' ব্যৱহাৰ কৰা হয়।"
+      "en": "Uncountable 'difficulty' in a negative takes 'much'. Choosing 'a few' would give 'He did not have a few difficulty in the exam.', which the same rule rules out. Check: 'He did not have much difficulty in the exam.'.",
+      "as": "নঞৰ্থকত অগণনীয় 'difficulty' ৰ সৈতে 'much'। 'a few' বাছনি কৰিলে 'He did not have a few difficulty in the exam.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He did not have much difficulty in the exam.'।"
     }
   },
   {
@@ -924,15 +924,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ boy in the class has a book."
     },
     "options": [
-      { "en": "All", "as": "All" },
-      { "en": "Many", "as": "Many" },
-      { "en": "Both", "as": "Both" },
-      { "en": "Every", "as": "Every" }
+      { "en": "All", "as": "All — সকলো" },
+      { "en": "Many", "as": "Many — বহুত (গণনীয়)" },
+      { "en": "Both", "as": "Both — দুয়োটা" },
+      { "en": "Every", "as": "Every — প্ৰতিজন" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Every' + singular noun takes a singular verb 'has'.",
-      "as": "'Every' + একবচন noun ৰ সৈতে একবচন ক্ৰিয়া 'has' ব্যৱহাৰ হয়।"
+      "en": "Every single member of a class is 'every'. Choosing 'All' would give 'All boy in the class has a book.', which the same rule rules out. Check: 'Every boy in the class has a book.'.",
+      "as": "শ্ৰেণীৰ প্ৰতিজন সদস্যক বুজাবলৈ 'every'। 'All' বাছনি কৰিলে 'All boy in the class has a book.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Every boy in the class has a book.'।"
     }
   },
   {
@@ -942,15 +942,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I have ___ money to buy a car."
     },
     "options": [
-      { "en": "many", "as": "many" },
-      { "en": "enough", "as": "enough" },
-      { "en": "few", "as": "few" },
-      { "en": "a few", "as": "a few" }
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "enough", "as": "enough — যথেষ্ট" },
+      { "en": "few", "as": "few — কম (গণনীয়)" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Enough' is a determiner meaning a sufficient quantity and is used with uncountable nouns.",
-      "as": "'Enough' এটা determiner, যাৰ অৰ্থ পৰ্যাপ্ত পৰিমাণ, আৰু অগণনীয় noun ৰ সৈতে ব্যৱহাৰ হয়।"
+      "en": "Enough of something for a purpose is 'enough'. Choosing 'few' would give 'I have few money to buy a car.', which the same rule rules out. Check: 'I have enough money to buy a car.'.",
+      "as": "কাম এটাৰ বাবে পৰ্যাপ্ত বস্তু বুজাবলৈ 'enough'। 'few' বাছনি কৰিলে 'I have few money to buy a car.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I have enough money to buy a car.'।"
     }
   },
   {
@@ -960,15 +960,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ of them were present at the meeting."
     },
     "options": [
-      { "en": "Every", "as": "Every" },
-      { "en": "Each", "as": "Each" },
-      { "en": "Either", "as": "Either" },
-      { "en": "Both", "as": "Both" }
+      { "en": "Every", "as": "Every — প্ৰতিজন" },
+      { "en": "Each", "as": "Each — প্ৰতিজন (এজন এজনকৈ)" },
+      { "en": "Either", "as": "Either — দুটাৰ এটা" },
+      { "en": "Both", "as": "Both — দুয়োটা" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Both' is used for two persons or things and takes a plural verb 'were'.",
-      "as": "'Both' দুজন ব্যক্তি বা দুটা বস্তুৰ বাবে ব্যৱহাৰ হয় আৰু বহুবচন ক্ৰিয়া 'were' লয়।"
+      "en": "Both members of a pair take a plural verb. Choosing 'Either' would give 'Either of them were present at the meeting.', which the same rule rules out. Check: 'Both of them were present at the meeting.'.",
+      "as": "যোৰৰ দুয়ো সদস্য বহুবচন ক্ৰিয়া লয়, সেয়ে 'both'। 'Either' বাছনি কৰিলে 'Either of them were present at the meeting.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Both of them were present at the meeting.'।"
     }
   },
   {
@@ -978,15 +978,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: This is ___ same book I lost."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'The' is used with 'same', 'wrong', and 'right'.",
-      "as": "'Same', 'wrong' আৰু 'right' ৰ সৈতে 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Same' always takes 'the'. Choosing 'a' would give 'This is a same book I lost.', which the same rule rules out. Check: 'This is the same book I lost.'.",
+      "as": "'Same' ৰ সৈতে সদায় 'the' লাগে। 'a' বাছনি কৰিলে 'This is a same book I lost.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'This is the same book I lost.'।"
     }
   },
   {
@@ -996,15 +996,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He earns ___ money but spends little."
     },
     "options": [
-      { "en": "many", "as": "many" },
-      { "en": "much", "as": "much" },
-      { "en": "few", "as": "few" },
-      { "en": "a few", "as": "a few" }
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "few", "as": "few — কম (গণনীয়)" },
+      { "en": "a few", "as": "a few — অলপ (গণনীয়)" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Money' is uncountable, so 'much' is correct.",
-      "as": "'Money' অগণনীয়, গতিকে 'much' শুদ্ধ।"
+      "en": "Uncountable 'money' in an affirmative takes 'much'. Choosing 'few' would give 'He earns few money but spends little.', which the same rule rules out. Check: 'He earns much money but spends little.'.",
+      "as": "ধনাত্মক বাক্যত অগণনীয় 'money' ৰ সৈতে 'much'। 'few' বাছনি কৰিলে 'He earns few money but spends little.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He earns much money but spends little.'।"
     }
   },
   {
@@ -1014,15 +1014,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I waited for ___ hour at the bus stop."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "an", "as": "an" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'Hour' begins with a vowel sound because 'h' is silent, so 'an' is used.",
-      "as": "'Hour' স্বৰধ্বনিৰে আৰম্ভ হয় কাৰণ 'h' উচ্চাৰিত নহয়, গতিকে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "In 'waited for an hour' the h of 'hour' is silent, so the article is 'an'. Choosing 'no article' would give 'I waited for no article hour at the bus stop.', which the same rule rules out. Check: 'I waited for an hour at the bus stop.'.",
+      "as": "'waited for an hour' ত 'hour' ৰ h নীৰৱ, সেয়ে article 'an'। 'no article' বাছনি কৰিলে 'I waited for no article hour at the bus stop.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I waited for an hour at the bus stop.'।"
     }
   },
   {
@@ -1032,15 +1032,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ Assam is known for its tea gardens."
     },
     "options": [
-      { "en": "The", "as": "The" },
-      { "en": "A", "as": "A" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "An", "as": "An" }
+      { "en": "The", "as": "The — নিৰ্দিষ্ট article" },
+      { "en": "A", "as": "A — এটা (বাক্যৰ আৰম্ভণিত)" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "An", "as": "An — এটা (স্বৰধ্বনিৰ আগত)" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Names of states and countries take no article.",
-      "as": "ৰাজ্য আৰু দেশৰ নামৰ সৈতে কোনো article ব্যৱহাৰ নহয়।"
+      "en": "A state named by its own name takes no article. Choosing 'The' would give 'The Assam is known for its tea gardens.', which the same rule rules out. Check: 'no article Assam is known for its tea gardens.'.",
+      "as": "ৰাজ্যৰ নিজ নামৰ সৈতে article নালাগে। 'The' বাছনি কৰিলে 'The Assam is known for its tea gardens.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'no article Assam is known for its tea gardens.'।"
     }
   },
   {
@@ -1050,15 +1050,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I do not know ___ about the new rule."
     },
     "options": [
-      { "en": "something", "as": "something" },
-      { "en": "anything", "as": "anything" },
-      { "en": "everything", "as": "everything" },
-      { "en": "nothing", "as": "nothing" }
+      { "en": "something", "as": "something — কিবা এটা" },
+      { "en": "anything", "as": "anything — কিছুই (নঞৰ্থক)" },
+      { "en": "everything", "as": "everything — সকলো বস্তু" },
+      { "en": "nothing", "as": "nothing — একো নাই" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Anything' is used in negative sentences.",
-      "as": "নেতিবাচক বাক্যত 'Anything' ব্যৱহাৰ কৰা হয়।"
+      "en": "A negative sentence with 'know' takes 'anything'. Choosing 'everything' would give 'I do not know everything about the new rule.', which the same rule rules out. Check: 'I do not know anything about the new rule.'.",
+      "as": "'know' ৰ নঞৰ্থক বাক্যত 'anything' লাগে। 'everything' বাছনি কৰিলে 'I do not know everything about the new rule.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I do not know anything about the new rule.'।"
     }
   },
   {
@@ -1068,15 +1068,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: She is ___ better singer than her sister."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" },
-      { "en": "a", "as": "a" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The indefinite article 'a' is used before a singular countable noun with a comparative adjective.",
-      "as": "তুলনামূলক বিশেষণৰ সৈতে একবচন গণনাযোগ্য noun ৰ আগত অনিৰ্দিষ্ট article 'a' ব্যৱহাৰ কৰা হয়।"
+      "en": "A comparative before a noun in the affirmative takes 'a'. Choosing 'no article' would give 'She is no article better singer than her sister.', which the same rule rules out. Check: 'She is a better singer than her sister.'.",
+      "as": "ধনাত্মক বাক্যত বিশেষ্যৰ আগৰ তুলনাত্মক ৰূপৰ সৈতে 'a' লাগে। 'no article' বাছনি কৰিলে 'She is no article better singer than her sister.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'She is a better singer than her sister.'।"
     }
   },
   {
@@ -1086,15 +1086,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He is ___ MLA from this constituency."
     },
     "options": [
-      { "en": "an", "as": "an" },
-      { "en": "a", "as": "a" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'M' is pronounced /em/, beginning with a vowel sound, so 'an' is used.",
-      "as": "'M' /em/ ৰূপত উচ্চাৰিত হয়, যি স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে 'an' ব্যৱহাৰ কৰা হয়।"
+      "en": "'MLA' is read with a vowel sound at the start, so it takes 'an'. Choosing 'a' would give 'He is a MLA from this constituency.', which the same rule rules out. Check: 'He is an MLA from this constituency.'.",
+      "as": "'MLA' আৰম্ভণিতে স্বৰধ্বনিৰে পঢ়া হয়, সেয়ে 'an'। 'a' বাছনি কৰিলে 'He is a MLA from this constituency.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He is an MLA from this constituency.'।"
     }
   },
   {
@@ -1104,15 +1104,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ of the milk was wasted."
     },
     "options": [
-      { "en": "Many", "as": "Many" },
-      { "en": "Some", "as": "Some" },
-      { "en": "Few", "as": "Few" },
-      { "en": "A few", "as": "A few" }
+      { "en": "Many", "as": "Many — বহুত (গণনীয়)" },
+      { "en": "Some", "as": "Some — কিছুমান" },
+      { "en": "Few", "as": "Few — কম (গণনীয়)" },
+      { "en": "A few", "as": "A few — অলপ (গণনীয়)" }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'Milk' is uncountable, so 'some' is used instead of 'many' or 'few'.",
-      "as": "'Milk' অগণনীয়, গতিকে 'many' বা 'few' ৰ পৰিৱৰ্তে 'some' ব্যৱহাৰ কৰা হয়।"
+      "en": "Uncountable 'milk' takes 'some'. Choosing 'Few' would give 'Few of the milk was wasted.', which the same rule rules out. Check: 'Some of the milk was wasted.'.",
+      "as": "অগণনীয় 'milk' ৰ সৈতে 'some'। 'Few' বাছনি কৰিলে 'Few of the milk was wasted.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'Some of the milk was wasted.'।"
     }
   },
   {
@@ -1122,15 +1122,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: I have ___ idea about this topic."
     },
     "options": [
-      { "en": "any", "as": "any" },
-      { "en": "much", "as": "much" },
-      { "en": "many", "as": "many" },
-      { "en": "no", "as": "no" }
+      { "en": "any", "as": "any — কোনো (নঞৰ্থক)" },
+      { "en": "much", "as": "much — বহুত (অগণনীয়)" },
+      { "en": "many", "as": "many — বহুত (গণনীয়)" },
+      { "en": "no", "as": "no — নাই" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'No' is a determiner used before a noun to mean 'not any'.",
-      "as": "'No' এটা determiner, noun ৰ আগত ব্যৱহাৰ কৰি 'একো নহয়' বুজায়।"
+      "en": "'No' before a noun states the absence outright. Choosing 'many' would give 'I have many idea about this topic.', which the same rule rules out. Check: 'I have no idea about this topic.'.",
+      "as": "বিশেষ্যৰ আগত 'no' য়ে অনুপস্থিতি পোনপটীয়াকৈ কয়। 'many' বাছনি কৰিলে 'I have many idea about this topic.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'I have no idea about this topic.'।"
     }
   },
   {
@@ -1140,15 +1140,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: ___ are my books; please return them."
     },
     "options": [
-      { "en": "This", "as": "This" },
-      { "en": "That", "as": "That" },
-      { "en": "It", "as": "It" },
-      { "en": "These", "as": "These" }
+      { "en": "This", "as": "This — এইটো (একবচন)" },
+      { "en": "That", "as": "That — সেইটো (একবচন)" },
+      { "en": "It", "as": "It — ইটো" },
+      { "en": "These", "as": "These — এইবোৰ (বহুবচন)" }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'These' is the plural demonstrative determiner used for things nearby.",
-      "as": "'These' বহুবচন নিৰ্দেশক determiner, ওচৰৰ বস্তুৰ বাবে ব্যৱহাৰ হয়।"
+      "en": "'Books' is plural, so the demonstrative is 'these'. Choosing 'This' would give 'This are my books; please return them.', which the same rule rules out. Check: 'These are my books; please return them.'.",
+      "as": "'Books' বহুবচন, সেয়ে demonstrative 'these'। 'This' বাছনি কৰিলে 'This are my books; please return them.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'These are my books; please return them.'।"
     }
   },
   {
@@ -1158,15 +1158,15 @@
       "as": "ৰিক্ত স্থান পূৰণ কৰক: He is ___ only son of his parents."
     },
     "options": [
-      { "en": "a", "as": "a" },
-      { "en": "an", "as": "an" },
-      { "en": "the", "as": "the" },
-      { "en": "no article", "as": "কোনো article নহয়" }
+      { "en": "a", "as": "a — এটা (ব্যঞ্জনধ্বনিৰ আগত)" },
+      { "en": "an", "as": "an — এটা (স্বৰধ্বনিৰ আগত)" },
+      { "en": "the", "as": "the — নিৰ্দিষ্ট article" },
+      { "en": "no article", "as": "no article — article নালাগে" }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'The' is used with 'only' before a noun.",
-      "as": "noun ৰ আগত 'only' ৰ সৈতে 'the' ব্যৱহাৰ কৰা হয়।"
+      "en": "'Only' with a singular noun takes 'the'. Choosing 'an' would give 'He is an only son of his parents.', which the same rule rules out. Check: 'He is the only son of his parents.'.",
+      "as": "একবচন বিশেষ্যৰ সৈতে 'only' থাকিলে 'the' লাগে। 'an' বাছনি কৰিলে 'He is an only son of his parents.' হয়, যিটো একেই নিয়মে অগ্ৰাহ্য। পৰীক্ষা: 'He is the only son of his parents.'।"
     }
   }
 ]

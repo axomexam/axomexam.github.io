@@ -258,7 +258,8 @@ duplicate option, language and layout defects.
 | 1106 | time-work | 28 | 0 | 0 | 28 | 29 |
 | 1107 | error-detection | 70 | 0 | 0 | 70 | 142 |
 | 1108 | fill-in-the-blanks | 79 | 0 | 0 | 79 | 163 |
-| **total** | **250 batches** | **32670** | **276** | **478** | **32505** | **33942** |
+| 1109 | articles-determiners | 65 | 0 | 0 | 65 | 133 |
+| **total** | **251 batches** | **32735** | **276** | **478** | **32570** | **34075** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2619,4 +2620,12 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | explanation_too_short_and_tautology | 79 | None | None |
 | 2 | options_untranslated | 79 | None | None |
 | 3 | second_correct_answer | 5 | None | None |
+
+## Batch 1109 — articles-determiners (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 3 | None | None |
 
