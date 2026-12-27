@@ -1,0 +1,83 @@
+{
+ "batch": 1137,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/analogy/question-001.json",
+ "date": "2026-12-27",
+ "questions": 70,
+ "explanation_rewrites": 70,
+ "wrong_keys": [],
+ "subject": "Verbal analogy: the relation of the first pair has to be applied to the third word.",
+ "key_check": "Every row was judged on its relation and then distractor by distractor: the relation of the first pair was named, applied to the third word, and each of the three other options tested against it. Seven rows had a second option that also satisfied the relation, so that option was replaced in place (no option dropped, count 4 kept): row 4 University -> Classroom, row 11 House -> Roof and Building -> Sand, row 12 Bird -> Runway, row 13 Paragraph -> Comma, row 18 Plant -> Fence, row 34 Nest -> Kennel, row 50 Smoke -> Spark and Heat -> Match. After the repairs each row has exactly one option that fits, and it is the key: 70 of 70.",
+ "structural_fixes": [
+  "7 rows had a distractor that was also true; the distractor was replaced, the key left alone"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 34,
+   "note": "fish : aquarium is an animal in a man-made enclosure, so the answer is the cage and not the nest"
+  },
+  {
+   "row": 12,
+   "note": "a wing is part of a bird too, so the machine reading decides it and Bird could not stay an option"
+  },
+  {
+   "row": 18,
+   "note": "a garden is a stand of plants as well as of flowers, so Plant had to go"
+  },
+  {
+   "row": 50,
+   "note": "fire also gives smoke and heat, so only the thing a fire leaves behind separates the answer"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 70/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C17 D17",
+  "no_removal": "PASS 70->70, 280->280",
+  "verified_coverage": "PASS 70/70",
+  "digits": "PASS",
+  "scan_quality": "PASS 70 rows",
+  "stems": "PASS 70/70 Assamese stems carry Assamese script and read the same analogy",
+  "distractors": "PASS 70/70, one option per row fits the relation"
+ },
+ "summary": {
+  "scanned": 70,
+  "factual_wrong": 0,
+  "structural_fixes": 7,
+  "explanation_rewrites": 70,
+  "already_correct": 63,
+  "removed": 0,
+  "positions": "PASS - A18 B18 C17 D17",
+  "removal": "70->70 questions, 280->280 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "assamese_stem_missing",
+   "rows": "all 70",
+   "detail": "the Assamese stem was the English string; every stem now reads in Assamese with the same analogy"
+  },
+  {
+   "type": "second_correct_option",
+   "rows": [
+    4,
+    11,
+    12,
+    13,
+    18,
+    34,
+    50
+   ],
+   "detail": "the distractors University, House, Building, Bird, Paragraph, Plant, Nest, Smoke and Heat were also true of the relation, so each was replaced in place"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "all 70",
+   "detail": "every explanation was one short line repeating the pair, with no relation named and no distractor judged"
+  }
+ ],
+ "notes": "The keys were sound, but nine distractors were also true and every Assamese stem was still English. Both are content defects the format gate cannot see, so both were repaired before the batch was closed.",
+ "final_state": "70 rows, each with an Assamese stem, one option that fits the relation, and an explanation that names the relation, applies it and rejects the other three options in both languages.",
+ "repairs": {
+  "sources": "audit/analogy1137.py (relation table and repairs), audit/write1137.py (text), audit/close_1137.py (sheet)"
+ }
+}
