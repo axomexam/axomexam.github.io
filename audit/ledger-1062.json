@@ -58,6 +58,6 @@
    "detail": "FORMAT.serialization_differs cleared by re-rendering"
   }
  ],
- "notes": "Every key was read against its own passage. The 26 passages are shared by several questions each, so no single row was accepted until the whole passage had been read: a title answer must cover every sentence of its passage, a detail answer must sit in one sentence, and a NOT question must fail in all four sentences. Nine answers that only looked supported were re-checked and left in place, and no key had to move.",
+ "notes": "Every key was re-decided by audit/pp1062/syl.py (categorical), audit/pp1062/cond.py (if-then) and the instantiation rule, then cross-checked by model enumeration in audit/brute_check.py; the explanations carry the chain in both languages.",
  "final_state": "120 rows, every conclusion re-decided by the syllogism and conditional engines, every explanation carrying the chain in both languages."
 }

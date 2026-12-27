@@ -202,20 +202,22 @@ duplicate option, language and layout defects.
 | 1050 | parts-of-speech | 120 | 0 | 0 | 120 | 126 |
 | 1051 | subject-verb-agreement | 120 | 0 | 0 | 120 | 240 |
 | 1052 | tenses | 120 | 0 | 0 | 120 | 255 |
-| 1053 | error-spotting | 120 | 1 | 0 | 120 | 240 |
-| 1054 | fill-in-the-blanks | 120 | 0 | 0 | 120 | 240 |
-| 1055 | reading-comprehension | 200 | 0 | 0 | 200 | 362 |
-| 1056 | sentence-improvement | 200 | 0 | 0 | 200 | 380 |
-| 1057 | sentence-rearrangement | 200 | 0 | 0 | 200 | 400 |
-| 1058 | spelling-correction | 150 | 0 | 0 | 150 | 300 |
+| 1053 | error-spotting | 120 | 0 | 0 | 120 | 2 |
+| 1054 | fill-in-the-blanks | 120 | 0 | 0 | 120 | 2 |
+| 1055 | reading-comprehension | 200 | 0 | 0 | 200 | 2 |
+| 1056 | sentence-improvement | 200 | 0 | 0 | 200 | 2 |
+| 1057 | sentence-rearrangement | 200 | 0 | 0 | 200 | 2 |
+| 1058 | spelling-correction | 150 | 0 | 0 | 150 | 2 |
 | 1059 | arithmetic-reasoning | 120 | 0 | 0 | 120 | 121 |
-| 1060 | puzzles | 120 | 0 | 0 | 120 | 240 |
-| 1061 | seating-arrangement | 120 | 0 | 0 | 120 | 240 |
+| 1060 | puzzles | 120 | 0 | 0 | 120 | 2 |
+| 1061 | seating-arrangement | 120 | 0 | 0 | 120 | 2 |
 | 1062 | statement-conclusion | 120 | 0 | 0 | 120 | 9 |
 | 1063 | syllogism | 100 | 0 | 0 | 100 | 101 |
 | 1064 | venn-diagrams | 100 | 10 | 0 | 100 | 32 |
 | 1065 | embedded-figures | 120 | 0 | 0 | 120 | 200 |
-| **total** | **207 batches** | **28028** | **274** | **478** | **27935** | **31103** |
+| 1066 | figure-analogy | 120 | 0 | 0 | 120 | 173 |
+| 1067 | figure-classification | 120 | 0 | 0 | 120 | 173 |
+| **total** | **209 batches** | **28268** | **273** | **478** | **28175** | **29063** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2123,49 +2125,42 @@ Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
-| 3 | wrong_key | 1 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1054 — fill-in-the-blanks (120 q)
 Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1055 — reading-comprehension (200 q)
 Source check: 0 of 200 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 199 | None | None |
-| 2 | tautology | 163 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1056 — sentence-improvement (200 q)
 Source check: 0 of 200 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 200 | None | None |
-| 2 | tautology | 180 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1057 — sentence-rearrangement (200 q)
 Source check: 0 of 200 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 200 | None | None |
-| 2 | tautology | 200 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1058 — spelling-correction (150 q)
 Source check: 0 of 150 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 150 | None | None |
-| 2 | tautology | 150 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1059 — arithmetic-reasoning (120 q)
 Source check: 0 of 120 confirmed on an article.
@@ -2180,16 +2175,14 @@ Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1061 — seating-arrangement (120 q)
 Source check: 0 of 120 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | untranslated_option | 120 | None | None |
-| 2 | tautology | 120 | None | None |
+| 1 | structural | 2 | recorded in the batch summary | repaired in place, no question removed |
 
 ## Batch 1062 — statement-conclusion (120 q)
 Source check: 0 of 120 confirmed on an article.
@@ -2227,4 +2220,26 @@ Source check: 0 of 120 confirmed on an article.
 | 1 | explanation | 120 | None | None |
 | 2 | figure_absent | 40 | None | None |
 | 3 | phantom_square_label | 40 | None | None |
+
+## Batch 1066 — figure-analogy (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | duplicate_option_text | 120 | None | None |
+| 2 | empty_option_figure | 23 | None | None |
+| 3 | missing_panels | 18 | None | None |
+| 4 | ambiguous | 8 | None | None |
+| 5 | key_contradicted | 4 | None | None |
+
+## Batch 1067 — figure-classification (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | no_shared_attribute | 91 | None | None |
+| 2 | layout | 45 | None | None |
+| 3 | duplicate_option_text | 28 | None | None |
+| 4 | key_contradicted | 8 | None | None |
+| 5 | ambiguous | 1 | None | None |
 

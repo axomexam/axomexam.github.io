@@ -181,7 +181,7 @@
    "detail": "FORMAT.serialization_differs cleared by re-rendering"
   }
  ],
- "notes": "Every key was read against its own passage. The 26 passages are shared by several questions each, so no single row was accepted until the whole passage had been read: a title answer must cover every sentence of its passage, a detail answer must sit in one sentence, and a NOT question must fail in all four sentences. Nine answers that only looked supported were re-checked and left in place, and no key had to move.",
+ "notes": "Rows 30-39 carried a wrong key: the third class reaches the inner circle too (red flowers, yellow fruits, wooden chairs), so the key moved to the picture that says so, which is also what the bank keys in rows 40-49. Sixteen stems claimed a relation that is not true and were re-termed. All 100 explanations were rebuilt.",
  "final_state": "100 rows, ten keys moved to the true picture, sixteen stems re-termed, every explanation naming the relation and the reason the rivals fail.",
  "repairs": {
   "stem_term_swaps": {

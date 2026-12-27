@@ -1,4 +1,4 @@
-# Deep scan - batch 1065, 200 arithmetic-reasoning questions
+# Deep scan - batch 1065, 120 embedded figures questions
 
 | # | stem | key | fact the answer rests on | rejected options | verdict |
 |---|---|---|---|---|---|

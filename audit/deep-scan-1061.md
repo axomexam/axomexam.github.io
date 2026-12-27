@@ -1,4 +1,4 @@
-# Deep scan - batch 1061, 200 arithmetic-reasoning questions
+# Deep scan - batch 1061, 120 seating arrangement questions
 
 | # | stem | key | fact the answer rests on | rejected options | verdict |
 |---|---|---|---|---|---|

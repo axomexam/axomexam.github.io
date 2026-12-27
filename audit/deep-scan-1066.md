@@ -1,4 +1,4 @@
-# Deep scan - batch 1066, 200 arithmetic-reasoning questions
+# Deep scan - batch 1066, 120 figure analogy questions
 
 | # | stem | key | fact the answer rests on | rejected options | verdict |
 |---|---|---|---|---|---|

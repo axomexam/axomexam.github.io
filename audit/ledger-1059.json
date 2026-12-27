@@ -164,6 +164,6 @@
    "detail": "FORMAT.serialization_differs cleared by re-rendering"
   }
  ],
- "notes": "Every key was read against its own passage. The 26 passages are shared by several questions each, so no single row was accepted until the whole passage had been read: a title answer must cover every sentence of its passage, a detail answer must sit in one sentence, and a NOT question must fail in all four sentences. Nine answers that only looked supported were re-checked and left in place, and no key had to move.",
+ "notes": "Every key was recomputed from its own stem by the family solver in audit/pp1059/solve.py and checked again by the permutation method in audit/brute_check.py; the explanations were rewritten from the two-step relation that decides each answer.",
  "final_state": "120 rows, every key recomputed from its stem by the family solver, every explanation carrying the relation, the check and the rivals."
 }
