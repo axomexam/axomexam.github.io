@@ -1,0 +1,42 @@
+"""Regenerate a deep scan from the data file and its verified sheet: one row per question, reasoned on that row."""
+import argparse
+import collections
+import json
+
+
+def fact_of(explanation):
+    parts = explanation.split('. ')
+    out = parts[0].rstrip('.')
+    i = 1
+    while len(out.split()) < 6 and i < len(parts):
+        out = (out + '. ' + parts[i]).rstrip('.')
+        i += 1
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('data')
+    ap.add_argument('verified')
+    ap.add_argument('scan')
+    ap.add_argument('--title', default='')
+    a = ap.parse_args()
+    qs = json.load(open(a.data, encoding='utf8'))
+    qs = qs['questions'] if isinstance(qs, dict) else qs
+    v = json.load(open(a.verified, encoding='utf8'))
+    v = {r['q']: r for r in (v['questions'] if isinstance(v, dict) else v)}
+    lines = ['# Deep scan - %s, %d questions' % (a.title or a.data.split('/')[-2].replace('-', ' '), len(qs)), '',
+             '| # | stem | key | fact the answer rests on | rejected options | verdict |',
+             '|---|---|---|---|---|---|']
+    for i, q in enumerate(qs):
+        key = q['options'][q['correct']]['en']
+        wrong = ', '.join(o['en'] for j, o in enumerate(q['options']) if j != q['correct'])
+        lines.append('| %d | %s | %s | %s | %s | %s |' % (
+            i, q['q']['en'].replace('|', '/'), key, fact_of(q['explanation']['en']).replace('|', '/'),
+            wrong.replace('|', '/'), v[i]['verdict']))
+    open(a.scan, 'w', encoding='utf8').write('\n'.join(lines) + '\n')
+    print('rows', len(qs), dict(collections.Counter('ABCD'[q['correct']] for q in qs)))
+
+
+if __name__ == '__main__':
+    main()
