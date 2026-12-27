@@ -246,7 +246,8 @@ duplicate option, language and layout defects.
 | 1094 | non-verbal-reasoning | 73 | 0 | 0 | 1 | 36 |
 | 1095 | verbal-reasoning | 200 | 0 | 0 | 200 | 216 |
 | 1096 | assam-culture | 170 | 0 | 0 | 170 | 174 |
-| **total** | **238 batches** | **32018** | **275** | **478** | **31853** | **33119** |
+| 1097 | assam-geography | 253 | 1 | 0 | 253 | 261 |
+| **total** | **239 batches** | **32271** | **276** | **478** | **32106** | **33380** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2516,11 +2517,21 @@ Source check: 7 of 200 confirmed on an article.
 | 4 | answer_printed_in_stem | 1 | None | None |
 
 ## Batch 1096 — assam-culture (170 q)
-Source check: 70 of 170 confirmed on an article.
+Source check: 55 of 170 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 | 1 | explanation_too_short_and_tautology | 170 | None | None |
 | 2 | answer_printed_in_stem | 3 | None | None |
 | 3 | question_false_as_written | 1 | None | None |
+
+## Batch 1097 — assam-geography (253 q)
+Source check: 45 of 253 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 253 | None | None |
+| 2 | answer_printed_in_stem | 6 | None | None |
+| 3 | question_not_answerable_as_written | 2 | None | None |
+| 4 | wrong_key | 1 | None | None |
 

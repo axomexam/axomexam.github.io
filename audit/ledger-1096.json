@@ -6,7 +6,7 @@
  "explanation_rewrites": 170,
  "wrong_keys": [],
  "subject": "Assam culture: the Vaishnavite order of Sankardeva and Madhavdeva, the three Bihu festivals, the ethnic festivals of Assam, folk instruments and dance, silk and crafts, the Assamese language and its literature, the tribal communities, Assamese food and the first Assamese film.",
- "key_check": "Each record was read against its Wikipedia article where one carries it: 70 rows were confirmed on the article and 100 rest on the standard account of the institution, with the article listed in audit/close_1096.py wherever one exists. No key was wrong. Four stems were defective and were rewritten.",
+ "key_check": "Each record was read against its Wikipedia article where one carries it: 55 rows were confirmed on the article and 115 rest on the standard account of the institution, with the article listed in audit/close_1096.py wherever one exists. No key was wrong. Four stems were defective and were rewritten.",
  "structural_fixes": [
   "row 122 asked which magazine began the \"Jonaki era\", printing its own answer; the stem now asks which magazine gave its name to the romantic era that began in 1889",
   "row 150 named Karbi Anglong and asked for \"Karbi\"; the stem now names the hill district whose headquarters is Diphu",
@@ -40,8 +40,8 @@
  },
  "summary": {
   "scanned": 170,
-  "confirmed_on_article": 70,
-  "confirmed_by_rule": 100,
+  "confirmed_on_article": 55,
+  "confirmed_by_rule": 115,
   "wrong_key": 0,
   "factual_wrong": 0,
   "structural": 4,
@@ -243,7 +243,7 @@
    "detail": "167 rows carried a one-line explanation that repeated the key"
   }
  ],
- "notes": "Thirty-six articles were fetched through audit/wp.py and the quoted sentence is recorded for each row that has one. Rows whose subject has no article (Chihna Yatra, Bhanumati, Bhortal Nritya, Deodhani, Baikho, Aronai, Gumrag, Kharisa, Masor Tenga, Satradhikar) are marked confirmed_by_rule with that note, never given a quote.",
+ "notes": "Thirty-six articles were fetched through audit/wp.py. A row is confirmed on the article only when a clean prose sentence carries its answer; the first pass stored raw wikitext and was redone with audit/quote.py, which drops refs and templates, so the count fell from 70 to 55. Rows whose subject has no article (Chihna Yatra, Bhanumati, Bhortal Nritya, Deodhani, Baikho, Aronai, Gumrag, Kharisa, Masor Tenga, Satradhikar) are marked confirmed_by_rule, never given a quote.",
  "final_state": "170 rows explained in both languages, four stems repaired, no key touched.",
  "repairs": {
   "sources": "audit/pp1096/facts_*.py (per-row record), audit/close_1096.py (article per row)"

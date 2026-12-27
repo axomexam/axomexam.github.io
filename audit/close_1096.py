@@ -5,6 +5,7 @@ import sys
 
 sys.path.insert(0, 'audit')
 import wp
+import quote
 
 F = ('data/exams/assam-police/assam-history-geography-culture/assam-culture/question-001.json')
 OUT = 'audit/verified-assam-police-assam-history-geography-culture-assam-culture-question-001.json'
@@ -56,8 +57,6 @@ def article(name):
     return CACHE[name]
 
 
-def window(text, pos, width=240):
-    return re.sub(r'\s+', ' ', text[max(0, pos - width // 2):pos + width // 2]).strip()
 
 
 def main():
@@ -75,12 +74,8 @@ def main():
             got = article(art)
             if got:
                 canon, url, text = got
-                low = text.lower()
-                pos = low.find(key.lower())
-                if pos < 0:
-                    pos = low.find(term.lower())
-                if pos >= 0:
-                    piece = window(text, pos)
+                piece = quote.sentence_with(text, key, also=term if len(term) > 3 else None)
+                if piece:
                     src = {'title': 'Wikipedia: %s' % canon, 'url': url, 'quote': piece}
                     if key.lower() in piece.lower():
                         verdict = 'confirmed_on_article'
