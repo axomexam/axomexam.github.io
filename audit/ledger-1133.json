@@ -1,0 +1,85 @@
+{
+ "batch": 1133,
+ "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/figure-series/question-002.json",
+ "date": "2026-12-27",
+ "questions": 44,
+ "explanation_rewrites": 44,
+ "wrong_keys": [],
+ "subject": "Series of three drawn boxes; which figure continues it.",
+ "key_check": "audit/series1133.py and audit/series1133b.py split the drawing at its dividers, measure the arrow tip, the triangle orientation mod 120, the single line angle mod 180, the shape set, the fill, the dot count, the side count, the span and the arrow length in every box, and take the step that is the same between box one and two and between box two and three. Applying that step once more has to leave exactly one option, and it does on all 44 rows.",
+ "structural_fixes": [
+  "no key changed: every key already continued the measured step"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 14,
+   "note": "an equilateral triangle repeats every 120 degrees, so a 90 degree turn reads as 30 degrees the other way; the sentence says both"
+  },
+  {
+   "row": 38,
+   "note": "the line is measured mod 180 degrees, so 45 degrees clockwise and 135 degrees anticlockwise are the same picture"
+  },
+  {
+   "row": 33,
+   "note": "the circles measure 60, 44 and 28 across, so the answer is the smallest of the four options"
+  },
+  {
+   "row": 35,
+   "note": "up, down, up is a half turn at each step, not a quarter turn"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 44/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A11 B11 C11 D11",
+  "no_removal": "PASS 44->44, 176->176",
+  "verified_coverage": "PASS 44/44",
+  "digits": "PASS",
+  "scan_quality": "PASS 44 rows",
+  "series": "PASS 44/44, the measured step leaves exactly one option and no row has two readings"
+ },
+ "summary": {
+  "scanned": 44,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 44,
+  "already_correct": 44,
+  "removed": 0,
+  "positions": "PASS - A11 B11 C11 D11",
+  "removal": "44->44 questions, 176->176 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "explanation_stub",
+   "rows": [
+    24,
+    25,
+    26,
+    27,
+    32,
+    33,
+    35,
+    42
+   ],
+   "detail": "a one-line sentence with no measurement; each now states the measured step and the option"
+  },
+  {
+   "type": "vague_rule",
+   "rows": [
+    14,
+    15,
+    16,
+    17,
+    38,
+    39
+   ],
+   "detail": "the sentence claimed a clean quarter turn; an equilateral triangle and a bare line cannot show a quarter turn, so the wording now states the angle actually drawn"
+  }
+ ],
+ "notes": "No key was wrong in this file. The work was measuring the rule instead of trusting the sentence, and rewriting the 44 sentences so each names its own measured step. Six of them had to be worded around the symmetry of the shape.",
+ "final_state": "44 rows carry a step measured from their own three boxes, a key that continues it, and an explanation in both languages that states the measurement and the option.",
+ "repairs": {
+  "sources": "audit/series1133.py (boxes and arrow tips), audit/series1133b.py (rule families), audit/write1133.py (text)"
+ }
+}

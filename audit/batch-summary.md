@@ -282,7 +282,8 @@ duplicate option, language and layout defects.
 | 1130 | embedded-figures | 46 | 0 | 0 | 46 | 1 |
 | 1131 | figure-analogy | 49 | 6 | 0 | 49 | 6 |
 | 1132 | figure-classification | 45 | 0 | 0 | 45 | 14 |
-| **total** | **274 batches** | **35738** | **289** | **478** | **35573** | **38606** |
+| 1133 | figure-series | 44 | 0 | 0 | 8 | 6 |
+| **total** | **275 batches** | **35782** | **289** | **478** | **35581** | **38612** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2843,4 +2844,11 @@ Source check: 45 of 253 confirmed on an article.
 | 3 | two_answers | 5 | None | None |
 | 4 | missing_figure | 2 | None | None |
 | 5 | duplicate_option | 1 | None | None |
+
+## Batch 1133 — figure-series (44 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 8 | None | None |
+| 2 | vague_rule | 6 | None | None |
 

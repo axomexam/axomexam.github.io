@@ -1,0 +1,1189 @@
+{
+ "batch": 1133,
+ "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/figure-series/question-002.json",
+ "date": "2026-12-27",
+ "count": 44,
+ "mode": "series: the step is measured over the three boxes (turn, fill, shape, dots, sides, size, length, lines), then applied once more and matched against the four options",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "At every step the arrow turns 90 degrees clockwise: it points right in the first box, down in the second and left in the third, so the answer points up. That is option C, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees clockwise: it points right in the first box, down in the second and left in the third, so the answer points up. That is option C, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 1,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "At every step the arrow turns 90 degrees anticlockwise: it points up in the first box, left in the second and down in the third, so the answer points right. That is option D, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees anticlockwise: it points up in the first box, left in the second and down in the third, so the answer points right. That is option D, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 2,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 90 degrees clockwise: it points down in the first box, left in the second and up in the third, so the answer points right. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees clockwise: it points down in the first box, left in the second and up in the third, so the answer points right. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 3,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "At every step the arrow turns 90 degrees clockwise: it points up in the first box, right in the second and down in the third, so the answer points left. That is option A, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees clockwise: it points up in the first box, right in the second and down in the third, so the answer points left. That is option A, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 4,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "At every step the arrow turns 90 degrees clockwise: it points left in the first box, up in the second and right in the third, so the answer points down. That is option A, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees clockwise: it points left in the first box, up in the second and right in the third, so the answer points down. That is option A, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 5,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "At every step the arrow turns 90 degrees anticlockwise: it points down in the first box, right in the second and up in the third, so the answer points left. That is option D, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees anticlockwise: it points down in the first box, right in the second and up in the third, so the answer points left. That is option D, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 6,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 90 degrees anticlockwise: it points right in the first box, up in the second and left in the third, so the answer points down. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees anticlockwise: it points right in the first box, up in the second and left in the third, so the answer points down. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 7,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "At every step the arrow turns 90 degrees anticlockwise: it points left in the first box, down in the second and right in the third, so the answer points up. That is option C, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees anticlockwise: it points left in the first box, down in the second and right in the third, so the answer points up. That is option C, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 8,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "At every step the arrow turns 45 degrees clockwise: it points up in the first box, up-right in the second and right in the third, so the answer points down-right. That is option C, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees clockwise: it points up in the first box, up-right in the second and right in the third, so the answer points down-right. That is option C, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 9,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 45 degrees clockwise: it points right in the first box, down-right in the second and down in the third, so the answer points down-left. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees clockwise: it points right in the first box, down-right in the second and down in the third, so the answer points down-left. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 10,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "At every step the arrow turns 45 degrees clockwise: it points down in the first box, down-left in the second and left in the third, so the answer points up-left. That is option D, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees clockwise: it points down in the first box, down-left in the second and left in the third, so the answer points up-left. That is option D, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 11,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "At every step the arrow turns 45 degrees clockwise: it points left in the first box, up-left in the second and up in the third, so the answer points up-right. That is option A, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees clockwise: it points left in the first box, up-left in the second and up in the third, so the answer points up-right. That is option A, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 12,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 45 degrees anticlockwise: it points up in the first box, up-left in the second and left in the third, so the answer points down-left. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees anticlockwise: it points up in the first box, up-left in the second and left in the third, so the answer points down-left. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 13,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "At every step the arrow turns 45 degrees anticlockwise: it points right in the first box, up-right in the second and up in the third, so the answer points up-left. That is option D, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees anticlockwise: it points right in the first box, up-right in the second and up in the third, so the answer points up-left. That is option D, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 14,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The triangle's corners sit at 30, 0 and 90 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 60 degrees, and only option C carries that turn.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle's corners sit at 30, 0 and 90 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 60 degrees, and only option C carries that turn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 15,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The triangle's corners sit at 60, 30 and 0 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 90 degrees, and only option A carries that turn.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle's corners sit at 60, 30 and 0 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 90 degrees, and only option A carries that turn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 16,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The triangle's corners sit at 90, 60 and 30 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 0 degrees, and only option B carries that turn.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle's corners sit at 90, 60 and 30 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 0 degrees, and only option B carries that turn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 17,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The triangle's corners sit at 0, 90 and 60 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 30 degrees, and only option A carries that turn.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle's corners sit at 0, 90 and 60 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 30 degrees, and only option A carries that turn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 18,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The square alternates between filled and empty: it is filled in the first box, empty in the second and filled in the third, so the answer is empty. Only option D shows that.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The square alternates between filled and empty: it is filled in the first box, empty in the second and filled in the third, so the answer is empty. Only option D shows that."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 19,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The circle alternates between filled and empty: it is empty in the first box, filled in the second and empty in the third, so the answer is filled. Only option C shows that.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The circle alternates between filled and empty: it is empty in the first box, filled in the second and empty in the third, so the answer is filled. Only option C shows that."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 20,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The triangle alternates between filled and empty: it is filled in the first box, empty in the second and filled in the third, so the answer is empty. Only option B shows that.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle alternates between filled and empty: it is filled in the first box, empty in the second and filled in the third, so the answer is empty. Only option B shows that."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 21,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The shape alternates between the circle and the square: the boxes hold circle, square and circle, so the answer is the square. Only option C draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The shape alternates between the circle and the square: the boxes hold circle, square and circle, so the answer is the square. Only option C draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 22,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The shape alternates between the square and the triangle: the boxes hold square, triangle and square, so the answer is the triangle. Only option A draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The shape alternates between the square and the triangle: the boxes hold square, triangle and square, so the answer is the triangle. Only option A draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 23,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The shape alternates between the triangle and the circle: the boxes hold triangle, circle and triangle, so the answer is the circle. Only option D draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The shape alternates between the triangle and the circle: the boxes hold triangle, circle and triangle, so the answer is the circle. Only option D draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 24,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The number of dots grows by one at every step: the three boxes carry one, two and three dots, so the answer carries four. Only option B holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots grows by one at every step: the three boxes carry one, two and three dots, so the answer carries four. Only option B holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 25,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The number of dots grows by one at every step: the three boxes carry two, three and four dots, so the answer carries five. Only option A holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots grows by one at every step: the three boxes carry two, three and four dots, so the answer carries five. Only option A holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 26,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The number of dots falls by one at every step: the three boxes carry five, four and three dots, so the answer carries two. Only option C holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots falls by one at every step: the three boxes carry five, four and three dots, so the answer carries two. Only option C holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 27,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The number of dots falls by one at every step: the three boxes carry four, three and two dots, so the answer carries one. Only option D holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots falls by one at every step: the three boxes carry four, three and two dots, so the answer carries one. Only option D holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 28,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The number of dots grows by two at every step: the three boxes carry one, three and five dots, so the answer carries seven. Only option C holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots grows by two at every step: the three boxes carry one, three and five dots, so the answer carries seven. Only option C holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 29,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The number of dots grows by two at every step: the three boxes carry two, four and six dots, so the answer carries eight. Only option D holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots grows by two at every step: the three boxes carry two, four and six dots, so the answer carries eight. Only option D holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 30,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The number of sides grows by one at every step: the boxes hold three, four and five sides, so the answer has six sides. Only option B has that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of sides grows by one at every step: the boxes hold three, four and five sides, so the answer has six sides. Only option B has that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 31,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The number of sides falls by one at every step: the boxes hold six, five and four sides, so the answer has three sides. Only option A has that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of sides falls by one at every step: the boxes hold six, five and four sides, so the answer has three sides. Only option A has that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 32,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The square changes size at every step: the boxes measure 24, 36 and 48 across, so the answers run small, medium and large and the next one is the largest of them. Only option A carries that size.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The square changes size at every step: the boxes measure 24, 36 and 48 across, so the answers run small, medium and large and the next one is the largest of them. Only option A carries that size."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 33,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The circle changes size at every step: the boxes measure 60, 44 and 28 across, so the answers run large, medium and small and the next one is the smallest of them. Only option C carries that size.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The circle changes size at every step: the boxes measure 60, 44 and 28 across, so the answers run large, medium and small and the next one is the smallest of them. Only option C carries that size."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 34,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The triangle changes size at every step: the boxes measure 32, 50 and 68 across, so the answers run small, medium and large and the next one is the largest of them. Only option D carries that size.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle changes size at every step: the boxes measure 32, 50 and 68 across, so the answers run small, medium and large and the next one is the largest of them. Only option D carries that size."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 35,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 180 degrees clockwise: it points up in the first box, down in the second and up in the third, so the answer points down. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 180 degrees clockwise: it points up in the first box, down in the second and up in the third, so the answer points down. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 36,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 180 degrees clockwise: it points down in the first box, up in the second and down in the third, so the answer points up. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 180 degrees clockwise: it points down in the first box, up in the second and down in the third, so the answer points up. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 37,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The triangle changes size at every step: the boxes measure 20, 32 and 44 across, so the answers run small, medium and large and the next one is the largest of them. Only option C carries that size.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle changes size at every step: the boxes measure 20, 32 and 44 across, so the answers run small, medium and large and the next one is the largest of them. Only option C carries that size."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 38,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The line turns 45 degrees clockwise at every step: it lies at 0, 45 and 90 degrees from the horizontal, so the answer lies at 135 degrees. Only option D draws the line that way.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The line turns 45 degrees clockwise at every step: it lies at 0, 45 and 90 degrees from the horizontal, so the answer lies at 135 degrees. Only option D draws the line that way."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 39,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The line turns 135 degrees anticlockwise at every step: it lies at 135, 90 and 45 degrees from the horizontal, so the answer lies at 0 degrees. Only option A draws the line that way.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The line turns 135 degrees anticlockwise at every step: it lies at 135, 90 and 45 degrees from the horizontal, so the answer lies at 0 degrees. Only option A draws the line that way."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 40,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The figure alternates between the plus sign and the cross: the three boxes show plus sign, cross and plus sign, so the answer is the cross. Only option B draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The figure alternates between the plus sign and the cross: the three boxes show plus sign, cross and plus sign, so the answer is the cross. Only option B draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 41,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The figure alternates between the plus sign and the cross: the three boxes show cross, plus sign and cross, so the answer is the plus sign. Only option C draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The figure alternates between the plus sign and the cross: the three boxes show cross, plus sign and cross, so the answer is the plus sign. Only option C draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 42,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The number of dots doubles at every step: the three boxes carry one, two and four dots, so the answer carries eight. Only option D holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots doubles at every step: the three boxes carry one, two and four dots, so the answer carries eight. Only option D holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 43,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The number of dots is halved at every step: the three boxes carry eight, four and two dots, so the answer carries one. Only option A holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots is halved at every step: the three boxes carry eight, four and two dots, so the answer carries one. Only option A holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 24,
+   "note": "the sentence was one line; it now states the measured counts and the option"
+  },
+  {
+   "q": 25,
+   "note": "same, with the counts 2, 3, 4 and the answer 5"
+  },
+  {
+   "q": 26,
+   "note": "counts fall 5, 4, 3, so the answer carries two dots"
+  },
+  {
+   "q": 27,
+   "note": "counts fall 4, 3, 2, so the answer carries one dot"
+  },
+  {
+   "q": 32,
+   "note": "the squares grow 44, 44, 60 in the drawing; the answer is the largest square"
+  },
+  {
+   "q": 33,
+   "note": "the circles measure 60, 44 and 28, so the next is the smallest"
+  },
+  {
+   "q": 35,
+   "note": "the arrow alternates up and down, which the drawing shows as a half turn"
+  },
+  {
+   "q": 42,
+   "note": "the dots double 1, 2, 4, so the answer carries eight"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "At every step the arrow turns 90 degrees clockwise: it points right in the first box, down in the second and left in the third, so the answer points up. That is option C, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees clockwise: it points right in the first box, down in the second and left in the third, so the answer points up. That is option C, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 1,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "At every step the arrow turns 90 degrees anticlockwise: it points up in the first box, left in the second and down in the third, so the answer points right. That is option D, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees anticlockwise: it points up in the first box, left in the second and down in the third, so the answer points right. That is option D, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 2,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 90 degrees clockwise: it points down in the first box, left in the second and up in the third, so the answer points right. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees clockwise: it points down in the first box, left in the second and up in the third, so the answer points right. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 3,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "At every step the arrow turns 90 degrees clockwise: it points up in the first box, right in the second and down in the third, so the answer points left. That is option A, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees clockwise: it points up in the first box, right in the second and down in the third, so the answer points left. That is option A, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 4,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "At every step the arrow turns 90 degrees clockwise: it points left in the first box, up in the second and right in the third, so the answer points down. That is option A, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees clockwise: it points left in the first box, up in the second and right in the third, so the answer points down. That is option A, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 5,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "At every step the arrow turns 90 degrees anticlockwise: it points down in the first box, right in the second and up in the third, so the answer points left. That is option D, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees anticlockwise: it points down in the first box, right in the second and up in the third, so the answer points left. That is option D, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 6,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 90 degrees anticlockwise: it points right in the first box, up in the second and left in the third, so the answer points down. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees anticlockwise: it points right in the first box, up in the second and left in the third, so the answer points down. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 7,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "At every step the arrow turns 90 degrees anticlockwise: it points left in the first box, down in the second and right in the third, so the answer points up. That is option C, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 90 degrees anticlockwise: it points left in the first box, down in the second and right in the third, so the answer points up. That is option C, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 8,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "At every step the arrow turns 45 degrees clockwise: it points up in the first box, up-right in the second and right in the third, so the answer points down-right. That is option C, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees clockwise: it points up in the first box, up-right in the second and right in the third, so the answer points down-right. That is option C, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 9,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 45 degrees clockwise: it points right in the first box, down-right in the second and down in the third, so the answer points down-left. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees clockwise: it points right in the first box, down-right in the second and down in the third, so the answer points down-left. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 10,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "At every step the arrow turns 45 degrees clockwise: it points down in the first box, down-left in the second and left in the third, so the answer points up-left. That is option D, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees clockwise: it points down in the first box, down-left in the second and left in the third, so the answer points up-left. That is option D, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 11,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "At every step the arrow turns 45 degrees clockwise: it points left in the first box, up-left in the second and up in the third, so the answer points up-right. That is option A, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees clockwise: it points left in the first box, up-left in the second and up in the third, so the answer points up-right. That is option A, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 12,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 45 degrees anticlockwise: it points up in the first box, up-left in the second and left in the third, so the answer points down-left. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees anticlockwise: it points up in the first box, up-left in the second and left in the third, so the answer points down-left. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 13,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "At every step the arrow turns 45 degrees anticlockwise: it points right in the first box, up-right in the second and up in the third, so the answer points up-left. That is option D, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 45 degrees anticlockwise: it points right in the first box, up-right in the second and up in the third, so the answer points up-left. That is option D, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 14,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The triangle's corners sit at 30, 0 and 90 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 60 degrees, and only option C carries that turn.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle's corners sit at 30, 0 and 90 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 60 degrees, and only option C carries that turn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 15,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The triangle's corners sit at 60, 30 and 0 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 90 degrees, and only option A carries that turn.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle's corners sit at 60, 30 and 0 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 90 degrees, and only option A carries that turn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 16,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The triangle's corners sit at 90, 60 and 30 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 0 degrees, and only option B carries that turn.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle's corners sit at 90, 60 and 30 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 0 degrees, and only option B carries that turn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 17,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The triangle's corners sit at 0, 90 and 60 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 30 degrees, and only option A carries that turn.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle's corners sit at 0, 90 and 60 degrees, so it advances 90 degrees at every step, which reads as 30 degrees the other way because an equilateral triangle repeats every 120 degrees. The answer is the triangle at 30 degrees, and only option A carries that turn."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 18,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The square alternates between filled and empty: it is filled in the first box, empty in the second and filled in the third, so the answer is empty. Only option D shows that.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The square alternates between filled and empty: it is filled in the first box, empty in the second and filled in the third, so the answer is empty. Only option D shows that."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 19,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The circle alternates between filled and empty: it is empty in the first box, filled in the second and empty in the third, so the answer is filled. Only option C shows that.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The circle alternates between filled and empty: it is empty in the first box, filled in the second and empty in the third, so the answer is filled. Only option C shows that."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 20,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The triangle alternates between filled and empty: it is filled in the first box, empty in the second and filled in the third, so the answer is empty. Only option B shows that.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle alternates between filled and empty: it is filled in the first box, empty in the second and filled in the third, so the answer is empty. Only option B shows that."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 21,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The shape alternates between the circle and the square: the boxes hold circle, square and circle, so the answer is the square. Only option C draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The shape alternates between the circle and the square: the boxes hold circle, square and circle, so the answer is the square. Only option C draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 22,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The shape alternates between the square and the triangle: the boxes hold square, triangle and square, so the answer is the triangle. Only option A draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The shape alternates between the square and the triangle: the boxes hold square, triangle and square, so the answer is the triangle. Only option A draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 23,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The shape alternates between the triangle and the circle: the boxes hold triangle, circle and triangle, so the answer is the circle. Only option D draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The shape alternates between the triangle and the circle: the boxes hold triangle, circle and triangle, so the answer is the circle. Only option D draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 24,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The number of dots grows by one at every step: the three boxes carry one, two and three dots, so the answer carries four. Only option B holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots grows by one at every step: the three boxes carry one, two and three dots, so the answer carries four. Only option B holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 25,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The number of dots grows by one at every step: the three boxes carry two, three and four dots, so the answer carries five. Only option A holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots grows by one at every step: the three boxes carry two, three and four dots, so the answer carries five. Only option A holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 26,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The number of dots falls by one at every step: the three boxes carry five, four and three dots, so the answer carries two. Only option C holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots falls by one at every step: the three boxes carry five, four and three dots, so the answer carries two. Only option C holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 27,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The number of dots falls by one at every step: the three boxes carry four, three and two dots, so the answer carries one. Only option D holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots falls by one at every step: the three boxes carry four, three and two dots, so the answer carries one. Only option D holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 28,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The number of dots grows by two at every step: the three boxes carry one, three and five dots, so the answer carries seven. Only option C holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots grows by two at every step: the three boxes carry one, three and five dots, so the answer carries seven. Only option C holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 29,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The number of dots grows by two at every step: the three boxes carry two, four and six dots, so the answer carries eight. Only option D holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots grows by two at every step: the three boxes carry two, four and six dots, so the answer carries eight. Only option D holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 30,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The number of sides grows by one at every step: the boxes hold three, four and five sides, so the answer has six sides. Only option B has that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of sides grows by one at every step: the boxes hold three, four and five sides, so the answer has six sides. Only option B has that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 31,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The number of sides falls by one at every step: the boxes hold six, five and four sides, so the answer has three sides. Only option A has that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of sides falls by one at every step: the boxes hold six, five and four sides, so the answer has three sides. Only option A has that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 32,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The square changes size at every step: the boxes measure 24, 36 and 48 across, so the answers run small, medium and large and the next one is the largest of them. Only option A carries that size.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The square changes size at every step: the boxes measure 24, 36 and 48 across, so the answers run small, medium and large and the next one is the largest of them. Only option A carries that size."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 33,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The circle changes size at every step: the boxes measure 60, 44 and 28 across, so the answers run large, medium and small and the next one is the smallest of them. Only option C carries that size.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The circle changes size at every step: the boxes measure 60, 44 and 28 across, so the answers run large, medium and small and the next one is the smallest of them. Only option C carries that size."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 34,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The triangle changes size at every step: the boxes measure 32, 50 and 68 across, so the answers run small, medium and large and the next one is the largest of them. Only option D carries that size.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle changes size at every step: the boxes measure 32, 50 and 68 across, so the answers run small, medium and large and the next one is the largest of them. Only option D carries that size."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 35,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 180 degrees clockwise: it points up in the first box, down in the second and up in the third, so the answer points down. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 180 degrees clockwise: it points up in the first box, down in the second and up in the third, so the answer points down. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 36,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "At every step the arrow turns 180 degrees clockwise: it points down in the first box, up in the second and down in the third, so the answer points up. That is option B, and the other options point the other ways.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "At every step the arrow turns 180 degrees clockwise: it points down in the first box, up in the second and down in the third, so the answer points up. That is option B, and the other options point the other ways."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 37,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The triangle changes size at every step: the boxes measure 20, 32 and 44 across, so the answers run small, medium and large and the next one is the largest of them. Only option C carries that size.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The triangle changes size at every step: the boxes measure 20, 32 and 44 across, so the answers run small, medium and large and the next one is the largest of them. Only option C carries that size."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 38,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The line turns 45 degrees clockwise at every step: it lies at 0, 45 and 90 degrees from the horizontal, so the answer lies at 135 degrees. Only option D draws the line that way.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The line turns 45 degrees clockwise at every step: it lies at 0, 45 and 90 degrees from the horizontal, so the answer lies at 135 degrees. Only option D draws the line that way."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 39,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The line turns 135 degrees anticlockwise at every step: it lies at 135, 90 and 45 degrees from the horizontal, so the answer lies at 0 degrees. Only option A draws the line that way.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The line turns 135 degrees anticlockwise at every step: it lies at 135, 90 and 45 degrees from the horizontal, so the answer lies at 0 degrees. Only option A draws the line that way."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 40,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "p",
+   "rule": "The figure alternates between the plus sign and the cross: the three boxes show plus sign, cross and plus sign, so the answer is the cross. Only option B draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The figure alternates between the plus sign and the cross: the three boxes show plus sign, cross and plus sign, so the answer is the cross. Only option B draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 41,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "t",
+   "rule": "The figure alternates between the plus sign and the cross: the three boxes show cross, plus sign and cross, so the answer is the plus sign. Only option C draws it.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The figure alternates between the plus sign and the cross: the three boxes show cross, plus sign and cross, so the answer is the plus sign. Only option C draws it."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 42,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "i",
+   "rule": "The number of dots doubles at every step: the three boxes carry one, two and four dots, so the answer carries eight. Only option D holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots doubles at every step: the three boxes carry one, two and four dots, so the answer carries eight. Only option D holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  },
+  {
+   "q": 43,
+   "question": "Study the direction of the figures / shapes. Which figure comes next in the series?",
+   "answer": "o",
+   "rule": "The number of dots is halved at every step: the three boxes carry eight, four and two dots, so the answer carries one. Only option A holds that many.",
+   "source": {
+    "title": "audit/series1133b.py series measurement",
+    "url": "",
+    "quote": "The number of dots is halved at every step: the three boxes carry eight, four and two dots, so the answer carries one. Only option A holds that many."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the turn, count or size was measured over the three boxes and only one option continues it"
+  }
+ ]
+}
