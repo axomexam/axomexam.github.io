@@ -255,7 +255,8 @@ duplicate option, language and layout defects.
 | 1103 | simple-compound-interest | 28 | 0 | 0 | 28 | 28 |
 | 1104 | simplification-fractions | 28 | 0 | 0 | 28 | 28 |
 | 1105 | time-speed-distance | 28 | 0 | 0 | 28 | 29 |
-| **total** | **247 batches** | **32493** | **276** | **478** | **32328** | **33608** |
+| 1106 | time-work | 28 | 0 | 0 | 28 | 29 |
+| **total** | **248 batches** | **32521** | **276** | **478** | **32356** | **33637** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2588,6 +2589,13 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | explanation_too_short_and_tautology | 28 | None | None |
 
 ## Batch 1105 — time-speed-distance (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+| 2 | typo_in_explanation | 1 | None | None |
+
+## Batch 1106 — time-work (28 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
