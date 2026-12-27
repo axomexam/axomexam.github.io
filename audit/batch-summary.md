@@ -265,7 +265,8 @@ duplicate option, language and layout defects.
 | 1113 | subject-verb-agreement | 65 | 0 | 0 | 65 | 134 |
 | 1114 | tenses-rules | 65 | 0 | 0 | 65 | 139 |
 | 1115 | voice-change | 65 | 0 | 0 | 65 | 130 |
-| **total** | **257 batches** | **33220** | **277** | **478** | **33055** | **35072** |
+| 1116 | idioms-phrases | 173 | 0 | 0 | 173 | 174 |
+| **total** | **258 batches** | **33393** | **277** | **478** | **33228** | **35246** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2681,4 +2682,11 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_too_short | 65 | None | None |
 | 2 | options_untranslated | 65 | None | None |
+
+## Batch 1116 — idioms-phrases (173 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 173 | None | None |
+| 2 | second_correct_answer | 1 | None | None |
 
