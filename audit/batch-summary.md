@@ -261,7 +261,8 @@ duplicate option, language and layout defects.
 | 1109 | articles-determiners | 65 | 0 | 0 | 65 | 133 |
 | 1110 | narration | 65 | 0 | 0 | 65 | 131 |
 | 1111 | parts-of-speech | 160 | 1 | 0 | 160 | 320 |
-| **total** | **253 batches** | **32960** | **277** | **478** | **32795** | **34526** |
+| 1112 | prepositions | 65 | 0 | 0 | 65 | 143 |
+| **total** | **254 batches** | **33025** | **277** | **478** | **32860** | **34669** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2646,4 +2647,12 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | options_untranslated | 160 | None | None |
 | 2 | explanation_tautology | 160 | None | None |
 | 3 | wrong_key | 1 | None | None |
+
+## Batch 1112 — prepositions (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 13 | None | None |
 
