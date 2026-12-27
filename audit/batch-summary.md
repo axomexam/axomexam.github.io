@@ -274,7 +274,8 @@ duplicate option, language and layout defects.
 | 1122 | sounds-calls | 105 | 0 | 0 | 105 | 212 |
 | 1123 | synonyms-antonyms | 180 | 0 | 0 | 180 | 360 |
 | 1124 | young-ones | 118 | 0 | 0 | 118 | 248 |
-| **total** | **266 batches** | **34337** | **278** | **478** | **34172** | **37293** |
+| 1125 | current-affairs | 210 | 2 | 0 | 210 | 216 |
+| **total** | **267 batches** | **34547** | **280** | **478** | **34382** | **37509** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2765,4 +2766,15 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | options_untranslated | 118 | None | None |
 | 3 | second_correct_answer | 11 | None | None |
 | 4 | format | 1 | None | None |
+
+## Batch 1125 — current-affairs (210 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 210 | None | None |
+| 2 | second_correct_answer | 3 | None | None |
+| 3 | wrong_key | 2 | None | None |
+| 4 | false_stem | 1 | None | None |
+| 5 | unverifiable_epithet | 1 | None | None |
+| 6 | format | 1 | None | None |
 
