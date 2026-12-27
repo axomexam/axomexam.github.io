@@ -272,7 +272,8 @@ duplicate option, language and layout defects.
 | 1120 | gender | 115 | 1 | 0 | 115 | 232 |
 | 1121 | homes-habitats | 119 | 0 | 0 | 119 | 247 |
 | 1122 | sounds-calls | 105 | 0 | 0 | 105 | 212 |
-| **total** | **264 batches** | **34039** | **278** | **478** | **33874** | **36685** |
+| 1123 | synonyms-antonyms | 180 | 0 | 0 | 180 | 360 |
+| **total** | **265 batches** | **34219** | **278** | **478** | **34054** | **37045** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2747,4 +2748,11 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | options_untranslated | 105 | None | None |
 | 3 | answer_in_stem | 1 | None | None |
 | 4 | second_correct_answer | 1 | None | None |
+
+## Batch 1123 — synonyms-antonyms (180 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 180 | None | None |
+| 2 | options_untranslated | 180 | None | None |
 
