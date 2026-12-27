@@ -197,7 +197,8 @@ duplicate option, language and layout defects.
 | 1045 | national-international-current-affairs | 300 | 26 | 23 | 300 | 349 |
 | 1046 | sports | 150 | 12 | 0 | 150 | 168 |
 | 1047 | active-passive-voice | 120 | 0 | 0 | 120 | 240 |
-| **total** | **189 batches** | **25638** | **263** | **478** | **25545** | **27202** |
+| 1048 | articles | 120 | 0 | 0 | 120 | 175 |
+| **total** | **190 batches** | **25758** | **263** | **478** | **25665** | **27377** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2057,4 +2058,13 @@ Source check: 0 of 120 confirmed on an article.
 |---|---|---|---|---|
 | 1 | untranslated_option | 120 | None | None |
 | 2 | tautology | 120 | None | None |
+
+## Batch 1048 — articles (120 q)
+Source check: 0 of 120 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 120 | None | None |
+| 2 | tautology | 54 | None | None |
+| 3 | wrong_stem | 1 | None | None |
 
