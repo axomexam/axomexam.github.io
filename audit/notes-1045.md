@@ -65,3 +65,28 @@ Republic of Naoero.
 3. Translate the 212 unique Latin option strings (971 slots) into Assamese text.
 4. Rebuild 300 explanations from the verified line per event.
 5. Gates, verified file, ledger, deep scan, AGENTS row; then commit.
+
+## Second pass — dates and winners confirmed (26 Dec 2026)
+- West Bengal: counting 4 May 2026 (polling 23 & 29 April) -> rows 9,10,11 stem date must change.
+- India–New Zealand FTA signed **28 April 2026** -> row 135 stem date must change (was 27 April).
+- Nauru: parliament passed the name change 13 May 2026, the name took effect **3 August 2026**
+  -> rows 245-249 (stem, the When key and the month key) must change. Page: `2026 in Nauru`.
+- Brazil 25 Oct, Colombia 21 June, Peru 7 June are all **second rounds** -> relabel those events
+  "…run-off" in their five rows each (180-184, 220-224, 225-229). Peru's general election poll was
+  12-13 April; the 7 June vote was the presidential run-off.
+- 52nd G7: 15-17 June 2026, Évian-les-Bains (infobox `date = 15–17 June 2026`) — bank correct.
+- Iceland referendum: 29 August 2026, result 52.8% no — bank correct.
+- 18th BRICS Summit: 12-13 September 2026, New Delhi — bank correct.
+- India-UK CETA: "comes into effect" 15 July 2026 (`2026 in the United Kingdom`) — bank correct.
+- Winners: Brazil Lula (after_election), Colombia Espriella (NEC confirmed 24 June), Peru Fujimori,
+  Zambia Hichilema, Kosovo Justina Shiroka Pula (81 votes), Estonia Ülle Madise, Armenia Pashinyan
+  (64 seats), Ethiopia Abiy Ahmed (438 seats), Morocco Fatima Ezzahra El Mansouri (PAM 97 seats),
+  Israel Knesset row stays (Likud 27 seats, Netanyahu before, Eisenkot after).
+- Horizon Europe: page says negotiations concluded in 2026, association expected 2027 — supports the
+  7 November 2026 conclusion row only loosely.
+- Still unsourced: Blue Bond (105), Pashudhan Bima (108), 9th ISA Assembly (114), INS Sahyadri at
+  Yokosuka (117), NSE bond-index futures (123), Islamabad Memorandum (263), Quad 11th FMM (280).
+
+## Option translations done
+`audit/pp1045/o0.py`, `o1.py`, `o2.py` hold 212 unique Latin option strings -> Assamese
+(missing [], extra [], every value carries Assamese script). 971 slots will be filled from this map.
