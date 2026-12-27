@@ -292,7 +292,8 @@ duplicate option, language and layout defects.
 | 1140 | coding-decoding | 73 | 1 | 0 | 1 | 6 |
 | 1141 | direction-distance | 65 | 0 | 0 | 65 | 10 |
 | 1142 | mathematical-operations | 62 | 0 | 0 | 62 | 1 |
-| **total** | **284 batches** | **36364** | **290** | **478** | **36054** | **38666** |
+| 1143 | number-alphabet-series | 85 | 0 | 0 | 85 | 3 |
+| **total** | **285 batches** | **36449** | **290** | **478** | **36139** | **38669** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2929,4 +2930,12 @@ Source check: 45 of 253 confirmed on an article.
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 | 1 | explanation_tautology | 1 | None | None |
+
+## Batch 1143 — number-alphabet-series (85 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_true_answer | 1 | None | None |
+| 2 | no_rule | 1 | None | None |
+| 3 | explanation_tautology | 1 | None | None |
 
