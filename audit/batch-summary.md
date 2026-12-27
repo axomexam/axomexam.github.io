@@ -294,7 +294,8 @@ duplicate option, language and layout defects.
 | 1142 | mathematical-operations | 62 | 0 | 0 | 62 | 1 |
 | 1143 | number-alphabet-series | 85 | 0 | 0 | 85 | 3 |
 | 1144 | odd-one-out | 60 | 0 | 0 | 60 | 14 |
-| **total** | **286 batches** | **36509** | **290** | **478** | **36199** | **38683** |
+| 1145 | ranking-order | 60 | 0 | 0 | 60 | 1 |
+| **total** | **287 batches** | **36569** | **290** | **478** | **36259** | **38684** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2946,4 +2947,10 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | second_true_answer | 13 | None | None |
 | 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1145 — ranking-order (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 1 | None | None |
 

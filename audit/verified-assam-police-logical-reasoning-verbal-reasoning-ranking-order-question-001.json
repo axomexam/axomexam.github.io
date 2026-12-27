@@ -1,0 +1,1572 @@
+{
+ "batch": 1145,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/ranking-order/question-001.json",
+ "date": "2026-12-27",
+ "count": 60,
+ "mode": "three counting formulas (total = top + bottom - 1; the other end = total - rank + 1; between = total - left - right) and, for the comparison rows, the statements are turned into \"better than\" pairs, closed transitively, and the asked place is read off the partial order. A place is accepted only when exactly one person can hold it.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "In a class, A is 7th from the top and 26th from the bottom. How many students are there in the class?",
+   "answer": "32",
+   "rule": "total: Both ranks count the same person, so the total is 7 + 26 - 1 = 32. So the answer is 32. The other options fail: 34 would need 7 + 26 + 1, but the person is counted in both ranks, so exactly one must come off; 31 would need 7 + 26 - 2, but the person is counted in both ranks, so exactly one must come off; 33 would need 7 + 26 with no correction, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 7 + 26 - 1 = 32. So the answer is 32. The other options fail: 34 would need 7 + 26 + 1, but the person is counted in both ranks, so exactly one must come off; 31 would need 7 + 26 - 2, but the person is counted in both ranks, so exactly one must come off; 33 would need 7 + 26 with no correction, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 32"
+  },
+  {
+   "q": 1,
+   "question": "In a row of 45 students, Ravi is 15th from the left. What is his position from the right?",
+   "answer": "31",
+   "rule": "mirror: The row holds 45 persons, and 15 of them stand up to and including the person, so from the other end the place is 45 - 15 + 1 = 31. So the answer is 31. The other options fail: 30 would need 45 - 15 with no correction, but the person stands at both ends of the count, so the correction is +1; 32 would need 45 - 15 + 2, but the person stands at both ends of the count, so the correction is +1; 29 would need 45 - 15 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 45 persons, and 15 of them stand up to and including the person, so from the other end the place is 45 - 15 + 1 = 31. So the answer is 31. The other options fail: 30 would need 45 - 15 with no correction, but the person stands at both ends of the count, so the correction is +1; 32 would need 45 - 15 + 2, but the person stands at both ends of the count, so the correction is +1; 29 would need 45 - 15 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 31"
+  },
+  {
+   "q": 2,
+   "question": "In a class of 50 students, Sita is 18th from the top. What is her rank from the bottom?",
+   "answer": "33",
+   "rule": "mirror: The row holds 50 persons, and 18 of them stand up to and including the person, so from the other end the place is 50 - 18 + 1 = 33. So the answer is 33. The other options fail: 32 would need 50 - 18 with no correction, but the person stands at both ends of the count, so the correction is +1; 34 would need 50 - 18 + 2, but the person stands at both ends of the count, so the correction is +1; 31 would need 50 - 18 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 50 persons, and 18 of them stand up to and including the person, so from the other end the place is 50 - 18 + 1 = 33. So the answer is 33. The other options fail: 32 would need 50 - 18 with no correction, but the person stands at both ends of the count, so the correction is +1; 34 would need 50 - 18 + 2, but the person stands at both ends of the count, so the correction is +1; 31 would need 50 - 18 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 33"
+  },
+  {
+   "q": 3,
+   "question": "A is 10th from the top and 20th from the bottom in a list. How many students are there in the list?",
+   "answer": "29",
+   "rule": "total: Both ranks count the same person, so the total is 10 + 20 - 1 = 29. So the answer is 29. The other options fail: 30 would need 10 + 20 with no correction, but the person is counted in both ranks, so exactly one must come off; 28 would need 10 + 20 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 10 + 20 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 10 + 20 - 1 = 29. So the answer is 29. The other options fail: 30 would need 10 + 20 with no correction, but the person is counted in both ranks, so exactly one must come off; 28 would need 10 + 20 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 10 + 20 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 4,
+   "question": "In a row of 35 students, P is 9th from the left and Q is 9th from the right. How many students are between P and Q?",
+   "answer": "17",
+   "rule": "between: Of the 35 in the row, 9 stand up to the first person and 9 after the second, so 35 - 9 - 9 = 17 stand between them. So the answer is 17. The other options fail: 19 is 2 away from 35 - 9 - 9, so it counts the wrong block of the row; 18 is 1 away from 35 - 9 - 9, so it counts the wrong block of the row; 16 is 1 away from 35 - 9 - 9, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 35 in the row, 9 stand up to the first person and 9 after the second, so 35 - 9 - 9 = 17 stand between them. So the answer is 17. The other options fail: 19 is 2 away from 35 - 9 - 9, so it counts the wrong block of the row; 18 is 1 away from 35 - 9 - 9, so it counts the wrong block of the row; 16 is 1 away from 35 - 9 - 9, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 17"
+  },
+  {
+   "q": 5,
+   "question": "In a row of 30 students, X is 8th from the left and Y is 8th from the right. How many students are between X and Y?",
+   "answer": "14",
+   "rule": "between: Of the 30 in the row, 8 stand up to the first person and 8 after the second, so 30 - 8 - 8 = 14 stand between them. So the answer is 14. The other options fail: 13 is 1 away from 30 - 8 - 8, so it counts the wrong block of the row; 15 is 1 away from 30 - 8 - 8, so it counts the wrong block of the row; 12 is 2 away from 30 - 8 - 8, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 30 in the row, 8 stand up to the first person and 8 after the second, so 30 - 8 - 8 = 14 stand between them. So the answer is 14. The other options fail: 13 is 1 away from 30 - 8 - 8, so it counts the wrong block of the row; 15 is 1 away from 30 - 8 - 8, so it counts the wrong block of the row; 12 is 2 away from 30 - 8 - 8, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 14"
+  },
+  {
+   "q": 6,
+   "question": "In a class, A is 5th from the top and 30th from the bottom. How many students are there in the class?",
+   "answer": "34",
+   "rule": "total: Both ranks count the same person, so the total is 5 + 30 - 1 = 34. So the answer is 34. The other options fail: 33 would need 5 + 30 - 2, but the person is counted in both ranks, so exactly one must come off; 32 would need 5 + 30 - 3, but the person is counted in both ranks, so exactly one must come off; 35 would need 5 + 30 with no correction, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 5 + 30 - 1 = 34. So the answer is 34. The other options fail: 33 would need 5 + 30 - 2, but the person is counted in both ranks, so exactly one must come off; 32 would need 5 + 30 - 3, but the person is counted in both ranks, so exactly one must come off; 35 would need 5 + 30 with no correction, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 34"
+  },
+  {
+   "q": 7,
+   "question": "In a row, Ramesh is 11th from the left and 15th from the right. How many persons are there in the row?",
+   "answer": "25",
+   "rule": "total: Both ranks count the same person, so the total is 11 + 15 - 1 = 25. So the answer is 25. The other options fail: 26 would need 11 + 15 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 11 + 15 - 2, but the person is counted in both ranks, so exactly one must come off; 27 would need 11 + 15 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 11 + 15 - 1 = 25. So the answer is 25. The other options fail: 26 would need 11 + 15 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 11 + 15 - 2, but the person is counted in both ranks, so exactly one must come off; 27 would need 11 + 15 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 8,
+   "question": "In a class of 60 students, Mohan is 25th from the top. What is his rank from the bottom?",
+   "answer": "36",
+   "rule": "mirror: The row holds 60 persons, and 25 of them stand up to and including the person, so from the other end the place is 60 - 25 + 1 = 36. So the answer is 36. The other options fail: 35 would need 60 - 25 with no correction, but the person stands at both ends of the count, so the correction is +1; 37 would need 60 - 25 + 2, but the person stands at both ends of the count, so the correction is +1; 34 would need 60 - 25 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 60 persons, and 25 of them stand up to and including the person, so from the other end the place is 60 - 25 + 1 = 36. So the answer is 36. The other options fail: 35 would need 60 - 25 with no correction, but the person stands at both ends of the count, so the correction is +1; 37 would need 60 - 25 + 2, but the person stands at both ends of the count, so the correction is +1; 34 would need 60 - 25 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 36"
+  },
+  {
+   "q": 9,
+   "question": "In a class, Lila is 13th from the top and 13th from the bottom. How many students are there in the class?",
+   "answer": "25",
+   "rule": "total: Both ranks count the same person, so the total is 13 + 13 - 1 = 25. So the answer is 25. The other options fail: 26 would need 13 + 13 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 13 + 13 - 2, but the person is counted in both ranks, so exactly one must come off; 27 would need 13 + 13 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 13 + 13 - 1 = 25. So the answer is 25. The other options fail: 26 would need 13 + 13 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 13 + 13 - 2, but the person is counted in both ranks, so exactly one must come off; 27 would need 13 + 13 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 10,
+   "question": "In a row of 50 persons, A is 20th from the left and B is 25th from the right. How many persons are between A and B?",
+   "answer": "5",
+   "rule": "between: Of the 50 in the row, 20 stand up to the first person and 25 after the second, so 50 - 20 - 25 = 5 stand between them. So the answer is 5. The other options fail: 4 is 1 away from 50 - 20 - 25, so it counts the wrong block of the row; 6 is 1 away from 50 - 20 - 25, so it counts the wrong block of the row; 3 is 2 away from 50 - 20 - 25, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 50 in the row, 20 stand up to the first person and 25 after the second, so 50 - 20 - 25 = 5 stand between them. So the answer is 5. The other options fail: 4 is 1 away from 50 - 20 - 25, so it counts the wrong block of the row; 6 is 1 away from 50 - 20 - 25, so it counts the wrong block of the row; 3 is 2 away from 50 - 20 - 25, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 5"
+  },
+  {
+   "q": 11,
+   "question": "In a row of 40 persons, A is 15th from the left and B is 18th from the right. How many persons are between A and B?",
+   "answer": "7",
+   "rule": "between: Of the 40 in the row, 15 stand up to the first person and 18 after the second, so 40 - 15 - 18 = 7 stand between them. So the answer is 7. The other options fail: 6 is 1 away from 40 - 15 - 18, so it counts the wrong block of the row; 8 is 1 away from 40 - 15 - 18, so it counts the wrong block of the row; 9 is 2 away from 40 - 15 - 18, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 40 in the row, 15 stand up to the first person and 18 after the second, so 40 - 15 - 18 = 7 stand between them. So the answer is 7. The other options fail: 6 is 1 away from 40 - 15 - 18, so it counts the wrong block of the row; 8 is 1 away from 40 - 15 - 18, so it counts the wrong block of the row; 9 is 2 away from 40 - 15 - 18, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 7"
+  },
+  {
+   "q": 12,
+   "question": "In a class, A is 12th from the top and 18th from the bottom. How many students are there in the class?",
+   "answer": "29",
+   "rule": "total: Both ranks count the same person, so the total is 12 + 18 - 1 = 29. So the answer is 29. The other options fail: 28 would need 12 + 18 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 12 + 18 + 1, but the person is counted in both ranks, so exactly one must come off; 30 would need 12 + 18 with no correction, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 12 + 18 - 1 = 29. So the answer is 29. The other options fail: 28 would need 12 + 18 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 12 + 18 + 1, but the person is counted in both ranks, so exactly one must come off; 30 would need 12 + 18 with no correction, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 13,
+   "question": "In a queue, A is 8th from the front and 22nd from the back. How many persons are there in the queue?",
+   "answer": "29",
+   "rule": "total: Both ranks count the same person, so the total is 8 + 22 - 1 = 29. So the answer is 29. The other options fail: 30 would need 8 + 22 with no correction, but the person is counted in both ranks, so exactly one must come off; 28 would need 8 + 22 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 8 + 22 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 8 + 22 - 1 = 29. So the answer is 29. The other options fail: 30 would need 8 + 22 with no correction, but the person is counted in both ranks, so exactly one must come off; 28 would need 8 + 22 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 8 + 22 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 14,
+   "question": "In a class of 42 students, Sita is 19th from the top and Geeta is 19th from the bottom. How many students are between them?",
+   "answer": "4",
+   "rule": "between: Of the 42 in the row, 19 stand up to the first person and 19 after the second, so 42 - 19 - 19 = 4 stand between them. So the answer is 4. The other options fail: 3 is 1 away from 42 - 19 - 19, so it counts the wrong block of the row; 5 is 1 away from 42 - 19 - 19, so it counts the wrong block of the row; 2 is 2 away from 42 - 19 - 19, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 42 in the row, 19 stand up to the first person and 19 after the second, so 42 - 19 - 19 = 4 stand between them. So the answer is 4. The other options fail: 3 is 1 away from 42 - 19 - 19, so it counts the wrong block of the row; 5 is 1 away from 42 - 19 - 19, so it counts the wrong block of the row; 2 is 2 away from 42 - 19 - 19, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 4"
+  },
+  {
+   "q": 15,
+   "question": "In a row of 20 persons, A is 6th from the left and B is 10th from the right. How many persons are between them?",
+   "answer": "4",
+   "rule": "between: Of the 20 in the row, 6 stand up to the first person and 10 after the second, so 20 - 6 - 10 = 4 stand between them. So the answer is 4. The other options fail: 5 is 1 away from 20 - 6 - 10, so it counts the wrong block of the row; 3 is 1 away from 20 - 6 - 10, so it counts the wrong block of the row; 6 is 2 away from 20 - 6 - 10, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 20 in the row, 6 stand up to the first person and 10 after the second, so 20 - 6 - 10 = 4 stand between them. So the answer is 4. The other options fail: 5 is 1 away from 20 - 6 - 10, so it counts the wrong block of the row; 3 is 1 away from 20 - 6 - 10, so it counts the wrong block of the row; 6 is 2 away from 20 - 6 - 10, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 4"
+  },
+  {
+   "q": 16,
+   "question": "In a class of 45 students, A is 17th from the top. What is his rank from the bottom?",
+   "answer": "29",
+   "rule": "mirror: The row holds 45 persons, and 17 of them stand up to and including the person, so from the other end the place is 45 - 17 + 1 = 29. So the answer is 29. The other options fail: 28 would need 45 - 17 with no correction, but the person stands at both ends of the count, so the correction is +1; 30 would need 45 - 17 + 2, but the person stands at both ends of the count, so the correction is +1; 27 would need 45 - 17 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 45 persons, and 17 of them stand up to and including the person, so from the other end the place is 45 - 17 + 1 = 29. So the answer is 29. The other options fail: 28 would need 45 - 17 with no correction, but the person stands at both ends of the count, so the correction is +1; 30 would need 45 - 17 + 2, but the person stands at both ends of the count, so the correction is +1; 27 would need 45 - 17 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 17,
+   "question": "In a class, A is 9th from the top and 31st from the bottom. How many students are there in the class?",
+   "answer": "39",
+   "rule": "total: Both ranks count the same person, so the total is 9 + 31 - 1 = 39. So the answer is 39. The other options fail: 41 would need 9 + 31 + 1, but the person is counted in both ranks, so exactly one must come off; 40 would need 9 + 31 with no correction, but the person is counted in both ranks, so exactly one must come off; 38 would need 9 + 31 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 9 + 31 - 1 = 39. So the answer is 39. The other options fail: 41 would need 9 + 31 + 1, but the person is counted in both ranks, so exactly one must come off; 40 would need 9 + 31 with no correction, but the person is counted in both ranks, so exactly one must come off; 38 would need 9 + 31 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 39"
+  },
+  {
+   "q": 18,
+   "question": "In a row of 55 persons, Ravi is 22nd from the left. What is his position from the right?",
+   "answer": "34",
+   "rule": "mirror: The row holds 55 persons, and 22 of them stand up to and including the person, so from the other end the place is 55 - 22 + 1 = 34. So the answer is 34. The other options fail: 33 would need 55 - 22 with no correction, but the person stands at both ends of the count, so the correction is +1; 35 would need 55 - 22 + 2, but the person stands at both ends of the count, so the correction is +1; 32 would need 55 - 22 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 55 persons, and 22 of them stand up to and including the person, so from the other end the place is 55 - 22 + 1 = 34. So the answer is 34. The other options fail: 33 would need 55 - 22 with no correction, but the person stands at both ends of the count, so the correction is +1; 35 would need 55 - 22 + 2, but the person stands at both ends of the count, so the correction is +1; 32 would need 55 - 22 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 34"
+  },
+  {
+   "q": 19,
+   "question": "In a row of 24 persons, A is 9th from the left and B is 9th from the right. How many persons are between them?",
+   "answer": "6",
+   "rule": "between: Of the 24 in the row, 9 stand up to the first person and 9 after the second, so 24 - 9 - 9 = 6 stand between them. So the answer is 6. The other options fail: 7 is 1 away from 24 - 9 - 9, so it counts the wrong block of the row; 5 is 1 away from 24 - 9 - 9, so it counts the wrong block of the row; 8 is 2 away from 24 - 9 - 9, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 24 in the row, 9 stand up to the first person and 9 after the second, so 24 - 9 - 9 = 6 stand between them. So the answer is 6. The other options fail: 7 is 1 away from 24 - 9 - 9, so it counts the wrong block of the row; 5 is 1 away from 24 - 9 - 9, so it counts the wrong block of the row; 8 is 2 away from 24 - 9 - 9, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 6"
+  },
+  {
+   "q": 20,
+   "question": "In an exam, A got more marks than B but less than C. Who got the highest marks?",
+   "answer": "C",
+   "rule": "order: The statements say A above B, C above A, and chaining them gives C > A > B, so the highest scorer is C. So the answer is C. The other options fail: B has A, C above it, so it cannot be the highest scorer; A has C above it, so it cannot be the highest scorer; Cannot be determined is not the highest scorer the statements force.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, C above A, and chaining them gives C > A > B, so the highest scorer is C. So the answer is C. The other options fail: B has A, C above it, so it cannot be the highest scorer; A has C above it, so it cannot be the highest scorer; Cannot be determined is not the highest scorer the statements force."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives C"
+  },
+  {
+   "q": 21,
+   "question": "A is taller than B, B is taller than C, and C is taller than D. Who is the shortest?",
+   "answer": "D",
+   "rule": "order: The statements say A above B, B above C, C above D, and chaining them gives A > B > C > D, so the shortest is D. So the answer is D. The other options fail: B has C, D below it, so it cannot be the shortest; C has D below it, so it cannot be the shortest; A has B, C, D below it, so it cannot be the shortest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, B above C, C above D, and chaining them gives A > B > C > D, so the shortest is D. So the answer is D. The other options fail: B has C, D below it, so it cannot be the shortest; C has D below it, so it cannot be the shortest; A has B, C, D below it, so it cannot be the shortest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives D"
+  },
+  {
+   "q": 22,
+   "question": "In a race, A finished before B, B before C, and C before D. Who won the race?",
+   "answer": "A",
+   "rule": "order: The statements say A above B, B above C, C above D, and chaining them gives A > B > C > D, so the first to finish is A. So the answer is A. The other options fail: B has A above it, so it cannot be the first to finish; C has A, B above it, so it cannot be the first to finish; D has A, B, C above it, so it cannot be the first to finish.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, B above C, C above D, and chaining them gives A > B > C > D, so the first to finish is A. So the answer is A. The other options fail: B has A above it, so it cannot be the first to finish; C has A, B above it, so it cannot be the first to finish; D has A, B, C above it, so it cannot be the first to finish."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives A"
+  },
+  {
+   "q": 23,
+   "question": "Among five friends P, Q, R, S and T: P is taller than Q, R is taller than S, S is taller than P, and Q is taller than T. Who is the tallest?",
+   "answer": "R",
+   "rule": "order: The statements say P above Q, R above S, S above P, Q above T, and chaining them gives R > S > P > Q > T, so the tallest is R. So the answer is R. The other options fail: Q has P, R, S above it, so it cannot be the tallest; P has R, S above it, so it cannot be the tallest; S has R above it, so it cannot be the tallest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say P above Q, R above S, S above P, Q above T, and chaining them gives R > S > P > Q > T, so the tallest is R. So the answer is R. The other options fail: Q has P, R, S above it, so it cannot be the tallest; P has R, S above it, so it cannot be the tallest; S has R above it, so it cannot be the tallest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives R"
+  },
+  {
+   "q": 24,
+   "question": "A is older than B, C is younger than B, and D is older than A. Who is the oldest?",
+   "answer": "D",
+   "rule": "order: The statements say A above B, B above C, D above A, and chaining them gives D > A > B > C, so the oldest is D. So the answer is D. The other options fail: C has A, B, D above it, so it cannot be the oldest; A has D above it, so it cannot be the oldest; B has A, D above it, so it cannot be the oldest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, B above C, D above A, and chaining them gives D > A > B > C, so the oldest is D. So the answer is D. The other options fail: C has A, B, D above it, so it cannot be the oldest; A has D above it, so it cannot be the oldest; B has A, D above it, so it cannot be the oldest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives D"
+  },
+  {
+   "q": 25,
+   "question": "In a class, Ram is 9th from the top and 22nd from the bottom. How many students are there in the class?",
+   "answer": "30",
+   "rule": "total: Both ranks count the same person, so the total is 9 + 22 - 1 = 30. So the answer is 30. The other options fail: 31 would need 9 + 22 with no correction, but the person is counted in both ranks, so exactly one must come off; 29 would need 9 + 22 - 2, but the person is counted in both ranks, so exactly one must come off; 32 would need 9 + 22 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 9 + 22 - 1 = 30. So the answer is 30. The other options fail: 31 would need 9 + 22 with no correction, but the person is counted in both ranks, so exactly one must come off; 29 would need 9 + 22 - 2, but the person is counted in both ranks, so exactly one must come off; 32 would need 9 + 22 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 30"
+  },
+  {
+   "q": 26,
+   "question": "In a row of 36 persons, A is 14th from the left. What is his position from the right?",
+   "answer": "23",
+   "rule": "mirror: The row holds 36 persons, and 14 of them stand up to and including the person, so from the other end the place is 36 - 14 + 1 = 23. So the answer is 23. The other options fail: 24 would need 36 - 14 + 2, but the person stands at both ends of the count, so the correction is +1; 22 would need 36 - 14 with no correction, but the person stands at both ends of the count, so the correction is +1; 21 would need 36 - 14 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 36 persons, and 14 of them stand up to and including the person, so from the other end the place is 36 - 14 + 1 = 23. So the answer is 23. The other options fail: 24 would need 36 - 14 + 2, but the person stands at both ends of the count, so the correction is +1; 22 would need 36 - 14 with no correction, but the person stands at both ends of the count, so the correction is +1; 21 would need 36 - 14 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 23"
+  },
+  {
+   "q": 27,
+   "question": "In a queue of 48 persons, A is 27th from the front. What is his position from the back?",
+   "answer": "22",
+   "rule": "mirror: The row holds 48 persons, and 27 of them stand up to and including the person, so from the other end the place is 48 - 27 + 1 = 22. So the answer is 22. The other options fail: 23 would need 48 - 27 + 2, but the person stands at both ends of the count, so the correction is +1; 21 would need 48 - 27 with no correction, but the person stands at both ends of the count, so the correction is +1; 20 would need 48 - 27 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 48 persons, and 27 of them stand up to and including the person, so from the other end the place is 48 - 27 + 1 = 22. So the answer is 22. The other options fail: 23 would need 48 - 27 + 2, but the person stands at both ends of the count, so the correction is +1; 21 would need 48 - 27 with no correction, but the person stands at both ends of the count, so the correction is +1; 20 would need 48 - 27 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 22"
+  },
+  {
+   "q": 28,
+   "question": "In a class of 64 students, A is 29th from the top and B is 29th from the bottom. How many students are between them?",
+   "answer": "6",
+   "rule": "between: Of the 64 in the row, 29 stand up to the first person and 29 after the second, so 64 - 29 - 29 = 6 stand between them. So the answer is 6. The other options fail: 8 is 2 away from 64 - 29 - 29, so it counts the wrong block of the row; 7 is 1 away from 64 - 29 - 29, so it counts the wrong block of the row; 5 is 1 away from 64 - 29 - 29, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 64 in the row, 29 stand up to the first person and 29 after the second, so 64 - 29 - 29 = 6 stand between them. So the answer is 6. The other options fail: 8 is 2 away from 64 - 29 - 29, so it counts the wrong block of the row; 7 is 1 away from 64 - 29 - 29, so it counts the wrong block of the row; 5 is 1 away from 64 - 29 - 29, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 6"
+  },
+  {
+   "q": 29,
+   "question": "In a class, A is 21st from the top and 21st from the bottom. How many students are there in the class?",
+   "answer": "41",
+   "rule": "total: Both ranks count the same person, so the total is 21 + 21 - 1 = 41. So the answer is 41. The other options fail: 42 would need 21 + 21 with no correction, but the person is counted in both ranks, so exactly one must come off; 43 would need 21 + 21 + 1, but the person is counted in both ranks, so exactly one must come off; 40 would need 21 + 21 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 21 + 21 - 1 = 41. So the answer is 41. The other options fail: 42 would need 21 + 21 with no correction, but the person is counted in both ranks, so exactly one must come off; 43 would need 21 + 21 + 1, but the person is counted in both ranks, so exactly one must come off; 40 would need 21 + 21 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 41"
+  },
+  {
+   "q": 30,
+   "question": "A is shorter than B but taller than C. D is shorter than C and E is shorter than D. Who is the tallest?",
+   "answer": "B",
+   "rule": "order: The statements say B above A, A above C, C above D, D above E, and chaining them gives B > A > C > D > E, so the tallest is B. So the answer is B. The other options fail: D has A, B, C above it, so it cannot be the tallest; A has B above it, so it cannot be the tallest; C has A, B above it, so it cannot be the tallest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say B above A, A above C, C above D, D above E, and chaining them gives B > A > C > D > E, so the tallest is B. So the answer is B. The other options fail: D has A, B, C above it, so it cannot be the tallest; A has B above it, so it cannot be the tallest; C has A, B above it, so it cannot be the tallest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives B"
+  },
+  {
+   "q": 31,
+   "question": "P is taller than Q, R is shorter than Q, S is taller than P, and T is shorter than R. Who is the tallest?",
+   "answer": "S",
+   "rule": "order: The statements say P above Q, Q above R, S above P, R above T, and chaining them gives S > P > Q > R > T, so the tallest is S. So the answer is S. The other options fail: P has S above it, so it cannot be the tallest; Q has P, S above it, so it cannot be the tallest; R has P, Q, S above it, so it cannot be the tallest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say P above Q, Q above R, S above P, R above T, and chaining them gives S > P > Q > R > T, so the tallest is S. So the answer is S. The other options fail: P has S above it, so it cannot be the tallest; Q has P, S above it, so it cannot be the tallest; R has P, Q, S above it, so it cannot be the tallest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives S"
+  },
+  {
+   "q": 32,
+   "question": "In a row of 33 persons, A is 16th from the left. What is his position from the right?",
+   "answer": "18",
+   "rule": "mirror: The row holds 33 persons, and 16 of them stand up to and including the person, so from the other end the place is 33 - 16 + 1 = 18. So the answer is 18. The other options fail: 17 would need 33 - 16 with no correction, but the person stands at both ends of the count, so the correction is +1; 19 would need 33 - 16 + 2, but the person stands at both ends of the count, so the correction is +1; 16 would need 33 - 16 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 33 persons, and 16 of them stand up to and including the person, so from the other end the place is 33 - 16 + 1 = 18. So the answer is 18. The other options fail: 17 would need 33 - 16 with no correction, but the person stands at both ends of the count, so the correction is +1; 19 would need 33 - 16 + 2, but the person stands at both ends of the count, so the correction is +1; 16 would need 33 - 16 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 18"
+  },
+  {
+   "q": 33,
+   "question": "In a class, A is 11th from the top and 30th from the bottom. How many students are there in the class?",
+   "answer": "40",
+   "rule": "total: Both ranks count the same person, so the total is 11 + 30 - 1 = 40. So the answer is 40. The other options fail: 41 would need 11 + 30 with no correction, but the person is counted in both ranks, so exactly one must come off; 39 would need 11 + 30 - 2, but the person is counted in both ranks, so exactly one must come off; 42 would need 11 + 30 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 11 + 30 - 1 = 40. So the answer is 40. The other options fail: 41 would need 11 + 30 with no correction, but the person is counted in both ranks, so exactly one must come off; 39 would need 11 + 30 - 2, but the person is counted in both ranks, so exactly one must come off; 42 would need 11 + 30 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 40"
+  },
+  {
+   "q": 34,
+   "question": "In a row of 46 persons, A is 19th from the left and B is 17th from the right. How many persons are between them?",
+   "answer": "10",
+   "rule": "between: Of the 46 in the row, 19 stand up to the first person and 17 after the second, so 46 - 19 - 17 = 10 stand between them. So the answer is 10. The other options fail: 9 is 1 away from 46 - 19 - 17, so it counts the wrong block of the row; 11 is 1 away from 46 - 19 - 17, so it counts the wrong block of the row; 8 is 2 away from 46 - 19 - 17, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 46 in the row, 19 stand up to the first person and 17 after the second, so 46 - 19 - 17 = 10 stand between them. So the answer is 10. The other options fail: 9 is 1 away from 46 - 19 - 17, so it counts the wrong block of the row; 11 is 1 away from 46 - 19 - 17, so it counts the wrong block of the row; 8 is 2 away from 46 - 19 - 17, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 10"
+  },
+  {
+   "q": 35,
+   "question": "In a class, A's rank is 15th from the top and 25th from the bottom. How many students are there in the class?",
+   "answer": "39",
+   "rule": "total: Both ranks count the same person, so the total is 15 + 25 - 1 = 39. So the answer is 39. The other options fail: 40 would need 15 + 25 with no correction, but the person is counted in both ranks, so exactly one must come off; 38 would need 15 + 25 - 2, but the person is counted in both ranks, so exactly one must come off; 41 would need 15 + 25 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 15 + 25 - 1 = 39. So the answer is 39. The other options fail: 40 would need 15 + 25 with no correction, but the person is counted in both ranks, so exactly one must come off; 38 would need 15 + 25 - 2, but the person is counted in both ranks, so exactly one must come off; 41 would need 15 + 25 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 39"
+  },
+  {
+   "q": 36,
+   "question": "In a row of 25 persons, A is 12th from the left. What is his position from the right?",
+   "answer": "14",
+   "rule": "mirror: The row holds 25 persons, and 12 of them stand up to and including the person, so from the other end the place is 25 - 12 + 1 = 14. So the answer is 14. The other options fail: 13 would need 25 - 12 with no correction, but the person stands at both ends of the count, so the correction is +1; 15 would need 25 - 12 + 2, but the person stands at both ends of the count, so the correction is +1; 12 would need 25 - 12 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 25 persons, and 12 of them stand up to and including the person, so from the other end the place is 25 - 12 + 1 = 14. So the answer is 14. The other options fail: 13 would need 25 - 12 with no correction, but the person stands at both ends of the count, so the correction is +1; 15 would need 25 - 12 + 2, but the person stands at both ends of the count, so the correction is +1; 12 would need 25 - 12 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 14"
+  },
+  {
+   "q": 37,
+   "question": "In a row, A is 7th from the left and 19th from the right. How many persons are there in the row?",
+   "answer": "25",
+   "rule": "total: Both ranks count the same person, so the total is 7 + 19 - 1 = 25. So the answer is 25. The other options fail: 27 would need 7 + 19 + 1, but the person is counted in both ranks, so exactly one must come off; 26 would need 7 + 19 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 7 + 19 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 7 + 19 - 1 = 25. So the answer is 25. The other options fail: 27 would need 7 + 19 + 1, but the person is counted in both ranks, so exactly one must come off; 26 would need 7 + 19 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 7 + 19 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 38,
+   "question": "P is older than Q, Q is older than R, and R is older than S. Who is the youngest?",
+   "answer": "S",
+   "rule": "order: The statements say P above Q, Q above R, R above S, and chaining them gives P > Q > R > S, so the youngest is S. So the answer is S. The other options fail: R has S below it, so it cannot be the youngest; Q has R, S below it, so it cannot be the youngest; P has Q, R, S below it, so it cannot be the youngest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say P above Q, Q above R, R above S, and chaining them gives P > Q > R > S, so the youngest is S. So the answer is S. The other options fail: R has S below it, so it cannot be the youngest; Q has R, S below it, so it cannot be the youngest; P has Q, R, S below it, so it cannot be the youngest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives S"
+  },
+  {
+   "q": 39,
+   "question": "In a class of 52 students, A is 24th from the top. What is his rank from the bottom?",
+   "answer": "29",
+   "rule": "mirror: The row holds 52 persons, and 24 of them stand up to and including the person, so from the other end the place is 52 - 24 + 1 = 29. So the answer is 29. The other options fail: 28 would need 52 - 24 with no correction, but the person stands at both ends of the count, so the correction is +1; 30 would need 52 - 24 + 2, but the person stands at both ends of the count, so the correction is +1; 27 would need 52 - 24 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 52 persons, and 24 of them stand up to and including the person, so from the other end the place is 52 - 24 + 1 = 29. So the answer is 29. The other options fail: 28 would need 52 - 24 with no correction, but the person stands at both ends of the count, so the correction is +1; 30 would need 52 - 24 + 2, but the person stands at both ends of the count, so the correction is +1; 27 would need 52 - 24 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 40,
+   "question": "In a row of 41 persons, A is 17th from the left and B is 17th from the right. How many persons are between them?",
+   "answer": "7",
+   "rule": "between: Of the 41 in the row, 17 stand up to the first person and 17 after the second, so 41 - 17 - 17 = 7 stand between them. So the answer is 7. The other options fail: 6 is 1 away from 41 - 17 - 17, so it counts the wrong block of the row; 8 is 1 away from 41 - 17 - 17, so it counts the wrong block of the row; 5 is 2 away from 41 - 17 - 17, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 41 in the row, 17 stand up to the first person and 17 after the second, so 41 - 17 - 17 = 7 stand between them. So the answer is 7. The other options fail: 6 is 1 away from 41 - 17 - 17, so it counts the wrong block of the row; 8 is 1 away from 41 - 17 - 17, so it counts the wrong block of the row; 5 is 2 away from 41 - 17 - 17, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 7"
+  },
+  {
+   "q": 41,
+   "question": "A scored more than B, C scored more than D, B scored more than C, and E scored more than D but less than B. Who scored the highest?",
+   "answer": "A",
+   "rule": "order: The statements say A above B, C above D, B above C, E above D, B above E, and chaining them gives A > B > C > E > D, so the highest scorer is A. So the answer is A. The other options fail: E has A, B above it, so it cannot be the highest scorer; B has A above it, so it cannot be the highest scorer; C has A, B above it, so it cannot be the highest scorer.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, C above D, B above C, E above D, B above E, and chaining them gives A > B > C > E > D, so the highest scorer is A. So the answer is A. The other options fail: E has A, B above it, so it cannot be the highest scorer; B has A above it, so it cannot be the highest scorer; C has A, B above it, so it cannot be the highest scorer."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives A"
+  },
+  {
+   "q": 42,
+   "question": "In a queue of 30 persons, Ravi is 13th from the front. What is his position from the back?",
+   "answer": "18",
+   "rule": "mirror: The row holds 30 persons, and 13 of them stand up to and including the person, so from the other end the place is 30 - 13 + 1 = 18. So the answer is 18. The other options fail: 17 would need 30 - 13 with no correction, but the person stands at both ends of the count, so the correction is +1; 19 would need 30 - 13 + 2, but the person stands at both ends of the count, so the correction is +1; 16 would need 30 - 13 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 30 persons, and 13 of them stand up to and including the person, so from the other end the place is 30 - 13 + 1 = 18. So the answer is 18. The other options fail: 17 would need 30 - 13 with no correction, but the person stands at both ends of the count, so the correction is +1; 19 would need 30 - 13 + 2, but the person stands at both ends of the count, so the correction is +1; 16 would need 30 - 13 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 18"
+  },
+  {
+   "q": 43,
+   "question": "In a class, A is 6th from the top and 15th from the bottom. How many students are there in the class?",
+   "answer": "20",
+   "rule": "total: Both ranks count the same person, so the total is 6 + 15 - 1 = 20. So the answer is 20. The other options fail: 22 would need 6 + 15 + 1, but the person is counted in both ranks, so exactly one must come off; 19 would need 6 + 15 - 2, but the person is counted in both ranks, so exactly one must come off; 21 would need 6 + 15 with no correction, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 6 + 15 - 1 = 20. So the answer is 20. The other options fail: 22 would need 6 + 15 + 1, but the person is counted in both ranks, so exactly one must come off; 19 would need 6 + 15 - 2, but the person is counted in both ranks, so exactly one must come off; 21 would need 6 + 15 with no correction, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 20"
+  },
+  {
+   "q": 44,
+   "question": "In a class of 48 students, A is 20th from the top and B is 20th from the bottom. How many students are between them?",
+   "answer": "8",
+   "rule": "between: Of the 48 in the row, 20 stand up to the first person and 20 after the second, so 48 - 20 - 20 = 8 stand between them. So the answer is 8. The other options fail: 6 is 2 away from 48 - 20 - 20, so it counts the wrong block of the row; 7 is 1 away from 48 - 20 - 20, so it counts the wrong block of the row; 9 is 1 away from 48 - 20 - 20, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 48 in the row, 20 stand up to the first person and 20 after the second, so 48 - 20 - 20 = 8 stand between them. So the answer is 8. The other options fail: 6 is 2 away from 48 - 20 - 20, so it counts the wrong block of the row; 7 is 1 away from 48 - 20 - 20, so it counts the wrong block of the row; 9 is 1 away from 48 - 20 - 20, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 8"
+  },
+  {
+   "q": 45,
+   "question": "In a row of 27 persons, A is 13th from the right. What is his position from the left?",
+   "answer": "15",
+   "rule": "mirror: The row holds 27 persons, and 13 of them stand up to and including the person, so from the other end the place is 27 - 13 + 1 = 15. So the answer is 15. The other options fail: 14 would need 27 - 13 with no correction, but the person stands at both ends of the count, so the correction is +1; 16 would need 27 - 13 + 2, but the person stands at both ends of the count, so the correction is +1; 13 would need 27 - 13 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 27 persons, and 13 of them stand up to and including the person, so from the other end the place is 27 - 13 + 1 = 15. So the answer is 15. The other options fail: 14 would need 27 - 13 with no correction, but the person stands at both ends of the count, so the correction is +1; 16 would need 27 - 13 + 2, but the person stands at both ends of the count, so the correction is +1; 13 would need 27 - 13 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 15"
+  },
+  {
+   "q": 46,
+   "question": "In a row of 40 persons, A is 18th from the left. What is his position from the right?",
+   "answer": "23",
+   "rule": "mirror: The row holds 40 persons, and 18 of them stand up to and including the person, so from the other end the place is 40 - 18 + 1 = 23. So the answer is 23. The other options fail: 22 would need 40 - 18 with no correction, but the person stands at both ends of the count, so the correction is +1; 24 would need 40 - 18 + 2, but the person stands at both ends of the count, so the correction is +1; 21 would need 40 - 18 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 40 persons, and 18 of them stand up to and including the person, so from the other end the place is 40 - 18 + 1 = 23. So the answer is 23. The other options fail: 22 would need 40 - 18 with no correction, but the person stands at both ends of the count, so the correction is +1; 24 would need 40 - 18 + 2, but the person stands at both ends of the count, so the correction is +1; 21 would need 40 - 18 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 23"
+  },
+  {
+   "q": 47,
+   "question": "A is taller than B but shorter than C. D is taller than C, and E is the shortest. Who is the second tallest?",
+   "answer": "C",
+   "rule": "order: The statements say A above B, C above A, D above C, and chaining them gives D > C > A > B > E, so the second tallest is C. So the answer is C. The other options fail: D is not the second tallest the statements force; A has C, D above it, so it cannot be the second tallest; B has A, C, D above it, so it cannot be the second tallest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, C above A, D above C, and chaining them gives D > C > A > B > E, so the second tallest is C. So the answer is C. The other options fail: D is not the second tallest the statements force; A has C, D above it, so it cannot be the second tallest; B has A, C, D above it, so it cannot be the second tallest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives C"
+  },
+  {
+   "q": 48,
+   "question": "In a class, Mohan is 8th from the top and 33rd from the bottom. How many students are there in the class?",
+   "answer": "40",
+   "rule": "total: Both ranks count the same person, so the total is 8 + 33 - 1 = 40. So the answer is 40. The other options fail: 41 would need 8 + 33 with no correction, but the person is counted in both ranks, so exactly one must come off; 39 would need 8 + 33 - 2, but the person is counted in both ranks, so exactly one must come off; 42 would need 8 + 33 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 8 + 33 - 1 = 40. So the answer is 40. The other options fail: 41 would need 8 + 33 with no correction, but the person is counted in both ranks, so exactly one must come off; 39 would need 8 + 33 - 2, but the person is counted in both ranks, so exactly one must come off; 42 would need 8 + 33 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 40"
+  },
+  {
+   "q": 49,
+   "question": "In a row of 60 persons, A is 27th from the left. What is his position from the right?",
+   "answer": "34",
+   "rule": "mirror: The row holds 60 persons, and 27 of them stand up to and including the person, so from the other end the place is 60 - 27 + 1 = 34. So the answer is 34. The other options fail: 33 would need 60 - 27 with no correction, but the person stands at both ends of the count, so the correction is +1; 32 would need 60 - 27 - 1, but the person stands at both ends of the count, so the correction is +1; 35 would need 60 - 27 + 2, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 60 persons, and 27 of them stand up to and including the person, so from the other end the place is 60 - 27 + 1 = 34. So the answer is 34. The other options fail: 33 would need 60 - 27 with no correction, but the person stands at both ends of the count, so the correction is +1; 32 would need 60 - 27 - 1, but the person stands at both ends of the count, so the correction is +1; 35 would need 60 - 27 + 2, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 34"
+  },
+  {
+   "q": 50,
+   "question": "In a row of 44 persons, A is 12th from the left and B is 12th from the right. How many persons are between them?",
+   "answer": "20",
+   "rule": "between: Of the 44 in the row, 12 stand up to the first person and 12 after the second, so 44 - 12 - 12 = 20 stand between them. So the answer is 20. The other options fail: 21 is 1 away from 44 - 12 - 12, so it counts the wrong block of the row; 19 is 1 away from 44 - 12 - 12, so it counts the wrong block of the row; 18 is 2 away from 44 - 12 - 12, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 44 in the row, 12 stand up to the first person and 12 after the second, so 44 - 12 - 12 = 20 stand between them. So the answer is 20. The other options fail: 21 is 1 away from 44 - 12 - 12, so it counts the wrong block of the row; 19 is 1 away from 44 - 12 - 12, so it counts the wrong block of the row; 18 is 2 away from 44 - 12 - 12, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 20"
+  },
+  {
+   "q": 51,
+   "question": "In a class, A is 4th from the top and 40th from the bottom. How many students are there in the class?",
+   "answer": "43",
+   "rule": "total: Both ranks count the same person, so the total is 4 + 40 - 1 = 43. So the answer is 43. The other options fail: 45 would need 4 + 40 + 1, but the person is counted in both ranks, so exactly one must come off; 44 would need 4 + 40 with no correction, but the person is counted in both ranks, so exactly one must come off; 42 would need 4 + 40 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 4 + 40 - 1 = 43. So the answer is 43. The other options fail: 45 would need 4 + 40 + 1, but the person is counted in both ranks, so exactly one must come off; 44 would need 4 + 40 with no correction, but the person is counted in both ranks, so exactly one must come off; 42 would need 4 + 40 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 43"
+  },
+  {
+   "q": 52,
+   "question": "In a class of 38 students, A is 14th from the top. What is his rank from the bottom?",
+   "answer": "25",
+   "rule": "mirror: The row holds 38 persons, and 14 of them stand up to and including the person, so from the other end the place is 38 - 14 + 1 = 25. So the answer is 25. The other options fail: 24 would need 38 - 14 with no correction, but the person stands at both ends of the count, so the correction is +1; 26 would need 38 - 14 + 2, but the person stands at both ends of the count, so the correction is +1; 23 would need 38 - 14 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 38 persons, and 14 of them stand up to and including the person, so from the other end the place is 38 - 14 + 1 = 25. So the answer is 25. The other options fail: 24 would need 38 - 14 with no correction, but the person stands at both ends of the count, so the correction is +1; 26 would need 38 - 14 + 2, but the person stands at both ends of the count, so the correction is +1; 23 would need 38 - 14 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 53,
+   "question": "In a row, A is 22nd from the left and 18th from the right. How many persons are there in the row?",
+   "answer": "39",
+   "rule": "total: Both ranks count the same person, so the total is 22 + 18 - 1 = 39. So the answer is 39. The other options fail: 38 would need 22 + 18 - 2, but the person is counted in both ranks, so exactly one must come off; 40 would need 22 + 18 with no correction, but the person is counted in both ranks, so exactly one must come off; 41 would need 22 + 18 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 22 + 18 - 1 = 39. So the answer is 39. The other options fail: 38 would need 22 + 18 - 2, but the person is counted in both ranks, so exactly one must come off; 40 would need 22 + 18 with no correction, but the person is counted in both ranks, so exactly one must come off; 41 would need 22 + 18 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 39"
+  },
+  {
+   "q": 54,
+   "question": "P is taller than Q, Q is taller than R, and S is taller than P. Who is the shortest?",
+   "answer": "R",
+   "rule": "order: The statements say P above Q, Q above R, S above P, and chaining them gives S > P > Q > R, so the shortest is R. So the answer is R. The other options fail: Q has R below it, so it cannot be the shortest; S has P, Q, R below it, so it cannot be the shortest; P has Q, R below it, so it cannot be the shortest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say P above Q, Q above R, S above P, and chaining them gives S > P > Q > R, so the shortest is R. So the answer is R. The other options fail: Q has R below it, so it cannot be the shortest; S has P, Q, R below it, so it cannot be the shortest; P has Q, R below it, so it cannot be the shortest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives R"
+  },
+  {
+   "q": 55,
+   "question": "In a class of 56 students, A is 21st from the top and B is 21st from the bottom. How many students are between them?",
+   "answer": "14",
+   "rule": "between: Of the 56 in the row, 21 stand up to the first person and 21 after the second, so 56 - 21 - 21 = 14 stand between them. So the answer is 14. The other options fail: 13 is 1 away from 56 - 21 - 21, so it counts the wrong block of the row; 15 is 1 away from 56 - 21 - 21, so it counts the wrong block of the row; 12 is 2 away from 56 - 21 - 21, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 56 in the row, 21 stand up to the first person and 21 after the second, so 56 - 21 - 21 = 14 stand between them. So the answer is 14. The other options fail: 13 is 1 away from 56 - 21 - 21, so it counts the wrong block of the row; 15 is 1 away from 56 - 21 - 21, so it counts the wrong block of the row; 12 is 2 away from 56 - 21 - 21, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 14"
+  },
+  {
+   "q": 56,
+   "question": "In a row, A is to the right of B, C is to the left of B, D is to the left of C, and E is to the right of A. Who is in the middle?",
+   "answer": "B",
+   "rule": "order: The statements say A above B, B above C, C above D, E above A, and chaining them gives E > A > B > C > D, so the one in the middle is B. So the answer is B. The other options fail: A has B, C, D below it, so it cannot be the one in the middle; C has D below it, so it cannot be the one in the middle; E has A, B, C, D below it, so it cannot be the one in the middle.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, B above C, C above D, E above A, and chaining them gives E > A > B > C > D, so the one in the middle is B. So the answer is B. The other options fail: A has B, C, D below it, so it cannot be the one in the middle; C has D below it, so it cannot be the one in the middle; E has A, B, C, D below it, so it cannot be the one in the middle."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives B"
+  },
+  {
+   "q": 57,
+   "question": "In a row of 49 persons, A is 25th from the left. What is his position from the right?",
+   "answer": "25",
+   "rule": "mirror: The row holds 49 persons, and 25 of them stand up to and including the person, so from the other end the place is 49 - 25 + 1 = 25. So the answer is 25. The other options fail: 24 would need 49 - 25 with no correction, but the person stands at both ends of the count, so the correction is +1; 23 would need 49 - 25 - 1, but the person stands at both ends of the count, so the correction is +1; 26 would need 49 - 25 + 2, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 49 persons, and 25 of them stand up to and including the person, so from the other end the place is 49 - 25 + 1 = 25. So the answer is 25. The other options fail: 24 would need 49 - 25 with no correction, but the person stands at both ends of the count, so the correction is +1; 23 would need 49 - 25 - 1, but the person stands at both ends of the count, so the correction is +1; 26 would need 49 - 25 + 2, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 58,
+   "question": "In a class, A is 3rd from the top and 50th from the bottom. How many students are there in the class?",
+   "answer": "52",
+   "rule": "total: Both ranks count the same person, so the total is 3 + 50 - 1 = 52. So the answer is 52. The other options fail: 54 would need 3 + 50 + 1, but the person is counted in both ranks, so exactly one must come off; 53 would need 3 + 50 with no correction, but the person is counted in both ranks, so exactly one must come off; 51 would need 3 + 50 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 3 + 50 - 1 = 52. So the answer is 52. The other options fail: 54 would need 3 + 50 + 1, but the person is counted in both ranks, so exactly one must come off; 53 would need 3 + 50 with no correction, but the person is counted in both ranks, so exactly one must come off; 51 would need 3 + 50 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 52"
+  },
+  {
+   "q": 59,
+   "question": "In a row, A is 30th from the left and 11th from the right. How many persons are there in the row?",
+   "answer": "40",
+   "rule": "total: Both ranks count the same person, so the total is 30 + 11 - 1 = 40. So the answer is 40. The other options fail: 41 would need 30 + 11 with no correction, but the person is counted in both ranks, so exactly one must come off; 42 would need 30 + 11 + 1, but the person is counted in both ranks, so exactly one must come off; 39 would need 30 + 11 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 30 + 11 - 1 = 40. So the answer is 40. The other options fail: 41 would need 30 + 11 with no correction, but the person is counted in both ranks, so exactly one must come off; 42 would need 30 + 11 + 1, but the person is counted in both ranks, so exactly one must come off; 39 would need 30 + 11 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 40"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "In a class, A is 7th from the top and 26th from the bottom. How many students are there in the class?",
+   "answer": "32",
+   "rule": "total: Both ranks count the same person, so the total is 7 + 26 - 1 = 32. So the answer is 32. The other options fail: 34 would need 7 + 26 + 1, but the person is counted in both ranks, so exactly one must come off; 31 would need 7 + 26 - 2, but the person is counted in both ranks, so exactly one must come off; 33 would need 7 + 26 with no correction, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 7 + 26 - 1 = 32. So the answer is 32. The other options fail: 34 would need 7 + 26 + 1, but the person is counted in both ranks, so exactly one must come off; 31 would need 7 + 26 - 2, but the person is counted in both ranks, so exactly one must come off; 33 would need 7 + 26 with no correction, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 32"
+  },
+  {
+   "q": 1,
+   "question": "In a row of 45 students, Ravi is 15th from the left. What is his position from the right?",
+   "answer": "31",
+   "rule": "mirror: The row holds 45 persons, and 15 of them stand up to and including the person, so from the other end the place is 45 - 15 + 1 = 31. So the answer is 31. The other options fail: 30 would need 45 - 15 with no correction, but the person stands at both ends of the count, so the correction is +1; 32 would need 45 - 15 + 2, but the person stands at both ends of the count, so the correction is +1; 29 would need 45 - 15 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 45 persons, and 15 of them stand up to and including the person, so from the other end the place is 45 - 15 + 1 = 31. So the answer is 31. The other options fail: 30 would need 45 - 15 with no correction, but the person stands at both ends of the count, so the correction is +1; 32 would need 45 - 15 + 2, but the person stands at both ends of the count, so the correction is +1; 29 would need 45 - 15 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 31"
+  },
+  {
+   "q": 2,
+   "question": "In a class of 50 students, Sita is 18th from the top. What is her rank from the bottom?",
+   "answer": "33",
+   "rule": "mirror: The row holds 50 persons, and 18 of them stand up to and including the person, so from the other end the place is 50 - 18 + 1 = 33. So the answer is 33. The other options fail: 32 would need 50 - 18 with no correction, but the person stands at both ends of the count, so the correction is +1; 34 would need 50 - 18 + 2, but the person stands at both ends of the count, so the correction is +1; 31 would need 50 - 18 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 50 persons, and 18 of them stand up to and including the person, so from the other end the place is 50 - 18 + 1 = 33. So the answer is 33. The other options fail: 32 would need 50 - 18 with no correction, but the person stands at both ends of the count, so the correction is +1; 34 would need 50 - 18 + 2, but the person stands at both ends of the count, so the correction is +1; 31 would need 50 - 18 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 33"
+  },
+  {
+   "q": 3,
+   "question": "A is 10th from the top and 20th from the bottom in a list. How many students are there in the list?",
+   "answer": "29",
+   "rule": "total: Both ranks count the same person, so the total is 10 + 20 - 1 = 29. So the answer is 29. The other options fail: 30 would need 10 + 20 with no correction, but the person is counted in both ranks, so exactly one must come off; 28 would need 10 + 20 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 10 + 20 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 10 + 20 - 1 = 29. So the answer is 29. The other options fail: 30 would need 10 + 20 with no correction, but the person is counted in both ranks, so exactly one must come off; 28 would need 10 + 20 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 10 + 20 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 4,
+   "question": "In a row of 35 students, P is 9th from the left and Q is 9th from the right. How many students are between P and Q?",
+   "answer": "17",
+   "rule": "between: Of the 35 in the row, 9 stand up to the first person and 9 after the second, so 35 - 9 - 9 = 17 stand between them. So the answer is 17. The other options fail: 19 is 2 away from 35 - 9 - 9, so it counts the wrong block of the row; 18 is 1 away from 35 - 9 - 9, so it counts the wrong block of the row; 16 is 1 away from 35 - 9 - 9, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 35 in the row, 9 stand up to the first person and 9 after the second, so 35 - 9 - 9 = 17 stand between them. So the answer is 17. The other options fail: 19 is 2 away from 35 - 9 - 9, so it counts the wrong block of the row; 18 is 1 away from 35 - 9 - 9, so it counts the wrong block of the row; 16 is 1 away from 35 - 9 - 9, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 17"
+  },
+  {
+   "q": 5,
+   "question": "In a row of 30 students, X is 8th from the left and Y is 8th from the right. How many students are between X and Y?",
+   "answer": "14",
+   "rule": "between: Of the 30 in the row, 8 stand up to the first person and 8 after the second, so 30 - 8 - 8 = 14 stand between them. So the answer is 14. The other options fail: 13 is 1 away from 30 - 8 - 8, so it counts the wrong block of the row; 15 is 1 away from 30 - 8 - 8, so it counts the wrong block of the row; 12 is 2 away from 30 - 8 - 8, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 30 in the row, 8 stand up to the first person and 8 after the second, so 30 - 8 - 8 = 14 stand between them. So the answer is 14. The other options fail: 13 is 1 away from 30 - 8 - 8, so it counts the wrong block of the row; 15 is 1 away from 30 - 8 - 8, so it counts the wrong block of the row; 12 is 2 away from 30 - 8 - 8, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 14"
+  },
+  {
+   "q": 6,
+   "question": "In a class, A is 5th from the top and 30th from the bottom. How many students are there in the class?",
+   "answer": "34",
+   "rule": "total: Both ranks count the same person, so the total is 5 + 30 - 1 = 34. So the answer is 34. The other options fail: 33 would need 5 + 30 - 2, but the person is counted in both ranks, so exactly one must come off; 32 would need 5 + 30 - 3, but the person is counted in both ranks, so exactly one must come off; 35 would need 5 + 30 with no correction, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 5 + 30 - 1 = 34. So the answer is 34. The other options fail: 33 would need 5 + 30 - 2, but the person is counted in both ranks, so exactly one must come off; 32 would need 5 + 30 - 3, but the person is counted in both ranks, so exactly one must come off; 35 would need 5 + 30 with no correction, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 34"
+  },
+  {
+   "q": 7,
+   "question": "In a row, Ramesh is 11th from the left and 15th from the right. How many persons are there in the row?",
+   "answer": "25",
+   "rule": "total: Both ranks count the same person, so the total is 11 + 15 - 1 = 25. So the answer is 25. The other options fail: 26 would need 11 + 15 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 11 + 15 - 2, but the person is counted in both ranks, so exactly one must come off; 27 would need 11 + 15 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 11 + 15 - 1 = 25. So the answer is 25. The other options fail: 26 would need 11 + 15 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 11 + 15 - 2, but the person is counted in both ranks, so exactly one must come off; 27 would need 11 + 15 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 8,
+   "question": "In a class of 60 students, Mohan is 25th from the top. What is his rank from the bottom?",
+   "answer": "36",
+   "rule": "mirror: The row holds 60 persons, and 25 of them stand up to and including the person, so from the other end the place is 60 - 25 + 1 = 36. So the answer is 36. The other options fail: 35 would need 60 - 25 with no correction, but the person stands at both ends of the count, so the correction is +1; 37 would need 60 - 25 + 2, but the person stands at both ends of the count, so the correction is +1; 34 would need 60 - 25 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 60 persons, and 25 of them stand up to and including the person, so from the other end the place is 60 - 25 + 1 = 36. So the answer is 36. The other options fail: 35 would need 60 - 25 with no correction, but the person stands at both ends of the count, so the correction is +1; 37 would need 60 - 25 + 2, but the person stands at both ends of the count, so the correction is +1; 34 would need 60 - 25 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 36"
+  },
+  {
+   "q": 9,
+   "question": "In a class, Lila is 13th from the top and 13th from the bottom. How many students are there in the class?",
+   "answer": "25",
+   "rule": "total: Both ranks count the same person, so the total is 13 + 13 - 1 = 25. So the answer is 25. The other options fail: 26 would need 13 + 13 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 13 + 13 - 2, but the person is counted in both ranks, so exactly one must come off; 27 would need 13 + 13 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 13 + 13 - 1 = 25. So the answer is 25. The other options fail: 26 would need 13 + 13 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 13 + 13 - 2, but the person is counted in both ranks, so exactly one must come off; 27 would need 13 + 13 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 10,
+   "question": "In a row of 50 persons, A is 20th from the left and B is 25th from the right. How many persons are between A and B?",
+   "answer": "5",
+   "rule": "between: Of the 50 in the row, 20 stand up to the first person and 25 after the second, so 50 - 20 - 25 = 5 stand between them. So the answer is 5. The other options fail: 4 is 1 away from 50 - 20 - 25, so it counts the wrong block of the row; 6 is 1 away from 50 - 20 - 25, so it counts the wrong block of the row; 3 is 2 away from 50 - 20 - 25, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 50 in the row, 20 stand up to the first person and 25 after the second, so 50 - 20 - 25 = 5 stand between them. So the answer is 5. The other options fail: 4 is 1 away from 50 - 20 - 25, so it counts the wrong block of the row; 6 is 1 away from 50 - 20 - 25, so it counts the wrong block of the row; 3 is 2 away from 50 - 20 - 25, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 5"
+  },
+  {
+   "q": 11,
+   "question": "In a row of 40 persons, A is 15th from the left and B is 18th from the right. How many persons are between A and B?",
+   "answer": "7",
+   "rule": "between: Of the 40 in the row, 15 stand up to the first person and 18 after the second, so 40 - 15 - 18 = 7 stand between them. So the answer is 7. The other options fail: 6 is 1 away from 40 - 15 - 18, so it counts the wrong block of the row; 8 is 1 away from 40 - 15 - 18, so it counts the wrong block of the row; 9 is 2 away from 40 - 15 - 18, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 40 in the row, 15 stand up to the first person and 18 after the second, so 40 - 15 - 18 = 7 stand between them. So the answer is 7. The other options fail: 6 is 1 away from 40 - 15 - 18, so it counts the wrong block of the row; 8 is 1 away from 40 - 15 - 18, so it counts the wrong block of the row; 9 is 2 away from 40 - 15 - 18, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 7"
+  },
+  {
+   "q": 12,
+   "question": "In a class, A is 12th from the top and 18th from the bottom. How many students are there in the class?",
+   "answer": "29",
+   "rule": "total: Both ranks count the same person, so the total is 12 + 18 - 1 = 29. So the answer is 29. The other options fail: 28 would need 12 + 18 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 12 + 18 + 1, but the person is counted in both ranks, so exactly one must come off; 30 would need 12 + 18 with no correction, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 12 + 18 - 1 = 29. So the answer is 29. The other options fail: 28 would need 12 + 18 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 12 + 18 + 1, but the person is counted in both ranks, so exactly one must come off; 30 would need 12 + 18 with no correction, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 13,
+   "question": "In a queue, A is 8th from the front and 22nd from the back. How many persons are there in the queue?",
+   "answer": "29",
+   "rule": "total: Both ranks count the same person, so the total is 8 + 22 - 1 = 29. So the answer is 29. The other options fail: 30 would need 8 + 22 with no correction, but the person is counted in both ranks, so exactly one must come off; 28 would need 8 + 22 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 8 + 22 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 8 + 22 - 1 = 29. So the answer is 29. The other options fail: 30 would need 8 + 22 with no correction, but the person is counted in both ranks, so exactly one must come off; 28 would need 8 + 22 - 2, but the person is counted in both ranks, so exactly one must come off; 31 would need 8 + 22 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 14,
+   "question": "In a class of 42 students, Sita is 19th from the top and Geeta is 19th from the bottom. How many students are between them?",
+   "answer": "4",
+   "rule": "between: Of the 42 in the row, 19 stand up to the first person and 19 after the second, so 42 - 19 - 19 = 4 stand between them. So the answer is 4. The other options fail: 3 is 1 away from 42 - 19 - 19, so it counts the wrong block of the row; 5 is 1 away from 42 - 19 - 19, so it counts the wrong block of the row; 2 is 2 away from 42 - 19 - 19, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 42 in the row, 19 stand up to the first person and 19 after the second, so 42 - 19 - 19 = 4 stand between them. So the answer is 4. The other options fail: 3 is 1 away from 42 - 19 - 19, so it counts the wrong block of the row; 5 is 1 away from 42 - 19 - 19, so it counts the wrong block of the row; 2 is 2 away from 42 - 19 - 19, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 4"
+  },
+  {
+   "q": 15,
+   "question": "In a row of 20 persons, A is 6th from the left and B is 10th from the right. How many persons are between them?",
+   "answer": "4",
+   "rule": "between: Of the 20 in the row, 6 stand up to the first person and 10 after the second, so 20 - 6 - 10 = 4 stand between them. So the answer is 4. The other options fail: 5 is 1 away from 20 - 6 - 10, so it counts the wrong block of the row; 3 is 1 away from 20 - 6 - 10, so it counts the wrong block of the row; 6 is 2 away from 20 - 6 - 10, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 20 in the row, 6 stand up to the first person and 10 after the second, so 20 - 6 - 10 = 4 stand between them. So the answer is 4. The other options fail: 5 is 1 away from 20 - 6 - 10, so it counts the wrong block of the row; 3 is 1 away from 20 - 6 - 10, so it counts the wrong block of the row; 6 is 2 away from 20 - 6 - 10, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 4"
+  },
+  {
+   "q": 16,
+   "question": "In a class of 45 students, A is 17th from the top. What is his rank from the bottom?",
+   "answer": "29",
+   "rule": "mirror: The row holds 45 persons, and 17 of them stand up to and including the person, so from the other end the place is 45 - 17 + 1 = 29. So the answer is 29. The other options fail: 28 would need 45 - 17 with no correction, but the person stands at both ends of the count, so the correction is +1; 30 would need 45 - 17 + 2, but the person stands at both ends of the count, so the correction is +1; 27 would need 45 - 17 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 45 persons, and 17 of them stand up to and including the person, so from the other end the place is 45 - 17 + 1 = 29. So the answer is 29. The other options fail: 28 would need 45 - 17 with no correction, but the person stands at both ends of the count, so the correction is +1; 30 would need 45 - 17 + 2, but the person stands at both ends of the count, so the correction is +1; 27 would need 45 - 17 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 17,
+   "question": "In a class, A is 9th from the top and 31st from the bottom. How many students are there in the class?",
+   "answer": "39",
+   "rule": "total: Both ranks count the same person, so the total is 9 + 31 - 1 = 39. So the answer is 39. The other options fail: 41 would need 9 + 31 + 1, but the person is counted in both ranks, so exactly one must come off; 40 would need 9 + 31 with no correction, but the person is counted in both ranks, so exactly one must come off; 38 would need 9 + 31 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 9 + 31 - 1 = 39. So the answer is 39. The other options fail: 41 would need 9 + 31 + 1, but the person is counted in both ranks, so exactly one must come off; 40 would need 9 + 31 with no correction, but the person is counted in both ranks, so exactly one must come off; 38 would need 9 + 31 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 39"
+  },
+  {
+   "q": 18,
+   "question": "In a row of 55 persons, Ravi is 22nd from the left. What is his position from the right?",
+   "answer": "34",
+   "rule": "mirror: The row holds 55 persons, and 22 of them stand up to and including the person, so from the other end the place is 55 - 22 + 1 = 34. So the answer is 34. The other options fail: 33 would need 55 - 22 with no correction, but the person stands at both ends of the count, so the correction is +1; 35 would need 55 - 22 + 2, but the person stands at both ends of the count, so the correction is +1; 32 would need 55 - 22 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 55 persons, and 22 of them stand up to and including the person, so from the other end the place is 55 - 22 + 1 = 34. So the answer is 34. The other options fail: 33 would need 55 - 22 with no correction, but the person stands at both ends of the count, so the correction is +1; 35 would need 55 - 22 + 2, but the person stands at both ends of the count, so the correction is +1; 32 would need 55 - 22 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 34"
+  },
+  {
+   "q": 19,
+   "question": "In a row of 24 persons, A is 9th from the left and B is 9th from the right. How many persons are between them?",
+   "answer": "6",
+   "rule": "between: Of the 24 in the row, 9 stand up to the first person and 9 after the second, so 24 - 9 - 9 = 6 stand between them. So the answer is 6. The other options fail: 7 is 1 away from 24 - 9 - 9, so it counts the wrong block of the row; 5 is 1 away from 24 - 9 - 9, so it counts the wrong block of the row; 8 is 2 away from 24 - 9 - 9, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 24 in the row, 9 stand up to the first person and 9 after the second, so 24 - 9 - 9 = 6 stand between them. So the answer is 6. The other options fail: 7 is 1 away from 24 - 9 - 9, so it counts the wrong block of the row; 5 is 1 away from 24 - 9 - 9, so it counts the wrong block of the row; 8 is 2 away from 24 - 9 - 9, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 6"
+  },
+  {
+   "q": 20,
+   "question": "In an exam, A got more marks than B but less than C. Who got the highest marks?",
+   "answer": "C",
+   "rule": "order: The statements say A above B, C above A, and chaining them gives C > A > B, so the highest scorer is C. So the answer is C. The other options fail: B has A, C above it, so it cannot be the highest scorer; A has C above it, so it cannot be the highest scorer; Cannot be determined is not the highest scorer the statements force.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, C above A, and chaining them gives C > A > B, so the highest scorer is C. So the answer is C. The other options fail: B has A, C above it, so it cannot be the highest scorer; A has C above it, so it cannot be the highest scorer; Cannot be determined is not the highest scorer the statements force."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives C"
+  },
+  {
+   "q": 21,
+   "question": "A is taller than B, B is taller than C, and C is taller than D. Who is the shortest?",
+   "answer": "D",
+   "rule": "order: The statements say A above B, B above C, C above D, and chaining them gives A > B > C > D, so the shortest is D. So the answer is D. The other options fail: B has C, D below it, so it cannot be the shortest; C has D below it, so it cannot be the shortest; A has B, C, D below it, so it cannot be the shortest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, B above C, C above D, and chaining them gives A > B > C > D, so the shortest is D. So the answer is D. The other options fail: B has C, D below it, so it cannot be the shortest; C has D below it, so it cannot be the shortest; A has B, C, D below it, so it cannot be the shortest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives D"
+  },
+  {
+   "q": 22,
+   "question": "In a race, A finished before B, B before C, and C before D. Who won the race?",
+   "answer": "A",
+   "rule": "order: The statements say A above B, B above C, C above D, and chaining them gives A > B > C > D, so the first to finish is A. So the answer is A. The other options fail: B has A above it, so it cannot be the first to finish; C has A, B above it, so it cannot be the first to finish; D has A, B, C above it, so it cannot be the first to finish.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, B above C, C above D, and chaining them gives A > B > C > D, so the first to finish is A. So the answer is A. The other options fail: B has A above it, so it cannot be the first to finish; C has A, B above it, so it cannot be the first to finish; D has A, B, C above it, so it cannot be the first to finish."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives A"
+  },
+  {
+   "q": 23,
+   "question": "Among five friends P, Q, R, S and T: P is taller than Q, R is taller than S, S is taller than P, and Q is taller than T. Who is the tallest?",
+   "answer": "R",
+   "rule": "order: The statements say P above Q, R above S, S above P, Q above T, and chaining them gives R > S > P > Q > T, so the tallest is R. So the answer is R. The other options fail: Q has P, R, S above it, so it cannot be the tallest; P has R, S above it, so it cannot be the tallest; S has R above it, so it cannot be the tallest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say P above Q, R above S, S above P, Q above T, and chaining them gives R > S > P > Q > T, so the tallest is R. So the answer is R. The other options fail: Q has P, R, S above it, so it cannot be the tallest; P has R, S above it, so it cannot be the tallest; S has R above it, so it cannot be the tallest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives R"
+  },
+  {
+   "q": 24,
+   "question": "A is older than B, C is younger than B, and D is older than A. Who is the oldest?",
+   "answer": "D",
+   "rule": "order: The statements say A above B, B above C, D above A, and chaining them gives D > A > B > C, so the oldest is D. So the answer is D. The other options fail: C has A, B, D above it, so it cannot be the oldest; A has D above it, so it cannot be the oldest; B has A, D above it, so it cannot be the oldest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, B above C, D above A, and chaining them gives D > A > B > C, so the oldest is D. So the answer is D. The other options fail: C has A, B, D above it, so it cannot be the oldest; A has D above it, so it cannot be the oldest; B has A, D above it, so it cannot be the oldest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives D"
+  },
+  {
+   "q": 25,
+   "question": "In a class, Ram is 9th from the top and 22nd from the bottom. How many students are there in the class?",
+   "answer": "30",
+   "rule": "total: Both ranks count the same person, so the total is 9 + 22 - 1 = 30. So the answer is 30. The other options fail: 31 would need 9 + 22 with no correction, but the person is counted in both ranks, so exactly one must come off; 29 would need 9 + 22 - 2, but the person is counted in both ranks, so exactly one must come off; 32 would need 9 + 22 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 9 + 22 - 1 = 30. So the answer is 30. The other options fail: 31 would need 9 + 22 with no correction, but the person is counted in both ranks, so exactly one must come off; 29 would need 9 + 22 - 2, but the person is counted in both ranks, so exactly one must come off; 32 would need 9 + 22 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 30"
+  },
+  {
+   "q": 26,
+   "question": "In a row of 36 persons, A is 14th from the left. What is his position from the right?",
+   "answer": "23",
+   "rule": "mirror: The row holds 36 persons, and 14 of them stand up to and including the person, so from the other end the place is 36 - 14 + 1 = 23. So the answer is 23. The other options fail: 24 would need 36 - 14 + 2, but the person stands at both ends of the count, so the correction is +1; 22 would need 36 - 14 with no correction, but the person stands at both ends of the count, so the correction is +1; 21 would need 36 - 14 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 36 persons, and 14 of them stand up to and including the person, so from the other end the place is 36 - 14 + 1 = 23. So the answer is 23. The other options fail: 24 would need 36 - 14 + 2, but the person stands at both ends of the count, so the correction is +1; 22 would need 36 - 14 with no correction, but the person stands at both ends of the count, so the correction is +1; 21 would need 36 - 14 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 23"
+  },
+  {
+   "q": 27,
+   "question": "In a queue of 48 persons, A is 27th from the front. What is his position from the back?",
+   "answer": "22",
+   "rule": "mirror: The row holds 48 persons, and 27 of them stand up to and including the person, so from the other end the place is 48 - 27 + 1 = 22. So the answer is 22. The other options fail: 23 would need 48 - 27 + 2, but the person stands at both ends of the count, so the correction is +1; 21 would need 48 - 27 with no correction, but the person stands at both ends of the count, so the correction is +1; 20 would need 48 - 27 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 48 persons, and 27 of them stand up to and including the person, so from the other end the place is 48 - 27 + 1 = 22. So the answer is 22. The other options fail: 23 would need 48 - 27 + 2, but the person stands at both ends of the count, so the correction is +1; 21 would need 48 - 27 with no correction, but the person stands at both ends of the count, so the correction is +1; 20 would need 48 - 27 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 22"
+  },
+  {
+   "q": 28,
+   "question": "In a class of 64 students, A is 29th from the top and B is 29th from the bottom. How many students are between them?",
+   "answer": "6",
+   "rule": "between: Of the 64 in the row, 29 stand up to the first person and 29 after the second, so 64 - 29 - 29 = 6 stand between them. So the answer is 6. The other options fail: 8 is 2 away from 64 - 29 - 29, so it counts the wrong block of the row; 7 is 1 away from 64 - 29 - 29, so it counts the wrong block of the row; 5 is 1 away from 64 - 29 - 29, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 64 in the row, 29 stand up to the first person and 29 after the second, so 64 - 29 - 29 = 6 stand between them. So the answer is 6. The other options fail: 8 is 2 away from 64 - 29 - 29, so it counts the wrong block of the row; 7 is 1 away from 64 - 29 - 29, so it counts the wrong block of the row; 5 is 1 away from 64 - 29 - 29, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 6"
+  },
+  {
+   "q": 29,
+   "question": "In a class, A is 21st from the top and 21st from the bottom. How many students are there in the class?",
+   "answer": "41",
+   "rule": "total: Both ranks count the same person, so the total is 21 + 21 - 1 = 41. So the answer is 41. The other options fail: 42 would need 21 + 21 with no correction, but the person is counted in both ranks, so exactly one must come off; 43 would need 21 + 21 + 1, but the person is counted in both ranks, so exactly one must come off; 40 would need 21 + 21 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 21 + 21 - 1 = 41. So the answer is 41. The other options fail: 42 would need 21 + 21 with no correction, but the person is counted in both ranks, so exactly one must come off; 43 would need 21 + 21 + 1, but the person is counted in both ranks, so exactly one must come off; 40 would need 21 + 21 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 41"
+  },
+  {
+   "q": 30,
+   "question": "A is shorter than B but taller than C. D is shorter than C and E is shorter than D. Who is the tallest?",
+   "answer": "B",
+   "rule": "order: The statements say B above A, A above C, C above D, D above E, and chaining them gives B > A > C > D > E, so the tallest is B. So the answer is B. The other options fail: D has A, B, C above it, so it cannot be the tallest; A has B above it, so it cannot be the tallest; C has A, B above it, so it cannot be the tallest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say B above A, A above C, C above D, D above E, and chaining them gives B > A > C > D > E, so the tallest is B. So the answer is B. The other options fail: D has A, B, C above it, so it cannot be the tallest; A has B above it, so it cannot be the tallest; C has A, B above it, so it cannot be the tallest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives B"
+  },
+  {
+   "q": 31,
+   "question": "P is taller than Q, R is shorter than Q, S is taller than P, and T is shorter than R. Who is the tallest?",
+   "answer": "S",
+   "rule": "order: The statements say P above Q, Q above R, S above P, R above T, and chaining them gives S > P > Q > R > T, so the tallest is S. So the answer is S. The other options fail: P has S above it, so it cannot be the tallest; Q has P, S above it, so it cannot be the tallest; R has P, Q, S above it, so it cannot be the tallest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say P above Q, Q above R, S above P, R above T, and chaining them gives S > P > Q > R > T, so the tallest is S. So the answer is S. The other options fail: P has S above it, so it cannot be the tallest; Q has P, S above it, so it cannot be the tallest; R has P, Q, S above it, so it cannot be the tallest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives S"
+  },
+  {
+   "q": 32,
+   "question": "In a row of 33 persons, A is 16th from the left. What is his position from the right?",
+   "answer": "18",
+   "rule": "mirror: The row holds 33 persons, and 16 of them stand up to and including the person, so from the other end the place is 33 - 16 + 1 = 18. So the answer is 18. The other options fail: 17 would need 33 - 16 with no correction, but the person stands at both ends of the count, so the correction is +1; 19 would need 33 - 16 + 2, but the person stands at both ends of the count, so the correction is +1; 16 would need 33 - 16 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 33 persons, and 16 of them stand up to and including the person, so from the other end the place is 33 - 16 + 1 = 18. So the answer is 18. The other options fail: 17 would need 33 - 16 with no correction, but the person stands at both ends of the count, so the correction is +1; 19 would need 33 - 16 + 2, but the person stands at both ends of the count, so the correction is +1; 16 would need 33 - 16 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 18"
+  },
+  {
+   "q": 33,
+   "question": "In a class, A is 11th from the top and 30th from the bottom. How many students are there in the class?",
+   "answer": "40",
+   "rule": "total: Both ranks count the same person, so the total is 11 + 30 - 1 = 40. So the answer is 40. The other options fail: 41 would need 11 + 30 with no correction, but the person is counted in both ranks, so exactly one must come off; 39 would need 11 + 30 - 2, but the person is counted in both ranks, so exactly one must come off; 42 would need 11 + 30 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 11 + 30 - 1 = 40. So the answer is 40. The other options fail: 41 would need 11 + 30 with no correction, but the person is counted in both ranks, so exactly one must come off; 39 would need 11 + 30 - 2, but the person is counted in both ranks, so exactly one must come off; 42 would need 11 + 30 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 40"
+  },
+  {
+   "q": 34,
+   "question": "In a row of 46 persons, A is 19th from the left and B is 17th from the right. How many persons are between them?",
+   "answer": "10",
+   "rule": "between: Of the 46 in the row, 19 stand up to the first person and 17 after the second, so 46 - 19 - 17 = 10 stand between them. So the answer is 10. The other options fail: 9 is 1 away from 46 - 19 - 17, so it counts the wrong block of the row; 11 is 1 away from 46 - 19 - 17, so it counts the wrong block of the row; 8 is 2 away from 46 - 19 - 17, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 46 in the row, 19 stand up to the first person and 17 after the second, so 46 - 19 - 17 = 10 stand between them. So the answer is 10. The other options fail: 9 is 1 away from 46 - 19 - 17, so it counts the wrong block of the row; 11 is 1 away from 46 - 19 - 17, so it counts the wrong block of the row; 8 is 2 away from 46 - 19 - 17, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 10"
+  },
+  {
+   "q": 35,
+   "question": "In a class, A's rank is 15th from the top and 25th from the bottom. How many students are there in the class?",
+   "answer": "39",
+   "rule": "total: Both ranks count the same person, so the total is 15 + 25 - 1 = 39. So the answer is 39. The other options fail: 40 would need 15 + 25 with no correction, but the person is counted in both ranks, so exactly one must come off; 38 would need 15 + 25 - 2, but the person is counted in both ranks, so exactly one must come off; 41 would need 15 + 25 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 15 + 25 - 1 = 39. So the answer is 39. The other options fail: 40 would need 15 + 25 with no correction, but the person is counted in both ranks, so exactly one must come off; 38 would need 15 + 25 - 2, but the person is counted in both ranks, so exactly one must come off; 41 would need 15 + 25 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 39"
+  },
+  {
+   "q": 36,
+   "question": "In a row of 25 persons, A is 12th from the left. What is his position from the right?",
+   "answer": "14",
+   "rule": "mirror: The row holds 25 persons, and 12 of them stand up to and including the person, so from the other end the place is 25 - 12 + 1 = 14. So the answer is 14. The other options fail: 13 would need 25 - 12 with no correction, but the person stands at both ends of the count, so the correction is +1; 15 would need 25 - 12 + 2, but the person stands at both ends of the count, so the correction is +1; 12 would need 25 - 12 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 25 persons, and 12 of them stand up to and including the person, so from the other end the place is 25 - 12 + 1 = 14. So the answer is 14. The other options fail: 13 would need 25 - 12 with no correction, but the person stands at both ends of the count, so the correction is +1; 15 would need 25 - 12 + 2, but the person stands at both ends of the count, so the correction is +1; 12 would need 25 - 12 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 14"
+  },
+  {
+   "q": 37,
+   "question": "In a row, A is 7th from the left and 19th from the right. How many persons are there in the row?",
+   "answer": "25",
+   "rule": "total: Both ranks count the same person, so the total is 7 + 19 - 1 = 25. So the answer is 25. The other options fail: 27 would need 7 + 19 + 1, but the person is counted in both ranks, so exactly one must come off; 26 would need 7 + 19 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 7 + 19 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 7 + 19 - 1 = 25. So the answer is 25. The other options fail: 27 would need 7 + 19 + 1, but the person is counted in both ranks, so exactly one must come off; 26 would need 7 + 19 with no correction, but the person is counted in both ranks, so exactly one must come off; 24 would need 7 + 19 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 38,
+   "question": "P is older than Q, Q is older than R, and R is older than S. Who is the youngest?",
+   "answer": "S",
+   "rule": "order: The statements say P above Q, Q above R, R above S, and chaining them gives P > Q > R > S, so the youngest is S. So the answer is S. The other options fail: R has S below it, so it cannot be the youngest; Q has R, S below it, so it cannot be the youngest; P has Q, R, S below it, so it cannot be the youngest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say P above Q, Q above R, R above S, and chaining them gives P > Q > R > S, so the youngest is S. So the answer is S. The other options fail: R has S below it, so it cannot be the youngest; Q has R, S below it, so it cannot be the youngest; P has Q, R, S below it, so it cannot be the youngest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives S"
+  },
+  {
+   "q": 39,
+   "question": "In a class of 52 students, A is 24th from the top. What is his rank from the bottom?",
+   "answer": "29",
+   "rule": "mirror: The row holds 52 persons, and 24 of them stand up to and including the person, so from the other end the place is 52 - 24 + 1 = 29. So the answer is 29. The other options fail: 28 would need 52 - 24 with no correction, but the person stands at both ends of the count, so the correction is +1; 30 would need 52 - 24 + 2, but the person stands at both ends of the count, so the correction is +1; 27 would need 52 - 24 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 52 persons, and 24 of them stand up to and including the person, so from the other end the place is 52 - 24 + 1 = 29. So the answer is 29. The other options fail: 28 would need 52 - 24 with no correction, but the person stands at both ends of the count, so the correction is +1; 30 would need 52 - 24 + 2, but the person stands at both ends of the count, so the correction is +1; 27 would need 52 - 24 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 29"
+  },
+  {
+   "q": 40,
+   "question": "In a row of 41 persons, A is 17th from the left and B is 17th from the right. How many persons are between them?",
+   "answer": "7",
+   "rule": "between: Of the 41 in the row, 17 stand up to the first person and 17 after the second, so 41 - 17 - 17 = 7 stand between them. So the answer is 7. The other options fail: 6 is 1 away from 41 - 17 - 17, so it counts the wrong block of the row; 8 is 1 away from 41 - 17 - 17, so it counts the wrong block of the row; 5 is 2 away from 41 - 17 - 17, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 41 in the row, 17 stand up to the first person and 17 after the second, so 41 - 17 - 17 = 7 stand between them. So the answer is 7. The other options fail: 6 is 1 away from 41 - 17 - 17, so it counts the wrong block of the row; 8 is 1 away from 41 - 17 - 17, so it counts the wrong block of the row; 5 is 2 away from 41 - 17 - 17, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 7"
+  },
+  {
+   "q": 41,
+   "question": "A scored more than B, C scored more than D, B scored more than C, and E scored more than D but less than B. Who scored the highest?",
+   "answer": "A",
+   "rule": "order: The statements say A above B, C above D, B above C, E above D, B above E, and chaining them gives A > B > C > E > D, so the highest scorer is A. So the answer is A. The other options fail: E has A, B above it, so it cannot be the highest scorer; B has A above it, so it cannot be the highest scorer; C has A, B above it, so it cannot be the highest scorer.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, C above D, B above C, E above D, B above E, and chaining them gives A > B > C > E > D, so the highest scorer is A. So the answer is A. The other options fail: E has A, B above it, so it cannot be the highest scorer; B has A above it, so it cannot be the highest scorer; C has A, B above it, so it cannot be the highest scorer."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives A"
+  },
+  {
+   "q": 42,
+   "question": "In a queue of 30 persons, Ravi is 13th from the front. What is his position from the back?",
+   "answer": "18",
+   "rule": "mirror: The row holds 30 persons, and 13 of them stand up to and including the person, so from the other end the place is 30 - 13 + 1 = 18. So the answer is 18. The other options fail: 17 would need 30 - 13 with no correction, but the person stands at both ends of the count, so the correction is +1; 19 would need 30 - 13 + 2, but the person stands at both ends of the count, so the correction is +1; 16 would need 30 - 13 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 30 persons, and 13 of them stand up to and including the person, so from the other end the place is 30 - 13 + 1 = 18. So the answer is 18. The other options fail: 17 would need 30 - 13 with no correction, but the person stands at both ends of the count, so the correction is +1; 19 would need 30 - 13 + 2, but the person stands at both ends of the count, so the correction is +1; 16 would need 30 - 13 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 18"
+  },
+  {
+   "q": 43,
+   "question": "In a class, A is 6th from the top and 15th from the bottom. How many students are there in the class?",
+   "answer": "20",
+   "rule": "total: Both ranks count the same person, so the total is 6 + 15 - 1 = 20. So the answer is 20. The other options fail: 22 would need 6 + 15 + 1, but the person is counted in both ranks, so exactly one must come off; 19 would need 6 + 15 - 2, but the person is counted in both ranks, so exactly one must come off; 21 would need 6 + 15 with no correction, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 6 + 15 - 1 = 20. So the answer is 20. The other options fail: 22 would need 6 + 15 + 1, but the person is counted in both ranks, so exactly one must come off; 19 would need 6 + 15 - 2, but the person is counted in both ranks, so exactly one must come off; 21 would need 6 + 15 with no correction, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 20"
+  },
+  {
+   "q": 44,
+   "question": "In a class of 48 students, A is 20th from the top and B is 20th from the bottom. How many students are between them?",
+   "answer": "8",
+   "rule": "between: Of the 48 in the row, 20 stand up to the first person and 20 after the second, so 48 - 20 - 20 = 8 stand between them. So the answer is 8. The other options fail: 6 is 2 away from 48 - 20 - 20, so it counts the wrong block of the row; 7 is 1 away from 48 - 20 - 20, so it counts the wrong block of the row; 9 is 1 away from 48 - 20 - 20, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 48 in the row, 20 stand up to the first person and 20 after the second, so 48 - 20 - 20 = 8 stand between them. So the answer is 8. The other options fail: 6 is 2 away from 48 - 20 - 20, so it counts the wrong block of the row; 7 is 1 away from 48 - 20 - 20, so it counts the wrong block of the row; 9 is 1 away from 48 - 20 - 20, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 8"
+  },
+  {
+   "q": 45,
+   "question": "In a row of 27 persons, A is 13th from the right. What is his position from the left?",
+   "answer": "15",
+   "rule": "mirror: The row holds 27 persons, and 13 of them stand up to and including the person, so from the other end the place is 27 - 13 + 1 = 15. So the answer is 15. The other options fail: 14 would need 27 - 13 with no correction, but the person stands at both ends of the count, so the correction is +1; 16 would need 27 - 13 + 2, but the person stands at both ends of the count, so the correction is +1; 13 would need 27 - 13 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 27 persons, and 13 of them stand up to and including the person, so from the other end the place is 27 - 13 + 1 = 15. So the answer is 15. The other options fail: 14 would need 27 - 13 with no correction, but the person stands at both ends of the count, so the correction is +1; 16 would need 27 - 13 + 2, but the person stands at both ends of the count, so the correction is +1; 13 would need 27 - 13 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 15"
+  },
+  {
+   "q": 46,
+   "question": "In a row of 40 persons, A is 18th from the left. What is his position from the right?",
+   "answer": "23",
+   "rule": "mirror: The row holds 40 persons, and 18 of them stand up to and including the person, so from the other end the place is 40 - 18 + 1 = 23. So the answer is 23. The other options fail: 22 would need 40 - 18 with no correction, but the person stands at both ends of the count, so the correction is +1; 24 would need 40 - 18 + 2, but the person stands at both ends of the count, so the correction is +1; 21 would need 40 - 18 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 40 persons, and 18 of them stand up to and including the person, so from the other end the place is 40 - 18 + 1 = 23. So the answer is 23. The other options fail: 22 would need 40 - 18 with no correction, but the person stands at both ends of the count, so the correction is +1; 24 would need 40 - 18 + 2, but the person stands at both ends of the count, so the correction is +1; 21 would need 40 - 18 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 23"
+  },
+  {
+   "q": 47,
+   "question": "A is taller than B but shorter than C. D is taller than C, and E is the shortest. Who is the second tallest?",
+   "answer": "C",
+   "rule": "order: The statements say A above B, C above A, D above C, and chaining them gives D > C > A > B > E, so the second tallest is C. So the answer is C. The other options fail: D is not the second tallest the statements force; A has C, D above it, so it cannot be the second tallest; B has A, C, D above it, so it cannot be the second tallest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, C above A, D above C, and chaining them gives D > C > A > B > E, so the second tallest is C. So the answer is C. The other options fail: D is not the second tallest the statements force; A has C, D above it, so it cannot be the second tallest; B has A, C, D above it, so it cannot be the second tallest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives C"
+  },
+  {
+   "q": 48,
+   "question": "In a class, Mohan is 8th from the top and 33rd from the bottom. How many students are there in the class?",
+   "answer": "40",
+   "rule": "total: Both ranks count the same person, so the total is 8 + 33 - 1 = 40. So the answer is 40. The other options fail: 41 would need 8 + 33 with no correction, but the person is counted in both ranks, so exactly one must come off; 39 would need 8 + 33 - 2, but the person is counted in both ranks, so exactly one must come off; 42 would need 8 + 33 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 8 + 33 - 1 = 40. So the answer is 40. The other options fail: 41 would need 8 + 33 with no correction, but the person is counted in both ranks, so exactly one must come off; 39 would need 8 + 33 - 2, but the person is counted in both ranks, so exactly one must come off; 42 would need 8 + 33 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 40"
+  },
+  {
+   "q": 49,
+   "question": "In a row of 60 persons, A is 27th from the left. What is his position from the right?",
+   "answer": "34",
+   "rule": "mirror: The row holds 60 persons, and 27 of them stand up to and including the person, so from the other end the place is 60 - 27 + 1 = 34. So the answer is 34. The other options fail: 33 would need 60 - 27 with no correction, but the person stands at both ends of the count, so the correction is +1; 32 would need 60 - 27 - 1, but the person stands at both ends of the count, so the correction is +1; 35 would need 60 - 27 + 2, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 60 persons, and 27 of them stand up to and including the person, so from the other end the place is 60 - 27 + 1 = 34. So the answer is 34. The other options fail: 33 would need 60 - 27 with no correction, but the person stands at both ends of the count, so the correction is +1; 32 would need 60 - 27 - 1, but the person stands at both ends of the count, so the correction is +1; 35 would need 60 - 27 + 2, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 34"
+  },
+  {
+   "q": 50,
+   "question": "In a row of 44 persons, A is 12th from the left and B is 12th from the right. How many persons are between them?",
+   "answer": "20",
+   "rule": "between: Of the 44 in the row, 12 stand up to the first person and 12 after the second, so 44 - 12 - 12 = 20 stand between them. So the answer is 20. The other options fail: 21 is 1 away from 44 - 12 - 12, so it counts the wrong block of the row; 19 is 1 away from 44 - 12 - 12, so it counts the wrong block of the row; 18 is 2 away from 44 - 12 - 12, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 44 in the row, 12 stand up to the first person and 12 after the second, so 44 - 12 - 12 = 20 stand between them. So the answer is 20. The other options fail: 21 is 1 away from 44 - 12 - 12, so it counts the wrong block of the row; 19 is 1 away from 44 - 12 - 12, so it counts the wrong block of the row; 18 is 2 away from 44 - 12 - 12, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 20"
+  },
+  {
+   "q": 51,
+   "question": "In a class, A is 4th from the top and 40th from the bottom. How many students are there in the class?",
+   "answer": "43",
+   "rule": "total: Both ranks count the same person, so the total is 4 + 40 - 1 = 43. So the answer is 43. The other options fail: 45 would need 4 + 40 + 1, but the person is counted in both ranks, so exactly one must come off; 44 would need 4 + 40 with no correction, but the person is counted in both ranks, so exactly one must come off; 42 would need 4 + 40 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 4 + 40 - 1 = 43. So the answer is 43. The other options fail: 45 would need 4 + 40 + 1, but the person is counted in both ranks, so exactly one must come off; 44 would need 4 + 40 with no correction, but the person is counted in both ranks, so exactly one must come off; 42 would need 4 + 40 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 43"
+  },
+  {
+   "q": 52,
+   "question": "In a class of 38 students, A is 14th from the top. What is his rank from the bottom?",
+   "answer": "25",
+   "rule": "mirror: The row holds 38 persons, and 14 of them stand up to and including the person, so from the other end the place is 38 - 14 + 1 = 25. So the answer is 25. The other options fail: 24 would need 38 - 14 with no correction, but the person stands at both ends of the count, so the correction is +1; 26 would need 38 - 14 + 2, but the person stands at both ends of the count, so the correction is +1; 23 would need 38 - 14 - 1, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 38 persons, and 14 of them stand up to and including the person, so from the other end the place is 38 - 14 + 1 = 25. So the answer is 25. The other options fail: 24 would need 38 - 14 with no correction, but the person stands at both ends of the count, so the correction is +1; 26 would need 38 - 14 + 2, but the person stands at both ends of the count, so the correction is +1; 23 would need 38 - 14 - 1, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 53,
+   "question": "In a row, A is 22nd from the left and 18th from the right. How many persons are there in the row?",
+   "answer": "39",
+   "rule": "total: Both ranks count the same person, so the total is 22 + 18 - 1 = 39. So the answer is 39. The other options fail: 38 would need 22 + 18 - 2, but the person is counted in both ranks, so exactly one must come off; 40 would need 22 + 18 with no correction, but the person is counted in both ranks, so exactly one must come off; 41 would need 22 + 18 + 1, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 22 + 18 - 1 = 39. So the answer is 39. The other options fail: 38 would need 22 + 18 - 2, but the person is counted in both ranks, so exactly one must come off; 40 would need 22 + 18 with no correction, but the person is counted in both ranks, so exactly one must come off; 41 would need 22 + 18 + 1, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 39"
+  },
+  {
+   "q": 54,
+   "question": "P is taller than Q, Q is taller than R, and S is taller than P. Who is the shortest?",
+   "answer": "R",
+   "rule": "order: The statements say P above Q, Q above R, S above P, and chaining them gives S > P > Q > R, so the shortest is R. So the answer is R. The other options fail: Q has R below it, so it cannot be the shortest; S has P, Q, R below it, so it cannot be the shortest; P has Q, R below it, so it cannot be the shortest.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say P above Q, Q above R, S above P, and chaining them gives S > P > Q > R, so the shortest is R. So the answer is R. The other options fail: Q has R below it, so it cannot be the shortest; S has P, Q, R below it, so it cannot be the shortest; P has Q, R below it, so it cannot be the shortest."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives R"
+  },
+  {
+   "q": 55,
+   "question": "In a class of 56 students, A is 21st from the top and B is 21st from the bottom. How many students are between them?",
+   "answer": "14",
+   "rule": "between: Of the 56 in the row, 21 stand up to the first person and 21 after the second, so 56 - 21 - 21 = 14 stand between them. So the answer is 14. The other options fail: 13 is 1 away from 56 - 21 - 21, so it counts the wrong block of the row; 15 is 1 away from 56 - 21 - 21, so it counts the wrong block of the row; 12 is 2 away from 56 - 21 - 21, so it counts the wrong block of the row.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Of the 56 in the row, 21 stand up to the first person and 21 after the second, so 56 - 21 - 21 = 14 stand between them. So the answer is 14. The other options fail: 13 is 1 away from 56 - 21 - 21, so it counts the wrong block of the row; 15 is 1 away from 56 - 21 - 21, so it counts the wrong block of the row; 12 is 2 away from 56 - 21 - 21, so it counts the wrong block of the row."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 14"
+  },
+  {
+   "q": 56,
+   "question": "In a row, A is to the right of B, C is to the left of B, D is to the left of C, and E is to the right of A. Who is in the middle?",
+   "answer": "B",
+   "rule": "order: The statements say A above B, B above C, C above D, E above A, and chaining them gives E > A > B > C > D, so the one in the middle is B. So the answer is B. The other options fail: A has B, C, D below it, so it cannot be the one in the middle; C has D below it, so it cannot be the one in the middle; E has A, B, C, D below it, so it cannot be the one in the middle.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The statements say A above B, B above C, C above D, E above A, and chaining them gives E > A > B > C > D, so the one in the middle is B. So the answer is B. The other options fail: A has B, C, D below it, so it cannot be the one in the middle; C has D below it, so it cannot be the one in the middle; E has A, B, C, D below it, so it cannot be the one in the middle."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives B"
+  },
+  {
+   "q": 57,
+   "question": "In a row of 49 persons, A is 25th from the left. What is his position from the right?",
+   "answer": "25",
+   "rule": "mirror: The row holds 49 persons, and 25 of them stand up to and including the person, so from the other end the place is 49 - 25 + 1 = 25. So the answer is 25. The other options fail: 24 would need 49 - 25 with no correction, but the person stands at both ends of the count, so the correction is +1; 23 would need 49 - 25 - 1, but the person stands at both ends of the count, so the correction is +1; 26 would need 49 - 25 + 2, but the person stands at both ends of the count, so the correction is +1.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "The row holds 49 persons, and 25 of them stand up to and including the person, so from the other end the place is 49 - 25 + 1 = 25. So the answer is 25. The other options fail: 24 would need 49 - 25 with no correction, but the person stands at both ends of the count, so the correction is +1; 23 would need 49 - 25 - 1, but the person stands at both ends of the count, so the correction is +1; 26 would need 49 - 25 + 2, but the person stands at both ends of the count, so the correction is +1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 25"
+  },
+  {
+   "q": 58,
+   "question": "In a class, A is 3rd from the top and 50th from the bottom. How many students are there in the class?",
+   "answer": "52",
+   "rule": "total: Both ranks count the same person, so the total is 3 + 50 - 1 = 52. So the answer is 52. The other options fail: 54 would need 3 + 50 + 1, but the person is counted in both ranks, so exactly one must come off; 53 would need 3 + 50 with no correction, but the person is counted in both ranks, so exactly one must come off; 51 would need 3 + 50 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 3 + 50 - 1 = 52. So the answer is 52. The other options fail: 54 would need 3 + 50 + 1, but the person is counted in both ranks, so exactly one must come off; 53 would need 3 + 50 with no correction, but the person is counted in both ranks, so exactly one must come off; 51 would need 3 + 50 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 52"
+  },
+  {
+   "q": 59,
+   "question": "In a row, A is 30th from the left and 11th from the right. How many persons are there in the row?",
+   "answer": "40",
+   "rule": "total: Both ranks count the same person, so the total is 30 + 11 - 1 = 40. So the answer is 40. The other options fail: 41 would need 30 + 11 with no correction, but the person is counted in both ranks, so exactly one must come off; 42 would need 30 + 11 + 1, but the person is counted in both ranks, so exactly one must come off; 39 would need 30 + 11 - 2, but the person is counted in both ranks, so exactly one must come off.",
+   "source": {
+    "title": "recomputed from the stem by audit/rank1145.py",
+    "url": "",
+    "quote": "Both ranks count the same person, so the total is 30 + 11 - 1 = 40. So the answer is 40. The other options fail: 41 would need 30 + 11 with no correction, but the person is counted in both ranks, so exactly one must come off; 42 would need 30 + 11 + 1, but the person is counted in both ranks, so exactly one must come off; 39 would need 30 + 11 - 2, but the person is counted in both ranks, so exactly one must come off."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the stem gives 40"
+  }
+ ]
+}
