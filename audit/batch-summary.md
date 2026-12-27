@@ -270,7 +270,8 @@ duplicate option, language and layout defects.
 | 1118 | sentence-rearrangement | 65 | 0 | 0 | 65 | 133 |
 | 1119 | collective-nouns | 122 | 0 | 0 | 122 | 374 |
 | 1120 | gender | 115 | 1 | 0 | 115 | 232 |
-| **total** | **262 batches** | **33815** | **278** | **478** | **33650** | **36226** |
+| 1121 | homes-habitats | 119 | 0 | 0 | 119 | 247 |
+| **total** | **263 batches** | **33934** | **278** | **478** | **33769** | **36473** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2727,4 +2728,13 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | options_untranslated | 115 | None | None |
 | 3 | second_correct_answer | 2 | None | None |
 | 4 | wrong_key | 1 | None | None |
+
+## Batch 1121 — homes-habitats (119 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 119 | None | None |
+| 2 | options_untranslated | 119 | None | None |
+| 3 | second_correct_answer | 8 | None | None |
+| 4 | format | 1 | None | None |
 
