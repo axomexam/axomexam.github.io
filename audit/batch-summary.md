@@ -205,7 +205,8 @@ duplicate option, language and layout defects.
 | 1053 | error-spotting | 120 | 1 | 0 | 120 | 240 |
 | 1054 | fill-in-the-blanks | 120 | 0 | 0 | 120 | 240 |
 | 1055 | reading-comprehension | 200 | 0 | 0 | 200 | 362 |
-| **total** | **197 batches** | **26678** | **264** | **478** | **26585** | **29080** |
+| 1056 | sentence-improvement | 200 | 0 | 0 | 200 | 380 |
+| **total** | **198 batches** | **26878** | **264** | **478** | **26785** | **29460** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2132,4 +2133,12 @@ Source check: 0 of 200 confirmed on an article.
 |---|---|---|---|---|
 | 1 | untranslated_option | 199 | None | None |
 | 2 | tautology | 163 | None | None |
+
+## Batch 1056 — sentence-improvement (200 q)
+Source check: 0 of 200 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 200 | None | None |
+| 2 | tautology | 180 | None | None |
 
