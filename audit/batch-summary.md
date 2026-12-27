@@ -279,7 +279,8 @@ duplicate option, language and layout defects.
 | 1127 | important-days-capitals-currencies | 286 | 1 | 0 | 286 | 287 |
 | 1128 | indian-history-polity-economy | 450 | 0 | 0 | 450 | 452 |
 | 1129 | sports-awards | 165 | 2 | 0 | 165 | 175 |
-| **total** | **271 batches** | **35598** | **283** | **478** | **35433** | **38585** |
+| 1130 | embedded-figures | 46 | 0 | 0 | 46 | 1 |
+| **total** | **272 batches** | **35644** | **283** | **478** | **35479** | **38586** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2814,4 +2815,11 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | false_premise | 8 | None | None |
 | 3 | wrong_key | 2 | None | None |
 | 4 | two_right_answers | 2 | None | None |
+
+## Batch 1130 — embedded-figures (46 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 46 | None | None |
+| 2 | two_right_answers | 1 | None | None |
 
