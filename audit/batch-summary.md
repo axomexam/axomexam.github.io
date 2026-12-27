@@ -256,7 +256,8 @@ duplicate option, language and layout defects.
 | 1104 | simplification-fractions | 28 | 0 | 0 | 28 | 28 |
 | 1105 | time-speed-distance | 28 | 0 | 0 | 28 | 29 |
 | 1106 | time-work | 28 | 0 | 0 | 28 | 29 |
-| **total** | **248 batches** | **32521** | **276** | **478** | **32356** | **33637** |
+| 1107 | error-detection | 70 | 0 | 0 | 70 | 142 |
+| **total** | **249 batches** | **32591** | **276** | **478** | **32426** | **33779** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2601,4 +2602,12 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_too_short_and_tautology | 28 | None | None |
 | 2 | typo_in_explanation | 1 | None | None |
+
+## Batch 1107 — error-detection (70 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | options_untranslated | 70 | None | None |
+| 2 | explanation_too_short_and_tautology | 70 | None | None |
+| 3 | key_on_accepted_usage | 2 | None | None |
 
