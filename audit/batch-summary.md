@@ -268,7 +268,8 @@ duplicate option, language and layout defects.
 | 1116 | idioms-phrases | 173 | 0 | 0 | 173 | 174 |
 | 1117 | one-word-substitution | 120 | 0 | 0 | 120 | 241 |
 | 1118 | sentence-rearrangement | 65 | 0 | 0 | 65 | 133 |
-| **total** | **260 batches** | **33578** | **277** | **478** | **33413** | **35620** |
+| 1119 | collective-nouns | 122 | 0 | 0 | 122 | 374 |
+| **total** | **261 batches** | **33700** | **277** | **478** | **33535** | **35994** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2707,4 +2708,13 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | explanation_tautology | 65 | None | None |
 | 2 | options_untranslated | 65 | None | None |
 | 3 | second_correct_answer | 3 | None | None |
+
+## Batch 1119 — collective-nouns (122 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_correct_answer | 122 | None | None |
+| 2 | explanation_tautology | 122 | None | None |
+| 3 | options_untranslated | 122 | None | None |
+| 4 | duplicate_option_text | 8 | None | None |
 
