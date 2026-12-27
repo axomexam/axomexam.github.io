@@ -257,7 +257,8 @@ duplicate option, language and layout defects.
 | 1105 | time-speed-distance | 28 | 0 | 0 | 28 | 29 |
 | 1106 | time-work | 28 | 0 | 0 | 28 | 29 |
 | 1107 | error-detection | 70 | 0 | 0 | 70 | 142 |
-| **total** | **249 batches** | **32591** | **276** | **478** | **32426** | **33779** |
+| 1108 | fill-in-the-blanks | 79 | 0 | 0 | 79 | 163 |
+| **total** | **250 batches** | **32670** | **276** | **478** | **32505** | **33942** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2610,4 +2611,12 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | options_untranslated | 70 | None | None |
 | 2 | explanation_too_short_and_tautology | 70 | None | None |
 | 3 | key_on_accepted_usage | 2 | None | None |
+
+## Batch 1108 — fill-in-the-blanks (79 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 79 | None | None |
+| 2 | options_untranslated | 79 | None | None |
+| 3 | second_correct_answer | 5 | None | None |
 
