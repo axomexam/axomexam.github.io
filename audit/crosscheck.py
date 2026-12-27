@@ -92,10 +92,14 @@ def check_file(path):
         # A word-formation row hands out the letters of one long word and asks which shorter word they spell, so the
         # answer is often a run of letters inside the stem. That is the puzzle, not a leak.
         formation = bool(re.search(r'can be formed', s, re.I))
+        # A sentence-improvement row quotes the faulty sentence and asks which fragment repairs it, so the
+        # repaired fragment is by construction a run inside the quoted sentence ("more taller" -> "taller",
+        # "discussed about" -> "discussed"). That is the shape of the question, not a leak.
+        improvement = bool(re.search(r'improve the sentence', s, re.I))
         # A plain substring hit is not a leak: "4 cm" sits inside "24 cm" and "8" inside "18". The match must stand
         # as a whole token, not continue a longer number or word.
         token = re.search(r'(?<![\d\w])' + re.escape(na) + r'(?![\d\w])', ns) if na else None
-        if len(na) > 3 and token and not (selection or comparison or formation):
+        if len(na) > 3 and token and not (selection or comparison or formation or improvement):
             out.append(('A', i, f'answer text is printed in the stem: {a}'))
         # Only a four-digit year in the answer is compared: "500 and 1000 rupee notes" is a correct answer to a stem
         # that mentions 2016, and the digits there are a denomination, not a year.
