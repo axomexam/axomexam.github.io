@@ -263,7 +263,8 @@ duplicate option, language and layout defects.
 | 1111 | parts-of-speech | 160 | 1 | 0 | 160 | 320 |
 | 1112 | prepositions | 65 | 0 | 0 | 65 | 143 |
 | 1113 | subject-verb-agreement | 65 | 0 | 0 | 65 | 134 |
-| **total** | **255 batches** | **33090** | **277** | **478** | **32925** | **34803** |
+| 1114 | tenses-rules | 65 | 0 | 0 | 65 | 139 |
+| **total** | **256 batches** | **33155** | **277** | **478** | **32990** | **34942** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2664,4 +2665,12 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | explanation_too_short | 65 | None | None |
 | 2 | options_untranslated | 65 | None | None |
 | 3 | second_correct_answer | 4 | None | None |
+
+## Batch 1114 — tenses-rules (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 65 | None | None |
+| 2 | options_untranslated | 65 | None | None |
+| 3 | second_correct_answer | 9 | None | None |
 

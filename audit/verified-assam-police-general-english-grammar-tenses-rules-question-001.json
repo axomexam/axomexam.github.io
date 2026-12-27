@@ -1,0 +1,1702 @@
+{
+ "batch": 1114,
+ "file": "data/exams/assam-police/general-english/grammar/tenses-rules/question-001.json",
+ "date": "2026-12-27",
+ "count": 65,
+ "mode": "the time signal is read from the sentence and matched to the form each option offers; a row passes only when exactly one option carries the tense the signal asks for",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Choose the correct option: She ___ to school every day.",
+   "answer": "goes",
+   "rule": "the signal 'every day' in 'She ___ to school every day.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ to school every day."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every day' demands present simple; only 'goes' carries it among the four options"
+  },
+  {
+   "q": 1,
+   "question": "Choose the correct option: He ___ his homework now.",
+   "answer": "is doing",
+   "rule": "the signal 'now' in 'He ___ his homework now.' calls for the present continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ his homework now."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'now' demands present continuous; only 'is doing' carries it among the four options"
+  },
+  {
+   "q": 2,
+   "question": "Choose the correct option: They ___ football when it started raining.",
+   "answer": "were playing",
+   "rule": "the signal 'when' in 'They ___ football when it started raining.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ football when it started raining."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'were playing' carries it among the four options"
+  },
+  {
+   "q": 3,
+   "question": "Choose the correct option: I ___ this movie already.",
+   "answer": "have seen",
+   "rule": "the signal 'already' in 'I ___ this movie already.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ this movie already."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'already' demands present perfect; only 'have seen' carries it among the four options"
+  },
+  {
+   "q": 4,
+   "question": "Choose the correct option: She ___ here since 2015.",
+   "answer": "has lived",
+   "rule": "the signal 'since' in 'She ___ here since 2015.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ here since 2015."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has lived' carries it among the four options"
+  },
+  {
+   "q": 5,
+   "question": "Choose the correct option: We ___ to Delhi next week.",
+   "answer": "will go",
+   "rule": "the signal 'next week' in 'We ___ to Delhi next week.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ to Delhi next week."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'next week' demands future; only 'will go' carries it among the four options"
+  },
+  {
+   "q": 6,
+   "question": "Choose the correct option: The train ___ before we reached the station.",
+   "answer": "had left",
+   "rule": "the signal 'before' in 'The train ___ before we reached the station.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The train ___ before we reached the station."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect; only 'had left' carries it among the four options"
+  },
+  {
+   "q": 7,
+   "question": "Choose the correct option: He ___ his work by 5 p.m. tomorrow.",
+   "answer": "will have finished",
+   "rule": "the signal 'by 5 p.m. tomorrow' in 'He ___ his work by 5 p.m. tomorrow.' calls for the future perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ his work by 5 p.m. tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'by 5 p.m. tomorrow' demands future perfect; only 'will have finished' carries it among the four options"
+  },
+  {
+   "q": 8,
+   "question": "Choose the correct option: Look! The baby ___.",
+   "answer": "is sleeping",
+   "rule": "the signal 'Look!' in 'Look! The baby ___.' calls for the present continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "Look! The baby ___."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'Look!' demands present continuous; only 'is sleeping' carries it among the four options"
+  },
+  {
+   "q": 9,
+   "question": "Choose the correct option: Water ___ at 100 degrees Celsius.",
+   "answer": "boils",
+   "rule": "the signal 'at 100 degrees Celsius' in 'Water ___ at 100 degrees Celsius.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "Water ___ at 100 degrees Celsius."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'at 100 degrees Celsius' demands present simple; only 'boils' carries it among the four options"
+  },
+  {
+   "q": 10,
+   "question": "Choose the correct option: I ___ him last Sunday.",
+   "answer": "met",
+   "rule": "the signal 'last Sunday' in 'I ___ him last Sunday.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ him last Sunday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last Sunday' demands simple past; only 'met' carries it among the four options"
+  },
+  {
+   "q": 11,
+   "question": "Choose the correct option: She ___ in this city for ten years.",
+   "answer": "has been living",
+   "rule": "the signal 'for' in 'She ___ in this city for ten years.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ in this city for ten years."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'for' demands present perfect; only 'has been living' carries it among the four options"
+  },
+  {
+   "q": 12,
+   "question": "Choose the correct option: He ___ TV when I called him.",
+   "answer": "was watching",
+   "rule": "the signal 'when' in 'He ___ TV when I called him.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ TV when I called him."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was watching' carries it among the four options"
+  },
+  {
+   "q": 13,
+   "question": "Choose the correct option: They ___ their homework before the teacher came.",
+   "answer": "had done",
+   "rule": "the signal 'before' in 'They ___ their homework before the teacher came.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ their homework before the teacher came."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect; only 'had done' carries it among the four options"
+  },
+  {
+   "q": 14,
+   "question": "Choose the correct option: I ___ you at the station tomorrow.",
+   "answer": "will meet",
+   "rule": "the signal 'tomorrow' in 'I ___ you at the station tomorrow.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ you at the station tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'tomorrow' demands future; only 'will meet' carries it among the four options"
+  },
+  {
+   "q": 15,
+   "question": "Choose the correct option: She has never ___ to London.",
+   "answer": "been",
+   "rule": "the signal 'has never' in 'She has never ___ to London.' calls for the past participle",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She has never ___ to London."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'has never' demands past participle; only 'been' carries it among the four options"
+  },
+  {
+   "q": 16,
+   "question": "Choose the correct option: By the time we arrived, the film ___.",
+   "answer": "had started",
+   "rule": "the signal 'the time phrase' in 'By the time we arrived, the film ___.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "By the time we arrived, the film ___."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands past perfect; only 'had started' carries it among the four options"
+  },
+  {
+   "q": 17,
+   "question": "Choose the correct option: He ___ for two hours when we met him.",
+   "answer": "had been walking",
+   "rule": "the signal 'for two hours when' in 'He ___ for two hours when we met him.' calls for the past perfect continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ for two hours when we met him."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'for two hours when' demands past perfect continuous; only 'had been walking' carries it among the four options"
+  },
+  {
+   "q": 18,
+   "question": "Choose the correct option: The sun ___ in the east.",
+   "answer": "rises",
+   "rule": "the signal 'in the east' in 'The sun ___ in the east.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The sun ___ in the east."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'in the east' demands present simple; only 'rises' carries it among the four options"
+  },
+  {
+   "q": 19,
+   "question": "Choose the correct option: I ___ my keys. I cannot find them.",
+   "answer": "have lost",
+   "rule": "the signal 'cannot find' in 'I ___ my keys. I cannot find them.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ my keys. I cannot find them."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'cannot find' demands present perfect; only 'have lost' carries it among the four options"
+  },
+  {
+   "q": 20,
+   "question": "Choose the correct option: She ___ dinner when the guests arrived.",
+   "answer": "was cooking",
+   "rule": "the signal 'when' in 'She ___ dinner when the guests arrived.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ dinner when the guests arrived."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was cooking' carries it among the four options"
+  },
+  {
+   "q": 21,
+   "question": "Choose the correct option: They ___ in Guwahati since last year.",
+   "answer": "have been staying",
+   "rule": "the signal 'since' in 'They ___ in Guwahati since last year.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ in Guwahati since last year."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'have been staying' carries it among the four options"
+  },
+  {
+   "q": 22,
+   "question": "Choose the correct option: He usually ___ up at six.",
+   "answer": "gets",
+   "rule": "the signal 'usually' in 'He usually ___ up at six.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He usually ___ up at six."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'usually' demands present simple; only 'gets' carries it among the four options"
+  },
+  {
+   "q": 23,
+   "question": "Choose the correct option: We ___ the project by next month.",
+   "answer": "will have completed",
+   "rule": "the signal 'by next month' in 'We ___ the project by next month.' calls for the future perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ the project by next month."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'by next month' demands future perfect; only 'will have completed' carries it among the four options"
+  },
+  {
+   "q": 24,
+   "question": "Choose the correct option: I ___ to the market yesterday.",
+   "answer": "went",
+   "rule": "the signal 'yesterday' in 'I ___ to the market yesterday.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ to the market yesterday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'yesterday' demands simple past; only 'went' carries it among the four options"
+  },
+  {
+   "q": 25,
+   "question": "Choose the correct option: The children ___ in the garden now.",
+   "answer": "are playing",
+   "rule": "the signal 'now' in 'The children ___ in the garden now.' calls for the present continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The children ___ in the garden now."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'now' demands present continuous; only 'are playing' carries it among the four options"
+  },
+  {
+   "q": 26,
+   "question": "Choose the correct option: She ___ her homework before dinner every day.",
+   "answer": "does",
+   "rule": "the signal 'every day' in 'She ___ her homework before dinner every day.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ her homework before dinner every day."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every day' demands present simple; only 'does' carries it among the four options"
+  },
+  {
+   "q": 27,
+   "question": "Choose the correct option: He ___ here for a week.",
+   "answer": "has been",
+   "rule": "the signal 'for' in 'He ___ here for a week.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ here for a week."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'for' demands present perfect; only 'has been' carries it among the four options"
+  },
+  {
+   "q": 28,
+   "question": "Choose the correct option: I ___ never seen such a beautiful sight.",
+   "answer": "have",
+   "rule": "the signal 'never seen' in 'I ___ never seen such a beautiful sight.' calls for the auxiliary have",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ never seen such a beautiful sight."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'never seen' demands auxiliary have; only 'have' carries it among the four options"
+  },
+  {
+   "q": 29,
+   "question": "Choose the correct option: It ___ raining since morning.",
+   "answer": "has been",
+   "rule": "the signal 'since' in 'It ___ raining since morning.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "It ___ raining since morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has been' carries it among the four options"
+  },
+  {
+   "q": 30,
+   "question": "Choose the correct option: She ___ to music when I entered.",
+   "answer": "was listening",
+   "rule": "the signal 'when' in 'She ___ to music when I entered.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ to music when I entered."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was listening' carries it among the four options"
+  },
+  {
+   "q": 31,
+   "question": "Choose the correct option: They ___ the match yesterday.",
+   "answer": "won",
+   "rule": "the signal 'yesterday' in 'They ___ the match yesterday.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ the match yesterday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'yesterday' demands simple past; only 'won' carries it among the four options"
+  },
+  {
+   "q": 32,
+   "question": "Choose the correct option: He ___ his lesson before the bell rang.",
+   "answer": "had learnt",
+   "rule": "the signal 'before' in 'He ___ his lesson before the bell rang.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ his lesson before the bell rang."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect; only 'had learnt' carries it among the four options"
+  },
+  {
+   "q": 33,
+   "question": "Choose the correct option: We ___ each other since childhood.",
+   "answer": "have known",
+   "rule": "the signal 'since' in 'We ___ each other since childhood.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ each other since childhood."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'have known' carries it among the four options"
+  },
+  {
+   "q": 34,
+   "question": "Choose the correct option: The bus ___ at 7 a.m. every morning.",
+   "answer": "leaves",
+   "rule": "the signal 'every morning' in 'The bus ___ at 7 a.m. every morning.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The bus ___ at 7 a.m. every morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every morning' demands present simple; only 'leaves' carries it among the four options"
+  },
+  {
+   "q": 35,
+   "question": "Choose the correct option: I ___ that book last month.",
+   "answer": "read",
+   "rule": "the signal 'last month' in 'I ___ that book last month.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ that book last month."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last month' demands simple past; only 'read' carries it among the four options"
+  },
+  {
+   "q": 36,
+   "question": "Choose the correct option: She ___ in the kitchen when the phone rang.",
+   "answer": "was cooking",
+   "rule": "the signal 'when' in 'She ___ in the kitchen when the phone rang.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ in the kitchen when the phone rang."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was cooking' carries it among the four options"
+  },
+  {
+   "q": 37,
+   "question": "Choose the correct option: He ___ for the exam since Monday.",
+   "answer": "has been preparing",
+   "rule": "the signal 'since' in 'He ___ for the exam since Monday.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ for the exam since Monday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has been preparing' carries it among the four options"
+  },
+  {
+   "q": 38,
+   "question": "Choose the correct option: By next year, I ___ this course.",
+   "answer": "will have completed",
+   "rule": "the signal 'the time phrase' in 'By next year, I ___ this course.' calls for the future perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "By next year, I ___ this course."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands future perfect; only 'will have completed' carries it among the four options"
+  },
+  {
+   "q": 39,
+   "question": "Choose the correct option: They ___ to the cinema last night.",
+   "answer": "went",
+   "rule": "the signal 'last night' in 'They ___ to the cinema last night.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ to the cinema last night."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last night' demands simple past; only 'went' carries it among the four options"
+  },
+  {
+   "q": 40,
+   "question": "Choose the correct option: Look at the clouds; it ___ rain.",
+   "answer": "is going to",
+   "rule": "the signal 'the time phrase' in 'Look at the clouds; it ___ rain.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "Look at the clouds; it ___ rain."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands future; only 'is going to' carries it among the four options"
+  },
+  {
+   "q": 41,
+   "question": "Choose the correct option: She ___ her keys already.",
+   "answer": "has found",
+   "rule": "the signal 'already' in 'She ___ her keys already.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ her keys already."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'already' demands present perfect; only 'has found' carries it among the four options"
+  },
+  {
+   "q": 42,
+   "question": "Choose the correct option: I ___ him since we parted.",
+   "answer": "have not seen",
+   "rule": "the signal 'since' in 'I ___ him since we parted.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ him since we parted."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'have not seen' carries it among the four options"
+  },
+  {
+   "q": 43,
+   "question": "Choose the correct option: He said that he ___ busy.",
+   "answer": "was",
+   "rule": "the signal 'said that' in 'He said that he ___ busy.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He said that he ___ busy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'said that' demands simple past; only 'was' carries it among the four options"
+  },
+  {
+   "q": 44,
+   "question": "Choose the correct option: The train ___ at the station by now.",
+   "answer": "has arrived",
+   "rule": "the signal 'by now' in 'The train ___ at the station by now.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The train ___ at the station by now."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'by now' demands present perfect; only 'has arrived' carries it among the four options"
+  },
+  {
+   "q": 45,
+   "question": "Choose the correct option: While she ___, the doorbell rang.",
+   "answer": "was sleeping",
+   "rule": "the signal 'the time phrase' in 'While she ___, the doorbell rang.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "While she ___, the doorbell rang."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands past continuous; only 'was sleeping' carries it among the four options"
+  },
+  {
+   "q": 46,
+   "question": "Choose the correct option: We ___ here for three years by next December.",
+   "answer": "shall have been living",
+   "rule": "the signal 'by next December' in 'We ___ here for three years by next December.' calls for the future perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ here for three years by next December."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'by next December' demands future perfect; only 'shall have been living' carries it among the four options"
+  },
+  {
+   "q": 47,
+   "question": "Choose the correct option: I ___ my dinner already.",
+   "answer": "have had",
+   "rule": "the signal 'already' in 'I ___ my dinner already.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ my dinner already."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'already' demands present perfect; only 'have had' carries it among the four options"
+  },
+  {
+   "q": 48,
+   "question": "Choose the correct option: I ___ tea every morning.",
+   "answer": "drink",
+   "rule": "the signal 'every morning' in 'I ___ tea every morning.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ tea every morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every morning' demands present simple; only 'drink' carries it among the four options"
+  },
+  {
+   "q": 49,
+   "question": "Choose the correct option: She ___ the truth at that time.",
+   "answer": "did not know",
+   "rule": "the signal 'at that time' in 'She ___ the truth at that time.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ the truth at that time."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'at that time' demands simple past; only 'did not know' carries it among the four options"
+  },
+  {
+   "q": 50,
+   "question": "Choose the correct option: They ___ for London tomorrow.",
+   "answer": "are leaving",
+   "rule": "the signal 'tomorrow' in 'They ___ for London tomorrow.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ for London tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'tomorrow' demands future; only 'are leaving' carries it among the four options"
+  },
+  {
+   "q": 51,
+   "question": "Choose the correct option: The phone ___ three times this morning.",
+   "answer": "has rung",
+   "rule": "the signal 'this morning' in 'The phone ___ three times this morning.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The phone ___ three times this morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'this morning' demands present perfect; only 'has rung' carries it among the four options"
+  },
+  {
+   "q": 52,
+   "question": "Choose the correct option: She ___ for the job last week.",
+   "answer": "applied",
+   "rule": "the signal 'last week' in 'She ___ for the job last week.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ for the job last week."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last week' demands simple past; only 'applied' carries it among the four options"
+  },
+  {
+   "q": 53,
+   "question": "Choose the correct option: By the time he came, we ___ dinner.",
+   "answer": "had finished",
+   "rule": "the signal 'the time phrase' in 'By the time he came, we ___ dinner.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "By the time he came, we ___ dinner."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands past perfect; only 'had finished' carries it among the four options"
+  },
+  {
+   "q": 54,
+   "question": "Choose the correct option: He ___ to me since last Friday.",
+   "answer": "has not spoken",
+   "rule": "the signal 'since' in 'He ___ to me since last Friday.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ to me since last Friday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has not spoken' carries it among the four options"
+  },
+  {
+   "q": 55,
+   "question": "Choose the correct option: He ___ in this office for five years.",
+   "answer": "has been working",
+   "rule": "the signal 'for' in 'He ___ in this office for five years.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ in this office for five years."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'for' demands present perfect; only 'has been working' carries it among the four options"
+  },
+  {
+   "q": 56,
+   "question": "Choose the correct option: She ___ the letter before he called.",
+   "answer": "had written",
+   "rule": "the signal 'before' in 'She ___ the letter before he called.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ the letter before he called."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect; only 'had written' carries it among the four options"
+  },
+  {
+   "q": 57,
+   "question": "Choose the correct option: They ___ to the party next Sunday.",
+   "answer": "will come",
+   "rule": "the signal 'next Sunday' in 'They ___ to the party next Sunday.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ to the party next Sunday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'next Sunday' demands future; only 'will come' carries it among the four options"
+  },
+  {
+   "q": 58,
+   "question": "Choose the correct option: The old man ___ every evening.",
+   "answer": "walks",
+   "rule": "the signal 'every evening' in 'The old man ___ every evening.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The old man ___ every evening."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every evening' demands present simple; only 'walks' carries it among the four options"
+  },
+  {
+   "q": 59,
+   "question": "Choose the correct option: I ___ a strange noise last night.",
+   "answer": "heard",
+   "rule": "the signal 'last night' in 'I ___ a strange noise last night.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ a strange noise last night."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last night' demands simple past; only 'heard' carries it among the four options"
+  },
+  {
+   "q": 60,
+   "question": "Choose the correct option: She ___ here since 2010.",
+   "answer": "has been teaching",
+   "rule": "the signal 'since' in 'She ___ here since 2010.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ here since 2010."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has been teaching' carries it among the four options"
+  },
+  {
+   "q": 61,
+   "question": "Choose the correct option: We ___ the results tomorrow.",
+   "answer": "shall know",
+   "rule": "the signal 'tomorrow' in 'We ___ the results tomorrow.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ the results tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'tomorrow' demands future; only 'shall know' carries it among the four options"
+  },
+  {
+   "q": 62,
+   "question": "Choose the correct option: He ___ for an hour before he fell asleep.",
+   "answer": "had been reading",
+   "rule": "the signal 'before' in 'He ___ for an hour before he fell asleep.' calls for the past perfect continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ for an hour before he fell asleep."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect continuous; only 'had been reading' carries it among the four options"
+  },
+  {
+   "q": 63,
+   "question": "Choose the correct option: It ___ heavily when we left home.",
+   "answer": "was raining",
+   "rule": "the signal 'when' in 'It ___ heavily when we left home.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "It ___ heavily when we left home."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was raining' carries it among the four options"
+  },
+  {
+   "q": 64,
+   "question": "Choose the correct option: She ___ never been to a foreign country.",
+   "answer": "has",
+   "rule": "the signal 'never been' in 'She ___ never been to a foreign country.' calls for the auxiliary has",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ never been to a foreign country."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'never been' demands auxiliary has; only 'has' carries it among the four options"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Choose the correct option: She ___ to school every day.",
+   "answer": "goes",
+   "rule": "the signal 'every day' in 'She ___ to school every day.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ to school every day."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every day' demands present simple; only 'goes' carries it among the four options"
+  },
+  {
+   "q": 1,
+   "question": "Choose the correct option: He ___ his homework now.",
+   "answer": "is doing",
+   "rule": "the signal 'now' in 'He ___ his homework now.' calls for the present continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ his homework now."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'now' demands present continuous; only 'is doing' carries it among the four options"
+  },
+  {
+   "q": 2,
+   "question": "Choose the correct option: They ___ football when it started raining.",
+   "answer": "were playing",
+   "rule": "the signal 'when' in 'They ___ football when it started raining.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ football when it started raining."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'were playing' carries it among the four options"
+  },
+  {
+   "q": 3,
+   "question": "Choose the correct option: I ___ this movie already.",
+   "answer": "have seen",
+   "rule": "the signal 'already' in 'I ___ this movie already.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ this movie already."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'already' demands present perfect; only 'have seen' carries it among the four options"
+  },
+  {
+   "q": 4,
+   "question": "Choose the correct option: She ___ here since 2015.",
+   "answer": "has lived",
+   "rule": "the signal 'since' in 'She ___ here since 2015.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ here since 2015."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has lived' carries it among the four options"
+  },
+  {
+   "q": 5,
+   "question": "Choose the correct option: We ___ to Delhi next week.",
+   "answer": "will go",
+   "rule": "the signal 'next week' in 'We ___ to Delhi next week.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ to Delhi next week."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'next week' demands future; only 'will go' carries it among the four options"
+  },
+  {
+   "q": 6,
+   "question": "Choose the correct option: The train ___ before we reached the station.",
+   "answer": "had left",
+   "rule": "the signal 'before' in 'The train ___ before we reached the station.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The train ___ before we reached the station."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect; only 'had left' carries it among the four options"
+  },
+  {
+   "q": 7,
+   "question": "Choose the correct option: He ___ his work by 5 p.m. tomorrow.",
+   "answer": "will have finished",
+   "rule": "the signal 'by 5 p.m. tomorrow' in 'He ___ his work by 5 p.m. tomorrow.' calls for the future perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ his work by 5 p.m. tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'by 5 p.m. tomorrow' demands future perfect; only 'will have finished' carries it among the four options"
+  },
+  {
+   "q": 8,
+   "question": "Choose the correct option: Look! The baby ___.",
+   "answer": "is sleeping",
+   "rule": "the signal 'Look!' in 'Look! The baby ___.' calls for the present continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "Look! The baby ___."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'Look!' demands present continuous; only 'is sleeping' carries it among the four options"
+  },
+  {
+   "q": 9,
+   "question": "Choose the correct option: Water ___ at 100 degrees Celsius.",
+   "answer": "boils",
+   "rule": "the signal 'at 100 degrees Celsius' in 'Water ___ at 100 degrees Celsius.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "Water ___ at 100 degrees Celsius."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'at 100 degrees Celsius' demands present simple; only 'boils' carries it among the four options"
+  },
+  {
+   "q": 10,
+   "question": "Choose the correct option: I ___ him last Sunday.",
+   "answer": "met",
+   "rule": "the signal 'last Sunday' in 'I ___ him last Sunday.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ him last Sunday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last Sunday' demands simple past; only 'met' carries it among the four options"
+  },
+  {
+   "q": 11,
+   "question": "Choose the correct option: She ___ in this city for ten years.",
+   "answer": "has been living",
+   "rule": "the signal 'for' in 'She ___ in this city for ten years.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ in this city for ten years."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'for' demands present perfect; only 'has been living' carries it among the four options"
+  },
+  {
+   "q": 12,
+   "question": "Choose the correct option: He ___ TV when I called him.",
+   "answer": "was watching",
+   "rule": "the signal 'when' in 'He ___ TV when I called him.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ TV when I called him."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was watching' carries it among the four options"
+  },
+  {
+   "q": 13,
+   "question": "Choose the correct option: They ___ their homework before the teacher came.",
+   "answer": "had done",
+   "rule": "the signal 'before' in 'They ___ their homework before the teacher came.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ their homework before the teacher came."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect; only 'had done' carries it among the four options"
+  },
+  {
+   "q": 14,
+   "question": "Choose the correct option: I ___ you at the station tomorrow.",
+   "answer": "will meet",
+   "rule": "the signal 'tomorrow' in 'I ___ you at the station tomorrow.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ you at the station tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'tomorrow' demands future; only 'will meet' carries it among the four options"
+  },
+  {
+   "q": 15,
+   "question": "Choose the correct option: She has never ___ to London.",
+   "answer": "been",
+   "rule": "the signal 'has never' in 'She has never ___ to London.' calls for the past participle",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She has never ___ to London."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'has never' demands past participle; only 'been' carries it among the four options"
+  },
+  {
+   "q": 16,
+   "question": "Choose the correct option: By the time we arrived, the film ___.",
+   "answer": "had started",
+   "rule": "the signal 'the time phrase' in 'By the time we arrived, the film ___.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "By the time we arrived, the film ___."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands past perfect; only 'had started' carries it among the four options"
+  },
+  {
+   "q": 17,
+   "question": "Choose the correct option: He ___ for two hours when we met him.",
+   "answer": "had been walking",
+   "rule": "the signal 'for two hours when' in 'He ___ for two hours when we met him.' calls for the past perfect continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ for two hours when we met him."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'for two hours when' demands past perfect continuous; only 'had been walking' carries it among the four options"
+  },
+  {
+   "q": 18,
+   "question": "Choose the correct option: The sun ___ in the east.",
+   "answer": "rises",
+   "rule": "the signal 'in the east' in 'The sun ___ in the east.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The sun ___ in the east."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'in the east' demands present simple; only 'rises' carries it among the four options"
+  },
+  {
+   "q": 19,
+   "question": "Choose the correct option: I ___ my keys. I cannot find them.",
+   "answer": "have lost",
+   "rule": "the signal 'cannot find' in 'I ___ my keys. I cannot find them.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ my keys. I cannot find them."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'cannot find' demands present perfect; only 'have lost' carries it among the four options"
+  },
+  {
+   "q": 20,
+   "question": "Choose the correct option: She ___ dinner when the guests arrived.",
+   "answer": "was cooking",
+   "rule": "the signal 'when' in 'She ___ dinner when the guests arrived.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ dinner when the guests arrived."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was cooking' carries it among the four options"
+  },
+  {
+   "q": 21,
+   "question": "Choose the correct option: They ___ in Guwahati since last year.",
+   "answer": "have been staying",
+   "rule": "the signal 'since' in 'They ___ in Guwahati since last year.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ in Guwahati since last year."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'have been staying' carries it among the four options"
+  },
+  {
+   "q": 22,
+   "question": "Choose the correct option: He usually ___ up at six.",
+   "answer": "gets",
+   "rule": "the signal 'usually' in 'He usually ___ up at six.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He usually ___ up at six."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'usually' demands present simple; only 'gets' carries it among the four options"
+  },
+  {
+   "q": 23,
+   "question": "Choose the correct option: We ___ the project by next month.",
+   "answer": "will have completed",
+   "rule": "the signal 'by next month' in 'We ___ the project by next month.' calls for the future perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ the project by next month."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'by next month' demands future perfect; only 'will have completed' carries it among the four options"
+  },
+  {
+   "q": 24,
+   "question": "Choose the correct option: I ___ to the market yesterday.",
+   "answer": "went",
+   "rule": "the signal 'yesterday' in 'I ___ to the market yesterday.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ to the market yesterday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'yesterday' demands simple past; only 'went' carries it among the four options"
+  },
+  {
+   "q": 25,
+   "question": "Choose the correct option: The children ___ in the garden now.",
+   "answer": "are playing",
+   "rule": "the signal 'now' in 'The children ___ in the garden now.' calls for the present continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The children ___ in the garden now."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'now' demands present continuous; only 'are playing' carries it among the four options"
+  },
+  {
+   "q": 26,
+   "question": "Choose the correct option: She ___ her homework before dinner every day.",
+   "answer": "does",
+   "rule": "the signal 'every day' in 'She ___ her homework before dinner every day.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ her homework before dinner every day."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every day' demands present simple; only 'does' carries it among the four options"
+  },
+  {
+   "q": 27,
+   "question": "Choose the correct option: He ___ here for a week.",
+   "answer": "has been",
+   "rule": "the signal 'for' in 'He ___ here for a week.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ here for a week."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'for' demands present perfect; only 'has been' carries it among the four options"
+  },
+  {
+   "q": 28,
+   "question": "Choose the correct option: I ___ never seen such a beautiful sight.",
+   "answer": "have",
+   "rule": "the signal 'never seen' in 'I ___ never seen such a beautiful sight.' calls for the auxiliary have",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ never seen such a beautiful sight."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'never seen' demands auxiliary have; only 'have' carries it among the four options"
+  },
+  {
+   "q": 29,
+   "question": "Choose the correct option: It ___ raining since morning.",
+   "answer": "has been",
+   "rule": "the signal 'since' in 'It ___ raining since morning.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "It ___ raining since morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has been' carries it among the four options"
+  },
+  {
+   "q": 30,
+   "question": "Choose the correct option: She ___ to music when I entered.",
+   "answer": "was listening",
+   "rule": "the signal 'when' in 'She ___ to music when I entered.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ to music when I entered."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was listening' carries it among the four options"
+  },
+  {
+   "q": 31,
+   "question": "Choose the correct option: They ___ the match yesterday.",
+   "answer": "won",
+   "rule": "the signal 'yesterday' in 'They ___ the match yesterday.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ the match yesterday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'yesterday' demands simple past; only 'won' carries it among the four options"
+  },
+  {
+   "q": 32,
+   "question": "Choose the correct option: He ___ his lesson before the bell rang.",
+   "answer": "had learnt",
+   "rule": "the signal 'before' in 'He ___ his lesson before the bell rang.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ his lesson before the bell rang."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect; only 'had learnt' carries it among the four options"
+  },
+  {
+   "q": 33,
+   "question": "Choose the correct option: We ___ each other since childhood.",
+   "answer": "have known",
+   "rule": "the signal 'since' in 'We ___ each other since childhood.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ each other since childhood."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'have known' carries it among the four options"
+  },
+  {
+   "q": 34,
+   "question": "Choose the correct option: The bus ___ at 7 a.m. every morning.",
+   "answer": "leaves",
+   "rule": "the signal 'every morning' in 'The bus ___ at 7 a.m. every morning.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The bus ___ at 7 a.m. every morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every morning' demands present simple; only 'leaves' carries it among the four options"
+  },
+  {
+   "q": 35,
+   "question": "Choose the correct option: I ___ that book last month.",
+   "answer": "read",
+   "rule": "the signal 'last month' in 'I ___ that book last month.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ that book last month."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last month' demands simple past; only 'read' carries it among the four options"
+  },
+  {
+   "q": 36,
+   "question": "Choose the correct option: She ___ in the kitchen when the phone rang.",
+   "answer": "was cooking",
+   "rule": "the signal 'when' in 'She ___ in the kitchen when the phone rang.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ in the kitchen when the phone rang."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was cooking' carries it among the four options"
+  },
+  {
+   "q": 37,
+   "question": "Choose the correct option: He ___ for the exam since Monday.",
+   "answer": "has been preparing",
+   "rule": "the signal 'since' in 'He ___ for the exam since Monday.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ for the exam since Monday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has been preparing' carries it among the four options"
+  },
+  {
+   "q": 38,
+   "question": "Choose the correct option: By next year, I ___ this course.",
+   "answer": "will have completed",
+   "rule": "the signal 'the time phrase' in 'By next year, I ___ this course.' calls for the future perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "By next year, I ___ this course."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands future perfect; only 'will have completed' carries it among the four options"
+  },
+  {
+   "q": 39,
+   "question": "Choose the correct option: They ___ to the cinema last night.",
+   "answer": "went",
+   "rule": "the signal 'last night' in 'They ___ to the cinema last night.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ to the cinema last night."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last night' demands simple past; only 'went' carries it among the four options"
+  },
+  {
+   "q": 40,
+   "question": "Choose the correct option: Look at the clouds; it ___ rain.",
+   "answer": "is going to",
+   "rule": "the signal 'the time phrase' in 'Look at the clouds; it ___ rain.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "Look at the clouds; it ___ rain."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands future; only 'is going to' carries it among the four options"
+  },
+  {
+   "q": 41,
+   "question": "Choose the correct option: She ___ her keys already.",
+   "answer": "has found",
+   "rule": "the signal 'already' in 'She ___ her keys already.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ her keys already."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'already' demands present perfect; only 'has found' carries it among the four options"
+  },
+  {
+   "q": 42,
+   "question": "Choose the correct option: I ___ him since we parted.",
+   "answer": "have not seen",
+   "rule": "the signal 'since' in 'I ___ him since we parted.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ him since we parted."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'have not seen' carries it among the four options"
+  },
+  {
+   "q": 43,
+   "question": "Choose the correct option: He said that he ___ busy.",
+   "answer": "was",
+   "rule": "the signal 'said that' in 'He said that he ___ busy.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He said that he ___ busy."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'said that' demands simple past; only 'was' carries it among the four options"
+  },
+  {
+   "q": 44,
+   "question": "Choose the correct option: The train ___ at the station by now.",
+   "answer": "has arrived",
+   "rule": "the signal 'by now' in 'The train ___ at the station by now.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The train ___ at the station by now."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'by now' demands present perfect; only 'has arrived' carries it among the four options"
+  },
+  {
+   "q": 45,
+   "question": "Choose the correct option: While she ___, the doorbell rang.",
+   "answer": "was sleeping",
+   "rule": "the signal 'the time phrase' in 'While she ___, the doorbell rang.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "While she ___, the doorbell rang."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands past continuous; only 'was sleeping' carries it among the four options"
+  },
+  {
+   "q": 46,
+   "question": "Choose the correct option: We ___ here for three years by next December.",
+   "answer": "shall have been living",
+   "rule": "the signal 'by next December' in 'We ___ here for three years by next December.' calls for the future perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ here for three years by next December."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'by next December' demands future perfect; only 'shall have been living' carries it among the four options"
+  },
+  {
+   "q": 47,
+   "question": "Choose the correct option: I ___ my dinner already.",
+   "answer": "have had",
+   "rule": "the signal 'already' in 'I ___ my dinner already.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ my dinner already."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'already' demands present perfect; only 'have had' carries it among the four options"
+  },
+  {
+   "q": 48,
+   "question": "Choose the correct option: I ___ tea every morning.",
+   "answer": "drink",
+   "rule": "the signal 'every morning' in 'I ___ tea every morning.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ tea every morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every morning' demands present simple; only 'drink' carries it among the four options"
+  },
+  {
+   "q": 49,
+   "question": "Choose the correct option: She ___ the truth at that time.",
+   "answer": "did not know",
+   "rule": "the signal 'at that time' in 'She ___ the truth at that time.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ the truth at that time."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'at that time' demands simple past; only 'did not know' carries it among the four options"
+  },
+  {
+   "q": 50,
+   "question": "Choose the correct option: They ___ for London tomorrow.",
+   "answer": "are leaving",
+   "rule": "the signal 'tomorrow' in 'They ___ for London tomorrow.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ for London tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'tomorrow' demands future; only 'are leaving' carries it among the four options"
+  },
+  {
+   "q": 51,
+   "question": "Choose the correct option: The phone ___ three times this morning.",
+   "answer": "has rung",
+   "rule": "the signal 'this morning' in 'The phone ___ three times this morning.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The phone ___ three times this morning."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'this morning' demands present perfect; only 'has rung' carries it among the four options"
+  },
+  {
+   "q": 52,
+   "question": "Choose the correct option: She ___ for the job last week.",
+   "answer": "applied",
+   "rule": "the signal 'last week' in 'She ___ for the job last week.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ for the job last week."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last week' demands simple past; only 'applied' carries it among the four options"
+  },
+  {
+   "q": 53,
+   "question": "Choose the correct option: By the time he came, we ___ dinner.",
+   "answer": "had finished",
+   "rule": "the signal 'the time phrase' in 'By the time he came, we ___ dinner.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "By the time he came, we ___ dinner."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'the time phrase' demands past perfect; only 'had finished' carries it among the four options"
+  },
+  {
+   "q": 54,
+   "question": "Choose the correct option: He ___ to me since last Friday.",
+   "answer": "has not spoken",
+   "rule": "the signal 'since' in 'He ___ to me since last Friday.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ to me since last Friday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has not spoken' carries it among the four options"
+  },
+  {
+   "q": 55,
+   "question": "Choose the correct option: He ___ in this office for five years.",
+   "answer": "has been working",
+   "rule": "the signal 'for' in 'He ___ in this office for five years.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ in this office for five years."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'for' demands present perfect; only 'has been working' carries it among the four options"
+  },
+  {
+   "q": 56,
+   "question": "Choose the correct option: She ___ the letter before he called.",
+   "answer": "had written",
+   "rule": "the signal 'before' in 'She ___ the letter before he called.' calls for the past perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ the letter before he called."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect; only 'had written' carries it among the four options"
+  },
+  {
+   "q": 57,
+   "question": "Choose the correct option: They ___ to the party next Sunday.",
+   "answer": "will come",
+   "rule": "the signal 'next Sunday' in 'They ___ to the party next Sunday.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "They ___ to the party next Sunday."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'next Sunday' demands future; only 'will come' carries it among the four options"
+  },
+  {
+   "q": 58,
+   "question": "Choose the correct option: The old man ___ every evening.",
+   "answer": "walks",
+   "rule": "the signal 'every evening' in 'The old man ___ every evening.' calls for the present simple",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "The old man ___ every evening."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'every evening' demands present simple; only 'walks' carries it among the four options"
+  },
+  {
+   "q": 59,
+   "question": "Choose the correct option: I ___ a strange noise last night.",
+   "answer": "heard",
+   "rule": "the signal 'last night' in 'I ___ a strange noise last night.' calls for the simple past",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "I ___ a strange noise last night."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'last night' demands simple past; only 'heard' carries it among the four options"
+  },
+  {
+   "q": 60,
+   "question": "Choose the correct option: She ___ here since 2010.",
+   "answer": "has been teaching",
+   "rule": "the signal 'since' in 'She ___ here since 2010.' calls for the present perfect",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ here since 2010."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'since' demands present perfect; only 'has been teaching' carries it among the four options"
+  },
+  {
+   "q": 61,
+   "question": "Choose the correct option: We ___ the results tomorrow.",
+   "answer": "shall know",
+   "rule": "the signal 'tomorrow' in 'We ___ the results tomorrow.' calls for the future",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "We ___ the results tomorrow."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'tomorrow' demands future; only 'shall know' carries it among the four options"
+  },
+  {
+   "q": 62,
+   "question": "Choose the correct option: He ___ for an hour before he fell asleep.",
+   "answer": "had been reading",
+   "rule": "the signal 'before' in 'He ___ for an hour before he fell asleep.' calls for the past perfect continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "He ___ for an hour before he fell asleep."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'before' demands past perfect continuous; only 'had been reading' carries it among the four options"
+  },
+  {
+   "q": 63,
+   "question": "Choose the correct option: It ___ heavily when we left home.",
+   "answer": "was raining",
+   "rule": "the signal 'when' in 'It ___ heavily when we left home.' calls for the past continuous",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "It ___ heavily when we left home."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'when' demands past continuous; only 'was raining' carries it among the four options"
+  },
+  {
+   "q": 64,
+   "question": "Choose the correct option: She ___ never been to a foreign country.",
+   "answer": "has",
+   "rule": "the signal 'never been' in 'She ___ never been to a foreign country.' calls for the auxiliary has",
+   "source": {
+    "title": "rule check: audit/verify1114.py (time signal)",
+    "url": "",
+    "quote": "She ___ never been to a foreign country."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "signal 'never been' demands auxiliary has; only 'has' carries it among the four options"
+  }
+ ]
+}
