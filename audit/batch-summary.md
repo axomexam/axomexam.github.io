@@ -251,7 +251,8 @@ duplicate option, language and layout defects.
 | 1099 | lcm-hcf | 28 | 0 | 0 | 28 | 28 |
 | 1100 | number-system | 26 | 0 | 0 | 26 | 26 |
 | 1101 | profit-loss | 28 | 0 | 0 | 28 | 29 |
-| **total** | **243 batches** | **32381** | **276** | **478** | **32216** | **33491** |
+| 1102 | ratio-proportion | 28 | 0 | 0 | 28 | 32 |
+| **total** | **244 batches** | **32409** | **276** | **478** | **32244** | **33523** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2563,4 +2564,11 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | explanation_too_short_and_tautology | 28 | None | None |
 | 2 | typo_in_explanation | 1 | None | None |
+
+## Batch 1102 — ratio-proportion (28 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short_and_tautology | 28 | None | None |
+| 2 | broken_variable_in_stem | 4 | None | None |
 
