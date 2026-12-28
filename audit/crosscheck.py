@@ -101,10 +101,16 @@ def check_file(path):
         # by construction. That is the task, not a leak.
         ordering = bool(re.search(r'arrange the sentences in the correct order|which sentence comes|'
                                   r'immediately after this sentence|which pair of sentences', s, re.I))
+        # A comprehension row prints the passage it asks about, so its title, its summary and its "which sentence is
+        # true" answer are phrases of the stem by construction. That is the task, not a leak.
+        comprehension = ('passage' in s.lower()
+                         and bool(re.search(r'which title|main idea|best summaris|mainly concerned|true according to|'
+                                            r"author's purpose|tone of the passage", s, re.I)))
         # A plain substring hit is not a leak: "4 cm" sits inside "24 cm" and "8" inside "18". The match must stand
         # as a whole token, not continue a longer number or word.
         token = re.search(r'(?<![\d\w])' + re.escape(na) + r'(?![\d\w])', ns) if na else None
-        if len(na) > 3 and token and not (selection or comparison or formation or improvement or ordering):
+        if len(na) > 3 and token and not (selection or comparison or formation or improvement or ordering
+                                     or comprehension):
             out.append(('A', i, f'answer text is printed in the stem: {a}'))
         # Only a four-digit year in the answer is compared: "500 and 1000 rupee notes" is a correct answer to a stem
         # that mentions 2016, and the digits there are a denomination, not a year.
