@@ -1,0 +1,112 @@
+{
+ "batch": 1163,
+ "file": "data/exams/dhs-dme-technical/general-english/grammar/general-grammar/question-001.json",
+ "date": "2026-12-27",
+ "questions": 195,
+ "explanation_rewrites": 195,
+ "subject": "mixed grammar: 29 articles, 16 adjective + preposition, 18 tenses, 14 agreement, 16 pronouns, 16 conjunctions, 16 modals, 16 degrees, 16 question tags, 16 verb patterns, plus 2 correlatives, 2 error rows, 6 one-word substitutions, 3 vocabulary rows, 1 idiom, 1 feminine and 1 sentence type.",
+ "key_check": "Every key was tested by the rule the sentence itself follows. No key was wrong. The fixed pairs hold: lest + should, not only ... but also, so ... that, scarcely ... when; articles follow the sound, not the letter (an M.A., an hour, an heir, a university, a European); verbs agree with the real subject (as well as ignores the second subject, each/neither take a singular verb, police is plural, a number of is plural, the number of is singular, ten kilometres is one measure); tags match the auxiliary and reverse the polarity; enjoy/avoid/mind/suggest/keep/finish take -ing while want/decide/promise/hope/agree/refuse take to, and let/make/had better/would rather take the bare infinitive.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "all 780 options carried bare English in the Assamese field; 399 distinct texts are glossed by table, so a form says what it is (একবচন বৰ্তমান, অতীত ৰূপ, নিয়মে গঢ়া তুলনামূলক ৰূপ, তাইৰ টেগ (নঞৰ্থক, is))",
+  "the stem of every row kept the English sentence inside the Assamese stem, and six rows (0, 1, 2, 12, 20, 25) had dropped the blank and paraphrased the sentence; all 195 stems are now Assamese with the blank kept",
+  "ten rows offered a second option that was also correct (Either/Neither of two, one another, Everybody/Somebody, must for should, may for must, must for ought to, must have for might have, older for elder, won't you for will you, are for a collective team); only that option was replaced, so every row keeps four",
+  "the old reasons were the formula \"the sentence reads X and Y completes it\"; each row now states its own rule, and the sentences share a rule only when the rule is really the same"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 22,
+   "note": "\"M.A.\" is read \"em-ay\", a vowel sound, so the article is \"an\""
+  },
+  {
+   "row": 38,
+   "note": "\"one-eyed\" begins with the sound w, so the article is \"a\", not \"an\""
+  },
+  {
+   "row": 43,
+   "note": "\"European\" begins with the sound y, so \"a European\""
+  },
+  {
+   "row": 87,
+   "note": "the team is treated as one unit here; \"are\" was replaced because a collective also takes it in British usage"
+  },
+  {
+   "row": 93,
+   "note": "ten kilometres is one measured distance, so the verb is singular"
+  },
+  {
+   "row": 155,
+   "note": "elder is used of two; older is also used, so it was replaced by \"more old\""
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 195 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A43 B56 C52 D44",
+  "no_removal": "PASS 195->195, 780->780",
+  "verified_coverage": "PASS 195/195",
+  "digits": "PASS",
+  "scan_quality": "PASS 195 rows"
+ },
+ "summary": {
+  "scanned": 195,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "explanation_rewrites": 195,
+  "already_correct": 185,
+  "removed": 0,
+  "positions": "PASS - A43 B56 C52 D44",
+  "removal": "195->195 questions, 780->780 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "untranslated_options",
+   "rows": "195 rows / 780 options (399 distinct)",
+   "detail": "Assamese field held the bare English form"
+  },
+  {
+   "type": "english_in_assamese_stem",
+   "rows": "195 rows",
+   "detail": "the sentence was English inside the Assamese stem"
+  },
+  {
+   "type": "blank_lost_in_assamese",
+   "rows": [
+    0,
+    1,
+    2,
+    12,
+    20,
+    25
+   ],
+   "detail": "the Assamese stem paraphrased the sentence and dropped the blank"
+  },
+  {
+   "type": "double_answer",
+   "rows": [
+    24,
+    87,
+    106,
+    111,
+    134,
+    140,
+    143,
+    146,
+    155,
+    178
+   ],
+   "detail": "a second option was also correct; only that option was replaced"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "195 rows",
+   "detail": "the reason said only that the word completes the sentence"
+  }
+ ],
+ "notes": "The gloss is generated from tables of pronouns, verbs, degrees and tags, and from a phrase parser, so 780 options are covered without 399 hand entries. Guards in the writer refuse a save when the first sentence of a reason does not name the key, when two options repeat, or when two Assamese glosses in one row collide.",
+ "final_state": "195 rows, each with the Assamese sentence carrying the blank, four glossed options and a reason that states the rule the row turns on.",
+ "repairs": {
+  "sources": "audit/gloss1163.py (399 option glosses), audit/sent1163.py (195 stems), audit/rule1163.py (195 rules), audit/opt1163.py (10 replaced rows), audit/write1163.py (reasons), audit/close_1163.py (sheet)"
+ }
+}
