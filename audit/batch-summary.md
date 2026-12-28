@@ -302,7 +302,8 @@ duplicate option, language and layout defects.
 | 1150 | grammar | 69 | 0 | 0 | 69 | 4 |
 | 1151 | vocabulary | 51 | 0 | 0 | 51 | 4 |
 | 1152 | art-culture | 80 | 0 | 0 | 80 | 10 |
-| **total** | **294 batches** | **37029** | **291** | **478** | **36719** | **38708** |
+| 1153 | assam-history | 62 | 0 | 0 | 62 | 2 |
+| **total** | **295 batches** | **37091** | **291** | **478** | **36781** | **38710** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3009,5 +3010,12 @@ Source check: 45 of 253 confirmed on an article.
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 | 1 | as_non_ascii_digits | 9 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1153 — assam-history (62 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | ambiguous_stem | 1 | None | None |
 | 2 | explanation_tautology | 1 | None | None |
 
