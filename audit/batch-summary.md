@@ -314,7 +314,8 @@ duplicate option, language and layout defects.
 | 1162 | degrees-of-comparison | 174 | 0 | 0 | 174 | 13 |
 | 1163 | general-grammar | 195 | 0 | 0 | 195 | 19 |
 | 1164 | narration | 129 | 0 | 0 | 129 | 4 |
-| **total** | **306 batches** | **38877** | **304** | **478** | **38567** | **38809** |
+| 1165 | non-finite-verbs | 151 | 0 | 0 | 151 | 17 |
+| **total** | **307 batches** | **39028** | **304** | **478** | **38718** | **38826** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3127,6 +3128,15 @@ Source check: 45 of 253 confirmed on an article.
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 | 1 | missing_option | 1 | None | None |
+| 2 | untranslated_options | 1 | None | None |
+| 3 | english_in_assamese_stem | 1 | None | None |
+| 4 | explanation_tautology | 1 | None | None |
+
+## Batch 1165 — non-finite-verbs (151 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | double_answer | 14 | None | None |
 | 2 | untranslated_options | 1 | None | None |
 | 3 | english_in_assamese_stem | 1 | None | None |
 | 4 | explanation_tautology | 1 | None | None |
