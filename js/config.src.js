@@ -74,7 +74,11 @@ const CONFIG = {
           "2022": ["assam-police-ab-ub-2022.pdf"],
           "2025": ["assam-police-ab-ub-2025.pdf"],
         },
-        "si": { "2025": ["assam-police-si-2025.pdf"] },
+        "si": {
+          "2019": ["assam-police-si-2019.pdf"],
+          "2020": ["assam-police-si-2020.pdf"],
+          "2025": ["assam-police-si-2025.pdf"],
+        },
       },
       adre: {
         "grade-3": { "2024": ["adre-grade-3-2024.pdf"] },
@@ -88,21 +92,21 @@ const CONFIG = {
      Folders for each exam live inside the previous-year folder of your repo:
      previous-year/<id>/<year>/<file>.pdf */
   PYEAR_EXAMS: [
-    { id: "ssc", name: { en: "SSC", as: "SSC" }, color: "#ef4444", icon: "SSC" },
-    { id: "railway", name: { en: "Railway", as: "ৰে'লৱে" }, color: "#0ea5e9", icon: "Rly", children: [
-      { id: "rrb-ntpc", name: { en: "RRB NTPC", as: "RRB NTPC" }, color: "#0ea5e9", icon: "NTPC" },
-      { id: "rrb-group-d", name: { en: "RRB Group D", as: "RRB গ্ৰুপ ডি" }, color: "#6366f1", icon: "GD" },
-      { id: "rrb-alp", name: { en: "RRB ALP", as: "RRB ALP" }, color: "#f59e0b", icon: "ALP" },
+    { id: "ssc", name: { en: "SSC", as: "SSC" }, color: "#ef4444", icon: "SSC", logo: "/images/exams/badges/ssc.webp" },
+    { id: "railway", name: { en: "Railway", as: "ৰে'লৱে" }, color: "#0ea5e9", icon: "Rly", logo: "/images/exams/badges/railway.webp", children: [
+      { id: "rrb-ntpc", name: { en: "RRB NTPC", as: "RRB NTPC" }, color: "#0ea5e9", icon: "NTPC", logo: "/images/exams/badges/rrb-ntpc.webp" },
+      { id: "rrb-group-d", name: { en: "RRB Group D", as: "RRB গ্ৰুপ ডি" }, color: "#6366f1", icon: "GD", logo: "/images/exams/badges/railway.webp" },
+      { id: "rrb-alp", name: { en: "RRB ALP", as: "RRB ALP" }, color: "#f59e0b", icon: "ALP", logo: "/images/exams/badges/railway.webp" },
     ] },
-    { id: "guwahati-hc", name: { en: "Guwahati High Court", as: "গুৱাহাটী উচ্চ ন্যায়ালয়" }, color: "#8b5cf6", icon: "HC" },
-    { id: "assam-police", name: { en: "Assam Police", as: "অসম আৰক্ষী" }, color: "#2563eb", icon: "AP", children: [
-      { id: "ab-ub", name: { en: "Assam Police AB & UB", as: "অসম আৰক্ষী AB আৰু UB" }, color: "#2563eb", icon: "AB-UB" },
-      { id: "si", name: { en: "Assam Police SI (Sub Inspector)", as: "অসম আৰক্ষী SI (উপ-পৰিদৰ্শক)" }, color: "#1d4ed8", icon: "SI" },
+    { id: "guwahati-hc", name: { en: "Guwahati High Court", as: "গুৱাহাটী উচ্চ ন্যায়ালয়" }, color: "#8b5cf6", icon: "HC", logo: "/images/exams/badges/guwahati-hc.webp" },
+    { id: "assam-police", name: { en: "Assam Police", as: "অসম আৰক্ষী" }, color: "#2563eb", icon: "AP", logo: "/images/exams/badges/assam-police.webp", children: [
+      { id: "ab-ub", name: { en: "Assam Police AB & UB", as: "অসম আৰক্ষী AB আৰু UB" }, color: "#2563eb", icon: "AB-UB", logo: "/images/exams/badges/assam-police.webp" },
+      { id: "si", name: { en: "Assam Police SI (Sub Inspector)", as: "অসম আৰক্ষী SI (উপ-পৰিদৰ্শক)" }, color: "#1d4ed8", icon: "SI", logo: "/images/exams/badges/assam-police.webp" },
     ] },
-    { id: "adre", name: { en: "ADRE", as: "ADRE" }, color: "#db2777", icon: "ADRE", children: [
-      { id: "grade-3", name: { en: "ADRE Grade III", as: "ADRE গ্ৰেড III" }, color: "#db2777", icon: "G3" },
-      { id: "grade-4", name: { en: "ADRE Grade IV", as: "ADRE গ্ৰেড IV" }, color: "#ec4899", icon: "G4" },
-      { id: "driver", name: { en: "ADRE Driver", as: "ADRE ড্ৰাইভাৰ" }, color: "#f472b6", icon: "DRV" },
+    { id: "adre", name: { en: "ADRE", as: "ADRE" }, color: "#db2777", icon: "ADRE", logo: "/images/exams/badges/adre-grade-3.webp", children: [
+      { id: "grade-3", name: { en: "ADRE Grade III", as: "ADRE গ্ৰেড III" }, color: "#db2777", icon: "G3", logo: "/images/exams/badges/adre-grade-3.webp" },
+      { id: "grade-4", name: { en: "ADRE Grade IV", as: "ADRE গ্ৰেড IV" }, color: "#ec4899", icon: "G4", logo: "/images/exams/badges/adre-grade-4.webp" },
+      { id: "driver", name: { en: "ADRE Driver", as: "ADRE ড্ৰাইভাৰ" }, color: "#f472b6", icon: "DRV", logo: "/images/exams/badges/adre-grade-3.webp" },
     ] },
   ],
 

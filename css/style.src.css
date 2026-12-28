@@ -231,6 +231,10 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
 .dl-item:hover { border-color: var(--primary); box-shadow: var(--card-shadow); }
 .dl-ico { width: 40px; height: 40px; flex-shrink: 0; border-radius: 11px; background: #fee2e2; color: #dc2626; display: grid; place-items: center; }
 .dl-ico svg { width: 20px; height: 20px; }
+/* Previous-year paper rows: this tile marks the file, it is not a second
+   download button, so it shows a document glyph instead of the arrow. */
+.dl-ico--pdf { background: linear-gradient(160deg, #f87171, #dc2626); color: #fff; box-shadow: 0 5px 12px -6px rgba(185, 28, 28, .75); }
+.dl-ico--pdf svg { width: 21px; height: 21px; }
 .dl-meta { flex: 1; min-width: 0; }
 .dl-meta b { display: block; font-size: .95rem; }
 .dl-meta span { font-size: .8rem; color: var(--ink-faint); }
@@ -797,6 +801,18 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
 }
 .sub-card .sub-ico svg { width: 23px; height: 23px; }
 .sub-card .sub-ico .cat-svg { display: grid; place-items: center; width: 100%; height: 100%; }
+/* Text badges: one line, always inside the 46px square. subIcoHTML() in
+   js/app.src.js adds .is-3/.is-4/.is-5 from the label length. */
+.sub-card .sub-ico { padding: 0 3px; white-space: nowrap; letter-spacing: -.2px; }
+.sub-card .sub-ico.is-3 { font-size: .92rem; }
+.sub-card .sub-ico.is-4 { font-size: .78rem; letter-spacing: -.3px; }
+.sub-card .sub-ico.is-5 { font-size: .66rem; letter-spacing: -.4px; }
+/* The code lives in a child span, so it must ignore .sub-card span above. */
+.sub-card .sub-ico .sub-ico-txt { font-size: inherit; color: inherit; letter-spacing: inherit; }
+/* Exam logos replace the code on the same tile: white background, hairline
+   border, artwork sized to the tile (the source tiles already carry a margin). */
+.sub-card .sub-ico.has-logo { position: relative; overflow: hidden; padding: 0; background: #fff; box-shadow: inset 0 0 0 1px rgba(15, 23, 42, .1); }
+.sub-card .sub-ico.has-logo img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: contain; }
 .sub-card b { display: block; font-size: .97rem; color: #0f172a; line-height: 1.4; }
 .sub-card span { font-size: .8rem; color: var(--ink-faint); }
 .sub-card .sub-as { font-family: var(--font-as); font-size: .78rem; color: var(--ink-faint); line-height: 1.35; }
@@ -1858,6 +1874,7 @@ body[data-lang="as"] .qa-a .a-label { text-transform: none; letter-spacing: 0; f
 [data-theme="dark"] .review-item .rv-badge.good { background: color-mix(in srgb, #059669 20%, var(--bg-soft)); color: #6ee7b7; }
 [data-theme="dark"] .review-item .rv-badge.bad { background: color-mix(in srgb, #dc2626 18%, var(--bg-soft)); color: #fca5a5; }
 [data-theme="dark"] .dl-ico { background: color-mix(in srgb, #dc2626 16%, var(--bg-soft)); }
+[data-theme="dark"] .dl-ico--pdf { background: linear-gradient(160deg, #ef4444, #b91c1c); color: #fff; }
 
 /* Form controls that only set a border inline fall back to the UA's white
    fill and black text, which glares against the dark page. */
