@@ -299,7 +299,8 @@ duplicate option, language and layout defects.
 | 1147 | venn-diagrams | 60 | 0 | 0 | 60 | 1 |
 | 1148 | word-formation-dictionary | 60 | 1 | 0 | 60 | 1 |
 | 1149 | arithmetic | 80 | 0 | 0 | 80 | 3 |
-| **total** | **291 batches** | **36829** | **291** | **478** | **36519** | **38690** |
+| 1150 | grammar | 69 | 0 | 0 | 69 | 4 |
+| **total** | **292 batches** | **36898** | **291** | **478** | **36588** | **38694** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2984,4 +2985,13 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | answer_in_stem | 1 | None | None |
 | 2 | year_answer | 1 | None | None |
 | 3 | explanation_tautology | 1 | None | None |
+
+## Batch 1150 — grammar (69 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 1 | None | None |
+| 2 | answer_in_stem | 1 | None | None |
+| 3 | as_stem_gives_answer | 1 | None | None |
+| 4 | explanation_tautology | 1 | None | None |
 

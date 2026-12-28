@@ -1,0 +1,91 @@
+{
+ "batch": 1150,
+ "file": "data/exams/dhs-dme-grade-4/general-english/grammar/question-001.json",
+ "date": "2026-12-27",
+ "questions": 69,
+ "explanation_rewrites": 69,
+ "wrong_keys": [],
+ "subject": "English grammar: nouns, pronouns, degrees, articles, prepositions, tense, voice, speech, agreement, tags.",
+ "key_check": "audit/gram1150_check.py derives the answer of every row from its rule - the irregular degree table, the plural table, the abstract-noun suffix, the collective noun table, and for the transformation rows the rule the explanation states - and compares it with the printed key. **All 69 keys matched, so no key was wrong.** The work was the other way round: 66 options carried the bare English word in the Assamese field, which the language check reads as untranslated, and 12 Assamese stems had translated the finished sentence.",
+ "structural_fixes": [
+  "all 69 rows: every option now reads \"<word> — <Assamese gloss>\"",
+  "12 rows: the Assamese stem keeps a ___ instead of the completed sentence",
+  "row 47: sheep -> ox, because the sheep answer was printed in its own stem"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 1,
+   "note": "who is the subject of helped; whom is the object form, right in \"the man whom I met\""
+  },
+  {
+   "row": 14,
+   "note": "past reporting verb shifts will to would and tomorrow to the next day"
+  },
+  {
+   "row": 35,
+   "note": "\"by next year\" needs the future perfect will have completed"
+  },
+  {
+   "row": 44,
+   "note": "honest takes an because the h is silent, not because it starts with a vowel letter"
+  },
+  {
+   "row": 46,
+   "note": "cacti is the classical plural; cactuses also exists in English but is not the asked form"
+  },
+  {
+   "row": 68,
+   "note": "senior, junior, superior and inferior take to, not than"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 69/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C19 D14",
+  "no_removal": "PASS 69->69, 276->276",
+  "verified_coverage": "PASS 69/69",
+  "digits": "PASS",
+  "scan_quality": "PASS 69 rows",
+  "rule_check": "PASS 69/69, 0 mismatches"
+ },
+ "summary": {
+  "scanned": 69,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "explanation_rewrites": 69,
+  "already_correct": 69,
+  "removed": 0,
+  "positions": "PASS - A18 B18 C19 D14",
+  "removal": "69->69 questions, 276->276 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "untranslated_option",
+   "rows": "66 rows",
+   "detail": "the Assamese field held the bare English word (who, whom, herd), which the language gate reads as untranslated; each option now reads \"<word> — <Assamese gloss>\" as the assam-police grammar file does"
+  },
+  {
+   "type": "answer_in_stem",
+   "rows": [
+    47
+   ],
+   "detail": "the plural of 'sheep' is 'sheep', so the answer stood in the stem; the same -en plural rule is now asked with ox -> oxen"
+  },
+  {
+   "type": "as_stem_gives_answer",
+   "rows": "12 rows",
+   "detail": "the Assamese stem translated the completed sentence (\"তেওঁ নিজৰ বাবে এক কাপ চাহ বনালে\"); each now keeps a ___ for the missing word"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "69 rows",
+   "detail": "each explanation named the answer only; each now states the rule, the form that fits and why the other three do not"
+  }
+ ],
+ "notes": "No wrong key in this bank. The defects were structural: the Assamese side was not really written for 66 rows, and one row printed its own answer. The gloss convention is the one the repo already uses for English grammar options.",
+ "final_state": "69 rows, each option carrying an Assamese gloss and each row explaining its rule and rejecting the other three forms.",
+ "repairs": {
+  "sources": "audit/gram1150.py (glosses), audit/gram1150_expl.py (rules), audit/gram1150_check.py (key check), audit/write1150.py (writer), audit/close_1150.py (sheet)"
+ }
+}
