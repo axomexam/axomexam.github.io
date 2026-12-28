@@ -313,7 +313,8 @@ duplicate option, language and layout defects.
 | 1161 | conjunctions | 156 | 0 | 0 | 156 | 6 |
 | 1162 | degrees-of-comparison | 174 | 0 | 0 | 174 | 13 |
 | 1163 | general-grammar | 195 | 0 | 0 | 195 | 19 |
-| **total** | **305 batches** | **38748** | **304** | **478** | **38438** | **38805** |
+| 1164 | narration | 129 | 0 | 0 | 129 | 4 |
+| **total** | **306 batches** | **38877** | **304** | **478** | **38567** | **38809** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3120,4 +3121,13 @@ Source check: 45 of 253 confirmed on an article.
 | 3 | untranslated_options | 1 | None | None |
 | 4 | english_in_assamese_stem | 1 | None | None |
 | 5 | explanation_tautology | 1 | None | None |
+
+## Batch 1164 — narration (129 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | missing_option | 1 | None | None |
+| 2 | untranslated_options | 1 | None | None |
+| 3 | english_in_assamese_stem | 1 | None | None |
+| 4 | explanation_tautology | 1 | None | None |
 

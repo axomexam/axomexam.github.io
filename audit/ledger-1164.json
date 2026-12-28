@@ -1,0 +1,85 @@
+{
+ "batch": 1164,
+ "file": "data/exams/dhs-dme-technical/general-english/grammar/narration/question-001.json",
+ "date": "2026-12-27",
+ "questions": 129,
+ "explanation_rewrites": 129,
+ "subject": "narration: 61 statements, 20 questions (wh and yes/no), 10 imperatives, 20 exclamations, 8 optatives and 10 universal truths.",
+ "key_check": "Every reported sentence was rebuilt from the direct one: the reporting verb is past so the tense steps back (am -> was, have finished -> had finished, saw -> had seen, was -> had been, must -> had to, shall -> would, may -> might, can -> could); “said to me” becomes “told me”; a statement takes “that”; a wh-question keeps its wh-word but loses the question order; a yes/no question takes “if”; a command becomes “ordered + object + to + verb” and “here” becomes “there”; an exclamation becomes “exclaimed that” with “very”; a wish of the “may” type becomes “wished that … might”; and a universal truth keeps its present tense. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "62 rows had only three options; a fourth distractor was ADDED to each (options 454 -> 516, nothing removed), chosen so that it fails on one named ground only",
+  "all 516 options carried bare English in the Assamese field; each now carries the Assamese of the reported sentence plus a short tag naming what that option does wrong (কাল সৰকা নাই, asked ৰ সলনি said, very নাই, may → might নহয়)",
+  "the stem kept only an English instruction around an English quote; each Assamese stem now gives the instruction and the meaning of the quote",
+  "60 reasons were the formula \"Lay the reported line «…» over the direct one\", with the Assamese a copy of the English; each row now names the shift that decides it (tense, pronoun, said to -> told, that/if, ordered to, exclaimed that, wished that, or no shift for a universal truth)"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 19,
+   "note": "must becomes had to in reported speech"
+  },
+  {
+   "row": 25,
+   "note": "was becomes had been"
+  },
+  {
+   "row": 87,
+   "note": "here becomes there in a reported command"
+  },
+  {
+   "row": 104,
+   "note": "How kind you are! makes the listener the reporter: I was very kind"
+  },
+  {
+   "row": 119,
+   "note": "a universal truth keeps its present tense"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 129 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A32 B32 C32 D33",
+  "no_removal": "PASS 129->129 questions, options 454 -> 516 (only added)",
+  "verified_coverage": "PASS 129/129",
+  "digits": "PASS",
+  "scan_quality": "PASS 129 rows"
+ },
+ "summary": {
+  "scanned": 129,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "explanation_rewrites": 129,
+  "already_correct": 67,
+  "removed": 0,
+  "positions": "PASS - A32 B32 C32 D33",
+  "removal": "129->129 questions, 454->516 options, none removed, 62 added"
+ },
+ "defects": [
+  {
+   "type": "missing_option",
+   "rows": "62 rows",
+   "detail": "only three options; a fourth distractor was added"
+  },
+  {
+   "type": "untranslated_options",
+   "rows": "129 rows / 516 options",
+   "detail": "Assamese field held the bare English"
+  },
+  {
+   "type": "english_in_assamese_stem",
+   "rows": "129 rows",
+   "detail": "only the instruction was Assamese"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "60 rows",
+   "detail": "the reason only laid the reported sentence over the direct one"
+  }
+ ],
+ "notes": "The Assamese of an option is the row sentence plus a short tag, and the tag is derived by comparing the option with the key, with the order: said me, says, said if/whether, told vs asked, pronoun not shifted, exclaimed/wished, that + bare verb, universal truth, if/whether, very, may/might, then the tense pairs. answer_positions --rebalance was run after the additions, because the 62 new options landed all in D.",
+ "final_state": "129 rows, each with four options, the Assamese of every reported sentence, the Assamese meaning of the quoted speech, and a reason that names the shift the row turns on.",
+ "repairs": {
+  "sources": "audit/add1164.py (62 added options), audit/sent1164.py (129 reported sentences in Assamese), audit/tag1164.py (why a distractor fails), audit/rule1164.py (the shift rule), audit/write1164.py (writer), audit/close_1164.py (sheet)"
+ }
+}
