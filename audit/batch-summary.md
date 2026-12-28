@@ -332,7 +332,8 @@ duplicate option, language and layout defects.
 | 1180 | polymers-materials | 30 | 0 | 0 | 8 | 0 |
 | 1181 | water-solutions | 30 | 0 | 0 | 19 | 0 |
 | 1182 | reasoning | 90 | 0 | 0 | 2 | 0 |
-| **total** | **324 batches** | **40359** | **304** | **478** | **39649** | **39240** |
+| 1183 | rrb-ntpc | 100 | 0 | 0 | 0 | 0 |
+| **total** | **325 batches** | **40459** | **304** | **478** | **39649** | **39240** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3263,6 +3264,11 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 
 ## Batch 1182 — reasoning (90 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1183 — rrb-ntpc (100 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
