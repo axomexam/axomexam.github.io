@@ -797,6 +797,18 @@ they outrank any cleanup, refactor or "nice to have" an agent might want to do.
   so the card can never disagree with the page. Labels are the `book.*` keys
   in `js/i18n.src.js`; rebuild with `node scripts/minify-assets.js` and
   `node scripts/stamp-assets.js` after editing either half.
+- **Exception, owner-requested (28 December 2026): exam logos on the
+  previous-year cards.** `/previous-year/` and every exam page show the exam's
+  own emblem in the 46px tile instead of the two-to-five-letter code. The file
+  is set per exam in `CONFIG.PYEAR_EXAMS` (`js/config.src.js`, key `logo`), the
+  markup comes from `subIcoHTML()` in `js/app.src.js`, and the styling is
+  `.sub-card .sub-ico.has-logo` in `css/style.src.css`. The code stays in the
+  markup behind the image, so it is still read out and still shows if an image
+  is missing. The tiles are `images/exams/badges/<exam>.webp`, made from the
+  full-size `images/exams/<exam>-logo.webp` by `tools/build-exam-badges.py`
+  (trim to the artwork, square, 128px) — that script is run by hand, not part of
+  the build. Do not strip this as UI churn; rebuild with
+  `node scripts/minify-assets.js` then `node scripts/stamp-assets.js`.
 - **Every page opens with exactly one `<!DOCTYPE html>` / `<html lang="…">`.**
   The exam-book builders borrow another book's page as "chrome": they copy its
   head and re-emit the doctype themselves. `chrome()` in

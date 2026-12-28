@@ -6639,6 +6639,21 @@
   }
 
   /* ================= Previous Year Questions ================= */
+  /* The 46px square badge shows the exam's own logo when PYEAR_EXAMS carries
+     one for it (see js/config.src.js), and the exam code ("SI" … "AB-UB")
+     otherwise. The code is kept behind the logo so it is still read out and
+     still shows if the image is missing; its length picks the font-size class
+     defined next to .sub-ico in css/style.src.css so it never leaves the
+     square. */
+  function subIcoHTML(label, logo) {
+    const text = String(label == null ? "" : label);
+    const size = text.length <= 2 ? "" : text.length === 3 ? " is-3" : text.length === 4 ? " is-4" : " is-5";
+    const code = `<span class="sub-ico-txt">${escapeHtml(text)}</span>`;
+    if (!logo) return `<span class="sub-ico${size}">${code}</span>`;
+    const src = escapeHtml(String(logo));
+    return `<span class="sub-ico${size} has-logo">${code}<img src="${src}" alt="" loading="lazy" decoding="async" onerror="var b=this.parentNode;this.remove();b.classList.remove('has-logo');"></span>`;
+  }
+
   async function renderPreviousYear(main, segs) {
     main.innerHTML = `<div class="loader"><div class="spinner"></div><p>${t("load.loading")}</p></div>`;
     if (segs.length === 1) return renderPreviousYearExams(main);
@@ -6686,7 +6701,7 @@
         <div class="sub-grid">
           ${children.map((c, i) => `
             <a class="sub-card reveal" href="/previous-year/${exam.id}/${c.id}" style="--cat:${c.color || exam.color}" data-delay="${i * 40}">
-              <span class="sub-ico">${escapeHtml(c.icon || c.id.slice(0, 2).toUpperCase())}</span>
+              ${subIcoHTML(c.icon || c.id.slice(0, 2).toUpperCase(), c.logo)}
               <span style="display:flex; flex-direction:column; gap:2px; text-align:left;">
                 <span style="font-weight:600; font-size:0.94rem; color:var(--ink,#0f172a);">${escapeHtml(localized(c.name))}</span>
                 <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${t("pyear.years")}</span>
@@ -6718,7 +6733,7 @@
           <div class="sub-grid">
             ${exams.map((ex, i) => `
               <a class="sub-card reveal" href="/previous-year/${ex.id}" style="--cat:${ex.color}" data-delay="${i * 40}">
-                <span class="sub-ico">${escapeHtml(ex.icon || ex.id.slice(0, 2).toUpperCase())}</span>
+                ${subIcoHTML(ex.icon || ex.id.slice(0, 2).toUpperCase(), ex.logo)}
                 <span style="display:flex; flex-direction:column; gap:2px; text-align:left;">
                   <span style="font-weight:600; font-size:0.94rem; color:var(--ink,#0f172a);">${escapeHtml(localized(ex.name))}</span>
                   <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${t("pyear.years")}</span>
@@ -6767,7 +6782,7 @@
           <div class="sub-grid">
             ${years.map((yr, i) => `
               <a class="sub-card reveal" href="/previous-year/${parent ? parent.id + "/" : ""}${exam.id}/${yr}" style="--cat:${exam.color}" data-delay="${i * 50}">
-                <span class="sub-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M3 10h18"/></svg></span>
+                ${subIcoHTML(yr, exam.logo)}
                 <span style="display:flex; flex-direction:column; gap:2px; text-align:left;">
                   <span style="font-weight:600; font-size:0.94rem; color:var(--ink,#0f172a);">${escapeHtml(yr)}</span>
                   <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${t("pyear.papers")}</span>
