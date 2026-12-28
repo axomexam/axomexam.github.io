@@ -1,0 +1,47 @@
+{
+ "batch": 1185,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-18.json",
+ "date": "2026-12-27",
+ "questions": 100,
+ "explanation_rewrites": 1,
+ "subject": "rrb-ntpc mock set 18: mixed arithmetic, reasoning and general awareness, 100 questions.",
+ "key_check": "The bank arrived clean at 99 clean and 0 failing, and every key follows from its own computation or fact. The reshaped row 45 was recomputed: capitals 40000x12, 60000x8 and 80000x6 all come to 480000, so the profit splits equally and C takes 40000, which is the key already printed.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 45 stem printed the answer, since A capital was written as 40,000 rupees and the key is also 40,000 rupees; it now reads forty thousand rupees, the arithmetic unchanged",
+  "row 89 explanation was off topic and named the city the FAO left; it now explains the Rome base and the Italian country in the answer"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 45,
+   "note": "equal capital-months mean an equal three way split"
+  },
+  {
+   "row": 89,
+   "note": "FAO moved to Rome in 1951"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 100 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 100->100 and 400->400",
+  "verified_coverage": "PASS 100/100",
+  "digits": "PASS",
+  "scan_quality": "PASS 100 rows (questions list, since the set document is an object)"
+ },
+ "summary": {
+  "scanned": 100,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 1,
+  "already_correct": 100,
+  "removed": 0
+ },
+ "notes": "Only one stem and one explanation needed touching.",
+ "final_state": "100 rows; keys and options untouched.",
+ "repairs": {
+  "sources": "audit/verified-exam-mock-sets-rrb-ntpc-set-18.json"
+ }
+}
