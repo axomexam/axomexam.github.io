@@ -327,6 +327,7 @@ duplicate option, language and layout defects.
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 | 1172 | mathematics | 90 | 0 | 0 | 1 | 0 |
 | **total** | **314 batches** | **39999** | **304** | **478** | **39481** | **39240** |
 =======
@@ -353,6 +354,10 @@ duplicate option, language and layout defects.
 | 1179 | periodic-table | 30 | 0 | 0 | 28 | 0 |
 | **total** | **314 batches** | **39939** | **304** | **478** | **39508** | **39240** |
 >>>>>>> audit-1179
+=======
+| 1180 | polymers-materials | 30 | 0 | 0 | 8 | 0 |
+| **total** | **314 batches** | **39939** | **304** | **478** | **39488** | **39240** |
+>>>>>>> audit-1180
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3238,6 +3243,7 @@ Source check: 45 of 253 confirmed on an article.
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 ## Batch 1172 — mathematics (90 q)
 =======
 ## Batch 1173 — atomic-structure (30 q)
@@ -3257,6 +3263,9 @@ Source check: 45 of 253 confirmed on an article.
 =======
 ## Batch 1179 — periodic-table (30 q)
 >>>>>>> audit-1179
+=======
+## Batch 1180 — polymers-materials (30 q)
+>>>>>>> audit-1180
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
