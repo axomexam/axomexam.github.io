@@ -1,0 +1,2101 @@
+{
+ "batch": 1149,
+ "file": "data/exams/dhs-dme-grade-4/basic-mathematics/arithmetic/question-001.json",
+ "date": "2026-12-27",
+ "count": 80,
+ "mode": "every row is recomputed from its own stem numbers with the rule of its topic: percentage and discount, simple and compound interest, profit and loss, time and work, pipes, speed and trains, boats, average speed, partnership, mixture, mensuration, clock and calendar, and number properties. The computed value is compared with the printed key; a row passes only when the two agree.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "A trader allows 20% discount on marked price and still gains 20%. If cost price is Rs. 100, marked price is:",
+   "answer": "Rs. 150",
+   "rule": "Putting the numbers of the question into the rule gives 100 x (1 + 20/100) / (1 - 20/100) = 150. So the answer is Rs. 150. The other options fail: Rs. 160 is 10 away from 150; Rs. 140 is 10 away from 150; Rs. 125 is 25 away from 150.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 100 x (1 + 20/100) / (1 - 20/100) = 150. So the answer is Rs. 150. The other options fail: Rs. 160 is 10 away from 150; Rs. 140 is 10 away from 150; Rs. 125 is 25 away from 150."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 150.0 (marked price)"
+  },
+  {
+   "q": 1,
+   "question": "By selling an article for Rs. 270, a man loses 10%. To gain 10%, he should sell it for:",
+   "answer": "Rs. 330",
+   "rule": "Putting the numbers of the question into the rule gives 270 / (1 - 10/100) x (1 + 10/100) = 330. So the answer is Rs. 330. The other options fail: Rs. 320 is 10 away from 330; Rs. 300 is 30 away from 330; Rs. 310 is 20 away from 330.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 270 / (1 - 10/100) x (1 + 10/100) = 330. So the answer is Rs. 330. The other options fail: Rs. 320 is 10 away from 330; Rs. 300 is 30 away from 330; Rs. 310 is 20 away from 330."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 330.0 (selling price)"
+  },
+  {
+   "q": 2,
+   "question": "If cost price is Rs. 80 and profit is 25%, selling price is:",
+   "answer": "Rs. 100",
+   "rule": "Putting the numbers of the question into the rule gives 80 x (1 + 25/100) = 100. So the answer is Rs. 100. The other options fail: Rs. 90 is 10 away from 100; Rs. 95 is 5 away from 100; Rs. 110 is 10 away from 100.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 80 x (1 + 25/100) = 100. So the answer is Rs. 100. The other options fail: Rs. 90 is 10 away from 100; Rs. 95 is 5 away from 100; Rs. 110 is 10 away from 100."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 100.0 (selling price)"
+  },
+  {
+   "q": 3,
+   "question": "In how many years will Rs. 1500 amount to Rs. 1800 at 5% simple interest per annum?",
+   "answer": "4 years",
+   "rule": "Putting the numbers of the question into the rule gives (1800 - 1500) x 100 / (1500 x 5) = 4. So the answer is 4 years. The other options fail: 6 years is 2 away from 4; 3 years is 1 away from 4; 5 years is 1 away from 4.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (1800 - 1500) x 100 / (1500 x 5) = 4. So the answer is 4 years. The other options fail: 6 years is 2 away from 4; 3 years is 1 away from 4; 5 years is 1 away from 4."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 4.0 (years)"
+  },
+  {
+   "q": 4,
+   "question": "The difference between CI and SI on Rs. 2000 for 2 years at 5% per annum is:",
+   "answer": "Rs. 5",
+   "rule": "Putting the numbers of the question into the rule gives 2000 x (5/100) x (5/100) = 5. So the answer is Rs. 5. The other options fail: Rs. 15 is 10 away from 5; Rs. 20 is 15 away from 5; Rs. 10 is 5 away from 5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2000 x (5/100) x (5/100) = 5. So the answer is Rs. 5. The other options fail: Rs. 15 is 10 away from 5; Rs. 20 is 15 away from 5; Rs. 10 is 5 away from 5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.000000000000001 (difference)"
+  },
+  {
+   "q": 5,
+   "question": "Successive discounts of 10% and 20% are equivalent to a single discount of:",
+   "answer": "28%",
+   "rule": "Putting the numbers of the question into the rule gives 100 - (100 - 10) x (100 - 20) / 100 = 28. So the answer is 28%. The other options fail: 32% is 4 away from 28; 25% is 3 away from 28; 30% is 2 away from 28.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 100 - (100 - 10) x (100 - 20) / 100 = 28. So the answer is 28%. The other options fail: 32% is 4 away from 28; 25% is 3 away from 28; 30% is 2 away from 28."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 27.999999999999993 (single discount)"
+  },
+  {
+   "q": 6,
+   "question": "A man buys 12 pens for Rs. 120 and sells 10 pens for Rs. 120. His profit percent is:",
+   "answer": "20%",
+   "rule": "Putting the numbers of the question into the rule gives (120/10) / (120/12) x 100 - 100 = 20. So the answer is 20%. The other options fail: 10% is 10 away from 20; 15% is 5 away from 20; 25% is 5 away from 20.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (120/10) / (120/12) x 100 - 100 = 20. So the answer is 20%. The other options fail: 10% is 10 away from 20; 15% is 5 away from 20; 25% is 5 away from 20."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 19.999999999999996 (profit percent)"
+  },
+  {
+   "q": 7,
+   "question": "The amount of Rs. 800 at 5% simple interest per annum after 4 years is:",
+   "answer": "Rs. 960",
+   "rule": "Putting the numbers of the question into the rule gives 800 + 800 x 5 x 4 / 100 = 960. So the answer is Rs. 960. The other options fail: Rs. 1000 is 40 away from 960; Rs. 880 is 80 away from 960; Rs. 900 is 60 away from 960.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 800 + 800 x 5 x 4 / 100 = 960. So the answer is Rs. 960. The other options fail: Rs. 1000 is 40 away from 960; Rs. 880 is 80 away from 960; Rs. 900 is 60 away from 960."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 960.0 (amount)"
+  },
+  {
+   "q": 8,
+   "question": "If an article is sold at 20% profit on cost price of Rs. 450, selling price is:",
+   "answer": "Rs. 540",
+   "rule": "Putting the numbers of the question into the rule gives 450 x (1 + 20/100) = 540. So the answer is Rs. 540. The other options fail: Rs. 500 is 40 away from 540; Rs. 520 is 20 away from 540; Rs. 560 is 20 away from 540.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 450 x (1 + 20/100) = 540. So the answer is Rs. 540. The other options fail: Rs. 500 is 40 away from 540; Rs. 520 is 20 away from 540; Rs. 560 is 20 away from 540."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 540.0 (selling price)"
+  },
+  {
+   "q": 9,
+   "question": "The rate of simple interest at which Rs. 1200 becomes Rs. 1440 in 4 years is:",
+   "answer": "5%",
+   "rule": "Putting the numbers of the question into the rule gives (1440 - 1200) x 100 / (1200 x 4) = 5. So the answer is 5%. The other options fail: 8% is 3 away from 5; 6% is 1 away from 5; 4% is 1 away from 5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (1440 - 1200) x 100 / (1200 x 4) = 5. So the answer is 5%. The other options fail: 8% is 3 away from 5; 6% is 1 away from 5; 4% is 1 away from 5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.0 (rate)"
+  },
+  {
+   "q": 10,
+   "question": "A dishonest dealer claims to sell at cost price but uses a weight of 900 g instead of 1 kg. His gain percent is:",
+   "answer": "11 1/9%",
+   "rule": "Putting the numbers of the question into the rule gives (1000 - 900) x 100 / 900 = 11.11. So the answer is 11 1/9%. The other options fail: 9% is 2.11 away from 11.11; 10% is 1.11 away from 11.11; 12% is 0.89 away from 11.11.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (1000 - 900) x 100 / 900 = 11.11. So the answer is 11 1/9%. The other options fail: 9% is 2.11 away from 11.11; 10% is 1.11 away from 11.11; 12% is 0.89 away from 11.11."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 11.11111111111111 (gain percent)"
+  },
+  {
+   "q": 11,
+   "question": "Compound interest on Rs. 5000 at 8% per annum for 1 year, compounded half-yearly, is:",
+   "answer": "Rs. 408",
+   "rule": "Putting the numbers of the question into the rule gives 5000 x ((1 + 8/200) x (1 + 8/200) - 1) = 408. So the answer is Rs. 408. The other options fail: Rs. 420 is 12 away from 408; Rs. 416 is 8 away from 408; Rs. 400 is 8 away from 408.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 5000 x ((1 + 8/200) x (1 + 8/200) - 1) = 408. So the answer is Rs. 408. The other options fail: Rs. 420 is 12 away from 408; Rs. 416 is 8 away from 408; Rs. 400 is 8 away from 408."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 408.00000000000057 (compound interest)"
+  },
+  {
+   "q": 12,
+   "question": "The cost price of 20 articles is equal to selling price of 16 articles. The profit percent is:",
+   "answer": "25%",
+   "rule": "Putting the numbers of the question into the rule gives 20 / 16 x 100 - 100 = 25. So the answer is 25%. The other options fail: 20% is 5 away from 25; 16% is 9 away from 25; 30% is 5 away from 25.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 20 / 16 x 100 - 100 = 25. So the answer is 25%. The other options fail: 20% is 5 away from 25; 16% is 9 away from 25; 30% is 5 away from 25."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 25.0 (profit percent)"
+  },
+  {
+   "q": 13,
+   "question": "A shopkeeper marks his goods 40% above cost price and allows 10% discount. His profit percent is:",
+   "answer": "26%",
+   "rule": "Putting the numbers of the question into the rule gives (1 + 40/100) x (1 - 10/100) x 100 - 100 = 26. So the answer is 26%. The other options fail: 30% is 4 away from 26; 28% is 2 away from 26; 24% is 2 away from 26.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (1 + 40/100) x (1 - 10/100) x 100 - 100 = 26. So the answer is 26%. The other options fail: 30% is 4 away from 26; 28% is 2 away from 26; 24% is 2 away from 26."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 26.0 (profit percent)"
+  },
+  {
+   "q": 14,
+   "question": "If Rs. 5000 becomes Rs. 6050 in 2 years at compound interest, the rate of interest is:",
+   "answer": "10%",
+   "rule": "Putting the numbers of the question into the rule gives 6050 / 5000 = 1.21, and the square root of 1.21 is 1.10, so the rate is 10%. So the answer is 10%. The other options fail: 8% is 2 away from 10; 9% is 1 away from 10; 12% is 2 away from 10.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 6050 / 5000 = 1.21, and the square root of 1.21 is 1.10, so the rate is 10%. So the answer is 10%. The other options fail: 8% is 2 away from 10; 9% is 1 away from 10; 12% is 2 away from 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 10.000000000000009 (rate)"
+  },
+  {
+   "q": 15,
+   "question": "A man sold two articles for Rs. 990 each. On one he gains 10% and on the other he loses 10%. His overall result is:",
+   "answer": "1% loss",
+   "rule": "Putting the numbers of the question into the rule gives 990/(1 + 10/100) + 990/(1 - 10/100) = 2000, and 2 x 990 = 1980 is 20 less, so the result is -1% (a loss). So the answer is 1% loss. The other options fail: 2% loss is 1 away from -1; No profit no loss is 1 away from -1; 1% profit is 2 away from -1.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 990/(1 + 10/100) + 990/(1 - 10/100) = 2000, and 2 x 990 = 1980 is 20 less, so the result is -1% (a loss). So the answer is 1% loss. The other options fail: 2% loss is 1 away from -1; No profit no loss is 1 away from -1; 1% profit is 2 away from -1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed -1.0 (overall percent (negative is a loss))"
+  },
+  {
+   "q": 16,
+   "question": "The simple interest on a certain sum for 2 years at 4% per annum is Rs. 80. The compound interest on the same sum for the same period at the same rate is:",
+   "answer": "Rs. 81.60",
+   "rule": "Putting the numbers of the question into the rule gives the sum is 80 x 100 / (2 x 4) = 1000, and 1000 x ((1.04) x (1.04) - 1) = 81.6. So the answer is Rs. 81.60. The other options fail: Rs. 82 is 0.4 away from 81.6; Rs. 80.80 is 0.8 away from 81.6; Rs. 84 is 2.4 away from 81.6.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the sum is 80 x 100 / (2 x 4) = 1000, and 1000 x ((1.04) x (1.04) - 1) = 81.6. So the answer is Rs. 81.60. The other options fail: Rs. 82 is 0.4 away from 81.6; Rs. 80.80 is 0.8 away from 81.6; Rs. 84 is 2.4 away from 81.6."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 81.60000000000012 (compound interest)"
+  },
+  {
+   "q": 17,
+   "question": "After allowing a discount of 15%, a shopkeeper still gains 19%. If cost price is Rs. 100, marked price is:",
+   "answer": "Rs. 140",
+   "rule": "Putting the numbers of the question into the rule gives 100 x (1 + 19/100) / (1 - 15/100) = 140. So the answer is Rs. 140. The other options fail: Rs. 135 is 5 away from 140; Rs. 130 is 10 away from 140; Rs. 125 is 15 away from 140.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 100 x (1 + 19/100) / (1 - 15/100) = 140. So the answer is Rs. 140. The other options fail: Rs. 135 is 5 away from 140; Rs. 130 is 10 away from 140; Rs. 125 is 15 away from 140."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 140.0 (marked price)"
+  },
+  {
+   "q": 18,
+   "question": "A can do a work in 10 days and B can do it in 15 days. They together can finish the work in:",
+   "answer": "6 days",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/10 + 1/15) = 6. So the answer is 6 days. The other options fail: 7.5 days is 1.5 away from 6; 8 days is 2 away from 6; 5 days is 1 away from 6.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/10 + 1/15) = 6. So the answer is 6 days. The other options fail: 7.5 days is 1.5 away from 6; 8 days is 2 away from 6; 5 days is 1 away from 6."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.999999999999999 (days)"
+  },
+  {
+   "q": 19,
+   "question": "A can complete a work in 12 days. A worked for 4 days and then B finished the remaining work in 10 days. B alone can do the work in:",
+   "answer": "15 days",
+   "rule": "Putting the numbers of the question into the rule gives 10 / (1 - 4/12) = 15. So the answer is 15 days. The other options fail: 12 days is 3 away from 15; 20 days is 5 away from 15; 18 days is 3 away from 15.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 10 / (1 - 4/12) = 15. So the answer is 15 days. The other options fail: 12 days is 3 away from 15; 20 days is 5 away from 15; 18 days is 3 away from 15."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 14.999999999999998 (days for B alone)"
+  },
+  {
+   "q": 20,
+   "question": "A pipe can fill a tank in 6 hours and another pipe can empty it in 8 hours. If both pipes are opened, the tank will be filled in:",
+   "answer": "24 hours",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/6 - 1/8) = 24. So the answer is 24 hours. The other options fail: 14 hours is 10 away from 24; 12 hours is 12 away from 24; 48 hours is 24 away from 24.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/6 - 1/8) = 24. So the answer is 24 hours. The other options fail: 14 hours is 10 away from 24; 12 hours is 12 away from 24; 48 hours is 24 away from 24."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 24.000000000000007 (hours)"
+  },
+  {
+   "q": 21,
+   "question": "A man walks at 5 km/h. The time taken to cover 20 km is:",
+   "answer": "4 hours",
+   "rule": "Putting the numbers of the question into the rule gives 20 / 5 = 4. So the answer is 4 hours. The other options fail: 5 hours is 1 away from 4; 2 hours is 2 away from 4; 3 hours is 1 away from 4.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 20 / 5 = 4. So the answer is 4 hours. The other options fail: 5 hours is 1 away from 4; 2 hours is 2 away from 4; 3 hours is 1 away from 4."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 4.0 (hours)"
+  },
+  {
+   "q": 22,
+   "question": "A car covers 180 km in 3 hours. Its speed is:",
+   "answer": "60 km/h",
+   "rule": "Putting the numbers of the question into the rule gives 180 / 3 = 60. So the answer is 60 km/h. The other options fail: 50 km/h is 10 away from 60; 55 km/h is 5 away from 60; 70 km/h is 10 away from 60.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 180 / 3 = 60. So the answer is 60 km/h. The other options fail: 50 km/h is 10 away from 60; 55 km/h is 5 away from 60; 70 km/h is 10 away from 60."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 60.0 (km/h)"
+  },
+  {
+   "q": 23,
+   "question": "A train 150 m long is running at 54 km/h. Time taken to cross a pole is:",
+   "answer": "10 seconds",
+   "rule": "Putting the numbers of the question into the rule gives 150 / (54 x 5/18) = 10. So the answer is 10 seconds. The other options fail: 15 seconds is 5 away from 10; 8 seconds is 2 away from 10; 12 seconds is 2 away from 10.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 150 / (54 x 5/18) = 10. So the answer is 10 seconds. The other options fail: 15 seconds is 5 away from 10; 8 seconds is 2 away from 10; 12 seconds is 2 away from 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 10.0 (seconds)"
+  },
+  {
+   "q": 24,
+   "question": "A train 120 m long running at 60 km/h takes 30 seconds to cross a platform. The length of the platform is:",
+   "answer": "380 m",
+   "rule": "Putting the numbers of the question into the rule gives 60 x 5/18 x 30 - 120 = 380. So the answer is 380 m. The other options fail: 360 m is 20 away from 380; 420 m is 40 away from 380; 400 m is 20 away from 380.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 60 x 5/18 x 30 - 120 = 380. So the answer is 380 m. The other options fail: 360 m is 20 away from 380; 420 m is 40 away from 380; 400 m is 20 away from 380."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 380.00000000000006 (platform length)"
+  },
+  {
+   "q": 25,
+   "question": "Two trains of lengths 100 m and 150 m are running in opposite directions at 50 km/h and 40 km/h. Time taken to cross each other is:",
+   "answer": "10 seconds",
+   "rule": "Putting the numbers of the question into the rule gives (100 + 150) / ((50 + 40) x 5/18) = 10. So the answer is 10 seconds. The other options fail: 12 seconds is 2 away from 10; 8 seconds is 2 away from 10; 15 seconds is 5 away from 10.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (100 + 150) / ((50 + 40) x 5/18) = 10. So the answer is 10 seconds. The other options fail: 12 seconds is 2 away from 10; 8 seconds is 2 away from 10; 15 seconds is 5 away from 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 10.0 (seconds)"
+  },
+  {
+   "q": 26,
+   "question": "The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. Downstream speed is:",
+   "answer": "12 km/h",
+   "rule": "Putting the numbers of the question into the rule gives 10 + 2 = 12. So the answer is 12 km/h. The other options fail: 8 km/h is 4 away from 12; 14 km/h is 2 away from 12; 10 km/h is 2 away from 12.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 10 + 2 = 12. So the answer is 12 km/h. The other options fail: 8 km/h is 4 away from 12; 14 km/h is 2 away from 12; 10 km/h is 2 away from 12."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 12.0 (downstream speed)"
+  },
+  {
+   "q": 27,
+   "question": "A boat goes 16 km downstream in 2 hours and 8 km upstream in 2 hours. Speed of the stream is:",
+   "answer": "2 km/h",
+   "rule": "Putting the numbers of the question into the rule gives (16/2 - 8/2) / 2 = 2. So the answer is 2 km/h. The other options fail: 3 km/h is 1 away from 2; 6 km/h is 4 away from 2; 4 km/h is 2 away from 2.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (16/2 - 8/2) / 2 = 2. So the answer is 2 km/h. The other options fail: 3 km/h is 1 away from 2; 6 km/h is 4 away from 2; 4 km/h is 2 away from 2."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2.0 (stream speed)"
+  },
+  {
+   "q": 28,
+   "question": "A and B together can do a piece of work in 8 days. A alone can do it in 12 days. B alone can do it in:",
+   "answer": "24 days",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/8 - 1/12) = 24. So the answer is 24 days. The other options fail: 18 days is 6 away from 24; 16 days is 8 away from 24; 20 days is 4 away from 24.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/8 - 1/12) = 24. So the answer is 24 days. The other options fail: 18 days is 6 away from 24; 16 days is 8 away from 24; 20 days is 4 away from 24."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 23.999999999999996 (days)"
+  },
+  {
+   "q": 29,
+   "question": "A man covers a certain distance at 40 km/h and returns at 60 km/h. Average speed for the whole journey is:",
+   "answer": "48 km/h",
+   "rule": "Putting the numbers of the question into the rule gives 2 x 40 x 60 / (40 + 60) = 48. So the answer is 48 km/h. The other options fail: 50 km/h is 2 away from 48; 52 km/h is 4 away from 48; 45 km/h is 3 away from 48.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2 x 40 x 60 / (40 + 60) = 48. So the answer is 48 km/h. The other options fail: 50 km/h is 2 away from 48; 52 km/h is 4 away from 48; 45 km/h is 3 away from 48."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 48.0 (average speed)"
+  },
+  {
+   "q": 30,
+   "question": "If a man walks at 4 km/h, he is 10 minutes late. If he walks at 5 km/h, he is 5 minutes early. The required time to reach on time is:",
+   "answer": "65 minutes",
+   "rule": "Putting the numbers of the question into the rule gives the two timings differ by 15 minutes, so d/4 - d/5 = 15/60 gives d = 5 km, and 5/4 hours is 65 minutes. So the answer is 65 minutes. The other options fail: 55 minutes is 10 away from 65; 45 minutes is 20 away from 65; 50 minutes is 15 away from 65.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the two timings differ by 15 minutes, so d/4 - d/5 = 15/60 gives d = 5 km, and 5/4 hours is 65 minutes. So the answer is 65 minutes. The other options fail: 55 minutes is 10 away from 65; 45 minutes is 20 away from 65; 50 minutes is 15 away from 65."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 65.00000000000001 (minutes)"
+  },
+  {
+   "q": 31,
+   "question": "3 men or 5 women can do a work in 12 days. 5 men and 5 women can do the same work in:",
+   "answer": "4.5 days",
+   "rule": "Putting the numbers of the question into the rule gives 3 men = 5 women, so 5 men + 5 women = 8 men, and 3 x 12 / 8 = 4.5. So the answer is 4.5 days. The other options fail: 6 days is 1.5 away from 4.5; 4 days is 0.5 away from 4.5; 5 days is 0.5 away from 4.5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 3 men = 5 women, so 5 men + 5 women = 8 men, and 3 x 12 / 8 = 4.5. So the answer is 4.5 days. The other options fail: 6 days is 1.5 away from 4.5; 4 days is 0.5 away from 4.5; 5 days is 0.5 away from 4.5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 4.5 (days)"
+  },
+  {
+   "q": 32,
+   "question": "A train running at 72 km/h crosses a man walking in the same direction at 18 km/h in 10 seconds. Length of the train is:",
+   "answer": "150 m",
+   "rule": "Putting the numbers of the question into the rule gives (72 - 18) x 5/18 x 10 = 150. So the answer is 150 m. The other options fail: 120 m is 30 away from 150; 180 m is 30 away from 150; 200 m is 50 away from 150.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (72 - 18) x 5/18 x 10 = 150. So the answer is 150 m. The other options fail: 120 m is 30 away from 150; 180 m is 30 away from 150; 200 m is 50 away from 150."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 150.0 (train length)"
+  },
+  {
+   "q": 33,
+   "question": "A can do 1/3 of a work in 5 days and B can do 2/5 of the work in 10 days. In how many days can both together complete the work?",
+   "answer": "9 3/8 days",
+   "rule": "Putting the numbers of the question into the rule gives A alone takes 5 / (1/3) = 15 days and B alone 10 / (2/5) = 25 days, so 1 / (1/15 + 1/25) = 9.38. So the answer is 9 3/8 days. The other options fail: 10 days is 0.62 away from 9.38; 9 days is 0.38 away from 9.38; 7 1/2 days is 1.88 away from 9.38.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives A alone takes 5 / (1/3) = 15 days and B alone 10 / (2/5) = 25 days, so 1 / (1/15 + 1/25) = 9.38. So the answer is 9 3/8 days. The other options fail: 10 days is 0.62 away from 9.38; 9 days is 0.38 away from 9.38; 7 1/2 days is 1.88 away from 9.38."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 9.375 (days)"
+  },
+  {
+   "q": 34,
+   "question": "A man rows 12 km downstream in 2 hours and 8 km upstream in 2 hours. Speed of the boat in still water is:",
+   "answer": "5 km/h",
+   "rule": "Putting the numbers of the question into the rule gives (12/2 + 8/2) / 2 = 5. So the answer is 5 km/h. The other options fail: 6 km/h is 1 away from 5; 4 km/h is 1 away from 5; 8 km/h is 3 away from 5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (12/2 + 8/2) / 2 = 5. So the answer is 5 km/h. The other options fail: 6 km/h is 1 away from 5; 4 km/h is 1 away from 5; 8 km/h is 3 away from 5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.0 (boat speed)"
+  },
+  {
+   "q": 35,
+   "question": "Two pipes can fill a tank in 10 hours and 15 hours. A third pipe can empty it in 30 hours. If all three are opened, the tank will be filled in:",
+   "answer": "7.5 hours",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/10 + 1/15 - 1/30) = 7.5. So the answer is 7.5 hours. The other options fail: 9 hours is 1.5 away from 7.5; 8 hours is 0.5 away from 7.5; 6 hours is 1.5 away from 7.5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/10 + 1/15 - 1/30) = 7.5. So the answer is 7.5 hours. The other options fail: 9 hours is 1.5 away from 7.5; 8 hours is 0.5 away from 7.5; 6 hours is 1.5 away from 7.5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 7.499999999999998 (hours)"
+  },
+  {
+   "q": 36,
+   "question": "A person travels 90 km at 45 km/h, 20 km at 20 km/h and 10 km at 10 km/h. Average speed is:",
+   "answer": "30 km/h",
+   "rule": "Putting the numbers of the question into the rule gives (90 + 20 + 10) / (90/45 + 20/20 + 10/10) = 30. So the answer is 30 km/h. The other options fail: 32 km/h is 2 away from 30; 24 km/h is 6 away from 30; 28 km/h is 2 away from 30.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (90 + 20 + 10) / (90/45 + 20/20 + 10/10) = 30. So the answer is 30 km/h. The other options fail: 32 km/h is 2 away from 30; 24 km/h is 6 away from 30; 28 km/h is 2 away from 30."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 30.0 (average speed)"
+  },
+  {
+   "q": 37,
+   "question": "12 men can complete a work in 18 days. 8 men can complete the same work in:",
+   "answer": "27 days",
+   "rule": "Putting the numbers of the question into the rule gives 12 x 18 / 8 = 27. So the answer is 27 days. The other options fail: 30 days is 3 away from 27; 24 days is 3 away from 27; 21 days is 6 away from 27.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 12 x 18 / 8 = 27. So the answer is 27 days. The other options fail: 30 days is 3 away from 27; 24 days is 3 away from 27; 21 days is 6 away from 27."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 27.0 (days)"
+  },
+  {
+   "q": 38,
+   "question": "A train 200 m long running at 36 km/h takes how much time to pass a man standing on a platform?",
+   "answer": "20 seconds",
+   "rule": "Putting the numbers of the question into the rule gives 200 / (36 x 5/18) = 20. So the answer is 20 seconds. The other options fail: 25 seconds is 5 away from 20; 18 seconds is 2 away from 20; 22 seconds is 2 away from 20.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 200 / (36 x 5/18) = 20. So the answer is 20 seconds. The other options fail: 25 seconds is 5 away from 20; 18 seconds is 2 away from 20; 22 seconds is 2 away from 20."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 20.0 (seconds)"
+  },
+  {
+   "q": 39,
+   "question": "A and B can do a work in 12 days, B and C in 15 days, C and A in 20 days. A, B and C together can do it in:",
+   "answer": "10 days",
+   "rule": "Putting the numbers of the question into the rule gives 1 / ((1/12 + 1/15 + 1/20) / 2) = 10. So the answer is 10 days. The other options fail: 8 days is 2 away from 10; 5 days is 5 away from 10; 6 days is 4 away from 10.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / ((1/12 + 1/15 + 1/20) / 2) = 10. So the answer is 10 days. The other options fail: 8 days is 2 away from 10; 5 days is 5 away from 10; 6 days is 4 away from 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 10.0 (days)"
+  },
+  {
+   "q": 40,
+   "question": "The ratio of speeds of A and B is 3 : 4. If A takes 20 minutes more than B to cover a distance, time taken by B is:",
+   "answer": "60 minutes",
+   "rule": "Putting the numbers of the question into the rule gives the times are in the ratio 4 : 3, so 20 minutes is one part and B takes 3 x 20 = 60. So the answer is 60 minutes. The other options fail: 40 minutes is 20 away from 60; 80 minutes is 20 away from 60; 50 minutes is 10 away from 60.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the times are in the ratio 4 : 3, so 20 minutes is one part and B takes 3 x 20 = 60. So the answer is 60 minutes. The other options fail: 40 minutes is 20 away from 60; 80 minutes is 20 away from 60; 50 minutes is 10 away from 60."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 60.0 (minutes for B)"
+  },
+  {
+   "q": 41,
+   "question": "A cistern is filled by a tap in 5 hours and emptied by another tap in 6 hours. If both taps are opened, the cistern will be full in:",
+   "answer": "30 hours",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/5 - 1/6) = 30. So the answer is 30 hours. The other options fail: 25 hours is 5 away from 30; 20 hours is 10 away from 30; 15 hours is 15 away from 30.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/5 - 1/6) = 30. So the answer is 30 hours. The other options fail: 25 hours is 5 away from 30; 20 hours is 10 away from 30; 15 hours is 15 away from 30."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 29.999999999999982 (hours)"
+  },
+  {
+   "q": 42,
+   "question": "Two trains start at the same time from two stations 300 km apart and move towards each other at 50 km/h and 40 km/h. They will meet after:",
+   "answer": "3 hours 20 minutes",
+   "rule": "Putting the numbers of the question into the rule gives 300 / (50 + 40) x 60 = 200 minutes. So the answer is 3 hours 20 minutes. The other options fail: 3 hours is 197 away from 200; 2 hours 30 minutes is 50 away from 200; 4 hours is 196 away from 200.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 300 / (50 + 40) x 60 = 200 minutes. So the answer is 3 hours 20 minutes. The other options fail: 3 hours is 197 away from 200; 2 hours 30 minutes is 50 away from 200; 4 hours is 196 away from 200."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 200.0 (minutes)"
+  },
+  {
+   "q": 43,
+   "question": "A and B invest Rs. 4000 and Rs. 6000 in a business. If profit is Rs. 2500, A's share is:",
+   "answer": "Rs. 1000",
+   "rule": "Putting the numbers of the question into the rule gives 2500 x 4000 / (4000 + 6000) = 1000. So the answer is Rs. 1000. The other options fail: Rs. 1500 is 500 away from 1000; Rs. 1200 is 200 away from 1000; Rs. 800 is 200 away from 1000.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2500 x 4000 / (4000 + 6000) = 1000. So the answer is Rs. 1000. The other options fail: Rs. 1500 is 500 away from 1000; Rs. 1200 is 200 away from 1000; Rs. 800 is 200 away from 1000."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1000.0 (A's share)"
+  },
+  {
+   "q": 44,
+   "question": "A, B and C invest in the ratio 2 : 3 : 5. If total profit is Rs. 4000, C's share is:",
+   "answer": "Rs. 2000",
+   "rule": "Putting the numbers of the question into the rule gives 4000 x 5 / (2 + 3 + 5) = 2000. So the answer is Rs. 2000. The other options fail: Rs. 1200 is 800 away from 2000; Rs. 1600 is 400 away from 2000; Rs. 800 is 1200 away from 2000.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 4000 x 5 / (2 + 3 + 5) = 2000. So the answer is Rs. 2000. The other options fail: Rs. 1200 is 800 away from 2000; Rs. 1600 is 400 away from 2000; Rs. 800 is 1200 away from 2000."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2000.0 (C's share)"
+  },
+  {
+   "q": 45,
+   "question": "A invests Rs. 3000 for 8 months and B invests Rs. 4000 for 6 months. If profit is Rs. 2100, A's share is:",
+   "answer": "Rs. 1050",
+   "rule": "Putting the numbers of the question into the rule gives 2100 x (3000 x 8) / (3000 x 8 + 4000 x 6) = 1050. So the answer is Rs. 1050. The other options fail: Rs. 900 is 150 away from 1050; Rs. 1200 is 150 away from 1050; Rs. 1100 is 50 away from 1050.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2100 x (3000 x 8) / (3000 x 8 + 4000 x 6) = 1050. So the answer is Rs. 1050. The other options fail: Rs. 900 is 150 away from 1050; Rs. 1200 is 150 away from 1050; Rs. 1100 is 50 away from 1050."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1050.0 (A's share)"
+  },
+  {
+   "q": 46,
+   "question": "In what ratio must tea at Rs. 20/kg be mixed with tea at Rs. 30/kg so that the mixture is worth Rs. 24/kg?",
+   "answer": "3 : 2",
+   "rule": "Putting the numbers of the question into the rule gives (30 - 24) : (24 - 20) = 6 : 4 = 3 : 2. So the answer is 3 : 2. The other options fail: 4 : 3 is 0.17 away from 1.5; 2 : 1 is 0.5 away from 1.5; 3 : 1 is 1.5 away from 1.5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (30 - 24) : (24 - 20) = 6 : 4 = 3 : 2. So the answer is 3 : 2. The other options fail: 4 : 3 is 0.17 away from 1.5; 2 : 1 is 0.5 away from 1.5; 3 : 1 is 1.5 away from 1.5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1.5 (cheap : dear)"
+  },
+  {
+   "q": 47,
+   "question": "A mixture contains milk and water in the ratio 5 : 3. If 16 litres of mixture is replaced by water, the ratio becomes 1 : 1. Original quantity of mixture is:",
+   "answer": "80 litres",
+   "rule": "Putting the numbers of the question into the rule gives milk 5x - 10 must equal water 3x - 6 + 16, so x = 10 and the mixture is 8 x 10 = 80 litres. So the answer is 80 litres. The other options fail: 48 litres is 32 away from 80; 64 litres is 16 away from 80; 40 litres is 40 away from 80.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives milk 5x - 10 must equal water 3x - 6 + 16, so x = 10 and the mixture is 8 x 10 = 80 litres. So the answer is 80 litres. The other options fail: 48 litres is 32 away from 80; 64 litres is 16 away from 80; 40 litres is 40 away from 80."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 80.0 (original mixture)"
+  },
+  {
+   "q": 48,
+   "question": "The perimeter of a square is 48 cm. Its area is:",
+   "answer": "144 cm²",
+   "rule": "Putting the numbers of the question into the rule gives (48 / 4) x (48 / 4) = 144. So the answer is 144 cm². The other options fail: 120 cm² is 24 away from 144; 96 cm² is 48 away from 144; 164 cm² is 20 away from 144.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (48 / 4) x (48 / 4) = 144. So the answer is 144 cm². The other options fail: 120 cm² is 24 away from 144; 96 cm² is 48 away from 144; 164 cm² is 20 away from 144."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 144.0 (area)"
+  },
+  {
+   "q": 49,
+   "question": "The area of a rectangle of length 12 cm and breadth 8 cm is:",
+   "answer": "96 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 12 x 8 = 96. So the answer is 96 cm². The other options fail: 80 cm² is 16 away from 96; 100 cm² is 4 away from 96; 40 cm² is 56 away from 96.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 12 x 8 = 96. So the answer is 96 cm². The other options fail: 80 cm² is 16 away from 96; 100 cm² is 4 away from 96; 40 cm² is 56 away from 96."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 96.0 (area)"
+  },
+  {
+   "q": 50,
+   "question": "The circumference of a circle of radius 7 cm is: (Take π = 22/7)",
+   "answer": "44 cm",
+   "rule": "Putting the numbers of the question into the rule gives 2 x 22/7 x 7 = 44. So the answer is 44 cm. The other options fail: 22 cm is 22 away from 44; 154 cm is 110 away from 44; 88 cm is 44 away from 44.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2 x 22/7 x 7 = 44. So the answer is 44 cm. The other options fail: 22 cm is 22 away from 44; 154 cm is 110 away from 44; 88 cm is 44 away from 44."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 44.0 (circumference)"
+  },
+  {
+   "q": 51,
+   "question": "The area of a circle of diameter 14 cm is: (Take π = 22/7)",
+   "answer": "154 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 22/7 x (14/2) x (14/2) = 154. So the answer is 154 cm². The other options fail: 88 cm² is 66 away from 154; 616 cm² is 462 away from 154; 44 cm² is 110 away from 154.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 22/7 x (14/2) x (14/2) = 154. So the answer is 154 cm². The other options fail: 88 cm² is 66 away from 154; 616 cm² is 462 away from 154; 44 cm² is 110 away from 154."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 154.0 (area)"
+  },
+  {
+   "q": 52,
+   "question": "The volume of a cube of side 6 cm is:",
+   "answer": "216 cm³",
+   "rule": "Putting the numbers of the question into the rule gives 6 x 6 x 6 = 216. So the answer is 216 cm³. The other options fail: 256 cm³ is 40 away from 216; 180 cm³ is 36 away from 216; 36 cm³ is 180 away from 216.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 6 x 6 x 6 = 216. So the answer is 216 cm³. The other options fail: 256 cm³ is 40 away from 216; 180 cm³ is 36 away from 216; 36 cm³ is 180 away from 216."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 216.0 (volume)"
+  },
+  {
+   "q": 53,
+   "question": "The volume of a cuboid of length 10 cm, breadth 8 cm and height 5 cm is:",
+   "answer": "400 cm³",
+   "rule": "Putting the numbers of the question into the rule gives 10 x 8 x 5 = 400. So the answer is 400 cm³. The other options fail: 500 cm³ is 100 away from 400; 80 cm³ is 320 away from 400; 200 cm³ is 200 away from 400.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 10 x 8 x 5 = 400. So the answer is 400 cm³. The other options fail: 500 cm³ is 100 away from 400; 80 cm³ is 320 away from 400; 200 cm³ is 200 away from 400."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 400.0 (volume)"
+  },
+  {
+   "q": 54,
+   "question": "The area of a triangle with base 10 cm and height 8 cm is:",
+   "answer": "40 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 10 x 8 / 2 = 40. So the answer is 40 cm². The other options fail: 18 cm² is 22 away from 40; 80 cm² is 40 away from 40; 48 cm² is 8 away from 40.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 10 x 8 / 2 = 40. So the answer is 40 cm². The other options fail: 18 cm² is 22 away from 40; 80 cm² is 40 away from 40; 48 cm² is 8 away from 40."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 40.0 (area)"
+  },
+  {
+   "q": 55,
+   "question": "The surface area of a cube of side 5 cm is:",
+   "answer": "150 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 6 x 5 x 5 = 150. So the answer is 150 cm². The other options fail: 125 cm² is 25 away from 150; 100 cm² is 50 away from 150; 30 cm² is 120 away from 150.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 6 x 5 x 5 = 150. So the answer is 150 cm². The other options fail: 125 cm² is 25 away from 150; 100 cm² is 50 away from 150; 30 cm² is 120 away from 150."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 150.0 (surface area)"
+  },
+  {
+   "q": 56,
+   "question": "The angle between the hands of a clock at 3:00 is:",
+   "answer": "90°",
+   "rule": "Putting the numbers of the question into the rule gives the hour hand has moved 3 x 30 = 90 degrees from 12. So the answer is 90°. The other options fail: 75° is 15 away from 90; 60° is 30 away from 90; 120° is 30 away from 90.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the hour hand has moved 3 x 30 = 90 degrees from 12. So the answer is 90°. The other options fail: 75° is 15 away from 90; 60° is 30 away from 90; 120° is 30 away from 90."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 90.0 (degrees at the hour)"
+  },
+  {
+   "q": 57,
+   "question": "What was the day of the week on 15 August 1947?",
+   "answer": "Friday",
+   "rule": "Putting the numbers of the question into the rule gives 15 August 1947 was a Friday. So the answer is Friday. The other options fail: Monday is not what the working gives; Sunday is not what the working gives; Tuesday is not what the working gives.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 15 August 1947 was a Friday. So the answer is Friday. The other options fail: Monday is not what the working gives; Sunday is not what the working gives; Tuesday is not what the working gives."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed Friday (weekday)"
+  },
+  {
+   "q": 58,
+   "question": "The number of odd days in a leap year is:",
+   "answer": "2",
+   "rule": "Putting the numbers of the question into the rule gives a leap year has 366 days, which is 52 weeks and 2 odd days. So the answer is 2. The other options fail: 0 is 2 away from 2; 1 is 1 away from 2; 3 is 1 away from 2.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives a leap year has 366 days, which is 52 weeks and 2 odd days. So the answer is 2. The other options fail: 0 is 2 away from 2; 1 is 1 away from 2; 3 is 1 away from 2."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2 (odd days in a leap year)"
+  },
+  {
+   "q": 59,
+   "question": "If 1 January 2001 was a Monday, then 1 January 2002 was a:",
+   "answer": "Tuesday",
+   "rule": "Putting the numbers of the question into the rule gives 2001 has 365 days, so 1 January 2002 is one day after Monday, which is Tuesday. So the answer is Tuesday. The other options fail: Sunday is not what the working gives; Wednesday is not what the working gives; Monday is not what the working gives.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2001 has 365 days, so 1 January 2002 is one day after Monday, which is Tuesday. So the answer is Tuesday. The other options fail: Sunday is not what the working gives; Wednesday is not what the working gives; Monday is not what the working gives."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed Tuesday (weekday)"
+  },
+  {
+   "q": 60,
+   "question": "A and B started a business with Rs. 5000 and Rs. 7000. After 4 months C joined with Rs. 6000. If annual profit is Rs. 9600, C's share is:",
+   "answer": "Rs. 2400",
+   "rule": "Putting the numbers of the question into the rule gives A puts in 5000 x 12, B 7000 x 12 and C 6000 x 8, so C gets 9600 x 48000 / 192000 = 2400. So the answer is Rs. 2400. The other options fail: Rs. 1600 is 800 away from 2400; Rs. 2000 is 400 away from 2400; Rs. 1800 is 600 away from 2400.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives A puts in 5000 x 12, B 7000 x 12 and C 6000 x 8, so C gets 9600 x 48000 / 192000 = 2400. So the answer is Rs. 2400. The other options fail: Rs. 1600 is 800 away from 2400; Rs. 2000 is 400 away from 2400; Rs. 1800 is 600 away from 2400."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2400.0 (C's share)"
+  },
+  {
+   "q": 61,
+   "question": "In a mixture of 40 litres, the ratio of milk and water is 3 : 1. How much water should be added so that the ratio becomes 2 : 1?",
+   "answer": "5 litres",
+   "rule": "Putting the numbers of the question into the rule gives milk 30 and water 10, and 30 / (10 + w) = 2 gives w = 5 litres. So the answer is 5 litres. The other options fail: 10 litres is 5 away from 5; 8 litres is 3 away from 5; 4 litres is 1 away from 5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives milk 30 and water 10, and 30 / (10 + w) = 2 gives w = 5 litres. So the answer is 5 litres. The other options fail: 10 litres is 5 away from 5; 8 litres is 3 away from 5; 4 litres is 1 away from 5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.0 (litres to add)"
+  },
+  {
+   "q": 62,
+   "question": "The diagonal of a square of side 8 cm is:",
+   "answer": "8√2 cm",
+   "rule": "Putting the numbers of the question into the rule gives 8 x sqrt(2) = 11.31 cm. So the answer is 8√2 cm. The other options fail: 8 cm is 3.31 away from 11.31; 16 cm is 4.69 away from 11.31; 4√2 cm is 5.66 away from 11.31.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 8 x sqrt(2) = 11.31 cm. So the answer is 8√2 cm. The other options fail: 8 cm is 3.31 away from 11.31; 16 cm is 4.69 away from 11.31; 4√2 cm is 5.66 away from 11.31."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 11.313708498984761 (diagonal)"
+  },
+  {
+   "q": 63,
+   "question": "If 1 January 2003 was a Wednesday, what day was 1 January 2004?",
+   "answer": "Thursday",
+   "rule": "Putting the numbers of the question into the rule gives 2003 has 365 days, so 1 January 2004 is one day after Wednesday, which is Thursday. So the answer is Thursday. The other options fail: Wednesday is not what the working gives; Friday is not what the working gives; Saturday is not what the working gives.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2003 has 365 days, so 1 January 2004 is one day after Wednesday, which is Thursday. So the answer is Thursday. The other options fail: Wednesday is not what the working gives; Friday is not what the working gives; Saturday is not what the working gives."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed Thursday (weekday)"
+  },
+  {
+   "q": 64,
+   "question": "The curved surface area of a cylinder of radius 7 cm and height 10 cm is: (Take π = 22/7)",
+   "answer": "440 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 2 x 22/7 x 7 x 10 = 440. So the answer is 440 cm². The other options fail: 154 cm² is 286 away from 440; 220 cm² is 220 away from 440; 308 cm² is 132 away from 440.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2 x 22/7 x 7 x 10 = 440. So the answer is 440 cm². The other options fail: 154 cm² is 286 away from 440; 220 cm² is 220 away from 440; 308 cm² is 132 away from 440."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 440.0 (curved surface area)"
+  },
+  {
+   "q": 65,
+   "question": "The HCF of 24 and 36 is:",
+   "answer": "12",
+   "rule": "Putting the numbers of the question into the rule gives the highest common factor of 24 and 36 is 12. So the answer is 12. The other options fail: 6 is 6 away from 12; 24 is 12 away from 12; 4 is 8 away from 12.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the highest common factor of 24 and 36 is 12. So the answer is 12. The other options fail: 6 is 6 away from 12; 24 is 12 away from 12; 4 is 8 away from 12."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 12 (hcf)"
+  },
+  {
+   "q": 66,
+   "question": "The sum of the first 50 natural numbers is:",
+   "answer": "1275",
+   "rule": "Putting the numbers of the question into the rule gives 50 x 51 / 2 = 1275. So the answer is 1275. The other options fail: 1225 is 50 away from 1275; 1300 is 25 away from 1275; 1250 is 25 away from 1275.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 50 x 51 / 2 = 1275. So the answer is 1275. The other options fail: 1225 is 50 away from 1275; 1300 is 25 away from 1275; 1250 is 25 away from 1275."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1275.0 (sum)"
+  },
+  {
+   "q": 67,
+   "question": "Simplify: 15 × 4 ÷ 2 + 3.",
+   "answer": "33",
+   "rule": "Putting the numbers of the question into the rule gives 15 x 4 / 2 + 3 = 33. So the answer is 33. The other options fail: 30 is 3 away from 33; 36 is 3 away from 33; 45 is 12 away from 33.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 15 x 4 / 2 + 3 = 33. So the answer is 33. The other options fail: 30 is 3 away from 33; 36 is 3 away from 33; 45 is 12 away from 33."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 33.0 (value)"
+  },
+  {
+   "q": 68,
+   "question": "The smallest prime number is:",
+   "answer": "2",
+   "rule": "Putting the numbers of the question into the rule gives 1 is not prime, and the first prime is 2. So the answer is 2. The other options fail: 0 is 2 away from 2; 3 is 1 away from 2; 1 is 1 away from 2.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 is not prime, and the first prime is 2. So the answer is 2. The other options fail: 0 is 2 away from 2; 3 is 1 away from 2; 1 is 1 away from 2."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2 (smallest prime)"
+  },
+  {
+   "q": 69,
+   "question": "If a number is divisible by both 4 and 6, then it must be divisible by:",
+   "answer": "12",
+   "rule": "Putting the numbers of the question into the rule gives the least common multiple of 4 and 6 is 12. So the answer is 12. The other options fail: 8 is 4 away from 12; 24 is 12 away from 12; 10 is 2 away from 12.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the least common multiple of 4 and 6 is 12. So the answer is 12. The other options fail: 8 is 4 away from 12; 24 is 12 away from 12; 10 is 2 away from 12."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 12 (must divide)"
+  },
+  {
+   "q": 70,
+   "question": "The value of 25² − 24² is:",
+   "answer": "49",
+   "rule": "Putting the numbers of the question into the rule gives (25 - 24) x (25 + 24) = 49. So the answer is 49. The other options fail: 51 is 2 away from 49; 625 is 576 away from 49; 1 is 48 away from 49.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (25 - 24) x (25 + 24) = 49. So the answer is 49. The other options fail: 51 is 2 away from 49; 625 is 576 away from 49; 1 is 48 away from 49."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 49.0 (value)"
+  },
+  {
+   "q": 71,
+   "question": "The HCF of two coprime numbers is:",
+   "answer": "1",
+   "rule": "Putting the numbers of the question into the rule gives coprime numbers share no factor except 1, so the answer is 1. So the answer is 1. The other options fail: The larger number is not what the working gives; 0 is 1 away from 1; Their product is not what the working gives.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives coprime numbers share no factor except 1, so the answer is 1. So the answer is 1. The other options fail: The larger number is not what the working gives; 0 is 1 away from 1; Their product is not what the working gives."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1 (hcf of coprimes)"
+  },
+  {
+   "q": 72,
+   "question": "The square root of 1764 is:",
+   "answer": "42",
+   "rule": "Putting the numbers of the question into the rule gives 42 x 42 = 1764, so the square root is 42. So the answer is 42. The other options fail: 48 is 6 away from 42; 38 is 4 away from 42; 44 is 2 away from 42.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 42 x 42 = 1764, so the square root is 42. So the answer is 42. The other options fail: 48 is 6 away from 42; 38 is 4 away from 42; 44 is 2 away from 42."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 42.0 (root)"
+  },
+  {
+   "q": 73,
+   "question": "The value of √144 + √81 is:",
+   "answer": "21",
+   "rule": "Putting the numbers of the question into the rule gives 12 + 9 = 21. So the answer is 21. The other options fail: 225 is 204 away from 21; 12 is 9 away from 21; 15 is 6 away from 21.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 12 + 9 = 21. So the answer is 21. The other options fail: 225 is 204 away from 21; 12 is 9 away from 21; 15 is 6 away from 21."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 21.0 (value)"
+  },
+  {
+   "q": 74,
+   "question": "The number of factors of 12 is:",
+   "answer": "6",
+   "rule": "Putting the numbers of the question into the rule gives 12 = 2 x 2 x 3, so it has (2+1) x (1+1) = 6 factors. So the answer is 6. The other options fail: 8 is 2 away from 6; 4 is 2 away from 6; 5 is 1 away from 6.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 12 = 2 x 2 x 3, so it has (2+1) x (1+1) = 6 factors. So the answer is 6. The other options fail: 8 is 2 away from 6; 4 is 2 away from 6; 5 is 1 away from 6."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 6 (number of factors)"
+  },
+  {
+   "q": 75,
+   "question": "The sum of the first 10 odd numbers is:",
+   "answer": "100",
+   "rule": "Putting the numbers of the question into the rule gives the sum of the first n odd numbers is n x n, so 10 x 10 = 100. So the answer is 100. The other options fail: 121 is 21 away from 100; 110 is 10 away from 100; 90 is 10 away from 100.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the sum of the first n odd numbers is n x n, so 10 x 10 = 100. So the answer is 100. The other options fail: 121 is 21 away from 100; 110 is 10 away from 100; 90 is 10 away from 100."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 100.0 (sum of odd numbers)"
+  },
+  {
+   "q": 76,
+   "question": "The largest 3-digit number divisible by 7 is:",
+   "answer": "994",
+   "rule": "Putting the numbers of the question into the rule gives 999 / 7 = 142 remainder 5, and 142 x 7 = 994. So the answer is 994. The other options fail: 987 is 7 away from 994; 993 is 1 away from 994; 999 is 5 away from 994.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 999 / 7 = 142 remainder 5, and 142 x 7 = 994. So the answer is 994. The other options fail: 987 is 7 away from 994; 993 is 1 away from 994; 999 is 5 away from 994."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 994 (largest multiple)"
+  },
+  {
+   "q": 77,
+   "question": "If 3ˣ × 3² = 3⁵, then x is:",
+   "answer": "3",
+   "rule": "Putting the numbers of the question into the rule gives the powers add, so x + 2 = 5 and x = 3. So the answer is 3. The other options fail: 7 is 4 away from 3; 2 is 1 away from 3; 5 is 2 away from 3.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the powers add, so x + 2 = 5 and x = 3. So the answer is 3. The other options fail: 7 is 4 away from 3; 2 is 1 away from 3; 5 is 2 away from 3."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 3.0 (exponent)"
+  },
+  {
+   "q": 78,
+   "question": "The value of 0.5 × 0.02 is:",
+   "answer": "0.01",
+   "rule": "Putting the numbers of the question into the rule gives 5 x 2 = 10, and two decimal places give 0.01. So the answer is 0.01. The other options fail: 0.1 is 0.09 away from 0.01; 1.0 is 0.99 away from 0.01; 0.001 is 0.01 away from 0.01.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 5 x 2 = 10, and two decimal places give 0.01. So the answer is 0.01. The other options fail: 0.1 is 0.09 away from 0.01; 1.0 is 0.99 away from 0.01; 0.001 is 0.01 away from 0.01."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 0.01 (product)"
+  },
+  {
+   "q": 79,
+   "question": "The place value of 7 in the number 4728 is:",
+   "answer": "700",
+   "rule": "Putting the numbers of the question into the rule gives the 7 sits in the hundreds place, so its value is 700. So the answer is 700. The other options fail: 70 is 630 away from 700; 7000 is 6300 away from 700; 7 is 693 away from 700.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the 7 sits in the hundreds place, so its value is 700. So the answer is 700. The other options fail: 70 is 630 away from 700; 7000 is 6300 away from 700; 7 is 693 away from 700."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 700.0 (place value)"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 36,
+   "note": "the stem printed the answer: the three legs were 60 km at 30, 40 km at 40 and 20 km at 20, and the average was 30 km/h, which appears in the stem. The legs are now 90 km at 45, 20 km at 20 and 10 km at 10, which still gives 120 km in 4 hours and 30 km/h, and 30 no longer appears in the stem"
+  },
+  {
+   "q": 63,
+   "note": "the answer was a year (2014), which the crosscheck cannot tell apart from a wrong year, and the row was a calendar-repeat question. It is now the same calendar rule asked as a weekday: 1 January 2003 was a Wednesday and 2003 has 365 days, so 1 January 2004 was a Thursday. The four options are the four weekdays and the key sits at the same place"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "A trader allows 20% discount on marked price and still gains 20%. If cost price is Rs. 100, marked price is:",
+   "answer": "Rs. 150",
+   "rule": "Putting the numbers of the question into the rule gives 100 x (1 + 20/100) / (1 - 20/100) = 150. So the answer is Rs. 150. The other options fail: Rs. 160 is 10 away from 150; Rs. 140 is 10 away from 150; Rs. 125 is 25 away from 150.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 100 x (1 + 20/100) / (1 - 20/100) = 150. So the answer is Rs. 150. The other options fail: Rs. 160 is 10 away from 150; Rs. 140 is 10 away from 150; Rs. 125 is 25 away from 150."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 150.0 (marked price)"
+  },
+  {
+   "q": 1,
+   "question": "By selling an article for Rs. 270, a man loses 10%. To gain 10%, he should sell it for:",
+   "answer": "Rs. 330",
+   "rule": "Putting the numbers of the question into the rule gives 270 / (1 - 10/100) x (1 + 10/100) = 330. So the answer is Rs. 330. The other options fail: Rs. 320 is 10 away from 330; Rs. 300 is 30 away from 330; Rs. 310 is 20 away from 330.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 270 / (1 - 10/100) x (1 + 10/100) = 330. So the answer is Rs. 330. The other options fail: Rs. 320 is 10 away from 330; Rs. 300 is 30 away from 330; Rs. 310 is 20 away from 330."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 330.0 (selling price)"
+  },
+  {
+   "q": 2,
+   "question": "If cost price is Rs. 80 and profit is 25%, selling price is:",
+   "answer": "Rs. 100",
+   "rule": "Putting the numbers of the question into the rule gives 80 x (1 + 25/100) = 100. So the answer is Rs. 100. The other options fail: Rs. 90 is 10 away from 100; Rs. 95 is 5 away from 100; Rs. 110 is 10 away from 100.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 80 x (1 + 25/100) = 100. So the answer is Rs. 100. The other options fail: Rs. 90 is 10 away from 100; Rs. 95 is 5 away from 100; Rs. 110 is 10 away from 100."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 100.0 (selling price)"
+  },
+  {
+   "q": 3,
+   "question": "In how many years will Rs. 1500 amount to Rs. 1800 at 5% simple interest per annum?",
+   "answer": "4 years",
+   "rule": "Putting the numbers of the question into the rule gives (1800 - 1500) x 100 / (1500 x 5) = 4. So the answer is 4 years. The other options fail: 6 years is 2 away from 4; 3 years is 1 away from 4; 5 years is 1 away from 4.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (1800 - 1500) x 100 / (1500 x 5) = 4. So the answer is 4 years. The other options fail: 6 years is 2 away from 4; 3 years is 1 away from 4; 5 years is 1 away from 4."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 4.0 (years)"
+  },
+  {
+   "q": 4,
+   "question": "The difference between CI and SI on Rs. 2000 for 2 years at 5% per annum is:",
+   "answer": "Rs. 5",
+   "rule": "Putting the numbers of the question into the rule gives 2000 x (5/100) x (5/100) = 5. So the answer is Rs. 5. The other options fail: Rs. 15 is 10 away from 5; Rs. 20 is 15 away from 5; Rs. 10 is 5 away from 5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2000 x (5/100) x (5/100) = 5. So the answer is Rs. 5. The other options fail: Rs. 15 is 10 away from 5; Rs. 20 is 15 away from 5; Rs. 10 is 5 away from 5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.000000000000001 (difference)"
+  },
+  {
+   "q": 5,
+   "question": "Successive discounts of 10% and 20% are equivalent to a single discount of:",
+   "answer": "28%",
+   "rule": "Putting the numbers of the question into the rule gives 100 - (100 - 10) x (100 - 20) / 100 = 28. So the answer is 28%. The other options fail: 32% is 4 away from 28; 25% is 3 away from 28; 30% is 2 away from 28.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 100 - (100 - 10) x (100 - 20) / 100 = 28. So the answer is 28%. The other options fail: 32% is 4 away from 28; 25% is 3 away from 28; 30% is 2 away from 28."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 27.999999999999993 (single discount)"
+  },
+  {
+   "q": 6,
+   "question": "A man buys 12 pens for Rs. 120 and sells 10 pens for Rs. 120. His profit percent is:",
+   "answer": "20%",
+   "rule": "Putting the numbers of the question into the rule gives (120/10) / (120/12) x 100 - 100 = 20. So the answer is 20%. The other options fail: 10% is 10 away from 20; 15% is 5 away from 20; 25% is 5 away from 20.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (120/10) / (120/12) x 100 - 100 = 20. So the answer is 20%. The other options fail: 10% is 10 away from 20; 15% is 5 away from 20; 25% is 5 away from 20."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 19.999999999999996 (profit percent)"
+  },
+  {
+   "q": 7,
+   "question": "The amount of Rs. 800 at 5% simple interest per annum after 4 years is:",
+   "answer": "Rs. 960",
+   "rule": "Putting the numbers of the question into the rule gives 800 + 800 x 5 x 4 / 100 = 960. So the answer is Rs. 960. The other options fail: Rs. 1000 is 40 away from 960; Rs. 880 is 80 away from 960; Rs. 900 is 60 away from 960.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 800 + 800 x 5 x 4 / 100 = 960. So the answer is Rs. 960. The other options fail: Rs. 1000 is 40 away from 960; Rs. 880 is 80 away from 960; Rs. 900 is 60 away from 960."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 960.0 (amount)"
+  },
+  {
+   "q": 8,
+   "question": "If an article is sold at 20% profit on cost price of Rs. 450, selling price is:",
+   "answer": "Rs. 540",
+   "rule": "Putting the numbers of the question into the rule gives 450 x (1 + 20/100) = 540. So the answer is Rs. 540. The other options fail: Rs. 500 is 40 away from 540; Rs. 520 is 20 away from 540; Rs. 560 is 20 away from 540.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 450 x (1 + 20/100) = 540. So the answer is Rs. 540. The other options fail: Rs. 500 is 40 away from 540; Rs. 520 is 20 away from 540; Rs. 560 is 20 away from 540."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 540.0 (selling price)"
+  },
+  {
+   "q": 9,
+   "question": "The rate of simple interest at which Rs. 1200 becomes Rs. 1440 in 4 years is:",
+   "answer": "5%",
+   "rule": "Putting the numbers of the question into the rule gives (1440 - 1200) x 100 / (1200 x 4) = 5. So the answer is 5%. The other options fail: 8% is 3 away from 5; 6% is 1 away from 5; 4% is 1 away from 5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (1440 - 1200) x 100 / (1200 x 4) = 5. So the answer is 5%. The other options fail: 8% is 3 away from 5; 6% is 1 away from 5; 4% is 1 away from 5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.0 (rate)"
+  },
+  {
+   "q": 10,
+   "question": "A dishonest dealer claims to sell at cost price but uses a weight of 900 g instead of 1 kg. His gain percent is:",
+   "answer": "11 1/9%",
+   "rule": "Putting the numbers of the question into the rule gives (1000 - 900) x 100 / 900 = 11.11. So the answer is 11 1/9%. The other options fail: 9% is 2.11 away from 11.11; 10% is 1.11 away from 11.11; 12% is 0.89 away from 11.11.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (1000 - 900) x 100 / 900 = 11.11. So the answer is 11 1/9%. The other options fail: 9% is 2.11 away from 11.11; 10% is 1.11 away from 11.11; 12% is 0.89 away from 11.11."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 11.11111111111111 (gain percent)"
+  },
+  {
+   "q": 11,
+   "question": "Compound interest on Rs. 5000 at 8% per annum for 1 year, compounded half-yearly, is:",
+   "answer": "Rs. 408",
+   "rule": "Putting the numbers of the question into the rule gives 5000 x ((1 + 8/200) x (1 + 8/200) - 1) = 408. So the answer is Rs. 408. The other options fail: Rs. 420 is 12 away from 408; Rs. 416 is 8 away from 408; Rs. 400 is 8 away from 408.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 5000 x ((1 + 8/200) x (1 + 8/200) - 1) = 408. So the answer is Rs. 408. The other options fail: Rs. 420 is 12 away from 408; Rs. 416 is 8 away from 408; Rs. 400 is 8 away from 408."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 408.00000000000057 (compound interest)"
+  },
+  {
+   "q": 12,
+   "question": "The cost price of 20 articles is equal to selling price of 16 articles. The profit percent is:",
+   "answer": "25%",
+   "rule": "Putting the numbers of the question into the rule gives 20 / 16 x 100 - 100 = 25. So the answer is 25%. The other options fail: 20% is 5 away from 25; 16% is 9 away from 25; 30% is 5 away from 25.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 20 / 16 x 100 - 100 = 25. So the answer is 25%. The other options fail: 20% is 5 away from 25; 16% is 9 away from 25; 30% is 5 away from 25."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 25.0 (profit percent)"
+  },
+  {
+   "q": 13,
+   "question": "A shopkeeper marks his goods 40% above cost price and allows 10% discount. His profit percent is:",
+   "answer": "26%",
+   "rule": "Putting the numbers of the question into the rule gives (1 + 40/100) x (1 - 10/100) x 100 - 100 = 26. So the answer is 26%. The other options fail: 30% is 4 away from 26; 28% is 2 away from 26; 24% is 2 away from 26.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (1 + 40/100) x (1 - 10/100) x 100 - 100 = 26. So the answer is 26%. The other options fail: 30% is 4 away from 26; 28% is 2 away from 26; 24% is 2 away from 26."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 26.0 (profit percent)"
+  },
+  {
+   "q": 14,
+   "question": "If Rs. 5000 becomes Rs. 6050 in 2 years at compound interest, the rate of interest is:",
+   "answer": "10%",
+   "rule": "Putting the numbers of the question into the rule gives 6050 / 5000 = 1.21, and the square root of 1.21 is 1.10, so the rate is 10%. So the answer is 10%. The other options fail: 8% is 2 away from 10; 9% is 1 away from 10; 12% is 2 away from 10.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 6050 / 5000 = 1.21, and the square root of 1.21 is 1.10, so the rate is 10%. So the answer is 10%. The other options fail: 8% is 2 away from 10; 9% is 1 away from 10; 12% is 2 away from 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 10.000000000000009 (rate)"
+  },
+  {
+   "q": 15,
+   "question": "A man sold two articles for Rs. 990 each. On one he gains 10% and on the other he loses 10%. His overall result is:",
+   "answer": "1% loss",
+   "rule": "Putting the numbers of the question into the rule gives 990/(1 + 10/100) + 990/(1 - 10/100) = 2000, and 2 x 990 = 1980 is 20 less, so the result is -1% (a loss). So the answer is 1% loss. The other options fail: 2% loss is 1 away from -1; No profit no loss is 1 away from -1; 1% profit is 2 away from -1.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 990/(1 + 10/100) + 990/(1 - 10/100) = 2000, and 2 x 990 = 1980 is 20 less, so the result is -1% (a loss). So the answer is 1% loss. The other options fail: 2% loss is 1 away from -1; No profit no loss is 1 away from -1; 1% profit is 2 away from -1."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed -1.0 (overall percent (negative is a loss))"
+  },
+  {
+   "q": 16,
+   "question": "The simple interest on a certain sum for 2 years at 4% per annum is Rs. 80. The compound interest on the same sum for the same period at the same rate is:",
+   "answer": "Rs. 81.60",
+   "rule": "Putting the numbers of the question into the rule gives the sum is 80 x 100 / (2 x 4) = 1000, and 1000 x ((1.04) x (1.04) - 1) = 81.6. So the answer is Rs. 81.60. The other options fail: Rs. 82 is 0.4 away from 81.6; Rs. 80.80 is 0.8 away from 81.6; Rs. 84 is 2.4 away from 81.6.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the sum is 80 x 100 / (2 x 4) = 1000, and 1000 x ((1.04) x (1.04) - 1) = 81.6. So the answer is Rs. 81.60. The other options fail: Rs. 82 is 0.4 away from 81.6; Rs. 80.80 is 0.8 away from 81.6; Rs. 84 is 2.4 away from 81.6."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 81.60000000000012 (compound interest)"
+  },
+  {
+   "q": 17,
+   "question": "After allowing a discount of 15%, a shopkeeper still gains 19%. If cost price is Rs. 100, marked price is:",
+   "answer": "Rs. 140",
+   "rule": "Putting the numbers of the question into the rule gives 100 x (1 + 19/100) / (1 - 15/100) = 140. So the answer is Rs. 140. The other options fail: Rs. 135 is 5 away from 140; Rs. 130 is 10 away from 140; Rs. 125 is 15 away from 140.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 100 x (1 + 19/100) / (1 - 15/100) = 140. So the answer is Rs. 140. The other options fail: Rs. 135 is 5 away from 140; Rs. 130 is 10 away from 140; Rs. 125 is 15 away from 140."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 140.0 (marked price)"
+  },
+  {
+   "q": 18,
+   "question": "A can do a work in 10 days and B can do it in 15 days. They together can finish the work in:",
+   "answer": "6 days",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/10 + 1/15) = 6. So the answer is 6 days. The other options fail: 7.5 days is 1.5 away from 6; 8 days is 2 away from 6; 5 days is 1 away from 6.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/10 + 1/15) = 6. So the answer is 6 days. The other options fail: 7.5 days is 1.5 away from 6; 8 days is 2 away from 6; 5 days is 1 away from 6."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.999999999999999 (days)"
+  },
+  {
+   "q": 19,
+   "question": "A can complete a work in 12 days. A worked for 4 days and then B finished the remaining work in 10 days. B alone can do the work in:",
+   "answer": "15 days",
+   "rule": "Putting the numbers of the question into the rule gives 10 / (1 - 4/12) = 15. So the answer is 15 days. The other options fail: 12 days is 3 away from 15; 20 days is 5 away from 15; 18 days is 3 away from 15.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 10 / (1 - 4/12) = 15. So the answer is 15 days. The other options fail: 12 days is 3 away from 15; 20 days is 5 away from 15; 18 days is 3 away from 15."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 14.999999999999998 (days for B alone)"
+  },
+  {
+   "q": 20,
+   "question": "A pipe can fill a tank in 6 hours and another pipe can empty it in 8 hours. If both pipes are opened, the tank will be filled in:",
+   "answer": "24 hours",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/6 - 1/8) = 24. So the answer is 24 hours. The other options fail: 14 hours is 10 away from 24; 12 hours is 12 away from 24; 48 hours is 24 away from 24.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/6 - 1/8) = 24. So the answer is 24 hours. The other options fail: 14 hours is 10 away from 24; 12 hours is 12 away from 24; 48 hours is 24 away from 24."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 24.000000000000007 (hours)"
+  },
+  {
+   "q": 21,
+   "question": "A man walks at 5 km/h. The time taken to cover 20 km is:",
+   "answer": "4 hours",
+   "rule": "Putting the numbers of the question into the rule gives 20 / 5 = 4. So the answer is 4 hours. The other options fail: 5 hours is 1 away from 4; 2 hours is 2 away from 4; 3 hours is 1 away from 4.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 20 / 5 = 4. So the answer is 4 hours. The other options fail: 5 hours is 1 away from 4; 2 hours is 2 away from 4; 3 hours is 1 away from 4."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 4.0 (hours)"
+  },
+  {
+   "q": 22,
+   "question": "A car covers 180 km in 3 hours. Its speed is:",
+   "answer": "60 km/h",
+   "rule": "Putting the numbers of the question into the rule gives 180 / 3 = 60. So the answer is 60 km/h. The other options fail: 50 km/h is 10 away from 60; 55 km/h is 5 away from 60; 70 km/h is 10 away from 60.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 180 / 3 = 60. So the answer is 60 km/h. The other options fail: 50 km/h is 10 away from 60; 55 km/h is 5 away from 60; 70 km/h is 10 away from 60."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 60.0 (km/h)"
+  },
+  {
+   "q": 23,
+   "question": "A train 150 m long is running at 54 km/h. Time taken to cross a pole is:",
+   "answer": "10 seconds",
+   "rule": "Putting the numbers of the question into the rule gives 150 / (54 x 5/18) = 10. So the answer is 10 seconds. The other options fail: 15 seconds is 5 away from 10; 8 seconds is 2 away from 10; 12 seconds is 2 away from 10.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 150 / (54 x 5/18) = 10. So the answer is 10 seconds. The other options fail: 15 seconds is 5 away from 10; 8 seconds is 2 away from 10; 12 seconds is 2 away from 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 10.0 (seconds)"
+  },
+  {
+   "q": 24,
+   "question": "A train 120 m long running at 60 km/h takes 30 seconds to cross a platform. The length of the platform is:",
+   "answer": "380 m",
+   "rule": "Putting the numbers of the question into the rule gives 60 x 5/18 x 30 - 120 = 380. So the answer is 380 m. The other options fail: 360 m is 20 away from 380; 420 m is 40 away from 380; 400 m is 20 away from 380.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 60 x 5/18 x 30 - 120 = 380. So the answer is 380 m. The other options fail: 360 m is 20 away from 380; 420 m is 40 away from 380; 400 m is 20 away from 380."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 380.00000000000006 (platform length)"
+  },
+  {
+   "q": 25,
+   "question": "Two trains of lengths 100 m and 150 m are running in opposite directions at 50 km/h and 40 km/h. Time taken to cross each other is:",
+   "answer": "10 seconds",
+   "rule": "Putting the numbers of the question into the rule gives (100 + 150) / ((50 + 40) x 5/18) = 10. So the answer is 10 seconds. The other options fail: 12 seconds is 2 away from 10; 8 seconds is 2 away from 10; 15 seconds is 5 away from 10.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (100 + 150) / ((50 + 40) x 5/18) = 10. So the answer is 10 seconds. The other options fail: 12 seconds is 2 away from 10; 8 seconds is 2 away from 10; 15 seconds is 5 away from 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 10.0 (seconds)"
+  },
+  {
+   "q": 26,
+   "question": "The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. Downstream speed is:",
+   "answer": "12 km/h",
+   "rule": "Putting the numbers of the question into the rule gives 10 + 2 = 12. So the answer is 12 km/h. The other options fail: 8 km/h is 4 away from 12; 14 km/h is 2 away from 12; 10 km/h is 2 away from 12.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 10 + 2 = 12. So the answer is 12 km/h. The other options fail: 8 km/h is 4 away from 12; 14 km/h is 2 away from 12; 10 km/h is 2 away from 12."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 12.0 (downstream speed)"
+  },
+  {
+   "q": 27,
+   "question": "A boat goes 16 km downstream in 2 hours and 8 km upstream in 2 hours. Speed of the stream is:",
+   "answer": "2 km/h",
+   "rule": "Putting the numbers of the question into the rule gives (16/2 - 8/2) / 2 = 2. So the answer is 2 km/h. The other options fail: 3 km/h is 1 away from 2; 6 km/h is 4 away from 2; 4 km/h is 2 away from 2.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (16/2 - 8/2) / 2 = 2. So the answer is 2 km/h. The other options fail: 3 km/h is 1 away from 2; 6 km/h is 4 away from 2; 4 km/h is 2 away from 2."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2.0 (stream speed)"
+  },
+  {
+   "q": 28,
+   "question": "A and B together can do a piece of work in 8 days. A alone can do it in 12 days. B alone can do it in:",
+   "answer": "24 days",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/8 - 1/12) = 24. So the answer is 24 days. The other options fail: 18 days is 6 away from 24; 16 days is 8 away from 24; 20 days is 4 away from 24.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/8 - 1/12) = 24. So the answer is 24 days. The other options fail: 18 days is 6 away from 24; 16 days is 8 away from 24; 20 days is 4 away from 24."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 23.999999999999996 (days)"
+  },
+  {
+   "q": 29,
+   "question": "A man covers a certain distance at 40 km/h and returns at 60 km/h. Average speed for the whole journey is:",
+   "answer": "48 km/h",
+   "rule": "Putting the numbers of the question into the rule gives 2 x 40 x 60 / (40 + 60) = 48. So the answer is 48 km/h. The other options fail: 50 km/h is 2 away from 48; 52 km/h is 4 away from 48; 45 km/h is 3 away from 48.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2 x 40 x 60 / (40 + 60) = 48. So the answer is 48 km/h. The other options fail: 50 km/h is 2 away from 48; 52 km/h is 4 away from 48; 45 km/h is 3 away from 48."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 48.0 (average speed)"
+  },
+  {
+   "q": 30,
+   "question": "If a man walks at 4 km/h, he is 10 minutes late. If he walks at 5 km/h, he is 5 minutes early. The required time to reach on time is:",
+   "answer": "65 minutes",
+   "rule": "Putting the numbers of the question into the rule gives the two timings differ by 15 minutes, so d/4 - d/5 = 15/60 gives d = 5 km, and 5/4 hours is 65 minutes. So the answer is 65 minutes. The other options fail: 55 minutes is 10 away from 65; 45 minutes is 20 away from 65; 50 minutes is 15 away from 65.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the two timings differ by 15 minutes, so d/4 - d/5 = 15/60 gives d = 5 km, and 5/4 hours is 65 minutes. So the answer is 65 minutes. The other options fail: 55 minutes is 10 away from 65; 45 minutes is 20 away from 65; 50 minutes is 15 away from 65."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 65.00000000000001 (minutes)"
+  },
+  {
+   "q": 31,
+   "question": "3 men or 5 women can do a work in 12 days. 5 men and 5 women can do the same work in:",
+   "answer": "4.5 days",
+   "rule": "Putting the numbers of the question into the rule gives 3 men = 5 women, so 5 men + 5 women = 8 men, and 3 x 12 / 8 = 4.5. So the answer is 4.5 days. The other options fail: 6 days is 1.5 away from 4.5; 4 days is 0.5 away from 4.5; 5 days is 0.5 away from 4.5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 3 men = 5 women, so 5 men + 5 women = 8 men, and 3 x 12 / 8 = 4.5. So the answer is 4.5 days. The other options fail: 6 days is 1.5 away from 4.5; 4 days is 0.5 away from 4.5; 5 days is 0.5 away from 4.5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 4.5 (days)"
+  },
+  {
+   "q": 32,
+   "question": "A train running at 72 km/h crosses a man walking in the same direction at 18 km/h in 10 seconds. Length of the train is:",
+   "answer": "150 m",
+   "rule": "Putting the numbers of the question into the rule gives (72 - 18) x 5/18 x 10 = 150. So the answer is 150 m. The other options fail: 120 m is 30 away from 150; 180 m is 30 away from 150; 200 m is 50 away from 150.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (72 - 18) x 5/18 x 10 = 150. So the answer is 150 m. The other options fail: 120 m is 30 away from 150; 180 m is 30 away from 150; 200 m is 50 away from 150."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 150.0 (train length)"
+  },
+  {
+   "q": 33,
+   "question": "A can do 1/3 of a work in 5 days and B can do 2/5 of the work in 10 days. In how many days can both together complete the work?",
+   "answer": "9 3/8 days",
+   "rule": "Putting the numbers of the question into the rule gives A alone takes 5 / (1/3) = 15 days and B alone 10 / (2/5) = 25 days, so 1 / (1/15 + 1/25) = 9.38. So the answer is 9 3/8 days. The other options fail: 10 days is 0.62 away from 9.38; 9 days is 0.38 away from 9.38; 7 1/2 days is 1.88 away from 9.38.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives A alone takes 5 / (1/3) = 15 days and B alone 10 / (2/5) = 25 days, so 1 / (1/15 + 1/25) = 9.38. So the answer is 9 3/8 days. The other options fail: 10 days is 0.62 away from 9.38; 9 days is 0.38 away from 9.38; 7 1/2 days is 1.88 away from 9.38."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 9.375 (days)"
+  },
+  {
+   "q": 34,
+   "question": "A man rows 12 km downstream in 2 hours and 8 km upstream in 2 hours. Speed of the boat in still water is:",
+   "answer": "5 km/h",
+   "rule": "Putting the numbers of the question into the rule gives (12/2 + 8/2) / 2 = 5. So the answer is 5 km/h. The other options fail: 6 km/h is 1 away from 5; 4 km/h is 1 away from 5; 8 km/h is 3 away from 5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (12/2 + 8/2) / 2 = 5. So the answer is 5 km/h. The other options fail: 6 km/h is 1 away from 5; 4 km/h is 1 away from 5; 8 km/h is 3 away from 5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.0 (boat speed)"
+  },
+  {
+   "q": 35,
+   "question": "Two pipes can fill a tank in 10 hours and 15 hours. A third pipe can empty it in 30 hours. If all three are opened, the tank will be filled in:",
+   "answer": "7.5 hours",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/10 + 1/15 - 1/30) = 7.5. So the answer is 7.5 hours. The other options fail: 9 hours is 1.5 away from 7.5; 8 hours is 0.5 away from 7.5; 6 hours is 1.5 away from 7.5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/10 + 1/15 - 1/30) = 7.5. So the answer is 7.5 hours. The other options fail: 9 hours is 1.5 away from 7.5; 8 hours is 0.5 away from 7.5; 6 hours is 1.5 away from 7.5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 7.499999999999998 (hours)"
+  },
+  {
+   "q": 36,
+   "question": "A person travels 90 km at 45 km/h, 20 km at 20 km/h and 10 km at 10 km/h. Average speed is:",
+   "answer": "30 km/h",
+   "rule": "Putting the numbers of the question into the rule gives (90 + 20 + 10) / (90/45 + 20/20 + 10/10) = 30. So the answer is 30 km/h. The other options fail: 32 km/h is 2 away from 30; 24 km/h is 6 away from 30; 28 km/h is 2 away from 30.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (90 + 20 + 10) / (90/45 + 20/20 + 10/10) = 30. So the answer is 30 km/h. The other options fail: 32 km/h is 2 away from 30; 24 km/h is 6 away from 30; 28 km/h is 2 away from 30."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 30.0 (average speed)"
+  },
+  {
+   "q": 37,
+   "question": "12 men can complete a work in 18 days. 8 men can complete the same work in:",
+   "answer": "27 days",
+   "rule": "Putting the numbers of the question into the rule gives 12 x 18 / 8 = 27. So the answer is 27 days. The other options fail: 30 days is 3 away from 27; 24 days is 3 away from 27; 21 days is 6 away from 27.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 12 x 18 / 8 = 27. So the answer is 27 days. The other options fail: 30 days is 3 away from 27; 24 days is 3 away from 27; 21 days is 6 away from 27."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 27.0 (days)"
+  },
+  {
+   "q": 38,
+   "question": "A train 200 m long running at 36 km/h takes how much time to pass a man standing on a platform?",
+   "answer": "20 seconds",
+   "rule": "Putting the numbers of the question into the rule gives 200 / (36 x 5/18) = 20. So the answer is 20 seconds. The other options fail: 25 seconds is 5 away from 20; 18 seconds is 2 away from 20; 22 seconds is 2 away from 20.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 200 / (36 x 5/18) = 20. So the answer is 20 seconds. The other options fail: 25 seconds is 5 away from 20; 18 seconds is 2 away from 20; 22 seconds is 2 away from 20."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 20.0 (seconds)"
+  },
+  {
+   "q": 39,
+   "question": "A and B can do a work in 12 days, B and C in 15 days, C and A in 20 days. A, B and C together can do it in:",
+   "answer": "10 days",
+   "rule": "Putting the numbers of the question into the rule gives 1 / ((1/12 + 1/15 + 1/20) / 2) = 10. So the answer is 10 days. The other options fail: 8 days is 2 away from 10; 5 days is 5 away from 10; 6 days is 4 away from 10.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / ((1/12 + 1/15 + 1/20) / 2) = 10. So the answer is 10 days. The other options fail: 8 days is 2 away from 10; 5 days is 5 away from 10; 6 days is 4 away from 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 10.0 (days)"
+  },
+  {
+   "q": 40,
+   "question": "The ratio of speeds of A and B is 3 : 4. If A takes 20 minutes more than B to cover a distance, time taken by B is:",
+   "answer": "60 minutes",
+   "rule": "Putting the numbers of the question into the rule gives the times are in the ratio 4 : 3, so 20 minutes is one part and B takes 3 x 20 = 60. So the answer is 60 minutes. The other options fail: 40 minutes is 20 away from 60; 80 minutes is 20 away from 60; 50 minutes is 10 away from 60.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the times are in the ratio 4 : 3, so 20 minutes is one part and B takes 3 x 20 = 60. So the answer is 60 minutes. The other options fail: 40 minutes is 20 away from 60; 80 minutes is 20 away from 60; 50 minutes is 10 away from 60."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 60.0 (minutes for B)"
+  },
+  {
+   "q": 41,
+   "question": "A cistern is filled by a tap in 5 hours and emptied by another tap in 6 hours. If both taps are opened, the cistern will be full in:",
+   "answer": "30 hours",
+   "rule": "Putting the numbers of the question into the rule gives 1 / (1/5 - 1/6) = 30. So the answer is 30 hours. The other options fail: 25 hours is 5 away from 30; 20 hours is 10 away from 30; 15 hours is 15 away from 30.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 / (1/5 - 1/6) = 30. So the answer is 30 hours. The other options fail: 25 hours is 5 away from 30; 20 hours is 10 away from 30; 15 hours is 15 away from 30."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 29.999999999999982 (hours)"
+  },
+  {
+   "q": 42,
+   "question": "Two trains start at the same time from two stations 300 km apart and move towards each other at 50 km/h and 40 km/h. They will meet after:",
+   "answer": "3 hours 20 minutes",
+   "rule": "Putting the numbers of the question into the rule gives 300 / (50 + 40) x 60 = 200 minutes. So the answer is 3 hours 20 minutes. The other options fail: 3 hours is 197 away from 200; 2 hours 30 minutes is 50 away from 200; 4 hours is 196 away from 200.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 300 / (50 + 40) x 60 = 200 minutes. So the answer is 3 hours 20 minutes. The other options fail: 3 hours is 197 away from 200; 2 hours 30 minutes is 50 away from 200; 4 hours is 196 away from 200."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 200.0 (minutes)"
+  },
+  {
+   "q": 43,
+   "question": "A and B invest Rs. 4000 and Rs. 6000 in a business. If profit is Rs. 2500, A's share is:",
+   "answer": "Rs. 1000",
+   "rule": "Putting the numbers of the question into the rule gives 2500 x 4000 / (4000 + 6000) = 1000. So the answer is Rs. 1000. The other options fail: Rs. 1500 is 500 away from 1000; Rs. 1200 is 200 away from 1000; Rs. 800 is 200 away from 1000.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2500 x 4000 / (4000 + 6000) = 1000. So the answer is Rs. 1000. The other options fail: Rs. 1500 is 500 away from 1000; Rs. 1200 is 200 away from 1000; Rs. 800 is 200 away from 1000."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1000.0 (A's share)"
+  },
+  {
+   "q": 44,
+   "question": "A, B and C invest in the ratio 2 : 3 : 5. If total profit is Rs. 4000, C's share is:",
+   "answer": "Rs. 2000",
+   "rule": "Putting the numbers of the question into the rule gives 4000 x 5 / (2 + 3 + 5) = 2000. So the answer is Rs. 2000. The other options fail: Rs. 1200 is 800 away from 2000; Rs. 1600 is 400 away from 2000; Rs. 800 is 1200 away from 2000.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 4000 x 5 / (2 + 3 + 5) = 2000. So the answer is Rs. 2000. The other options fail: Rs. 1200 is 800 away from 2000; Rs. 1600 is 400 away from 2000; Rs. 800 is 1200 away from 2000."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2000.0 (C's share)"
+  },
+  {
+   "q": 45,
+   "question": "A invests Rs. 3000 for 8 months and B invests Rs. 4000 for 6 months. If profit is Rs. 2100, A's share is:",
+   "answer": "Rs. 1050",
+   "rule": "Putting the numbers of the question into the rule gives 2100 x (3000 x 8) / (3000 x 8 + 4000 x 6) = 1050. So the answer is Rs. 1050. The other options fail: Rs. 900 is 150 away from 1050; Rs. 1200 is 150 away from 1050; Rs. 1100 is 50 away from 1050.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2100 x (3000 x 8) / (3000 x 8 + 4000 x 6) = 1050. So the answer is Rs. 1050. The other options fail: Rs. 900 is 150 away from 1050; Rs. 1200 is 150 away from 1050; Rs. 1100 is 50 away from 1050."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1050.0 (A's share)"
+  },
+  {
+   "q": 46,
+   "question": "In what ratio must tea at Rs. 20/kg be mixed with tea at Rs. 30/kg so that the mixture is worth Rs. 24/kg?",
+   "answer": "3 : 2",
+   "rule": "Putting the numbers of the question into the rule gives (30 - 24) : (24 - 20) = 6 : 4 = 3 : 2. So the answer is 3 : 2. The other options fail: 4 : 3 is 0.17 away from 1.5; 2 : 1 is 0.5 away from 1.5; 3 : 1 is 1.5 away from 1.5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (30 - 24) : (24 - 20) = 6 : 4 = 3 : 2. So the answer is 3 : 2. The other options fail: 4 : 3 is 0.17 away from 1.5; 2 : 1 is 0.5 away from 1.5; 3 : 1 is 1.5 away from 1.5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1.5 (cheap : dear)"
+  },
+  {
+   "q": 47,
+   "question": "A mixture contains milk and water in the ratio 5 : 3. If 16 litres of mixture is replaced by water, the ratio becomes 1 : 1. Original quantity of mixture is:",
+   "answer": "80 litres",
+   "rule": "Putting the numbers of the question into the rule gives milk 5x - 10 must equal water 3x - 6 + 16, so x = 10 and the mixture is 8 x 10 = 80 litres. So the answer is 80 litres. The other options fail: 48 litres is 32 away from 80; 64 litres is 16 away from 80; 40 litres is 40 away from 80.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives milk 5x - 10 must equal water 3x - 6 + 16, so x = 10 and the mixture is 8 x 10 = 80 litres. So the answer is 80 litres. The other options fail: 48 litres is 32 away from 80; 64 litres is 16 away from 80; 40 litres is 40 away from 80."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 80.0 (original mixture)"
+  },
+  {
+   "q": 48,
+   "question": "The perimeter of a square is 48 cm. Its area is:",
+   "answer": "144 cm²",
+   "rule": "Putting the numbers of the question into the rule gives (48 / 4) x (48 / 4) = 144. So the answer is 144 cm². The other options fail: 120 cm² is 24 away from 144; 96 cm² is 48 away from 144; 164 cm² is 20 away from 144.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (48 / 4) x (48 / 4) = 144. So the answer is 144 cm². The other options fail: 120 cm² is 24 away from 144; 96 cm² is 48 away from 144; 164 cm² is 20 away from 144."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 144.0 (area)"
+  },
+  {
+   "q": 49,
+   "question": "The area of a rectangle of length 12 cm and breadth 8 cm is:",
+   "answer": "96 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 12 x 8 = 96. So the answer is 96 cm². The other options fail: 80 cm² is 16 away from 96; 100 cm² is 4 away from 96; 40 cm² is 56 away from 96.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 12 x 8 = 96. So the answer is 96 cm². The other options fail: 80 cm² is 16 away from 96; 100 cm² is 4 away from 96; 40 cm² is 56 away from 96."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 96.0 (area)"
+  },
+  {
+   "q": 50,
+   "question": "The circumference of a circle of radius 7 cm is: (Take π = 22/7)",
+   "answer": "44 cm",
+   "rule": "Putting the numbers of the question into the rule gives 2 x 22/7 x 7 = 44. So the answer is 44 cm. The other options fail: 22 cm is 22 away from 44; 154 cm is 110 away from 44; 88 cm is 44 away from 44.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2 x 22/7 x 7 = 44. So the answer is 44 cm. The other options fail: 22 cm is 22 away from 44; 154 cm is 110 away from 44; 88 cm is 44 away from 44."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 44.0 (circumference)"
+  },
+  {
+   "q": 51,
+   "question": "The area of a circle of diameter 14 cm is: (Take π = 22/7)",
+   "answer": "154 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 22/7 x (14/2) x (14/2) = 154. So the answer is 154 cm². The other options fail: 88 cm² is 66 away from 154; 616 cm² is 462 away from 154; 44 cm² is 110 away from 154.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 22/7 x (14/2) x (14/2) = 154. So the answer is 154 cm². The other options fail: 88 cm² is 66 away from 154; 616 cm² is 462 away from 154; 44 cm² is 110 away from 154."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 154.0 (area)"
+  },
+  {
+   "q": 52,
+   "question": "The volume of a cube of side 6 cm is:",
+   "answer": "216 cm³",
+   "rule": "Putting the numbers of the question into the rule gives 6 x 6 x 6 = 216. So the answer is 216 cm³. The other options fail: 256 cm³ is 40 away from 216; 180 cm³ is 36 away from 216; 36 cm³ is 180 away from 216.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 6 x 6 x 6 = 216. So the answer is 216 cm³. The other options fail: 256 cm³ is 40 away from 216; 180 cm³ is 36 away from 216; 36 cm³ is 180 away from 216."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 216.0 (volume)"
+  },
+  {
+   "q": 53,
+   "question": "The volume of a cuboid of length 10 cm, breadth 8 cm and height 5 cm is:",
+   "answer": "400 cm³",
+   "rule": "Putting the numbers of the question into the rule gives 10 x 8 x 5 = 400. So the answer is 400 cm³. The other options fail: 500 cm³ is 100 away from 400; 80 cm³ is 320 away from 400; 200 cm³ is 200 away from 400.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 10 x 8 x 5 = 400. So the answer is 400 cm³. The other options fail: 500 cm³ is 100 away from 400; 80 cm³ is 320 away from 400; 200 cm³ is 200 away from 400."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 400.0 (volume)"
+  },
+  {
+   "q": 54,
+   "question": "The area of a triangle with base 10 cm and height 8 cm is:",
+   "answer": "40 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 10 x 8 / 2 = 40. So the answer is 40 cm². The other options fail: 18 cm² is 22 away from 40; 80 cm² is 40 away from 40; 48 cm² is 8 away from 40.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 10 x 8 / 2 = 40. So the answer is 40 cm². The other options fail: 18 cm² is 22 away from 40; 80 cm² is 40 away from 40; 48 cm² is 8 away from 40."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 40.0 (area)"
+  },
+  {
+   "q": 55,
+   "question": "The surface area of a cube of side 5 cm is:",
+   "answer": "150 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 6 x 5 x 5 = 150. So the answer is 150 cm². The other options fail: 125 cm² is 25 away from 150; 100 cm² is 50 away from 150; 30 cm² is 120 away from 150.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 6 x 5 x 5 = 150. So the answer is 150 cm². The other options fail: 125 cm² is 25 away from 150; 100 cm² is 50 away from 150; 30 cm² is 120 away from 150."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 150.0 (surface area)"
+  },
+  {
+   "q": 56,
+   "question": "The angle between the hands of a clock at 3:00 is:",
+   "answer": "90°",
+   "rule": "Putting the numbers of the question into the rule gives the hour hand has moved 3 x 30 = 90 degrees from 12. So the answer is 90°. The other options fail: 75° is 15 away from 90; 60° is 30 away from 90; 120° is 30 away from 90.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the hour hand has moved 3 x 30 = 90 degrees from 12. So the answer is 90°. The other options fail: 75° is 15 away from 90; 60° is 30 away from 90; 120° is 30 away from 90."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 90.0 (degrees at the hour)"
+  },
+  {
+   "q": 57,
+   "question": "What was the day of the week on 15 August 1947?",
+   "answer": "Friday",
+   "rule": "Putting the numbers of the question into the rule gives 15 August 1947 was a Friday. So the answer is Friday. The other options fail: Monday is not what the working gives; Sunday is not what the working gives; Tuesday is not what the working gives.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 15 August 1947 was a Friday. So the answer is Friday. The other options fail: Monday is not what the working gives; Sunday is not what the working gives; Tuesday is not what the working gives."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed Friday (weekday)"
+  },
+  {
+   "q": 58,
+   "question": "The number of odd days in a leap year is:",
+   "answer": "2",
+   "rule": "Putting the numbers of the question into the rule gives a leap year has 366 days, which is 52 weeks and 2 odd days. So the answer is 2. The other options fail: 0 is 2 away from 2; 1 is 1 away from 2; 3 is 1 away from 2.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives a leap year has 366 days, which is 52 weeks and 2 odd days. So the answer is 2. The other options fail: 0 is 2 away from 2; 1 is 1 away from 2; 3 is 1 away from 2."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2 (odd days in a leap year)"
+  },
+  {
+   "q": 59,
+   "question": "If 1 January 2001 was a Monday, then 1 January 2002 was a:",
+   "answer": "Tuesday",
+   "rule": "Putting the numbers of the question into the rule gives 2001 has 365 days, so 1 January 2002 is one day after Monday, which is Tuesday. So the answer is Tuesday. The other options fail: Sunday is not what the working gives; Wednesday is not what the working gives; Monday is not what the working gives.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2001 has 365 days, so 1 January 2002 is one day after Monday, which is Tuesday. So the answer is Tuesday. The other options fail: Sunday is not what the working gives; Wednesday is not what the working gives; Monday is not what the working gives."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed Tuesday (weekday)"
+  },
+  {
+   "q": 60,
+   "question": "A and B started a business with Rs. 5000 and Rs. 7000. After 4 months C joined with Rs. 6000. If annual profit is Rs. 9600, C's share is:",
+   "answer": "Rs. 2400",
+   "rule": "Putting the numbers of the question into the rule gives A puts in 5000 x 12, B 7000 x 12 and C 6000 x 8, so C gets 9600 x 48000 / 192000 = 2400. So the answer is Rs. 2400. The other options fail: Rs. 1600 is 800 away from 2400; Rs. 2000 is 400 away from 2400; Rs. 1800 is 600 away from 2400.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives A puts in 5000 x 12, B 7000 x 12 and C 6000 x 8, so C gets 9600 x 48000 / 192000 = 2400. So the answer is Rs. 2400. The other options fail: Rs. 1600 is 800 away from 2400; Rs. 2000 is 400 away from 2400; Rs. 1800 is 600 away from 2400."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2400.0 (C's share)"
+  },
+  {
+   "q": 61,
+   "question": "In a mixture of 40 litres, the ratio of milk and water is 3 : 1. How much water should be added so that the ratio becomes 2 : 1?",
+   "answer": "5 litres",
+   "rule": "Putting the numbers of the question into the rule gives milk 30 and water 10, and 30 / (10 + w) = 2 gives w = 5 litres. So the answer is 5 litres. The other options fail: 10 litres is 5 away from 5; 8 litres is 3 away from 5; 4 litres is 1 away from 5.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives milk 30 and water 10, and 30 / (10 + w) = 2 gives w = 5 litres. So the answer is 5 litres. The other options fail: 10 litres is 5 away from 5; 8 litres is 3 away from 5; 4 litres is 1 away from 5."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 5.0 (litres to add)"
+  },
+  {
+   "q": 62,
+   "question": "The diagonal of a square of side 8 cm is:",
+   "answer": "8√2 cm",
+   "rule": "Putting the numbers of the question into the rule gives 8 x sqrt(2) = 11.31 cm. So the answer is 8√2 cm. The other options fail: 8 cm is 3.31 away from 11.31; 16 cm is 4.69 away from 11.31; 4√2 cm is 5.66 away from 11.31.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 8 x sqrt(2) = 11.31 cm. So the answer is 8√2 cm. The other options fail: 8 cm is 3.31 away from 11.31; 16 cm is 4.69 away from 11.31; 4√2 cm is 5.66 away from 11.31."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 11.313708498984761 (diagonal)"
+  },
+  {
+   "q": 63,
+   "question": "If 1 January 2003 was a Wednesday, what day was 1 January 2004?",
+   "answer": "Thursday",
+   "rule": "Putting the numbers of the question into the rule gives 2003 has 365 days, so 1 January 2004 is one day after Wednesday, which is Thursday. So the answer is Thursday. The other options fail: Wednesday is not what the working gives; Friday is not what the working gives; Saturday is not what the working gives.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2003 has 365 days, so 1 January 2004 is one day after Wednesday, which is Thursday. So the answer is Thursday. The other options fail: Wednesday is not what the working gives; Friday is not what the working gives; Saturday is not what the working gives."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed Thursday (weekday)"
+  },
+  {
+   "q": 64,
+   "question": "The curved surface area of a cylinder of radius 7 cm and height 10 cm is: (Take π = 22/7)",
+   "answer": "440 cm²",
+   "rule": "Putting the numbers of the question into the rule gives 2 x 22/7 x 7 x 10 = 440. So the answer is 440 cm². The other options fail: 154 cm² is 286 away from 440; 220 cm² is 220 away from 440; 308 cm² is 132 away from 440.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 2 x 22/7 x 7 x 10 = 440. So the answer is 440 cm². The other options fail: 154 cm² is 286 away from 440; 220 cm² is 220 away from 440; 308 cm² is 132 away from 440."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 440.0 (curved surface area)"
+  },
+  {
+   "q": 65,
+   "question": "The HCF of 24 and 36 is:",
+   "answer": "12",
+   "rule": "Putting the numbers of the question into the rule gives the highest common factor of 24 and 36 is 12. So the answer is 12. The other options fail: 6 is 6 away from 12; 24 is 12 away from 12; 4 is 8 away from 12.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the highest common factor of 24 and 36 is 12. So the answer is 12. The other options fail: 6 is 6 away from 12; 24 is 12 away from 12; 4 is 8 away from 12."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 12 (hcf)"
+  },
+  {
+   "q": 66,
+   "question": "The sum of the first 50 natural numbers is:",
+   "answer": "1275",
+   "rule": "Putting the numbers of the question into the rule gives 50 x 51 / 2 = 1275. So the answer is 1275. The other options fail: 1225 is 50 away from 1275; 1300 is 25 away from 1275; 1250 is 25 away from 1275.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 50 x 51 / 2 = 1275. So the answer is 1275. The other options fail: 1225 is 50 away from 1275; 1300 is 25 away from 1275; 1250 is 25 away from 1275."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1275.0 (sum)"
+  },
+  {
+   "q": 67,
+   "question": "Simplify: 15 × 4 ÷ 2 + 3.",
+   "answer": "33",
+   "rule": "Putting the numbers of the question into the rule gives 15 x 4 / 2 + 3 = 33. So the answer is 33. The other options fail: 30 is 3 away from 33; 36 is 3 away from 33; 45 is 12 away from 33.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 15 x 4 / 2 + 3 = 33. So the answer is 33. The other options fail: 30 is 3 away from 33; 36 is 3 away from 33; 45 is 12 away from 33."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 33.0 (value)"
+  },
+  {
+   "q": 68,
+   "question": "The smallest prime number is:",
+   "answer": "2",
+   "rule": "Putting the numbers of the question into the rule gives 1 is not prime, and the first prime is 2. So the answer is 2. The other options fail: 0 is 2 away from 2; 3 is 1 away from 2; 1 is 1 away from 2.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 1 is not prime, and the first prime is 2. So the answer is 2. The other options fail: 0 is 2 away from 2; 3 is 1 away from 2; 1 is 1 away from 2."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 2 (smallest prime)"
+  },
+  {
+   "q": 69,
+   "question": "If a number is divisible by both 4 and 6, then it must be divisible by:",
+   "answer": "12",
+   "rule": "Putting the numbers of the question into the rule gives the least common multiple of 4 and 6 is 12. So the answer is 12. The other options fail: 8 is 4 away from 12; 24 is 12 away from 12; 10 is 2 away from 12.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the least common multiple of 4 and 6 is 12. So the answer is 12. The other options fail: 8 is 4 away from 12; 24 is 12 away from 12; 10 is 2 away from 12."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 12 (must divide)"
+  },
+  {
+   "q": 70,
+   "question": "The value of 25² − 24² is:",
+   "answer": "49",
+   "rule": "Putting the numbers of the question into the rule gives (25 - 24) x (25 + 24) = 49. So the answer is 49. The other options fail: 51 is 2 away from 49; 625 is 576 away from 49; 1 is 48 away from 49.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives (25 - 24) x (25 + 24) = 49. So the answer is 49. The other options fail: 51 is 2 away from 49; 625 is 576 away from 49; 1 is 48 away from 49."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 49.0 (value)"
+  },
+  {
+   "q": 71,
+   "question": "The HCF of two coprime numbers is:",
+   "answer": "1",
+   "rule": "Putting the numbers of the question into the rule gives coprime numbers share no factor except 1, so the answer is 1. So the answer is 1. The other options fail: The larger number is not what the working gives; 0 is 1 away from 1; Their product is not what the working gives.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives coprime numbers share no factor except 1, so the answer is 1. So the answer is 1. The other options fail: The larger number is not what the working gives; 0 is 1 away from 1; Their product is not what the working gives."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 1 (hcf of coprimes)"
+  },
+  {
+   "q": 72,
+   "question": "The square root of 1764 is:",
+   "answer": "42",
+   "rule": "Putting the numbers of the question into the rule gives 42 x 42 = 1764, so the square root is 42. So the answer is 42. The other options fail: 48 is 6 away from 42; 38 is 4 away from 42; 44 is 2 away from 42.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 42 x 42 = 1764, so the square root is 42. So the answer is 42. The other options fail: 48 is 6 away from 42; 38 is 4 away from 42; 44 is 2 away from 42."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 42.0 (root)"
+  },
+  {
+   "q": 73,
+   "question": "The value of √144 + √81 is:",
+   "answer": "21",
+   "rule": "Putting the numbers of the question into the rule gives 12 + 9 = 21. So the answer is 21. The other options fail: 225 is 204 away from 21; 12 is 9 away from 21; 15 is 6 away from 21.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 12 + 9 = 21. So the answer is 21. The other options fail: 225 is 204 away from 21; 12 is 9 away from 21; 15 is 6 away from 21."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 21.0 (value)"
+  },
+  {
+   "q": 74,
+   "question": "The number of factors of 12 is:",
+   "answer": "6",
+   "rule": "Putting the numbers of the question into the rule gives 12 = 2 x 2 x 3, so it has (2+1) x (1+1) = 6 factors. So the answer is 6. The other options fail: 8 is 2 away from 6; 4 is 2 away from 6; 5 is 1 away from 6.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 12 = 2 x 2 x 3, so it has (2+1) x (1+1) = 6 factors. So the answer is 6. The other options fail: 8 is 2 away from 6; 4 is 2 away from 6; 5 is 1 away from 6."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 6 (number of factors)"
+  },
+  {
+   "q": 75,
+   "question": "The sum of the first 10 odd numbers is:",
+   "answer": "100",
+   "rule": "Putting the numbers of the question into the rule gives the sum of the first n odd numbers is n x n, so 10 x 10 = 100. So the answer is 100. The other options fail: 121 is 21 away from 100; 110 is 10 away from 100; 90 is 10 away from 100.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the sum of the first n odd numbers is n x n, so 10 x 10 = 100. So the answer is 100. The other options fail: 121 is 21 away from 100; 110 is 10 away from 100; 90 is 10 away from 100."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 100.0 (sum of odd numbers)"
+  },
+  {
+   "q": 76,
+   "question": "The largest 3-digit number divisible by 7 is:",
+   "answer": "994",
+   "rule": "Putting the numbers of the question into the rule gives 999 / 7 = 142 remainder 5, and 142 x 7 = 994. So the answer is 994. The other options fail: 987 is 7 away from 994; 993 is 1 away from 994; 999 is 5 away from 994.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 999 / 7 = 142 remainder 5, and 142 x 7 = 994. So the answer is 994. The other options fail: 987 is 7 away from 994; 993 is 1 away from 994; 999 is 5 away from 994."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 994 (largest multiple)"
+  },
+  {
+   "q": 77,
+   "question": "If 3ˣ × 3² = 3⁵, then x is:",
+   "answer": "3",
+   "rule": "Putting the numbers of the question into the rule gives the powers add, so x + 2 = 5 and x = 3. So the answer is 3. The other options fail: 7 is 4 away from 3; 2 is 1 away from 3; 5 is 2 away from 3.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the powers add, so x + 2 = 5 and x = 3. So the answer is 3. The other options fail: 7 is 4 away from 3; 2 is 1 away from 3; 5 is 2 away from 3."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 3.0 (exponent)"
+  },
+  {
+   "q": 78,
+   "question": "The value of 0.5 × 0.02 is:",
+   "answer": "0.01",
+   "rule": "Putting the numbers of the question into the rule gives 5 x 2 = 10, and two decimal places give 0.01. So the answer is 0.01. The other options fail: 0.1 is 0.09 away from 0.01; 1.0 is 0.99 away from 0.01; 0.001 is 0.01 away from 0.01.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives 5 x 2 = 10, and two decimal places give 0.01. So the answer is 0.01. The other options fail: 0.1 is 0.09 away from 0.01; 1.0 is 0.99 away from 0.01; 0.001 is 0.01 away from 0.01."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 0.01 (product)"
+  },
+  {
+   "q": 79,
+   "question": "The place value of 7 in the number 4728 is:",
+   "answer": "700",
+   "rule": "Putting the numbers of the question into the rule gives the 7 sits in the hundreds place, so its value is 700. So the answer is 700. The other options fail: 70 is 630 away from 700; 7000 is 6300 away from 700; 7 is 693 away from 700.",
+   "source": {
+    "title": "recomputed from the stem numbers by audit/arith1149.py",
+    "url": "",
+    "quote": "Putting the numbers of the question into the rule gives the 7 sits in the hundreds place, so its value is 700. So the answer is 700. The other options fail: 70 is 630 away from 700; 7000 is 6300 away from 700; 7 is 693 away from 700."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "computed 700.0 (place value)"
+  }
+ ]
+}
