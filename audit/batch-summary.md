@@ -315,7 +315,8 @@ duplicate option, language and layout defects.
 | 1163 | general-grammar | 195 | 0 | 0 | 195 | 19 |
 | 1164 | narration | 129 | 0 | 0 | 129 | 4 |
 | 1165 | non-finite-verbs | 151 | 0 | 0 | 151 | 17 |
-| **total** | **307 batches** | **39028** | **304** | **478** | **38718** | **38826** |
+| 1166 | prepositions | 172 | 0 | 0 | 172 | 34 |
+| **total** | **308 batches** | **39200** | **304** | **478** | **38890** | **38860** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3140,4 +3141,15 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | untranslated_options | 1 | None | None |
 | 3 | english_in_assamese_stem | 1 | None | None |
 | 4 | explanation_tautology | 1 | None | None |
+
+## Batch 1166 — prepositions (172 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | english_in_assamese_stem | 13 | None | None |
+| 2 | blank_lost_in_assamese | 9 | None | None |
+| 3 | double_answer | 8 | None | None |
+| 4 | duplicate_question | 2 | None | None |
+| 5 | untranslated_options | 1 | None | None |
+| 6 | explanation_tautology | 1 | None | None |
 
