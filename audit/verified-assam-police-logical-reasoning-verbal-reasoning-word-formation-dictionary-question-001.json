@@ -1,0 +1,1577 @@
+{
+ "batch": 1148,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/word-formation-dictionary/question-001.json",
+ "date": "2026-12-27",
+ "count": 60,
+ "mode": "the four numbered words are sorted by their letters and the order of their numbers is the answer; the \"comes first / comes last\" rows take the smallest or largest of the four by the same comparison; the letter rows form every permutation of the letters and keep those that are common English words. Rare, foreign and proper words are not counted, which is the convention this bank uses (ATE gives ATE, EAT and TEA but not ETA).",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Apple  2. Apply  3. Apricot  4. April",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Apple, Apply, Apricot, April. Apple before Apply because they agree up to Appl, and Apple has e where Apply has y; Apply before Apricot because they agree up to Ap, and Apply has p where Apricot has r; Apricot before April because they agree up to Apri, and Apricot has c where April has l, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 1, 3, 4 puts Apply before Apple, but they agree up to Appl and e comes before y; 4, 1, 3, 2 puts April before Apple, but they agree up to Ap and p comes before r; 4, 3, 1, 2 puts April before Apricot, but they agree up to Apri and c comes before l.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Apple, Apply, Apricot, April. Apple before Apply because they agree up to Appl, and Apple has e where Apply has y; Apply before Apricot because they agree up to Ap, and Apply has p where Apricot has r; Apricot before April because they agree up to Apri, and Apricot has c where April has l, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 1, 3, 4 puts Apply before Apple, but they agree up to Appl and e comes before y; 4, 1, 3, 2 puts April before Apple, but they agree up to Ap and p comes before r; 4, 3, 1, 2 puts April before Apricot, but they agree up to Apri and c comes before l."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 1,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Cat  2. Car  3. Cart  4. Care",
+   "answer": "2, 4, 3, 1",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Car, Care, Cart, Cat. Car before Care because they agree up to Car, and Car has nothing where Care has e; Care before Cart because they agree up to Car, and Care has e where Cart has t; Cart before Cat because they agree up to Ca, and Cart has r where Cat has t, so the numbers run 2, 4, 3, 1. So the answer is 2, 4, 3, 1. The other options fail: 3, 2, 4, 1 puts Cart before Care, but they agree up to Car and e comes before t; 1, 3, 4, 2 puts Cat before Care, but they agree up to Ca and r comes before t; 1, 4, 3, 2 puts Cat before Cart, but they agree up to Ca and r comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Car, Care, Cart, Cat. Car before Care because they agree up to Car, and Car has nothing where Care has e; Care before Cart because they agree up to Car, and Care has e where Cart has t; Cart before Cat because they agree up to Ca, and Cart has r where Cat has t, so the numbers run 2, 4, 3, 1. So the answer is 2, 4, 3, 1. The other options fail: 3, 2, 4, 1 puts Cart before Care, but they agree up to Car and e comes before t; 1, 3, 4, 2 puts Cat before Care, but they agree up to Ca and r comes before t; 1, 4, 3, 2 puts Cat before Cart, but they agree up to Ca and r comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 2,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Book  2. Boot  3. Boom  4. Boon",
+   "answer": "1, 3, 4, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Book, Boom, Boon, Boot. Book before Boom because they agree up to Boo, and Book has k where Boom has m; Boom before Boon because they agree up to Boo, and Boom has m where Boon has n; Boon before Boot because they agree up to Boo, and Boon has n where Boot has t, so the numbers run 1, 3, 4, 2. So the answer is 1, 3, 4, 2. The other options fail: 3, 1, 4, 2 puts Boon before Book, but they agree up to Boo and k comes before n; 4, 3, 1, 2 puts Boot before Boon, but they agree up to Boo and n comes before t; 1, 2, 3, 4 does not match the order above.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Book, Boom, Boon, Boot. Book before Boom because they agree up to Boo, and Book has k where Boom has m; Boom before Boon because they agree up to Boo, and Boom has m where Boon has n; Boon before Boot because they agree up to Boo, and Boon has n where Boot has t, so the numbers run 1, 3, 4, 2. So the answer is 1, 3, 4, 2. The other options fail: 3, 1, 4, 2 puts Boon before Book, but they agree up to Boo and k comes before n; 4, 3, 1, 2 puts Boot before Boon, but they agree up to Boo and n comes before t; 1, 2, 3, 4 does not match the order above."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 3,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Table  2. Taboo  3. Tackle  4. Tactic",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Table, Taboo, Tackle, Tactic. Table before Taboo because they agree up to Tab, and Table has l where Taboo has o; Taboo before Tackle because they agree up to Ta, and Taboo has b where Tackle has c; Tackle before Tactic because they agree up to Tac, and Tackle has k where Tactic has t, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 3, 4, 1 puts Tactic before Table, but they agree up to Ta and b comes before c; 4, 3, 2, 1 puts Tactic before Tackle, but they agree up to Tac and k comes before t; 4, 2, 3, 1 puts Tactic before Taboo, but they agree up to Ta and b comes before c.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Table, Taboo, Tackle, Tactic. Table before Taboo because they agree up to Tab, and Table has l where Taboo has o; Taboo before Tackle because they agree up to Ta, and Taboo has b where Tackle has c; Tackle before Tactic because they agree up to Tac, and Tackle has k where Tactic has t, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 3, 4, 1 puts Tactic before Table, but they agree up to Ta and b comes before c; 4, 3, 2, 1 puts Tactic before Tackle, but they agree up to Tac and k comes before t; 4, 2, 3, 1 puts Tactic before Taboo, but they agree up to Ta and b comes before c."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 4,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Rain  2. Rail  3. Raid  4. Raise",
+   "answer": "3, 2, 1, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Raid, Rail, Rain, Raise. Raid before Rail because they agree up to Rai, and Raid has d where Rail has l; Rail before Rain because they agree up to Rai, and Rail has l where Rain has n; Rain before Raise because they agree up to Rai, and Rain has n where Raise has s, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 3, 1, 2, 4 puts Rain before Raid, but they agree up to Rai and d comes before n; 2, 1, 3, 4 puts Rail before Raid, but they agree up to Rai and d comes before l; 3, 4, 2, 1 puts Raise before Rail, but they agree up to Rai and l comes before s.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Raid, Rail, Rain, Raise. Raid before Rail because they agree up to Rai, and Raid has d where Rail has l; Rail before Rain because they agree up to Rai, and Rail has l where Rain has n; Rain before Raise because they agree up to Rai, and Rain has n where Raise has s, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 3, 1, 2, 4 puts Rain before Raid, but they agree up to Rai and d comes before n; 2, 1, 3, 4 puts Rail before Raid, but they agree up to Rai and d comes before l; 3, 4, 2, 1 puts Raise before Rail, but they agree up to Rai and l comes before s."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 5,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Light  2. Like  3. Lime  4. Line",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Light, Like, Lime, Line. Light before Like because they agree up to Li, and Light has g where Like has k; Like before Lime because they agree up to Li, and Like has k where Lime has m; Lime before Line because they agree up to Li, and Lime has m where Line has n, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 1, 2, 4, 3 puts Line before Lime, but they agree up to Li and m comes before n; 4, 3, 2, 1 puts Line before Lime, but they agree up to Li and m comes before n; 3, 2, 4, 1 puts Lime before Like, but they agree up to Li and k comes before m.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Light, Like, Lime, Line. Light before Like because they agree up to Li, and Light has g where Like has k; Like before Lime because they agree up to Li, and Like has k where Lime has m; Lime before Line because they agree up to Li, and Lime has m where Line has n, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 1, 2, 4, 3 puts Line before Lime, but they agree up to Li and m comes before n; 4, 3, 2, 1 puts Line before Lime, but they agree up to Li and m comes before n; 3, 2, 4, 1 puts Lime before Like, but they agree up to Li and k comes before m."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 6,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Nation  2. Native  3. Nature  4. Nasty",
+   "answer": "4, 1, 2, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Nasty, Nation, Native, Nature. Nasty before Nation because they agree up to Na, and Nasty has s where Nation has t; Nation before Native because they agree up to Nati, and Nation has o where Native has v; Native before Nature because they agree up to Nat, and Native has i where Nature has u, so the numbers run 4, 1, 2, 3. So the answer is 4, 1, 2, 3. The other options fail: 2, 3, 4, 1 puts Nature before Nasty, but they agree up to Na and s comes before t; 3, 2, 4, 1 puts Native before Nation, but they agree up to Nati and o comes before v; 2, 1, 3, 4 puts Nation before Nasty, but they agree up to Na and s comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Nasty, Nation, Native, Nature. Nasty before Nation because they agree up to Na, and Nasty has s where Nation has t; Nation before Native because they agree up to Nati, and Nation has o where Native has v; Native before Nature because they agree up to Nat, and Native has i where Nature has u, so the numbers run 4, 1, 2, 3. So the answer is 4, 1, 2, 3. The other options fail: 2, 3, 4, 1 puts Nature before Nasty, but they agree up to Na and s comes before t; 3, 2, 4, 1 puts Native before Nation, but they agree up to Nati and o comes before v; 2, 1, 3, 4 puts Nation before Nasty, but they agree up to Na and s comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 7,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Stone  2. Store  3. Stop  4. Story",
+   "answer": "1, 3, 2, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Stone, Stop, Store, Story. Stone before Stop because they agree up to Sto, and Stone has n where Stop has p; Stop before Store because they agree up to Sto, and Stop has p where Store has r; Store before Story because they agree up to Stor, and Store has e where Story has y, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 1, 3, 4, 2 puts Story before Stop, but they agree up to Sto and p comes before r; 4, 3, 2, 1 puts Story before Store, but they agree up to Stor and e comes before y; 2, 4, 1, 3 puts Story before Stone, but they agree up to Sto and n comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Stone, Stop, Store, Story. Stone before Stop because they agree up to Sto, and Stone has n where Stop has p; Stop before Store because they agree up to Sto, and Stop has p where Store has r; Store before Story because they agree up to Stor, and Store has e where Story has y, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 1, 3, 4, 2 puts Story before Stop, but they agree up to Sto and p comes before r; 4, 3, 2, 1 puts Story before Store, but they agree up to Stor and e comes before y; 2, 4, 1, 3 puts Story before Stone, but they agree up to Sto and n comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 8,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Clear  2. Clean  3. Clerk  4. Climb",
+   "answer": "2, 1, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Clean, Clear, Clerk, Climb. Clean before Clear because they agree up to Clea, and Clean has n where Clear has r; Clear before Clerk because they agree up to Cle, and Clear has a where Clerk has r; Clerk before Climb because they agree up to Cl, and Clerk has e where Climb has i, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 3, 1, 4, 2 puts Clerk before Clean, but they agree up to Cle and a comes before r; 1, 4, 3, 2 puts Climb before Clerk, but they agree up to Cl and e comes before i; 3, 2, 1, 4 puts Clerk before Clear, but they agree up to Cle and a comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Clean, Clear, Clerk, Climb. Clean before Clear because they agree up to Clea, and Clean has n where Clear has r; Clear before Clerk because they agree up to Cle, and Clear has a where Clerk has r; Clerk before Climb because they agree up to Cl, and Clerk has e where Climb has i, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 3, 1, 4, 2 puts Clerk before Clean, but they agree up to Cle and a comes before r; 1, 4, 3, 2 puts Climb before Clerk, but they agree up to Cl and e comes before i; 3, 2, 1, 4 puts Clerk before Clear, but they agree up to Cle and a comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 9,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Great  2. Green  3. Greet  4. Grief",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Great, Green, Greet, Grief. Great before Green because they agree up to Gre, and Great has a where Green has e; Green before Greet because they agree up to Gree, and Green has n where Greet has t; Greet before Grief because they agree up to Gr, and Greet has e where Grief has i, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 4, 3, 1 puts Grief before Greet, but they agree up to Gr and e comes before i; 4, 2, 1, 3 puts Grief before Green, but they agree up to Gr and e comes before i; 3, 2, 1, 4 puts Greet before Green, but they agree up to Gree and n comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Great, Green, Greet, Grief. Great before Green because they agree up to Gre, and Great has a where Green has e; Green before Greet because they agree up to Gree, and Green has n where Greet has t; Greet before Grief because they agree up to Gr, and Greet has e where Grief has i, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 4, 3, 1 puts Grief before Greet, but they agree up to Gr and e comes before i; 4, 2, 1, 3 puts Grief before Green, but they agree up to Gr and e comes before i; 3, 2, 1, 4 puts Greet before Green, but they agree up to Gree and n comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 10,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Plane  2. Plant  3. Plan  4. Plain",
+   "answer": "4, 3, 1, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Plain, Plan, Plane, Plant. Plain before Plan because they agree up to Pla, and Plain has i where Plan has n; Plan before Plane because they agree up to Plan, and Plan has nothing where Plane has e; Plane before Plant because they agree up to Plan, and Plane has e where Plant has t, so the numbers run 4, 3, 1, 2. So the answer is 4, 3, 1, 2. The other options fail: 4, 1, 3, 2 puts Plant before Plain, but they agree up to Pla and i comes before n; 2, 1, 3, 4 puts Plan before Plain, but they agree up to Pla and i comes before n; 1, 2, 3, 4 does not match the order above.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Plain, Plan, Plane, Plant. Plain before Plan because they agree up to Pla, and Plain has i where Plan has n; Plan before Plane because they agree up to Plan, and Plan has nothing where Plane has e; Plane before Plant because they agree up to Plan, and Plane has e where Plant has t, so the numbers run 4, 3, 1, 2. So the answer is 4, 3, 1, 2. The other options fail: 4, 1, 3, 2 puts Plant before Plain, but they agree up to Pla and i comes before n; 2, 1, 3, 4 puts Plan before Plain, but they agree up to Pla and i comes before n; 1, 2, 3, 4 does not match the order above."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 11,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Chair  2. Chain  3. Chase  4. Chalk",
+   "answer": "2, 1, 4, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Chain, Chair, Chalk, Chase. Chain before Chair because they agree up to Chai, and Chain has n where Chair has r; Chair before Chalk because they agree up to Cha, and Chair has i where Chalk has l; Chalk before Chase because they agree up to Cha, and Chalk has l where Chase has s, so the numbers run 2, 1, 4, 3. So the answer is 2, 1, 4, 3. The other options fail: 3, 2, 4, 1 puts Chalk before Chair, but they agree up to Cha and i comes before l; 1, 3, 2, 4 puts Chalk before Chair, but they agree up to Cha and i comes before l; 3, 2, 1, 4 puts Chalk before Chair, but they agree up to Cha and i comes before l.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Chain, Chair, Chalk, Chase. Chain before Chair because they agree up to Chai, and Chain has n where Chair has r; Chair before Chalk because they agree up to Cha, and Chair has i where Chalk has l; Chalk before Chase because they agree up to Cha, and Chalk has l where Chase has s, so the numbers run 2, 1, 4, 3. So the answer is 2, 1, 4, 3. The other options fail: 3, 2, 4, 1 puts Chalk before Chair, but they agree up to Cha and i comes before l; 1, 3, 2, 4 puts Chalk before Chair, but they agree up to Cha and i comes before l; 3, 2, 1, 4 puts Chalk before Chair, but they agree up to Cha and i comes before l."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 12,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Food  2. Fool  3. Foot  4. For",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Food, Fool, Foot, For. Food before Fool because they agree up to Foo, and Food has d where Fool has l; Fool before Foot because they agree up to Foo, and Fool has l where Foot has t; Foot before For because they agree up to Fo, and Foot has o where For has r, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 1, 4, 3, 2 puts For before Foot, but they agree up to Fo and o comes before r; 3, 2, 4, 1 puts Foot before Fool, but they agree up to Foo and l comes before t; 3, 1, 4, 2 puts Foot before Food, but they agree up to Foo and d comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Food, Fool, Foot, For. Food before Fool because they agree up to Foo, and Food has d where Fool has l; Fool before Foot because they agree up to Foo, and Fool has l where Foot has t; Foot before For because they agree up to Fo, and Foot has o where For has r, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 1, 4, 3, 2 puts For before Foot, but they agree up to Fo and o comes before r; 3, 2, 4, 1 puts Foot before Fool, but they agree up to Foo and l comes before t; 3, 1, 4, 2 puts Foot before Food, but they agree up to Foo and d comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 13,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Warm  2. Ward  3. Ware  4. War",
+   "answer": "4, 2, 3, 1",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: War, Ward, Ware, Warm. War before Ward because they agree up to War, and War has nothing where Ward has d; Ward before Ware because they agree up to War, and Ward has d where Ware has e; Ware before Warm because they agree up to War, and Ware has e where Warm has m, so the numbers run 4, 2, 3, 1. So the answer is 4, 2, 3, 1. The other options fail: 1, 3, 4, 2 puts Warm before Ward, but they agree up to War and d comes before m; 2, 4, 3, 1 puts Warm before Ware, but they agree up to War and e comes before m; 3, 4, 1, 2 puts Warm before War, but they agree up to War and  comes before m.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: War, Ward, Ware, Warm. War before Ward because they agree up to War, and War has nothing where Ward has d; Ward before Ware because they agree up to War, and Ward has d where Ware has e; Ware before Warm because they agree up to War, and Ware has e where Warm has m, so the numbers run 4, 2, 3, 1. So the answer is 4, 2, 3, 1. The other options fail: 1, 3, 4, 2 puts Warm before Ward, but they agree up to War and d comes before m; 2, 4, 3, 1 puts Warm before Ware, but they agree up to War and e comes before m; 3, 4, 1, 2 puts Warm before War, but they agree up to War and  comes before m."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 14,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Bit  2. Bite  3. Bitter  4. Bitty",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Bit, Bite, Bitter, Bitty. Bit before Bite because they agree up to Bit, and Bit has nothing where Bite has e; Bite before Bitter because they agree up to Bit, and Bite has e where Bitter has t; Bitter before Bitty because they agree up to Bitt, and Bitter has e where Bitty has y, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 3, 1, 2, 4 puts Bitter before Bit, but they agree up to Bit and  comes before t; 4, 3, 2, 1 puts Bitty before Bitter, but they agree up to Bitt and e comes before y; 1, 3, 4, 2 puts Bitty before Bite, but they agree up to Bit and e comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Bit, Bite, Bitter, Bitty. Bit before Bite because they agree up to Bit, and Bit has nothing where Bite has e; Bite before Bitter because they agree up to Bit, and Bite has e where Bitter has t; Bitter before Bitty because they agree up to Bitt, and Bitter has e where Bitty has y, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 3, 1, 2, 4 puts Bitter before Bit, but they agree up to Bit and  comes before t; 4, 3, 2, 1 puts Bitty before Bitter, but they agree up to Bitt and e comes before y; 1, 3, 4, 2 puts Bitty before Bite, but they agree up to Bit and e comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 15,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Noble  2. Nod  3. Node  4. Noisy",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Noble, Nod, Node, Noisy. Noble before Nod because they agree up to No, and Noble has b where Nod has d; Nod before Node because they agree up to Nod, and Nod has nothing where Node has e; Node before Noisy because they agree up to No, and Node has d where Noisy has i, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 1, 3, 4 puts Nod before Noble, but they agree up to No and b comes before d; 3, 4, 1, 2 puts Noisy before Noble, but they agree up to No and b comes before i; 3, 1, 2, 4 puts Node before Noble, but they agree up to No and b comes before d.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Noble, Nod, Node, Noisy. Noble before Nod because they agree up to No, and Noble has b where Nod has d; Nod before Node because they agree up to Nod, and Nod has nothing where Node has e; Node before Noisy because they agree up to No, and Node has d where Noisy has i, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 1, 3, 4 puts Nod before Noble, but they agree up to No and b comes before d; 3, 4, 1, 2 puts Noisy before Noble, but they agree up to No and b comes before i; 3, 1, 2, 4 puts Node before Noble, but they agree up to No and b comes before d."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 16,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Angel  2. Angle  3. Anger  4. Angry",
+   "answer": "1, 3, 2, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Angel, Anger, Angle, Angry. Angel before Anger because they agree up to Ange, and Angel has l where Anger has r; Anger before Angle because they agree up to Ang, and Anger has e where Angle has l; Angle before Angry because they agree up to Ang, and Angle has l where Angry has r, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 2, 1, 3, 4 puts Anger before Angel, but they agree up to Ange and l comes before r; 4, 3, 2, 1 puts Angry before Angle, but they agree up to Ang and l comes before r; 3, 1, 4, 2 puts Angle before Angel, but they agree up to Ang and e comes before l.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Angel, Anger, Angle, Angry. Angel before Anger because they agree up to Ange, and Angel has l where Anger has r; Anger before Angle because they agree up to Ang, and Anger has e where Angle has l; Angle before Angry because they agree up to Ang, and Angle has l where Angry has r, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 2, 1, 3, 4 puts Anger before Angel, but they agree up to Ange and l comes before r; 4, 3, 2, 1 puts Angry before Angle, but they agree up to Ang and l comes before r; 3, 1, 4, 2 puts Angle before Angel, but they agree up to Ang and e comes before l."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 17,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Court  2. Course  3. Cousin  4. Count",
+   "answer": "4, 2, 1, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Count, Course, Court, Cousin. Count before Course because they agree up to Cou, and Count has n where Course has r; Course before Court because they agree up to Cour, and Course has s where Court has t; Court before Cousin because they agree up to Cou, and Court has r where Cousin has s, so the numbers run 4, 2, 1, 3. So the answer is 4, 2, 1, 3. The other options fail: 2, 3, 4, 1 puts Cousin before Count, but they agree up to Cou and n comes before s; 1, 2, 4, 3 puts Cousin before Court, but they agree up to Cou and r comes before s; 3, 1, 2, 4 puts Court before Count, but they agree up to Cou and n comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Count, Course, Court, Cousin. Count before Course because they agree up to Cou, and Count has n where Course has r; Course before Court because they agree up to Cour, and Course has s where Court has t; Court before Cousin because they agree up to Cou, and Court has r where Cousin has s, so the numbers run 4, 2, 1, 3. So the answer is 4, 2, 1, 3. The other options fail: 2, 3, 4, 1 puts Cousin before Count, but they agree up to Cou and n comes before s; 1, 2, 4, 3 puts Cousin before Court, but they agree up to Cou and r comes before s; 3, 1, 2, 4 puts Court before Count, but they agree up to Cou and n comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 18,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Metal  2. Meter  3. Method  4. Metre",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Metal, Meter, Method, Metre. Metal before Meter because they agree up to Met, and Metal has a where Meter has e; Meter before Method because they agree up to Met, and Meter has e where Method has h; Method before Metre because they agree up to Met, and Method has h where Metre has r, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 3, 2, 4, 1 puts Method before Meter, but they agree up to Met and e comes before h; 1, 2, 4, 3 puts Metre before Method, but they agree up to Met and h comes before r; 2, 3, 4, 1 puts Metre before Metal, but they agree up to Met and a comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Metal, Meter, Method, Metre. Metal before Meter because they agree up to Met, and Metal has a where Meter has e; Meter before Method because they agree up to Met, and Meter has e where Method has h; Method before Metre because they agree up to Met, and Method has h where Metre has r, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 3, 2, 4, 1 puts Method before Meter, but they agree up to Met and e comes before h; 1, 2, 4, 3 puts Metre before Method, but they agree up to Met and h comes before r; 2, 3, 4, 1 puts Metre before Metal, but they agree up to Met and a comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 19,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Rest  2. Restore  3. Result  4. Rescue",
+   "answer": "4, 1, 2, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Rescue, Rest, Restore, Result. Rescue before Rest because they agree up to Res, and Rescue has c where Rest has t; Rest before Restore because they agree up to Rest, and Rest has nothing where Restore has o; Restore before Result because they agree up to Res, and Restore has t where Result has u, so the numbers run 4, 1, 2, 3. So the answer is 4, 1, 2, 3. The other options fail: 1, 3, 4, 2 puts Result before Rest, but they agree up to Res and t comes before u; 3, 4, 2, 1 puts Result before Rest, but they agree up to Res and t comes before u; 2, 3, 4, 1 puts Result before Rescue, but they agree up to Res and c comes before u.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Rescue, Rest, Restore, Result. Rescue before Rest because they agree up to Res, and Rescue has c where Rest has t; Rest before Restore because they agree up to Rest, and Rest has nothing where Restore has o; Restore before Result because they agree up to Res, and Restore has t where Result has u, so the numbers run 4, 1, 2, 3. So the answer is 4, 1, 2, 3. The other options fail: 1, 3, 4, 2 puts Result before Rest, but they agree up to Res and t comes before u; 3, 4, 2, 1 puts Result before Rest, but they agree up to Res and t comes before u; 2, 3, 4, 1 puts Result before Rescue, but they agree up to Res and c comes before u."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 20,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Candy  2. Candle  3. Canoe  4. Canon",
+   "answer": "2, 1, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Candle, Candy, Canoe, Canon. Candle before Candy because they agree up to Cand, and Candle has l where Candy has y; Candy before Canoe because they agree up to Can, and Candy has d where Canoe has o; Canoe before Canon because they agree up to Cano, and Canoe has e where Canon has n, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 3, 2, 4, 1 puts Canoe before Candy, but they agree up to Can and d comes before o; 4, 1, 2, 3 puts Canon before Candle, but they agree up to Can and d comes before o; 3, 1, 2, 4 puts Canoe before Candle, but they agree up to Can and d comes before o.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Candle, Candy, Canoe, Canon. Candle before Candy because they agree up to Cand, and Candle has l where Candy has y; Candy before Canoe because they agree up to Can, and Candy has d where Canoe has o; Canoe before Canon because they agree up to Cano, and Canoe has e where Canon has n, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 3, 2, 4, 1 puts Canoe before Candy, but they agree up to Can and d comes before o; 4, 1, 2, 3 puts Canon before Candle, but they agree up to Can and d comes before o; 3, 1, 2, 4 puts Canoe before Candle, but they agree up to Can and d comes before o."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 21,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Major  2. Maker  3. Mango  4. Manner",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Major, Maker, Mango, Manner. Major before Maker because they agree up to Ma, and Major has j where Maker has k; Maker before Mango because they agree up to Ma, and Maker has k where Mango has n; Mango before Manner because they agree up to Man, and Mango has g where Manner has n, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 4, 1, 3 puts Manner before Major, but they agree up to Ma and j comes before n; 1, 4, 2, 3 puts Manner before Maker, but they agree up to Ma and k comes before n; 3, 4, 2, 1 puts Manner before Maker, but they agree up to Ma and k comes before n.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Major, Maker, Mango, Manner. Major before Maker because they agree up to Ma, and Major has j where Maker has k; Maker before Mango because they agree up to Ma, and Maker has k where Mango has n; Mango before Manner because they agree up to Man, and Mango has g where Manner has n, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 4, 1, 3 puts Manner before Major, but they agree up to Ma and j comes before n; 1, 4, 2, 3 puts Manner before Maker, but they agree up to Ma and k comes before n; 3, 4, 2, 1 puts Manner before Maker, but they agree up to Ma and k comes before n."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 22,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Pearl  2. Pencil  3. Pebble  4. Pedal",
+   "answer": "1, 3, 4, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Pearl, Pebble, Pedal, Pencil. Pearl before Pebble because they agree up to Pe, and Pearl has a where Pebble has b; Pebble before Pedal because they agree up to Pe, and Pebble has b where Pedal has d; Pedal before Pencil because they agree up to Pe, and Pedal has d where Pencil has n, so the numbers run 1, 3, 4, 2. So the answer is 1, 3, 4, 2. The other options fail: 4, 3, 1, 2 puts Pencil before Pedal, but they agree up to Pe and d comes before n; 1, 4, 2, 3 puts Pencil before Pebble, but they agree up to Pe and b comes before n; 3, 4, 1, 2 puts Pencil before Pearl, but they agree up to Pe and a comes before n.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Pearl, Pebble, Pedal, Pencil. Pearl before Pebble because they agree up to Pe, and Pearl has a where Pebble has b; Pebble before Pedal because they agree up to Pe, and Pebble has b where Pedal has d; Pedal before Pencil because they agree up to Pe, and Pedal has d where Pencil has n, so the numbers run 1, 3, 4, 2. So the answer is 1, 3, 4, 2. The other options fail: 4, 3, 1, 2 puts Pencil before Pedal, but they agree up to Pe and d comes before n; 1, 4, 2, 3 puts Pencil before Pebble, but they agree up to Pe and b comes before n; 3, 4, 1, 2 puts Pencil before Pearl, but they agree up to Pe and a comes before n."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 23,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Shirt  2. Shine  3. Shift  4. Shiver",
+   "answer": "3, 2, 1, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Shift, Shine, Shirt, Shiver. Shift before Shine because they agree up to Shi, and Shift has f where Shine has n; Shine before Shirt because they agree up to Shi, and Shine has n where Shirt has r; Shirt before Shiver because they agree up to Shi, and Shirt has r where Shiver has v, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 2, 1, 3, 4 puts Shine before Shift, but they agree up to Shi and f comes before n; 2, 3, 4, 1 puts Shiver before Shift, but they agree up to Shi and f comes before v; 4, 1, 2, 3 puts Shiver before Shift, but they agree up to Shi and f comes before v.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Shift, Shine, Shirt, Shiver. Shift before Shine because they agree up to Shi, and Shift has f where Shine has n; Shine before Shirt because they agree up to Shi, and Shine has n where Shirt has r; Shirt before Shiver because they agree up to Shi, and Shirt has r where Shiver has v, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 2, 1, 3, 4 puts Shine before Shift, but they agree up to Shi and f comes before n; 2, 3, 4, 1 puts Shiver before Shift, but they agree up to Shi and f comes before v; 4, 1, 2, 3 puts Shiver before Shift, but they agree up to Shi and f comes before v."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 24,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Sugar  2. Suite  3. Suit  4. Sunny",
+   "answer": "1, 3, 2, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Sugar, Suit, Suite, Sunny. Sugar before Suit because they agree up to Su, and Sugar has g where Suit has i; Suit before Suite because they agree up to Suit, and Suit has nothing where Suite has e; Suite before Sunny because they agree up to Su, and Suite has i where Sunny has n, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 4, 1, 3, 2 puts Sunny before Sugar, but they agree up to Su and g comes before n; 3, 4, 2, 1 puts Sunny before Suit, but they agree up to Su and i comes before n; 4, 2, 1, 3 puts Sunny before Suit, but they agree up to Su and i comes before n.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Sugar, Suit, Suite, Sunny. Sugar before Suit because they agree up to Su, and Sugar has g where Suit has i; Suit before Suite because they agree up to Suit, and Suit has nothing where Suite has e; Suite before Sunny because they agree up to Su, and Suite has i where Sunny has n, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 4, 1, 3, 2 puts Sunny before Sugar, but they agree up to Su and g comes before n; 3, 4, 2, 1 puts Sunny before Suit, but they agree up to Su and i comes before n; 4, 2, 1, 3 puts Sunny before Suit, but they agree up to Su and i comes before n."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 25,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Trade  2. Track  3. Trace  4. Trail",
+   "answer": "3, 2, 1, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Trace, Track, Trade, Trail. Trace before Track because they agree up to Trac, and Trace has e where Track has k; Track before Trade because they agree up to Tra, and Track has c where Trade has d; Trade before Trail because they agree up to Tra, and Trade has d where Trail has i, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 1, 3, 2, 4 puts Trade before Track, but they agree up to Tra and c comes before d; 4, 3, 1, 2 puts Trail before Trade, but they agree up to Tra and d comes before i; 3, 1, 2, 4 puts Trade before Trace, but they agree up to Tra and c comes before d.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Trace, Track, Trade, Trail. Trace before Track because they agree up to Trac, and Trace has e where Track has k; Track before Trade because they agree up to Tra, and Track has c where Trade has d; Trade before Trail because they agree up to Tra, and Trade has d where Trail has i, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 1, 3, 2, 4 puts Trade before Track, but they agree up to Tra and c comes before d; 4, 3, 1, 2 puts Trail before Trade, but they agree up to Tra and d comes before i; 3, 1, 2, 4 puts Trade before Trace, but they agree up to Tra and c comes before d."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 26,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Visit  2. Vision  3. Visa  4. Visible",
+   "answer": "3, 4, 2, 1",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Visa, Visible, Vision, Visit. Visa before Visible because they agree up to Vis, and Visa has a where Visible has i; Visible before Vision because they agree up to Visi, and Visible has b where Vision has o; Vision before Visit because they agree up to Visi, and Vision has o where Visit has t, so the numbers run 3, 4, 2, 1. So the answer is 3, 4, 2, 1. The other options fail: 4, 1, 2, 3 puts Visit before Visa, but they agree up to Vis and a comes before i; 4, 3, 2, 1 puts Visit before Vision, but they agree up to Visi and o comes before t; 3, 2, 1, 4 puts Vision before Visible, but they agree up to Visi and b comes before o.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Visa, Visible, Vision, Visit. Visa before Visible because they agree up to Vis, and Visa has a where Visible has i; Visible before Vision because they agree up to Visi, and Visible has b where Vision has o; Vision before Visit because they agree up to Visi, and Vision has o where Visit has t, so the numbers run 3, 4, 2, 1. So the answer is 3, 4, 2, 1. The other options fail: 4, 1, 2, 3 puts Visit before Visa, but they agree up to Vis and a comes before i; 4, 3, 2, 1 puts Visit before Vision, but they agree up to Visi and o comes before t; 3, 2, 1, 4 puts Vision before Visible, but they agree up to Visi and b comes before o."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 27,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Water  2. Watch  3. Waste  4. Wave",
+   "answer": "3, 2, 1, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Waste, Watch, Water, Wave. Waste before Watch because they agree up to Wa, and Waste has s where Watch has t; Watch before Water because they agree up to Wat, and Watch has c where Water has e; Water before Wave because they agree up to Wa, and Water has t where Wave has v, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 3, 1, 2, 4 puts Water before Waste, but they agree up to Wa and s comes before t; 4, 1, 2, 3 puts Wave before Waste, but they agree up to Wa and s comes before v; 1, 4, 3, 2 puts Wave before Water, but they agree up to Wa and t comes before v.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Waste, Watch, Water, Wave. Waste before Watch because they agree up to Wa, and Waste has s where Watch has t; Watch before Water because they agree up to Wat, and Watch has c where Water has e; Water before Wave because they agree up to Wa, and Water has t where Wave has v, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 3, 1, 2, 4 puts Water before Waste, but they agree up to Wa and s comes before t; 4, 1, 2, 3 puts Wave before Waste, but they agree up to Wa and s comes before v; 1, 4, 3, 2 puts Wave before Water, but they agree up to Wa and t comes before v."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 28,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Young  2. Youth  3. Yours  4. Yodel",
+   "answer": "4, 1, 3, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Yodel, Young, Yours, Youth. Yodel before Young because they agree up to Yo, and Yodel has d where Young has u; Young before Yours because they agree up to You, and Young has n where Yours has r; Yours before Youth because they agree up to You, and Yours has r where Youth has t, so the numbers run 4, 1, 3, 2. So the answer is 4, 1, 3, 2. The other options fail: 3, 1, 4, 2 puts Yours before Yodel, but they agree up to Yo and d comes before u; 1, 4, 2, 3 puts Youth before Young, but they agree up to You and n comes before t; 3, 2, 1, 4 puts Yours before Young, but they agree up to You and n comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Yodel, Young, Yours, Youth. Yodel before Young because they agree up to Yo, and Yodel has d where Young has u; Young before Yours because they agree up to You, and Young has n where Yours has r; Yours before Youth because they agree up to You, and Yours has r where Youth has t, so the numbers run 4, 1, 3, 2. So the answer is 4, 1, 3, 2. The other options fail: 3, 1, 4, 2 puts Yours before Yodel, but they agree up to Yo and d comes before u; 1, 4, 2, 3 puts Youth before Young, but they agree up to You and n comes before t; 3, 2, 1, 4 puts Yours before Young, but they agree up to You and n comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 29,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Zebra  2. Zenith  3. Zeal  4. Zero",
+   "answer": "3, 1, 2, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Zeal, Zebra, Zenith, Zero. Zeal before Zebra because they agree up to Ze, and Zeal has a where Zebra has b; Zebra before Zenith because they agree up to Ze, and Zebra has b where Zenith has n; Zenith before Zero because they agree up to Ze, and Zenith has n where Zero has r, so the numbers run 3, 1, 2, 4. So the answer is 3, 1, 2, 4. The other options fail: 3, 2, 1, 4 puts Zenith before Zebra, but they agree up to Ze and b comes before n; 4, 1, 2, 3 puts Zero before Zeal, but they agree up to Ze and a comes before r; 2, 4, 3, 1 puts Zero before Zenith, but they agree up to Ze and n comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Zeal, Zebra, Zenith, Zero. Zeal before Zebra because they agree up to Ze, and Zeal has a where Zebra has b; Zebra before Zenith because they agree up to Ze, and Zebra has b where Zenith has n; Zenith before Zero because they agree up to Ze, and Zenith has n where Zero has r, so the numbers run 3, 1, 2, 4. So the answer is 3, 1, 2, 4. The other options fail: 3, 2, 1, 4 puts Zenith before Zebra, but they agree up to Ze and b comes before n; 4, 1, 2, 3 puts Zero before Zeal, but they agree up to Ze and a comes before r; 2, 4, 3, 1 puts Zero before Zenith, but they agree up to Ze and n comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 30,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Bread  2. Break  3. Breeze  4. Breast",
+   "answer": "1, 2, 4, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Bread, Break, Breast, Breeze. Bread before Break because they agree up to Brea, and Bread has d where Break has k; Break before Breast because they agree up to Brea, and Break has k where Breast has s; Breast before Breeze because they agree up to Bre, and Breast has a where Breeze has e, so the numbers run 1, 2, 4, 3. So the answer is 1, 2, 4, 3. The other options fail: 1, 4, 3, 2 puts Breeze before Breast, but they agree up to Bre and a comes before e; 2, 4, 1, 3 puts Breeze before Bread, but they agree up to Bre and a comes before e; 3, 1, 2, 4 puts Breast before Bread, but they agree up to Brea and d comes before s.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Bread, Break, Breast, Breeze. Bread before Break because they agree up to Brea, and Bread has d where Break has k; Break before Breast because they agree up to Brea, and Break has k where Breast has s; Breast before Breeze because they agree up to Bre, and Breast has a where Breeze has e, so the numbers run 1, 2, 4, 3. So the answer is 1, 2, 4, 3. The other options fail: 1, 4, 3, 2 puts Breeze before Breast, but they agree up to Bre and a comes before e; 2, 4, 1, 3 puts Breeze before Bread, but they agree up to Bre and a comes before e; 3, 1, 2, 4 puts Breast before Bread, but they agree up to Brea and d comes before s."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 31,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Cloud  2. Clown  3. Cloth  4. Close",
+   "answer": "4, 3, 1, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Close, Cloth, Cloud, Clown. Close before Cloth because they agree up to Clo, and Close has s where Cloth has t; Cloth before Cloud because they agree up to Clo, and Cloth has t where Cloud has u; Cloud before Clown because they agree up to Clo, and Cloud has u where Clown has w, so the numbers run 4, 3, 1, 2. So the answer is 4, 3, 1, 2. The other options fail: 4, 1, 3, 2 puts Clown before Close, but they agree up to Clo and s comes before w; 3, 1, 4, 2 puts Cloud before Close, but they agree up to Clo and s comes before u; 1, 2, 3, 4 does not match the order above.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Close, Cloth, Cloud, Clown. Close before Cloth because they agree up to Clo, and Close has s where Cloth has t; Cloth before Cloud because they agree up to Clo, and Cloth has t where Cloud has u; Cloud before Clown because they agree up to Clo, and Cloud has u where Clown has w, so the numbers run 4, 3, 1, 2. So the answer is 4, 3, 1, 2. The other options fail: 4, 1, 3, 2 puts Clown before Close, but they agree up to Clo and s comes before w; 3, 1, 4, 2 puts Cloud before Close, but they agree up to Clo and s comes before u; 1, 2, 3, 4 does not match the order above."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 32,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Dream  2. Dress  3. Drink  4. Drive",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Dream, Dress, Drink, Drive. Dream before Dress because they agree up to Dre, and Dream has a where Dress has s; Dress before Drink because they agree up to Dr, and Dress has e where Drink has i; Drink before Drive because they agree up to Dri, and Drink has n where Drive has v, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 4, 1, 2, 3 puts Drive before Dream, but they agree up to Dr and e comes before i; 1, 4, 2, 3 puts Drive before Dress, but they agree up to Dr and e comes before i; 2, 3, 4, 1 puts Drive before Dream, but they agree up to Dr and e comes before i.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Dream, Dress, Drink, Drive. Dream before Dress because they agree up to Dre, and Dream has a where Dress has s; Dress before Drink because they agree up to Dr, and Dress has e where Drink has i; Drink before Drive because they agree up to Dri, and Drink has n where Drive has v, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 4, 1, 2, 3 puts Drive before Dream, but they agree up to Dr and e comes before i; 1, 4, 2, 3 puts Drive before Dress, but they agree up to Dr and e comes before i; 2, 3, 4, 1 puts Drive before Dream, but they agree up to Dr and e comes before i."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 33,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Floor  2. Flood  3. Flour  4. Flow",
+   "answer": "2, 1, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Flood, Floor, Flour, Flow. Flood before Floor because they agree up to Floo, and Flood has d where Floor has r; Floor before Flour because they agree up to Flo, and Floor has o where Flour has u; Flour before Flow because they agree up to Flo, and Flour has u where Flow has w, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 1, 4, 3, 2 puts Flow before Flour, but they agree up to Flo and u comes before w; 4, 1, 2, 3 puts Flow before Flood, but they agree up to Flo and o comes before w; 2, 4, 3, 1 puts Flow before Flour, but they agree up to Flo and u comes before w.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Flood, Floor, Flour, Flow. Flood before Floor because they agree up to Floo, and Flood has d where Floor has r; Floor before Flour because they agree up to Flo, and Floor has o where Flour has u; Flour before Flow because they agree up to Flo, and Flour has u where Flow has w, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 1, 4, 3, 2 puts Flow before Flour, but they agree up to Flo and u comes before w; 4, 1, 2, 3 puts Flow before Flood, but they agree up to Flo and o comes before w; 2, 4, 3, 1 puts Flow before Flour, but they agree up to Flo and u comes before w."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 34,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Grass  2. Grave  3. Grand  4. Graph",
+   "answer": "3, 4, 1, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Grand, Graph, Grass, Grave. Grand before Graph because they agree up to Gra, and Grand has n where Graph has p; Graph before Grass because they agree up to Gra, and Graph has p where Grass has s; Grass before Grave because they agree up to Gra, and Grass has s where Grave has v, so the numbers run 3, 4, 1, 2. So the answer is 3, 4, 1, 2. The other options fail: 4, 2, 1, 3 puts Grave before Graph, but they agree up to Gra and p comes before v; 2, 4, 1, 3 puts Grave before Grand, but they agree up to Gra and n comes before v; 1, 3, 4, 2 puts Grave before Graph, but they agree up to Gra and p comes before v.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Grand, Graph, Grass, Grave. Grand before Graph because they agree up to Gra, and Grand has n where Graph has p; Graph before Grass because they agree up to Gra, and Graph has p where Grass has s; Grass before Grave because they agree up to Gra, and Grass has s where Grave has v, so the numbers run 3, 4, 1, 2. So the answer is 3, 4, 1, 2. The other options fail: 4, 2, 1, 3 puts Grave before Graph, but they agree up to Gra and p comes before v; 2, 4, 1, 3 puts Grave before Grand, but they agree up to Gra and n comes before v; 1, 3, 4, 2 puts Grave before Graph, but they agree up to Gra and p comes before v."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 35,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Begin",
+   "rule": "which: All four words begin with Be, so the next letter decides: Begin (g), Behalf (h), Behave (h), Behind (h). The order is Begin, Behalf, Behave, Behind, so Begin comes first. So the answer is Begin. The other options fail: Behalf is not first because Begin comes before it: they agree up to Be, and Begin has g where Behalf has h; Behave is not first because Begin comes before it: they agree up to Be, and Begin has g where Behave has h; Behind is not first because Begin comes before it: they agree up to Be, and Begin has g where Behind has h.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Be, so the next letter decides: Begin (g), Behalf (h), Behave (h), Behind (h). The order is Begin, Behalf, Behave, Behind, so Begin comes first. So the answer is Begin. The other options fail: Behalf is not first because Begin comes before it: they agree up to Be, and Begin has g where Behalf has h; Behave is not first because Begin comes before it: they agree up to Be, and Begin has g where Behave has h; Behind is not first because Begin comes before it: they agree up to Be, and Begin has g where Behind has h."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 36,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Manual",
+   "rule": "which: All four words begin with Man, so the next letter decides: Mango (g), Manner (n), Mansion (s), Manual (u). The order is Mango, Manner, Mansion, Manual, so Manual comes last. So the answer is Manual. The other options fail: Mango is not last because Manual comes after it: they agree up to Man, and Manual has u where Mango has g; Manner is not last because Manual comes after it: they agree up to Man, and Manual has u where Manner has n; Mansion is not last because Manual comes after it: they agree up to Man, and Manual has u where Mansion has s.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Man, so the next letter decides: Mango (g), Manner (n), Mansion (s), Manual (u). The order is Mango, Manner, Mansion, Manual, so Manual comes last. So the answer is Manual. The other options fail: Mango is not last because Manual comes after it: they agree up to Man, and Manual has u where Mango has g; Manner is not last because Manual comes after it: they agree up to Man, and Manual has u where Manner has n; Mansion is not last because Manual comes after it: they agree up to Man, and Manual has u where Mansion has s."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 37,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Night",
+   "rule": "which: All four words begin with N, so the next letter decides: Night (i), Nine (i), Noble (o), Noise (o). The order is Night, Nine, Noble, Noise, so Night comes first. So the answer is Night. The other options fail: Noble is not first because Night comes before it: they agree up to N, and Night has i where Noble has o; Nine is not first because Night comes before it: they agree up to Ni, and Night has g where Nine has n; Noise is not first because Night comes before it: they agree up to N, and Night has i where Noise has o.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with N, so the next letter decides: Night (i), Nine (i), Noble (o), Noise (o). The order is Night, Nine, Noble, Noise, so Night comes first. So the answer is Night. The other options fail: Noble is not first because Night comes before it: they agree up to N, and Night has i where Noble has o; Nine is not first because Night comes before it: they agree up to Ni, and Night has g where Nine has n; Noise is not first because Night comes before it: they agree up to N, and Night has i where Noise has o."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 38,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Quilt",
+   "rule": "which: All four words begin with Qui, so the next letter decides: Quick (c), Quiet (e), Quill (l), Quilt (l). The order is Quick, Quiet, Quill, Quilt, so Quilt comes last. So the answer is Quilt. The other options fail: Quiet is not last because Quilt comes after it: they agree up to Qui, and Quilt has l where Quiet has e; Quill is not last because Quilt comes after it: they agree up to Quil, and Quilt has t where Quill has l; Quick is not last because Quilt comes after it: they agree up to Qui, and Quilt has l where Quick has c.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Qui, so the next letter decides: Quick (c), Quiet (e), Quill (l), Quilt (l). The order is Quick, Quiet, Quill, Quilt, so Quilt comes last. So the answer is Quilt. The other options fail: Quiet is not last because Quilt comes after it: they agree up to Qui, and Quilt has l where Quiet has e; Quill is not last because Quilt comes after it: they agree up to Quil, and Quilt has t where Quill has l; Quick is not last because Quilt comes after it: they agree up to Qui, and Quilt has l where Quick has c."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 39,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Uncle",
+   "rule": "which: All four words begin with Un, so the next letter decides: Uncle (c), Under (d), Union (i), Unit (i). The order is Uncle, Under, Union, Unit, so Uncle comes first. So the answer is Uncle. The other options fail: Under is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Under has d; Union is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Union has i; Unit is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Unit has i.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Un, so the next letter decides: Uncle (c), Under (d), Union (i), Unit (i). The order is Uncle, Under, Union, Unit, so Uncle comes first. So the answer is Uncle. The other options fail: Under is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Under has d; Union is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Union has i; Unit is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Unit has i."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 40,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Talent",
+   "rule": "which: All four words begin with Ta, so the next letter decides: Table (b), Tackle (c), Tailor (i), Talent (l). The order is Table, Tackle, Tailor, Talent, so Talent comes last. So the answer is Talent. The other options fail: Tackle is not last because Talent comes after it: they agree up to Ta, and Talent has l where Tackle has c; Tailor is not last because Talent comes after it: they agree up to Ta, and Talent has l where Tailor has i; Table is not last because Talent comes after it: they agree up to Ta, and Talent has l where Table has b.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Ta, so the next letter decides: Table (b), Tackle (c), Tailor (i), Talent (l). The order is Table, Tackle, Tailor, Talent, so Talent comes last. So the answer is Talent. The other options fail: Tackle is not last because Talent comes after it: they agree up to Ta, and Talent has l where Tackle has c; Tailor is not last because Talent comes after it: they agree up to Ta, and Talent has l where Tailor has i; Table is not last because Talent comes after it: they agree up to Ta, and Talent has l where Table has b."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 41,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Follow",
+   "rule": "which: All four words begin with Fo, so the next letter decides: Follow (l), Folly (l), Food (o), Fool (o). The order is Follow, Folly, Food, Fool, so Follow comes first. So the answer is Follow. The other options fail: Food is not first because Follow comes before it: they agree up to Fo, and Follow has l where Food has o; Folly is not first because Follow comes before it: they agree up to Foll, and Follow has o where Folly has y; Fool is not first because Follow comes before it: they agree up to Fo, and Follow has l where Fool has o.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Fo, so the next letter decides: Follow (l), Folly (l), Food (o), Fool (o). The order is Follow, Folly, Food, Fool, so Follow comes first. So the answer is Follow. The other options fail: Food is not first because Follow comes before it: they agree up to Fo, and Follow has l where Food has o; Folly is not first because Follow comes before it: they agree up to Foll, and Follow has o where Folly has y; Fool is not first because Follow comes before it: they agree up to Fo, and Follow has l where Fool has o."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 42,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Globe",
+   "rule": "which: All four words begin with Gl, so the next letter decides: Glare (a), Glass (a), Gleam (e), Globe (o). The order is Glare, Glass, Gleam, Globe, so Globe comes last. So the answer is Globe. The other options fail: Glare is not last because Globe comes after it: they agree up to Gl, and Globe has o where Glare has a; Gleam is not last because Globe comes after it: they agree up to Gl, and Globe has o where Gleam has e; Glass is not last because Globe comes after it: they agree up to Gl, and Globe has o where Glass has a.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Gl, so the next letter decides: Glare (a), Glass (a), Gleam (e), Globe (o). The order is Glare, Glass, Gleam, Globe, so Globe comes last. So the answer is Globe. The other options fail: Glare is not last because Globe comes after it: they agree up to Gl, and Globe has o where Glare has a; Gleam is not last because Globe comes after it: they agree up to Gl, and Globe has o where Gleam has e; Glass is not last because Globe comes after it: they agree up to Gl, and Globe has o where Glass has a."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 43,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Branch",
+   "rule": "which: All four words begin with Bra, so the next letter decides: Branch (n), Brand (n), Brass (s), Brave (v). The order is Branch, Brand, Brass, Brave, so Branch comes first. So the answer is Branch. The other options fail: Brave is not first because Branch comes before it: they agree up to Bra, and Branch has n where Brave has v; Brand is not first because Branch comes before it: they agree up to Bran, and Branch has c where Brand has d; Brass is not first because Branch comes before it: they agree up to Bra, and Branch has n where Brass has s.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Bra, so the next letter decides: Branch (n), Brand (n), Brass (s), Brave (v). The order is Branch, Brand, Brass, Brave, so Branch comes first. So the answer is Branch. The other options fail: Brave is not first because Branch comes before it: they agree up to Bra, and Branch has n where Brave has v; Brand is not first because Branch comes before it: they agree up to Bran, and Branch has c where Brand has d; Brass is not first because Branch comes before it: they agree up to Bra, and Branch has n where Brass has s."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 44,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Truth",
+   "rule": "which: All four words begin with Tru, so the next letter decides: Truck (c), Trump (m), Trust (s), Truth (t). The order is Truck, Trump, Trust, Truth, so Truth comes last. So the answer is Truth. The other options fail: Trust is not last because Truth comes after it: they agree up to Tru, and Truth has t where Trust has s; Trump is not last because Truth comes after it: they agree up to Tru, and Truth has t where Trump has m; Truck is not last because Truth comes after it: they agree up to Tru, and Truth has t where Truck has c.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Tru, so the next letter decides: Truck (c), Trump (m), Trust (s), Truth (t). The order is Truck, Trump, Trust, Truth, so Truth comes last. So the answer is Truth. The other options fail: Trust is not last because Truth comes after it: they agree up to Tru, and Truth has t where Trust has s; Trump is not last because Truth comes after it: they agree up to Tru, and Truth has t where Trump has m; Truck is not last because Truth comes after it: they agree up to Tru, and Truth has t where Truck has c."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 45,
+   "question": "Using all the letters of the word 'ATE' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of ATE make exactly ATE, EAT, TEA, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 5 would need 2 more common words, but the letters give only ATE, EAT, TEA; 4 would need 1 more common word, but the letters give only ATE, EAT, TEA; 2 leaves out 1 of the words the letters do make (ATE, EAT, TEA).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of ATE make exactly ATE, EAT, TEA, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 5 would need 2 more common words, but the letters give only ATE, EAT, TEA; 4 would need 1 more common word, but the letters give only ATE, EAT, TEA; 2 leaves out 1 of the words the letters do make (ATE, EAT, TEA)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: ATE, EAT, TEA"
+  },
+  {
+   "q": 46,
+   "question": "Using all the letters of the word 'NOW' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of NOW make exactly NOW, OWN, WON, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 4 would need 1 more common word, but the letters give only NOW, OWN, WON; 2 leaves out 1 of the words the letters do make (NOW, OWN, WON); 5 would need 2 more common words, but the letters give only NOW, OWN, WON.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of NOW make exactly NOW, OWN, WON, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 4 would need 1 more common word, but the letters give only NOW, OWN, WON; 2 leaves out 1 of the words the letters do make (NOW, OWN, WON); 5 would need 2 more common words, but the letters give only NOW, OWN, WON."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: NOW, OWN, WON"
+  },
+  {
+   "q": 47,
+   "question": "Using all the letters of the word 'EAR' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of EAR make exactly ARE, EAR, ERA, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 2 leaves out 1 of the words the letters do make (ARE, EAR, ERA); 4 would need 1 more common word, but the letters give only ARE, EAR, ERA; 5 would need 2 more common words, but the letters give only ARE, EAR, ERA.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of EAR make exactly ARE, EAR, ERA, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 2 leaves out 1 of the words the letters do make (ARE, EAR, ERA); 4 would need 1 more common word, but the letters give only ARE, EAR, ERA; 5 would need 2 more common words, but the letters give only ARE, EAR, ERA."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: ARE, EAR, ERA"
+  },
+  {
+   "q": 48,
+   "question": "Using all the letters of the word 'POT' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of POT make exactly OPT, POT, TOP, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 4 would need 1 more common word, but the letters give only OPT, POT, TOP; 2 leaves out 1 of the words the letters do make (OPT, POT, TOP); 5 would need 2 more common words, but the letters give only OPT, POT, TOP.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of POT make exactly OPT, POT, TOP, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 4 would need 1 more common word, but the letters give only OPT, POT, TOP; 2 leaves out 1 of the words the letters do make (OPT, POT, TOP); 5 would need 2 more common words, but the letters give only OPT, POT, TOP."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: OPT, POT, TOP"
+  },
+  {
+   "q": 49,
+   "question": "Using all the letters of the word 'LIVE' exactly once, how many meaningful English words can be formed?",
+   "answer": "4",
+   "rule": "anagram: The letters of LIVE make exactly EVIL, LIVE, VEIL, VILE, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 6 would need 2 more common words, but the letters give only EVIL, LIVE, VEIL, VILE; 5 would need 1 more common word, but the letters give only EVIL, LIVE, VEIL, VILE; 3 leaves out 1 of the words the letters do make (EVIL, LIVE, VEIL, VILE).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of LIVE make exactly EVIL, LIVE, VEIL, VILE, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 6 would need 2 more common words, but the letters give only EVIL, LIVE, VEIL, VILE; 5 would need 1 more common word, but the letters give only EVIL, LIVE, VEIL, VILE; 3 leaves out 1 of the words the letters do make (EVIL, LIVE, VEIL, VILE)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: EVIL, LIVE, VEIL, VILE"
+  },
+  {
+   "q": 50,
+   "question": "Using all the letters of the word 'TIME' exactly once, how many meaningful English words can be formed?",
+   "answer": "4",
+   "rule": "anagram: The letters of TIME make exactly EMIT, ITEM, MITE, TIME, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 3 leaves out 1 of the words the letters do make (EMIT, ITEM, MITE, TIME); 5 would need 1 more common word, but the letters give only EMIT, ITEM, MITE, TIME; 6 would need 2 more common words, but the letters give only EMIT, ITEM, MITE, TIME.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of TIME make exactly EMIT, ITEM, MITE, TIME, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 3 leaves out 1 of the words the letters do make (EMIT, ITEM, MITE, TIME); 5 would need 1 more common word, but the letters give only EMIT, ITEM, MITE, TIME; 6 would need 2 more common words, but the letters give only EMIT, ITEM, MITE, TIME."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: EMIT, ITEM, MITE, TIME"
+  },
+  {
+   "q": 51,
+   "question": "Using all the letters of the word 'NAME' exactly once, how many meaningful English words can be formed?",
+   "answer": "4",
+   "rule": "anagram: The letters of NAME make exactly AMEN, MANE, MEAN, NAME, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 6 would need 2 more common words, but the letters give only AMEN, MANE, MEAN, NAME; 5 would need 1 more common word, but the letters give only AMEN, MANE, MEAN, NAME; 3 leaves out 1 of the words the letters do make (AMEN, MANE, MEAN, NAME).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of NAME make exactly AMEN, MANE, MEAN, NAME, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 6 would need 2 more common words, but the letters give only AMEN, MANE, MEAN, NAME; 5 would need 1 more common word, but the letters give only AMEN, MANE, MEAN, NAME; 3 leaves out 1 of the words the letters do make (AMEN, MANE, MEAN, NAME)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: AMEN, MANE, MEAN, NAME"
+  },
+  {
+   "q": 52,
+   "question": "Using all the letters of the word 'TEAM' exactly once, how many meaningful English words can be formed?",
+   "answer": "4",
+   "rule": "anagram: The letters of TEAM make exactly MATE, MEAT, TAME, TEAM, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 3 leaves out 1 of the words the letters do make (MATE, MEAT, TAME, TEAM); 5 would need 1 more common word, but the letters give only MATE, MEAT, TAME, TEAM; 6 would need 2 more common words, but the letters give only MATE, MEAT, TAME, TEAM.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of TEAM make exactly MATE, MEAT, TAME, TEAM, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 3 leaves out 1 of the words the letters do make (MATE, MEAT, TAME, TEAM); 5 would need 1 more common word, but the letters give only MATE, MEAT, TAME, TEAM; 6 would need 2 more common words, but the letters give only MATE, MEAT, TAME, TEAM."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: MATE, MEAT, TAME, TEAM"
+  },
+  {
+   "q": 53,
+   "question": "Using all the letters of the word 'STOP' exactly once, how many meaningful English words can be formed?",
+   "answer": "6",
+   "rule": "anagram: The letters of STOP make exactly OPTS, POST, POTS, SPOT, STOP, TOPS, and no other common English word uses each letter once, so the count is 6. So the answer is 6. The other options fail: 7 would need 1 more common word, but the letters give only OPTS, POST, POTS, SPOT, STOP, TOPS; 5 leaves out 1 of the words the letters do make (OPTS, POST, POTS, SPOT, STOP, TOPS); 8 would need 2 more common words, but the letters give only OPTS, POST, POTS, SPOT, STOP, TOPS.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of STOP make exactly OPTS, POST, POTS, SPOT, STOP, TOPS, and no other common English word uses each letter once, so the count is 6. So the answer is 6. The other options fail: 7 would need 1 more common word, but the letters give only OPTS, POST, POTS, SPOT, STOP, TOPS; 5 leaves out 1 of the words the letters do make (OPTS, POST, POTS, SPOT, STOP, TOPS); 8 would need 2 more common words, but the letters give only OPTS, POST, POTS, SPOT, STOP, TOPS."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: OPTS, POST, POTS, SPOT, STOP, TOPS"
+  },
+  {
+   "q": 54,
+   "question": "Using all the letters of the word 'EARTH' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of EARTH make exactly EARTH, HATER, HEART, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 5 would need 2 more common words, but the letters give only EARTH, HATER, HEART; 4 would need 1 more common word, but the letters give only EARTH, HATER, HEART; 2 leaves out 1 of the words the letters do make (EARTH, HATER, HEART).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of EARTH make exactly EARTH, HATER, HEART, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 5 would need 2 more common words, but the letters give only EARTH, HATER, HEART; 4 would need 1 more common word, but the letters give only EARTH, HATER, HEART; 2 leaves out 1 of the words the letters do make (EARTH, HATER, HEART)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: EARTH, HATER, HEART"
+  },
+  {
+   "q": 55,
+   "question": "Using all the letters of the word 'NET' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of NET make exactly NET, TEN, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 3 would need 1 more common word, but the letters give only NET, TEN; 1 leaves out 1 of the words the letters do make (NET, TEN); 4 would need 2 more common words, but the letters give only NET, TEN.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of NET make exactly NET, TEN, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 3 would need 1 more common word, but the letters give only NET, TEN; 1 leaves out 1 of the words the letters do make (NET, TEN); 4 would need 2 more common words, but the letters give only NET, TEN."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: NET, TEN"
+  },
+  {
+   "q": 56,
+   "question": "Using all the letters of the word 'SAW' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of SAW make exactly SAW, WAS, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 3 would need 1 more common word, but the letters give only SAW, WAS; 1 leaves out 1 of the words the letters do make (SAW, WAS); 4 would need 2 more common words, but the letters give only SAW, WAS.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of SAW make exactly SAW, WAS, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 3 would need 1 more common word, but the letters give only SAW, WAS; 1 leaves out 1 of the words the letters do make (SAW, WAS); 4 would need 2 more common words, but the letters give only SAW, WAS."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: SAW, WAS"
+  },
+  {
+   "q": 57,
+   "question": "Using all the letters of the word 'DOG' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of DOG make exactly DOG, GOD, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 4 would need 2 more common words, but the letters give only DOG, GOD; 3 would need 1 more common word, but the letters give only DOG, GOD; 1 leaves out 1 of the words the letters do make (DOG, GOD).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of DOG make exactly DOG, GOD, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 4 would need 2 more common words, but the letters give only DOG, GOD; 3 would need 1 more common word, but the letters give only DOG, GOD; 1 leaves out 1 of the words the letters do make (DOG, GOD)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: DOG, GOD"
+  },
+  {
+   "q": 58,
+   "question": "Using all the letters of the word 'TIP' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of TIP make exactly PIT, TIP, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 1 leaves out 1 of the words the letters do make (PIT, TIP); 3 would need 1 more common word, but the letters give only PIT, TIP; 4 would need 2 more common words, but the letters give only PIT, TIP.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of TIP make exactly PIT, TIP, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 1 leaves out 1 of the words the letters do make (PIT, TIP); 3 would need 1 more common word, but the letters give only PIT, TIP; 4 would need 2 more common words, but the letters give only PIT, TIP."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: PIT, TIP"
+  },
+  {
+   "q": 59,
+   "question": "Using all the letters of the word 'LAMP' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of LAMP make exactly LAMP, PALM, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 4 would need 2 more common words, but the letters give only LAMP, PALM; 3 would need 1 more common word, but the letters give only LAMP, PALM; 1 leaves out 1 of the words the letters do make (LAMP, PALM).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of LAMP make exactly LAMP, PALM, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 4 would need 2 more common words, but the letters give only LAMP, PALM; 3 would need 1 more common word, but the letters give only LAMP, PALM; 1 leaves out 1 of the words the letters do make (LAMP, PALM)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: LAMP, PALM"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 30,
+   "note": "the key read 3, 1, 2, 4 (Breeze, Bread, Break, Breast), but Breast comes before Breeze because they agree up to Bre and a comes before e; the right order 1, 2, 4, 3 was not among the options, so the option 3, 1, 4, 2 now carries it and the key points at it"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Apple  2. Apply  3. Apricot  4. April",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Apple, Apply, Apricot, April. Apple before Apply because they agree up to Appl, and Apple has e where Apply has y; Apply before Apricot because they agree up to Ap, and Apply has p where Apricot has r; Apricot before April because they agree up to Apri, and Apricot has c where April has l, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 1, 3, 4 puts Apply before Apple, but they agree up to Appl and e comes before y; 4, 1, 3, 2 puts April before Apple, but they agree up to Ap and p comes before r; 4, 3, 1, 2 puts April before Apricot, but they agree up to Apri and c comes before l.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Apple, Apply, Apricot, April. Apple before Apply because they agree up to Appl, and Apple has e where Apply has y; Apply before Apricot because they agree up to Ap, and Apply has p where Apricot has r; Apricot before April because they agree up to Apri, and Apricot has c where April has l, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 1, 3, 4 puts Apply before Apple, but they agree up to Appl and e comes before y; 4, 1, 3, 2 puts April before Apple, but they agree up to Ap and p comes before r; 4, 3, 1, 2 puts April before Apricot, but they agree up to Apri and c comes before l."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 1,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Cat  2. Car  3. Cart  4. Care",
+   "answer": "2, 4, 3, 1",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Car, Care, Cart, Cat. Car before Care because they agree up to Car, and Car has nothing where Care has e; Care before Cart because they agree up to Car, and Care has e where Cart has t; Cart before Cat because they agree up to Ca, and Cart has r where Cat has t, so the numbers run 2, 4, 3, 1. So the answer is 2, 4, 3, 1. The other options fail: 3, 2, 4, 1 puts Cart before Care, but they agree up to Car and e comes before t; 1, 3, 4, 2 puts Cat before Care, but they agree up to Ca and r comes before t; 1, 4, 3, 2 puts Cat before Cart, but they agree up to Ca and r comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Car, Care, Cart, Cat. Car before Care because they agree up to Car, and Car has nothing where Care has e; Care before Cart because they agree up to Car, and Care has e where Cart has t; Cart before Cat because they agree up to Ca, and Cart has r where Cat has t, so the numbers run 2, 4, 3, 1. So the answer is 2, 4, 3, 1. The other options fail: 3, 2, 4, 1 puts Cart before Care, but they agree up to Car and e comes before t; 1, 3, 4, 2 puts Cat before Care, but they agree up to Ca and r comes before t; 1, 4, 3, 2 puts Cat before Cart, but they agree up to Ca and r comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 2,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Book  2. Boot  3. Boom  4. Boon",
+   "answer": "1, 3, 4, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Book, Boom, Boon, Boot. Book before Boom because they agree up to Boo, and Book has k where Boom has m; Boom before Boon because they agree up to Boo, and Boom has m where Boon has n; Boon before Boot because they agree up to Boo, and Boon has n where Boot has t, so the numbers run 1, 3, 4, 2. So the answer is 1, 3, 4, 2. The other options fail: 3, 1, 4, 2 puts Boon before Book, but they agree up to Boo and k comes before n; 4, 3, 1, 2 puts Boot before Boon, but they agree up to Boo and n comes before t; 1, 2, 3, 4 does not match the order above.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Book, Boom, Boon, Boot. Book before Boom because they agree up to Boo, and Book has k where Boom has m; Boom before Boon because they agree up to Boo, and Boom has m where Boon has n; Boon before Boot because they agree up to Boo, and Boon has n where Boot has t, so the numbers run 1, 3, 4, 2. So the answer is 1, 3, 4, 2. The other options fail: 3, 1, 4, 2 puts Boon before Book, but they agree up to Boo and k comes before n; 4, 3, 1, 2 puts Boot before Boon, but they agree up to Boo and n comes before t; 1, 2, 3, 4 does not match the order above."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 3,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Table  2. Taboo  3. Tackle  4. Tactic",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Table, Taboo, Tackle, Tactic. Table before Taboo because they agree up to Tab, and Table has l where Taboo has o; Taboo before Tackle because they agree up to Ta, and Taboo has b where Tackle has c; Tackle before Tactic because they agree up to Tac, and Tackle has k where Tactic has t, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 3, 4, 1 puts Tactic before Table, but they agree up to Ta and b comes before c; 4, 3, 2, 1 puts Tactic before Tackle, but they agree up to Tac and k comes before t; 4, 2, 3, 1 puts Tactic before Taboo, but they agree up to Ta and b comes before c.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Table, Taboo, Tackle, Tactic. Table before Taboo because they agree up to Tab, and Table has l where Taboo has o; Taboo before Tackle because they agree up to Ta, and Taboo has b where Tackle has c; Tackle before Tactic because they agree up to Tac, and Tackle has k where Tactic has t, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 3, 4, 1 puts Tactic before Table, but they agree up to Ta and b comes before c; 4, 3, 2, 1 puts Tactic before Tackle, but they agree up to Tac and k comes before t; 4, 2, 3, 1 puts Tactic before Taboo, but they agree up to Ta and b comes before c."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 4,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Rain  2. Rail  3. Raid  4. Raise",
+   "answer": "3, 2, 1, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Raid, Rail, Rain, Raise. Raid before Rail because they agree up to Rai, and Raid has d where Rail has l; Rail before Rain because they agree up to Rai, and Rail has l where Rain has n; Rain before Raise because they agree up to Rai, and Rain has n where Raise has s, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 3, 1, 2, 4 puts Rain before Raid, but they agree up to Rai and d comes before n; 2, 1, 3, 4 puts Rail before Raid, but they agree up to Rai and d comes before l; 3, 4, 2, 1 puts Raise before Rail, but they agree up to Rai and l comes before s.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Raid, Rail, Rain, Raise. Raid before Rail because they agree up to Rai, and Raid has d where Rail has l; Rail before Rain because they agree up to Rai, and Rail has l where Rain has n; Rain before Raise because they agree up to Rai, and Rain has n where Raise has s, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 3, 1, 2, 4 puts Rain before Raid, but they agree up to Rai and d comes before n; 2, 1, 3, 4 puts Rail before Raid, but they agree up to Rai and d comes before l; 3, 4, 2, 1 puts Raise before Rail, but they agree up to Rai and l comes before s."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 5,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Light  2. Like  3. Lime  4. Line",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Light, Like, Lime, Line. Light before Like because they agree up to Li, and Light has g where Like has k; Like before Lime because they agree up to Li, and Like has k where Lime has m; Lime before Line because they agree up to Li, and Lime has m where Line has n, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 1, 2, 4, 3 puts Line before Lime, but they agree up to Li and m comes before n; 4, 3, 2, 1 puts Line before Lime, but they agree up to Li and m comes before n; 3, 2, 4, 1 puts Lime before Like, but they agree up to Li and k comes before m.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Light, Like, Lime, Line. Light before Like because they agree up to Li, and Light has g where Like has k; Like before Lime because they agree up to Li, and Like has k where Lime has m; Lime before Line because they agree up to Li, and Lime has m where Line has n, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 1, 2, 4, 3 puts Line before Lime, but they agree up to Li and m comes before n; 4, 3, 2, 1 puts Line before Lime, but they agree up to Li and m comes before n; 3, 2, 4, 1 puts Lime before Like, but they agree up to Li and k comes before m."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 6,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Nation  2. Native  3. Nature  4. Nasty",
+   "answer": "4, 1, 2, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Nasty, Nation, Native, Nature. Nasty before Nation because they agree up to Na, and Nasty has s where Nation has t; Nation before Native because they agree up to Nati, and Nation has o where Native has v; Native before Nature because they agree up to Nat, and Native has i where Nature has u, so the numbers run 4, 1, 2, 3. So the answer is 4, 1, 2, 3. The other options fail: 2, 3, 4, 1 puts Nature before Nasty, but they agree up to Na and s comes before t; 3, 2, 4, 1 puts Native before Nation, but they agree up to Nati and o comes before v; 2, 1, 3, 4 puts Nation before Nasty, but they agree up to Na and s comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Nasty, Nation, Native, Nature. Nasty before Nation because they agree up to Na, and Nasty has s where Nation has t; Nation before Native because they agree up to Nati, and Nation has o where Native has v; Native before Nature because they agree up to Nat, and Native has i where Nature has u, so the numbers run 4, 1, 2, 3. So the answer is 4, 1, 2, 3. The other options fail: 2, 3, 4, 1 puts Nature before Nasty, but they agree up to Na and s comes before t; 3, 2, 4, 1 puts Native before Nation, but they agree up to Nati and o comes before v; 2, 1, 3, 4 puts Nation before Nasty, but they agree up to Na and s comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 7,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Stone  2. Store  3. Stop  4. Story",
+   "answer": "1, 3, 2, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Stone, Stop, Store, Story. Stone before Stop because they agree up to Sto, and Stone has n where Stop has p; Stop before Store because they agree up to Sto, and Stop has p where Store has r; Store before Story because they agree up to Stor, and Store has e where Story has y, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 1, 3, 4, 2 puts Story before Stop, but they agree up to Sto and p comes before r; 4, 3, 2, 1 puts Story before Store, but they agree up to Stor and e comes before y; 2, 4, 1, 3 puts Story before Stone, but they agree up to Sto and n comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Stone, Stop, Store, Story. Stone before Stop because they agree up to Sto, and Stone has n where Stop has p; Stop before Store because they agree up to Sto, and Stop has p where Store has r; Store before Story because they agree up to Stor, and Store has e where Story has y, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 1, 3, 4, 2 puts Story before Stop, but they agree up to Sto and p comes before r; 4, 3, 2, 1 puts Story before Store, but they agree up to Stor and e comes before y; 2, 4, 1, 3 puts Story before Stone, but they agree up to Sto and n comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 8,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Clear  2. Clean  3. Clerk  4. Climb",
+   "answer": "2, 1, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Clean, Clear, Clerk, Climb. Clean before Clear because they agree up to Clea, and Clean has n where Clear has r; Clear before Clerk because they agree up to Cle, and Clear has a where Clerk has r; Clerk before Climb because they agree up to Cl, and Clerk has e where Climb has i, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 3, 1, 4, 2 puts Clerk before Clean, but they agree up to Cle and a comes before r; 1, 4, 3, 2 puts Climb before Clerk, but they agree up to Cl and e comes before i; 3, 2, 1, 4 puts Clerk before Clear, but they agree up to Cle and a comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Clean, Clear, Clerk, Climb. Clean before Clear because they agree up to Clea, and Clean has n where Clear has r; Clear before Clerk because they agree up to Cle, and Clear has a where Clerk has r; Clerk before Climb because they agree up to Cl, and Clerk has e where Climb has i, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 3, 1, 4, 2 puts Clerk before Clean, but they agree up to Cle and a comes before r; 1, 4, 3, 2 puts Climb before Clerk, but they agree up to Cl and e comes before i; 3, 2, 1, 4 puts Clerk before Clear, but they agree up to Cle and a comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 9,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Great  2. Green  3. Greet  4. Grief",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Great, Green, Greet, Grief. Great before Green because they agree up to Gre, and Great has a where Green has e; Green before Greet because they agree up to Gree, and Green has n where Greet has t; Greet before Grief because they agree up to Gr, and Greet has e where Grief has i, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 4, 3, 1 puts Grief before Greet, but they agree up to Gr and e comes before i; 4, 2, 1, 3 puts Grief before Green, but they agree up to Gr and e comes before i; 3, 2, 1, 4 puts Greet before Green, but they agree up to Gree and n comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Great, Green, Greet, Grief. Great before Green because they agree up to Gre, and Great has a where Green has e; Green before Greet because they agree up to Gree, and Green has n where Greet has t; Greet before Grief because they agree up to Gr, and Greet has e where Grief has i, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 4, 3, 1 puts Grief before Greet, but they agree up to Gr and e comes before i; 4, 2, 1, 3 puts Grief before Green, but they agree up to Gr and e comes before i; 3, 2, 1, 4 puts Greet before Green, but they agree up to Gree and n comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 10,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Plane  2. Plant  3. Plan  4. Plain",
+   "answer": "4, 3, 1, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Plain, Plan, Plane, Plant. Plain before Plan because they agree up to Pla, and Plain has i where Plan has n; Plan before Plane because they agree up to Plan, and Plan has nothing where Plane has e; Plane before Plant because they agree up to Plan, and Plane has e where Plant has t, so the numbers run 4, 3, 1, 2. So the answer is 4, 3, 1, 2. The other options fail: 4, 1, 3, 2 puts Plant before Plain, but they agree up to Pla and i comes before n; 2, 1, 3, 4 puts Plan before Plain, but they agree up to Pla and i comes before n; 1, 2, 3, 4 does not match the order above.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Plain, Plan, Plane, Plant. Plain before Plan because they agree up to Pla, and Plain has i where Plan has n; Plan before Plane because they agree up to Plan, and Plan has nothing where Plane has e; Plane before Plant because they agree up to Plan, and Plane has e where Plant has t, so the numbers run 4, 3, 1, 2. So the answer is 4, 3, 1, 2. The other options fail: 4, 1, 3, 2 puts Plant before Plain, but they agree up to Pla and i comes before n; 2, 1, 3, 4 puts Plan before Plain, but they agree up to Pla and i comes before n; 1, 2, 3, 4 does not match the order above."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 11,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Chair  2. Chain  3. Chase  4. Chalk",
+   "answer": "2, 1, 4, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Chain, Chair, Chalk, Chase. Chain before Chair because they agree up to Chai, and Chain has n where Chair has r; Chair before Chalk because they agree up to Cha, and Chair has i where Chalk has l; Chalk before Chase because they agree up to Cha, and Chalk has l where Chase has s, so the numbers run 2, 1, 4, 3. So the answer is 2, 1, 4, 3. The other options fail: 3, 2, 4, 1 puts Chalk before Chair, but they agree up to Cha and i comes before l; 1, 3, 2, 4 puts Chalk before Chair, but they agree up to Cha and i comes before l; 3, 2, 1, 4 puts Chalk before Chair, but they agree up to Cha and i comes before l.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Chain, Chair, Chalk, Chase. Chain before Chair because they agree up to Chai, and Chain has n where Chair has r; Chair before Chalk because they agree up to Cha, and Chair has i where Chalk has l; Chalk before Chase because they agree up to Cha, and Chalk has l where Chase has s, so the numbers run 2, 1, 4, 3. So the answer is 2, 1, 4, 3. The other options fail: 3, 2, 4, 1 puts Chalk before Chair, but they agree up to Cha and i comes before l; 1, 3, 2, 4 puts Chalk before Chair, but they agree up to Cha and i comes before l; 3, 2, 1, 4 puts Chalk before Chair, but they agree up to Cha and i comes before l."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 12,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Food  2. Fool  3. Foot  4. For",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Food, Fool, Foot, For. Food before Fool because they agree up to Foo, and Food has d where Fool has l; Fool before Foot because they agree up to Foo, and Fool has l where Foot has t; Foot before For because they agree up to Fo, and Foot has o where For has r, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 1, 4, 3, 2 puts For before Foot, but they agree up to Fo and o comes before r; 3, 2, 4, 1 puts Foot before Fool, but they agree up to Foo and l comes before t; 3, 1, 4, 2 puts Foot before Food, but they agree up to Foo and d comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Food, Fool, Foot, For. Food before Fool because they agree up to Foo, and Food has d where Fool has l; Fool before Foot because they agree up to Foo, and Fool has l where Foot has t; Foot before For because they agree up to Fo, and Foot has o where For has r, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 1, 4, 3, 2 puts For before Foot, but they agree up to Fo and o comes before r; 3, 2, 4, 1 puts Foot before Fool, but they agree up to Foo and l comes before t; 3, 1, 4, 2 puts Foot before Food, but they agree up to Foo and d comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 13,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Warm  2. Ward  3. Ware  4. War",
+   "answer": "4, 2, 3, 1",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: War, Ward, Ware, Warm. War before Ward because they agree up to War, and War has nothing where Ward has d; Ward before Ware because they agree up to War, and Ward has d where Ware has e; Ware before Warm because they agree up to War, and Ware has e where Warm has m, so the numbers run 4, 2, 3, 1. So the answer is 4, 2, 3, 1. The other options fail: 1, 3, 4, 2 puts Warm before Ward, but they agree up to War and d comes before m; 2, 4, 3, 1 puts Warm before Ware, but they agree up to War and e comes before m; 3, 4, 1, 2 puts Warm before War, but they agree up to War and  comes before m.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: War, Ward, Ware, Warm. War before Ward because they agree up to War, and War has nothing where Ward has d; Ward before Ware because they agree up to War, and Ward has d where Ware has e; Ware before Warm because they agree up to War, and Ware has e where Warm has m, so the numbers run 4, 2, 3, 1. So the answer is 4, 2, 3, 1. The other options fail: 1, 3, 4, 2 puts Warm before Ward, but they agree up to War and d comes before m; 2, 4, 3, 1 puts Warm before Ware, but they agree up to War and e comes before m; 3, 4, 1, 2 puts Warm before War, but they agree up to War and  comes before m."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 14,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Bit  2. Bite  3. Bitter  4. Bitty",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Bit, Bite, Bitter, Bitty. Bit before Bite because they agree up to Bit, and Bit has nothing where Bite has e; Bite before Bitter because they agree up to Bit, and Bite has e where Bitter has t; Bitter before Bitty because they agree up to Bitt, and Bitter has e where Bitty has y, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 3, 1, 2, 4 puts Bitter before Bit, but they agree up to Bit and  comes before t; 4, 3, 2, 1 puts Bitty before Bitter, but they agree up to Bitt and e comes before y; 1, 3, 4, 2 puts Bitty before Bite, but they agree up to Bit and e comes before t.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Bit, Bite, Bitter, Bitty. Bit before Bite because they agree up to Bit, and Bit has nothing where Bite has e; Bite before Bitter because they agree up to Bit, and Bite has e where Bitter has t; Bitter before Bitty because they agree up to Bitt, and Bitter has e where Bitty has y, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 3, 1, 2, 4 puts Bitter before Bit, but they agree up to Bit and  comes before t; 4, 3, 2, 1 puts Bitty before Bitter, but they agree up to Bitt and e comes before y; 1, 3, 4, 2 puts Bitty before Bite, but they agree up to Bit and e comes before t."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 15,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Noble  2. Nod  3. Node  4. Noisy",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Noble, Nod, Node, Noisy. Noble before Nod because they agree up to No, and Noble has b where Nod has d; Nod before Node because they agree up to Nod, and Nod has nothing where Node has e; Node before Noisy because they agree up to No, and Node has d where Noisy has i, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 1, 3, 4 puts Nod before Noble, but they agree up to No and b comes before d; 3, 4, 1, 2 puts Noisy before Noble, but they agree up to No and b comes before i; 3, 1, 2, 4 puts Node before Noble, but they agree up to No and b comes before d.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Noble, Nod, Node, Noisy. Noble before Nod because they agree up to No, and Noble has b where Nod has d; Nod before Node because they agree up to Nod, and Nod has nothing where Node has e; Node before Noisy because they agree up to No, and Node has d where Noisy has i, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 1, 3, 4 puts Nod before Noble, but they agree up to No and b comes before d; 3, 4, 1, 2 puts Noisy before Noble, but they agree up to No and b comes before i; 3, 1, 2, 4 puts Node before Noble, but they agree up to No and b comes before d."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 16,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Angel  2. Angle  3. Anger  4. Angry",
+   "answer": "1, 3, 2, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Angel, Anger, Angle, Angry. Angel before Anger because they agree up to Ange, and Angel has l where Anger has r; Anger before Angle because they agree up to Ang, and Anger has e where Angle has l; Angle before Angry because they agree up to Ang, and Angle has l where Angry has r, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 2, 1, 3, 4 puts Anger before Angel, but they agree up to Ange and l comes before r; 4, 3, 2, 1 puts Angry before Angle, but they agree up to Ang and l comes before r; 3, 1, 4, 2 puts Angle before Angel, but they agree up to Ang and e comes before l.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Angel, Anger, Angle, Angry. Angel before Anger because they agree up to Ange, and Angel has l where Anger has r; Anger before Angle because they agree up to Ang, and Anger has e where Angle has l; Angle before Angry because they agree up to Ang, and Angle has l where Angry has r, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 2, 1, 3, 4 puts Anger before Angel, but they agree up to Ange and l comes before r; 4, 3, 2, 1 puts Angry before Angle, but they agree up to Ang and l comes before r; 3, 1, 4, 2 puts Angle before Angel, but they agree up to Ang and e comes before l."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 17,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Court  2. Course  3. Cousin  4. Count",
+   "answer": "4, 2, 1, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Count, Course, Court, Cousin. Count before Course because they agree up to Cou, and Count has n where Course has r; Course before Court because they agree up to Cour, and Course has s where Court has t; Court before Cousin because they agree up to Cou, and Court has r where Cousin has s, so the numbers run 4, 2, 1, 3. So the answer is 4, 2, 1, 3. The other options fail: 2, 3, 4, 1 puts Cousin before Count, but they agree up to Cou and n comes before s; 1, 2, 4, 3 puts Cousin before Court, but they agree up to Cou and r comes before s; 3, 1, 2, 4 puts Court before Count, but they agree up to Cou and n comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Count, Course, Court, Cousin. Count before Course because they agree up to Cou, and Count has n where Course has r; Course before Court because they agree up to Cour, and Course has s where Court has t; Court before Cousin because they agree up to Cou, and Court has r where Cousin has s, so the numbers run 4, 2, 1, 3. So the answer is 4, 2, 1, 3. The other options fail: 2, 3, 4, 1 puts Cousin before Count, but they agree up to Cou and n comes before s; 1, 2, 4, 3 puts Cousin before Court, but they agree up to Cou and r comes before s; 3, 1, 2, 4 puts Court before Count, but they agree up to Cou and n comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 18,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Metal  2. Meter  3. Method  4. Metre",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Metal, Meter, Method, Metre. Metal before Meter because they agree up to Met, and Metal has a where Meter has e; Meter before Method because they agree up to Met, and Meter has e where Method has h; Method before Metre because they agree up to Met, and Method has h where Metre has r, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 3, 2, 4, 1 puts Method before Meter, but they agree up to Met and e comes before h; 1, 2, 4, 3 puts Metre before Method, but they agree up to Met and h comes before r; 2, 3, 4, 1 puts Metre before Metal, but they agree up to Met and a comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Metal, Meter, Method, Metre. Metal before Meter because they agree up to Met, and Metal has a where Meter has e; Meter before Method because they agree up to Met, and Meter has e where Method has h; Method before Metre because they agree up to Met, and Method has h where Metre has r, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 3, 2, 4, 1 puts Method before Meter, but they agree up to Met and e comes before h; 1, 2, 4, 3 puts Metre before Method, but they agree up to Met and h comes before r; 2, 3, 4, 1 puts Metre before Metal, but they agree up to Met and a comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 19,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Rest  2. Restore  3. Result  4. Rescue",
+   "answer": "4, 1, 2, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Rescue, Rest, Restore, Result. Rescue before Rest because they agree up to Res, and Rescue has c where Rest has t; Rest before Restore because they agree up to Rest, and Rest has nothing where Restore has o; Restore before Result because they agree up to Res, and Restore has t where Result has u, so the numbers run 4, 1, 2, 3. So the answer is 4, 1, 2, 3. The other options fail: 1, 3, 4, 2 puts Result before Rest, but they agree up to Res and t comes before u; 3, 4, 2, 1 puts Result before Rest, but they agree up to Res and t comes before u; 2, 3, 4, 1 puts Result before Rescue, but they agree up to Res and c comes before u.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Rescue, Rest, Restore, Result. Rescue before Rest because they agree up to Res, and Rescue has c where Rest has t; Rest before Restore because they agree up to Rest, and Rest has nothing where Restore has o; Restore before Result because they agree up to Res, and Restore has t where Result has u, so the numbers run 4, 1, 2, 3. So the answer is 4, 1, 2, 3. The other options fail: 1, 3, 4, 2 puts Result before Rest, but they agree up to Res and t comes before u; 3, 4, 2, 1 puts Result before Rest, but they agree up to Res and t comes before u; 2, 3, 4, 1 puts Result before Rescue, but they agree up to Res and c comes before u."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 20,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Candy  2. Candle  3. Canoe  4. Canon",
+   "answer": "2, 1, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Candle, Candy, Canoe, Canon. Candle before Candy because they agree up to Cand, and Candle has l where Candy has y; Candy before Canoe because they agree up to Can, and Candy has d where Canoe has o; Canoe before Canon because they agree up to Cano, and Canoe has e where Canon has n, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 3, 2, 4, 1 puts Canoe before Candy, but they agree up to Can and d comes before o; 4, 1, 2, 3 puts Canon before Candle, but they agree up to Can and d comes before o; 3, 1, 2, 4 puts Canoe before Candle, but they agree up to Can and d comes before o.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Candle, Candy, Canoe, Canon. Candle before Candy because they agree up to Cand, and Candle has l where Candy has y; Candy before Canoe because they agree up to Can, and Candy has d where Canoe has o; Canoe before Canon because they agree up to Cano, and Canoe has e where Canon has n, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 3, 2, 4, 1 puts Canoe before Candy, but they agree up to Can and d comes before o; 4, 1, 2, 3 puts Canon before Candle, but they agree up to Can and d comes before o; 3, 1, 2, 4 puts Canoe before Candle, but they agree up to Can and d comes before o."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 21,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Major  2. Maker  3. Mango  4. Manner",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Major, Maker, Mango, Manner. Major before Maker because they agree up to Ma, and Major has j where Maker has k; Maker before Mango because they agree up to Ma, and Maker has k where Mango has n; Mango before Manner because they agree up to Man, and Mango has g where Manner has n, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 4, 1, 3 puts Manner before Major, but they agree up to Ma and j comes before n; 1, 4, 2, 3 puts Manner before Maker, but they agree up to Ma and k comes before n; 3, 4, 2, 1 puts Manner before Maker, but they agree up to Ma and k comes before n.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Major, Maker, Mango, Manner. Major before Maker because they agree up to Ma, and Major has j where Maker has k; Maker before Mango because they agree up to Ma, and Maker has k where Mango has n; Mango before Manner because they agree up to Man, and Mango has g where Manner has n, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 2, 4, 1, 3 puts Manner before Major, but they agree up to Ma and j comes before n; 1, 4, 2, 3 puts Manner before Maker, but they agree up to Ma and k comes before n; 3, 4, 2, 1 puts Manner before Maker, but they agree up to Ma and k comes before n."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 22,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Pearl  2. Pencil  3. Pebble  4. Pedal",
+   "answer": "1, 3, 4, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Pearl, Pebble, Pedal, Pencil. Pearl before Pebble because they agree up to Pe, and Pearl has a where Pebble has b; Pebble before Pedal because they agree up to Pe, and Pebble has b where Pedal has d; Pedal before Pencil because they agree up to Pe, and Pedal has d where Pencil has n, so the numbers run 1, 3, 4, 2. So the answer is 1, 3, 4, 2. The other options fail: 4, 3, 1, 2 puts Pencil before Pedal, but they agree up to Pe and d comes before n; 1, 4, 2, 3 puts Pencil before Pebble, but they agree up to Pe and b comes before n; 3, 4, 1, 2 puts Pencil before Pearl, but they agree up to Pe and a comes before n.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Pearl, Pebble, Pedal, Pencil. Pearl before Pebble because they agree up to Pe, and Pearl has a where Pebble has b; Pebble before Pedal because they agree up to Pe, and Pebble has b where Pedal has d; Pedal before Pencil because they agree up to Pe, and Pedal has d where Pencil has n, so the numbers run 1, 3, 4, 2. So the answer is 1, 3, 4, 2. The other options fail: 4, 3, 1, 2 puts Pencil before Pedal, but they agree up to Pe and d comes before n; 1, 4, 2, 3 puts Pencil before Pebble, but they agree up to Pe and b comes before n; 3, 4, 1, 2 puts Pencil before Pearl, but they agree up to Pe and a comes before n."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 23,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Shirt  2. Shine  3. Shift  4. Shiver",
+   "answer": "3, 2, 1, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Shift, Shine, Shirt, Shiver. Shift before Shine because they agree up to Shi, and Shift has f where Shine has n; Shine before Shirt because they agree up to Shi, and Shine has n where Shirt has r; Shirt before Shiver because they agree up to Shi, and Shirt has r where Shiver has v, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 2, 1, 3, 4 puts Shine before Shift, but they agree up to Shi and f comes before n; 2, 3, 4, 1 puts Shiver before Shift, but they agree up to Shi and f comes before v; 4, 1, 2, 3 puts Shiver before Shift, but they agree up to Shi and f comes before v.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Shift, Shine, Shirt, Shiver. Shift before Shine because they agree up to Shi, and Shift has f where Shine has n; Shine before Shirt because they agree up to Shi, and Shine has n where Shirt has r; Shirt before Shiver because they agree up to Shi, and Shirt has r where Shiver has v, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 2, 1, 3, 4 puts Shine before Shift, but they agree up to Shi and f comes before n; 2, 3, 4, 1 puts Shiver before Shift, but they agree up to Shi and f comes before v; 4, 1, 2, 3 puts Shiver before Shift, but they agree up to Shi and f comes before v."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 24,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Sugar  2. Suite  3. Suit  4. Sunny",
+   "answer": "1, 3, 2, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Sugar, Suit, Suite, Sunny. Sugar before Suit because they agree up to Su, and Sugar has g where Suit has i; Suit before Suite because they agree up to Suit, and Suit has nothing where Suite has e; Suite before Sunny because they agree up to Su, and Suite has i where Sunny has n, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 4, 1, 3, 2 puts Sunny before Sugar, but they agree up to Su and g comes before n; 3, 4, 2, 1 puts Sunny before Suit, but they agree up to Su and i comes before n; 4, 2, 1, 3 puts Sunny before Suit, but they agree up to Su and i comes before n.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Sugar, Suit, Suite, Sunny. Sugar before Suit because they agree up to Su, and Sugar has g where Suit has i; Suit before Suite because they agree up to Suit, and Suit has nothing where Suite has e; Suite before Sunny because they agree up to Su, and Suite has i where Sunny has n, so the numbers run 1, 3, 2, 4. So the answer is 1, 3, 2, 4. The other options fail: 4, 1, 3, 2 puts Sunny before Sugar, but they agree up to Su and g comes before n; 3, 4, 2, 1 puts Sunny before Suit, but they agree up to Su and i comes before n; 4, 2, 1, 3 puts Sunny before Suit, but they agree up to Su and i comes before n."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 25,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Trade  2. Track  3. Trace  4. Trail",
+   "answer": "3, 2, 1, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Trace, Track, Trade, Trail. Trace before Track because they agree up to Trac, and Trace has e where Track has k; Track before Trade because they agree up to Tra, and Track has c where Trade has d; Trade before Trail because they agree up to Tra, and Trade has d where Trail has i, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 1, 3, 2, 4 puts Trade before Track, but they agree up to Tra and c comes before d; 4, 3, 1, 2 puts Trail before Trade, but they agree up to Tra and d comes before i; 3, 1, 2, 4 puts Trade before Trace, but they agree up to Tra and c comes before d.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Trace, Track, Trade, Trail. Trace before Track because they agree up to Trac, and Trace has e where Track has k; Track before Trade because they agree up to Tra, and Track has c where Trade has d; Trade before Trail because they agree up to Tra, and Trade has d where Trail has i, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 1, 3, 2, 4 puts Trade before Track, but they agree up to Tra and c comes before d; 4, 3, 1, 2 puts Trail before Trade, but they agree up to Tra and d comes before i; 3, 1, 2, 4 puts Trade before Trace, but they agree up to Tra and c comes before d."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 26,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Visit  2. Vision  3. Visa  4. Visible",
+   "answer": "3, 4, 2, 1",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Visa, Visible, Vision, Visit. Visa before Visible because they agree up to Vis, and Visa has a where Visible has i; Visible before Vision because they agree up to Visi, and Visible has b where Vision has o; Vision before Visit because they agree up to Visi, and Vision has o where Visit has t, so the numbers run 3, 4, 2, 1. So the answer is 3, 4, 2, 1. The other options fail: 4, 1, 2, 3 puts Visit before Visa, but they agree up to Vis and a comes before i; 4, 3, 2, 1 puts Visit before Vision, but they agree up to Visi and o comes before t; 3, 2, 1, 4 puts Vision before Visible, but they agree up to Visi and b comes before o.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Visa, Visible, Vision, Visit. Visa before Visible because they agree up to Vis, and Visa has a where Visible has i; Visible before Vision because they agree up to Visi, and Visible has b where Vision has o; Vision before Visit because they agree up to Visi, and Vision has o where Visit has t, so the numbers run 3, 4, 2, 1. So the answer is 3, 4, 2, 1. The other options fail: 4, 1, 2, 3 puts Visit before Visa, but they agree up to Vis and a comes before i; 4, 3, 2, 1 puts Visit before Vision, but they agree up to Visi and o comes before t; 3, 2, 1, 4 puts Vision before Visible, but they agree up to Visi and b comes before o."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 27,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Water  2. Watch  3. Waste  4. Wave",
+   "answer": "3, 2, 1, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Waste, Watch, Water, Wave. Waste before Watch because they agree up to Wa, and Waste has s where Watch has t; Watch before Water because they agree up to Wat, and Watch has c where Water has e; Water before Wave because they agree up to Wa, and Water has t where Wave has v, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 3, 1, 2, 4 puts Water before Waste, but they agree up to Wa and s comes before t; 4, 1, 2, 3 puts Wave before Waste, but they agree up to Wa and s comes before v; 1, 4, 3, 2 puts Wave before Water, but they agree up to Wa and t comes before v.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Waste, Watch, Water, Wave. Waste before Watch because they agree up to Wa, and Waste has s where Watch has t; Watch before Water because they agree up to Wat, and Watch has c where Water has e; Water before Wave because they agree up to Wa, and Water has t where Wave has v, so the numbers run 3, 2, 1, 4. So the answer is 3, 2, 1, 4. The other options fail: 3, 1, 2, 4 puts Water before Waste, but they agree up to Wa and s comes before t; 4, 1, 2, 3 puts Wave before Waste, but they agree up to Wa and s comes before v; 1, 4, 3, 2 puts Wave before Water, but they agree up to Wa and t comes before v."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 28,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Young  2. Youth  3. Yours  4. Yodel",
+   "answer": "4, 1, 3, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Yodel, Young, Yours, Youth. Yodel before Young because they agree up to Yo, and Yodel has d where Young has u; Young before Yours because they agree up to You, and Young has n where Yours has r; Yours before Youth because they agree up to You, and Yours has r where Youth has t, so the numbers run 4, 1, 3, 2. So the answer is 4, 1, 3, 2. The other options fail: 3, 1, 4, 2 puts Yours before Yodel, but they agree up to Yo and d comes before u; 1, 4, 2, 3 puts Youth before Young, but they agree up to You and n comes before t; 3, 2, 1, 4 puts Yours before Young, but they agree up to You and n comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Yodel, Young, Yours, Youth. Yodel before Young because they agree up to Yo, and Yodel has d where Young has u; Young before Yours because they agree up to You, and Young has n where Yours has r; Yours before Youth because they agree up to You, and Yours has r where Youth has t, so the numbers run 4, 1, 3, 2. So the answer is 4, 1, 3, 2. The other options fail: 3, 1, 4, 2 puts Yours before Yodel, but they agree up to Yo and d comes before u; 1, 4, 2, 3 puts Youth before Young, but they agree up to You and n comes before t; 3, 2, 1, 4 puts Yours before Young, but they agree up to You and n comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 29,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Zebra  2. Zenith  3. Zeal  4. Zero",
+   "answer": "3, 1, 2, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Zeal, Zebra, Zenith, Zero. Zeal before Zebra because they agree up to Ze, and Zeal has a where Zebra has b; Zebra before Zenith because they agree up to Ze, and Zebra has b where Zenith has n; Zenith before Zero because they agree up to Ze, and Zenith has n where Zero has r, so the numbers run 3, 1, 2, 4. So the answer is 3, 1, 2, 4. The other options fail: 3, 2, 1, 4 puts Zenith before Zebra, but they agree up to Ze and b comes before n; 4, 1, 2, 3 puts Zero before Zeal, but they agree up to Ze and a comes before r; 2, 4, 3, 1 puts Zero before Zenith, but they agree up to Ze and n comes before r.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Zeal, Zebra, Zenith, Zero. Zeal before Zebra because they agree up to Ze, and Zeal has a where Zebra has b; Zebra before Zenith because they agree up to Ze, and Zebra has b where Zenith has n; Zenith before Zero because they agree up to Ze, and Zenith has n where Zero has r, so the numbers run 3, 1, 2, 4. So the answer is 3, 1, 2, 4. The other options fail: 3, 2, 1, 4 puts Zenith before Zebra, but they agree up to Ze and b comes before n; 4, 1, 2, 3 puts Zero before Zeal, but they agree up to Ze and a comes before r; 2, 4, 3, 1 puts Zero before Zenith, but they agree up to Ze and n comes before r."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 30,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Bread  2. Break  3. Breeze  4. Breast",
+   "answer": "1, 2, 4, 3",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Bread, Break, Breast, Breeze. Bread before Break because they agree up to Brea, and Bread has d where Break has k; Break before Breast because they agree up to Brea, and Break has k where Breast has s; Breast before Breeze because they agree up to Bre, and Breast has a where Breeze has e, so the numbers run 1, 2, 4, 3. So the answer is 1, 2, 4, 3. The other options fail: 1, 4, 3, 2 puts Breeze before Breast, but they agree up to Bre and a comes before e; 2, 4, 1, 3 puts Breeze before Bread, but they agree up to Bre and a comes before e; 3, 1, 2, 4 puts Breast before Bread, but they agree up to Brea and d comes before s.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Bread, Break, Breast, Breeze. Bread before Break because they agree up to Brea, and Bread has d where Break has k; Break before Breast because they agree up to Brea, and Break has k where Breast has s; Breast before Breeze because they agree up to Bre, and Breast has a where Breeze has e, so the numbers run 1, 2, 4, 3. So the answer is 1, 2, 4, 3. The other options fail: 1, 4, 3, 2 puts Breeze before Breast, but they agree up to Bre and a comes before e; 2, 4, 1, 3 puts Breeze before Bread, but they agree up to Bre and a comes before e; 3, 1, 2, 4 puts Breast before Bread, but they agree up to Brea and d comes before s."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 31,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Cloud  2. Clown  3. Cloth  4. Close",
+   "answer": "4, 3, 1, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Close, Cloth, Cloud, Clown. Close before Cloth because they agree up to Clo, and Close has s where Cloth has t; Cloth before Cloud because they agree up to Clo, and Cloth has t where Cloud has u; Cloud before Clown because they agree up to Clo, and Cloud has u where Clown has w, so the numbers run 4, 3, 1, 2. So the answer is 4, 3, 1, 2. The other options fail: 4, 1, 3, 2 puts Clown before Close, but they agree up to Clo and s comes before w; 3, 1, 4, 2 puts Cloud before Close, but they agree up to Clo and s comes before u; 1, 2, 3, 4 does not match the order above.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Close, Cloth, Cloud, Clown. Close before Cloth because they agree up to Clo, and Close has s where Cloth has t; Cloth before Cloud because they agree up to Clo, and Cloth has t where Cloud has u; Cloud before Clown because they agree up to Clo, and Cloud has u where Clown has w, so the numbers run 4, 3, 1, 2. So the answer is 4, 3, 1, 2. The other options fail: 4, 1, 3, 2 puts Clown before Close, but they agree up to Clo and s comes before w; 3, 1, 4, 2 puts Cloud before Close, but they agree up to Clo and s comes before u; 1, 2, 3, 4 does not match the order above."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 32,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Dream  2. Dress  3. Drink  4. Drive",
+   "answer": "1, 2, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Dream, Dress, Drink, Drive. Dream before Dress because they agree up to Dre, and Dream has a where Dress has s; Dress before Drink because they agree up to Dr, and Dress has e where Drink has i; Drink before Drive because they agree up to Dri, and Drink has n where Drive has v, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 4, 1, 2, 3 puts Drive before Dream, but they agree up to Dr and e comes before i; 1, 4, 2, 3 puts Drive before Dress, but they agree up to Dr and e comes before i; 2, 3, 4, 1 puts Drive before Dream, but they agree up to Dr and e comes before i.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Dream, Dress, Drink, Drive. Dream before Dress because they agree up to Dre, and Dream has a where Dress has s; Dress before Drink because they agree up to Dr, and Dress has e where Drink has i; Drink before Drive because they agree up to Dri, and Drink has n where Drive has v, so the numbers run 1, 2, 3, 4. So the answer is 1, 2, 3, 4. The other options fail: 4, 1, 2, 3 puts Drive before Dream, but they agree up to Dr and e comes before i; 1, 4, 2, 3 puts Drive before Dress, but they agree up to Dr and e comes before i; 2, 3, 4, 1 puts Drive before Dream, but they agree up to Dr and e comes before i."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 33,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Floor  2. Flood  3. Flour  4. Flow",
+   "answer": "2, 1, 3, 4",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Flood, Floor, Flour, Flow. Flood before Floor because they agree up to Floo, and Flood has d where Floor has r; Floor before Flour because they agree up to Flo, and Floor has o where Flour has u; Flour before Flow because they agree up to Flo, and Flour has u where Flow has w, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 1, 4, 3, 2 puts Flow before Flour, but they agree up to Flo and u comes before w; 4, 1, 2, 3 puts Flow before Flood, but they agree up to Flo and o comes before w; 2, 4, 3, 1 puts Flow before Flour, but they agree up to Flo and u comes before w.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Flood, Floor, Flour, Flow. Flood before Floor because they agree up to Floo, and Flood has d where Floor has r; Floor before Flour because they agree up to Flo, and Floor has o where Flour has u; Flour before Flow because they agree up to Flo, and Flour has u where Flow has w, so the numbers run 2, 1, 3, 4. So the answer is 2, 1, 3, 4. The other options fail: 1, 4, 3, 2 puts Flow before Flour, but they agree up to Flo and u comes before w; 4, 1, 2, 3 puts Flow before Flood, but they agree up to Flo and o comes before w; 2, 4, 3, 1 puts Flow before Flour, but they agree up to Flo and u comes before w."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 34,
+   "question": "Arrange the following words in the order in which they appear in an English dictionary: 1. Grass  2. Grave  3. Grand  4. Graph",
+   "answer": "3, 4, 1, 2",
+   "rule": "arrange: Reading the four words letter by letter they fall in this order: Grand, Graph, Grass, Grave. Grand before Graph because they agree up to Gra, and Grand has n where Graph has p; Graph before Grass because they agree up to Gra, and Graph has p where Grass has s; Grass before Grave because they agree up to Gra, and Grass has s where Grave has v, so the numbers run 3, 4, 1, 2. So the answer is 3, 4, 1, 2. The other options fail: 4, 2, 1, 3 puts Grave before Graph, but they agree up to Gra and p comes before v; 2, 4, 1, 3 puts Grave before Grand, but they agree up to Gra and n comes before v; 1, 3, 4, 2 puts Grave before Graph, but they agree up to Gra and p comes before v.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "Reading the four words letter by letter they fall in this order: Grand, Graph, Grass, Grave. Grand before Graph because they agree up to Gra, and Grand has n where Graph has p; Graph before Grass because they agree up to Gra, and Graph has p where Grass has s; Grass before Grave because they agree up to Gra, and Grass has s where Grave has v, so the numbers run 3, 4, 1, 2. So the answer is 3, 4, 1, 2. The other options fail: 4, 2, 1, 3 puts Grave before Graph, but they agree up to Gra and p comes before v; 2, 4, 1, 3 puts Grave before Grand, but they agree up to Gra and n comes before v; 1, 3, 4, 2 puts Grave before Graph, but they agree up to Gra and p comes before v."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 35,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Begin",
+   "rule": "which: All four words begin with Be, so the next letter decides: Begin (g), Behalf (h), Behave (h), Behind (h). The order is Begin, Behalf, Behave, Behind, so Begin comes first. So the answer is Begin. The other options fail: Behalf is not first because Begin comes before it: they agree up to Be, and Begin has g where Behalf has h; Behave is not first because Begin comes before it: they agree up to Be, and Begin has g where Behave has h; Behind is not first because Begin comes before it: they agree up to Be, and Begin has g where Behind has h.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Be, so the next letter decides: Begin (g), Behalf (h), Behave (h), Behind (h). The order is Begin, Behalf, Behave, Behind, so Begin comes first. So the answer is Begin. The other options fail: Behalf is not first because Begin comes before it: they agree up to Be, and Begin has g where Behalf has h; Behave is not first because Begin comes before it: they agree up to Be, and Begin has g where Behave has h; Behind is not first because Begin comes before it: they agree up to Be, and Begin has g where Behind has h."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 36,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Manual",
+   "rule": "which: All four words begin with Man, so the next letter decides: Mango (g), Manner (n), Mansion (s), Manual (u). The order is Mango, Manner, Mansion, Manual, so Manual comes last. So the answer is Manual. The other options fail: Mango is not last because Manual comes after it: they agree up to Man, and Manual has u where Mango has g; Manner is not last because Manual comes after it: they agree up to Man, and Manual has u where Manner has n; Mansion is not last because Manual comes after it: they agree up to Man, and Manual has u where Mansion has s.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Man, so the next letter decides: Mango (g), Manner (n), Mansion (s), Manual (u). The order is Mango, Manner, Mansion, Manual, so Manual comes last. So the answer is Manual. The other options fail: Mango is not last because Manual comes after it: they agree up to Man, and Manual has u where Mango has g; Manner is not last because Manual comes after it: they agree up to Man, and Manual has u where Manner has n; Mansion is not last because Manual comes after it: they agree up to Man, and Manual has u where Mansion has s."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 37,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Night",
+   "rule": "which: All four words begin with N, so the next letter decides: Night (i), Nine (i), Noble (o), Noise (o). The order is Night, Nine, Noble, Noise, so Night comes first. So the answer is Night. The other options fail: Noble is not first because Night comes before it: they agree up to N, and Night has i where Noble has o; Nine is not first because Night comes before it: they agree up to Ni, and Night has g where Nine has n; Noise is not first because Night comes before it: they agree up to N, and Night has i where Noise has o.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with N, so the next letter decides: Night (i), Nine (i), Noble (o), Noise (o). The order is Night, Nine, Noble, Noise, so Night comes first. So the answer is Night. The other options fail: Noble is not first because Night comes before it: they agree up to N, and Night has i where Noble has o; Nine is not first because Night comes before it: they agree up to Ni, and Night has g where Nine has n; Noise is not first because Night comes before it: they agree up to N, and Night has i where Noise has o."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 38,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Quilt",
+   "rule": "which: All four words begin with Qui, so the next letter decides: Quick (c), Quiet (e), Quill (l), Quilt (l). The order is Quick, Quiet, Quill, Quilt, so Quilt comes last. So the answer is Quilt. The other options fail: Quiet is not last because Quilt comes after it: they agree up to Qui, and Quilt has l where Quiet has e; Quill is not last because Quilt comes after it: they agree up to Quil, and Quilt has t where Quill has l; Quick is not last because Quilt comes after it: they agree up to Qui, and Quilt has l where Quick has c.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Qui, so the next letter decides: Quick (c), Quiet (e), Quill (l), Quilt (l). The order is Quick, Quiet, Quill, Quilt, so Quilt comes last. So the answer is Quilt. The other options fail: Quiet is not last because Quilt comes after it: they agree up to Qui, and Quilt has l where Quiet has e; Quill is not last because Quilt comes after it: they agree up to Quil, and Quilt has t where Quill has l; Quick is not last because Quilt comes after it: they agree up to Qui, and Quilt has l where Quick has c."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 39,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Uncle",
+   "rule": "which: All four words begin with Un, so the next letter decides: Uncle (c), Under (d), Union (i), Unit (i). The order is Uncle, Under, Union, Unit, so Uncle comes first. So the answer is Uncle. The other options fail: Under is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Under has d; Union is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Union has i; Unit is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Unit has i.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Un, so the next letter decides: Uncle (c), Under (d), Union (i), Unit (i). The order is Uncle, Under, Union, Unit, so Uncle comes first. So the answer is Uncle. The other options fail: Under is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Under has d; Union is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Union has i; Unit is not first because Uncle comes before it: they agree up to Un, and Uncle has c where Unit has i."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 40,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Talent",
+   "rule": "which: All four words begin with Ta, so the next letter decides: Table (b), Tackle (c), Tailor (i), Talent (l). The order is Table, Tackle, Tailor, Talent, so Talent comes last. So the answer is Talent. The other options fail: Tackle is not last because Talent comes after it: they agree up to Ta, and Talent has l where Tackle has c; Tailor is not last because Talent comes after it: they agree up to Ta, and Talent has l where Tailor has i; Table is not last because Talent comes after it: they agree up to Ta, and Talent has l where Table has b.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Ta, so the next letter decides: Table (b), Tackle (c), Tailor (i), Talent (l). The order is Table, Tackle, Tailor, Talent, so Talent comes last. So the answer is Talent. The other options fail: Tackle is not last because Talent comes after it: they agree up to Ta, and Talent has l where Tackle has c; Tailor is not last because Talent comes after it: they agree up to Ta, and Talent has l where Tailor has i; Table is not last because Talent comes after it: they agree up to Ta, and Talent has l where Table has b."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 41,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Follow",
+   "rule": "which: All four words begin with Fo, so the next letter decides: Follow (l), Folly (l), Food (o), Fool (o). The order is Follow, Folly, Food, Fool, so Follow comes first. So the answer is Follow. The other options fail: Food is not first because Follow comes before it: they agree up to Fo, and Follow has l where Food has o; Folly is not first because Follow comes before it: they agree up to Foll, and Follow has o where Folly has y; Fool is not first because Follow comes before it: they agree up to Fo, and Follow has l where Fool has o.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Fo, so the next letter decides: Follow (l), Folly (l), Food (o), Fool (o). The order is Follow, Folly, Food, Fool, so Follow comes first. So the answer is Follow. The other options fail: Food is not first because Follow comes before it: they agree up to Fo, and Follow has l where Food has o; Folly is not first because Follow comes before it: they agree up to Foll, and Follow has o where Folly has y; Fool is not first because Follow comes before it: they agree up to Fo, and Follow has l where Fool has o."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 42,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Globe",
+   "rule": "which: All four words begin with Gl, so the next letter decides: Glare (a), Glass (a), Gleam (e), Globe (o). The order is Glare, Glass, Gleam, Globe, so Globe comes last. So the answer is Globe. The other options fail: Glare is not last because Globe comes after it: they agree up to Gl, and Globe has o where Glare has a; Gleam is not last because Globe comes after it: they agree up to Gl, and Globe has o where Gleam has e; Glass is not last because Globe comes after it: they agree up to Gl, and Globe has o where Glass has a.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Gl, so the next letter decides: Glare (a), Glass (a), Gleam (e), Globe (o). The order is Glare, Glass, Gleam, Globe, so Globe comes last. So the answer is Globe. The other options fail: Glare is not last because Globe comes after it: they agree up to Gl, and Globe has o where Glare has a; Gleam is not last because Globe comes after it: they agree up to Gl, and Globe has o where Gleam has e; Glass is not last because Globe comes after it: they agree up to Gl, and Globe has o where Glass has a."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 43,
+   "question": "Which of the following words comes first in an English dictionary?",
+   "answer": "Branch",
+   "rule": "which: All four words begin with Bra, so the next letter decides: Branch (n), Brand (n), Brass (s), Brave (v). The order is Branch, Brand, Brass, Brave, so Branch comes first. So the answer is Branch. The other options fail: Brave is not first because Branch comes before it: they agree up to Bra, and Branch has n where Brave has v; Brand is not first because Branch comes before it: they agree up to Bran, and Branch has c where Brand has d; Brass is not first because Branch comes before it: they agree up to Bra, and Branch has n where Brass has s.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Bra, so the next letter decides: Branch (n), Brand (n), Brass (s), Brave (v). The order is Branch, Brand, Brass, Brave, so Branch comes first. So the answer is Branch. The other options fail: Brave is not first because Branch comes before it: they agree up to Bra, and Branch has n where Brave has v; Brand is not first because Branch comes before it: they agree up to Bran, and Branch has c where Brand has d; Brass is not first because Branch comes before it: they agree up to Bra, and Branch has n where Brass has s."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 44,
+   "question": "Which of the following words comes last in an English dictionary?",
+   "answer": "Truth",
+   "rule": "which: All four words begin with Tru, so the next letter decides: Truck (c), Trump (m), Trust (s), Truth (t). The order is Truck, Trump, Trust, Truth, so Truth comes last. So the answer is Truth. The other options fail: Trust is not last because Truth comes after it: they agree up to Tru, and Truth has t where Trust has s; Trump is not last because Truth comes after it: they agree up to Tru, and Truth has t where Trump has m; Truck is not last because Truth comes after it: they agree up to Tru, and Truth has t where Truck has c.",
+   "source": {
+    "title": "letter-by-letter sort",
+    "url": "",
+    "quote": "All four words begin with Tru, so the next letter decides: Truck (c), Trump (m), Trust (s), Truth (t). The order is Truck, Trump, Trust, Truth, so Truth comes last. So the answer is Truth. The other options fail: Trust is not last because Truth comes after it: they agree up to Tru, and Truth has t where Trust has s; Trump is not last because Truth comes after it: they agree up to Tru, and Truth has t where Trump has m; Truck is not last because Truth comes after it: they agree up to Tru, and Truth has t where Truck has c."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "words sorted by their letters, first difference reported"
+  },
+  {
+   "q": 45,
+   "question": "Using all the letters of the word 'ATE' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of ATE make exactly ATE, EAT, TEA, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 5 would need 2 more common words, but the letters give only ATE, EAT, TEA; 4 would need 1 more common word, but the letters give only ATE, EAT, TEA; 2 leaves out 1 of the words the letters do make (ATE, EAT, TEA).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of ATE make exactly ATE, EAT, TEA, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 5 would need 2 more common words, but the letters give only ATE, EAT, TEA; 4 would need 1 more common word, but the letters give only ATE, EAT, TEA; 2 leaves out 1 of the words the letters do make (ATE, EAT, TEA)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: ATE, EAT, TEA"
+  },
+  {
+   "q": 46,
+   "question": "Using all the letters of the word 'NOW' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of NOW make exactly NOW, OWN, WON, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 4 would need 1 more common word, but the letters give only NOW, OWN, WON; 2 leaves out 1 of the words the letters do make (NOW, OWN, WON); 5 would need 2 more common words, but the letters give only NOW, OWN, WON.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of NOW make exactly NOW, OWN, WON, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 4 would need 1 more common word, but the letters give only NOW, OWN, WON; 2 leaves out 1 of the words the letters do make (NOW, OWN, WON); 5 would need 2 more common words, but the letters give only NOW, OWN, WON."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: NOW, OWN, WON"
+  },
+  {
+   "q": 47,
+   "question": "Using all the letters of the word 'EAR' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of EAR make exactly ARE, EAR, ERA, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 2 leaves out 1 of the words the letters do make (ARE, EAR, ERA); 4 would need 1 more common word, but the letters give only ARE, EAR, ERA; 5 would need 2 more common words, but the letters give only ARE, EAR, ERA.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of EAR make exactly ARE, EAR, ERA, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 2 leaves out 1 of the words the letters do make (ARE, EAR, ERA); 4 would need 1 more common word, but the letters give only ARE, EAR, ERA; 5 would need 2 more common words, but the letters give only ARE, EAR, ERA."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: ARE, EAR, ERA"
+  },
+  {
+   "q": 48,
+   "question": "Using all the letters of the word 'POT' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of POT make exactly OPT, POT, TOP, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 4 would need 1 more common word, but the letters give only OPT, POT, TOP; 2 leaves out 1 of the words the letters do make (OPT, POT, TOP); 5 would need 2 more common words, but the letters give only OPT, POT, TOP.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of POT make exactly OPT, POT, TOP, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 4 would need 1 more common word, but the letters give only OPT, POT, TOP; 2 leaves out 1 of the words the letters do make (OPT, POT, TOP); 5 would need 2 more common words, but the letters give only OPT, POT, TOP."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: OPT, POT, TOP"
+  },
+  {
+   "q": 49,
+   "question": "Using all the letters of the word 'LIVE' exactly once, how many meaningful English words can be formed?",
+   "answer": "4",
+   "rule": "anagram: The letters of LIVE make exactly EVIL, LIVE, VEIL, VILE, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 6 would need 2 more common words, but the letters give only EVIL, LIVE, VEIL, VILE; 5 would need 1 more common word, but the letters give only EVIL, LIVE, VEIL, VILE; 3 leaves out 1 of the words the letters do make (EVIL, LIVE, VEIL, VILE).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of LIVE make exactly EVIL, LIVE, VEIL, VILE, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 6 would need 2 more common words, but the letters give only EVIL, LIVE, VEIL, VILE; 5 would need 1 more common word, but the letters give only EVIL, LIVE, VEIL, VILE; 3 leaves out 1 of the words the letters do make (EVIL, LIVE, VEIL, VILE)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: EVIL, LIVE, VEIL, VILE"
+  },
+  {
+   "q": 50,
+   "question": "Using all the letters of the word 'TIME' exactly once, how many meaningful English words can be formed?",
+   "answer": "4",
+   "rule": "anagram: The letters of TIME make exactly EMIT, ITEM, MITE, TIME, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 3 leaves out 1 of the words the letters do make (EMIT, ITEM, MITE, TIME); 5 would need 1 more common word, but the letters give only EMIT, ITEM, MITE, TIME; 6 would need 2 more common words, but the letters give only EMIT, ITEM, MITE, TIME.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of TIME make exactly EMIT, ITEM, MITE, TIME, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 3 leaves out 1 of the words the letters do make (EMIT, ITEM, MITE, TIME); 5 would need 1 more common word, but the letters give only EMIT, ITEM, MITE, TIME; 6 would need 2 more common words, but the letters give only EMIT, ITEM, MITE, TIME."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: EMIT, ITEM, MITE, TIME"
+  },
+  {
+   "q": 51,
+   "question": "Using all the letters of the word 'NAME' exactly once, how many meaningful English words can be formed?",
+   "answer": "4",
+   "rule": "anagram: The letters of NAME make exactly AMEN, MANE, MEAN, NAME, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 6 would need 2 more common words, but the letters give only AMEN, MANE, MEAN, NAME; 5 would need 1 more common word, but the letters give only AMEN, MANE, MEAN, NAME; 3 leaves out 1 of the words the letters do make (AMEN, MANE, MEAN, NAME).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of NAME make exactly AMEN, MANE, MEAN, NAME, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 6 would need 2 more common words, but the letters give only AMEN, MANE, MEAN, NAME; 5 would need 1 more common word, but the letters give only AMEN, MANE, MEAN, NAME; 3 leaves out 1 of the words the letters do make (AMEN, MANE, MEAN, NAME)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: AMEN, MANE, MEAN, NAME"
+  },
+  {
+   "q": 52,
+   "question": "Using all the letters of the word 'TEAM' exactly once, how many meaningful English words can be formed?",
+   "answer": "4",
+   "rule": "anagram: The letters of TEAM make exactly MATE, MEAT, TAME, TEAM, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 3 leaves out 1 of the words the letters do make (MATE, MEAT, TAME, TEAM); 5 would need 1 more common word, but the letters give only MATE, MEAT, TAME, TEAM; 6 would need 2 more common words, but the letters give only MATE, MEAT, TAME, TEAM.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of TEAM make exactly MATE, MEAT, TAME, TEAM, and no other common English word uses each letter once, so the count is 4. So the answer is 4. The other options fail: 3 leaves out 1 of the words the letters do make (MATE, MEAT, TAME, TEAM); 5 would need 1 more common word, but the letters give only MATE, MEAT, TAME, TEAM; 6 would need 2 more common words, but the letters give only MATE, MEAT, TAME, TEAM."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: MATE, MEAT, TAME, TEAM"
+  },
+  {
+   "q": 53,
+   "question": "Using all the letters of the word 'STOP' exactly once, how many meaningful English words can be formed?",
+   "answer": "6",
+   "rule": "anagram: The letters of STOP make exactly OPTS, POST, POTS, SPOT, STOP, TOPS, and no other common English word uses each letter once, so the count is 6. So the answer is 6. The other options fail: 7 would need 1 more common word, but the letters give only OPTS, POST, POTS, SPOT, STOP, TOPS; 5 leaves out 1 of the words the letters do make (OPTS, POST, POTS, SPOT, STOP, TOPS); 8 would need 2 more common words, but the letters give only OPTS, POST, POTS, SPOT, STOP, TOPS.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of STOP make exactly OPTS, POST, POTS, SPOT, STOP, TOPS, and no other common English word uses each letter once, so the count is 6. So the answer is 6. The other options fail: 7 would need 1 more common word, but the letters give only OPTS, POST, POTS, SPOT, STOP, TOPS; 5 leaves out 1 of the words the letters do make (OPTS, POST, POTS, SPOT, STOP, TOPS); 8 would need 2 more common words, but the letters give only OPTS, POST, POTS, SPOT, STOP, TOPS."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: OPTS, POST, POTS, SPOT, STOP, TOPS"
+  },
+  {
+   "q": 54,
+   "question": "Using all the letters of the word 'EARTH' exactly once, how many meaningful English words can be formed?",
+   "answer": "3",
+   "rule": "anagram: The letters of EARTH make exactly EARTH, HATER, HEART, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 5 would need 2 more common words, but the letters give only EARTH, HATER, HEART; 4 would need 1 more common word, but the letters give only EARTH, HATER, HEART; 2 leaves out 1 of the words the letters do make (EARTH, HATER, HEART).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of EARTH make exactly EARTH, HATER, HEART, and no other common English word uses each letter once, so the count is 3. So the answer is 3. The other options fail: 5 would need 2 more common words, but the letters give only EARTH, HATER, HEART; 4 would need 1 more common word, but the letters give only EARTH, HATER, HEART; 2 leaves out 1 of the words the letters do make (EARTH, HATER, HEART)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: EARTH, HATER, HEART"
+  },
+  {
+   "q": 55,
+   "question": "Using all the letters of the word 'NET' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of NET make exactly NET, TEN, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 3 would need 1 more common word, but the letters give only NET, TEN; 1 leaves out 1 of the words the letters do make (NET, TEN); 4 would need 2 more common words, but the letters give only NET, TEN.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of NET make exactly NET, TEN, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 3 would need 1 more common word, but the letters give only NET, TEN; 1 leaves out 1 of the words the letters do make (NET, TEN); 4 would need 2 more common words, but the letters give only NET, TEN."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: NET, TEN"
+  },
+  {
+   "q": 56,
+   "question": "Using all the letters of the word 'SAW' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of SAW make exactly SAW, WAS, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 3 would need 1 more common word, but the letters give only SAW, WAS; 1 leaves out 1 of the words the letters do make (SAW, WAS); 4 would need 2 more common words, but the letters give only SAW, WAS.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of SAW make exactly SAW, WAS, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 3 would need 1 more common word, but the letters give only SAW, WAS; 1 leaves out 1 of the words the letters do make (SAW, WAS); 4 would need 2 more common words, but the letters give only SAW, WAS."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: SAW, WAS"
+  },
+  {
+   "q": 57,
+   "question": "Using all the letters of the word 'DOG' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of DOG make exactly DOG, GOD, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 4 would need 2 more common words, but the letters give only DOG, GOD; 3 would need 1 more common word, but the letters give only DOG, GOD; 1 leaves out 1 of the words the letters do make (DOG, GOD).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of DOG make exactly DOG, GOD, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 4 would need 2 more common words, but the letters give only DOG, GOD; 3 would need 1 more common word, but the letters give only DOG, GOD; 1 leaves out 1 of the words the letters do make (DOG, GOD)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: DOG, GOD"
+  },
+  {
+   "q": 58,
+   "question": "Using all the letters of the word 'TIP' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of TIP make exactly PIT, TIP, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 1 leaves out 1 of the words the letters do make (PIT, TIP); 3 would need 1 more common word, but the letters give only PIT, TIP; 4 would need 2 more common words, but the letters give only PIT, TIP.",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of TIP make exactly PIT, TIP, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 1 leaves out 1 of the words the letters do make (PIT, TIP); 3 would need 1 more common word, but the letters give only PIT, TIP; 4 would need 2 more common words, but the letters give only PIT, TIP."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: PIT, TIP"
+  },
+  {
+   "q": 59,
+   "question": "Using all the letters of the word 'LAMP' exactly once, how many meaningful English words can be formed?",
+   "answer": "2",
+   "rule": "anagram: The letters of LAMP make exactly LAMP, PALM, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 4 would need 2 more common words, but the letters give only LAMP, PALM; 3 would need 1 more common word, but the letters give only LAMP, PALM; 1 leaves out 1 of the words the letters do make (LAMP, PALM).",
+   "source": {
+    "title": "every permutation of the letters checked against a common-word list",
+    "url": "",
+    "quote": "The letters of LAMP make exactly LAMP, PALM, and no other common English word uses each letter once, so the count is 2. So the answer is 2. The other options fail: 4 would need 2 more common words, but the letters give only LAMP, PALM; 3 would need 1 more common word, but the letters give only LAMP, PALM; 1 leaves out 1 of the words the letters do make (LAMP, PALM)."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the words found: LAMP, PALM"
+  }
+ ]
+}

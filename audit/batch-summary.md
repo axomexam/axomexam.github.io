@@ -297,7 +297,8 @@ duplicate option, language and layout defects.
 | 1145 | ranking-order | 60 | 0 | 0 | 60 | 1 |
 | 1146 | syllogism | 60 | 0 | 0 | 60 | 1 |
 | 1147 | venn-diagrams | 60 | 0 | 0 | 60 | 1 |
-| **total** | **289 batches** | **36689** | **290** | **478** | **36379** | **38686** |
+| 1148 | word-formation-dictionary | 60 | 1 | 0 | 60 | 1 |
+| **total** | **290 batches** | **36749** | **291** | **478** | **36439** | **38687** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2967,4 +2968,11 @@ Source check: 45 of 253 confirmed on an article.
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 | 1 | explanation_tautology | 1 | None | None |
+
+## Batch 1148 — word-formation-dictionary (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | wrong_key | 1 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
 
