@@ -1,0 +1,47 @@
+{
+ "batch": 1176,
+ "file": "data/exams/dhs-dme-technical/technical-science/chemistry/everyday-chemistry/question-001.json",
+ "date": "2026-12-27",
+ "questions": 30,
+ "explanation_rewrites": 18,
+ "subject": "everyday chemistry: glass, plaster of Paris, gypsum, washing and baking soda, bleaching powder, matches, fertilizers, water treatment.",
+ "key_check": "Every key follows from a named compound or a standard test: glass from silica, Plaster of Paris = CaSO4.1/2H2O, gypsum = CaSO4.2H2O, washing soda = Na2CO3.10H2O, baking soda = NaHCO3, bleaching powder = CaOCl2, red phosphorus on the striking surface, brown ring for nitrate, silver nitrate for halides, ammonium sulphate as fertiliser, washing soda for permanent hardness. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "18 rows failed explanation quality and each now gives the rule, the tempting wrong idea and a Check line",
+  "25 bare formula options had identical English and Assamese text; each now carries its Assamese compound name, e.g. CaSO4.2H2O as calcium sulphate dihydrate"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 3,
+   "note": "washing soda is the decahydrate, ten waters of crystallisation"
+  },
+  {
+   "row": 26,
+   "note": "carbonate ions precipitate calcium and magnesium, which removes permanent hardness"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 30 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 30->30 and 120->120",
+  "verified_coverage": "PASS 30/30",
+  "digits": "PASS",
+  "scan_quality": "PASS 30 rows"
+ },
+ "summary": {
+  "scanned": 30,
+  "factual_wrong": 0,
+  "structural_fixes": 43,
+  "explanation_rewrites": 18,
+  "already_correct": 30,
+  "removed": 0
+ },
+ "notes": "Same pattern as the two chemistry banks before it: formulas left English in Assamese, and explanations that only repeated the stem.",
+ "final_state": "30 rows with three-part explanations and every formula option named in Assamese.",
+ "repairs": {
+  "sources": "audit/verified-...-everyday-chemistry-question-001.json"
+ }
+}
