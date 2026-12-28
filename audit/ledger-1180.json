@@ -1,0 +1,47 @@
+{
+ "batch": 1180,
+ "file": "data/exams/dhs-dme-technical/technical-science/chemistry/polymers-materials/question-001.json",
+ "date": "2026-12-27",
+ "questions": 30,
+ "explanation_rewrites": 8,
+ "subject": "polymers and materials: natural and synthetic polymers, thermosetting and thermoplastic, monomers, vulcanisation, biodegradable plastics.",
+ "key_check": "Each key follows from the monomer, the class or the use: cellulose natural, nylon synthetic, polythene from ethene, bakelite thermosetting, polythene thermoplastic, polymerisation joins monomers, PVC from vinyl chloride, Teflon for non-stick, nylon from diamine and diacid, sulphur vulcanises rubber, rayon is artificial silk, natural rubber from isoprene, starch biodegradable, plastics non-biodegradable. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "rows 0-5 failed explanation quality in both languages and row 22 credited a wrong option in English; each now gives the rule, the tempting wrong idea and a Check line",
+  "six bare options were identical in both languages (PVC, melamine, starch, bakelite, nylon 6,6) and now carry their Assamese names"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 3,
+   "note": "thermosetting sets once; thermoplastics soften repeatedly"
+  },
+  {
+   "row": 17,
+   "note": "natural rubber is a polymer of isoprene"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 30 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 30->30 and 120->120",
+  "verified_coverage": "PASS 30/30",
+  "digits": "PASS",
+  "scan_quality": "PASS 30 rows"
+ },
+ "summary": {
+  "scanned": 30,
+  "factual_wrong": 0,
+  "structural_fixes": 12,
+  "explanation_rewrites": 8,
+  "already_correct": 30,
+  "removed": 0
+ },
+ "notes": "Only eight explanations needed work; the rest of the bank already met the shape.",
+ "final_state": "30 rows with three-part explanations in both languages.",
+ "repairs": {
+  "sources": "audit/verified-...-polymers-materials-question-001.json"
+ }
+}
