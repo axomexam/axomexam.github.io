@@ -296,7 +296,8 @@ duplicate option, language and layout defects.
 | 1144 | odd-one-out | 60 | 0 | 0 | 60 | 14 |
 | 1145 | ranking-order | 60 | 0 | 0 | 60 | 1 |
 | 1146 | syllogism | 60 | 0 | 0 | 60 | 1 |
-| **total** | **288 batches** | **36629** | **290** | **478** | **36319** | **38685** |
+| 1147 | venn-diagrams | 60 | 0 | 0 | 60 | 1 |
+| **total** | **289 batches** | **36689** | **290** | **478** | **36379** | **38686** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2956,6 +2957,12 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | explanation_tautology | 1 | None | None |
 
 ## Batch 1146 — syllogism (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 1 | None | None |
+
+## Batch 1147 — venn-diagrams (60 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|

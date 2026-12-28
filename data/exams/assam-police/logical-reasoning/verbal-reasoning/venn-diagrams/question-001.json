@@ -25,8 +25,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "n(F ∪ C) = 25 + 20 − 10 = 35; neither = 40 − 35 = 5.",
-      "as": "n(F ∪ C) = 25 + 20 − 10 = 35; কোনো নেখেলে = 40 − 35 = 5।"
+      "en": "The two counts 25 and 20 include the 10 who are in both twice, so 25 + 20 - 10 = 35 are in at least one, and of the 40, 40 - 35 = 5 are in neither. So the answer is 5. The other options fail: 10 would need the overlap to be 15 instead of 10; 15 would need the overlap to be 20 instead of 10; 0 would need the overlap to be 5 instead of 10.",
+      "as": "দুয়োটা গণনা 25 আৰু 20 ত দুয়োটাৰ 10 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 25 + 20 - 10 = 35 জন, আৰু 40 জনৰ পৰা 40 - 35 = 5 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 5। আন বিকল্পবোৰ নিমিলে: 10 ৰ বাবে দুয়োটাৰ মিল 15 হ'ব লাগিব, কিন্তু মিল 10, 15 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 10, 0 ৰ বাবে দুয়োটাৰ মিল 5 হ'ব লাগিব, কিন্তু মিল 10।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n(F ∪ C) = 30 + 25 − 15 = 40; neither = 50 − 40 = 10.",
-      "as": "n(F ∪ C) = 30 + 25 − 15 = 40; কোনো নেখেলে = 50 − 40 = 10।"
+      "en": "The two counts 30 and 25 include the 15 who are in both twice, so 30 + 25 - 15 = 40 are in at least one, and of the 50, 50 - 40 = 10 are in neither. So the answer is 10. The other options fail: 0 would need the overlap to be 5 instead of 15; 15 would need the overlap to be 20 instead of 15; 5 would need the overlap to be 10 instead of 15.",
+      "as": "দুয়োটা গণনা 30 আৰু 25 ত দুয়োটাৰ 15 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 30 + 25 - 15 = 40 জন, আৰু 50 জনৰ পৰা 50 - 40 = 10 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 10। আন বিকল্পবোৰ নিমিলে: 0 ৰ বাবে দুয়োটাৰ মিল 5 হ'ব লাগিব, কিন্তু মিল 15, 15 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 15, 5 ৰ বাবে দুয়োটাৰ মিল 10 হ'ব লাগিব, কিন্তু মিল 15।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "n(T ∪ C) = 35 + 30 − 20 = 45.",
-      "as": "n(T ∪ C) = 35 + 30 − 20 = 45।"
+      "en": "The two counts 35 and 30 include the 20 who are in both twice, so those in at least one are 35 + 30 - 20 = 45. So the answer is 45. The other options fail: 50 would need the overlap to be 15 instead of 20; 40 would need the overlap to be 25 instead of 20; 65 would need the overlap to be 0 instead of 20.",
+      "as": "দুয়োটা গণনা 35 আৰু 30 ত দুয়োটাৰ 20 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত থকা লোক 35 + 30 - 20 = 45। সেয়ে সঠিক বিকল্প 45। আন বিকল্পবোৰ নিমিলে: 50 ৰ বাবে দুয়োটাৰ মিল 15 হ'ব লাগিব, কিন্তু মিল 20, 40 ৰ বাবে দুয়োটাৰ মিল 25 হ'ব লাগিব, কিন্তু মিল 20, 65 ৰ বাবে দুয়োটাৰ মিল 0 হ'ব লাগিব, কিন্তু মিল 20।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Only A = 60 − 30 = 30.",
-      "as": "কেৱল A = 60 − 30 = 30।"
+      "en": "Of the 60 in newspaper A, 30 are also in the other group, so 60 - 30 = 30 are in newspaper A only. So the answer is 30. The other options fail: 20 would need the overlap to be 40 instead of 30; 40 would need the overlap to be 20 instead of 30; 50 would need the overlap to be 10 instead of 30.",
+      "as": "A বাতৰি কাকতৰ 60 জনৰ ভিতৰত 30 জন আনটোতো আছে, সেয়ে 60 - 30 = 30 জন কেৱল A বাতৰি কাকতত। সেয়ে সঠিক বিকল্প 30। আন বিকল্পবোৰ নিমিলে: 20 ৰ বাবে দুয়োটাৰ মিল 40 হ'ব লাগিব, কিন্তু মিল 30, 40 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 30, 50 ৰ বাবে দুয়োটাৰ মিল 10 হ'ব লাগিব, কিন্তু মিল 30।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n(M ∪ S) = 22 + 18 − 8 = 32; neither = 40 − 32 = 8.",
-      "as": "n(M ∪ S) = 22 + 18 − 8 = 32; কোনো নাপায় = 40 − 32 = 8।"
+      "en": "The two counts 22 and 18 include the 8 who are in both twice, so 22 + 18 - 8 = 32 are in at least one, and of the 40, 40 - 32 = 8 are in neither. So the answer is 8. The other options fail: 12 would need the overlap to be 12 instead of 8; 10 would need the overlap to be 10 instead of 8; 6 would need the overlap to be 6 instead of 8.",
+      "as": "দুয়োটা গণনা 22 আৰু 18 ত দুয়োটাৰ 8 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 22 + 18 - 8 = 32 জন, আৰু 40 জনৰ পৰা 40 - 32 = 8 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 8। আন বিকল্পবোৰ নিমিলে: 12 ৰ বাবে দুয়োটাৰ মিল 12 হ'ব লাগিব, কিন্তু মিল 8, 10 ৰ বাবে দুয়োটাৰ মিল 10 হ'ব লাগিব, কিন্তু মিল 8, 6 ৰ বাবে দুয়োটাৰ মিল 6 হ'ব লাগিব, কিন্তু মিল 8।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Only English = 40 − 25 = 15.",
-      "as": "কেৱল ইংৰাজী = 40 − 25 = 15।"
+      "en": "Of the 40 in English, 25 are also in the other group, so 40 - 25 = 15 are in English only. So the answer is 15. The other options fail: 20 would need the overlap to be 20 instead of 25; 25 would need the overlap to be 15 instead of 25; 10 would need the overlap to be 30 instead of 25.",
+      "as": "ইংৰাজীৰ 40 জনৰ ভিতৰত 25 জন আনটোতো আছে, সেয়ে 40 - 25 = 15 জন কেৱল ইংৰাজীত। সেয়ে সঠিক বিকল্প 15। আন বিকল্পবোৰ নিমিলে: 20 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 25, 25 ৰ বাবে দুয়োটাৰ মিল 15 হ'ব লাগিব, কিন্তু মিল 25, 10 ৰ বাবে দুয়োটাৰ মিল 30 হ'ব লাগিব, কিন্তু মিল 25।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "n(A ∪ B) = 70 + 60 − 40 = 90; neither = 120 − 90 = 30.",
-      "as": "n(A ∪ B) = 70 + 60 − 40 = 90; কোনো নাপায় = 120 − 90 = 30।"
+      "en": "The two counts 70 and 60 include the 40 who are in both twice, so 70 + 60 - 40 = 90 are in at least one, and of the 120, 120 - 90 = 30 are in neither. So the answer is 30. The other options fail: 20 would need the overlap to be 30 instead of 40; 40 would need the overlap to be 50 instead of 40; 50 would need the overlap to be 60 instead of 40.",
+      "as": "দুয়োটা গণনা 70 আৰু 60 ত দুয়োটাৰ 40 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 70 + 60 - 40 = 90 জন, আৰু 120 জনৰ পৰা 120 - 90 = 30 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 30। আন বিকল্পবোৰ নিমিলে: 20 ৰ বাবে দুয়োটাৰ মিল 30 হ'ব লাগিব, কিন্তু মিল 40, 40 ৰ বাবে দুয়োটাৰ মিল 50 হ'ব লাগিব, কিন্তু মিল 40, 50 ৰ বাবে দুয়োটাৰ মিল 60 হ'ব লাগিব, কিন্তু মিল 40।"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Exactly one = 30 + 25 − 2×15 = 25.",
-      "as": "কেৱল এটা = 30 + 25 − 2×15 = 25।"
+      "en": "30 - 15 = 15 are in chocolate only and 25 - 15 = 10 are in vanilla only, so 15 + 10 = 25 are in exactly one. So the answer is 25. The other options fail: 30 is 5 away from the correct 25; 15 would need the overlap to be 20 instead of 15; 40 is 15 away from the correct 25.",
+      "as": "কেৱল চকলেটত 30 - 15 = 15 জন, কেৱল ভেনিলাত 25 - 15 = 10 জন, সেয়ে ঠিক এটাত 15 + 10 = 25 জন। সেয়ে সঠিক বিকল্প 25। আন বিকল্পবোৰ নিমিলে: 30 শুদ্ধ 25 ৰ পৰা 5 আঁতৰত, 15 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 15, 40 শুদ্ধ 25 ৰ পৰা 15 আঁতৰত।"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "n(C ∪ K) = 28 + 22 − 12 = 38; neither = 45 − 38 = 7.",
-      "as": "n(C ∪ K) = 28 + 22 − 12 = 38; কোনো নেখেলে = 45 − 38 = 7।"
+      "en": "The two counts 28 and 22 include the 12 who are in both twice, so 28 + 22 - 12 = 38 are in at least one, and of the 45, 45 - 38 = 7 are in neither. So the answer is 7. The other options fail: 8 would need the overlap to be 13 instead of 12; 6 would need the overlap to be 11 instead of 12; 9 would need the overlap to be 14 instead of 12.",
+      "as": "দুয়োটা গণনা 28 আৰু 22 ত দুয়োটাৰ 12 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 28 + 22 - 12 = 38 জন, আৰু 45 জনৰ পৰা 45 - 38 = 7 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 7। আন বিকল্পবোৰ নিমিলে: 8 ৰ বাবে দুয়োটাৰ মিল 13 হ'ব লাগিব, কিন্তু মিল 12, 6 ৰ বাবে দুয়োটাৰ মিল 11 হ'ব লাগিব, কিন্তু মিল 12, 9 ৰ বাবে দুয়োটাৰ মিল 14 হ'ব লাগিব, কিন্তু মিল 12।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Only one = 50 + 45 − 2×30 = 35.",
-      "as": "কেৱল এটা = 50 + 45 − 2×30 = 35।"
+      "en": "50 - 30 = 20 are in mathematics only and 45 - 30 = 15 are in English only, so 20 + 15 = 35 are in exactly one. So the answer is 35. The other options fail: 40 is 5 away from the correct 35; 30 is 5 away from the correct 35; 25 would need the overlap to be 35 instead of 30.",
+      "as": "কেৱল গণিততত 50 - 30 = 20 জন, কেৱল ইংৰাজীত উত্তীৰ্ণত 45 - 30 = 15 জন, সেয়ে ঠিক এটাত 20 + 15 = 35 জন। সেয়ে সঠিক বিকল্প 35। আন বিকল্পবোৰ নিমিলে: 40 শুদ্ধ 35 ৰ পৰা 5 আঁতৰত, 30 শুদ্ধ 35 ৰ পৰা 5 আঁতৰত, 25 ৰ বাবে দুয়োটাৰ মিল 35 হ'ব লাগিব, কিন্তু মিল 30।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n(T ∪ C) = 40 + 35 − 15 = 60; neither = 70 − 60 = 10.",
-      "as": "n(T ∪ C) = 40 + 35 − 15 = 60; কোনো নাপায় = 70 − 60 = 10।"
+      "en": "The two counts 40 and 35 include the 15 who are in both twice, so 40 + 35 - 15 = 60 are in at least one, and of the 70, 70 - 60 = 10 are in neither. So the answer is 10. The other options fail: 0 would need the overlap to be 5 instead of 15; 15 would need the overlap to be 20 instead of 15; 5 would need the overlap to be 10 instead of 15.",
+      "as": "দুয়োটা গণনা 40 আৰু 35 ত দুয়োটাৰ 15 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 40 + 35 - 15 = 60 জন, আৰু 70 জনৰ পৰা 70 - 60 = 10 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 10। আন বিকল্পবোৰ নিমিলে: 0 ৰ বাবে দুয়োটাৰ মিল 5 হ'ব লাগিব, কিন্তু মিল 15, 15 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 15, 5 ৰ বাবে দুয়োটাৰ মিল 10 হ'ব লাগিব, কিন্তু মিল 15।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Only tennis = 65 − 25 = 40.",
-      "as": "কেৱল টেনিছ = 65 − 25 = 40।"
+      "en": "Of the 65 in tennis, 25 are also in the other group, so 65 - 25 = 40 are in tennis only. So the answer is 40. The other options fail: 25 would need the overlap to be 40 instead of 25; 45 would need the overlap to be 20 instead of 25; 20 would need the overlap to be 45 instead of 25.",
+      "as": "টেনিছৰ 65 জনৰ ভিতৰত 25 জন আনটোতো আছে, সেয়ে 65 - 25 = 40 জন কেৱল টেনিছত। সেয়ে সঠিক বিকল্প 40। আন বিকল্পবোৰ নিমিলে: 25 ৰ বাবে দুয়োটাৰ মিল 40 হ'ব লাগিব, কিন্তু মিল 25, 45 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 25, 20 ৰ বাবে দুয়োটাৰ মিল 45 হ'ব লাগিব, কিন্তু মিল 25।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n(E ∪ H) = 33 + 27 − 17 = 43; neither = 55 − 43 = 12.",
-      "as": "n(E ∪ H) = 33 + 27 − 17 = 43; কোনো নাপায় = 55 − 43 = 12।"
+      "en": "The two counts 33 and 27 include the 17 who are in both twice, so 33 + 27 - 17 = 43 are in at least one, and of the 55, 55 - 43 = 12 are in neither. So the answer is 12. The other options fail: 8 would need the overlap to be 13 instead of 17; 10 would need the overlap to be 15 instead of 17; 15 would need the overlap to be 20 instead of 17.",
+      "as": "দুয়োটা গণনা 33 আৰু 27 ত দুয়োটাৰ 17 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 33 + 27 - 17 = 43 জন, আৰু 55 জনৰ পৰা 55 - 43 = 12 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 12। আন বিকল্পবোৰ নিমিলে: 8 ৰ বাবে দুয়োটাৰ মিল 13 হ'ব লাগিব, কিন্তু মিল 17, 10 ৰ বাবে দুয়োটাৰ মিল 15 হ'ব লাগিব, কিন্তু মিল 17, 15 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 17।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Only Y = 90 − 60 = 30.",
-      "as": "কেৱল Y = 90 − 60 = 30।"
+      "en": "Of the 90 in magazine Y, 60 are also in the other group, so 90 - 60 = 30 are in magazine Y only. So the answer is 30. The other options fail: 60 would need the overlap to be 30 instead of 60; 90 would need the overlap to be 0 instead of 60; 20 would need the overlap to be 70 instead of 60.",
+      "as": "Y আলোচনীৰ 90 জনৰ ভিতৰত 60 জন আনটোতো আছে, সেয়ে 90 - 60 = 30 জন কেৱল Y আলোচনীত। সেয়ে সঠিক বিকল্প 30। আন বিকল্পবোৰ নিমিলে: 60 ৰ বাবে দুয়োটাৰ মিল 30 হ'ব লাগিব, কিন্তু মিল 60, 90 ৰ বাবে দুয়োটাৰ মিল 0 হ'ব লাগিব, কিন্তু মিল 60, 20 ৰ বাবে দুয়োটাৰ মিল 70 হ'ব লাগিব, কিন্তু মিল 60।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "n(C ∪ H) = 20 + 16 − 8 = 28.",
-      "as": "n(C ∪ H) = 20 + 16 − 8 = 28।"
+      "en": "The two counts 20 and 16 include the 8 who are in both twice, so those in at least one are 20 + 16 - 8 = 28. So the answer is 28. The other options fail: 30 would need the overlap to be 6 instead of 8; 26 would need the overlap to be 10 instead of 8; 24 would need the overlap to be 12 instead of 8.",
+      "as": "দুয়োটা গণনা 20 আৰু 16 ত দুয়োটাৰ 8 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত থকা লোক 20 + 16 - 8 = 28। সেয়ে সঠিক বিকল্প 28। আন বিকল্পবোৰ নিমিলে: 30 ৰ বাবে দুয়োটাৰ মিল 6 হ'ব লাগিব, কিন্তু মিল 8, 26 ৰ বাবে দুয়োটাৰ মিল 10 হ'ব লাগিব, কিন্তু মিল 8, 24 ৰ বাবে দুয়োটাৰ মিল 12 হ'ব লাগিব, কিন্তু মিল 8।"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "n(R ∪ T) = 30 + 26 − 18 = 38; neither = 48 − 38 = 10.",
-      "as": "n(R ∪ T) = 30 + 26 − 18 = 38; নেখায় = 48 − 38 = 10।"
+      "en": "The two counts 30 and 26 include the 18 who are in both twice, so 30 + 26 - 18 = 38 are in at least one, and of the 48, 48 - 38 = 10 are in neither. So the answer is 10. The other options fail: 12 would need the overlap to be 20 instead of 18; 8 would need the overlap to be 16 instead of 18; 14 would need the overlap to be 22 instead of 18.",
+      "as": "দুয়োটা গণনা 30 আৰু 26 ত দুয়োটাৰ 18 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 30 + 26 - 18 = 38 জন, আৰু 48 জনৰ পৰা 48 - 38 = 10 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 10। আন বিকল্পবোৰ নিমিলে: 12 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 18, 8 ৰ বাবে দুয়োটাৰ মিল 16 হ'ব লাগিব, কিন্তু মিল 18, 14 ৰ বাবে দুয়োটাৰ মিল 22 হ'ব লাগিব, কিন্তু মিল 18।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Exactly one = 40 + 35 − 2×20 = 35.",
-      "as": "কেৱল এটা = 40 + 35 − 2×20 = 35।"
+      "en": "40 - 20 = 20 are in French only and 35 - 20 = 15 are in German only, so 20 + 15 = 35 are in exactly one. So the answer is 35. The other options fail: 30 is 5 away from the correct 35; 40 is 5 away from the correct 35; 45 would need the overlap to be 15 instead of 20.",
+      "as": "কেৱল ফৰাচীত 40 - 20 = 20 জন, কেৱল জাৰ্মানত 35 - 20 = 15 জন, সেয়ে ঠিক এটাত 20 + 15 = 35 জন। সেয়ে সঠিক বিকল্প 35। আন বিকল্পবোৰ নিমিলে: 30 শুদ্ধ 35 ৰ পৰা 5 আঁতৰত, 40 শুদ্ধ 35 ৰ পৰা 5 আঁতৰত, 45 ৰ বাবে দুয়োটাৰ মিল 15 হ'ব লাগিব, কিন্তু মিল 20।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n(M ∪ T) = 35 + 30 − 15 = 50; neither = 60 − 50 = 10.",
-      "as": "n(M ∪ T) = 35 + 30 − 15 = 50; কোনো নাপায় = 60 − 50 = 10।"
+      "en": "The two counts 35 and 30 include the 15 who are in both twice, so 35 + 30 - 15 = 50 are in at least one, and of the 60, 60 - 50 = 10 are in neither. So the answer is 10. The other options fail: 20 would need the overlap to be 25 instead of 15; 5 would need the overlap to be 10 instead of 15; 15 would need the overlap to be 20 instead of 15.",
+      "as": "দুয়োটা গণনা 35 আৰু 30 ত দুয়োটাৰ 15 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 35 + 30 - 15 = 50 জন, আৰু 60 জনৰ পৰা 60 - 50 = 10 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 10। আন বিকল্পবোৰ নিমিলে: 20 ৰ বাবে দুয়োটাৰ মিল 25 হ'ব লাগিব, কিন্তু মিল 15, 5 ৰ বাবে দুয়োটাৰ মিল 10 হ'ব লাগিব, কিন্তু মিল 15, 15 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 15।"
     }
   },
   {
@@ -565,8 +565,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Only football = 24 − 12 = 12.",
-      "as": "কেৱল ফুটবল = 24 − 12 = 12।"
+      "en": "Of the 24 in football, 12 are also in the other group, so 24 - 12 = 12 are in football only. So the answer is 12. The other options fail: 20 would need the overlap to be 4 instead of 12; 8 would need the overlap to be 16 instead of 12; 10 would need the overlap to be 14 instead of 12.",
+      "as": "ফুটবলৰ 24 জনৰ ভিতৰত 12 জন আনটোতো আছে, সেয়ে 24 - 12 = 12 জন কেৱল ফুটবলত। সেয়ে সঠিক বিকল্প 12। আন বিকল্পবোৰ নিমিলে: 20 ৰ বাবে দুয়োটাৰ মিল 4 হ'ব লাগিব, কিন্তু মিল 12, 8 ৰ বাবে দুয়োটাৰ মিল 16 হ'ব লাগিব, কিন্তু মিল 12, 10 ৰ বাবে দুয়োটাৰ মিল 14 হ'ব লাগিব, কিন্তু মিল 12।"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "n(C ∪ T) = 85 + 75 − 50 = 110; neither = 150 − 110 = 40.",
-      "as": "n(C ∪ T) = 85 + 75 − 50 = 110; কোনো নাপায় = 150 − 110 = 40।"
+      "en": "The two counts 85 and 75 include the 50 who are in both twice, so 85 + 75 - 50 = 110 are in at least one, and of the 150, 150 - 110 = 40 are in neither. So the answer is 40. The other options fail: 50 would need the overlap to be 60 instead of 50; 30 would need the overlap to be 40 instead of 50; 60 would need the overlap to be 70 instead of 50.",
+      "as": "দুয়োটা গণনা 85 আৰু 75 ত দুয়োটাৰ 50 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 85 + 75 - 50 = 110 জন, আৰু 150 জনৰ পৰা 150 - 110 = 40 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 40। আন বিকল্পবোৰ নিমিলে: 50 ৰ বাবে দুয়োটাৰ মিল 60 হ'ব লাগিব, কিন্তু মিল 50, 30 ৰ বাবে দুয়োটাৰ মিল 40 হ'ব লাগিব, কিন্তু মিল 50, 60 ৰ বাবে দুয়োটাৰ মিল 70 হ'ব লাগিব, কিন্তু মিল 50।"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Exactly one = 40 + 36 − 2×24 = 28.",
-      "as": "কেৱল এটা = 40 + 36 − 2×24 = 28।"
+      "en": "40 - 24 = 16 are in mathematics only and 36 - 24 = 12 are in physics only, so 16 + 12 = 28 are in exactly one. So the answer is 28. The other options fail: 30 would need the overlap to be 23 instead of 24; 24 would need the overlap to be 26 instead of 24; 32 would need the overlap to be 22 instead of 24.",
+      "as": "কেৱল গণিতত 40 - 24 = 16 জন, কেৱল পদাৰ্থ বিজ্ঞানত 36 - 24 = 12 জন, সেয়ে ঠিক এটাত 16 + 12 = 28 জন। সেয়ে সঠিক বিকল্প 28। আন বিকল্পবোৰ নিমিলে: 30 ৰ বাবে দুয়োটাৰ মিল 23 হ'ব লাগিব, কিন্তু মিল 24, 24 ৰ বাবে দুয়োটাৰ মিল 26 হ'ব লাগিব, কিন্তু মিল 24, 32 ৰ বাবে দুয়োটাৰ মিল 22 হ'ব লাগিব, কিন্তু মিল 24।"
     }
   },
   {
@@ -655,8 +655,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Only blue = 45 − 25 = 20.",
-      "as": "কেৱল নীলা = 45 − 25 = 20।"
+      "en": "Of the 45 in blue, 25 are also in the other group, so 45 - 25 = 20 are in blue only. So the answer is 20. The other options fail: 15 would need the overlap to be 30 instead of 25; 25 would need the overlap to be 20 instead of 25; 30 would need the overlap to be 15 instead of 25.",
+      "as": "নীলাৰ 45 জনৰ ভিতৰত 25 জন আনটোতো আছে, সেয়ে 45 - 25 = 20 জন কেৱল নীলাত। সেয়ে সঠিক বিকল্প 20। আন বিকল্পবোৰ নিমিলে: 15 ৰ বাবে দুয়োটাৰ মিল 30 হ'ব লাগিব, কিন্তু মিল 25, 25 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 25, 30 ৰ বাবে দুয়োটাৰ মিল 15 হ'ব লাগিব, কিন্তু মিল 25।"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "n(M ∪ S) = 45 + 40 − 20 = 65.",
-      "as": "n(M ∪ S) = 45 + 40 − 20 = 65।"
+      "en": "The two counts 45 and 40 include the 20 who are in both twice, so those in at least one are 45 + 40 - 20 = 65. So the answer is 65. The other options fail: 60 would need the overlap to be 25 instead of 20; 70 would need the overlap to be 15 instead of 20; 55 would need the overlap to be 30 instead of 20.",
+      "as": "দুয়োটা গণনা 45 আৰু 40 ত দুয়োটাৰ 20 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত থকা লোক 45 + 40 - 20 = 65। সেয়ে সঠিক বিকল্প 65। আন বিকল্পবোৰ নিমিলে: 60 ৰ বাবে দুয়োটাৰ মিল 25 হ'ব লাগিব, কিন্তু মিল 20, 70 ৰ বাবে দুয়োটাৰ মিল 15 হ'ব লাগিব, কিন্তু মিল 20, 55 ৰ বাবে দুয়োটাৰ মিল 30 হ'ব লাগিব, কিন্তু মিল 20।"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "n(T ∪ Te) = 60 + 45 − 25 = 80; neither = 100 − 80 = 20.",
-      "as": "n(T ∪ Te) = 60 + 45 − 25 = 80; কোনো নকয় = 100 − 80 = 20।"
+      "en": "The two counts 60 and 45 include the 25 who are in both twice, so 60 + 45 - 25 = 80 are in at least one, and of the 100, 100 - 80 = 20 are in neither. So the answer is 20. The other options fail: 25 would need the overlap to be 30 instead of 25; 15 would need the overlap to be 20 instead of 25; 30 would need the overlap to be 35 instead of 25.",
+      "as": "দুয়োটা গণনা 60 আৰু 45 ত দুয়োটাৰ 25 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 60 + 45 - 25 = 80 জন, আৰু 100 জনৰ পৰা 100 - 80 = 20 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 20। আন বিকল্পবোৰ নিমিলে: 25 ৰ বাবে দুয়োটাৰ মিল 30 হ'ব লাগিব, কিন্তু মিল 25, 15 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 25, 30 ৰ বাবে দুয়োটাৰ মিল 35 হ'ব লাগিব, কিন্তু মিল 25।"
     }
   },
   {
@@ -745,8 +745,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Only tea = 18 − 10 = 8.",
-      "as": "কেৱল চাহ = 18 − 10 = 8।"
+      "en": "Of the 18 in tea, 10 are also in the other group, so 18 - 10 = 8 are in tea only. So the answer is 8. The other options fail: 12 would need the overlap to be 6 instead of 10; 10 would need the overlap to be 8 instead of 10; 5 would need the overlap to be 13 instead of 10.",
+      "as": "চাহৰ 18 জনৰ ভিতৰত 10 জন আনটোতো আছে, সেয়ে 18 - 10 = 8 জন কেৱল চাহত। সেয়ে সঠিক বিকল্প 8। আন বিকল্পবোৰ নিমিলে: 12 ৰ বাবে দুয়োটাৰ মিল 6 হ'ব লাগিব, কিন্তু মিল 10, 10 ৰ বাবে দুয়োটাৰ মিল 8 হ'ব লাগিব, কিন্তু মিল 10, 5 ৰ বাবে দুয়োটাৰ মিল 13 হ'ব লাগিব, কিন্তু মিল 10।"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Exactly one = 70 + 55 − 2×35 = 55.",
-      "as": "কেৱল এটা = 70 + 55 − 2×35 = 55।"
+      "en": "70 - 35 = 35 are in singing only and 55 - 35 = 20 are in dancing only, so 35 + 20 = 55 are in exactly one. So the answer is 55. The other options fail: 60 is 5 away from the correct 55; 50 is 5 away from the correct 55; 45 would need the overlap to be 40 instead of 35.",
+      "as": "কেৱল গান গোৱাত 70 - 35 = 35 জন, কেৱল নৃত্যত 55 - 35 = 20 জন, সেয়ে ঠিক এটাত 35 + 20 = 55 জন। সেয়ে সঠিক বিকল্প 55। আন বিকল্পবোৰ নিমিলে: 60 শুদ্ধ 55 ৰ পৰা 5 আঁতৰত, 50 শুদ্ধ 55 ৰ পৰা 5 আঁতৰত, 45 ৰ বাবে দুয়োটাৰ মিল 40 হ'ব লাগিব, কিন্তু মিল 35।"
     }
   },
   {
@@ -805,8 +805,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "n(C ∪ F) = 32 + 30 − 18 = 44; neither = 56 − 44 = 12.",
-      "as": "n(C ∪ F) = 32 + 30 − 18 = 44; কোনো নাপায় = 56 − 44 = 12।"
+      "en": "The two counts 32 and 30 include the 18 who are in both twice, so 32 + 30 - 18 = 44 are in at least one, and of the 56, 56 - 44 = 12 are in neither. So the answer is 12. The other options fail: 10 would need the overlap to be 16 instead of 18; 14 would need the overlap to be 20 instead of 18; 16 would need the overlap to be 22 instead of 18.",
+      "as": "দুয়োটা গণনা 32 আৰু 30 ত দুয়োটাৰ 18 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 32 + 30 - 18 = 44 জন, আৰু 56 জনৰ পৰা 56 - 44 = 12 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 12। আন বিকল্পবোৰ নিমিলে: 10 ৰ বাবে দুয়োটাৰ মিল 16 হ'ব লাগিব, কিন্তু মিল 18, 14 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 18, 16 ৰ বাবে দুয়োটাৰ মিল 22 হ'ব লাগিব, কিন্তু মিল 18।"
     }
   },
   {
@@ -835,8 +835,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Only mathematics = 130 − 80 = 50.",
-      "as": "কেৱল গণিত = 130 − 80 = 50।"
+      "en": "Of the 130 in mathematics, 80 are also in the other group, so 130 - 80 = 50 are in mathematics only. So the answer is 50. The other options fail: 80 would need the overlap to be 50 instead of 80; 30 would need the overlap to be 100 instead of 80; 60 would need the overlap to be 70 instead of 80.",
+      "as": "গণিতৰ 130 জনৰ ভিতৰত 80 জন আনটোতো আছে, সেয়ে 130 - 80 = 50 জন কেৱল গণিতত। সেয়ে সঠিক বিকল্প 50। আন বিকল্পবোৰ নিমিলে: 80 ৰ বাবে দুয়োটাৰ মিল 50 হ'ব লাগিব, কিন্তু মিল 80, 30 ৰ বাবে দুয়োটাৰ মিল 100 হ'ব লাগিব, কিন্তু মিল 80, 60 ৰ বাবে দুয়োটাৰ মিল 70 হ'ব লাগিব, কিন্তু মিল 80।"
     }
   },
   {
@@ -865,8 +865,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Exactly one = 45 + 38 − 2×23 = 37.",
-      "as": "কেৱল এটা = 45 + 38 − 2×23 = 37।"
+      "en": "45 - 23 = 22 are in apples only and 38 - 23 = 15 are in oranges only, so 22 + 15 = 37 are in exactly one. So the answer is 37. The other options fail: 40 is 3 away from the correct 37; 35 would need the overlap to be 24 instead of 23; 42 is 5 away from the correct 37.",
+      "as": "কেৱল আপেলত 45 - 23 = 22 জন, কেৱল কমলাত 38 - 23 = 15 জন, সেয়ে ঠিক এটাত 22 + 15 = 37 জন। সেয়ে সঠিক বিকল্প 37। আন বিকল্পবোৰ নিমিলে: 40 শুদ্ধ 37 ৰ পৰা 3 আঁতৰত, 35 ৰ বাবে দুয়োটাৰ মিল 24 হ'ব লাগিব, কিন্তু মিল 23, 42 শুদ্ধ 37 ৰ পৰা 5 আঁতৰত।"
     }
   },
   {
@@ -895,8 +895,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "n(E ∪ H) = 50 + 44 − 28 = 66; neither = 84 − 66 = 18.",
-      "as": "n(E ∪ H) = 50 + 44 − 28 = 66; কোনো নাপায় = 84 − 66 = 18।"
+      "en": "The two counts 50 and 44 include the 28 who are in both twice, so 50 + 44 - 28 = 66 are in at least one, and of the 84, 84 - 66 = 18 are in neither. So the answer is 18. The other options fail: 16 would need the overlap to be 26 instead of 28; 20 would need the overlap to be 30 instead of 28; 22 would need the overlap to be 32 instead of 28.",
+      "as": "দুয়োটা গণনা 50 আৰু 44 ত দুয়োটাৰ 28 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 50 + 44 - 28 = 66 জন, আৰু 84 জনৰ পৰা 84 - 66 = 18 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 18। আন বিকল্পবোৰ নিমিলে: 16 ৰ বাবে দুয়োটাৰ মিল 26 হ'ব লাগিব, কিন্তু মিল 28, 20 ৰ বাবে দুয়োটাৰ মিল 30 হ'ব লাগিব, কিন্তু মিল 28, 22 ৰ বাবে দুয়োটাৰ মিল 32 হ'ব লাগিব, কিন্তু মিল 28।"
     }
   },
   {
@@ -925,8 +925,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n = 30 + 25 + 20 − 10 − 8 − 6 + 4 = 55.",
-      "as": "n = 30 + 25 + 20 − 10 − 8 − 6 + 4 = 55।"
+      "en": "The three counts add the pairs twice and the 4 who are in all three three times, so those in at least one are 30 + 25 + 20 - 10 - 8 - 6 + 4 = 55. So the answer is 55. The other options fail: 45 is 10 away from the correct 55; 50 is 5 away from the correct 55; 60 would need the all-three figure to be 9 instead of 4.",
+      "as": "তিনিওটা গণনাত যোৰবোৰ দুবাৰ আৰু তিনিওটাত থকা 4 জন তিনিবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত থকা লোক 30 + 25 + 20 - 10 - 8 - 6 + 4 = 55। সেয়ে সঠিক বিকল্প 55। আন বিকল্পবোৰ নিমিলে: 45 শুদ্ধ 55 ৰ পৰা 10 আঁতৰত, 50 শুদ্ধ 55 ৰ পৰা 5 আঁতৰত, 60 ৰ বাবে তিনিওটাৰ সংখ্যা 9 হ'ব লাগিব, কিন্তু সেইটো 4।"
     }
   },
   {
@@ -955,8 +955,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Union = 55; none = 60 − 55 = 5.",
-      "as": "সংযোগ = 55; এটাও নাপায় = 60 − 55 = 5।"
+      "en": "The union is 30 + 25 + 20 - 10 - 8 - 6 + 4 = 55, so of the 60, 60 - 55 = 5 are in none. So the answer is 5. The other options fail: 10 is 5 away from the correct 5; 8 is 3 away from the correct 5; 3 is 2 away from the correct 5.",
+      "as": "সংযোগ 30 + 25 + 20 - 10 - 8 - 6 + 4 = 55, সেয়ে 60 জনৰ পৰা 60 - 55 = 5 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 5। আন বিকল্পবোৰ নিমিলে: 10 শুদ্ধ 5 ৰ পৰা 5 আঁতৰত, 8 শুদ্ধ 5 ৰ পৰা 3 আঁতৰত, 3 শুদ্ধ 5 ৰ পৰা 2 আঁতৰত।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "n = 50 + 40 + 30 − 20 − 15 − 10 + 5 = 80.",
-      "as": "n = 50 + 40 + 30 − 20 − 15 − 10 + 5 = 80।"
+      "en": "The three counts add the pairs twice and the 5 who are in all three three times, so those in at least one are 50 + 40 + 30 - 20 - 15 - 10 + 5 = 80. So the answer is 80. The other options fail: 75 would need the all-three figure to be 0 instead of 5; 85 would need the all-three figure to be 10 instead of 5; 70 is 10 away from the correct 80.",
+      "as": "তিনিওটা গণনাত যোৰবোৰ দুবাৰ আৰু তিনিওটাত থকা 5 জন তিনিবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত থকা লোক 50 + 40 + 30 - 20 - 15 - 10 + 5 = 80। সেয়ে সঠিক বিকল্প 80। আন বিকল্পবোৰ নিমিলে: 75 ৰ বাবে তিনিওটাৰ সংখ্যা 0 হ'ব লাগিব, কিন্তু সেইটো 5, 85 ৰ বাবে তিনিওটাৰ সংখ্যা 10 হ'ব লাগিব, কিন্তু সেইটো 5, 70 শুদ্ধ 80 ৰ পৰা 10 আঁতৰত।"
     }
   },
   {
@@ -1015,8 +1015,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Union = 80; none = 100 − 80 = 20.",
-      "as": "সংযোগ = 80; এটাও নপঢ়ে = 100 − 80 = 20।"
+      "en": "The union is 50 + 40 + 30 - 20 - 15 - 10 + 5 = 80, so of the 100, 100 - 80 = 20 are in none. So the answer is 20. The other options fail: 25 is 5 away from the correct 20; 15 is 5 away from the correct 20; 30 is 10 away from the correct 20.",
+      "as": "সংযোগ 50 + 40 + 30 - 20 - 15 - 10 + 5 = 80, সেয়ে 100 জনৰ পৰা 100 - 80 = 20 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 20। আন বিকল্পবোৰ নিমিলে: 25 শুদ্ধ 20 ৰ পৰা 5 আঁতৰত, 15 শুদ্ধ 20 ৰ পৰা 5 আঁতৰত, 30 শুদ্ধ 20 ৰ পৰা 10 আঁতৰত।"
     }
   },
   {
@@ -1045,8 +1045,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "n = 25 + 20 + 18 − 10 − 8 − 6 + 4 = 43.",
-      "as": "n = 25 + 20 + 18 − 10 − 8 − 6 + 4 = 43।"
+      "en": "The three counts add the pairs twice and the 4 who are in all three three times, so those in at least one are 25 + 20 + 18 - 10 - 8 - 6 + 4 = 43. So the answer is 43. The other options fail: 40 would need the all-three figure to be 1 instead of 4; 45 would need the all-three figure to be 6 instead of 4; 38 is 5 away from the correct 43.",
+      "as": "তিনিওটা গণনাত যোৰবোৰ দুবাৰ আৰু তিনিওটাত থকা 4 জন তিনিবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত থকা লোক 25 + 20 + 18 - 10 - 8 - 6 + 4 = 43। সেয়ে সঠিক বিকল্প 43। আন বিকল্পবোৰ নিমিলে: 40 ৰ বাবে তিনিওটাৰ সংখ্যা 1 হ'ব লাগিব, কিন্তু সেইটো 4, 45 ৰ বাবে তিনিওটাৰ সংখ্যা 6 হ'ব লাগিব, কিন্তু সেইটো 4, 38 শুদ্ধ 43 ৰ পৰা 5 আঁতৰত।"
     }
   },
   {
@@ -1075,8 +1075,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Exactly one = 120 − 2×37 + 3×5 = 61.",
-      "as": "কেৱল এটা = 120 − 2×37 + 3×5 = 61।"
+      "en": "Only the first is 45 - 15 - 10 + 5 = 25, only the second is 40 - 15 - 12 + 5 = 18 and only the third is 35 - 10 - 12 + 5 = 18, so exactly one is 25 + 18 + 18 = 61. So the answer is 61. The other options fail: 55 would need the all-three figure to be 3 instead of 5; 65 is 4 away from the correct 61; 50 is 11 away from the correct 61.",
+      "as": "কেৱল প্ৰথমটো 45 - 15 - 10 + 5 = 25, কেৱল দ্বিতীয়টো 40 - 15 - 12 + 5 = 18, কেৱল তৃতীয়টো 35 - 10 - 12 + 5 = 18, সেয়ে ঠিক এটাত 25 + 18 + 18 = 61 জন। সেয়ে সঠিক বিকল্প 61। আন বিকল্পবোৰ নিমিলে: 55 ৰ বাবে তিনিওটাৰ সংখ্যা 3 হ'ব লাগিব, কিন্তু সেইটো 5, 65 শুদ্ধ 61 ৰ পৰা 4 আঁতৰত, 50 শুদ্ধ 61 ৰ পৰা 11 আঁতৰত।"
     }
   },
   {
@@ -1105,8 +1105,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Exactly two = (25 + 20 + 15) − 3×10 = 30.",
-      "as": "কেৱল দুটা = (25 + 20 + 15) − 3×10 = 30।"
+      "en": "The three pairs are 25 + 20 + 15 = 60, and the 10 who are in all three sit inside each pair, so exactly two is 60 - 3 x 10 = 30. So the answer is 30. The other options fail: 35 is 5 away from the correct 30; 25 is 5 away from the correct 30; 20 is 10 away from the correct 30.",
+      "as": "তিনিওটা যোৰ 25 + 20 + 15 = 60, আৰু তিনিওটাত থকা 10 জন প্ৰতিটো যোৰৰ ভিতৰত আছে, সেয়ে ঠিক দুটাত 60 - 3 x 10 = 30 জন। সেয়ে সঠিক বিকল্প 30। আন বিকল্পবোৰ নিমিলে: 35 শুদ্ধ 30 ৰ পৰা 5 আঁতৰত, 25 শুদ্ধ 30 ৰ পৰা 5 আঁতৰত, 20 শুদ্ধ 30 ৰ পৰা 10 আঁতৰত।"
     }
   },
   {
@@ -1135,8 +1135,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Exactly one = 150 − 2×60 + 3×10 = 60.",
-      "as": "কেৱল এটা = 150 − 2×60 + 3×10 = 60।"
+      "en": "Only the first is 55 - 25 - 15 + 10 = 25, only the second is 50 - 25 - 20 + 10 = 15 and only the third is 45 - 15 - 20 + 10 = 20, so exactly one is 25 + 15 + 20 = 60. So the answer is 60. The other options fail: 65 is 5 away from the correct 60; 55 is 5 away from the correct 60; 50 is 10 away from the correct 60.",
+      "as": "কেৱল প্ৰথমটো 55 - 25 - 15 + 10 = 25, কেৱল দ্বিতীয়টো 50 - 25 - 20 + 10 = 15, কেৱল তৃতীয়টো 45 - 15 - 20 + 10 = 20, সেয়ে ঠিক এটাত 25 + 15 + 20 = 60 জন। সেয়ে সঠিক বিকল্প 60। আন বিকল্পবোৰ নিমিলে: 65 শুদ্ধ 60 ৰ পৰা 5 আঁতৰত, 55 শুদ্ধ 60 ৰ পৰা 5 আঁতৰত, 50 শুদ্ধ 60 ৰ পৰা 10 আঁতৰত।"
     }
   },
   {
@@ -1165,8 +1165,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "At least two = (20+18+15 − 3×8) + 8 = 37.",
-      "as": "অন্ততঃ দুটা = (20+18+15 − 3×8) + 8 = 37।"
+      "en": "The three pairs are 20 + 18 + 15 = 53, and the 8 who are in all three are counted in two pairs each, so at least two is 53 - 2 x 8 = 37. So the answer is 37. The other options fail: 35 would need the all-three figure to be 9 instead of 8; 40 is 3 away from the correct 37; 30 is 7 away from the correct 37.",
+      "as": "তিনিওটা যোৰ 20 + 18 + 15 = 53, আৰু তিনিওটাত থকা 8 জন দুটাকৈ যোৰত ধৰা পৰে, সেয়ে অন্ততঃ দুটাত 53 - 2 x 8 = 37 জন। সেয়ে সঠিক বিকল্প 37। আন বিকল্পবোৰ নিমিলে: 35 ৰ বাবে তিনিওটাৰ সংখ্যা 9 হ'ব লাগিব, কিন্তু সেইটো 8, 40 শুদ্ধ 37 ৰ পৰা 3 আঁতৰত, 30 শুদ্ধ 37 ৰ পৰা 7 আঁতৰত।"
     }
   },
   {
@@ -1195,8 +1195,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Exactly one = 135 − 2×53 + 3×8 = 53.",
-      "as": "কেৱল এটা = 135 − 2×53 + 3×8 = 53।"
+      "en": "Only the first is 50 - 20 - 15 + 8 = 23, only the second is 45 - 20 - 18 + 8 = 15 and only the third is 40 - 15 - 18 + 8 = 15, so exactly one is 23 + 15 + 15 = 53. So the answer is 53. The other options fail: 50 would need the all-three figure to be 7 instead of 8; 55 is 2 away from the correct 53; 45 is 8 away from the correct 53.",
+      "as": "কেৱল প্ৰথমটো 50 - 20 - 15 + 8 = 23, কেৱল দ্বিতীয়টো 45 - 20 - 18 + 8 = 15, কেৱল তৃতীয়টো 40 - 15 - 18 + 8 = 15, সেয়ে ঠিক এটাত 23 + 15 + 15 = 53 জন। সেয়ে সঠিক বিকল্প 53। আন বিকল্পবোৰ নিমিলে: 50 ৰ বাবে তিনিওটাৰ সংখ্যা 7 হ'ব লাগিব, কিন্তু সেইটো 8, 55 শুদ্ধ 53 ৰ পৰা 2 আঁতৰত, 45 শুদ্ধ 53 ৰ পৰা 8 আঁতৰত।"
     }
   },
   {
@@ -1225,8 +1225,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Union = 60 + 50 + 40 − 25 − 20 − 15 + 8 = 98; none = 100 − 98 = 2.",
-      "as": "সংযোগ = 60 + 50 + 40 − 25 − 20 − 15 + 8 = 98; এটাও নাপায় = 100 − 98 = 2।"
+      "en": "The union is 60 + 50 + 40 - 25 - 20 - 15 + 8 = 98, so of the 100, 100 - 98 = 2 are in none. So the answer is 2. The other options fail: 5 is 3 away from the correct 2; 0 is 2 away from the correct 2; 3 is 1 away from the correct 2.",
+      "as": "সংযোগ 60 + 50 + 40 - 25 - 20 - 15 + 8 = 98, সেয়ে 100 জনৰ পৰা 100 - 98 = 2 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 2। আন বিকল্পবোৰ নিমিলে: 5 শুদ্ধ 2 ৰ পৰা 3 আঁতৰত, 0 শুদ্ধ 2 ৰ পৰা 2 আঁতৰত, 3 শুদ্ধ 2 ৰ পৰা 1 আঁতৰত।"
     }
   },
   {
@@ -1255,8 +1255,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Exactly one = 150 − 2×60 + 3×8 = 54.",
-      "as": "কেৱল এটা = 150 − 2×60 + 3×8 = 54।"
+      "en": "Only the first is 60 - 25 - 15 + 8 = 28, only the second is 50 - 25 - 20 + 8 = 13 and only the third is 40 - 15 - 20 + 8 = 13, so exactly one is 28 + 13 + 13 = 54. So the answer is 54. The other options fail: 45 would need the all-three figure to be 5 instead of 8; 50 is 4 away from the correct 54; 58 is 4 away from the correct 54.",
+      "as": "কেৱল প্ৰথমটো 60 - 25 - 15 + 8 = 28, কেৱল দ্বিতীয়টো 50 - 25 - 20 + 8 = 13, কেৱল তৃতীয়টো 40 - 15 - 20 + 8 = 13, সেয়ে ঠিক এটাত 28 + 13 + 13 = 54 জন। সেয়ে সঠিক বিকল্প 54। আন বিকল্পবোৰ নিমিলে: 45 ৰ বাবে তিনিওটাৰ সংখ্যা 5 হ'ব লাগিব, কিন্তু সেইটো 8, 50 শুদ্ধ 54 ৰ পৰা 4 আঁতৰত, 58 শুদ্ধ 54 ৰ পৰা 4 আঁতৰত।"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "n = 20 + 18 + 15 − 8 − 7 − 6 + 3 = 35.",
-      "as": "n = 20 + 18 + 15 − 8 − 7 − 6 + 3 = 35।"
+      "en": "The three counts add the pairs twice and the 3 who are in all three three times, so those in at least one are 20 + 18 + 15 - 8 - 7 - 6 + 3 = 35. So the answer is 35. The other options fail: 30 is 5 away from the correct 35; 40 would need the all-three figure to be 8 instead of 3; 33 would need the all-three figure to be 1 instead of 3.",
+      "as": "তিনিওটা গণনাত যোৰবোৰ দুবাৰ আৰু তিনিওটাত থকা 3 জন তিনিবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত থকা লোক 20 + 18 + 15 - 8 - 7 - 6 + 3 = 35। সেয়ে সঠিক বিকল্প 35। আন বিকল্পবোৰ নিমিলে: 30 শুদ্ধ 35 ৰ পৰা 5 আঁতৰত, 40 ৰ বাবে তিনিওটাৰ সংখ্যা 8 হ'ব লাগিব, কিন্তু সেইটো 3, 33 ৰ বাবে তিনিওটাৰ সংখ্যা 1 হ'ব লাগিব, কিন্তু সেইটো 3।"
     }
   },
   {
@@ -1315,8 +1315,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Exactly two = (8 + 7 + 6) − 3×3 = 12.",
-      "as": "কেৱল দুটা = (8 + 7 + 6) − 3×3 = 12।"
+      "en": "The three pairs are 8 + 7 + 6 = 21, and the 3 who are in all three sit inside each pair, so exactly two is 21 - 3 x 3 = 12. So the answer is 12. The other options fail: 10 is 2 away from the correct 12; 15 would need the all-three figure to be 2 instead of 3; 9 would need the all-three figure to be 4 instead of 3.",
+      "as": "তিনিওটা যোৰ 8 + 7 + 6 = 21, আৰু তিনিওটাত থকা 3 জন প্ৰতিটো যোৰৰ ভিতৰত আছে, সেয়ে ঠিক দুটাত 21 - 3 x 3 = 12 জন। সেয়ে সঠিক বিকল্প 12। আন বিকল্পবোৰ নিমিলে: 10 শুদ্ধ 12 ৰ পৰা 2 আঁতৰত, 15 ৰ বাবে তিনিওটাৰ সংখ্যা 2 হ'ব লাগিব, কিন্তু সেইটো 3, 9 ৰ বাবে তিনিওটাৰ সংখ্যা 4 হ'ব লাগিব, কিন্তু সেইটো 3।"
     }
   },
   {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Union = 35 + 30 + 25 − 12 − 10 − 8 + 4 = 64; none = 70 − 64 = 6.",
-      "as": "সংযোগ = 35 + 30 + 25 − 12 − 10 − 8 + 4 = 64; এটাও নাপায় = 70 − 64 = 6।"
+      "en": "The union is 35 + 30 + 25 - 12 - 10 - 8 + 4 = 64, so of the 70, 70 - 64 = 6 are in none. So the answer is 6. The other options fail: 5 is 1 away from the correct 6; 8 is 2 away from the correct 6; 10 is 4 away from the correct 6.",
+      "as": "সংযোগ 35 + 30 + 25 - 12 - 10 - 8 + 4 = 64, সেয়ে 70 জনৰ পৰা 70 - 64 = 6 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 6। আন বিকল্পবোৰ নিমিলে: 5 শুদ্ধ 6 ৰ পৰা 1 আঁতৰত, 8 শুদ্ধ 6 ৰ পৰা 2 আঁতৰত, 10 শুদ্ধ 6 ৰ পৰা 4 আঁতৰত।"
     }
   },
   {
@@ -1375,8 +1375,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Exactly one = 90 − 2×30 + 3×4 = 42.",
-      "as": "কেৱল এটা = 90 − 2×30 + 3×4 = 42।"
+      "en": "Only the first is 35 - 12 - 8 + 4 = 19, only the second is 30 - 12 - 10 + 4 = 12 and only the third is 25 - 8 - 10 + 4 = 11, so exactly one is 19 + 12 + 11 = 42. So the answer is 42. The other options fail: 38 is 4 away from the correct 42; 40 is 2 away from the correct 42; 45 would need the all-three figure to be 5 instead of 4.",
+      "as": "কেৱল প্ৰথমটো 35 - 12 - 8 + 4 = 19, কেৱল দ্বিতীয়টো 30 - 12 - 10 + 4 = 12, কেৱল তৃতীয়টো 25 - 8 - 10 + 4 = 11, সেয়ে ঠিক এটাত 19 + 12 + 11 = 42 জন। সেয়ে সঠিক বিকল্প 42। আন বিকল্পবোৰ নিমিলে: 38 শুদ্ধ 42 ৰ পৰা 4 আঁতৰত, 40 শুদ্ধ 42 ৰ পৰা 2 আঁতৰত, 45 ৰ বাবে তিনিওটাৰ সংখ্যা 5 হ'ব লাগিব, কিন্তু সেইটো 4।"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Union = 55 + 45 + 35 − 20 − 15 − 10 + 5 = 95; none = 100 − 95 = 5.",
-      "as": "সংযোগ = 55 + 45 + 35 − 20 − 15 − 10 + 5 = 95; এটাও নাপায় = 100 − 95 = 5।"
+      "en": "The union is 55 + 45 + 35 - 20 - 15 - 10 + 5 = 95, so of the 100, 100 - 95 = 5 are in none. So the answer is 5. The other options fail: 10 is 5 away from the correct 5; 15 is 10 away from the correct 5; 0 is 5 away from the correct 5.",
+      "as": "সংযোগ 55 + 45 + 35 - 20 - 15 - 10 + 5 = 95, সেয়ে 100 জনৰ পৰা 100 - 95 = 5 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 5। আন বিকল্পবোৰ নিমিলে: 10 শুদ্ধ 5 ৰ পৰা 5 আঁতৰত, 15 শুদ্ধ 5 ৰ পৰা 10 আঁতৰত, 0 শুদ্ধ 5 ৰ পৰা 5 আঁতৰত।"
     }
   },
   {
@@ -1435,8 +1435,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Exactly two = (20 + 15 + 10) − 3×5 = 30.",
-      "as": "কেৱল দুটা = (20 + 15 + 10) − 3×5 = 30।"
+      "en": "The three pairs are 20 + 15 + 10 = 45, and the 5 who are in all three sit inside each pair, so exactly two is 45 - 3 x 5 = 30. So the answer is 30. The other options fail: 35 is 5 away from the correct 30; 25 is 5 away from the correct 30; 20 is 10 away from the correct 30.",
+      "as": "তিনিওটা যোৰ 20 + 15 + 10 = 45, আৰু তিনিওটাত থকা 5 জন প্ৰতিটো যোৰৰ ভিতৰত আছে, সেয়ে ঠিক দুটাত 45 - 3 x 5 = 30 জন। সেয়ে সঠিক বিকল্প 30। আন বিকল্পবোৰ নিমিলে: 35 শুদ্ধ 30 ৰ পৰা 5 আঁতৰত, 25 শুদ্ধ 30 ৰ পৰা 5 আঁতৰত, 20 শুদ্ধ 30 ৰ পৰা 10 আঁতৰত।"
     }
   },
   {
@@ -1465,8 +1465,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Exactly one = 195 − 2×90 + 3×15 = 60.",
-      "as": "কেৱল এটা = 195 − 2×90 + 3×15 = 60।"
+      "en": "Only the first is 70 - 35 - 25 + 15 = 25, only the second is 65 - 35 - 30 + 15 = 15 and only the third is 60 - 25 - 30 + 15 = 20, so exactly one is 25 + 15 + 20 = 60. So the answer is 60. The other options fail: 55 is 5 away from the correct 60; 65 is 5 away from the correct 60; 50 is 10 away from the correct 60.",
+      "as": "কেৱল প্ৰথমটো 70 - 35 - 25 + 15 = 25, কেৱল দ্বিতীয়টো 65 - 35 - 30 + 15 = 15, কেৱল তৃতীয়টো 60 - 25 - 30 + 15 = 20, সেয়ে ঠিক এটাত 25 + 15 + 20 = 60 জন। সেয়ে সঠিক বিকল্প 60। আন বিকল্পবোৰ নিমিলে: 55 শুদ্ধ 60 ৰ পৰা 5 আঁতৰত, 65 শুদ্ধ 60 ৰ পৰা 5 আঁতৰত, 50 শুদ্ধ 60 ৰ পৰা 10 আঁতৰত।"
     }
   },
   {
@@ -1495,8 +1495,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The number who like all three is given directly as 15.",
-      "as": "তিনিওটা ভাল পোৱা লোকৰ সংখ্যা পোনপটীয়াকৈ 15 দিয়া আছে।"
+      "en": "The statements give the number who are in all three directly as 15. So the answer is 15. The other options fail: 5 would need the all-three figure to be 5 instead of 15; 10 would need the all-three figure to be 10 instead of 15; 20 would need the all-three figure to be 20 instead of 15.",
+      "as": "বিবৃতিতেই তিনিওটাত থকা লোকৰ সংখ্যা 15 বুলি দিয়া আছে। সেয়ে সঠিক বিকল্প 15। আন বিকল্পবোৰ নিমিলে: 5 ৰ বাবে তিনিওটাৰ সংখ্যা 5 হ'ব লাগিব, কিন্তু সেইটো 15, 10 ৰ বাবে তিনিওটাৰ সংখ্যা 10 হ'ব লাগিব, কিন্তু সেইটো 15, 20 ৰ বাবে তিনিওটাৰ সংখ্যা 20 হ'ব লাগিব, কিন্তু সেইটো 15।"
     }
   },
   {
@@ -1525,8 +1525,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "n(T ∪ C) = 20 + 18 − 8 = 30; neither = 36 − 30 = 6.",
-      "as": "n(T ∪ C) = 20 + 18 − 8 = 30; কোনো নাপায় = 36 − 30 = 6।"
+      "en": "The two counts 20 and 18 include the 8 who are in both twice, so 20 + 18 - 8 = 30 are in at least one, and of the 36, 36 - 30 = 6 are in neither. So the answer is 6. The other options fail: 4 would need the overlap to be 6 instead of 8; 8 would need the overlap to be 10 instead of 8; 10 would need the overlap to be 12 instead of 8.",
+      "as": "দুয়োটা গণনা 20 আৰু 18 ত দুয়োটাৰ 8 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 20 + 18 - 8 = 30 জন, আৰু 36 জনৰ পৰা 36 - 30 = 6 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 6। আন বিকল্পবোৰ নিমিলে: 4 ৰ বাবে দুয়োটাৰ মিল 6 হ'ব লাগিব, কিন্তু মিল 8, 8 ৰ বাবে দুয়োটাৰ মিল 10 হ'ব লাগিব, কিন্তু মিল 8, 10 ৰ বাবে দুয়োটাৰ মিল 12 হ'ব লাগিব, কিন্তু মিল 8।"
     }
   },
   {
@@ -1555,8 +1555,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Only cricket = 26 − 14 = 12.",
-      "as": "কেৱল ক্ৰিকেট = 26 − 14 = 12।"
+      "en": "Of the 26 in cricket, 14 are also in the other group, so 26 - 14 = 12 are in cricket only. So the answer is 12. The other options fail: 16 would need the overlap to be 10 instead of 14; 14 would need the overlap to be 12 instead of 14; 8 would need the overlap to be 18 instead of 14.",
+      "as": "ক্ৰিকেটৰ 26 জনৰ ভিতৰত 14 জন আনটোতো আছে, সেয়ে 26 - 14 = 12 জন কেৱল ক্ৰিকেটত। সেয়ে সঠিক বিকল্প 12। আন বিকল্পবোৰ নিমিলে: 16 ৰ বাবে দুয়োটাৰ মিল 10 হ'ব লাগিব, কিন্তু মিল 14, 14 ৰ বাবে দুয়োটাৰ মিল 12 হ'ব লাগিব, কিন্তু মিল 14, 8 ৰ বাবে দুয়োটাৰ মিল 18 হ'ব লাগিব, কিন্তু মিল 14।"
     }
   },
   {
@@ -1585,8 +1585,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "n(E ∪ H) = 30 + 28 − 16 = 42; neither = 52 − 42 = 10.",
-      "as": "n(E ∪ H) = 30 + 28 − 16 = 42; কোনো নাপায় = 52 − 42 = 10।"
+      "en": "The two counts 30 and 28 include the 16 who are in both twice, so 30 + 28 - 16 = 42 are in at least one, and of the 52, 52 - 42 = 10 are in neither. So the answer is 10. The other options fail: 8 would need the overlap to be 14 instead of 16; 12 would need the overlap to be 18 instead of 16; 14 would need the overlap to be 20 instead of 16.",
+      "as": "দুয়োটা গণনা 30 আৰু 28 ত দুয়োটাৰ 16 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 30 + 28 - 16 = 42 জন, আৰু 52 জনৰ পৰা 52 - 42 = 10 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 10। আন বিকল্পবোৰ নিমিলে: 8 ৰ বাবে দুয়োটাৰ মিল 14 হ'ব লাগিব, কিন্তু মিল 16, 12 ৰ বাবে দুয়োটাৰ মিল 18 হ'ব লাগিব, কিন্তু মিল 16, 14 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 16।"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Exactly one = 40 + 35 − 2×22 = 31.",
-      "as": "কেৱল এটা = 40 + 35 − 2×22 = 31।"
+      "en": "40 - 22 = 18 are in orange only and 35 - 22 = 13 are in apple only, so 18 + 13 = 31 are in exactly one. So the answer is 31. The other options fail: 29 would need the overlap to be 23 instead of 22; 33 would need the overlap to be 21 instead of 22; 35 would need the overlap to be 20 instead of 22.",
+      "as": "কেৱল কমলাত 40 - 22 = 18 জন, কেৱল আপেলত 35 - 22 = 13 জন, সেয়ে ঠিক এটাত 18 + 13 = 31 জন। সেয়ে সঠিক বিকল্প 31। আন বিকল্পবোৰ নিমিলে: 29 ৰ বাবে দুয়োটাৰ মিল 23 হ'ব লাগিব, কিন্তু মিল 22, 33 ৰ বাবে দুয়োটাৰ মিল 21 হ'ব লাগিব, কিন্তু মিল 22, 35 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 22।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n(M ∪ S) = 60 + 55 − 35 = 80; neither = 96 − 80 = 16.",
-      "as": "n(M ∪ S) = 60 + 55 − 35 = 80; কোনো নাপায় = 96 − 80 = 16।"
+      "en": "The two counts 60 and 55 include the 35 who are in both twice, so 60 + 55 - 35 = 80 are in at least one, and of the 96, 96 - 80 = 16 are in neither. So the answer is 16. The other options fail: 20 would need the overlap to be 39 instead of 35; 18 would need the overlap to be 37 instead of 35; 14 would need the overlap to be 33 instead of 35.",
+      "as": "দুয়োটা গণনা 60 আৰু 55 ত দুয়োটাৰ 35 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 60 + 55 - 35 = 80 জন, আৰু 96 জনৰ পৰা 96 - 80 = 16 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 16। আন বিকল্পবোৰ নিমিলে: 20 ৰ বাবে দুয়োটাৰ মিল 39 হ'ব লাগিব, কিন্তু মিল 35, 18 ৰ বাবে দুয়োটাৰ মিল 37 হ'ব লাগিব, কিন্তু মিল 35, 14 ৰ বাবে দুয়োটাৰ মিল 33 হ'ব লাগিব, কিন্তু মিল 35।"
     }
   },
   {
@@ -1675,8 +1675,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Only tea = 50 − 30 = 20.",
-      "as": "কেৱল চাহ = 50 − 30 = 20।"
+      "en": "Of the 50 in tea, 30 are also in the other group, so 50 - 30 = 20 are in tea only. So the answer is 20. The other options fail: 25 would need the overlap to be 25 instead of 30; 30 would need the overlap to be 20 instead of 30; 15 would need the overlap to be 35 instead of 30.",
+      "as": "চাহৰ 50 জনৰ ভিতৰত 30 জন আনটোতো আছে, সেয়ে 50 - 30 = 20 জন কেৱল চাহত। সেয়ে সঠিক বিকল্প 20। আন বিকল্পবোৰ নিমিলে: 25 ৰ বাবে দুয়োটাৰ মিল 25 হ'ব লাগিব, কিন্তু মিল 30, 30 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 30, 15 ৰ বাবে দুয়োটাৰ মিল 35 হ'ব লাগিব, কিন্তু মিল 30।"
     }
   },
   {
@@ -1705,8 +1705,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "n(C ∪ F) = 34 + 30 − 18 = 46.",
-      "as": "n(C ∪ F) = 34 + 30 − 18 = 46।"
+      "en": "The two counts 34 and 30 include the 18 who are in both twice, so those in at least one are 34 + 30 - 18 = 46. So the answer is 46. The other options fail: 44 would need the overlap to be 20 instead of 18; 48 would need the overlap to be 16 instead of 18; 50 would need the overlap to be 14 instead of 18.",
+      "as": "দুয়োটা গণনা 34 আৰু 30 ত দুয়োটাৰ 18 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত থকা লোক 34 + 30 - 18 = 46। সেয়ে সঠিক বিকল্প 46। আন বিকল্পবোৰ নিমিলে: 44 ৰ বাবে দুয়োটাৰ মিল 20 হ'ব লাগিব, কিন্তু মিল 18, 48 ৰ বাবে দুয়োটাৰ মিল 16 হ'ব লাগিব, কিন্তু মিল 18, 50 ৰ বাবে দুয়োটাৰ মিল 14 হ'ব লাগিব, কিন্তু মিল 18।"
     }
   },
   {
@@ -1735,8 +1735,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n(A ∪ B) = 65 + 60 − 40 = 85; neither = 110 − 85 = 25.",
-      "as": "n(A ∪ B) = 65 + 60 − 40 = 85; কোনো নাপায় = 110 − 85 = 25।"
+      "en": "The two counts 65 and 60 include the 40 who are in both twice, so 65 + 60 - 40 = 85 are in at least one, and of the 110, 110 - 85 = 25 are in neither. So the answer is 25. The other options fail: 35 would need the overlap to be 50 instead of 40; 30 would need the overlap to be 45 instead of 40; 20 would need the overlap to be 35 instead of 40.",
+      "as": "দুয়োটা গণনা 65 আৰু 60 ত দুয়োটাৰ 40 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 65 + 60 - 40 = 85 জন, আৰু 110 জনৰ পৰা 110 - 85 = 25 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 25। আন বিকল্পবোৰ নিমিলে: 35 ৰ বাবে দুয়োটাৰ মিল 50 হ'ব লাগিব, কিন্তু মিল 40, 30 ৰ বাবে দুয়োটাৰ মিল 45 হ'ব লাগিব, কিন্তু মিল 40, 20 ৰ বাবে দুয়োটাৰ মিল 35 হ'ব লাগিব, কিন্তু মিল 40।"
     }
   },
   {
@@ -1765,8 +1765,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Exactly one = 55 + 50 − 2×30 = 45.",
-      "as": "কেৱল এটা = 55 + 50 − 2×30 = 45।"
+      "en": "55 - 30 = 25 are in English only and 50 - 30 = 20 are in Hindi only, so 25 + 20 = 45 are in exactly one. So the answer is 45. The other options fail: 50 is 5 away from the correct 45; 40 is 5 away from the correct 45; 35 would need the overlap to be 35 instead of 30.",
+      "as": "কেৱল ইংৰাজীত 55 - 30 = 25 জন, কেৱল হিন্দীত 50 - 30 = 20 জন, সেয়ে ঠিক এটাত 25 + 20 = 45 জন। সেয়ে সঠিক বিকল্প 45। আন বিকল্পবোৰ নিমিলে: 50 শুদ্ধ 45 ৰ পৰা 5 আঁতৰত, 40 শুদ্ধ 45 ৰ পৰা 5 আঁতৰত, 35 ৰ বাবে দুয়োটাৰ মিল 35 হ'ব লাগিব, কিন্তু মিল 30।"
     }
   },
   {
@@ -1795,8 +1795,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "n(M ∪ T) = 42 + 38 − 20 = 60; neither = 76 − 60 = 16.",
-      "as": "n(M ∪ T) = 42 + 38 − 20 = 60; কোনো নাপায় = 76 − 60 = 16।"
+      "en": "The two counts 42 and 38 include the 20 who are in both twice, so 42 + 38 - 20 = 60 are in at least one, and of the 76, 76 - 60 = 16 are in neither. So the answer is 16. The other options fail: 20 would need the overlap to be 24 instead of 20; 14 would need the overlap to be 18 instead of 20; 18 would need the overlap to be 22 instead of 20.",
+      "as": "দুয়োটা গণনা 42 আৰু 38 ত দুয়োটাৰ 20 জন দুবাৰ ধৰা পৰে, সেয়ে অন্ততঃ এটাত 42 + 38 - 20 = 60 জন, আৰু 76 জনৰ পৰা 76 - 60 = 16 জনে এটাও নহয়। সেয়ে সঠিক বিকল্প 16। আন বিকল্পবোৰ নিমিলে: 20 ৰ বাবে দুয়োটাৰ মিল 24 হ'ব লাগিব, কিন্তু মিল 20, 14 ৰ বাবে দুয়োটাৰ মিল 18 হ'ব লাগিব, কিন্তু মিল 20, 18 ৰ বাবে দুয়োটাৰ মিল 22 হ'ব লাগিব, কিন্তু মিল 20।"
     }
   }
 ]
