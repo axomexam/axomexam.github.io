@@ -321,7 +321,8 @@ duplicate option, language and layout defects.
 | 1169 | subject-verb-agreement | 163 | 0 | 0 | 163 | 118 |
 | 1170 | tenses | 157 | 0 | 0 | 157 | 159 |
 | 1171 | general-awareness | 120 | 0 | 0 | 1 | 0 |
-| **total** | **313 batches** | **39909** | **304** | **478** | **39480** | **39240** |
+| 1175 | chemical-reactions | 30 | 0 | 0 | 18 | 0 |
+| **total** | **314 batches** | **39939** | **304** | **478** | **39498** | **39240** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3197,6 +3198,11 @@ Source check: 45 of 253 confirmed on an article.
 | 4 | short_or_tautology_reason | 1 | None | None |
 
 ## Batch 1171 — general-awareness (120 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1175 — chemical-reactions (30 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
