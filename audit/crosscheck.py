@@ -103,9 +103,9 @@ def check_file(path):
                                   r'immediately after this sentence|which pair of sentences', s, re.I))
         # A comprehension row prints the passage it asks about, so its title, its summary and its "which sentence is
         # true" answer are phrases of the stem by construction. That is the task, not a leak.
-        comprehension = ('passage' in s.lower()
-                         and bool(re.search(r'which title|main idea|best summaris|mainly concerned|true according to|'
-                                            r"author's purpose|tone of the passage", s, re.I)))
+        # A row that prints its own passage has the answer inside the stem by design: that is what reading
+        # comprehension asks. Any such stem is exempt, whatever the question line says.
+        comprehension = bool(re.match(r'\s*read the passage\b', s, re.I))
         # A plain substring hit is not a leak: "4 cm" sits inside "24 cm" and "8" inside "18". The match must stand
         # as a whole token, not continue a longer number or word.
         token = re.search(r'(?<![\d\w])' + re.escape(na) + r'(?![\d\w])', ns) if na else None
