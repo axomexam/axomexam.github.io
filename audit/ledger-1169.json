@@ -1,0 +1,217 @@
+{
+ "batch": 1169,
+ "file": "data/exams/dhs-dme-technical/general-english/grammar/subject-verb-agreement/question-001.json",
+ "date": "2026-12-27",
+ "questions": 163,
+ "explanation_rewrites": 163,
+ "subject": "subject-verb agreement in 17 subject types.",
+ "key_check": "Each key was read from its own subject: singular subject -s / plural base in the simple present; neither … nor; either … or and neither … nor follow the nearest subject; each of, either of, neither of, one of, every one of and every take a singular verb; everyone, nobody, someone, nothing, something, anybody are singular; collective nouns (team, committee, family, crowd, audience, staff, class, jury, government, flock, herd, fleet) take a singular verb; police and cattle are plural; all/some/none/both/few/much/many of follow the noun after of; a number of is plural but the number of is singular; a sum of money, a distance or a span of time is singular; news, mathematics, physics, economics, measles, the United States and the Arabian Nights are singular; bread and butter, rice and curry, slow and steady and the poet and philosopher name one thing or one person; scissors and trousers are plural; and there is/are follows the noun after it. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "114 rows offered the other tense of the key as an option — “The news was shocking” is as correct as “The news is shocking”, and “All of the milk was gone” as “All of the milk is gone” — so the option carrying the other tense of the same number was replaced (is/was, has/had, are/were, have/had) with a form that cannot agree",
+  "the 42 simple-present rows kept their past-tense option, because the instruction now reads “Choose the correct verb (simple present)”, which rules the past out honestly",
+  "row 45 repeated row 2 word for word (“Each of the students ___ a book.”) and was given its own sentence with the same key",
+  "all 652 options carried bare English in the Assamese field; all 112 distinct texts now carry their form (খেলা (একবচন বৰ্তমান), আছিল (বহুবচন অতীত), হয় (একবচন বৰ্তমান))",
+  "124 Assamese reasons were too short, 93 were a copy of the English and 48 were tautologies; each row now names its own subject type and its own rule",
+  "answer positions sat at C/D for most rows; --rebalance spread them to A41 B40 C41 D41"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 48,
+   "note": "neither the students nor the teacher follows the teacher, so was"
+  },
+  {
+   "row": 77,
+   "note": "the police is always plural"
+  },
+  {
+   "row": 91,
+   "note": "none of the information takes a singular verb because information is uncountable"
+  },
+  {
+   "row": 119,
+   "note": "the number of is singular, a number of is plural"
+  },
+  {
+   "row": 138,
+   "note": "bread and butter names one dish, so is"
+  },
+  {
+   "row": 142,
+   "note": "the poet and the philosopher names two people, so are"
+  },
+  {
+   "row": 146,
+   "note": "scissors and trousers are plural"
+  },
+  {
+   "row": 155,
+   "note": "there is follows the first noun, a pen"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 163 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A41 B40 C41 D41",
+  "no_removal": "PASS 163->163 questions, 652->652 options",
+  "verified_coverage": "PASS 163/163",
+  "digits": "PASS",
+  "scan_quality": "PASS 163 rows"
+ },
+ "summary": {
+  "scanned": 163,
+  "factual_wrong": 0,
+  "structural_fixes": 6,
+  "explanation_rewrites": 163,
+  "already_correct": 49,
+  "removed": 0,
+  "positions": "PASS - A41 B40 C41 D41",
+  "removal": "163->163 questions, 652->652 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "double_answer",
+   "rows": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162
+   ],
+   "detail": "the other tense of the key was also correct; only that option was replaced"
+  },
+  {
+   "type": "untranslated_options",
+   "rows": "163 rows / 652 options",
+   "detail": "Assamese field held the bare form"
+  },
+  {
+   "type": "duplicate_question",
+   "rows": [
+    2,
+    45
+   ],
+   "detail": "row 45 was given its own sentence with the same key"
+  },
+  {
+   "type": "short_or_tautology_reason",
+   "rows": "all rows",
+   "detail": "124 too short, 93 copies of the English, 48 tautologies"
+  }
+ ],
+ "notes": "The tense partner is the whole problem in this bank: with a bare present-tense verb, “The boy played football every evening” is grammatical, so the instruction was fixed to simple present; with be and have the past form is equally right, so that option had to go. The Assamese stem quotes the subject after the sentence, so the learner can see which subject the row turns on.",
+ "final_state": "163 rows, each with its subject quoted in the Assamese stem, four glossed verb forms and a reason that names the subject type.",
+ "repairs": {
+  "sources": "audit/gloss1169.py (17 verb tables on top of batch 1163), audit/rule1169.py (17 subject types), audit/fix1169.py (114 replacements, 42 instructions, 1 stem), audit/write1169.py, audit/close_1169.py"
+ }
+}
