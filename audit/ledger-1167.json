@@ -1,0 +1,160 @@
+{
+ "batch": 1167,
+ "file": "data/exams/dhs-dme-technical/general-english/grammar/question-tags-modals/question-001.json",
+ "date": "2026-12-27",
+ "questions": 157,
+ "explanation_rewrites": 157,
+ "subject": "83 question-tag rows and 74 modal rows.",
+ "key_check": "A tag repeats the auxiliary of the statement and reverses its polarity, with the pronoun that fits the subject; a statement that is already negative takes a positive tag; let’s takes “shall we”; an imperative takes “will you”; I am takes “aren’t I”; there is/are keeps “there”; used to takes “did”; had better takes “had”; need not and dare not take “need/dare” back; nobody, nothing, never, hardly, seldom and rarely make the sentence negative; everyone and someone take “they”. A modal row was read by its meaning: obligation or strong deduction “must”, past deduction “must have”, duty “should”, unfulfilled duty “should have”, moral duty “ought to”, permission or real possibility “may”, weak possibility “might”, past possibility “may/might/could have”, ability “can”, past ability or polite request “could”, preference and polite request “would”, advice “had better”, no necessity “need not”, no courage “dare not”, suggestion “shall”. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "all 628 options carried bare English in the Assamese field; every tag now says what it is (নঞৰ্থক টেগ: is + তেওঁ) and every modal carries its meaning (অবশ্যই (বাধ্যতামূলক), উচিত (কৰ্তব্য), হ’ব পাৰে (ক্ষীণ সম্ভাৱনা))",
+  "all 157 stems kept the English sentence inside the Assamese stem; each now carries the Assamese sentence with the blank kept (তেওঁ এজন শিক্ষক, ___?)",
+  "112 reasons were tautologies (\"X expresses the required meaning of …\"), 96 were too short and 77 Assamese reasons were tautologies too; each row now states its own tag or modal rule with the auxiliary or meaning that decides it"
+ ],
+ "fixes": {
+  "modal_double_answers": [
+   85,
+   86,
+   87,
+   88,
+   91,
+   92,
+   93,
+   96,
+   97,
+   98,
+   101,
+   102,
+   104,
+   107,
+   108,
+   109,
+   111,
+   113,
+   114,
+   116,
+   118,
+   121,
+   122,
+   123,
+   125,
+   126,
+   127,
+   129,
+   130,
+   131,
+   133,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   145,
+   146,
+   148,
+   149,
+   154,
+   155,
+   156
+  ],
+  "stem_repairs": {
+   "27": "was \"Let’s go, ___?\" again, same as row 1 — now \"Let’s take a break, ___?\" with the same key",
+   "30": "was \"I am right, ___?\" again, same as row 2 — now \"I am ready, ___?\" with the same key",
+   "150": "the stem printed the answer (\"He ___ not dare to speak.\") — now \"He ___ not answer back.\"",
+   "151": "the stem printed the answer (\"She ___ not need to come.\") — now \"She ___ not go there.\""
+  }
+ },
+ "facts_needing_care": [
+  {
+   "row": 25,
+   "note": "nobody is negative in sense, so the tag is positive: did they"
+  },
+  {
+   "row": 26,
+   "note": "everyone takes they, so don’t they"
+  },
+  {
+   "row": 32,
+   "note": "there are no chairs is negative, so are there"
+  },
+  {
+   "row": 51,
+   "note": "must have left takes mustn’t he"
+  },
+  {
+   "row": 154,
+   "note": "the blank before “to” takes only “ought”, so “ought to” is the same answer and was replaced"
+  },
+  {
+   "row": 155,
+   "note": "should was also correct for “She ought to be more careful”, so it was replaced"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 157 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0 (A was 2 before rows 150-151 were repaired)",
+  "answer_positions": "PASS A39 B39 C40 D39",
+  "no_removal": "PASS 157->157 questions, 628->628 options",
+  "verified_coverage": "PASS 157/157",
+  "digits": "PASS",
+  "scan_quality": "PASS 157 rows"
+ },
+ "summary": {
+  "scanned": 157,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "explanation_rewrites": 157,
+  "already_correct": 109,
+  "removed": 0,
+  "positions": "PASS - A39 B39 C40 D39",
+  "removal": "157->157 questions, 628->628 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "untranslated_options",
+   "rows": "157 rows / 628 options (75 distinct)",
+   "detail": "Assamese field held the bare form"
+  },
+  {
+   "type": "english_in_assamese_stem",
+   "rows": "157 rows",
+   "detail": "the sentence was English inside the Assamese stem"
+  },
+  {
+   "type": "double_answer",
+   "rows": "44 modal rows",
+   "detail": "a second modal was also correct; only that option was replaced"
+  },
+  {
+   "type": "duplicate_question",
+   "rows": [
+    1,
+    27,
+    2,
+    30
+   ],
+   "detail": "two pairs repeated; each second row got its own sentence"
+  },
+  {
+   "type": "answer_in_stem",
+   "rows": [
+    150,
+    151
+   ],
+   "detail": "the stem contained the answer word (dare, need); both stems were rewritten with the same key"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "112 rows",
+   "detail": "the reason only listed the meanings a modal can have"
+  }
+ ],
+ "notes": "Tags are read from the statement: the auxiliary and the pronoun come from the key, and the special cases (let’s, imperative, I am, there, used to, had better, need not, dare not, the negative words, everyone/someone) are checked first. Modal rows were the hardest: 44 of them offered a second modal that also fitted, so each was repaired by replacing the second correct option with a modal that cannot carry that meaning (need, dare, had, will, shall, must).",
+ "final_state": "157 rows, each with the Assamese sentence carrying the blank, four glossed options and a reason that states the tag or modal rule the row turns on.",
+ "repairs": {
+  "sources": "audit/gloss1167.py (75 option glosses incl. tag parsing), audit/rule1167.py (tag and modal rules), audit/sent1167.py (157 Assamese stems), audit/fix1167.py (44 modal fixes, 4 stem repairs), audit/write1167.py, audit/close_1167.py"
+ }
+}
