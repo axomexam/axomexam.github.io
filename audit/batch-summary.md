@@ -304,7 +304,8 @@ duplicate option, language and layout defects.
 | 1152 | art-culture | 80 | 0 | 0 | 80 | 10 |
 | 1153 | assam-history | 62 | 0 | 0 | 62 | 2 |
 | 1154 | indian-history | 80 | 0 | 0 | 80 | 2 |
-| **total** | **296 batches** | **37171** | **291** | **478** | **36861** | **38712** |
+| 1155 | cloze-test | 170 | 1 | 0 | 170 | 12 |
+| **total** | **297 batches** | **37341** | **292** | **478** | **37031** | **38724** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3026,4 +3027,13 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | two_right_answers | 1 | None | None |
 | 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1155 — cloze-test (170 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | answer_printed_in_stem | 10 | None | None |
+| 2 | wrong_key | 1 | None | None |
+| 3 | untranslated_options | 1 | None | None |
+| 4 | explanation_tautology | 1 | None | None |
 
