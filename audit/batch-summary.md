@@ -310,7 +310,8 @@ duplicate option, language and layout defects.
 | 1158 | reading-comprehension | 175 | 0 | 0 | 175 | 4 |
 | 1159 | sentence-completion | 177 | 0 | 0 | 177 | 4 |
 | 1160 | articles-determiners | 184 | 0 | 0 | 184 | 4 |
-| **total** | **302 batches** | **38223** | **304** | **478** | **37913** | **38767** |
+| 1161 | conjunctions | 156 | 0 | 0 | 156 | 6 |
+| **total** | **303 batches** | **38379** | **304** | **478** | **38069** | **38773** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3088,4 +3089,14 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | english_in_assamese_stem | 1 | None | None |
 | 3 | double_answer | 1 | None | None |
 | 4 | explanation_tautology | 1 | None | None |
+
+## Batch 1161 — conjunctions (156 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | blank_lost_in_assamese | 2 | None | None |
+| 2 | untranslated_options | 1 | None | None |
+| 3 | english_in_assamese_stem | 1 | None | None |
+| 4 | double_answer | 1 | None | None |
+| 5 | explanation_tautology | 1 | None | None |
 
