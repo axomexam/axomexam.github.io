@@ -1,0 +1,52 @@
+{
+ "batch": 1171,
+ "file": "data/exam-mock-sets/extra/rrb-ntpc/general-awareness/question-002.json",
+ "date": "2026-12-27",
+ "questions": 120,
+ "explanation_rewrites": 1,
+ "subject": "RRB NTPC general awareness: polity, history, geography, science, economics, computers, art and sport.",
+ "key_check": "Every key was checked against the article the row itself names, and the sentence that carries the fact is stored as its quote; three numerical rows (59, 99, 103) have no article and were recomputed instead. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 24: the stem said \"the Sattriya monasteries\", which printed the answer; it now says \"the Vaishnava monasteries (sattras)\"",
+  "row 29: the stem said \"Nilgiri tahr\", which printed the answer; it now gives the range (Tamil Nadu, Karnataka, Kerala) and \"the tahr\"",
+  "row 109: the FAO explanation began away from the question; it now opens with the headquarters and rejects Washington, Geneva and New York, and one Assamese year was rewritten in ASCII digits"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 19,
+   "note": "concave mirror f = 15 cm, m = 3 gives u = 20 cm, v = 60 cm, so the object-image gap is 40 cm"
+  },
+  {
+   "row": 84,
+   "note": "Vijayanagara was established in 1336 by Harihara I and Bukka Raya I of the Sangama dynasty"
+  },
+  {
+   "row": 59,
+   "note": "6 ohm parallel 3 ohm is 2 ohm; with 4 ohm in series the loop is 6 ohm and 12 V drives 2 A"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 120 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 120->120 questions, 480->480 options",
+  "verified_coverage": "PASS 120/120",
+  "digits": "PASS",
+  "scan_quality": "PASS 120 rows, 0 reused cells"
+ },
+ "summary": {
+  "scanned": 120,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "explanation_rewrites": 1,
+  "already_correct": 120,
+  "removed": 0
+ },
+ "notes": "This bank was already format clean; the work was evidence. 117 of the 120 rows name their own Wikipedia article, so the quote comes from that page, and the three physics/maths rows are proved by recomputation.",
+ "final_state": "120 rows, each with a stored quote or recomputation, and three stems that no longer print their own answer.",
+ "repairs": {
+  "sources": "audit/quote1171.py (article fetch + sentence cut), audit/verified-rrb-ntpc-general-awareness-question-002.json"
+ }
+}

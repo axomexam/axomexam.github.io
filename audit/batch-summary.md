@@ -320,7 +320,8 @@ duplicate option, language and layout defects.
 | 1168 | sentence-correction | 112 | 0 | 0 | 112 | 93 |
 | 1169 | subject-verb-agreement | 163 | 0 | 0 | 163 | 118 |
 | 1170 | tenses | 157 | 0 | 0 | 157 | 159 |
-| **total** | **312 batches** | **39789** | **304** | **478** | **39479** | **39240** |
+| 1171 | general-awareness | 120 | 0 | 0 | 1 | 0 |
+| **total** | **313 batches** | **39909** | **304** | **478** | **39480** | **39240** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3194,4 +3195,9 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | blank_lost_in_as | 5 | None | None |
 | 3 | untranslated_options | 1 | None | None |
 | 4 | short_or_tautology_reason | 1 | None | None |
+
+## Batch 1171 — general-awareness (120 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
 
