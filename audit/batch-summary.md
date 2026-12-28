@@ -295,7 +295,8 @@ duplicate option, language and layout defects.
 | 1143 | number-alphabet-series | 85 | 0 | 0 | 85 | 3 |
 | 1144 | odd-one-out | 60 | 0 | 0 | 60 | 14 |
 | 1145 | ranking-order | 60 | 0 | 0 | 60 | 1 |
-| **total** | **287 batches** | **36569** | **290** | **478** | **36259** | **38684** |
+| 1146 | syllogism | 60 | 0 | 0 | 60 | 1 |
+| **total** | **288 batches** | **36629** | **290** | **478** | **36319** | **38685** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2949,6 +2950,12 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | explanation_tautology | 1 | None | None |
 
 ## Batch 1145 — ranking-order (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 1 | None | None |
+
+## Batch 1146 — syllogism (60 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|

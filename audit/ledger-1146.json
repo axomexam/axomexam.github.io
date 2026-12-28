@@ -1,0 +1,66 @@
+{
+ "batch": 1146,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/syllogism/question-001.json",
+ "date": "2026-12-27",
+ "questions": 60,
+ "explanation_rewrites": 60,
+ "wrong_keys": [],
+ "subject": "Syllogism: does the conclusion hold in every model of the premises?",
+ "key_check": "audit/syllo1146.py turns every term into a set and every premise into a condition on the regions of the Venn diagram (all X are Y empties X outside Y and keeps X non-empty; no X is Y empties X inside Y; some X are Y keeps X inside Y non-empty; some X are not Y keeps X outside Y non-empty), then tries every assignment of the regions. A conclusion is valid only when it holds in every assignment that satisfies the premises. **All 60 rows parsed and all 60 keys matched, so no key was wrong.**",
+ "structural_fixes": [],
+ "facts_needing_care": [
+  {
+   "row": 6,
+   "note": "All roses are flowers gives Some flowers are roses only because the subject is taken to exist, which is the reading this bank uses"
+  },
+  {
+   "row": 15,
+   "note": "All birds have wings and no winged creature is a mammal: the two phrasings mean the same thing"
+  },
+  {
+   "row": 27,
+   "note": "the birds that are colourful are not fish, so some colourful things are not fish"
+  },
+  {
+   "row": 47,
+   "note": "no bird is a fish and fish live in water does NOT stop a bird from living in water"
+  },
+  {
+   "row": 22,
+   "note": "no dog is a cat and cats are animals says nothing about whether dogs are animals"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 60/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A15 B15 C15 D15",
+  "no_removal": "PASS 60->60, 240->240",
+  "verified_coverage": "PASS 60/60",
+  "digits": "PASS",
+  "scan_quality": "PASS 60 rows",
+  "solver": "PASS 60/60, 0 mismatches"
+ },
+ "summary": {
+  "scanned": 60,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 60,
+  "already_correct": 60,
+  "removed": 0,
+  "positions": "PASS - A15 B15 C15 D15",
+  "removal": "60->60 questions, 240->240 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": "60 rows",
+   "detail": "every explanation only named the verdict; each now quotes the premises in words, says whether the conclusion is forced in every case or gives a case that breaks it, and answers each wrong option"
+  }
+ ],
+ "notes": "The whole bank is one question: is the conclusion true in every model? Two readings matter and the bank is consistent about both: \"all X are Y\" carries existence of X (row 6), and \"no X is Y\" carries none (row 22). Invalid rows are only honest with a counter-case, so every invalid row now names one.",
+ "final_state": "60 rows, each with the premises in words, the verdict, and either the forcing argument or the breaking case.",
+ "repairs": {
+  "sources": "audit/syllo1146.py (region search), audit/write1146.py (text), audit/close_1146.py (sheet)"
+ }
+}
