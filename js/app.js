@@ -2381,11 +2381,11 @@ Subject: `+v+`
                 </span>
               </a>`).join("")}
           </div>`:`<div class="info-panel"><p>${r("pyear.noYears")}</p></div>`}
-      </section>`,R(),Q(e,{id:t.id,name:x(t.name)+" previous year papers",count:a.length,h2:x(t.name)+" Previous Year Papers by Year",items:a.map(o=>({name:String(o),count:0}))})}function as(e,t,a,s,n){const o=n?`/previous-year/${n.id}/${t.id}`:`/previous-year/${t.id}`,i=n?`<a href="/previous-year/${n.id}">${c(x(n.name))}</a><span class="bc-sep">/</span>`:"",d=l=>`
+      </section>`,R(),Q(e,{id:t.id,name:x(t.name)+" previous year papers",count:a.length,h2:x(t.name)+" Previous Year Papers by Year",items:a.map(o=>({name:String(o),count:0}))})}function as(e,t,a,s,n){const o=n?`/previous-year/${n.id}/${t.id}`:`/previous-year/${t.id}`,i=n?`<a href="/previous-year/${n.id}">${c(x(n.name))}</a><span class="bc-sep">/</span>`:"",d=m=>`
       <div class="dl-item">
-        <span class="dl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span>
-        <span class="dl-meta"><b>${c(l.name.replace(/\.pdf$/i,"").replace(/[-_]+/g," "))}</b><span>${c(x(t.name))} • ${c(a)}</span></span>
-        <a class="dl-btn dl-save" href="${l.url}" download target="_blank" rel="noopener" style="text-transform:none;">Download</a>
+        <span class="dl-ico dl-ico--pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8.5 13h7"/><path d="M8.5 17h4.5"/></svg></span>
+        <span class="dl-meta"><b>${c(m.name.replace(/\.pdf$/i,"").replace(/[-_]+/g," "))}</b><span>${c(x(t.name))} • ${c(a)}</span></span>
+        <a class="dl-btn dl-save" href="${m.url}" download target="_blank" rel="noopener" style="text-transform:none;">Download</a>
       </div>`;e.innerHTML=`
       <div class="page-head">
         <nav class="breadcrumb">
@@ -2400,7 +2400,7 @@ Subject: `+v+`
       </div>
       <section class="section" style="padding-bottom:44px;">
         ${s.length?`<div class="dl-list">${s.map(d).join("")}</div>`:`<div class="info-panel"><p>${r("pyear.none")}</p></div>`}
-      </section>`,Q(e,{id:t.id,name:x(t.name)+" "+a+" question paper",count:s.length,h2:x(t.name)+" "+a+" Question Paper",items:s.map(l=>({name:l.name.replace(/\.pdf$/i,"").replace(/[-_]+/g," "),count:0})),faqs:[{q:"Is the "+x(t.name)+" "+a+" paper a solved or unsolved paper?",a:"The PDF contains the question paper for practice. Attempt it first, then cross-check your answers with the relevant answer key or study notes on axomexam.in."},{q:"Can I download the "+x(t.name)+" "+a+" paper?",a:"Yes. Use the download button beside the paper to save the PDF for offline practice."}]})}function lo(e){const t=u.lang==="as";e.innerHTML=`
+      </section>`;const l=u.lang==="as",p=x(t.name);Q(e,{id:t.id,name:`${p} ${a} ${l?"প্ৰশ্নকাকত":"question paper"}`,count:s.length,h2:`${p} ${a} ${l?"প্ৰশ্নকাকত":"Question Paper"}`,items:s.map(m=>({name:m.name.replace(/\.pdf$/i,"").replace(/[-_]+/g," "),count:0})),faqs:l?[{q:`${p} ${a} ৰ প্ৰশ্নকাকতখন সমাধান কৰা নে নকৰা?`,a:"PDF ত অনুশীলনৰ বাবে প্ৰশ্নকাকত দিয়া আছে। প্ৰথমে নিজে লিখি উলিয়াওক, তাৰ পিছত axomexam.in ৰ সংশ্লিষ্ট উত্তৰ-কুঞ্জি বা টোকাৰ সৈতে মিলাই চাওক।"},{q:`${p} ${a} ৰ প্ৰশ্নকাকত ডাউনলোড কৰিব পাৰি নেকি?`,a:"হয়। প্ৰশ্নকাকতৰ কাষৰ ডাউনলোড বুটামেৰে PDF টো সংৰক্ষণ কৰি অফলাইনত অনুশীলন কৰিব পাৰে।"}]:[{q:`Is the ${p} ${a} paper a solved or unsolved paper?`,a:"The PDF contains the question paper for practice. Attempt it first, then cross-check your answers with the relevant answer key or study notes on axomexam.in."},{q:`Can I download the ${p} ${a} paper?`,a:"Yes. Use the download button beside the paper to save the PDF for offline practice."}]})}function lo(e){const t=u.lang==="as";e.innerHTML=`
       <div class="success-modal-overlay" id="successPopup" style="position:fixed;inset:0;background:rgba(15,23,42,0.65);backdrop-filter:blur(5px);display:none;place-items:center;z-index:99999;opacity:0;transition:opacity 0.2s ease;">
         <div class="success-modal-card" style="background:var(--bg,#ffffff);color:var(--ink,#0f172a);border-radius:24px;padding:30px 24px;width:82%;max-width:300px;text-align:center;box-shadow:0 25px 50px -12px rgba(0,0,0,0.35);border:1px solid var(--line,#e2e8f0);">
           <div class="tick-circle" style="width:68px;height:68px;background:#10b981;border-radius:50%;display:grid;place-items:center;margin:0 auto 16px;box-shadow:0 8px 24px -4px rgba(16,185,129,0.5);">

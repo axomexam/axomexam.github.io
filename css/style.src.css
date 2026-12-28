@@ -231,6 +231,10 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
 .dl-item:hover { border-color: var(--primary); box-shadow: var(--card-shadow); }
 .dl-ico { width: 40px; height: 40px; flex-shrink: 0; border-radius: 11px; background: #fee2e2; color: #dc2626; display: grid; place-items: center; }
 .dl-ico svg { width: 20px; height: 20px; }
+/* Previous-year paper rows: this tile marks the file, it is not a second
+   download button, so it shows a document glyph instead of the arrow. */
+.dl-ico--pdf { background: linear-gradient(160deg, #f87171, #dc2626); color: #fff; box-shadow: 0 5px 12px -6px rgba(185, 28, 28, .75); }
+.dl-ico--pdf svg { width: 21px; height: 21px; }
 .dl-meta { flex: 1; min-width: 0; }
 .dl-meta b { display: block; font-size: .95rem; }
 .dl-meta span { font-size: .8rem; color: var(--ink-faint); }
@@ -1870,6 +1874,7 @@ body[data-lang="as"] .qa-a .a-label { text-transform: none; letter-spacing: 0; f
 [data-theme="dark"] .review-item .rv-badge.good { background: color-mix(in srgb, #059669 20%, var(--bg-soft)); color: #6ee7b7; }
 [data-theme="dark"] .review-item .rv-badge.bad { background: color-mix(in srgb, #dc2626 18%, var(--bg-soft)); color: #fca5a5; }
 [data-theme="dark"] .dl-ico { background: color-mix(in srgb, #dc2626 16%, var(--bg-soft)); }
+[data-theme="dark"] .dl-ico--pdf { background: linear-gradient(160deg, #ef4444, #b91c1c); color: #fff; }
 
 /* Form controls that only set a border inline fall back to the UA's white
    fill and black text, which glares against the dark page. */

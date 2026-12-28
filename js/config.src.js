@@ -74,7 +74,11 @@ const CONFIG = {
           "2022": ["assam-police-ab-ub-2022.pdf"],
           "2025": ["assam-police-ab-ub-2025.pdf"],
         },
-        "si": { "2025": ["assam-police-si-2025.pdf"] },
+        "si": {
+          "2019": ["assam-police-si-2019.pdf"],
+          "2020": ["assam-police-si-2020.pdf"],
+          "2025": ["assam-police-si-2025.pdf"],
+        },
       },
       adre: {
         "grade-3": { "2024": ["adre-grade-3-2024.pdf"] },
