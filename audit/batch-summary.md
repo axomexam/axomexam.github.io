@@ -319,7 +319,8 @@ duplicate option, language and layout defects.
 | 1167 | question-tags-modals | 157 | 0 | 0 | 157 | 10 |
 | 1168 | sentence-correction | 112 | 0 | 0 | 112 | 93 |
 | 1169 | subject-verb-agreement | 163 | 0 | 0 | 163 | 118 |
-| **total** | **311 batches** | **39632** | **304** | **478** | **39322** | **39081** |
+| 1170 | tenses | 157 | 0 | 0 | 157 | 159 |
+| **total** | **312 batches** | **39789** | **304** | **478** | **39479** | **39240** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3182,6 +3183,15 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 | 1 | double_answer | 114 | None | None |
 | 2 | duplicate_question | 2 | None | None |
+| 3 | untranslated_options | 1 | None | None |
+| 4 | short_or_tautology_reason | 1 | None | None |
+
+## Batch 1170 — tenses (157 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | tense_not_named | 152 | None | None |
+| 2 | blank_lost_in_as | 5 | None | None |
 | 3 | untranslated_options | 1 | None | None |
 | 4 | short_or_tautology_reason | 1 | None | None |
 
