@@ -325,6 +325,7 @@ duplicate option, language and layout defects.
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 | 1172 | mathematics | 90 | 0 | 0 | 1 | 0 |
 | **total** | **314 batches** | **39999** | **304** | **478** | **39481** | **39240** |
 =======
@@ -343,6 +344,10 @@ duplicate option, language and layout defects.
 | 1177 | fuels-combustion | 30 | 0 | 0 | 15 | 0 |
 | **total** | **314 batches** | **39939** | **304** | **478** | **39495** | **39240** |
 >>>>>>> audit-1177
+=======
+| 1178 | organic-chemistry | 30 | 0 | 0 | 24 | 0 |
+| **total** | **314 batches** | **39939** | **304** | **478** | **39504** | **39240** |
+>>>>>>> audit-1178
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3226,6 +3231,7 @@ Source check: 45 of 253 confirmed on an article.
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 ## Batch 1172 — mathematics (90 q)
 =======
 ## Batch 1173 — atomic-structure (30 q)
@@ -3239,6 +3245,9 @@ Source check: 45 of 253 confirmed on an article.
 =======
 ## Batch 1177 — fuels-combustion (30 q)
 >>>>>>> audit-1177
+=======
+## Batch 1178 — organic-chemistry (30 q)
+>>>>>>> audit-1178
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
