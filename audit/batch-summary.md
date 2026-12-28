@@ -321,48 +321,18 @@ duplicate option, language and layout defects.
 | 1169 | subject-verb-agreement | 163 | 0 | 0 | 163 | 118 |
 | 1170 | tenses | 157 | 0 | 0 | 157 | 159 |
 | 1171 | general-awareness | 120 | 0 | 0 | 1 | 0 |
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
 | 1172 | mathematics | 90 | 0 | 0 | 1 | 0 |
-| **total** | **314 batches** | **39999** | **304** | **478** | **39481** | **39240** |
-=======
 | 1173 | atomic-structure | 30 | 0 | 0 | 22 | 0 |
-| **total** | **314 batches** | **39939** | **304** | **478** | **39502** | **39240** |
->>>>>>> audit-1173
-=======
+| 1174 | chemical-bonding | 30 | 0 | 0 | 14 | 0 |
 | 1175 | chemical-reactions | 30 | 0 | 0 | 18 | 0 |
-| **total** | **314 batches** | **39939** | **304** | **478** | **39498** | **39240** |
->>>>>>> audit-1175
-=======
 | 1176 | everyday-chemistry | 30 | 0 | 0 | 18 | 0 |
-| **total** | **314 batches** | **39939** | **304** | **478** | **39498** | **39240** |
->>>>>>> audit-1176
-=======
 | 1177 | fuels-combustion | 30 | 0 | 0 | 15 | 0 |
-| **total** | **314 batches** | **39939** | **304** | **478** | **39495** | **39240** |
->>>>>>> audit-1177
-=======
 | 1178 | organic-chemistry | 30 | 0 | 0 | 24 | 0 |
-| **total** | **314 batches** | **39939** | **304** | **478** | **39504** | **39240** |
->>>>>>> audit-1178
-=======
 | 1179 | periodic-table | 30 | 0 | 0 | 28 | 0 |
-| **total** | **314 batches** | **39939** | **304** | **478** | **39508** | **39240** |
->>>>>>> audit-1179
-=======
 | 1180 | polymers-materials | 30 | 0 | 0 | 8 | 0 |
-| **total** | **314 batches** | **39939** | **304** | **478** | **39488** | **39240** |
->>>>>>> audit-1180
-=======
 | 1181 | water-solutions | 30 | 0 | 0 | 19 | 0 |
-| **total** | **314 batches** | **39939** | **304** | **478** | **39499** | **39240** |
->>>>>>> audit-1181
+| 1182 | reasoning | 90 | 0 | 0 | 2 | 0 |
+| **total** | **324 batches** | **40359** | **304** | **478** | **39649** | **39240** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3242,39 +3212,57 @@ Source check: 45 of 253 confirmed on an article.
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
 ## Batch 1172 — mathematics (90 q)
-=======
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
 ## Batch 1173 — atomic-structure (30 q)
->>>>>>> audit-1173
-=======
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1174 — chemical-bonding (30 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
 ## Batch 1175 — chemical-reactions (30 q)
->>>>>>> audit-1175
-=======
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
 ## Batch 1176 — everyday-chemistry (30 q)
->>>>>>> audit-1176
-=======
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
 ## Batch 1177 — fuels-combustion (30 q)
->>>>>>> audit-1177
-=======
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
 ## Batch 1178 — organic-chemistry (30 q)
->>>>>>> audit-1178
-=======
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
 ## Batch 1179 — periodic-table (30 q)
->>>>>>> audit-1179
-=======
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
 ## Batch 1180 — polymers-materials (30 q)
->>>>>>> audit-1180
-=======
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
 ## Batch 1181 — water-solutions (30 q)
->>>>>>> audit-1181
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1182 — reasoning (90 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
