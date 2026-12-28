@@ -1,0 +1,50 @@
+{
+ "batch": 1174,
+ "file": "data/exams/dhs-dme-technical/technical-science/chemistry/chemical-bonding/question-001.json",
+ "date": "2026-12-27",
+ "questions": 30,
+ "explanation_rewrites": 14,
+ "subject": "chemical bonding: covalent, ionic and coordinate bonds, bond angle, octet, lattices.",
+ "key_check": "Every key follows from electron bookkeeping: carbon shares four pairs, complete transfer gives ionic, both electrons from one atom gives coordinate, oxygen needs two pairs for a double bond, water closes to 104.5 degrees from 109.5 by lone pair repulsion, Mg loses two electrons for MgO. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "14 rows failed explanation quality: 9 English off-topic or credited a wrong option (001, 002, 004, 007, 009, 021, 022, 023, 026), 4 short or tautological lines (000, 017, 026, 028 in Assamese too), and row 020 needed the lattice reason; each now gives the rule, the tempting wrong idea and a Check line"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 14,
+   "note": "109.5 degrees tetrahedral closes to 104.5 in water from two lone pairs"
+  },
+  {
+   "row": 17,
+   "note": "oxygen molecule shares two pairs, a double bond"
+  },
+  {
+   "row": 28,
+   "note": "Mg loses two electrons, oxygen gains two, giving Mg2+ and O2-"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 30 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 30->30 and 120->120",
+  "verified_coverage": "PASS 30/30",
+  "digits": "PASS",
+  "scan_quality": "PASS 30 rows"
+ },
+ "summary": {
+  "scanned": 30,
+  "factual_wrong": 0,
+  "structural_fixes": 14,
+  "explanation_rewrites": 14,
+  "already_correct": 30,
+  "removed": 0
+ },
+ "notes": "Written through audit/render.py, so no FORMAT code appeared.",
+ "final_state": "30 rows with a three-part explanation in both languages; keys untouched.",
+ "repairs": {
+  "sources": "audit/verified-...-chemical-bonding-question-001.json"
+ }
+}
