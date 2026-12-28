@@ -281,3 +281,12 @@ non-zero when a hard test fires. Do not start a batch without running it.
   that encloses them, loose dots cluster in 2D at 16 px. `audit/gate.sh <file> <base> <batch>`.
 - Writing the explanation and the proof must stay in lockstep: produce text by template that contains
   the exact words the matcher tests, then verify with the checker, then rebuild the scan.
+
+## RRB NTPC authored sets
+
+- Sets 16-18 (three uploaded papers) live in `tools/rrb-ntpc-extra2/p{2,3}_*.py`;
+  generator concatenates modules, banks are 30/30/40 per paper, ids `rrb-ntpc-x2-<sec>-NNN`.
+- `audit/audit_file.py`: explanations must exceed 100 chars (TAUT_MAX) in EN and AS when
+  they contain the answer; identical bilingual options pass only without Latin letters.
+- Never `git checkout --` a whole diff list to drop builder churn — it reverted an
+  uncommitted generator patch and the banks. Filter by explicit paths.
