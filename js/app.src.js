@@ -1596,6 +1596,11 @@
     } catch (e) { /* ignore */ }
   }
 
+  function canonicalPath(doc) {
+    const link = doc.head.querySelector('link[rel="canonical"]');
+    return link ? new URL(link.href).pathname : "";
+  }
+
   /* Keep <title>, meta description and canonical unique per route for SEO */
   function updateSEO() {
     try {
@@ -1605,6 +1610,8 @@
          untouched. */
       if (segs[0] === "short-notes") return;
       if (segs[0] === "download-app") return;
+      // On a direct visit keep the paper page's specific title and description.
+      if (segs[0] === "previous-year" && canonicalPath(document) === normalizeExtraPath(location.pathname)) return;
       let title = "axomexam | Assam Exam Preparation – Mock Tests, Previous Papers & PDF Notes";
       let desc = "Free bilingual (Assamese & English) Q&A, mock tests and PDF notes for Assam exam, ADRE, APSC and Assam Police preparation.";
 
@@ -1851,6 +1858,18 @@
 
     let doc;
     try { doc = new DOMParser().parseFromString(html, "text/html"); } catch (e) { return; }
+
+    // On in-app navigation use the same metadata as a direct visit. The guide
+    // and the head come from one request, guarded by extraStaticRequest above.
+    const paperPath = /^\/(as\/)?previous-year\//;
+    const currentShareUrl = document.head.querySelector('meta[property="og:url"]')?.content;
+    const leavingPaper = currentShareUrl && paperPath.test(new URL(currentShareUrl, location.origin).pathname);
+    if ((paperPath.test(want) || leavingPaper) && canonicalPath(doc) === want) {
+      document.title = doc.title;
+      const fields = 'meta[name="description"],meta[name="keywords"],meta[property^="og:"],meta[name^="twitter:"],link[rel="canonical"],link[hreflang],script[type="application/ld+json"]';
+      document.head.querySelectorAll(fields).forEach(node => node.remove());
+      doc.head.querySelectorAll(fields).forEach(node => document.head.appendChild(document.importNode(node, true)));
+    }
 
     const section = doc.querySelector("section.axo-extra-content");
     const creditSection = doc.querySelector("[data-axo-editorial-credit]");
@@ -2865,7 +2884,7 @@
                 <div class="qa-options" style="display:flex; flex-direction:column; gap:8px; margin:0 0 12px 0; padding:0; text-align:left;">
                   ${options.map((opt, optIdx) => `
                     <div style="font-size:0.88rem; color:var(--ink-soft,#334155); background:var(--bg-subtle,#f8fafc); padding:8px 12px; border-radius:8px; border:1px solid var(--border,#e2e8f0); display:flex; align-items:flex-start; gap:6px; text-align:left;">
-                      <b style="color:var(--primary,#2563eb); flex-shrink:0;">(${String.fromCharCode(65 + optIdx)})</b> 
+                      <b style="color:var(--primary,#2563eb); flex-shrink:0;">(${String.fromCharCode(65 + optIdx)})</b>
                       <span style="flex:1; line-height:1.4;">${formatMath(opt)}</span>
                     </div>
                   `).join("")}
@@ -6628,7 +6647,15 @@
     return `<span class="sub-ico${size} has-logo">${code}<img src="${src}" alt="" loading="lazy" decoding="async" onerror="var b=this.parentNode;this.remove();b.classList.remove('has-logo');"></span>`;
   }
 
+  function paperBase() {
+    return state.lang === "as" ? "/as/previous-year" : "/previous-year";
+  }
+
   async function renderPreviousYear(main, segs) {
+    // The header survives client-side navigation. Keep its language link on
+    // the same section, year and paper when a visitor changes languages.
+    const alternate = document.querySelector(".desktop-lang-toggle a[hreflang]");
+    if (alternate) alternate.href = normalizeExtraPath(counterpartUrl());
     main.innerHTML = `<div class="loader"><div class="spinner"></div><p>${t("load.loading")}</p></div>`;
     if (segs.length === 1) return renderPreviousYearExams(main);
     const exam = ((typeof CONFIG !== "undefined" && CONFIG.PYEAR_EXAMS) || []).find((e) => e.id === segs[1]);
@@ -6663,33 +6690,34 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/previous-year">${t("page.previous-year.title")}</a><span class="bc-sep">/</span>
+          <a href="${state.lang === "as" ? "/as/" : "/"}">${tc("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${paperBase()}">${tc("page.previous-year.title")}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(localized(exam.name))}</span>
         </nav>
-        <h1>${escapeHtml(localized(exam.name))} ${t("pyear.titleSuffix")}</h1>
-        <p class="page-desc">${t("pyear.chooseSection.sub")}</p>
+        <h1>${escapeHtml(localized(exam.name))} ${tc("pyear.titleSuffix")}</h1>
+        <p class="page-desc">${tc("pyear.chooseSection.sub")}</p>
       </div>
       <section class="section" style="padding-bottom:40px;">
-        <div class="section-head"><div><h2>${t("pyear.chooseSection")}</h2></div></div>
+        <div class="section-head"><div><h2>${tc("pyear.chooseSection")}</h2></div></div>
         <div class="sub-grid">
           ${children.map((c, i) => `
-            <a class="sub-card reveal" href="/previous-year/${exam.id}/${c.id}" style="--cat:${c.color || exam.color}" data-delay="${i * 40}">
+            <a class="sub-card reveal" href="${paperBase()}/${exam.id}/${c.id}" style="--cat:${c.color || exam.color}" data-delay="${i * 40}">
               ${subIcoHTML(c.icon || c.id.slice(0, 2).toUpperCase(), c.logo)}
               <span style="display:flex; flex-direction:column; gap:2px; text-align:left;">
-                <span style="font-weight:600; font-size:0.94rem; color:var(--ink,#0f172a);">${escapeHtml(localized(c.name))}</span>
-                <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${t("pyear.years")}</span>
+                <span style="font-weight:600; font-size:0.94rem; color:var(--ink,#0f172a);">${escapeHtml(localized(c.collection || c.name))}</span>
+                <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${c.sets ? escapeHtml(Object.keys(c.sets).join(" · ")) : tc("pyear.years")}</span>
               </span>
             </a>`).join("")}
         </div>
       </section>`;
     observeReveals();
+    if (exam.paperGuide) return;
     autoSeo(main, {
       id: exam.id,
       name: localized(exam.name) + " Previous Year Papers",
       count: children.length,
       h2: localized(exam.name) + " Previous Year Question Papers",
-      items: children.map((c) => ({ name: localized(c.name), count: 0 }))
+      items: children.map((c) => ({ name: localized(c.collection || c.name), count: 0 }))
     });
   }
 
@@ -6697,20 +6725,20 @@
     const exams = (typeof CONFIG !== "undefined" && CONFIG.PYEAR_EXAMS) || [];
     main.innerHTML = `
       <div class="page-head">
-        <nav class="breadcrumb"><a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span><span>${t("page.previous-year.title")}</span></nav>
-        <h1>${t("page.previous-year.title")}</h1>
-        <p class="page-desc">${t("page.previous-year.sub")}</p>
+        <nav class="breadcrumb"><a href="${state.lang === "as" ? "/as/" : "/"}">${tc("breadcrumb.home")}</a><span class="bc-sep">/</span><span>${tc("page.previous-year.title")}</span></nav>
+        <h1>${tc("page.previous-year.title")}</h1>
+        <p class="page-desc">${tc("page.previous-year.sub")}</p>
       </div>
       <section class="section" style="padding-bottom:40px;">
         ${exams.length ? `
-          <div class="section-head"><div><h2>${t("pyear.choose")}</h2><p class="sec-sub">${t("pyear.choose.sub")}</p></div></div>
+          <div class="section-head"><div><h2>${tc("pyear.choose")}</h2><p class="sec-sub">${tc("pyear.choose.sub")}</p></div></div>
           <div class="sub-grid">
             ${exams.map((ex, i) => `
-              <a class="sub-card reveal" href="/previous-year/${ex.id}" style="--cat:${ex.color}" data-delay="${i * 40}">
+              <a class="sub-card reveal" href="${paperBase()}/${ex.id}" style="--cat:${ex.color}" data-delay="${i * 40}">
                 ${subIcoHTML(ex.icon || ex.id.slice(0, 2).toUpperCase(), ex.logo)}
                 <span style="display:flex; flex-direction:column; gap:2px; text-align:left;">
                   <span style="font-weight:600; font-size:0.94rem; color:var(--ink,#0f172a);">${escapeHtml(localized(ex.name))}</span>
-                  <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${t("pyear.years")}</span>
+                  <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${tc("pyear.years")}</span>
                 </span>
               </a>`).join("")}
           </div>` : `<div class="info-panel"><p>${t("downloads.none")}</p></div>`}
@@ -6720,7 +6748,7 @@
       name: "Previous Year Question Papers",
       noDefaults: true,
       h2: "Previous Year Question Papers for Assam and Central Exams",
-      info: "Solving previous year papers is the fastest way to understand the real difficulty of an examination. On this page you can download original question papers year by year for Assam Police, DHS and DME, Guwahati High Court, Railway and SSC recruitment. Use them to identify repeated topics, judge the weight of each section and plan your revision with evidence rather than guesswork.",
+      info: "Solving previous year papers is the fastest way to understand the real difficulty of an examination. Choose an exam to find question booklets by post and year for Assam Police, DHS and DME, ADRE, Guwahati High Court, Railway and SSC recruitment. Use them to identify repeated topics, judge the weight of each section and plan your revision with evidence rather than guesswork.",
       items: exams.map((ex) => ({ name: localized(ex.name), count: 0 })),
       tips: [
         "Attempt the paper once under a timer without looking at any notes.",
@@ -6729,7 +6757,7 @@
         "Reattempt the same paper after two weeks to confirm real improvement."
       ],
       faqs: [
-        { q: "Are these the original previous year question papers?", a: "Yes. Each PDF is a compiled question paper for the mentioned exam and year, provided for practice and revision." },
+        { q: "Are these the original previous year question papers?", a: "Check the label for the exam, post and year. The DHS and DME Grade III files are question booklets. The DHS Grade IV files are practice papers." },
         { q: "Can I download the papers for offline practice?", a: "Yes. Every paper can be downloaded as a PDF and used on a mobile or printed copy for offline practice." },
         { q: "Do previous year papers repeat in the actual exam?", a: "Exact questions rarely repeat, but the topics, difficulty level and question style repeat often. That is why solving them is so useful." }
       ]
@@ -6738,33 +6766,34 @@
 
   function renderPreviousYearYears(main, exam, years, parent) {
     const parentCrumb = parent
-      ? `<a href="/previous-year/${parent.id}">${escapeHtml(localized(parent.name))}</a><span class="bc-sep">/</span>`
+      ? `<a href="${paperBase()}/${parent.id}">${escapeHtml(localized(parent.name))}</a><span class="bc-sep">/</span>`
       : "";
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/previous-year">${t("page.previous-year.title")}</a><span class="bc-sep">/</span>
+          <a href="${state.lang === "as" ? "/as/" : "/"}">${tc("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${paperBase()}">${tc("page.previous-year.title")}</a><span class="bc-sep">/</span>
           ${parentCrumb}
           <span>${escapeHtml(localized(exam.name))}</span>
         </nav>
-        <h1>${escapeHtml(localized(exam.name))} ${t("pyear.titleSuffix")}</h1>
-        <p class="page-desc">${t("pyear.chooseYear")}</p>
+        <h1>${escapeHtml(localized(exam.collection) || (localized(exam.name) + " " + tc("pyear.titleSuffix")))}</h1>
+        <p class="page-desc">${tc("pyear.chooseYear")}</p>
       </div>
       <section class="section" style="padding-bottom:40px;">
         ${years.length ? `
           <div class="sub-grid">
             ${years.map((yr, i) => `
-              <a class="sub-card reveal" href="/previous-year/${parent ? parent.id + "/" : ""}${exam.id}/${yr}" style="--cat:${exam.color}" data-delay="${i * 50}">
+              <a class="sub-card reveal" href="${paperBase()}/${parent ? parent.id + "/" : ""}${exam.id}/${yr}" style="--cat:${exam.color}" data-delay="${i * 50}">
                 ${subIcoHTML(yr, exam.logo)}
                 <span style="display:flex; flex-direction:column; gap:2px; text-align:left;">
                   <span style="font-weight:600; font-size:0.94rem; color:var(--ink,#0f172a);">${escapeHtml(yr)}</span>
-                  <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${t("pyear.papers")}</span>
+                  <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${escapeHtml(exam.sets ? localized(exam.collection || exam.name) : tc("pyear.papers"))}</span>
                 </span>
               </a>`).join("")}
-          </div>` : `<div class="info-panel"><p>${t("pyear.noYears")}</p></div>`}
+          </div>` : `<div class="info-panel"><p>${tc("pyear.noYears")}</p></div>`}
       </section>`;
     observeReveals();
+    if (parent?.paperGuide) return;
     const isAs = state.lang === "as";
     autoSeo(main, {
       id: exam.id,
@@ -6780,32 +6809,41 @@
   }
 
   function renderPreviousYearPapers(main, exam, year, files, parent) {
-    const examHref = parent ? `/previous-year/${parent.id}/${exam.id}` : `/previous-year/${exam.id}`;
+    const set = exam.sets?.[year];
+    const label = set ? localized(exam.name) + " " + year : "";
+    const type = exam.practice
+      ? { en: "Practice Paper · Set ", as: "অনুশীলনী প্ৰশ্নকাকত · ছেট " }
+      : { en: "Question Paper · Set ", as: "প্ৰশ্নকাকত · ছেট " };
+    const subtitle = set
+      ? localized(type) + set
+      : localized(exam.name) + " • " + year;
+    const examHref = parent ? `${paperBase()}/${parent.id}/${exam.id}` : `${paperBase()}/${exam.id}`;
     const parentCrumb = parent
-      ? `<a href="/previous-year/${parent.id}">${escapeHtml(localized(parent.name))}</a><span class="bc-sep">/</span>`
+      ? `<a href="${paperBase()}/${parent.id}">${escapeHtml(localized(parent.name))}</a><span class="bc-sep">/</span>`
       : "";
     const card = (f) => `
       <div class="dl-item">
         <span class="dl-ico dl-ico--pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8.5 13h7"/><path d="M8.5 17h4.5"/></svg></span>
-        <span class="dl-meta"><b>${escapeHtml(f.name.replace(/\.pdf$/i, "").replace(/[-_]+/g, " "))}</b><span>${escapeHtml(localized(exam.name))} • ${escapeHtml(year)}</span></span>
-        <a class="dl-btn dl-save" href="${f.url}" download target="_blank" rel="noopener" style="text-transform:none;">Download</a>
+        <span class="dl-meta"><b>${escapeHtml(label || f.name.replace(/\.pdf$/i, "").replace(/[-_]+/g, " "))}</b><span>${escapeHtml(subtitle)}</span></span>
+        <a class="dl-btn dl-save" href="${f.url}" download target="_blank" rel="noopener" style="text-transform:none;">${tc("dl.download")}</a>
       </div>`;
 
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/previous-year">${t("page.previous-year.title")}</a><span class="bc-sep">/</span>
+          <a href="${state.lang === "as" ? "/as/" : "/"}">${tc("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${paperBase()}">${tc("page.previous-year.title")}</a><span class="bc-sep">/</span>
           ${parentCrumb}
           <a href="${examHref}">${escapeHtml(localized(exam.name))}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(year)}</span>
         </nav>
         <h1>${escapeHtml(localized(exam.name))} — ${escapeHtml(year)}</h1>
-        <p class="page-desc">${t("page.downloads.sub")}</p>
+        <p class="page-desc">${label ? tc("btn.download") : t("page.downloads.sub")}</p>
       </div>
       <section class="section" style="padding-bottom:44px;">
-        ${files.length ? `<div class="dl-list">${files.map(card).join("")}</div>` : `<div class="info-panel"><p>${t("pyear.none")}</p></div>`}
+        ${files.length ? `<div class="dl-list">${files.map(card).join("")}</div>` : `<div class="info-panel"><p>${tc("pyear.none")}</p></div>`}
       </section>`;
+    if (exam.paperGuide || parent?.paperGuide) return;
     const isAs = state.lang === "as";
     const examName = localized(exam.name);
     autoSeo(main, {
@@ -9680,8 +9718,9 @@
          the content language, and re-rendering a heavy page in place freezes
          it. */
       if (a.closest(".desktop-lang-toggle") || a.classList.contains("lang-link") || a.hasAttribute("hreflang")) return;
-      const href = a.getAttribute("href");
-      if (!href) return;
+      const target = a.getAttribute("href");
+      if (!target) return;
+      const href = state.lang === "as" && /^\/previous-year(?:\/|$)/.test(target) ? "/as" + target : target;
       /* Pre-rendered pages (Short Notes) ask for a real navigation. */
       if (a.hasAttribute("data-axo-full-load")) return;
       if (/^\/as\/short-notes(\/|$)|^\/short-notes(\/|$)/.test(href)) return;

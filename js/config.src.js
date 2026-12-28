@@ -67,6 +67,17 @@ const CONFIG = {
         "rrb-alp": { "2024": ["rrb-alp-2024.pdf"], "2025": ["rrb-alp-2025.pdf"] },
       },
       "guwahati-hc": { "2026": ["ghc-jaa-2026.pdf"] },
+      "dhs-dme": {
+        "grade-3-non-technical": {
+          "2018": ["dhs-assam-grade-3-non-technical-2018-set-a.pdf"],
+          "2019": ["dhs-assam-grade-3-non-technical-2019-set-a.pdf"],
+          "2021": ["dhs-assam-grade-3-non-technical-2021-set-a.pdf"],
+        },
+        "grade-3-technical": { "2022": ["dhs-assam-grade-3-technical-2022-set-c.pdf"] },
+        "grade-4": {"2018": ["dhs-assam-grade-4-practice-paper-2018-set-a.pdf"], "2019": ["dhs-assam-grade-4-practice-paper-2019-set-a.pdf"], "2020": ["dhs-assam-grade-4-practice-paper-2020-set-a.pdf"]},
+        "dme-grade-3-technical": {"2024": ["dme-assam-grade-3-technical-2024-set-b.pdf"]},
+        "dme-grade-3-non-technical": {"2025": ["dme-assam-grade-3-non-technical-2025-set-b.pdf"]},
+      },
       "assam-police": {
         "ab-ub": {
           "2017": ["assam-police-ab-ub-2017.pdf"],
@@ -99,6 +110,21 @@ const CONFIG = {
       { id: "rrb-alp", name: { en: "RRB ALP", as: "RRB ALP" }, color: "#f59e0b", icon: "ALP", logo: "/images/exams/badges/railway.webp" },
     ] },
     { id: "guwahati-hc", name: { en: "Guwahati High Court", as: "গুৱাহাটী উচ্চ ন্যায়ালয়" }, color: "#8b5cf6", icon: "HC", logo: "/images/exams/badges/guwahati-hc.webp" },
+    { id: "dhs-dme", name: { en: "DHS & DME Assam", as: "অসম DHS আৰু DME" }, color: "#0d9488", icon: "DHS", logo: "/images/exams/badges/dhs-dme.webp",
+      paperGuide: true,
+      children: [
+        { id: "grade-3-non-technical", name: { en: "DHS Grade III (Non-Technical)", as: "DHS গ্ৰেড III (অকাৰিকৰী)" }, color: "#0d9488", icon: "NT", logo: "/images/exams/badges/dhs-dme.webp",
+          sets: { "2018": "A", "2019": "A", "2021": "A" } },
+        { id: "grade-3-technical", name: { en: "DHS Grade III (Technical)", as: "DHS গ্ৰেড III (কাৰিকৰী)" }, color: "#0284c7", icon: "T", logo: "/images/exams/badges/dhs-dme.webp",
+          sets: { "2022": "C" } },
+        { id: "grade-4", name: { en: "DHS Grade IV", as: "DHS গ্ৰেড IV" }, color: "#7c3aed", icon: "G4", logo: "/images/exams/badges/dhs-dme.webp",
+          practice: true, collection: { en: "DHS Grade IV Practice Papers", as: "DHS গ্ৰেড IV অনুশীলনী প্ৰশ্নকাকত" },
+          sets: { "2018": "A", "2019": "A", "2020": "A" } },
+        { id: "dme-grade-3-technical", name: { en: "DME Grade III (Technical)", as: "DME গ্ৰেড III (কাৰিকৰী)" }, color: "#0369a1", icon: "T", logo: "/images/exams/badges/dhs-dme.webp",
+          sets: { "2024": "B" } },
+        { id: "dme-grade-3-non-technical", name: { en: "DME Grade III (Non-Technical)", as: "DME গ্ৰেড III (অকাৰিকৰী)" }, color: "#0f766e", icon: "NT", logo: "/images/exams/badges/dhs-dme.webp",
+          sets: { "2025": "B" } },
+      ] },
     { id: "assam-police", name: { en: "Assam Police", as: "অসম আৰক্ষী" }, color: "#2563eb", icon: "AP", logo: "/images/exams/badges/assam-police.webp", children: [
       { id: "ab-ub", name: { en: "Assam Police AB & UB", as: "অসম আৰক্ষী AB আৰু UB" }, color: "#2563eb", icon: "AB-UB", logo: "/images/exams/badges/assam-police.webp" },
       { id: "si", name: { en: "Assam Police SI (Sub Inspector)", as: "অসম আৰক্ষী SI (উপ-পৰিদৰ্শক)" }, color: "#1d4ed8", icon: "SI", logo: "/images/exams/badges/assam-police.webp" },

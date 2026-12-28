@@ -29,6 +29,7 @@ IDS = [
     "railway",
     "rrb-ntpc",
     "guwahati-hc",
+    "dhs-dme",
     "assam-police",
     "adre-grade-3",
     "adre-grade-4",
