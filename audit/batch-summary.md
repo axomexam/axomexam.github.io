@@ -301,7 +301,8 @@ duplicate option, language and layout defects.
 | 1149 | arithmetic | 80 | 0 | 0 | 80 | 3 |
 | 1150 | grammar | 69 | 0 | 0 | 69 | 4 |
 | 1151 | vocabulary | 51 | 0 | 0 | 51 | 4 |
-| **total** | **293 batches** | **36949** | **291** | **478** | **36639** | **38698** |
+| 1152 | art-culture | 80 | 0 | 0 | 80 | 10 |
+| **total** | **294 batches** | **37029** | **291** | **478** | **36719** | **38708** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3001,5 +3002,12 @@ Source check: 45 of 253 confirmed on an article.
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 | 1 | untranslated_option | 3 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1152 — art-culture (80 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | as_non_ascii_digits | 9 | None | None |
 | 2 | explanation_tautology | 1 | None | None |
 
