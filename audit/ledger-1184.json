@@ -1,0 +1,47 @@
+{
+ "batch": 1184,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-17.json",
+ "date": "2026-12-27",
+ "questions": 100,
+ "explanation_rewrites": 2,
+ "subject": "rrb-ntpc mock set 17: mixed general awareness, reasoning and quantitative aptitude, 100 questions.",
+ "key_check": "The bank arrived clean at 98 clean and 0 failing with crosscheck all zero, and every key follows from its own relation, syllogism or fact. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 22 explanation used the word father, read as crediting the wrong option \"His father's\"; rewritten around the quoted phrase, answer unchanged",
+  "row 28 explanation was off topic and now walks the chain tablet inside smartphone, smartphone outside radio, laptop inside tablet; both new explanations were then mirrored in Assamese at full length so the stub check passes"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 22,
+   "note": "no brother makes the quoted son the speaker himself"
+  },
+  {
+   "row": 28,
+   "note": "no smartphone is a radio and all tablets are smartphones, so no tablet is a radio"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 100 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 100->100 and 400->400",
+  "verified_coverage": "PASS 100/100",
+  "digits": "PASS",
+  "scan_quality": "PASS 100 rows (questions list, since the set document is an object)"
+ },
+ "summary": {
+  "scanned": 100,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 2,
+  "already_correct": 100,
+  "removed": 0
+ },
+ "notes": "Rows 22 and 28 are the same two items that needed work in batch 1182, so the same repair was applied here.",
+ "final_state": "100 rows with sound explanations in both languages; keys untouched.",
+ "repairs": {
+  "sources": "audit/verified-exam-mock-sets-rrb-ntpc-set-17.json"
+ }
+}
