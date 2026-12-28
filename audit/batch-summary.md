@@ -317,7 +317,8 @@ duplicate option, language and layout defects.
 | 1165 | non-finite-verbs | 151 | 0 | 0 | 151 | 17 |
 | 1166 | prepositions | 172 | 0 | 0 | 172 | 34 |
 | 1167 | question-tags-modals | 157 | 0 | 0 | 157 | 10 |
-| **total** | **309 batches** | **39357** | **304** | **478** | **39047** | **38870** |
+| 1168 | sentence-correction | 112 | 0 | 0 | 112 | 93 |
+| **total** | **310 batches** | **39469** | **304** | **478** | **39159** | **38963** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3164,4 +3165,13 @@ Source check: 45 of 253 confirmed on an article.
 | 4 | english_in_assamese_stem | 1 | None | None |
 | 5 | double_answer | 1 | None | None |
 | 6 | explanation_tautology | 1 | None | None |
+
+## Batch 1168 — sentence-correction (112 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | three_options | 90 | None | None |
+| 2 | untranslated_options | 1 | None | None |
+| 3 | short_or_copied_reasons | 1 | None | None |
+| 4 | position_bias | 1 | None | None |
 
