@@ -2891,119 +2891,93 @@
     if (modal) return modal;
     modal = document.createElement("div");
     modal.id = "read-modal";
-    modal.className = "read-modal";
+    modal.className = "read-full";
     modal.hidden = true;
+    modal.setAttribute("role", "dialog");
+    modal.setAttribute("aria-modal", "true");
+    modal.setAttribute("aria-labelledby", "read-doc-title");
+    /* Same close button and progress bar the rest of the site uses; the pane
+       comes first so a Tab from it lands on the button. */
     modal.innerHTML = `
-      <div class="read-modal-backdrop" id="read-modal-backdrop"></div>
-      <div class="read-modal-box" role="dialog" aria-modal="true" style="max-width:760px; width:92%; margin:auto; border-radius:18px; text-align:left; background:var(--bg,#ffffff);">
-        <div class="read-modal-head" style="display:flex; justify-content:space-between; align-items:center; padding:16px 20px; border-bottom:1px solid var(--border,#e2e8f0);">
-          <div class="read-modal-titles" style="text-align:left;">
-            <span class="read-modal-title" style="font-size:1.15rem; font-weight:800; display:block; color:var(--ink,#0f172a);"></span>
-            <span class="read-modal-sub" style="font-size:0.82rem; color:var(--ink-muted,#64748b);"></span>
-          </div>
-          <button id="read-modal-close" class="read-close" type="button" aria-label="Close" style="background:transparent; border:none; cursor:pointer; padding:6px;">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-          </button>
-        </div>
-        <div class="read-modal-body" id="read-modal-body" style="padding:20px; max-height:70vh; overflow-y:auto; text-align:left; box-sizing:border-box;"></div>
-      </div>`;
+      <div class="read-progress" id="read-progress" aria-hidden="true"><span></span></div>
+      <div class="read-full-scroll" id="read-modal-body" tabindex="-1"></div>
+      <button id="read-modal-close" class="read-close read-full-exit" type="button" aria-label="${escapeHtml(t("topic.readingClose"))}" title="${escapeHtml(t("topic.readingClose"))}">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>`;
     document.body.appendChild(modal);
 
     $("#read-modal-close", modal).addEventListener("click", closeReadingModal);
-    $("#read-modal-backdrop", modal).addEventListener("click", closeReadingModal);
-
+    modal.querySelector(".read-full-scroll").addEventListener("scroll", updateReadProgress, { passive: true });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !modal.hidden) closeReadingModal();
+    });
     return modal;
+  }
+
+  function updateReadProgress() {
+    const modal = $("#read-modal");
+    if (!modal || modal.hidden) return;
+    const pane = modal.querySelector(".read-full-scroll");
+    const fill = $("#read-progress", modal) && $("#read-progress", modal).firstElementChild;
+    if (!pane || !fill) return;
+    const max = pane.scrollHeight - pane.clientHeight;
+    fill.style.width = (max > 0 ? Math.min(100, Math.max(0, (pane.scrollTop / max) * 100)) : 0).toFixed(2) + "%";
   }
 
   function openReadingModal() {
     const rec = currentTopicRec();
     if (!rec) return;
     const modal = ensureReadingModal();
-    const qs = rec.topic.questions || [];
-    $(".read-modal-title", modal).textContent = localized(rec.topic.title);
-    $(".read-modal-sub", modal).textContent = `${qs.length} ${t("topic.questions")} • ${state.lang === "as" ? t("topic.lang.as") : t("topic.lang.en")}`;
-    modal.hidden = false;
     renderReadingModalPage();
+    modal.hidden = false;
+    modal.querySelector(".read-full-scroll").scrollTop = 0;
+    document.body.classList.add("reading-open");
+    updateReadProgress();
+    const pane = modal.querySelector(".read-full-scroll");
+    if (pane) pane.focus({ preventScroll: true });
   }
 
   function closeReadingModal() {
     const modal = $("#read-modal");
-    if (modal) modal.hidden = true;
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove("reading-open");
+    const opener = $("#qa-reading");
+    if (opener) opener.focus({ preventScroll: true });
   }
 
+  /* The reading view is the topic page with the site taken away: the same
+     page-head and the same question cards, rendered by the same builder, so
+     nothing has to be restyled or kept in sync. */
   function renderReadingModalPage() {
     const rec = currentTopicRec();
     const modal = $("#read-modal");
-    if (!rec || !modal || modal.hidden) return;
-    const qs = rec.topic.questions || [];
-
-    $(".read-modal-sub", modal).textContent = `${qs.length} ${t("topic.questions")} • ${state.lang === "as" ? t("topic.lang.as") : t("topic.lang.en")}`;
-
+    if (!rec || !modal) return;
     const body = $("#read-modal-body", modal);
-    body.innerHTML = qs.map((item, i) => {
-      const n = i + 1;
-      const qtext = extractField(item, "question");
-      const atext = extractField(item, "answer");
-      const options = getOptionsList(item);
-      const media = mediaBlock(item);
-      const fopts = figureOptions(item);
-
-      const targetLang = (state.mock && state.mock.testLang) ? state.mock.testLang : state.lang;
-      const rawAns = (item.a && typeof item.a === "object" && item.a[targetLang]) || item.a || item.answer;
-      const isStepArray = Array.isArray(rawAns) || atext.includes("qa-step-line");
-
-      if (isStepArray) {
-        return `
-          <article class="qa-card read-item" data-n="${n}" style="margin-bottom:16px; padding:16px 18px; border:1px solid var(--border,#e2e8f0); border-radius:12px; background:var(--card-bg,#fff); text-align:left;">
-            <div class="qa-q" style="margin:0 0 8px 0; padding:0; font-size:0.96rem; font-weight:700; color:var(--ink,#0f172a); line-height:1.5; text-align:left;">
-              ${n}. ${formatMath(qtext)}
-            </div>
-            ${media}
-            ${fopts ? figureOptionsHTML(item, { compact: true }) : options.length ? `
-              <div class="qa-options-inline" style="margin:0 0 10px 0; padding:0; display:flex; flex-direction:column; gap:6px; font-size:0.9rem; color:var(--ink-soft,#334155); font-weight:500; text-align:left; align-items:flex-start;">
-                ${options.map((opt, optIdx) => {
-                  const optDisplay = `(${String.fromCharCode(65 + optIdx)}) ${opt}`;
-                  return `<span>${formatMath(optDisplay)}</span>`;
-                }).join("")}
-              </div>` : ""
-            }
-            <div class="qa-solution" style="border-top:1px dashed var(--border,#e2e8f0); padding-top:8px; margin:0; font-size:0.88rem; color:var(--ink-soft,#334155); line-height:1.6; text-align:left;">
-              <div class="a-body" style="margin:0; padding:0; text-align:left;">${atext}</div>
-            </div>
-          </article>`;
-      } else {
-        return `
-          <article class="qa-card read-item" data-n="${n}" style="margin-bottom:16px; padding:16px 18px; border:1px solid var(--border,#e2e8f0); border-radius:12px; background:var(--card-bg,#fff); text-align:left;">
-            <div class="qa-q" style="display:flex; align-items:flex-start; gap:10px; margin:0 0 8px 0; padding:0; text-align:left;">
-              <span class="qno" style="flex-shrink:0; width:26px; height:26px; border-radius:6px; background:var(--primary-soft,#eff6ff); color:var(--primary,#2563eb); font-weight:800; font-size:0.84rem; display:inline-flex; align-items:center; justify-content:center; line-height:1; margin-top:1px;">${n}</span>
-              <span class="qtext" style="flex:1; font-weight:500; font-size:0.94rem; color:var(--ink,#0f172a); line-height:1.5; text-align:left;">${formatMath(qtext)}</span>
-            </div>
-            ${media}
-            ${fopts ? figureOptionsHTML(item) : options.length ? `
-              <div class="qa-options" style="display:flex; flex-direction:column; gap:8px; margin:0 0 12px 0; padding:0; text-align:left;">
-                ${options.map((opt, optIdx) => `
-                  <div style="font-size:0.86rem; color:var(--ink-soft,#334155); background:var(--bg-subtle,#f8fafc); padding:7px 10px; border-radius:8px; border:1px solid var(--border,#e2e8f0); display:flex; align-items:flex-start; gap:6px; text-align:left;">
-                    <b style="color:var(--primary,#2563eb); flex-shrink:0;">(${String.fromCharCode(65 + optIdx)})</b>
-                    <span style="flex:1; line-height:1.4;">${formatMath(opt)}</span>
-                  </div>
-                `).join("")}
-              </div>` : ""
-            }
-            <div class="qa-a" style="margin:6px 0 0 0; padding:0; display:flex; align-items:flex-start; gap:6px; text-align:left;">
-              <span class="a-label" style="font-weight:700; color:var(--primary,#2563eb); font-size:0.9rem;">${t("topic.answer")}:</span>
-              <span class="a-body" style="font-weight:600; color:var(--ink,#0f172a); font-size:0.9rem; line-height:1.45;">${formatMath(atext)}</span>
-            </div>
-          </article>`;
-      }
-    }).join("");
-
+    if (!body) return;
+    const qs = rec.topic.questions || [];
+    const lang = (state.mock && state.mock.testLang) ? state.mock.testLang : state.lang;
+    const wideFig = /(?:^|\/)(image-series|image-analogy)$/.test(rec.path || "");
+    body.innerHTML = `
+      <div class="container">
+        <div class="page-head">
+          <h1 id="read-doc-title">${escapeHtml(localized(rec.topic.title))}</h1>
+          <p class="page-desc">${escapeHtml(localized(rec.topic.description)) || ""}</p>
+        </div>
+        <div class="qa-list${wideFig ? " nv-fig-wide" : ""}">
+          ${qs.map((item, i) => topicQACardHTML(item, i + 1, lang)).join("")}
+        </div>
+      </div>`;
     renderMathJax(body);
   }
 
   function refreshReadingModal() {
     const modal = $("#read-modal");
     if (!modal || modal.hidden) return;
+    const top = modal.querySelector(".read-full-scroll").scrollTop;
     renderReadingModalPage();
+    modal.querySelector(".read-full-scroll").scrollTop = top;
+    updateReadProgress();
   }
 
   function currentTopicRec() {

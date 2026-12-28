@@ -1026,6 +1026,39 @@ body[data-lang="as"] .qa-a .a-label { text-transform: none; letter-spacing: 0; f
 .read-item { overflow: visible; }
 
 /* ============================================================
+   Reading mode — the topic page without the site around it
+   Same page-head, same question cards and the same close button as
+   the rest of the site; only the header, nav and footer are gone.
+   ============================================================ */
+body.reading-open { overflow: hidden; }
+.read-full {
+  position: fixed; inset: 0; z-index: 3000;
+  background: var(--bg); color: var(--ink);
+  overflow: hidden;
+}
+.read-full[hidden] { display: none; }
+.read-full-scroll { height: 100%; overflow-y: auto; overscroll-behavior: contain; padding: 44px 0 72px; }
+.read-full-scroll:focus { outline: none; }
+/* Mirrors .ebk-progress so the reader's progress line looks native. */
+.read-progress {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 3;
+  height: 6px; pointer-events: none;
+  background: color-mix(in srgb, var(--primary) 18%, transparent);
+}
+.read-progress > span {
+  display: block; width: 0; height: 100%;
+  background: linear-gradient(90deg, var(--primary), color-mix(in srgb, var(--primary) 55%, #22d3ee));
+  box-shadow: 0 0 8px color-mix(in srgb, var(--primary) 55%, transparent);
+  transition: width .08s linear;
+}
+/* Only the position is new; the button itself is the site's .read-close. */
+.read-full-exit { position: fixed; top: 14px; right: 14px; z-index: 4; background: var(--card); box-shadow: var(--card-shadow); }
+@media (max-width: 720px) {
+  .read-full-scroll { padding: 40px 0 56px; }
+  .read-full-exit { top: 10px; right: 10px; }
+}
+
+/* ============================================================
    Misc pages / lists
    ============================================================ */
 .simple-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; padding-bottom: 40px; }
