@@ -1,0 +1,100 @@
+{
+ "batch": 1162,
+ "file": "data/exams/dhs-dme-technical/general-english/grammar/degrees-of-comparison/question-001.json",
+ "date": "2026-12-27",
+ "questions": 174,
+ "explanation_rewrites": 174,
+ "subject": "degrees of comparison: 57 comparative rows, 57 superlative rows and 60 sentence rows, over 57 adjectives.",
+ "key_check": "Each key was rebuilt from the spelling rule of its adjective, not read off the old explanation: one syllable takes -er/-est, a final consonant doubles (bigger, saddest), a final e takes only r/st (wiser, braver, later, simpler, gentler, politer), a final y becomes i (happier), two-syllable words ending in -er or -ow take -er/-est (cleverer, narrower), longer words take more/most, and the irregulars are worse/worst, better/best, less/least and more/most. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "all 696 options carried bare English in the Assamese field; each now carries the meaning of its adjective and what the form is (মূল ৰূপ / নিয়মে গঢ়া তুলনামূলক ৰূপ / নিয়মে গঢ়া সৰ্বোচ্চ ৰূপ / more/most ৰ অপপ্ৰয়োগ / দুইবাৰ তুলনা)",
+  "the 60 sentence rows carried the English sentence inside the Assamese stem, and the 40 degree rows with a blank kept the English instruction; both are translated with the blank kept",
+  "all 174 explanations were the tautology \"the comparative degree of X is Y\"; each now states the spelling rule or the irregular pair, says what each other option is, and quotes the finished statement",
+  "10 rows offered \"more clever\"/\"most polite\"/\"more simple\"/\"more gentle\"/\"more narrow\", which real usage also accepts; the analytic option was replaced by a doubly marked form (more cleverer and so on), keeping four options"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 0,
+   "note": "little is irregular: less and least; littler is not a form, lesser is another word"
+  },
+  {
+   "row": 101,
+   "note": "many and much share the irregular pair more and most"
+  },
+  {
+   "row": 112,
+   "note": "well is the adverb of good and takes better and best"
+  },
+  {
+   "row": 106,
+   "note": "far takes farther and farthest for distance"
+  },
+  {
+   "row": 36,
+   "note": "cleverer is the form the rule builds, but more clever is used too, which is why the distractor was replaced"
+  },
+  {
+   "row": 68,
+   "note": "polite adds only r and st: politer, politest"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 174 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A42 B43 C45 D44",
+  "no_removal": "PASS 174->174, 696->696",
+  "verified_coverage": "PASS 174/174",
+  "digits": "PASS",
+  "scan_quality": "PASS 174 rows"
+ },
+ "summary": {
+  "scanned": 174,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "explanation_rewrites": 174,
+  "already_correct": 164,
+  "removed": 0,
+  "positions": "PASS - A42 B43 C45 D44",
+  "removal": "174->174 questions, 696->696 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "untranslated_options",
+   "rows": "174 rows / 696 options",
+   "detail": "Assamese field held the bare English form"
+  },
+  {
+   "type": "english_in_assamese_stem",
+   "rows": "60 rows",
+   "detail": "the sentence and the instruction were English"
+  },
+  {
+   "type": "double_answer",
+   "rows": [
+    36,
+    37,
+    68,
+    69,
+    70,
+    71,
+    86,
+    87,
+    88,
+    89
+   ],
+   "detail": "the analytic more/most form is also used for these adjectives; the distractor became a doubly marked form"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "174 rows",
+   "detail": "the reason only repeated the degree asked for"
+  }
+ ],
+ "notes": "The option gloss is built from the adjective table and the form tag, so 696 options are covered without 343 hand entries; two wrong forms in one row would collide, so the second is named by the form itself.",
+ "final_state": "174 rows, each with the Assamese question or sentence carrying the blank, four glossed options and a reason that states the spelling rule or the irregular pair.",
+ "repairs": {
+  "sources": "audit/adj1162.py (57 adjectives with both degrees and their rule), audit/opt1162.py (form tags and the 10 replaced rows), audit/write1162.py (reasons), audit/close_1162.py (sheet)"
+ }
+}
