@@ -305,7 +305,8 @@ duplicate option, language and layout defects.
 | 1153 | assam-history | 62 | 0 | 0 | 62 | 2 |
 | 1154 | indian-history | 80 | 0 | 0 | 80 | 2 |
 | 1155 | cloze-test | 170 | 1 | 0 | 170 | 12 |
-| **total** | **297 batches** | **37341** | **292** | **478** | **37031** | **38724** |
+| 1156 | paragraph-ordering | 175 | 12 | 0 | 175 | 5 |
+| **total** | **298 batches** | **37516** | **304** | **478** | **37206** | **38729** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3036,4 +3037,15 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | wrong_key | 1 | None | None |
 | 3 | untranslated_options | 1 | None | None |
 | 4 | explanation_tautology | 1 | None | None |
+
+## Batch 1156 — paragraph-ordering (175 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | wrong_key | 12 | None | None |
+| 2 | second_right_answer | 1 | None | None |
+| 3 | untranslated_options | 1 | None | None |
+| 4 | english_in_assamese_stem | 1 | None | None |
+| 5 | english_in_assamese_explanation | 1 | None | None |
+| 6 | explanation_tautology | 1 | None | None |
 
