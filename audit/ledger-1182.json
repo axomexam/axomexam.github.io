@@ -1,0 +1,47 @@
+{
+ "batch": 1182,
+ "file": "data/exam-mock-sets/extra/rrb-ntpc/reasoning/question-002.json",
+ "date": "2026-12-27",
+ "questions": 90,
+ "explanation_rewrites": 2,
+ "subject": "rrb-ntpc reasoning: blood relations, syllogisms, series, coding and seating, 90 questions.",
+ "key_check": "The bank arrived clean: audit_file reports 89 clean and 0 failing over 90 questions, crosscheck A0 C0 E0 F0 G0, and every key follows from its own relation or syllogism chain. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 37 explanation mentioned the word father, which the advisory check reads as crediting the wrong option \"His father's\"; rewritten to speak of the quoted phrase and the son, keeping the same answer",
+  "row 39 explanation was off topic: it now walks the syllogism chain tablet inside smartphone, smartphone outside radio, laptop subset of tablet, so both conclusions hold"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 37,
+   "note": "no brother makes the quoted son the speaker himself, so the photograph is of his son"
+  },
+  {
+   "row": 39,
+   "note": "no smartphone is a radio, and every tablet is a smartphone, so no tablet is a radio"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 89 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 90->90 and 360->360",
+  "verified_coverage": "PASS 90/90",
+  "digits": "PASS",
+  "scan_quality": "PASS 90 rows"
+ },
+ "summary": {
+  "scanned": 90,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 2,
+  "already_correct": 90,
+  "removed": 0
+ },
+ "notes": "A near-clean bank: two advisory lines were rewritten, nothing else needed touching.",
+ "final_state": "90 rows, every explanation in both languages, keys untouched.",
+ "repairs": {
+  "sources": "audit/verified-...-reasoning-question-002.json"
+ }
+}

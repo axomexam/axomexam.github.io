@@ -44,7 +44,8 @@ def main():
     if not rs:
         fails.append('no scan rows found')
     if a.file:
-        n = len(json.load(open(a.file, encoding='utf8')))
+        doc = json.load(open(a.file, encoding='utf8'))
+        n = len(doc['questions']) if isinstance(doc, dict) and 'questions' in doc else len(doc)
         missing = [i for i in range(n) if i not in set(seen)]
         dup = sorted({i for i in seen if seen.count(i) > 1})
         if missing:
