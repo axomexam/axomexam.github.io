@@ -306,7 +306,8 @@ duplicate option, language and layout defects.
 | 1154 | indian-history | 80 | 0 | 0 | 80 | 2 |
 | 1155 | cloze-test | 170 | 1 | 0 | 170 | 12 |
 | 1156 | paragraph-ordering | 175 | 12 | 0 | 175 | 5 |
-| **total** | **298 batches** | **37516** | **304** | **478** | **37206** | **38729** |
+| 1157 | precis-summary | 171 | 0 | 0 | 171 | 26 |
+| **total** | **299 batches** | **37687** | **304** | **478** | **37377** | **38755** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3048,4 +3049,13 @@ Source check: 45 of 253 confirmed on an article.
 | 4 | english_in_assamese_stem | 1 | None | None |
 | 5 | english_in_assamese_explanation | 1 | None | None |
 | 6 | explanation_tautology | 1 | None | None |
+
+## Batch 1157 — precis-summary (171 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_right_answer | 23 | None | None |
+| 2 | untranslated_options | 1 | None | None |
+| 3 | english_in_assamese_stem | 1 | None | None |
+| 4 | explanation_tautology | 1 | None | None |
 
