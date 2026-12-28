@@ -30,6 +30,18 @@ import mathematics as math_items
 import reasoning as reason_items
 import general_awareness as ga_items  # noqa: E402
 
+def _more(module):
+    """Later papers live in their own modules, one file per paper."""
+    try:
+        mod = __import__(module)
+    except ImportError:
+        return []
+    return getattr(mod, "ITEMS", [])
+
+MATH = list(math_items.ITEMS) + _more("p2_math") + _more("p3_math")
+REAS = list(reason_items.ITEMS) + _more("p2_reas") + _more("p3_reas")
+GA = list(ga_items.ITEMS) + _more("p2_ga") + _more("p3_ga")
+
 CHECK = "--check" in sys.argv
 
 BANK = os.path.join(ROOT, "data", "exam-mock-sets", "extra", "rrb-ntpc")
@@ -37,9 +49,9 @@ SETS = os.path.join(ROOT, "data", "exam-mock-sets", "rrb-ntpc")
 FIRST_SET = 16
 PER_PAPER = {"mathematics": 30, "reasoning": 30, "general-awareness": 40}
 SECTIONS = {
-    "mathematics": (math_items.ITEMS, "math"),
-    "reasoning": (reason_items.ITEMS, "reas"),
-    "general-awareness": (ga_items.ITEMS, "ga"),
+    "mathematics": (MATH, "math"),
+    "reasoning": (REAS, "reas"),
+    "general-awareness": (GA, "ga"),
 }
 BLUEPRINT = {
     "durationMinutes": 90,

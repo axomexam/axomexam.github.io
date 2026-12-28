@@ -1,0 +1,3077 @@
+{
+  "setNumber": 18,
+  "title": "Full Paper Set 18",
+  "exam": "rrb-ntpc",
+  "blueprint": {
+    "durationMinutes": 90,
+    "totalMarks": 100,
+    "marksPerQuestion": 1,
+    "negativeMarking": 0.33,
+    "sections": [
+      {
+        "id": "mathematics",
+        "questions": 30,
+        "label": {
+          "en": "Section A: Mathematics",
+          "as": "শাখা A: গণিত"
+        }
+      },
+      {
+        "id": "reasoning",
+        "questions": 30,
+        "label": {
+          "en": "Section B: General Intelligence & Reasoning",
+          "as": "শাখা B: সাধাৰণ বুদ্ধিমত্তা আৰু যুক্তি"
+        }
+      },
+      {
+        "id": "general-awareness",
+        "questions": 40,
+        "label": {
+          "en": "Section C: General Awareness",
+          "as": "শাখা C: সাধাৰণ জ্ঞান"
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "rrb-ntpc-x2-math-061",
+      "q": {
+        "en": "If a + b + c = 9 and ab + bc + ca = 26, find a^3 + b^3 + c^3 - 3abc.",
+        "as": "যদি a + b + c = 9 আৰু ab + bc + ca = 26, তেন্তে a^3 + b^3 + c^3 - 3abc ৰ মান নিৰ্ণয় কৰক।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "as": "27"
+        },
+        {
+          "en": "29",
+          "as": "29"
+        },
+        {
+          "en": "24",
+          "as": "24"
+        },
+        {
+          "en": "26",
+          "as": "26"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Use a^3 + b^3 + c^3 - 3abc = (a+b+c)[(a+b+c)^2 - 3(ab+bc+ca)]. Here that is 9 x (81 - 78) = 9 x 3 = 27.",
+        "as": "a^3 + b^3 + c^3 - 3abc = (a+b+c)[(a+b+c)^2 - 3(ab+bc+ca)] সূত্ৰ ব্যৱহাৰ কৰো। ইয়াত 9 x (81 - 78) = 9 x 3 = 27 পোৱা যায়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-061",
+      "q": {
+        "en": "Find the next number in the series: 12, 14, 18, 26, 42, ?",
+        "as": "শৃংখলাটোৰ পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰক: 12, 14, 18, 26, 42, ?"
+      },
+      "options": [
+        {
+          "en": "82",
+          "as": "82"
+        },
+        {
+          "en": "58",
+          "as": "58"
+        },
+        {
+          "en": "66",
+          "as": "66"
+        },
+        {
+          "en": "74",
+          "as": "74"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The gaps are 2, 4, 8 and 16, so each gap doubles. The next gap is therefore 32, and the term asked for is 42 + 32 = 74.",
+        "as": "ব্যৱধানবোৰ 2, 4, 8, 16 — প্ৰতিবাৰ দুগুণ হয়। পৰৱৰ্তী ব্যৱধান 32, সেয়ে 42 + 32 = 74 পোৱা যায়। এনে শৃংখলাত ব্যৱধানৰ নিজৰ নিয়মটো চোৱাটোৱেই প্ৰথম কাম।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-081",
+      "q": {
+        "en": "Which Article empowers the President to promulgate ordinances while Parliament is not in session?",
+        "as": "সংসদ অধিৱেশনত নাথাকোতে ৰাষ্ট্ৰপতিক অধ্যাদেশ জাৰি কৰাৰ ক্ষমতা কোন অনুচ্ছেদে দিয়ে?"
+      },
+      "options": [
+        {
+          "en": "Article 143",
+          "as": "অনুচ্ছেদ 143"
+        },
+        {
+          "en": "Article 123",
+          "as": "অনুচ্ছেদ 123"
+        },
+        {
+          "en": "Article 213",
+          "as": "অনুচ্ছেদ 213"
+        },
+        {
+          "en": "Article 111",
+          "as": "অনুচ্ছেদ 111"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Article 123 lets the President issue ordinances when either House is not in session, if immediate action is needed. Every such ordinance must be laid before Parliament and lapses six weeks after it reassembles.",
+        "as": "অনুচ্ছেদ 123 অনুসৰি কোনো সদন অধিৱেশনত নাথাকিলে আৰু তৎকালীন ব্যৱস্থা প্ৰয়োজন হলে ৰাষ্ট্ৰপতিয়ে অধ্যাদেশ জাৰি কৰিব পাৰে। ই সংসদৰ আগত ৰাখিব লাগে আৰু সদন বহাৰ ছয় সপ্তাহৰ ভিতৰত বিলুপ্ত হয়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Ordinance_(India)"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-062",
+      "q": {
+        "en": "What is the remainder when 3^90 + 5^90 is divided by 13?",
+        "as": "3^90 + 5^90 ক 13 ৰে হৰণ কৰিলে কি ভাগশেষ থাকে?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "as": "6"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "12",
+          "as": "12"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Modulo 13, 3^3 = 27 leaves 1, so 3^90 = (3^3)^30 leaves 1. Also 5^2 = 25 leaves -1, so 5^90 = (5^2)^45 leaves -1. The sum leaves 1 - 1 = 0.",
+        "as": "13 ৰ সাপেক্ষে 3^3 = 27 ৰ ভাগশেষ 1, সেয়ে 3^90 ৰ ভাগশেষ 1। 5^2 = 25 ৰ ভাগশেষ -1, সেয়ে 5^90 ৰ ভাগশেষ -1। যোগফলৰ ভাগশেষ 1 - 1 = 0।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-062",
+      "q": {
+        "en": "Find the missing number in the series: 4, 18, 48, 100, 180, ?",
+        "as": "শৃংখলাটোৰ অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰক: 4, 18, 48, 100, 180, ?"
+      },
+      "options": [
+        {
+          "en": "280",
+          "as": "280"
+        },
+        {
+          "en": "294",
+          "as": "294"
+        },
+        {
+          "en": "306",
+          "as": "306"
+        },
+        {
+          "en": "270",
+          "as": "270"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The gaps are 14, 30, 52 and 80, whose own gaps grow by 6 each step: 16, 22, 28. The next gap is 80 + 34 = 114, so 180 + 114 = 294.",
+        "as": "ব্যৱধান 14, 30, 52, 80, যাৰ ব্যৱধান 16, 22, 28 ৰে 6 কৰে বাঢ়ে। পৰৱৰ্তী ব্যৱধান 80 + 34 = 114, সেয়ে 180 + 114 = 294।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-082",
+      "q": {
+        "en": "The Anti-Defection Law was added as the Tenth Schedule by which amendment?",
+        "as": "দলত্যাগ বিৰোধী আইন কোন সংশোধনীৰ জৰিয়তে দশম অনুসূচী হিচাপে যোগ কৰা হৈছিল?"
+      },
+      "options": [
+        {
+          "en": "42nd Amendment, 1976",
+          "as": "42 তম সংশোধনী, 1976"
+        },
+        {
+          "en": "44th Amendment, 1978",
+          "as": "44 তম সংশোধনী, 1978"
+        },
+        {
+          "en": "52nd Amendment, 1985",
+          "as": "52 তম সংশোধনী, 1985"
+        },
+        {
+          "en": "61st Amendment, 1988",
+          "as": "61 তম সংশোধনী, 1988"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Fifty-second Amendment Act of 1985 inserted the Tenth Schedule, which disqualifies a legislator who voluntarily gives up the party or votes against its whip.",
+        "as": "1985 চনৰ 52 তম সংশোধনী আইনে দশম অনুসূচী যোগ কৰিছিল, যাৰ দ্বাৰা স্বেচ্ছাই দল এৰা বা হুইপৰ বিৰুদ্ধে ভোট দিয়া বিধায়ক অযোগ্য হয়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Anti-defection_law"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-063",
+      "q": {
+        "en": "Find the unit digit of 137^73 x 248^46 x 359^25.",
+        "as": "137^73 x 248^46 x 359^25 ৰ একক অংক নিৰ্ণয় কৰক।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "as": "8"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "4",
+          "as": "4"
+        },
+        {
+          "en": "6",
+          "as": "6"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Powers of 7 cycle as 7, 9, 3, 1, and 73 leaves 1, so the digit is 7. Powers of 8 cycle 8, 4, 2, 6 and 46 leaves 2, giving 4. Powers of 9 alternate and 25 gives 9. Then 7 x 4 x 9 = 252, so the unit digit is 2.",
+        "as": "7 ৰ ঘাত 7, 9, 3, 1 চক্ৰত ঘূৰে, 73 ৰ ভাগশেষ 1, সেয়ে অংক 7। 8 ৰ ঘাত 8, 4, 2, 6, 46 ৰ ভাগশেষ 2, সেয়ে 4। 9 ৰ ঘাত পৰিৱৰ্তনশীল, 25 ত 9। 7 x 4 x 9 = 252, একক অংক 2।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-063",
+      "q": {
+        "en": "Find the wrong number in the series: 3, 4, 10, 33, 136, 685, 4110",
+        "as": "শৃংখলাটোৰ ভুল সংখ্যাটো নিৰ্ণয় কৰক: 3, 4, 10, 33, 136, 685, 4110"
+      },
+      "options": [
+        {
+          "en": "136",
+          "as": "136"
+        },
+        {
+          "en": "685",
+          "as": "685"
+        },
+        {
+          "en": "4110",
+          "as": "4110"
+        },
+        {
+          "en": "33",
+          "as": "33"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The rule is multiply by a rising number and add the same number: 3x1+1=4, 4x2+2=10, 10x3+3=33, 33x4+4=136, 136x5+5=685, 685x6+6=4116. So 4110 should be 4116.",
+        "as": "নিয়ম: ক্ৰমিক সংখ্যাৰে পূৰণ কৰি সেই সংখ্যাটোৱেই যোগ কৰা: 3x1+1=4, 4x2+2=10, 10x3+3=33, 33x4+4=136, 136x5+5=685, 685x6+6=4116। সেয়ে 4110 ৰ ঠাইত 4116 হ'ব।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-083",
+      "q": {
+        "en": "Who founded the Servants of India Society in Pune in 1905?",
+        "as": "1905 চনত পুনেত ভাৰত সেৱক সমাজ কোনে প্ৰতিষ্ঠা কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Gopal Krishna Gokhale",
+          "as": "গোপাল কৃষ্ণ গোখলে"
+        },
+        {
+          "en": "Dadabhai Naoroji",
+          "as": "দাদাভাই নৌৰজী"
+        },
+        {
+          "en": "Lala Lajpat Rai",
+          "as": "লালা লাজপত ৰাই"
+        },
+        {
+          "en": "Bal Gangadhar Tilak",
+          "as": "বাল গংগাধৰ তিলক"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Gopal Krishna Gokhale founded the Servants of India Society in 1905 to train national missionaries who would work for the service of the country.",
+        "as": "গোপাল কৃষ্ণ গোখলেই 1905 চনত ভাৰত সেৱক সমাজ প্ৰতিষ্ঠা কৰিছিল, যাতে দেশসেৱাৰ বাবে ৰাষ্ট্ৰীয় কৰ্মী প্ৰশিক্ষণ দিয়া যায়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Servants_of_India_Society"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-064",
+      "q": {
+        "en": "Find the greatest number that divides 1657 and 2037 leaving remainders 6 and 5 respectively.",
+        "as": "আটাইতকৈ ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰক যিয়ে 1657 আৰু 2037 ক হৰণ কৰিলে ক্ৰমে 6 আৰু 5 ভাগশেষ ৰাখে।"
+      },
+      "options": [
+        {
+          "en": "119",
+          "as": "119"
+        },
+        {
+          "en": "137",
+          "as": "137"
+        },
+        {
+          "en": "127",
+          "as": "127"
+        },
+        {
+          "en": "131",
+          "as": "131"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Subtract the remainders: 1657 - 6 = 1651 and 2037 - 5 = 2032. The HCF of 1651 and 2032 is 127, because 2032 - 1651 = 381 and 1651 = 13 x 127.",
+        "as": "ভাগশেষ বাদ দিলে 1657 - 6 = 1651 আৰু 2037 - 5 = 2032। 1651 আৰু 2032 ৰ গচদ = 127, কাৰণ 2032 - 1651 = 381 আৰু 1651 = 13 x 127।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-064",
+      "q": {
+        "en": "In a code COMPUTER is written as RFUVQNPC. How is MEDICINE written in that code?",
+        "as": "এটা সংকেতত COMPUTER ক RFUVQNPC লিখা হয়। সেই সংকেতত MEDICINE কেনেকৈ লিখা হ'ব?"
+      },
+      "options": [
+        {
+          "en": "EOJDJEFM",
+          "as": "EOJDJEFM"
+        },
+        {
+          "en": "EOJEJEFM",
+          "as": "EOJEJEFM"
+        },
+        {
+          "en": "EOJDJFFM",
+          "as": "EOJDJFFM"
+        },
+        {
+          "en": "FOJDJEFM",
+          "as": "FOJDJEFM"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The word is written backwards and every inner letter is moved one step forward, while the two end letters stay as they are. MEDICINE reversed is ENICIDEM, so it becomes EOJDJEFM.",
+        "as": "শব্দটো ওলোটা কৰি ভিতৰৰ প্ৰতিটো আখৰ এখোজ আগলৈ যায়, দুয়োমূৰৰ আখৰ একেই থাকে। MEDICINE ওলোটা কৰিলে ENICIDEM, সেয়ে EOJDJEFM হয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-084",
+      "q": {
+        "en": "Which Harappan city had a tidal dockyard built of baked bricks?",
+        "as": "কোন হাৰপ্পা নগৰত পোৰা ইটাৰ জোৱাৰ-ভাটাৰ বন্দৰ আছিল?"
+      },
+      "options": [
+        {
+          "en": "Dholavira",
+          "as": "ধোলাভিৰা"
+        },
+        {
+          "en": "Mohenjo-daro",
+          "as": "মহেঞ্জোদাৰো"
+        },
+        {
+          "en": "Kalibangan",
+          "as": "কালীবংগন"
+        },
+        {
+          "en": "Lothal",
+          "as": "লোথাল"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Lothal, in Gujarat, has the only known Harappan dockyard, built of baked bricks beside a channel that linked it with the Gulf of Khambhat.",
+        "as": "গুজৰাটৰ লোথালত হে হাৰপ্পা সভ্যতাৰ বন্দৰ পোৱা গৈছে, যি পোৰা ইটাৰেে বনোৱা আৰু খাম্ভাট উপসাগৰৰ লগত সংযোগকাৰী খালৰ কাষত আছিল।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Lothal"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-065",
+      "q": {
+        "en": "A student multiplied a number by 3/5 instead of 5/3. What is the percentage error in the result?",
+        "as": "এজন ছাত্ৰই এটা সংখ্যাক 5/3 ৰ সলনি 3/5 ৰে পূৰণ কৰিলে। ফলাফলত শতকৰা ভুল কিমান?"
+      },
+      "options": [
+        {
+          "en": "64%",
+          "as": "64%"
+        },
+        {
+          "en": "60%",
+          "as": "60%"
+        },
+        {
+          "en": "40%",
+          "as": "40%"
+        },
+        {
+          "en": "36%",
+          "as": "36%"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The wrong value is (3/5)/(5/3) = 9/25 of the correct value, so the result falls short by 16/25. That shortfall as a percentage is 16/25 x 100 = 64 per cent.",
+        "as": "ভুল মান শুদ্ধ মানৰ (3/5)/(5/3) = 9/25 অংশ, সেয়ে 16/25 অংশ কম হয়। শতাংশত 16/25 x 100 = 64 শতাংশ ভুল।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-065",
+      "q": {
+        "en": "If Z = 52 and ACT = 48, how is BAT coded in the same system?",
+        "as": "যদি Z = 52 আৰু ACT = 48, তেন্তে একে পদ্ধতিত BAT ৰ মান কিমান?"
+      },
+      "options": [
+        {
+          "en": "44",
+          "as": "44"
+        },
+        {
+          "en": "48",
+          "as": "48"
+        },
+        {
+          "en": "42",
+          "as": "42"
+        },
+        {
+          "en": "46",
+          "as": "46"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Each word is coded as twice the sum of its letter positions: Z is 26 x 2 = 52 and ACT is (1 + 3 + 20) x 2 = 48. BAT is (2 + 1 + 20) x 2 = 46.",
+        "as": "প্ৰতিটো শব্দৰ আখৰৰ স্থানৰ যোগফলৰ দুগুণ লোৱা হয়: Z = 26 x 2 = 52, ACT = (1 + 3 + 20) x 2 = 48। BAT = (2 + 1 + 20) x 2 = 46।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-085",
+      "q": {
+        "en": "Who founded the Vijayanagara Empire in 1336 on the banks of the Tungabhadra?",
+        "as": "1336 চনত তুংগভদ্ৰাৰ পাৰত বিজয়নগৰ সাম্ৰাজ্য কোনে প্ৰতিষ্ঠা কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Krishnadevaraya",
+          "as": "কৃষ্ণদেৱৰায়"
+        },
+        {
+          "en": "Harihara I and Bukka Raya I",
+          "as": "হৰিহৰ প্ৰথম আৰু বুক্ক ৰায় প্ৰথম"
+        },
+        {
+          "en": "Devaraya II",
+          "as": "দেৱৰায় দ্বিতীয়"
+        },
+        {
+          "en": "Rama Raya",
+          "as": "ৰাম ৰায়"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Harihara I and his brother Bukka Raya I founded Vijayanagara in 1336 at Hampi on the Tungabhadra. Krishnadevaraya, its best known ruler, came two centuries later.",
+        "as": "হৰিহৰ প্ৰথম আৰু তেওঁৰ ভাই বুক্ক ৰায় প্ৰথমে 1336 চনত তুংগভদ্ৰাৰ পাৰত হাম্পিত বিজয়নগৰ প্ৰতিষ্ঠা কৰিছিল। কৃষ্ণদেৱৰায় দুশ বছৰ পিছত আহিছিল।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-066",
+      "q": {
+        "en": "Three successive discounts of 20%, 15% and 10% are equivalent to what single discount?",
+        "as": "20%, 15% আৰু 10% ৰ তিনি ক্ৰমিক ৰেহাই একেলগে কিমান শতাংশ একক ৰেহাইৰ সমান?"
+      },
+      "options": [
+        {
+          "en": "45%",
+          "as": "45%"
+        },
+        {
+          "en": "35.5%",
+          "as": "35.5%"
+        },
+        {
+          "en": "40%",
+          "as": "40%"
+        },
+        {
+          "en": "38.8%",
+          "as": "38.8%"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The price left after the three discounts is 0.8 x 0.85 x 0.9 = 0.612 of the marked price. The discount is therefore 1 - 0.612 = 0.388, that is 38.8 per cent.",
+        "as": "তিনিও ৰেহাইৰ পিছত মূল্য থাকে 0.8 x 0.85 x 0.9 = 0.612 গুণ। সেয়ে ৰেহাই = 1 - 0.612 = 0.388, অৰ্থাৎ 38.8 শতাংশ।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-066",
+      "q": {
+        "en": "How many times does the 29th day of a month occur in 400 consecutive years?",
+        "as": "400 ক্ৰমিক বছৰত মাহৰ 29 তাৰিখ কিমানবাৰ পৰে?"
+      },
+      "options": [
+        {
+          "en": "4400",
+          "as": "4400"
+        },
+        {
+          "en": "4497",
+          "as": "4497"
+        },
+        {
+          "en": "4496",
+          "as": "4496"
+        },
+        {
+          "en": "4800",
+          "as": "4800"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Every month except February always has a 29th day, giving 400 x 11 = 4400. February has one in each of the 97 leap years of the cycle, so the total is 4497.",
+        "as": "ফেব্ৰুৱাৰীৰ বাহিৰে প্ৰতিটো মাহত 29 তাৰিখ থাকে, সেয়ে 400 x 11 = 4400। চক্ৰটোৰ 97 টা অধিবৰ্ষৰ ফেব্ৰুৱাৰীত এটা কৰে যোগ হয়, মুঠ 4497।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-086",
+      "q": {
+        "en": "Which parliamentary committee has 30 members, all from the Lok Sabha?",
+        "as": "কোন সংসদীয় সমিতিত 30 জন সদস্য আছে আৰু সকলোৱে লোকসভাৰ?"
+      },
+      "options": [
+        {
+          "en": "Committee on Public Undertakings",
+          "as": "ৰাজহুৱা উদ্যোগ সমিতি"
+        },
+        {
+          "en": "Business Advisory Committee",
+          "as": "কাৰ্য পৰামৰ্শ সমিতি"
+        },
+        {
+          "en": "Estimates Committee",
+          "as": "প্ৰাক্কলন সমিতি"
+        },
+        {
+          "en": "Public Accounts Committee",
+          "as": "ৰাজহুৱা হিচাপ সমিতি"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Estimates Committee has 30 members, every one elected from the Lok Sabha. The Public Accounts Committee and the Committee on Public Undertakings draw members from both Houses.",
+        "as": "প্ৰাক্কলন সমিতিত 30 জন সদস্য থাকে, সকলোৱে লোকসভাৰ পৰা নিৰ্বাচিত। ৰাজহুৱা হিচাপ আৰু ৰাজহুৱা উদ্যোগ সমিতিত দুয়ো সদনৰ সদস্য থাকে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Estimates_Committee"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-067",
+      "q": {
+        "en": "A sum invested at compound interest becomes 4,500 rupees in 2 years and 6,750 rupees in 4 years. Find the principal.",
+        "as": "চক্ৰবৃদ্ধি সুতত এটা ধন 2 বছৰত 4,500 টকা আৰু 4 বছৰত 6,750 টকা হয়। মূলধন কিমান?"
+      },
+      "options": [
+        {
+          "en": "2,800 rupees",
+          "as": "2,800 টকা"
+        },
+        {
+          "en": "3,000 rupees",
+          "as": "3,000 টকা"
+        },
+        {
+          "en": "3,500 rupees",
+          "as": "3,500 টকা"
+        },
+        {
+          "en": "3,200 rupees",
+          "as": "3,200 টকা"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "In the second two years the money grows from 4500 to 6750, a factor of 1.5. The same factor applies in the first two years, so the principal is 4500 / 1.5 = 3,000 rupees.",
+        "as": "দ্বিতীয় দুবছৰত ধন 4500 ৰ পৰা 6750 হয়, অৰ্থাৎ 1.5 গুণ। একেই গুণক প্ৰথম দুবছৰতো খাটে, সেয়ে মূলধন = 4500 / 1.5 = 3,000 টকা।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-067",
+      "q": {
+        "en": "In a 24-hour day, how many times are the hour and minute hands of a clock in a straight line, either together or opposite?",
+        "as": "24 ঘণ্টাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড় কিমানবাৰ এটা সৰলৰেখাত (একত্ৰে বা বিপৰীতে) থাকে?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "as": "24"
+        },
+        {
+          "en": "22",
+          "as": "22"
+        },
+        {
+          "en": "44",
+          "as": "44"
+        },
+        {
+          "en": "48",
+          "as": "48"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The hands coincide 22 times and are opposite 22 times in a day, because each happens once every 12 hours plus a little. Together that makes 44 times.",
+        "as": "দিনটোত কাঁড় দুটা 22 বাৰ একত্ৰে আৰু 22 বাৰ বিপৰীতে থাকে, কাৰণ প্ৰতিটো 12 ঘণ্টাত এবাৰৰ পৰা অলপ বেছি। মুঠ 44 বাৰ।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-087",
+      "q": {
+        "en": "Which river flows through a rift valley between the Vindhya and Satpura ranges into the Arabian Sea?",
+        "as": "কোন নদীয়ে বিন্ধ্য আৰু সৎপুৰা পৰ্বতমালাৰ মাজৰ ফাট উপত্যকাৰ মাজেদি বৈ আৰৱ সাগৰত পৰে?"
+      },
+      "options": [
+        {
+          "en": "Narmada",
+          "as": "নৰ্মদা"
+        },
+        {
+          "en": "Mahanadi",
+          "as": "মহানদী"
+        },
+        {
+          "en": "Tapti",
+          "as": "তাপ্তী"
+        },
+        {
+          "en": "Godavari",
+          "as": "গোদাবৰী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The Narmada flows west through a rift valley between the Vindhyas and the Satpuras and reaches the Arabian Sea through the Gulf of Khambhat.",
+        "as": "নৰ্মদা বিন্ধ্য আৰু সৎপুৰাৰ মাজৰ ফাট উপত্যকাৰ মাজেদি পশ্চিমে বৈ খাম্ভাট উপসাগৰৰ জৰিয়তে আৰৱ সাগৰত পৰে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Narmada_River"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-068",
+      "q": {
+        "en": "The simple interest on a sum is 9/16 of the principal, and the rate per annum equals the time in years. Find the rate.",
+        "as": "এটা ধনৰ সৰল সুত মূলধনৰ 9/16 অংশ, আৰু বছৰি সুতৰ হাৰ সংখ্যাগতভাৱে সময়ৰ (বছৰ) সমান। হাৰ কিমান?"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "as": "9%"
+        },
+        {
+          "en": "6%",
+          "as": "6%"
+        },
+        {
+          "en": "7.5%",
+          "as": "7.5%"
+        },
+        {
+          "en": "8%",
+          "as": "8%"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "With r = t, the interest is P r^2 / 100, which must equal 9P/16. So r^2 = 900/16 = 56.25 and r = 7.5, giving a rate of 7.5 per cent.",
+        "as": "r = t হ'লে সুত = P r^2 / 100, যি 9P/16 ৰ সমান হ'ব লাগে। সেয়ে r^2 = 900/16 = 56.25 আৰু r = 7.5, অৰ্থাৎ হাৰ 7.5 শতাংশ।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-068",
+      "q": {
+        "en": "Introducing a woman a man said, 'Her mother is the only daughter of my mother-in-law.' How is the man related to the woman?",
+        "as": "এগৰাকী মহিলাৰ কথা কৈ এজনে ক'লে, 'তাইৰ মাক মোৰ শাহুৱেকৰ একমাত্ৰ জীয়েক।' সেই মানুহজনীৰ লগত তেওঁৰ কি সম্পৰ্ক?"
+      },
+      "options": [
+        {
+          "en": "Father",
+          "as": "দেউতাক"
+        },
+        {
+          "en": "Brother",
+          "as": "ভাই"
+        },
+        {
+          "en": "Uncle",
+          "as": "খুৰা"
+        },
+        {
+          "en": "Husband",
+          "as": "স্বামী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The only daughter of his mother-in-law is his own wife, so the woman's mother is his wife. The woman is therefore his daughter and he is her father.",
+        "as": "শাহুৱেকৰ একমাত্ৰ জীয়েক তেওঁৰেই পত্নী, সেয়ে মহিলাগৰাকীৰ মাক তেওঁৰ পত্নী। সেয়ে মহিলাগৰাকী তেওঁৰ জীয়েক আৰু তেওঁ দেউতাক।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-088",
+      "q": {
+        "en": "The McMahon Line marks the eastern boundary between India and which country?",
+        "as": "মেকমাহন ৰেখাই ভাৰত আৰু কোন দেশৰ মাজৰ পূব সীমা নিৰ্ধাৰণ কৰে?"
+      },
+      "options": [
+        {
+          "en": "Nepal",
+          "as": "নেপাল"
+        },
+        {
+          "en": "Myanmar",
+          "as": "ম্যানমাৰ"
+        },
+        {
+          "en": "Bhutan",
+          "as": "ভুটান"
+        },
+        {
+          "en": "China",
+          "as": "চীন"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The McMahon Line was drawn at the Simla Convention of 1914 as the eastern sector of the India-Tibet boundary. India treats it as the boundary with China, which rejects it.",
+        "as": "1914 চনৰ চিমলা সন্ধিত ভাৰত-তিব্বত সীমাৰ পূব অংশ হিচাপে মেকমাহন ৰেখা টনা হৈছিল। ভাৰতে ইয়াক চীনৰ লগত সীমা বুলি মানে, চীনে নমানে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/McMahon_Line"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-069",
+      "q": {
+        "en": "A is 50% more efficient than B. Together they finish a work in 18 days. In how many days can A alone finish it?",
+        "as": "A, B তকৈ 50% বেছি দক্ষ। দুয়ো একেলগে এটা কাম 18 দিনত শেষ কৰে। A অকলে কিমান দিনত শেষ কৰিব?"
+      },
+      "options": [
+        {
+          "en": "30 days",
+          "as": "30 দিন"
+        },
+        {
+          "en": "27 days",
+          "as": "27 দিন"
+        },
+        {
+          "en": "36 days",
+          "as": "36 দিন"
+        },
+        {
+          "en": "24 days",
+          "as": "24 দিন"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "If B does 1 unit a day, A does 1.5, so together they do 2.5 units a day and the work is 2.5 x 18 = 45 units. A alone needs 45 / 1.5 = 30 days.",
+        "as": "B এ দিনত 1 একক কৰিলে A এ 1.5 একক কৰে, সেয়ে দুয়ো মিলি দিনত 2.5 একক, কাম = 2.5 x 18 = 45 একক। A অকলে 45 / 1.5 = 30 দিন লয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-069",
+      "q": {
+        "en": "If A + B means A is the sister of B, A - B means A is the brother of B, A x B means A is the daughter of B and A / B means A is the father of B, how is P related to S in P / Q - R x S?",
+        "as": "A + B মানে A, B ৰ ভনী; A - B মানে A, B ৰ ভাই; A x B মানে A, B ৰ জীয়েক; A / B মানে A, B ৰ দেউতাক। P / Q - R x S ত P, S ৰ কি সম্পৰ্ক?"
+      },
+      "options": [
+        {
+          "en": "Brother",
+          "as": "ভাই"
+        },
+        {
+          "en": "Uncle",
+          "as": "খুৰা"
+        },
+        {
+          "en": "Father",
+          "as": "দেউতাক"
+        },
+        {
+          "en": "Husband",
+          "as": "স্বামী"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "P is the father of Q, Q is the brother of R, and R is the daughter of S. So P is also the father of R, which makes him the husband of R's parent S.",
+        "as": "P, Q ৰ দেউতাক; Q, R ৰ ভাই; R, S ৰ জীয়েক। সেয়ে P, R ৰো দেউতাক, যাৰ অৰ্থ P, S ৰ স্বামী। প্ৰতিশব্দবোৰ ক্ৰমে পঢ়ি সম্পৰ্কৰ শৃংখলা গঠন কৰা হয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-089",
+      "q": {
+        "en": "Which atmospheric layer holds the ozone layer and warms with height?",
+        "as": "কোন বায়ুমণ্ডলীয় স্তৰত অ'জ'ন স্তৰ আছে আৰু উচ্চতাৰ লগত উষ্ণতা বাঢ়ে?"
+      },
+      "options": [
+        {
+          "en": "Mesosphere",
+          "as": "মেছ'স্ফিয়াৰ"
+        },
+        {
+          "en": "Stratosphere",
+          "as": "ষ্ট্ৰেট'স্ফিয়াৰ"
+        },
+        {
+          "en": "Thermosphere",
+          "as": "থাৰ্ম'স্ফিয়াৰ"
+        },
+        {
+          "en": "Troposphere",
+          "as": "ট্ৰ'প'স্ফিয়াৰ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The stratosphere lies above the troposphere and contains most of the ozone, which absorbs ultraviolet light. That absorption warms the layer, so temperature rises with height there.",
+        "as": "ষ্ট্ৰেট'স্ফিয়াৰ ট্ৰ'প'স্ফিয়াৰৰ ওপৰত আৰু ইয়াত বেছিভাগ অ'জ'ন থাকে, যিয়ে অতি বেঙুনীয়া ৰশ্মি শোষণ কৰে। সেই শোষণে স্তৰটো উষ্ণ কৰে, সেয়ে উচ্চতাৰ লগত উষ্ণতা বাঢ়ে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Stratosphere"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-070",
+      "q": {
+        "en": "Pipe A fills a tank in 15 minutes, B in 20 minutes, and a leak C empties it in 12 minutes. With all three open, how long does the tank take to fill?",
+        "as": "A নলীয়ে টেংকী 15 মিনিটত, B এ 20 মিনিটত ভৰায়, আৰু তলৰ ফুটা C এ 12 মিনিটত খালী কৰে। তিনিও খোলা থাকিলে টেংকী ভৰিবলৈ কিমান সময় লাগিব?"
+      },
+      "options": [
+        {
+          "en": "36 minutes",
+          "as": "36 মিনিট"
+        },
+        {
+          "en": "20 minutes",
+          "as": "20 মিনিট"
+        },
+        {
+          "en": "25 minutes",
+          "as": "25 মিনিট"
+        },
+        {
+          "en": "30 minutes",
+          "as": "30 মিনিট"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "In a minute the tank gains 1/15 + 1/20 - 1/12 = (4 + 3 - 5)/60 = 2/60. That is 1/30 of the tank a minute, so filling takes 30 minutes.",
+        "as": "এক মিনিটত টেংকী ভৰে 1/15 + 1/20 - 1/12 = (4 + 3 - 5)/60 = 2/60 অংশ। অৰ্থাৎ মিনিটত 1/30, সেয়ে ভৰিবলৈ 30 মিনিট লাগে।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-070",
+      "q": {
+        "en": "Statements: All diamonds are rubies. Some rubies are emeralds. No emerald is a sapphire. Conclusions: I. Some rubies are not sapphires. II. No diamond is a sapphire.",
+        "as": "বিবৃতি: সকলো হীৰা ৰুবি; কিছু ৰুবি এমেৰাল্ড; কোনো এমেৰাল্ড নীলম নহয়। সিদ্ধান্ত: I. কিছু ৰুবি নীলম নহয়। II. কোনো হীৰা নীলম নহয়।"
+      },
+      "options": [
+        {
+          "en": "Neither follows",
+          "as": "কোনোটোৱেই নহয়"
+        },
+        {
+          "en": "Only I follows",
+          "as": "কেৱল I সত্য"
+        },
+        {
+          "en": "Both follow",
+          "as": "দুয়ো সত্য"
+        },
+        {
+          "en": "Only II follows",
+          "as": "কেৱল II সত্য"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The rubies that are emeralds cannot be sapphires, so conclusion I follows. Diamonds are rubies but nothing ties them to emeralds, so II is not forced.",
+        "as": "যি ৰুবি এমেৰাল্ড সেইবোৰ নীলম হ'ব নোৱাৰে, সেয়ে I সত্য। হীৰা ৰুবি হয়, কিন্তু এমেৰাল্ডৰ লগত সম্পৰ্ক নাই, সেয়ে II নিশ্চিত নহয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-090",
+      "q": {
+        "en": "Which strait joins the Mediterranean Sea to the Atlantic Ocean and separates Spain from Morocco?",
+        "as": "কোন সাগৰীয় সন্ধিয়ে ভূমধ্য সাগৰক আটলাণ্টিক মহাসাগৰৰ লগত সংযোগ কৰি স্পেইন আৰু মৰক্কোক পৃথক কৰে?"
+      },
+      "options": [
+        {
+          "en": "Bering Strait",
+          "as": "বেৰিং সন্ধি"
+        },
+        {
+          "en": "Strait of Hormuz",
+          "as": "হৰমুজৰ সন্ধি"
+        },
+        {
+          "en": "Strait of Gibraltar",
+          "as": "জিব্ৰাল্টাৰৰ সন্ধি"
+        },
+        {
+          "en": "Bosporus",
+          "as": "বস্পৰাছ"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Strait of Gibraltar is the narrow passage between Spain and Morocco that links the Mediterranean with the Atlantic. Its width at the narrowest point is about 13 km.",
+        "as": "জিব্ৰাল্টাৰৰ সন্ধি স্পেইন আৰু মৰক্কোৰ মাজৰ সৰু পথ, যিয়ে ভূমধ্য সাগৰক আটলাণ্টিকৰ লগত সংযোগ কৰে। ইয়াৰ আটাইতকৈ কম প্ৰস্থ প্ৰায় 13 কিমি।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-071",
+      "q": {
+        "en": "Two trains start from A and B towards each other. After crossing, they take 4 hours and 9 hours to reach B and A. If the first train runs at 60 km/h, find the speed of the second.",
+        "as": "দুখন ৰে'ল A আৰু B ৰ পৰা পৰস্পৰৰ ফালে যায়। লগ হোৱাৰ পিছত তেওঁলোকে B আৰু A পাবলৈ ক্ৰমে 4 ঘণ্টা আৰু 9 ঘণ্টা লয়। প্ৰথম ৰে'লৰ বেগ 60 কিমি/ঘণ্টা হ'লে দ্বিতীয়ৰ বেগ কিমান?"
+      },
+      "options": [
+        {
+          "en": "48 km/h",
+          "as": "48 কিমি/ঘণ্টা"
+        },
+        {
+          "en": "40 km/h",
+          "as": "40 কিমি/ঘণ্টা"
+        },
+        {
+          "en": "45 km/h",
+          "as": "45 কিমি/ঘণ্টা"
+        },
+        {
+          "en": "36 km/h",
+          "as": "36 কিমি/ঘণ্টা"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "After crossing, the speeds are in the ratio of the square roots of the times taken: 60 : s = sqrt(9) : sqrt(4) = 3 : 2. So the second train runs at 40 km/h.",
+        "as": "লগ হোৱাৰ পিছত বেগৰ অনুপাত সময়ৰ বৰ্গমূলৰ অনুপাত: 60 : s = sqrt(9) : sqrt(4) = 3 : 2। সেয়ে দ্বিতীয় ৰে'লৰ বেগ 40 কিমি/ঘণ্টা।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-071",
+      "q": {
+        "en": "Statements: No train is a bus. All buses are trucks. Some trucks are cars. Conclusions: I. Some trucks are not trains. II. All trains being trucks is a possibility.",
+        "as": "বিবৃতি: কোনো ৰে'ল বাছ নহয়; সকলো বাছ ট্ৰাক; কিছু ট্ৰাক কাৰ। সিদ্ধান্ত: I. কিছু ট্ৰাক ৰে'ল নহয়। II. সকলো ৰে'ল ট্ৰাক হোৱা সম্ভৱ।"
+      },
+      "options": [
+        {
+          "en": "Only I follows",
+          "as": "কেৱল I সত্য"
+        },
+        {
+          "en": "Only II follows",
+          "as": "কেৱল II সত্য"
+        },
+        {
+          "en": "Both I and II follow",
+          "as": "I আৰু II দুয়ো সত্য"
+        },
+        {
+          "en": "Neither follows",
+          "as": "কোনোটোৱেই নহয়"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "All buses are trucks and no bus is a train, so those trucks are not trains and I follows. Trains can sit inside the truck set without touching buses, so II is a valid possibility.",
+        "as": "সকলো বাছ ট্ৰাক আৰু কোনো বাছ ৰে'ল নহয়, সেয়ে সেই ট্ৰাকবোৰ ৰে'ল নহয়, I সত্য। ৰে'লবোৰ ট্ৰাকৰ ভিতৰত থাকি বাছক নুচুই থাকিব পাৰে, সেয়ে II সম্ভৱ।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-091",
+      "q": {
+        "en": "Primary deficit equals which difference?",
+        "as": "প্ৰাথমিক ঘাটি কি বাদ দিয়াৰ পিছত পোৱা পাৰ্থক্য?"
+      },
+      "options": [
+        {
+          "en": "Fiscal deficit minus interest payments",
+          "as": "ৰাজকোষীয় ঘাটিৰ পৰা সুত পৰিশোধ বাদ"
+        },
+        {
+          "en": "Revenue deficit minus grants",
+          "as": "ৰাজহ ঘাটিৰ পৰা অনুদান বাদ"
+        },
+        {
+          "en": "Fiscal deficit plus subsidies",
+          "as": "ৰাজকোষীয় ঘাটিৰ লগত ৰাজসাহায্য যোগ"
+        },
+        {
+          "en": "Capital expenditure minus revenue",
+          "as": "মূলধন ব্যয়ৰ পৰা ৰাজহ বাদ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Primary deficit is the fiscal deficit minus interest payments. It shows how much of the borrowing goes to current spending rather than to servicing past debt.",
+        "as": "প্ৰাথমিক ঘাটি = ৰাজকোষীয় ঘাটি - সুত পৰিশোধ। ই দেখুৱায় কিমান ঋণ চলিত ব্যয়লৈ যায় আৰু কিমান পুৰণি ঋণৰ সুতলৈ যায়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Deficit_spending"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-072",
+      "q": {
+        "en": "A man rows at 10 km/h in still water and the stream runs at 2 km/h. He takes 5 hours to go to a place and return. How far is the place?",
+        "as": "এজনে স্থিৰ পানীত 10 কিমি/ঘণ্টা বেগেৰে নাৱ ধৰে আৰু সোঁতৰ বেগ 2 কিমি/ঘণ্টা। যোৱা-অহাত তেওঁ 5 ঘণ্টা লয়। দূৰত্ব কিমান?"
+      },
+      "options": [
+        {
+          "en": "20 km",
+          "as": "20 কিমি"
+        },
+        {
+          "en": "30 km",
+          "as": "30 কিমি"
+        },
+        {
+          "en": "24 km",
+          "as": "24 কিমি"
+        },
+        {
+          "en": "18 km",
+          "as": "18 কিমি"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Downstream he covers d at 12 km/h and upstream at 8 km/h, so d/12 + d/8 = 5. Taking 24 as the common denominator gives 5d/24 = 5, hence d = 24 km.",
+        "as": "সোঁতৰ দিশে 12 কিমি/ঘণ্টা আৰু বিপৰীতে 8 কিমি/ঘণ্টা, সেয়ে d/12 + d/8 = 5। 24 ৰ হৰ লৈ 5d/24 = 5, সেয়ে d = 24 কিমি।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-072",
+      "q": {
+        "en": "A man faces North-West. He turns 90 degrees clockwise, then 180 degrees anti-clockwise, then 90 degrees anti-clockwise. Which direction does he face now?",
+        "as": "এজন মানুহ উত্তৰ-পশ্চিমমুৱা। তেওঁ 90 ডিগ্ৰী ঘড়ীৰ দিশত, তাৰ পিছত 180 ডিগ্ৰী ঘড়ীৰ বিপৰীতে, আৰু শেষত 90 ডিগ্ৰী ঘড়ীৰ বিপৰীতে ঘূৰে। এতিয়া তেওঁ কোন দিশমুৱা?"
+      },
+      "options": [
+        {
+          "en": "South-East",
+          "as": "দক্ষিণ-পূব"
+        },
+        {
+          "en": "South-West",
+          "as": "দক্ষিণ-পশ্চিম"
+        },
+        {
+          "en": "North-West",
+          "as": "উত্তৰ-পশ্চিম"
+        },
+        {
+          "en": "North-East",
+          "as": "উত্তৰ-পূব"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "North-West plus 90 clockwise gives North-East. Turning 180 anti-clockwise brings North-East to South-West, and another 90 anti-clockwise gives South-East.",
+        "as": "উত্তৰ-পশ্চিমৰ পৰা 90 ঘড়ীৰ দিশত ঘূৰিলে উত্তৰ-পূব। 180 ঘড়ীৰ বিপৰীতে ঘূৰিলে দক্ষিণ-পশ্চিম, পুনৰ 90 বিপৰীতে ঘূৰিলে দক্ষিণ-পূব।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-092",
+      "q": {
+        "en": "The Laffer Curve shows the relationship between what?",
+        "as": "লেফাৰ বক্ৰই কি দুটাৰ মাজৰ সম্পৰ্ক দেখুৱায়?"
+      },
+      "options": [
+        {
+          "en": "Income and consumption",
+          "as": "আয় আৰু ভোগ"
+        },
+        {
+          "en": "Debt and growth",
+          "as": "ঋণ আৰু বৃদ্ধি"
+        },
+        {
+          "en": "Inflation and unemployment",
+          "as": "মুদ্ৰাস্ফীতি আৰু বেকাৰত্ব"
+        },
+        {
+          "en": "Tax rates and total tax revenue",
+          "as": "কৰৰ হাৰ আৰু মুঠ কৰ ৰাজহ"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Laffer Curve plots tax revenue against the tax rate. Revenue is zero at both a zero rate and a hundred per cent rate, so some rate in between raises the most.",
+        "as": "লেফাৰ বক্ৰত কৰ ৰাজহ আৰু কৰৰ হাৰৰ সম্পৰ্ক দেখুওৱা হয়। শূন্য আৰু শতকৰা শ কৰ হাৰত ৰাজহ শূন্য, সেয়ে মাজৰ কোনো হাৰত সৰ্বাধিক ৰাজহ পোৱা যায়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Laffer_curve"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-073",
+      "q": {
+        "en": "Alloys A and B have gold to copper in the ratios 7 : 2 and 7 : 11. Equal quantities are melted together. Find gold to copper in the new alloy.",
+        "as": "মিশ্ৰ ধাতু A আৰু B ত সোণ আৰু তামৰ অনুপাত ক্ৰমে 7 : 2 আৰু 7 : 11। সমান পৰিমাণ একেলগে গলালে নতুন মিশ্ৰত অনুপাত কিমান হ'ব?"
+      },
+      "options": [
+        {
+          "en": "7 : 5",
+          "as": "7 : 5"
+        },
+        {
+          "en": "14 : 9",
+          "as": "14 : 9"
+        },
+        {
+          "en": "3 : 2",
+          "as": "3 : 2"
+        },
+        {
+          "en": "7 : 6",
+          "as": "7 : 6"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Taking 18 parts of each alloy, A gives 14 gold and 4 copper while B gives 7 gold and 11 copper. The totals are 21 gold and 15 copper, which simplify to 7 : 5.",
+        "as": "প্ৰতিটোৰ 18 অংশ ল'লে A ত 14 সোণ আৰু 4 তাম, B ত 7 সোণ আৰু 11 তাম। মুঠ 21 সোণ আৰু 15 তাম, যাক সৰল কৰিলে 7 : 5।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-073",
+      "q": {
+        "en": "Five people P, Q, R, S and T live on floors 1 to 5, with 5 on top. R is on floor 3, Q is immediately above R, and exactly two people live between P and T with P above T. Who lives on floor 1?",
+        "as": "পাঁচজন P, Q, R, S, T এটা ঘৰৰ 1 ৰ পৰা 5 লৈ মহলাত থাকে (5 ওপৰত)। R তৃতীয় মহলাত, Q, R ৰ ঠিক ওপৰত, আৰু P আৰু T ৰ মাজত দুজন থাকে, P ওপৰত। প্ৰথম মহলাত কোন থাকে?"
+      },
+      "options": [
+        {
+          "en": "Q",
+          "as": "Q"
+        },
+        {
+          "en": "P",
+          "as": "P"
+        },
+        {
+          "en": "T",
+          "as": "T"
+        },
+        {
+          "en": "S",
+          "as": "S"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "R takes floor 3 and Q floor 4. P above T with two floors between them means P on 5 and T on 2, the only pair left. The remaining floor 1 goes to S.",
+        "as": "R তৃতীয় আৰু Q চতুৰ্থ মহলাত। মাজত দুজন ৰাখি P ওপৰত থাকিলে P পঞ্চম আৰু T দ্বিতীয়তহে সম্ভৱ। বাকী প্ৰথম মহলা S ৰ।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-093",
+      "q": {
+        "en": "Which body regulates the securities market in India and got statutory powers in 1992?",
+        "as": "কোন সংস্থাই ভাৰতৰ ছিকিউৰিটি বজাৰ নিয়ন্ত্ৰণ কৰে আৰু 1992 চনত বিধিগত ক্ষমতা পালে?"
+      },
+      "options": [
+        {
+          "en": "PFRDA",
+          "as": "পি এফ আৰ ডি এ"
+        },
+        {
+          "en": "SEBI",
+          "as": "ছেবি"
+        },
+        {
+          "en": "RBI",
+          "as": "আৰ বি আই"
+        },
+        {
+          "en": "IRDAI",
+          "as": "আই আৰ ডি এ আই"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The Securities and Exchange Board of India was set up in 1988 and became a statutory regulator through the SEBI Act of 1992. It protects investors and regulates the capital market.",
+        "as": "ভাৰতীয় ছিকিউৰিটি আৰু এক্সচেঞ্জ ব'ৰ্ড 1988 চনত গঠন হৈছিল আৰু 1992 চনৰ ছেবি আইনৰ জৰিয়তে বিধিগত নিয়ন্ত্ৰক হয়। ই বিনিয়োগকাৰীক ৰক্ষা কৰে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-074",
+      "q": {
+        "en": "Find the sum of the third proportional to 16 and 24 and the mean proportional between 9 and 16.",
+        "as": "16 আৰু 24 ৰ তৃতীয় সমানুপাত আৰু 9 আৰু 16 ৰ মধ্য সমানুপাতৰ যোগফল নিৰ্ণয় কৰক।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "as": "45"
+        },
+        {
+          "en": "42",
+          "as": "42"
+        },
+        {
+          "en": "52",
+          "as": "52"
+        },
+        {
+          "en": "48",
+          "as": "48"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The third proportional to 16 and 24 is 24 x 24 / 16 = 36. The mean proportional between 9 and 16 is sqrt(144) = 12. Their sum is 36 + 12 = 48.",
+        "as": "16 আৰু 24 ৰ তৃতীয় সমানুপাত = 24 x 24 / 16 = 36। 9 আৰু 16 ৰ মধ্য সমানুপাত = sqrt(144) = 12। যোগফল = 36 + 12 = 48।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-074",
+      "q": {
+        "en": "In a queue facing North, Ajay is 12th from the front and Vijay is 17th from the back. If 4 students stand between them and Vijay is ahead of Ajay, how many students are in the queue?",
+        "as": "উত্তৰমুৱা শাৰীত অজয় আগৰ পৰা 12 তম আৰু বিজয় পিছৰ পৰা 17 তম। তেওঁলোকৰ মাজত 4 জন থাকে আৰু বিজয় আগত থাকিলে শাৰীত মুঠ কিমান জন?"
+      },
+      "options": [
+        {
+          "en": "22",
+          "as": "22"
+        },
+        {
+          "en": "23",
+          "as": "23"
+        },
+        {
+          "en": "24",
+          "as": "24"
+        },
+        {
+          "en": "25",
+          "as": "25"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Vijay sits four places plus one ahead of Ajay, so he is 12 - 5 = 7th from the front. With 17 behind him, the queue has 7 + 17 - 1 = 23 students.",
+        "as": "বিজয় অজয়তকৈ চাৰিজন আৰু এজন আগত, সেয়ে তেওঁ আগৰ পৰা 12 - 5 = 7 তম। পিছত 17 জন থকাত মুঠ = 7 + 17 - 1 = 23 জন।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-094",
+      "q": {
+        "en": "Which organelle is called the suicidal bag of the cell?",
+        "as": "কোন অংগকোষক কোষৰ আত্মহত্যাৰ মোনা বোলা হয়?"
+      },
+      "options": [
+        {
+          "en": "Ribosome",
+          "as": "ৰাইব'জ'ম"
+        },
+        {
+          "en": "Mitochondrion",
+          "as": "মাইট'কন্দ্ৰিয়া"
+        },
+        {
+          "en": "Lysosome",
+          "as": "লাইছ'জ'ম"
+        },
+        {
+          "en": "Golgi body",
+          "as": "গ'লগি বডি"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Lysosomes hold hydrolytic enzymes that digest worn-out cell parts. If the membrane breaks, those enzymes can digest the cell itself, which is why they are called suicidal bags.",
+        "as": "লাইছ'জ'মত জলবিশ্লেষী এনজাইম থাকে, যিয়ে জীৰ্ণ কোষ অংগ ধ্বংস কৰে। আৱৰণ ফাটিলে সেই এনজাইমে কোষটোৱেই ধ্বংস কৰিব পাৰে, সেয়ে ইয়াক আত্মহত্যাৰ মোনা বোলে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Lysosome"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-075",
+      "q": {
+        "en": "The average of 8 consecutive odd numbers is 28. Find the sum of the smallest and the largest.",
+        "as": "8 টা ক্ৰমিক অযুগ্ম সংখ্যাৰ গড় 28। আটাইতকৈ সৰু আৰু আটাইতকৈ ডাঙৰ সংখ্যাৰ যোগফল কিমান?"
+      },
+      "options": [
+        {
+          "en": "54",
+          "as": "54"
+        },
+        {
+          "en": "56",
+          "as": "56"
+        },
+        {
+          "en": "58",
+          "as": "58"
+        },
+        {
+          "en": "60",
+          "as": "60"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "In an even count of consecutive odd numbers the average is the mean of the two middle terms. The smallest and largest are equally far from it, so their sum is 2 x 28 = 56.",
+        "as": "ক্ৰমিক অযুগ্ম সংখ্যাৰ সংখ্যা যুগ্ম হ'লে গড় মাজৰ দুটা পদৰ মাজৰ মান। সৰু আৰু ডাঙৰ সংখ্যা সমান দূৰত্বত, সেয়ে যোগফল = 2 x 28 = 56।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-075",
+      "q": {
+        "en": "Find the missing number in the matrix: Row 1: 3, 4, 19. Row 2: 5, 6, 41. Row 3: 7, 8, ?",
+        "as": "মেট্ৰিক্সত অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰক: শাৰী 1: 3, 4, 19। শাৰী 2: 5, 6, 41। শাৰী 3: 7, 8, ?"
+      },
+      "options": [
+        {
+          "en": "73",
+          "as": "73"
+        },
+        {
+          "en": "75",
+          "as": "75"
+        },
+        {
+          "en": "71",
+          "as": "71"
+        },
+        {
+          "en": "69",
+          "as": "69"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The third entry is the product of the first two plus their sum: 12 + 7 = 19 and 30 + 11 = 41. So 56 + 15 = 71.",
+        "as": "তৃতীয় সংখ্যা = প্ৰথম দুটাৰ গুণফল + যোগফল: 12 + 7 = 19, 30 + 11 = 41। সেয়ে 56 + 15 = 71 পোৱা যায়। প্ৰথম দুটা শাৰীৰ পৰাই নিয়মটো নিশ্চিত হৈ যায়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-095",
+      "q": {
+        "en": "Which part of the nephron carries out the ultrafiltration of blood?",
+        "as": "নেফ্ৰনৰ কোন অংশই ৰক্তৰ অতি-পৰিস্ৰাৱণ কৰে?"
+      },
+      "options": [
+        {
+          "en": "Glomerulus with Bowman's capsule",
+          "as": "গ্ল'মেৰুলাছ আৰু ব'ৱমেনৰ কেপছুল"
+        },
+        {
+          "en": "Distal convoluted tubule",
+          "as": "দূৰৱৰ্তী কনভলিউটেড টিউবিউল"
+        },
+        {
+          "en": "Collecting duct",
+          "as": "সংগ্ৰাহক নলী"
+        },
+        {
+          "en": "Loop of Henle",
+          "as": "হেনলীৰ লুপ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The glomerulus is a tuft of capillaries inside Bowman's capsule, and pressure there forces water and small solutes out. This first step of urine formation is called ultrafiltration.",
+        "as": "গ্ল'মেৰুলাছ হৈছে ব'ৱমেনৰ কেপছুলৰ ভিতৰৰ কেশিকা নলীৰ গুচ্ছ, যাৰ চাপত পানী আৰু সৰু দ্ৰৱ বাহিৰ হয়। মূত্ৰ গঠনৰ এই প্ৰথম স্তৰক অতি-পৰিস্ৰাৱণ বোলে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Glomerulus_(kidney)"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-076",
+      "q": {
+        "en": "A starts a business with 40,000 rupees. After 4 months B joins with 60,000 and after 2 more months C joins with 80,000. The yearly profit is 1,20,000 rupees. Find C's share.",
+        "as": "A য়ে 40,000 টকাৰে ব্যৱসায় আৰম্ভ কৰে। 4 মাহৰ পিছত B য়ে 60,000 ৰে আৰু 2 মাহৰ পিছত C য়ে 80,000 ৰে যোগ দিয়ে। বছৰৰ লাভ 1,20,000 টকা হ'লে C ৰ অংশ কিমান?"
+      },
+      "options": [
+        {
+          "en": "48,000 rupees",
+          "as": "48,000 টকা"
+        },
+        {
+          "en": "30,000 rupees",
+          "as": "30,000 টকা"
+        },
+        {
+          "en": "40,000 rupees",
+          "as": "40,000 টকা"
+        },
+        {
+          "en": "36,000 rupees",
+          "as": "36,000 টকা"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The capital-months are 40000 x 12 = 480000, 60000 x 8 = 480000 and 80000 x 6 = 480000, all equal. The profit is therefore shared equally, and C gets 120000 / 3 = 40,000 rupees.",
+        "as": "মূলধন-মাহ: 40000 x 12 = 480000, 60000 x 8 = 480000, 80000 x 6 = 480000 — তিনিও সমান। সেয়ে লাভ সমানভাৱে ভাগ হয়, C ৰ অংশ = 120000 / 3 = 40,000 টকা।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-076",
+      "q": {
+        "en": "Which two signs must be interchanged to make 16 - 8 / 4 + 5 x 2 = 8 correct?",
+        "as": "16 - 8 / 4 + 5 x 2 = 8 শুদ্ধ কৰিবলৈ কোন দুটা চিহ্ন সলনি কৰিব লাগিব?"
+      },
+      "options": [
+        {
+          "en": "- and /",
+          "as": "- আৰু /"
+        },
+        {
+          "en": "/ and x",
+          "as": "/ আৰু x"
+        },
+        {
+          "en": "+ and x",
+          "as": "+ আৰু x"
+        },
+        {
+          "en": "- and +",
+          "as": "- আৰু +"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Swapping the minus and division signs gives 16 / 8 - 4 + 5 x 2. That is 2 - 4 + 10 = 8, which matches the right side exactly.",
+        "as": "বিয়োগ আৰু হৰণ চিহ্ন সলনি কৰিলে 16 / 8 - 4 + 5 x 2 হয়। তাত 2 - 4 + 10 = 8 পোৱা যায়, যি সোঁপাশৰ সমান।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-096",
+      "q": {
+        "en": "Haemophilia and red-green colour blindness are examples of which kind of disorder?",
+        "as": "হিম'ফিলিয়া আৰু ৰঙা-সেউজীয়া বৰ্ণান্ধতা কোন ধৰণৰ ৰোগৰ উদাহৰণ?"
+      },
+      "options": [
+        {
+          "en": "Mitochondrial only",
+          "as": "কেৱল মাইট'কন্দ্ৰিয়াজনিত"
+        },
+        {
+          "en": "Autosomal dominant",
+          "as": "অট'ছ'মেল প্ৰধান"
+        },
+        {
+          "en": "Y-linked",
+          "as": "Y-সংযুক্ত"
+        },
+        {
+          "en": "X-linked recessive",
+          "as": "X-সংযুক্ত অৱশিষ্ট"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Both disorders sit on the X chromosome and are recessive, so a male with a single affected X is affected. Females need two affected X chromosomes, which makes the disorders far commoner in men.",
+        "as": "দুয়ো ৰোগ X ক্ৰম'জ'মত থকা অৱশিষ্ট জিনৰ পৰা হয়, সেয়ে এটা ক্ষতিগ্ৰস্ত X থকা পুৰুষ ৰোগী হয়। নাৰীক দুটা লাগে, সেয়ে পুৰুষত এই ৰোগ বেছি দেখা যায়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Haemophilia"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-077",
+      "q": {
+        "en": "If tan(theta) + cot(theta) = 2, find tan^100(theta) + cot^100(theta).",
+        "as": "যদি tan(theta) + cot(theta) = 2, তেন্তে tan^100(theta) + cot^100(theta) ৰ মান কিমান?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "2^100",
+          "as": "2^100"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Writing cot as 1/tan gives t + 1/t = 2, so t^2 - 2t + 1 = 0 and t = 1. Then tan(theta) = cot(theta) = 1, and 1 + 1 = 2 for any power.",
+        "as": "cot = 1/tan ধৰিলে t + 1/t = 2, সেয়ে t^2 - 2t + 1 = 0 আৰু t = 1। তেন্তে tan(theta) = cot(theta) = 1, যিকোনো ঘাতত 1 + 1 = 2।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-077",
+      "q": {
+        "en": "How many rectangles, counting squares, are there in a 3 x 3 grid?",
+        "as": "3 x 3 জালিকাত বৰ্গ ধৰি মুঠ কিমান আয়ত আছে?"
+      },
+      "options": [
+        {
+          "en": "30",
+          "as": "30"
+        },
+        {
+          "en": "40",
+          "as": "40"
+        },
+        {
+          "en": "45",
+          "as": "45"
+        },
+        {
+          "en": "36",
+          "as": "36"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "A rectangle is fixed by choosing two of the four vertical and two of the four horizontal lines. That gives 6 x 6 = 36 rectangles in all.",
+        "as": "চাৰিটা উলম্ব আৰু চাৰিটা অনুভূমিক ৰেখাৰ পৰা দুটা দুটা বাছনি কৰিলে আয়ত ঠিক হয়। সেয়ে 6 x 6 = 36 টা আয়ত।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-097",
+      "q": {
+        "en": "Which process manufactures ammonia from nitrogen and hydrogen over an iron catalyst?",
+        "as": "কোন প্ৰক্ৰিয়াত লোৰ অনুঘটকৰ উপস্থিতিত নাইট্ৰ'জেন আৰু হাইড্ৰ'জেনৰ পৰা এম'নিয়া তৈয়াৰ হয়?"
+      },
+      "options": [
+        {
+          "en": "Contact process",
+          "as": "কণ্টেক্ট প্ৰক্ৰিয়া"
+        },
+        {
+          "en": "Haber-Bosch process",
+          "as": "হেবাৰ-বছ প্ৰক্ৰিয়া"
+        },
+        {
+          "en": "Ostwald process",
+          "as": "অষ্টৱাল্ড প্ৰক্ৰিয়া"
+        },
+        {
+          "en": "Solvay process",
+          "as": "ছলভে প্ৰক্ৰিয়া"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The Haber-Bosch process combines nitrogen and hydrogen at high pressure and about 450 degrees Celsius over an iron catalyst to make ammonia. The Contact process makes sulphuric acid instead.",
+        "as": "হেবাৰ-বছ প্ৰক্ৰিয়াত উচ্চ চাপ আৰু প্ৰায় 450 ডিগ্ৰী চেলছিয়াছত লোৰ অনুঘটকৰ ওপৰত নাইট্ৰ'জেন আৰু হাইড্ৰ'জেন মিলি এম'নিয়া হয়। কণ্টেক্ট প্ৰক্ৰিয়াই ছালফিউৰিক এচিড বনায়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Haber_process"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-078",
+      "q": {
+        "en": "If sin A + sin^2 A = 1, find cos^2 A + cos^4 A.",
+        "as": "যদি sin A + sin^2 A = 1, তেন্তে cos^2 A + cos^4 A ৰ মান কিমান?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "From the given relation sin A = 1 - sin^2 A = cos^2 A. Substituting once gives cos^2 A + cos^4 A = sin A + sin^2 A, which is given as 1.",
+        "as": "দিয়া সম্বন্ধৰ পৰা sin A = 1 - sin^2 A = cos^2 A। বহুৱালে cos^2 A + cos^4 A = sin A + sin^2 A, যি 1 বুলি দিয়া আছে, সেয়ে মান 1।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-078",
+      "q": {
+        "en": "Two positions of a dice show 4, 2, 6 and 4, 2, 1. Which face is definitely opposite 6?",
+        "as": "লুডুৰ দুটা অৱস্থানত 4, 2, 6 আৰু 4, 2, 1 দেখা যায়। 6 ৰ নিশ্চিতভাৱে বিপৰীত পিঠি কোন?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "3",
+          "as": "3"
+        },
+        {
+          "en": "4",
+          "as": "4"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Faces 4 and 2 appear in both views, so 6 and 1 are the two remaining faces around that corner. Only 1 can be opposite 6, since 4 and 2 are already adjacent to it.",
+        "as": "দুয়ো অৱস্থানত 4 আৰু 2 আছে, সেয়ে 6 আৰু 1 সেই কোণৰ বাকী দুটা পিঠি। 4 আৰু 2 ইতিমধ্যে লগত থকা বাবে 6 ৰ বিপৰীতত 1 হে হ'ব পাৰে।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-098",
+      "q": {
+        "en": "What is the normal pH of human arterial blood?",
+        "as": "মানুহৰ ধমনীৰ ৰক্তৰ স্বাভাৱিক pH কিমান?"
+      },
+      "options": [
+        {
+          "en": "7.6 to 7.8",
+          "as": "7.6 ৰ পৰা 7.8"
+        },
+        {
+          "en": "6.8 to 7.0",
+          "as": "6.8 ৰ পৰা 7.0"
+        },
+        {
+          "en": "7.35 to 7.45",
+          "as": "7.35 ৰ পৰা 7.45"
+        },
+        {
+          "en": "7.0 to 7.1",
+          "as": "7.0 ৰ পৰা 7.1"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Arterial blood is kept slightly alkaline, between pH 7.35 and 7.45, by buffers such as bicarbonate. A fall below that range is acidosis and a rise above it is alkalosis.",
+        "as": "ধমনীৰ ৰক্ত বাইকাৰ্বনেটৰ দৰে বাফাৰৰ দ্বাৰা সামান্য ক্ষাৰীয় হৈ pH 7.35 ৰ পৰা 7.45 ৰ মাজত থাকে। ইয়াৰ তললৈ নামিলে এচিড'ছিছ, ওপৰলৈ উঠিলে এলকাল'ছিছ।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Arterial_blood_gas_test"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-079",
+      "q": {
+        "en": "An observer 2 m tall stands 20 sqrt(3) m from a chimney. The angle of elevation of the top from his eyes is 60 degrees. Find the total height of the chimney.",
+        "as": "2 মিটাৰ ওখ এজন মানুহে এটা চিমনীৰ পৰা 20 sqrt(3) মিটাৰ দূৰত থিয় হৈ আছে। তেওঁৰ চকুৰ পৰা শিখৰৰ উন্নতি কোণ 60 ডিগ্ৰী। চিমনীৰ মুঠ উচ্চতা কিমান?"
+      },
+      "options": [
+        {
+          "en": "58 m",
+          "as": "58 মিটাৰ"
+        },
+        {
+          "en": "62 m",
+          "as": "62 মিটাৰ"
+        },
+        {
+          "en": "64 m",
+          "as": "64 মিটাৰ"
+        },
+        {
+          "en": "60 m",
+          "as": "60 মিটাৰ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Above eye level the chimney rises 20 sqrt(3) x tan 60 = 20 x 3 = 60 m. Adding the observer's own height of 2 m gives a total of 62 m.",
+        "as": "চকুৰ সমতলৰ পৰা ওপৰত উচ্চতা = 20 sqrt(3) x tan 60 = 20 x 3 = 60 মিটাৰ। মানুহৰ উচ্চতা 2 মিটাৰ যোগ দিলে মুঠ 62 মিটাৰ।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-079",
+      "q": {
+        "en": "A 6 cm cube is painted green all over and cut into 1 cm cubes. How many have exactly one face painted?",
+        "as": "6 ছেমিৰ ঘনক সেউজীয়া ৰঙেৰে ৰঙাই 1 ছেমিৰ ঘনকত কাটা হ'ল। কিমানটা ঘনকৰ কেৱল এটা পিঠিত ৰং আছে?"
+      },
+      "options": [
+        {
+          "en": "108",
+          "as": "108"
+        },
+        {
+          "en": "64",
+          "as": "64"
+        },
+        {
+          "en": "96",
+          "as": "96"
+        },
+        {
+          "en": "84",
+          "as": "84"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "On each face the inner 4 x 4 block has exactly one painted face, and a 6 cm cube has six faces. That is 6 x 16 = 96 cubes.",
+        "as": "প্ৰতিটো পিঠিৰ ভিতৰৰ 4 x 4 টুকুৰাৰ কেৱল এটা পিঠিত ৰং থাকে, আৰু 6 ছেমি ঘনকৰ ছয়টা পিঠি। সেয়ে 6 x 16 = 96 টা ঘনক।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-099",
+      "q": {
+        "en": "Which alloy is made mainly of copper and tin?",
+        "as": "কোন সংকৰ ধাতু মূলতঃ তাম আৰু টিনেৰে গঠিত?"
+      },
+      "options": [
+        {
+          "en": "Bronze",
+          "as": "ব্ৰঞ্জ"
+        },
+        {
+          "en": "Solder",
+          "as": "চোল্ডাৰ"
+        },
+        {
+          "en": "Brass",
+          "as": "পিতল"
+        },
+        {
+          "en": "Steel",
+          "as": "ইস্পাত"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Bronze is an alloy of copper with about 12 per cent tin. Brass, in contrast, is copper with zinc, which is the main difference between the two alloys.",
+        "as": "ব্ৰঞ্জ হৈছে তামৰ লগত প্ৰায় 12 শতাংশ টিনৰ সংকৰ। পিতল হ'লে তামৰ লগত জিংক থাকে, এইটোৱেই দুয়োৰ মূল পাৰ্থক্য।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Bronze"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-080",
+      "q": {
+        "en": "In a circle of radius 10 cm, parallel chords of 12 cm and 16 cm lie on opposite sides of the centre. Find the distance between them.",
+        "as": "10 ছেমি ব্যাসাৰ্ধৰ বৃত্তত 12 ছেমি আৰু 16 ছেমিৰ সমান্তৰাল জ্যা কেন্দ্ৰৰ বিপৰীত পাশে আছে। দুয়োৰ মাজৰ দূৰত্ব কিমান?"
+      },
+      "options": [
+        {
+          "en": "18 cm",
+          "as": "18 ছেমি"
+        },
+        {
+          "en": "10 cm",
+          "as": "10 ছেমি"
+        },
+        {
+          "en": "14 cm",
+          "as": "14 ছেমি"
+        },
+        {
+          "en": "12 cm",
+          "as": "12 ছেমি"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The distances of the chords from the centre are sqrt(100 - 36) = 8 cm and sqrt(100 - 64) = 6 cm. Opposite sides means the distances add: 8 + 6 = 14 cm.",
+        "as": "জ্যা দুটাৰ কেন্দ্ৰৰ পৰা দূৰত্ব = sqrt(100 - 36) = 8 ছেমি আৰু sqrt(100 - 64) = 6 ছেমি। বিপৰীত পাশে থকা বাবে যোগ হয়: 8 + 6 = 14 ছেমি।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-080",
+      "q": {
+        "en": "Select the related number: 9 : 720 :: 7 : ?",
+        "as": "সম্পৰ্কিত সংখ্যাটো বাছনি কৰক: 9 : 720 :: 7 : ?"
+      },
+      "options": [
+        {
+          "en": "336",
+          "as": "336"
+        },
+        {
+          "en": "343",
+          "as": "343"
+        },
+        {
+          "en": "320",
+          "as": "320"
+        },
+        {
+          "en": "352",
+          "as": "352"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The pair follows the rule n cubed minus n, because 729 - 9 = 720. Applying the same rule to 7 gives 343 - 7 = 336.",
+        "as": "যোৰটোৰ নিয়ম n ৰ ঘন - n, কাৰণ 729 - 9 = 720। একে নিয়ম 7 ত লগালে 343 - 7 = 336 পোৱা যায়, সেয়ে উত্তৰ 336।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-100",
+      "q": {
+        "en": "If the momentum of a body rises by 50%, by what percentage does its kinetic energy rise?",
+        "as": "এটা বস্তুৰ ভৰবেগ 50% বাঢ়িলে তাৰ গতিশক্তি কিমান শতাংশ বাঢ়ে?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "as": "50%"
+        },
+        {
+          "en": "100%",
+          "as": "100%"
+        },
+        {
+          "en": "75%",
+          "as": "75%"
+        },
+        {
+          "en": "125%",
+          "as": "125%"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Kinetic energy goes as the square of momentum. With momentum at 1.5 times the old value, the energy becomes 2.25 times, an increase of 125 per cent.",
+        "as": "গতিশক্তি ভৰবেগৰ বৰ্গৰ সমানুপাতিক, কাৰণ KE = p^2 / 2m। ভৰবেগ 1.5 গুণ হ'লে শক্তি 2.25 গুণ হয়, অৰ্থাৎ 125 শতাংশ বৃদ্ধি হয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-math-081",
+      "q": {
+        "en": "In a cyclic quadrilateral ABCD, angle A = 2x + 4, angle B = y + 3, angle C = 2y + 10 and angle D = 4x - 5, all in degrees. Find x + y.",
+        "as": "চক্ৰীয় চতুৰ্ভুজ ABCD ত কোণ A = 2x + 4, B = y + 3, C = 2y + 10 আৰু D = 4x - 5 (ডিগ্ৰীত)। x + y ৰ মান কিমান?"
+      },
+      "options": [
+        {
+          "en": "83",
+          "as": "83"
+        },
+        {
+          "en": "80",
+          "as": "80"
+        },
+        {
+          "en": "86",
+          "as": "86"
+        },
+        {
+          "en": "79",
+          "as": "79"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Opposite angles of a cyclic quadrilateral add to 180. So (2x+4) + (2y+10) = 180, which gives 2x + 2y = 166 and x + y = 83.",
+        "as": "চক্ৰীয় চতুৰ্ভুজৰ বিপৰীত কোণৰ যোগফল 180। সেয়ে (2x+4) + (2y+10) = 180, যাৰ পৰা 2x + 2y = 166 আৰু x + y = 83।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-081",
+      "q": {
+        "en": "Select the related letters: FLOW : EKNV :: WIND : ?",
+        "as": "সম্পৰ্কিত আখৰবোৰ বাছনি কৰক: FLOW : EKNV :: WIND : ?"
+      },
+      "options": [
+        {
+          "en": "WHMC",
+          "as": "WHMC"
+        },
+        {
+          "en": "VHMD",
+          "as": "VHMD"
+        },
+        {
+          "en": "VHNC",
+          "as": "VHNC"
+        },
+        {
+          "en": "VHMC",
+          "as": "VHMC"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Every letter is moved one place back in the alphabet: F to E, L to K, O to N, W to V. Doing the same to WIND gives VHMC.",
+        "as": "প্ৰতিটো আখৰ বৰ্ণমালাত এখোজ পিছলৈ যায়: F→E, L→K, O→N, W→V। WIND ত একেই কৰিলে VHMC পোৱা যায়, সেয়ে উত্তৰ VHMC।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-101",
+      "q": {
+        "en": "Optical fibres carry light signals using which principle?",
+        "as": "অপ্টিকেল ফাইবাৰে কোন নীতিত পোহৰৰ সংকেত বহন কৰে?"
+      },
+      "options": [
+        {
+          "en": "Diffraction",
+          "as": "বিচ্ছুৰণ"
+        },
+        {
+          "en": "Total internal reflection",
+          "as": "সম্পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন"
+        },
+        {
+          "en": "Polarisation",
+          "as": "ধ্ৰুৱকৰণ"
+        },
+        {
+          "en": "Refraction only",
+          "as": "কেৱল প্ৰতিসৰণ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Light entering the core at a shallow angle strikes the cladding and is reflected back entirely, because the core has the higher refractive index. This total internal reflection keeps the signal inside the fibre.",
+        "as": "ক'ৰৰ ভিতৰত সোমোৱা পোহৰে অগভীৰ কোণত ক্লেডিঙত খাই সম্পূৰ্ণ প্ৰতিফলিত হয়, কাৰণ ক'ৰৰ প্ৰতিসৰণাংক বেছি। এই সম্পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলনে সংকেত ফাইবাৰৰ ভিতৰত ৰাখে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Total_internal_reflection"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-082",
+      "q": {
+        "en": "Each interior angle of a regular polygon is 150 degrees. Find the sum of all its interior angles.",
+        "as": "এটা সুষম বহুভুজৰ প্ৰতিটো অন্তঃকোণ 150 ডিগ্ৰী। তাৰ সকলো অন্তঃকোণৰ যোগফল নিৰ্ণয় কৰক।"
+      },
+      "options": [
+        {
+          "en": "1620 degrees",
+          "as": "1620 ডিগ্ৰী"
+        },
+        {
+          "en": "1980 degrees",
+          "as": "1980 ডিগ্ৰী"
+        },
+        {
+          "en": "1440 degrees",
+          "as": "1440 ডিগ্ৰী"
+        },
+        {
+          "en": "1800 degrees",
+          "as": "1800 ডিগ্ৰী"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "An interior angle of 150 leaves an exterior angle of 30, so the polygon has 360/30 = 12 sides. The angle sum is (12 - 2) x 180 = 1800 degrees.",
+        "as": "অন্তঃকোণ 150 হ'লে বহিঃকোণ 30, সেয়ে বাহুৰ সংখ্যা 360/30 = 12। কোণৰ যোগফল = (12 - 2) x 180 = 1800 ডিগ্ৰী।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-082",
+      "q": {
+        "en": "Find the odd one out: 512, 729, 1000, 728",
+        "as": "অসমটো বিচাৰি উলিয়াওক: 512, 729, 1000, 728"
+      },
+      "options": [
+        {
+          "en": "1000",
+          "as": "1000"
+        },
+        {
+          "en": "728",
+          "as": "728"
+        },
+        {
+          "en": "512",
+          "as": "512"
+        },
+        {
+          "en": "729",
+          "as": "729"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "512, 729 and 1000 are the cubes of 8, 9 and 10. The number 728 is one less than a cube, so it is the odd one out.",
+        "as": "512, 729 আৰু 1000 ক্ৰমে 8, 9, 10 ৰ ঘন। 728 এটা ঘনৰ পৰা এক কম, সেয়ে ই অসম। এনে প্ৰশ্নত প্ৰতিটো সংখ্যাৰ ঘনমূল চোৱা হয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-102",
+      "q": {
+        "en": "What is the escape velocity from the Earth's surface, approximately?",
+        "as": "পৃথিৱীৰ পৃষ্ঠৰ পৰা মুক্তি বেগ প্ৰায় কিমান?"
+      },
+      "options": [
+        {
+          "en": "13.6 km/s",
+          "as": "13.6 কিমি/ছেকেণ্ড"
+        },
+        {
+          "en": "7.9 km/s",
+          "as": "7.9 কিমি/ছেকেণ্ড"
+        },
+        {
+          "en": "11.2 km/s",
+          "as": "11.2 কিমি/ছেকেণ্ড"
+        },
+        {
+          "en": "9.8 km/s",
+          "as": "9.8 কিমি/ছেকেণ্ড"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "A body must leave the Earth at about 11.2 km per second to escape its gravity without further thrust. The 7.9 km per second figure is the orbital speed for a low orbit instead.",
+        "as": "মহাকৰ্ষণৰ পৰা পলাবলৈ বস্তুৱে প্ৰায় 11.2 কিমি প্ৰতি ছেকেণ্ড বেগ ল'ব লাগে। 7.9 কিমি প্ৰতি ছেকেণ্ড হৈছে নিম্ন কক্ষপথৰ কক্ষীয় বেগ।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Escape_velocity"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-083",
+      "q": {
+        "en": "A wheel makes 1,000 revolutions in covering 88 km. Find its radius (pi = 22/7).",
+        "as": "এটা চক্ৰই 88 কিমি অতিক্ৰম কৰোঁতে 1,000 বাৰ ঘূৰে। চক্ৰটোৰ ব্যাসাৰ্ধ নিৰ্ণয় কৰক (pi = 22/7)।"
+      },
+      "options": [
+        {
+          "en": "28 m",
+          "as": "28 মিটাৰ"
+        },
+        {
+          "en": "14 m",
+          "as": "14 মিটাৰ"
+        },
+        {
+          "en": "7 m",
+          "as": "7 মিটাৰ"
+        },
+        {
+          "en": "21 m",
+          "as": "21 মিটাৰ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "In 1,000 revolutions the wheel covers 88,000 m, so one revolution is 88 m. That is the circumference, so 2 x (22/7) x r = 88 and r = 14 m.",
+        "as": "1,000 বাৰ ঘূৰি চক্ৰটোৱে 88,000 মিটাৰ যায়, সেয়ে এবাৰ ঘূৰণ = 88 মিটাৰ। এইটোৱেই পৰিধি, 2 x (22/7) x r = 88, সেয়ে r = 14 মিটাৰ।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-083",
+      "q": {
+        "en": "Statement: 'Please do not lean out of the running train' is printed inside a compartment. Assumptions: I. Leaning out is dangerous. II. Passengers read such notices.",
+        "as": "বিবৃতি: ৰে'লৰ ডবা এটাত লিখা আছে 'চলন্ত ৰে'লৰ পৰা বাহিৰলৈ নুউলিয়াব'। অনুমান: I. বাহিৰলৈ উলিওৱা বিপজ্জনক। II. যাত্ৰীয়ে এনে জাননী পঢ়ে।"
+      },
+      "options": [
+        {
+          "en": "Only I is implicit",
+          "as": "কেৱল I অন্তৰ্নিহিত"
+        },
+        {
+          "en": "Only II is implicit",
+          "as": "কেৱল II অন্তৰ্নিহিত"
+        },
+        {
+          "en": "Both I and II are implicit",
+          "as": "I আৰু II দুয়ো অন্তৰ্নিহিত"
+        },
+        {
+          "en": "Neither is implicit",
+          "as": "কোনোটোৱেই নহয়"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The warning exists because leaning out is dangerous, so I is implicit. A notice is printed only in the belief that passengers will read it, so II is implicit as well.",
+        "as": "বাহিৰলৈ উলিওৱা বিপজ্জনক বাবে জাননী দিয়া হৈছে, সেয়ে I অন্তৰ্নিহিত। যাত্ৰীয়ে পঢ়িব বুলি ভাবিয়েই জাননী মৰা হয়, সেয়ে IIও অন্তৰ্নিহিত।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-103",
+      "q": {
+        "en": "In operating systems, what is thrashing?",
+        "as": "অপাৰেটিং ছিষ্টেমত থ্ৰেছিং কি?"
+      },
+      "options": [
+        {
+          "en": "The system spends more time swapping pages than running instructions",
+          "as": "ছিষ্টেমে নিৰ্দেশ চলোৱাতকৈ পৃষ্ঠা সলনিত বেছি সময় কটায়"
+        },
+        {
+          "en": "The hard disk is physically damaged",
+          "as": "হাৰ্ড ডিস্ক শাৰীৰিকভাৱে নষ্ট হয়"
+        },
+        {
+          "en": "The CPU runs at a lower clock speed",
+          "as": "চি পি ইউ কম ঘড়ীত চলে"
+        },
+        {
+          "en": "Two processes write the same file",
+          "as": "দুটা প্ৰচেছে একে ফাইল লিখে"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Thrashing happens when too many processes compete for too little memory, so the system keeps paging pages in and out. Real work slows almost to a stop while the disk stays busy.",
+        "as": "অতি কম মেম'ৰীৰ বাবে বহু প্ৰচেছে যুঁজিলে ছিষ্টেমে বাৰে বাৰে পৃষ্ঠা ভিতৰ-বাহিৰ কৰি থাকে, তাকেই থ্ৰেছিং বোলে। তেতিয়া প্ৰকৃত কাম প্ৰায় বন্ধ হৈ ডিস্ক ব্যস্ত থাকে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Thrashing_(computer_science)"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-084",
+      "q": {
+        "en": "The space diagonal of a cube is 6 sqrt(3) cm. Find its total surface area.",
+        "as": "এটা ঘনকৰ স্পেছ কৰ্ণ 6 sqrt(3) ছেমি। তাৰ মুঠ পৃষ্ঠকালি কিমান?"
+      },
+      "options": [
+        {
+          "en": "144 sq cm",
+          "as": "144 বৰ্গ ছেমি"
+        },
+        {
+          "en": "108 sq cm",
+          "as": "108 বৰ্গ ছেমি"
+        },
+        {
+          "en": "216 sq cm",
+          "as": "216 বৰ্গ ছেমি"
+        },
+        {
+          "en": "192 sq cm",
+          "as": "192 বৰ্গ ছেমি"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The space diagonal of a cube with side a is a sqrt(3), so a = 6 cm. The total surface area is 6a^2 = 6 x 36 = 216 sq cm.",
+        "as": "বাহু a ৰ ঘনকৰ স্পেছ কৰ্ণ a sqrt(3), সেয়ে a = 6 ছেমি। মুঠ পৃষ্ঠকালি = 6a^2 = 6 x 36 = 216 বৰ্গ ছেমি।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-084",
+      "q": {
+        "en": "Statement: Drought has destroyed over 60% of standing crops in District X, pushing small farmers into debt. Courses of action: I. Announce crop-insurance relief and a temporary moratorium on loan recovery. II. Permanently ban farmers from growing water-intensive crops.",
+        "as": "বিবৃতি: X জিলাত খৰাংত 60% তকৈ বেছি থিয় শস্য নষ্ট হৈ সৰু কৃষক ঋণত ডুবিছে। কাৰ্য: I. শস্য-বীমা সাহায্য আৰু ঋণ আদায়ৰ ওপৰত অস্থায়ী বিৰতি ঘোষণা কৰা। II. কৃষকক স্থায়ীভাৱে পানী-বহুল শস্যৰ পৰা বিৰত ৰখা।"
+      },
+      "options": [
+        {
+          "en": "Only I follows",
+          "as": "কেৱল I অনুসৰণযোগ্য"
+        },
+        {
+          "en": "Both follow",
+          "as": "দুয়ো অনুসৰণযোগ্য"
+        },
+        {
+          "en": "Neither follows",
+          "as": "কোনোটোৱেই নহয়"
+        },
+        {
+          "en": "Only II follows",
+          "as": "কেৱল II অনুসৰণযোগ্য"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Relief and a short moratorium answer the immediate distress in the statement, so I follows. A permanent ban is extreme and would hurt the same farmers, so II does not follow.",
+        "as": "সাহায্য আৰু অস্থায়ী বিৰতিয়ে বিবৃতিত কোৱা তৎকালীন দুৰ্দশা দূৰ কৰে, সেয়ে I অনুসৰণযোগ্য। স্থায়ী নিষেধাজ্ঞা অতি কঠোৰ, সেয়ে II নহয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-104",
+      "q": {
+        "en": "Which binary number equals the decimal 45?",
+        "as": "কোন বাইনেৰী সংখ্যা দশমিক 45 ৰ সমান?"
+      },
+      "options": [
+        {
+          "en": "110101",
+          "as": "110101"
+        },
+        {
+          "en": "100111",
+          "as": "100111"
+        },
+        {
+          "en": "101011",
+          "as": "101011"
+        },
+        {
+          "en": "101101",
+          "as": "101101"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "45 is 32 + 8 + 4 + 1, so the bits for 32, 16, 8, 4, 2 and 1 read 1, 0, 1, 1, 0, 1. That gives the binary number 101101.",
+        "as": "45 = 32 + 8 + 4 + 1, সেয়ে 32, 16, 8, 4, 2, 1 ৰ বিন্দুবোৰ 1, 0, 1, 1, 0, 1 হয়। অৰ্থাৎ বাইনেৰী 101101।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-math-085",
+      "q": {
+        "en": "Find the distance between the parallel lines 3x + 4y - 7 = 0 and 3x + 4y + 8 = 0.",
+        "as": "3x + 4y - 7 = 0 আৰু 3x + 4y + 8 = 0 সমান্তৰাল ৰেখাৰ মাজৰ দূৰত্ব নিৰ্ণয় কৰক।"
+      },
+      "options": [
+        {
+          "en": "3 units",
+          "as": "3 একক"
+        },
+        {
+          "en": "1 unit",
+          "as": "1 একক"
+        },
+        {
+          "en": "5 units",
+          "as": "5 একক"
+        },
+        {
+          "en": "15 units",
+          "as": "15 একক"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "For ax + by + c1 = 0 and ax + by + c2 = 0 the gap is |c1 - c2| / sqrt(a^2 + b^2). That gives 15 / sqrt(9 + 16) = 15/5 = 3 units.",
+        "as": "ax + by + c1 = 0 আৰু ax + by + c2 = 0 ৰ বাবে দূৰত্ব = |c1 - c2| / sqrt(a^2 + b^2)। ইয়াত 15 / sqrt(9 + 16) = 15/5 = 3 একক।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-085",
+      "q": {
+        "en": "Statement: Should electric vehicles get heavy subsidies in India? Arguments: I. Yes, it cuts fossil fuel use, urban pollution and oil imports. II. No, because charging infrastructure is needed, so the State should never invest in clean transport.",
+        "as": "বিবৃতি: ভাৰতত বিদ্যুৎ চালিত যানক বেছি ৰাজসাহায্য দিয়া উচিতনে? যুক্তি: I. হয়, ই জীৱাশ্ম ইন্ধন, চহৰৰ প্ৰদূষণ আৰু তেল আমদানি কমায়। II. নহয়, চাৰ্জিং ব্যৱস্থা লাগে, সেয়ে ৰাজ্যই পৰিষ্কাৰ পৰিবহণত কেতিয়াও বিনিয়োগ নকৰিব।"
+      },
+      "options": [
+        {
+          "en": "Neither is strong",
+          "as": "কোনোটোৱেই সবল নহয়"
+        },
+        {
+          "en": "Only II is strong",
+          "as": "কেৱল II সবল"
+        },
+        {
+          "en": "Both are strong",
+          "as": "দুয়ো সবল"
+        },
+        {
+          "en": "Only I is strong",
+          "as": "কেৱল I সবল"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Argument I gives concrete national gains, so it is strong. Argument II ends in an absolute claim that no investment should ever be made, which does not follow from the need for chargers.",
+        "as": "যুক্তি I এ ৰাষ্ট্ৰীয় লাভ দেখুৱায়, সেয়ে সবল। যুক্তি II এ 'কেতিয়াও বিনিয়োগ নহয়' বুলি চৰম কথা কয়, যি চাৰ্জিঙৰ প্ৰয়োজনৰ পৰা অনুসৰণ নহয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-105",
+      "q": {
+        "en": "Which Eastern Ganga king built the chariot-shaped Sun Temple at Konark?",
+        "as": "কোন পূব গংগ ৰজাই ৰথ আকৃতিৰ কোণাৰ্ক সূৰ্য মন্দিৰ নিৰ্মাণ কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Kapilendra Deva",
+          "as": "কপিলেন্দ্ৰ দেৱ"
+        },
+        {
+          "en": "Narasimhadeva I",
+          "as": "নৰসিংহদেৱ প্ৰথম"
+        },
+        {
+          "en": "Anantavarman Chodaganga",
+          "as": "অনন্তবৰ্মন চোড়গংগ"
+        },
+        {
+          "en": "Bhanudeva II",
+          "as": "ভানুদেৱ দ্বিতীয়"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Narasimhadeva I of the Eastern Ganga dynasty built the Konark Sun Temple in the thirteenth century. It is carved as a giant chariot with 24 wheels and is now a UNESCO World Heritage Site.",
+        "as": "পূব গংগ বংশৰ নৰসিংহদেৱ প্ৰথমে ত্ৰয়োদশ শতিকাত কোণাৰ্ক সূৰ্য মন্দিৰ নিৰ্মাণ কৰিছিল। ই 24 চকাযুক্ত বিশাল ৰথ হিচাপে খোদিত আৰু বৰ্তমান ইউনেস্ক'ৰ বিশ্ব ঐতিহ্য স্থান।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-086",
+      "q": {
+        "en": "Find the sum of the first 20 terms of an AP whose 3rd term is 7 and 7th term is 19.",
+        "as": "এটা সমান্তৰ প্ৰগতিৰ তৃতীয় পদ 7 আৰু সপ্তম পদ 19। প্ৰথম 20 টা পদৰ যোগফল নিৰ্ণয় কৰক।"
+      },
+      "options": [
+        {
+          "en": "560",
+          "as": "560"
+        },
+        {
+          "en": "580",
+          "as": "580"
+        },
+        {
+          "en": "600",
+          "as": "600"
+        },
+        {
+          "en": "590",
+          "as": "590"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Subtracting gives 4d = 12, so d = 3 and the first term is 7 - 2 x 3 = 1. Then S20 = 20/2 x (2 + 19 x 3) = 10 x 59 = 590.",
+        "as": "বিয়োগ কৰিলে 4d = 12, সেয়ে d = 3 আৰু প্ৰথম পদ = 7 - 2 x 3 = 1। S20 = 20/2 x (2 + 19 x 3) = 10 x 59 = 590।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-086",
+      "q": {
+        "en": "Statements: M = N > O >= P and Q < O <= R. Conclusions: I. M > Q. II. R >= P.",
+        "as": "বিবৃতি: M = N > O >= P আৰু Q < O <= R। সিদ্ধান্ত: I. M > Q. II. R >= P."
+      },
+      "options": [
+        {
+          "en": "Only I is true",
+          "as": "কেৱল I সত্য"
+        },
+        {
+          "en": "Both I and II are true",
+          "as": "I আৰু II দুয়ো সত্য"
+        },
+        {
+          "en": "Only II is true",
+          "as": "কেৱল II সত্য"
+        },
+        {
+          "en": "Neither is true",
+          "as": "কোনোটোৱেই নহয়"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "M is greater than O and O is greater than Q, so M > Q. Also R is at least O and O is at least P, so R >= P. Both conclusions are true.",
+        "as": "M, O তকৈ ডাঙৰ আৰু O, Q তকৈ ডাঙৰ, সেয়ে M > Q। R, O ৰ সমান বা ডাঙৰ আৰু O, P ৰ সমান বা ডাঙৰ, সেয়ে R >= P। দুয়ো সত্য।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-106",
+      "q": {
+        "en": "Which classical dance form grew in Andhra Pradesh and mixes fast footwork with Vachika Abhinaya?",
+        "as": "কোন শাস্ত্ৰীয় নৃত্য ৰূপ অন্ধ্ৰপ্ৰদেশত গঢ় লৈ উঠিছিল আৰু দ্ৰুত পদক্ষেপৰ লগত বাচিক অভিনয় মিলায়?"
+      },
+      "options": [
+        {
+          "en": "Bharatanatyam",
+          "as": "ভৰতনাট্যম"
+        },
+        {
+          "en": "Kathak",
+          "as": "কথক"
+        },
+        {
+          "en": "Kuchipudi",
+          "as": "কুচিপুড়ি"
+        },
+        {
+          "en": "Manipuri",
+          "as": "মণিপুৰী"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Kuchipudi comes from the village of that name in Andhra Pradesh. It is known for quick footwork on a brass plate and for Vachika Abhinaya, the spoken word used with the dance.",
+        "as": "কুচিপুড়ি অন্ধ্ৰপ্ৰদেশৰ একে নামৰ গাঁৱৰ পৰা আহিছে। পিতলৰ থালিত দ্ৰুত পদক্ষেপ আৰু নৃত্যৰ লগত বাচিক অভিনয়ৰ বাবে ই বিখ্যাত।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Kuchipudi"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-087",
+      "q": {
+        "en": "Find the median of 14, 25, 19, 32, 11, 28, 22, 17.",
+        "as": "14, 25, 19, 32, 11, 28, 22, 17 ৰ মধ্যমা নিৰ্ণয় কৰক।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "as": "19"
+        },
+        {
+          "en": "20.5",
+          "as": "20.5"
+        },
+        {
+          "en": "22",
+          "as": "22"
+        },
+        {
+          "en": "21",
+          "as": "21"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "In order the values are 11, 14, 17, 19, 22, 25, 28, 32. With eight values the median is the mean of the 4th and 5th, that is (19 + 22)/2 = 20.5.",
+        "as": "ক্ৰমত লিখিলে 11, 14, 17, 19, 22, 25, 28, 32। আঠটা মানৰ বাবে মধ্যমা চতুৰ্থ আৰু পঞ্চমৰ গড় = (19 + 22)/2 = 20.5।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-087",
+      "q": {
+        "en": "In an examination 60% passed English, 70% passed Mathematics and 20% failed both. If 2,500 passed both subjects, how many appeared?",
+        "as": "পৰীক্ষাত 60% ইংৰাজীত, 70% গণিতত পাছ আৰু 20% দুয়োটাতে ফেল। দুয়োটাতে 2,500 ৰে পাছ হ'লে মুঠ কিমান পৰীক্ষাৰ্থী আছিল?"
+      },
+      "options": [
+        {
+          "en": "6,000",
+          "as": "6,000"
+        },
+        {
+          "en": "5,500",
+          "as": "5,500"
+        },
+        {
+          "en": "5,000",
+          "as": "5,000"
+        },
+        {
+          "en": "4,500",
+          "as": "4,500"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Since 20% failed both, 80% passed at least one. Then 60 + 70 - 80 = 50% passed both, and 50% of the total is 2,500, so the total is 5,000.",
+        "as": "20% দুয়োটাতে ফেল, সেয়ে 80% অন্তত এটাত পাছ। তেন্তে 60 + 70 - 80 = 50% দুয়োটাতে পাছ, আৰু মুঠৰ 50% = 2,500, সেয়ে মুঠ 5,000।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-107",
+      "q": {
+        "en": "The Chipko Movement of 1973 in Uttarakhand was led by Sunderlal Bahuguna and whom?",
+        "as": "1973 চনৰ উত্তৰাখণ্ডৰ চিপক' আন্দোলন সুন্দৰলাল বাহুগুণা আৰু কোনে নেতৃত্ব দিছিল?"
+      },
+      "options": [
+        {
+          "en": "Chandi Prasad Bhatt",
+          "as": "চণ্ডী প্ৰসাদ ভট্ট"
+        },
+        {
+          "en": "Vandana Shiva",
+          "as": "বন্দনা শিৱ"
+        },
+        {
+          "en": "Rajendra Singh",
+          "as": "ৰাজেন্দ্ৰ সিং"
+        },
+        {
+          "en": "Medha Patkar",
+          "as": "মেধা পাটকাৰ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Chandi Prasad Bhatt led the Dasholi Gram Swarajya Mandal, which organised the early Chipko protests, and Sunderlal Bahuguna carried the movement to a wider public.",
+        "as": "চণ্ডী প্ৰসাদ ভট্টই দশোলী গ্ৰাম স্বৰাজ্য মণ্ডলৰ নেতৃত্ব দি আৰম্ভণিৰ চিপক' প্ৰতিবাদ সংগঠিত কৰিছিল, আৰু সুন্দৰলাল বাহুগুণাই আন্দোলনক বিস্তাৰ দিছিল।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Chipko_movement"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-088",
+      "q": {
+        "en": "Evaluate log base 2 of (log base 3 of 81).",
+        "as": "log base 2 of (log base 3 of 81) ৰ মান নিৰ্ণয় কৰক।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "as": "3"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "4",
+          "as": "4"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Since 3^4 = 81, log base 3 of 81 is 4. Then log base 2 of 4 is 2, because 2^2 = 4. The whole expression equals 2.",
+        "as": "3^4 = 81, সেয়ে log base 3 of 81 = 4। তাৰ পিছত log base 2 of 4 = 2, কাৰণ 2^2 = 4। গোটেই প্ৰকাশৰ মান 2।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-088",
+      "q": {
+        "en": "Find the next term: Z1A, X2D, V6G, T21J, R88M, ?",
+        "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰক: Z1A, X2D, V6G, T21J, R88M, ?"
+      },
+      "options": [
+        {
+          "en": "P445P",
+          "as": "P445P"
+        },
+        {
+          "en": "P445Q",
+          "as": "P445Q"
+        },
+        {
+          "en": "P444P",
+          "as": "P444P"
+        },
+        {
+          "en": "Q445P",
+          "as": "Q445P"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "First letters fall by 2 and last letters rise by 3. The middle numbers follow x2, x3, x3+3, x4+4, so 88 x 5 + 5 = 445. The term is P445P.",
+        "as": "প্ৰথম আখৰ 2 ৰে কমে, শেষৰ আখৰ 3 ৰে বাঢ়ে। মাজৰ সংখ্যা x2, x3, x3+3, x4+4 অনুসৰি, সেয়ে 88 x 5 + 5 = 445। পদটো P445P।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-108",
+      "q": {
+        "en": "What is the main cause of eutrophication in lakes?",
+        "as": "হ্ৰদত ইউট্ৰ'ফিকেশ্যনৰ মূল কাৰণ কি?"
+      },
+      "options": [
+        {
+          "en": "Salt water intrusion",
+          "as": "নিমখীয়া পানীৰ প্ৰৱেশ"
+        },
+        {
+          "en": "Rise in water temperature only",
+          "as": "কেৱল পানীৰ উষ্ণতা বৃদ্ধি"
+        },
+        {
+          "en": "Heavy metal pollution",
+          "as": "গধূৰ ধাতু প্ৰদূষণ"
+        },
+        {
+          "en": "Nutrient enrichment, mainly nitrates and phosphates",
+          "as": "পুষ্টিৰ আধিক্য, মূলতঃ নাইট্ৰেট আৰু ফছফেট"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Extra nitrates and phosphates from fertiliser and sewage feed an algal bloom. When the algae die, their decay uses up the dissolved oxygen and fish and other life die with it.",
+        "as": "সাৰ আৰু নৰ্দমাৰ পৰা অহা বেছি নাইট্ৰেট আৰু ফছফেটে শেলাইৰ বিস্ফোৰণ ঘটায়। শেলাই মৰিলে পঁচাৰ সময়ত দ্ৰৱীভূত অক্সিজেন শেষ হৈ মাছ আৰু অন্য জীৱ মৰে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Eutrophication"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-089",
+      "q": {
+        "en": "Simplify: ((sqrt(7) + sqrt(5)) / (sqrt(7) - sqrt(5))) + ((sqrt(7) - sqrt(5)) / (sqrt(7) + sqrt(5))).",
+        "as": "সৰল কৰক: ((sqrt(7) + sqrt(5)) / (sqrt(7) - sqrt(5))) + ((sqrt(7) - sqrt(5)) / (sqrt(7) + sqrt(5)))।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "as": "12"
+        },
+        {
+          "en": "14",
+          "as": "14"
+        },
+        {
+          "en": "10",
+          "as": "10"
+        },
+        {
+          "en": "2√35",
+          "as": "2√35"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Putting both over (7 - 5) = 2 gives ((7 + 5 + 2 sqrt(35)) + (7 + 5 - 2 sqrt(35)))/2. The roots cancel and 24/2 = 12 remains.",
+        "as": "দুয়োটাকে (7 - 5) = 2 ৰ ওপৰত ল'লে ((7 + 5 + 2 sqrt(35)) + (7 + 5 - 2 sqrt(35)))/2 পোৱা যায়। মূলবোৰ কটা যায় আৰু 24/2 = 12 থাকে, সেয়ে উত্তৰ 12।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-089",
+      "q": {
+        "en": "What is Ravi's exact age? I. Ravi is 5 years younger than his brother Suresh. II. Five years ago their ages were in the ratio 3 : 4.",
+        "as": "ৰবিৰ সঠিক বয়স কিমান? I. ৰবি তেওঁৰ ভাই সুৰেশতকৈ 5 বছৰ সৰু। II. পাঁচ বছৰ আগতে তেওঁলোকৰ বয়সৰ অনুপাত 3 : 4 আছিল।"
+      },
+      "options": [
+        {
+          "en": "Only I is sufficient",
+          "as": "কেৱল I যথেষ্ট"
+        },
+        {
+          "en": "Only II is sufficient",
+          "as": "কেৱল II যথেষ্ট"
+        },
+        {
+          "en": "Both are insufficient",
+          "as": "দুয়োৱে অপৰ্যাপ্ত"
+        },
+        {
+          "en": "Both statements together are necessary",
+          "as": "দুয়ো বিবৃতিয়ে একেলগে প্ৰয়োজনীয়"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Statement II alone gives only a ratio. Combined with the 5-year gap, 3x and 4x differ by x = 5, so Ravi was 15 five years ago and is 20 now. Both are needed.",
+        "as": "কেৱল II ৰ পৰা অনুপাতহে পোৱা যায়। 5 বছৰৰ ব্যৱধানৰ সৈতে 3x আৰু 4x ৰ পাৰ্থক্য x = 5, সেয়ে পাঁচ বছৰ আগতে ৰবি 15, এতিয়া 20। দুয়ো প্ৰয়োজনীয়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-109",
+      "q": {
+        "en": "Who was the first person given the Bharat Ratna posthumously?",
+        "as": "মৰণোত্তৰভাৱে ভাৰত ৰত্ন পোৱা প্ৰথম ব্যক্তি কোন?"
+      },
+      "options": [
+        {
+          "en": "Jawaharlal Nehru",
+          "as": "জৱাহৰলাল নেহৰু"
+        },
+        {
+          "en": "Lal Bahadur Shastri",
+          "as": "লাল বাহাদুৰ শাস্ত্ৰী"
+        },
+        {
+          "en": "B. R. Ambedkar",
+          "as": "বি. আৰ. আম্বেদকৰ"
+        },
+        {
+          "en": "K. Kamaraj",
+          "as": "কে. কমৰাজ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Lal Bahadur Shastri was given the Bharat Ratna in 1966, soon after his death at Tashkent. He remains the first person to receive the award posthumously.",
+        "as": "লাল বাহাদুৰ শাস্ত্ৰীক 1966 চনত তাসখন্দত মৃত্যুৰ পিছত ভাৰত ৰত্ন প্ৰদান কৰা হয়। মৰণোত্তৰভাৱে বঁটা পোৱা তেৱেঁই প্ৰথম ব্যক্তি।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri"
+    },
+    {
+      "id": "rrb-ntpc-x2-math-090",
+      "q": {
+        "en": "A bag has 5 red and 3 blue balls. Two are drawn without replacement. What is the probability that both are red?",
+        "as": "এটা মোনত 5 টা ৰঙা আৰু 3 টা নীলা বল। প্ৰতিস্থাপন নকৰাকৈ দুটা বল তোলা হ'ল। দুয়ো ৰঙা হোৱাৰ সম্ভাৱিতা কিমান?"
+      },
+      "options": [
+        {
+          "en": "25/64",
+          "as": "25/64"
+        },
+        {
+          "en": "5/8",
+          "as": "5/8"
+        },
+        {
+          "en": "3/14",
+          "as": "3/14"
+        },
+        {
+          "en": "5/14",
+          "as": "5/14"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The first ball is red with probability 5/8 and then 4 of the 7 left are red, giving 4/7. The product is 20/56, which reduces to 5/14.",
+        "as": "প্ৰথম বল ৰঙা হোৱাৰ সম্ভাৱিতা 5/8, পিছত বাকী 7 টাৰ 4 টা ৰঙা, সেয়ে 4/7। গুণফল 20/56 = 5/14। প্ৰতিস্থাপন নকৰা বাবে দ্বিতীয় বাৰৰ হৰ কমি যায়।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-reas-090",
+      "q": {
+        "en": "In the word REPRESENTATION, the 1st and 2nd letters are interchanged, then the 3rd and 4th, and so on in pairs. Which letter is 7th from the right in the new word?",
+        "as": "REPRESENTATION শব্দত প্ৰথম আৰু দ্বিতীয়, তাৰ পিছত তৃতীয় আৰু চতুৰ্থ আদি যোৰে যোৰে আখৰ সলনি কৰা হ'ল। নতুন শব্দত সোঁফালৰ পৰা সপ্তম আখৰটো কি?"
+      },
+      "options": [
+        {
+          "en": "T",
+          "as": "T"
+        },
+        {
+          "en": "E",
+          "as": "E"
+        },
+        {
+          "en": "R",
+          "as": "R"
+        },
+        {
+          "en": "N",
+          "as": "N"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "After swapping the pairs the word reads ERRPSEN EATITNO, that is ERRPSENEATITNO. The 14-letter word's 7th from the right is the 8th from the left, which is E.",
+        "as": "যোৰে যোৰে সলনি কৰিলে শব্দটো হয় ERRPSENEATITNO। 14 আখৰৰ শব্দত সোঁফালৰ পৰা সপ্তম মানে বাওঁফালৰ পৰা অষ্টম, যি E।"
+      }
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-110",
+      "q": {
+        "en": "Where is the headquarters of the Food and Agriculture Organization?",
+        "as": "খাদ্য আৰু কৃষি সংস্থাৰ মুখ্য কাৰ্যালয় ক'ত?"
+      },
+      "options": [
+        {
+          "en": "New York, USA",
+          "as": "নিউ ইয়ৰ্ক, আমেৰিকা"
+        },
+        {
+          "en": "Paris, France",
+          "as": "পেৰিছ, ফ্ৰান্স"
+        },
+        {
+          "en": "Rome, Italy",
+          "as": "ৰোম, ইটালী"
+        },
+        {
+          "en": "Geneva, Switzerland",
+          "as": "জেনেভা, চুইজাৰলেণ্ড"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The FAO has been based in Rome since 1951, when it moved there from Washington. It leads the UN work on hunger, nutrition and farm productivity.",
+        "as": "খাদ্য আৰু কৃষি সংস্থা 1951 চনৰ পৰা ৰোমত আছে, তেতিয়া ৱাশ্বিংটনৰ পৰা ইয়ালৈ আহিছিল। ই ক্ষুধা, পুষ্টি আৰু কৃষি উৎপাদনত ৰাষ্ট্ৰসংঘৰ কাম চলায়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Food_and_Agriculture_Organization"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-111",
+      "q": {
+        "en": "What was India's first indigenous satellite, launched in 1975 with Soviet help?",
+        "as": "1975 চনত ছ'ভিয়েট সহায়ত উৎক্ষেপণ কৰা ভাৰতৰ প্ৰথম স্বদেশী উপগ্ৰহ কোন?"
+      },
+      "options": [
+        {
+          "en": "Aryabhata",
+          "as": "আৰ্যভট্ট"
+        },
+        {
+          "en": "INSAT-1A",
+          "as": "ইনছেট-1A"
+        },
+        {
+          "en": "Bhaskara",
+          "as": "ভাস্কৰ"
+        },
+        {
+          "en": "Rohini",
+          "as": "ৰোহিণী"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Aryabhata was built in India and launched on 19 April 1975 from Kapustin Yar in the Soviet Union. It carried experiments in X-ray astronomy and solar physics.",
+        "as": "আৰ্যভট্ট ভাৰতত নিৰ্মাণ হৈ 1975 চনৰ 19 এপ্ৰিলত ছ'ভিয়েট সংঘৰ কাপুছটিন য়াৰৰ পৰা উৎক্ষেপণ কৰা হয়। ইয়াত এক্স-ৰশ্মি জ্যোতিৰ্বিজ্ঞানৰ পৰীক্ষা আছিল।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-112",
+      "q": {
+        "en": "The Kakori train action of 1925 was carried out by members of which organisation?",
+        "as": "1925 চনৰ কাকোৰী ৰে'ল কাণ্ড কোন সংগঠনৰ সদস্যই ঘটাইছিল?"
+      },
+      "options": [
+        {
+          "en": "Indian National Congress",
+          "as": "ভাৰতীয় জাতীয় কংগ্ৰেছ"
+        },
+        {
+          "en": "Anushilan Samiti",
+          "as": "অনুশীলন সমিতি"
+        },
+        {
+          "en": "Ghadar Party",
+          "as": "গদৰ পাৰ্টি"
+        },
+        {
+          "en": "Hindustan Republican Association",
+          "as": "হিন্দুস্তান ৰিপাব্লিকান এছ'ছিয়েছন"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Kakori robbery was planned by the Hindustan Republican Association to fund its work. Ram Prasad Bismil, Ashfaqullah Khan and others were tried in the Kakori conspiracy case.",
+        "as": "কাকোৰী ডকাইতি হিন্দুস্তান ৰিপাব্লিকান এছ'ছিয়েছনে নিজৰ কামৰ ধন সংগ্ৰহৰ বাবে কৰিছিল। ৰাম প্ৰসাদ বিসমিল, অশফাকুল্লাহ খান আদিক কাকোৰী ষড়যন্ত্ৰ মামলাত বিচাৰ কৰা হয়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Kakori_conspiracy"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-113",
+      "q": {
+        "en": "Who administers the oath of office to the President of India?",
+        "as": "ভাৰতৰ ৰাষ্ট্ৰপতিগৰাকীক কাৰ্যভাৰৰ শপত কোনে পঢ়ায়?"
+      },
+      "options": [
+        {
+          "en": "Speaker of the Lok Sabha",
+          "as": "লোকসভাৰ অধ্যক্ষ"
+        },
+        {
+          "en": "Chief Justice of India",
+          "as": "ভাৰতৰ প্ৰধান ন্যায়াধীশ"
+        },
+        {
+          "en": "Prime Minister",
+          "as": "প্ৰধানমন্ত্ৰী"
+        },
+        {
+          "en": "Vice-President",
+          "as": "উপৰাষ্ট্ৰপতি"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Article 60 requires the President to be sworn in by the Chief Justice of India. In the Chief Justice's absence the senior-most Supreme Court judge does it in his place.",
+        "as": "অনুচ্ছেদ 60 অনুসৰি ভাৰতৰ প্ৰধান ন্যায়াধীশে ৰাষ্ট্ৰপতিগৰাকীক শপত পঢ়ায়। তেওঁ অনুপস্থিত থাকিলে উচ্চতম ন্যায়ালয়ৰ জ্যেষ্ঠতম ন্যায়াধীশে সেই কাম কৰে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/President_of_India"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-114",
+      "q": {
+        "en": "Deficiency of which vitamin causes beriberi?",
+        "as": "কোন ভিটামিনৰ অভাৱত বেৰিবেৰি হয়?"
+      },
+      "options": [
+        {
+          "en": "Vitamin D",
+          "as": "ভিটামিন D"
+        },
+        {
+          "en": "Vitamin B12",
+          "as": "ভিটামিন B12"
+        },
+        {
+          "en": "Vitamin B1, thiamine",
+          "as": "ভিটামিন B1, থায়ামিন"
+        },
+        {
+          "en": "Vitamin C",
+          "as": "ভিটামিন C"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Beriberi is caused by a lack of thiamine, vitamin B1. It damages the nerves and the heart, and is common where white rice forms most of the diet.",
+        "as": "বেৰিবেৰি ভিটামিন B1 অৰ্থাৎ থায়ামিনৰ অভাৱত হয়। ই স্নায়ু আৰু হৃদযন্ত্ৰৰ ক্ষতি কৰে, আৰু বগা চাউল প্ৰধান খাদ্য থকা ঠাইত বেছি দেখা যায়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Thiamine"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-115",
+      "q": {
+        "en": "Which Mughal tomb in Agra was built by Nur Jahan for her father and is seen as a forerunner of the Taj Mahal?",
+        "as": "আগ্ৰাত নুৰজাহানে নিজৰ দেউতাকৰ স্মৃতিত নিৰ্মাণ কৰা কোন মোগল সমাধি তাজমহলৰ পূৰ্বসূৰী বুলি গণ্য কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "Tomb of Itimad-ud-Daulah",
+          "as": "ইতিmad-উদ-দৌলাৰ সমাধি"
+        },
+        {
+          "en": "Humayun's Tomb",
+          "as": "হুমায়ুনৰ সমাধি"
+        },
+        {
+          "en": "Akbar's Tomb",
+          "as": "আকবৰৰ সমাধি"
+        },
+        {
+          "en": "Tomb of Jahangir",
+          "as": "জাহাংগিৰৰ সমাধি"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Nur Jahan built the tomb of her father Mirza Ghiyas Beg, titled Itimad-ud-Daulah, at Agra. Its fine pietra dura inlay earns it the name Baby Taj.",
+        "as": "নুৰজাহানে আগ্ৰাত দেউতাক মিৰ্জা ঘিয়াছ বেগ অৰ্থাৎ ইতিmad-উদ-দৌলাৰ সমাধি নিৰ্মাণ কৰিছিল। ইয়াৰ পিত্ত্ৰা দুৰা কাৰুকাৰ্যৰ বাবে ইয়াক 'বেবী তাজ' বোলা হয়।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Tomb_of_I'timad-ud-Daulah"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-116",
+      "q": {
+        "en": "Which is the highest mountain peak lying entirely within India?",
+        "as": "সম্পূৰ্ণ ভাৰতৰ ভিতৰত থকা আটাইতকৈ ওখ শৃংগ কোন?"
+      },
+      "options": [
+        {
+          "en": "Kamet",
+          "as": "কামেট"
+        },
+        {
+          "en": "Saltoro Kangri",
+          "as": "ছাল্টৰ' কাংগ্ৰী"
+        },
+        {
+          "en": "Kanchenjunga",
+          "as": "কাঞ্চনজঙ্ঘা"
+        },
+        {
+          "en": "Nanda Devi",
+          "as": "নন্দা দেৱী"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Nanda Devi, at 7,816 m in Uttarakhand, is the highest peak wholly inside India. Kanchenjunga is taller but stands on the Nepal border.",
+        "as": "উত্তৰাখণ্ডত 7,816 মিটাৰ উচ্চতাৰ নন্দা দেৱী সম্পূৰ্ণ ভাৰতৰ ভিতৰত থকা আটাইতকৈ ওখ শৃংগ। কাঞ্চনজঙ্ঘা ইয়াতকৈ ওখ কিন্তু নেপালৰ সীমাত আছে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Nanda_Devi"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-117",
+      "q": {
+        "en": "What is disguised unemployment in Indian agriculture?",
+        "as": "ভাৰতীয় কৃষিত লুকুৱা বেকাৰত্ব কি?"
+      },
+      "options": [
+        {
+          "en": "Wages are paid in grain",
+          "as": "মজুৰি ধান-চাউলত দিয়া হয়"
+        },
+        {
+          "en": "More workers are employed than needed, so extra workers add nothing",
+          "as": "প্ৰয়োজনতকৈ বেছি কাম কৰা মানুহ, অতিৰিক্ত শ্ৰমিকে কিছুই যোগ নকৰে"
+        },
+        {
+          "en": "Farmers work only in the rainy season",
+          "as": "কৃষকে কেৱল বৰ্ষাকালত কাম কৰে"
+        },
+        {
+          "en": "Land is left fallow every second year",
+          "as": "প্ৰতি দ্বিতীয় বছৰত মাটি পতিত ৰখা হয়"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "In disguised unemployment the family farm carries more hands than the work needs. Removing the extra workers would not lower output, so their marginal productivity is close to zero.",
+        "as": "লুকুৱা বেকাৰত্বত পৰিয়ালৰ পথাৰত কামৰ প্ৰয়োজনতকৈ বেছি মানুহ থাকে। অতিৰিক্ত শ্ৰমিক আঁতৰালেও উৎপাদন নকমে, সেয়ে তেওঁলোকৰ প্ৰান্তিক উৎপাদনশীলতা প্ৰায় শূন্য।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Disguised_unemployment"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-118",
+      "q": {
+        "en": "Which Act ended the East India Company's trade monopoly in India except for tea and trade with China?",
+        "as": "কোন আইনে চাহ আৰু চীনৰ সৈতে বাণিজ্যৰ বাহিৰে ভাৰতত ইষ্ট ইণ্ডিয়া কোম্পানীৰ একচেটিয়া বাণিজ্য শেষ কৰিছিল?"
+      },
+      "options": [
+        {
+          "en": "Regulating Act of 1773",
+          "as": "1773 চনৰ ৰেগুলেটিং আইন"
+        },
+        {
+          "en": "Pitt's India Act of 1784",
+          "as": "1784 চনৰ পিটছ ইণ্ডিয়া আইন"
+        },
+        {
+          "en": "Charter Act of 1813",
+          "as": "1813 চনৰ চাৰ্টাৰ আইন"
+        },
+        {
+          "en": "Charter Act of 1833",
+          "as": "1833 চনৰ চাৰ্টাৰ আইন"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Charter Act of 1813 threw open Indian trade to all British merchants but kept the Company's monopoly of tea and of trade with China. The 1833 Act ended the remaining monopoly.",
+        "as": "1813 চনৰ চাৰ্টাৰ আইনে ভাৰতৰ বাণিজ্য সকলো ব্ৰিটিছ ব্যৱসায়ীৰ বাবে খুলি দিলে, কিন্তু চাহ আৰু চীনৰ বাণিজ্যত কোম্পানীৰ একচেটিয়া ৰাখিলে। 1833 ৰ আইনে বাকী একচেটিয়াও শেষ কৰিলে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Charter_Act_1813"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-119",
+      "q": {
+        "en": "Which metal and which non-metal are both liquid at room temperature?",
+        "as": "কোন ধাতু আৰু কোন অধাতু কোঠাৰ উষ্ণতাত তৰল অৱস্থাত থাকে?"
+      },
+      "options": [
+        {
+          "en": "Mercury and bromine",
+          "as": "পাৰা আৰু ব্ৰ'মিন"
+        },
+        {
+          "en": "Gallium and bromine",
+          "as": "গেলিয়াম আৰু ব্ৰ'মিন"
+        },
+        {
+          "en": "Sodium and chlorine",
+          "as": "ছ'ডিয়াম আৰু ক্ল'ৰিন"
+        },
+        {
+          "en": "Mercury and iodine",
+          "as": "পাৰা আৰু আয়'ডিন"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Mercury is the only metal that is liquid at room temperature and bromine the only non-metal. Gallium melts at about 30 degrees Celsius, just above a normal room.",
+        "as": "কোঠাৰ উষ্ণতাত তৰল হোৱা একমাত্ৰ ধাতু পাৰা আৰু একমাত্ৰ অধাতু ব্ৰ'মিন। গেলিয়াম প্ৰায় 30 ডিগ্ৰী চেলছিয়াছত গলে, যি কোঠাৰ উষ্ণতাৰ অলপ ওপৰত।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Mercury_(element)"
+    },
+    {
+      "id": "rrb-ntpc-x2-ga-120",
+      "q": {
+        "en": "What does the Eustachian tube do?",
+        "as": "ইউষ্টেচিয়ান নলীয়ে কি কাম কৰে?"
+      },
+      "options": [
+        {
+          "en": "It maintains body balance",
+          "as": "শৰীৰৰ ভাৰসাম্য ৰাখে"
+        },
+        {
+          "en": "It carries sound to the brain",
+          "as": "শব্দ মগজুলৈ লৈ যায়"
+        },
+        {
+          "en": "It produces ear wax",
+          "as": "কাণৰ মম উৎপন্ন কৰে"
+        },
+        {
+          "en": "It equalises air pressure on both sides of the eardrum",
+          "as": "কাণৰ পৰ্দাৰ দুয়োপাশে বায়ুৰ চাপ সমান কৰে"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The Eustachian tube links the middle ear with the back of the throat. Swallowing or yawning opens it and lets air in or out, so the pressure on both sides of the eardrum stays equal.",
+        "as": "ইউষ্টেচিয়ান নলীয়ে মধ্য কাণক ডিঙিৰ পিছফালৰ লগত সংযোগ কৰে। গিলি থলোতে বা হামিয়াই থলোতে ই খুলি বায়ু সোমাব-ওলাব দিয়ে, সেয়ে পৰ্দাৰ দুয়োপাশে চাপ সমান থাকে।"
+      },
+      "source": "https://en.wikipedia.org/wiki/Eustachian_tube"
+    }
+  ]
+}
