@@ -323,6 +323,7 @@ duplicate option, language and layout defects.
 | 1171 | general-awareness | 120 | 0 | 0 | 1 | 0 |
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 | 1172 | mathematics | 90 | 0 | 0 | 1 | 0 |
 | **total** | **314 batches** | **39999** | **304** | **478** | **39481** | **39240** |
 =======
@@ -333,6 +334,10 @@ duplicate option, language and layout defects.
 | 1175 | chemical-reactions | 30 | 0 | 0 | 18 | 0 |
 | **total** | **314 batches** | **39939** | **304** | **478** | **39498** | **39240** |
 >>>>>>> audit-1175
+=======
+| 1176 | everyday-chemistry | 30 | 0 | 0 | 18 | 0 |
+| **total** | **314 batches** | **39939** | **304** | **478** | **39498** | **39240** |
+>>>>>>> audit-1176
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3214,6 +3219,7 @@ Source check: 45 of 253 confirmed on an article.
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 ## Batch 1172 — mathematics (90 q)
 =======
 ## Batch 1173 — atomic-structure (30 q)
@@ -3221,6 +3227,9 @@ Source check: 45 of 253 confirmed on an article.
 =======
 ## Batch 1175 — chemical-reactions (30 q)
 >>>>>>> audit-1175
+=======
+## Batch 1176 — everyday-chemistry (30 q)
+>>>>>>> audit-1176
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
