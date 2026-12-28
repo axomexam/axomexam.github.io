@@ -6693,7 +6693,7 @@
           <a href="/previous-year">${t("page.previous-year.title")}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(localized(exam.name))}</span>
         </nav>
-        <h1>${escapeHtml(localized(exam.name))}</h1>
+        <h1>${escapeHtml(localized(exam.name))} ${t("pyear.titleSuffix")}</h1>
         <p class="page-desc">${t("pyear.chooseSection.sub")}</p>
       </div>
       <section class="section" style="padding-bottom:40px;">
@@ -6774,7 +6774,7 @@
           ${parentCrumb}
           <span>${escapeHtml(localized(exam.name))}</span>
         </nav>
-        <h1>${escapeHtml(localized(exam.name))}</h1>
+        <h1>${escapeHtml(localized(exam.name))} ${t("pyear.titleSuffix")}</h1>
         <p class="page-desc">${t("pyear.chooseYear")}</p>
       </div>
       <section class="section" style="padding-bottom:40px;">
@@ -6791,11 +6791,16 @@
           </div>` : `<div class="info-panel"><p>${t("pyear.noYears")}</p></div>`}
       </section>`;
     observeReveals();
+    const isAs = state.lang === "as";
     autoSeo(main, {
       id: exam.id,
-      name: localized(exam.name) + " previous year papers",
+      name: isAs
+        ? `${localized(exam.name)} বিগত বছৰৰ প্ৰশ্নকাকত`
+        : `${localized(exam.name)} previous year question papers`,
       count: years.length,
-      h2: localized(exam.name) + " Previous Year Papers by Year",
+      h2: isAs
+        ? `${localized(exam.name)} — বছৰ অনুসৰি বিগত বছৰৰ প্ৰশ্নকাকত`
+        : `${localized(exam.name)} Previous Year Question Papers by Year`,
       items: years.map((yr) => ({ name: String(yr), count: 0 }))
     });
   }
