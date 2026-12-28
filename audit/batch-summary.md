@@ -309,7 +309,8 @@ duplicate option, language and layout defects.
 | 1157 | precis-summary | 171 | 0 | 0 | 171 | 26 |
 | 1158 | reading-comprehension | 175 | 0 | 0 | 175 | 4 |
 | 1159 | sentence-completion | 177 | 0 | 0 | 177 | 4 |
-| **total** | **301 batches** | **38039** | **304** | **478** | **37729** | **38763** |
+| 1160 | articles-determiners | 184 | 0 | 0 | 184 | 4 |
+| **total** | **302 batches** | **38223** | **304** | **478** | **37913** | **38767** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3071,6 +3072,15 @@ Source check: 45 of 253 confirmed on an article.
 | 4 | explanation_tautology | 1 | None | None |
 
 ## Batch 1159 — sentence-completion (177 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_options | 1 | None | None |
+| 2 | english_in_assamese_stem | 1 | None | None |
+| 3 | double_answer | 1 | None | None |
+| 4 | explanation_tautology | 1 | None | None |
+
+## Batch 1160 — articles-determiners (184 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|

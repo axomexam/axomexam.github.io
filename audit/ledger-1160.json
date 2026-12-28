@@ -1,0 +1,89 @@
+{
+ "batch": 1160,
+ "file": "data/exams/dhs-dme-technical/general-english/grammar/articles-determiners/question-001.json",
+ "date": "2026-12-27",
+ "questions": 184,
+ "explanation_rewrites": 184,
+ "subject": "articles and determiners: 92 rows on a/an, 24 on the, 59 on quantifiers and 10 on this/that/these/those.",
+ "key_check": "a and an were tested by the sound of the word after the blank, not by its letter: university, European, one-eyed, useful, unique, union, unit, uniform, unicorn, ewe, yellow, year, young open with a consonant sound; hour, honest, heir, honour open with a vowel because the h is silent; the acronyms follow the name of their first letter (an MBA, an FBI agent, an SDO, a UPSC topper). The definite article rows were tested by the kind of name (rivers, oceans, ranges, deserts, holy books, newspapers, organisations, monuments, bays) or by the superlative and ordinal. The quantifiers were tested by countability and by polarity. No key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "the 32 option texts carried bare English in the Assamese field and are glossed with what each one does (অনিৰ্দিষ্ট আৰ্টিকেল / নঞৰ্থক-প্ৰশ্নৰ পৰিমাণবাচক / গণনীয় বহুবচনৰ পৰিমাণবাচক ...)",
+  "all 184 stems were English inside the Assamese stem and are translated with the blank kept",
+  "184 explanations were one-line tautologies or stubs, and 5 were the English sentence repeated; each now names the sound or the rule that decides it, says what each of the other three options is, and quotes the finished sentence",
+  "33 rows had a second defensible option (for example \"There is much milk\" beside \"There is some milk\", and \"Every student must bring a pen\" beside \"Each student must bring a pen\"); only the ambiguous distractor was replaced, so every row still has four options"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 6,
+   "note": "university begins with a vowel letter but a consonant sound, so a, not an"
+  },
+  {
+   "row": 25,
+   "note": "hour begins with a consonant letter but the h is silent, so an"
+  },
+  {
+   "row": 20,
+   "note": "UPSC is read \"you-pee-es-see\", a consonant sound, so a UPSC topper"
+  },
+  {
+   "row": 29,
+   "note": "MBA is read \"em-bee-ay\", a vowel sound, so an MBA"
+  },
+  {
+   "row": 97,
+   "note": "musical instruments take the definite article: she plays the piano"
+  },
+  {
+   "row": 140,
+   "note": "the proverb is fixed with many: too many cooks spoil the broth"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 184 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A45 B46 C47 D46",
+  "no_removal": "PASS 184->184, 736->736",
+  "verified_coverage": "PASS 184/184",
+  "digits": "PASS",
+  "scan_quality": "PASS 184 rows"
+ },
+ "summary": {
+  "scanned": 184,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "explanation_rewrites": 184,
+  "already_correct": 151,
+  "removed": 0,
+  "positions": "PASS - A45 B46 C47 D46",
+  "removal": "184->184 questions, 736->736 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "untranslated_options",
+   "rows": "184 rows / 736 options (32 distinct texts)",
+   "detail": "Assamese field held the bare English article or determiner"
+  },
+  {
+   "type": "english_in_assamese_stem",
+   "rows": "184 rows",
+   "detail": "the sentence with the blank was English"
+  },
+  {
+   "type": "double_answer",
+   "rows": "33 rows (115-126, 129-136, 138, 158-161, 163, 165-168, 170-173)",
+   "detail": "a second option fitted the sentence; only that distractor was replaced"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "184 rows",
+   "detail": "one-line reason, 5 of them the English sentence"
+  }
+ ],
+ "notes": "The reason has to name the key inside its first sentence because the deep-scan cell is cut there; the writer refuses to save a row where it does not, and it also refuses a row whose four options are not distinct.",
+ "final_state": "184 rows, each with the Assamese sentence carrying the blank, four glossed options and a reason built on the sound of the next word or on the rule that governs the determiner.",
+ "repairs": {
+  "sources": "audit/opt1160.py (option glosses and the 33 distractor repairs), audit/sent1160.py (184 stems), audit/rule1160.py (the clause that decides each non-article row), audit/write1160.py (reasons), audit/close_1160.py (sheet)"
+ }
+}
