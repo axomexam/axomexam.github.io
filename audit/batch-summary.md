@@ -300,7 +300,8 @@ duplicate option, language and layout defects.
 | 1148 | word-formation-dictionary | 60 | 1 | 0 | 60 | 1 |
 | 1149 | arithmetic | 80 | 0 | 0 | 80 | 3 |
 | 1150 | grammar | 69 | 0 | 0 | 69 | 4 |
-| **total** | **292 batches** | **36898** | **291** | **478** | **36588** | **38694** |
+| 1151 | vocabulary | 51 | 0 | 0 | 51 | 4 |
+| **total** | **293 batches** | **36949** | **291** | **478** | **36639** | **38698** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2994,4 +2995,11 @@ Source check: 45 of 253 confirmed on an article.
 | 2 | answer_in_stem | 1 | None | None |
 | 3 | as_stem_gives_answer | 1 | None | None |
 | 4 | explanation_tautology | 1 | None | None |
+
+## Batch 1151 — vocabulary (51 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 3 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
 
