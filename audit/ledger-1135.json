@@ -1,0 +1,88 @@
+{
+ "batch": 1135,
+ "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/paper-folding-cutting/question-001.json",
+ "date": "2026-12-27",
+ "questions": 54,
+ "explanation_rewrites": 54,
+ "wrong_keys": [],
+ "subject": "Paper folded along a crease (or two), a punch made, and the pattern of holes when it is opened.",
+ "key_check": "audit/fold1135.py reads each stage of the drawing: the sheet outline, the dashed crease, the orange arrow for the part that moves, and the red punch dot on the last stage. It moves each crease back onto the original sheet stage by stage, clips the paper to the part that stays put, carries the punch back onto the sheet, then mirrors every hole across the last crease and then across the one before it, keeping only the mirrored holes that land on paper that existed at that point. The resulting hole set is compared with the four options. All 54 rows pass.",
+ "structural_fixes": [
+  "no key changed and no figure redrawn: every key already matched the recomputed pattern"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 42,
+   "note": "two punch dots, so eight holes; the old sentence claimed four"
+  },
+  {
+   "row": 52,
+   "note": "the punch sits exactly on the crease, so the first fold gives one hole and the second fold doubles it"
+  },
+  {
+   "row": 46,
+   "note": "the crease is the diagonal from corner to corner, so the fold is a triangle onto a triangle"
+  },
+  {
+   "row": 31,
+   "note": "the first fold is horizontal and the second vertical, the reverse of most rows"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 54/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A15 B10 C12 D17",
+  "no_removal": "PASS 54->54, 216->216",
+  "verified_coverage": "PASS 54/54",
+  "digits": "PASS",
+  "scan_quality": "PASS 54 rows",
+  "folding": "PASS 54/54, the recomputed hole set matches exactly one option and it is the key"
+ },
+ "summary": {
+  "scanned": 54,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 54,
+  "already_correct": 54,
+  "removed": 0,
+  "positions": "PASS - A15 B10 C12 D17",
+  "removal": "54->54 questions, 216->216 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "assamese_stub",
+   "rows": "27 rows",
+   "detail": "the Assamese explanation was a short paraphrase of the English one and dropped the crease, the punch and the hole positions, so it did not carry the same information"
+  },
+  {
+   "type": "wrong_hole_count",
+   "rows": [
+    42
+   ],
+   "detail": "the row punches twice and gives eight holes; the sentence said four"
+  },
+  {
+   "type": "wrong_fold_axis",
+   "rows": [
+    31
+   ],
+   "detail": "the sentence called the first fold vertical; the drawing has it horizontal"
+  },
+  {
+   "type": "missing_diagonal",
+   "rows": [
+    46,
+    47,
+    48,
+    49
+   ],
+   "detail": "diagonal creases were described as vertical creases"
+  }
+ ],
+ "notes": "The keys were all sound. The work was to recompute every hole pattern from the drawing, which proves the keys, and to rewrite the 54 explanations so both languages carry the crease, the punch and every hole position.",
+ "final_state": "54 rows carry a hole pattern recomputed from their own folds, a key that matches it, and two explanations that state the creases, the punch and the holes.",
+ "repairs": {
+  "sources": "audit/fold1135.py (fold, unfold, compare), audit/write1135.py (text), audit/close_1135.py (sheet)"
+ }
+}

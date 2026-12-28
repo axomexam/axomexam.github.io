@@ -276,7 +276,36 @@ duplicate option, language and layout defects.
 | 1124 | young-ones | 118 | 0 | 0 | 118 | 248 |
 | 1125 | current-affairs | 210 | 2 | 0 | 210 | 216 |
 | 1126 | general-science | 150 | 0 | 0 | 150 | 162 |
-| **total** | **268 batches** | **34697** | **280** | **478** | **34532** | **37671** |
+| 1127 | important-days-capitals-currencies | 286 | 1 | 0 | 286 | 287 |
+| 1128 | indian-history-polity-economy | 450 | 0 | 0 | 450 | 452 |
+| 1129 | sports-awards | 165 | 2 | 0 | 165 | 175 |
+| 1130 | embedded-figures | 46 | 0 | 0 | 46 | 1 |
+| 1131 | figure-analogy | 49 | 6 | 0 | 49 | 6 |
+| 1132 | figure-classification | 45 | 0 | 0 | 45 | 14 |
+| 1133 | figure-series | 44 | 0 | 0 | 8 | 6 |
+| 1134 | mirror-water-image | 56 | 0 | 0 | 56 | 2 |
+| 1135 | paper-folding-cutting | 54 | 0 | 0 | 54 | 7 |
+| 1136 | pattern-completion | 45 | 0 | 0 | 8 | 3 |
+| 1137 | analogy | 70 | 0 | 0 | 70 | 9 |
+| 1138 | blood-relations | 65 | 0 | 0 | 65 | 13 |
+| 1139 | clock-calendar | 92 | 0 | 0 | 92 | 3 |
+| 1140 | coding-decoding | 73 | 1 | 0 | 1 | 6 |
+| 1141 | direction-distance | 65 | 0 | 0 | 65 | 10 |
+| 1142 | mathematical-operations | 62 | 0 | 0 | 62 | 1 |
+| 1143 | number-alphabet-series | 85 | 0 | 0 | 85 | 3 |
+| 1144 | odd-one-out | 60 | 0 | 0 | 60 | 14 |
+| 1145 | ranking-order | 60 | 0 | 0 | 60 | 1 |
+| 1146 | syllogism | 60 | 0 | 0 | 60 | 1 |
+| 1147 | venn-diagrams | 60 | 0 | 0 | 60 | 1 |
+| 1148 | word-formation-dictionary | 60 | 1 | 0 | 60 | 1 |
+| 1149 | arithmetic | 80 | 0 | 0 | 80 | 3 |
+| 1150 | grammar | 69 | 0 | 0 | 69 | 4 |
+| 1151 | vocabulary | 51 | 0 | 0 | 51 | 4 |
+| 1152 | art-culture | 80 | 0 | 0 | 80 | 10 |
+| 1153 | assam-history | 62 | 0 | 0 | 62 | 2 |
+| 1154 | indian-history | 80 | 0 | 0 | 80 | 2 |
+| 1155 | cloze-test | 170 | 1 | 0 | 170 | 12 |
+| **total** | **297 batches** | **37341** | **292** | **478** | **37031** | **38724** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2786,4 +2815,225 @@ Source check: 45 of 253 confirmed on an article.
 | 1 | explanation_tautology | 150 | None | None |
 | 2 | options_untranslated | 11 | None | None |
 | 3 | format | 1 | None | None |
+
+## Batch 1127 — important-days-capitals-currencies (286 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 286 | None | None |
+| 2 | wrong_key | 1 | None | None |
+| 3 | format | 1 | None | None |
+
+## Batch 1128 — indian-history-polity-economy (450 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 450 | None | None |
+| 2 | stem_prints_answer | 1 | None | None |
+| 3 | stem_year_vs_answer | 1 | None | None |
+
+## Batch 1129 — sports-awards (165 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 165 | None | None |
+| 2 | false_premise | 8 | None | None |
+| 3 | wrong_key | 2 | None | None |
+| 4 | two_right_answers | 2 | None | None |
+
+## Batch 1130 — embedded-figures (46 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 46 | None | None |
+| 2 | two_right_answers | 1 | None | None |
+
+## Batch 1131 — figure-analogy (49 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 49 | None | None |
+| 2 | wrong_key | 6 | None | None |
+| 3 | missing_third_box | 5 | None | None |
+| 4 | empty_first_box | 1 | None | None |
+
+## Batch 1132 — figure-classification (45 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 45 | None | None |
+| 2 | duplicate_row | 6 | None | None |
+| 3 | two_answers | 5 | None | None |
+| 4 | missing_figure | 2 | None | None |
+| 5 | duplicate_option | 1 | None | None |
+
+## Batch 1133 — figure-series (44 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 8 | None | None |
+| 2 | vague_rule | 6 | None | None |
+
+## Batch 1134 — mirror-water-image (56 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 56 | None | None |
+| 2 | unverifiable_claim | 2 | None | None |
+
+## Batch 1135 — paper-folding-cutting (54 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | missing_diagonal | 4 | None | None |
+| 2 | assamese_stub | 1 | None | None |
+| 3 | wrong_hole_count | 1 | None | None |
+| 4 | wrong_fold_axis | 1 | None | None |
+
+## Batch 1136 — pattern-completion (45 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 8 | None | None |
+| 2 | wrong_rule_named | 2 | None | None |
+| 3 | fill_ignored | 1 | None | None |
+
+## Batch 1137 — analogy (70 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_correct_option | 7 | None | None |
+| 2 | assamese_stem_missing | 1 | None | None |
+| 3 | explanation_tautology | 1 | None | None |
+
+## Batch 1138 — blood-relations (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | answer_printed_in_stem | 11 | None | None |
+| 2 | unsound_statement | 1 | None | None |
+| 3 | explanation_tautology | 1 | None | None |
+
+## Batch 1139 — clock-calendar (92 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_true_answer | 1 | None | None |
+| 2 | answer_printed_in_stem | 1 | None | None |
+| 3 | explanation_tautology | 1 | None | None |
+
+## Batch 1140 — coding-decoding (73 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | rule_sentence_wrong | 6 | None | None |
+| 2 | wrong_key | 1 | None | None |
+| 3 | explanation_stub | 1 | None | None |
+
+## Batch 1141 — direction-distance (65 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | answer_printed_in_stem | 9 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1142 — mathematical-operations (62 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 1 | None | None |
+
+## Batch 1143 — number-alphabet-series (85 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_true_answer | 1 | None | None |
+| 2 | no_rule | 1 | None | None |
+| 3 | explanation_tautology | 1 | None | None |
+
+## Batch 1144 — odd-one-out (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | second_true_answer | 13 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1145 — ranking-order (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 1 | None | None |
+
+## Batch 1146 — syllogism (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 1 | None | None |
+
+## Batch 1147 — venn-diagrams (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 1 | None | None |
+
+## Batch 1148 — word-formation-dictionary (60 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | wrong_key | 1 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1149 — arithmetic (80 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | answer_in_stem | 1 | None | None |
+| 2 | year_answer | 1 | None | None |
+| 3 | explanation_tautology | 1 | None | None |
+
+## Batch 1150 — grammar (69 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 1 | None | None |
+| 2 | answer_in_stem | 1 | None | None |
+| 3 | as_stem_gives_answer | 1 | None | None |
+| 4 | explanation_tautology | 1 | None | None |
+
+## Batch 1151 — vocabulary (51 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 3 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1152 — art-culture (80 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | as_non_ascii_digits | 9 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1153 — assam-history (62 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | ambiguous_stem | 1 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1154 — indian-history (80 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | two_right_answers | 1 | None | None |
+| 2 | explanation_tautology | 1 | None | None |
+
+## Batch 1155 — cloze-test (170 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | answer_printed_in_stem | 10 | None | None |
+| 2 | wrong_key | 1 | None | None |
+| 3 | untranslated_options | 1 | None | None |
+| 4 | explanation_tautology | 1 | None | None |
 

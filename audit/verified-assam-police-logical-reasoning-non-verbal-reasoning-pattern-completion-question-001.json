@@ -1,0 +1,1199 @@
+{
+ "batch": 1136,
+ "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/pattern-completion/question-001.json",
+ "date": "2026-12-27",
+ "count": 45,
+ "mode": "the nine cells are read off the drawing, the gap found, and every rule that fits all eight visible cells is applied: a fixed shift that wraps round the grid, a figure that follows the row, the column or the parity of row+column, a count that grows, or a quarter turn from cell to cell; the key must be the one option every fitting rule allows",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled square; only option B shows it, while A is a filled pentagon, C is a filled triangle, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled square; only option B shows it, while A is a filled pentagon, C is a filled triangle, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 1,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a filled pentagon; only option D shows it, while A is a filled triangle, B is a filled hexagon, C is a filled quadrilateral.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a filled pentagon; only option D shows it, while A is a filled triangle, B is a filled hexagon, C is a filled quadrilateral."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 2,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it an arrow pointing down; only option A shows it, while B is an arrow pointing right, C is an arrow pointing left, D is an arrow pointing up.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it an arrow pointing down; only option A shows it, while B is an arrow pointing right, C is an arrow pointing left, D is an arrow pointing up."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 3,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it an arrow pointing up; only option C shows it, while A is an arrow pointing up, B is an arrow pointing down, D is an arrow pointing left.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it an arrow pointing up; only option C shows it, while A is an arrow pointing up, B is an arrow pointing down, D is an arrow pointing left."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 4,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it a filled square; only option B shows it, while A is a filled circle, C is a hollow circle, D is a hollow square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it a filled square; only option B shows it, while A is a filled circle, C is a hollow circle, D is a hollow square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 5,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 1, and every column repeats the same figure; the fill follows the column. That makes it a filled dot; only option A shows it, while B is four filled dots, C is two filled dots, D is three filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 1, and every column repeats the same figure; the fill follows the column. That makes it a filled dot; only option A shows it, while B is four filled dots, C is two filled dots, D is three filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 6,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 1, and every column repeats the same figure. That makes it a filled triangle; only option C shows it, while A is a filled triangle, B is a filled triangle, D is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 1, and every column repeats the same figure. That makes it a filled triangle; only option C shows it, while A is a filled triangle, B is a filled triangle, D is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 7,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 1, column 3, and every column repeats the same figure; the fill follows the column. That makes it a filled circle; only option D shows it, while A is a filled square, B is a hollow circle, C is a hollow square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 1, column 3, and every column repeats the same figure; the fill follows the column. That makes it a filled circle; only option D shows it, while A is a filled square, B is a hollow circle, C is a hollow square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 1 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 8,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a hollow square; only option C shows it, while A is a hollow circle, B is a filled square, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a hollow square; only option C shows it, while A is a hollow circle, B is a filled square, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 9,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 2, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option A shows it, while B is a filled circle, C is a filled square, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option A shows it, while B is a filled circle, C is a filled square, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 10,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option B shows it, while A is a filled hexagon, C is a filled quadrilateral, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option B shows it, while A is a filled hexagon, C is a filled quadrilateral, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 11,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 1, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option D shows it, while A is a filled triangle, B is a filled triangle, C is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 1, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option D shows it, while A is a filled triangle, B is a filled triangle, C is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 1; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 12,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 3, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it a hollow circle; only option D shows it, while A is a filled circle, B is a filled square, C is a hollow square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it a hollow circle; only option D shows it, while A is a filled circle, B is a filled square, C is a hollow square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 13,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it a filled triangle; only option B shows it, while A is a filled square, C is a filled circle, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it a filled triangle; only option B shows it, while A is a filled square, C is a filled circle, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 14,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a filled quadrilateral; only option A shows it, while B is a filled hexagon, C is a filled triangle, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a filled quadrilateral; only option A shows it, while B is a filled hexagon, C is a filled triangle, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 15,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 1, and every column repeats the same figure. That makes it an arrow pointing up; only option C shows it, while A is an arrow pointing right, B is an arrow pointing down, D is an arrow pointing left.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 1, and every column repeats the same figure. That makes it an arrow pointing up; only option C shows it, while A is an arrow pointing right, B is an arrow pointing down, D is an arrow pointing left."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 16,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it three filled dots; only option C shows it, while A is four filled dots, B is a filled dot, D is two filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it three filled dots; only option C shows it, while A is four filled dots, B is a filled dot, D is two filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 17,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled triangle; only option D shows it, while A is a filled triangle, B is a filled triangle, C is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled triangle; only option D shows it, while A is a filled triangle, B is a filled triangle, C is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 18,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill follows the row. That makes it a hollow circle; only option B shows it, while A is a filled circle, C is a hollow square, D is a filled square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill follows the row. That makes it a hollow circle; only option B shows it, while A is a filled circle, C is a hollow square, D is a filled square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: anti, col, parity, row"
+  },
+  {
+   "q": 19,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the row. That makes it a hollow square; only option A shows it, while B is a filled square, C is a filled circle, D is a hollow circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the row. That makes it a hollow square; only option A shows it, while B is a filled square, C is a filled circle, D is a hollow circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: anti, col, parity, row"
+  },
+  {
+   "q": 20,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 1, and every row repeats the same figure; the fill follows the row. That makes it three filled dots; only option C shows it, while A is two filled dots, B is a filled dot, D is four filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 1, and every row repeats the same figure; the fill follows the row. That makes it three filled dots; only option C shows it, while A is two filled dots, B is a filled dot, D is four filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 1; rules that fit: row, shift +0,+1, shift +0,+2, shift +0,-1"
+  },
+  {
+   "q": 21,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 2, and every row repeats the same figure. That makes it a filled triangle; only option A shows it, while B is a filled triangle, C is a filled triangle, D is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every row repeats the same figure. That makes it a filled triangle; only option A shows it, while B is a filled triangle, C is a filled triangle, D is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: row, shift +0,+1, shift +0,+2, shift +0,-1"
+  },
+  {
+   "q": 22,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill runs along the anti-diagonal. That makes it a filled circle; only option D shows it, while A is a filled square, B is a hollow square, C is a hollow circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill runs along the anti-diagonal. That makes it a filled circle; only option D shows it, while A is a filled square, B is a hollow square, C is a hollow circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: anti, col, parity, row"
+  },
+  {
+   "q": 23,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill runs along the anti-diagonal. That makes it a filled square; only option B shows it, while A is a filled circle, C is a hollow square, D is a hollow circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill runs along the anti-diagonal. That makes it a filled square; only option B shows it, while A is a filled circle, C is a hollow square, D is a hollow circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: anti, col, parity, row"
+  },
+  {
+   "q": 24,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 3, and the figures alternate like a checkerboard. That makes it a filled square; only option C shows it, while A is a filled triangle, B is a filled pentagon, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and the figures alternate like a checkerboard. That makes it a filled square; only option C shows it, while A is a filled triangle, B is a filled pentagon, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: anti, parity"
+  },
+  {
+   "q": 25,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 2, and the figures alternate like a checkerboard. That makes it an arrow pointing up; only option B shows it, while A is an arrow pointing right, C is an arrow pointing left, D is an arrow pointing down.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and the figures alternate like a checkerboard. That makes it an arrow pointing up; only option B shows it, while A is an arrow pointing right, C is an arrow pointing left, D is an arrow pointing down."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: anti, parity, turn"
+  },
+  {
+   "q": 26,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option D shows it, while A is three filled dots, B is a filled dot, C is four filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option D shows it, while A is three filled dots, B is a filled dot, C is four filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 27,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it six filled dots; only option A shows it, while B is two filled dots, C is three filled dots, D is a filled dot.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it six filled dots; only option A shows it, while B is two filled dots, C is three filled dots, D is a filled dot."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 28,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 1, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option C shows it, while A is four filled dots, B is a filled dot, D is three filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 1, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option C shows it, while A is four filled dots, B is a filled dot, D is three filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 29,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled quadrilateral; only option A shows it, while B is a filled hexagon, C is a filled triangle, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled quadrilateral; only option A shows it, while B is a filled hexagon, C is a filled triangle, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 30,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure. That makes it a hollow pentagon; only option B shows it, while A is a filled pentagon, C is a filled quadrilateral, D is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure. That makes it a hollow pentagon; only option B shows it, while A is a filled pentagon, C is a filled quadrilateral, D is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 31,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill follows the column. That makes it a filled square; only option D shows it, while A is two filled triangles, B is a filled circle, C is two hollow circles.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill follows the column. That makes it a filled square; only option D shows it, while A is two filled triangles, B is a filled circle, C is two hollow circles."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 32,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it two filled triangles; only option C shows it, while A is two hollow circles, B is a filled square, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it two filled triangles; only option C shows it, while A is two hollow circles, B is a filled square, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 33,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it three filled dots; only option D shows it, while A is four filled dots, B is two filled dots, C is a filled dot.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it three filled dots; only option D shows it, while A is four filled dots, B is two filled dots, C is a filled dot."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 34,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 1, and every column repeats the same figure; the fill follows the column. That makes it an arrow pointing up; only option A shows it, while B is a filled square, C is two hollow circles, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 1, and every column repeats the same figure; the fill follows the column. That makes it an arrow pointing up; only option A shows it, while B is a filled square, C is two hollow circles, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 35,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure; the fill follows the row. That makes it a filled square; only option B shows it, while A is a hollow circle, C is a hollow square, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure; the fill follows the row. That makes it a filled square; only option B shows it, while A is a hollow circle, C is a hollow square, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 36,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the row. That makes it a hollow pentagon; only option C shows it, while A is a filled quadrilateral, B is a filled triangle, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the row. That makes it a hollow pentagon; only option C shows it, while A is a filled quadrilateral, B is a filled triangle, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 37,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled circle; only option A shows it, while B is a filled square, C is a filled circle, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled circle; only option A shows it, while B is a filled square, C is a filled circle, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 38,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it a filled square; only option B shows it, while A is a filled square, C is a filled circle, D is a filled square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it a filled square; only option B shows it, while A is a filled square, C is a filled circle, D is a filled square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 39,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 2, and the number of marks grows by one along every row and every column. That makes it three filled dots; only option D shows it, while A is two filled dots, B is four filled dots, C is a filled dot.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and the number of marks grows by one along every row and every column. That makes it three filled dots; only option D shows it, while A is two filled dots, B is four filled dots, C is a filled dot."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: count"
+  },
+  {
+   "q": 40,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it six filled dots; only option C shows it, while A is three filled dots, B is a filled dot, D is two filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it six filled dots; only option C shows it, while A is three filled dots, B is a filled dot, D is two filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 41,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 1, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it an arrow pointing right; only option B shows it, while A is an arrow pointing left, C is an arrow pointing down, D is an arrow pointing up.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 1, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it an arrow pointing right; only option B shows it, while A is an arrow pointing left, C is an arrow pointing down, D is an arrow pointing up."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 1 column 3; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 42,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 3, and each cell is the one beside it turned a quarter turn clockwise. That makes it an arrow pointing left; only option D shows it, while A is an arrow pointing right, B is an arrow pointing down, C is an arrow pointing up.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and each cell is the one beside it turned a quarter turn clockwise. That makes it an arrow pointing left; only option D shows it, while A is an arrow pointing right, B is an arrow pointing down, C is an arrow pointing up."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: turn"
+  },
+  {
+   "q": 43,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option A shows it, while B is a filled circle, C is two hollow circles, D is a filled square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option A shows it, while B is a filled circle, C is two hollow circles, D is a filled square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 44,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 1, and every column repeats the same figure. That makes it a filled triangle; only option C shows it, while A is a filled hexagon, B is a filled quadrilateral, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 1, and every column repeats the same figure. That makes it a filled triangle; only option C shows it, while A is a filled hexagon, B is a filled quadrilateral, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 15,
+   "note": "the sentence only said \"each column shows the same figure\"; it now names the cell, the rule and the figure"
+  },
+  {
+   "q": 36,
+   "note": "the middle row of the grid is hollow, so the answer is a hollow pentagon and not the filled one that also appears among the options"
+  },
+  {
+   "q": 39,
+   "note": "the rule is a count that grows by one along every row and column, not a repetition; the answer is three dots"
+  },
+  {
+   "q": 42,
+   "note": "the rule is a quarter turn clockwise from cell to cell, so the answer is the left arrow"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled square; only option B shows it, while A is a filled pentagon, C is a filled triangle, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled square; only option B shows it, while A is a filled pentagon, C is a filled triangle, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 1,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a filled pentagon; only option D shows it, while A is a filled triangle, B is a filled hexagon, C is a filled quadrilateral.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a filled pentagon; only option D shows it, while A is a filled triangle, B is a filled hexagon, C is a filled quadrilateral."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 2,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it an arrow pointing down; only option A shows it, while B is an arrow pointing right, C is an arrow pointing left, D is an arrow pointing up.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it an arrow pointing down; only option A shows it, while B is an arrow pointing right, C is an arrow pointing left, D is an arrow pointing up."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 3,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it an arrow pointing up; only option C shows it, while A is an arrow pointing up, B is an arrow pointing down, D is an arrow pointing left.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it an arrow pointing up; only option C shows it, while A is an arrow pointing up, B is an arrow pointing down, D is an arrow pointing left."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 4,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it a filled square; only option B shows it, while A is a filled circle, C is a hollow circle, D is a hollow square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it a filled square; only option B shows it, while A is a filled circle, C is a hollow circle, D is a hollow square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 5,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 1, and every column repeats the same figure; the fill follows the column. That makes it a filled dot; only option A shows it, while B is four filled dots, C is two filled dots, D is three filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 1, and every column repeats the same figure; the fill follows the column. That makes it a filled dot; only option A shows it, while B is four filled dots, C is two filled dots, D is three filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 6,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 1, and every column repeats the same figure. That makes it a filled triangle; only option C shows it, while A is a filled triangle, B is a filled triangle, D is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 1, and every column repeats the same figure. That makes it a filled triangle; only option C shows it, while A is a filled triangle, B is a filled triangle, D is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 7,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 1, column 3, and every column repeats the same figure; the fill follows the column. That makes it a filled circle; only option D shows it, while A is a filled square, B is a hollow circle, C is a hollow square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 1, column 3, and every column repeats the same figure; the fill follows the column. That makes it a filled circle; only option D shows it, while A is a filled square, B is a hollow circle, C is a hollow square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 1 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 8,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a hollow square; only option C shows it, while A is a hollow circle, B is a filled square, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a hollow square; only option C shows it, while A is a hollow circle, B is a filled square, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 9,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 2, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option A shows it, while B is a filled circle, C is a filled square, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option A shows it, while B is a filled circle, C is a filled square, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 10,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option B shows it, while A is a filled hexagon, C is a filled quadrilateral, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option B shows it, while A is a filled hexagon, C is a filled quadrilateral, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 11,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 1, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option D shows it, while A is a filled triangle, B is a filled triangle, C is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 1, and the same figure repeats 1 row down and 2 columns across. That makes it a filled triangle; only option D shows it, while A is a filled triangle, B is a filled triangle, C is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 1; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 12,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 3, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it a hollow circle; only option D shows it, while A is a filled circle, B is a filled square, C is a hollow square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it a hollow circle; only option D shows it, while A is a filled circle, B is a filled square, C is a hollow square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 13,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it a filled triangle; only option B shows it, while A is a filled square, C is a filled circle, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it a filled triangle; only option B shows it, while A is a filled square, C is a filled circle, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 14,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a filled quadrilateral; only option A shows it, while B is a filled hexagon, C is a filled triangle, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure. That makes it a filled quadrilateral; only option A shows it, while B is a filled hexagon, C is a filled triangle, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 15,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 1, and every column repeats the same figure. That makes it an arrow pointing up; only option C shows it, while A is an arrow pointing right, B is an arrow pointing down, D is an arrow pointing left.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 1, and every column repeats the same figure. That makes it an arrow pointing up; only option C shows it, while A is an arrow pointing right, B is an arrow pointing down, D is an arrow pointing left."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 16,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it three filled dots; only option C shows it, while A is four filled dots, B is a filled dot, D is two filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it three filled dots; only option C shows it, while A is four filled dots, B is a filled dot, D is two filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 17,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled triangle; only option D shows it, while A is a filled triangle, B is a filled triangle, C is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled triangle; only option D shows it, while A is a filled triangle, B is a filled triangle, C is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 18,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill follows the row. That makes it a hollow circle; only option B shows it, while A is a filled circle, C is a hollow square, D is a filled square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill follows the row. That makes it a hollow circle; only option B shows it, while A is a filled circle, C is a hollow square, D is a filled square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: anti, col, parity, row"
+  },
+  {
+   "q": 19,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the row. That makes it a hollow square; only option A shows it, while B is a filled square, C is a filled circle, D is a hollow circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the row. That makes it a hollow square; only option A shows it, while B is a filled square, C is a filled circle, D is a hollow circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: anti, col, parity, row"
+  },
+  {
+   "q": 20,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 1, and every row repeats the same figure; the fill follows the row. That makes it three filled dots; only option C shows it, while A is two filled dots, B is a filled dot, D is four filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 1, and every row repeats the same figure; the fill follows the row. That makes it three filled dots; only option C shows it, while A is two filled dots, B is a filled dot, D is four filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 1; rules that fit: row, shift +0,+1, shift +0,+2, shift +0,-1"
+  },
+  {
+   "q": 21,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 2, and every row repeats the same figure. That makes it a filled triangle; only option A shows it, while B is a filled triangle, C is a filled triangle, D is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every row repeats the same figure. That makes it a filled triangle; only option A shows it, while B is a filled triangle, C is a filled triangle, D is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: row, shift +0,+1, shift +0,+2, shift +0,-1"
+  },
+  {
+   "q": 22,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill runs along the anti-diagonal. That makes it a filled circle; only option D shows it, while A is a filled square, B is a hollow square, C is a hollow circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill runs along the anti-diagonal. That makes it a filled circle; only option D shows it, while A is a filled square, B is a hollow square, C is a hollow circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: anti, col, parity, row"
+  },
+  {
+   "q": 23,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill runs along the anti-diagonal. That makes it a filled square; only option B shows it, while A is a filled circle, C is a hollow square, D is a hollow circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill runs along the anti-diagonal. That makes it a filled square; only option B shows it, while A is a filled circle, C is a hollow square, D is a hollow circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: anti, col, parity, row"
+  },
+  {
+   "q": 24,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 3, and the figures alternate like a checkerboard. That makes it a filled square; only option C shows it, while A is a filled triangle, B is a filled pentagon, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and the figures alternate like a checkerboard. That makes it a filled square; only option C shows it, while A is a filled triangle, B is a filled pentagon, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: anti, parity"
+  },
+  {
+   "q": 25,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 2, and the figures alternate like a checkerboard. That makes it an arrow pointing up; only option B shows it, while A is an arrow pointing right, C is an arrow pointing left, D is an arrow pointing down.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and the figures alternate like a checkerboard. That makes it an arrow pointing up; only option B shows it, while A is an arrow pointing right, C is an arrow pointing left, D is an arrow pointing down."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: anti, parity, turn"
+  },
+  {
+   "q": 26,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option D shows it, while A is three filled dots, B is a filled dot, C is four filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option D shows it, while A is three filled dots, B is a filled dot, C is four filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 27,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it six filled dots; only option A shows it, while B is two filled dots, C is three filled dots, D is a filled dot.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it six filled dots; only option A shows it, while B is two filled dots, C is three filled dots, D is a filled dot."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 28,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 3, column 1, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option C shows it, while A is four filled dots, B is a filled dot, D is three filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 1, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option C shows it, while A is four filled dots, B is a filled dot, D is three filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 29,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled quadrilateral; only option A shows it, while B is a filled hexagon, C is a filled triangle, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled quadrilateral; only option A shows it, while B is a filled hexagon, C is a filled triangle, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 30,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure. That makes it a hollow pentagon; only option B shows it, while A is a filled pentagon, C is a filled quadrilateral, D is a filled triangle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure. That makes it a hollow pentagon; only option B shows it, while A is a filled pentagon, C is a filled quadrilateral, D is a filled triangle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 31,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill follows the column. That makes it a filled square; only option D shows it, while A is two filled triangles, B is a filled circle, C is two hollow circles.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure; the fill follows the column. That makes it a filled square; only option D shows it, while A is two filled triangles, B is a filled circle, C is two hollow circles."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 32,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it two filled triangles; only option C shows it, while A is two hollow circles, B is a filled square, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it two filled triangles; only option C shows it, while A is two hollow circles, B is a filled square, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 33,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it three filled dots; only option D shows it, while A is four filled dots, B is two filled dots, C is a filled dot.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it three filled dots; only option D shows it, while A is four filled dots, B is two filled dots, C is a filled dot."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 34,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 1, and every column repeats the same figure; the fill follows the column. That makes it an arrow pointing up; only option A shows it, while B is a filled square, C is two hollow circles, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 1, and every column repeats the same figure; the fill follows the column. That makes it an arrow pointing up; only option A shows it, while B is a filled square, C is two hollow circles, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 35,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 3, column 2, and every column repeats the same figure; the fill follows the row. That makes it a filled square; only option B shows it, while A is a hollow circle, C is a hollow square, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 2, and every column repeats the same figure; the fill follows the row. That makes it a filled square; only option B shows it, while A is a hollow circle, C is a hollow square, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 36,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the row. That makes it a hollow pentagon; only option C shows it, while A is a filled quadrilateral, B is a filled triangle, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the row. That makes it a hollow pentagon; only option C shows it, while A is a filled quadrilateral, B is a filled triangle, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 37,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled circle; only option A shows it, while B is a filled square, C is a filled circle, D is a filled circle.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and every column repeats the same figure. That makes it a filled circle; only option A shows it, while B is a filled square, C is a filled circle, D is a filled circle."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 38,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it a filled square; only option B shows it, while A is a filled square, C is a filled circle, D is a filled square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure. That makes it a filled square; only option B shows it, while A is a filled square, C is a filled circle, D is a filled square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 39,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 2, and the number of marks grows by one along every row and every column. That makes it three filled dots; only option D shows it, while A is two filled dots, B is four filled dots, C is a filled dot.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 2, and the number of marks grows by one along every row and every column. That makes it three filled dots; only option D shows it, while A is two filled dots, B is four filled dots, C is a filled dot."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 2; rules that fit: count"
+  },
+  {
+   "q": 40,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it six filled dots; only option C shows it, while A is three filled dots, B is a filled dot, D is two filled dots.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and every column repeats the same figure; the fill follows the column. That makes it six filled dots; only option C shows it, while A is three filled dots, B is a filled dot, D is two filled dots."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 41,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "p",
+   "rule": "The empty cell is row 1, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it an arrow pointing right; only option B shows it, while A is an arrow pointing left, C is an arrow pointing down, D is an arrow pointing up.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 1, column 3, and the same figure repeats 1 row down and 2 columns across. That makes it an arrow pointing right; only option B shows it, while A is an arrow pointing left, C is an arrow pointing down, D is an arrow pointing up."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 1 column 3; rules that fit: shift +1,+2, shift +1,-1, shift +2,+1, shift +2,-2"
+  },
+  {
+   "q": 42,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "i",
+   "rule": "The empty cell is row 2, column 3, and each cell is the one beside it turned a quarter turn clockwise. That makes it an arrow pointing left; only option D shows it, while A is an arrow pointing right, B is an arrow pointing down, C is an arrow pointing up.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 3, and each cell is the one beside it turned a quarter turn clockwise. That makes it an arrow pointing left; only option D shows it, while A is an arrow pointing right, B is an arrow pointing down, C is an arrow pointing up."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 3; rules that fit: turn"
+  },
+  {
+   "q": 43,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "o",
+   "rule": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option A shows it, while B is a filled circle, C is two hollow circles, D is a filled square.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 3, column 3, and every column repeats the same figure; the fill follows the column. That makes it two filled dots; only option A shows it, while B is a filled circle, C is two hollow circles, D is a filled square."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 3 column 3; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  },
+  {
+   "q": 44,
+   "question": "Study the pattern and choose the figure that completes the missing cell.",
+   "answer": "t",
+   "rule": "The empty cell is row 2, column 1, and every column repeats the same figure. That makes it a filled triangle; only option C shows it, while A is a filled hexagon, B is a filled quadrilateral, D is a filled pentagon.",
+   "source": {
+    "title": "audit/grid1136.py grid solve",
+    "url": "",
+    "quote": "The empty cell is row 2, column 1, and every column repeats the same figure. That makes it a filled triangle; only option C shows it, while A is a filled hexagon, B is a filled quadrilateral, D is a filled pentagon."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "empty cell row 2 column 1; rules that fit: col, shift +1,+0, shift +2,+0, shift -1,+0"
+  }
+ ]
+}

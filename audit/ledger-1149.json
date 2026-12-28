@@ -1,0 +1,83 @@
+{
+ "batch": 1149,
+ "file": "data/exams/dhs-dme-grade-4/basic-mathematics/arithmetic/question-001.json",
+ "date": "2026-12-27",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "wrong_keys": [],
+ "subject": "Arithmetic across percentage, interest, profit and loss, work, speed, partnership, mixture, mensuration, calendar and number properties.",
+ "key_check": "audit/arith1149.py recomputes every row from its own stem numbers with the rule of its topic and compares the result with the printed key. **All 80 rows were recognised and all 80 keys matched, so no key was wrong.** Two rows needed repair for other reasons: row 36 printed its own answer (the average speed 30 km/h was one of the given speeds) and row 63 answered with a year, which the crosscheck reads as a wrong year; both were reworded with the same rule and the same key.",
+ "structural_fixes": [
+  "row 36: the three legs changed so the average is not printed in the stem",
+  "row 63: the calendar-repeat question became a weekday question with four weekday options"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 0,
+   "note": "marked price = CP x 1.20 / 0.80, because the discount comes off the marked price, not off the cost"
+  },
+  {
+   "row": 15,
+   "note": "a 10% gain and a 10% loss on the same selling price always lose 1%: the cost prices are 900 and 1100"
+  },
+  {
+   "row": 31,
+   "note": "3 men = 5 women, so 5 men + 5 women is 8 men, and 36 man-days / 8 = 4.5 days"
+  },
+  {
+   "row": 47,
+   "note": "replacing 16 litres of a 5:3 mixture removes 10 milk and 6 water, and 16 water goes back"
+  },
+  {
+   "row": 60,
+   "note": "capital is money x months: 60000, 84000 and 48000, so C gets 9600 x 48/192 = 2400"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 80/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A20 B20 C20 D20",
+  "no_removal": "PASS 80->80, 320->320",
+  "verified_coverage": "PASS 80/80",
+  "digits": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "solver": "PASS 80/80, 0 mismatches"
+ },
+ "summary": {
+  "scanned": 80,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 80,
+  "already_correct": 78,
+  "removed": 0,
+  "positions": "PASS - A20 B20 C20 D20",
+  "removal": "80->80 questions, 320->320 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "answer_in_stem",
+   "rows": [
+    36
+   ],
+   "detail": "the average of 60 km at 30, 40 km at 40 and 20 km at 20 is 30 km/h, which is printed in the stem as one of the speeds; the legs are now 90 at 45, 20 at 20 and 10 at 10, still 120 km in 4 hours"
+  },
+  {
+   "type": "year_answer",
+   "rows": [
+    63
+   ],
+   "detail": "the calendar-repeat question answered with 2014 while the stem says 2003, which the crosscheck cannot tell from a wrong year; the same rule is now asked as a weekday"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "80 rows",
+   "detail": "the explanations named the number only; each now writes the formula with the stem numbers in it, and every wrong option is measured against the computed value"
+  }
+ ],
+ "notes": "A clean key set: eighty rows, eighty right. The work was the arithmetic itself - twenty different formulas - and two rows that were sound but unreadable to the gates (a printed answer and a year answer).",
+ "final_state": "80 rows, each with its formula written out with the question numbers and the computed value, and every wrong option measured against it.",
+ "repairs": {
+  "sources": "audit/arith1149.py (formulas), audit/write1149.py (text), audit/close_1149.py (sheet)"
+ }
+}

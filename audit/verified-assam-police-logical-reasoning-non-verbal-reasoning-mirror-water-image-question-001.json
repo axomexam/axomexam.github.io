@@ -1,0 +1,1489 @@
+{
+ "batch": 1134,
+ "file": "data/exams/assam-police/logical-reasoning/non-verbal-reasoning/mirror-water-image/question-001.json",
+ "date": "2026-12-27",
+ "count": 56,
+ "mode": "every option is the same drawing under one of four transforms (unchanged, left-right, top-bottom, half turn); the key must be the one the stem asks for",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow square with a filled dot at its top-left corner. A mirror image reverses the figure left to right, so the dot sits 11 right and 11 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top-left corner. A mirror image reverses the figure left to right, so the dot sits 11 right and 11 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top-left corner; the dot sits 11 right and 11 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 1,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow square with a filled dot at its top-left corner. A water image reverses the figure top to bottom, so the dot sits 11 right and 11 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top-left corner. A water image reverses the figure top to bottom, so the dot sits 11 right and 11 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top-left corner; the dot sits 11 right and 11 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 2,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow square with a filled dot at its top-right corner. A mirror image reverses the figure left to right, so the dot sits 41 right and 11 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the top-bottom reflection, B is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top-right corner. A mirror image reverses the figure left to right, so the dot sits 41 right and 11 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the top-bottom reflection, B is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top-right corner; the dot sits 41 right and 11 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 3,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow square with a filled dot at its top-right corner. A water image reverses the figure top to bottom, so the dot sits 41 right and 11 down from the corner of the drawing and has to end up at the top-left. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top-right corner. A water image reverses the figure top to bottom, so the dot sits 41 right and 11 down from the corner of the drawing and has to end up at the top-left. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top-right corner; the dot sits 41 right and 11 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 4,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow square with a filled dot at its bottom-left corner. A mirror image reverses the figure left to right, so the dot sits 11 right and 41 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its bottom-left corner. A mirror image reverses the figure left to right, so the dot sits 11 right and 41 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its bottom-left corner; the dot sits 11 right and 41 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 5,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow square with a filled dot at its bottom-left corner. A water image reverses the figure top to bottom, so the dot sits 11 right and 41 down from the corner of the drawing and has to end up at the bottom-right. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its bottom-left corner. A water image reverses the figure top to bottom, so the dot sits 11 right and 41 down from the corner of the drawing and has to end up at the bottom-right. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its bottom-left corner; the dot sits 11 right and 41 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 6,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow square with a filled dot at its bottom-right corner. A mirror image reverses the figure left to right, so the dot sits 41 right and 41 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its bottom-right corner. A mirror image reverses the figure left to right, so the dot sits 41 right and 41 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its bottom-right corner; the dot sits 41 right and 41 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 7,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow square with a filled dot at its bottom-right corner. A water image reverses the figure top to bottom, so the dot sits 41 right and 41 down from the corner of the drawing and has to end up at the bottom-left. Only option A is that reflection; B is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its bottom-right corner. A water image reverses the figure top to bottom, so the dot sits 41 right and 41 down from the corner of the drawing and has to end up at the bottom-left. Only option A is that reflection; B is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its bottom-right corner; the dot sits 41 right and 41 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 8,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow ring with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 17 right and 17 down from the corner of the drawing and has to end up at the top-right. Only option A is that reflection; B is the top-bottom reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 17 right and 17 down from the corner of the drawing and has to end up at the top-right. Only option A is that reflection; B is the top-bottom reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its top-left; the dot sits 17 right and 17 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 9,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow ring with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 17 right and 17 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 17 right and 17 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its top-left; the dot sits 17 right and 17 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 10,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow ring with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 47 right and 17 down from the corner of the drawing and has to end up at the top-left. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 47 right and 17 down from the corner of the drawing and has to end up at the top-left. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its top-right; the dot sits 47 right and 17 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 11,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow ring with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 47 right and 17 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 47 right and 17 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its top-right; the dot sits 47 right and 17 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 12,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow ring with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 17 right and 47 down from the corner of the drawing and has to end up at the bottom-right. Only option A is that reflection; B is the figure unchanged, C is the top-bottom reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 17 right and 47 down from the corner of the drawing and has to end up at the bottom-right. Only option A is that reflection; B is the figure unchanged, C is the top-bottom reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its bottom-left; the dot sits 17 right and 47 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 13,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow ring with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 17 right and 47 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 17 right and 47 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its bottom-left; the dot sits 17 right and 47 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 14,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow ring with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 47 right and 47 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 47 right and 47 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its bottom-right; the dot sits 47 right and 47 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 15,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow ring with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 47 right and 47 down from the corner of the drawing and has to end up at the bottom-left. Only option C is that reflection; A is the half turn, B is the left-right reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 47 right and 47 down from the corner of the drawing and has to end up at the bottom-left. Only option C is that reflection; A is the half turn, B is the left-right reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its bottom-right; the dot sits 47 right and 47 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 16,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-left; the dot sits 14 right and 18 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 17,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the top-right. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the top-right. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-left; the dot sits 14 right and 18 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 18,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 44 right and 18 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 44 right and 18 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-right; the dot sits 44 right and 18 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 19,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 44 right and 18 down from the corner of the drawing and has to end up at the top-left. Only option B is that reflection; A is the figure unchanged, C is the left-right reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 44 right and 18 down from the corner of the drawing and has to end up at the top-left. Only option B is that reflection; A is the figure unchanged, C is the left-right reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-right; the dot sits 44 right and 18 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 20,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 14 right and 48 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 14 right and 48 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-left; the dot sits 14 right and 48 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 21,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 14 right and 48 down from the corner of the drawing and has to end up at the bottom-right. Only option B is that reflection; A is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 14 right and 48 down from the corner of the drawing and has to end up at the bottom-right. Only option B is that reflection; A is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-left; the dot sits 14 right and 48 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 22,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 44 right and 48 down from the corner of the drawing and has to end up at the bottom-left. Only option A is that reflection; B is the top-bottom reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 44 right and 48 down from the corner of the drawing and has to end up at the bottom-left. Only option A is that reflection; B is the top-bottom reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-right; the dot sits 44 right and 48 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 23,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 44 right and 48 down from the corner of the drawing and has to end up at the bottom-left. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 44 right and 48 down from the corner of the drawing and has to end up at the bottom-left. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-right; the dot sits 44 right and 48 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 24,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option C is that reflection; A is the top-bottom reflection, B is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option C is that reflection; A is the top-bottom reflection, B is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-left; the dot sits 23 right and 23 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 25,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-left; the dot sits 23 right and 23 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 26,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 53 right and 23 down from the corner of the drawing and has to end up at the top-left. Only option D is that reflection; A is the top-bottom reflection, B is the figure unchanged, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 53 right and 23 down from the corner of the drawing and has to end up at the top-left. Only option D is that reflection; A is the top-bottom reflection, B is the figure unchanged, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-right; the dot sits 53 right and 23 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 27,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 53 right and 23 down from the corner of the drawing and has to end up at the top-left. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 53 right and 23 down from the corner of the drawing and has to end up at the top-left. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-right; the dot sits 53 right and 23 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 28,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 23 right and 53 down from the corner of the drawing and has to end up at the bottom-right. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 23 right and 53 down from the corner of the drawing and has to end up at the bottom-right. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-left; the dot sits 23 right and 53 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 29,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 23 right and 53 down from the corner of the drawing and has to end up at the bottom-right. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 23 right and 53 down from the corner of the drawing and has to end up at the bottom-right. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-left; the dot sits 23 right and 53 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 30,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 53 right and 53 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the top-bottom reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 53 right and 53 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the top-bottom reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-right; the dot sits 53 right and 53 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 31,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 53 right and 53 down from the corner of the drawing and has to end up at the bottom-left. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 53 right and 53 down from the corner of the drawing and has to end up at the bottom-left. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-right; the dot sits 53 right and 53 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 32,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from three bars of width 8, 30, 40. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option D is that reflection; A is the top-bottom reflection, B is the figure unchanged, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from three bars of width 8, 30, 40. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option D is that reflection; A is the top-bottom reflection, B is the figure unchanged, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from three bars of width 8, 30, 40; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 33,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is built from three bars of width 8, 30, 40. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from three bars of width 8, 30, 40. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from three bars of width 8, 30, 40; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 34,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is built from four bars of width 8, 38. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the top-bottom reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from four bars of width 8, 38. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the top-bottom reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from four bars of width 8, 38; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 35,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is built from four bars of width 8, 38. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from four bars of width 8, 38. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from four bars of width 8, 38; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 36,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is built from four bars of width 8, 38. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option A is that reflection; B is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from four bars of width 8, 38. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option A is that reflection; B is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from four bars of width 8, 38; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 37,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is built from four bars of width 8, 38. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from four bars of width 8, 38. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from four bars of width 8, 38; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 38,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is built from two bars of width 8, 40. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from two bars of width 8, 40. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from two bars of width 8, 40; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 39,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from two bars of width 8, 40. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from two bars of width 8, 40. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from two bars of width 8, 40; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 40,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is built from three bars of width 8, 30. A mirror image reverses the figure left to right, so the longest bar runs down the right edge and has to end up on the left edge. Only option A is that reflection; B is the figure unchanged, C is the half turn, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from three bars of width 8, 30. A mirror image reverses the figure left to right, so the longest bar runs down the right edge and has to end up on the left edge. Only option A is that reflection; B is the figure unchanged, C is the half turn, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from three bars of width 8, 30; the longest bar runs down the right edge; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 41,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is built from three bars of width 8, 30. A water image reverses the figure top to bottom, so the longest bar runs down the right edge and has to end up on the right edge. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from three bars of width 8, 30. A water image reverses the figure top to bottom, so the longest bar runs down the right edge and has to end up on the right edge. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from three bars of width 8, 30; the longest bar runs down the right edge; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 42,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is built from 1 bars of width 8. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from 1 bars of width 8. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from 1 bars of width 8; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 43,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from 1 bars of width 8. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from 1 bars of width 8. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from 1 bars of width 8; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 44,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is built from 1 bars of width 8. A mirror image reverses the figure left to right, so the longest bar runs down the right edge and has to end up on the left edge. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from 1 bars of width 8. A mirror image reverses the figure left to right, so the longest bar runs down the right edge and has to end up on the left edge. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from 1 bars of width 8; the longest bar runs down the right edge; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 45,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from 1 bars of width 8. A water image reverses the figure top to bottom, so the longest bar runs down the right edge and has to end up on the right edge. Only option D is that reflection; A is the figure unchanged, B is the half turn, C is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from 1 bars of width 8. A water image reverses the figure top to bottom, so the longest bar runs down the right edge and has to end up on the right edge. Only option D is that reflection; A is the figure unchanged, B is the half turn, C is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from 1 bars of width 8; the longest bar runs down the right edge; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 46,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow square with a filled dot at its top centre corner. A mirror image reverses the figure left to right, so the dot sits 18 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option C is that reflection; A is the half turn, B is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top centre corner. A mirror image reverses the figure left to right, so the dot sits 18 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option C is that reflection; A is the half turn, B is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top centre corner; the dot sits 18 right and 18 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 47,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow square with a filled dot at its top centre corner. A water image reverses the figure top to bottom, so the dot sits 18 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top centre corner. A water image reverses the figure top to bottom, so the dot sits 18 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top centre corner; the dot sits 18 right and 18 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 48,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow square with a filled dot at its top centre corner. A mirror image reverses the figure left to right, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option A is that reflection; B is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top centre corner. A mirror image reverses the figure left to right, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option A is that reflection; B is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top centre corner; the dot sits 14 right and 18 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 49,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow square with a filled dot at its top centre corner. A water image reverses the figure top to bottom, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option B is that reflection; A is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top centre corner. A water image reverses the figure top to bottom, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option B is that reflection; A is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top centre corner; the dot sits 14 right and 18 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 50,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is built from two bars of width 28, 56. A mirror image reverses the figure left to right, so the longest bar runs down the middle and has to end up on the middle. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from two bars of width 28, 56. A mirror image reverses the figure left to right, so the longest bar runs down the middle and has to end up on the middle. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from two bars of width 28, 56; the longest bar runs down the middle; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 51,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from two bars of width 28, 56. A water image reverses the figure top to bottom, so the longest bar runs down the middle and has to end up on the middle. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from two bars of width 28, 56. A water image reverses the figure top to bottom, so the longest bar runs down the middle and has to end up on the middle. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from two bars of width 28, 56; the longest bar runs down the middle; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 52,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow ring with a filled quarter at its top-left side. A mirror image reverses the figure left to right, so the quarter sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the figure unchanged, B is the half turn, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled quarter at its top-left side. A mirror image reverses the figure left to right, so the quarter sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the figure unchanged, B is the half turn, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled quarter at its top-left side; the quarter sits 23 right and 23 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 53,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow ring with a filled quarter at its top-left side. A water image reverses the figure top to bottom, so the quarter sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled quarter at its top-left side. A water image reverses the figure top to bottom, so the quarter sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled quarter at its top-left side; the quarter sits 23 right and 23 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 54,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow ring with a dot at its centre and one hand pointing up, the other down-left. A mirror image reverses the figure left to right, and a left-right reflection keeps the up hand and turns the down-left hand to down-right. Only option C is that reflection; A is the top-bottom reflection, B is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a dot at its centre and one hand pointing up, the other down-left. A mirror image reverses the figure left to right, and a left-right reflection keeps the up hand and turns the down-left hand to down-right. Only option C is that reflection; A is the top-bottom reflection, B is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a dot at its centre and one hand pointing up, the other down-left; a left-right reflection keeps the up hand and turns the down-left hand to down-right; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 55,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow ring with a dot at its centre and one hand pointing up, the other down-left. A water image reverses the figure top to bottom, and a left-right reflection keeps the up hand and turns the down-left hand to down-right. Only option A is that reflection; B is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a dot at its centre and one hand pointing up, the other down-left. A water image reverses the figure top to bottom, and a left-right reflection keeps the up hand and turns the down-left hand to down-right. Only option A is that reflection; B is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a dot at its centre and one hand pointing up, the other down-left; a left-right reflection keeps the up hand and turns the down-left hand to down-right; the top-bottom reflection of that drawing is drawn only in option A"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "note": "one-line explanation; it now names the dot at 11 right and 11 down, where it lands, and the three other options"
+  },
+  {
+   "q": 8,
+   "note": "names the ring with its dot and the three wrong reflections"
+  },
+  {
+   "q": 32,
+   "note": "names the three bars and the edge the longest bar has to move to"
+  },
+  {
+   "q": 52,
+   "note": "the quarter sector in the ring is named with its side, not just \"the figure\""
+  },
+  {
+   "q": 54,
+   "note": "the clock face: the two hands are named by direction, and the mirror keeps one and turns the other"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow square with a filled dot at its top-left corner. A mirror image reverses the figure left to right, so the dot sits 11 right and 11 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top-left corner. A mirror image reverses the figure left to right, so the dot sits 11 right and 11 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top-left corner; the dot sits 11 right and 11 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 1,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow square with a filled dot at its top-left corner. A water image reverses the figure top to bottom, so the dot sits 11 right and 11 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top-left corner. A water image reverses the figure top to bottom, so the dot sits 11 right and 11 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top-left corner; the dot sits 11 right and 11 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 2,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow square with a filled dot at its top-right corner. A mirror image reverses the figure left to right, so the dot sits 41 right and 11 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the top-bottom reflection, B is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top-right corner. A mirror image reverses the figure left to right, so the dot sits 41 right and 11 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the top-bottom reflection, B is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top-right corner; the dot sits 41 right and 11 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 3,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow square with a filled dot at its top-right corner. A water image reverses the figure top to bottom, so the dot sits 41 right and 11 down from the corner of the drawing and has to end up at the top-left. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top-right corner. A water image reverses the figure top to bottom, so the dot sits 41 right and 11 down from the corner of the drawing and has to end up at the top-left. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top-right corner; the dot sits 41 right and 11 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 4,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow square with a filled dot at its bottom-left corner. A mirror image reverses the figure left to right, so the dot sits 11 right and 41 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its bottom-left corner. A mirror image reverses the figure left to right, so the dot sits 11 right and 41 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its bottom-left corner; the dot sits 11 right and 41 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 5,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow square with a filled dot at its bottom-left corner. A water image reverses the figure top to bottom, so the dot sits 11 right and 41 down from the corner of the drawing and has to end up at the bottom-right. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its bottom-left corner. A water image reverses the figure top to bottom, so the dot sits 11 right and 41 down from the corner of the drawing and has to end up at the bottom-right. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its bottom-left corner; the dot sits 11 right and 41 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 6,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow square with a filled dot at its bottom-right corner. A mirror image reverses the figure left to right, so the dot sits 41 right and 41 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its bottom-right corner. A mirror image reverses the figure left to right, so the dot sits 41 right and 41 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its bottom-right corner; the dot sits 41 right and 41 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 7,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow square with a filled dot at its bottom-right corner. A water image reverses the figure top to bottom, so the dot sits 41 right and 41 down from the corner of the drawing and has to end up at the bottom-left. Only option A is that reflection; B is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its bottom-right corner. A water image reverses the figure top to bottom, so the dot sits 41 right and 41 down from the corner of the drawing and has to end up at the bottom-left. Only option A is that reflection; B is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its bottom-right corner; the dot sits 41 right and 41 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 8,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow ring with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 17 right and 17 down from the corner of the drawing and has to end up at the top-right. Only option A is that reflection; B is the top-bottom reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 17 right and 17 down from the corner of the drawing and has to end up at the top-right. Only option A is that reflection; B is the top-bottom reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its top-left; the dot sits 17 right and 17 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 9,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow ring with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 17 right and 17 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 17 right and 17 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its top-left; the dot sits 17 right and 17 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 10,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow ring with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 47 right and 17 down from the corner of the drawing and has to end up at the top-left. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 47 right and 17 down from the corner of the drawing and has to end up at the top-left. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its top-right; the dot sits 47 right and 17 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 11,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow ring with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 47 right and 17 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 47 right and 17 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its top-right; the dot sits 47 right and 17 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 12,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow ring with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 17 right and 47 down from the corner of the drawing and has to end up at the bottom-right. Only option A is that reflection; B is the figure unchanged, C is the top-bottom reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 17 right and 47 down from the corner of the drawing and has to end up at the bottom-right. Only option A is that reflection; B is the figure unchanged, C is the top-bottom reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its bottom-left; the dot sits 17 right and 47 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 13,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow ring with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 17 right and 47 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 17 right and 47 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its bottom-left; the dot sits 17 right and 47 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 14,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow ring with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 47 right and 47 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 47 right and 47 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its bottom-right; the dot sits 47 right and 47 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 15,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow ring with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 47 right and 47 down from the corner of the drawing and has to end up at the bottom-left. Only option C is that reflection; A is the half turn, B is the left-right reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 47 right and 47 down from the corner of the drawing and has to end up at the bottom-left. Only option C is that reflection; A is the half turn, B is the left-right reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled dot at its bottom-right; the dot sits 47 right and 47 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 16,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-left; the dot sits 14 right and 18 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 17,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the top-right. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the top-right. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-left; the dot sits 14 right and 18 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 18,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 44 right and 18 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 44 right and 18 down from the corner of the drawing and has to end up at the top-left. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-right; the dot sits 44 right and 18 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 19,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 44 right and 18 down from the corner of the drawing and has to end up at the top-left. Only option B is that reflection; A is the figure unchanged, C is the left-right reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 44 right and 18 down from the corner of the drawing and has to end up at the top-left. Only option B is that reflection; A is the figure unchanged, C is the left-right reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-right; the dot sits 44 right and 18 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 20,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 14 right and 48 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 14 right and 48 down from the corner of the drawing and has to end up at the bottom-right. Only option D is that reflection; A is the half turn, B is the figure unchanged, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-left; the dot sits 14 right and 48 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 21,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 14 right and 48 down from the corner of the drawing and has to end up at the bottom-right. Only option B is that reflection; A is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 14 right and 48 down from the corner of the drawing and has to end up at the bottom-right. Only option B is that reflection; A is the half turn, C is the left-right reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-left; the dot sits 14 right and 48 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 22,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 44 right and 48 down from the corner of the drawing and has to end up at the bottom-left. Only option A is that reflection; B is the top-bottom reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 44 right and 48 down from the corner of the drawing and has to end up at the bottom-left. Only option A is that reflection; B is the top-bottom reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-right; the dot sits 44 right and 48 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 23,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 44 right and 48 down from the corner of the drawing and has to end up at the bottom-left. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 44 right and 48 down from the corner of the drawing and has to end up at the bottom-left. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-right; the dot sits 44 right and 48 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 24,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option C is that reflection; A is the top-bottom reflection, B is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-left. A mirror image reverses the figure left to right, so the dot sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option C is that reflection; A is the top-bottom reflection, B is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-left; the dot sits 23 right and 23 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 25,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-left. A water image reverses the figure top to bottom, so the dot sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-left; the dot sits 23 right and 23 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 26,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 53 right and 23 down from the corner of the drawing and has to end up at the top-left. Only option D is that reflection; A is the top-bottom reflection, B is the figure unchanged, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-right. A mirror image reverses the figure left to right, so the dot sits 53 right and 23 down from the corner of the drawing and has to end up at the top-left. Only option D is that reflection; A is the top-bottom reflection, B is the figure unchanged, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-right; the dot sits 53 right and 23 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 27,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 53 right and 23 down from the corner of the drawing and has to end up at the top-left. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its top-right. A water image reverses the figure top to bottom, so the dot sits 53 right and 23 down from the corner of the drawing and has to end up at the top-left. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its top-right; the dot sits 53 right and 23 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 28,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 23 right and 53 down from the corner of the drawing and has to end up at the bottom-right. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A mirror image reverses the figure left to right, so the dot sits 23 right and 53 down from the corner of the drawing and has to end up at the bottom-right. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-left; the dot sits 23 right and 53 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 29,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 23 right and 53 down from the corner of the drawing and has to end up at the bottom-right. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-left. A water image reverses the figure top to bottom, so the dot sits 23 right and 53 down from the corner of the drawing and has to end up at the bottom-right. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-left; the dot sits 23 right and 53 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 30,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 53 right and 53 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the top-bottom reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A mirror image reverses the figure left to right, so the dot sits 53 right and 53 down from the corner of the drawing and has to end up at the bottom-left. Only option B is that reflection; A is the top-bottom reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-right; the dot sits 53 right and 53 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 31,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 53 right and 53 down from the corner of the drawing and has to end up at the bottom-left. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow hexagon with a filled dot at its bottom-right. A water image reverses the figure top to bottom, so the dot sits 53 right and 53 down from the corner of the drawing and has to end up at the bottom-left. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow hexagon with a filled dot at its bottom-right; the dot sits 53 right and 53 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 32,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from three bars of width 8, 30, 40. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option D is that reflection; A is the top-bottom reflection, B is the figure unchanged, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from three bars of width 8, 30, 40. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option D is that reflection; A is the top-bottom reflection, B is the figure unchanged, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from three bars of width 8, 30, 40; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 33,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is built from three bars of width 8, 30, 40. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from three bars of width 8, 30, 40. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from three bars of width 8, 30, 40; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 34,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is built from four bars of width 8, 38. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the top-bottom reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from four bars of width 8, 38. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the top-bottom reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from four bars of width 8, 38; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 35,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is built from four bars of width 8, 38. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from four bars of width 8, 38. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option C is that reflection; A is the figure unchanged, B is the left-right reflection, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from four bars of width 8, 38; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 36,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is built from four bars of width 8, 38. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option A is that reflection; B is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from four bars of width 8, 38. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option A is that reflection; B is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from four bars of width 8, 38; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 37,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is built from four bars of width 8, 38. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from four bars of width 8, 38. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from four bars of width 8, 38; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 38,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is built from two bars of width 8, 40. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from two bars of width 8, 40. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from two bars of width 8, 40; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 39,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from two bars of width 8, 40. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from two bars of width 8, 40. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from two bars of width 8, 40; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 40,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is built from three bars of width 8, 30. A mirror image reverses the figure left to right, so the longest bar runs down the right edge and has to end up on the left edge. Only option A is that reflection; B is the figure unchanged, C is the half turn, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from three bars of width 8, 30. A mirror image reverses the figure left to right, so the longest bar runs down the right edge and has to end up on the left edge. Only option A is that reflection; B is the figure unchanged, C is the half turn, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from three bars of width 8, 30; the longest bar runs down the right edge; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 41,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is built from three bars of width 8, 30. A water image reverses the figure top to bottom, so the longest bar runs down the right edge and has to end up on the right edge. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from three bars of width 8, 30. A water image reverses the figure top to bottom, so the longest bar runs down the right edge and has to end up on the right edge. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from three bars of width 8, 30; the longest bar runs down the right edge; the top-bottom reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 42,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is built from 1 bars of width 8. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from 1 bars of width 8. A mirror image reverses the figure left to right, so the longest bar runs down the left edge and has to end up on the right edge. Only option B is that reflection; A is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from 1 bars of width 8; the longest bar runs down the left edge; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 43,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from 1 bars of width 8. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from 1 bars of width 8. A water image reverses the figure top to bottom, so the longest bar runs down the left edge and has to end up on the left edge. Only option D is that reflection; A is the half turn, B is the left-right reflection, C is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from 1 bars of width 8; the longest bar runs down the left edge; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 44,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is built from 1 bars of width 8. A mirror image reverses the figure left to right, so the longest bar runs down the right edge and has to end up on the left edge. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from 1 bars of width 8. A mirror image reverses the figure left to right, so the longest bar runs down the right edge and has to end up on the left edge. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from 1 bars of width 8; the longest bar runs down the right edge; the left-right reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 45,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from 1 bars of width 8. A water image reverses the figure top to bottom, so the longest bar runs down the right edge and has to end up on the right edge. Only option D is that reflection; A is the figure unchanged, B is the half turn, C is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from 1 bars of width 8. A water image reverses the figure top to bottom, so the longest bar runs down the right edge and has to end up on the right edge. Only option D is that reflection; A is the figure unchanged, B is the half turn, C is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from 1 bars of width 8; the longest bar runs down the right edge; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 46,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow square with a filled dot at its top centre corner. A mirror image reverses the figure left to right, so the dot sits 18 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option C is that reflection; A is the half turn, B is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top centre corner. A mirror image reverses the figure left to right, so the dot sits 18 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option C is that reflection; A is the half turn, B is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top centre corner; the dot sits 18 right and 18 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 47,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow square with a filled dot at its top centre corner. A water image reverses the figure top to bottom, so the dot sits 18 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top centre corner. A water image reverses the figure top to bottom, so the dot sits 18 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option A is that reflection; B is the left-right reflection, C is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top centre corner; the dot sits 18 right and 18 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 48,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow square with a filled dot at its top centre corner. A mirror image reverses the figure left to right, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option A is that reflection; B is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top centre corner. A mirror image reverses the figure left to right, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option A is that reflection; B is the half turn, C is the top-bottom reflection, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top centre corner; the dot sits 14 right and 18 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option A"
+  },
+  {
+   "q": 49,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow square with a filled dot at its top centre corner. A water image reverses the figure top to bottom, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option B is that reflection; A is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow square with a filled dot at its top centre corner. A water image reverses the figure top to bottom, so the dot sits 14 right and 18 down from the corner of the drawing and has to end up at the bottom centre. Only option B is that reflection; A is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow square with a filled dot at its top centre corner; the dot sits 14 right and 18 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 50,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is built from two bars of width 28, 56. A mirror image reverses the figure left to right, so the longest bar runs down the middle and has to end up on the middle. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from two bars of width 28, 56. A mirror image reverses the figure left to right, so the longest bar runs down the middle and has to end up on the middle. Only option C is that reflection; A is the figure unchanged, B is the half turn, D is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from two bars of width 28, 56; the longest bar runs down the middle; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 51,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is built from two bars of width 28, 56. A water image reverses the figure top to bottom, so the longest bar runs down the middle and has to end up on the middle. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is built from two bars of width 28, 56. A water image reverses the figure top to bottom, so the longest bar runs down the middle and has to end up on the middle. Only option D is that reflection; A is the figure unchanged, B is the left-right reflection, C is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is built from two bars of width 28, 56; the longest bar runs down the middle; the top-bottom reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 52,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "i",
+   "rule": "The given figure is a hollow ring with a filled quarter at its top-left side. A mirror image reverses the figure left to right, so the quarter sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the figure unchanged, B is the half turn, C is the top-bottom reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled quarter at its top-left side. A mirror image reverses the figure left to right, so the quarter sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option D is that reflection; A is the figure unchanged, B is the half turn, C is the top-bottom reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled quarter at its top-left side; the quarter sits 23 right and 23 down from the corner of the drawing; the left-right reflection of that drawing is drawn only in option D"
+  },
+  {
+   "q": 53,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "p",
+   "rule": "The given figure is a hollow ring with a filled quarter at its top-left side. A water image reverses the figure top to bottom, so the quarter sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the left-right reflection, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a filled quarter at its top-left side. A water image reverses the figure top to bottom, so the quarter sits 23 right and 23 down from the corner of the drawing and has to end up at the top-right. Only option B is that reflection; A is the half turn, C is the figure unchanged, D is the left-right reflection, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a filled quarter at its top-left side; the quarter sits 23 right and 23 down from the corner of the drawing; the top-bottom reflection of that drawing is drawn only in option B"
+  },
+  {
+   "q": 54,
+   "question": "Choose the correct mirror image (left-right reflection) of the given figure.",
+   "answer": "t",
+   "rule": "The given figure is a hollow ring with a dot at its centre and one hand pointing up, the other down-left. A mirror image reverses the figure left to right, and a left-right reflection keeps the up hand and turns the down-left hand to down-right. Only option C is that reflection; A is the top-bottom reflection, B is the half turn, D is the figure unchanged, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a dot at its centre and one hand pointing up, the other down-left. A mirror image reverses the figure left to right, and a left-right reflection keeps the up hand and turns the down-left hand to down-right. Only option C is that reflection; A is the top-bottom reflection, B is the half turn, D is the figure unchanged, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a dot at its centre and one hand pointing up, the other down-left; a left-right reflection keeps the up hand and turns the down-left hand to down-right; the left-right reflection of that drawing is drawn only in option C"
+  },
+  {
+   "q": 55,
+   "question": "Choose the correct water image (top-bottom reflection) of the given figure.",
+   "answer": "o",
+   "rule": "The given figure is a hollow ring with a dot at its centre and one hand pointing up, the other down-left. A water image reverses the figure top to bottom, and a left-right reflection keeps the up hand and turns the down-left hand to down-right. Only option A is that reflection; B is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer.",
+   "source": {
+    "title": "audit/mirror1134.py reflection check",
+    "url": "",
+    "quote": "The given figure is a hollow ring with a dot at its centre and one hand pointing up, the other down-left. A water image reverses the figure top to bottom, and a left-right reflection keeps the up hand and turns the down-left hand to down-right. Only option A is that reflection; B is the left-right reflection, C is the figure unchanged, D is the half turn, so none of them can be the answer."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "the drawing is a hollow ring with a dot at its centre and one hand pointing up, the other down-left; a left-right reflection keeps the up hand and turns the down-left hand to down-right; the top-bottom reflection of that drawing is drawn only in option A"
+  }
+ ]
+}

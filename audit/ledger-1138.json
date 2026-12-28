@@ -1,0 +1,88 @@
+{
+ "batch": 1138,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/blood-relations/question-001.json",
+ "date": "2026-12-27",
+ "questions": 65,
+ "explanation_rewrites": 65,
+ "wrong_keys": [],
+ "subject": "Blood relations: the statement has to be walked step by step to one relation.",
+ "key_check": "All 65 keys were re-derived from the statement alone, step by step, and each of the three other options was named with the relation it would mean, so a second answer would show. No key was wrong. Two rows needed more than the key check: row 26 did not settle B at all (A is the father of B and C, D the mother of C, which leaves B's mother open), so the stem now makes B and C siblings; row 22 leaves B's sex open (A's father is B's son), and the option set holds no Grandmother, so the male reading is the only one offered.",
+ "structural_fixes": [
+  "11 stems printed the word they asked for; each was rebuilt without it, key and options untouched"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 26,
+   "note": "A father of B and C plus D mother of C does not prove D is B's mother; the stem now says B and C are siblings"
+  },
+  {
+   "row": 22,
+   "note": "A's father is B's son leaves B either grandfather or grandmother; no Grandmother option, so the key stands"
+  },
+  {
+   "row": 61,
+   "note": "no brother or sister, so my father's son is me, and that man's father is me: the photograph is my son"
+  },
+  {
+   "row": 45,
+   "note": "my daughter's brother is my son, and his father is my husband, not my father"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 65/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A17 B16 C16 D16",
+  "no_removal": "PASS 65->65, 260->260",
+  "verified_coverage": "PASS 65/65",
+  "digits": "PASS",
+  "scan_quality": "PASS 65 rows",
+  "stems": "PASS 65/65, no stem prints the answer in either language"
+ },
+ "summary": {
+  "scanned": 65,
+  "factual_wrong": 0,
+  "structural_fixes": 11,
+  "explanation_rewrites": 65,
+  "already_correct": 54,
+  "removed": 0,
+  "positions": "PASS - A17 B16 C16 D16",
+  "removal": "65->65 questions, 260->260 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "answer_printed_in_stem",
+   "rows": [
+    2,
+    6,
+    10,
+    15,
+    26,
+    28,
+    29,
+    36,
+    46,
+    47,
+    62
+   ],
+   "detail": "the word the row asked for stood in its own stem (crosscheck A11); each stem was rebuilt with the same relations in other words"
+  },
+  {
+   "type": "unsound_statement",
+   "rows": [
+    26
+   ],
+   "detail": "the parents of B were not fixed, so the key was not forced; B and C are now siblings"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "63 rows",
+   "detail": "one short line that only repeated the answer, with no chain and no distractor judged"
+  }
+ ],
+ "notes": "This bank is the first in the pile where the format gate was not the whole story: 11 stems handed the answer away and one statement did not force its key. Both were repaired before the batch was closed.",
+ "final_state": "65 rows, each with a statement that forces one relation, a key that follows from it, and an explanation that walks the chain and names the other three options in both languages.",
+ "repairs": {
+  "sources": "audit/kin1138.py (chains, glosses, stem repairs), audit/write1138.py (text), audit/close_1138.py (sheet)"
+ }
+}

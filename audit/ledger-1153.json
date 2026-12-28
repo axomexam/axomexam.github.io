@@ -1,0 +1,94 @@
+{
+ "batch": 1153,
+ "file": "data/exams/dhs-dme-grade-4/general-knowledge/assam-history/question-001.json",
+ "date": "2026-12-27",
+ "questions": 62,
+ "explanation_rewrites": 62,
+ "wrong_keys": [],
+ "subject": "Assam history: the Ahom kings, their offices and Paik system, the battles with the Mughals, the Buranjis, the satras, the Kachari and Koch kingdoms, and the nineteenth-century British record.",
+ "key_check": "Every row was checked against the Wikipedia article that covers it and the sentence carrying the fact is recorded in the verified sheet: 57 rows carry a quote (the Ahom kingdom, the individual kings, the three battles, the Paik system, the Buranji, Barpeta, Majuli, the Phulaguri and Patharughat records, Maniram Dewan, Orunodoi, the language and partition years, Digboi, Charles Bruce). Five rows (15, 34, 35, 40, 59) have no single Wikipedia sentence and carry confirmed_by_rule with a note. **No key was wrong.**",
+ "structural_fixes": [
+  "row 9: the stem said \"last independent Ahom king\", which points at Chandrakanta Singha; reworded to the last king whose kingdom the British annexed in 1838, which is Purandar Singha"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 0,
+   "note": "Pratap Singha created the Borbarua and Borphukan offices; the two Gohains are older"
+  },
+  {
+   "row": 1,
+   "note": "Rudra Singha 1696-1714 and the new capital at Rangpur"
+  },
+  {
+   "row": 2,
+   "note": "Rang Ghar was rebuilt in brick by Pramatta Singha 1744-51"
+  },
+  {
+   "row": 3,
+   "note": "the present Talatal Ghar structure is Rajeswar Singha, begun under Rudra Singha"
+  },
+  {
+   "row": 8,
+   "note": "Itakhuli was 1682, ten years after Lachit Borphukan died, so his successors commanded"
+  },
+  {
+   "row": 9,
+   "note": "Purandar Singha reigned 1818-19 and 1833-38; Chandrakanta was the last without British overlordship"
+  },
+  {
+   "row": 12,
+   "note": "Phuleswari was the consort of Siva Singha; Mula Gabharu, Sati Sadhani and Joymoti are other women"
+  },
+  {
+   "row": 26,
+   "note": "Suhungmung annexed the Chutiya kingdom, not Sukapha or the later kings"
+  },
+  {
+   "row": 28,
+   "note": "Charaideo was the first capital and the coronation and burial site"
+  },
+  {
+   "row": 39,
+   "note": "Yandabo 1826 ends the war that began in 1824 (row 61)"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 62/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A15 B14 C20 D13",
+  "no_removal": "PASS 62->62, 248->248",
+  "verified_coverage": "PASS 62/62 (57 quoted, 5 by rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 62 rows"
+ },
+ "summary": {
+  "scanned": 62,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 62,
+  "already_correct": 62,
+  "removed": 0,
+  "positions": "PASS - A15 B14 C20 D13",
+  "removal": "62->62 questions, 248->248 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "ambiguous_stem",
+   "rows": [
+    9
+   ],
+   "detail": "\"last independent Ahom king\" fits Chandrakanta Singha, the last king without British overlordship; the key means the last king before the 1838 annexation, so the stem now names the annexation"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "62 rows",
+   "detail": "the old explanations only named the king; each now gives the reign, the office or the battle and why the other three names do not fit"
+  }
+ ],
+ "notes": "No wrong key. The five rows without a Wikipedia sentence are the two administrative terms (Borbhandari, Bihan), the Buranji-compilation row and the two David Scott rows; each carries a note saying what it rests on rather than a borrowed quote.",
+ "final_state": "62 rows, each with the reign or the event that decides it, the other three options ruled out, and a Wikipedia sentence for 57 of them.",
+ "repairs": {
+  "sources": "audit/history1153.py (facts), audit/src1153.py and audit/src-1153.json (Wikipedia sentences), audit/write1153.py (writer), audit/close_1153.py (sheet)"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "batch": 1154,
+ "file": "data/exams/dhs-dme-grade-4/general-knowledge/indian-history/question-001.json",
+ "date": "2026-12-27",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "wrong_keys": [],
+ "subject": "Indian history: Magadha and the Mauryas, the Vedas, the Buddha and Mahavira, the Guptas, the Delhi Sultanate, the Mughals, the Vijayanagara empire, the Congress and League years, and the Harappan sites, with the Assam rows (Charaideo, Bhaskaravarman, the Varman dynasty, Kanaklata Barua, Kushal Konwar, Gopinath Bordoloi, Hem Barua).",
+ "key_check": "Every row was checked against the Wikipedia article that covers it and the sentence carrying the fact is recorded in the verified sheet: 79 rows quoted, one row (6, the Qutb Minar) carried as confirmed_by_rule because the article states only that the mosque was enlarged under Iltutmish. **No key was wrong.**",
+ "structural_fixes": [
+  "row 61: the option \"Battle of Bannihatti\" is another name for Talikota, so the row had two right answers; the option now reads \"Battle of Seringapatam\" and the key and option count are unchanged"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 6,
+   "note": "the tower was begun by Aibak and carried up under Iltutmish; the row asks who completed it"
+  },
+  {
+   "row": 25,
+   "note": "Bimbisara ruled from Rajagriha; Pataliputra became the capital under his son"
+  },
+  {
+   "row": 33,
+   "note": "rows 33 and 71 both ask for the oldest Veda and both answer Rigveda; the pair is redundant but neither is wrong, and R59 forbids deleting a row, so both stay"
+  },
+  {
+   "row": 61,
+   "note": "Talikota is also called Rakshasi-Tangadi or Bannihatti, which is why the Bannihatti option was wrong"
+  },
+  {
+   "row": 65,
+   "note": "rows 65 and 78 both ask for the script of Ashoka edicts; both answer Brahmi, one asks for the script and the other names Pali as the language"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 80/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A20 B20 C20 D20",
+  "no_removal": "PASS 80->80, 320->320",
+  "verified_coverage": "PASS 80/80 (79 quoted, 1 by rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 80 rows"
+ },
+ "summary": {
+  "scanned": 80,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 80,
+  "already_correct": 80,
+  "removed": 0,
+  "positions": "PASS - A20 B20 C20 D20",
+  "removal": "80->80 questions, 320->320 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "two_right_answers",
+   "rows": [
+    61
+   ],
+   "detail": "Bannihatti is the same battle as Talikota, so the option was replaced with Seringapatam"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "80 rows",
+   "detail": "the old explanations only named the answer; each now gives the date, the reign or the site and rules out the other three options"
+  }
+ ],
+ "notes": "No wrong key in this bank. Two pairs of rows ask the same fact in different words (33 and 71 for the oldest Veda, 65 and 78 for the script of the edicts); both members of each pair are correct and R59 forbids deleting one, so they are recorded here rather than removed.",
+ "final_state": "80 rows, each with the date, the reign or the site that decides it, the other three options ruled out, and a Wikipedia sentence for 79 of them.",
+ "repairs": {
+  "sources": "audit/history1154.py (facts), audit/src1154.py and audit/src-1154.json (Wikipedia sentences), audit/write1154.py (writer), audit/close_1154.py (sheet)"
+ }
+}

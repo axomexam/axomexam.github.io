@@ -1,0 +1,83 @@
+{
+ "batch": 1144,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/odd-one-out/question-001.json",
+ "date": "2026-12-27",
+ "questions": 60,
+ "explanation_rewrites": 60,
+ "wrong_keys": [],
+ "subject": "Odd one out: three items must share a property that the fourth lacks, and no other property may pick a different item.",
+ "key_check": "audit/odd1144.py searches every row for a property that holds for exactly three of the four items (prime, square, cube, even, odd, single digit, multiples of 3 to 11; vowel, consonant, place parity, prime place, straight lines only; and a stated category for the 30 word rows). A row passes only when that property picks the key and no other property picks a different option. **All 60 keys were right, but 13 rows had a second property that picked a different option**, so those rows were repaired.",
+ "structural_fixes": [
+  "13 rows had a second reading and one option was swapped in each, keys unchanged"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 8,
+   "note": "2, 3, 5, 9 is a prime group only if the even number 2 is not read as the odd one; the primes are now 19, 23, 29"
+  },
+  {
+   "row": 31,
+   "note": "Tomato is botanically a fruit, but in the vegetable group it is read with Potato and Onion, so Apple is the odd one"
+  },
+  {
+   "row": 48,
+   "note": "Black is a colour, so the reading has to be the primary colours: Red, Yellow and Blue"
+  },
+  {
+   "row": 53,
+   "note": "Gun is the only firearm; Knife, Sword and Axe are blades"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 60/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A15 B15 C15 D15",
+  "no_removal": "PASS 60->60, 240->240",
+  "verified_coverage": "PASS 60/60",
+  "digits": "PASS",
+  "scan_quality": "PASS 60 rows",
+  "solver": "PASS 60/60 with 0 rows where a second property picks another option"
+ },
+ "summary": {
+  "scanned": 60,
+  "factual_wrong": 0,
+  "structural_fixes": 13,
+  "explanation_rewrites": 60,
+  "already_correct": 47,
+  "removed": 0,
+  "positions": "PASS - A15 B15 C15 D15",
+  "removal": "60->60 questions, 240->240 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "second_true_answer",
+   "rows": [
+    1,
+    3,
+    6,
+    8,
+    14,
+    15,
+    16,
+    17,
+    21,
+    23,
+    24,
+    26,
+    28
+   ],
+   "detail": "a second property grouped three of the four items and pointed at a different option (e.g. 4, 16, 20 are multiples of 4 in row 1; 3, 5, 9 are odd in row 8; B, C, E are at prime places in row 21); one option was swapped in each row so only the intended property survives, and no key moved"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "60 rows",
+   "detail": "every explanation only named the answer; each now names the property the three share, the place or class of each item, and why each other option belongs with the three"
+  }
+ ],
+ "notes": "An odd-one-out row is only sound when exactly one property separates the items. Arithmetic on four numbers almost always offers a second grouping, so every row was searched for competing properties rather than just checked against the key.",
+ "final_state": "60 rows, each with one property that holds for exactly three items, the items listed with their places or classes, and every other option shown to belong with the three.",
+ "repairs": {
+  "sources": "audit/odd1144.py (property search), audit/write1144.py (option swaps and text), audit/close_1144.py (sheet)"
+ }
+}

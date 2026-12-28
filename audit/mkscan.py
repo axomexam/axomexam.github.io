@@ -5,10 +5,14 @@ import json
 
 
 def fact_of(explanation):
+    """the sentences up to and including the one that names the answer, so the cell is that row's own reasoning"""
     parts = explanation.split('. ')
     out = parts[0].rstrip('.')
     i = 1
     while len(out.split()) < 6 and i < len(parts):
+        out = (out + '. ' + parts[i]).rstrip('.')
+        i += 1
+    while 'option' not in out.lower() and i < len(parts):
         out = (out + '. ' + parts[i]).rstrip('.')
         i += 1
     return out
@@ -28,9 +32,13 @@ def main():
     lines = ['# Deep scan - %s, %d questions' % (a.title or a.data.split('/')[-2].replace('-', ' '), len(qs)), '',
              '| # | stem | key | fact the answer rests on | rejected options | verdict |',
              '|---|---|---|---|---|---|']
+    def label(o, j):
+        # figure-only options carry no text, so name them by letter and by what the drawing is
+        return o['en'] if 'en' in o else 'the figure in option %s' % 'ABCD'[j]
+
     for i, q in enumerate(qs):
-        key = q['options'][q['correct']]['en']
-        wrong = ', '.join(o['en'] for j, o in enumerate(q['options']) if j != q['correct'])
+        key = label(q['options'][q['correct']], q['correct'])
+        wrong = ', '.join(label(o, j) for j, o in enumerate(q['options']) if j != q['correct'])
         lines.append('| %d | %s | %s | %s | %s | %s |' % (
             i, q['q']['en'].replace('|', '/'), key, fact_of(q['explanation']['en']).replace('|', '/'),
             wrong.replace('|', '/'), v[i]['verdict']))

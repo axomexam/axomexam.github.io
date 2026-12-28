@@ -1,0 +1,78 @@
+{
+ "batch": 1139,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/clock-calendar/question-001.json",
+ "date": "2026-12-27",
+ "questions": 92,
+ "explanation_rewrites": 92,
+ "wrong_keys": [],
+ "subject": "Clock and calendar: every answer is a computation, so every answer was recomputed.",
+ "key_check": "audit/clock1139.py parses each stem and recomputes it: hand angle by |30H - 5.5M| taken as the smaller of the angle and its reflex, coincidence times by 60H/11 minutes, mirror times by 11:60 - t, gain and loss by multiplication, leap years by the 4/100/400 rule, odd days by division by 7, and every date by counting days from 1 January 2000, a Saturday. All 92 rows were recognised and all 92 keys matched the computation, so no key was wrong. Row 90's key moved only because its stem was rebuilt (see below).",
+ "structural_fixes": [
+  "2 stems repaired: row 45 had two true readings, row 90 printed its own answer"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 45,
+   "note": "a straight line includes the hands together (44 a day) and opposite (22 a day); the stem now says opposite directions"
+  },
+  {
+   "row": 90,
+   "note": "in an ordinary year the first and the last day are the same, so the row printed Friday; it now asks for the next year's first day, Saturday"
+  },
+  {
+   "row": 54,
+   "note": "losing 3 minutes an hour for 3 hours gives 2:51, not 3:09: the loss is subtracted from the shown time"
+  },
+  {
+   "row": 84,
+   "note": "2023 repeats in 2034 because eleven years carry the same odd days and the same leap type"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 92/0",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B20 C25 D29",
+  "no_removal": "PASS 92->92, 368->368",
+  "verified_coverage": "PASS 92/92",
+  "digits": "PASS",
+  "scan_quality": "PASS 92 rows",
+  "solver": "PASS 92/92 recomputed from the stem, 0 mismatches"
+ },
+ "summary": {
+  "scanned": 92,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 92,
+  "already_correct": 90,
+  "removed": 0,
+  "positions": "PASS - A18 B20 C25 D29",
+  "removal": "92->92 questions, 368->368 options, none removed"
+ },
+ "defects": [
+  {
+   "type": "second_true_answer",
+   "rows": [
+    45
+   ],
+   "detail": "\"in a straight line\" also covers the coincident hands, so 44 was true as well as the keyed 22; the stem now says pointing in opposite directions"
+  },
+  {
+   "type": "answer_printed_in_stem",
+   "rows": [
+    90
+   ],
+   "detail": "the first and last day of an ordinary year are the same, so the stem printed Friday; it now asks for the first day of the next year and the key is Saturday"
+  },
+  {
+   "type": "explanation_tautology",
+   "rows": "90 rows",
+   "detail": "the explanations repeated the answer with no working, no formula and no distractor judged"
+  }
+ ],
+ "notes": "Every key here can be recomputed, so the batch was proved rather than argued: the solver reads the stem and returns the answer, and all 92 agree. The two repairs were both about the question, not the arithmetic.",
+ "final_state": "92 rows, each recomputed from its own stem, with the working and the three rejected values in both languages.",
+ "repairs": {
+  "sources": "audit/clock1139.py (solver), audit/write1139.py (working text), audit/close_1139.py (sheet)"
+ }
+}

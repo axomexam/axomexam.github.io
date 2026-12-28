@@ -1,0 +1,1625 @@
+{
+ "batch": 1144,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/odd-one-out/question-001.json",
+ "date": "2026-12-27",
+ "count": 60,
+ "mode": "every row is searched for a property that holds for exactly three of the four items: prime, square, cube, even, odd, single digit, multiples of 3 to 11 for numbers; vowel, consonant, place parity, prime place, straight lines only for letters; and a stated category for the word rows. A row passes only when the property picks the key AND no other property picks a different option.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Choose the odd one out: 3, 5, 7, 9",
+   "answer": "9",
+   "rule": "prime: Three of the four numbers, 3, 5, 7, are all prime numbers, while 9 is not. So the answer is 9. The other options fail: 5 is a prime number like the other two, so it belongs with them; 3 is a prime number like the other two, so it belongs with them; 7 is a prime number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 3, 5, 7, are all prime numbers, while 9 is not. So the answer is 9. The other options fail: 5 is a prime number like the other two, so it belongs with them; 3 is a prime number like the other two, so it belongs with them; 7 is a prime number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"prime\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 1,
+   "question": "Choose the odd one out: 4, 9, 25, 20",
+   "answer": "20",
+   "rule": "square: Three of the four numbers, 4, 9, 25, are all perfect squares, while 20 is not. So the answer is 20. The other options fail: 25 is a perfect square like the other two, so it belongs with them; 4 is a perfect square like the other two, so it belongs with them; 9 is a perfect square like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 4, 9, 25, are all perfect squares, while 20 is not. So the answer is 20. The other options fail: 25 is a perfect square like the other two, so it belongs with them; 4 is a perfect square like the other two, so it belongs with them; 9 is a perfect square like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"square\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 2,
+   "question": "Choose the odd one out: 2, 4, 6, 9",
+   "answer": "9",
+   "rule": "even: Three of the four numbers, 2, 4, 6, are all even numbers, while 9 is not. So the answer is 9. The other options fail: 2 is an even number like the other two, so it belongs with them; 4 is an even number like the other two, so it belongs with them; 6 is an even number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 2, 4, 6, are all even numbers, while 9 is not. So the answer is 9. The other options fail: 2 is an even number like the other two, so it belongs with them; 4 is an even number like the other two, so it belongs with them; 6 is an even number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 3,
+   "question": "Choose the odd one out: 8, 27, 125, 100",
+   "answer": "100",
+   "rule": "cube: Three of the four numbers, 8, 27, 125, are all perfect cubes, while 100 is not. So the answer is 100. The other options fail: 125 is a perfect cube like the other two, so it belongs with them; 27 is a perfect cube like the other two, so it belongs with them; 8 is a perfect cube like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 8, 27, 125, are all perfect cubes, while 100 is not. So the answer is 100. The other options fail: 125 is a perfect cube like the other two, so it belongs with them; 27 is a perfect cube like the other two, so it belongs with them; 8 is a perfect cube like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"cube\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 4,
+   "question": "Choose the odd one out: 121, 144, 169, 180",
+   "answer": "180",
+   "rule": "square: Three of the four numbers, 121, 144, 169, are all perfect squares, while 180 is not. So the answer is 180. The other options fail: 121 is a perfect square like the other two, so it belongs with them; 169 is a perfect square like the other two, so it belongs with them; 144 is a perfect square like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 121, 144, 169, are all perfect squares, while 180 is not. So the answer is 180. The other options fail: 121 is a perfect square like the other two, so it belongs with them; 169 is a perfect square like the other two, so it belongs with them; 144 is a perfect square like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"square\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 5,
+   "question": "Choose the odd one out: 11, 13, 17, 21",
+   "answer": "21",
+   "rule": "prime: Three of the four numbers, 11, 13, 17, are all prime numbers, while 21 is not. So the answer is 21. The other options fail: 17 is a prime number like the other two, so it belongs with them; 13 is a prime number like the other two, so it belongs with them; 11 is a prime number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 11, 13, 17, are all prime numbers, while 21 is not. So the answer is 21. The other options fail: 17 is a prime number like the other two, so it belongs with them; 13 is a prime number like the other two, so it belongs with them; 11 is a prime number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"prime\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 6,
+   "question": "Choose the odd one out: 6, 12, 15, 18",
+   "answer": "15",
+   "rule": "even: Three of the four numbers, 6, 12, 18, are all multiples of 6, while 15 is not. So the answer is 15. The other options fail: 18 is a multiple of 6 like the other two, so it belongs with them; 6 is a multiple of 6 like the other two, so it belongs with them; 12 is a multiple of 6 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 6, 12, 18, are all multiples of 6, while 15 is not. So the answer is 15. The other options fail: 18 is a multiple of 6 like the other two, so it belongs with them; 6 is a multiple of 6 like the other two, so it belongs with them; 12 is a multiple of 6 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 7,
+   "question": "Choose the odd one out: 1, 4, 9, 12",
+   "answer": "12",
+   "rule": "single digit: Three of the four numbers, 1, 4, 9, are all single-digit numbers, while 12 is not. So the answer is 12. The other options fail: 1 is a single-digit number like the other two, so it belongs with them; 4 is a single-digit number like the other two, so it belongs with them; 9 is a single-digit number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 1, 4, 9, are all single-digit numbers, while 12 is not. So the answer is 12. The other options fail: 1 is a single-digit number like the other two, so it belongs with them; 4 is a single-digit number like the other two, so it belongs with them; 9 is a single-digit number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"single digit\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 8,
+   "question": "Choose the odd one out: 19, 23, 29, 9",
+   "answer": "9",
+   "rule": "prime: Three of the four numbers, 19, 23, 29, are all prime numbers, while 9 is not. So the answer is 9. The other options fail: 19 is a prime number like the other two, so it belongs with them; 23 is a prime number like the other two, so it belongs with them; 29 is a prime number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 19, 23, 29, are all prime numbers, while 9 is not. So the answer is 9. The other options fail: 19 is a prime number like the other two, so it belongs with them; 23 is a prime number like the other two, so it belongs with them; 29 is a prime number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"prime\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 9,
+   "question": "Choose the odd one out: 16, 24, 32, 36",
+   "answer": "36",
+   "rule": "multiple of 8: Three of the four numbers, 16, 24, 32, are all multiples of 8, while 36 is not. So the answer is 36. The other options fail: 24 is a multiple of 8 like the other two, so it belongs with them; 16 is a multiple of 8 like the other two, so it belongs with them; 32 is a multiple of 8 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 16, 24, 32, are all multiples of 8, while 36 is not. So the answer is 36. The other options fail: 24 is a multiple of 8 like the other two, so it belongs with them; 16 is a multiple of 8 like the other two, so it belongs with them; 32 is a multiple of 8 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"multiple of 8\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 10,
+   "question": "Choose the odd one out: 25, 49, 64, 81",
+   "answer": "64",
+   "rule": "odd: Three of the four numbers, 25, 49, 81, are all odd numbers, while 64 is not. So the answer is 64. The other options fail: 81 is an odd number like the other two, so it belongs with them; 25 is an odd number like the other two, so it belongs with them; 49 is an odd number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 25, 49, 81, are all odd numbers, while 64 is not. So the answer is 64. The other options fail: 81 is an odd number like the other two, so it belongs with them; 25 is an odd number like the other two, so it belongs with them; 49 is an odd number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"odd\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 11,
+   "question": "Choose the odd one out: 5, 10, 15, 22",
+   "answer": "22",
+   "rule": "multiple of 5: Three of the four numbers, 5, 10, 15, are all multiples of 5, while 22 is not. So the answer is 22. The other options fail: 5 is a multiple of 5 like the other two, so it belongs with them; 10 is a multiple of 5 like the other two, so it belongs with them; 15 is a multiple of 5 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 5, 10, 15, are all multiples of 5, while 22 is not. So the answer is 22. The other options fail: 5 is a multiple of 5 like the other two, so it belongs with them; 10 is a multiple of 5 like the other two, so it belongs with them; 15 is a multiple of 5 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"multiple of 5\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 12,
+   "question": "Choose the odd one out: 1, 8, 27, 36",
+   "answer": "36",
+   "rule": "cube: Three of the four numbers, 1, 8, 27, are all perfect cubes, while 36 is not. So the answer is 36. The other options fail: 27 is a perfect cube like the other two, so it belongs with them; 1 is a perfect cube like the other two, so it belongs with them; 8 is a perfect cube like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 1, 8, 27, are all perfect cubes, while 36 is not. So the answer is 36. The other options fail: 27 is a perfect cube like the other two, so it belongs with them; 1 is a perfect cube like the other two, so it belongs with them; 8 is a perfect cube like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"cube\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 13,
+   "question": "Choose the odd one out: 30, 42, 56, 65",
+   "answer": "65",
+   "rule": "even: Three of the four numbers, 30, 42, 56, are all even numbers, while 65 is not. So the answer is 65. The other options fail: 30 is an even number like the other two, so it belongs with them; 42 is an even number like the other two, so it belongs with them; 56 is an even number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 30, 42, 56, are all even numbers, while 65 is not. So the answer is 65. The other options fail: 30 is an even number like the other two, so it belongs with them; 42 is an even number like the other two, so it belongs with them; 56 is an even number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 14,
+   "question": "Choose the odd one out: 28, 14, 21, 25",
+   "answer": "25",
+   "rule": "multiple of 7: Three of the four numbers, 28, 14, 21, are all multiples of 7, while 25 is not. So the answer is 25. The other options fail: 28 is a multiple of 7 like the other two, so it belongs with them; 14 is a multiple of 7 like the other two, so it belongs with them; 21 is a multiple of 7 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 28, 14, 21, are all multiples of 7, while 25 is not. So the answer is 25. The other options fail: 28 is a multiple of 7 like the other two, so it belongs with them; 14 is a multiple of 7 like the other two, so it belongs with them; 21 is a multiple of 7 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"multiple of 7\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 15,
+   "question": "Choose the odd one out: 100, 361, 289, 300",
+   "answer": "300",
+   "rule": "square: Three of the four numbers, 100, 361, 289, are all perfect squares, while 300 is not. So the answer is 300. The other options fail: 100 is a perfect square like the other two, so it belongs with them; 361 is a perfect square like the other two, so it belongs with them; 289 is a perfect square like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 100, 361, 289, are all perfect squares, while 300 is not. So the answer is 300. The other options fail: 100 is a perfect square like the other two, so it belongs with them; 361 is a perfect square like the other two, so it belongs with them; 289 is a perfect square like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"square\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 16,
+   "question": "Choose the odd one out: 15, 17, 5, 13",
+   "answer": "15",
+   "rule": "prime: Three of the four numbers, 17, 5, 13, are all prime numbers, while 15 is not. So the answer is 15. The other options fail: 13 is a prime number like the other two, so it belongs with them; 17 is a prime number like the other two, so it belongs with them; 5 is a prime number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 17, 5, 13, are all prime numbers, while 15 is not. So the answer is 15. The other options fail: 13 is a prime number like the other two, so it belongs with them; 17 is a prime number like the other two, so it belongs with them; 5 is a prime number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"prime\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 17,
+   "question": "Choose the odd one out: 12, 18, 42, 28",
+   "answer": "28",
+   "rule": "multiple of 3: Three of the four numbers, 12, 18, 42, are all multiples of 3, while 28 is not. So the answer is 28. The other options fail: 42 is a multiple of 3 like the other two, so it belongs with them; 12 is a multiple of 3 like the other two, so it belongs with them; 18 is a multiple of 3 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 12, 18, 42, are all multiples of 3, while 28 is not. So the answer is 28. The other options fail: 42 is a multiple of 3 like the other two, so it belongs with them; 12 is a multiple of 3 like the other two, so it belongs with them; 18 is a multiple of 3 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"multiple of 3\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 18,
+   "question": "Choose the odd one out: 16, 3, 6, 9",
+   "answer": "16",
+   "rule": "single digit: Three of the four numbers, 3, 6, 9, are all multiples of 3, while 16 is not. So the answer is 16. The other options fail: 6 is a multiple of 3 like the other two, so it belongs with them; 3 is a multiple of 3 like the other two, so it belongs with them; 9 is a multiple of 3 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 3, 6, 9, are all multiples of 3, while 16 is not. So the answer is 16. The other options fail: 6 is a multiple of 3 like the other two, so it belongs with them; 3 is a multiple of 3 like the other two, so it belongs with them; 9 is a multiple of 3 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"single digit\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 19,
+   "question": "Choose the odd one out: 49, 4, 16, 36",
+   "answer": "49",
+   "rule": "even: Three of the four numbers, 4, 16, 36, are all even numbers, while 49 is not. So the answer is 49. The other options fail: 4 is an even number like the other two, so it belongs with them; 16 is an even number like the other two, so it belongs with them; 36 is an even number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 4, 16, 36, are all even numbers, while 49 is not. So the answer is 49. The other options fail: 4 is an even number like the other two, so it belongs with them; 16 is an even number like the other two, so it belongs with them; 36 is an even number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 20,
+   "question": "Choose the odd one out: B, A, E, I",
+   "answer": "B",
+   "rule": "vowel: Three of the four letters, A, E, I, are vowels, while B is not; the places are B = 2, A = 1, E = 5, I = 9. So the answer is B. The other options fail: E is vowels like the other two, so it belongs with them; A is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, E, I, are vowels, while B is not; the places are B = 2, A = 1, E = 5, I = 9. So the answer is B. The other options fail: E is vowels like the other two, so it belongs with them; A is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"vowel\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 21,
+   "question": "Choose the odd one out: E, B, H, D",
+   "answer": "E",
+   "rule": "consonant: Three of the four letters, B, H, D, are placed at even numbers in the alphabet, while E is not; the places are E = 5, B = 2, H = 8, D = 4. So the answer is E. The other options fail: H is placed at even numbers in the alphabet like the other two, so it belongs with them; B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, B, H, D, are placed at even numbers in the alphabet, while E is not; the places are E = 5, B = 2, H = 8, D = 4. So the answer is E. The other options fail: H is placed at even numbers in the alphabet like the other two, so it belongs with them; B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"consonant\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 22,
+   "question": "Choose the odd one out: K, A, E, I",
+   "answer": "K",
+   "rule": "vowel: Three of the four letters, A, E, I, are vowels, while K is not; the places are K = 11, A = 1, E = 5, I = 9. So the answer is K. The other options fail: A is vowels like the other two, so it belongs with them; E is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, E, I, are vowels, while K is not; the places are K = 11, A = 1, E = 5, I = 9. So the answer is K. The other options fail: A is vowels like the other two, so it belongs with them; E is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"vowel\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 23,
+   "question": "Choose the odd one out: O, A, M, K",
+   "answer": "O",
+   "rule": "straight lines only: Three of the four letters, A, M, K, are taken from the first half of the alphabet, while O is not; the places are O = 15, A = 1, M = 13, K = 11. So the answer is O. The other options fail: A is taken from the first half of the alphabet like the other two, so it belongs with them; M is taken from the first half of the alphabet like the other two, so it belongs with them; K is taken from the first half of the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, M, K, are taken from the first half of the alphabet, while O is not; the places are O = 15, A = 1, M = 13, K = 11. So the answer is O. The other options fail: A is taken from the first half of the alphabet like the other two, so it belongs with them; M is taken from the first half of the alphabet like the other two, so it belongs with them; K is taken from the first half of the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"straight lines only\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 24,
+   "question": "Choose the odd one out: X, C, B, S",
+   "answer": "X",
+   "rule": "curved: Three of the four letters, C, B, S, are placed at prime numbers, while X is not; the places are X = 24, C = 3, B = 2, S = 19. So the answer is X. The other options fail: B is placed at prime numbers like the other two, so it belongs with them; C is placed at prime numbers like the other two, so it belongs with them; S is placed at prime numbers like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, C, B, S, are placed at prime numbers, while X is not; the places are X = 24, C = 3, B = 2, S = 19. So the answer is X. The other options fail: B is placed at prime numbers like the other two, so it belongs with them; C is placed at prime numbers like the other two, so it belongs with them; S is placed at prime numbers like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"curved\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 25,
+   "question": "Choose the odd one out: I, B, D, F",
+   "answer": "I",
+   "rule": "consonant: Three of the four letters, B, D, F, are placed at even numbers in the alphabet, while I is not; the places are I = 9, B = 2, D = 4, F = 6. So the answer is I. The other options fail: B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them; F is placed at even numbers in the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, B, D, F, are placed at even numbers in the alphabet, while I is not; the places are I = 9, B = 2, D = 4, F = 6. So the answer is I. The other options fail: B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them; F is placed at even numbers in the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"consonant\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 26,
+   "question": "Choose the odd one out: H, A, K, E",
+   "answer": "H",
+   "rule": "odd position: Three of the four letters, A, K, E, are placed at odd numbers in the alphabet, while H is not; the places are H = 8, A = 1, K = 11, E = 5. So the answer is H. The other options fail: A is placed at odd numbers in the alphabet like the other two, so it belongs with them; K is placed at odd numbers in the alphabet like the other two, so it belongs with them; E is placed at odd numbers in the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, K, E, are placed at odd numbers in the alphabet, while H is not; the places are H = 8, A = 1, K = 11, E = 5. So the answer is H. The other options fail: A is placed at odd numbers in the alphabet like the other two, so it belongs with them; K is placed at odd numbers in the alphabet like the other two, so it belongs with them; E is placed at odd numbers in the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"odd position\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 27,
+   "question": "Choose the odd one out: K, B, D, F",
+   "answer": "K",
+   "rule": "even position: Three of the four letters, B, D, F, are placed at even numbers in the alphabet, while K is not; the places are K = 11, B = 2, D = 4, F = 6. So the answer is K. The other options fail: B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them; F is placed at even numbers in the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, B, D, F, are placed at even numbers in the alphabet, while K is not; the places are K = 11, B = 2, D = 4, F = 6. So the answer is K. The other options fail: B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them; F is placed at even numbers in the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even position\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 28,
+   "question": "Choose the odd one out: G, A, E, I",
+   "answer": "G",
+   "rule": "vowel: Three of the four letters, A, E, I, are vowels, while G is not; the places are G = 7, A = 1, E = 5, I = 9. So the answer is G. The other options fail: A is vowels like the other two, so it belongs with them; E is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, E, I, are vowels, while G is not; the places are G = 7, A = 1, E = 5, I = 9. So the answer is G. The other options fail: A is vowels like the other two, so it belongs with them; E is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"vowel\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 29,
+   "question": "Choose the odd one out: O, M, N, P",
+   "answer": "O",
+   "rule": "consonant: Three of the four letters, M, N, P, are consonants, while O is not; the places are O = 15, M = 13, N = 14, P = 16. So the answer is O. The other options fail: M is consonants like the other two, so it belongs with them; N is consonants like the other two, so it belongs with them; P is consonants like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, M, N, P, are consonants, while O is not; the places are O = 15, M = 13, N = 14, P = 16. So the answer is O. The other options fail: M is consonants like the other two, so it belongs with them; N is consonants like the other two, so it belongs with them; P is consonants like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"consonant\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 30,
+   "question": "Choose the odd one out: Carrot, Apple, Banana, Mango",
+   "answer": "Carrot",
+   "rule": "category: Apple, Banana and Mango are fruits, while Carrot is a vegetable. So the answer is Carrot. The other options fail: Banana belongs with the other two; Apple belongs with the other two; Mango belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Apple, Banana and Mango are fruits, while Carrot is a vegetable. So the answer is Carrot. The other options fail: Banana belongs with the other two; Apple belongs with the other two; Mango belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 31,
+   "question": "Choose the odd one out: Apple, Potato, Tomato, Onion",
+   "answer": "Apple",
+   "rule": "category: Potato, Tomato and Onion are vegetables, while Apple is a fruit. So the answer is Apple. The other options fail: Potato belongs with the other two; Tomato belongs with the other two; Onion belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Potato, Tomato and Onion are vegetables, while Apple is a fruit. So the answer is Apple. The other options fail: Potato belongs with the other two; Tomato belongs with the other two; Onion belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 32,
+   "question": "Choose the odd one out: Brinjal, Grape, Orange, Papaya",
+   "answer": "Brinjal",
+   "rule": "category: Grape, Orange and Papaya are fruits, while Brinjal is a vegetable. So the answer is Brinjal. The other options fail: Grape belongs with the other two; Orange belongs with the other two; Papaya belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Grape, Orange and Papaya are fruits, while Brinjal is a vegetable. So the answer is Brinjal. The other options fail: Grape belongs with the other two; Orange belongs with the other two; Papaya belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 33,
+   "question": "Choose the odd one out: Banana, Cabbage, Cauliflower, Radish",
+   "answer": "Banana",
+   "rule": "category: Cabbage, Cauliflower and Radish are vegetables, while Banana is a fruit. So the answer is Banana. The other options fail: Cabbage belongs with the other two; Cauliflower belongs with the other two; Radish belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Cabbage, Cauliflower and Radish are vegetables, while Banana is a fruit. So the answer is Banana. The other options fail: Cabbage belongs with the other two; Cauliflower belongs with the other two; Radish belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 34,
+   "question": "Choose the odd one out: Rose, Mango, Apple, Guava",
+   "answer": "Rose",
+   "rule": "category: Mango, Apple and Guava are fruits, while Rose is a flower. So the answer is Rose. The other options fail: Guava belongs with the other two; Apple belongs with the other two; Mango belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Mango, Apple and Guava are fruits, while Rose is a flower. So the answer is Rose. The other options fail: Guava belongs with the other two; Apple belongs with the other two; Mango belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 35,
+   "question": "Choose the odd one out: Mango, Rose, Lotus, Marigold",
+   "answer": "Mango",
+   "rule": "category: Rose, Lotus and Marigold are flowers, while Mango is a fruit. So the answer is Mango. The other options fail: Rose belongs with the other two; Lotus belongs with the other two; Marigold belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Rose, Lotus and Marigold are flowers, while Mango is a fruit. So the answer is Mango. The other options fail: Rose belongs with the other two; Lotus belongs with the other two; Marigold belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 36,
+   "question": "Choose the odd one out: Neem, Lily, Jasmine, Sunflower",
+   "answer": "Neem",
+   "rule": "category: Lily, Jasmine and Sunflower are flowers, while Neem is a tree. So the answer is Neem. The other options fail: Jasmine belongs with the other two; Lily belongs with the other two; Sunflower belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Lily, Jasmine and Sunflower are flowers, while Neem is a tree. So the answer is Neem. The other options fail: Jasmine belongs with the other two; Lily belongs with the other two; Sunflower belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 37,
+   "question": "Choose the odd one out: Lion, Dog, Cat, Cow",
+   "answer": "Lion",
+   "rule": "category: Dog, Cat and Cow are domestic animals, while Lion is a wild animal. So the answer is Lion. The other options fail: Cat belongs with the other two; Dog belongs with the other two; Cow belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Dog, Cat and Cow are domestic animals, while Lion is a wild animal. So the answer is Lion. The other options fail: Cat belongs with the other two; Dog belongs with the other two; Cow belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 38,
+   "question": "Choose the odd one out: Deer, Tiger, Lion, Leopard",
+   "answer": "Deer",
+   "rule": "category: Tiger, Lion and Leopard eat flesh, while Deer eats plants. So the answer is Deer. The other options fail: Tiger belongs with the other two; Lion belongs with the other two; Leopard belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Tiger, Lion and Leopard eat flesh, while Deer eats plants. So the answer is Deer. The other options fail: Tiger belongs with the other two; Lion belongs with the other two; Leopard belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 39,
+   "question": "Choose the odd one out: Wolf, Cow, Goat, Horse",
+   "answer": "Wolf",
+   "rule": "category: Cow, Goat and Horse are domestic animals, while Wolf is a wild animal. So the answer is Wolf. The other options fail: Horse belongs with the other two; Goat belongs with the other two; Cow belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Cow, Goat and Horse are domestic animals, while Wolf is a wild animal. So the answer is Wolf. The other options fail: Horse belongs with the other two; Goat belongs with the other two; Cow belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 40,
+   "question": "Choose the odd one out: Frog, Snake, Lizard, Crocodile",
+   "answer": "Frog",
+   "rule": "category: Snake, Lizard and Crocodile are reptiles, while Frog is an amphibian. So the answer is Frog. The other options fail: Snake belongs with the other two; Lizard belongs with the other two; Crocodile belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Snake, Lizard and Crocodile are reptiles, while Frog is an amphibian. So the answer is Frog. The other options fail: Snake belongs with the other two; Lizard belongs with the other two; Crocodile belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 41,
+   "question": "Choose the odd one out: Whale, Cow, Dog, Goat",
+   "answer": "Whale",
+   "rule": "category: Cow, Dog and Goat live on land, while Whale lives in water. So the answer is Whale. The other options fail: Goat belongs with the other two; Cow belongs with the other two; Dog belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Cow, Dog and Goat live on land, while Whale lives in water. So the answer is Whale. The other options fail: Goat belongs with the other two; Cow belongs with the other two; Dog belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 42,
+   "question": "Choose the odd one out: Bat, Crow, Sparrow, Pigeon",
+   "answer": "Bat",
+   "rule": "category: Crow, Sparrow and Pigeon are birds, while Bat is a mammal. So the answer is Bat. The other options fail: Crow belongs with the other two; Sparrow belongs with the other two; Pigeon belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Crow, Sparrow and Pigeon are birds, while Bat is a mammal. So the answer is Bat. The other options fail: Crow belongs with the other two; Sparrow belongs with the other two; Pigeon belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 43,
+   "question": "Choose the odd one out: Eagle, Penguin, Ostrich, Kiwi",
+   "answer": "Eagle",
+   "rule": "category: Penguin, Ostrich and Kiwi cannot fly, while Eagle flies. So the answer is Eagle. The other options fail: Penguin belongs with the other two; Ostrich belongs with the other two; Kiwi belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Penguin, Ostrich and Kiwi cannot fly, while Eagle flies. So the answer is Eagle. The other options fail: Penguin belongs with the other two; Ostrich belongs with the other two; Kiwi belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 44,
+   "question": "Choose the odd one out: Lion, Cow, Buffalo, Sheep",
+   "answer": "Lion",
+   "rule": "category: Cow, Buffalo and Sheep are domestic animals, while Lion is a wild animal. So the answer is Lion. The other options fail: Buffalo belongs with the other two; Cow belongs with the other two; Sheep belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Cow, Buffalo and Sheep are domestic animals, while Lion is a wild animal. So the answer is Lion. The other options fail: Buffalo belongs with the other two; Cow belongs with the other two; Sheep belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 45,
+   "question": "Choose the odd one out: Finger, Eye, Ear, Nose",
+   "answer": "Finger",
+   "rule": "category: Eye, Ear and Nose are sense organs, while Finger is not a sense organ. So the answer is Finger. The other options fail: Nose belongs with the other two; Eye belongs with the other two; Ear belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Eye, Ear and Nose are sense organs, while Finger is not a sense organ. So the answer is Finger. The other options fail: Nose belongs with the other two; Eye belongs with the other two; Ear belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 46,
+   "question": "Choose the odd one out: Hand, Ear, Eye, Nose",
+   "answer": "Hand",
+   "rule": "category: Ear, Eye and Nose are sense organs, while Hand is not a sense organ. So the answer is Hand. The other options fail: Eye belongs with the other two; Ear belongs with the other two; Nose belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Ear, Eye and Nose are sense organs, while Hand is not a sense organ. So the answer is Hand. The other options fail: Eye belongs with the other two; Ear belongs with the other two; Nose belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 47,
+   "question": "Choose the odd one out: Sweet, Red, Blue, Green",
+   "answer": "Sweet",
+   "rule": "category: Red, Blue and Green are colours, while Sweet is a taste. So the answer is Sweet. The other options fail: Blue belongs with the other two; Red belongs with the other two; Green belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Red, Blue and Green are colours, while Sweet is a taste. So the answer is Sweet. The other options fail: Blue belongs with the other two; Red belongs with the other two; Green belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 48,
+   "question": "Choose the odd one out: Black, Red, Yellow, Blue",
+   "answer": "Black",
+   "rule": "category: Red, Yellow and Blue are primary colours, while Black is not a primary colour. So the answer is Black. The other options fail: Red belongs with the other two; Yellow belongs with the other two; Blue belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Red, Yellow and Blue are primary colours, while Black is not a primary colour. So the answer is Black. The other options fail: Red belongs with the other two; Yellow belongs with the other two; Blue belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 49,
+   "question": "Choose the odd one out: Hospital, Doctor, Engineer, Teacher",
+   "answer": "Hospital",
+   "rule": "category: Doctor, Engineer and Teacher are professions, while Hospital is a place. So the answer is Hospital. The other options fail: Doctor belongs with the other two; Teacher belongs with the other two; Engineer belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Doctor, Engineer and Teacher are professions, while Hospital is a place. So the answer is Hospital. The other options fail: Doctor belongs with the other two; Teacher belongs with the other two; Engineer belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 50,
+   "question": "Choose the odd one out: Table, Pen, Pencil, Eraser",
+   "answer": "Table",
+   "rule": "category: Pen, Pencil and Eraser are stationery, while Table is furniture. So the answer is Table. The other options fail: Pen belongs with the other two; Pencil belongs with the other two; Eraser belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Pen, Pencil and Eraser are stationery, while Table is furniture. So the answer is Table. The other options fail: Pen belongs with the other two; Pencil belongs with the other two; Eraser belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 51,
+   "question": "Choose the odd one out: Plate, Chair, Table, Sofa",
+   "answer": "Plate",
+   "rule": "category: Chair, Table and Sofa are furniture, while Plate is a utensil. So the answer is Plate. The other options fail: Chair belongs with the other two; Sofa belongs with the other two; Table belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Chair, Table and Sofa are furniture, while Plate is a utensil. So the answer is Plate. The other options fail: Chair belongs with the other two; Sofa belongs with the other two; Table belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 52,
+   "question": "Choose the odd one out: Aeroplane, Bus, Car, Train",
+   "answer": "Aeroplane",
+   "rule": "category: Bus, Car and Train run on land, while Aeroplane flies. So the answer is Aeroplane. The other options fail: Car belongs with the other two; Bus belongs with the other two; Train belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Bus, Car and Train run on land, while Aeroplane flies. So the answer is Aeroplane. The other options fail: Car belongs with the other two; Bus belongs with the other two; Train belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 53,
+   "question": "Choose the odd one out: Gun, Knife, Sword, Axe",
+   "answer": "Gun",
+   "rule": "category: Knife, Sword and Axe are blades, while Gun is a firearm. So the answer is Gun. The other options fail: Knife belongs with the other two; Sword belongs with the other two; Axe belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Knife, Sword and Axe are blades, while Gun is a firearm. So the answer is Gun. The other options fail: Knife belongs with the other two; Sword belongs with the other two; Axe belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 54,
+   "question": "Choose the odd one out: Mirror, Clock, Watch, Calendar",
+   "answer": "Mirror",
+   "rule": "category: Clock, Watch and Calendar tell time, while Mirror does not tell time. So the answer is Mirror. The other options fail: Clock belongs with the other two; Calendar belongs with the other two; Watch belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Clock, Watch and Calendar tell time, while Mirror does not tell time. So the answer is Mirror. The other options fail: Clock belongs with the other two; Calendar belongs with the other two; Watch belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 55,
+   "question": "Choose the odd one out: Water, Gold, Silver, Iron",
+   "answer": "Water",
+   "rule": "category: Gold, Silver and Iron are metals, while Water is not a metal. So the answer is Water. The other options fail: Gold belongs with the other two; Silver belongs with the other two; Iron belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Gold, Silver and Iron are metals, while Water is not a metal. So the answer is Water. The other options fail: Gold belongs with the other two; Silver belongs with the other two; Iron belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 56,
+   "question": "Choose the odd one out: Cloud, Sun, Moon, Star",
+   "answer": "Cloud",
+   "rule": "category: Sun, Moon and Star are heavenly bodies, while Cloud is not a heavenly body. So the answer is Cloud. The other options fail: Sun belongs with the other two; Moon belongs with the other two; Star belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Sun, Moon and Star are heavenly bodies, while Cloud is not a heavenly body. So the answer is Cloud. The other options fail: Sun belongs with the other two; Moon belongs with the other two; Star belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 57,
+   "question": "Choose the odd one out: Mountain, River, Lake, Pond",
+   "answer": "Mountain",
+   "rule": "category: River, Lake and Pond are water bodies, while Mountain is not a water body. So the answer is Mountain. The other options fail: Pond belongs with the other two; River belongs with the other two; Lake belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "River, Lake and Pond are water bodies, while Mountain is not a water body. So the answer is Mountain. The other options fail: Pond belongs with the other two; River belongs with the other two; Lake belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 58,
+   "question": "Choose the odd one out: March, Monday, Tuesday, Friday",
+   "answer": "March",
+   "rule": "category: Monday, Tuesday and Friday are days, while March is a month. So the answer is March. The other options fail: Tuesday belongs with the other two; Monday belongs with the other two; Friday belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Monday, Tuesday and Friday are days, while March is a month. So the answer is March. The other options fail: Tuesday belongs with the other two; Monday belongs with the other two; Friday belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 59,
+   "question": "Choose the odd one out: Monday, January, June, July",
+   "answer": "Monday",
+   "rule": "category: January, June and July are months, while Monday is a day. So the answer is Monday. The other options fail: July belongs with the other two; January belongs with the other two; June belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "January, June and July are months, while Monday is a day. So the answer is Monday. The other options fail: July belongs with the other two; January belongs with the other two; June belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 1,
+   "note": "4, 9, 16, 20 also made 4, 16, 20 a group of multiples of 4; 16 became 25 so only the square reading is left"
+  },
+  {
+   "q": 3,
+   "note": "8, 27, 64, 100 also made 8, 64, 100 a group of multiples of 4; 64 became 125"
+  },
+  {
+   "q": 6,
+   "note": "6, 10, 15, 18 also made 6, 15, 18 a group of multiples of 3; 10 became 12"
+  },
+  {
+   "q": 8,
+   "note": "2, 3, 5, 9 also made 3, 5, 9 a group of odd numbers and 2 the odd one; the primes are now 19, 23, 29"
+  },
+  {
+   "q": 14,
+   "note": "7, 14, 21, 25 also made 7, 21, 25 a group of odd numbers; 7 became 28"
+  },
+  {
+   "q": 15,
+   "note": "100, 225, 289, 300 also made 100, 225, 300 a group of multiples of 5; 225 became 361"
+  },
+  {
+   "q": 16,
+   "note": "15, 2, 5, 13 also made 15, 5, 13 a group of odd numbers and 2 the odd one; 2 became 17"
+  },
+  {
+   "q": 17,
+   "note": "12, 18, 24, 28 also made 12, 24, 28 a group of multiples of 4; 24 became 42"
+  },
+  {
+   "q": 21,
+   "note": "E, B, C, D also made B, C, E a group at prime places and D the odd one; C became H"
+  },
+  {
+   "q": 23,
+   "note": "O, A, M, T also made O, A, M a group at odd places and T the odd one; T became K"
+  },
+  {
+   "q": 24,
+   "note": "X, C, O, S also made X, C, S a group of consonants and O the odd one; O became B"
+  },
+  {
+   "q": 26,
+   "note": "H, A, C, E also made A, E, H a group written with straight lines and C the odd one; C became K"
+  },
+  {
+   "q": 28,
+   "note": "G, A, E, U also made A, E, G a group from the first half of the alphabet; U became I"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Choose the odd one out: 3, 5, 7, 9",
+   "answer": "9",
+   "rule": "prime: Three of the four numbers, 3, 5, 7, are all prime numbers, while 9 is not. So the answer is 9. The other options fail: 5 is a prime number like the other two, so it belongs with them; 3 is a prime number like the other two, so it belongs with them; 7 is a prime number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 3, 5, 7, are all prime numbers, while 9 is not. So the answer is 9. The other options fail: 5 is a prime number like the other two, so it belongs with them; 3 is a prime number like the other two, so it belongs with them; 7 is a prime number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"prime\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 1,
+   "question": "Choose the odd one out: 4, 9, 25, 20",
+   "answer": "20",
+   "rule": "square: Three of the four numbers, 4, 9, 25, are all perfect squares, while 20 is not. So the answer is 20. The other options fail: 25 is a perfect square like the other two, so it belongs with them; 4 is a perfect square like the other two, so it belongs with them; 9 is a perfect square like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 4, 9, 25, are all perfect squares, while 20 is not. So the answer is 20. The other options fail: 25 is a perfect square like the other two, so it belongs with them; 4 is a perfect square like the other two, so it belongs with them; 9 is a perfect square like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"square\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 2,
+   "question": "Choose the odd one out: 2, 4, 6, 9",
+   "answer": "9",
+   "rule": "even: Three of the four numbers, 2, 4, 6, are all even numbers, while 9 is not. So the answer is 9. The other options fail: 2 is an even number like the other two, so it belongs with them; 4 is an even number like the other two, so it belongs with them; 6 is an even number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 2, 4, 6, are all even numbers, while 9 is not. So the answer is 9. The other options fail: 2 is an even number like the other two, so it belongs with them; 4 is an even number like the other two, so it belongs with them; 6 is an even number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 3,
+   "question": "Choose the odd one out: 8, 27, 125, 100",
+   "answer": "100",
+   "rule": "cube: Three of the four numbers, 8, 27, 125, are all perfect cubes, while 100 is not. So the answer is 100. The other options fail: 125 is a perfect cube like the other two, so it belongs with them; 27 is a perfect cube like the other two, so it belongs with them; 8 is a perfect cube like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 8, 27, 125, are all perfect cubes, while 100 is not. So the answer is 100. The other options fail: 125 is a perfect cube like the other two, so it belongs with them; 27 is a perfect cube like the other two, so it belongs with them; 8 is a perfect cube like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"cube\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 4,
+   "question": "Choose the odd one out: 121, 144, 169, 180",
+   "answer": "180",
+   "rule": "square: Three of the four numbers, 121, 144, 169, are all perfect squares, while 180 is not. So the answer is 180. The other options fail: 121 is a perfect square like the other two, so it belongs with them; 169 is a perfect square like the other two, so it belongs with them; 144 is a perfect square like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 121, 144, 169, are all perfect squares, while 180 is not. So the answer is 180. The other options fail: 121 is a perfect square like the other two, so it belongs with them; 169 is a perfect square like the other two, so it belongs with them; 144 is a perfect square like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"square\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 5,
+   "question": "Choose the odd one out: 11, 13, 17, 21",
+   "answer": "21",
+   "rule": "prime: Three of the four numbers, 11, 13, 17, are all prime numbers, while 21 is not. So the answer is 21. The other options fail: 17 is a prime number like the other two, so it belongs with them; 13 is a prime number like the other two, so it belongs with them; 11 is a prime number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 11, 13, 17, are all prime numbers, while 21 is not. So the answer is 21. The other options fail: 17 is a prime number like the other two, so it belongs with them; 13 is a prime number like the other two, so it belongs with them; 11 is a prime number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"prime\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 6,
+   "question": "Choose the odd one out: 6, 12, 15, 18",
+   "answer": "15",
+   "rule": "even: Three of the four numbers, 6, 12, 18, are all multiples of 6, while 15 is not. So the answer is 15. The other options fail: 18 is a multiple of 6 like the other two, so it belongs with them; 6 is a multiple of 6 like the other two, so it belongs with them; 12 is a multiple of 6 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 6, 12, 18, are all multiples of 6, while 15 is not. So the answer is 15. The other options fail: 18 is a multiple of 6 like the other two, so it belongs with them; 6 is a multiple of 6 like the other two, so it belongs with them; 12 is a multiple of 6 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 7,
+   "question": "Choose the odd one out: 1, 4, 9, 12",
+   "answer": "12",
+   "rule": "single digit: Three of the four numbers, 1, 4, 9, are all single-digit numbers, while 12 is not. So the answer is 12. The other options fail: 1 is a single-digit number like the other two, so it belongs with them; 4 is a single-digit number like the other two, so it belongs with them; 9 is a single-digit number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 1, 4, 9, are all single-digit numbers, while 12 is not. So the answer is 12. The other options fail: 1 is a single-digit number like the other two, so it belongs with them; 4 is a single-digit number like the other two, so it belongs with them; 9 is a single-digit number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"single digit\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 8,
+   "question": "Choose the odd one out: 19, 23, 29, 9",
+   "answer": "9",
+   "rule": "prime: Three of the four numbers, 19, 23, 29, are all prime numbers, while 9 is not. So the answer is 9. The other options fail: 19 is a prime number like the other two, so it belongs with them; 23 is a prime number like the other two, so it belongs with them; 29 is a prime number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 19, 23, 29, are all prime numbers, while 9 is not. So the answer is 9. The other options fail: 19 is a prime number like the other two, so it belongs with them; 23 is a prime number like the other two, so it belongs with them; 29 is a prime number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"prime\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 9,
+   "question": "Choose the odd one out: 16, 24, 32, 36",
+   "answer": "36",
+   "rule": "multiple of 8: Three of the four numbers, 16, 24, 32, are all multiples of 8, while 36 is not. So the answer is 36. The other options fail: 24 is a multiple of 8 like the other two, so it belongs with them; 16 is a multiple of 8 like the other two, so it belongs with them; 32 is a multiple of 8 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 16, 24, 32, are all multiples of 8, while 36 is not. So the answer is 36. The other options fail: 24 is a multiple of 8 like the other two, so it belongs with them; 16 is a multiple of 8 like the other two, so it belongs with them; 32 is a multiple of 8 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"multiple of 8\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 10,
+   "question": "Choose the odd one out: 25, 49, 64, 81",
+   "answer": "64",
+   "rule": "odd: Three of the four numbers, 25, 49, 81, are all odd numbers, while 64 is not. So the answer is 64. The other options fail: 81 is an odd number like the other two, so it belongs with them; 25 is an odd number like the other two, so it belongs with them; 49 is an odd number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 25, 49, 81, are all odd numbers, while 64 is not. So the answer is 64. The other options fail: 81 is an odd number like the other two, so it belongs with them; 25 is an odd number like the other two, so it belongs with them; 49 is an odd number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"odd\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 11,
+   "question": "Choose the odd one out: 5, 10, 15, 22",
+   "answer": "22",
+   "rule": "multiple of 5: Three of the four numbers, 5, 10, 15, are all multiples of 5, while 22 is not. So the answer is 22. The other options fail: 5 is a multiple of 5 like the other two, so it belongs with them; 10 is a multiple of 5 like the other two, so it belongs with them; 15 is a multiple of 5 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 5, 10, 15, are all multiples of 5, while 22 is not. So the answer is 22. The other options fail: 5 is a multiple of 5 like the other two, so it belongs with them; 10 is a multiple of 5 like the other two, so it belongs with them; 15 is a multiple of 5 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"multiple of 5\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 12,
+   "question": "Choose the odd one out: 1, 8, 27, 36",
+   "answer": "36",
+   "rule": "cube: Three of the four numbers, 1, 8, 27, are all perfect cubes, while 36 is not. So the answer is 36. The other options fail: 27 is a perfect cube like the other two, so it belongs with them; 1 is a perfect cube like the other two, so it belongs with them; 8 is a perfect cube like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 1, 8, 27, are all perfect cubes, while 36 is not. So the answer is 36. The other options fail: 27 is a perfect cube like the other two, so it belongs with them; 1 is a perfect cube like the other two, so it belongs with them; 8 is a perfect cube like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"cube\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 13,
+   "question": "Choose the odd one out: 30, 42, 56, 65",
+   "answer": "65",
+   "rule": "even: Three of the four numbers, 30, 42, 56, are all even numbers, while 65 is not. So the answer is 65. The other options fail: 30 is an even number like the other two, so it belongs with them; 42 is an even number like the other two, so it belongs with them; 56 is an even number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 30, 42, 56, are all even numbers, while 65 is not. So the answer is 65. The other options fail: 30 is an even number like the other two, so it belongs with them; 42 is an even number like the other two, so it belongs with them; 56 is an even number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 14,
+   "question": "Choose the odd one out: 28, 14, 21, 25",
+   "answer": "25",
+   "rule": "multiple of 7: Three of the four numbers, 28, 14, 21, are all multiples of 7, while 25 is not. So the answer is 25. The other options fail: 28 is a multiple of 7 like the other two, so it belongs with them; 14 is a multiple of 7 like the other two, so it belongs with them; 21 is a multiple of 7 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 28, 14, 21, are all multiples of 7, while 25 is not. So the answer is 25. The other options fail: 28 is a multiple of 7 like the other two, so it belongs with them; 14 is a multiple of 7 like the other two, so it belongs with them; 21 is a multiple of 7 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"multiple of 7\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 15,
+   "question": "Choose the odd one out: 100, 361, 289, 300",
+   "answer": "300",
+   "rule": "square: Three of the four numbers, 100, 361, 289, are all perfect squares, while 300 is not. So the answer is 300. The other options fail: 100 is a perfect square like the other two, so it belongs with them; 361 is a perfect square like the other two, so it belongs with them; 289 is a perfect square like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 100, 361, 289, are all perfect squares, while 300 is not. So the answer is 300. The other options fail: 100 is a perfect square like the other two, so it belongs with them; 361 is a perfect square like the other two, so it belongs with them; 289 is a perfect square like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"square\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 16,
+   "question": "Choose the odd one out: 15, 17, 5, 13",
+   "answer": "15",
+   "rule": "prime: Three of the four numbers, 17, 5, 13, are all prime numbers, while 15 is not. So the answer is 15. The other options fail: 13 is a prime number like the other two, so it belongs with them; 17 is a prime number like the other two, so it belongs with them; 5 is a prime number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 17, 5, 13, are all prime numbers, while 15 is not. So the answer is 15. The other options fail: 13 is a prime number like the other two, so it belongs with them; 17 is a prime number like the other two, so it belongs with them; 5 is a prime number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"prime\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 17,
+   "question": "Choose the odd one out: 12, 18, 42, 28",
+   "answer": "28",
+   "rule": "multiple of 3: Three of the four numbers, 12, 18, 42, are all multiples of 3, while 28 is not. So the answer is 28. The other options fail: 42 is a multiple of 3 like the other two, so it belongs with them; 12 is a multiple of 3 like the other two, so it belongs with them; 18 is a multiple of 3 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 12, 18, 42, are all multiples of 3, while 28 is not. So the answer is 28. The other options fail: 42 is a multiple of 3 like the other two, so it belongs with them; 12 is a multiple of 3 like the other two, so it belongs with them; 18 is a multiple of 3 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"multiple of 3\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 18,
+   "question": "Choose the odd one out: 16, 3, 6, 9",
+   "answer": "16",
+   "rule": "single digit: Three of the four numbers, 3, 6, 9, are all multiples of 3, while 16 is not. So the answer is 16. The other options fail: 6 is a multiple of 3 like the other two, so it belongs with them; 3 is a multiple of 3 like the other two, so it belongs with them; 9 is a multiple of 3 like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 3, 6, 9, are all multiples of 3, while 16 is not. So the answer is 16. The other options fail: 6 is a multiple of 3 like the other two, so it belongs with them; 3 is a multiple of 3 like the other two, so it belongs with them; 9 is a multiple of 3 like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"single digit\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 19,
+   "question": "Choose the odd one out: 49, 4, 16, 36",
+   "answer": "49",
+   "rule": "even: Three of the four numbers, 4, 16, 36, are all even numbers, while 49 is not. So the answer is 49. The other options fail: 4 is an even number like the other two, so it belongs with them; 16 is an even number like the other two, so it belongs with them; 36 is an even number like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four numbers, 4, 16, 36, are all even numbers, while 49 is not. So the answer is 49. The other options fail: 4 is an even number like the other two, so it belongs with them; 16 is an even number like the other two, so it belongs with them; 36 is an even number like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 20,
+   "question": "Choose the odd one out: B, A, E, I",
+   "answer": "B",
+   "rule": "vowel: Three of the four letters, A, E, I, are vowels, while B is not; the places are B = 2, A = 1, E = 5, I = 9. So the answer is B. The other options fail: E is vowels like the other two, so it belongs with them; A is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, E, I, are vowels, while B is not; the places are B = 2, A = 1, E = 5, I = 9. So the answer is B. The other options fail: E is vowels like the other two, so it belongs with them; A is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"vowel\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 21,
+   "question": "Choose the odd one out: E, B, H, D",
+   "answer": "E",
+   "rule": "consonant: Three of the four letters, B, H, D, are placed at even numbers in the alphabet, while E is not; the places are E = 5, B = 2, H = 8, D = 4. So the answer is E. The other options fail: H is placed at even numbers in the alphabet like the other two, so it belongs with them; B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, B, H, D, are placed at even numbers in the alphabet, while E is not; the places are E = 5, B = 2, H = 8, D = 4. So the answer is E. The other options fail: H is placed at even numbers in the alphabet like the other two, so it belongs with them; B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"consonant\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 22,
+   "question": "Choose the odd one out: K, A, E, I",
+   "answer": "K",
+   "rule": "vowel: Three of the four letters, A, E, I, are vowels, while K is not; the places are K = 11, A = 1, E = 5, I = 9. So the answer is K. The other options fail: A is vowels like the other two, so it belongs with them; E is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, E, I, are vowels, while K is not; the places are K = 11, A = 1, E = 5, I = 9. So the answer is K. The other options fail: A is vowels like the other two, so it belongs with them; E is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"vowel\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 23,
+   "question": "Choose the odd one out: O, A, M, K",
+   "answer": "O",
+   "rule": "straight lines only: Three of the four letters, A, M, K, are taken from the first half of the alphabet, while O is not; the places are O = 15, A = 1, M = 13, K = 11. So the answer is O. The other options fail: A is taken from the first half of the alphabet like the other two, so it belongs with them; M is taken from the first half of the alphabet like the other two, so it belongs with them; K is taken from the first half of the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, M, K, are taken from the first half of the alphabet, while O is not; the places are O = 15, A = 1, M = 13, K = 11. So the answer is O. The other options fail: A is taken from the first half of the alphabet like the other two, so it belongs with them; M is taken from the first half of the alphabet like the other two, so it belongs with them; K is taken from the first half of the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"straight lines only\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 24,
+   "question": "Choose the odd one out: X, C, B, S",
+   "answer": "X",
+   "rule": "curved: Three of the four letters, C, B, S, are placed at prime numbers, while X is not; the places are X = 24, C = 3, B = 2, S = 19. So the answer is X. The other options fail: B is placed at prime numbers like the other two, so it belongs with them; C is placed at prime numbers like the other two, so it belongs with them; S is placed at prime numbers like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, C, B, S, are placed at prime numbers, while X is not; the places are X = 24, C = 3, B = 2, S = 19. So the answer is X. The other options fail: B is placed at prime numbers like the other two, so it belongs with them; C is placed at prime numbers like the other two, so it belongs with them; S is placed at prime numbers like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"curved\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 25,
+   "question": "Choose the odd one out: I, B, D, F",
+   "answer": "I",
+   "rule": "consonant: Three of the four letters, B, D, F, are placed at even numbers in the alphabet, while I is not; the places are I = 9, B = 2, D = 4, F = 6. So the answer is I. The other options fail: B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them; F is placed at even numbers in the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, B, D, F, are placed at even numbers in the alphabet, while I is not; the places are I = 9, B = 2, D = 4, F = 6. So the answer is I. The other options fail: B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them; F is placed at even numbers in the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"consonant\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 26,
+   "question": "Choose the odd one out: H, A, K, E",
+   "answer": "H",
+   "rule": "odd position: Three of the four letters, A, K, E, are placed at odd numbers in the alphabet, while H is not; the places are H = 8, A = 1, K = 11, E = 5. So the answer is H. The other options fail: A is placed at odd numbers in the alphabet like the other two, so it belongs with them; K is placed at odd numbers in the alphabet like the other two, so it belongs with them; E is placed at odd numbers in the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, K, E, are placed at odd numbers in the alphabet, while H is not; the places are H = 8, A = 1, K = 11, E = 5. So the answer is H. The other options fail: A is placed at odd numbers in the alphabet like the other two, so it belongs with them; K is placed at odd numbers in the alphabet like the other two, so it belongs with them; E is placed at odd numbers in the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"odd position\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 27,
+   "question": "Choose the odd one out: K, B, D, F",
+   "answer": "K",
+   "rule": "even position: Three of the four letters, B, D, F, are placed at even numbers in the alphabet, while K is not; the places are K = 11, B = 2, D = 4, F = 6. So the answer is K. The other options fail: B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them; F is placed at even numbers in the alphabet like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, B, D, F, are placed at even numbers in the alphabet, while K is not; the places are K = 11, B = 2, D = 4, F = 6. So the answer is K. The other options fail: B is placed at even numbers in the alphabet like the other two, so it belongs with them; D is placed at even numbers in the alphabet like the other two, so it belongs with them; F is placed at even numbers in the alphabet like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"even position\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 28,
+   "question": "Choose the odd one out: G, A, E, I",
+   "answer": "G",
+   "rule": "vowel: Three of the four letters, A, E, I, are vowels, while G is not; the places are G = 7, A = 1, E = 5, I = 9. So the answer is G. The other options fail: A is vowels like the other two, so it belongs with them; E is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, A, E, I, are vowels, while G is not; the places are G = 7, A = 1, E = 5, I = 9. So the answer is G. The other options fail: A is vowels like the other two, so it belongs with them; E is vowels like the other two, so it belongs with them; I is vowels like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"vowel\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 29,
+   "question": "Choose the odd one out: O, M, N, P",
+   "answer": "O",
+   "rule": "consonant: Three of the four letters, M, N, P, are consonants, while O is not; the places are O = 15, M = 13, N = 14, P = 16. So the answer is O. The other options fail: M is consonants like the other two, so it belongs with them; N is consonants like the other two, so it belongs with them; P is consonants like the other two, so it belongs with them.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Three of the four letters, M, N, P, are consonants, while O is not; the places are O = 15, M = 13, N = 14, P = 16. So the answer is O. The other options fail: M is consonants like the other two, so it belongs with them; N is consonants like the other two, so it belongs with them; P is consonants like the other two, so it belongs with them."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "property \"consonant\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 30,
+   "question": "Choose the odd one out: Carrot, Apple, Banana, Mango",
+   "answer": "Carrot",
+   "rule": "category: Apple, Banana and Mango are fruits, while Carrot is a vegetable. So the answer is Carrot. The other options fail: Banana belongs with the other two; Apple belongs with the other two; Mango belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Apple, Banana and Mango are fruits, while Carrot is a vegetable. So the answer is Carrot. The other options fail: Banana belongs with the other two; Apple belongs with the other two; Mango belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 31,
+   "question": "Choose the odd one out: Apple, Potato, Tomato, Onion",
+   "answer": "Apple",
+   "rule": "category: Potato, Tomato and Onion are vegetables, while Apple is a fruit. So the answer is Apple. The other options fail: Potato belongs with the other two; Tomato belongs with the other two; Onion belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Potato, Tomato and Onion are vegetables, while Apple is a fruit. So the answer is Apple. The other options fail: Potato belongs with the other two; Tomato belongs with the other two; Onion belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 32,
+   "question": "Choose the odd one out: Brinjal, Grape, Orange, Papaya",
+   "answer": "Brinjal",
+   "rule": "category: Grape, Orange and Papaya are fruits, while Brinjal is a vegetable. So the answer is Brinjal. The other options fail: Grape belongs with the other two; Orange belongs with the other two; Papaya belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Grape, Orange and Papaya are fruits, while Brinjal is a vegetable. So the answer is Brinjal. The other options fail: Grape belongs with the other two; Orange belongs with the other two; Papaya belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 33,
+   "question": "Choose the odd one out: Banana, Cabbage, Cauliflower, Radish",
+   "answer": "Banana",
+   "rule": "category: Cabbage, Cauliflower and Radish are vegetables, while Banana is a fruit. So the answer is Banana. The other options fail: Cabbage belongs with the other two; Cauliflower belongs with the other two; Radish belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Cabbage, Cauliflower and Radish are vegetables, while Banana is a fruit. So the answer is Banana. The other options fail: Cabbage belongs with the other two; Cauliflower belongs with the other two; Radish belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 34,
+   "question": "Choose the odd one out: Rose, Mango, Apple, Guava",
+   "answer": "Rose",
+   "rule": "category: Mango, Apple and Guava are fruits, while Rose is a flower. So the answer is Rose. The other options fail: Guava belongs with the other two; Apple belongs with the other two; Mango belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Mango, Apple and Guava are fruits, while Rose is a flower. So the answer is Rose. The other options fail: Guava belongs with the other two; Apple belongs with the other two; Mango belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 35,
+   "question": "Choose the odd one out: Mango, Rose, Lotus, Marigold",
+   "answer": "Mango",
+   "rule": "category: Rose, Lotus and Marigold are flowers, while Mango is a fruit. So the answer is Mango. The other options fail: Rose belongs with the other two; Lotus belongs with the other two; Marigold belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Rose, Lotus and Marigold are flowers, while Mango is a fruit. So the answer is Mango. The other options fail: Rose belongs with the other two; Lotus belongs with the other two; Marigold belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 36,
+   "question": "Choose the odd one out: Neem, Lily, Jasmine, Sunflower",
+   "answer": "Neem",
+   "rule": "category: Lily, Jasmine and Sunflower are flowers, while Neem is a tree. So the answer is Neem. The other options fail: Jasmine belongs with the other two; Lily belongs with the other two; Sunflower belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Lily, Jasmine and Sunflower are flowers, while Neem is a tree. So the answer is Neem. The other options fail: Jasmine belongs with the other two; Lily belongs with the other two; Sunflower belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 37,
+   "question": "Choose the odd one out: Lion, Dog, Cat, Cow",
+   "answer": "Lion",
+   "rule": "category: Dog, Cat and Cow are domestic animals, while Lion is a wild animal. So the answer is Lion. The other options fail: Cat belongs with the other two; Dog belongs with the other two; Cow belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Dog, Cat and Cow are domestic animals, while Lion is a wild animal. So the answer is Lion. The other options fail: Cat belongs with the other two; Dog belongs with the other two; Cow belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 38,
+   "question": "Choose the odd one out: Deer, Tiger, Lion, Leopard",
+   "answer": "Deer",
+   "rule": "category: Tiger, Lion and Leopard eat flesh, while Deer eats plants. So the answer is Deer. The other options fail: Tiger belongs with the other two; Lion belongs with the other two; Leopard belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Tiger, Lion and Leopard eat flesh, while Deer eats plants. So the answer is Deer. The other options fail: Tiger belongs with the other two; Lion belongs with the other two; Leopard belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 39,
+   "question": "Choose the odd one out: Wolf, Cow, Goat, Horse",
+   "answer": "Wolf",
+   "rule": "category: Cow, Goat and Horse are domestic animals, while Wolf is a wild animal. So the answer is Wolf. The other options fail: Horse belongs with the other two; Goat belongs with the other two; Cow belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Cow, Goat and Horse are domestic animals, while Wolf is a wild animal. So the answer is Wolf. The other options fail: Horse belongs with the other two; Goat belongs with the other two; Cow belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 40,
+   "question": "Choose the odd one out: Frog, Snake, Lizard, Crocodile",
+   "answer": "Frog",
+   "rule": "category: Snake, Lizard and Crocodile are reptiles, while Frog is an amphibian. So the answer is Frog. The other options fail: Snake belongs with the other two; Lizard belongs with the other two; Crocodile belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Snake, Lizard and Crocodile are reptiles, while Frog is an amphibian. So the answer is Frog. The other options fail: Snake belongs with the other two; Lizard belongs with the other two; Crocodile belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 41,
+   "question": "Choose the odd one out: Whale, Cow, Dog, Goat",
+   "answer": "Whale",
+   "rule": "category: Cow, Dog and Goat live on land, while Whale lives in water. So the answer is Whale. The other options fail: Goat belongs with the other two; Cow belongs with the other two; Dog belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Cow, Dog and Goat live on land, while Whale lives in water. So the answer is Whale. The other options fail: Goat belongs with the other two; Cow belongs with the other two; Dog belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 42,
+   "question": "Choose the odd one out: Bat, Crow, Sparrow, Pigeon",
+   "answer": "Bat",
+   "rule": "category: Crow, Sparrow and Pigeon are birds, while Bat is a mammal. So the answer is Bat. The other options fail: Crow belongs with the other two; Sparrow belongs with the other two; Pigeon belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Crow, Sparrow and Pigeon are birds, while Bat is a mammal. So the answer is Bat. The other options fail: Crow belongs with the other two; Sparrow belongs with the other two; Pigeon belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 43,
+   "question": "Choose the odd one out: Eagle, Penguin, Ostrich, Kiwi",
+   "answer": "Eagle",
+   "rule": "category: Penguin, Ostrich and Kiwi cannot fly, while Eagle flies. So the answer is Eagle. The other options fail: Penguin belongs with the other two; Ostrich belongs with the other two; Kiwi belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Penguin, Ostrich and Kiwi cannot fly, while Eagle flies. So the answer is Eagle. The other options fail: Penguin belongs with the other two; Ostrich belongs with the other two; Kiwi belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 44,
+   "question": "Choose the odd one out: Lion, Cow, Buffalo, Sheep",
+   "answer": "Lion",
+   "rule": "category: Cow, Buffalo and Sheep are domestic animals, while Lion is a wild animal. So the answer is Lion. The other options fail: Buffalo belongs with the other two; Cow belongs with the other two; Sheep belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Cow, Buffalo and Sheep are domestic animals, while Lion is a wild animal. So the answer is Lion. The other options fail: Buffalo belongs with the other two; Cow belongs with the other two; Sheep belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 45,
+   "question": "Choose the odd one out: Finger, Eye, Ear, Nose",
+   "answer": "Finger",
+   "rule": "category: Eye, Ear and Nose are sense organs, while Finger is not a sense organ. So the answer is Finger. The other options fail: Nose belongs with the other two; Eye belongs with the other two; Ear belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Eye, Ear and Nose are sense organs, while Finger is not a sense organ. So the answer is Finger. The other options fail: Nose belongs with the other two; Eye belongs with the other two; Ear belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 46,
+   "question": "Choose the odd one out: Hand, Ear, Eye, Nose",
+   "answer": "Hand",
+   "rule": "category: Ear, Eye and Nose are sense organs, while Hand is not a sense organ. So the answer is Hand. The other options fail: Eye belongs with the other two; Ear belongs with the other two; Nose belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Ear, Eye and Nose are sense organs, while Hand is not a sense organ. So the answer is Hand. The other options fail: Eye belongs with the other two; Ear belongs with the other two; Nose belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 47,
+   "question": "Choose the odd one out: Sweet, Red, Blue, Green",
+   "answer": "Sweet",
+   "rule": "category: Red, Blue and Green are colours, while Sweet is a taste. So the answer is Sweet. The other options fail: Blue belongs with the other two; Red belongs with the other two; Green belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Red, Blue and Green are colours, while Sweet is a taste. So the answer is Sweet. The other options fail: Blue belongs with the other two; Red belongs with the other two; Green belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 48,
+   "question": "Choose the odd one out: Black, Red, Yellow, Blue",
+   "answer": "Black",
+   "rule": "category: Red, Yellow and Blue are primary colours, while Black is not a primary colour. So the answer is Black. The other options fail: Red belongs with the other two; Yellow belongs with the other two; Blue belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Red, Yellow and Blue are primary colours, while Black is not a primary colour. So the answer is Black. The other options fail: Red belongs with the other two; Yellow belongs with the other two; Blue belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 49,
+   "question": "Choose the odd one out: Hospital, Doctor, Engineer, Teacher",
+   "answer": "Hospital",
+   "rule": "category: Doctor, Engineer and Teacher are professions, while Hospital is a place. So the answer is Hospital. The other options fail: Doctor belongs with the other two; Teacher belongs with the other two; Engineer belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Doctor, Engineer and Teacher are professions, while Hospital is a place. So the answer is Hospital. The other options fail: Doctor belongs with the other two; Teacher belongs with the other two; Engineer belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 50,
+   "question": "Choose the odd one out: Table, Pen, Pencil, Eraser",
+   "answer": "Table",
+   "rule": "category: Pen, Pencil and Eraser are stationery, while Table is furniture. So the answer is Table. The other options fail: Pen belongs with the other two; Pencil belongs with the other two; Eraser belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Pen, Pencil and Eraser are stationery, while Table is furniture. So the answer is Table. The other options fail: Pen belongs with the other two; Pencil belongs with the other two; Eraser belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 51,
+   "question": "Choose the odd one out: Plate, Chair, Table, Sofa",
+   "answer": "Plate",
+   "rule": "category: Chair, Table and Sofa are furniture, while Plate is a utensil. So the answer is Plate. The other options fail: Chair belongs with the other two; Sofa belongs with the other two; Table belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Chair, Table and Sofa are furniture, while Plate is a utensil. So the answer is Plate. The other options fail: Chair belongs with the other two; Sofa belongs with the other two; Table belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 52,
+   "question": "Choose the odd one out: Aeroplane, Bus, Car, Train",
+   "answer": "Aeroplane",
+   "rule": "category: Bus, Car and Train run on land, while Aeroplane flies. So the answer is Aeroplane. The other options fail: Car belongs with the other two; Bus belongs with the other two; Train belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Bus, Car and Train run on land, while Aeroplane flies. So the answer is Aeroplane. The other options fail: Car belongs with the other two; Bus belongs with the other two; Train belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 53,
+   "question": "Choose the odd one out: Gun, Knife, Sword, Axe",
+   "answer": "Gun",
+   "rule": "category: Knife, Sword and Axe are blades, while Gun is a firearm. So the answer is Gun. The other options fail: Knife belongs with the other two; Sword belongs with the other two; Axe belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Knife, Sword and Axe are blades, while Gun is a firearm. So the answer is Gun. The other options fail: Knife belongs with the other two; Sword belongs with the other two; Axe belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 54,
+   "question": "Choose the odd one out: Mirror, Clock, Watch, Calendar",
+   "answer": "Mirror",
+   "rule": "category: Clock, Watch and Calendar tell time, while Mirror does not tell time. So the answer is Mirror. The other options fail: Clock belongs with the other two; Calendar belongs with the other two; Watch belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Clock, Watch and Calendar tell time, while Mirror does not tell time. So the answer is Mirror. The other options fail: Clock belongs with the other two; Calendar belongs with the other two; Watch belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 55,
+   "question": "Choose the odd one out: Water, Gold, Silver, Iron",
+   "answer": "Water",
+   "rule": "category: Gold, Silver and Iron are metals, while Water is not a metal. So the answer is Water. The other options fail: Gold belongs with the other two; Silver belongs with the other two; Iron belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Gold, Silver and Iron are metals, while Water is not a metal. So the answer is Water. The other options fail: Gold belongs with the other two; Silver belongs with the other two; Iron belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 56,
+   "question": "Choose the odd one out: Cloud, Sun, Moon, Star",
+   "answer": "Cloud",
+   "rule": "category: Sun, Moon and Star are heavenly bodies, while Cloud is not a heavenly body. So the answer is Cloud. The other options fail: Sun belongs with the other two; Moon belongs with the other two; Star belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Sun, Moon and Star are heavenly bodies, while Cloud is not a heavenly body. So the answer is Cloud. The other options fail: Sun belongs with the other two; Moon belongs with the other two; Star belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 57,
+   "question": "Choose the odd one out: Mountain, River, Lake, Pond",
+   "answer": "Mountain",
+   "rule": "category: River, Lake and Pond are water bodies, while Mountain is not a water body. So the answer is Mountain. The other options fail: Pond belongs with the other two; River belongs with the other two; Lake belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "River, Lake and Pond are water bodies, while Mountain is not a water body. So the answer is Mountain. The other options fail: Pond belongs with the other two; River belongs with the other two; Lake belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 58,
+   "question": "Choose the odd one out: March, Monday, Tuesday, Friday",
+   "answer": "March",
+   "rule": "category: Monday, Tuesday and Friday are days, while March is a month. So the answer is March. The other options fail: Tuesday belongs with the other two; Monday belongs with the other two; Friday belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "Monday, Tuesday and Friday are days, while March is a month. So the answer is March. The other options fail: Tuesday belongs with the other two; Monday belongs with the other two; Friday belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  },
+  {
+   "q": 59,
+   "question": "Choose the odd one out: Monday, January, June, July",
+   "answer": "Monday",
+   "rule": "category: January, June and July are months, while Monday is a day. So the answer is Monday. The other options fail: July belongs with the other two; January belongs with the other two; June belongs with the other two.",
+   "source": {
+    "title": "property search by audit/odd1144.py",
+    "url": "",
+    "quote": "January, June and July are months, while Monday is a day. So the answer is Monday. The other options fail: July belongs with the other two; January belongs with the other two; June belongs with the other two."
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "property \"category\" holds for exactly three of the four, and every other option is checked so a second reading would show"
+  }
+ ]
+}

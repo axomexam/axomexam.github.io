@@ -1,0 +1,1624 @@
+{
+ "batch": 1142,
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/mathematical-operations/question-001.json",
+ "date": "2026-12-27",
+ "count": 62,
+ "mode": "each stem states a swap of operators, or a plain expression, or a missing number. The swap is applied once, left to right, and the new line is evaluated by BODMAS with exact fractions; a missing number is found by solving the equation. No row was left unread.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "If '+' means '×' and '×' means '+', then find the value of 5 + 3 × 2.",
+   "answer": "17",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, so 5 + 3 × 2 is read as 5 × 3 + 2. Working in order, 5 × 3 = 15, then 15 + 2 = 17. So the answer is 17. The other options fail: 11 is what you get if no operator were swapped; 16 is not the value of the expression; 25 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, so 5 + 3 × 2 is read as 5 × 3 + 2. Working in order, 5 × 3 = 15, then 15 + 2 = 17. So the answer is 17. The other options fail: 11 is what you get if no operator were swapped; 16 is not the value of the expression; 25 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 17"
+  },
+  {
+   "q": 1,
+   "question": "If '+' means '-' and '-' means '×', then find the value of 8 + 4 - 2.",
+   "answer": "0",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes ×, so 8 + 4 - 2 is read as 8 - 4 × 2. Working in order, 4 × 2 = 8, then 8 - 8 = 0. So the answer is 0. The other options fail: 8 is what you get if the swapped line were read left to right; -8 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes ×, so 8 + 4 - 2 is read as 8 - 4 × 2. Working in order, 4 × 2 = 8, then 8 - 8 = 0. So the answer is 0. The other options fail: 8 is what you get if the swapped line were read left to right; -8 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 0"
+  },
+  {
+   "q": 2,
+   "question": "If '×' means '÷' and '÷' means '×', then find the value of 12 × 4 ÷ 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 12 × 4 ÷ 2 is read as 12 ÷ 4 × 2. Working in order, 12 ÷ 4 = 3, then 3 × 2 = 6. So the answer is 6. The other options fail: 3 is not the value of the expression; 24 is what you get if no operator were swapped; 8 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 12 × 4 ÷ 2 is read as 12 ÷ 4 × 2. Working in order, 12 ÷ 4 = 3, then 3 × 2 = 6. So the answer is 6. The other options fail: 3 is not the value of the expression; 24 is what you get if no operator were swapped; 8 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 3,
+   "question": "If '+' means '÷' and '÷' means '+', then find the value of 20 + 5 ÷ 3.",
+   "answer": "7",
+   "rule": "substitution: The stem swaps the operators: + becomes ÷, ÷ becomes +, so 20 + 5 ÷ 3 is read as 20 ÷ 5 + 3. Working in order, 20 ÷ 5 = 4, then 4 + 3 = 7. So the answer is 7. The other options fail: 5 is not the value of the expression; 8 is not the value of the expression; 23 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ÷, ÷ becomes +, so 20 + 5 ÷ 3 is read as 20 ÷ 5 + 3. Working in order, 20 ÷ 5 = 4, then 4 + 3 = 7. So the answer is 7. The other options fail: 5 is not the value of the expression; 8 is not the value of the expression; 23 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 7"
+  },
+  {
+   "q": 4,
+   "question": "If '-' means '÷' and '÷' means '-', then find the value of 16 - 4 ÷ 2.",
+   "answer": "2",
+   "rule": "substitution: The stem swaps the operators: - becomes ÷, ÷ becomes -, so 16 - 4 ÷ 2 is read as 16 ÷ 4 - 2. Working in order, 16 ÷ 4 = 4, then 4 - 2 = 2. So the answer is 2. The other options fail: 8 is not the value of the expression; 6 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ÷, ÷ becomes -, so 16 - 4 ÷ 2 is read as 16 ÷ 4 - 2. Working in order, 16 ÷ 4 = 4, then 4 - 2 = 2. So the answer is 2. The other options fail: 8 is not the value of the expression; 6 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 2"
+  },
+  {
+   "q": 5,
+   "question": "If '×' means '+', '+' means '÷', '÷' means '-' and '-' means '×', then find the value of 6 ÷ 2 × 4 - 3 + 1.",
+   "answer": "16",
+   "rule": "substitution: The stem swaps the operators: × becomes +, + becomes ÷, ÷ becomes -, - becomes ×, so 6 ÷ 2 × 4 - 3 + 1 is read as 6 - 2 + 4 × 3 ÷ 1. Working in order, 4 × 3 = 12, then 12 ÷ 1 = 12, then 6 - 2 = 4, then 4 + 12 = 16. So the answer is 16. The other options fail: 20 is not the value of the expression; 14 is not the value of the expression; 18 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes +, + becomes ÷, ÷ becomes -, - becomes ×, so 6 ÷ 2 × 4 - 3 + 1 is read as 6 - 2 + 4 × 3 ÷ 1. Working in order, 4 × 3 = 12, then 12 ÷ 1 = 12, then 6 - 2 = 4, then 4 + 12 = 16. So the answer is 16. The other options fail: 20 is not the value of the expression; 14 is not the value of the expression; 18 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 16"
+  },
+  {
+   "q": 6,
+   "question": "If '+' means '÷', '÷' means '-', '-' means '×' and '×' means '+', then find the value of 8 × 4 - 2 + 4 ÷ 2.",
+   "answer": "8",
+   "rule": "substitution: The stem swaps the operators: + becomes ÷, ÷ becomes -, - becomes ×, × becomes +, so 8 × 4 - 2 + 4 ÷ 2 is read as 8 + 4 × 2 ÷ 4 - 2. Working in order, 4 × 2 = 8, then 8 ÷ 4 = 2, then 8 + 2 = 10, then 10 - 2 = 8. So the answer is 8. The other options fail: 10 is not the value of the expression; 6 is not the value of the expression; 4 is what you get if the swapped line were read left to right.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ÷, ÷ becomes -, - becomes ×, × becomes +, so 8 × 4 - 2 + 4 ÷ 2 is read as 8 + 4 × 2 ÷ 4 - 2. Working in order, 4 × 2 = 8, then 8 ÷ 4 = 2, then 8 + 2 = 10, then 10 - 2 = 8. So the answer is 8. The other options fail: 10 is not the value of the expression; 6 is not the value of the expression; 4 is what you get if the swapped line were read left to right."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 8"
+  },
+  {
+   "q": 7,
+   "question": "If 'P' means '×', 'Q' means '+', 'R' means '÷' and 'S' means '-', then find the value of 12 P 3 Q 4 R 2 S 1.",
+   "answer": "37",
+   "rule": "substitution: The stem swaps the operators: P becomes ×, Q becomes +, R becomes ÷, S becomes -, so 12 P 3 Q 4 R 2 S 1 is read as 12 × 3 + 4 ÷ 2 - 1. Working in order, 12 × 3 = 36, then 4 ÷ 2 = 2, then 36 + 2 = 38, then 38 - 1 = 37. So the answer is 37. The other options fail: 35 is not the value of the expression; 39 is not the value of the expression; 33 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: P becomes ×, Q becomes +, R becomes ÷, S becomes -, so 12 P 3 Q 4 R 2 S 1 is read as 12 × 3 + 4 ÷ 2 - 1. Working in order, 12 × 3 = 36, then 4 ÷ 2 = 2, then 36 + 2 = 38, then 38 - 1 = 37. So the answer is 37. The other options fail: 35 is not the value of the expression; 39 is not the value of the expression; 33 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 37"
+  },
+  {
+   "q": 8,
+   "question": "If 'a' means '+', 'b' means '-', 'c' means '×' and 'd' means '÷', then find the value of 8 a 6 c 3 b 4.",
+   "answer": "22",
+   "rule": "substitution: The stem swaps the operators: a becomes +, b becomes -, c becomes ×, d becomes ÷, so 8 a 6 c 3 b 4 is read as 8 + 6 × 3 - 4. Working in order, 6 × 3 = 18, then 8 + 18 = 26, then 26 - 4 = 22. So the answer is 22. The other options fail: 26 is not the value of the expression; 14 is not the value of the expression; 18 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: a becomes +, b becomes -, c becomes ×, d becomes ÷, so 8 a 6 c 3 b 4 is read as 8 + 6 × 3 - 4. Working in order, 6 × 3 = 18, then 8 + 18 = 26, then 26 - 4 = 22. So the answer is 22. The other options fail: 26 is not the value of the expression; 14 is not the value of the expression; 18 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 22"
+  },
+  {
+   "q": 9,
+   "question": "If '÷' means '+', '+' means '-', '-' means '×' and '×' means '÷', then find the value of 4 ÷ 12 + 6 - 2 × 3.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes +, + becomes -, - becomes ×, × becomes ÷, so 4 ÷ 12 + 6 - 2 × 3 is read as 4 + 12 - 6 × 2 ÷ 3. Working in order, 6 × 2 = 12, then 12 ÷ 3 = 4, then 4 + 12 = 16, then 16 - 4 = 12. So the answer is 12. The other options fail: 14 is not the value of the expression; 10 is not the value of the expression; 16 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes +, + becomes -, - becomes ×, × becomes ÷, so 4 ÷ 12 + 6 - 2 × 3 is read as 4 + 12 - 6 × 2 ÷ 3. Working in order, 6 × 2 = 12, then 12 ÷ 3 = 4, then 4 + 12 = 16, then 16 - 4 = 12. So the answer is 12. The other options fail: 14 is not the value of the expression; 10 is not the value of the expression; 16 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 10,
+   "question": "If '+' means '×', '×' means '-' and '-' means '+', then find the value of 7 + 2 × 3 - 4.",
+   "answer": "15",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes -, - becomes +, so 7 + 2 × 3 - 4 is read as 7 × 2 - 3 + 4. Working in order, 7 × 2 = 14, then 14 - 3 = 11, then 11 + 4 = 15. So the answer is 15. The other options fail: 9 is what you get if no operator were swapped; 13 is not the value of the expression; 17 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes -, - becomes +, so 7 + 2 × 3 - 4 is read as 7 × 2 - 3 + 4. Working in order, 7 × 2 = 14, then 14 - 3 = 11, then 11 + 4 = 15. So the answer is 15. The other options fail: 9 is what you get if no operator were swapped; 13 is not the value of the expression; 17 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 15"
+  },
+  {
+   "q": 11,
+   "question": "If '-' means '×', '×' means '+' and '+' means '-', then find the value of 10 - 2 × 3 + 4.",
+   "answer": "19",
+   "rule": "substitution: The stem swaps the operators: - becomes ×, × becomes +, + becomes -, so 10 - 2 × 3 + 4 is read as 10 × 2 + 3 - 4. Working in order, 10 × 2 = 20, then 20 + 3 = 23, then 23 - 4 = 19. So the answer is 19. The other options fail: 21 is not the value of the expression; 17 is not the value of the expression; 23 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ×, × becomes +, + becomes -, so 10 - 2 × 3 + 4 is read as 10 × 2 + 3 - 4. Working in order, 10 × 2 = 20, then 20 + 3 = 23, then 23 - 4 = 19. So the answer is 19. The other options fail: 21 is not the value of the expression; 17 is not the value of the expression; 23 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 19"
+  },
+  {
+   "q": 12,
+   "question": "If '÷' means '×', '×' means '+' and '+' means '-', then find the value of 18 ÷ 3 × 2 + 4.",
+   "answer": "52",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes ×, × becomes +, + becomes -, so 18 ÷ 3 × 2 + 4 is read as 18 × 3 + 2 - 4. Working in order, 18 × 3 = 54, then 54 + 2 = 56, then 56 - 4 = 52. So the answer is 52. The other options fail: 50 is not the value of the expression; 48 is not the value of the expression; 56 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes ×, × becomes +, + becomes -, so 18 ÷ 3 × 2 + 4 is read as 18 × 3 + 2 - 4. Working in order, 18 × 3 = 54, then 54 + 2 = 56, then 56 - 4 = 52. So the answer is 52. The other options fail: 50 is not the value of the expression; 48 is not the value of the expression; 56 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 52"
+  },
+  {
+   "q": 13,
+   "question": "If '+' means '-' and '-' means '+', then find the value of 15 + 7 - 4.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes +, so 15 + 7 - 4 is read as 15 - 7 + 4. Working in order, 15 - 7 = 8, then 8 + 4 = 12. So the answer is 12. The other options fail: 18 is what you get if no operator were swapped; 4 is not the value of the expression; 26 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes +, so 15 + 7 - 4 is read as 15 - 7 + 4. Working in order, 15 - 7 = 8, then 8 + 4 = 12. So the answer is 12. The other options fail: 18 is what you get if no operator were swapped; 4 is not the value of the expression; 26 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 14,
+   "question": "If '×' means '÷' and '÷' means '×', then find the value of 24 ÷ 6 × 2.",
+   "answer": "72",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 24 ÷ 6 × 2 is read as 24 × 6 ÷ 2. Working in order, 24 × 6 = 144, then 144 ÷ 2 = 72. So the answer is 72. The other options fail: 8 is what you get if no operator were swapped; 2 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 24 ÷ 6 × 2 is read as 24 × 6 ÷ 2. Working in order, 24 × 6 = 144, then 144 ÷ 2 = 72. So the answer is 72. The other options fail: 8 is what you get if no operator were swapped; 2 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 72"
+  },
+  {
+   "q": 15,
+   "question": "If '-' means '+', '+' means '÷', '÷' means '×' and '×' means '-', then find the value of 8 - 4 × 2 ÷ 4 + 2.",
+   "answer": "8",
+   "rule": "substitution: The stem swaps the operators: - becomes +, + becomes ÷, ÷ becomes ×, × becomes -, so 8 - 4 × 2 ÷ 4 + 2 is read as 8 + 4 - 2 × 4 ÷ 2. Working in order, 2 × 4 = 8, then 8 ÷ 2 = 4, then 8 + 4 = 12, then 12 - 4 = 8. So the answer is 8. The other options fail: 10 is not the value of the expression; 6 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes +, + becomes ÷, ÷ becomes ×, × becomes -, so 8 - 4 × 2 ÷ 4 + 2 is read as 8 + 4 - 2 × 4 ÷ 2. Working in order, 2 × 4 = 8, then 8 ÷ 2 = 4, then 8 + 4 = 12, then 12 - 4 = 8. So the answer is 8. The other options fail: 10 is not the value of the expression; 6 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 8"
+  },
+  {
+   "q": 16,
+   "question": "If '+' means '×' and '×' means '+', then find the value of 3 + 4 × 5.",
+   "answer": "17",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, so 3 + 4 × 5 is read as 3 × 4 + 5. Working in order, 3 × 4 = 12, then 12 + 5 = 17. So the answer is 17. The other options fail: 23 is what you get if no operator were swapped; 19 is not the value of the expression; 60 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, so 3 + 4 × 5 is read as 3 × 4 + 5. Working in order, 3 × 4 = 12, then 12 + 5 = 17. So the answer is 17. The other options fail: 23 is what you get if no operator were swapped; 19 is not the value of the expression; 60 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 17"
+  },
+  {
+   "q": 17,
+   "question": "If '+' means '-' and '-' means '+', then find the value of 12 + 5 - 3.",
+   "answer": "10",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes +, so 12 + 5 - 3 is read as 12 - 5 + 3. Working in order, 12 - 5 = 7, then 7 + 3 = 10. So the answer is 10. The other options fail: 20 is not the value of the expression; 14 is what you get if no operator were swapped; 4 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes +, so 12 + 5 - 3 is read as 12 - 5 + 3. Working in order, 12 - 5 = 7, then 7 + 3 = 10. So the answer is 10. The other options fail: 20 is not the value of the expression; 14 is what you get if no operator were swapped; 4 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 10"
+  },
+  {
+   "q": 18,
+   "question": "If '×' means '-' and '-' means '×', then find the value of 7 × 3 - 2.",
+   "answer": "1",
+   "rule": "substitution: The stem swaps the operators: × becomes -, - becomes ×, so 7 × 3 - 2 is read as 7 - 3 × 2. Working in order, 3 × 2 = 6, then 7 - 6 = 1. So the answer is 1. The other options fail: 11 is not the value of the expression; 19 is what you get if no operator were swapped; 5 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes -, - becomes ×, so 7 × 3 - 2 is read as 7 - 3 × 2. Working in order, 3 × 2 = 6, then 7 - 6 = 1. So the answer is 1. The other options fail: 11 is not the value of the expression; 19 is what you get if no operator were swapped; 5 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 1"
+  },
+  {
+   "q": 19,
+   "question": "If '÷' means '+' and '+' means '÷', then find the value of 24 + 6 ÷ 3.",
+   "answer": "7",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes +, + becomes ÷, so 24 + 6 ÷ 3 is read as 24 ÷ 6 + 3. Working in order, 24 ÷ 6 = 4, then 4 + 3 = 7. So the answer is 7. The other options fail: 5 is not the value of the expression; 9 is not the value of the expression; 27 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes +, + becomes ÷, so 24 + 6 ÷ 3 is read as 24 ÷ 6 + 3. Working in order, 24 ÷ 6 = 4, then 4 + 3 = 7. So the answer is 7. The other options fail: 5 is not the value of the expression; 9 is not the value of the expression; 27 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 7"
+  },
+  {
+   "q": 20,
+   "question": "If '+' means '×' and '×' means '+', then find the value of 4 + 5 × 6.",
+   "answer": "26",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, so 4 + 5 × 6 is read as 4 × 5 + 6. Working in order, 4 × 5 = 20, then 20 + 6 = 26. So the answer is 26. The other options fail: 29 is not the value of the expression; 34 is what you get if no operator were swapped; 120 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, so 4 + 5 × 6 is read as 4 × 5 + 6. Working in order, 4 × 5 = 20, then 20 + 6 = 26. So the answer is 26. The other options fail: 29 is not the value of the expression; 34 is what you get if no operator were swapped; 120 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 26"
+  },
+  {
+   "q": 21,
+   "question": "If '×' means '÷', '÷' means '+' and '+' means '-', then find the value of 20 × 4 ÷ 3 + 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes +, + becomes -, so 20 × 4 ÷ 3 + 2 is read as 20 ÷ 4 + 3 - 2. Working in order, 20 ÷ 4 = 5, then 5 + 3 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is not the value of the expression; 8 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes +, + becomes -, so 20 × 4 ÷ 3 + 2 is read as 20 ÷ 4 + 3 - 2. Working in order, 20 ÷ 4 = 5, then 5 + 3 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is not the value of the expression; 8 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 22,
+   "question": "If '+' means '×', '-' means '÷', '×' means '-' and '÷' means '+', then find the value of 8 + 2 - 4 × 2 ÷ 2.",
+   "answer": "4",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, - becomes ÷, × becomes -, ÷ becomes +, so 8 + 2 - 4 × 2 ÷ 2 is read as 8 × 2 ÷ 4 - 2 + 2. Working in order, 8 × 2 = 16, then 16 ÷ 4 = 4, then 4 - 2 = 2, then 2 + 2 = 4. So the answer is 4. The other options fail: 6 is what you get if no operator were swapped; 2 is not the value of the expression; 8 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, - becomes ÷, × becomes -, ÷ becomes +, so 8 + 2 - 4 × 2 ÷ 2 is read as 8 × 2 ÷ 4 - 2 + 2. Working in order, 8 × 2 = 16, then 16 ÷ 4 = 4, then 4 - 2 = 2, then 2 + 2 = 4. So the answer is 4. The other options fail: 6 is what you get if no operator were swapped; 2 is not the value of the expression; 8 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 4"
+  },
+  {
+   "q": 23,
+   "question": "If '-' means '÷', '÷' means '-' and '×' means '+', then find the value of 8 - 2 × 4 ÷ 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: - becomes ÷, ÷ becomes -, × becomes +, so 8 - 2 × 4 ÷ 2 is read as 8 ÷ 2 + 4 - 2. Working in order, 8 ÷ 2 = 4, then 4 + 4 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 8 is not the value of the expression; 10 is not the value of the expression; 4 is what you get if no operator were swapped.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ÷, ÷ becomes -, × becomes +, so 8 - 2 × 4 ÷ 2 is read as 8 ÷ 2 + 4 - 2. Working in order, 8 ÷ 2 = 4, then 4 + 4 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 8 is not the value of the expression; 10 is not the value of the expression; 4 is what you get if no operator were swapped."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 24,
+   "question": "If '+' means '×', '×' means '-' and '-' means '+', then find the value of 6 + 2 × 3 - 4.",
+   "answer": "13",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes -, - becomes +, so 6 + 2 × 3 - 4 is read as 6 × 2 - 3 + 4. Working in order, 6 × 2 = 12, then 12 - 3 = 9, then 9 + 4 = 13. So the answer is 13. The other options fail: 11 is not the value of the expression; 15 is not the value of the expression; 17 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes -, - becomes +, so 6 + 2 × 3 - 4 is read as 6 × 2 - 3 + 4. Working in order, 6 × 2 = 12, then 12 - 3 = 9, then 9 + 4 = 13. So the answer is 13. The other options fail: 11 is not the value of the expression; 15 is not the value of the expression; 17 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 13"
+  },
+  {
+   "q": 25,
+   "question": "If '÷' means '×', '×' means '+' and '+' means '-', then find the value of 10 ÷ 2 × 3 + 4.",
+   "answer": "19",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes ×, × becomes +, + becomes -, so 10 ÷ 2 × 3 + 4 is read as 10 × 2 + 3 - 4. Working in order, 10 × 2 = 20, then 20 + 3 = 23, then 23 - 4 = 19. So the answer is 19. The other options fail: 17 is not the value of the expression; 21 is not the value of the expression; 15 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes ×, × becomes +, + becomes -, so 10 ÷ 2 × 3 + 4 is read as 10 × 2 + 3 - 4. Working in order, 10 × 2 = 20, then 20 + 3 = 23, then 23 - 4 = 19. So the answer is 19. The other options fail: 17 is not the value of the expression; 21 is not the value of the expression; 15 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 19"
+  },
+  {
+   "q": 26,
+   "question": "If '×' means '-', '-' means '÷' and '÷' means '+', then find the value of 12 × 12 - 6 ÷ 2.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: × becomes -, - becomes ÷, ÷ becomes +, so 12 × 12 - 6 ÷ 2 is read as 12 - 12 ÷ 6 + 2. Working in order, 12 ÷ 6 = 2, then 12 - 2 = 10, then 10 + 2 = 12. So the answer is 12. The other options fail: 14 is not the value of the expression; 10 is not the value of the expression; 16 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes -, - becomes ÷, ÷ becomes +, so 12 × 12 - 6 ÷ 2 is read as 12 - 12 ÷ 6 + 2. Working in order, 12 ÷ 6 = 2, then 12 - 2 = 10, then 10 + 2 = 12. So the answer is 12. The other options fail: 14 is not the value of the expression; 10 is not the value of the expression; 16 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 27,
+   "question": "If '+' means '-', '-' means '×' and '×' means '÷', then find the value of 8 + 4 - 2 × 4.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes ×, × becomes ÷, so 8 + 4 - 2 × 4 is read as 8 - 4 × 2 ÷ 4. Working in order, 4 × 2 = 8, then 8 ÷ 4 = 2, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is what you get if no operator were swapped; 8 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes ×, × becomes ÷, so 8 + 4 - 2 × 4 is read as 8 - 4 × 2 ÷ 4. Working in order, 4 × 2 = 8, then 8 ÷ 4 = 2, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is what you get if no operator were swapped; 8 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 28,
+   "question": "If 'P' means '÷', 'Q' means '×', 'R' means '-' and 'S' means '+', then find the value of 8 P 4 Q 3 R 2 S 5.",
+   "answer": "9",
+   "rule": "substitution: The stem swaps the operators: P becomes ÷, Q becomes ×, R becomes -, S becomes +, so 8 P 4 Q 3 R 2 S 5 is read as 8 ÷ 4 × 3 - 2 + 5. Working in order, 8 ÷ 4 = 2, then 2 × 3 = 6, then 6 - 2 = 4, then 4 + 5 = 9. So the answer is 9. The other options fail: 13 is not the value of the expression; 7 is not the value of the expression; 11 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: P becomes ÷, Q becomes ×, R becomes -, S becomes +, so 8 P 4 Q 3 R 2 S 5 is read as 8 ÷ 4 × 3 - 2 + 5. Working in order, 8 ÷ 4 = 2, then 2 × 3 = 6, then 6 - 2 = 4, then 4 + 5 = 9. So the answer is 9. The other options fail: 13 is not the value of the expression; 7 is not the value of the expression; 11 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 9"
+  },
+  {
+   "q": 29,
+   "question": "If 'A' means '+', 'B' means '×', 'C' means '-' and 'D' means '÷', then find the value of 6 A 2 B 3 C 4 D 2.",
+   "answer": "10",
+   "rule": "substitution: The stem swaps the operators: A becomes +, B becomes ×, C becomes -, D becomes ÷, so 6 A 2 B 3 C 4 D 2 is read as 6 + 2 × 3 - 4 ÷ 2. Working in order, 2 × 3 = 6, then 4 ÷ 2 = 2, then 6 + 6 = 12, then 12 - 2 = 10. So the answer is 10. The other options fail: 12 is not the value of the expression; 8 is not the value of the expression; 14 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: A becomes +, B becomes ×, C becomes -, D becomes ÷, so 6 A 2 B 3 C 4 D 2 is read as 6 + 2 × 3 - 4 ÷ 2. Working in order, 2 × 3 = 6, then 4 ÷ 2 = 2, then 6 + 6 = 12, then 12 - 2 = 10. So the answer is 10. The other options fail: 12 is not the value of the expression; 8 is not the value of the expression; 14 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 10"
+  },
+  {
+   "q": 30,
+   "question": "If '+' means '÷', '÷' means '×', '×' means '-' and '-' means '+', then find the value of 9 + 3 ÷ 2 × 5 - 4.",
+   "answer": "5",
+   "rule": "substitution: The stem swaps the operators: + becomes ÷, ÷ becomes ×, × becomes -, - becomes +, so 9 + 3 ÷ 2 × 5 - 4 is read as 9 ÷ 3 × 2 - 5 + 4. Working in order, 9 ÷ 3 = 3, then 3 × 2 = 6, then 6 - 5 = 1, then 1 + 4 = 5. So the answer is 5. The other options fail: 7 is not the value of the expression; 9 is not the value of the expression; 3 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ÷, ÷ becomes ×, × becomes -, - becomes +, so 9 + 3 ÷ 2 × 5 - 4 is read as 9 ÷ 3 × 2 - 5 + 4. Working in order, 9 ÷ 3 = 3, then 3 × 2 = 6, then 6 - 5 = 1, then 1 + 4 = 5. So the answer is 5. The other options fail: 7 is not the value of the expression; 9 is not the value of the expression; 3 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 5"
+  },
+  {
+   "q": 31,
+   "question": "If '×' means '+', '+' means '÷' and '÷' means '×', then find the value of 12 × 6 + 3 ÷ 4.",
+   "answer": "20",
+   "rule": "substitution: The stem swaps the operators: × becomes +, + becomes ÷, ÷ becomes ×, so 12 × 6 + 3 ÷ 4 is read as 12 + 6 ÷ 3 × 4. Working in order, 6 ÷ 3 = 2, then 2 × 4 = 8, then 12 + 8 = 20. So the answer is 20. The other options fail: 18 is not the value of the expression; 22 is not the value of the expression; 24 is what you get if the swapped line were read left to right.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes +, + becomes ÷, ÷ becomes ×, so 12 × 6 + 3 ÷ 4 is read as 12 + 6 ÷ 3 × 4. Working in order, 6 ÷ 3 = 2, then 2 × 4 = 8, then 12 + 8 = 20. So the answer is 20. The other options fail: 18 is not the value of the expression; 22 is not the value of the expression; 24 is what you get if the swapped line were read left to right."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 20"
+  },
+  {
+   "q": 32,
+   "question": "If '-' means '+', '+' means '-' and '×' means '÷', then find the value of 10 - 4 + 6 × 3.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: - becomes +, + becomes -, × becomes ÷, so 10 - 4 + 6 × 3 is read as 10 + 4 - 6 ÷ 3. Working in order, 6 ÷ 3 = 2, then 10 + 4 = 14, then 14 - 2 = 12. So the answer is 12. The other options fail: 10 is not the value of the expression; 14 is not the value of the expression; 16 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes +, + becomes -, × becomes ÷, so 10 - 4 + 6 × 3 is read as 10 + 4 - 6 ÷ 3. Working in order, 6 ÷ 3 = 2, then 10 + 4 = 14, then 14 - 2 = 12. So the answer is 12. The other options fail: 10 is not the value of the expression; 14 is not the value of the expression; 16 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 33,
+   "question": "If '÷' means '-', '-' means '+' and '+' means '×', then find the value of 16 ÷ 4 - 2 + 3.",
+   "answer": "18",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes -, - becomes +, + becomes ×, so 16 ÷ 4 - 2 + 3 is read as 16 - 4 + 2 × 3. Working in order, 2 × 3 = 6, then 16 - 4 = 12, then 12 + 6 = 18. So the answer is 18. The other options fail: 14 is not the value of the expression; 20 is not the value of the expression; 16 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes -, - becomes +, + becomes ×, so 16 ÷ 4 - 2 + 3 is read as 16 - 4 + 2 × 3. Working in order, 2 × 3 = 6, then 16 - 4 = 12, then 12 + 6 = 18. So the answer is 18. The other options fail: 14 is not the value of the expression; 20 is not the value of the expression; 16 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 18"
+  },
+  {
+   "q": 34,
+   "question": "If '+' means '×', '×' means '+', '÷' means '-' and '-' means '÷', then find the value of 6 ÷ 3 + 2 × 4 - 2.",
+   "answer": "2",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, ÷ becomes -, - becomes ÷, so 6 ÷ 3 + 2 × 4 - 2 is read as 6 - 3 × 2 + 4 ÷ 2. Working in order, 3 × 2 = 6, then 4 ÷ 2 = 2, then 6 - 6 = 0, then 0 + 2 = 2. So the answer is 2. The other options fail: 8 is what you get if no operator were swapped; 6 is not the value of the expression; 4 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, ÷ becomes -, - becomes ÷, so 6 ÷ 3 + 2 × 4 - 2 is read as 6 - 3 × 2 + 4 ÷ 2. Working in order, 3 × 2 = 6, then 4 ÷ 2 = 2, then 6 - 6 = 0, then 0 + 2 = 2. So the answer is 2. The other options fail: 8 is what you get if no operator were swapped; 6 is not the value of the expression; 4 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 2"
+  },
+  {
+   "q": 35,
+   "question": "If '-' means '×', '×' means '+' and '+' means '-', then find the value of 9 - 2 × 3 + 1.",
+   "answer": "20",
+   "rule": "substitution: The stem swaps the operators: - becomes ×, × becomes +, + becomes -, so 9 - 2 × 3 + 1 is read as 9 × 2 + 3 - 1. Working in order, 9 × 2 = 18, then 18 + 3 = 21, then 21 - 1 = 20. So the answer is 20. The other options fail: 18 is not the value of the expression; 22 is not the value of the expression; 24 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ×, × becomes +, + becomes -, so 9 - 2 × 3 + 1 is read as 9 × 2 + 3 - 1. Working in order, 9 × 2 = 18, then 18 + 3 = 21, then 21 - 1 = 20. So the answer is 20. The other options fail: 18 is not the value of the expression; 22 is not the value of the expression; 24 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 20"
+  },
+  {
+   "q": 36,
+   "question": "If '×' means '÷' and '÷' means '×', then find the value of 36 × 6 ÷ 2.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 36 × 6 ÷ 2 is read as 36 ÷ 6 × 2. Working in order, 36 ÷ 6 = 6, then 6 × 2 = 12. So the answer is 12. The other options fail: 72 is not the value of the expression; 3 is not the value of the expression; 18 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 36 × 6 ÷ 2 is read as 36 ÷ 6 × 2. Working in order, 36 ÷ 6 = 6, then 6 × 2 = 12. So the answer is 12. The other options fail: 72 is not the value of the expression; 3 is not the value of the expression; 18 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 37,
+   "question": "Simplify: 12 + 6 ÷ 3 × 2 - 4.",
+   "answer": "12",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 12 + 6 ÷ 3 × 2 - 4 works out as 6 ÷ 3 = 2, then 2 × 2 = 4, then 12 + 4 = 16, then 16 - 4 = 12. So the answer is 12. The other options fail: 8 is what you get if the line were read left to right; 10 is not the value of the expression; 14 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 12 + 6 ÷ 3 × 2 - 4 works out as 6 ÷ 3 = 2, then 2 × 2 = 4, then 12 + 4 = 16, then 16 - 4 = 12. So the answer is 12. The other options fail: 8 is what you get if the line were read left to right; 10 is not the value of the expression; 14 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 38,
+   "question": "Simplify: 20 - 4 × 2 + 6 ÷ 3.",
+   "answer": "14",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 20 - 4 × 2 + 6 ÷ 3 works out as 4 × 2 = 8, then 6 ÷ 3 = 2, then 20 - 8 = 12, then 12 + 2 = 14. So the answer is 14. The other options fail: 12 is not the value of the expression; 16 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 20 - 4 × 2 + 6 ÷ 3 works out as 4 × 2 = 8, then 6 ÷ 3 = 2, then 20 - 8 = 12, then 12 + 2 = 14. So the answer is 14. The other options fail: 12 is not the value of the expression; 16 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 14"
+  },
+  {
+   "q": 39,
+   "question": "Simplify: 24 ÷ 6 + 3 × 2.",
+   "answer": "10",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 24 ÷ 6 + 3 × 2 works out as 24 ÷ 6 = 4, then 3 × 2 = 6, then 4 + 6 = 10. So the answer is 10. The other options fail: 12 is not the value of the expression; 8 is not the value of the expression; 14 is what you get if the line were read left to right.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 24 ÷ 6 + 3 × 2 works out as 24 ÷ 6 = 4, then 3 × 2 = 6, then 4 + 6 = 10. So the answer is 10. The other options fail: 12 is not the value of the expression; 8 is not the value of the expression; 14 is what you get if the line were read left to right."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 10"
+  },
+  {
+   "q": 40,
+   "question": "Simplify: 15 + 5 × 2 - 10 ÷ 5.",
+   "answer": "23",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 15 + 5 × 2 - 10 ÷ 5 works out as 5 × 2 = 10, then 10 ÷ 5 = 2, then 15 + 10 = 25, then 25 - 2 = 23. So the answer is 23. The other options fail: 21 is not the value of the expression; 25 is not the value of the expression; 27 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 15 + 5 × 2 - 10 ÷ 5 works out as 5 × 2 = 10, then 10 ÷ 5 = 2, then 15 + 10 = 25, then 25 - 2 = 23. So the answer is 23. The other options fail: 21 is not the value of the expression; 25 is not the value of the expression; 27 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 23"
+  },
+  {
+   "q": 41,
+   "question": "Simplify: 8 × 3 - 12 ÷ 4 + 2.",
+   "answer": "23",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 8 × 3 - 12 ÷ 4 + 2 works out as 8 × 3 = 24, then 12 ÷ 4 = 3, then 24 - 3 = 21, then 21 + 2 = 23. So the answer is 23. The other options fail: 25 is not the value of the expression; 21 is not the value of the expression; 19 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 8 × 3 - 12 ÷ 4 + 2 works out as 8 × 3 = 24, then 12 ÷ 4 = 3, then 24 - 3 = 21, then 21 + 2 = 23. So the answer is 23. The other options fail: 25 is not the value of the expression; 21 is not the value of the expression; 19 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 23"
+  },
+  {
+   "q": 42,
+   "question": "Simplify: 18 ÷ 3 × 2 + 5 - 4.",
+   "answer": "13",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 18 ÷ 3 × 2 + 5 - 4 works out as 18 ÷ 3 = 6, then 6 × 2 = 12, then 12 + 5 = 17, then 17 - 4 = 13. So the answer is 13. The other options fail: 9 is not the value of the expression; 11 is not the value of the expression; 15 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 18 ÷ 3 × 2 + 5 - 4 works out as 18 ÷ 3 = 6, then 6 × 2 = 12, then 12 + 5 = 17, then 17 - 4 = 13. So the answer is 13. The other options fail: 9 is not the value of the expression; 11 is not the value of the expression; 15 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 13"
+  },
+  {
+   "q": 43,
+   "question": "Simplify: 7 + 6 × 3 - 8 ÷ 2.",
+   "answer": "21",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 7 + 6 × 3 - 8 ÷ 2 works out as 6 × 3 = 18, then 8 ÷ 2 = 4, then 7 + 18 = 25, then 25 - 4 = 21. So the answer is 21. The other options fail: 23 is not the value of the expression; 19 is not the value of the expression; 17 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 7 + 6 × 3 - 8 ÷ 2 works out as 6 × 3 = 18, then 8 ÷ 2 = 4, then 7 + 18 = 25, then 25 - 4 = 21. So the answer is 21. The other options fail: 23 is not the value of the expression; 19 is not the value of the expression; 17 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 21"
+  },
+  {
+   "q": 44,
+   "question": "Find the missing number: 6 + 4 × 2 - ? = 10.",
+   "answer": "4",
+   "rule": "missing: Filling the box with 4 gives 6 + 4 × 2 - 4, and in order 4 × 2 = 8, then 6 + 8 = 14, then 14 - 4 = 10, which is the 10 the stem asks for. So the answer is 4. The other options fail: 8 makes the left side 6, not 10; 6 makes the left side 8, not 10; 2 makes the left side 12, not 10.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 4 gives 6 + 4 × 2 - 4, and in order 4 × 2 = 8, then 6 + 8 = 14, then 14 - 4 = 10, which is the 10 the stem asks for. So the answer is 4. The other options fail: 8 makes the left side 6, not 10; 6 makes the left side 8, not 10; 2 makes the left side 12, not 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 4"
+  },
+  {
+   "q": 45,
+   "question": "Find the missing number: 15 ÷ 3 + ? × 2 = 13.",
+   "answer": "4",
+   "rule": "missing: Filling the box with 4 gives 15 ÷ 3 + 4 × 2, and in order 15 ÷ 3 = 5, then 4 × 2 = 8, then 5 + 8 = 13, which is the 13 the stem asks for. So the answer is 4. The other options fail: 3 makes the left side 11, not 13; 5 makes the left side 15, not 13; 6 makes the left side 17, not 13.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 4 gives 15 ÷ 3 + 4 × 2, and in order 15 ÷ 3 = 5, then 4 × 2 = 8, then 5 + 8 = 13, which is the 13 the stem asks for. So the answer is 4. The other options fail: 3 makes the left side 11, not 13; 5 makes the left side 15, not 13; 6 makes the left side 17, not 13."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 4"
+  },
+  {
+   "q": 46,
+   "question": "Find the missing number: ? + 8 × 2 = 25.",
+   "answer": "9",
+   "rule": "missing: Filling the box with 9 gives 9 + 8 × 2, and in order 8 × 2 = 16, then 9 + 16 = 25, which is the 25 the stem asks for. So the answer is 9. The other options fail: 7 makes the left side 23, not 25; 11 makes the left side 27, not 25; 17 makes the left side 33, not 25.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 9 gives 9 + 8 × 2, and in order 8 × 2 = 16, then 9 + 16 = 25, which is the 25 the stem asks for. So the answer is 9. The other options fail: 7 makes the left side 23, not 25; 11 makes the left side 27, not 25; 17 makes the left side 33, not 25."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 9"
+  },
+  {
+   "q": 47,
+   "question": "Find the missing number: 10 × 2 - ? = 15.",
+   "answer": "5",
+   "rule": "missing: Filling the box with 5 gives 10 × 2 - 5, and in order 10 × 2 = 20, then 20 - 5 = 15, which is the 15 the stem asks for. So the answer is 5. The other options fail: 10 makes the left side 10, not 15; 20 makes the left side 0, not 15; 25 makes the left side -5, not 15.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 5 gives 10 × 2 - 5, and in order 10 × 2 = 20, then 20 - 5 = 15, which is the 15 the stem asks for. So the answer is 5. The other options fail: 10 makes the left side 10, not 15; 20 makes the left side 0, not 15; 25 makes the left side -5, not 15."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 5"
+  },
+  {
+   "q": 48,
+   "question": "Find the missing number: 24 ÷ ? + 5 = 11.",
+   "answer": "4",
+   "rule": "missing: Filling the box with 4 gives 24 ÷ 4 + 5, and in order 24 ÷ 4 = 6, then 6 + 5 = 11, which is the 11 the stem asks for. So the answer is 4. The other options fail: 6 makes the left side 9, not 11; 3 makes the left side 13, not 11; 8 makes the left side 8, not 11.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 4 gives 24 ÷ 4 + 5, and in order 24 ÷ 4 = 6, then 6 + 5 = 11, which is the 11 the stem asks for. So the answer is 4. The other options fail: 6 makes the left side 9, not 11; 3 makes the left side 13, not 11; 8 makes the left side 8, not 11."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 4"
+  },
+  {
+   "q": 49,
+   "question": "Find the missing number: 3 × 4 + ? = 20.",
+   "answer": "8",
+   "rule": "missing: Filling the box with 8 gives 3 × 4 + 8, and in order 3 × 4 = 12, then 12 + 8 = 20, which is the 20 the stem asks for. So the answer is 8. The other options fail: 10 makes the left side 22, not 20; 6 makes the left side 18, not 20; 12 makes the left side 24, not 20.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 8 gives 3 × 4 + 8, and in order 3 × 4 = 12, then 12 + 8 = 20, which is the 20 the stem asks for. So the answer is 8. The other options fail: 10 makes the left side 22, not 20; 6 makes the left side 18, not 20; 12 makes the left side 24, not 20."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 8"
+  },
+  {
+   "q": 50,
+   "question": "If '+' means '×', '-' means '+' and '×' means '÷', then find the value of 8 - 4 + 3 × 2.",
+   "answer": "14",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, - becomes +, × becomes ÷, so 8 - 4 + 3 × 2 is read as 8 + 4 × 3 ÷ 2. Working in order, 4 × 3 = 12, then 12 ÷ 2 = 6, then 8 + 6 = 14. So the answer is 14. The other options fail: 16 is not the value of the expression; 12 is not the value of the expression; 10 is what you get if no operator were swapped.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, - becomes +, × becomes ÷, so 8 - 4 + 3 × 2 is read as 8 + 4 × 3 ÷ 2. Working in order, 4 × 3 = 12, then 12 ÷ 2 = 6, then 8 + 6 = 14. So the answer is 14. The other options fail: 16 is not the value of the expression; 12 is not the value of the expression; 10 is what you get if no operator were swapped."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 14"
+  },
+  {
+   "q": 51,
+   "question": "If '÷' means '+', '+' means '×' and '×' means '-', then find the value of 12 ÷ 4 + 2 × 3.",
+   "answer": "17",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes +, + becomes ×, × becomes -, so 12 ÷ 4 + 2 × 3 is read as 12 + 4 × 2 - 3. Working in order, 4 × 2 = 8, then 12 + 8 = 20, then 20 - 3 = 17. So the answer is 17. The other options fail: 19 is not the value of the expression; 15 is not the value of the expression; 13 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes +, + becomes ×, × becomes -, so 12 ÷ 4 + 2 × 3 is read as 12 + 4 × 2 - 3. Working in order, 4 × 2 = 8, then 12 + 8 = 20, then 20 - 3 = 17. So the answer is 17. The other options fail: 19 is not the value of the expression; 15 is not the value of the expression; 13 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 17"
+  },
+  {
+   "q": 52,
+   "question": "If '-' means '×' and '×' means '-', then find the value of 5 - 4 × 3 + 2.",
+   "answer": "19",
+   "rule": "substitution: The stem swaps the operators: - becomes ×, × becomes -, so 5 - 4 × 3 + 2 is read as 5 × 4 - 3 + 2. Working in order, 5 × 4 = 20, then 20 - 3 = 17, then 17 + 2 = 19. So the answer is 19. The other options fail: 15 is not the value of the expression; 17 is not the value of the expression; 21 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ×, × becomes -, so 5 - 4 × 3 + 2 is read as 5 × 4 - 3 + 2. Working in order, 5 × 4 = 20, then 20 - 3 = 17, then 17 + 2 = 19. So the answer is 19. The other options fail: 15 is not the value of the expression; 17 is not the value of the expression; 21 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 19"
+  },
+  {
+   "q": 53,
+   "question": "If '×' means '+', '+' means '-' and '-' means '×', then find the value of 7 × 3 + 4 - 2.",
+   "answer": "2",
+   "rule": "substitution: The stem swaps the operators: × becomes +, + becomes -, - becomes ×, so 7 × 3 + 4 - 2 is read as 7 + 3 - 4 × 2. Working in order, 4 × 2 = 8, then 7 + 3 = 10, then 10 - 8 = 2. So the answer is 2. The other options fail: 8 is not the value of the expression; 4 is not the value of the expression; 6 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes +, + becomes -, - becomes ×, so 7 × 3 + 4 - 2 is read as 7 + 3 - 4 × 2. Working in order, 4 × 2 = 8, then 7 + 3 = 10, then 10 - 8 = 2. So the answer is 2. The other options fail: 8 is not the value of the expression; 4 is not the value of the expression; 6 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 2"
+  },
+  {
+   "q": 54,
+   "question": "If '÷' means '×', '×' means '-' and '-' means '+', then find the value of 20 ÷ 5 × 3 - 2.",
+   "answer": "99",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes ×, × becomes -, - becomes +, so 20 ÷ 5 × 3 - 2 is read as 20 × 5 - 3 + 2. Working in order, 20 × 5 = 100, then 100 - 3 = 97, then 97 + 2 = 99. So the answer is 99. The other options fail: 101 is not the value of the expression; 97 is not the value of the expression; 95 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes ×, × becomes -, - becomes +, so 20 ÷ 5 × 3 - 2 is read as 20 × 5 - 3 + 2. Working in order, 20 × 5 = 100, then 100 - 3 = 97, then 97 + 2 = 99. So the answer is 99. The other options fail: 101 is not the value of the expression; 97 is not the value of the expression; 95 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 99"
+  },
+  {
+   "q": 55,
+   "question": "If '+' means '-', '-' means '÷' and '÷' means '×', then find the value of 10 + 6 - 3 ÷ 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes ÷, ÷ becomes ×, so 10 + 6 - 3 ÷ 2 is read as 10 - 6 ÷ 3 × 2. Working in order, 6 ÷ 3 = 2, then 2 × 2 = 4, then 10 - 4 = 6. So the answer is 6. The other options fail: 8 is not the value of the expression; 4 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes ÷, ÷ becomes ×, so 10 + 6 - 3 ÷ 2 is read as 10 - 6 ÷ 3 × 2. Working in order, 6 ÷ 3 = 2, then 2 × 2 = 4, then 10 - 4 = 6. So the answer is 6. The other options fail: 8 is not the value of the expression; 4 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 56,
+   "question": "If 'P' means '+', 'Q' means '-', 'R' means '×' and 'S' means '÷', then find the value of 6 P 4 Q 2 R 3 S 6.",
+   "answer": "9",
+   "rule": "substitution: The stem swaps the operators: P becomes +, Q becomes -, R becomes ×, S becomes ÷, so 6 P 4 Q 2 R 3 S 6 is read as 6 + 4 - 2 × 3 ÷ 6. Working in order, 2 × 3 = 6, then 6 ÷ 6 = 1, then 6 + 4 = 10, then 10 - 1 = 9. So the answer is 9. The other options fail: 11 is not the value of the expression; 7 is not the value of the expression; 13 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: P becomes +, Q becomes -, R becomes ×, S becomes ÷, so 6 P 4 Q 2 R 3 S 6 is read as 6 + 4 - 2 × 3 ÷ 6. Working in order, 2 × 3 = 6, then 6 ÷ 6 = 1, then 6 + 4 = 10, then 10 - 1 = 9. So the answer is 9. The other options fail: 11 is not the value of the expression; 7 is not the value of the expression; 13 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 9"
+  },
+  {
+   "q": 57,
+   "question": "If 'A' means '×', 'B' means '÷', 'C' means '+' and 'D' means '-', then find the value of 8 A 3 B 6 C 4 D 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: A becomes ×, B becomes ÷, C becomes +, D becomes -, so 8 A 3 B 6 C 4 D 2 is read as 8 × 3 ÷ 6 + 4 - 2. Working in order, 8 × 3 = 24, then 24 ÷ 6 = 4, then 4 + 4 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is not the value of the expression; 8 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: A becomes ×, B becomes ÷, C becomes +, D becomes -, so 8 A 3 B 6 C 4 D 2 is read as 8 × 3 ÷ 6 + 4 - 2. Working in order, 8 × 3 = 24, then 24 ÷ 6 = 4, then 4 + 4 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is not the value of the expression; 8 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 58,
+   "question": "If '+' means '×' and '×' means '+', then find the value of 9 + 2 × 4.",
+   "answer": "22",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, so 9 + 2 × 4 is read as 9 × 2 + 4. Working in order, 9 × 2 = 18, then 18 + 4 = 22. So the answer is 22. The other options fail: 18 is not the value of the expression; 26 is not the value of the expression; 38 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, so 9 + 2 × 4 is read as 9 × 2 + 4. Working in order, 9 × 2 = 18, then 18 + 4 = 22. So the answer is 22. The other options fail: 18 is not the value of the expression; 26 is not the value of the expression; 38 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 22"
+  },
+  {
+   "q": 59,
+   "question": "If '-' means '+' and '+' means '-', then find the value of 25 - 10 + 5.",
+   "answer": "30",
+   "rule": "substitution: The stem swaps the operators: - becomes +, + becomes -, so 25 - 10 + 5 is read as 25 + 10 - 5. Working in order, 25 + 10 = 35, then 35 - 5 = 30. So the answer is 30. The other options fail: 20 is what you get if no operator were swapped; 40 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes +, + becomes -, so 25 - 10 + 5 is read as 25 + 10 - 5. Working in order, 25 + 10 = 35, then 35 - 5 = 30. So the answer is 30. The other options fail: 20 is what you get if no operator were swapped; 40 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 30"
+  },
+  {
+   "q": 60,
+   "question": "If '×' means '÷' and '÷' means '×', then find the value of 16 × 8 ÷ 4.",
+   "answer": "8",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 16 × 8 ÷ 4 is read as 16 ÷ 8 × 4. Working in order, 16 ÷ 8 = 2, then 2 × 4 = 8. So the answer is 8. The other options fail: 2 is not the value of the expression; 4 is not the value of the expression; 32 is what you get if no operator were swapped.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 16 × 8 ÷ 4 is read as 16 ÷ 8 × 4. Working in order, 16 ÷ 8 = 2, then 2 × 4 = 8. So the answer is 8. The other options fail: 2 is not the value of the expression; 4 is not the value of the expression; 32 is what you get if no operator were swapped."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 8"
+  },
+  {
+   "q": 61,
+   "question": "If '+' means '÷', '÷' means '-', '-' means '×' and '×' means '+', then find the value of 6 + 3 × 4 - 2 ÷ 1.",
+   "answer": "9",
+   "rule": "substitution: The stem swaps the operators: + becomes ÷, ÷ becomes -, - becomes ×, × becomes +, so 6 + 3 × 4 - 2 ÷ 1 is read as 6 ÷ 3 + 4 × 2 - 1. Working in order, 6 ÷ 3 = 2, then 4 × 2 = 8, then 2 + 8 = 10, then 10 - 1 = 9. So the answer is 9. The other options fail: 7 is not the value of the expression; 11 is what you get if the swapped line were read left to right; 13 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ÷, ÷ becomes -, - becomes ×, × becomes +, so 6 + 3 × 4 - 2 ÷ 1 is read as 6 ÷ 3 + 4 × 2 - 1. Working in order, 6 ÷ 3 = 2, then 4 × 2 = 8, then 2 + 8 = 10, then 10 - 1 = 9. So the answer is 9. The other options fail: 7 is not the value of the expression; 11 is what you get if the swapped line were read left to right; 13 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 9"
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "If '+' means '×' and '×' means '+', then find the value of 5 + 3 × 2.",
+   "answer": "17",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, so 5 + 3 × 2 is read as 5 × 3 + 2. Working in order, 5 × 3 = 15, then 15 + 2 = 17. So the answer is 17. The other options fail: 11 is what you get if no operator were swapped; 16 is not the value of the expression; 25 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, so 5 + 3 × 2 is read as 5 × 3 + 2. Working in order, 5 × 3 = 15, then 15 + 2 = 17. So the answer is 17. The other options fail: 11 is what you get if no operator were swapped; 16 is not the value of the expression; 25 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 17"
+  },
+  {
+   "q": 1,
+   "question": "If '+' means '-' and '-' means '×', then find the value of 8 + 4 - 2.",
+   "answer": "0",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes ×, so 8 + 4 - 2 is read as 8 - 4 × 2. Working in order, 4 × 2 = 8, then 8 - 8 = 0. So the answer is 0. The other options fail: 8 is what you get if the swapped line were read left to right; -8 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes ×, so 8 + 4 - 2 is read as 8 - 4 × 2. Working in order, 4 × 2 = 8, then 8 - 8 = 0. So the answer is 0. The other options fail: 8 is what you get if the swapped line were read left to right; -8 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 0"
+  },
+  {
+   "q": 2,
+   "question": "If '×' means '÷' and '÷' means '×', then find the value of 12 × 4 ÷ 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 12 × 4 ÷ 2 is read as 12 ÷ 4 × 2. Working in order, 12 ÷ 4 = 3, then 3 × 2 = 6. So the answer is 6. The other options fail: 3 is not the value of the expression; 24 is what you get if no operator were swapped; 8 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 12 × 4 ÷ 2 is read as 12 ÷ 4 × 2. Working in order, 12 ÷ 4 = 3, then 3 × 2 = 6. So the answer is 6. The other options fail: 3 is not the value of the expression; 24 is what you get if no operator were swapped; 8 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 3,
+   "question": "If '+' means '÷' and '÷' means '+', then find the value of 20 + 5 ÷ 3.",
+   "answer": "7",
+   "rule": "substitution: The stem swaps the operators: + becomes ÷, ÷ becomes +, so 20 + 5 ÷ 3 is read as 20 ÷ 5 + 3. Working in order, 20 ÷ 5 = 4, then 4 + 3 = 7. So the answer is 7. The other options fail: 5 is not the value of the expression; 8 is not the value of the expression; 23 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ÷, ÷ becomes +, so 20 + 5 ÷ 3 is read as 20 ÷ 5 + 3. Working in order, 20 ÷ 5 = 4, then 4 + 3 = 7. So the answer is 7. The other options fail: 5 is not the value of the expression; 8 is not the value of the expression; 23 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 7"
+  },
+  {
+   "q": 4,
+   "question": "If '-' means '÷' and '÷' means '-', then find the value of 16 - 4 ÷ 2.",
+   "answer": "2",
+   "rule": "substitution: The stem swaps the operators: - becomes ÷, ÷ becomes -, so 16 - 4 ÷ 2 is read as 16 ÷ 4 - 2. Working in order, 16 ÷ 4 = 4, then 4 - 2 = 2. So the answer is 2. The other options fail: 8 is not the value of the expression; 6 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ÷, ÷ becomes -, so 16 - 4 ÷ 2 is read as 16 ÷ 4 - 2. Working in order, 16 ÷ 4 = 4, then 4 - 2 = 2. So the answer is 2. The other options fail: 8 is not the value of the expression; 6 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 2"
+  },
+  {
+   "q": 5,
+   "question": "If '×' means '+', '+' means '÷', '÷' means '-' and '-' means '×', then find the value of 6 ÷ 2 × 4 - 3 + 1.",
+   "answer": "16",
+   "rule": "substitution: The stem swaps the operators: × becomes +, + becomes ÷, ÷ becomes -, - becomes ×, so 6 ÷ 2 × 4 - 3 + 1 is read as 6 - 2 + 4 × 3 ÷ 1. Working in order, 4 × 3 = 12, then 12 ÷ 1 = 12, then 6 - 2 = 4, then 4 + 12 = 16. So the answer is 16. The other options fail: 20 is not the value of the expression; 14 is not the value of the expression; 18 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes +, + becomes ÷, ÷ becomes -, - becomes ×, so 6 ÷ 2 × 4 - 3 + 1 is read as 6 - 2 + 4 × 3 ÷ 1. Working in order, 4 × 3 = 12, then 12 ÷ 1 = 12, then 6 - 2 = 4, then 4 + 12 = 16. So the answer is 16. The other options fail: 20 is not the value of the expression; 14 is not the value of the expression; 18 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 16"
+  },
+  {
+   "q": 6,
+   "question": "If '+' means '÷', '÷' means '-', '-' means '×' and '×' means '+', then find the value of 8 × 4 - 2 + 4 ÷ 2.",
+   "answer": "8",
+   "rule": "substitution: The stem swaps the operators: + becomes ÷, ÷ becomes -, - becomes ×, × becomes +, so 8 × 4 - 2 + 4 ÷ 2 is read as 8 + 4 × 2 ÷ 4 - 2. Working in order, 4 × 2 = 8, then 8 ÷ 4 = 2, then 8 + 2 = 10, then 10 - 2 = 8. So the answer is 8. The other options fail: 10 is not the value of the expression; 6 is not the value of the expression; 4 is what you get if the swapped line were read left to right.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ÷, ÷ becomes -, - becomes ×, × becomes +, so 8 × 4 - 2 + 4 ÷ 2 is read as 8 + 4 × 2 ÷ 4 - 2. Working in order, 4 × 2 = 8, then 8 ÷ 4 = 2, then 8 + 2 = 10, then 10 - 2 = 8. So the answer is 8. The other options fail: 10 is not the value of the expression; 6 is not the value of the expression; 4 is what you get if the swapped line were read left to right."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 8"
+  },
+  {
+   "q": 7,
+   "question": "If 'P' means '×', 'Q' means '+', 'R' means '÷' and 'S' means '-', then find the value of 12 P 3 Q 4 R 2 S 1.",
+   "answer": "37",
+   "rule": "substitution: The stem swaps the operators: P becomes ×, Q becomes +, R becomes ÷, S becomes -, so 12 P 3 Q 4 R 2 S 1 is read as 12 × 3 + 4 ÷ 2 - 1. Working in order, 12 × 3 = 36, then 4 ÷ 2 = 2, then 36 + 2 = 38, then 38 - 1 = 37. So the answer is 37. The other options fail: 35 is not the value of the expression; 39 is not the value of the expression; 33 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: P becomes ×, Q becomes +, R becomes ÷, S becomes -, so 12 P 3 Q 4 R 2 S 1 is read as 12 × 3 + 4 ÷ 2 - 1. Working in order, 12 × 3 = 36, then 4 ÷ 2 = 2, then 36 + 2 = 38, then 38 - 1 = 37. So the answer is 37. The other options fail: 35 is not the value of the expression; 39 is not the value of the expression; 33 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 37"
+  },
+  {
+   "q": 8,
+   "question": "If 'a' means '+', 'b' means '-', 'c' means '×' and 'd' means '÷', then find the value of 8 a 6 c 3 b 4.",
+   "answer": "22",
+   "rule": "substitution: The stem swaps the operators: a becomes +, b becomes -, c becomes ×, d becomes ÷, so 8 a 6 c 3 b 4 is read as 8 + 6 × 3 - 4. Working in order, 6 × 3 = 18, then 8 + 18 = 26, then 26 - 4 = 22. So the answer is 22. The other options fail: 26 is not the value of the expression; 14 is not the value of the expression; 18 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: a becomes +, b becomes -, c becomes ×, d becomes ÷, so 8 a 6 c 3 b 4 is read as 8 + 6 × 3 - 4. Working in order, 6 × 3 = 18, then 8 + 18 = 26, then 26 - 4 = 22. So the answer is 22. The other options fail: 26 is not the value of the expression; 14 is not the value of the expression; 18 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 22"
+  },
+  {
+   "q": 9,
+   "question": "If '÷' means '+', '+' means '-', '-' means '×' and '×' means '÷', then find the value of 4 ÷ 12 + 6 - 2 × 3.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes +, + becomes -, - becomes ×, × becomes ÷, so 4 ÷ 12 + 6 - 2 × 3 is read as 4 + 12 - 6 × 2 ÷ 3. Working in order, 6 × 2 = 12, then 12 ÷ 3 = 4, then 4 + 12 = 16, then 16 - 4 = 12. So the answer is 12. The other options fail: 14 is not the value of the expression; 10 is not the value of the expression; 16 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes +, + becomes -, - becomes ×, × becomes ÷, so 4 ÷ 12 + 6 - 2 × 3 is read as 4 + 12 - 6 × 2 ÷ 3. Working in order, 6 × 2 = 12, then 12 ÷ 3 = 4, then 4 + 12 = 16, then 16 - 4 = 12. So the answer is 12. The other options fail: 14 is not the value of the expression; 10 is not the value of the expression; 16 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 10,
+   "question": "If '+' means '×', '×' means '-' and '-' means '+', then find the value of 7 + 2 × 3 - 4.",
+   "answer": "15",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes -, - becomes +, so 7 + 2 × 3 - 4 is read as 7 × 2 - 3 + 4. Working in order, 7 × 2 = 14, then 14 - 3 = 11, then 11 + 4 = 15. So the answer is 15. The other options fail: 9 is what you get if no operator were swapped; 13 is not the value of the expression; 17 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes -, - becomes +, so 7 + 2 × 3 - 4 is read as 7 × 2 - 3 + 4. Working in order, 7 × 2 = 14, then 14 - 3 = 11, then 11 + 4 = 15. So the answer is 15. The other options fail: 9 is what you get if no operator were swapped; 13 is not the value of the expression; 17 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 15"
+  },
+  {
+   "q": 11,
+   "question": "If '-' means '×', '×' means '+' and '+' means '-', then find the value of 10 - 2 × 3 + 4.",
+   "answer": "19",
+   "rule": "substitution: The stem swaps the operators: - becomes ×, × becomes +, + becomes -, so 10 - 2 × 3 + 4 is read as 10 × 2 + 3 - 4. Working in order, 10 × 2 = 20, then 20 + 3 = 23, then 23 - 4 = 19. So the answer is 19. The other options fail: 21 is not the value of the expression; 17 is not the value of the expression; 23 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ×, × becomes +, + becomes -, so 10 - 2 × 3 + 4 is read as 10 × 2 + 3 - 4. Working in order, 10 × 2 = 20, then 20 + 3 = 23, then 23 - 4 = 19. So the answer is 19. The other options fail: 21 is not the value of the expression; 17 is not the value of the expression; 23 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 19"
+  },
+  {
+   "q": 12,
+   "question": "If '÷' means '×', '×' means '+' and '+' means '-', then find the value of 18 ÷ 3 × 2 + 4.",
+   "answer": "52",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes ×, × becomes +, + becomes -, so 18 ÷ 3 × 2 + 4 is read as 18 × 3 + 2 - 4. Working in order, 18 × 3 = 54, then 54 + 2 = 56, then 56 - 4 = 52. So the answer is 52. The other options fail: 50 is not the value of the expression; 48 is not the value of the expression; 56 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes ×, × becomes +, + becomes -, so 18 ÷ 3 × 2 + 4 is read as 18 × 3 + 2 - 4. Working in order, 18 × 3 = 54, then 54 + 2 = 56, then 56 - 4 = 52. So the answer is 52. The other options fail: 50 is not the value of the expression; 48 is not the value of the expression; 56 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 52"
+  },
+  {
+   "q": 13,
+   "question": "If '+' means '-' and '-' means '+', then find the value of 15 + 7 - 4.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes +, so 15 + 7 - 4 is read as 15 - 7 + 4. Working in order, 15 - 7 = 8, then 8 + 4 = 12. So the answer is 12. The other options fail: 18 is what you get if no operator were swapped; 4 is not the value of the expression; 26 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes +, so 15 + 7 - 4 is read as 15 - 7 + 4. Working in order, 15 - 7 = 8, then 8 + 4 = 12. So the answer is 12. The other options fail: 18 is what you get if no operator were swapped; 4 is not the value of the expression; 26 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 14,
+   "question": "If '×' means '÷' and '÷' means '×', then find the value of 24 ÷ 6 × 2.",
+   "answer": "72",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 24 ÷ 6 × 2 is read as 24 × 6 ÷ 2. Working in order, 24 × 6 = 144, then 144 ÷ 2 = 72. So the answer is 72. The other options fail: 8 is what you get if no operator were swapped; 2 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 24 ÷ 6 × 2 is read as 24 × 6 ÷ 2. Working in order, 24 × 6 = 144, then 144 ÷ 2 = 72. So the answer is 72. The other options fail: 8 is what you get if no operator were swapped; 2 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 72"
+  },
+  {
+   "q": 15,
+   "question": "If '-' means '+', '+' means '÷', '÷' means '×' and '×' means '-', then find the value of 8 - 4 × 2 ÷ 4 + 2.",
+   "answer": "8",
+   "rule": "substitution: The stem swaps the operators: - becomes +, + becomes ÷, ÷ becomes ×, × becomes -, so 8 - 4 × 2 ÷ 4 + 2 is read as 8 + 4 - 2 × 4 ÷ 2. Working in order, 2 × 4 = 8, then 8 ÷ 2 = 4, then 8 + 4 = 12, then 12 - 4 = 8. So the answer is 8. The other options fail: 10 is not the value of the expression; 6 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes +, + becomes ÷, ÷ becomes ×, × becomes -, so 8 - 4 × 2 ÷ 4 + 2 is read as 8 + 4 - 2 × 4 ÷ 2. Working in order, 2 × 4 = 8, then 8 ÷ 2 = 4, then 8 + 4 = 12, then 12 - 4 = 8. So the answer is 8. The other options fail: 10 is not the value of the expression; 6 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 8"
+  },
+  {
+   "q": 16,
+   "question": "If '+' means '×' and '×' means '+', then find the value of 3 + 4 × 5.",
+   "answer": "17",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, so 3 + 4 × 5 is read as 3 × 4 + 5. Working in order, 3 × 4 = 12, then 12 + 5 = 17. So the answer is 17. The other options fail: 23 is what you get if no operator were swapped; 19 is not the value of the expression; 60 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, so 3 + 4 × 5 is read as 3 × 4 + 5. Working in order, 3 × 4 = 12, then 12 + 5 = 17. So the answer is 17. The other options fail: 23 is what you get if no operator were swapped; 19 is not the value of the expression; 60 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 17"
+  },
+  {
+   "q": 17,
+   "question": "If '+' means '-' and '-' means '+', then find the value of 12 + 5 - 3.",
+   "answer": "10",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes +, so 12 + 5 - 3 is read as 12 - 5 + 3. Working in order, 12 - 5 = 7, then 7 + 3 = 10. So the answer is 10. The other options fail: 20 is not the value of the expression; 14 is what you get if no operator were swapped; 4 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes +, so 12 + 5 - 3 is read as 12 - 5 + 3. Working in order, 12 - 5 = 7, then 7 + 3 = 10. So the answer is 10. The other options fail: 20 is not the value of the expression; 14 is what you get if no operator were swapped; 4 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 10"
+  },
+  {
+   "q": 18,
+   "question": "If '×' means '-' and '-' means '×', then find the value of 7 × 3 - 2.",
+   "answer": "1",
+   "rule": "substitution: The stem swaps the operators: × becomes -, - becomes ×, so 7 × 3 - 2 is read as 7 - 3 × 2. Working in order, 3 × 2 = 6, then 7 - 6 = 1. So the answer is 1. The other options fail: 11 is not the value of the expression; 19 is what you get if no operator were swapped; 5 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes -, - becomes ×, so 7 × 3 - 2 is read as 7 - 3 × 2. Working in order, 3 × 2 = 6, then 7 - 6 = 1. So the answer is 1. The other options fail: 11 is not the value of the expression; 19 is what you get if no operator were swapped; 5 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 1"
+  },
+  {
+   "q": 19,
+   "question": "If '÷' means '+' and '+' means '÷', then find the value of 24 + 6 ÷ 3.",
+   "answer": "7",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes +, + becomes ÷, so 24 + 6 ÷ 3 is read as 24 ÷ 6 + 3. Working in order, 24 ÷ 6 = 4, then 4 + 3 = 7. So the answer is 7. The other options fail: 5 is not the value of the expression; 9 is not the value of the expression; 27 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes +, + becomes ÷, so 24 + 6 ÷ 3 is read as 24 ÷ 6 + 3. Working in order, 24 ÷ 6 = 4, then 4 + 3 = 7. So the answer is 7. The other options fail: 5 is not the value of the expression; 9 is not the value of the expression; 27 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 7"
+  },
+  {
+   "q": 20,
+   "question": "If '+' means '×' and '×' means '+', then find the value of 4 + 5 × 6.",
+   "answer": "26",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, so 4 + 5 × 6 is read as 4 × 5 + 6. Working in order, 4 × 5 = 20, then 20 + 6 = 26. So the answer is 26. The other options fail: 29 is not the value of the expression; 34 is what you get if no operator were swapped; 120 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, so 4 + 5 × 6 is read as 4 × 5 + 6. Working in order, 4 × 5 = 20, then 20 + 6 = 26. So the answer is 26. The other options fail: 29 is not the value of the expression; 34 is what you get if no operator were swapped; 120 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 26"
+  },
+  {
+   "q": 21,
+   "question": "If '×' means '÷', '÷' means '+' and '+' means '-', then find the value of 20 × 4 ÷ 3 + 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes +, + becomes -, so 20 × 4 ÷ 3 + 2 is read as 20 ÷ 4 + 3 - 2. Working in order, 20 ÷ 4 = 5, then 5 + 3 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is not the value of the expression; 8 is not the value of the expression; 12 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes +, + becomes -, so 20 × 4 ÷ 3 + 2 is read as 20 ÷ 4 + 3 - 2. Working in order, 20 ÷ 4 = 5, then 5 + 3 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is not the value of the expression; 8 is not the value of the expression; 12 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 22,
+   "question": "If '+' means '×', '-' means '÷', '×' means '-' and '÷' means '+', then find the value of 8 + 2 - 4 × 2 ÷ 2.",
+   "answer": "4",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, - becomes ÷, × becomes -, ÷ becomes +, so 8 + 2 - 4 × 2 ÷ 2 is read as 8 × 2 ÷ 4 - 2 + 2. Working in order, 8 × 2 = 16, then 16 ÷ 4 = 4, then 4 - 2 = 2, then 2 + 2 = 4. So the answer is 4. The other options fail: 6 is what you get if no operator were swapped; 2 is not the value of the expression; 8 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, - becomes ÷, × becomes -, ÷ becomes +, so 8 + 2 - 4 × 2 ÷ 2 is read as 8 × 2 ÷ 4 - 2 + 2. Working in order, 8 × 2 = 16, then 16 ÷ 4 = 4, then 4 - 2 = 2, then 2 + 2 = 4. So the answer is 4. The other options fail: 6 is what you get if no operator were swapped; 2 is not the value of the expression; 8 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 4"
+  },
+  {
+   "q": 23,
+   "question": "If '-' means '÷', '÷' means '-' and '×' means '+', then find the value of 8 - 2 × 4 ÷ 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: - becomes ÷, ÷ becomes -, × becomes +, so 8 - 2 × 4 ÷ 2 is read as 8 ÷ 2 + 4 - 2. Working in order, 8 ÷ 2 = 4, then 4 + 4 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 8 is not the value of the expression; 10 is not the value of the expression; 4 is what you get if no operator were swapped.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ÷, ÷ becomes -, × becomes +, so 8 - 2 × 4 ÷ 2 is read as 8 ÷ 2 + 4 - 2. Working in order, 8 ÷ 2 = 4, then 4 + 4 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 8 is not the value of the expression; 10 is not the value of the expression; 4 is what you get if no operator were swapped."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 24,
+   "question": "If '+' means '×', '×' means '-' and '-' means '+', then find the value of 6 + 2 × 3 - 4.",
+   "answer": "13",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes -, - becomes +, so 6 + 2 × 3 - 4 is read as 6 × 2 - 3 + 4. Working in order, 6 × 2 = 12, then 12 - 3 = 9, then 9 + 4 = 13. So the answer is 13. The other options fail: 11 is not the value of the expression; 15 is not the value of the expression; 17 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes -, - becomes +, so 6 + 2 × 3 - 4 is read as 6 × 2 - 3 + 4. Working in order, 6 × 2 = 12, then 12 - 3 = 9, then 9 + 4 = 13. So the answer is 13. The other options fail: 11 is not the value of the expression; 15 is not the value of the expression; 17 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 13"
+  },
+  {
+   "q": 25,
+   "question": "If '÷' means '×', '×' means '+' and '+' means '-', then find the value of 10 ÷ 2 × 3 + 4.",
+   "answer": "19",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes ×, × becomes +, + becomes -, so 10 ÷ 2 × 3 + 4 is read as 10 × 2 + 3 - 4. Working in order, 10 × 2 = 20, then 20 + 3 = 23, then 23 - 4 = 19. So the answer is 19. The other options fail: 17 is not the value of the expression; 21 is not the value of the expression; 15 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes ×, × becomes +, + becomes -, so 10 ÷ 2 × 3 + 4 is read as 10 × 2 + 3 - 4. Working in order, 10 × 2 = 20, then 20 + 3 = 23, then 23 - 4 = 19. So the answer is 19. The other options fail: 17 is not the value of the expression; 21 is not the value of the expression; 15 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 19"
+  },
+  {
+   "q": 26,
+   "question": "If '×' means '-', '-' means '÷' and '÷' means '+', then find the value of 12 × 12 - 6 ÷ 2.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: × becomes -, - becomes ÷, ÷ becomes +, so 12 × 12 - 6 ÷ 2 is read as 12 - 12 ÷ 6 + 2. Working in order, 12 ÷ 6 = 2, then 12 - 2 = 10, then 10 + 2 = 12. So the answer is 12. The other options fail: 14 is not the value of the expression; 10 is not the value of the expression; 16 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes -, - becomes ÷, ÷ becomes +, so 12 × 12 - 6 ÷ 2 is read as 12 - 12 ÷ 6 + 2. Working in order, 12 ÷ 6 = 2, then 12 - 2 = 10, then 10 + 2 = 12. So the answer is 12. The other options fail: 14 is not the value of the expression; 10 is not the value of the expression; 16 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 27,
+   "question": "If '+' means '-', '-' means '×' and '×' means '÷', then find the value of 8 + 4 - 2 × 4.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes ×, × becomes ÷, so 8 + 4 - 2 × 4 is read as 8 - 4 × 2 ÷ 4. Working in order, 4 × 2 = 8, then 8 ÷ 4 = 2, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is what you get if no operator were swapped; 8 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes ×, × becomes ÷, so 8 + 4 - 2 × 4 is read as 8 - 4 × 2 ÷ 4. Working in order, 4 × 2 = 8, then 8 ÷ 4 = 2, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is what you get if no operator were swapped; 8 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 28,
+   "question": "If 'P' means '÷', 'Q' means '×', 'R' means '-' and 'S' means '+', then find the value of 8 P 4 Q 3 R 2 S 5.",
+   "answer": "9",
+   "rule": "substitution: The stem swaps the operators: P becomes ÷, Q becomes ×, R becomes -, S becomes +, so 8 P 4 Q 3 R 2 S 5 is read as 8 ÷ 4 × 3 - 2 + 5. Working in order, 8 ÷ 4 = 2, then 2 × 3 = 6, then 6 - 2 = 4, then 4 + 5 = 9. So the answer is 9. The other options fail: 13 is not the value of the expression; 7 is not the value of the expression; 11 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: P becomes ÷, Q becomes ×, R becomes -, S becomes +, so 8 P 4 Q 3 R 2 S 5 is read as 8 ÷ 4 × 3 - 2 + 5. Working in order, 8 ÷ 4 = 2, then 2 × 3 = 6, then 6 - 2 = 4, then 4 + 5 = 9. So the answer is 9. The other options fail: 13 is not the value of the expression; 7 is not the value of the expression; 11 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 9"
+  },
+  {
+   "q": 29,
+   "question": "If 'A' means '+', 'B' means '×', 'C' means '-' and 'D' means '÷', then find the value of 6 A 2 B 3 C 4 D 2.",
+   "answer": "10",
+   "rule": "substitution: The stem swaps the operators: A becomes +, B becomes ×, C becomes -, D becomes ÷, so 6 A 2 B 3 C 4 D 2 is read as 6 + 2 × 3 - 4 ÷ 2. Working in order, 2 × 3 = 6, then 4 ÷ 2 = 2, then 6 + 6 = 12, then 12 - 2 = 10. So the answer is 10. The other options fail: 12 is not the value of the expression; 8 is not the value of the expression; 14 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: A becomes +, B becomes ×, C becomes -, D becomes ÷, so 6 A 2 B 3 C 4 D 2 is read as 6 + 2 × 3 - 4 ÷ 2. Working in order, 2 × 3 = 6, then 4 ÷ 2 = 2, then 6 + 6 = 12, then 12 - 2 = 10. So the answer is 10. The other options fail: 12 is not the value of the expression; 8 is not the value of the expression; 14 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 10"
+  },
+  {
+   "q": 30,
+   "question": "If '+' means '÷', '÷' means '×', '×' means '-' and '-' means '+', then find the value of 9 + 3 ÷ 2 × 5 - 4.",
+   "answer": "5",
+   "rule": "substitution: The stem swaps the operators: + becomes ÷, ÷ becomes ×, × becomes -, - becomes +, so 9 + 3 ÷ 2 × 5 - 4 is read as 9 ÷ 3 × 2 - 5 + 4. Working in order, 9 ÷ 3 = 3, then 3 × 2 = 6, then 6 - 5 = 1, then 1 + 4 = 5. So the answer is 5. The other options fail: 7 is not the value of the expression; 9 is not the value of the expression; 3 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ÷, ÷ becomes ×, × becomes -, - becomes +, so 9 + 3 ÷ 2 × 5 - 4 is read as 9 ÷ 3 × 2 - 5 + 4. Working in order, 9 ÷ 3 = 3, then 3 × 2 = 6, then 6 - 5 = 1, then 1 + 4 = 5. So the answer is 5. The other options fail: 7 is not the value of the expression; 9 is not the value of the expression; 3 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 5"
+  },
+  {
+   "q": 31,
+   "question": "If '×' means '+', '+' means '÷' and '÷' means '×', then find the value of 12 × 6 + 3 ÷ 4.",
+   "answer": "20",
+   "rule": "substitution: The stem swaps the operators: × becomes +, + becomes ÷, ÷ becomes ×, so 12 × 6 + 3 ÷ 4 is read as 12 + 6 ÷ 3 × 4. Working in order, 6 ÷ 3 = 2, then 2 × 4 = 8, then 12 + 8 = 20. So the answer is 20. The other options fail: 18 is not the value of the expression; 22 is not the value of the expression; 24 is what you get if the swapped line were read left to right.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes +, + becomes ÷, ÷ becomes ×, so 12 × 6 + 3 ÷ 4 is read as 12 + 6 ÷ 3 × 4. Working in order, 6 ÷ 3 = 2, then 2 × 4 = 8, then 12 + 8 = 20. So the answer is 20. The other options fail: 18 is not the value of the expression; 22 is not the value of the expression; 24 is what you get if the swapped line were read left to right."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 20"
+  },
+  {
+   "q": 32,
+   "question": "If '-' means '+', '+' means '-' and '×' means '÷', then find the value of 10 - 4 + 6 × 3.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: - becomes +, + becomes -, × becomes ÷, so 10 - 4 + 6 × 3 is read as 10 + 4 - 6 ÷ 3. Working in order, 6 ÷ 3 = 2, then 10 + 4 = 14, then 14 - 2 = 12. So the answer is 12. The other options fail: 10 is not the value of the expression; 14 is not the value of the expression; 16 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes +, + becomes -, × becomes ÷, so 10 - 4 + 6 × 3 is read as 10 + 4 - 6 ÷ 3. Working in order, 6 ÷ 3 = 2, then 10 + 4 = 14, then 14 - 2 = 12. So the answer is 12. The other options fail: 10 is not the value of the expression; 14 is not the value of the expression; 16 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 33,
+   "question": "If '÷' means '-', '-' means '+' and '+' means '×', then find the value of 16 ÷ 4 - 2 + 3.",
+   "answer": "18",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes -, - becomes +, + becomes ×, so 16 ÷ 4 - 2 + 3 is read as 16 - 4 + 2 × 3. Working in order, 2 × 3 = 6, then 16 - 4 = 12, then 12 + 6 = 18. So the answer is 18. The other options fail: 14 is not the value of the expression; 20 is not the value of the expression; 16 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes -, - becomes +, + becomes ×, so 16 ÷ 4 - 2 + 3 is read as 16 - 4 + 2 × 3. Working in order, 2 × 3 = 6, then 16 - 4 = 12, then 12 + 6 = 18. So the answer is 18. The other options fail: 14 is not the value of the expression; 20 is not the value of the expression; 16 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 18"
+  },
+  {
+   "q": 34,
+   "question": "If '+' means '×', '×' means '+', '÷' means '-' and '-' means '÷', then find the value of 6 ÷ 3 + 2 × 4 - 2.",
+   "answer": "2",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, ÷ becomes -, - becomes ÷, so 6 ÷ 3 + 2 × 4 - 2 is read as 6 - 3 × 2 + 4 ÷ 2. Working in order, 3 × 2 = 6, then 4 ÷ 2 = 2, then 6 - 6 = 0, then 0 + 2 = 2. So the answer is 2. The other options fail: 8 is what you get if no operator were swapped; 6 is not the value of the expression; 4 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, ÷ becomes -, - becomes ÷, so 6 ÷ 3 + 2 × 4 - 2 is read as 6 - 3 × 2 + 4 ÷ 2. Working in order, 3 × 2 = 6, then 4 ÷ 2 = 2, then 6 - 6 = 0, then 0 + 2 = 2. So the answer is 2. The other options fail: 8 is what you get if no operator were swapped; 6 is not the value of the expression; 4 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 2"
+  },
+  {
+   "q": 35,
+   "question": "If '-' means '×', '×' means '+' and '+' means '-', then find the value of 9 - 2 × 3 + 1.",
+   "answer": "20",
+   "rule": "substitution: The stem swaps the operators: - becomes ×, × becomes +, + becomes -, so 9 - 2 × 3 + 1 is read as 9 × 2 + 3 - 1. Working in order, 9 × 2 = 18, then 18 + 3 = 21, then 21 - 1 = 20. So the answer is 20. The other options fail: 18 is not the value of the expression; 22 is not the value of the expression; 24 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ×, × becomes +, + becomes -, so 9 - 2 × 3 + 1 is read as 9 × 2 + 3 - 1. Working in order, 9 × 2 = 18, then 18 + 3 = 21, then 21 - 1 = 20. So the answer is 20. The other options fail: 18 is not the value of the expression; 22 is not the value of the expression; 24 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 20"
+  },
+  {
+   "q": 36,
+   "question": "If '×' means '÷' and '÷' means '×', then find the value of 36 × 6 ÷ 2.",
+   "answer": "12",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 36 × 6 ÷ 2 is read as 36 ÷ 6 × 2. Working in order, 36 ÷ 6 = 6, then 6 × 2 = 12. So the answer is 12. The other options fail: 72 is not the value of the expression; 3 is not the value of the expression; 18 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 36 × 6 ÷ 2 is read as 36 ÷ 6 × 2. Working in order, 36 ÷ 6 = 6, then 6 × 2 = 12. So the answer is 12. The other options fail: 72 is not the value of the expression; 3 is not the value of the expression; 18 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 37,
+   "question": "Simplify: 12 + 6 ÷ 3 × 2 - 4.",
+   "answer": "12",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 12 + 6 ÷ 3 × 2 - 4 works out as 6 ÷ 3 = 2, then 2 × 2 = 4, then 12 + 4 = 16, then 16 - 4 = 12. So the answer is 12. The other options fail: 8 is what you get if the line were read left to right; 10 is not the value of the expression; 14 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 12 + 6 ÷ 3 × 2 - 4 works out as 6 ÷ 3 = 2, then 2 × 2 = 4, then 12 + 4 = 16, then 16 - 4 = 12. So the answer is 12. The other options fail: 8 is what you get if the line were read left to right; 10 is not the value of the expression; 14 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 12"
+  },
+  {
+   "q": 38,
+   "question": "Simplify: 20 - 4 × 2 + 6 ÷ 3.",
+   "answer": "14",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 20 - 4 × 2 + 6 ÷ 3 works out as 4 × 2 = 8, then 6 ÷ 3 = 2, then 20 - 8 = 12, then 12 + 2 = 14. So the answer is 14. The other options fail: 12 is not the value of the expression; 16 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 20 - 4 × 2 + 6 ÷ 3 works out as 4 × 2 = 8, then 6 ÷ 3 = 2, then 20 - 8 = 12, then 12 + 2 = 14. So the answer is 14. The other options fail: 12 is not the value of the expression; 16 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 14"
+  },
+  {
+   "q": 39,
+   "question": "Simplify: 24 ÷ 6 + 3 × 2.",
+   "answer": "10",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 24 ÷ 6 + 3 × 2 works out as 24 ÷ 6 = 4, then 3 × 2 = 6, then 4 + 6 = 10. So the answer is 10. The other options fail: 12 is not the value of the expression; 8 is not the value of the expression; 14 is what you get if the line were read left to right.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 24 ÷ 6 + 3 × 2 works out as 24 ÷ 6 = 4, then 3 × 2 = 6, then 4 + 6 = 10. So the answer is 10. The other options fail: 12 is not the value of the expression; 8 is not the value of the expression; 14 is what you get if the line were read left to right."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 10"
+  },
+  {
+   "q": 40,
+   "question": "Simplify: 15 + 5 × 2 - 10 ÷ 5.",
+   "answer": "23",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 15 + 5 × 2 - 10 ÷ 5 works out as 5 × 2 = 10, then 10 ÷ 5 = 2, then 15 + 10 = 25, then 25 - 2 = 23. So the answer is 23. The other options fail: 21 is not the value of the expression; 25 is not the value of the expression; 27 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 15 + 5 × 2 - 10 ÷ 5 works out as 5 × 2 = 10, then 10 ÷ 5 = 2, then 15 + 10 = 25, then 25 - 2 = 23. So the answer is 23. The other options fail: 21 is not the value of the expression; 25 is not the value of the expression; 27 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 23"
+  },
+  {
+   "q": 41,
+   "question": "Simplify: 8 × 3 - 12 ÷ 4 + 2.",
+   "answer": "23",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 8 × 3 - 12 ÷ 4 + 2 works out as 8 × 3 = 24, then 12 ÷ 4 = 3, then 24 - 3 = 21, then 21 + 2 = 23. So the answer is 23. The other options fail: 25 is not the value of the expression; 21 is not the value of the expression; 19 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 8 × 3 - 12 ÷ 4 + 2 works out as 8 × 3 = 24, then 12 ÷ 4 = 3, then 24 - 3 = 21, then 21 + 2 = 23. So the answer is 23. The other options fail: 25 is not the value of the expression; 21 is not the value of the expression; 19 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 23"
+  },
+  {
+   "q": 42,
+   "question": "Simplify: 18 ÷ 3 × 2 + 5 - 4.",
+   "answer": "13",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 18 ÷ 3 × 2 + 5 - 4 works out as 18 ÷ 3 = 6, then 6 × 2 = 12, then 12 + 5 = 17, then 17 - 4 = 13. So the answer is 13. The other options fail: 9 is not the value of the expression; 11 is not the value of the expression; 15 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 18 ÷ 3 × 2 + 5 - 4 works out as 18 ÷ 3 = 6, then 6 × 2 = 12, then 12 + 5 = 17, then 17 - 4 = 13. So the answer is 13. The other options fail: 9 is not the value of the expression; 11 is not the value of the expression; 15 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 13"
+  },
+  {
+   "q": 43,
+   "question": "Simplify: 7 + 6 × 3 - 8 ÷ 2.",
+   "answer": "21",
+   "rule": "simplify: BODMAS takes multiplication and division before addition and subtraction, so 7 + 6 × 3 - 8 ÷ 2 works out as 6 × 3 = 18, then 8 ÷ 2 = 4, then 7 + 18 = 25, then 25 - 4 = 21. So the answer is 21. The other options fail: 23 is not the value of the expression; 19 is not the value of the expression; 17 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "BODMAS takes multiplication and division before addition and subtraction, so 7 + 6 × 3 - 8 ÷ 2 works out as 6 × 3 = 18, then 8 ÷ 2 = 4, then 7 + 18 = 25, then 25 - 4 = 21. So the answer is 21. The other options fail: 23 is not the value of the expression; 19 is not the value of the expression; 17 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 21"
+  },
+  {
+   "q": 44,
+   "question": "Find the missing number: 6 + 4 × 2 - ? = 10.",
+   "answer": "4",
+   "rule": "missing: Filling the box with 4 gives 6 + 4 × 2 - 4, and in order 4 × 2 = 8, then 6 + 8 = 14, then 14 - 4 = 10, which is the 10 the stem asks for. So the answer is 4. The other options fail: 8 makes the left side 6, not 10; 6 makes the left side 8, not 10; 2 makes the left side 12, not 10.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 4 gives 6 + 4 × 2 - 4, and in order 4 × 2 = 8, then 6 + 8 = 14, then 14 - 4 = 10, which is the 10 the stem asks for. So the answer is 4. The other options fail: 8 makes the left side 6, not 10; 6 makes the left side 8, not 10; 2 makes the left side 12, not 10."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 4"
+  },
+  {
+   "q": 45,
+   "question": "Find the missing number: 15 ÷ 3 + ? × 2 = 13.",
+   "answer": "4",
+   "rule": "missing: Filling the box with 4 gives 15 ÷ 3 + 4 × 2, and in order 15 ÷ 3 = 5, then 4 × 2 = 8, then 5 + 8 = 13, which is the 13 the stem asks for. So the answer is 4. The other options fail: 3 makes the left side 11, not 13; 5 makes the left side 15, not 13; 6 makes the left side 17, not 13.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 4 gives 15 ÷ 3 + 4 × 2, and in order 15 ÷ 3 = 5, then 4 × 2 = 8, then 5 + 8 = 13, which is the 13 the stem asks for. So the answer is 4. The other options fail: 3 makes the left side 11, not 13; 5 makes the left side 15, not 13; 6 makes the left side 17, not 13."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 4"
+  },
+  {
+   "q": 46,
+   "question": "Find the missing number: ? + 8 × 2 = 25.",
+   "answer": "9",
+   "rule": "missing: Filling the box with 9 gives 9 + 8 × 2, and in order 8 × 2 = 16, then 9 + 16 = 25, which is the 25 the stem asks for. So the answer is 9. The other options fail: 7 makes the left side 23, not 25; 11 makes the left side 27, not 25; 17 makes the left side 33, not 25.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 9 gives 9 + 8 × 2, and in order 8 × 2 = 16, then 9 + 16 = 25, which is the 25 the stem asks for. So the answer is 9. The other options fail: 7 makes the left side 23, not 25; 11 makes the left side 27, not 25; 17 makes the left side 33, not 25."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 9"
+  },
+  {
+   "q": 47,
+   "question": "Find the missing number: 10 × 2 - ? = 15.",
+   "answer": "5",
+   "rule": "missing: Filling the box with 5 gives 10 × 2 - 5, and in order 10 × 2 = 20, then 20 - 5 = 15, which is the 15 the stem asks for. So the answer is 5. The other options fail: 10 makes the left side 10, not 15; 20 makes the left side 0, not 15; 25 makes the left side -5, not 15.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 5 gives 10 × 2 - 5, and in order 10 × 2 = 20, then 20 - 5 = 15, which is the 15 the stem asks for. So the answer is 5. The other options fail: 10 makes the left side 10, not 15; 20 makes the left side 0, not 15; 25 makes the left side -5, not 15."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 5"
+  },
+  {
+   "q": 48,
+   "question": "Find the missing number: 24 ÷ ? + 5 = 11.",
+   "answer": "4",
+   "rule": "missing: Filling the box with 4 gives 24 ÷ 4 + 5, and in order 24 ÷ 4 = 6, then 6 + 5 = 11, which is the 11 the stem asks for. So the answer is 4. The other options fail: 6 makes the left side 9, not 11; 3 makes the left side 13, not 11; 8 makes the left side 8, not 11.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 4 gives 24 ÷ 4 + 5, and in order 24 ÷ 4 = 6, then 6 + 5 = 11, which is the 11 the stem asks for. So the answer is 4. The other options fail: 6 makes the left side 9, not 11; 3 makes the left side 13, not 11; 8 makes the left side 8, not 11."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 4"
+  },
+  {
+   "q": 49,
+   "question": "Find the missing number: 3 × 4 + ? = 20.",
+   "answer": "8",
+   "rule": "missing: Filling the box with 8 gives 3 × 4 + 8, and in order 3 × 4 = 12, then 12 + 8 = 20, which is the 20 the stem asks for. So the answer is 8. The other options fail: 10 makes the left side 22, not 20; 6 makes the left side 18, not 20; 12 makes the left side 24, not 20.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "Filling the box with 8 gives 3 × 4 + 8, and in order 3 × 4 = 12, then 12 + 8 = 20, which is the 20 the stem asks for. So the answer is 8. The other options fail: 10 makes the left side 22, not 20; 6 makes the left side 18, not 20; 12 makes the left side 24, not 20."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 8"
+  },
+  {
+   "q": 50,
+   "question": "If '+' means '×', '-' means '+' and '×' means '÷', then find the value of 8 - 4 + 3 × 2.",
+   "answer": "14",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, - becomes +, × becomes ÷, so 8 - 4 + 3 × 2 is read as 8 + 4 × 3 ÷ 2. Working in order, 4 × 3 = 12, then 12 ÷ 2 = 6, then 8 + 6 = 14. So the answer is 14. The other options fail: 16 is not the value of the expression; 12 is not the value of the expression; 10 is what you get if no operator were swapped.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, - becomes +, × becomes ÷, so 8 - 4 + 3 × 2 is read as 8 + 4 × 3 ÷ 2. Working in order, 4 × 3 = 12, then 12 ÷ 2 = 6, then 8 + 6 = 14. So the answer is 14. The other options fail: 16 is not the value of the expression; 12 is not the value of the expression; 10 is what you get if no operator were swapped."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 14"
+  },
+  {
+   "q": 51,
+   "question": "If '÷' means '+', '+' means '×' and '×' means '-', then find the value of 12 ÷ 4 + 2 × 3.",
+   "answer": "17",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes +, + becomes ×, × becomes -, so 12 ÷ 4 + 2 × 3 is read as 12 + 4 × 2 - 3. Working in order, 4 × 2 = 8, then 12 + 8 = 20, then 20 - 3 = 17. So the answer is 17. The other options fail: 19 is not the value of the expression; 15 is not the value of the expression; 13 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes +, + becomes ×, × becomes -, so 12 ÷ 4 + 2 × 3 is read as 12 + 4 × 2 - 3. Working in order, 4 × 2 = 8, then 12 + 8 = 20, then 20 - 3 = 17. So the answer is 17. The other options fail: 19 is not the value of the expression; 15 is not the value of the expression; 13 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 17"
+  },
+  {
+   "q": 52,
+   "question": "If '-' means '×' and '×' means '-', then find the value of 5 - 4 × 3 + 2.",
+   "answer": "19",
+   "rule": "substitution: The stem swaps the operators: - becomes ×, × becomes -, so 5 - 4 × 3 + 2 is read as 5 × 4 - 3 + 2. Working in order, 5 × 4 = 20, then 20 - 3 = 17, then 17 + 2 = 19. So the answer is 19. The other options fail: 15 is not the value of the expression; 17 is not the value of the expression; 21 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes ×, × becomes -, so 5 - 4 × 3 + 2 is read as 5 × 4 - 3 + 2. Working in order, 5 × 4 = 20, then 20 - 3 = 17, then 17 + 2 = 19. So the answer is 19. The other options fail: 15 is not the value of the expression; 17 is not the value of the expression; 21 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 19"
+  },
+  {
+   "q": 53,
+   "question": "If '×' means '+', '+' means '-' and '-' means '×', then find the value of 7 × 3 + 4 - 2.",
+   "answer": "2",
+   "rule": "substitution: The stem swaps the operators: × becomes +, + becomes -, - becomes ×, so 7 × 3 + 4 - 2 is read as 7 + 3 - 4 × 2. Working in order, 4 × 2 = 8, then 7 + 3 = 10, then 10 - 8 = 2. So the answer is 2. The other options fail: 8 is not the value of the expression; 4 is not the value of the expression; 6 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes +, + becomes -, - becomes ×, so 7 × 3 + 4 - 2 is read as 7 + 3 - 4 × 2. Working in order, 4 × 2 = 8, then 7 + 3 = 10, then 10 - 8 = 2. So the answer is 2. The other options fail: 8 is not the value of the expression; 4 is not the value of the expression; 6 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 2"
+  },
+  {
+   "q": 54,
+   "question": "If '÷' means '×', '×' means '-' and '-' means '+', then find the value of 20 ÷ 5 × 3 - 2.",
+   "answer": "99",
+   "rule": "substitution: The stem swaps the operators: ÷ becomes ×, × becomes -, - becomes +, so 20 ÷ 5 × 3 - 2 is read as 20 × 5 - 3 + 2. Working in order, 20 × 5 = 100, then 100 - 3 = 97, then 97 + 2 = 99. So the answer is 99. The other options fail: 101 is not the value of the expression; 97 is not the value of the expression; 95 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: ÷ becomes ×, × becomes -, - becomes +, so 20 ÷ 5 × 3 - 2 is read as 20 × 5 - 3 + 2. Working in order, 20 × 5 = 100, then 100 - 3 = 97, then 97 + 2 = 99. So the answer is 99. The other options fail: 101 is not the value of the expression; 97 is not the value of the expression; 95 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 99"
+  },
+  {
+   "q": 55,
+   "question": "If '+' means '-', '-' means '÷' and '÷' means '×', then find the value of 10 + 6 - 3 ÷ 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: + becomes -, - becomes ÷, ÷ becomes ×, so 10 + 6 - 3 ÷ 2 is read as 10 - 6 ÷ 3 × 2. Working in order, 6 ÷ 3 = 2, then 2 × 2 = 4, then 10 - 4 = 6. So the answer is 6. The other options fail: 8 is not the value of the expression; 4 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes -, - becomes ÷, ÷ becomes ×, so 10 + 6 - 3 ÷ 2 is read as 10 - 6 ÷ 3 × 2. Working in order, 6 ÷ 3 = 2, then 2 × 2 = 4, then 10 - 4 = 6. So the answer is 6. The other options fail: 8 is not the value of the expression; 4 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 56,
+   "question": "If 'P' means '+', 'Q' means '-', 'R' means '×' and 'S' means '÷', then find the value of 6 P 4 Q 2 R 3 S 6.",
+   "answer": "9",
+   "rule": "substitution: The stem swaps the operators: P becomes +, Q becomes -, R becomes ×, S becomes ÷, so 6 P 4 Q 2 R 3 S 6 is read as 6 + 4 - 2 × 3 ÷ 6. Working in order, 2 × 3 = 6, then 6 ÷ 6 = 1, then 6 + 4 = 10, then 10 - 1 = 9. So the answer is 9. The other options fail: 11 is not the value of the expression; 7 is not the value of the expression; 13 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: P becomes +, Q becomes -, R becomes ×, S becomes ÷, so 6 P 4 Q 2 R 3 S 6 is read as 6 + 4 - 2 × 3 ÷ 6. Working in order, 2 × 3 = 6, then 6 ÷ 6 = 1, then 6 + 4 = 10, then 10 - 1 = 9. So the answer is 9. The other options fail: 11 is not the value of the expression; 7 is not the value of the expression; 13 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 9"
+  },
+  {
+   "q": 57,
+   "question": "If 'A' means '×', 'B' means '÷', 'C' means '+' and 'D' means '-', then find the value of 8 A 3 B 6 C 4 D 2.",
+   "answer": "6",
+   "rule": "substitution: The stem swaps the operators: A becomes ×, B becomes ÷, C becomes +, D becomes -, so 8 A 3 B 6 C 4 D 2 is read as 8 × 3 ÷ 6 + 4 - 2. Working in order, 8 × 3 = 24, then 24 ÷ 6 = 4, then 4 + 4 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is not the value of the expression; 8 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: A becomes ×, B becomes ÷, C becomes +, D becomes -, so 8 A 3 B 6 C 4 D 2 is read as 8 × 3 ÷ 6 + 4 - 2. Working in order, 8 × 3 = 24, then 24 ÷ 6 = 4, then 4 + 4 = 8, then 8 - 2 = 6. So the answer is 6. The other options fail: 4 is not the value of the expression; 8 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 6"
+  },
+  {
+   "q": 58,
+   "question": "If '+' means '×' and '×' means '+', then find the value of 9 + 2 × 4.",
+   "answer": "22",
+   "rule": "substitution: The stem swaps the operators: + becomes ×, × becomes +, so 9 + 2 × 4 is read as 9 × 2 + 4. Working in order, 9 × 2 = 18, then 18 + 4 = 22. So the answer is 22. The other options fail: 18 is not the value of the expression; 26 is not the value of the expression; 38 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ×, × becomes +, so 9 + 2 × 4 is read as 9 × 2 + 4. Working in order, 9 × 2 = 18, then 18 + 4 = 22. So the answer is 22. The other options fail: 18 is not the value of the expression; 26 is not the value of the expression; 38 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 22"
+  },
+  {
+   "q": 59,
+   "question": "If '-' means '+' and '+' means '-', then find the value of 25 - 10 + 5.",
+   "answer": "30",
+   "rule": "substitution: The stem swaps the operators: - becomes +, + becomes -, so 25 - 10 + 5 is read as 25 + 10 - 5. Working in order, 25 + 10 = 35, then 35 - 5 = 30. So the answer is 30. The other options fail: 20 is what you get if no operator were swapped; 40 is not the value of the expression; 10 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: - becomes +, + becomes -, so 25 - 10 + 5 is read as 25 + 10 - 5. Working in order, 25 + 10 = 35, then 35 - 5 = 30. So the answer is 30. The other options fail: 20 is what you get if no operator were swapped; 40 is not the value of the expression; 10 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 30"
+  },
+  {
+   "q": 60,
+   "question": "If '×' means '÷' and '÷' means '×', then find the value of 16 × 8 ÷ 4.",
+   "answer": "8",
+   "rule": "substitution: The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 16 × 8 ÷ 4 is read as 16 ÷ 8 × 4. Working in order, 16 ÷ 8 = 2, then 2 × 4 = 8. So the answer is 8. The other options fail: 2 is not the value of the expression; 4 is not the value of the expression; 32 is what you get if no operator were swapped.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: × becomes ÷, ÷ becomes ×, so 16 × 8 ÷ 4 is read as 16 ÷ 8 × 4. Working in order, 16 ÷ 8 = 2, then 2 × 4 = 8. So the answer is 8. The other options fail: 2 is not the value of the expression; 4 is not the value of the expression; 32 is what you get if no operator were swapped."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 8"
+  },
+  {
+   "q": 61,
+   "question": "If '+' means '÷', '÷' means '-', '-' means '×' and '×' means '+', then find the value of 6 + 3 × 4 - 2 ÷ 1.",
+   "answer": "9",
+   "rule": "substitution: The stem swaps the operators: + becomes ÷, ÷ becomes -, - becomes ×, × becomes +, so 6 + 3 × 4 - 2 ÷ 1 is read as 6 ÷ 3 + 4 × 2 - 1. Working in order, 6 ÷ 3 = 2, then 4 × 2 = 8, then 2 + 8 = 10, then 10 - 1 = 9. So the answer is 9. The other options fail: 7 is not the value of the expression; 11 is what you get if the swapped line were read left to right; 13 is not the value of the expression.",
+   "source": {
+    "title": "recomputed from the stem by audit/ops1142.py",
+    "url": "",
+    "quote": "The stem swaps the operators: + becomes ÷, ÷ becomes -, - becomes ×, × becomes +, so 6 + 3 × 4 - 2 ÷ 1 is read as 6 ÷ 3 + 4 × 2 - 1. Working in order, 6 ÷ 3 = 2, then 4 × 2 = 8, then 2 + 8 = 10, then 10 - 1 = 9. So the answer is 9. The other options fail: 7 is not the value of the expression; 11 is what you get if the swapped line were read left to right; 13 is not the value of the expression."
+   },
+   "verdict": "confirmed_by_computation",
+   "note": "the expression works out to 9"
+  }
+ ]
+}
