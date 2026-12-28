@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "rrb-ntpc-x2-math-001",
+    "q": {
+      "en": "If x + (1/x) = 5, what is the value of x^4 + (1/x^4)?",
+      "as": "যদি x + (1/x) = 5, তেন্তে x^4 + (1/x^4) ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "527",
+        "as": "527"
+      },
+      {
+        "en": "529",
+        "as": "529"
+      },
+      {
+        "en": "623",
+        "as": "623"
+      },
+      {
+        "en": "525",
+        "as": "525"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Squaring x + 1/x = 5 gives x^2 + 1/x^2 = 25 - 2 = 23, because the cross term equals 2. Squaring 23 again gives x^4 + 1/x^4 = 529 - 2 = 527. Hence the correct answer is 527.",
+      "as": "x + 1/x = 5 ক বৰ্গ কৰিলে x^2 + 1/x^2 = 25 - 2 = 23 পোৱা যায়, কাৰণ মাজৰ পদটো 2 হয়। 23 ক পুনৰ বৰ্গ কৰিলে x^4 + 1/x^4 = 529 - 2 = 527। গতিকে সঠিক উত্তৰ 527।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-002",
+    "q": {
+      "en": "What is the remainder when 7^84 is divided by 342?",
+      "as": "7^84 ক 342 ৰে হৰণ কৰিলে অৱশিষ্ট কিমান থাকে?"
+    },
+    "options": [
+      {
+        "en": "49",
+        "as": "49"
+      },
+      {
+        "en": "0",
+        "as": "0"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Since 7^3 = 343 = 342 + 1, every third power of 7 leaves remainder 1. As 84 is a multiple of 3, 7^84 = (7^3)^28 leaves remainder 1^28 = 1. Hence the correct answer is 1.",
+      "as": "7^3 = 343 = 342 + 1, গতিকে 7 ৰ প্ৰতি তৃতীয় ঘাতৰ অৱশিষ্ট 1। 84, 3 ৰ গুণিতক হোৱাৰ বাবে 7^84 = (7^3)^28 ৰ অৱশিষ্ট 1^28 = 1। গতিকে সঠিক উত্তৰ 1।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-003",
+    "q": {
+      "en": "Find the total number of trailing zeros at the end of 125! (125 factorial).",
+      "as": "125! (125 ফেক্টৰিয়েল) ৰ শেষত মুঠ কিমান শূন্য থাকে?"
+    },
+    "options": [
+      {
+        "en": "25",
+        "as": "25"
+      },
+      {
+        "en": "31",
+        "as": "31"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A trailing zero comes from a pair of 2 and 5, and 5s are scarcer, so count the 5s: 125/5 = 25, 125/25 = 5 and 125/125 = 1. Their sum is 31. Hence the correct answer is 31.",
+      "as": "প্ৰতিটো শেষৰ শূন্য এযোৰ 2 আৰু 5 ৰ পৰা হয়, আৰু 5 কম থাকে, গতিকে 5 বোৰ গণনা কৰা হয়: 125/5 = 25, 125/25 = 5 আৰু 125/125 = 1। যোগফল 31। গতিকে সঠিক উত্তৰ 31।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-004",
+    "q": {
+      "en": "The sum of two positive integers is 216 and their HCF is 27. How many such unordered pairs of numbers exist?",
+      "as": "দুটা ধনাত্মক অখণ্ড সংখ্যাৰ যোগফল 216 আৰু সিহঁতৰ গৰিষ্ঠ সাধাৰণ উৎপাদক 27। এনে কিমানটা অবিন্যস্ত যোৰ সংখ্যা আছে?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Write the numbers as 27a and 27b with a, b coprime. Then 27(a + b) = 216, so a + b = 8, whose coprime pairs are (1, 7) and (3, 5). Only two such pairs exist. Hence the correct answer is 2.",
+      "as": "সংখ্যা দুটাক 27a আৰু 27b ধৰা হয়, য'ত a, b সহ-মৌলিক। তেন্তে 27(a + b) = 216, গতিকে a + b = 8, যাৰ সহ-মৌলিক যোৰ (1, 7) আৰু (3, 5)। এনে যোৰ মাত্ৰ দুটাই আছে। গতিকে সঠিক উত্তৰ 2।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-005",
+    "q": {
+      "en": "If the price of sugar increases by 25%, by what percentage must a family reduce its consumption so that the total expenditure increases by only 10%?",
+      "as": "চেনিৰ দাম 25% বৃদ্ধি হ'লে, মুঠ খৰচ মাত্ৰ 10% বৃদ্ধি হোৱাৰ বাবে পৰিয়ালে খৰচ কিমান শতাংশ হ্ৰাস কৰিব লাগিব?"
+    },
+    "options": [
+      {
+        "en": "12%",
+        "as": "12%"
+      },
+      {
+        "en": "16%",
+        "as": "16%"
+      },
+      {
+        "en": "10%",
+        "as": "10%"
+      },
+      {
+        "en": "15%",
+        "as": "15%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Expenditure is price times quantity, so the new quantity must be 110/125 of the old one, which is 88%. The required cut is therefore 100 - 88 = 12%. Hence the correct answer is 12%.",
+      "as": "খৰচ = দাম × পৰিমাণ, গতিকে নতুন পৰিমাণ পুৰণিৰ 110/125 অৰ্থাৎ 88% হ'ব লাগিব। সেয়ে হ্ৰাসৰ পৰিমাণ 100 - 88 = 12%। গতিকে সঠিক উত্তৰ 12%।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-006",
+    "q": {
+      "en": "A dishonest dealer marks up his goods by 40%, allows a 10% discount, and uses a false weight of 800 g instead of 1 kg. Find his overall profit percentage.",
+      "as": "এজন অসাধু ব্যৱসায়ীয়ে সামগ্ৰীৰ মূল্য 40% বৃদ্ধি কৰি চিহ্নিত কৰে, 10% ৰেহাই দিয়ে আৰু 1 কিলোগ্ৰামৰ সলনি 800 গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ মুঠ লাভৰ শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "50%",
+        "as": "50%"
+      },
+      {
+        "en": "55%",
+        "as": "55%"
+      },
+      {
+        "en": "60%",
+        "as": "60%"
+      },
+      {
+        "en": "57.5%",
+        "as": "57.5%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "On a labelled 1 kg the dealer charges 1.40 x 0.90 = 1.26 times the cost, but he hands over only 800 g, whose cost is 0.80. Profit is (1.26 - 0.80)/0.80 = 57.5%. Hence the correct answer is 57.5%.",
+      "as": "1 কিলোগ্ৰাম বুলি কোৱা সামগ্ৰীৰ বাবে তেওঁ ক্ৰয়মূল্যৰ 1.40 × 0.90 = 1.26 গুণ লয়, কিন্তু দিয়ে মাত্ৰ 800 গ্ৰাম, যাৰ ক্ৰয়মূল্য 0.80। লাভ = (1.26 - 0.80)/0.80 = 57.5%। গতিকে সঠিক উত্তৰ 57.5%।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-007",
+    "q": {
+      "en": "The difference between Compound Interest and Simple Interest on a certain sum at 10% per annum for 3 years is ₹93. Find the principal amount.",
+      "as": "এটা নিৰ্দিষ্ট ধনৰাশিৰ ওপৰত বছৰি 10% হাৰত 3 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹93। মূলধন কিমান?"
+    },
+    "options": [
+      {
+        "en": "₹3,100",
+        "as": "₹3,100"
+      },
+      {
+        "en": "₹3,000",
+        "as": "₹3,000"
+      },
+      {
+        "en": "₹3,500",
+        "as": "₹3,500"
+      },
+      {
+        "en": "₹2,500",
+        "as": "₹2,500"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For three years at 10% the gap between CI and SI is P(0.031), because (1.1)^3 - 1 - 0.3 = 0.031. So 0.031P = 93, giving P = ₹3,000. Hence the correct answer is ₹3,000.",
+      "as": "10% হাৰত তিনি বছৰত চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য P(0.031), কাৰণ (1.1)^3 - 1 - 0.3 = 0.031। গতিকে 0.031P = 93, অৰ্থাৎ P = ₹3,000। গতিকে সঠিক উত্তৰ ₹3,000।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-008",
+    "q": {
+      "en": "A sum of money doubles itself in 8 years at simple interest. In how many years will it become 5 times itself at the same rate?",
+      "as": "সৰল সুতত এটা ধনৰাশি 8 বছৰত দ্বিগুণ হয়। একেই হাৰত সেয়া কিমান বছৰত 5 গুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "40 years",
+        "as": "40 বছৰ"
+      },
+      {
+        "en": "24 years",
+        "as": "24 বছৰ"
+      },
+      {
+        "en": "32 years",
+        "as": "32 বছৰ"
+      },
+      {
+        "en": "28 years",
+        "as": "28 বছৰ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Doubling in 8 years means the interest equals the principal in 8 years. Becoming five times needs interest of 4P, which takes 4 x 8 = 32 years. Hence the correct answer is 32 years.",
+      "as": "8 বছৰত দ্বিগুণ হোৱাৰ অৰ্থ 8 বছৰত সুতে মূলধনৰ সমান হয়। পাঁচ গুণ হ'বলৈ 4P সুত লাগে, যি 4 × 8 = 32 বছৰত হয়। গতিকে সঠিক উত্তৰ 32 বছৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-009",
+    "q": {
+      "en": "A, B and C can complete a work in 10, 12 and 15 days respectively. They started together, but A left after 2 days and B left 3 days before completion. In how many total days was the work finished?",
+      "as": "A, B আৰু C এটা কাম ক্ৰমে 10, 12 আৰু 15 দিনত সম্পূৰ্ণ কৰে। তেওঁলোকে একেলগে আৰম্ভ কৰে, কিন্তু A এ 2 দিনৰ পিছত এৰি যায় আৰু B এ কাম শেষ হোৱাৰ 3 দিন আগতে এৰি যায়। মুঠ কিমান দিনত কাম শেষ হ'ল?"
+    },
+    "options": [
+      {
+        "en": "7 days",
+        "as": "7 দিন"
+      },
+      {
+        "en": "6 days",
+        "as": "6 দিন"
+      },
+      {
+        "en": "8 days",
+        "as": "8 দিন"
+      },
+      {
+        "en": "9 days",
+        "as": "9 দিন"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Take the work as 60 units, so the rates are 6, 5 and 4. A works 2 days (12 units), B works T - 3 days and C works all T days: 12 + 5(T - 3) + 4T = 60, giving T = 7. Hence the correct answer is 7 days.",
+      "as": "কাম 60 একক ধৰিলে হাৰ ক্ৰমে 6, 5 আৰু 4। A এ 2 দিন (12 একক), B এ T - 3 দিন আৰু C এ T দিন কাম কৰে: 12 + 5(T - 3) + 4T = 60, যাৰ পৰা T = 7। গতিকে সঠিক উত্তৰ 7 দিন।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-010",
+    "q": {
+      "en": "Pipe A fills a tank in 12 hours, pipe B in 15 hours, and pipe C empties it in 20 hours. A is kept open throughout while B and C are opened alternately for one hour each, starting with B. How long will it take to fill the tank?",
+      "as": "পাইপ A এ টেংক 12 ঘণ্টাত, পাইপ B এ 15 ঘণ্টাত ভৰে আৰু পাইপ C এ 20 ঘণ্টাত খালী কৰে। A সদায় খোলা থাকে, আনহাতে B আৰু C ক এক এক ঘণ্টাকৈ পালপতি খোলা হয়, আৰম্ভণি B ৰ পৰা। টেংক ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "11 hours",
+        "as": "11 ঘণ্টা"
+      },
+      {
+        "en": "11 2/9 hours",
+        "as": "11 2/9 ঘণ্টা"
+      },
+      {
+        "en": "10 hours",
+        "as": "10 ঘণ্টা"
+      },
+      {
+        "en": "10 5/9 hours",
+        "as": "10 5/9 ঘণ্টা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "With the tank taken as 60 units the rates are +5, +4 and -3. The pair of hours gives 9 + 2 = 11 units, so 10 hours fills 55 units. The remaining 5 units take 5/9 hour with A and B open. Hence the correct answer is 10 5/9 hours.",
+      "as": "টেংক 60 একক ধৰিলে হাৰ +5, +4 আৰু -3। দুঘণ্টাৰ যোৰে 9 + 2 = 11 একক দিয়ে, গতিকে 10 ঘণ্টাত 55 একক ভৰে। বাকী 5 একক A আৰু B খোলা থাকিলে 5/9 ঘণ্টাত ভৰে। গতিকে সঠিক উত্তৰ 10 5/9 ঘণ্টা।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-011",
+    "q": {
+      "en": "A train crosses a 240 m long platform in 24 seconds and a standing man in 12 seconds. How long will it take to cross another train of length 320 m coming from the opposite direction at 54 km/h?",
+      "as": "এখন ৰে'লগাড়ীয়ে 240 মি. দীঘল প্লেটফৰ্ম 24 ছেকেণ্ডত আৰু থিয় হৈ থকা এজন মানুহক 12 ছেকেণ্ডত পাৰ হয়। বিপৰীত দিশৰ পৰা 54 কিমি/ঘণ্টা বেগেৰে অহা 320 মি. দীঘল আন এখন ৰে'লগাড়ীক পাৰ হ'বলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "18 seconds",
+        "as": "18 ছেকেণ্ড"
+      },
+      {
+        "en": "16 seconds",
+        "as": "16 ছেকেণ্ড"
+      },
+      {
+        "en": "14 seconds",
+        "as": "14 ছেকেণ্ড"
+      },
+      {
+        "en": "15 seconds",
+        "as": "15 ছেকেণ্ড"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "From the two crossings, L/12 = (L + 240)/24, so the train is 240 m long and runs at 20 m/s. The other train moves at 15 m/s, so the relative speed is 35 m/s and (240 + 320)/35 = 16 seconds. Hence the correct answer is 16 seconds.",
+      "as": "দুয়োখন পাৰ হোৱাৰ পৰা L/12 = (L + 240)/24, গতিকে ৰে'লগাড়ীখন 240 মি. দীঘল আৰু বেগ 20 মি./ছে.। আনখনৰ বেগ 15 মি./ছে., গতিকে আপেক্ষিক বেগ 35 মি./ছে. আৰু (240 + 320)/35 = 16 ছেকেণ্ড। গতিকে সঠিক উত্তৰ 16 ছেকেণ্ড।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-012",
+    "q": {
+      "en": "A boat covers 30 km upstream and 44 km downstream in 10 hours. It also covers 40 km upstream and 55 km downstream in 13 hours. Find the speed of the stream.",
+      "as": "এখন নাৱে 30 কিমি. সোঁতৰ বিপৰীতে আৰু 44 কিমি. সোঁতৰ দিশত 10 ঘণ্টাত যায়। একেই নাৱে 40 কিমি. বিপৰীতে আৰু 55 কিমি. সোঁতৰ দিশত 13 ঘণ্টাত যায়। সোঁতৰ বেগ কিমান?"
+    },
+    "options": [
+      {
+        "en": "2 km/h",
+        "as": "2 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "4 km/h",
+        "as": "4 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "3 km/h",
+        "as": "3 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "5 km/h",
+        "as": "5 কিমি/ঘণ্টা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Writing 1/u and 1/d for the two speeds, the equations 30/u + 44/d = 10 and 40/u + 55/d = 13 give upstream 5 km/h and downstream 11 km/h. The stream is half their difference, 3 km/h. Hence the correct answer is 3 km/h.",
+      "as": "দুটা বেগৰ বাবে 1/u আৰু 1/d ধৰিলে 30/u + 44/d = 10 আৰু 40/u + 55/d = 13 ৰ পৰা বিপৰীত দিশত 5 কিমি/ঘণ্টা আৰু সোঁতৰ দিশত 11 কিমি/ঘণ্টা পোৱা যায়। সোঁতৰ বেগ তেওঁলোকৰ পাৰ্থক্যৰ আধা, অৰ্থাৎ 3 কিমি/ঘণ্টা। গতিকে সঠিক উত্তৰ 3 কিমি/ঘণ্টা।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-013",
+    "q": {
+      "en": "A vessel contains 60 litres of pure milk. 12 litres are removed and replaced with water, and the operation is repeated twice more, three times in all. How much milk remains?",
+      "as": "এখন পাত্ৰত 60 লিটাৰ খাঁটি গাখীৰ আছে। 12 লিটাৰ উলিয়াই তাৰ ঠাইত পানী দিয়া হয়, আৰু এই কাৰ্য্য আৰু দুবাৰ, মুঠ তিনিবাৰ কৰা হয়। এতিয়া পাত্ৰত কিমান গাখীৰ থাকে?"
+    },
+    "options": [
+      {
+        "en": "30.72 litres",
+        "as": "30.72 লিটাৰ"
+      },
+      {
+        "en": "32.40 litres",
+        "as": "32.40 লিটাৰ"
+      },
+      {
+        "en": "34.56 litres",
+        "as": "34.56 লিটাৰ"
+      },
+      {
+        "en": "28.80 litres",
+        "as": "28.80 লিটাৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each operation leaves 48/60 = 4/5 of the milk behind, so three operations leave 60 x (4/5)^3 = 60 x 64/125 = 30.72 litres. Hence the correct answer is 30.72 litres.",
+      "as": "প্ৰতিবাৰ কাৰ্য্যৰ পিছত গাখীৰৰ 48/60 = 4/5 অংশ থাকে, গতিকে তিনিবাৰৰ পিছত 60 × (4/5)^3 = 60 × 64/125 = 30.72 লিটাৰ থাকে। গতিকে সঠিক উত্তৰ 30.72 লিটাৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-014",
+    "q": {
+      "en": "The incomes of A and B are in the ratio 5:4 and their expenditures in the ratio 3:2. If each saves ₹4,000, what is the sum of their incomes?",
+      "as": "A আৰু B ৰ আয়ৰ অনুপাত 5:4 আৰু ব্যয়ৰ অনুপাত 3:2। যদি দুয়োৱে ₹4,000 ৰাহি কৰে, তেন্তে তেওঁলোকৰ আয়ৰ যোগফল কিমান?"
+    },
+    "options": [
+      {
+        "en": "₹22,000",
+        "as": "₹22,000"
+      },
+      {
+        "en": "₹16,000",
+        "as": "₹16,000"
+      },
+      {
+        "en": "₹20,000",
+        "as": "₹20,000"
+      },
+      {
+        "en": "₹18,000",
+        "as": "₹18,000"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Let the incomes be 5x and 4x and the expenditures 3y and 2y. Subtracting savings gives 5x - 3y = 4000 and 4x - 2y = 4000, so x = y = 2000 and the total income is 9x = ₹18,000. Hence the correct answer is ₹18,000.",
+      "as": "আয় 5x আৰু 4x, ব্যয় 3y আৰু 2y ধৰা হয়। ৰাহি বাদ দিলে 5x - 3y = 4000 আৰু 4x - 2y = 4000, যাৰ পৰা x = y = 2000 আৰু মুঠ আয় 9x = ₹18,000। গতিকে সঠিক উত্তৰ ₹18,000।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-015",
+    "q": {
+      "en": "The average weight of 15 students increases by 1.5 kg when a student weighing 40 kg is replaced by a new student. What is the weight of the new student?",
+      "as": "40 কিলোগ্ৰাম ওজনৰ এজন ছাত্ৰক নতুন ছাত্ৰ এজনেৰে সলনি কৰিলে 15 জন ছাত্ৰৰ গড় ওজন 1.5 কিলোগ্ৰাম বৃদ্ধি পায়। নতুন ছাত্ৰজনৰ ওজন কিমান?"
+    },
+    "options": [
+      {
+        "en": "58.5 kg",
+        "as": "58.5 কিলোগ্ৰাম"
+      },
+      {
+        "en": "62.5 kg",
+        "as": "62.5 কিলোগ্ৰাম"
+      },
+      {
+        "en": "60.5 kg",
+        "as": "60.5 কিলোগ্ৰাম"
+      },
+      {
+        "en": "64.5 kg",
+        "as": "64.5 কিলোগ্ৰাম"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A rise of 1.5 kg in the average of 15 students means the total weight rose by 15 x 1.5 = 22.5 kg. The new student therefore weighs 40 + 22.5 = 62.5 kg. Hence the correct answer is 62.5 kg.",
+      "as": "15 জনৰ গড় 1.5 কিলোগ্ৰাম বৃদ্ধি মানে মুঠ ওজন 15 × 1.5 = 22.5 কিলোগ্ৰাম বৃদ্ধি পাইছে। সেয়ে নতুন ছাত্ৰজনৰ ওজন 40 + 22.5 = 62.5 কিলোগ্ৰাম। গতিকে সঠিক উত্তৰ 62.5 কিলোগ্ৰাম।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-016",
+    "q": {
+      "en": "A, B and C invest ₹35,000, ₹45,000 and ₹55,000 in a business. After 6 months A withdraws ₹15,000 and C adds ₹15,000. If the annual profit is ₹81,000, find B's share.",
+      "as": "A, B আৰু C এ এটা ব্যৱসায়ত ক্ৰমে ₹35,000, ₹45,000 আৰু ₹55,000 বিনিয়োগ কৰে। 6 মাহৰ পিছত A এ ₹15,000 উলিয়াই লয় আৰু C এ ₹15,000 যোগ কৰে। বছৰৰ লাভ ₹81,000 হ'লে B ৰ অংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "₹30,000",
+        "as": "₹30,000"
+      },
+      {
+        "en": "₹32,000",
+        "as": "₹32,000"
+      },
+      {
+        "en": "₹27,000",
+        "as": "₹27,000"
+      },
+      {
+        "en": "₹24,000",
+        "as": "₹24,000"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Investment-months are A 35x6 + 20x6 = 330, B 45x12 = 540 and C 55x6 + 70x6 = 750, which reduces to 11:18:25. B takes 18/54 of ₹81,000, that is ₹27,000. Hence the correct answer is ₹27,000.",
+      "as": "বিনিয়োগ-মাহ: A 35×6 + 20×6 = 330, B 45×12 = 540, C 55×6 + 70×6 = 750, যি 11:18:25 লৈ সৰল হয়। B য়ে ₹81,000 ৰ 18/54 অংশ পায়, অৰ্থাৎ ₹27,000। গতিকে সঠিক উত্তৰ ₹27,000।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-017",
+    "q": {
+      "en": "If secθ + tanθ = 5, what is the value of sinθ?",
+      "as": "যদি secθ + tanθ = 5, তেন্তে sinθ ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "12/13",
+        "as": "12/13"
+      },
+      {
+        "en": "3/5",
+        "as": "3/5"
+      },
+      {
+        "en": "5/13",
+        "as": "5/13"
+      },
+      {
+        "en": "12/5",
+        "as": "12/5"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Since secθ - tanθ = 1/5, adding the two gives 2secθ = 26/5, so secθ = 13/5 and cosθ = 5/13. Then sinθ = sqrt(1 - 25/169) = 12/13. Hence the correct answer is 12/13.",
+      "as": "secθ - tanθ = 1/5, গতিকে দুয়োটা যোগ কৰিলে 2secθ = 26/5, অৰ্থাৎ secθ = 13/5 আৰু cosθ = 5/13। তেন্তে sinθ = sqrt(1 - 25/169) = 12/13। গতিকে সঠিক উত্তৰ 12/13।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-018",
+    "q": {
+      "en": "Find the value of sin^2(5°) + sin^2(10°) + ... + sin^2(85°) + sin^2(90°).",
+      "as": "sin^2(5°) + sin^2(10°) + ... + sin^2(85°) + sin^2(90°) ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "8.5",
+        "as": "8.5"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "9.5",
+        "as": "9.5"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Eight pairs such as 5° and 85° add to 1, because sin^2 A + cos^2 A = 1. Adding the lone sin^2 45° = 0.5 and sin^2 90° = 1 gives 8 + 0.5 + 1 = 9.5. Hence the correct answer is 9.5.",
+      "as": "5° আৰু 85° ৰ দৰে আঠটা যোৰৰ যোগফল 1, কাৰণ sin^2 A + cos^2 A = 1। অকলশৰীয়া sin^2 45° = 0.5 আৰু sin^2 90° = 1 যোগ কৰিলে 8 + 0.5 + 1 = 9.5। গতিকে সঠিক উত্তৰ 9.5।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-019",
+    "q": {
+      "en": "From the top of a 60 m high building, the angles of depression of the top and bottom of a vertical lamp post are 30° and 60°. Find the height of the lamp post.",
+      "as": "60 মি. ওখ এটা ভৱনৰ ওপৰৰ পৰা এডাল উল্লম্ব লেম্প পোষ্টৰ ওপৰ আৰু তলৰ অৱনতি কোণ ক্ৰমে 30° আৰু 60°। লেম্প পোষ্টডালৰ উচ্চতা কিমান?"
+    },
+    "options": [
+      {
+        "en": "30 m",
+        "as": "30 মি."
+      },
+      {
+        "en": "40 m",
+        "as": "40 মি."
+      },
+      {
+        "en": "45 m",
+        "as": "45 মি."
+      },
+      {
+        "en": "20 m",
+        "as": "20 মি."
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The horizontal distance is 60/tan60° = 20√3 m. The top of the post is 20√3 x tan30° = 20 m below the roof, so the post is 60 - 20 = 40 m tall. Hence the correct answer is 40 m.",
+      "as": "অনুভূমিক দূৰত্ব 60/tan60° = 20√3 মি.। পোষ্টৰ ওপৰটো ৰুফৰ পৰা 20√3 × tan30° = 20 মি. তলত, গতিকে পোষ্টডালৰ উচ্চতা 60 - 20 = 40 মি.। গতিকে সঠিক উত্তৰ 40 মি.।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-020",
+    "q": {
+      "en": "Two chords AB and CD of a circle intersect externally at P. If PA = 12 cm, PB = 5 cm and PC = 15 cm, find the length of chord CD.",
+      "as": "এটা বৃত্তৰ AB আৰু CD দুডাল জ্যা বাহিৰত P বিন্দুত কটাকটি কৰে। PA = 12 ছে.মি., PB = 5 ছে.মি. আৰু PC = 15 ছে.মি. হ'লে CD জ্যাৰ দীঘ কিমান?"
+    },
+    "options": [
+      {
+        "en": "12 cm",
+        "as": "12 ছে.মি."
+      },
+      {
+        "en": "4 cm",
+        "as": "4 ছে.মি."
+      },
+      {
+        "en": "11 cm",
+        "as": "11 ছে.মি."
+      },
+      {
+        "en": "9 cm",
+        "as": "9 ছে.মি."
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "For an external point the secant rule gives PA x PB = PC x PD, so 12 x 5 = 15 x PD and PD = 4 cm. Because P lies outside the circle, CD = PC - PD = 15 - 4 = 11 cm. Hence the correct answer is 11 cm.",
+      "as": "বাহিৰৰ বিন্দুৰ বাবে ছিকেণ্ট নিয়মে PA × PB = PC × PD দিয়ে, গতিকে 12 × 5 = 15 × PD আৰু PD = 4 ছে.মি.। P বৃত্তৰ বাহিৰত থকাৰ বাবে CD = PC - PD = 15 - 4 = 11 ছে.মি.। গতিকে সঠিক উত্তৰ 11 ছে.মি.।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-021",
+    "q": {
+      "en": "In triangle ABC the internal bisector of angle A meets BC at D. If AB = 12 cm, AC = 15 cm and BC = 18 cm, find BD.",
+      "as": "ABC ত্ৰিভুজত A কোণৰ অন্তৰ্দেশীয় সমদ্বিখণ্ডকে BC ক D বিন্দুত কাটে। AB = 12 ছে.মি., AC = 15 ছে.মি. আৰু BC = 18 ছে.মি. হ'লে BD কিমান?"
+    },
+    "options": [
+      {
+        "en": "8 cm",
+        "as": "8 ছে.মি."
+      },
+      {
+        "en": "6 cm",
+        "as": "6 ছে.মি."
+      },
+      {
+        "en": "10 cm",
+        "as": "10 ছে.মি."
+      },
+      {
+        "en": "12 cm",
+        "as": "12 ছে.মি."
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The angle bisector theorem gives BD/DC = AB/AC = 12/15 = 4/5. Since BD + DC = 18, BD is 4/9 of 18, which is 8 cm. Hence the correct answer is 8 cm.",
+      "as": "কোণ সমদ্বিখণ্ডক উপপাদ্য অনুসৰি BD/DC = AB/AC = 12/15 = 4/5। BD + DC = 18 হোৱাৰ বাবে BD, 18 ৰ 4/9 অংশ, অৰ্থাৎ 8 ছে.মি.। গতিকে সঠিক উত্তৰ 8 ছে.মি.।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-022",
+    "q": {
+      "en": "If the difference between the interior angle and the exterior angle of a regular polygon is 108°, find the number of diagonals of the polygon.",
+      "as": "এটা সুষম বহুভুজৰ অন্তঃকোণ আৰু বহিঃকোণৰ পাৰ্থক্য 108° হ'লে বহুভুজটোৰ কৰ্ণৰ সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "44",
+        "as": "44"
+      },
+      {
+        "en": "54",
+        "as": "54"
+      },
+      {
+        "en": "27",
+        "as": "27"
+      },
+      {
+        "en": "35",
+        "as": "35"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The two angles add to 180°, so with a difference of 108° the exterior angle is 36° and the polygon has 360/36 = 10 sides. Its diagonals number 10 x 7/2 = 35. Hence the correct answer is 35.",
+      "as": "দুয়োটা কোণৰ যোগফল 180°, গতিকে পাৰ্থক্য 108° হ'লে বহিঃকোণ 36° আৰু বাহুৰ সংখ্যা 360/36 = 10। কৰ্ণৰ সংখ্যা 10 × 7/2 = 35। গতিকে সঠিক উত্তৰ 35।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-023",
+    "q": {
+      "en": "The perimeter of a rhombus is 100 cm and one diagonal is 48 cm. Find the area of the rhombus.",
+      "as": "এটা ৰম্বাছৰ পৰিসীমা 100 ছে.মি. আৰু এডাল কৰ্ণ 48 ছে.মি.। ৰম্বাছটোৰ কালি কিমান?"
+    },
+    "options": [
+      {
+        "en": "420 cm²",
+        "as": "420 ছে.মি.²"
+      },
+      {
+        "en": "336 cm²",
+        "as": "336 ছে.মি.²"
+      },
+      {
+        "en": "312 cm²",
+        "as": "312 ছে.মি.²"
+      },
+      {
+        "en": "360 cm²",
+        "as": "360 ছে.মি.²"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The side is 25 cm and half of the given diagonal is 24 cm, so half of the other diagonal is √(625 - 576) = 7 cm and the full diagonal is 14 cm. Area is 48 x 14/2 = 336 cm². Hence the correct answer is 336 cm².",
+      "as": "বাহু 25 ছে.মি. আৰু দিয়া কৰ্ণৰ আধা 24 ছে.মি., গতিকে আনটো কৰ্ণৰ আধা √(625 - 576) = 7 ছে.মি. আৰু সম্পূৰ্ণ কৰ্ণ 14 ছে.মি.। কালি = 48 × 14/2 = 336 ছে.মি.²। গতিকে সঠিক উত্তৰ 336 ছে.মি.²।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-024",
+    "q": {
+      "en": "A right circular cone of height 24 cm has a curved surface area of 550 cm². Find its volume (take π = 22/7).",
+      "as": "24 ছে.মি. উচ্চতাৰ এটা লম্ব বৃত্তীয় শংকুৰ বক্ৰ পৃষ্ঠৰ কালি 550 ছে.মি.²। ইয়াৰ আয়তন নিৰ্ণয় কৰক (π = 22/7 ল'ব)।"
+    },
+    "options": [
+      {
+        "en": "1188 cm³",
+        "as": "1188 ছে.মি.³"
+      },
+      {
+        "en": "1344 cm³",
+        "as": "1344 ছে.মি.³"
+      },
+      {
+        "en": "1232 cm³",
+        "as": "1232 ছে.মি.³"
+      },
+      {
+        "en": "1408 cm³",
+        "as": "1408 ছে.মি.³"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Curved area πrl = 550 with h = 24 gives r = 7 cm and slant 25 cm, since 22/7 x 7 x 25 = 550. Volume is (1/3) x (22/7) x 49 x 24 = 1232 cm³. Hence the correct answer is 1232 cm³.",
+      "as": "বক্ৰ কালি πrl = 550 আৰু h = 24 হ'লে r = 7 ছে.মি. আৰু হেলন 25 ছে.মি., কাৰণ 22/7 × 7 × 25 = 550। আয়তন = (1/3) × (22/7) × 49 × 24 = 1232 ছে.মি.³। গতিকে সঠিক উত্তৰ 1232 ছে.মি.³।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-025",
+    "q": {
+      "en": "Find the area of the triangle whose vertices are (2, 3), (-1, 0) and (2, -4).",
+      "as": "শীৰ্ষবিন্দু (2, 3), (-1, 0) আৰু (2, -4) হোৱা ত্ৰিভুজটোৰ কালি নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "10.5 sq. units",
+        "as": "10.5 বৰ্গ একক"
+      },
+      {
+        "en": "12.5 sq. units",
+        "as": "12.5 বৰ্গ একক"
+      },
+      {
+        "en": "21 sq. units",
+        "as": "21 বৰ্গ একক"
+      },
+      {
+        "en": "8.5 sq. units",
+        "as": "8.5 বৰ্গ একক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The coordinate formula gives half of |2(0 + 4) + (-1)(-4 - 3) + 2(3 - 0)| = half of |8 + 7 + 6| = 21/2 = 10.5 square units. Hence the correct answer is 10.5 sq. units.",
+      "as": "স্থানাংক সূত্ৰই |2(0 + 4) + (-1)(-4 - 3) + 2(3 - 0)| ৰ আধা = |8 + 7 + 6| ৰ আধা = 21/2 = 10.5 বৰ্গ একক দিয়ে। গতিকে সঠিক উত্তৰ 10.5 বৰ্গ একক।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-026",
+    "q": {
+      "en": "If α and β are the roots of 2x² - 7x + 3 = 0, find α² + β².",
+      "as": "2x² - 7x + 3 = 0 ৰ মূল α আৰু β হ'লে α² + β² ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "12.25",
+        "as": "12.25"
+      },
+      {
+        "en": "8.25",
+        "as": "8.25"
+      },
+      {
+        "en": "10.25",
+        "as": "10.25"
+      },
+      {
+        "en": "9.25",
+        "as": "9.25"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "From the equation α + β = 7/2 and αβ = 3/2. Then α² + β² = (α + β)² - 2αβ = 49/4 - 3 = 37/4 = 9.25. Hence the correct answer is 9.25.",
+      "as": "সমীকৰণৰ পৰা α + β = 7/2 আৰু αβ = 3/2। তেন্তে α² + β² = (α + β)² - 2αβ = 49/4 - 3 = 37/4 = 9.25। গতিকে সঠিক উত্তৰ 9.25।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-027",
+    "q": {
+      "en": "If the mean of a distribution is 25 and its median is 28, what is the mode by the empirical formula?",
+      "as": "এটা বিতৰণৰ মাধ্য 25 আৰু মধ্যমা 28 হ'লে আৰ্হি সূত্ৰ অনুসৰি বহুলক কিমান?"
+    },
+    "options": [
+      {
+        "en": "31",
+        "as": "31"
+      },
+      {
+        "en": "34",
+        "as": "34"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The empirical relation is Mode = 3 x Median - 2 x Mean, so it is 3 x 28 - 2 x 25 = 84 - 50 = 34. Hence the correct answer is 34.",
+      "as": "আৰ্হি সম্পৰ্ক হ'ল বহুলক = 3 × মধ্যমা - 2 × মাধ্য, গতিকে 3 × 28 - 2 × 25 = 84 - 50 = 34। গতিকে সঠিক উত্তৰ 34।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-028",
+    "q": {
+      "en": "If the variance of a dataset is 169 and its mean is 65, find the coefficient of variation.",
+      "as": "এটা তথ্যৰাশিৰ ভেদাঙ্ক 169 আৰু মাধ্য 65 হ'লে ভিন্নতাৰ সহগ (CV) কিমান?"
+    },
+    "options": [
+      {
+        "en": "25%",
+        "as": "25%"
+      },
+      {
+        "en": "26%",
+        "as": "26%"
+      },
+      {
+        "en": "20%",
+        "as": "20%"
+      },
+      {
+        "en": "15%",
+        "as": "15%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The standard deviation is √169 = 13, and the coefficient of variation is SD divided by mean, times 100. That is 13/65 x 100 = 20%. Hence the correct answer is 20%.",
+      "as": "প্ৰামাণ্য বিচ্যুতি √169 = 13, আৰু ভিন্নতাৰ সহগ = প্ৰামাণ্য বিচ্যুতি ÷ মাধ্য × 100। অৰ্থাৎ 13/65 × 100 = 20%। গতিকে সঠিক উত্তৰ 20%।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-029",
+    "q": {
+      "en": "If 2^x = 3^y = 6^(-z), what is the value of (1/x) + (1/y) + (1/z)?",
+      "as": "যদি 2^x = 3^y = 6^(-z), তেন্তে (1/x) + (1/y) + (1/z) ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "0",
+        "as": "0"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "-1",
+        "as": "-1"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Let the common value be k, so k^(1/x) = 2, k^(1/y) = 3 and k^(-1/z) = 6. Since 2 x 3 = 6, the exponents give 1/x + 1/y = -1/z, so the sum is 0. Hence the correct answer is 0.",
+      "as": "সাধাৰণ মান k ধৰিলে k^(1/x) = 2, k^(1/y) = 3 আৰু k^(-1/z) = 6। 2 × 3 = 6 হোৱাৰ বাবে ঘাতবোৰে 1/x + 1/y = -1/z দিয়ে, গতিকে যোগফল 0। গতিকে সঠিক উত্তৰ 0।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-030",
+    "q": {
+      "en": "Two fair dice are thrown together. What is the probability that the sum is a prime number?",
+      "as": "দুটাকৈ ন্যায়পৰায়ণ লুডুগুটি একেলগে দলিওৱা হ'ল। যোগফল মৌলিক সংখ্যা হোৱাৰ সম্ভাৱিতা কিমান?"
+    },
+    "options": [
+      {
+        "en": "1/3",
+        "as": "1/3"
+      },
+      {
+        "en": "7/12",
+        "as": "7/12"
+      },
+      {
+        "en": "4/9",
+        "as": "4/9"
+      },
+      {
+        "en": "5/12",
+        "as": "5/12"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Prime sums are 2, 3, 5, 7 and 11, reached in 1, 2, 4, 6 and 2 ways, so 15 of the 36 outcomes qualify. The probability is 15/36 = 5/12. Hence the correct answer is 5/12.",
+      "as": "মৌলিক যোগফল 2, 3, 5, 7 আৰু 11, যিবোৰ ক্ৰমে 1, 2, 4, 6 আৰু 2 ভাৱে পোৱা যায়, গতিকে 36 টা ফলাফলৰ 15 টা অনুকূল। সম্ভাৱিতা 15/36 = 5/12। গতিকে সঠিক উত্তৰ 5/12।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-031",
+    "q": {
+      "en": "If x^2 - 3x + 1 = 0, what is the value of x^5 + (1/x^5)?",
+      "as": "যদি x^2 - 3x + 1 = 0, তেন্তে x^5 + (1/x^5) ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "125",
+        "as": "125"
+      },
+      {
+        "en": "123",
+        "as": "123"
+      },
+      {
+        "en": "120",
+        "as": "120"
+      },
+      {
+        "en": "121",
+        "as": "121"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dividing by x gives x + 1/x = 3, so x^2 + 1/x^2 = 9 - 2 = 7 and x^3 + 1/x^3 = 27 - 9 = 18. Then x^5 + 1/x^5 = 7 x 18 - 3 = 123.",
+      "as": "x ৰে হৰণ কৰি x + 1/x = 3 পোৱা যায়, সেয়ে x^2 + 1/x^2 = 7 আৰু x^3 + 1/x^3 = 18। তেন্তে x^5 + 1/x^5 = 7 x 18 - 3 = 123।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-032",
+    "q": {
+      "en": "What is the remainder when 2^100 is divided by 7?",
+      "as": "2^100 ক 7 ৰে হৰণ কৰিলে কি ভাগশেষ থাকে?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Powers of 2 repeat modulo 7 in the cycle 2, 4, 1 because 2^3 = 8 leaves 1. As 100 = 3 x 33 + 1, the remainder is the first term of the cycle, which is 2.",
+      "as": "2 ৰ ঘাত 7 ৰ সাপেক্ষে 2, 4, 1 চক্ৰত ঘূৰে, কাৰণ 2^3 = 8 ৰ ভাগশেষ 1। 100 = 3 x 33 + 1, সেয়ে ভাগশেষ চক্ৰৰ প্ৰথম পদ অৰ্থাৎ 2।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-033",
+    "q": {
+      "en": "Find the total number of positive factors (divisors) of 3600.",
+      "as": "3600 ৰ মুঠ ধনাত্মক উৎপাদক (ভাজক) সংখ্যা নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "42",
+        "as": "42"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Writing 3600 as 2^4 x 3^2 x 5^2, each prime power can be chosen in one more way than its exponent, so the count is (4+1)(2+1)(2+1) = 5 x 3 x 3 = 45 divisors.",
+      "as": "3600 ক 2^4 x 3^2 x 5^2 হিচাপে লিখিলে প্ৰতিটো মৌলিক ঘাতৰ বাবে ঘাততকৈ এটা বেছি বিকল্প থাকে, সেয়ে উৎপাদক = (4+1)(2+1)(2+1) = 45।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-034",
+    "q": {
+      "en": "Find the least number which, when divided by 12, 15, 20 and 54, leaves a remainder of 8 in each case.",
+      "as": "এনে আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰক যাক 12, 15, 20 আৰু 54 ৰে হৰণ কৰিলে প্ৰতিটো ক্ষেত্ৰতে 8 ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "556",
+        "as": "556"
+      },
+      {
+        "en": "528",
+        "as": "528"
+      },
+      {
+        "en": "540",
+        "as": "540"
+      },
+      {
+        "en": "548",
+        "as": "548"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The number leaves 8 in each case, so it is LCM(12, 15, 20, 54) + 8. The LCM of 12, 15, 20 and 54 is 540, so the least such number is 540 + 8 = 548.",
+      "as": "সংখ্যাটো LCM(12, 15, 20, 54) + 8। LCM 540, সেয়ে আটাইতকৈ সৰু সংখ্যা 540 + 8 = 548। এনে সমস্যাত প্ৰথমে LCM উলিয়াই তাৰ লগত ভাগশেষ যোগ কৰা হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-035",
+    "q": {
+      "en": "In an election between two candidates, 10% of the enrolled voters did not vote and 10% of the votes cast were invalid. The winner got 54% of the valid votes and won by 1,620 votes. Find the number of enrolled voters.",
+      "as": "দুজন প্ৰাৰ্থীৰ নিৰ্বাচনত 10% ভোটাৰে ভোট নিদিলে আৰু দিয়া ভোটৰ 10% অবৈধ হ'ল। বিজয়ীয়ে বৈধ ভোটৰ 54% পাই 1,620 ভোটৰ ব্যৱধানত জিকিল। মুঠ ভোটাৰ সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "22,500",
+        "as": "22,500"
+      },
+      {
+        "en": "25,000",
+        "as": "25,000"
+      },
+      {
+        "en": "24,000",
+        "as": "24,000"
+      },
+      {
+        "en": "27,000",
+        "as": "27,000"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The margin is 8% of the valid votes, so 0.08V = 1620 and V = 20250. Valid votes are 81% of the roll, so the roll is 20250 / 0.81 = 25,000.",
+      "as": "ব্যৱধান বৈধ ভোটৰ 8%, সেয়ে 0.08V = 1620 আৰু V = 20250। বৈধ ভোট মুঠ ভোটাৰৰ 81%, সেয়ে মুঠ ভোটাৰ = 20250 / 0.81 = 25,000।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-036",
+    "q": {
+      "en": "A shopkeeper sells an article at a profit of 10%. Had he bought it at 20% less and sold it for 20 rupees more, he would have gained 40%. Find the cost price.",
+      "as": "এজন দোকানীয়ে এটা সামগ্ৰী 10% লাভত বিক্ৰী কৰে। যদি সি 20% কম দামত কিনি 20 টকা বেছি দামত বিক্ৰী কৰিলেহেঁতেন, তেন্তে 40% লাভ হ'লহেঁতেন। ক্ৰয়মূল্য কিমান?"
+    },
+    "options": [
+      {
+        "en": "800 rupees",
+        "as": "800 টকা"
+      },
+      {
+        "en": "1,200 rupees",
+        "as": "1,200 টকা"
+      },
+      {
+        "en": "1,000 rupees",
+        "as": "1,000 টকা"
+      },
+      {
+        "en": "900 rupees",
+        "as": "900 টকা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Let the cost be c. Then 1.1c + 20 = 1.4 x 0.8c = 1.12c, so 0.02c = 20 and c = 1,000 rupees. The gain of 40 per cent is worked on the reduced cost of 800 rupees.",
+      "as": "ক্ৰয়মূল্য c ধৰিলে 1.1c + 20 = 1.4 x 0.8c = 1.12c, সেয়ে 0.02c = 20 আৰু c = 1,000 টকা। শতকৰা হিচাপত ক্ৰয়মূল্য 100 ধৰি উত্তৰটো সহজে যাচাই কৰিব পাৰি।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-037",
+    "q": {
+      "en": "Find the compound interest on 16,000 rupees at 20% per annum for 9 months, compounded quarterly.",
+      "as": "16,000 টকাৰ ওপৰত বছৰি 20% হাৰত 9 মাহৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰক (ত্ৰৈমাসিক চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "2,522 rupees",
+        "as": "2,522 টকা"
+      },
+      {
+        "en": "2,560 rupees",
+        "as": "2,560 টকা"
+      },
+      {
+        "en": "2,480 rupees",
+        "as": "2,480 টকা"
+      },
+      {
+        "en": "2,400 rupees",
+        "as": "2,400 টকা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Nine months is three quarters at 5% each. Amount = 16000 x 1.05^3 = 18522, so the interest is 18522 - 16000 = 2,522 rupees.",
+      "as": "ন মাহ মানে তিনি ত্ৰৈমাস, প্ৰতিটোত 5%। মুঠ = 16000 x 1.05^3 = 18522, সেয়ে সুত = 18522 - 16000 = 2,522 টকা।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-038",
+    "q": {
+      "en": "A sum lent at simple interest amounts to 2,200 rupees in 2 years and 2,800 rupees in 5 years. Find the rate of interest per annum.",
+      "as": "সৰল সুতত दিয়া এটা ধন 2 বছৰত 2,200 টকা আৰু 5 বছৰত 2,800 টকা হয়। বছৰি সুতৰ হাৰ কিমান?"
+    },
+    "options": [
+      {
+        "en": "11 %",
+        "as": "11 %"
+      },
+      {
+        "en": "10 %",
+        "as": "10 %"
+      },
+      {
+        "en": "12 %",
+        "as": "12 %"
+      },
+      {
+        "en": "11 1/9 %",
+        "as": "11 1/9 %"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Interest for 3 years is 2800 - 2200 = 600, so it is 200 a year. The principal is 2200 - 400 = 1800, hence the rate is 200/1800 = 11 1/9 %.",
+      "as": "তিনি বছৰৰ সুত 2800 - 2200 = 600, সেয়ে বছৰি 200। মূলধন 2200 - 400 = 1800, সেয়ে হাৰ 200/1800 = 11 1/9 %।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-039",
+    "q": {
+      "en": "12 men or 18 women can finish a work in 14 days. In how many days will 8 men and 16 women finish it together?",
+      "as": "12 জন পুৰুষ বা 18 জনী মহিলাই এটা কাম 14 দিনত শেষ কৰে। 8 জন পুৰুষ আৰু 16 জনী মহিলাই একেলগে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "8 days",
+        "as": "8 দিন"
+      },
+      {
+        "en": "9 days",
+        "as": "9 দিন"
+      },
+      {
+        "en": "10 days",
+        "as": "10 দিন"
+      },
+      {
+        "en": "12 days",
+        "as": "12 দিন"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "One man equals 1.5 women, so the work is 18 x 14 = 252 woman-days. The team of 8 men and 16 women equals 28 women, and 252/28 = 9 days.",
+      "as": "এজন পুৰুষ = 1.5 মহিলা, সেয়ে কাম = 18 x 14 = 252 মহিলা-দিন। 8 পুৰুষ আৰু 16 মহিলা = 28 মহিলা, আৰু 252/28 = 9 দিন।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-040",
+    "q": {
+      "en": "Pipes A and B fill a cistern in 24 and 32 minutes. Both are opened together and B is closed after some time, so that the cistern is full in 18 minutes. After how many minutes was B closed?",
+      "as": "A আৰু B নলীয়ে এটা টেংকী ক্ৰমে 24 আৰু 32 মিনিটত ভৰ্তি কৰে। দুয়ো একেলগে খুলি কিছু সময়ৰ পিছত B বন্ধ কৰা হ'ল, ফলত টেংকী 18 মিনিটত ভৰে। B কিমান মিনিটৰ পিছত বন্ধ কৰা হৈছিল?"
+    },
+    "options": [
+      {
+        "en": "10 minutes",
+        "as": "10 মিনিট"
+      },
+      {
+        "en": "12 minutes",
+        "as": "12 মিনিট"
+      },
+      {
+        "en": "8 minutes",
+        "as": "8 মিনিট"
+      },
+      {
+        "en": "6 minutes",
+        "as": "6 মিনিট"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "In 18 minutes A fills 18/24 = 3/4 of the tank, so B must fill the remaining 1/4. B fills 1/32 in a minute, so it was open for 8 minutes.",
+      "as": "18 মিনিটত A এ 18/24 = 3/4 ভৰায়, সেয়ে বাকী 1/4 B এ ভৰাব লাগে। B এ মিনিটত 1/32 ভৰায়, সেয়ে B 8 মিনিট খোলা আছিল।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-041",
+    "q": {
+      "en": "A bus runs at 54 km/h excluding stoppages and at 45 km/h including them. How many minutes does it stop per hour?",
+      "as": "এখন বাছে বিৰতি নোহোৱাকৈ 54 কিমি/ঘণ্টা আৰু বিৰতি ধৰি 45 কিমি/ঘণ্টা বেগেৰে চলে। প্ৰতি ঘণ্টাত কিমান মিনিট বিৰতি দিয়ে?"
+    },
+    "options": [
+      {
+        "en": "10 minutes",
+        "as": "10 মিনিট"
+      },
+      {
+        "en": "6 minutes",
+        "as": "6 মিনিট"
+      },
+      {
+        "en": "9 minutes",
+        "as": "9 মিনিট"
+      },
+      {
+        "en": "12 minutes",
+        "as": "12 মিনিট"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "In an hour the bus loses 54 - 45 = 9 km of travel. At 54 km/h that lost distance takes 9/54 hour = 1/6 hour, which is 10 minutes.",
+      "as": "এক ঘণ্টাত বাছে 54 - 45 = 9 কিমি যাত্ৰা হেৰুৱায়। 54 কিমি/ঘণ্টাত সেই সময় = 9/54 ঘণ্টা = 1/6 ঘণ্টা = 10 মিনিট।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-042",
+    "q": {
+      "en": "A boatman rows 18 km downstream in 2 hours and returns the same distance in 6 hours. Find the speed of the boat in still water and the speed of the stream.",
+      "as": "এজন মাঝিয়ে 18 কিমি সোঁতৰ দিশে 2 ঘণ্টাত আৰু একে দূৰত্ব 6 ঘণ্টাত ঘূৰি আহে। স্থিৰ পানীত নাৱৰ বেগ আৰু সোঁতৰ বেগ কিমান?"
+    },
+    "options": [
+      {
+        "en": "7 km/h and 2 km/h",
+        "as": "7 কিমি/ঘণ্টা আৰু 2 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "5 km/h and 4 km/h",
+        "as": "5 কিমি/ঘণ্টা আৰু 4 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "6 km/h and 2 km/h",
+        "as": "6 কিমি/ঘণ্টা আৰু 2 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "6 km/h and 3 km/h",
+        "as": "6 কিমি/ঘণ্টা আৰু 3 কিমি/ঘণ্টা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Downstream speed is 18/2 = 9 km/h and upstream speed is 18/6 = 3 km/h. The boat in still water is (9+3)/2 = 6 km/h and the stream is (9-3)/2 = 3 km/h.",
+      "as": "সোঁতৰ দিশে বেগ 18/2 = 9 কিমি/ঘণ্টা, বিপৰীতে 18/6 = 3 কিমি/ঘণ্টা। স্থিৰ পানীত নাৱ = (9+3)/2 = 6, সোঁত = (9-3)/2 = 3 কিমি/ঘণ্টা।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-043",
+    "q": {
+      "en": "In what ratio must water be mixed with milk costing 60 rupees a litre so that selling the mixture at 50 rupees a litre gives a profit of 25%?",
+      "as": "60 টকা লিটাৰ দৰেৰে মিল্কত কেনে অনুপাতত পানী মিলালে মিশ্ৰণ 50 টকা লিটাৰত বিক্ৰী কৰি 25% লাভ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "1 : 3",
+        "as": "1 : 3"
+      },
+      {
+        "en": "1 : 2",
+        "as": "1 : 2"
+      },
+      {
+        "en": "3 : 5",
+        "as": "3 : 5"
+      },
+      {
+        "en": "2 : 3",
+        "as": "2 : 3"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A 25% profit on a 50 rupee sale price means the mixture costs 50/1.25 = 40 rupees a litre. Water is free, so milk and water are mixed as (60-40) : (40-0) = 1 : 2.",
+      "as": "50 টকাত 25% লাভ মানে মিশ্ৰণৰ মূল্য 50/1.25 = 40 টকা লিটাৰ। পানীৰ মূল্য শূন্য, সেয়ে মিল্ক : পানী = (60-40) : (40-0) = 1 : 2।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-044",
+    "q": {
+      "en": "A bag has 1-rupee, 50-paise and 25-paise coins in the ratio 5 : 6 : 8. If the total value is 210 rupees, find the number of 25-paise coins.",
+      "as": "এটা মোনত 1 টকা, 50 পইচা আৰু 25 পইচাৰ মুদ্ৰা 5 : 6 : 8 অনুপাতত আছে। মুঠ মূল্য 210 টকা হ'লে 25 পইচাৰ মুদ্ৰা কিমানটা?"
+    },
+    "options": [
+      {
+        "en": "180",
+        "as": "180"
+      },
+      {
+        "en": "160",
+        "as": "160"
+      },
+      {
+        "en": "168",
+        "as": "168"
+      },
+      {
+        "en": "144",
+        "as": "144"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "With counts 5x, 6x and 8x the value is 5x + 3x + 2x = 10x rupees, so x = 21. The 25-paise coins number 8 x 21 = 168.",
+      "as": "সংখ্যা 5x, 6x, 8x হ'লে মূল্য = 5x + 3x + 2x = 10x টকা, সেয়ে x = 21। 25 পইচাৰ মুদ্ৰা = 8 x 21 = 168।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-045",
+    "q": {
+      "en": "The average of 11 observations is 50. The average of the first 6 is 49 and of the last 6 is 52. Find the 6th observation.",
+      "as": "11 টা পৰ্যবেক্ষণৰ গড় 50। প্ৰথম 6 টাৰ গড় 49 আৰু শেষৰ 6 টাৰ গড় 52। ষষ্ঠ পৰ্যবেক্ষণটো কিমান?"
+    },
+    "options": [
+      {
+        "en": "56",
+        "as": "56"
+      },
+      {
+        "en": "54",
+        "as": "54"
+      },
+      {
+        "en": "58",
+        "as": "58"
+      },
+      {
+        "en": "52",
+        "as": "52"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The total is 550, the first six sum to 294 and the last six to 312. Adding those gives 606, which counts the 6th value twice, so it is 606 - 550 = 56.",
+      "as": "মুঠ = 550, প্ৰথম ছয়টাৰ যোগফল 294, শেষৰ ছয়টাৰ 312। যোগ কৰিলে 606, য'ত ষষ্ঠ মানটো দুবাৰ আছে, সেয়ে ষষ্ঠ = 606 - 550 = 56।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-046",
+    "q": {
+      "en": "The present ages of A and B are in the ratio 4 : 5. Eight years from now the ratio will be 5 : 6. Find the sum of their present ages.",
+      "as": "A আৰু B ৰ বৰ্তমান বয়সৰ অনুপাত 4 : 5। আঠ বছৰ পিছত অনুপাত 5 : 6 হ'ব। তেওঁলোকৰ বৰ্তমান বয়সৰ যোগফল কিমান?"
+    },
+    "options": [
+      {
+        "en": "80 years",
+        "as": "80 বছৰ"
+      },
+      {
+        "en": "68 years",
+        "as": "68 বছৰ"
+      },
+      {
+        "en": "64 years",
+        "as": "64 বছৰ"
+      },
+      {
+        "en": "72 years",
+        "as": "72 বছৰ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "With ages 4x and 5x, (4x+8)/(5x+8) = 5/6 gives 24x + 48 = 25x + 40, so x = 8. The ages are 32 and 40, and their sum is 72 years.",
+      "as": "বয়স 4x আৰু 5x ধৰিলে (4x+8)/(5x+8) = 5/6 ৰ পৰা 24x + 48 = 25x + 40, সেয়ে x = 8। বয়স 32 আৰু 40, যোগফল 72 বছৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-047",
+    "q": {
+      "en": "If sin(theta) + cos(theta) = sqrt(2) cos(theta), what is the value of tan(theta)?",
+      "as": "যদি sin(theta) + cos(theta) = sqrt(2) cos(theta), তেন্তে tan(theta) ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "√2",
+        "as": "√2"
+      },
+      {
+        "en": "√2 − 1",
+        "as": "√2 − 1"
+      },
+      {
+        "en": "√2 + 1",
+        "as": "√2 + 1"
+      },
+      {
+        "en": "1/√2",
+        "as": "1/√2"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dividing the whole equation by cos(theta) gives tan(theta) + 1 = sqrt(2), so tan(theta) = sqrt(2) - 1, which is about 0.414. The identity tan + 1 works because cos(theta) is not zero here.",
+      "as": "গোটেই সমীকৰণটো cos(theta) ৰে হৰণ কৰিলে tan(theta) + 1 = sqrt(2), সেয়ে tan(theta) = sqrt(2) - 1। এই মান 1.414 - 1 = 0.414 ৰ সমান।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-048",
+    "q": {
+      "en": "Find the maximum possible value of 7 sin(theta) + 24 cos(theta) + 15.",
+      "as": "7 sin(theta) + 24 cos(theta) + 15 ৰ সৰ্বোচ্চ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "39"
+      },
+      {
+        "en": "42",
+        "as": "42"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "35",
+        "as": "35"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The maximum of a sin(theta) + b cos(theta) is sqrt(a^2 + b^2) = sqrt(49 + 576) = 25. Adding the constant gives a maximum of 25 + 15 = 40.",
+      "as": "a sin(theta) + b cos(theta) ৰ সৰ্বোচ্চ মান sqrt(a^2 + b^2) = sqrt(49 + 576) = 25। ধ্ৰুৱক যোগ দি সৰ্বোচ্চ 25 + 15 = 40।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-049",
+    "q": {
+      "en": "The angles of elevation of the top of a tower from two points 9 m and 16 m from its base, on the same straight line, are complementary. Find the height of the tower.",
+      "as": "মাটিত এটা সৰলৰেখাত ভূমিৰ পৰা 9 মিটাৰ আৰু 16 মিটাৰ দূৰত্বত থকা দুটা বিন্দুৰ পৰা চালিৰ শিখৰৰ উন্নতি কোণ পৰস্পৰ পূৰক। চালিটোৰ উচ্চতা কিমান?"
+    },
+    "options": [
+      {
+        "en": "12 m",
+        "as": "12 মিটাৰ"
+      },
+      {
+        "en": "14 m",
+        "as": "14 মিটাৰ"
+      },
+      {
+        "en": "15 m",
+        "as": "15 মিটাৰ"
+      },
+      {
+        "en": "10 m",
+        "as": "10 মিটাৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For complementary angles, tan a x tan(90-a) = 1, so (h/9)(h/16) = 1 and h^2 = 144. The height is therefore 12 m.",
+      "as": "পূৰক কোণৰ বাবে tan a x tan(90-a) = 1, সেয়ে (h/9)(h/16) = 1 আৰু h^2 = 144। উচ্চতা = 12 মিটাৰ। পূৰক কোণত tan a x tan(90-a) সদায় 1 হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-050",
+    "q": {
+      "en": "Two concentric circles have radii 13 cm and 5 cm. Find the length of the chord of the larger circle that touches the smaller circle.",
+      "as": "দুটা সমকেন্দ্ৰিক বৃত্তৰ ব্যাসাৰ্ধ 13 ছেমি আৰু 5 ছেমি। ডাঙৰ বৃত্তৰ যি জ্যা সৰু বৃত্তটো স্পৰ্শ কৰে, তাৰ দীঘ কিমান?"
+    },
+    "options": [
+      {
+        "en": "20 cm",
+        "as": "20 ছেমি"
+      },
+      {
+        "en": "12 cm",
+        "as": "12 ছেমি"
+      },
+      {
+        "en": "26 cm",
+        "as": "26 ছেমি"
+      },
+      {
+        "en": "24 cm",
+        "as": "24 ছেমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The chord is tangent to the inner circle, so half of it, the radius 5 and the radius 13 form a right triangle. Half the chord is sqrt(169 - 25) = 12, so the chord is 24 cm.",
+      "as": "জ্যাই ভিতৰৰ বৃত্ত স্পৰ্শ কৰে, সেয়ে আধা জ্যা, ব্যাসাৰ্ধ 5 আৰু 13 ৰে সমকোণী ত্ৰিভুজ হয়। আধা জ্যা = sqrt(169 - 25) = 12, জ্যা = 24 ছেমি।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-051",
+    "q": {
+      "en": "In triangle ABC, DE is parallel to BC with AD = 3 cm, DB = 5 cm and the area of triangle ADE = 18 sq cm. Find the area of trapezium DBCE.",
+      "as": "ত্ৰিভুজ ABC ত DE, BC ৰ সমান্তৰাল; AD = 3 ছেমি, DB = 5 ছেমি আৰু ত্ৰিভুজ ADE ৰ কালি 18 বৰ্গ ছেমি। ট্ৰেপিজিয়াম DBCE ৰ কালি কিমান?"
+    },
+    "options": [
+      {
+        "en": "90 sq cm",
+        "as": "90 বৰ্গ ছেমি"
+      },
+      {
+        "en": "110 sq cm",
+        "as": "110 বৰ্গ ছেমি"
+      },
+      {
+        "en": "128 sq cm",
+        "as": "128 বৰ্গ ছেমি"
+      },
+      {
+        "en": "100 sq cm",
+        "as": "100 বৰ্গ ছেমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "AD/AB = 3/8, so the areas are in the ratio 9/64. Triangle ABC has area 18 x 64/9 = 128, and the trapezium is 128 - 18 = 110 sq cm.",
+      "as": "AD/AB = 3/8, সেয়ে কালিৰ অনুপাত 9/64। ত্ৰিভুজ ABC ৰ কালি = 18 x 64/9 = 128, ট্ৰেপিজিয়াম = 128 - 18 = 110 বৰ্গ ছেমি।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-052",
+    "q": {
+      "en": "Find the circumradius of a triangle with sides 10 cm, 24 cm and 26 cm.",
+      "as": "10 ছেমি, 24 ছেমি আৰু 26 ছেমি বাহুযুক্ত ত্ৰিভুজৰ পৰিবৃত্ত ব্যাসাৰ্ধ নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "15 cm",
+        "as": "15 ছেমি"
+      },
+      {
+        "en": "26 cm",
+        "as": "26 ছেমি"
+      },
+      {
+        "en": "13 cm",
+        "as": "13 ছেমি"
+      },
+      {
+        "en": "12 cm",
+        "as": "12 ছেমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Since 10^2 + 24^2 = 26^2 the triangle is right angled, so the hypotenuse is a diameter. The circumradius is 26/2 = 13 cm.",
+      "as": "10^2 + 24^2 = 26^2, সেয়ে ত্ৰিভুজটো সমকোণী আৰু কৰ্ণটো ব্যাস। পৰিবৃত্ত ব্যাসাৰ্ধ = 26/2 = 13 ছেমি। সমকোণী ত্ৰিভুজত পৰিবৃত্তৰ কেন্দ্ৰ কৰ্ণৰ মধ্যবিন্দুত থাকে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-053",
+    "q": {
+      "en": "A copper wire bent into a square encloses 484 sq cm. If the same wire is bent into a circle, find the area it encloses (pi = 22/7).",
+      "as": "ৰাজতৰ এডাল তাড়ী বেঁকা কৰি বৰ্গ এটা বনালে 484 বৰ্গ ছেমি আগুৰে। একেটা তাড়ীয়ে বৃত্ত বনালে তাৰ কালি কিমান (pi = 22/7)?"
+    },
+    "options": [
+      {
+        "en": "616 sq cm",
+        "as": "616 বৰ্গ ছেমি"
+      },
+      {
+        "en": "640 sq cm",
+        "as": "640 বৰ্গ ছেমি"
+      },
+      {
+        "en": "604 sq cm",
+        "as": "604 বৰ্গ ছেমি"
+      },
+      {
+        "en": "628 sq cm",
+        "as": "628 বৰ্গ ছেমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The square has side 22 cm, so the wire is 88 cm long. That is the circumference, giving radius 14 cm and area (22/7) x 196 = 616 sq cm.",
+      "as": "বৰ্গৰ বাহু 22 ছেমি, সেয়ে তাড়ীৰ দীঘ 88 ছেমি। এইটোৱেই পৰিধি, সেয়ে ব্যাসাৰ্ধ 14 ছেমি আৰু কালি = (22/7) x 196 = 616 বৰ্গ ছেমি।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-054",
+    "q": {
+      "en": "A solid metallic hemisphere of radius 6 cm is melted and recast into a cylinder of base radius 4 cm. Find the height of the cylinder.",
+      "as": "6 ছেমি ব্যাসাৰ্ধৰ এটা অৰ্ধগোলক গলাই 4 ছেমি ব্যাসাৰ্ধৰ চুঙা এটাত ঢালা হ'ল। চুঙাটোৰ উচ্চতা কিমান?"
+    },
+    "options": [
+      {
+        "en": "6 cm",
+        "as": "6 ছেমি"
+      },
+      {
+        "en": "12 cm",
+        "as": "12 ছেমি"
+      },
+      {
+        "en": "8 cm",
+        "as": "8 ছেমি"
+      },
+      {
+        "en": "9 cm",
+        "as": "9 ছেমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The hemisphere holds (2/3) x pi x 216 = 144 pi cubic cm. Setting pi x 16 x h = 144 pi gives h = 9 cm.",
+      "as": "অৰ্ধগোলকৰ আয়তন = (2/3) x pi x 216 = 144 pi ঘন ছেমি। pi x 16 x h = 144 pi ৰ পৰা h = 9 ছেমি। গলাই ঢালিলে পদাৰ্থৰ আয়তন একেই থাকে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-055",
+    "q": {
+      "en": "Find the equation of the line through (2, -3) perpendicular to 2x - 3y + 5 = 0.",
+      "as": "(2, -3) বিন্দুৰ মাজেৰে যোৱা আৰু 2x - 3y + 5 = 0 ৰ ওপৰত লম্ব ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "2x + 3y = -5",
+        "as": "2x + 3y = -5"
+      },
+      {
+        "en": "3x + 2y = 0",
+        "as": "3x + 2y = 0"
+      },
+      {
+        "en": "3x + 2y = 12",
+        "as": "3x + 2y = 12"
+      },
+      {
+        "en": "3x + 2y = -12",
+        "as": "3x + 2y = -12"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The given line has slope 2/3, so the perpendicular slope is -3/2 and the line is 3x + 2y = c. Putting x = 2, y = -3 gives c = 0.",
+      "as": "দিয়া ৰেখাৰ ঢাল 2/3, সেয়ে লম্ব ঢাল -3/2 আৰু ৰেখা 3x + 2y = c। x = 2, y = -3 বহুৱালে c = 0।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-056",
+    "q": {
+      "en": "For what value of k does kx^2 - 6x + 1 = 0 have real and equal roots?",
+      "as": "k ৰ কি মানৰ বাবে kx^2 - 6x + 1 = 0 ৰ মূল দুটা বাস্তৱ আৰু সমান হ'ব?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A quadratic has real and equal roots only when its discriminant is zero. Here b^2 - 4ac = 36 - 4k = 0, so k = 9.",
+      "as": "দ্বিঘাত সমীকৰণৰ মূল বাস্তৱ আৰু সমান হ'বলৈ নিৰ্ণায়ক শূন্য হ'ব লাগে। ইয়াত b^2 - 4ac = 36 - 4k = 0, সেয়ে k = 9।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-057",
+    "q": {
+      "en": "Find the standard deviation of the first five natural numbers 1, 2, 3, 4, 5.",
+      "as": "প্ৰথম পাঁচটা স্বাভাৱিক সংখ্যা 1, 2, 3, 4, 5 ৰ প্ৰমাণ বিচ্যুতি নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "sqrt(2)",
+        "as": "sqrt(2)"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "sqrt(3)",
+        "as": "sqrt(3)"
+      },
+      {
+        "en": "1.5",
+        "as": "1.5"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The mean of 1 to 5 is 3. The squared deviations are 4, 1, 0, 1 and 4, which add to 10, so the variance is 10/5 = 2 and the standard deviation is sqrt(2), about 1.41.",
+      "as": "1 ৰ পৰা 5 লৈ গড় 3। বৰ্গ বিচ্যুতি 4, 1, 0, 1, 4 ৰ যোগফল 10, সেয়ে ভেদাঙ্ক = 10/5 = 2 আৰু প্ৰমাণ বিচ্যুতি = sqrt(2), প্ৰায় 1.41।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-058",
+    "q": {
+      "en": "Given log(2) = 0.3010, how many digits are there in 2^50?",
+      "as": "log(2) = 0.3010 দিয়া আছে। 2^50 ত কিমানটা অংক আছে?"
+    },
+    "options": [
+      {
+        "en": "17",
+        "as": "17"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "log(2^50) = 50 x 0.3010 = 15.05, so 2^50 lies between 10^15 and 10^16. A number in that range has 16 digits.",
+      "as": "log(2^50) = 50 x 0.3010 = 15.05, সেয়ে 2^50, 10^15 আৰু 10^16 ৰ মাজত। তেনে সংখ্যাৰ 16 টা অংক থাকে। ঘাতৰ পূৰ্ণসংখ্যাৰ লগত 1 যোগ দিলে অংকৰ সংখ্যা পোৱা যায়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-059",
+    "q": {
+      "en": "Find the value of sqrt(12 + sqrt(12 + sqrt(12 + ...))) continuing infinitely.",
+      "as": "sqrt(12 + sqrt(12 + sqrt(12 + ...))) ৰ অসীমলৈ চলি থকা মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Let the value be x. Then x = sqrt(12 + x), so x^2 = 12 + x and x^2 - x - 12 = 0. The positive root is x = 4.",
+      "as": "মান x ধৰিলে x = sqrt(12 + x), সেয়ে x^2 = 12 + x আৰু x^2 - x - 12 = 0। ধনাত্মক মূল x = 4। ঋণাত্মক মূল -3 বাদ পৰে, কাৰণ বৰ্গমূলে অঋণাত্মক মান দিয়ে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-060",
+    "q": {
+      "en": "One card is drawn from a well-shuffled pack of 52 cards. What is the probability that it is either a king or a spade?",
+      "as": "52 খন তাচৰ পৰা এখন তাচ খুলি তুলিলে সেইখন ৰজা বা ইস্কাপন হোৱাৰ সম্ভাৱিতা কিমান?"
+    },
+    "options": [
+      {
+        "en": "17/52",
+        "as": "17/52"
+      },
+      {
+        "en": "1/4",
+        "as": "1/4"
+      },
+      {
+        "en": "4/13",
+        "as": "4/13"
+      },
+      {
+        "en": "5/13",
+        "as": "5/13"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "There are 4 kings and 13 spades, and one card is both, so the count is 4 + 13 - 1 = 16. The probability is 16/52 = 4/13.",
+      "as": "4 টা ৰজা আৰু 13 খন ইস্কাপন, এখন দুয়ো, সেয়ে মুঠ 4 + 13 - 1 = 16। সম্ভাৱিতা = 16/52 = 4/13। ইস্কাপনৰ ৰজাখন দুয়ো গণনাত দুবাৰ গণা হৈছে, সেয়ে এবাৰ বাদ দিয়া হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-061",
+    "q": {
+      "en": "If a + b + c = 9 and ab + bc + ca = 26, find a^3 + b^3 + c^3 - 3abc.",
+      "as": "যদি a + b + c = 9 আৰু ab + bc + ca = 26, তেন্তে a^3 + b^3 + c^3 - 3abc ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "27",
+        "as": "27"
+      },
+      {
+        "en": "29",
+        "as": "29"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "26",
+        "as": "26"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Use a^3 + b^3 + c^3 - 3abc = (a+b+c)[(a+b+c)^2 - 3(ab+bc+ca)]. Here that is 9 x (81 - 78) = 9 x 3 = 27.",
+      "as": "a^3 + b^3 + c^3 - 3abc = (a+b+c)[(a+b+c)^2 - 3(ab+bc+ca)] সূত্ৰ ব্যৱহাৰ কৰো। ইয়াত 9 x (81 - 78) = 9 x 3 = 27 পোৱা যায়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-062",
+    "q": {
+      "en": "What is the remainder when 3^90 + 5^90 is divided by 13?",
+      "as": "3^90 + 5^90 ক 13 ৰে হৰণ কৰিলে কি ভাগশেষ থাকে?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "0",
+        "as": "0"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Modulo 13, 3^3 = 27 leaves 1, so 3^90 = (3^3)^30 leaves 1. Also 5^2 = 25 leaves -1, so 5^90 = (5^2)^45 leaves -1. The sum leaves 1 - 1 = 0.",
+      "as": "13 ৰ সাপেক্ষে 3^3 = 27 ৰ ভাগশেষ 1, সেয়ে 3^90 ৰ ভাগশেষ 1। 5^2 = 25 ৰ ভাগশেষ -1, সেয়ে 5^90 ৰ ভাগশেষ -1। যোগফলৰ ভাগশেষ 1 - 1 = 0।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-063",
+    "q": {
+      "en": "Find the unit digit of 137^73 x 248^46 x 359^25.",
+      "as": "137^73 x 248^46 x 359^25 ৰ একক অংক নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Powers of 7 cycle as 7, 9, 3, 1, and 73 leaves 1, so the digit is 7. Powers of 8 cycle 8, 4, 2, 6 and 46 leaves 2, giving 4. Powers of 9 alternate and 25 gives 9. Then 7 x 4 x 9 = 252, so the unit digit is 2.",
+      "as": "7 ৰ ঘাত 7, 9, 3, 1 চক্ৰত ঘূৰে, 73 ৰ ভাগশেষ 1, সেয়ে অংক 7। 8 ৰ ঘাত 8, 4, 2, 6, 46 ৰ ভাগশেষ 2, সেয়ে 4। 9 ৰ ঘাত পৰিৱৰ্তনশীল, 25 ত 9। 7 x 4 x 9 = 252, একক অংক 2।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-064",
+    "q": {
+      "en": "Find the greatest number that divides 1657 and 2037 leaving remainders 6 and 5 respectively.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰক যিয়ে 1657 আৰু 2037 ক হৰণ কৰিলে ক্ৰমে 6 আৰু 5 ভাগশেষ ৰাখে।"
+    },
+    "options": [
+      {
+        "en": "119",
+        "as": "119"
+      },
+      {
+        "en": "137",
+        "as": "137"
+      },
+      {
+        "en": "127",
+        "as": "127"
+      },
+      {
+        "en": "131",
+        "as": "131"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Subtract the remainders: 1657 - 6 = 1651 and 2037 - 5 = 2032. The HCF of 1651 and 2032 is 127, because 2032 - 1651 = 381 and 1651 = 13 x 127.",
+      "as": "ভাগশেষ বাদ দিলে 1657 - 6 = 1651 আৰু 2037 - 5 = 2032। 1651 আৰু 2032 ৰ গচদ = 127, কাৰণ 2032 - 1651 = 381 আৰু 1651 = 13 x 127।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-065",
+    "q": {
+      "en": "A student multiplied a number by 3/5 instead of 5/3. What is the percentage error in the result?",
+      "as": "এজন ছাত্ৰই এটা সংখ্যাক 5/3 ৰ সলনি 3/5 ৰে পূৰণ কৰিলে। ফলাফলত শতকৰা ভুল কিমান?"
+    },
+    "options": [
+      {
+        "en": "64%",
+        "as": "64%"
+      },
+      {
+        "en": "60%",
+        "as": "60%"
+      },
+      {
+        "en": "40%",
+        "as": "40%"
+      },
+      {
+        "en": "36%",
+        "as": "36%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The wrong value is (3/5)/(5/3) = 9/25 of the correct value, so the result falls short by 16/25. That shortfall as a percentage is 16/25 x 100 = 64 per cent.",
+      "as": "ভুল মান শুদ্ধ মানৰ (3/5)/(5/3) = 9/25 অংশ, সেয়ে 16/25 অংশ কম হয়। শতাংশত 16/25 x 100 = 64 শতাংশ ভুল।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-066",
+    "q": {
+      "en": "Three successive discounts of 20%, 15% and 10% are equivalent to what single discount?",
+      "as": "20%, 15% আৰু 10% ৰ তিনি ক্ৰমিক ৰেহাই একেলগে কিমান শতাংশ একক ৰেহাইৰ সমান?"
+    },
+    "options": [
+      {
+        "en": "45%",
+        "as": "45%"
+      },
+      {
+        "en": "35.5%",
+        "as": "35.5%"
+      },
+      {
+        "en": "40%",
+        "as": "40%"
+      },
+      {
+        "en": "38.8%",
+        "as": "38.8%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The price left after the three discounts is 0.8 x 0.85 x 0.9 = 0.612 of the marked price. The discount is therefore 1 - 0.612 = 0.388, that is 38.8 per cent.",
+      "as": "তিনিও ৰেহাইৰ পিছত মূল্য থাকে 0.8 x 0.85 x 0.9 = 0.612 গুণ। সেয়ে ৰেহাই = 1 - 0.612 = 0.388, অৰ্থাৎ 38.8 শতাংশ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-067",
+    "q": {
+      "en": "A sum invested at compound interest becomes 4,500 rupees in 2 years and 6,750 rupees in 4 years. Find the principal.",
+      "as": "চক্ৰবৃদ্ধি সুতত এটা ধন 2 বছৰত 4,500 টকা আৰু 4 বছৰত 6,750 টকা হয়। মূলধন কিমান?"
+    },
+    "options": [
+      {
+        "en": "2,800 rupees",
+        "as": "2,800 টকা"
+      },
+      {
+        "en": "3,000 rupees",
+        "as": "3,000 টকা"
+      },
+      {
+        "en": "3,500 rupees",
+        "as": "3,500 টকা"
+      },
+      {
+        "en": "3,200 rupees",
+        "as": "3,200 টকা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "In the second two years the money grows from 4500 to 6750, a factor of 1.5. The same factor applies in the first two years, so the principal is 4500 / 1.5 = 3,000 rupees.",
+      "as": "দ্বিতীয় দুবছৰত ধন 4500 ৰ পৰা 6750 হয়, অৰ্থাৎ 1.5 গুণ। একেই গুণক প্ৰথম দুবছৰতো খাটে, সেয়ে মূলধন = 4500 / 1.5 = 3,000 টকা।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-068",
+    "q": {
+      "en": "The simple interest on a sum is 9/16 of the principal, and the rate per annum equals the time in years. Find the rate.",
+      "as": "এটা ধনৰ সৰল সুত মূলধনৰ 9/16 অংশ, আৰু বছৰি সুতৰ হাৰ সংখ্যাগতভাৱে সময়ৰ (বছৰ) সমান। হাৰ কিমান?"
+    },
+    "options": [
+      {
+        "en": "9%",
+        "as": "9%"
+      },
+      {
+        "en": "6%",
+        "as": "6%"
+      },
+      {
+        "en": "7.5%",
+        "as": "7.5%"
+      },
+      {
+        "en": "8%",
+        "as": "8%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "With r = t, the interest is P r^2 / 100, which must equal 9P/16. So r^2 = 900/16 = 56.25 and r = 7.5, giving a rate of 7.5 per cent.",
+      "as": "r = t হ'লে সুত = P r^2 / 100, যি 9P/16 ৰ সমান হ'ব লাগে। সেয়ে r^2 = 900/16 = 56.25 আৰু r = 7.5, অৰ্থাৎ হাৰ 7.5 শতাংশ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-069",
+    "q": {
+      "en": "A is 50% more efficient than B. Together they finish a work in 18 days. In how many days can A alone finish it?",
+      "as": "A, B তকৈ 50% বেছি দক্ষ। দুয়ো একেলগে এটা কাম 18 দিনত শেষ কৰে। A অকলে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "30 days",
+        "as": "30 দিন"
+      },
+      {
+        "en": "27 days",
+        "as": "27 দিন"
+      },
+      {
+        "en": "36 days",
+        "as": "36 দিন"
+      },
+      {
+        "en": "24 days",
+        "as": "24 দিন"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "If B does 1 unit a day, A does 1.5, so together they do 2.5 units a day and the work is 2.5 x 18 = 45 units. A alone needs 45 / 1.5 = 30 days.",
+      "as": "B এ দিনত 1 একক কৰিলে A এ 1.5 একক কৰে, সেয়ে দুয়ো মিলি দিনত 2.5 একক, কাম = 2.5 x 18 = 45 একক। A অকলে 45 / 1.5 = 30 দিন লয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-070",
+    "q": {
+      "en": "Pipe A fills a tank in 15 minutes, B in 20 minutes, and a leak C empties it in 12 minutes. With all three open, how long does the tank take to fill?",
+      "as": "A নলীয়ে টেংকী 15 মিনিটত, B এ 20 মিনিটত ভৰায়, আৰু তলৰ ফুটা C এ 12 মিনিটত খালী কৰে। তিনিও খোলা থাকিলে টেংকী ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "36 minutes",
+        "as": "36 মিনিট"
+      },
+      {
+        "en": "20 minutes",
+        "as": "20 মিনিট"
+      },
+      {
+        "en": "25 minutes",
+        "as": "25 মিনিট"
+      },
+      {
+        "en": "30 minutes",
+        "as": "30 মিনিট"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "In a minute the tank gains 1/15 + 1/20 - 1/12 = (4 + 3 - 5)/60 = 2/60. That is 1/30 of the tank a minute, so filling takes 30 minutes.",
+      "as": "এক মিনিটত টেংকী ভৰে 1/15 + 1/20 - 1/12 = (4 + 3 - 5)/60 = 2/60 অংশ। অৰ্থাৎ মিনিটত 1/30, সেয়ে ভৰিবলৈ 30 মিনিট লাগে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-071",
+    "q": {
+      "en": "Two trains start from A and B towards each other. After crossing, they take 4 hours and 9 hours to reach B and A. If the first train runs at 60 km/h, find the speed of the second.",
+      "as": "দুখন ৰে'ল A আৰু B ৰ পৰা পৰস্পৰৰ ফালে যায়। লগ হোৱাৰ পিছত তেওঁলোকে B আৰু A পাবলৈ ক্ৰমে 4 ঘণ্টা আৰু 9 ঘণ্টা লয়। প্ৰথম ৰে'লৰ বেগ 60 কিমি/ঘণ্টা হ'লে দ্বিতীয়ৰ বেগ কিমান?"
+    },
+    "options": [
+      {
+        "en": "48 km/h",
+        "as": "48 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "40 km/h",
+        "as": "40 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "45 km/h",
+        "as": "45 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "36 km/h",
+        "as": "36 কিমি/ঘণ্টা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "After crossing, the speeds are in the ratio of the square roots of the times taken: 60 : s = sqrt(9) : sqrt(4) = 3 : 2. So the second train runs at 40 km/h.",
+      "as": "লগ হোৱাৰ পিছত বেগৰ অনুপাত সময়ৰ বৰ্গমূলৰ অনুপাত: 60 : s = sqrt(9) : sqrt(4) = 3 : 2। সেয়ে দ্বিতীয় ৰে'লৰ বেগ 40 কিমি/ঘণ্টা।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-072",
+    "q": {
+      "en": "A man rows at 10 km/h in still water and the stream runs at 2 km/h. He takes 5 hours to go to a place and return. How far is the place?",
+      "as": "এজনে স্থিৰ পানীত 10 কিমি/ঘণ্টা বেগেৰে নাৱ ধৰে আৰু সোঁতৰ বেগ 2 কিমি/ঘণ্টা। যোৱা-অহাত তেওঁ 5 ঘণ্টা লয়। দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "20 km",
+        "as": "20 কিমি"
+      },
+      {
+        "en": "30 km",
+        "as": "30 কিমি"
+      },
+      {
+        "en": "24 km",
+        "as": "24 কিমি"
+      },
+      {
+        "en": "18 km",
+        "as": "18 কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Downstream he covers d at 12 km/h and upstream at 8 km/h, so d/12 + d/8 = 5. Taking 24 as the common denominator gives 5d/24 = 5, hence d = 24 km.",
+      "as": "সোঁতৰ দিশে 12 কিমি/ঘণ্টা আৰু বিপৰীতে 8 কিমি/ঘণ্টা, সেয়ে d/12 + d/8 = 5। 24 ৰ হৰ লৈ 5d/24 = 5, সেয়ে d = 24 কিমি।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-073",
+    "q": {
+      "en": "Alloys A and B have gold to copper in the ratios 7 : 2 and 7 : 11. Equal quantities are melted together. Find gold to copper in the new alloy.",
+      "as": "মিশ্ৰ ধাতু A আৰু B ত সোণ আৰু তামৰ অনুপাত ক্ৰমে 7 : 2 আৰু 7 : 11। সমান পৰিমাণ একেলগে গলালে নতুন মিশ্ৰত অনুপাত কিমান হ'ব?"
+    },
+    "options": [
+      {
+        "en": "7 : 5",
+        "as": "7 : 5"
+      },
+      {
+        "en": "14 : 9",
+        "as": "14 : 9"
+      },
+      {
+        "en": "3 : 2",
+        "as": "3 : 2"
+      },
+      {
+        "en": "7 : 6",
+        "as": "7 : 6"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Taking 18 parts of each alloy, A gives 14 gold and 4 copper while B gives 7 gold and 11 copper. The totals are 21 gold and 15 copper, which simplify to 7 : 5.",
+      "as": "প্ৰতিটোৰ 18 অংশ ল'লে A ত 14 সোণ আৰু 4 তাম, B ত 7 সোণ আৰু 11 তাম। মুঠ 21 সোণ আৰু 15 তাম, যাক সৰল কৰিলে 7 : 5।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-074",
+    "q": {
+      "en": "Find the sum of the third proportional to 16 and 24 and the mean proportional between 9 and 16.",
+      "as": "16 আৰু 24 ৰ তৃতীয় সমানুপাত আৰু 9 আৰু 16 ৰ মধ্য সমানুপাতৰ যোগফল নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "42",
+        "as": "42"
+      },
+      {
+        "en": "52",
+        "as": "52"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The third proportional to 16 and 24 is 24 x 24 / 16 = 36. The mean proportional between 9 and 16 is sqrt(144) = 12. Their sum is 36 + 12 = 48.",
+      "as": "16 আৰু 24 ৰ তৃতীয় সমানুপাত = 24 x 24 / 16 = 36। 9 আৰু 16 ৰ মধ্য সমানুপাত = sqrt(144) = 12। যোগফল = 36 + 12 = 48।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-075",
+    "q": {
+      "en": "The average of 8 consecutive odd numbers is 28. Find the sum of the smallest and the largest.",
+      "as": "8 টা ক্ৰমিক অযুগ্ম সংখ্যাৰ গড় 28। আটাইতকৈ সৰু আৰু আটাইতকৈ ডাঙৰ সংখ্যাৰ যোগফল কিমান?"
+    },
+    "options": [
+      {
+        "en": "54",
+        "as": "54"
+      },
+      {
+        "en": "56",
+        "as": "56"
+      },
+      {
+        "en": "58",
+        "as": "58"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "In an even count of consecutive odd numbers the average is the mean of the two middle terms. The smallest and largest are equally far from it, so their sum is 2 x 28 = 56.",
+      "as": "ক্ৰমিক অযুগ্ম সংখ্যাৰ সংখ্যা যুগ্ম হ'লে গড় মাজৰ দুটা পদৰ মাজৰ মান। সৰু আৰু ডাঙৰ সংখ্যা সমান দূৰত্বত, সেয়ে যোগফল = 2 x 28 = 56।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-076",
+    "q": {
+      "en": "A starts a business with 40,000 rupees. After 4 months B joins with 60,000 and after 2 more months C joins with 80,000. The yearly profit is 1,20,000 rupees. Find C's share.",
+      "as": "A য়ে 40,000 টকাৰে ব্যৱসায় আৰম্ভ কৰে। 4 মাহৰ পিছত B য়ে 60,000 ৰে আৰু 2 মাহৰ পিছত C য়ে 80,000 ৰে যোগ দিয়ে। বছৰৰ লাভ 1,20,000 টকা হ'লে C ৰ অংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "48,000 rupees",
+        "as": "48,000 টকা"
+      },
+      {
+        "en": "30,000 rupees",
+        "as": "30,000 টকা"
+      },
+      {
+        "en": "40,000 rupees",
+        "as": "40,000 টকা"
+      },
+      {
+        "en": "36,000 rupees",
+        "as": "36,000 টকা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The capital-months are 40000 x 12 = 480000, 60000 x 8 = 480000 and 80000 x 6 = 480000, all equal. The profit is therefore shared equally, and C gets 120000 / 3 = 40,000 rupees.",
+      "as": "মূলধন-মাহ: 40000 x 12 = 480000, 60000 x 8 = 480000, 80000 x 6 = 480000 — তিনিও সমান। সেয়ে লাভ সমানভাৱে ভাগ হয়, C ৰ অংশ = 120000 / 3 = 40,000 টকা।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-077",
+    "q": {
+      "en": "If tan(theta) + cot(theta) = 2, find tan^100(theta) + cot^100(theta).",
+      "as": "যদি tan(theta) + cot(theta) = 2, তেন্তে tan^100(theta) + cot^100(theta) ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "0",
+        "as": "0"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "2^100",
+        "as": "2^100"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Writing cot as 1/tan gives t + 1/t = 2, so t^2 - 2t + 1 = 0 and t = 1. Then tan(theta) = cot(theta) = 1, and 1 + 1 = 2 for any power.",
+      "as": "cot = 1/tan ধৰিলে t + 1/t = 2, সেয়ে t^2 - 2t + 1 = 0 আৰু t = 1। তেন্তে tan(theta) = cot(theta) = 1, যিকোনো ঘাতত 1 + 1 = 2।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-078",
+    "q": {
+      "en": "If sin A + sin^2 A = 1, find cos^2 A + cos^4 A.",
+      "as": "যদি sin A + sin^2 A = 1, তেন্তে cos^2 A + cos^4 A ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "0",
+        "as": "0"
+      },
+      {
+        "en": "1/2",
+        "as": "1/2"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "From the given relation sin A = 1 - sin^2 A = cos^2 A. Substituting once gives cos^2 A + cos^4 A = sin A + sin^2 A, which is given as 1.",
+      "as": "দিয়া সম্বন্ধৰ পৰা sin A = 1 - sin^2 A = cos^2 A। বহুৱালে cos^2 A + cos^4 A = sin A + sin^2 A, যি 1 বুলি দিয়া আছে, সেয়ে মান 1।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-079",
+    "q": {
+      "en": "An observer 2 m tall stands 20 sqrt(3) m from a chimney. The angle of elevation of the top from his eyes is 60 degrees. Find the total height of the chimney.",
+      "as": "2 মিটাৰ ওখ এজন মানুহে এটা চিমনীৰ পৰা 20 sqrt(3) মিটাৰ দূৰত থিয় হৈ আছে। তেওঁৰ চকুৰ পৰা শিখৰৰ উন্নতি কোণ 60 ডিগ্ৰী। চিমনীৰ মুঠ উচ্চতা কিমান?"
+    },
+    "options": [
+      {
+        "en": "58 m",
+        "as": "58 মিটাৰ"
+      },
+      {
+        "en": "62 m",
+        "as": "62 মিটাৰ"
+      },
+      {
+        "en": "64 m",
+        "as": "64 মিটাৰ"
+      },
+      {
+        "en": "60 m",
+        "as": "60 মিটাৰ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Above eye level the chimney rises 20 sqrt(3) x tan 60 = 20 x 3 = 60 m. Adding the observer's own height of 2 m gives a total of 62 m.",
+      "as": "চকুৰ সমতলৰ পৰা ওপৰত উচ্চতা = 20 sqrt(3) x tan 60 = 20 x 3 = 60 মিটাৰ। মানুহৰ উচ্চতা 2 মিটাৰ যোগ দিলে মুঠ 62 মিটাৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-080",
+    "q": {
+      "en": "In a circle of radius 10 cm, parallel chords of 12 cm and 16 cm lie on opposite sides of the centre. Find the distance between them.",
+      "as": "10 ছেমি ব্যাসাৰ্ধৰ বৃত্তত 12 ছেমি আৰু 16 ছেমিৰ সমান্তৰাল জ্যা কেন্দ্ৰৰ বিপৰীত পাশে আছে। দুয়োৰ মাজৰ দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "18 cm",
+        "as": "18 ছেমি"
+      },
+      {
+        "en": "10 cm",
+        "as": "10 ছেমি"
+      },
+      {
+        "en": "14 cm",
+        "as": "14 ছেমি"
+      },
+      {
+        "en": "12 cm",
+        "as": "12 ছেমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The distances of the chords from the centre are sqrt(100 - 36) = 8 cm and sqrt(100 - 64) = 6 cm. Opposite sides means the distances add: 8 + 6 = 14 cm.",
+      "as": "জ্যা দুটাৰ কেন্দ্ৰৰ পৰা দূৰত্ব = sqrt(100 - 36) = 8 ছেমি আৰু sqrt(100 - 64) = 6 ছেমি। বিপৰীত পাশে থকা বাবে যোগ হয়: 8 + 6 = 14 ছেমি।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-081",
+    "q": {
+      "en": "In a cyclic quadrilateral ABCD, angle A = 2x + 4, angle B = y + 3, angle C = 2y + 10 and angle D = 4x - 5, all in degrees. Find x + y.",
+      "as": "চক্ৰীয় চতুৰ্ভুজ ABCD ত কোণ A = 2x + 4, B = y + 3, C = 2y + 10 আৰু D = 4x - 5 (ডিগ্ৰীত)। x + y ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "83",
+        "as": "83"
+      },
+      {
+        "en": "80",
+        "as": "80"
+      },
+      {
+        "en": "86",
+        "as": "86"
+      },
+      {
+        "en": "79",
+        "as": "79"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Opposite angles of a cyclic quadrilateral add to 180. So (2x+4) + (2y+10) = 180, which gives 2x + 2y = 166 and x + y = 83.",
+      "as": "চক্ৰীয় চতুৰ্ভুজৰ বিপৰীত কোণৰ যোগফল 180। সেয়ে (2x+4) + (2y+10) = 180, যাৰ পৰা 2x + 2y = 166 আৰু x + y = 83।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-082",
+    "q": {
+      "en": "Each interior angle of a regular polygon is 150 degrees. Find the sum of all its interior angles.",
+      "as": "এটা সুষম বহুভুজৰ প্ৰতিটো অন্তঃকোণ 150 ডিগ্ৰী। তাৰ সকলো অন্তঃকোণৰ যোগফল নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "1620 degrees",
+        "as": "1620 ডিগ্ৰী"
+      },
+      {
+        "en": "1980 degrees",
+        "as": "1980 ডিগ্ৰী"
+      },
+      {
+        "en": "1440 degrees",
+        "as": "1440 ডিগ্ৰী"
+      },
+      {
+        "en": "1800 degrees",
+        "as": "1800 ডিগ্ৰী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "An interior angle of 150 leaves an exterior angle of 30, so the polygon has 360/30 = 12 sides. The angle sum is (12 - 2) x 180 = 1800 degrees.",
+      "as": "অন্তঃকোণ 150 হ'লে বহিঃকোণ 30, সেয়ে বাহুৰ সংখ্যা 360/30 = 12। কোণৰ যোগফল = (12 - 2) x 180 = 1800 ডিগ্ৰী।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-083",
+    "q": {
+      "en": "A wheel makes 1,000 revolutions in covering 88 km. Find its radius (pi = 22/7).",
+      "as": "এটা চক্ৰই 88 কিমি অতিক্ৰম কৰোঁতে 1,000 বাৰ ঘূৰে। চক্ৰটোৰ ব্যাসাৰ্ধ নিৰ্ণয় কৰক (pi = 22/7)।"
+    },
+    "options": [
+      {
+        "en": "28 m",
+        "as": "28 মিটাৰ"
+      },
+      {
+        "en": "14 m",
+        "as": "14 মিটাৰ"
+      },
+      {
+        "en": "7 m",
+        "as": "7 মিটাৰ"
+      },
+      {
+        "en": "21 m",
+        "as": "21 মিটাৰ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "In 1,000 revolutions the wheel covers 88,000 m, so one revolution is 88 m. That is the circumference, so 2 x (22/7) x r = 88 and r = 14 m.",
+      "as": "1,000 বাৰ ঘূৰি চক্ৰটোৱে 88,000 মিটাৰ যায়, সেয়ে এবাৰ ঘূৰণ = 88 মিটাৰ। এইটোৱেই পৰিধি, 2 x (22/7) x r = 88, সেয়ে r = 14 মিটাৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-084",
+    "q": {
+      "en": "The space diagonal of a cube is 6 sqrt(3) cm. Find its total surface area.",
+      "as": "এটা ঘনকৰ স্পেছ কৰ্ণ 6 sqrt(3) ছেমি। তাৰ মুঠ পৃষ্ঠকালি কিমান?"
+    },
+    "options": [
+      {
+        "en": "144 sq cm",
+        "as": "144 বৰ্গ ছেমি"
+      },
+      {
+        "en": "108 sq cm",
+        "as": "108 বৰ্গ ছেমি"
+      },
+      {
+        "en": "216 sq cm",
+        "as": "216 বৰ্গ ছেমি"
+      },
+      {
+        "en": "192 sq cm",
+        "as": "192 বৰ্গ ছেমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The space diagonal of a cube with side a is a sqrt(3), so a = 6 cm. The total surface area is 6a^2 = 6 x 36 = 216 sq cm.",
+      "as": "বাহু a ৰ ঘনকৰ স্পেছ কৰ্ণ a sqrt(3), সেয়ে a = 6 ছেমি। মুঠ পৃষ্ঠকালি = 6a^2 = 6 x 36 = 216 বৰ্গ ছেমি।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-085",
+    "q": {
+      "en": "Find the distance between the parallel lines 3x + 4y - 7 = 0 and 3x + 4y + 8 = 0.",
+      "as": "3x + 4y - 7 = 0 আৰু 3x + 4y + 8 = 0 সমান্তৰাল ৰেখাৰ মাজৰ দূৰত্ব নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "3 units",
+        "as": "3 একক"
+      },
+      {
+        "en": "1 unit",
+        "as": "1 একক"
+      },
+      {
+        "en": "5 units",
+        "as": "5 একক"
+      },
+      {
+        "en": "15 units",
+        "as": "15 একক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For ax + by + c1 = 0 and ax + by + c2 = 0 the gap is |c1 - c2| / sqrt(a^2 + b^2). That gives 15 / sqrt(9 + 16) = 15/5 = 3 units.",
+      "as": "ax + by + c1 = 0 আৰু ax + by + c2 = 0 ৰ বাবে দূৰত্ব = |c1 - c2| / sqrt(a^2 + b^2)। ইয়াত 15 / sqrt(9 + 16) = 15/5 = 3 একক।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-086",
+    "q": {
+      "en": "Find the sum of the first 20 terms of an AP whose 3rd term is 7 and 7th term is 19.",
+      "as": "এটা সমান্তৰ প্ৰগতিৰ তৃতীয় পদ 7 আৰু সপ্তম পদ 19। প্ৰথম 20 টা পদৰ যোগফল নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "560",
+        "as": "560"
+      },
+      {
+        "en": "580",
+        "as": "580"
+      },
+      {
+        "en": "600",
+        "as": "600"
+      },
+      {
+        "en": "590",
+        "as": "590"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Subtracting gives 4d = 12, so d = 3 and the first term is 7 - 2 x 3 = 1. Then S20 = 20/2 x (2 + 19 x 3) = 10 x 59 = 590.",
+      "as": "বিয়োগ কৰিলে 4d = 12, সেয়ে d = 3 আৰু প্ৰথম পদ = 7 - 2 x 3 = 1। S20 = 20/2 x (2 + 19 x 3) = 10 x 59 = 590।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-087",
+    "q": {
+      "en": "Find the median of 14, 25, 19, 32, 11, 28, 22, 17.",
+      "as": "14, 25, 19, 32, 11, 28, 22, 17 ৰ মধ্যমা নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "19",
+        "as": "19"
+      },
+      {
+        "en": "20.5",
+        "as": "20.5"
+      },
+      {
+        "en": "22",
+        "as": "22"
+      },
+      {
+        "en": "21",
+        "as": "21"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "In order the values are 11, 14, 17, 19, 22, 25, 28, 32. With eight values the median is the mean of the 4th and 5th, that is (19 + 22)/2 = 20.5.",
+      "as": "ক্ৰমত লিখিলে 11, 14, 17, 19, 22, 25, 28, 32। আঠটা মানৰ বাবে মধ্যমা চতুৰ্থ আৰু পঞ্চমৰ গড় = (19 + 22)/2 = 20.5।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-088",
+    "q": {
+      "en": "Evaluate log base 2 of (log base 3 of 81).",
+      "as": "log base 2 of (log base 3 of 81) ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Since 3^4 = 81, log base 3 of 81 is 4. Then log base 2 of 4 is 2, because 2^2 = 4. The whole expression equals 2.",
+      "as": "3^4 = 81, সেয়ে log base 3 of 81 = 4। তাৰ পিছত log base 2 of 4 = 2, কাৰণ 2^2 = 4। গোটেই প্ৰকাশৰ মান 2।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-089",
+    "q": {
+      "en": "Simplify: ((sqrt(7) + sqrt(5)) / (sqrt(7) - sqrt(5))) + ((sqrt(7) - sqrt(5)) / (sqrt(7) + sqrt(5))).",
+      "as": "সৰল কৰক: ((sqrt(7) + sqrt(5)) / (sqrt(7) - sqrt(5))) + ((sqrt(7) - sqrt(5)) / (sqrt(7) + sqrt(5)))।"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "2√35",
+        "as": "2√35"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Putting both over (7 - 5) = 2 gives ((7 + 5 + 2 sqrt(35)) + (7 + 5 - 2 sqrt(35)))/2. The roots cancel and 24/2 = 12 remains.",
+      "as": "দুয়োটাকে (7 - 5) = 2 ৰ ওপৰত ল'লে ((7 + 5 + 2 sqrt(35)) + (7 + 5 - 2 sqrt(35)))/2 পোৱা যায়। মূলবোৰ কটা যায় আৰু 24/2 = 12 থাকে, সেয়ে উত্তৰ 12।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-math-090",
+    "q": {
+      "en": "A bag has 5 red and 3 blue balls. Two are drawn without replacement. What is the probability that both are red?",
+      "as": "এটা মোনত 5 টা ৰঙা আৰু 3 টা নীলা বল। প্ৰতিস্থাপন নকৰাকৈ দুটা বল তোলা হ'ল। দুয়ো ৰঙা হোৱাৰ সম্ভাৱিতা কিমান?"
+    },
+    "options": [
+      {
+        "en": "25/64",
+        "as": "25/64"
+      },
+      {
+        "en": "5/8",
+        "as": "5/8"
+      },
+      {
+        "en": "3/14",
+        "as": "3/14"
+      },
+      {
+        "en": "5/14",
+        "as": "5/14"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first ball is red with probability 5/8 and then 4 of the 7 left are red, giving 4/7. The product is 20/56, which reduces to 5/14.",
+      "as": "প্ৰথম বল ৰঙা হোৱাৰ সম্ভাৱিতা 5/8, পিছত বাকী 7 টাৰ 4 টা ৰঙা, সেয়ে 4/7। গুণফল 20/56 = 5/14। প্ৰতিস্থাপন নকৰা বাবে দ্বিতীয় বাৰৰ হৰ কমি যায়।"
+    }
+  }
+]

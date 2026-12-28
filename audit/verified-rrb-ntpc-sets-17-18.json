@@ -1,0 +1,37 @@
+{
+  "generated": "2026-12-28",
+  "scope": "RRB NTPC full paper sets 17 and 18 (papers 2 and 3 of the upload)",
+  "method": "Every key re-derived from first principles; awareness keys checked against the Wikipedia article named in each item's source field.",
+  "corrected": [
+    {
+      "set": 18,
+      "id": "rrb-ntpc-x2-reas-090",
+      "issue": "Uploaded paper asked for the 7th letter from the right of REPRESENTATION after pairwise swaps and gave N. The swapped word is ERRPSENEATITNO, whose 8th letter from the left (7th from the right) is E.",
+      "fix": "Answer E, with the swapped word written out in the explanation."
+    },
+    {
+      "set": 18,
+      "id": "rrb-ntpc-x2-reas-061",
+      "issue": "Uploaded series 11, 13, 17, 25, 32, 37, ? has no single rule (gaps 2, 4, 8, 7, 5).",
+      "fix": "Replaced by 12, 14, 18, 26, 42, ? with doubling gaps, answer 74."
+    },
+    {
+      "set": 17,
+      "id": "rrb-ntpc-x2-reas-060",
+      "issue": "Uploaded paper claimed 5 letter pairs in EDUCATION without listing them.",
+      "fix": "Enumerated every pair: E-D, E-A, D-A, D-I and O-N. The count 5 is correct; the explanation now names the pairs."
+    },
+    {
+      "set": 18,
+      "id": "rrb-ntpc-x2-ga-110",
+      "issue": "FAO headquarters needed a start date for the Rome site.",
+      "fix": "Item states 1951, when the FAO moved from Washington to Rome."
+    }
+  ],
+  "counts": {
+    "mathematics": 90,
+    "reasoning": 90,
+    "general-awareness": 120
+  },
+  "gate": "python3 audit/audit_file.py on all three banks: PASS"
+}

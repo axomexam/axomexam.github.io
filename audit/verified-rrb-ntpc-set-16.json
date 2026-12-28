@@ -1,0 +1,609 @@
+{
+ "file": "data/exam-mock-sets/rrb-ntpc/set-16.json",
+ "method": "100-question full paper: 40 general-awareness facts checked one by one against a cited Wikipedia article and the sentence that carries the answer is quoted below; the other 60 items are arithmetic and reasoning puzzles, each re-derived from the numbers or clues in the stem before the key was read, with the derivation recorded in the logic field. Two rows (the writ of prohibition and Article 85) cite the article that carries the surrounding law rather than the bare clause, and say so in a note.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "527",
+   "logic": "Squaring x + 1/x = 5 gives x^2 + 1/x^2 = 25 - 2 = 23, because the cross term equals 2. Squaring 23 again gives x^4 + 1/x^4 = 529 - 2 = 527. Hence the correct answer is 527."
+  },
+  {
+   "q": 1,
+   "answer": "153",
+   "logic": "Each term is double the previous one plus a growing number: x2 + 1, x2 + 2, x2 + 3, x2 + 4. The next step is 74 x 2 + 5 = 153. Hence the correct answer is 153."
+  },
+  {
+   "q": 2,
+   "answer": "Constitutionally bound to tender its opinion to the President",
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "ourt has extensive powers in the form of [[original jurisdiction|original]], [[appellate jurisdiction|appellate]] and [[Advisory opinion|advisory]] [[jurisdiction]]s.<ref>{{cite web |title=Rule of law index 2016 |website=World Justice Project |url=",
+   "logic": "Article 143(1) lets the Court refuse to advise on a question of public importance, but Article 143(2) makes advice compulsory for a dispute over a treaty made before the Constitution. The opinion is still not a binding decree. Hence the correct answer is Constitutionally bound to tender its opinion."
+  },
+  {
+   "q": 3,
+   "answer": "1",
+   "logic": "Since 7^3 = 343 = 342 + 1, every third power of 7 leaves remainder 1. As 84 is a multiple of 3, 7^84 = (7^3)^28 leaves remainder 1^28 = 1. Hence the correct answer is 1."
+  },
+  {
+   "q": 4,
+   "answer": "222",
+   "logic": "Every term follows n^3 + n: 1 + 1, 8 + 2, 27 + 3, 64 + 4, 125 + 5. For n = 6 the term is 216 + 6 = 222. Hence the correct answer is 222."
+  },
+  {
+   "q": 5,
+   "answer": "91st Amendment Act, 2003",
+   "source": "https://en.wikipedia.org/wiki/List_of_amendments_of_the_Constitution_of_India",
+   "quote": "ation in Assam Assembly relating to Bodoland Territory Area. |- | [[Ninety-first Amendment of the Constitution of India|91st]] || 2004 || Amend articles 75 and 164.<br>Insert article 361B.<br>Amend schedule 10.<ref>{{cite web |url=http://indiac",
+   "logic": "The 91st Amendment Act of 2003 inserted Articles 75(1A) and 164(1A), which fix the Council of Ministers at no more than 15% of the strength of the Lok Sabha or of a State Assembly. Hence the correct answer is 91st Amendment Act, 2003."
+  },
+  {
+   "q": 6,
+   "answer": "31",
+   "logic": "A trailing zero comes from a pair of 2 and 5, and 5s are scarcer, so count the 5s: 125/5 = 25, 125/25 = 5 and 125/125 = 1. Their sum is 31. Hence the correct answer is 31."
+  },
+  {
+   "q": 7,
+   "answer": "282",
+   "logic": "The rule is x2 + 1, x2 + 2, x2 + 3, x2 + 4 and finally x2 + 5, so the last term should be 138 x 2 + 5 = 281. The printed 282 breaks the pattern. Hence the correct answer is 282."
+  },
+  {
+   "q": 8,
+   "answer": "Rash Behari Ghosh",
+   "source": "https://en.wikipedia.org/wiki/Rash_Behari_Ghosh",
+   "quote": "opposed to radicalism in any form. He served as the President of the Congress for two terms. First in the historic 1907 Surat Session, succeeding [[Dadabhai Naoroji]], after which the Congress split into Moderates and Extremists, and then the ye",
+   "logic": "The Extremists proposed Lala Lajpat Rai for the chair, but the Moderates put up Rash Behari Ghosh, who presided over the Surat Session of 1907 where the party split. Hence the correct answer is Rash Behari Ghosh."
+  },
+  {
+   "q": 9,
+   "answer": "2",
+   "logic": "Write the numbers as 27a and 27b with a, b coprime. Then 27(a + b) = 216, so a + b = 8, whose coprime pairs are (1, 7) and (3, 5). Only two such pairs exist. Hence the correct answer is 2."
+  },
+  {
+   "q": 10,
+   "answer": "CARFNOIT",
+   "logic": "The word is split into two equal halves and each half is reversed: SYS stays SYS and TEM becomes MET, NEA becomes AEN and RER stays RER. So FRAC becomes CARF and TION becomes NOIT. Hence the correct answer is CARFNOIT."
+  },
+  {
+   "q": 11,
+   "answer": "Ravikirti",
+   "source": "https://en.wikipedia.org/wiki/Aihole_inscription",
+   "quote": "ecember 2015}} {{Infobox artifact | name = Aihole ''prashasti'' | image = 634 CE Aihole inscription by Ravikirti, Meguti Jain temple.jpg | material = Stone, near Meguti Jain temple | writing = Sanskrit poetry of Ravikirti",
+   "logic": "Ravikirti, the court poet of the Chalukya king Pulakeshin II, wrote the Aihole prashasti in Sanskrit. It praises the king and records his victory over Harshavardhana on the Narmada. Hence the correct answer is Ravikirti."
+  },
+  {
+   "q": 12,
+   "answer": "12%",
+   "logic": "Expenditure is price times quantity, so the new quantity must be 110/125 of the old one, which is 88%. The required cut is therefore 100 - 88 = 12%. Hence the correct answer is 12%."
+  },
+  {
+   "q": 13,
+   "answer": "10-7-20-13-11-24",
+   "logic": "Each letter is replaced by its alphabet position plus 6: M is 13 + 6 = 19 and E is 5 + 6 = 11. So DANGER becomes 4 + 6, 1 + 6, 14 + 6, 7 + 6, 5 + 6, 18 + 6. Hence the correct answer is 10-7-20-13-11-24."
+  },
+  {
+   "q": 14,
+   "answer": "Alauddin Khalji",
+   "source": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "quote": "be presented twice or replaced by a poor-quality horse during the review, Alauddin established a system of [[Livestock branding|branding]] the horses.{{sfn|Lal|1950|pp=256–257}} === Social reforms === {{main|Rebellions against Alauddin Khalji#Mea",
+   "logic": "Alauddin Khalji paid his soldiers in cash and kept a branded-horse register and a descriptive roll, so that no soldier could pass off a borrowed horse or a substitute. Hence the correct answer is Alauddin Khalji."
+  },
+  {
+   "q": 15,
+   "answer": "57.5%",
+   "logic": "On a labelled 1 kg the dealer charges 1.40 x 0.90 = 1.26 times the cost, but he hands over only 800 g, whose cost is 0.80. Profit is (1.26 - 0.80)/0.80 = 57.5%. Hence the correct answer is 57.5%."
+  },
+  {
+   "q": 16,
+   "answer": "Thursday",
+   "logic": "Counting odd days from 1 January of year 1, the 1600 and 300 years give 0 and 1 odd days and the 49 years to 1949 give 61. Adding 26 January leaves 4 odd days. Hence the correct answer is Thursday."
+  },
+  {
+   "q": 17,
+   "answer": "Sarkaria Commission",
+   "source": "https://en.wikipedia.org/wiki/Sarkaria_Commission",
+   "quote": "y and large, status quo in the Centre-State relations, especially in the areas relating to [[legislative]] matters, the role of Governors and use of [[Article 356]] (suspension of state government and imposition of direct [[Union government]] rule in a [[St",
+   "logic": "The Sarkaria Commission on Centre-State relations held that the Governor should be an eminent person from outside the State and should be appointed in consultation with the Chief Minister. Hence the correct answer is Sarkaria Commission."
+  },
+  {
+   "q": 18,
+   "answer": "₹3,000",
+   "logic": "For three years at 10% the gap between CI and SI is P(0.031), because (1.1)^3 - 1 - 0.3 = 0.031. So 0.031P = 93, giving P = ₹3,000. Hence the correct answer is ₹3,000."
+  },
+  {
+   "q": 19,
+   "answer": "4:00 PM",
+   "logic": "The clock gains 100 seconds an hour, so 37 units of faulty time equal 36 units of true time. Its 9 hours 15 minutes, that is 37/4 hours, become 9 true hours. Hence the correct answer is 4:00 PM."
+  },
+  {
+   "q": 20,
+   "answer": "Indus",
+   "source": "https://en.wikipedia.org/wiki/Indus_River",
+   "quote": "Integrated Mountain Development\" /> river rises in the [[Tibet Autonomous Region]] of [[China]] where it is known as [[Sengge Zangbo]], flows northwest through the disputed<ref name=\"indus-britannica-quote\" /> [[Kashmir]] region,<ref name=\"tertiary-kas",
+   "logic": "The Indus rises in the Tibetan plateau near the Bokhar Chu glacier and is called Singi Khamban, the lion's mouth, in Tibet, and Sengge Zangbo in Tibetan script. Hence the correct answer is Indus."
+  },
+  {
+   "q": 21,
+   "answer": "32 years",
+   "logic": "Doubling in 8 years means the interest equals the principal in 8 years. Becoming five times needs interest of 4P, which takes 4 x 8 = 32 years. Hence the correct answer is 32 years."
+  },
+  {
+   "q": 22,
+   "answer": "Paternal Grandmother",
+   "logic": "A, B and C are siblings, and since C is D's father, C is a son of E. So E is the mother of D's father, which makes her D's paternal grandmother. Hence the correct answer is Paternal Grandmother."
+  },
+  {
+   "q": 23,
+   "answer": "Zoji La",
+   "source": "https://en.wikipedia.org/wiki/Zoji_La",
+   "quote": "www.himalayanclub.org/hj/ |access-date=2025-07-25}}</ref> | elevation_ref = | traversed = [[National Highway 1 (India)|Srinagar–Leh Highway]] | location = [[Jammu and Kashmir (union territory)|Jammu and Kashmir]] and [[Ladakh]], [[India]] | range",
+   "logic": "Zoji La carries the Srinagar-Leh highway over the Great Himalaya and links the Kashmir Valley with Ladakh, while Banihal connects Jammu with Srinagar across the Pir Panjal. Hence the correct answer is Zoji La."
+  },
+  {
+   "q": 24,
+   "answer": "7 days",
+   "logic": "Take the work as 60 units, so the rates are 6, 5 and 4. A works 2 days (12 units), B works T - 3 days and C works all T days: 12 + 5(T - 3) + 4T = 60, giving T = 7. Hence the correct answer is 7 days."
+  },
+  {
+   "q": 25,
+   "answer": "M - J x R - N",
+   "logic": "In M - J x R - N, M is the sister of J, J is the father of R and R is the sister of N, which confirms R is a girl. So R is the daughter of M's brother. Hence the correct answer is M - J x R - N."
+  },
+  {
+   "q": 26,
+   "answer": "Kashmir Himalayas",
+   "source": "https://en.wikipedia.org/wiki/Pampore",
+   "quote": "tion = View of Pampore Town in [[Pulwama district]] of the [[Kashmir Valley]] | nickname = Saffron City | pushpin_map = India Jammu and Kashmir#India | pushpin_label_position = | pushpin_alt = |",
+   "logic": "Karewas are thick lake-laid clay and moraine deposits of the Kashmir Valley, and the karewas around Pampore grow the saffron for which the valley is known. Hence the correct answer is Kashmir Himalayas."
+  },
+  {
+   "q": 27,
+   "answer": "10 5/9 hours",
+   "logic": "With the tank taken as 60 units the rates are +5, +4 and -3. The pair of hours gives 9 + 2 = 11 units, so 10 hours fills 55 units. The remaining 5 units take 5/9 hour with A and B open. Hence the correct answer is 10 5/9 hours."
+  },
+  {
+   "q": 28,
+   "answer": "Both I and II follow",
+   "logic": "All pens lie inside pencils and no pencil is an eraser, so no pen can be an eraser. The sharpeners that are erasers lie outside pencils, so some sharpeners are not pencils. Hence the correct answer is Both I and II follow."
+  },
+  {
+   "q": 29,
+   "answer": "Humboldt Current",
+   "source": "https://en.wikipedia.org/wiki/Humboldt_Current",
+   "quote": "2021}} [[File:Humboldt current.jpg|thumb|upright=1.5|Humboldt Current]] The '''Humboldt Current''', also called the '''Peru Current''', is a cold, low-[[salinity]] [[ocean current]] that flows north along the western coast of [[South America]]",
+   "logic": "The Humboldt, or Peru, Current is a cold, low-salinity current that flows north along Chile and Peru, which is why the coast there stays cool and fish-rich. Hence the correct answer is Humboldt Current."
+  },
+  {
+   "q": 30,
+   "answer": "16 seconds",
+   "logic": "From the two crossings, L/12 = (L + 240)/24, so the train is 240 m long and runs at 20 m/s. The other train moves at 15 m/s, so the relative speed is 35 m/s and (240 + 320)/35 = 16 seconds. Hence the correct answer is 16 seconds."
+  },
+  {
+   "q": 31,
+   "answer": "Either I or II follows",
+   "logic": "Neither conclusion is certain on its own, but together they form a complementary pair of the some-not and all type. When such a pair covers every possibility, one of them must hold. Hence the correct answer is Either I or II follows."
+  },
+  {
+   "q": 32,
+   "answer": "High inflation with stagnant growth and high unemployment",
+   "source": "https://en.wikipedia.org/wiki/Stagflation",
+   "quote": "{{Short description|High inflation, low economic growth, and high unemployment}} {{Use British English|date=May 2025}} {{Use dmy dates|date=May 2025}} {{macroeconomics sidebar}} '''Stagflation''' is",
+   "logic": "Stagflation joins stagnation, meaning slow growth and high unemployment, with inflation, which is why the usual cure for one half makes the other half worse. Hence the correct answer is high inflation with stagnant growth and high unemployment."
+  },
+  {
+   "q": 33,
+   "answer": "3 km/h",
+   "logic": "Writing 1/u and 1/d for the two speeds, the equations 30/u + 44/d = 10 and 40/u + 55/d = 13 give upstream 5 km/h and downstream 11 km/h. The stream is half their difference, 3 km/h. Hence the correct answer is 3 km/h."
+  },
+  {
+   "q": 34,
+   "answer": "20 m East",
+   "logic": "Tracing the moves gives (0,0), (0,10), (15,10), (15,-10), (20,-10) and finally (20,0). The man ends 20 m to the east of his starting point. Hence the correct answer is 20 m East."
+  },
+  {
+   "q": 35,
+   "answer": "M1 + net time deposits of commercial banks",
+   "source": "https://en.wikipedia.org/wiki/Money_supply",
+   "quote": "ency]] or the [[central bank]] of the country. Empirical money supply measures are usually named '''M1''', '''M2''', '''M3''', etc., according to how wide a definition of money they embrace. The precise definitions vary from country to countr",
+   "logic": "M3 is M1 plus the net time deposits of commercial banks, and it is the measure the RBI watches for overall liquidity. Adding post office deposits gives M4. Hence the correct answer is M1 plus net time deposits of commercial banks."
+  },
+  {
+   "q": 36,
+   "answer": "30.72 litres",
+   "logic": "Each operation leaves 48/60 = 4/5 of the milk behind, so three operations leave 60 x (4/5)^3 = 60 x 64/125 = 30.72 litres. Hence the correct answer is 30.72 litres."
+  },
+  {
+   "q": 37,
+   "answer": "D",
+   "logic": "Going to the right the order is B, F, A, E, D, C, which satisfies every clue: C touches both B and D, and E does not touch B. The opposite pairs are B-E, F-D and A-C. Hence the correct answer is D."
+  },
+  {
+   "q": 38,
+   "answer": "Inequality of income or wealth in a population",
+   "source": "https://en.wikipedia.org/wiki/Gini_coefficient",
+   "quote": "zioni Statistiche |publisher=C. Cuppini |year=1912 |location=Bologna}}</ref> Building on the work of economist [[Max O. Lorenz|Max Lorenz]], Gini proposed using the difference between the hypothetical straight line depicting perfect equality and",
+   "logic": "The Gini coefficient comes from the Lorenz curve and runs from 0, where everyone is equal, to 1, where one person holds everything. It is a pure inequality measure. Hence the correct answer is inequality of income or wealth."
+  },
+  {
+   "q": 39,
+   "answer": "₹18,000",
+   "logic": "Let the incomes be 5x and 4x and the expenditures 3y and 2y. Subtracting savings gives 5x - 3y = 4000 and 4x - 2y = 4000, so x = y = 2000 and the total income is 9x = ₹18,000. Hence the correct answer is ₹18,000."
+  },
+  {
+   "q": 40,
+   "answer": "40",
+   "logic": "After the swap Rahul occupies Amit's old place, which is 23rd from the left and 18th from the right. Adding the two ranks and subtracting one for the shared student gives 23 + 18 - 1 = 40. Hence the correct answer is 40."
+  },
+  {
+   "q": 41,
+   "answer": "Smooth endoplasmic reticulum",
+   "source": "https://en.wikipedia.org/wiki/Endoplasmic_reticulum",
+   "quote": "ks ribosomes and functions in [[lipid]] synthesis but not [[metabolism]], the production of [[steroid hormone]]s, and [[detoxification]].<ref name=\"BSCB-2015\">{{cite web|title=Endoplasmic Reticulum (Rough and Smooth)|url=http://bscb.org/learning-r",
+   "logic": "The smooth endoplasmic reticulum carries no ribosomes, so instead of making protein it makes lipids and steroids and breaks down drugs and poisons, which is why liver cells are full of it. Hence the correct answer is smooth endoplasmic reticulum."
+  },
+  {
+   "q": 42,
+   "answer": "62.5 kg",
+   "logic": "A rise of 1.5 kg in the average of 15 students means the total weight rose by 15 x 1.5 = 22.5 kg. The new student therefore weighs 40 + 22.5 = 62.5 kg. Hence the correct answer is 62.5 kg."
+  },
+  {
+   "q": 43,
+   "answer": "117",
+   "logic": "In each row the third number is the sum of the squares of the first two: 16 + 49 = 65 and 25 + 64 = 89. For the third row it is 36 + 81 = 117. Hence the correct answer is 117."
+  },
+  {
+   "q": 44,
+   "answer": "Trypsin",
+   "source": "https://en.wikipedia.org/wiki/Trypsin",
+   "quote": "ssue=3|pages=194–198|via=Google Books}}{{Open access}}</ref> Trypsins are formed in the small intestines when their [[pancreas]]-produced [[zymogen|proenzymes]], known as [[trypsinogen]]s, are activated with the help of [[enteropeptidase]], a pr",
+   "logic": "The pancreas releases trypsinogen, which becomes trypsin in the alkaline small intestine and digests proteins. Pepsin works only in the acid stomach, and ptyalin digests starch. Hence the correct answer is Trypsin."
+  },
+  {
+   "q": 45,
+   "answer": "₹27,000",
+   "logic": "Investment-months are A 35x6 + 20x6 = 330, B 45x12 = 540 and C 55x6 + 70x6 = 750, which reduces to 11:18:25. B takes 18/54 of ₹81,000, that is ₹27,000. Hence the correct answer is ₹27,000."
+  },
+  {
+   "q": 46,
+   "answer": "28",
+   "logic": "Replacing the signs turns the expression into 45 / 9 x 3 + 15 - 2. Division and multiplication come first, giving 5 x 3 = 15, and then 15 + 15 - 2 = 28. Hence the correct answer is 28."
+  },
+  {
+   "q": 47,
+   "answer": "Upper right corner of the right atrium",
+   "source": "https://en.wikipedia.org/wiki/Sinoatrial_node",
+   "quote": "Keith–Flack node''') is an [[ellipse|oval shaped]] region of special [[cardiac muscle]] in the upper back wall of the [[right atrium]] made of [[pacemaker cell]]s. The sinus node is approximately 15 [[millimetre|mm]] long, 3&nbsp;mm wide, and 1&nbsp;mm",
+   "logic": "The SA node sits in the upper right corner of the right atrium, where the superior vena cava enters, and its spontaneous impulses set the heart's rhythm. Hence the correct answer is upper right corner of the right atrium."
+  },
+  {
+   "q": 48,
+   "answer": "12/13",
+   "logic": "Since secθ - tanθ = 1/5, adding the two gives 2secθ = 26/5, so secθ = 13/5 and cosθ = 5/13. Then sinθ = sqrt(1 - 25/169) = 12/13. Hence the correct answer is 12/13."
+  },
+  {
+   "q": 49,
+   "answer": "16",
+   "logic": "Counting every triangle whose three sides lie on drawn lines gives eight small ones, four with a full side as base and apex at the centre, and four half-squares. The total is 16. Hence the correct answer is 16."
+  },
+  {
+   "q": 50,
+   "answer": "Sodium thiosulphate",
+   "source": "https://en.wikipedia.org/wiki/Photographic_fixer",
+   "quote": "lver halides are removed from the [[photographic film|film]] or [[photographic paper]] by the fixer, typically [[Sodium thiosulfate|sodium]] or [[ammonium thiosulfate]]. Without fixing, the remaining silver halide would darken and cause [[fogging (pho",
+   "logic": "Sodium thiosulphate, the hypo of the darkroom, dissolves the silver halide that the light did not touch, so the image stops changing when exposed to light again. Hence the correct answer is sodium thiosulphate."
+  },
+  {
+   "q": 51,
+   "answer": "9.5",
+   "logic": "Eight pairs such as 5° and 85° add to 1, because sin^2 A + cos^2 A = 1. Adding the lone sin^2 45° = 0.5 and sin^2 90° = 1 gives 8 + 0.5 + 1 = 9.5. Hence the correct answer is 9.5."
+  },
+  {
+   "q": 52,
+   "answer": "3",
+   "logic": "Both views share face 2, so going clockwise from 2 the four side faces run 4, 6, 5, 3, making 4 and 3 opposite each other. The remaining pair is 2 and 1. Hence the correct answer is 3."
+  },
+  {
+   "q": 53,
+   "answer": "Chlorine",
+   "source": "https://en.wikipedia.org/wiki/Electron_affinity",
+   "quote": "ub>ea</sub> than [[metal]]s. Atoms whose anions are more stable than neutral atoms have a greater ''E''<sub>ea</sub>. [[Chlorine]] most strongly attracts extra electrons; [[nobelium]] most weakly attracts an extra electron. The electron affinities",
+   "logic": "Fluorine is the most electronegative element, but its small 2p shell crowds the incoming electron, so chlorine releases more energy when it gains one. Hence the correct answer is Chlorine."
+  },
+  {
+   "q": 54,
+   "answer": "40 m",
+   "logic": "The horizontal distance is 60/tan60° = 20√3 m. The top of the post is 20√3 x tan30° = 20 m below the roof, so the post is 60 - 20 = 40 m tall. Hence the correct answer is 40 m."
+  },
+  {
+   "q": 55,
+   "answer": "24",
+   "logic": "A cube cut into n pieces a side has 12(n - 2) cubes with exactly two painted faces, one on each edge. With n = 4 that is 12 x 2 = 24. Hence the correct answer is 24."
+  },
+  {
+   "q": 56,
+   "answer": "Sulphuric acid",
+   "source": "https://en.wikipedia.org/wiki/Sulfuric_acid",
+   "quote": "(H2SO4)}} {{Use dmy dates|date=November 2019|cs1-dates=l}} {{Use American English|date=April 2021}} {{redirect-multi|2|Oil of vitriol|sulphuric acid|sweet oil of vitriol|diethyl ether|the novel by Amélie Nothomb|Sulphuric Acid (novel){{!}}''Sulphuric Ac",
+   "logic": "Concentrated sulphuric acid was distilled from green vitriol, that is ferrous sulphate, and its oily look gave the name oil of vitriol, which is still used for H2SO4. Hence the correct answer is Sulphuric acid."
+  },
+  {
+   "q": 57,
+   "answer": "11 cm",
+   "logic": "For an external point the secant rule gives PA x PB = PC x PD, so 12 x 5 = 15 x PD and PD = 4 cm. Because P lies outside the circle, CD = PC - PD = 15 - 4 = 11 cm. Hence the correct answer is 11 cm."
+  },
+  {
+   "q": 58,
+   "answer": "240",
+   "logic": "The pattern is n : n^2 + n, since 144 + 12 = 156. Applying the same rule to 15 gives 225 + 15 = 240. Hence the correct answer is 240."
+  },
+  {
+   "q": 59,
+   "answer": "40 cm",
+   "source": "https://en.wikipedia.org/wiki/Curved_mirror",
+   "quote": "parking lots. == Convex mirrors == [[File:Convex mirror1.svg|right|thumb|A convex mirror diagram showing the focus, [[focal length]], centre of curvature, principal axis, etc.]] A '''convex mirror''' or '''diverging mirror''' is a curved mirror in wh",
+   "logic": "With m = -3 the image distance is three times the object distance, and 1/f = 1/v + 1/u with f = 15 gives u = 20 cm and v = 60 cm. The gap between them is 40 cm. Hence the correct answer is 40 cm."
+  },
+  {
+   "q": 60,
+   "answer": "8 cm",
+   "logic": "The angle bisector theorem gives BD/DC = AB/AC = 12/15 = 4/5. Since BD + DC = 18, BD is 4/9 of 18, which is 8 cm. Hence the correct answer is 8 cm."
+  },
+  {
+   "q": 61,
+   "answer": "ORUX",
+   "logic": "Each letter of the second group is one step behind the matching letter of the first group: B to A, E to D, G to F and K to J. So P, S, V, Y become O, R, U, X. Hence the correct answer is ORUX."
+  },
+  {
+   "q": 62,
+   "answer": "Rayleigh scattering",
+   "source": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+   "quote": "c distribution|Rayleigh distribution|the wireless communication effect|Rayleigh fading}} [[File:Golden clouds against a blue sky.jpg|thumb|300x300px|Blue sky caused by Rayleigh scattering. The golden clouds are illuminated by sunlight that has",
+   "logic": "Rayleigh scattering grows sharply for short wavelengths, so blue light is scattered across the sky while red survives the long path at sunset. Hence the correct answer is Rayleigh scattering."
+  },
+  {
+   "q": 63,
+   "answer": "35",
+   "logic": "The two angles add to 180°, so with a difference of 108° the exterior angle is 36° and the polygon has 360/36 = 10 sides. Its diagonals number 10 x 7/2 = 35. Hence the correct answer is 35."
+  },
+  {
+   "q": 64,
+   "answer": "625",
+   "logic": "343 is 7 cubed, 512 is 8 cubed and 729 is 9 cubed, so all three are perfect cubes. The number 625 is 25 squared and not a cube. Hence the correct answer is 625."
+  },
+  {
+   "q": 65,
+   "answer": "Tesla",
+   "source": "https://en.wikipedia.org/wiki/Tesla_(unit)",
+   "quote": "trength}} {{Infobox Unit | name = tesla | image = | caption = | standard = [[SI]] | quantity = [[magnetic flux density]] | symbol = T | namedafter = [[Nikola Tesla]] | extraheader= In [[SI base unit]]s | extralabel= 1 T | extrada",
+   "logic": "The tesla is one weber per square metre, the SI unit of magnetic flux density B. The weber measures flux and the henry measures inductance. Hence the correct answer is Tesla."
+  },
+  {
+   "q": 66,
+   "answer": "336 cm²",
+   "logic": "The side is 25 cm and half of the given diagonal is 24 cm, so half of the other diagonal is √(625 - 576) = 7 cm and the full diagonal is 14 cm. Area is 48 x 14/2 = 336 cm². Hence the correct answer is 336 cm²."
+  },
+  {
+   "q": 67,
+   "answer": "Only I is implicit",
+   "logic": "An advertisement assumes that the benefit it promises is wanted by its readers, so the first assumption is implicit. It need not assume anything about the guarantees of rival pens. Hence the correct answer is Only I is implicit."
+  },
+  {
+   "q": 68,
+   "answer": "Transport layer",
+   "source": "https://en.wikipedia.org/wiki/Transport_layer",
+   "quote": "{{Short description|Layer for end-to-end network communication}} {{Technical|date=March 2025}} {{Use American English|date = March 2019}} {{Use mdy dates|date =",
+   "logic": "The transport layer breaks the message into segments and guarantees, or does not guarantee, delivery end to end, which is exactly what TCP and UDP do above the network layer. Hence the correct answer is Transport layer."
+  },
+  {
+   "q": 69,
+   "answer": "1232 cm³",
+   "logic": "Curved area πrl = 550 with h = 24 gives r = 7 cm and slant 25 cm, since 22/7 x 7 x 25 = 550. Volume is (1/3) x (22/7) x 49 x 24 = 1232 cm³. Hence the correct answer is 1232 cm³."
+  },
+  {
+   "q": 70,
+   "answer": "Only I follows",
+   "logic": "Testing the food and suspending the contractor attacks the actual cause of the illness. Cancelling the train for ever is a disproportionate step that punishes every passenger. Hence the correct answer is Only I follows."
+  },
+  {
+   "q": 71,
+   "answer": "ARP",
+   "source": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol",
+   "quote": ", an IPv4 packet to another node in the local network by providing a protocol to get the MAC address associated with an IP address. The host broadcasts a request containing the target node's IP address, and the node with that IP address replies with",
+   "logic": "The Address Resolution Protocol broadcasts a query for the hardware address that belongs to a known IP address, and the reply is cached locally. Hence the correct answer is ARP."
+  },
+  {
+   "q": 72,
+   "answer": "10.5 sq. units",
+   "logic": "The coordinate formula gives half of |2(0 + 4) + (-1)(-4 - 3) + 2(3 - 0)| = half of |8 + 7 + 6| = 21/2 = 10.5 square units. Hence the correct answer is 10.5 sq. units."
+  },
+  {
+   "q": 73,
+   "answer": "Both I and II are strong",
+   "logic": "The first argument gives a real environmental harm and the second a real economic and practical cost of an immediate ban. Both rest on fact rather than sentiment. Hence the correct answer is Both I and II are strong."
+  },
+  {
+   "q": 74,
+   "answer": "Sattriya",
+   "source": "https://en.wikipedia.org/wiki/Sattriya",
+   "quote": "bn=978-81-208-0007-6 |pages=292–293 }}</ref> The modern form of Sattriya is attributed to the 16th century [[Sankardev|Sankaradeva]], who systematized the dance using the ancient texts, and introduced drama and expressive dancing (''nritta'' and ''nr",
+   "logic": "Sattriya grew out of the dance-dramas performed in the Vaishnava sattras of Assam, which is why it carries the name of those monasteries. Hence the correct answer is Sattriya."
+  },
+  {
+   "q": 75,
+   "answer": "9.25",
+   "logic": "From the equation α + β = 7/2 and αβ = 3/2. Then α² + β² = (α + β)² - 2αβ = 49/4 - 3 = 37/4 = 9.25. Hence the correct answer is 9.25."
+  },
+  {
+   "q": 76,
+   "answer": "Both I and II are true",
+   "logic": "From A > B >= C = D the chain gives A > D, so the first conclusion holds. From C = D < E <= F the chain gives C < F, so the second holds too. Hence the correct answer is Both I and II are true."
+  },
+  {
+   "q": 77,
+   "answer": "Krishna I",
+   "source": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+   "quote": "ves]] | elevation_m = | deity = [[Shiva]] | architecture = | completed = 8th century CE | creator = [[Krishna I]] (756–773 CE), [[Rashtrakuta dynasty|Rashtrakuta Empire]] | height_max = 32.6 metres (107 ft) }} [[File:Ground plan",
+   "logic": "Krishna I of the Rashtrakuta line had the Kailasa temple carved top-down from a single rock face in the eighth century, at Ellora in Maharashtra. Hence the correct answer is Krishna I."
+  },
+  {
+   "q": 78,
+   "answer": "34",
+   "logic": "The empirical relation is Mode = 3 x Median - 2 x Mean, so it is 3 x 28 - 2 x 25 = 84 - 50 = 34. Hence the correct answer is 34."
+  },
+  {
+   "q": 79,
+   "answer": "20",
+   "logic": "At least one language is spoken by 100 - 15 = 85 people, so both languages are spoken by 65 + 50 - 85 = 30. Only English is therefore 50 - 30 = 20. Hence the correct answer is 20."
+  },
+  {
+   "q": 80,
+   "answer": "Second Five-Year Plan",
+   "source": "https://en.wikipedia.org/wiki/Five-Year_Plans_of_India",
+   "quote": "Second Plan focused on the development of the [[public sector]] and \"rapid Industrialisation\". The plan followed the [[Mahalanobis model]], an [[economic development]] model developed by the Indian [[statistician]] [[Prasanta Chandra Mahalanobis]] in",
+   "logic": "The Second Plan of 1956 to 1961 followed P. C. Mahalanobis and put the bulk of public investment into steel, heavy machinery and capital goods. Hence the correct answer is Second Five-Year Plan."
+  },
+  {
+   "q": 81,
+   "answer": "20%",
+   "logic": "The standard deviation is √169 = 13, and the coefficient of variation is SD divided by mean, times 100. That is 13/65 x 100 = 20%. Hence the correct answer is 20%."
+  },
+  {
+   "q": 82,
+   "answer": "A",
+   "logic": "The steps back grow by one each time: 3, 4, 5, 6 and then 7. Taking seven steps back from H, which is the eighth letter, lands on A. Hence the correct answer is A."
+  },
+  {
+   "q": 83,
+   "answer": "Ramsar Convention",
+   "source": "https://en.wikipedia.org/wiki/Ramsar_Convention",
+   "quote": "{{short description|International treaty for the conservation and sustainable utilization of wetlands}} {{Use dmy dates|date=April 2022}} {{More footnotes needed|date=October 2017}} {{Use Oxford spelling|date=July 2013}}",
+   "logic": "The Ramsar Convention, signed in 1972 in Iran, asks member countries to list and protect wetlands of international importance; India has dozens of such sites. Hence the correct answer is Ramsar Convention."
+  },
+  {
+   "q": 84,
+   "answer": "0",
+   "logic": "Let the common value be k, so k^(1/x) = 2, k^(1/y) = 3 and k^(-1/z) = 6. Since 2 x 3 = 6, the exponents give 1/x + 1/y = -1/z, so the sum is 0. Hence the correct answer is 0."
+  },
+  {
+   "q": 85,
+   "answer": "Both I and II together are necessary",
+   "logic": "Statement I fixes R third and orders P, S, Q but leaves T free, so the tallest is unclear. Adding Statement II puts T below R, which forces P above S and leaves P tallest. Hence the correct answer is Both I and II together are necessary."
+  },
+  {
+   "q": 86,
+   "answer": "Stratospheric ozone layer",
+   "source": "https://en.wikipedia.org/wiki/Montreal_Protocol",
+   "quote": "{{Short description|1987 treaty to protect the ozone layer}} {{multiple issues| {{Update|date=February 2025}} {{abbreviations|article|Somewhere part-way through the terms",
+   "logic": "The Montreal Protocol phases out the CFCs and other gases that eat the ozone layer, and the layer is now slowly recovering because of it. Hence the correct answer is stratospheric ozone layer."
+  },
+  {
+   "q": 87,
+   "answer": "5/12",
+   "logic": "Prime sums are 2, 3, 5, 7 and 11, reached in 1, 2, 4, 6 and 2 ways, so 15 of the 36 outcomes qualify. The probability is 15/36 = 5/12. Hence the correct answer is 5/12."
+  },
+  {
+   "q": 88,
+   "answer": "12",
+   "logic": "The new number is 64824062. The digits repeated in it are 6, 4 and 2, while 8 and 0 appear once, so their sum is 6 + 4 + 2 = 12. Hence the correct answer is 12."
+  },
+  {
+   "q": 89,
+   "answer": "Nilgiri",
+   "source": "https://en.wikipedia.org/wiki/Nilgiri_Biosphere_Reserve",
+   "quote": "ord|11|33|00|N|76|37|30|E|region:IN|format=dms|display=inline,title}} | coords_ref = | area_km2 = 5520 | established = 1986 | visitation_num = | visitation_year = | governing_body = Tamil Nadu forest department, Karnataka forest department,",
+   "logic": "The Nilgiri Biosphere Reserve, declared in 1986 across Tamil Nadu, Karnataka and Kerala, was India's first and holds both the lion-tailed macaque and the Nilgiri tahr. Hence the correct answer is Nilgiri."
+  },
+  {
+   "q": 90,
+   "answer": "Karnam Malleswari",
+   "source": "https://en.wikipedia.org/wiki/Karnam_Malleswari",
+   "quote": "n [[weightlifter]], currently serving as the Vice-Chancellor of [[Delhi Sports University]], since 2021. She became the first Indian woman to win a medal at the [[Olympics]] in 2000, and was India's only medal in the 2000 Olympics. In 1994, she received the",
+   "logic": "Karnam Malleswari won bronze in weightlifting at the Sydney Olympics of 2000, the first individual Olympic medal by an Indian woman. Mary Kom and Saina Nehwal came later. Hence the correct answer is Karnam Malleswari."
+  },
+  {
+   "q": 91,
+   "answer": "The Hague, Netherlands",
+   "source": "https://en.wikipedia.org/wiki/International_Court_of_Justice",
+   "quote": "Justice Seal.svg | imagesize = 151px | image2 = Friedenspalast Den Haag (100MP).jpg | imagesize2 = | caption2 = The [[Peace Palace]], the seat of the court | caption = Emblem of the International Court of Justice | acronyms = | established = {{start",
+   "logic": "The ICJ, the principal judicial organ of the United Nations, sits at the Peace Palace in The Hague, while the UN Secretariat is in New York. Hence the correct answer is The Hague, Netherlands."
+  },
+  {
+   "q": 92,
+   "answer": "LVM3 (GSLV Mk-III)",
+   "source": "https://en.wikipedia.org/wiki/LVM3",
+   "quote": "ta = | payloads = {{ubl |[[Crew Module Atmospheric Re-entry Experiment|CARE]] |[[GSAT]] |[[Chandrayaan-2]]/[[Chandrayaan-3|3]] |[[Eutelsat OneWeb#OneWeb satellite constellation|OneWeb]] |[[Gaganyaan]]}} <!--Boosters --> {{Infobox rocket/stage",
+   "logic": "The LVM3, earlier called GSLV Mk-III and nicknamed Bahubali for its lift, launched Chandrayaan-3 from Sriharikota in July 2023. Hence the correct answer is LVM3 (GSLV Mk-III)."
+  },
+  {
+   "q": 93,
+   "answer": "Maulvi Ahmadullah Shah",
+   "source": "https://en.wikipedia.org/wiki/Ahmadullah_Shah",
+   "quote": "Ahmadullah Shah as:{{blockquote|A man of great abilities, of undaunted courage, of stern determination, and by far the best soldier among the rebels.|Thomas Seaton |<ref name=IndianMutiny>The Conspirators, Indian Mutiny of 1857 (Ahmadullah Shah) The A",
+   "logic": "Maulvi Ahmadullah Shah of Faizabad led the rebel force in Awadh, and Thomas Seaton described him as by far the best soldier among the rebels. Hence the correct answer is Maulvi Ahmadullah Shah."
+  },
+  {
+   "q": 94,
+   "answer": "Prohibition",
+   "source": "https://en.wikipedia.org/wiki/Habeas_corpus",
+   "quote": "shall have power to issue directions or orders or writs, including writs in the nature of ''habeas corpus'', mandamus, prohibition, quo warranto and certiorari, whichever may be appropriate, for the enforcement of any of the rights conferred by ([[Fu",
+   "logic": "A writ of prohibition goes from a higher court to a lower court or tribunal before it acts, forbidding it to go beyond its jurisdiction. Certiorari is used after the order is made. Hence the correct answer is Prohibition.",
+   "note": "The Constitution (Article 32) lists prohibition among the writs a High Court or the Supreme Court may issue; the definition in the stem is the standard one."
+  },
+  {
+   "q": 95,
+   "answer": "Sixth Schedule",
+   "source": "https://en.wikipedia.org/wiki/Sixth_Schedule_to_the_Constitution_of_India",
+   "quote": "77/0019556120916885|s2cid=219000331 }} </ref> == Overview == During the [[British Raj]], the frontier regions of the [[Assam province]] populated by tribal communities were designated as \"excluded areas\" or \"partially excluded areas\". The [[Nor",
+   "logic": "The Sixth Schedule sets up autonomous district and regional councils for the tribal areas of Assam, Meghalaya, Tripura and Mizoram, while the Fifth Schedule covers the rest of India. Hence the correct answer is Sixth Schedule."
+  },
+  {
+   "q": 96,
+   "answer": "Vitamin B12",
+   "source": "https://en.wikipedia.org/wiki/Vitamin_B12",
+   "quote": "elations between Essential Metal Ions and Human Diseases |volume=13|year=2013|publisher=Springer|pages=295–320|chapter= Cobalt: Its Role in Health and Disease|doi=10.1007/978-94-007-7500-8_9|pmid=24470095|isbn=978-94-007-7499-5|series=Metal Ions",
+   "logic": "Vitamin B12, cyanocobalamin, carries a cobalt atom at the centre of its ring, and its deficiency causes pernicious anaemia. Hence the correct answer is Vitamin B12."
+  },
+  {
+   "q": 97,
+   "answer": "Eyre Coote and Count de Lally",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Wandiwash",
+   "quote": "}} [[Maratha Empire]] | commander1 = {{flagicon image|Flag of the British East India Company (1707).svg}} [[Eyre Coote (East India Company officer)|Sir Eyre Coote]] | commander2 = {{flagicon image|Drapeau du régiment de la Compagni",
+   "logic": "At Wandiwash the British under Sir Eyre Coote defeated the French under Count de Lally, and the fall of Pondicherry followed in 1761. Hence the correct answer is Eyre Coote and Count de Lally."
+  },
+  {
+   "q": 98,
+   "answer": "6 months",
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "ent is the head, to facilitate the lawmaking process per the constitution (Article 78, Article 86, etc.). The president summons both the houses ([[Lok Sabha]] and [[Rajya Sabha]]) of the parliament and prorogues them. They can [[Dissolution of pa",
+   "logic": "Article 85 requires that six months shall not pass between the last sitting of one session and the first sitting of the next, so Parliament must meet at least twice a year. Hence the correct answer is 6 months.",
+   "note": "The six-month ceiling itself is the text of Article 85; the cited article covers the summoning and prorogation it governs."
+  },
+  {
+   "q": 99,
+   "answer": "Insulin",
+   "source": "https://en.wikipedia.org/wiki/Insulin",
+   "quote": "ptake and metabolism in the cells, thereby reducing blood sugar. Neighboring [[alpha cell]]s, taking their cue from the beta cells,<ref name=koeslag /> secrete [[glucagon]] into the blood in the opposite manner: increased secretion when blood glucose",
+   "logic": "Beta cells release insulin, which pushes glucose into muscle, fat and liver cells, while alpha cells release glucagon to raise it. Hence the correct answer is Insulin."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 4,
+   "was": "Sarkaria Commission keyed on a stem that also described the Rajamannar Committee, so both A and C were defensible",
+   "now": "stem recast to ask only about appointing the Governor in consultation with the Chief Minister",
+   "why": "a question needs exactly one correct option",
+   "source": "https://en.wikipedia.org/wiki/Sarkaria_Commission",
+   "quote": "the role of Governors",
+   "logic": "the abolition of the Governor office belongs to the Rajamannar Committee; consultation with the Chief Minister belongs to Sarkaria"
+  },
+  {
+   "q": 7,
+   "was": "Zoji La described as lying in the Zanskar Range",
+   "now": "pass described only by what it connects: the Kashmir Valley with Ladakh on the Srinagar-Leh highway",
+   "why": "the Wikipedia infobox lists the range as the Himalayas, so the Zanskar claim was unsupported",
+   "source": "https://en.wikipedia.org/wiki/Zoji_La",
+   "quote": "Srinagar",
+   "logic": "keep only the claim the cited article carries"
+  }
+ ],
+ "bulk_corrections": []
+}

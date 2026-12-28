@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "rrb-ntpc-x2-reas-001",
+    "q": {
+      "en": "Find the next number in the series: 3, 7, 16, 35, 74, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰক: 3, 7, 16, 35, 74, ?"
+    },
+    "options": [
+      {
+        "en": "155",
+        "as": "155"
+      },
+      {
+        "en": "149",
+        "as": "149"
+      },
+      {
+        "en": "151",
+        "as": "151"
+      },
+      {
+        "en": "153",
+        "as": "153"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is double the previous one plus a growing number: x2 + 1, x2 + 2, x2 + 3, x2 + 4. The next step is 74 x 2 + 5 = 153. Hence the correct answer is 153.",
+      "as": "প্ৰতিটো পদ আগৰ পদৰ দুগুণৰ সৈতে ক্ৰমে 1, 2, 3, 4 যোগ কৰি পোৱা যায়। পৰৱৰ্তী পদ 74 × 2 + 5 = 153। গতিকে সঠিক উত্তৰ 153।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-002",
+    "q": {
+      "en": "Find the missing term in the series: 2, 10, 30, 68, 130, ?",
+      "as": "শৃংখলাটোৰ অনুপস্থিত পদটো নিৰ্ণয় কৰক: 2, 10, 30, 68, 130, ?"
+    },
+    "options": [
+      {
+        "en": "216",
+        "as": "216"
+      },
+      {
+        "en": "222",
+        "as": "222"
+      },
+      {
+        "en": "220",
+        "as": "220"
+      },
+      {
+        "en": "228",
+        "as": "228"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Every term follows n^3 + n: 1 + 1, 8 + 2, 27 + 3, 64 + 4, 125 + 5. For n = 6 the term is 216 + 6 = 222. Hence the correct answer is 222.",
+      "as": "প্ৰতিটো পদ n^3 + n অনুসৰি হয়: 1 + 1, 8 + 2, 27 + 3, 64 + 4, 125 + 5। n = 6 ৰ বাবে পদটো 216 + 6 = 222। গতিকে সঠিক উত্তৰ 222।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-003",
+    "q": {
+      "en": "Find the wrong number in the series: 7, 15, 32, 67, 138, 282",
+      "as": "শৃংখলাটোৰ ভুল সংখ্যাটো নিৰ্ণয় কৰক: 7, 15, 32, 67, 138, 282"
+    },
+    "options": [
+      {
+        "en": "67",
+        "as": "67"
+      },
+      {
+        "en": "138",
+        "as": "138"
+      },
+      {
+        "en": "282",
+        "as": "282"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The rule is x2 + 1, x2 + 2, x2 + 3, x2 + 4 and finally x2 + 5, so the last term should be 138 x 2 + 5 = 281. The printed 282 breaks the pattern. Hence the correct answer is 282.",
+      "as": "নিয়মটো x2 + 1, x2 + 2, x2 + 3, x2 + 4 আৰু শেষত x2 + 5, গতিকে শেষ পদ 138 × 2 + 5 = 281 হ'ব লাগে। দিয়া 282 য়ে নিয়ম ভাঙে। গতিকে সঠিক উত্তৰ 282।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-004",
+    "q": {
+      "en": "In a certain code SYSTEM is written as SYSMET and NEARER as AENRER. How will FRACTION be written in that code?",
+      "as": "এটা নিৰ্দিষ্ট ক'ডত SYSTEM ক SYSMET আৰু NEARER ক AENRER লিখা হয়। সেই ক'ডত FRACTION কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "CARFNOIT",
+        "as": "CARFNOIT"
+      },
+      {
+        "en": "FRACNOIT",
+        "as": "FRACNOIT"
+      },
+      {
+        "en": "CARFTION",
+        "as": "CARFTION"
+      },
+      {
+        "en": "ARFCNOIT",
+        "as": "ARFCNOIT"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The word is split into two equal halves and each half is reversed: SYS stays SYS and TEM becomes MET, NEA becomes AEN and RER stays RER. So FRAC becomes CARF and TION becomes NOIT. Hence the correct answer is CARFNOIT.",
+      "as": "শব্দটো দুটা সমান অংশত ভাগ কৰি প্ৰতিটো অংশ ওলোটা কৰা হয়: SYS একেই থাকে আৰু TEM ৰ পৰা MET, NEA ৰ পৰা AEN। সেয়ে FRAC ৰ পৰা CARF আৰু TION ৰ পৰা NOIT। গতিকে সঠিক উত্তৰ CARFNOIT।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-005",
+    "q": {
+      "en": "If MACHINE is coded as 19-7-9-14-15-20-11, how will DANGER be coded?",
+      "as": "MACHINE ক 19-7-9-14-15-20-11 হিচাপে ক'ড কৰা হ'লে DANGER কেনেকৈ ক'ড হ'ব?"
+    },
+    "options": [
+      {
+        "en": "11-7-20-16-11-24",
+        "as": "11-7-20-16-11-24"
+      },
+      {
+        "en": "10-7-19-13-11-24",
+        "as": "10-7-19-13-11-24"
+      },
+      {
+        "en": "13-7-20-9-11-25",
+        "as": "13-7-20-9-11-25"
+      },
+      {
+        "en": "10-7-20-13-11-24",
+        "as": "10-7-20-13-11-24"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each letter is replaced by its alphabet position plus 6: M is 13 + 6 = 19 and E is 5 + 6 = 11. So DANGER becomes 4 + 6, 1 + 6, 14 + 6, 7 + 6, 5 + 6, 18 + 6. Hence the correct answer is 10-7-20-13-11-24.",
+      "as": "প্ৰতিটো আখৰৰ বৰ্ণমালা স্থানত 6 যোগ কৰা হয়: M ৰ 13 + 6 = 19 আৰু E ৰ 5 + 6 = 11। সেয়ে DANGER হয় 4 + 6, 1 + 6, 14 + 6, 7 + 6, 5 + 6, 18 + 6। গতিকে সঠিক উত্তৰ 10-7-20-13-11-24।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-006",
+    "q": {
+      "en": "What was the day of the week on 26 January 1950?",
+      "as": "1950 চনৰ 26 জানুৱাৰীত সপ্তাহৰ কোনটো দিন আছিল?"
+    },
+    "options": [
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
+      },
+      {
+        "en": "Thursday",
+        "as": "বৃহস্পতিবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      },
+      {
+        "en": "Wednesday",
+        "as": "বুধবাৰ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Counting odd days from 1 January of year 1, the 1600 and 300 years give 0 and 1 odd days and the 49 years to 1949 give 61. Adding 26 January leaves 4 odd days. Hence the correct answer is Thursday.",
+      "as": "1 খ্ৰীষ্টাব্দৰ পৰা অযুগ্ম দিন গণনা কৰিলে 1600 আৰু 300 বছৰে ক্ৰমে 0 আৰু 1, আৰু 1949 লৈকে 49 বছৰে 61 দিয়ে। 26 জানুৱাৰী যোগ কৰিলে 4 অযুগ্ম দিন থাকে। গতিকে সঠিক উত্তৰ বৃহস্পতিবাৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-007",
+    "q": {
+      "en": "A clock gains 5 seconds every 3 minutes and was set right at 7:00 AM. What is the true time when the clock shows 4:15 PM on the same day?",
+      "as": "এটা ঘড়ীয়ে প্ৰতি 3 মিনিটত 5 ছেকেণ্ড আগবাঢ়ি যায় আৰু ৰাতিপুৱা 7:00 বজাত শুদ্ধ কৰা হৈছিল। একেই দিনা ঘড়ীত 4:15 PM দেখুৱালে প্ৰকৃত সময় কিমান?"
+    },
+    "options": [
+      {
+        "en": "4:10 PM",
+        "as": "আবেলি 4:10"
+      },
+      {
+        "en": "3:55 PM",
+        "as": "আবেলি 3:55"
+      },
+      {
+        "en": "4:00 PM",
+        "as": "আবেলি 4:00"
+      },
+      {
+        "en": "4:05 PM",
+        "as": "আবেলি 4:05"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The clock gains 100 seconds an hour, so 37 units of faulty time equal 36 units of true time. Its 9 hours 15 minutes, that is 37/4 hours, become 9 true hours. Hence the correct answer is 4:00 PM.",
+      "as": "ঘড়ীটোৱে ঘণ্টাত 100 ছেকেণ্ড আগবাঢ়ে, গতিকে ভুল সময়ৰ 37 একক = প্ৰকৃত সময়ৰ 36 একক। ইয়াৰ 9 ঘণ্টা 15 মিনিট, অৰ্থাৎ 37/4 ঘণ্টা, প্ৰকৃত 9 ঘণ্টা হয়। গতিকে সঠিক উত্তৰ 4:00 PM।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-008",
+    "q": {
+      "en": "A is the brother of B. B is the sister of C. C is the father of D. E is the mother of A. How is E related to D?",
+      "as": "A, B ৰ ভাই। B, C ৰ ভনী। C, D ৰ পিতৃ। E, A ৰ মাতৃ। E, D ৰ সৈতে কেনে সম্পৰ্কত আছে?"
+    },
+    "options": [
+      {
+        "en": "Paternal Grandmother",
+        "as": "পিতামহী"
+      },
+      {
+        "en": "Mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "Aunt",
+        "as": "পেহী"
+      },
+      {
+        "en": "Maternal Grandmother",
+        "as": "মাতামহী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A, B and C are siblings, and since C is D's father, C is a son of E. So E is the mother of D's father, which makes her D's paternal grandmother. Hence the correct answer is Paternal Grandmother.",
+      "as": "A, B আৰু C সহোদৰ, আৰু C যিহেতু D ৰ পিতৃ, C হ'ল E ৰ পুত্ৰ। সেয়ে E, D ৰ পিতৃৰ মাতৃ, অৰ্থাৎ D ৰ পিতামহী। গতিকে সঠিক উত্তৰ পিতামহী।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-009",
+    "q": {
+      "en": "If P x Q means P is the father of Q, P - Q means P is the sister of Q, P + Q means P is the mother of Q and P / Q means P is the brother of Q, which expression shows that R is the niece of M?",
+      "as": "P x Q মানে P, Q ৰ পিতৃ; P - Q মানে P, Q ৰ ভনী; P + Q মানে P, Q ৰ মাতৃ আৰু P / Q মানে P, Q ৰ ভাই। কোনটো প্ৰকাশে R, M ৰ ভতিজী বুলি দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "M - J x R / N",
+        "as": "M − J × R ÷ N"
+      },
+      {
+        "en": "R - J x M - N",
+        "as": "R − J × M − N"
+      },
+      {
+        "en": "M / J + R / N",
+        "as": "M ÷ J + R ÷ N"
+      },
+      {
+        "en": "M - J x R - N",
+        "as": "M − J × R − N"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "In M - J x R - N, M is the sister of J, J is the father of R and R is the sister of N, which confirms R is a girl. So R is the daughter of M's brother. Hence the correct answer is M - J x R - N.",
+      "as": "M - J x R - N ত M, J ৰ ভনী, J, R ৰ পিতৃ আৰু R, N ৰ ভনী, যিয়ে R ছোৱালী বুলি নিশ্চিত কৰে। সেয়ে R, M ৰ ভাইৰ জীয়েক। গতিকে সঠিক উত্তৰ M - J x R - N।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-010",
+    "q": {
+      "en": "Statements: All pens are pencils. No pencil is an eraser. Some erasers are sharpeners. Conclusions: I. No pen is an eraser. II. Some sharpeners are not pencils.",
+      "as": "বিবৃতি: সকলো কলম পেঞ্চিল। কোনো পেঞ্চিল ৰবৰ নহয়। কিছু ৰবৰ ছাৰ্পনাৰ। সিদ্ধান্ত: I. কোনো কলম ৰবৰ নহয়। II. কিছু ছাৰ্পনাৰ পেঞ্চিল নহয়।"
+    },
+    "options": [
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও সত্য নহয়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই সত্য"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সত্য"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সত্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All pens lie inside pencils and no pencil is an eraser, so no pen can be an eraser. The sharpeners that are erasers lie outside pencils, so some sharpeners are not pencils. Hence the correct answer is Both I and II follow.",
+      "as": "সকলো কলম পেঞ্চিলৰ ভিতৰত আৰু কোনো পেঞ্চিল ৰবৰ নহয়, গতিকে কোনো কলম ৰবৰ হ'ব নোৱাৰে। যিবোৰ ছাৰ্পনাৰ ৰবৰ, সেইবোৰ পেঞ্চিলৰ বাহিৰত, গতিকে কিছু ছাৰ্পনাৰ পেঞ্চিল নহয়। গতিকে সঠিক উত্তৰ I আৰু II দুয়োটাই সত্য।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-011",
+    "q": {
+      "en": "Statements: Some tables are chairs. All chairs are benches. Conclusions: I. Some tables are not benches. II. All tables are benches.",
+      "as": "বিবৃতি: কিছু টেবুল চকী। সকলো চকী বেঞ্চ। সিদ্ধান্ত: I. কিছু টেবুল বেঞ্চ নহয়। II. সকলো টেবুল বেঞ্চ।"
+    },
+    "options": [
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সত্য"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সত্য"
+      },
+      {
+        "en": "Either I or II follows",
+        "as": "I বা II ৰ যিকোনো এটা সত্য"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও সত্য নহয়"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Neither conclusion is certain on its own, but together they form a complementary pair of the some-not and all type. When such a pair covers every possibility, one of them must hold. Hence the correct answer is Either I or II follows.",
+      "as": "কোনো এটা সিদ্ধান্ত নিজে নিশ্চিত নহয়, কিন্তু দুয়োটা মিলি some-not আৰু all ধৰণৰ পৰিপূৰক যোৰ গঠন কৰে। এনে যোৰে সকলো সম্ভাৱনা সামৰি ল'লে এটা সত্য হ'বই লাগে। গতিকে সঠিক উত্তৰ I বা II ৰ যিকোনো এটা সত্য।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-012",
+    "q": {
+      "en": "A man walks 10 m North, turns right and walks 15 m, turns right and walks 20 m, turns left and walks 5 m, then turns left and walks 10 m. How far and in which direction is he from the start?",
+      "as": "এজন মানুহে 10 মি. উত্তৰলৈ খোজ কাঢ়ে, সোঁফালে ঘূৰি 15 মি. যায়, পুনৰ সোঁফালে ঘূৰি 20 মি. যায়, বাওঁফালে ঘূৰি 5 মি. যায় আৰু শেষত বাওঁফালে ঘূৰি 10 মি. যায়। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "20 m East",
+        "as": "20 মি. পূৱ"
+      },
+      {
+        "en": "20 m West",
+        "as": "20 মি. পশ্চিম"
+      },
+      {
+        "en": "25 m North-East",
+        "as": "25 মি. উত্তৰ-পূৱ"
+      },
+      {
+        "en": "15 m East",
+        "as": "15 মি. পূৱ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Tracing the moves gives (0,0), (0,10), (15,10), (15,-10), (20,-10) and finally (20,0). The man ends 20 m to the east of his starting point. Hence the correct answer is 20 m East.",
+      "as": "খোজবোৰ অনুসৰণ কৰিলে (0,0), (0,10), (15,10), (15,-10), (20,-10) আৰু শেষত (20,0) পোৱা যায়। মানুহটো আৰম্ভণিৰ পৰা 20 মি. পূৱত আছে। গতিকে সঠিক উত্তৰ 20 মি. পূৱ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-013",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. A is second to the right of B. C is an immediate neighbour of both B and D. E is not an immediate neighbour of B. Who sits directly opposite F?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F কেন্দ্ৰমুখী হৈ এটা বৃত্তাকাৰ মেজত বহে। A, B ৰ পৰা দ্বিতীয় সোঁফালে। C, B আৰু D দুয়োৰে ওচৰা-উচৰি বহে। E, B ৰ ওচৰা-উচৰি নহয়। F ৰ ঠিক বিপৰীতে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Going to the right the order is B, F, A, E, D, C, which satisfies every clue: C touches both B and D, and E does not touch B. The opposite pairs are B-E, F-D and A-C. Hence the correct answer is D.",
+      "as": "সোঁফাললৈ ক্ৰমটো B, F, A, E, D, C, যিয়ে সকলো সূত্ৰ পূৰণ কৰে: C এ B আৰু D ক ছুই থাকে, E এ B ক নুছুই। তেন্তে বিপৰীত যোৰ B-E, F-D আৰু A-C। গতিকে সঠিক উত্তৰ D।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-014",
+    "q": {
+      "en": "In a row of students Rahul is 15th from the left and Amit is 18th from the right. After they interchange places Rahul becomes 23rd from the left. How many students are in the row?",
+      "as": "ছাত্ৰৰ এটা শাৰীত ৰাহুল বাওঁফালৰ পৰা 15 তম আৰু অমিত সোঁফালৰ পৰা 18 তম। সিহঁতে স্থান সলনি কৰিলে ৰাহুল বাওঁফালৰ পৰা 23 তম হয়। শাৰীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "38",
+        "as": "38"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "39",
+        "as": "39"
+      },
+      {
+        "en": "41",
+        "as": "41"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "After the swap Rahul occupies Amit's old place, which is 23rd from the left and 18th from the right. Adding the two ranks and subtracting one for the shared student gives 23 + 18 - 1 = 40. Hence the correct answer is 40.",
+      "as": "স্থান সলনিৰ পিছত ৰাহুলে অমিতৰ পুৰণি স্থান লয়, যি বাওঁফালৰ পৰা 23 তম আৰু সোঁফালৰ পৰা 18 তম। দুয়োটা স্থান যোগ কৰি এজন বাদ দিলে 23 + 18 - 1 = 40। গতিকে সঠিক উত্তৰ 40।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-015",
+    "q": {
+      "en": "Find the missing number in the matrix: Row 1: 4 | 7 | 65, Row 2: 5 | 8 | 89, Row 3: 6 | 9 | ?",
+      "as": "মেট্ৰিক্সত অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰক: শাৰী 1: 4 | 7 | 65, শাৰী 2: 5 | 8 | 89, শাৰী 3: 6 | 9 | ?"
+    },
+    "options": [
+      {
+        "en": "115",
+        "as": "115"
+      },
+      {
+        "en": "121",
+        "as": "121"
+      },
+      {
+        "en": "117",
+        "as": "117"
+      },
+      {
+        "en": "108",
+        "as": "108"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "In each row the third number is the sum of the squares of the first two: 16 + 49 = 65 and 25 + 64 = 89. For the third row it is 36 + 81 = 117. Hence the correct answer is 117.",
+      "as": "প্ৰতিটো শাৰীত তৃতীয় সংখ্যা প্ৰথম দুটাৰ বৰ্গৰ যোগফল: 16 + 49 = 65 আৰু 25 + 64 = 89। তৃতীয় শাৰীৰ বাবে 36 + 81 = 117। গতিকে সঠিক উত্তৰ 117।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-016",
+    "q": {
+      "en": "If '+' means '/', '-' means 'x', 'x' means '+' and '/' means '-', what is the value of 45 + 9 - 3 x 15 / 2?",
+      "as": "যদি '+' মানে '/', '-' মানে 'x', 'x' মানে '+' আৰু '/' মানে '-', তেন্তে 45 + 9 - 3 x 15 / 2 ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "28",
+        "as": "28"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Replacing the signs turns the expression into 45 / 9 x 3 + 15 - 2. Division and multiplication come first, giving 5 x 3 = 15, and then 15 + 15 - 2 = 28. Hence the correct answer is 28.",
+      "as": "চিহ্ন সলনি কৰিলে প্ৰকাশটো 45 / 9 x 3 + 15 - 2 হয়। প্ৰথমে হৰণ আৰু পূৰণ কৰিলে 5 × 3 = 15, তাৰ পিছত 15 + 15 - 2 = 28। গতিকে সঠিক উত্তৰ 28।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-017",
+    "q": {
+      "en": "How many triangles are formed inside a square when both its diagonals and the two lines joining the midpoints of opposite sides are drawn?",
+      "as": "এটা বৰ্গত দুয়োডাল কৰ্ণ আৰু বিপৰীত বাহুৰ মধ্যবিন্দু সংযোগী দুডাল ৰেখা টানিলে ভিতৰত মুঠ কিমান ত্ৰিভুজ হয়?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Counting every triangle whose three sides lie on drawn lines gives eight small ones, four with a full side as base and apex at the centre, and four half-squares. The total is 16. Hence the correct answer is 16.",
+      "as": "যিবোৰ ত্ৰিভুজৰ তিনিওটা বাহু টনা ৰেখাৰ ওপৰত পৰে সেইবোৰ গণনা কৰিলে আঠটা সৰু, চাৰিটা পূৰ্ণ বাহু ভিত্তি আৰু কেন্দ্ৰ শীৰ্ষবিন্দুৰে, আৰু চাৰিটা আধা বৰ্গ পোৱা যায়। মুঠ 16। গতিকে সঠিক উত্তৰ 16।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-018",
+    "q": {
+      "en": "Two positions of a six-faced dice show 2, 4, 6 clockwise and 2, 3, 5 clockwise. Which number is opposite 4?",
+      "as": "এটা ছয়মুখী পাশাৰ দুটা অৱস্থানে ঘড়ীৰ কাঁটাৰ দিশত 2, 4, 6 আৰু 2, 3, 5 দেখুৱায়। 4 ৰ বিপৰীত কোন সংখ্যা?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Both views share face 2, so going clockwise from 2 the four side faces run 4, 6, 5, 3, making 4 and 3 opposite each other. The remaining pair is 2 and 1. Hence the correct answer is 3.",
+      "as": "দুয়োটা দৃশ্যত 2 মুখ সাধাৰণ, গতিকে 2 ৰ পৰা ঘড়ীৰ কাঁটাৰ দিশত চাৰিওটা পাৰ্শ্ব মুখ 4, 6, 5, 3 হয়, যাৰ ফলত 4 আৰু 3 বিপৰীত। বাকী যোৰ 2 আৰু 1। গতিকে সঠিক উত্তৰ 3।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-019",
+    "q": {
+      "en": "A solid cube of side 4 cm is painted red on all faces and cut into 1 cm cubes. How many smaller cubes have exactly two faces painted?",
+      "as": "4 ছে.মি. বাহুৰ এটা ঘনকৰ সকলো মুখ ৰঙা ৰঙেৰে ৰঙাই 1 ছে.মি.ৰ সৰু ঘনকত কাটা হ'ল। কিমানটা সৰু ঘনকৰ ঠিক দুটা মুখ ৰঙাই থকা?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A cube cut into n pieces a side has 12(n - 2) cubes with exactly two painted faces, one on each edge. With n = 4 that is 12 x 2 = 24. Hence the correct answer is 24.",
+      "as": "প্ৰতিটো বাহুত n টুকুৰা হোৱা ঘনকত ঠিক দুটা মুখ ৰঙাই থকা ঘনকৰ সংখ্যা 12(n - 2), প্ৰতিটো কাষত এটা। n = 4 ৰ বাবে 12 × 2 = 24। গতিকে সঠিক উত্তৰ 24।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-020",
+    "q": {
+      "en": "Select the related number: 12 : 156 :: 15 : ?",
+      "as": "সম্পৰ্কিত সংখ্যাটো বাছনি কৰক: 12 : 156 :: 15 : ?"
+    },
+    "options": [
+      {
+        "en": "240",
+        "as": "240"
+      },
+      {
+        "en": "225",
+        "as": "225"
+      },
+      {
+        "en": "255",
+        "as": "255"
+      },
+      {
+        "en": "270",
+        "as": "270"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The pattern is n : n^2 + n, since 144 + 12 = 156. Applying the same rule to 15 gives 225 + 15 = 240. Hence the correct answer is 240.",
+      "as": "নিয়মটো n : n^2 + n, কাৰণ 144 + 12 = 156। 15 ৰ বাবে একেই নিয়ম প্ৰয়োগ কৰিলে 225 + 15 = 240। গতিকে সঠিক উত্তৰ 240।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-021",
+    "q": {
+      "en": "Select the related letters: BEGK : ADFJ :: PSVY : ?",
+      "as": "সম্পৰ্কিত আখৰবোৰ বাছনি কৰক: BEGK : ADFJ :: PSVY : ?"
+    },
+    "options": [
+      {
+        "en": "NRUX",
+        "as": "NRUX"
+      },
+      {
+        "en": "ORVY",
+        "as": "ORVY"
+      },
+      {
+        "en": "OQTW",
+        "as": "OQTW"
+      },
+      {
+        "en": "ORUX",
+        "as": "ORUX"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each letter of the second group is one step behind the matching letter of the first group: B to A, E to D, G to F and K to J. So P, S, V, Y become O, R, U, X. Hence the correct answer is ORUX.",
+      "as": "দ্বিতীয় গোটৰ প্ৰতিটো আখৰ প্ৰথম গোটৰ সংশ্লিষ্ট আখৰৰ এখোজ পিছত: B ৰ পৰা A, E ৰ পৰা D, G ৰ পৰা F, K ৰ পৰা J। সেয়ে P, S, V, Y ৰ পৰা O, R, U, X। গতিকে সঠিক উত্তৰ ORUX।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-022",
+    "q": {
+      "en": "Find the odd one out: 343, 512, 625, 729",
+      "as": "অসমটো নিৰ্ণয় কৰক: 343, 512, 625, 729"
+    },
+    "options": [
+      {
+        "en": "729",
+        "as": "729"
+      },
+      {
+        "en": "625",
+        "as": "625"
+      },
+      {
+        "en": "343",
+        "as": "343"
+      },
+      {
+        "en": "512",
+        "as": "512"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "343 is 7 cubed, 512 is 8 cubed and 729 is 9 cubed, so all three are perfect cubes. The number 625 is 25 squared and not a cube. Hence the correct answer is 625.",
+      "as": "343 = 7 ৰ ঘন, 512 = 8 ৰ ঘন আৰু 729 = 9 ৰ ঘন, গতিকে তিনিওটাই পূৰ্ণ ঘন। 625 = 25 ৰ বৰ্গ, ঘন নহয়। গতিকে সঠিক উত্তৰ 625।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-023",
+    "q": {
+      "en": "Statement: An advertisement says, 'If you want to increase your writing speed, use Pen X.' Assumptions: I. People want to increase their writing speed. II. Other pens in the market do not guarantee faster writing.",
+      "as": "বিবৃতি: এটা বিজ্ঞাপনে কয়, 'আপুনি লিখাৰ গতি বঢ়াব বিচাৰিলে Pen X ব্যৱহাৰ কৰক।' অনুমান: I. মানুহে লিখাৰ গতি বঢ়াব বিচাৰে। II. বজাৰৰ আন কলমে দ্ৰুত লিখাৰ নিশ্চয়তা নিদিয়ে।"
+    },
+    "options": [
+      {
+        "en": "Only II is implicit",
+        "as": "কেৱল II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়োটাই অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Only I is implicit",
+        "as": "কেৱল I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither I nor II is implicit",
+        "as": "I বা II এটাও অন্তৰ্নিহিত নহয়"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "An advertisement assumes that the benefit it promises is wanted by its readers, so the first assumption is implicit. It need not assume anything about the guarantees of rival pens. Hence the correct answer is Only I is implicit.",
+      "as": "বিজ্ঞাপনে দিয়া সুবিধাটো পাঠকে বিচাৰে বুলি ধৰি লয়, গতিকে প্ৰথম অনুমান অন্তৰ্নিহিত। প্ৰতিদ্বন্দ্বী কলমৰ নিশ্চয়তাৰ বিষয়ে ই একো ধৰি ল'ব নালাগে। গতিকে সঠিক উত্তৰ কেৱল I অন্তৰ্নিহিত।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-024",
+    "q": {
+      "en": "Statement: Several cases of food poisoning were reported among passengers who ate meals served on Train Y. Courses of action: I. The railway authorities should suspend the catering contractor and test food samples. II. Train Y should be cancelled permanently.",
+      "as": "বিবৃতি: Y ৰে'লত পৰিবেশন কৰা খাদ্য খোৱা যাত্ৰীসকলৰ মাজত খাদ্য বিষক্ৰিয়াৰ কেইবাটাও ঘটনা পোহৰলৈ আহিছে। কাৰ্য্যপন্থা: I. ৰে'ল কৰ্তৃপক্ষই কেটাৰিং ঠিকাদাৰক বৰ্খাস্ত কৰি খাদ্যৰ নমুনা পৰীক্ষা কৰা উচিত। II. Y ৰে'ল স্থায়ীভাৱে বন্ধ কৰা উচিত।"
+    },
+    "options": [
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Testing the food and suspending the contractor attacks the actual cause of the illness. Cancelling the train for ever is a disproportionate step that punishes every passenger. Hence the correct answer is Only I follows.",
+      "as": "খাদ্য পৰীক্ষা কৰি ঠিকাদাৰক বৰ্খাস্ত কৰিলে ৰোগৰ প্ৰকৃত কাৰণত আঘাত কৰে। ৰে'ল স্থায়ীভাৱে বন্ধ কৰাটো অসংগত পদক্ষেপ যিয়ে সকলো যাত্ৰীক শাস্তি দিয়ে। গতিকে সঠিক উত্তৰ কেৱল I অনুসৰণ কৰে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-025",
+    "q": {
+      "en": "Statement: Should India completely ban single-use plastic nationwide? Arguments: I. Yes, it causes severe pollution and chokes drains. II. No, a ban without affordable alternatives will hurt small businesses and daily life.",
+      "as": "বিবৃতি: ভাৰতত একেবাৰে ব্যৱহাৰযোগ্য প্লাষ্টিক সম্পূৰ্ণৰূপে নিষিদ্ধ কৰা উচিত নেকি? যুক্তি: I. হয়, ইয়াৰ পৰা তীব্ৰ প্ৰদূষণ হয় আৰু নলা-নৰ্দমা বন্ধ হয়। II. নহয়, সুলভ বিকল্প নথকাকৈ নিষেধাজ্ঞাই সৰু ব্যৱসায় আৰু দৈনন্দিন জীৱনত ক্ষতি কৰিব।"
+    },
+    "options": [
+      {
+        "en": "Neither I nor II is strong",
+        "as": "I বা II এটাও সবল নহয়"
+      },
+      {
+        "en": "Only I is strong",
+        "as": "কেৱল I সবল"
+      },
+      {
+        "en": "Only II is strong",
+        "as": "কেৱল II সবল"
+      },
+      {
+        "en": "Both I and II are strong",
+        "as": "I আৰু II দুয়োটাই সবল"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first argument gives a real environmental harm and the second a real economic and practical cost of an immediate ban. Both rest on fact rather than sentiment. Hence the correct answer is Both I and II are strong.",
+      "as": "প্ৰথম যুক্তিয়ে প্ৰকৃত পৰিৱেশ হানি আৰু দ্বিতীয়টোৱে তৎক্ষণাত নিষেধাজ্ঞাৰ প্ৰকৃত অৰ্থনৈতিক আৰু ব্যৱহাৰিক ক্ষতি দেখুৱায়। দুয়োটাই ভাৱনা নহয়, তথ্যৰ ওপৰত ভিত্তি কৰে। গতিকে সঠিক উত্তৰ I আৰু II দুয়োটাই সবল।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-026",
+    "q": {
+      "en": "Statements: A > B >= C = D < E <= F. Conclusions: I. A > D. II. C < F.",
+      "as": "বিবৃতি: A > B >= C = D < E <= F। সিদ্ধান্ত: I. A > D। II. C < F।"
+    },
+    "options": [
+      {
+        "en": "Only I is true",
+        "as": "কেৱল I সত্য"
+      },
+      {
+        "en": "Both I and II are true",
+        "as": "I আৰু II দুয়োটাই সত্য"
+      },
+      {
+        "en": "Only II is true",
+        "as": "কেৱল II সত্য"
+      },
+      {
+        "en": "Neither I nor II is true",
+        "as": "I বা II এটাও সত্য নহয়"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "From A > B >= C = D the chain gives A > D, so the first conclusion holds. From C = D < E <= F the chain gives C < F, so the second holds too. Hence the correct answer is Both I and II are true.",
+      "as": "A > B >= C = D ৰ শৃংখলাই A > D দিয়ে, গতিকে প্ৰথম সিদ্ধান্ত সত্য। C = D < E <= F ৰ শৃংখলাই C < F দিয়ে, গতিকে দ্বিতীয়টোও সত্য। গতিকে সঠিক উত্তৰ I আৰু II দুয়োটাই সত্য।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-027",
+    "q": {
+      "en": "In a group of 100 people, 65 speak Hindi, 50 speak English and 15 speak neither. How many speak only English?",
+      "as": "100 জনীয়া এটা গোটত 65 জনে হিন্দী, 50 জনে ইংৰাজী কয় আৰু 15 জনে এটাও নকয়। কিমানজনে কেৱল ইংৰাজী কয়?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "35",
+        "as": "35"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "At least one language is spoken by 100 - 15 = 85 people, so both languages are spoken by 65 + 50 - 85 = 30. Only English is therefore 50 - 30 = 20. Hence the correct answer is 20.",
+      "as": "অন্তত এটা ভাষা কয় 100 - 15 = 85 জনে, গতিকে দুয়োটা ভাষা কয় 65 + 50 - 85 = 30 জনে। সেয়ে কেৱল ইংৰাজী কয় 50 - 30 = 20 জনে। গতিকে সঠিক উত্তৰ 20।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-028",
+    "q": {
+      "en": "Find the next letter in the series: Z, W, S, N, H, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী আখৰটো নিৰ্ণয় কৰক: Z, W, S, N, H, ?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The steps back grow by one each time: 3, 4, 5, 6 and then 7. Taking seven steps back from H, which is the eighth letter, lands on A. Hence the correct answer is A.",
+      "as": "পিছলৈ যোৱা খোজ ক্ৰমে এটা এটাকৈ বাঢ়ে: 3, 4, 5, 6 আৰু তাৰ পিছত 7। H, অৰ্থাৎ অষ্টম আখৰৰ পৰা সাত খোজ পিছলৈ গ'লে A পোৱা যায়। গতিকে সঠিক উত্তৰ A।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-029",
+    "q": {
+      "en": "Among five friends P, Q, R, S and T of different heights, who is the tallest? Statement I: R is taller than only two friends; S is taller than Q but shorter than P. Statement II: T is shorter than R; P is taller than S.",
+      "as": "ভিন্ন উচ্চতাৰ পাঁচজন বন্ধু P, Q, R, S আৰু T ৰ মাজত আটাইতকৈ ওখ কোন? বিবৃতি I: R মাত্ৰ দুজনতকৈ ওখ; S, Q তকৈ ওখ কিন্তু P তকৈ চাপৰ। বিবৃতি II: T, R তকৈ চাপৰ; P, S তকৈ ওখ।"
+    },
+    "options": [
+      {
+        "en": "Statement I alone is sufficient",
+        "as": "কেৱল বিবৃতি I পৰ্যাপ্ত"
+      },
+      {
+        "en": "Statement II alone is sufficient",
+        "as": "কেৱল বিবৃতি II পৰ্যাপ্ত"
+      },
+      {
+        "en": "Even both together are not sufficient",
+        "as": "দুয়োটাই একেলগে ল'লেও পৰ্যাপ্ত নহয়"
+      },
+      {
+        "en": "Both I and II together are necessary",
+        "as": "I আৰু II দুয়োটাই একেলগে প্ৰয়োজনীয়"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Statement I fixes R third and orders P, S, Q but leaves T free, so the tallest is unclear. Adding Statement II puts T below R, which forces P above S and leaves P tallest. Hence the correct answer is Both I and II together are necessary.",
+      "as": "বিবৃতি I য়ে R ক তৃতীয় স্থানত ৰাখি P, S, Q ৰ ক্ৰম দিয়ে, কিন্তু T ক মুক্ত ৰাখে, গতিকে আটাইতকৈ ওখ কোন স্পষ্ট নহয়। বিবৃতি II যোগ কৰিলে T, R তকৈ তলত যায়, যাৰ ফলত P শীৰ্ষত থাকে। গতিকে সঠিক উত্তৰ I আৰু II দুয়োটাই একেলগে প্ৰয়োজনীয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-030",
+    "q": {
+      "en": "In the number 83746251, 1 is added to each odd digit and 2 is subtracted from each even digit. What is the sum of the distinct digits that appear more than once in the new number?",
+      "as": "83746251 সংখ্যাটোত প্ৰতিটো অযুগ্ম অংকত 1 যোগ আৰু প্ৰতিটো যুগ্ম অংকৰ পৰা 2 বিয়োগ কৰা হ'ল। নতুন সংখ্যাত এবাৰতকৈ অধিক থকা অংকবোৰৰ যোগফল কিমান?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The new number is 64824062. The digits repeated in it are 6, 4 and 2, while 8 and 0 appear once, so their sum is 6 + 4 + 2 = 12. Hence the correct answer is 12.",
+      "as": "নতুন সংখ্যাটো 64824062। ইয়াত পুনৰাবৃত্তি হোৱা অংক 6, 4 আৰু 2, আনহাতে 8 আৰু 0 এবাৰহে আছে, গতিকে যোগফল 6 + 4 + 2 = 12। গতিকে সঠিক উত্তৰ 12।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-031",
+    "q": {
+      "en": "Find the next number in the series: 4, 9, 25, 49, 121, 169, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰক: 4, 9, 25, 49, 121, 169, ?"
+    },
+    "options": [
+      {
+        "en": "324",
+        "as": "324"
+      },
+      {
+        "en": "225",
+        "as": "225"
+      },
+      {
+        "en": "289",
+        "as": "289"
+      },
+      {
+        "en": "256",
+        "as": "256"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The terms are the squares of consecutive primes 2, 3, 5, 7, 11, 13. The next prime is 17 and 17 x 17 = 289.",
+      "as": "পদবোৰ ক্ৰমিক মৌলিক সংখ্যা 2, 3, 5, 7, 11, 13 ৰ বৰ্গ। পৰৱৰ্তী মৌলিক সংখ্যা 17, আৰু 17 x 17 = 289। 13 ৰ পিছত অহা মৌলিক সংখ্যা 17।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-032",
+    "q": {
+      "en": "Find the missing number in the series: 12, 18, 36, 90, 270, ?",
+      "as": "শৃংখলাটোৰ অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰক: 12, 18, 36, 90, 270, ?"
+    },
+    "options": [
+      {
+        "en": "945",
+        "as": "945"
+      },
+      {
+        "en": "810",
+        "as": "810"
+      },
+      {
+        "en": "900",
+        "as": "900"
+      },
+      {
+        "en": "1080",
+        "as": "1080"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The multipliers rise by half each step: x 1.5, x 2, x 2.5, x 3. The next multiplier is 3.5, so 270 x 3.5 = 945.",
+      "as": "গুণক প্ৰতিটো পদত আধা বৃদ্ধি হয়: x 1.5, x 2, x 2.5, x 3। পৰৱৰ্তী গুণক 3.5, সেয়ে 270 x 3.5 = 945। ধাপে ধাপে গুণক 0.5 কৰে বাঢ়ি যায়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-033",
+    "q": {
+      "en": "Find the wrong number in the series: 5, 11, 24, 51, 106, 219",
+      "as": "শৃংখলাটোৰ ভুল সংখ্যাটো নিৰ্ণয় কৰক: 5, 11, 24, 51, 106, 219"
+    },
+    "options": [
+      {
+        "en": "51",
+        "as": "51"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "106",
+        "as": "106"
+      },
+      {
+        "en": "219",
+        "as": "219"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is double the previous one plus a rising number: 5x2+1=11, 11x2+2=24, 24x2+3=51, 51x2+4=106. The next should be 106x2+5=217, so 219 is wrong.",
+      "as": "প্ৰতিটো পদ = আগৰ পদ x 2 + ক্ৰমিক সংখ্যা: 5x2+1=11, 11x2+2=24, 24x2+3=51, 51x2+4=106। পৰৱৰ্তী হ'ব 106x2+5=217, সেয়ে 219 ভুল।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-034",
+    "q": {
+      "en": "In a code language DELHI is written as CCIDD. How is BOMBAY written in the same code?",
+      "as": "এটা সংকেত ভাষাত DELHI ক CCIDD লিখা হয়। একে সংকেতত BOMBAY কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "AMJYVS",
+        "as": "AMJYVS"
+      },
+      {
+        "en": "AMJXVS",
+        "as": "AMJXVS"
+      },
+      {
+        "en": "AMJXWS",
+        "as": "AMJXWS"
+      },
+      {
+        "en": "ANJXVS",
+        "as": "ANJXVS"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each letter moves back by its position: 1st by 1, 2nd by 2 and so on. B-1=A, O-2=M, M-3=J, B-4=X, A-5=V, Y-6=S, giving AMJXVS.",
+      "as": "প্ৰতিটো আখৰ নিজৰ স্থান অনুসৰি পিছলৈ যায়: প্ৰথম 1, দ্বিতীয় 2 ইত্যাদি। B-1=A, O-2=M, M-3=J, B-4=X, A-5=V, Y-6=S = AMJXVS।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-035",
+    "q": {
+      "en": "In a code language CAT is 57 and DOG is 55. What is TIGER in that code?",
+      "as": "এটা সংকেতত CAT = 57 আৰু DOG = 55। সেই সংকেতত TIGER ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "72",
+        "as": "72"
+      },
+      {
+        "en": "80",
+        "as": "80"
+      },
+      {
+        "en": "76",
+        "as": "76"
+      },
+      {
+        "en": "84",
+        "as": "84"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each letter is replaced by its reverse value 27 minus its position, and the values are added. CAT gives 24+26+7 = 57 and DOG gives 23+12+20 = 55. TIGER gives 7+18+20+22+9 = 76.",
+      "as": "প্ৰতিটো আখৰৰ ঠাইত 27 - স্থান লৈ যোগ কৰা হয়। CAT = 24+26+7 = 57, DOG = 23+12+20 = 55। TIGER = 7+18+20+22+9 = 76।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-036",
+    "q": {
+      "en": "If 15 August 2026 is a Saturday, what day is 15 August 2032?",
+      "as": "যদি 15 আগষ্ট 2026 শনিবাৰ, তেন্তে 15 আগষ্ট 2032 কি বাৰ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      },
+      {
+        "en": "Tuesday",
+        "as": "মঙ্গলবাৰ"
+      },
+      {
+        "en": "Monday",
+        "as": "সোমবাৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Six years pass with two leap days, on 29 February 2028 and 2032, so the gap is 6 x 365 + 2 = 2192 days. That is one day more than a multiple of 7, so Saturday moves to Sunday.",
+      "as": "ছয় বছৰত 29 ফেব্ৰুৱাৰী 2028 আৰু 2032 ৰ দুটা অধিবৰ্ষ দিন পৰে, সেয়ে ব্যৱধান = 6 x 365 + 2 = 2192 দিন। 7 ৰ গুণিতকতকৈ এদিন বেছি, সেয়ে শনিবাৰৰ পৰা দেওবাৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-037",
+    "q": {
+      "en": "What is the reflex angle between the hour hand and the minute hand at 10:25?",
+      "as": "10:25 বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ প্ৰবৃদ্ধ (reflex) কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "200 degrees",
+        "as": "200 ডিগ্ৰী"
+      },
+      {
+        "en": "162.5 degrees",
+        "as": "162.5 ডিগ্ৰী"
+      },
+      {
+        "en": "195 degrees",
+        "as": "195 ডিগ্ৰী"
+      },
+      {
+        "en": "197.5 degrees",
+        "as": "197.5 ডিগ্ৰী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "At 10:25 the hour hand is at 300 + 12.5 = 312.5 degrees and the minute hand at 150 degrees, a gap of 162.5. The reflex angle is 360 - 162.5 = 197.5 degrees.",
+      "as": "10:25 ত ঘণ্টা কাঁড় 300 + 12.5 = 312.5 ডিগ্ৰী, মিনিট কাঁড় 150 ডিগ্ৰী, ব্যৱধান 162.5। প্ৰবৃদ্ধ কোণ = 360 - 162.5 = 197.5 ডিগ্ৰী।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-038",
+    "q": {
+      "en": "Pointing to a photograph a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph is it?",
+      "as": "ফটো এখনলৈ আঙুলিয়াই এজনে ক'লে, 'মোৰ ভাই-ভনী নাই, কিন্তু সেই মানুহজনৰ দেউতাক মোৰ দেউতাকৰ পুত্ৰ।' ফটোখন কাৰ?"
+    },
+    "options": [
+      {
+        "en": "His own",
+        "as": "তেওঁৰ নিজৰ"
+      },
+      {
+        "en": "His son's",
+        "as": "তেওঁৰ পুত্ৰৰ"
+      },
+      {
+        "en": "His father's",
+        "as": "তেওঁৰ দেউতাকৰ"
+      },
+      {
+        "en": "His nephew's",
+        "as": "তেওঁৰ ভতিজাৰ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "With no brother, my father's son is the speaker himself. So the man in the photograph is his son.",
+      "as": "ভাই নথকা বাবে দেউতাকৰ পুত্ৰ মানে নিজেই। সেয়ে ফটোত থকা মানুহজন তেওঁৰ পুত্ৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-039",
+    "q": {
+      "en": "If A $ B means A is the mother of B, A # B means A is the father of B, A @ B means A is the husband of B and A % B means A is the daughter of B, how is P related to T in P @ Q $ M # T?",
+      "as": "A $ B মানে A, B ৰ মাক; A # B মানে A, B ৰ দেউতাক; A @ B মানে A, B ৰ স্বামী; A % B মানে A, B ৰ জীয়েক। P @ Q $ M # T ত P, T ৰ কি সম্পৰ্ক?"
+    },
+    "options": [
+      {
+        "en": "Father",
+        "as": "দেউতাক"
+      },
+      {
+        "en": "Uncle",
+        "as": "খুৰা"
+      },
+      {
+        "en": "Paternal grandfather",
+        "as": "পিতামহ"
+      },
+      {
+        "en": "Maternal grandfather",
+        "as": "মাতামহ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P is the husband of Q, Q is the mother of M, and M is the father of T. So P is the father of M and the father's father of T, that is the paternal grandfather.",
+      "as": "P, Q ৰ স্বামী; Q, M ৰ মাক; M, T ৰ দেউতাক। সেয়ে P, M ৰ দেউতাক আৰু T ৰ পিতামহ। সম্পৰ্কৰ শৃংখলা প্ৰতিশব্দবোৰ ক্ৰমে পঢ়ি গঠন কৰা হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-040",
+    "q": {
+      "en": "Statements: Some laptops are tablets. All tablets are smartphones. No smartphone is a radio. Conclusions: I. No tablet is a radio. II. Some laptops are not radios.",
+      "as": "বিবৃতি: কিছু লেপটপ টেবলেট; সকলো টেবলেট স্মাৰ্টফোন; কোনো স্মাৰ্টফোন ৰেডিঅ' নহয়। সিদ্ধান্ত: I. কোনো টেবলেট ৰেডিঅ' নহয়। II. কিছু লেপটপ ৰেডিঅ' নহয়।"
+    },
+    "options": [
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো সত্য"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সত্য"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সত্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Every tablet is a smartphone and no smartphone is a radio, so no tablet is a radio. The laptops that are tablets are therefore not radios, so both conclusions hold.",
+      "as": "প্ৰতিটো টেবলেট স্মাৰ্টফোন, আৰু কোনো স্মাৰ্টফোন ৰেডিঅ' নহয়, সেয়ে কোনো টেবলেট ৰেডিঅ' নহয়। যি লেপটপ টেবলেট সেইবোৰ ৰেডিঅ' নহয়, সেয়ে দুয়ো সত্য।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-041",
+    "q": {
+      "en": "Statements: Only a few rivers are lakes. All lakes are oceans. Conclusions: I. All rivers can be oceans. II. Some lakes are not rivers.",
+      "as": "বিবৃতি: কেৱল কিছু নদী হ্ৰদ; সকলো হ্ৰদ সাগৰ। সিদ্ধান্ত: I. সকলো নদী সাগৰ হ'ব পাৰে। II. কিছু হ্ৰদ নদী নহয়।"
+    },
+    "options": [
+      {
+        "en": "Both follow",
+        "as": "দুয়ো সত্য"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সত্য"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সত্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "All rivers can be oceans is a possible arrangement, so the possibility holds. Some lakes not being rivers is not forced, because all lakes could still be rivers, so only I follows.",
+      "as": "সকলো নদী সাগৰ হোৱাটো এটা সম্ভাৱ্য বিন্যাস, সেয়ে I সত্য। সকলো হ্ৰদ নদী হ'বও পাৰে, সেয়ে II নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-042",
+    "q": {
+      "en": "A person walks 12 m East, turns left and walks 5 m, turns right and walks 12 m, then turns left and walks 5 m. What is the straight distance from start to finish?",
+      "as": "এজনে 12 মিটাৰ পূবে খোজে, বাওঁফালে ঘূৰি 5 মিটাৰ, সোঁফালে ঘূৰি 12 মিটাৰ, পুনৰ বাওঁফালে ঘূৰি 5 মিটাৰ খোজে। আৰম্ভণিৰ পৰা শেষ বিন্দুলৈ সৰল দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "29 m",
+        "as": "29 মিটাৰ"
+      },
+      {
+        "en": "26 m",
+        "as": "26 মিটাৰ"
+      },
+      {
+        "en": "20 m",
+        "as": "20 মিটাৰ"
+      },
+      {
+        "en": "24 m",
+        "as": "24 মিটাৰ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Eastward the walk is 12 + 12 = 24 m and northward it is 5 + 5 = 10 m. The straight distance is sqrt(576 + 100) = sqrt(676) = 26 m.",
+      "as": "পূব দিশে 12 + 12 = 24 মিটাৰ, উত্তৰ দিশে 5 + 5 = 10 মিটাৰ। সৰল দূৰত্ব = sqrt(576 + 100) = 26 মিটাৰ। পূব-উত্তৰ দুয়ো দূৰত্ব Pythagoras উপপাদ্যৰে মিলোৱা হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-043",
+    "q": {
+      "en": "Seven friends P, Q, R, S, T, U, V sit in a row facing North. R is exactly in the middle, V is immediately left of R, only two people sit between V and U, S is immediately right of U, Q is an immediate neighbour of R and T is at an extreme end. Who sits second to the left of Q?",
+      "as": "সাতজন P, Q, R, S, T, U, V উত্তৰমুৱা হৈ এটা শাৰীত বহে। R ঠিক মাজত, V, R ৰ লগত লগা বাওঁফালে, V আৰু U ৰ মাজত দুজন, S, U ৰ লগত লগা সোঁফালে, Q, R ৰ ওচৰত, T এটা মূৰত। Q ৰ পৰা দ্বিতীয় বাওঁফালে কোন?"
+    },
+    "options": [
+      {
+        "en": "T",
+        "as": "T"
+      },
+      {
+        "en": "P",
+        "as": "P"
+      },
+      {
+        "en": "V",
+        "as": "V"
+      },
+      {
+        "en": "R",
+        "as": "R"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "R is 4th, V 3rd, U 6th and S 7th. Q takes 5th as the neighbour of R, T takes 1st and P takes 2nd. The row is T P V R Q U S, so second to the left of Q is V.",
+      "as": "R চতুৰ্থ, V তৃতীয়, U ষষ্ঠ, S সপ্তম। Q পঞ্চম, T প্ৰথম, P দ্বিতীয়। শাৰী: T P V R Q U S, সেয়ে Q ৰ দ্বিতীয় বাওঁফালে V।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-044",
+    "q": {
+      "en": "In a class of 60 students the number of girls is twice the number of boys. Kamal, a boy, ranks 17th from the top and 9 girls are ahead of him. How many boys are ranked after him?",
+      "as": "60 জন ছাত্ৰ-ছাত্ৰীৰ শ্ৰেণীত ছাত্ৰীৰ সংখ্যা ছাত্ৰৰ দুগুণ। ছাত্ৰ কমলে ওপৰৰ পৰা 17 তম আৰু তেওঁৰ আগত 9 জনী ছাত্ৰী। তেওঁৰ পিছত কিমানজন ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "13",
+        "as": "13"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The class has 20 boys and 40 girls. Of the 16 students ahead of Kamal, 9 are girls, so 7 are boys. The boys after him are 20 - 7 - 1 = 12.",
+      "as": "শ্ৰেণীত 20 জন ছাত্ৰ আৰু 40 জনী ছাত্ৰী। কমলৰ আগত 16 জনৰ ভিতৰত 9 জনী ছাত্ৰী, সেয়ে 7 জন ছাত্ৰ। পিছত ছাত্ৰ = 20 - 7 - 1 = 12।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-045",
+    "q": {
+      "en": "Find the missing number in the matrix: Row 1: 6, 4, 20. Row 2: 9, 5, 56. Row 3: 11, 7, ?",
+      "as": "মেট্ৰিক্সত অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰক: শাৰী 1: 6, 4, 20। শাৰী 2: 9, 5, 56। শাৰী 3: 11, 7, ?"
+    },
+    "options": [
+      {
+        "en": "74",
+        "as": "74"
+      },
+      {
+        "en": "78",
+        "as": "78"
+      },
+      {
+        "en": "68",
+        "as": "68"
+      },
+      {
+        "en": "72",
+        "as": "72"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "In each row the third number is the square of the first minus the square of the second: 36-16=20 and 81-25=56. So 121-49 = 72.",
+      "as": "প্ৰতিটো শাৰীত তৃতীয় সংখ্যা = প্ৰথমৰ বৰ্গ - দ্বিতীয়ৰ বৰ্গ: 36-16=20, 81-25=56। সেয়ে 121-49 = 72। প্ৰথম দুটা স্তম্ভৰ পৰাই নিয়মটো ধৰা পৰে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-046",
+    "q": {
+      "en": "If A means +, B means -, C means x and D means /, what is 18 C 14 A 6 B 16 D 4?",
+      "as": "যদি A মানে +, B মানে -, C মানে x আৰু D মানে /, তেন্তে 18 C 14 A 6 B 16 D 4 ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "250",
+        "as": "250"
+      },
+      {
+        "en": "254",
+        "as": "254"
+      },
+      {
+        "en": "248",
+        "as": "248"
+      },
+      {
+        "en": "256",
+        "as": "256"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Replacing the letters turns the expression into 18 x 14 + 6 - 16 / 4. The division comes first, 16/4 = 4, then 252 + 6 - 4 = 254.",
+      "as": "আখৰবোৰ সলনি কৰিলে প্ৰকাশটো হয় 18 x 14 + 6 - 16 / 4। প্ৰথমে হৰণ 16/4 = 4, তাৰ পিছত 252 + 6 - 4 = 254।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-047",
+    "q": {
+      "en": "How many squares are there in a 4 x 4 grid of unit squares?",
+      "as": "4 x 4 একক বৰ্গৰ জালিকাত মুঠ কিমান বৰ্গ আছে?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "26",
+        "as": "26"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "34",
+        "as": "34"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Counting squares of every size gives 16 of 1x1, 9 of 2x2, 4 of 3x3 and 1 of 4x4, which add to 16 + 9 + 4 + 1 = 30 squares in all.",
+      "as": "প্ৰতিটো আকাৰ গণনা কৰিলে 16 + 9 + 4 + 1 = 30 বৰ্গ পোৱা যায়, একক বৰ্গৰ পৰা গোটেই জালিলৈ। 4x4 জালিত 1x1, 2x2, 3x3 আৰু 4x4 — এই চাৰি আকাৰৰ বৰ্গ থাকে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-048",
+    "q": {
+      "en": "Two positions of a six-faced dice show clockwise faces 5, 1, 3 and 5, 2, 4. Which number is opposite 3?",
+      "as": "এটা ছয়মুখী লুডুৰ দুটা অৱস্থানত ঘড়ীৰ দিশত 5, 1, 3 আৰু 5, 2, 4 দেখুওৱা হৈছে। 3 ৰ বিপৰীতত কোন সংখ্যা?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Both views share the face 5, so 1 and 3 are adjacent and 2 and 4 are adjacent. The ring round 5 reads 1, 3, 2, 4, so 3 lies opposite 4.",
+      "as": "দুয়ো অৱস্থানত 5 আছে, সেয়ে 1, 3 পৰস্পৰ লগত আৰু 2, 4 পৰস্পৰ লগত। 5 ৰ চাৰিওফালে 1, 3, 2, 4, সেয়ে 3 ৰ বিপৰীতত 4।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-049",
+    "q": {
+      "en": "A 5 cm cube is painted on all faces and cut into 1 cm cubes. How many have no face painted?",
+      "as": "5 ছেমিৰ এটা ঘনকৰ সকলো পিঠিত ৰং লগাই 1 ছেমিৰ ঘনকত কাটা হ'ল। কিমানটা ঘনকৰ কোনো পিঠিত ৰং নাই?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "64",
+        "as": "64"
+      },
+      {
+        "en": "27",
+        "as": "27"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Unpainted cubes form the inner block of size 3 x 3 x 3, because one layer is removed from each side. That gives 27 cubes.",
+      "as": "ৰং নোলোৱা ঘনকবোৰ ভিতৰৰ 3 x 3 x 3 টুকুৰা, কাৰণ প্ৰতিপাশৰ পৰা এটা স্তৰ নাইকিয়া হয়। মুঠ 27 টা। বাহিৰৰ স্তৰত ৰং থাকে, ভিতৰৰ ঘনকবোৰত নাথাকে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-050",
+    "q": {
+      "en": "Select the related number: 6 : 222 :: 7 : ?",
+      "as": "সম্পৰ্কিত সংখ্যাটো বাছনি কৰক: 6 : 222 :: 7 : ?"
+    },
+    "options": [
+      {
+        "en": "343",
+        "as": "343"
+      },
+      {
+        "en": "350",
+        "as": "350"
+      },
+      {
+        "en": "340",
+        "as": "340"
+      },
+      {
+        "en": "336",
+        "as": "336"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The pair follows the rule n cubed plus n, because 6 x 6 x 6 = 216 and 216 + 6 = 222. Applying the same rule, 7 cubed is 343 and 343 + 7 = 350.",
+      "as": "যোৰটোৰ নিয়ম n ৰ ঘন + n, কাৰণ 6 x 6 x 6 = 216 আৰু 216 + 6 = 222। একে নিয়মে 7 ৰ ঘন 343, আৰু 343 + 7 = 350।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-051",
+    "q": {
+      "en": "Select the related letters: ACEG : ZXVT :: BDFH : ?",
+      "as": "সম্পৰ্কিত আখৰবোৰ বাছনি কৰক: ACEG : ZXVT :: BDFH : ?"
+    },
+    "options": [
+      {
+        "en": "XWUS",
+        "as": "XWUS"
+      },
+      {
+        "en": "YWVS",
+        "as": "YWVS"
+      },
+      {
+        "en": "YWUS",
+        "as": "YWUS"
+      },
+      {
+        "en": "YWUT",
+        "as": "YWUT"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each letter is replaced by its mirror in the alphabet, 27 minus its position: A to Z, C to X, E to V, G to T. So B, D, F, H give Y, W, U, S.",
+      "as": "প্ৰতিটো আখৰৰ ঠাইত 27 - স্থান: A→Z, C→X, E→V, G→T। সেয়ে B, D, F, H ৰ বাবে Y, W, U, S।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-052",
+    "q": {
+      "en": "Find the odd one out: 121, 144, 169, 161",
+      "as": "অসমটো বিচাৰি উলিয়াওক: 121, 144, 169, 161"
+    },
+    "options": [
+      {
+        "en": "161",
+        "as": "161"
+      },
+      {
+        "en": "169",
+        "as": "169"
+      },
+      {
+        "en": "121",
+        "as": "121"
+      },
+      {
+        "en": "144",
+        "as": "144"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "121, 144 and 169 are the squares of 11, 12 and 13. The number 161 is not a perfect square, so it is the odd one out.",
+      "as": "121, 144 আৰু 169 ক্ৰমে 11, 12, 13 ৰ বৰ্গ। 161 পূৰ্ণবৰ্গ নহয়, সেয়ে ই অসম। পূৰ্ণবৰ্গ সংখ্যাৰ বৰ্গমূল সদায় এটা পূৰ্ণসংখ্যা হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-053",
+    "q": {
+      "en": "Statement: 'Despite heavy rains, traffic in the city was not disrupted today.' Assumptions: I. Heavy rains normally disrupt city traffic. II. The drainage system has been completely rebuilt.",
+      "as": "বিবৃতি: 'ভাৰী বৰষুণ সত্ত্বেও আজি চহৰৰ যান-বাহনত বাধা নপৰিল।' অনুমান: I. ভাৰী বৰষুণে সাধাৰণতে যান-বাহনত বাধা দিয়ে। II. নলা-নৰ্দমা সম্পূৰ্ণ সলনি কৰা হৈছে।"
+    },
+    "options": [
+      {
+        "en": "Only II is implicit",
+        "as": "কেৱল II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Both are implicit",
+        "as": "দুয়ো অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither is implicit",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I is implicit",
+        "as": "কেৱল I অন্তৰ্নিহিত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Saying 'despite' the rains assumes rain usually disrupts traffic. Nothing in the statement supports the claim that the drains were rebuilt, so only I is implicit.",
+      "as": "'সত্ত্বেও' শব্দই বুজায় বৰষুণে সাধাৰণতে বাধা দিয়ে। নলা সলনিৰ কথা বিবৃতিত নাই, সেয়ে কেৱল I অন্তৰ্নিহিত।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-054",
+    "q": {
+      "en": "Statement: Many engineering graduates fail to get jobs for lack of practical skills. Courses of action: I. Colleges should add mandatory internships. II. All new engineering colleges should be shut down.",
+      "as": "বিবৃতি: বহু অভিযান্ত্ৰিক স্নাতকে প্ৰায়োগিক দক্ষতাৰ অভাৱত চাকৰি নাপায়। কাৰ্য: I. মহাবিদ্যালয়ে বাধ্যতামূলক ইন্টাৰ্নশ্বিপ যোগ কৰিব। II. নতুন অভিযান্ত্ৰিক মহাবিদ্যালয় বন্ধ কৰিব।"
+    },
+    "options": [
+      {
+        "en": "Both follow",
+        "as": "দুয়ো অনুসৰণযোগ্য"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I অনুসৰণযোগ্য"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II অনুসৰণযোগ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Internships address the skill gap named in the statement, so I follows. Shutting colleges is a drastic step that does not solve the skill problem, so II does not follow.",
+      "as": "ইন্টাৰ্নশ্বিপে দক্ষতাৰ অভাৱ দূৰ কৰে, সেয়ে I অনুসৰণযোগ্য। মহাবিদ্যালয় বন্ধ কৰা অতি কঠোৰ আৰু সমস্যা নিমিলায়, সেয়ে II নহয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-055",
+    "q": {
+      "en": "Statement: Should lecture attendance be optional for undergraduates? Arguments: I. Yes, students can decide how they learn best. II. No, mandatory attendance keeps academic discipline.",
+      "as": "বিবৃতি: স্নাতক শ্ৰেণীত উপস্থিতি ঐচ্ছিক কৰা উচিতনে? যুক্তি: I. হয়, ছাত্ৰই নিজে শিকাৰ ধৰণ ঠিক কৰিব পাৰে। II. নহয়, বাধ্যতামূলক উপস্থিতিয়ে শৈক্ষিক শৃংখলা ৰাখে।"
+    },
+    "options": [
+      {
+        "en": "Neither is strong",
+        "as": "কোনোটোৱেই সবল নহয়"
+      },
+      {
+        "en": "Only I is strong",
+        "as": "কেৱল I সবল"
+      },
+      {
+        "en": "Both arguments are strong",
+        "as": "দুয়ো যুক্তি সবল"
+      },
+      {
+        "en": "Only II is strong",
+        "as": "কেৱল II সবল"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Both arguments bear directly on the question: one speaks for student autonomy, the other for discipline and contact with teachers. Neither is trivial, so both are strong.",
+      "as": "দুয়ো যুক্তি প্ৰশ্নটোৰ লগত প্ৰত্যক্ষভাৱে জড়িত: এটা ছাত্ৰৰ স্বাধীনতা, আনটো শৃংখলা আৰু শিক্ষকৰ সংস্পৰ্শ। সেয়ে দুয়ো সবল।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-056",
+    "q": {
+      "en": "Statements: P <= Q < R = S and T >= R > U. Conclusions: I. P < T. II. S > U.",
+      "as": "বিবৃতি: P <= Q < R = S আৰু T >= R > U। সিদ্ধান্ত: I. P < T. II. S > U."
+    },
+    "options": [
+      {
+        "en": "Both I and II are true",
+        "as": "I আৰু II দুয়ো সত্য"
+      },
+      {
+        "en": "Only I is true",
+        "as": "কেৱল I সত্য"
+      },
+      {
+        "en": "Only II is true",
+        "as": "কেৱল II সত্য"
+      },
+      {
+        "en": "Neither is true",
+        "as": "কোনোটোৱেই নহয়"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "P is below R and T is at least R, so P < T. Also S equals R and R is greater than U, so S > U. Both conclusions hold.",
+      "as": "P, R তকৈ সৰু আৰু T, R ৰ সমান বা ডাঙৰ, সেয়ে P < T। S = R আৰু R > U, সেয়ে S > U। দুয়ো সত্য।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-057",
+    "q": {
+      "en": "In a survey of 120 students, 70 like cricket, 65 like football and 25 like both. How many like neither?",
+      "as": "120 জন ছাত্ৰৰ সমীক্ষাত 70 জনে ক্ৰিকেট, 65 জনে ফুটবল আৰু 25 জনে দুয়ো ভাল পায়। কিমানজনে কোনোোটোৱেই ভাল নাপায়?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The number who like at least one game is 70 + 65 - 25 = 110. So 120 - 110 = 10 students like neither.",
+      "as": "অন্তত এটা খেল ভাল পোৱা সংখ্যা = 70 + 65 - 25 = 110। সেয়ে 120 - 110 = 10 জনে কোনোোটোৱেই ভাল নাপায়। দুটা গোটৰ যোগফলৰ পৰা দুয়োটা ভাল পোৱা সংখ্যা বাদ দিয়া হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-058",
+    "q": {
+      "en": "Find the next term: B2E, D5H, F12K, H27N, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰক: B2E, D5H, F12K, H27N, ?"
+    },
+    "options": [
+      {
+        "en": "J58R",
+        "as": "J58R"
+      },
+      {
+        "en": "J58Q",
+        "as": "J58Q"
+      },
+      {
+        "en": "J56Q",
+        "as": "J56Q"
+      },
+      {
+        "en": "I58Q",
+        "as": "I58Q"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The first letters jump by 2, the last letters by 3, and the middle numbers follow x2+1, x2+2, x2+3, so 27 x 2 + 4 = 58. The term is J58Q.",
+      "as": "প্ৰথম আখৰ 2 ৰে, শেষৰ আখৰ 3 ৰে বাঢ়ে, মাজৰ সংখ্যা x2+1, x2+2, x2+3 অনুসৰি, সেয়ে 27 x 2 + 4 = 58। পদটো J58Q।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-059",
+    "q": {
+      "en": "On which weekday did Arjun visit Mumbai? I. He visited after Wednesday but before Saturday. II. He did not visit on an odd-numbered weekday, counting Monday as 1.",
+      "as": "অৰ্জুনে সপ্তাহৰ কোন দিনা মুম্বাই ভ্ৰমণ কৰিছিল? I. তেওঁ বুধবাৰৰ পিছত আৰু শনিবাৰৰ আগতে গৈছিল। II. সোমবাৰক 1 ধৰি তেওঁ অযুগ্ম সংখ্যাৰ দিনা যোৱা নাই।"
+    },
+    "options": [
+      {
+        "en": "Only I is sufficient",
+        "as": "কেৱল I যথেষ্ট"
+      },
+      {
+        "en": "Only II is sufficient",
+        "as": "কেৱল II যথেষ্ট"
+      },
+      {
+        "en": "Both statements together are necessary",
+        "as": "দুয়ো বিবৃতিয়ে একেলগে প্ৰয়োজনীয়"
+      },
+      {
+        "en": "Both are insufficient",
+        "as": "দুয়োৱে অপৰ্যাপ্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Statement I leaves Thursday or Friday. Statement II rules out Friday, whose number 5 is odd. Only with both together is Thursday fixed, so both are necessary.",
+      "as": "বিবৃতি I এ বৃহস্পতিবাৰ বা শুক্ৰবাৰ ৰাখে। বিবৃতি II এ শুক্ৰবাৰ (5) বাদ দিয়ে। দুয়ো মিলি বৃহস্পতিবাৰ ঠিক কৰে, সেয়ে দুয়ো প্ৰয়োজনীয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-060",
+    "q": {
+      "en": "How many pairs of letters in the word EDUCATION have as many letters between them as in the alphabet, counting both directions?",
+      "as": "EDUCATION শব্দত এনে কিমান আখৰৰ যোৰ আছে যাৰ মাজত শব্দটোত যিমান আখৰ আছে, বৰ্ণমালাতো সিমানেই আছে (দুয়ো দিশত)?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Checking every pair in the word against the alphabet, the pairs E-D, E-A, D-A, D-I and O-N each have the same number of letters between them in the word and in the alphabet. That is 5 pairs.",
+      "as": "শব্দৰ প্ৰতিটো যোৰ বৰ্ণমালাৰ লগত মিলাই চালে E-D, E-A, D-A, D-I আৰু O-N ৰ যোৰত শব্দ আৰু বৰ্ণমালাৰ মাজৰ আখৰৰ সংখ্যা সমান। মুঠ 5 যোৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-061",
+    "q": {
+      "en": "Find the next number in the series: 12, 14, 18, 26, 42, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰক: 12, 14, 18, 26, 42, ?"
+    },
+    "options": [
+      {
+        "en": "82",
+        "as": "82"
+      },
+      {
+        "en": "58",
+        "as": "58"
+      },
+      {
+        "en": "66",
+        "as": "66"
+      },
+      {
+        "en": "74",
+        "as": "74"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The gaps are 2, 4, 8 and 16, so each gap doubles. The next gap is therefore 32, and the term asked for is 42 + 32 = 74.",
+      "as": "ব্যৱধানবোৰ 2, 4, 8, 16 — প্ৰতিবাৰ দুগুণ হয়। পৰৱৰ্তী ব্যৱধান 32, সেয়ে 42 + 32 = 74 পোৱা যায়। এনে শৃংখলাত ব্যৱধানৰ নিজৰ নিয়মটো চোৱাটোৱেই প্ৰথম কাম।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-062",
+    "q": {
+      "en": "Find the missing number in the series: 4, 18, 48, 100, 180, ?",
+      "as": "শৃংখলাটোৰ অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰক: 4, 18, 48, 100, 180, ?"
+    },
+    "options": [
+      {
+        "en": "280",
+        "as": "280"
+      },
+      {
+        "en": "294",
+        "as": "294"
+      },
+      {
+        "en": "306",
+        "as": "306"
+      },
+      {
+        "en": "270",
+        "as": "270"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The gaps are 14, 30, 52 and 80, whose own gaps grow by 6 each step: 16, 22, 28. The next gap is 80 + 34 = 114, so 180 + 114 = 294.",
+      "as": "ব্যৱধান 14, 30, 52, 80, যাৰ ব্যৱধান 16, 22, 28 ৰে 6 কৰে বাঢ়ে। পৰৱৰ্তী ব্যৱধান 80 + 34 = 114, সেয়ে 180 + 114 = 294।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-063",
+    "q": {
+      "en": "Find the wrong number in the series: 3, 4, 10, 33, 136, 685, 4110",
+      "as": "শৃংখলাটোৰ ভুল সংখ্যাটো নিৰ্ণয় কৰক: 3, 4, 10, 33, 136, 685, 4110"
+    },
+    "options": [
+      {
+        "en": "136",
+        "as": "136"
+      },
+      {
+        "en": "685",
+        "as": "685"
+      },
+      {
+        "en": "4110",
+        "as": "4110"
+      },
+      {
+        "en": "33",
+        "as": "33"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The rule is multiply by a rising number and add the same number: 3x1+1=4, 4x2+2=10, 10x3+3=33, 33x4+4=136, 136x5+5=685, 685x6+6=4116. So 4110 should be 4116.",
+      "as": "নিয়ম: ক্ৰমিক সংখ্যাৰে পূৰণ কৰি সেই সংখ্যাটোৱেই যোগ কৰা: 3x1+1=4, 4x2+2=10, 10x3+3=33, 33x4+4=136, 136x5+5=685, 685x6+6=4116। সেয়ে 4110 ৰ ঠাইত 4116 হ'ব।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-064",
+    "q": {
+      "en": "In a code COMPUTER is written as RFUVQNPC. How is MEDICINE written in that code?",
+      "as": "এটা সংকেতত COMPUTER ক RFUVQNPC লিখা হয়। সেই সংকেতত MEDICINE কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "EOJDJEFM",
+        "as": "EOJDJEFM"
+      },
+      {
+        "en": "EOJEJEFM",
+        "as": "EOJEJEFM"
+      },
+      {
+        "en": "EOJDJFFM",
+        "as": "EOJDJFFM"
+      },
+      {
+        "en": "FOJDJEFM",
+        "as": "FOJDJEFM"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The word is written backwards and every inner letter is moved one step forward, while the two end letters stay as they are. MEDICINE reversed is ENICIDEM, so it becomes EOJDJEFM.",
+      "as": "শব্দটো ওলোটা কৰি ভিতৰৰ প্ৰতিটো আখৰ এখোজ আগলৈ যায়, দুয়োমূৰৰ আখৰ একেই থাকে। MEDICINE ওলোটা কৰিলে ENICIDEM, সেয়ে EOJDJEFM হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-065",
+    "q": {
+      "en": "If Z = 52 and ACT = 48, how is BAT coded in the same system?",
+      "as": "যদি Z = 52 আৰু ACT = 48, তেন্তে একে পদ্ধতিত BAT ৰ মান কিমান?"
+    },
+    "options": [
+      {
+        "en": "44",
+        "as": "44"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "42",
+        "as": "42"
+      },
+      {
+        "en": "46",
+        "as": "46"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each word is coded as twice the sum of its letter positions: Z is 26 x 2 = 52 and ACT is (1 + 3 + 20) x 2 = 48. BAT is (2 + 1 + 20) x 2 = 46.",
+      "as": "প্ৰতিটো শব্দৰ আখৰৰ স্থানৰ যোগফলৰ দুগুণ লোৱা হয়: Z = 26 x 2 = 52, ACT = (1 + 3 + 20) x 2 = 48। BAT = (2 + 1 + 20) x 2 = 46।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-066",
+    "q": {
+      "en": "How many times does the 29th day of a month occur in 400 consecutive years?",
+      "as": "400 ক্ৰমিক বছৰত মাহৰ 29 তাৰিখ কিমানবাৰ পৰে?"
+    },
+    "options": [
+      {
+        "en": "4400",
+        "as": "4400"
+      },
+      {
+        "en": "4497",
+        "as": "4497"
+      },
+      {
+        "en": "4496",
+        "as": "4496"
+      },
+      {
+        "en": "4800",
+        "as": "4800"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Every month except February always has a 29th day, giving 400 x 11 = 4400. February has one in each of the 97 leap years of the cycle, so the total is 4497.",
+      "as": "ফেব্ৰুৱাৰীৰ বাহিৰে প্ৰতিটো মাহত 29 তাৰিখ থাকে, সেয়ে 400 x 11 = 4400। চক্ৰটোৰ 97 টা অধিবৰ্ষৰ ফেব্ৰুৱাৰীত এটা কৰে যোগ হয়, মুঠ 4497।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-067",
+    "q": {
+      "en": "In a 24-hour day, how many times are the hour and minute hands of a clock in a straight line, either together or opposite?",
+      "as": "24 ঘণ্টাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড় কিমানবাৰ এটা সৰলৰেখাত (একত্ৰে বা বিপৰীতে) থাকে?"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "22",
+        "as": "22"
+      },
+      {
+        "en": "44",
+        "as": "44"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The hands coincide 22 times and are opposite 22 times in a day, because each happens once every 12 hours plus a little. Together that makes 44 times.",
+      "as": "দিনটোত কাঁড় দুটা 22 বাৰ একত্ৰে আৰু 22 বাৰ বিপৰীতে থাকে, কাৰণ প্ৰতিটো 12 ঘণ্টাত এবাৰৰ পৰা অলপ বেছি। মুঠ 44 বাৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-068",
+    "q": {
+      "en": "Introducing a woman a man said, 'Her mother is the only daughter of my mother-in-law.' How is the man related to the woman?",
+      "as": "এগৰাকী মহিলাৰ কথা কৈ এজনে ক'লে, 'তাইৰ মাক মোৰ শাহুৱেকৰ একমাত্ৰ জীয়েক।' সেই মানুহজনীৰ লগত তেওঁৰ কি সম্পৰ্ক?"
+    },
+    "options": [
+      {
+        "en": "Father",
+        "as": "দেউতাক"
+      },
+      {
+        "en": "Brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "Uncle",
+        "as": "খুৰা"
+      },
+      {
+        "en": "Husband",
+        "as": "স্বামী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only daughter of his mother-in-law is his own wife, so the woman's mother is his wife. The woman is therefore his daughter and he is her father.",
+      "as": "শাহুৱেকৰ একমাত্ৰ জীয়েক তেওঁৰেই পত্নী, সেয়ে মহিলাগৰাকীৰ মাক তেওঁৰ পত্নী। সেয়ে মহিলাগৰাকী তেওঁৰ জীয়েক আৰু তেওঁ দেউতাক।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-069",
+    "q": {
+      "en": "If A + B means A is the sister of B, A - B means A is the brother of B, A x B means A is the daughter of B and A / B means A is the father of B, how is P related to S in P / Q - R x S?",
+      "as": "A + B মানে A, B ৰ ভনী; A - B মানে A, B ৰ ভাই; A x B মানে A, B ৰ জীয়েক; A / B মানে A, B ৰ দেউতাক। P / Q - R x S ত P, S ৰ কি সম্পৰ্ক?"
+    },
+    "options": [
+      {
+        "en": "Brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "Uncle",
+        "as": "খুৰা"
+      },
+      {
+        "en": "Father",
+        "as": "দেউতাক"
+      },
+      {
+        "en": "Husband",
+        "as": "স্বামী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "P is the father of Q, Q is the brother of R, and R is the daughter of S. So P is also the father of R, which makes him the husband of R's parent S.",
+      "as": "P, Q ৰ দেউতাক; Q, R ৰ ভাই; R, S ৰ জীয়েক। সেয়ে P, R ৰো দেউতাক, যাৰ অৰ্থ P, S ৰ স্বামী। প্ৰতিশব্দবোৰ ক্ৰমে পঢ়ি সম্পৰ্কৰ শৃংখলা গঠন কৰা হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-070",
+    "q": {
+      "en": "Statements: All diamonds are rubies. Some rubies are emeralds. No emerald is a sapphire. Conclusions: I. Some rubies are not sapphires. II. No diamond is a sapphire.",
+      "as": "বিবৃতি: সকলো হীৰা ৰুবি; কিছু ৰুবি এমেৰাল্ড; কোনো এমেৰাল্ড নীলম নহয়। সিদ্ধান্ত: I. কিছু ৰুবি নীলম নহয়। II. কোনো হীৰা নীলম নহয়।"
+    },
+    "options": [
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সত্য"
+      },
+      {
+        "en": "Both follow",
+        "as": "দুয়ো সত্য"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সত্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The rubies that are emeralds cannot be sapphires, so conclusion I follows. Diamonds are rubies but nothing ties them to emeralds, so II is not forced.",
+      "as": "যি ৰুবি এমেৰাল্ড সেইবোৰ নীলম হ'ব নোৱাৰে, সেয়ে I সত্য। হীৰা ৰুবি হয়, কিন্তু এমেৰাল্ডৰ লগত সম্পৰ্ক নাই, সেয়ে II নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-071",
+    "q": {
+      "en": "Statements: No train is a bus. All buses are trucks. Some trucks are cars. Conclusions: I. Some trucks are not trains. II. All trains being trucks is a possibility.",
+      "as": "বিবৃতি: কোনো ৰে'ল বাছ নহয়; সকলো বাছ ট্ৰাক; কিছু ট্ৰাক কাৰ। সিদ্ধান্ত: I. কিছু ট্ৰাক ৰে'ল নহয়। II. সকলো ৰে'ল ট্ৰাক হোৱা সম্ভৱ।"
+    },
+    "options": [
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I সত্য"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II সত্য"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো সত্য"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All buses are trucks and no bus is a train, so those trucks are not trains and I follows. Trains can sit inside the truck set without touching buses, so II is a valid possibility.",
+      "as": "সকলো বাছ ট্ৰাক আৰু কোনো বাছ ৰে'ল নহয়, সেয়ে সেই ট্ৰাকবোৰ ৰে'ল নহয়, I সত্য। ৰে'লবোৰ ট্ৰাকৰ ভিতৰত থাকি বাছক নুচুই থাকিব পাৰে, সেয়ে II সম্ভৱ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-072",
+    "q": {
+      "en": "A man faces North-West. He turns 90 degrees clockwise, then 180 degrees anti-clockwise, then 90 degrees anti-clockwise. Which direction does he face now?",
+      "as": "এজন মানুহ উত্তৰ-পশ্চিমমুৱা। তেওঁ 90 ডিগ্ৰী ঘড়ীৰ দিশত, তাৰ পিছত 180 ডিগ্ৰী ঘড়ীৰ বিপৰীতে, আৰু শেষত 90 ডিগ্ৰী ঘড়ীৰ বিপৰীতে ঘূৰে। এতিয়া তেওঁ কোন দিশমুৱা?"
+    },
+    "options": [
+      {
+        "en": "South-East",
+        "as": "দক্ষিণ-পূব"
+      },
+      {
+        "en": "South-West",
+        "as": "দক্ষিণ-পশ্চিম"
+      },
+      {
+        "en": "North-West",
+        "as": "উত্তৰ-পশ্চিম"
+      },
+      {
+        "en": "North-East",
+        "as": "উত্তৰ-পূব"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "North-West plus 90 clockwise gives North-East. Turning 180 anti-clockwise brings North-East to South-West, and another 90 anti-clockwise gives South-East.",
+      "as": "উত্তৰ-পশ্চিমৰ পৰা 90 ঘড়ীৰ দিশত ঘূৰিলে উত্তৰ-পূব। 180 ঘড়ীৰ বিপৰীতে ঘূৰিলে দক্ষিণ-পশ্চিম, পুনৰ 90 বিপৰীতে ঘূৰিলে দক্ষিণ-পূব।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-073",
+    "q": {
+      "en": "Five people P, Q, R, S and T live on floors 1 to 5, with 5 on top. R is on floor 3, Q is immediately above R, and exactly two people live between P and T with P above T. Who lives on floor 1?",
+      "as": "পাঁচজন P, Q, R, S, T এটা ঘৰৰ 1 ৰ পৰা 5 লৈ মহলাত থাকে (5 ওপৰত)। R তৃতীয় মহলাত, Q, R ৰ ঠিক ওপৰত, আৰু P আৰু T ৰ মাজত দুজন থাকে, P ওপৰত। প্ৰথম মহলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "Q",
+        "as": "Q"
+      },
+      {
+        "en": "P",
+        "as": "P"
+      },
+      {
+        "en": "T",
+        "as": "T"
+      },
+      {
+        "en": "S",
+        "as": "S"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "R takes floor 3 and Q floor 4. P above T with two floors between them means P on 5 and T on 2, the only pair left. The remaining floor 1 goes to S.",
+      "as": "R তৃতীয় আৰু Q চতুৰ্থ মহলাত। মাজত দুজন ৰাখি P ওপৰত থাকিলে P পঞ্চম আৰু T দ্বিতীয়তহে সম্ভৱ। বাকী প্ৰথম মহলা S ৰ।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-074",
+    "q": {
+      "en": "In a queue facing North, Ajay is 12th from the front and Vijay is 17th from the back. If 4 students stand between them and Vijay is ahead of Ajay, how many students are in the queue?",
+      "as": "উত্তৰমুৱা শাৰীত অজয় আগৰ পৰা 12 তম আৰু বিজয় পিছৰ পৰা 17 তম। তেওঁলোকৰ মাজত 4 জন থাকে আৰু বিজয় আগত থাকিলে শাৰীত মুঠ কিমান জন?"
+    },
+    "options": [
+      {
+        "en": "22",
+        "as": "22"
+      },
+      {
+        "en": "23",
+        "as": "23"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "25",
+        "as": "25"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Vijay sits four places plus one ahead of Ajay, so he is 12 - 5 = 7th from the front. With 17 behind him, the queue has 7 + 17 - 1 = 23 students.",
+      "as": "বিজয় অজয়তকৈ চাৰিজন আৰু এজন আগত, সেয়ে তেওঁ আগৰ পৰা 12 - 5 = 7 তম। পিছত 17 জন থকাত মুঠ = 7 + 17 - 1 = 23 জন।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-075",
+    "q": {
+      "en": "Find the missing number in the matrix: Row 1: 3, 4, 19. Row 2: 5, 6, 41. Row 3: 7, 8, ?",
+      "as": "মেট্ৰিক্সত অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰক: শাৰী 1: 3, 4, 19। শাৰী 2: 5, 6, 41। শাৰী 3: 7, 8, ?"
+    },
+    "options": [
+      {
+        "en": "73",
+        "as": "73"
+      },
+      {
+        "en": "75",
+        "as": "75"
+      },
+      {
+        "en": "71",
+        "as": "71"
+      },
+      {
+        "en": "69",
+        "as": "69"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The third entry is the product of the first two plus their sum: 12 + 7 = 19 and 30 + 11 = 41. So 56 + 15 = 71.",
+      "as": "তৃতীয় সংখ্যা = প্ৰথম দুটাৰ গুণফল + যোগফল: 12 + 7 = 19, 30 + 11 = 41। সেয়ে 56 + 15 = 71 পোৱা যায়। প্ৰথম দুটা শাৰীৰ পৰাই নিয়মটো নিশ্চিত হৈ যায়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-076",
+    "q": {
+      "en": "Which two signs must be interchanged to make 16 - 8 / 4 + 5 x 2 = 8 correct?",
+      "as": "16 - 8 / 4 + 5 x 2 = 8 শুদ্ধ কৰিবলৈ কোন দুটা চিহ্ন সলনি কৰিব লাগিব?"
+    },
+    "options": [
+      {
+        "en": "- and /",
+        "as": "- আৰু /"
+      },
+      {
+        "en": "/ and x",
+        "as": "/ আৰু x"
+      },
+      {
+        "en": "+ and x",
+        "as": "+ আৰু x"
+      },
+      {
+        "en": "- and +",
+        "as": "- আৰু +"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Swapping the minus and division signs gives 16 / 8 - 4 + 5 x 2. That is 2 - 4 + 10 = 8, which matches the right side exactly.",
+      "as": "বিয়োগ আৰু হৰণ চিহ্ন সলনি কৰিলে 16 / 8 - 4 + 5 x 2 হয়। তাত 2 - 4 + 10 = 8 পোৱা যায়, যি সোঁপাশৰ সমান।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-077",
+    "q": {
+      "en": "How many rectangles, counting squares, are there in a 3 x 3 grid?",
+      "as": "3 x 3 জালিকাত বৰ্গ ধৰি মুঠ কিমান আয়ত আছে?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "A rectangle is fixed by choosing two of the four vertical and two of the four horizontal lines. That gives 6 x 6 = 36 rectangles in all.",
+      "as": "চাৰিটা উলম্ব আৰু চাৰিটা অনুভূমিক ৰেখাৰ পৰা দুটা দুটা বাছনি কৰিলে আয়ত ঠিক হয়। সেয়ে 6 x 6 = 36 টা আয়ত।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-078",
+    "q": {
+      "en": "Two positions of a dice show 4, 2, 6 and 4, 2, 1. Which face is definitely opposite 6?",
+      "as": "লুডুৰ দুটা অৱস্থানত 4, 2, 6 আৰু 4, 2, 1 দেখা যায়। 6 ৰ নিশ্চিতভাৱে বিপৰীত পিঠি কোন?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Faces 4 and 2 appear in both views, so 6 and 1 are the two remaining faces around that corner. Only 1 can be opposite 6, since 4 and 2 are already adjacent to it.",
+      "as": "দুয়ো অৱস্থানত 4 আৰু 2 আছে, সেয়ে 6 আৰু 1 সেই কোণৰ বাকী দুটা পিঠি। 4 আৰু 2 ইতিমধ্যে লগত থকা বাবে 6 ৰ বিপৰীতত 1 হে হ'ব পাৰে।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-079",
+    "q": {
+      "en": "A 6 cm cube is painted green all over and cut into 1 cm cubes. How many have exactly one face painted?",
+      "as": "6 ছেমিৰ ঘনক সেউজীয়া ৰঙেৰে ৰঙাই 1 ছেমিৰ ঘনকত কাটা হ'ল। কিমানটা ঘনকৰ কেৱল এটা পিঠিত ৰং আছে?"
+    },
+    "options": [
+      {
+        "en": "108",
+        "as": "108"
+      },
+      {
+        "en": "64",
+        "as": "64"
+      },
+      {
+        "en": "96",
+        "as": "96"
+      },
+      {
+        "en": "84",
+        "as": "84"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "On each face the inner 4 x 4 block has exactly one painted face, and a 6 cm cube has six faces. That is 6 x 16 = 96 cubes.",
+      "as": "প্ৰতিটো পিঠিৰ ভিতৰৰ 4 x 4 টুকুৰাৰ কেৱল এটা পিঠিত ৰং থাকে, আৰু 6 ছেমি ঘনকৰ ছয়টা পিঠি। সেয়ে 6 x 16 = 96 টা ঘনক।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-080",
+    "q": {
+      "en": "Select the related number: 9 : 720 :: 7 : ?",
+      "as": "সম্পৰ্কিত সংখ্যাটো বাছনি কৰক: 9 : 720 :: 7 : ?"
+    },
+    "options": [
+      {
+        "en": "336",
+        "as": "336"
+      },
+      {
+        "en": "343",
+        "as": "343"
+      },
+      {
+        "en": "320",
+        "as": "320"
+      },
+      {
+        "en": "352",
+        "as": "352"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The pair follows the rule n cubed minus n, because 729 - 9 = 720. Applying the same rule to 7 gives 343 - 7 = 336.",
+      "as": "যোৰটোৰ নিয়ম n ৰ ঘন - n, কাৰণ 729 - 9 = 720। একে নিয়ম 7 ত লগালে 343 - 7 = 336 পোৱা যায়, সেয়ে উত্তৰ 336।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-081",
+    "q": {
+      "en": "Select the related letters: FLOW : EKNV :: WIND : ?",
+      "as": "সম্পৰ্কিত আখৰবোৰ বাছনি কৰক: FLOW : EKNV :: WIND : ?"
+    },
+    "options": [
+      {
+        "en": "WHMC",
+        "as": "WHMC"
+      },
+      {
+        "en": "VHMD",
+        "as": "VHMD"
+      },
+      {
+        "en": "VHNC",
+        "as": "VHNC"
+      },
+      {
+        "en": "VHMC",
+        "as": "VHMC"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Every letter is moved one place back in the alphabet: F to E, L to K, O to N, W to V. Doing the same to WIND gives VHMC.",
+      "as": "প্ৰতিটো আখৰ বৰ্ণমালাত এখোজ পিছলৈ যায়: F→E, L→K, O→N, W→V। WIND ত একেই কৰিলে VHMC পোৱা যায়, সেয়ে উত্তৰ VHMC।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-082",
+    "q": {
+      "en": "Find the odd one out: 512, 729, 1000, 728",
+      "as": "অসমটো বিচাৰি উলিয়াওক: 512, 729, 1000, 728"
+    },
+    "options": [
+      {
+        "en": "1000",
+        "as": "1000"
+      },
+      {
+        "en": "728",
+        "as": "728"
+      },
+      {
+        "en": "512",
+        "as": "512"
+      },
+      {
+        "en": "729",
+        "as": "729"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "512, 729 and 1000 are the cubes of 8, 9 and 10. The number 728 is one less than a cube, so it is the odd one out.",
+      "as": "512, 729 আৰু 1000 ক্ৰমে 8, 9, 10 ৰ ঘন। 728 এটা ঘনৰ পৰা এক কম, সেয়ে ই অসম। এনে প্ৰশ্নত প্ৰতিটো সংখ্যাৰ ঘনমূল চোৱা হয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-083",
+    "q": {
+      "en": "Statement: 'Please do not lean out of the running train' is printed inside a compartment. Assumptions: I. Leaning out is dangerous. II. Passengers read such notices.",
+      "as": "বিবৃতি: ৰে'লৰ ডবা এটাত লিখা আছে 'চলন্ত ৰে'লৰ পৰা বাহিৰলৈ নুউলিয়াব'। অনুমান: I. বাহিৰলৈ উলিওৱা বিপজ্জনক। II. যাত্ৰীয়ে এনে জাননী পঢ়ে।"
+    },
+    "options": [
+      {
+        "en": "Only I is implicit",
+        "as": "কেৱল I অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Only II is implicit",
+        "as": "কেৱল II অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Both I and II are implicit",
+        "as": "I আৰু II দুয়ো অন্তৰ্নিহিত"
+      },
+      {
+        "en": "Neither is implicit",
+        "as": "কোনোটোৱেই নহয়"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The warning exists because leaning out is dangerous, so I is implicit. A notice is printed only in the belief that passengers will read it, so II is implicit as well.",
+      "as": "বাহিৰলৈ উলিওৱা বিপজ্জনক বাবে জাননী দিয়া হৈছে, সেয়ে I অন্তৰ্নিহিত। যাত্ৰীয়ে পঢ়িব বুলি ভাবিয়েই জাননী মৰা হয়, সেয়ে IIও অন্তৰ্নিহিত।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-084",
+    "q": {
+      "en": "Statement: Drought has destroyed over 60% of standing crops in District X, pushing small farmers into debt. Courses of action: I. Announce crop-insurance relief and a temporary moratorium on loan recovery. II. Permanently ban farmers from growing water-intensive crops.",
+      "as": "বিবৃতি: X জিলাত খৰাংত 60% তকৈ বেছি থিয় শস্য নষ্ট হৈ সৰু কৃষক ঋণত ডুবিছে। কাৰ্য: I. শস্য-বীমা সাহায্য আৰু ঋণ আদায়ৰ ওপৰত অস্থায়ী বিৰতি ঘোষণা কৰা। II. কৃষকক স্থায়ীভাৱে পানী-বহুল শস্যৰ পৰা বিৰত ৰখা।"
+    },
+    "options": [
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I অনুসৰণযোগ্য"
+      },
+      {
+        "en": "Both follow",
+        "as": "দুয়ো অনুসৰণযোগ্য"
+      },
+      {
+        "en": "Neither follows",
+        "as": "কোনোটোৱেই নহয়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II অনুসৰণযোগ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Relief and a short moratorium answer the immediate distress in the statement, so I follows. A permanent ban is extreme and would hurt the same farmers, so II does not follow.",
+      "as": "সাহায্য আৰু অস্থায়ী বিৰতিয়ে বিবৃতিত কোৱা তৎকালীন দুৰ্দশা দূৰ কৰে, সেয়ে I অনুসৰণযোগ্য। স্থায়ী নিষেধাজ্ঞা অতি কঠোৰ, সেয়ে II নহয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-085",
+    "q": {
+      "en": "Statement: Should electric vehicles get heavy subsidies in India? Arguments: I. Yes, it cuts fossil fuel use, urban pollution and oil imports. II. No, because charging infrastructure is needed, so the State should never invest in clean transport.",
+      "as": "বিবৃতি: ভাৰতত বিদ্যুৎ চালিত যানক বেছি ৰাজসাহায্য দিয়া উচিতনে? যুক্তি: I. হয়, ই জীৱাশ্ম ইন্ধন, চহৰৰ প্ৰদূষণ আৰু তেল আমদানি কমায়। II. নহয়, চাৰ্জিং ব্যৱস্থা লাগে, সেয়ে ৰাজ্যই পৰিষ্কাৰ পৰিবহণত কেতিয়াও বিনিয়োগ নকৰিব।"
+    },
+    "options": [
+      {
+        "en": "Neither is strong",
+        "as": "কোনোটোৱেই সবল নহয়"
+      },
+      {
+        "en": "Only II is strong",
+        "as": "কেৱল II সবল"
+      },
+      {
+        "en": "Both are strong",
+        "as": "দুয়ো সবল"
+      },
+      {
+        "en": "Only I is strong",
+        "as": "কেৱল I সবল"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Argument I gives concrete national gains, so it is strong. Argument II ends in an absolute claim that no investment should ever be made, which does not follow from the need for chargers.",
+      "as": "যুক্তি I এ ৰাষ্ট্ৰীয় লাভ দেখুৱায়, সেয়ে সবল। যুক্তি II এ 'কেতিয়াও বিনিয়োগ নহয়' বুলি চৰম কথা কয়, যি চাৰ্জিঙৰ প্ৰয়োজনৰ পৰা অনুসৰণ নহয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-086",
+    "q": {
+      "en": "Statements: M = N > O >= P and Q < O <= R. Conclusions: I. M > Q. II. R >= P.",
+      "as": "বিবৃতি: M = N > O >= P আৰু Q < O <= R। সিদ্ধান্ত: I. M > Q. II. R >= P."
+    },
+    "options": [
+      {
+        "en": "Only I is true",
+        "as": "কেৱল I সত্য"
+      },
+      {
+        "en": "Both I and II are true",
+        "as": "I আৰু II দুয়ো সত্য"
+      },
+      {
+        "en": "Only II is true",
+        "as": "কেৱল II সত্য"
+      },
+      {
+        "en": "Neither is true",
+        "as": "কোনোটোৱেই নহয়"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "M is greater than O and O is greater than Q, so M > Q. Also R is at least O and O is at least P, so R >= P. Both conclusions are true.",
+      "as": "M, O তকৈ ডাঙৰ আৰু O, Q তকৈ ডাঙৰ, সেয়ে M > Q। R, O ৰ সমান বা ডাঙৰ আৰু O, P ৰ সমান বা ডাঙৰ, সেয়ে R >= P। দুয়ো সত্য।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-087",
+    "q": {
+      "en": "In an examination 60% passed English, 70% passed Mathematics and 20% failed both. If 2,500 passed both subjects, how many appeared?",
+      "as": "পৰীক্ষাত 60% ইংৰাজীত, 70% গণিতত পাছ আৰু 20% দুয়োটাতে ফেল। দুয়োটাতে 2,500 ৰে পাছ হ'লে মুঠ কিমান পৰীক্ষাৰ্থী আছিল?"
+    },
+    "options": [
+      {
+        "en": "6,000",
+        "as": "6,000"
+      },
+      {
+        "en": "5,500",
+        "as": "5,500"
+      },
+      {
+        "en": "5,000",
+        "as": "5,000"
+      },
+      {
+        "en": "4,500",
+        "as": "4,500"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Since 20% failed both, 80% passed at least one. Then 60 + 70 - 80 = 50% passed both, and 50% of the total is 2,500, so the total is 5,000.",
+      "as": "20% দুয়োটাতে ফেল, সেয়ে 80% অন্তত এটাত পাছ। তেন্তে 60 + 70 - 80 = 50% দুয়োটাতে পাছ, আৰু মুঠৰ 50% = 2,500, সেয়ে মুঠ 5,000।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-088",
+    "q": {
+      "en": "Find the next term: Z1A, X2D, V6G, T21J, R88M, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰক: Z1A, X2D, V6G, T21J, R88M, ?"
+    },
+    "options": [
+      {
+        "en": "P445P",
+        "as": "P445P"
+      },
+      {
+        "en": "P445Q",
+        "as": "P445Q"
+      },
+      {
+        "en": "P444P",
+        "as": "P444P"
+      },
+      {
+        "en": "Q445P",
+        "as": "Q445P"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "First letters fall by 2 and last letters rise by 3. The middle numbers follow x2, x3, x3+3, x4+4, so 88 x 5 + 5 = 445. The term is P445P.",
+      "as": "প্ৰথম আখৰ 2 ৰে কমে, শেষৰ আখৰ 3 ৰে বাঢ়ে। মাজৰ সংখ্যা x2, x3, x3+3, x4+4 অনুসৰি, সেয়ে 88 x 5 + 5 = 445। পদটো P445P।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-089",
+    "q": {
+      "en": "What is Ravi's exact age? I. Ravi is 5 years younger than his brother Suresh. II. Five years ago their ages were in the ratio 3 : 4.",
+      "as": "ৰবিৰ সঠিক বয়স কিমান? I. ৰবি তেওঁৰ ভাই সুৰেশতকৈ 5 বছৰ সৰু। II. পাঁচ বছৰ আগতে তেওঁলোকৰ বয়সৰ অনুপাত 3 : 4 আছিল।"
+    },
+    "options": [
+      {
+        "en": "Only I is sufficient",
+        "as": "কেৱল I যথেষ্ট"
+      },
+      {
+        "en": "Only II is sufficient",
+        "as": "কেৱল II যথেষ্ট"
+      },
+      {
+        "en": "Both are insufficient",
+        "as": "দুয়োৱে অপৰ্যাপ্ত"
+      },
+      {
+        "en": "Both statements together are necessary",
+        "as": "দুয়ো বিবৃতিয়ে একেলগে প্ৰয়োজনীয়"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Statement II alone gives only a ratio. Combined with the 5-year gap, 3x and 4x differ by x = 5, so Ravi was 15 five years ago and is 20 now. Both are needed.",
+      "as": "কেৱল II ৰ পৰা অনুপাতহে পোৱা যায়। 5 বছৰৰ ব্যৱধানৰ সৈতে 3x আৰু 4x ৰ পাৰ্থক্য x = 5, সেয়ে পাঁচ বছৰ আগতে ৰবি 15, এতিয়া 20। দুয়ো প্ৰয়োজনীয়।"
+    }
+  },
+  {
+    "id": "rrb-ntpc-x2-reas-090",
+    "q": {
+      "en": "In the word REPRESENTATION, the 1st and 2nd letters are interchanged, then the 3rd and 4th, and so on in pairs. Which letter is 7th from the right in the new word?",
+      "as": "REPRESENTATION শব্দত প্ৰথম আৰু দ্বিতীয়, তাৰ পিছত তৃতীয় আৰু চতুৰ্থ আদি যোৰে যোৰে আখৰ সলনি কৰা হ'ল। নতুন শব্দত সোঁফালৰ পৰা সপ্তম আখৰটো কি?"
+    },
+    "options": [
+      {
+        "en": "T",
+        "as": "T"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "R",
+        "as": "R"
+      },
+      {
+        "en": "N",
+        "as": "N"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "After swapping the pairs the word reads ERRPSEN EATITNO, that is ERRPSENEATITNO. The 14-letter word's 7th from the right is the 8th from the left, which is E.",
+      "as": "যোৰে যোৰে সলনি কৰিলে শব্দটো হয় ERRPSENEATITNO। 14 আখৰৰ শব্দত সোঁফালৰ পৰা সপ্তম মানে বাওঁফালৰ পৰা অষ্টম, যি E।"
+    }
+  }
+]
