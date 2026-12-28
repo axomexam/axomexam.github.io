@@ -321,8 +321,13 @@ duplicate option, language and layout defects.
 | 1169 | subject-verb-agreement | 163 | 0 | 0 | 163 | 118 |
 | 1170 | tenses | 157 | 0 | 0 | 157 | 159 |
 | 1171 | general-awareness | 120 | 0 | 0 | 1 | 0 |
+<<<<<<< HEAD
 | 1172 | mathematics | 90 | 0 | 0 | 1 | 0 |
 | **total** | **314 batches** | **39999** | **304** | **478** | **39481** | **39240** |
+=======
+| 1173 | atomic-structure | 30 | 0 | 0 | 22 | 0 |
+| **total** | **314 batches** | **39939** | **304** | **478** | **39502** | **39240** |
+>>>>>>> audit-1173
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3202,7 +3207,11 @@ Source check: 45 of 253 confirmed on an article.
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
 
+<<<<<<< HEAD
 ## Batch 1172 — mathematics (90 q)
+=======
+## Batch 1173 — atomic-structure (30 q)
+>>>>>>> audit-1173
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
