@@ -1,0 +1,529 @@
+{
+ "batch": 1237,
+ "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/number-series/question-001.json",
+ "date": "2026-12-29",
+ "count": 65,
+ "mode": "verbal reasoning number series: 17 difference runs, 16 ratio and power runs, 16 mixed runs, 8 wrong term rows and 8 missing term rows.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Find the next number: 2, 6, 12, 20, ?",
+   "answer": "30",
+   "rule": "The gaps 4, 6, 8 grow by two, so the next gap is 10 and the answer is 30.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 1,
+   "question": "Find the next number: 5, 9, 13, 17, ?",
+   "answer": "21",
+   "rule": "The step is a constant 4, so 17 plus 4 gives 21.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 2,
+   "question": "Which number is next: 3, 10, 17, 24, ?",
+   "answer": "31",
+   "rule": "The step is a constant 7, so 24 plus 7 gives 31.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 3,
+   "question": "Complete the series: 40, 34, 28, 22, ?",
+   "answer": "16",
+   "rule": "The step is a constant minus 6, so 22 minus 6 gives 16.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 4,
+   "question": "Which number continues the pattern: 11, 22, 33, 44, ?",
+   "answer": "55",
+   "rule": "The step is a constant 11, so 44 plus 11 gives 55.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 5,
+   "question": "Identify the next term: 7, 14, 21, 28, ?",
+   "answer": "35",
+   "rule": "The terms are the multiples of 7, so the answer is 35.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 6,
+   "question": "The missing number is: 100, 90, 80, 70, ?",
+   "answer": "60",
+   "rule": "The step is a constant minus 10, so 70 minus 10 gives 60.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 7,
+   "question": "Work out the next number: 2, 9, 16, 23, ?",
+   "answer": "30",
+   "rule": "The step is a constant 7, so 23 plus 7 gives 30.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 8,
+   "question": "Spot the next value: 55, 50, 45, 40, ?",
+   "answer": "35",
+   "rule": "The step is a constant minus 5, so 40 minus 5 gives 35.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 9,
+   "question": "Compute the next number: 2, 7, 15, 26, ?",
+   "answer": "40",
+   "rule": "The gaps 5, 8, 11 grow by three, so the next gap is 14 and the answer is 40.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 10,
+   "question": "Supply the next value: 1, 4, 10, 19, ?",
+   "answer": "31",
+   "rule": "The gaps 3, 6, 9 grow by three, so the next gap is 12 and the answer is 31.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 11,
+   "question": "Fill in the blank: 3, 6, 12, 21, ?",
+   "answer": "33",
+   "rule": "The gaps 3, 6, 9 grow by three, so the next gap is 12 and the answer is 33.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 12,
+   "question": "The series continues with: 5, 11, 19, 29, ?",
+   "answer": "41",
+   "rule": "The gaps 6, 8, 10 grow by two, so the next gap is 12 and the answer is 41.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 13,
+   "question": "Next in the sequence: 4, 5, 8, 13, ?",
+   "answer": "20",
+   "rule": "The gaps 1, 3, 5 grow by two, so the next gap is 7 and the answer is 20.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 14,
+   "question": "Choose the number that follows: 6, 13, 23, 36, ?",
+   "answer": "52",
+   "rule": "The gaps 7, 10, 13 grow by three, so the next gap is 16 and the answer is 52.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 15,
+   "question": "Continue the pattern: 8, 15, 25, 38, ?",
+   "answer": "54",
+   "rule": "The gaps 7, 10, 13 grow by three, so the next gap is 16 and the answer is 54.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 16,
+   "question": "Deduce the next number: 1, 6, 13, 22, ?",
+   "answer": "33",
+   "rule": "The gaps 5, 7, 9 grow by two, so the next gap is 11 and the answer is 33.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 17,
+   "question": "Guess the next number: 3, 6, 12, 24, ?",
+   "answer": "48",
+   "rule": "Each term doubles, so 24 doubled gives 48.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 18,
+   "question": "Complete the series: 2, 6, 18, 54, ?",
+   "answer": "162",
+   "rule": "Each term is three times the last, so 54 times 3 gives 162.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 19,
+   "question": "Which number continues the pattern: 3, 12, 48, 192, ?",
+   "answer": "768",
+   "rule": "Each term is four times the last, so 192 times 4 gives 768.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 20,
+   "question": "Identify the next term: 96, 48, 24, 12, ?",
+   "answer": "6",
+   "rule": "Each term halves, so 12 halved gives 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 21,
+   "question": "The missing number is: 5, 15, 45, 135, ?",
+   "answer": "405",
+   "rule": "Each term is three times the last, so 135 times 3 gives 405.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 22,
+   "question": "Work out the next number: 1, 5, 25, 125, ?",
+   "answer": "625",
+   "rule": "Each term is five times the last, so 125 times 5 gives 625.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 23,
+   "question": "Spot the next value: 7, 21, 63, 189, ?",
+   "answer": "567",
+   "rule": "Each term is three times the last, so 189 times 3 gives 567.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 24,
+   "question": "Find the following term: 4, 8, 16, 32, ?",
+   "answer": "64",
+   "rule": "Each term doubles, so 32 doubled gives 64.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 25,
+   "question": "Name the next number: 1, 4, 9, 16, ?",
+   "answer": "25",
+   "rule": "The terms are the squares of 1 to 4, so the answer is the square of 5, which is 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 26,
+   "question": "Fill in the blank: 2, 5, 10, 17, ?",
+   "answer": "26",
+   "rule": "The gaps 3, 5, 7 grow by two, so the next gap is 9 and the answer is 26.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 27,
+   "question": "The series continues with: 0, 3, 8, 15, ?",
+   "answer": "24",
+   "rule": "Each term is one less than a square, so the answer is 25 minus 1, which is 24.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 28,
+   "question": "Next in the sequence: 1, 9, 25, 49, ?",
+   "answer": "81",
+   "rule": "The terms are the squares of the odd numbers, so the answer is the square of 9, which is 81.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 29,
+   "question": "Choose the number that follows: 4, 16, 36, 64, ?",
+   "answer": "100",
+   "rule": "The terms are the squares of the even numbers, so the answer is the square of 10, which is 100.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 30,
+   "question": "Carry on the pattern: 1, 8, 27, 64, ?",
+   "answer": "125",
+   "rule": "The terms are the cubes of 1 to 4, so the answer is the cube of 5, which is 125.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 31,
+   "question": "Find the next number: 2, 9, 28, 65, ?",
+   "answer": "126",
+   "rule": "Each term is one more than a cube, so the answer is 125 plus 1, which is 126.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 32,
+   "question": "What number comes next: 6, 12, 20, 30, ?",
+   "answer": "42",
+   "rule": "Each term is the product of consecutive numbers, so the answer is 6 times 7, which is 42.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 33,
+   "question": "Which number follows: 2, 3, 5, 7, ?",
+   "answer": "11",
+   "rule": "The terms are the primes in order, so the next prime is 11.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 34,
+   "question": "Which number continues the pattern: 11, 13, 17, 19, ?",
+   "answer": "23",
+   "rule": "The terms are the primes from 11, so the next prime is 23.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 35,
+   "question": "Identify the next term: 1, 1, 2, 3, 5, ?",
+   "answer": "8",
+   "rule": "Each term is the sum of the two before it, so 3 plus 5 gives 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 36,
+   "question": "The missing number is: 2, 3, 5, 8, 13, ?",
+   "answer": "21",
+   "rule": "Each term is the sum of the two before it, so 8 plus 13 gives 21.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 37,
+   "question": "Work out the next number: 1, 2, 6, 24, ?",
+   "answer": "120",
+   "rule": "The multipliers 2, 3, 4 grow by one, so 24 times 5 gives 120.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 38,
+   "question": "Spot the next value: 0, 6, 24, 60, ?",
+   "answer": "120",
+   "rule": "Each term is a cube minus its own number, so 125 minus 5 gives 120.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 39,
+   "question": "State the next number: 3, 8, 15, 24, ?",
+   "answer": "35",
+   "rule": "Each term is one less than a square, so 36 minus 1 gives 35.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 40,
+   "question": "What should replace the question mark: 1, 10, 2, 20, 3, ?",
+   "answer": "30",
+   "rule": "Two runs alternate, the counting run and the tens run, so the sixth term is 30.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 41,
+   "question": "Fill in the blank: 2, 5, 4, 7, 6, ?",
+   "answer": "9",
+   "rule": "The series alternates plus three and minus one, so the next step gives 9.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 42,
+   "question": "The series continues with: 5, 20, 10, 40, 20, ?",
+   "answer": "80",
+   "rule": "The series alternates times four and half, so 20 times 4 gives 80.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 43,
+   "question": "Next in the sequence: 100, 1, 90, 2, 80, ?",
+   "answer": "3",
+   "rule": "Two runs alternate, the falling tens and the counting run, so the sixth term is 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 44,
+   "question": "Choose the number that follows: 6, 12, 9, 18, 15, ?",
+   "answer": "30",
+   "rule": "The series alternates double and minus three, so 15 doubled gives 30.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 45,
+   "question": "Follow the pattern: 1, 3, 2, 6, 5, ?",
+   "answer": "15",
+   "rule": "The series alternates triple and minus one, so 5 tripled gives 15.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 46,
+   "question": "Find the next number: 4, 9, 6, 11, 8, ?",
+   "answer": "13",
+   "rule": "The series alternates plus five and minus three, so the next step gives 13.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 47,
+   "question": "What number comes next: 3, 6, 8, 16, 18, ?",
+   "answer": "36",
+   "rule": "The series alternates double and plus two, so 18 doubled gives 36.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 48,
+   "question": "Find the wrong number in the series: 3, 6, 12, 24, 50, 96",
+   "answer": "50",
+   "rule": "The series doubles 3, 6, 12, 24, 48, 96, so 50 is the wrong member.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 49,
+   "question": "Which term is incorrect: 2, 5, 10, 17, 27, 37",
+   "answer": "27",
+   "rule": "The gaps should be the odd numbers 3, 5, 7, 9, 11, so 27 should read 26 and is the wrong term.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 50,
+   "question": "Spot the misfit in the series: 1, 4, 9, 16, 24, 36",
+   "answer": "24",
+   "rule": "The series is the squares 1, 4, 9, 16, 25, 36, so 24 is the misfit.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 51,
+   "question": "One number is wrong: 5, 10, 20, 40, 75, 160",
+   "answer": "75",
+   "rule": "The series doubles 5, 10, 20, 40, 80, 160, so 75 is the wrong member.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 52,
+   "question": "Identify the incorrect term: 11, 13, 17, 19, 23, 26",
+   "answer": "26",
+   "rule": "The series is the primes 11, 13, 17, 19, 23, 29, so 26 is the incorrect term.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 53,
+   "question": "Find the odd term: 4, 8, 16, 32, 60, 128",
+   "answer": "60",
+   "rule": "The series doubles 4, 8, 16, 32, 64, 128, so 60 is the odd term.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 54,
+   "question": "Which value does not fit: 7, 14, 28, 56, 110, 224",
+   "answer": "110",
+   "rule": "The series doubles 7, 14, 28, 56, 112, 224, so 110 does not fit.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 55,
+   "question": "Locate the wrong number: 2, 6, 12, 20, 30, 44",
+   "answer": "44",
+   "rule": "The series is the products 2, 6, 12, 20, 30, 42, so 44 is the wrong number.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 56,
+   "question": "Find the missing term: 4, 9, ?, 25, 36",
+   "answer": "16",
+   "rule": "The series is the squares of 2 to 6, so the missing term is 16.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 57,
+   "question": "Complete the missing value: 3, 6, ?, 24, 48",
+   "answer": "12",
+   "rule": "The series doubles 3, 6, 12, 24, 48, so the missing term is 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 58,
+   "question": "Supply the missing number: 1, 4, ?, 16, 25",
+   "answer": "9",
+   "rule": "The series is the squares of 1 to 5, so the missing term is 9.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 59,
+   "question": "Find the middle term: 5, 10, ?, 40, 80",
+   "answer": "20",
+   "rule": "The series doubles 5, 10, 20, 40, 80, so the missing term is 20.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 60,
+   "question": "Determine the unknown term: 8, 11, ?, 17, 20",
+   "answer": "14",
+   "rule": "The step is a constant 3, so the missing term between 11 and 17 is 14.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 61,
+   "question": "What is the missing number: 6, 13, ?, 27, 34",
+   "answer": "20",
+   "rule": "The step is a constant 7, so the missing term between 13 and 27 is 20.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 62,
+   "question": "What number comes next: 1, 3, 7, 15, ?",
+   "answer": "31",
+   "rule": "Each term is double the last plus one, so 15 doubled plus 1 gives 31.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 63,
+   "question": "Which term follows: 2, 3, 5, 9, 17, ?",
+   "answer": "33",
+   "rule": "Each gap doubles, so the next gap is 16 and the answer is 33.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  },
+  {
+   "q": 64,
+   "question": "Which number continues the pattern: 1, 4, 13, 40, ?",
+   "answer": "121",
+   "rule": "Each term is three times the last plus one, so 40 times 3 plus 1 gives 121.",
+   "verdict": "confirmed_by_rule",
+   "note": "A number series is checked by finding the rule that generates every given term, so the verdict rests on the arithmetic recorded in the rule."
+  }
+ ]
+}
