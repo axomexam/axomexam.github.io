@@ -30,5 +30,10 @@
   "rule_confirmed": 80,
   "explanations_rebuilt": 80,
   "removed": 0
+ },
+ "detemplating": {
+  "date": "2026-12-29",
+  "why": "The first pass reused one framing for most rows, which read as a template rather than per-row prose.",
+  "what": "Framings now rotate within each shape and every row carries its own reason clause or its own computed figure."
  }
 }
