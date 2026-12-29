@@ -370,7 +370,8 @@ duplicate option, language and layout defects.
 | 1218 | ms-office | 50 | 0 | 0 | 23 | 0 |
 | 1219 | networking-internet | 50 | 0 | 0 | 23 | 0 |
 | 1220 | community-health-nursing | 50 | 8 | 0 | 50 | 64 |
-| **total** | **362 batches** | **42443** | **372** | **478** | **40770** | **39747** |
+| 1221 | first-aid-emergency | 50 | 13 | 0 | 50 | 70 |
+| **total** | **363 batches** | **42493** | **385** | **478** | **40820** | **39817** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3842,4 +3843,44 @@ Source check: 28 of 50 confirmed on an article.
 | 21 | wording | 1 | Named the affected child as well as contacts. | Treat affected children and household contacts together because scabies can spread before itching begins. Wash recently used clothes and bedding in ho |
 | 22 | wording | 1 | Focused specifically on weekly source reduction. | Empty and scrub water containers weekly and cover stored water. Scrubbing removes eggs that can remain attached to container walls even after water is |
 | 23 | wording | 1 | Avoid delay for ancillary procedures. | Arrange immediate transfer for emergency obstetric care. A placenta still undelivered an hour after birth can lead to severe postpartum bleeding even  |
+
+## Batch 1221 — first-aid-emergency (50 q)
+Source check: 13 of 50 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 50 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | Agonal gasps were not distinguished from normal breathing. | An unresponsive person breathing normally can be placed on their side when trauma is not suspected. This helps keep the airway clear and allows vomit  |
+| 3 | factual_error | 1 | The CPR decision lacked the abnormal breathing condition. | Check response and call emergency services immediately for an unresponsive adult. Open the airway and assess breathing while the call connects. |
+| 4 | factual_error | 1 | Red cell compatibility was extended to all blood products and all Rh antigens. | O negative red cells lack A, B and RhD antigens. This reduces the risk of major incompatibility when a patient's group is unknown in an emergency. |
+| 5 | factual_error | 1 | Antivenom was implied for every sting. | Keep the stung limb still and obtain medical advice promptly. A child or anyone with breathing difficulty needs emergency attention because severe rea |
+| 6 | factual_error | 1 | Leg elevation was presented as mandatory. | Lying flat on the back is reasonable when the patient can tolerate it. Monitor breathing, prevent heat loss and summon emergency assistance. |
+| 7 | factual_error | 1 | Oral fluids were recommended despite heatstroke. | Call emergency services and begin rapid cooling in the shade. Confusion with extreme heat suggests heatstroke and delay can damage organs. |
+| 8 | factual_error | 1 | A shock was implied for every arrest. | An AED analyses the heart rhythm and advises or delivers a shock only when indicated. Follow its prompts, keep clear during analysis and shock deliver |
+| 9 | factual_error | 1 | The drowning response omitted rescue breaths. | Give five initial rescue breaths and start standard CPR under UK drowning guidance. Oxygen deprivation commonly precedes cardiac arrest in drowning, m |
+| 10 | factual_error | 1 | Drooling was treated as proof of the location and procedure. | Arrange immediate emergency assessment and imaging to locate the button battery. Drooling raises concern for an oesophageal obstruction, where a batte |
+| 11 | factual_error | 1 | Persistent bleeding required escalation. | Seek emergency assessment because bleeding persists despite sustained correct pressure. Continue leaning forward and pinching the soft nose while arra |
+| 12 | factual_error | 1 | Intubation was described as inevitable and soot was mistranslated. | Give high-flow oxygen and call for urgent airway support. Soot and a hoarse voice suggest smoke inhalation, and swelling may make breathing more diffi |
+| 13 | factual_error | 1 | The answer advised release without hospital resuscitation support. | Keep the limb still and arrange urgent transfer for supervised band release. Sudden release may cause rapid deterioration, so medical staff and resusc |
+| 14 | factual_error | 1 | Routine gastric lavage and chelation were presumed. | Arrange emergency transfer and toxicology advice immediately. Vomiting blood suggests serious gastrointestinal injury after iron ingestion, and furthe |
+| 15 | duplicate_fact | 1 | Repeated the direct pressure decision at 31. | Rinse the small cut with clean water and protect it with a sterile dressing. Rinsing removes loose debris and the covering limits fresh contamination  |
+| 16 | duplicate_fact | 1 | Repeated initial nosebleed positioning at 10. | Seek emergency assessment because bleeding persists despite sustained correct pressure. Continue leaning forward and pinching the soft nose while arra |
+| 17 | duplicate_fact | 1 | Repeated seizure protection at 28. | Activate the emergency seizure protocol at five minutes while protecting the patient from injury. A prolonged convulsion needs urgent assessment and t |
+| 18 | duplicate_fact | 1 | Repeated blister protection at 26. | A dry leathery centre with reduced sensation suggests a full-thickness burn requiring urgent assessment. Deep tissue damage may destroy sensory nerve  |
+| 19 | wording | 1 | Set safety, responsiveness and calling context. | Check the airway and normal breathing while the helper calls. Occasional gasps in an unresponsive adult suggest cardiac arrest and require immediate C |
+| 20 | wording | 1 | Specified conventional CPR. | Use 30 compressions followed by 2 rescue breaths. The compressions move blood and the breaths supply oxygen, so resume compressions promptly after ven |
+| 21 | wording | 1 | Identified cooling guidance. | Cool the burn under running water for twenty minutes. Flowing water removes residual heat, easing pain and limiting further tissue damage while the re |
+| 22 | wording | 1 | Limited the indication and excluded joints. | Place the tourniquet above the wound towards the body, clear of joints, and record the application time. Tighten until bleeding stops and arrange emer |
+| 23 | wording | 1 | Scoped rescue to a household source. | Switch off the power at the mains if safe before approaching the person. Contact with a live appliance can pass current through a rescuer too. |
+| 24 | wording | 1 | Specified liquid bleach and emergency care. | Rinse the eye immediately with clean water for at least twenty minutes while arranging emergency care. Hold the eyelids open so water can wash away re |
+| 25 | wording | 1 | Allowed movement for essential interventions. | An approaching fire poses an immediate threat that can justify moving the casualty if rescuers can do so safely. Otherwise minimise spinal movement wh |
+| 26 | wording | 1 | Included emergency advice. | Seek emergency advice and monitor breathing after a suspected poisoning. Keep the labelled container available if safe so clinicians can identify the  |
+| 27 | wording | 1 | Specified presyncope without injury. | Help the person lie flat and raise the legs if comfortable. This can improve blood return towards the heart and reduce the risk of a fall. |
+| 28 | wording | 1 | Translated all options. | CPR stands for cardiopulmonary resuscitation. The name links the heart and lungs because the aim is to maintain circulation and oxygen delivery during |
+| 29 | wording | 1 | Included transport. | Immobilise the bitten limb, remove tight jewellery and arrange urgent transport. Keeping still limits muscular movement and removing rings allows room |
+| 30 | wording | 1 | Excluded shock and unsafe swallowing. | Offer oral rehydration solution in small frequent sips to replace water and salts. This approach is often easier to tolerate during nausea. |
+| 31 | wording | 1 | Specified vaccination history. | Arrange urgent rabies vaccination and immunoglobulin for this previously unvaccinated patient. A bleeding bite penetrates the skin and qualifies as ca |
+| 32 | wording | 1 | Replaced an ambiguous confused patient scenario with safe swallowing. | Give fast-acting oral glucose and recheck after fifteen minutes. This alert adult can swallow safely, so oral treatment can correct the low reading qu |
+| 33 | wording | 1 | Distinguished dry removal from substance-specific rinsing. | Gently brush away loose dry powder before rinsing as directed for this product. Removing bulk material reduces the amount that can dissolve and spread |
+| 34 | wording | 1 | Protected responders and prioritised respiration. | Support breathing, remove contamination safely and prepare atropine under emergency protocol. Excess secretions can obstruct breathing, while contamin |
 

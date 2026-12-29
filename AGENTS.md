@@ -26,19 +26,19 @@ all count.
 
 ## Latest audit handoff
 
-Completed through **batch 1220**. Nursing and paramedical files reviewed since 1219 include community-health-nursing. These bring the count closed from the 238-file baseline to 19. See audit/report-batch-1220.md and audit/ledger-1220.json.
+Completed through **batch 1221**. Nursing and paramedical files reviewed since 1219 include community-health-nursing, first-aid-emergency. These bring the count closed from the 238-file baseline to 20. See audit/report-batch-1221.md and audit/ledger-1221.json.
 
-Next is **batch 1221**. Check first-aid-emergency against current coverage before starting.
+Next is **batch 1222**. Check fundamentals-nursing against current coverage before starting.
 
-Current position after batch 1220, measured by `python3 audit/coverage.py`:
+Current position after batch 1221, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,159 | 93,023 |
-| Pending | 219 | 27,442 |
+| Audited (distinct) | 1,160 | 93,073 |
+| Pending | 218 | 27,392 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 217 files / 27,192 questions and `trending-topics` 2 files / 250 questions.
+Pending by folder: `exams` 216 files / 27,142 questions and `trending-topics` 2 files / 250 questions.
 The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the eighteen files through batch 1219
 closed since (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205,
 nutrition and vitamins 1206, plant and botany 1207, metals and non-metals 1208, diseases and health 1209,
@@ -7289,6 +7289,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
 | Last push (batches 1199-1200) | Published on main at `9c8dace`. Both live files matched the audited copies (74 questions, 15 factual corrections). Counter reset to 0/100. |
+| Batch 1221 (2026-12-29) — **DHS/DME Technical, first-aid-emergency, 50 q** | 13 factual corrections, 4 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1221.md`. |
 | Batch 1220 (2026-12-29) — **DHS/DME Technical, community-health-nursing, 50 q** | 8 factual corrections, 1 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1220.md`. |
 | Batch 1219 (2026-12-29) — **DHS/DME computer awareness, networking and internet, 50 q** | Twenty-one rows failed the gate and three more carried advice codes, so twenty-three explanations were rewritten. Three facts were asked twice: 17=27 (data rate), 33=46 (VPN) and 42=22 (firewall). All three were rebuilt in place on latency, the reserved private range and the load balancer, keys unmoved (R59). Ten rows had untranslated option sets (the URL, WWW and DNS expansions, protocol names, address examples, subnet masks). Row 31's mask question needed the /27 arithmetic written out: 32 addresses, 30 usable. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A13 B13 C12 D12, no_removal 50->50 and 200->200, verified coverage 50/50 (45 page, 5 rule), quotes 45 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1219.md` scan_quality PASS 50 rows, ledger `audit/ledger-1219.json` |
 | Batch 1218 (2026-12-29) — **DHS/DME computer awareness, MS Office, 50 q** | Nineteen rows failed the gate and six more carried advice codes, so twenty-three explanations were rewritten. One fact was asked twice: 40=18 (mail merge), rebuilt in place on the table of contents with the key unmoved (R59). Row 14 printed its own answer in the stem (`average` / AVERAGE), so the stem now asks for the arithmetic mean and crosscheck A fell from 1 to 0. Row 26 had an untranslated option set. Wikipedia has no prose for a menu path or a shortcut, so twenty-eight rows carry `confirmed_by_rule` with the documented behaviour written into the note. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A12 B12 C13 D13, no_removal 50->50 and 200->200, verified coverage 50/50 (22 page, 28 rule), quotes 22 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1218.md` scan_quality PASS 50 rows, ledger `audit/ledger-1218.json` |

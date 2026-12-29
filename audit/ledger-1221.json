@@ -1,0 +1,285 @@
+{
+ "batch": 1221,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/first-aid-emergency/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "explanation_rewrites": 50,
+ "subject": "DHS/DME Technical first-aid-emergency",
+ "wrong_keys": [
+  21,
+  44,
+  47
+ ],
+ "defects": [
+  {
+   "q": 6,
+   "type": "factual_error",
+   "was": "Agonal gasps were not distinguished from normal breathing.",
+   "now": "An unresponsive person breathing normally can be placed on their side when trauma is not suspected. This helps keep the airway clear and allows vomit to drain."
+  },
+  {
+   "q": 11,
+   "type": "factual_error",
+   "was": "The CPR decision lacked the abnormal breathing condition.",
+   "now": "Check response and call emergency services immediately for an unresponsive adult. Open the airway and assess breathing while the call connects."
+  },
+  {
+   "q": 14,
+   "type": "factual_error",
+   "was": "Red cell compatibility was extended to all blood products and all Rh antigens.",
+   "now": "O negative red cells lack A, B and RhD antigens. This reduces the risk of major incompatibility when a patient's group is unknown in an emergency."
+  },
+  {
+   "q": 19,
+   "type": "factual_error",
+   "was": "Antivenom was implied for every sting.",
+   "now": "Keep the stung limb still and obtain medical advice promptly. A child or anyone with breathing difficulty needs emergency attention because severe reactions can progress quickly."
+  },
+  {
+   "q": 20,
+   "type": "factual_error",
+   "was": "Leg elevation was presented as mandatory.",
+   "now": "Lying flat on the back is reasonable when the patient can tolerate it. Monitor breathing, prevent heat loss and summon emergency assistance."
+  },
+  {
+   "q": 21,
+   "type": "factual_error",
+   "was": "Oral fluids were recommended despite heatstroke.",
+   "now": "Call emergency services and begin rapid cooling in the shade. Confusion with extreme heat suggests heatstroke and delay can damage organs."
+  },
+  {
+   "q": 25,
+   "type": "factual_error",
+   "was": "A shock was implied for every arrest.",
+   "now": "An AED analyses the heart rhythm and advises or delivers a shock only when indicated. Follow its prompts, keep clear during analysis and shock delivery, and resume CPR as directed."
+  },
+  {
+   "q": 30,
+   "type": "factual_error",
+   "was": "The drowning response omitted rescue breaths.",
+   "now": "Give five initial rescue breaths and start standard CPR under UK drowning guidance. Oxygen deprivation commonly precedes cardiac arrest in drowning, making ventilation particularly important."
+  },
+  {
+   "q": 35,
+   "type": "factual_error",
+   "was": "Drooling was treated as proof of the location and procedure.",
+   "now": "Arrange immediate emergency assessment and imaging to locate the button battery. Drooling raises concern for an oesophageal obstruction, where a battery can cause rapid burns and needs emergency removal."
+  },
+  {
+   "q": 39,
+   "type": "factual_error",
+   "was": "Persistent bleeding required escalation.",
+   "now": "Seek emergency assessment because bleeding persists despite sustained correct pressure. Continue leaning forward and pinching the soft nose while arranging help."
+  },
+  {
+   "q": 41,
+   "type": "factual_error",
+   "was": "Intubation was described as inevitable and soot was mistranslated.",
+   "now": "Give high-flow oxygen and call for urgent airway support. Soot and a hoarse voice suggest smoke inhalation, and swelling may make breathing more difficult over time."
+  },
+  {
+   "q": 44,
+   "type": "factual_error",
+   "was": "The answer advised release without hospital resuscitation support.",
+   "now": "Keep the limb still and arrange urgent transfer for supervised band release. Sudden release may cause rapid deterioration, so medical staff and resuscitation equipment must be ready."
+  },
+  {
+   "q": 47,
+   "type": "factual_error",
+   "was": "Routine gastric lavage and chelation were presumed.",
+   "now": "Arrange emergency transfer and toxicology advice immediately. Vomiting blood suggests serious gastrointestinal injury after iron ingestion, and further toxicity may develop even after apparent improvement."
+  },
+  {
+   "q": 18,
+   "type": "duplicate_fact",
+   "was": "Repeated the direct pressure decision at 31.",
+   "now": "Rinse the small cut with clean water and protect it with a sterile dressing. Rinsing removes loose debris and the covering limits fresh contamination as the skin heals."
+  },
+  {
+   "q": 39,
+   "type": "duplicate_fact",
+   "was": "Repeated initial nosebleed positioning at 10.",
+   "now": "Seek emergency assessment because bleeding persists despite sustained correct pressure. Continue leaning forward and pinching the soft nose while arranging help."
+  },
+  {
+   "q": 43,
+   "type": "duplicate_fact",
+   "was": "Repeated seizure protection at 28.",
+   "now": "Activate the emergency seizure protocol at five minutes while protecting the patient from injury. A prolonged convulsion needs urgent assessment and treatment, so report the onset time clearly."
+  },
+  {
+   "q": 49,
+   "type": "duplicate_fact",
+   "was": "Repeated blister protection at 26.",
+   "now": "A dry leathery centre with reduced sensation suggests a full-thickness burn requiring urgent assessment. Deep tissue damage may destroy sensory nerve endings, so the centre can hurt less than the edges."
+  },
+  {
+   "q": 0,
+   "type": "wording",
+   "was": "Set safety, responsiveness and calling context.",
+   "now": "Check the airway and normal breathing while the helper calls. Occasional gasps in an unresponsive adult suggest cardiac arrest and require immediate CPR."
+  },
+  {
+   "q": 1,
+   "type": "wording",
+   "was": "Specified conventional CPR.",
+   "now": "Use 30 compressions followed by 2 rescue breaths. The compressions move blood and the breaths supply oxygen, so resume compressions promptly after ventilating."
+  },
+  {
+   "q": 4,
+   "type": "wording",
+   "was": "Identified cooling guidance.",
+   "now": "Cool the burn under running water for twenty minutes. Flowing water removes residual heat, easing pain and limiting further tissue damage while the rest of the person stays warm."
+  },
+  {
+   "q": 5,
+   "type": "wording",
+   "was": "Limited the indication and excluded joints.",
+   "now": "Place the tourniquet above the wound towards the body, clear of joints, and record the application time. Tighten until bleeding stops and arrange emergency transfer."
+  },
+  {
+   "q": 8,
+   "type": "wording",
+   "was": "Scoped rescue to a household source.",
+   "now": "Switch off the power at the mains if safe before approaching the person. Contact with a live appliance can pass current through a rescuer too."
+  },
+  {
+   "q": 12,
+   "type": "wording",
+   "was": "Specified liquid bleach and emergency care.",
+   "now": "Rinse the eye immediately with clean water for at least twenty minutes while arranging emergency care. Hold the eyelids open so water can wash away residual bleach."
+  },
+  {
+   "q": 13,
+   "type": "wording",
+   "was": "Allowed movement for essential interventions.",
+   "now": "An approaching fire poses an immediate threat that can justify moving the casualty if rescuers can do so safely. Otherwise minimise spinal movement while monitoring breathing and awaiting trained help."
+  },
+  {
+   "q": 15,
+   "type": "wording",
+   "was": "Included emergency advice.",
+   "now": "Seek emergency advice and monitor breathing after a suspected poisoning. Keep the labelled container available if safe so clinicians can identify the substance."
+  },
+  {
+   "q": 17,
+   "type": "wording",
+   "was": "Specified presyncope without injury.",
+   "now": "Help the person lie flat and raise the legs if comfortable. This can improve blood return towards the heart and reduce the risk of a fall."
+  },
+  {
+   "q": 22,
+   "type": "wording",
+   "was": "Translated all options.",
+   "now": "CPR stands for cardiopulmonary resuscitation. The name links the heart and lungs because the aim is to maintain circulation and oxygen delivery during cardiac arrest."
+  },
+  {
+   "q": 23,
+   "type": "wording",
+   "was": "Included transport.",
+   "now": "Immobilise the bitten limb, remove tight jewellery and arrange urgent transport. Keeping still limits muscular movement and removing rings allows room for swelling."
+  },
+  {
+   "q": 29,
+   "type": "wording",
+   "was": "Excluded shock and unsafe swallowing.",
+   "now": "Offer oral rehydration solution in small frequent sips to replace water and salts. This approach is often easier to tolerate during nausea."
+  },
+  {
+   "q": 33,
+   "type": "wording",
+   "was": "Specified vaccination history.",
+   "now": "Arrange urgent rabies vaccination and immunoglobulin for this previously unvaccinated patient. A bleeding bite penetrates the skin and qualifies as category III exposure."
+  },
+  {
+   "q": 36,
+   "type": "wording",
+   "was": "Replaced an ambiguous confused patient scenario with safe swallowing.",
+   "now": "Give fast-acting oral glucose and recheck after fifteen minutes. This alert adult can swallow safely, so oral treatment can correct the low reading quickly."
+  },
+  {
+   "q": 37,
+   "type": "wording",
+   "was": "Distinguished dry removal from substance-specific rinsing.",
+   "now": "Gently brush away loose dry powder before rinsing as directed for this product. Removing bulk material reduces the amount that can dissolve and spread over nearby skin."
+  },
+  {
+   "q": 46,
+   "type": "wording",
+   "was": "Protected responders and prioritised respiration.",
+   "now": "Support breathing, remove contamination safely and prepare atropine under emergency protocol. Excess secretions can obstruct breathing, while contaminated clothing may expose staff and prolong absorption."
+  },
+  {
+   "q": "0–49",
+   "type": "explanation_revision",
+   "rows": 50,
+   "was": "Short or incomplete teaching detail",
+   "now": "Expanded reasoning in both languages"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": [
+   13,
+   13,
+   12,
+   12
+  ],
+  "no_removal": "50->50 questions, 200->200 choices",
+  "verified_coverage": "50/50",
+  "verify_quotes": "13 verified",
+  "scan_quality": "PASS",
+  "digits": "PASS",
+  "exp_length": "PASS",
+  "duplicate_scan": "files scanned 221, duplicate questions with conflicting answers: 51"
+ },
+ "summary": {
+  "scanned": 50,
+  "wrong_key": 3,
+  "wrong_figure": 0,
+  "unsourced_claim": 0,
+  "structural": 16,
+  "duplicate_fact": 4,
+  "over_claim": 10,
+  "defects_total": 83,
+  "factual_wrong": 13,
+  "structural_fixes": 20,
+  "answer_option_mismatch": 0,
+  "question_level_fixes": 42,
+  "total_corrections": 50,
+  "explanation_rewrites": 50,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "50/50, seed 1221",
+  "gate": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": [
+    13,
+    13,
+    12,
+    12
+   ],
+   "after": [
+    13,
+    13,
+    12,
+    12
+   ]
+  },
+  "removal": "50->50 questions, 200->200 choices",
+  "confirmed_on_article": 13,
+  "confirmed_by_rule": 37
+ },
+ "passes": {
+  "A": "Reviewed original questions, choices and explanations in both languages.",
+  "B": "Checked conventional CPR against Resuscitation Council UK guidance. Distinguished severe emergencies from uncomplicated first aid and reviewed exposure, airway, seizure duration, and transfer decisions."
+ },
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-nursing-paramedical-first-aid-emergency-question-001.json",
+  "scan": "audit/deep-scan-1221.md",
+  "report": "audit/report-batch-1221.md"
+ }
+}
