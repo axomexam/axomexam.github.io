@@ -1,0 +1,46 @@
+{
+ "batch": 1258,
+ "file": "data/exams/rrb-ntpc/mathematics/square-cube-root/question-001.json",
+ "date": "2026-12-29",
+ "questions": 71,
+ "explanation_rewrites": 71,
+ "subject": "RRB NTPC mathematics, square root and cube root: 71 questions.",
+ "key_check": "All 71 keys were recomputed by hand and every one stands, so no key moved. Exact roots: 144 gives 12, 225 gives 15, 1024 gives 32, 4096 gives 64, 729 gives 9, 1331 gives 11, 2197 gives 13, 9261 gives 21, 1764 gives 42, 2025 gives 45, 9801 gives 99, 3481 gives 59, 11025 gives 105, 1296 gives 36, 6561 gives 81, 15129 gives 123, 529 gives 23. Decimal roots: 0.04 gives 0.2, 2.25 gives 1.5, 0.0009 gives 0.03, 0.0081 gives 0.09, 6.25 gives 2.5, 0.008 gives 0.2. Fraction roots: 1/16 gives 1/4, 8/27 gives 2/3, 49/81 gives 7/9. Squares and cubes: 256, 625, 0.25, 1728, 8000, 0.027. Root sums and products: 9 + 8 = 17, 12 - 7 = 5, root 2 times root 18 gives 6, 3 + 4 = 7, 5 - 2 = 3, 25 x 4 = 100, 12 + 5 - 3 = 14. Identification: 169, 441, 343, 512 and the sixth power 64. Digit rules: 27 squared ends 9, 34 squared ends 6, 13 cubed ends 7, no square ends 8, a square of a number ending 6 ends 6, 200 squared has four zeros, a cube ending 8 has a root ending 2, a cube ending 5 has a root ending 5. Perfect-square repairs: 108 x 3 = 324, 75 x 3 = 225, 252 / 7 = 36. Digit counts: 2 and 2. Approximations: 31.6, 1.41, 1.73, 2.24. Counting: ten squares to 100, seven cubes to 500. Odd-number sums: 225 roots to 15, 25 roots to 5. Added amount: 2000 + 25 = 2025.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "All 71 explanations were one-line arithmetic under 35 words and were rewritten as rule, working, the error behind each of the three wrong options, and a check line, in English and Assamese."
+ ],
+ "facts_needing_care": [
+  "A decimal square root carries half the decimal places of the number; a cube root carries a third.",
+  "The root of a fraction is the root of the top over the root of the bottom.",
+  "Roots can be multiplied before multiplying: root 2 times root 18 is root 36.",
+  "A perfect-square multiplier supplies the unpaired prime factors; a divisor removes them.",
+  "The sum of the first n odd numbers is n squared.",
+  "Zero is both a perfect square and a perfect cube.",
+  "A number that is both a square and a cube is a sixth power, so 64 is the smallest above 1."
+ ],
+ "gates": {
+  "audit_file": "PASS 71 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C18 D17",
+  "no_removal": "PASS 71->71 and 284->284",
+  "verified_coverage": "PASS 71/71",
+  "digits": "PASS",
+  "scan_quality": "PASS 71 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 71,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 71,
+  "already_correct": 71,
+  "removed": 0
+ },
+ "final_state": "71 rows, both languages complete, no key moved, every explanation rebuilt with the working and the check line.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-square-cube-root-question-001.json",
+  "generator": "audit/fix1258.py",
+  "reasoning": "audit/reasons_1258a.py, reasons_1258b.py, reasons_1258c.py"
+ }
+}
