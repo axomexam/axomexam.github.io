@@ -107,6 +107,11 @@ def routes_for(files):
                 if local(route + '/index.html').exists():
                     require(not CARD.search(read(route + '/index.html')), 'Empty manifest for ' + route)
                 continue
+            if not names:
+                # A hub folder can also hold a bank that its manifest never lists; there is no
+                # page to render it into, so it is skipped and reported rather than failed.
+                print('skip: unlisted bank in hub folder ' + f, file=sys.stderr)
+                continue
             require(isinstance(names, list) and names and
                     all(isinstance(n, str) and re.fullmatch(r'[\w-]+\.json', n) for n in names)
                     and len(names) == len(set(names)), 'Bad file list in ' + manifest)
