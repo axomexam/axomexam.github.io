@@ -102,12 +102,17 @@ def main():
         data = json.load(open(path, encoding='utf8'))
         for bucket in ('confirmed', 'corrected'):
             for entry in data.get(bucket, []):
-                if not entry.get('source') or not entry.get('quote'):
+                src = entry.get('source')
+                quote = entry.get('quote')
+                if isinstance(src, dict):
+                    quote = quote or src.get('quote')
+                    src = src.get('url')
+                if not src or not quote:
                     continue
-                status, note, missing = check(entry['source'], entry['quote'])
+                status, note, missing = check(src, quote)
                 totals[status] += 1
                 if status != 'OK':
-                    bad.append((path, entry.get('q'), status, entry['source'], note, missing))
+                    bad.append((path, entry.get('q'), status, src, note, missing))
     print('files     :', len(files))
     for k in ('OK', 'PART', 'MISS', 'ERR'):
         print(f'{k:<10}:', totals[k])
