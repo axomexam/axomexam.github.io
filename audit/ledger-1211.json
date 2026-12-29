@@ -1,0 +1,62 @@
+{
+ "batch": 1211,
+ "file": "data/exams/dhs-dme-technical/technical-science/biology/microbiology-biotechnology/question-001.json",
+ "date": "2026-12-29",
+ "questions": 40,
+ "subject": "DHS/DME technical science biology, microbiology and biotechnology: 40 questions.",
+ "explanation_rewrites": 10,
+ "key_check": "No key was changed. Each key was read against its own option set: Pasteur for the germ theory and pasteurisation, fermentation for the alcohol yeast makes, the restriction endonuclease as the enzyme that cuts DNA, strand separation as the hot step of PCR, lactic acid as the curd acid, Leeuwenhoek as the first to see bacteria, the sixty-three degree holding step of pasteurisation, Penicillium notatum for penicillin, Lactobacillus for curd, Rhizobium for nitrogen fixation, rabies as the viral disease, Saccharomyces cerevisiae for industrial ethanol, steam at 121 degrees for the autoclave, the plasmid as the vector, Agrobacterium tumefaciens for plant transformation, DNA ligase for joining fragments, size for gel electrophoresis, totipotency for tissue culture, Escherichia coli for gut vitamin K, carbon dioxide for the raising of bread, living systems for the definition of biotechnology, antigen stimulation for the vaccine, Azolla as the paddy biofertiliser, the crystal protein of Bacillus thuringiensis, the mixed Leuconostoc and yeast fermentation of idli batter, Spirulina as single-cell protein, Taq polymerase for PCR, tobacco mosaic as the viral plant disease, bacteria as the host of a bacteriophage, fast growth on cheap substrates as the industrial advantage, the thin peptidoglycan layer for a pink Gram-negative cell and the thick one for a purple Gram-positive cell, Aspergillus niger for citric acid, the obligate anaerobe, independent replication as the reason a plasmid is a vector, methanogenic archaea for biogas, recombinant bacteria for human insulin, Clostridium for gas in foul-smelling infected tissue, primers with a thermostable polymerase for PCR components, and organic load for BOD.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 14 asked what a restriction endonuclease does, the same fact as row 2; it now covers Agrobacterium tumefaciens as the vector used for plant transformation, key still at option A",
+  "row 31 asked why an autoclave beats boiling water, the same fact as row 12 (steam at 121 degrees kills spores); it now covers Aspergillus niger as the industrial source of citric acid, key still at option B",
+  "row 34 asked why pasteurisation preserves quality, the same fact as row 6 (the heat schedule); it now covers methanogenic archaea as the producers of biogas, key still at option C",
+  "row 35 asked for the organism that makes ethanol commercially, the same fact as row 11; it now covers recombinant bacteria as the source of human insulin, key still at option B",
+  "the off-topic and credits-wrong-option advisories on rows 11, 16, 18 and 29 cleared once each explanation used the words of its keyed option and stopped naming the rejected ones"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 6,
+   "note": "the holding step is about 63 degrees for thirty minutes or 72 degrees for fifteen seconds, not boiling"
+  },
+  {
+   "row": 12,
+   "note": "an autoclave holds saturated steam at 121 degrees under pressure, which is what kills spores"
+  },
+  {
+   "row": 30,
+   "note": "the alcohol step washes crystal violet out of the thin Gram-negative wall, so the safranin counterstain leaves it pink"
+  },
+  {
+   "row": 37,
+   "note": "the thick peptidoglycan mesh of a Gram-positive wall keeps the crystal violet iodine complex, so the cell stays purple"
+  },
+  {
+   "row": 38,
+   "note": "PCR needs two primers, a thermostable polymerase such as Taq, deoxynucleotides, buffer and magnesium"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 40 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A10 B10 C10 D10",
+  "no_removal": "PASS 40->40 and 160->160",
+  "verified_coverage": "PASS 40/40",
+  "digits": "PASS",
+  "scan_quality": "PASS 40 rows",
+  "quotes": "PASS 40 OK, 0 PART, 0 MISS, 0 ERR"
+ },
+ "summary": {
+  "scanned": 40,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "explanation_rewrites": 10,
+  "already_correct": 30,
+  "removed": 0
+ },
+ "final_state": "40 rows, both languages complete, no wrong key; four rows that repeated another row were rebuilt in place onto their own facts, four advisories cleared, and every row has a Wikipedia sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-biology-microbiology-biotechnology-question-001.json"
+ }
+}
