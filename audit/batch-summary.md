@@ -348,7 +348,8 @@ duplicate option, language and layout defects.
 | 1196 | units-measurement | 30 | 5 | 0 | 30 | 40 |
 | 1197 | work-energy-power | 30 | 4 | 0 | 30 | 50 |
 | 1198 | motion-force | 32 | 4 | 0 | 32 | 55 |
-| **total** | **340 batches** | **41548** | **349** | **478** | **40326** | **39569** |
+| 1199 | electricity-magnetism | 43 | 6 | 0 | 43 | 64 |
+| **total** | **341 batches** | **41591** | **355** | **478** | **40369** | **39633** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3627,4 +3628,38 @@ Source check: 32 of 32 confirmed on an article.
 | 26 | wording | 1 | Correct rolling terminology. | Rolling contact reduces resistance as the balls turn between the inner and outer rings. The balls still touch the rings and some energy is lost. |
 | 27 | wording | 1 | Provide gravity and remove an accidental answer cue. | The ball rises 45 metres. Equate initial kinetic energy to the gain in gravitational potential energy and cancel mass. Dividing the squared speed of 9 |
 | 28 | wording | 1 | Include gas as well as liquid. | Drag resists motion relative to a surrounding fluid. A parachute presents a large area to the air and increases this resistance. |
+
+## Batch 1199 — electricity-magnetism (43 q)
+Source check: 43 of 43 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 43 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | Fuse elements can use different metals and alloys. A universal tin and lead claim is incorrect. | Different metals and alloys can serve as fuse elements. The material and dimensions together determine how the link heats and melts under excessive cu |
+| 3 | factual_error | 1 | The horizontal field defines magnetic north. Neither true north nor horizontal alignment is guaranteed everywhere. | The needle settles along the magnetic north to south line. Earth’s horizontal magnetic field turns it towards this alignment, which may differ from ge |
+| 4 | factual_error | 1 | Copper is only one of several materials used for lightning conductors. | Copper is commonly used because it conducts electricity well. A lightning protection system needs a conducting path for the discharge. Aluminium is an |
+| 5 | factual_error | 1 | A changing linked flux induces EMF. A conduction current needs a closed circuit. | Electromagnetic induction produces an electromotive force when the linked flux changes. A sustained conduction current also requires a closed path. |
+| 6 | factual_error | 1 | High resistance is not a general requirement for a working fuse. | The fuse belongs in series with the load so that all load current passes through it. Opening this path stops that current. |
+| 7 | factual_error | 1 | The Assamese choice for lead meant a symbol instead of the metal. | Silver has the highest thermal conductivity among these metals at room temperature. For equal dimensions and the same temperature difference, silver t |
+| 8 | duplicate_fact | 1 | Use charge over a specified duration instead of repeating the current unit. | The charge is 8 coulombs. A current of 2 amperes transfers that many coulombs each second for 4 seconds. |
+| 9 | duplicate_fact | 1 | Test series placement separately from the role of a fuse. | The fuse belongs in series with the load so that all load current passes through it. Opening this path stops that current. |
+| 10 | wording | 1 | Specify ohmic conditions and translate each formula. | Ohm’s law gives V = IR at fixed resistance. Doubling the current requires twice the voltage across the resistor. Multiplying amperes by ohms gives vol |
+| 11 | wording | 1 | Remove an incorrect description of galvanometers. | An ammeter measures current by sharing the lamp’s path, so the same charge passes through both in each second. A voltmeter measures potential differen |
+| 12 | wording | 1 | Fix temperature and uniformity. | Length, cross-sectional area and material determine resistance under the stated conditions. A longer wire offers more resistance and a thicker wire of |
+| 13 | wording | 1 | Identify the striker mechanism. | An electric bell uses an electromagnet to pull an iron armature. Repeated contact opening and closing makes the striker hit the gong. |
+| 14 | wording | 1 | Specify conventional current. | The right-hand thumb rule gives the field direction. Point the thumb along conventional current and the curled fingers trace the field. Lenz’s law con |
+| 15 | wording | 1 | Identify a galvanic cell. | A galvanic cell supplies electrical energy through a spontaneous chemical reaction. Electrons travel through the external circuit between the electrod |
+| 16 | wording | 1 | Hold current and length fixed. | Adding turns in the same winding direction strengthens the field because their contributions reinforce each other. At fixed length more turns mean gre |
+| 17 | wording | 1 | Specify an incandescent filament. | Tungsten can glow intensely without melting because its melting point is exceptionally high. A filament must withstand this temperature while carrying |
+| 18 | wording | 1 | Distinguish the windings. | Mutual induction links two different windings through changing magnetic flux. A changing primary current induces voltage across the secondary. Self-in |
+| 19 | wording | 1 | Specify a glowing filament. | An incandescent lamp delivers light and heat. Current heats the thin filament until it glows, and much of the radiation is infrared. |
+| 20 | wording | 1 | Include time and current. | A fuse interrupts excessive current when its metal element heats enough to melt. The break stops charge flow through the protected path. |
+| 21 | wording | 1 | Specify discharge. | A discharging dry cell supplies direct current through a resistor. Its terminals maintain their polarity even as the current magnitude gradually chang |
+| 22 | wording | 1 | Ask directly for neutrality. | The neutron has zero net electric charge. Its internal charged constituents balance one another. |
+| 23 | wording | 1 | Distinguish flux density from field strength. | The tesla is the SI unit of magnetic flux density. For a uniform field perpendicular to a surface, divide magnetic flux in webers by area in square me |
+| 24 | wording | 1 | Explain limits of sign detection. | A gold leaf electroscope reveals charge when both leaves acquire like charges and repel each other. Separation alone cannot identify the sign without  |
+| 25 | wording | 1 | Exclude an open circuit. | The same current passes through each series resistor because the path has no branches. Charge cannot accumulate steadily between the resistors. |
+| 26 | wording | 1 | Use a nonzero supply. | Each parallel resistor has the same voltage across it. The two ends of every branch connect to the same pair of points, fixing the potential differenc |
+| 27 | wording | 1 | Make heating conditions explicit. | Joule heating gives H = I²Rt. Multiplying electrical power by time gives the heat released, so doubling current at fixed resistance and duration quadr |
+| 28 | wording | 1 | Replace an approximate household figure with an explicit sinusoidal RMS conversion. | The peak is approximately 325 V. For a sine wave multiply the RMS value of 230 V by the square root of two. Dividing instead gives about 163 V. |
 

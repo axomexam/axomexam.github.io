@@ -24,15 +24,15 @@ by `audit/report.py`.
 `data/current-affairs/` (45 files, 2,702 q) and `data/trending-topics/` (2 files, 250 q)
 all count.
 
-Current position after batch 1198, measured by `python3 audit/coverage.py`:
+Current position after batch 1199, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,137 | 92,128 |
-| Pending | 241 | 28,337 |
+| Audited (distinct) | 1,138 | 92,171 |
+| Pending | 240 | 28,294 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 239 files / 28,087 questions and `trending-topics` 2 files / 250 questions.
+Pending by folder: `exams` 238 files / 28,044 questions and `trending-topics` 2 files / 250 questions.
 
 The 23 Assam Police SI time-speed-distance entries remain in the tracker’s pending count.
 Their former batch 1088 record is in commit `995f039`. The vocabulary batch reused that number.
@@ -7277,6 +7277,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Equal-valued options (same value, different name) | **0 live** (`audit/expr_values.py`); 10 found and fixed in the trigonometry file on 22 Dec (Q23 `sin 45` beside the key `cos 45`) |
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
+| Batch 1199 (2026-12-29) — **DHS/DME Technical, electricity-magnetism, 43 q** | 6 factual corrections, 2 overlapping targets replaced. 43 rewrites per language. 43/43 shuffled answers matched. 172 choices retained. See `audit/report-batch-1199.md`. |
 | Batch 1198 (2026-12-29) — **DHS/DME Technical, motion-force, 32 q** | 4 factual corrections, 3 overlapping targets replaced. 32 rewrites per language. 32/32 shuffled answers matched. 128 choices retained. See `audit/report-batch-1198.md`. |
 | Batch 1197 (2026-12-29) — **DHS/DME Technical, work-energy-power, 30 q** | 4 factual corrections, 4 overlapping targets replaced. 30 rewrites per language. 30/30 shuffled answers matched. 120 choices retained. See `audit/report-batch-1197.md`. |
 | Batch 1196 (2026-12-29) — **DHS/DME Technical, units-measurement, 30 q** | 5 factual corrections, 2 overlapping targets replaced. 30 rewrites per language. 30/30 shuffled answers matched. 120 choices retained. See `audit/report-batch-1196.md`. |

@@ -1,0 +1,244 @@
+{
+ "batch": 1199,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/electricity-magnetism/question-001.json",
+ "date": "2026-12-29",
+ "questions": 43,
+ "explanation_rewrites": 43,
+ "subject": "DHS/DME Technical electricity-magnetism",
+ "wrong_keys": [],
+ "defects": [
+  {
+   "q": 6,
+   "type": "factual_error",
+   "was": "Fuse elements can use different metals and alloys. A universal tin and lead claim is incorrect.",
+   "now": "Different metals and alloys can serve as fuse elements. The material and dimensions together determine how the link heats and melts under excessive current."
+  },
+  {
+   "q": 10,
+   "type": "factual_error",
+   "was": "The horizontal field defines magnetic north. Neither true north nor horizontal alignment is guaranteed everywhere.",
+   "now": "The needle settles along the magnetic north to south line. Earth’s horizontal magnetic field turns it towards this alignment, which may differ from geographic north."
+  },
+  {
+   "q": 20,
+   "type": "factual_error",
+   "was": "Copper is only one of several materials used for lightning conductors.",
+   "now": "Copper is commonly used because it conducts electricity well. A lightning protection system needs a conducting path for the discharge. Aluminium is another possible material."
+  },
+  {
+   "q": 22,
+   "type": "factual_error",
+   "was": "A changing linked flux induces EMF. A conduction current needs a closed circuit.",
+   "now": "Electromagnetic induction produces an electromotive force when the linked flux changes. A sustained conduction current also requires a closed path."
+  },
+  {
+   "q": 28,
+   "type": "factual_error",
+   "was": "High resistance is not a general requirement for a working fuse.",
+   "now": "The fuse belongs in series with the load so that all load current passes through it. Opening this path stops that current."
+  },
+  {
+   "q": 35,
+   "type": "factual_error",
+   "was": "The Assamese choice for lead meant a symbol instead of the metal.",
+   "now": "Silver has the highest thermal conductivity among these metals at room temperature. For equal dimensions and the same temperature difference, silver transfers heat faster."
+  },
+  {
+   "q": 18,
+   "type": "duplicate_fact",
+   "was": "Use charge over a specified duration instead of repeating the current unit.",
+   "now": "The charge is 8 coulombs. A current of 2 amperes transfers that many coulombs each second for 4 seconds."
+  },
+  {
+   "q": 28,
+   "type": "duplicate_fact",
+   "was": "Test series placement separately from the role of a fuse.",
+   "now": "The fuse belongs in series with the load so that all load current passes through it. Opening this path stops that current."
+  },
+  {
+   "q": 1,
+   "type": "wording",
+   "was": "Specify ohmic conditions and translate each formula.",
+   "now": "Ohm’s law gives V = IR at fixed resistance. Doubling the current requires twice the voltage across the resistor. Multiplying amperes by ohms gives volts."
+  },
+  {
+   "q": 2,
+   "type": "wording",
+   "was": "Remove an incorrect description of galvanometers.",
+   "now": "An ammeter measures current by sharing the lamp’s path, so the same charge passes through both in each second. A voltmeter measures potential difference across the lamp."
+  },
+  {
+   "q": 5,
+   "type": "wording",
+   "was": "Fix temperature and uniformity.",
+   "now": "Length, cross-sectional area and material determine resistance under the stated conditions. A longer wire offers more resistance and a thicker wire offers less for the same material."
+  },
+  {
+   "q": 8,
+   "type": "wording",
+   "was": "Identify the striker mechanism.",
+   "now": "An electric bell uses an electromagnet to pull an iron armature. Repeated contact opening and closing makes the striker hit the gong."
+  },
+  {
+   "q": 9,
+   "type": "wording",
+   "was": "Specify conventional current.",
+   "now": "The right-hand thumb rule gives the field direction. Point the thumb along conventional current and the curled fingers trace the field. Lenz’s law concerns opposition to flux changes."
+  },
+  {
+   "q": 11,
+   "type": "wording",
+   "was": "Identify a galvanic cell.",
+   "now": "A galvanic cell supplies electrical energy through a spontaneous chemical reaction. Electrons travel through the external circuit between the electrodes."
+  },
+  {
+   "q": 13,
+   "type": "wording",
+   "was": "Hold current and length fixed.",
+   "now": "Adding turns in the same winding direction strengthens the field because their contributions reinforce each other. At fixed length more turns mean greater turn density."
+  },
+  {
+   "q": 14,
+   "type": "wording",
+   "was": "Specify an incandescent filament.",
+   "now": "Tungsten can glow intensely without melting because its melting point is exceptionally high. A filament must withstand this temperature while carrying current."
+  },
+  {
+   "q": 19,
+   "type": "wording",
+   "was": "Distinguish the windings.",
+   "now": "Mutual induction links two different windings through changing magnetic flux. A changing primary current induces voltage across the secondary. Self-induction concerns a voltage in the original winding itself."
+  },
+  {
+   "q": 23,
+   "type": "wording",
+   "was": "Specify a glowing filament.",
+   "now": "An incandescent lamp delivers light and heat. Current heats the thin filament until it glows, and much of the radiation is infrared."
+  },
+  {
+   "q": 24,
+   "type": "wording",
+   "was": "Include time and current.",
+   "now": "A fuse interrupts excessive current when its metal element heats enough to melt. The break stops charge flow through the protected path."
+  },
+  {
+   "q": 25,
+   "type": "wording",
+   "was": "Specify discharge.",
+   "now": "A discharging dry cell supplies direct current through a resistor. Its terminals maintain their polarity even as the current magnitude gradually changes."
+  },
+  {
+   "q": 29,
+   "type": "wording",
+   "was": "Ask directly for neutrality.",
+   "now": "The neutron has zero net electric charge. Its internal charged constituents balance one another."
+  },
+  {
+   "q": 30,
+   "type": "wording",
+   "was": "Distinguish flux density from field strength.",
+   "now": "The tesla is the SI unit of magnetic flux density. For a uniform field perpendicular to a surface, divide magnetic flux in webers by area in square metres."
+  },
+  {
+   "q": 34,
+   "type": "wording",
+   "was": "Explain limits of sign detection.",
+   "now": "A gold leaf electroscope reveals charge when both leaves acquire like charges and repel each other. Separation alone cannot identify the sign without a reference."
+  },
+  {
+   "q": 36,
+   "type": "wording",
+   "was": "Exclude an open circuit.",
+   "now": "The same current passes through each series resistor because the path has no branches. Charge cannot accumulate steadily between the resistors."
+  },
+  {
+   "q": 37,
+   "type": "wording",
+   "was": "Use a nonzero supply.",
+   "now": "Each parallel resistor has the same voltage across it. The two ends of every branch connect to the same pair of points, fixing the potential difference."
+  },
+  {
+   "q": 39,
+   "type": "wording",
+   "was": "Make heating conditions explicit.",
+   "now": "Joule heating gives H = I²Rt. Multiplying electrical power by time gives the heat released, so doubling current at fixed resistance and duration quadruples the heat."
+  },
+  {
+   "q": 41,
+   "type": "wording",
+   "was": "Replace an approximate household figure with an explicit sinusoidal RMS conversion.",
+   "now": "The peak is approximately 325 V. For a sine wave multiply the RMS value of 230 V by the square root of two. Dividing instead gives about 163 V."
+  },
+  {
+   "q": "0–42",
+   "type": "explanation_revision",
+   "rows": 43,
+   "was": "Short or incomplete teaching detail",
+   "now": "Expanded reasoning in both languages"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": [
+   10,
+   11,
+   11,
+   11
+  ],
+  "no_removal": "43->43 questions, 172->172 choices",
+  "verified_coverage": "43/43",
+  "verify_quotes": "43 verified",
+  "scan_quality": "PASS",
+  "digits": "PASS",
+  "exp_length": "PASS",
+  "duplicate_scan": "files scanned 221, duplicate questions with conflicting answers: 51"
+ },
+ "summary": {
+  "scanned": 43,
+  "wrong_key": 0,
+  "wrong_figure": 0,
+  "unsourced_claim": 0,
+  "structural": 19,
+  "duplicate_fact": 2,
+  "over_claim": 6,
+  "defects_total": 70,
+  "factual_wrong": 6,
+  "structural_fixes": 21,
+  "answer_option_mismatch": 0,
+  "question_level_fixes": 43,
+  "total_corrections": 43,
+  "explanation_rewrites": 43,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "43/43, seed 1199",
+  "gate": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": [
+    10,
+    11,
+    11,
+    11
+   ],
+   "after": [
+    10,
+    11,
+    11,
+    11
+   ]
+  },
+  "removal": "43->43 questions, 172->172 choices",
+  "confirmed_on_article": 43
+ },
+ "passes": {
+  "A": "Reviewed original questions, choices and explanations in both languages.",
+  "B": "Recomputed charge as 2 times 4 coulombs. A sine wave with RMS value 230 volts peaks at 230 times the square root of two, approximately 325 volts. Checked field units, coil geometry, series current and potential across parallel branches."
+ },
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-physics-electricity-magnetism-question-001.json",
+  "scan": "audit/deep-scan-1199.md",
+  "report": "audit/report-batch-1199.md"
+ }
+}

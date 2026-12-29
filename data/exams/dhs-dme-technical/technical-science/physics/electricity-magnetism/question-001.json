@@ -2,8 +2,8 @@
   {
     "id": "physics-008",
     "q": {
-      "en": "The SI unit of electric current is?",
-      "as": "বিদ্যুৎ প্ৰবাহৰ SI একক কি?"
+      "en": "What is the SI base unit of electric current?",
+      "as": "বিদ্যুৎ প্ৰবাহৰ আন্তঃৰাষ্ট্ৰীয় মূল একক কি?"
     },
     "options": [
       {
@@ -20,50 +20,50 @@
       },
       {
         "en": "Coulomb",
-        "as": "কুলম"
+        "as": "কুলম্ব"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The SI unit of electric current is the ampere (A), defined as the flow of one coulomb of charge per second.",
-      "as": "বিদ্যুৎ প্ৰবাহৰ SI একক এম্পিয়াৰ (A); প্ৰতি ছেকেণ্ডত এক কুলম আধানৰ প্ৰবাহক এক এম্পিয়াৰ বোলে।"
+      "en": "The ampere measures electric current. Imagine counting the charge crossing a wire section in each second. The coulomb measures that charge, the volt measures potential difference and the ohm measures the resistance offered to the flow of charge.",
+      "as": "বিদ্যুৎ প্ৰবাহ এম্পিয়াৰত জোখা হয়। তাঁৰ এডালৰ এটা প্ৰস্থচ্ছেদেৰে প্ৰতি ছেকেণ্ডত কিমান আধান পাৰ হয় সেইটো ভাবি চোৱা। কুলম্বই আধানৰ পৰিমাণ জোখে। ভল্টে দুই মূৰৰ বিভৱ পাৰ্থক্য আৰু ওমে আধানৰ প্ৰবাহত পৰিবাহীয়ে দিয়া বাধাৰ মান জোখে।"
     }
   },
   {
     "id": "physics-009",
     "q": {
-      "en": "Ohm's law is?",
-      "as": "ওমৰ সূত্ৰ কি?"
+      "en": "At a fixed temperature, which equation describes an ohmic resistor of resistance R carrying current I at voltage V?",
+      "as": "উষ্ণতা স্থিৰ থাকিলে ওমৰ সূত্ৰ মানি চলা ৰোধকৰ ৰোধ R, প্ৰবাহ I আৰু বিভৱ পাৰ্থক্য V ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "V = I/R",
-        "as": "V = I/R"
+        "en": "V = I ÷ R",
+        "as": "প্ৰবাহক ৰোধেৰে ভাগ (V = I ÷ R)"
       },
       {
         "en": "V = IR",
-        "as": "V = IR"
+        "as": "প্ৰবাহ আৰু ৰোধৰ গুণফল (V = IR)"
       },
       {
         "en": "V = I + R",
-        "as": "V = I + R"
+        "as": "প্ৰবাহ আৰু ৰোধৰ যোগফল (V = I + R)"
       },
       {
-        "en": "V = R/I",
-        "as": "V = R/I"
+        "en": "V = R ÷ I",
+        "as": "ৰোধক প্ৰবাহেৰে ভাগ (V = R ÷ I)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Ohm's law states that the current through a conductor is directly proportional to the potential difference across it, V = IR, where R is resistance.",
-      "as": "ওমৰ সূত্ৰ অনুসৰি পৰিবাহীৰ মাজেৰে যোৱা প্ৰবাহ ইয়াৰ দুই মূৰৰ বিভৱভেদৰ সমানুপাতিক, অৰ্থাৎ V = IR, য'ত R হৈছে ৰোধ।"
+      "en": "Ohm’s law gives V = IR at fixed resistance. Doubling the current requires twice the voltage across the resistor. Multiplying amperes by ohms gives volts. Neither division has voltage units, and adding resistance to current combines unlike physical quantities.",
+      "as": "ওমৰ সূত্ৰ অনুসৰি ৰোধ স্থিৰ থাকিলে V = IR হয়। প্ৰবাহ দুগুণ কৰিবলৈ ৰোধকৰ দুই মূৰৰ বিভৱ পাৰ্থক্যও দুগুণ কৰিব লাগে। এম্পিয়াৰক ওমেৰে পূৰণ কৰিলে ভল্ট পোৱা যায়। ভাগ কৰিলে ভল্ট নোলায় আৰু ৰোধ আৰু প্ৰবাহ বেলেগ ৰাশি বাবে যোগ কৰিব নোৱাৰি।"
     }
   },
   {
     "id": "physics-010",
     "q": {
-      "en": "The device used to measure electric current is?",
-      "as": "বিদ্যুৎ প্ৰবাহ জুখিবলৈ ব্যৱহাৰ কৰা যন্ত্ৰ কি?"
+      "en": "Which meter is connected in series to measure the current through a lamp?",
+      "as": "বাতি এটাৰ মাজেৰে যোৱা প্ৰবাহ জুখিবলৈ কোনটো যন্ত্ৰ শ্ৰেণীবদ্ধভাৱে সংযোগ কৰা হয়?"
     },
     "options": [
       {
@@ -71,8 +71,8 @@
         "as": "ভল্টমিটাৰ"
       },
       {
-        "en": "Galvanometer only for voltage",
-        "as": "কেৱল ভল্টেজৰ গেলভেনোমিটাৰ"
+        "en": "Thermometer",
+        "as": "থাৰ্মোমিটাৰ"
       },
       {
         "en": "Ammeter",
@@ -85,45 +85,45 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "An ammeter measures electric current and is connected in series in a circuit.",
-      "as": "এমিটাৰে বিদ্যুৎ প্ৰবাহ জোখে আৰু ইয়াক বৰ্তনীত শ্ৰেণীত সংযোগ কৰা হয়।"
+      "en": "An ammeter measures current by sharing the lamp’s path, so the same charge passes through both in each second. A voltmeter measures potential difference across the lamp. A thermometer measures temperature and a barometer measures atmospheric pressure.",
+      "as": "এমিটাৰ এটা বাতিটোৰ সৈতে একেটা পথত শ্ৰেণীবদ্ধভাৱে ৰাখি বিদ্যুৎ প্ৰবাহৰ মান জোখা হয়। সেয়ে প্ৰতি ছেকেণ্ডত দুয়োটাৰ মাজেৰে সমান আধান পাৰ হয়। ভল্টমিটাৰে বাতিৰ দুই মূৰৰ বিভৱ পাৰ্থক্য জোখে। থাৰ্মোমিটাৰে উষ্ণতা জোখে আৰু বেৰোমিটাৰে বায়ুমণ্ডলৰ চাপৰ মান জোখে।"
     }
   },
   {
     "id": "physics-021",
     "q": {
-      "en": "A transformer is used to?",
-      "as": "ট্ৰান্সফৰ্মাৰ কি কাৰণে ব্যৱহাৰ কৰা হয়?"
+      "en": "What can a conventional power transformer do in an AC circuit?",
+      "as": "পৰিৱৰ্তী প্ৰবাহৰ বৰ্তনীত সাধাৰণ ট্ৰান্সফৰ্মাৰে কি কৰিব পাৰে?"
     },
     "options": [
       {
         "en": "Convert AC to DC",
-        "as": "AC-ক DC-লৈ ৰূপান্তৰ"
+        "as": "পৰিৱৰ্তী প্ৰবাহক একমুখী কৰা"
       },
       {
         "en": "Store charge",
-        "as": "আধান সঞ্চয়"
+        "as": "আধান সঞ্চয় কৰা"
       },
       {
         "en": "Measure current",
         "as": "প্ৰবাহ জোখা"
       },
       {
-        "en": "Step up or step down AC voltage",
-        "as": "AC ভল্টেজ বৃদ্ধি বা হ্ৰাস কৰা"
+        "en": "Raise or lower the AC voltage",
+        "as": "পৰিৱৰ্তী বিভৱ পাৰ্থক্য বঢ়োৱা বা কমোৱা"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A transformer works on the principle of mutual induction and changes AC voltage from one level to another (step up or step down) without changing its frequency.",
-      "as": "ট্ৰান্সফৰ্মাৰ পৰস্পৰ আৱেশৰ নীতিত কাম কৰে আৰু কম্পাংক অপৰিৱৰ্তিত ৰাখি AC ভল্টেজ বৃদ্ধি বা হ্ৰাস কৰে।"
+      "en": "A transformer can raise or lower alternating voltage. The ratio of turns on its windings determines the ideal voltage ratio. A rectifier converts alternating current to direct current, a capacitor stores charge and an ammeter indicates current.",
+      "as": "ট্ৰান্সফৰ্মাৰে পৰিৱৰ্তী বিভৱ পাৰ্থক্য বঢ়াব বা কমাব পাৰে। আদৰ্শ অৱস্থাত কুণ্ডলী দুটাৰ পাকৰ অনুপাতে বিভৱ পাৰ্থক্যৰ অনুপাত নিৰ্ধাৰণ কৰে। ৰেক্টিফায়াৰে পৰিৱৰ্তী প্ৰবাহক একমুখী কৰে। ধাৰকে বৈদ্যুতিক আধান সঞ্চয় কৰে আৰু এমিটাৰে বৰ্তনীৰ মাজেৰে যোৱা প্ৰবাহ জোখে।"
     }
   },
   {
     "id": "physics-023",
     "q": {
-      "en": "The flow of electric charge through a conductor is called?",
-      "as": "পৰিবাহী এটাৰ মাজেৰে বৈদ্যুতিক আধানৰ প্ৰৱাহক কি বোলা হয়?"
+      "en": "What is the rate of flow of charge through a conductor called?",
+      "as": "পৰিবাহীৰ মাজেৰে আধান প্ৰবাহিত হোৱাৰ হাৰক কি বোলে?"
     },
     "options": [
       {
@@ -145,15 +145,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Electric current is the rate of flow of electric charge.",
-      "as": "বিদ্যুৎ প্ৰৱাহ হৈছে বৈদ্যুতিক আধানৰ প্ৰৱাহৰ হাৰ।"
+      "en": "Electric current measures how quickly charge passes a point. Transferring the same charge in less time means a larger average current. Resistance opposes that flow, power measures energy transfer per second and voltage describes energy transferred per unit charge.",
+      "as": "বিদ্যুৎ প্ৰবাহে এটা বিন্দুৰ মাজেৰে কিমান হাৰত আধান পাৰ হয় তাক বুজায়। একে পৰিমাণৰ আধান কম সময়ত পাৰ হ’লে গড় প্ৰবাহ বেছি হয়। ৰোধে প্ৰবাহত বাধা দিয়ে। ক্ষমতাই প্ৰতি ছেকেণ্ডত আৰু বিভৱ পাৰ্থক্যই প্ৰতি একক আধানত সঞ্চাৰিত শক্তি জোখে।"
     }
   },
   {
     "id": "physics-024",
     "q": {
-      "en": "The resistance of a conductor depends on its?",
-      "as": "পৰিবাহী এটাৰ ৰোধ কিৰ ওপৰত নিৰ্ভৰ কৰে?"
+      "en": "At constant temperature, what determines the resistance of a uniform wire?",
+      "as": "স্থিৰ উষ্ণতাত সমান প্ৰস্থচ্ছেদৰ তাঁৰ এডালৰ ৰোধ কিহে নিৰ্ধাৰণ কৰে?"
     },
     "options": [
       {
@@ -161,59 +161,59 @@
         "as": "ৰং"
       },
       {
-        "en": "Length, area of cross-section and material",
-        "as": "দৈৰ্ঘ্য, প্ৰস্থচ্ছেদ কালি আৰু পদাৰ্থ"
+        "en": "Length, cross-sectional area and material",
+        "as": "দৈৰ্ঘ্য, প্ৰস্থচ্ছেদৰ ক্ষেত্ৰফল আৰু পদাৰ্থ"
       },
       {
-        "en": "Temperature only",
+        "en": "Temperature alone",
         "as": "কেৱল উষ্ণতা"
       },
       {
-        "en": "Shape only",
+        "en": "Shape alone",
         "as": "কেৱল আকৃতি"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Resistance depends on length, area of cross-section and the material of the conductor.",
-      "as": "ৰোধ পৰিবাহীৰ দৈৰ্ঘ্য, প্ৰস্থচ্ছেদ কালি আৰু পদাৰ্থৰ ওপৰত নিৰ্ভৰ কৰে।"
+      "en": "Length, cross-sectional area and material determine resistance under the stated conditions. A longer wire offers more resistance and a thicker wire offers less for the same material. Colour gives no resistance value, and temperature or shape alone omits the material’s resistivity.",
+      "as": "তাঁৰৰ দৈৰ্ঘ্য, প্ৰস্থচ্ছেদৰ ক্ষেত্ৰফল আৰু পদাৰ্থই ৰোধ নিৰ্ধাৰণ কৰে। একে পদাৰ্থৰ তাঁৰ দীঘল কৰিলে ৰোধ বাঢ়ে আৰু শকত কৰিলে কমে। কেৱল ৰঙৰ পৰা ৰোধ জনা নাযায়। অকল উষ্ণতা বা আকৃতি চালে পদাৰ্থটোৰ নিজা ৰোধাংকৰ কথা বাদ পৰে।"
     }
   },
   {
     "id": "physics-026",
     "q": {
-      "en": "The wire used in an electric fuse is made of an alloy of?",
-      "as": "বৈদ্যুতিক ফিউজত ব্যৱহৃত তাঁৰ কি ধাতুৰ সংকৰ?"
+      "en": "Which statement about the material of a fuse element is correct?",
+      "as": "ফিউজৰ ভিতৰৰ গলনশীল অংশৰ পদাৰ্থ সম্পৰ্কে কোনটো কথা শুদ্ধ?"
     },
     "options": [
       {
-        "en": "Iron and nickel",
-        "as": "লোহা আৰু নিকেল"
+        "en": "It must be pure iron",
+        "as": "বিশুদ্ধ লোহা হ’বই লাগিব"
       },
       {
-        "en": "Aluminium",
-        "as": "এলুমিনিয়াম"
+        "en": "It must be rubber",
+        "as": "ৰবৰ হ’বই লাগিব"
       },
       {
-        "en": "Copper and zinc",
-        "as": "তাম আৰু দস্তা"
+        "en": "Only one alloy is suitable",
+        "as": "কেৱল এবিধ সংকৰ ধাতু উপযোগী"
       },
       {
-        "en": "Tin and lead",
-        "as": "টিন আৰু সীহ"
+        "en": "Different metals or alloys can be used",
+        "as": "বিভিন্ন ধাতু বা সংকৰ ধাতু ব্যৱহাৰ কৰিব পাৰি"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A fuse wire is made of a tin-lead alloy which has a low melting point.",
-      "as": "ফিউজ তাঁৰ টিন-সীহৰ সংকৰৰ পৰা তৈয়াৰ কৰা হয় যাৰ গলনাংক কম।"
+      "en": "Different metals and alloys can serve as fuse elements. The material and dimensions together determine how the link heats and melts under excessive current. Rubber normally insulates, while neither pure iron nor any single alloy is required for every fuse.",
+      "as": "ফিউজৰ গলনশীল অংশত বিভিন্ন ধাতু আৰু সংকৰ ধাতু ব্যৱহাৰ কৰিব পাৰি। পদাৰ্থ আৰু জোখৰ ওপৰত নিৰ্ভৰ কৰি অতিৰিক্ত প্ৰবাহত অংশটো গৰম হৈ গলে। ৰবৰ সাধাৰণতে অন্তৰক। সকলো ফিউজতে বিশুদ্ধ লোহা বা কেৱল এবিধ সংকৰ ধাতু ব্যৱহাৰ কৰাৰ প্ৰয়োজন নাই।"
     }
   },
   {
     "id": "physics-027",
     "q": {
-      "en": "The chemical effect of electric current is used in?",
-      "as": "বিদ্যুৎ প্ৰৱাহৰ ৰাসায়নিক ক্ৰিয়া কি কামত ব্যৱহাৰ কৰা হয়?"
+      "en": "Which process uses current to deposit a metal coating from a solution?",
+      "as": "কোনটো প্ৰক্ৰিয়াত বিদ্যুৎ প্ৰবাহৰ সহায়ত দ্ৰৱৰ পৰা ধাতুৰ প্ৰলেপ দিয়া হয়?"
     },
     "options": [
       {
@@ -235,15 +235,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Electroplating is based on the chemical effect of electric current.",
-      "as": "তড়িৎ লেপন বিদ্যুৎ প্ৰৱাহৰ ৰাসায়নিক ক্ৰিয়াৰ ওপৰত আধাৰিত।"
+      "en": "Electroplating uses electric current to deposit metal on a surface. Positive metal ions gain electrons at the object being coated. A motor produces motion, a generator produces electrical energy and a conventional bell uses magnetic attraction to move its striker.",
+      "as": "তড়িৎ লেপনত বিদ্যুৎ প্ৰবাহেৰে বস্তুৰ পৃষ্ঠত ধাতুৰ প্ৰলেপ দিয়া হয়। বস্তুটোৰ পৃষ্ঠত ধাতুৰ ধনাত্মক আয়নে ইলেক্ট্ৰন গ্ৰহণ কৰে। মটৰে গতি সৃষ্টি কৰে আৰু জেনেৰেটৰে বিদ্যুৎ যোগায়। সাধাৰণ বৈদ্যুতিক ঘণ্টাত চুম্বকীয় আকৰ্ষণে টোকৰ মৰা অংশটো লৰায়।"
     }
   },
   {
     "id": "physics-028",
     "q": {
-      "en": "The magnetic effect of electric current is used in an?",
-      "as": "বিদ্যুৎ প্ৰৱাহৰ চুম্বকীয় ক্ৰিয়া ক'ত ব্যৱহাৰ কৰা হয়?"
+      "en": "Which device typically uses an electromagnet to move a striker repeatedly?",
+      "as": "কোনটো যন্ত্ৰত সাধাৰণতে বৈদ্যুতিক চুম্বকে টোকৰ মৰা অংশটো বাৰে বাৰে লৰায়?"
     },
     "options": [
       {
@@ -265,15 +265,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "An electric bell works on the magnetic effect of electric current.",
-      "as": "বিদ্যুৎ ঘণ্টা বিদ্যুৎ প্ৰৱাহৰ চুম্বকীয় ক্ৰিয়াৰ ওপৰত কাম কৰে।"
+      "en": "An electric bell uses an electromagnet to pull an iron armature. Repeated contact opening and closing makes the striker hit the gong. An iron and a heater mainly produce heat, while a filament bulb emits light from a hot wire.",
+      "as": "বৈদ্যুতিক ঘণ্টাত বিদ্যুৎচুম্বকে লোৰ পাত এখন টানে। সংযোগ বাৰে বাৰে বিচ্ছিন্ন হৈ আকৌ জোৰা লগাত সৰু হাতুৰীটোৱে ঘণ্টাত বাৰে বাৰে টোকৰ মাৰে। ইস্ত্ৰি আৰু হিটাৰে মূলতঃ তাপ উৎপন্ন কৰে। ফিলামেণ্টযুক্ত বাতিত গৰম তাঁৰৰ পৰা পোহৰ ওলায়।"
     }
   },
   {
     "id": "physics-029",
     "q": {
-      "en": "The direction of the magnetic field around a straight current-carrying conductor is given by the?",
-      "as": "সৰল প্ৰৱাহবাহী পৰিবাহীৰ চাৰিওফালে চুম্বক ক্ষেত্ৰৰ দিশ কিৰে দিয়া হয়?"
+      "en": "Which rule relates conventional current in a straight wire to the direction of the surrounding magnetic field?",
+      "as": "পোন তাঁৰত প্ৰচলিত প্ৰবাহৰ দিশৰ পৰা চাৰিওফালৰ চুম্বকীয় ক্ষেত্ৰৰ দিশ কোনটো নিয়মেৰে পোৱা যায়?"
     },
     "options": [
       {
@@ -295,54 +295,54 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The right-hand thumb rule gives the direction of the magnetic field around a current-carrying conductor.",
-      "as": "সোঁহাতৰ বুঢ়া আঙুলিৰ সূত্ৰই প্ৰৱাহবাহী পৰিবাহীৰ চাৰিওফালে চুম্বক ক্ষেত্ৰৰ দিশ দিয়ে।"
+      "en": "The right-hand thumb rule gives the field direction. Point the thumb along conventional current and the curled fingers trace the field. Lenz’s law concerns opposition to flux changes. Fleming’s left and right hands describe motor force and generator induction respectively.",
+      "as": "সোঁহাতৰ বুঢ়া আঙুলিৰ নিয়মে ক্ষেত্ৰৰ দিশ দিয়ে। বুঢ়া আঙুলি প্ৰচলিত প্ৰবাহৰ দিশত ৰাখিলে ভাঁজ কৰা আঙুলিবোৰে ক্ষেত্ৰৰ দিশ দেখুৱায়। লেঞ্জৰ সূত্ৰই ফ্লাক্সৰ পৰিৱৰ্তনৰ বিৰোধিতা বুজায়। ফ্লেমিঙৰ বাওঁহাতৰ নিয়ম মটৰৰ বল আৰু সোঁহাতৰ নিয়ম জেনেৰেটৰৰ আবেশৰ বাবে ব্যৱহাৰ হয়।"
     }
   },
   {
     "id": "physics-030",
     "q": {
-      "en": "A freely suspended bar magnet always comes to rest pointing in the?",
-      "as": "মুক্তভাৱে ওলমাই ৰখা দণ্ড চুম্বক সদায় কি দিশত স্থিৰ হয়?"
+      "en": "Away from disturbances, which horizontal line does a compass needle follow where Earth’s horizontal field is appreciable?",
+      "as": "স্থানীয় বাধা নথকা আৰু পৃথিৱীৰ চুম্বকীয় ক্ষেত্ৰৰ অনুভূমিক উপাংশ যথেষ্ট থকা ঠাইত কম্পাছৰ কাঁটাডাল কোনডাল ৰেখাত স্থিৰ হয়?"
     },
     "options": [
       {
         "en": "Random direction",
-        "as": "অনিয়মিত দিশ"
+        "as": "যিকোনো দিশ"
       },
       {
         "en": "Vertical direction",
         "as": "উলম্ব দিশ"
       },
       {
-        "en": "East-west direction",
-        "as": "পূব-পশ্চিম দিশ"
+        "en": "Magnetic east to west",
+        "as": "চুম্বকীয় পূবৰ পৰা পশ্চিম"
       },
       {
-        "en": "North-south direction",
-        "as": "উত্তৰ-দক্ষিণ দিশ"
+        "en": "Magnetic north to south",
+        "as": "চুম্বকীয় উত্তৰৰ পৰা দক্ষিণ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A freely suspended bar magnet aligns itself along the north-south direction.",
-      "as": "মুক্তভাৱে ওলমাই ৰখা দণ্ড চুম্বক নিজকে উত্তৰ-দক্ষিণ দিশত ৰাখে।"
+      "en": "The needle settles along the magnetic north to south line. Earth’s horizontal magnetic field turns it towards this alignment, which may differ from geographic north. The pivot restricts vertical motion, and magnetic east to west or a random orientation does not describe equilibrium.",
+      "as": "কম্পাছৰ কাঁটাডাল চুম্বকীয় উত্তৰ আৰু দক্ষিণৰ ৰেখাত স্থিৰ হয়। পৃথিৱীৰ ক্ষেত্ৰৰ অনুভূমিক উপাংশই ইয়াক ঘূৰায়। এই উত্তৰ ভৌগোলিক উত্তৰতকৈ বেলেগ হ’ব পাৰে। আধাৰটোৱে উলম্ব গতি বাধা দিয়ে। চুম্বকীয় পূব পশ্চিম বা যিকোনো দিশত কাঁটাডাল স্থিৰ হৈ নাথাকে।"
     }
   },
   {
     "id": "physics-031",
     "q": {
-      "en": "The device that converts chemical energy into electrical energy is a?",
-      "as": "ৰাসায়নিক শক্তিক বিদ্যুৎ শক্তিলৈ ৰূপান্তৰ কৰা যন্ত্ৰ কি?"
+      "en": "Which device supplies electrical energy from a spontaneous chemical reaction?",
+      "as": "স্বতঃস্ফূৰ্ত ৰাসায়নিক বিক্ৰিয়াৰ পৰা কোনটো যন্ত্ৰই বৈদ্যুতিক শক্তি যোগায়?"
     },
     "options": [
       {
-        "en": "Electric cell",
-        "as": "বিদ্যুৎ কোষ"
+        "en": "Galvanic cell",
+        "as": "গেলভানিক কোষ"
       },
       {
         "en": "Electric heater",
-        "as": "বিদ্যুৎ হিটাৰ"
+        "as": "বৈদ্যুতিক হিটাৰ"
       },
       {
         "en": "Transformer",
@@ -350,20 +350,20 @@
       },
       {
         "en": "Electric motor",
-        "as": "বিদ্যুৎ মটৰ"
+        "as": "বৈদ্যুতিক মটৰ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "An electric cell converts chemical energy into electrical energy.",
-      "as": "বিদ্যুৎ কোষে ৰাসায়নিক শক্তিক বিদ্যুৎ শক্তিলৈ ৰূপান্তৰ কৰে।"
+      "en": "A galvanic cell supplies electrical energy through a spontaneous chemical reaction. Electrons travel through the external circuit between the electrodes. A heater converts electrical energy to heat, a motor produces motion and a transformer changes alternating voltage levels.",
+      "as": "গেলভানিক কোষত স্বতঃস্ফূৰ্ত ৰাসায়নিক বিক্ৰিয়াৰ পৰা বৈদ্যুতিক শক্তি পোৱা যায়। বাহিৰৰ বৰ্তনীৰ মাজেৰে এটা তড়িৎদ্বাৰৰ পৰা আনটোলৈ ইলেক্ট্ৰন যায়। হিটাৰে বৈদ্যুতিক শক্তিক তাপলৈ সলায়। মটৰে গতি সৃষ্টি কৰে আৰু ট্ৰান্সফৰ্মাৰে পৰিৱৰ্তী বিভৱ পাৰ্থক্যৰ মান সলনি কৰে।"
     }
   },
   {
     "id": "physics-032",
     "q": {
-      "en": "Strong electromagnets are used in cranes for?",
-      "as": "শক্তিশালী বিদ্যুৎ-চুম্বক ক্ৰেনত কি বাবে ব্যৱহাৰ কৰা হয়?"
+      "en": "What task does a scrapyard crane perform with its lifting electromagnet?",
+      "as": "পুৰণি ধাতুৰ গুদামত ক্ৰেনৰ বিদ্যুৎচুম্বকে কি কাম কৰে?"
     },
     "options": [
       {
@@ -385,45 +385,45 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Electromagnets in cranes are used to lift and drop heavy iron scrap.",
-      "as": "ক্ৰেনৰ বিদ্যুৎ-চুম্বকে ভাৰী লোৰ স্ক্ৰেপ তুলিবলৈ আৰু পেলাবলৈ ব্যৱহাৰ কৰা হয়।"
+      "en": "The crane uses magnetic attraction to lift heavy iron scrap. Current in the coil magnetises the core, and switching the current off greatly reduces the attraction. The lifting magnet neither stores water nor supplies city lighting or produces sound as its main task.",
+      "as": "ক্ৰেনৰ বিদ্যুৎচুম্বকে আকৰ্ষণ কৰি গধুৰ লোৰ টুকুৰা তোলে। কুণ্ডলীত প্ৰবাহ চলিলে ভিতৰৰ লো চুম্বকিত হয় আৰু প্ৰবাহ বন্ধ কৰিলে আকৰ্ষণ বহুত কমে। পানী জমা কৰা, চহৰত পোহৰ যোগোৱা বা শব্দ সৃষ্টি কৰা এই উত্তোলক চুম্বকৰ মূল কাম নহয়।"
     }
   },
   {
     "id": "physics-033",
     "q": {
-      "en": "The strength of an electromagnet can be increased by?",
-      "as": "বিদ্যুৎ-চুম্বকৰ শক্তি কি কৰি বঢ়াব পাৰি?"
+      "en": "At fixed current and length, which change strengthens the field inside a long air-core solenoid?",
+      "as": "প্ৰবাহ আৰু দৈৰ্ঘ্য স্থিৰ ৰাখিলে দীঘল বায়ুকেন্দ্ৰিক কুণ্ডলীৰ ভিতৰৰ চুম্বকীয় ক্ষেত্ৰ কোনটো পৰিৱৰ্তনে বঢ়ায়?"
     },
     "options": [
       {
-        "en": "Using a wooden core",
-        "as": "কাঠৰ কেন্দ্ৰ ব্যৱহাৰ কৰি"
+        "en": "Reverse the current",
+        "as": "প্ৰবাহৰ দিশ ওলোটোৱা"
       },
       {
-        "en": "Decreasing the current",
-        "as": "প্ৰৱাহ কমাই"
+        "en": "Remove half the turns",
+        "as": "আধা পাক আঁতৰোৱা"
       },
       {
-        "en": "Increasing the number of turns of the coil",
-        "as": "কয়েলৰ পাকৰ সংখ্যা বঢ়াই"
+        "en": "Add more turns in the same winding direction",
+        "as": "একে দিশত অধিক পাক দিয়া"
       },
       {
-        "en": "None of these",
-        "as": "ওপৰৰ এটাও নহয়"
+        "en": "Change the insulation colour",
+        "as": "অন্তৰকৰ ৰং সলোৱা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Increasing the number of turns or the current increases the strength of an electromagnet.",
-      "as": "পাকৰ সংখ্যা বা প্ৰৱাহ বঢ়ালে বিদ্যুৎ-চুম্বকৰ শক্তি বাঢ়ে।"
+      "en": "Adding turns in the same winding direction strengthens the field because their contributions reinforce each other. At fixed length more turns mean greater turn density. Reversing current reverses direction, removing turns weakens the field and insulation colour has no magnetic role.",
+      "as": "একে দিশত অধিক পাক দিলে প্ৰতিটো পাকৰ ক্ষেত্ৰ যোগ হৈ মুঠ ক্ষেত্ৰ শক্তিশালী হয়। দৈৰ্ঘ্য স্থিৰ থাকিলে প্ৰতি একক দৈৰ্ঘ্যত পাকৰ সংখ্যা বাঢ়ে। প্ৰবাহ ওলোটালে ক্ষেত্ৰৰ দিশ সলায়। পাক কমালে ক্ষেত্ৰ দুৰ্বল হয় আৰু অন্তৰকৰ ৰঙে ক্ষেত্ৰত প্ৰভাৱ নেপেলায়।"
     }
   },
   {
     "id": "physics-034",
     "q": {
-      "en": "The filament of an electric bulb is made of?",
-      "as": "বিদ্যুৎ বাল্বৰ ফিলামেণ্ট কিৰ পৰা তৈয়াৰ কৰা হয়?"
+      "en": "Which metal is commonly used for the filament in a conventional incandescent lamp?",
+      "as": "সাধাৰণ তাপদীপ্ত বাতিৰ ফিলামেণ্টত সচৰাচৰ কোনবিধ ধাতু ব্যৱহাৰ কৰা হয়?"
     },
     "options": [
       {
@@ -445,15 +445,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The filament of an electric bulb is made of tungsten because of its high melting point.",
-      "as": "উচ্চ গলনাংকৰ বাবে বিদ্যুৎ বাল্বৰ ফিলামেণ্ট টাংষ্টেনৰ পৰা তৈয়াৰ কৰা হয়।"
+      "en": "Tungsten can glow intensely without melting because its melting point is exceptionally high. A filament must withstand this temperature while carrying current. Aluminium and copper melt much earlier, and nichrome is commonly chosen for heating elements operating at lower temperatures.",
+      "as": "টাংষ্টেনৰ গলনাংক অতি বেছি বাবে ই নগলাকৈ উজ্জ্বল পোহৰ দিব পাৰে। প্ৰবাহ চলাৰ সময়ত ফিলামেণ্টে এই উষ্ণতা সহিব লাগিব। এলুমিনিয়াম আৰু তাম ইয়াতকৈ কম উষ্ণতাত গলে। তুলনামূলকভাৱে কম উষ্ণতাত কাম কৰা হিটাৰৰ কুণ্ডলীত সাধাৰণতে নাইক্ৰোম ব্যৱহাৰ কৰা হয়।"
     }
   },
   {
     "id": "physics-035",
     "q": {
-      "en": "Alternating current is converted into direct current by a?",
-      "as": "পৰিৱৰ্তী প্ৰৱাহক একমুখী প্ৰৱাহলৈ ৰূপান্তৰ কৰা যন্ত্ৰ কি?"
+      "en": "Which device converts alternating current into direct current?",
+      "as": "কোনটো যন্ত্ৰই পৰিৱৰ্তী প্ৰবাহক একমুখী প্ৰবাহলৈ সলনি কৰে?"
     },
     "options": [
       {
@@ -475,15 +475,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A rectifier converts alternating current into direct current.",
-      "as": "ৰেক্টিফায়াৰে পৰিৱৰ্তী প্ৰৱাহক একমুখী প্ৰৱাহলৈ ৰূপান্তৰ কৰে।"
+      "en": "A rectifier produces a unidirectional output from alternating current. Diodes guide charge through the load in one direction, although the output may pulsate. A generator converts mechanical energy, a motor produces motion and a transformer changes alternating voltage.",
+      "as": "ৰেক্টিফায়াৰে পৰিৱৰ্তী প্ৰবাহৰ পৰা একমুখী প্ৰবাহ দিয়ে। ডায়’ডৰ সহায়ত সঁজুলিৰ মাজেৰে প্ৰবাহ একে দিশত যায় যদিও মান উঠা নমা কৰিব পাৰে। জেনেৰেটৰে যান্ত্ৰিক শক্তি ৰূপান্তৰ কৰে, মটৰে গতি সৃষ্টি কৰে আৰু ট্ৰান্সফৰ্মাৰে পৰিৱৰ্তী বিভৱ পাৰ্থক্য সলায়।"
     }
   },
   {
     "id": "physics-036",
     "q": {
-      "en": "The ideal resistance of an ammeter is?",
-      "as": "আদৰ্শ এমিটাৰৰ ৰোধ কিমান?"
+      "en": "What resistance should an ideal ammeter have?",
+      "as": "আদৰ্শ এমিটাৰৰ ৰোধ কিমান হ’ব লাগে?"
     },
     "options": [
       {
@@ -505,15 +505,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "An ideal ammeter has zero resistance so it does not alter the current.",
-      "as": "আদৰ্শ এমিটাৰৰ ৰোধ শূন্য, যাতে ই প্ৰৱাহ সলনি নকৰে।"
+      "en": "An ideal ammeter has zero resistance. In series it must carry the original current without introducing a voltage drop. Even one ohm changes a finite circuit’s resistance, a very large value restricts the current and infinite resistance opens the path.",
+      "as": "আদৰ্শ এমিটাৰৰ ৰোধ শূন্য। শ্ৰেণীবদ্ধ সংযোগত ই অতিৰিক্ত বিভৱ পতন নঘটোৱাকৈ আগৰ প্ৰবাহ বহন কৰিব লাগে। এক ওম ৰোধেও সসীম ৰোধৰ বৰ্তনীৰ মুঠ ৰোধ সলায়। অতি বেছি ৰোধে প্ৰবাহ কমায় আৰু অসীম ৰোধে প্ৰবাহৰ পথ বন্ধ কৰে।"
     }
   },
   {
     "id": "physics-037",
     "q": {
-      "en": "The ideal resistance of a voltmeter is?",
-      "as": "আদৰ্শ ভল্টমিটাৰৰ ৰোধ কিমান?"
+      "en": "What resistance should an ideal voltmeter have?",
+      "as": "আদৰ্শ ভল্টমিটাৰৰ ৰোধ কিমান হ’ব লাগে?"
     },
     "options": [
       {
@@ -535,75 +535,75 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "An ideal voltmeter has infinite resistance so it draws no current.",
-      "as": "আদৰ্শ ভল্টমিটাৰৰ ৰোধ অসীম, যাতে ই প্ৰৱাহ নলয়।"
+      "en": "An ideal voltmeter has infinite resistance so it draws no current across the component. This prevents the measurement from changing the circuit. Small resistance or one ohm would divert current, while zero resistance would connect the two points directly.",
+      "as": "আদৰ্শ ভল্টমিটাৰৰ ৰোধ অসীম হোৱা বাবে সমান্তৰাল সংযোগত ই কোনো প্ৰবাহ নলয়। সেয়ে জোখ লওঁতে বৰ্তনীৰ অৱস্থা সলনি নহয়। ৰোধ কম বা এক ওম হ’লে কিছু প্ৰবাহ যন্ত্ৰটোৰ মাজেৰে যাব। ৰোধ শূন্য হ’লে বিন্দু দুটা পোনে পোনে সংযুক্ত হ’ব।"
     }
   },
   {
     "id": "physics-038",
     "q": {
-      "en": "The value of one ampere is equal to?",
-      "as": "এক এম্পিয়াৰ সমান কিমান?"
+      "en": "A steady current of 2 amperes flows for 4 seconds. How much charge passes a point?",
+      "as": "4 ছেকেণ্ড ধৰি 2 এম্পিয়াৰ স্থিৰ প্ৰবাহ চলিলে এটা বিন্দুৰ মাজেৰে কিমান আধান পাৰ হয়?"
     },
     "options": [
       {
-        "en": "One coulomb",
-        "as": "এক কুলম"
+        "en": "0.5 C",
+        "as": "0.5 কুলম্ব"
       },
       {
-        "en": "One joule per second",
-        "as": "প্ৰতি ছেকেণ্ডত এক জুল"
+        "en": "2 C",
+        "as": "2 কুলম্ব"
       },
       {
-        "en": "One volt per second",
-        "as": "প্ৰতি ছেকেণ্ডত এক ভল্ট"
+        "en": "6 C",
+        "as": "6 কুলম্ব"
       },
       {
-        "en": "One coulomb per second",
-        "as": "প্ৰতি ছেকেণ্ডত এক কুলম"
+        "en": "8 C",
+        "as": "8 কুলম্ব"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "One ampere is a flow of one coulomb of charge per second.",
-      "as": "এক এম্পিয়াৰ হৈছে প্ৰতি ছেকেণ্ডত এক কুলম আধানৰ প্ৰৱাহ।"
+      "en": "The charge is 8 coulombs. A current of 2 amperes transfers that many coulombs each second for 4 seconds. Addition gives 6 and division gives 0.5, while taking the current value alone accounts for only one second of flow.",
+      "as": "মুঠ আধান 8 কুলম্ব। 2 এম্পিয়াৰ প্ৰবাহে প্ৰতি ছেকেণ্ডত সিমান কুলম্বকৈ 4 ছেকেণ্ড আধান কঢ়িয়ায়। যোগ কৰিলে 6 আৰু ভাগ কৰিলে 0.5 পোৱা যায়। কেৱল প্ৰবাহৰ সংখ্যাটোকে ল’লে মাত্ৰ এক ছেকেণ্ডত পাৰ হোৱা আধানৰ হিচাপহে পোৱা যায়।"
     }
   },
   {
     "id": "physics-039",
     "q": {
-      "en": "A transformer works on the principle of?",
-      "as": "ট্ৰান্সফৰ্মাৰে কি নীতিত কাম কৰে?"
+      "en": "Which effect links the changing current in the primary winding to a voltage in the secondary winding?",
+      "as": "প্ৰাথমিক কুণ্ডলীৰ পৰিৱৰ্তনশীল প্ৰবাহৰ বাবে গৌণ কুণ্ডলীত বিভৱ পাৰ্থক্য কোনটো প্ৰক্ৰিয়াৰে সৃষ্টি হয়?"
     },
     "options": [
       {
         "en": "Mutual induction",
-        "as": "পৰস্পৰ প্ৰেৰণ"
+        "as": "পাৰস্পৰিক আবেশ"
       },
       {
         "en": "Electrolysis",
         "as": "তড়িৎ বিশ্লেষণ"
       },
       {
-        "en": "Chemical effect",
-        "as": "ৰাসায়নিক ক্ৰিয়া"
+        "en": "Combustion",
+        "as": "দহন"
       },
       {
-        "en": "Self induction",
-        "as": "আত্ম প্ৰেৰণ"
+        "en": "Self-induction",
+        "as": "স্বকীয় আবেশ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A transformer works on the principle of mutual induction.",
-      "as": "ট্ৰান্সফৰ্মাৰ পৰস্পৰ প্ৰেৰণৰ নীতিত কাম কৰে।"
+      "en": "Mutual induction links two different windings through changing magnetic flux. A changing primary current induces voltage across the secondary. Self-induction concerns a voltage in the original winding itself. Electrolysis and combustion involve chemical changes rather than coupling between coils.",
+      "as": "পাৰস্পৰিক আবেশত পৰিৱৰ্তনশীল চুম্বকীয় ফ্লাক্সে দুটা বেলেগ কুণ্ডলীৰ মাজত সংযোগ ঘটায়। প্ৰাথমিক কুণ্ডলীৰ প্ৰবাহ সলনি হ’লে গৌণ কুণ্ডলীত বিভৱ পাৰ্থক্য সৃষ্টি হয়। স্বকীয় আবেশ একেটা কুণ্ডলীতে হয়। তড়িৎ বিশ্লেষণ আৰু দহন ৰাসায়নিক পৰিৱৰ্তনৰ লগত জড়িত।"
     }
   },
   {
     "id": "physics-042",
     "q": {
-      "en": "A lightning conductor is made of?",
-      "as": "বিজুলী পৰিবাহী কিৰ পৰা তৈয়াৰ কৰা হয়?"
+      "en": "Which of these materials is commonly used in a lightning conductor?",
+      "as": "বজ্ৰ পৰিবাহীত তলৰ কোনটো পদাৰ্থ সচৰাচৰ ব্যৱহাৰ কৰা হয়?"
     },
     "options": [
       {
@@ -612,11 +612,11 @@
       },
       {
         "en": "Plastic",
-        "as": "প্লাস্টিক"
+        "as": "প্লাষ্টিক"
       },
       {
-        "en": "Wood",
-        "as": "কাঠ"
+        "en": "Dry wood",
+        "as": "শুকান কাঠ"
       },
       {
         "en": "Copper",
@@ -625,15 +625,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A lightning conductor is made of copper because it is a good conductor.",
-      "as": "বিজুলী পৰিবাহী তামৰ পৰা তৈয়াৰ কৰা হয় কাৰণ ই ভাল পৰিবাহী।"
+      "en": "Copper is commonly used because it conducts electricity well. A lightning protection system needs a conducting path for the discharge. Aluminium is another possible material. Rubber, ordinary plastic and dry wood normally resist conduction and are unsuitable as the conducting link.",
+      "as": "তাম ভাল বিদ্যুৎ পৰিবাহী হোৱা বাবে বজ্ৰ পৰিবাহীত ব্যৱহাৰ কৰা হয়। বজ্ৰপাতৰ সময়ত আধান পাৰ হ’বলৈ পৰিবাহী পথ লাগে। এলুমিনিয়ামো ব্যৱহাৰ কৰিব পাৰি। ৰবৰ, সাধাৰণ প্লাষ্টিক আৰু শুকান কাঠে সাধাৰণতে প্ৰবাহত বাধা দিয়ে বাবে পৰিবাহী অংশৰ বাবে উপযোগী নহয়।"
     }
   },
   {
     "id": "physics-043",
     "q": {
-      "en": "The unit of magnetic flux is the?",
-      "as": "চুম্বকীয় ফ্লাক্সৰ একক কি?"
+      "en": "What is the SI unit of magnetic flux?",
+      "as": "চুম্বকীয় ফ্লাক্সৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -655,15 +655,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The SI unit of magnetic flux is the weber.",
-      "as": "চুম্বকীয় ফ্লাক্সৰ SI একক ৱেবাৰ।"
+      "en": "The weber measures magnetic flux through a surface. A uniform perpendicular field of one tesla through one square metre gives one weber. Tesla and gauss describe flux density in different unit systems, while the henry measures inductance.",
+      "as": "পৃষ্ঠ এখনৰ মাজেৰে যোৱা চুম্বকীয় ফ্লাক্স ৱেবাৰত জোখা হয়। এক বৰ্গমিটাৰ পৃষ্ঠত লম্বভাৱে এক টেছলা সুষম ক্ষেত্ৰ থাকিলে ফ্লাক্স এক ৱেবাৰ হয়। টেছলা আৰু গাউছে বেলেগ একক পদ্ধতিত ফ্লাক্স ঘনত্ব জোখে। হেনৰি হৈছে বৈদ্যুতিক আবেশাংক জোখাৰ একক।"
     }
   },
   {
     "id": "physics-044",
     "q": {
-      "en": "The process of producing an electric current in a coil by changing the magnetic field is called?",
-      "as": "চুম্বক ক্ষেত্ৰ সলনি কৰি কয়েলত বিদ্যুৎ প্ৰৱাহ উৎপন্ন কৰাৰ প্ৰক্ৰিয়াক কি বোলা হয়?"
+      "en": "What produces an electromotive force when magnetic flux through a coil changes?",
+      "as": "কুণ্ডলীৰ মাজেৰে যোৱা চুম্বকীয় ফ্লাক্স সলনি হ’লে কোনটো প্ৰক্ৰিয়াই বিদ্যুৎচালক বল সৃষ্টি কৰে?"
     },
     "options": [
       {
@@ -672,7 +672,7 @@
       },
       {
         "en": "Electromagnetic induction",
-        "as": "বৈদ্যুতিক-চুম্বকীয় আবিষ্টন"
+        "as": "বিদ্যুৎচুম্বকীয় আবেশ"
       },
       {
         "en": "Ionisation",
@@ -685,15 +685,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Electromagnetic induction produces a current in a coil when the magnetic field changes.",
-      "as": "চুম্বক ক্ষেত্ৰ সলনি হ'লে বৈদ্যুতিক-চুম্বকীয় আবিষ্টনে কয়েলত প্ৰৱাহ উৎপন্ন কৰে।"
+      "en": "Electromagnetic induction produces an electromotive force when the linked flux changes. A sustained conduction current also requires a closed path. Electrolysis drives chemical decomposition, ionisation produces ions and magnetisation changes the magnetic state of a material.",
+      "as": "কুণ্ডলীৰ সৈতে সংযুক্ত ফ্লাক্স সলনি হ’লে বিদ্যুৎচুম্বকীয় আবেশে বিদ্যুৎচালক বল সৃষ্টি কৰে। অবিৰত বিদ্যুৎ প্ৰবাহৰ বাবে এটা সম্পূৰ্ণ বন্ধ পথো লাগে। তড়িৎ বিশ্লেষণত ৰাসায়নিক বিয়োজন হয়। আয়নীকৰণত আয়ন সৃষ্টি হয় আৰু চুম্বকীকৰণত পদাৰ্থৰ চুম্বকীয় অৱস্থা সলনি হয়।"
     }
   },
   {
     "id": "physics-045",
     "q": {
-      "en": "An electric bulb converts electrical energy mainly into?",
-      "as": "বিদ্যুৎ বাল্বে বিদ্যুৎ শক্তিক মূলতঃ কিলৈ ৰূপান্তৰ কৰে?"
+      "en": "What are the main outputs of a glowing incandescent bulb?",
+      "as": "জ্বলি থকা তাপদীপ্ত বাতিৰ পৰা প্ৰধানকৈ কি পোৱা যায়?"
     },
     "options": [
       {
@@ -715,15 +715,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "An electric bulb converts electrical energy mainly into light and heat.",
-      "as": "বিদ্যুৎ বাল্বে বিদ্যুৎ শক্তিক মূলতঃ পোহৰ আৰু তাপলৈ ৰূপান্তৰ কৰে।"
+      "en": "An incandescent lamp delivers light and heat. Current heats the thin filament until it glows, and much of the radiation is infrared. The lamp does not drive machinery, produce sound as a useful output or store the input as chemical energy.",
+      "as": "তাপদীপ্ত বাতিৰ পৰা পোহৰ আৰু তাপ পোৱা যায়। প্ৰবাহে পাতল ফিলামেণ্ট গৰম কৰাত ই জিলিকি উঠে। বিকিৰণৰ বহুখিনি অৱলোহিত ৰশ্মি। বাতিটোৱে যন্ত্ৰপাতি নচলায়, উপযোগী ফল হিচাপে শব্দ উৎপন্ন নকৰে আৰু যোগান ধৰা শক্তি ৰাসায়নিক ৰূপত সঞ্চয় নকৰে।"
     }
   },
   {
     "id": "physics-046",
     "q": {
-      "en": "The safety device connected in series in a domestic circuit to prevent damage from excess current is a?",
-      "as": "অতিৰিক্ত প্ৰৱাহৰ পৰা ৰক্ষা পাবলৈ ঘৰুৱা বৰ্তনীত শ্ৰেণীভাৱে সংযুক্ত সুৰক্ষা সঁজুলি কি?"
+      "en": "Which protective device contains a metal link designed to melt under sustained excessive current?",
+      "as": "দীৰ্ঘ সময় অতিৰিক্ত প্ৰবাহ চলিলে গলি যোৱাকৈ তৈয়াৰ কৰা ধাতুৰ অংশ কোনটো সুৰক্ষা যন্ত্ৰত থাকে?"
     },
     "options": [
       {
@@ -745,15 +745,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A fuse is connected in series and melts to break the circuit when the current is too high.",
-      "as": "অতি বেছি প্ৰৱাহ হ'লে ফিউজ গলি বৰ্তনী ভাঙে, সেয়ে ই শ্ৰেণীভাৱে সংযুক্ত কৰা হয়।"
+      "en": "A fuse interrupts excessive current when its metal element heats enough to melt. The break stops charge flow through the protected path. A rheostat varies resistance, a capacitor stores charge and a simple manual switch requires someone to operate it.",
+      "as": "ফিউজৰ ধাতুৰ অংশটো যথেষ্ট গৰম হৈ গলিলে অতিৰিক্ত প্ৰবাহ বন্ধ হয়। পথ বিচ্ছিন্ন হোৱাত সেইফালে আধান যাব নোৱাৰে। ৰিঅ’ষ্টেটে ৰোধ সলায় আৰু ধাৰকে আধান জমা কৰে। হাতেৰে চলোৱা সাধাৰণ চুইচৰ ক্ষেত্ৰত কোনোবাই নিজে চুইচটো চলাব লাগে।"
     }
   },
   {
     "id": "physics-047",
     "q": {
-      "en": "The electric current produced by a cell is?",
-      "as": "কোষ এটাই উৎপন্ন কৰা বিদ্যুৎ প্ৰৱাহ কি ধৰণৰ?"
+      "en": "What kind of current does a discharging dry cell supply to a resistor?",
+      "as": "শুকান কোষ এটাই ৰোধক এটালৈ শক্তি যোগাওঁতে কেনে ধৰণৰ প্ৰবাহ দিয়ে?"
     },
     "options": [
       {
@@ -775,15 +775,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A cell produces direct current, which flows in one direction only.",
-      "as": "কোষে একমুখী প্ৰৱাহ উৎপন্ন কৰে, যি কেৱল এটা দিশত প্ৰৱাহিত হয়।"
+      "en": "A discharging dry cell supplies direct current through a resistor. Its terminals maintain their polarity even as the current magnitude gradually changes. Alternating current reverses direction periodically, while induced currents and circulating eddy currents can arise from changing magnetic flux.",
+      "as": "শুকান কোষে ৰোধকৰ মাজেৰে একমুখী প্ৰবাহ দিয়ে। প্ৰবাহৰ মান লাহে লাহে সলনি হ’লেও মূৰ দুটাৰ মেৰুত্ব একে থাকে। পৰিৱৰ্তী প্ৰবাহৰ দিশ নিয়মিতভাৱে সলনি হয়। চুম্বকীয় ফ্লাক্স সলনি হ’লে আবিষ্ট প্ৰবাহ আৰু ঘূৰ্ণী প্ৰবাহ সৃষ্টি হ’ব পাৰে।"
     }
   },
   {
     "id": "physics-057",
     "q": {
-      "en": "The SI unit of electric charge is?",
-      "as": "বিদ্যুৎ আধানৰ SI একক কি?"
+      "en": "What is the SI unit of electric charge?",
+      "as": "বৈদ্যুতিক আধানৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -792,7 +792,7 @@
       },
       {
         "en": "Coulomb",
-        "as": "কুলম"
+        "as": "কুলম্ব"
       },
       {
         "en": "Volt",
@@ -805,15 +805,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Electric charge is measured in coulombs (C); one coulomb is the charge transported by a current of one ampere in one second. Hence the SI unit is coulomb.",
-      "as": "বিদ্যুৎ আধান কুলম (C) এককত জোখা হয়; এক এম্পিয়াৰ প্ৰবাহে এক ছেকেণ্ডত যি আধান বহন কৰে সেয়া এক কুলম। সেয়ে SI একক কুলম।"
+      "en": "The coulomb measures electric charge. One ampere sustained for one second transfers one coulomb, so multiplying current by duration gives charge for steady flow. The ampere measures the rate itself, the volt measures potential difference and the ohm measures resistance.",
+      "as": "কুলম্ব বৈদ্যুতিক আধানৰ একক। এক এম্পিয়াৰ প্ৰবাহ এক ছেকেণ্ড চলিলে এক কুলম্ব আধান পাৰ হয়। স্থিৰ প্ৰবাহক সময়েৰে পূৰণ কৰিলে মুঠ আধান পোৱা যায়। এম্পিয়াৰে প্ৰবাহৰ মান, ভল্টে বিভৱ পাৰ্থক্য আৰু ওমে ৰোধৰ মান জোখে।"
     }
   },
   {
     "id": "physics-058",
     "q": {
-      "en": "The SI unit of resistance is?",
-      "as": "প্ৰতিৰোধৰ SI একক কি?"
+      "en": "What is the SI unit of electrical resistance?",
+      "as": "বৈদ্যুতিক ৰোধৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -835,45 +835,45 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Resistance is the opposition to the flow of current and its SI unit is the ohm (Ω), defined by Ohm's law R = V/I. Thus the correct unit is ohm.",
-      "as": "প্ৰতিৰোধ হ'ল প্ৰবাহৰ বাধা, ইয়াৰ SI একক ওম (Ω), ওমৰ সূত্ৰ R = V/I ৰ দ্বাৰা নিৰূপিত। সেয়ে শুদ্ধ একক ওম।"
+      "en": "The ohm measures electrical resistance. A resistor carrying one ampere under a potential difference of one volt has one ohm of resistance. Volts and amperes supply the quantities in this ratio. Their product gives power measured in watts.",
+      "as": "ওম বৈদ্যুতিক ৰোধৰ একক। ৰোধক এটাৰ দুই মূৰত এক ভল্ট বিভৱ পাৰ্থক্য দিলে এক এম্পিয়াৰ প্ৰবাহ চলিলে ৰোধ এক ওম হয়। ভল্ট আৰু এম্পিয়াৰ এই অনুপাতৰ ৰাশি দুটাৰ একক। দুয়োটাৰ গুণফলে ৱাটত ক্ষমতাৰ মান দিয়ে।"
     }
   },
   {
     "id": "physics-059",
     "q": {
-      "en": "A fuse wire is used in an electric circuit to?",
-      "as": "বিদ্যুৎ বৰ্তনীত ফিউজ তাঁৰ কি কাৰণে ব্যৱহাৰ কৰা হয়?"
+      "en": "How is a fuse arranged relative to the load it protects?",
+      "as": "ফিউজটোক ই সুৰক্ষা দিয়া সঁজুলিটোৰ সৈতে কেনেকৈ সংযোগ কৰা হয়?"
     },
     "options": [
       {
-        "en": "Increase voltage",
-        "as": "ভল্টেজ বৃদ্ধি কৰা"
+        "en": "Across the load",
+        "as": "সঁজুলিৰ সমান্তৰালকৈ"
       },
       {
-        "en": "Increase current",
-        "as": "প্ৰবাহ বৃদ্ধি কৰা"
+        "en": "In an isolated loop",
+        "as": "পৃথক বন্ধ বৰ্তনীত"
       },
       {
-        "en": "Decorate the circuit",
-        "as": "বৰ্তনী সজোৱা"
+        "en": "Across the source alone",
+        "as": "কেৱল উৎসৰ সমান্তৰালকৈ"
       },
       {
-        "en": "Protect from excess current",
-        "as": "অতিৰিক্ত প্ৰবাহৰ পৰা ৰক্ষা কৰা"
+        "en": "In series with the load",
+        "as": "সঁজুলিৰ সৈতে শ্ৰেণীবদ্ধভাৱে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A fuse wire has low melting point and high resistance; it melts and breaks the circuit when current exceeds a safe limit, protecting appliances from excess current.",
-      "as": "ফিউজ তাঁৰৰ গলনাংক কম আৰু প্ৰতিৰোধ বেছি; প্ৰবাহ নিৰাপদ সীমা অতিক্ৰম কৰিলে ই গলি বৰ্তনী বিচ্ছিন্ন কৰে, যাৰ দ্বাৰা অতিৰিক্ত প্ৰবাহৰ পৰা সুৰক্ষা মিলে।"
+      "en": "The fuse belongs in series with the load so that all load current passes through it. Opening this path stops that current. A parallel branch bypasses the load, an isolated loop carries none of its current and a direct path across the source risks a short circuit.",
+      "as": "ফিউজটো সঁজুলিৰ সৈতে শ্ৰেণীবদ্ধভাৱে লগোৱা হয় যাতে সঁজুলিৰ সকলো প্ৰবাহ ফিউজেৰে যায়। পথটো বিচ্ছিন্ন হ’লে প্ৰবাহ বন্ধ হয়। সমান্তৰাল শাখাই সঁজুলিটো এৰি যায়। পৃথক বৰ্তনীত সঁজুলিৰ প্ৰবাহ নাযায় আৰু উৎসৰ দুই মূৰৰ পোনপটীয়া সংযোগে শ্বৰ্ট চাৰ্কিট ঘটাব পাৰে।"
     }
   },
   {
     "id": "physics-067",
     "q": {
-      "en": "Which particle has no charge?",
-      "as": "কোন কণিকাৰ আধান নাই?"
+      "en": "Which particle is electrically neutral?",
+      "as": "কোনটো কণা বৈদ্যুতিকভাৱে নিৰপেক্ষ?"
     },
     "options": [
       {
@@ -895,15 +895,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A neutron is electrically neutral, having no charge, while protons are positive and electrons are negative. Hence the neutron is the chargeless particle.",
-      "as": "নিউট্ৰন বিদ্যুৎভাৱে নিৰপেক্ষ, ইয়াৰ আধান নাই, আনহাতে প্ৰটন ধনাত্মক আৰু ইলেক্ট্ৰন ঋণাত্মক। সেয়ে নিউট্ৰন আধানহীন কণিকা।"
+      "en": "The neutron has zero net electric charge. Its internal charged constituents balance one another. A proton carries positive charge, an electron carries negative charge and an alpha particle contains two protons along with two neutrons, giving it a positive net charge.",
+      "as": "নিউট্ৰন কণা এটাৰ মুঠ বৈদ্যুতিক আধান শূন্য হয়। ইয়াৰ ভিতৰৰ উপাদানবোৰৰ আধানৰ বীজগাণিতিক যোগফল শূন্য হয়। প্ৰটনৰ আধান ধনাত্মক আৰু ইলেক্ট্ৰনৰ আধান ঋণাত্মক। আলফা কণাত দুটা নিউট্ৰনৰ লগতে দুটা প্ৰটন থাকে বাবে কণাটোৰ মুঠ আধান ধনাত্মক হয়।"
     }
   },
   {
     "id": "physics-090",
     "q": {
-      "en": "The SI unit of magnetic field is?",
-      "as": "চুম্বকীয় ক্ষেত্ৰৰ SI একক কি?"
+      "en": "What is the SI unit of magnetic flux density?",
+      "as": "চুম্বকীয় ফ্লাক্স ঘনত্বৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -925,45 +925,45 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The SI unit of magnetic field (magnetic flux density) is the tesla (T), where 1 T = 1 N/(A·m). Newton, joule and ohm are units of force, energy and resistance.",
-      "as": "চুম্বকীয় ক্ষেত্ৰ (চুম্বকীয় ফ্লাক্স ঘনত্ব) ৰ SI একক টেছলা (T), য'ত 1 টি = 1 নিউটন/(এম্পিয়াৰ·মিটাৰ)।"
+      "en": "The tesla is the SI unit of magnetic flux density. For a uniform field perpendicular to a surface, divide magnetic flux in webers by area in square metres. Newton measures force, joule measures energy and ohm measures electrical resistance.",
+      "as": "টেছলা চুম্বকীয় ফ্লাক্স ঘনত্বৰ আন্তঃৰাষ্ট্ৰীয় একক। সমান ক্ষেত্ৰ পৃষ্ঠৰ লম্ব দিশত থাকিলে ৱেবাৰত প্ৰকাশ কৰা ফ্লাক্সক বৰ্গমিটাৰত প্ৰকাশ কৰা ক্ষেত্ৰফলেৰে ভাগ কৰিলে এই ঘনত্ব পোৱা যায়। নিউটনে বল, জুলে শক্তি আৰু ওমে বৈদ্যুতিক ৰোধ জোখে।"
     }
   },
   {
     "id": "physics-091",
     "q": {
-      "en": "A magnetic field is produced around a conductor when?",
-      "as": "পৰিবাহীৰ চাৰিওফালে চুম্বকীয় ক্ষেত্ৰ কেতিয়া সৃষ্টি হয়?"
+      "en": "Which condition produces a steady circular magnetic field around a long straight wire?",
+      "as": "দীঘল পোন তাঁৰ এডালৰ চাৰিওফালে কোনটো অৱস্থাত স্থিৰ বৃত্তাকাৰ চুম্বকীয় ক্ষেত্ৰ সৃষ্টি হয়?"
     },
     "options": [
       {
-        "en": "It is heated",
-        "as": "তাক গৰম কৰিলে"
+        "en": "Uniform heating alone",
+        "as": "কেৱল সমানে গৰম কৰিলে"
       },
       {
-        "en": "It is painted",
-        "as": "তাক ৰং দিলে"
+        "en": "Painting its surface",
+        "as": "পৃষ্ঠত ৰং সানিলে"
       },
       {
-        "en": "It is broken",
-        "as": "তাক ভাঙিলে"
+        "en": "Breaking the circuit",
+        "as": "বৰ্তনী বিচ্ছিন্ন কৰিলে"
       },
       {
-        "en": "Electric current flows through it",
-        "as": "তাৰ মাজেৰে বিদ্যুৎ প্ৰবাহিত হ’লে"
+        "en": "Passing a steady current",
+        "as": "স্থিৰ প্ৰবাহ চলালে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A current-carrying conductor produces a magnetic field around it (Oersted's discovery, basis of Ampere's law); heating, painting or breaking it does not create a magnetic field.",
-      "as": "বিদ্যুৎ প্ৰবাহিত পৰিবাহীৰ চাৰিওফালে চুম্বকীয় ক্ষেত্ৰ সৃষ্টি হয় (অৰ্ষ্টেডৰ আৱিষ্কাৰ, এম্পিয়াৰৰ সূত্ৰৰ ভিত্তি); গৰম কৰা, ৰং দিয়া বা ভঙাৰ দ্বাৰা ক্ষেত্ৰ নহয়।"
+      "en": "Steady current creates a steady magnetic field with circular field lines centred on the wire. A nearby compass responds to the moving charges. Painting or uniformly heating the wire alone supplies no directed current, and breaking the circuit interrupts the current.",
+      "as": "স্থিৰ প্ৰবাহে তাঁৰডালক কেন্দ্ৰ কৰি বৃত্তাকাৰ ক্ষেত্ৰৰেখাযুক্ত স্থিৰ চুম্বকীয় ক্ষেত্ৰ সৃষ্টি কৰে। ইয়াৰ প্ৰভাৱত ওচৰৰ কম্পাছৰ কাঁটা ঘূৰে। কেৱল ৰং সানিলে বা সমানে গৰম কৰিলে নিৰ্দিষ্ট দিশত প্ৰবাহ নচলে। বৰ্তনী বিচ্ছিন্ন কৰিলে প্ৰবাহ বন্ধ হয়।"
     }
   },
   {
     "id": "physics-092",
     "q": {
-      "en": "The device that converts electrical energy into mechanical energy is?",
-      "as": "বিদ্যুৎ শক্তিক যান্ত্ৰিক শক্তিলৈ ৰূপান্তৰ কৰা যন্ত্ৰ কি?"
+      "en": "Which device normally uses electrical input to drive a rotating shaft?",
+      "as": "ঘূৰ্ণনশীল দণ্ড চলাবলৈ সাধাৰণতে কোনটো যন্ত্ৰই বৈদ্যুতিক শক্তি ব্যৱহাৰ কৰে?"
     },
     "options": [
       {
@@ -985,15 +985,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "An electric motor converts electrical energy into mechanical energy, using the force on a current-carrying coil placed in a magnetic field.",
-      "as": "বিদ্যুৎ মটৰে বিদ্যুৎ শক্তিক যান্ত্ৰিক শক্তিলৈ ৰূপান্তৰ কৰে, চুম্বকীয় ক্ষেত্ৰত ৰখা প্ৰবাহিত কুণ্ডলীৰ ওপৰত ক্ৰিয়া কৰা বলৰ সহায়ত।"
+      "en": "An electric motor uses electrical input to turn a shaft. Magnetic forces on the current-carrying winding produce torque. A generator normally supplies electricity from rotation, a transformer changes alternating voltage and a battery supplies energy through chemical reactions.",
+      "as": "বৈদ্যুতিক মটৰে বিদ্যুৎ শক্তি ব্যৱহাৰ কৰি দণ্ড এডাল ঘূৰায়। প্ৰবাহবাহী কুণ্ডলীত লগা চুম্বকীয় বলে ঘূৰ্ণন ভ্ৰামক সৃষ্টি কৰে। জেনেৰেটৰে সাধাৰণতে ঘূৰ্ণনৰ পৰা বিদ্যুৎ যোগায়। ট্ৰান্সফৰ্মাৰে পৰিৱৰ্তী বিভৱ পাৰ্থক্য সলায় আৰু বেটাৰীয়ে ৰাসায়নিক বিক্ৰিয়াৰে শক্তি যোগায়।"
     }
   },
   {
     "id": "physics-093",
     "q": {
-      "en": "A dynamo (generator) converts?",
-      "as": "ডাইনামো (জেনেৰেটৰ) কি ৰূপান্তৰ কৰে?"
+      "en": "Which energy conversion occurs in a dynamo supplying a lamp?",
+      "as": "বাতিক শক্তি যোগোৱা ডাইনামোত কোনটো শক্তিৰ ৰূপান্তৰ ঘটে?"
     },
     "options": [
       {
@@ -1015,15 +1015,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A dynamo (generator) works on electromagnetic induction and converts mechanical energy into electrical energy; a motor does the reverse.",
-      "as": "ডাইনামো (জেনেৰেটৰ) বিদ্যুৎ চুম্বকীয় আৱেশৰ নীতিত কাম কৰে আৰু যান্ত্ৰিক শক্তিক বিদ্যুৎ শক্তিলৈ ৰূপান্তৰ কৰে; মটৰে ইয়াৰ ওলোটা কাম কৰে।"
+      "en": "A dynamo converts mechanical energy into electrical energy. Rotation changes the flux linked with a winding and induces a voltage that drives current through the lamp. Light and heat appear at the lamp, while sound and chemical reactions are unnecessary for generation.",
+      "as": "ডাইনামোৱে যান্ত্ৰিক শক্তিক বৈদ্যুতিক শক্তিলৈ সলনি কৰে। ঘূৰ্ণনৰ ফলত কুণ্ডলীৰ চুম্বকীয় ফ্লাক্স সলনি হৈ বিভৱ পাৰ্থক্য সৃষ্টি হয়। ইয়াৰ বাবে বাতিৰ মাজেৰে প্ৰবাহ চলে। বাতিত পোহৰ আৰু তাপ ওলায়। বিদ্যুৎ উৎপাদনৰ বাবে শব্দ বা ৰাসায়নিক বিক্ৰিয়া নালাগে।"
     }
   },
   {
     "id": "physics-094",
     "q": {
-      "en": "Which of the following is used to detect charge?",
-      "as": "আধান চিনাক্ত কৰিবলৈ তলৰ কোনটো ব্যৱহাৰ হয়?"
+      "en": "Which instrument detects static charge by the separation of two thin metal leaves?",
+      "as": "দুখন পাতল ধাতুৰ পাত আঁতৰি যোৱাৰ সহায়ত কোনটো যন্ত্ৰই স্থিৰ আধান ধৰা পেলায়?"
     },
     "options": [
       {
@@ -1045,15 +1045,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A gold leaf electroscope detects the presence and nature of electric charge; the divergence of its gold leaves indicates that the body is charged.",
-      "as": "সোণৰ পাতৰ ইলেক্ট্ৰস্কোপে আধানৰ উপস্থিতি আৰু প্ৰকাৰ চিনাক্ত কৰে; ইয়াৰ সোণৰ পাত দুখনৰ বিচ্যুতিৰ দ্বাৰা বস্তুৰ আধান থকা বুজা যায়।"
+      "en": "A gold leaf electroscope reveals charge when both leaves acquire like charges and repel each other. Separation alone cannot identify the sign without a reference. An ammeter measures current, a voltmeter measures potential difference and a barometer measures air pressure.",
+      "as": "সোণৰ পাতৰ ইলেক্ট্ৰস্কোপত দুয়োখন পাতত একে প্ৰকাৰৰ আধান আহিলে বিকৰ্ষণত পাত দুখন আঁতৰি যায়। তুলনাৰ বাবে জনা আধান নাথাকিলে কেৱল বিচ্যুতিৰ পৰা চিহ্ন ধৰিব নোৱাৰি। এমিটাৰে প্ৰবাহ, ভল্টমিটাৰে বিভৱ পাৰ্থক্য আৰু বেৰোমিটাৰে বায়ুৰ চাপ জোখে।"
     }
   },
   {
     "id": "physics-096",
     "q": {
-      "en": "Which metal is the best conductor of heat?",
-      "as": "তাপৰ উত্তম পৰিবাহী ধাতু কোনটো?"
+      "en": "Among these pure metals at room temperature, which has the highest thermal conductivity?",
+      "as": "কোঠাৰ সাধাৰণ উষ্ণতাত এই বিশুদ্ধ ধাতুকেইটাৰ ভিতৰত কোনবিধৰ তাপ পৰিবাহিতা সৰ্বাধিক?"
     },
     "options": [
       {
@@ -1062,7 +1062,7 @@
       },
       {
         "en": "Lead",
-        "as": "চিহ্ন"
+        "as": "সীহ"
       },
       {
         "en": "Iron",
@@ -1075,15 +1075,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Among metals, silver has the highest thermal conductivity, followed by copper; hence silver is the best conductor of heat.",
-      "as": "ধাতুসমূহৰ ভিতৰত ৰূপৰ তাপ পৰিবাহিতা সৰ্বাধিক, তাৰপিছত তাম; সেয়ে ৰূপ তাপৰ উত্তম পৰিবাহী।"
+      "en": "Silver has the highest thermal conductivity among these metals at room temperature. For equal dimensions and the same temperature difference, silver transfers heat faster. Lead and iron conduct heat more slowly, and liquid mercury also has substantially lower thermal conductivity.",
+      "as": "কোঠাৰ সাধাৰণ উষ্ণতাত দিয়া ধাতুবোৰৰ ভিতৰত ৰূপৰ তাপ পৰিবাহিতা সৰ্বাধিক। দৈৰ্ঘ্য আৰু প্ৰস্থচ্ছেদ একে ৰাখি দুই মূৰৰ উষ্ণতাৰ পাৰ্থক্য সমান দিলে ৰূপে বেছি সোনকালে তাপ সঞ্চাৰ কৰে। সীহ আৰু লোত তাপ সঞ্চাৰ লেহেমীয়া। জুলীয়া পাৰাৰ তাপ পৰিবাহিতাও ৰূপতকৈ কম।"
     }
   },
   {
     "id": "physics-122",
     "q": {
-      "en": "In a series combination of resistors, the current is?",
-      "as": "প্ৰতিৰোধকৰ শৃংখল সংযোগত প্ৰবাহ কেনেকুৱা?"
+      "en": "In a closed series circuit of resistors with a steady nonzero supply, how does current compare along the path?",
+      "as": "স্থিৰ অশূন্য বিভৱ পাৰ্থক্যযুক্ত বন্ধ বৰ্তনীত ৰোধকবোৰ শ্ৰেণীবদ্ধভাৱে লগালে প্ৰতিটোত প্ৰবাহ কেনে হয়?"
     },
     "options": [
       {
@@ -1105,15 +1105,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In a series circuit there is only one path for the current, so the same current flows through every resistor while the voltage divides across them. Hence 'Same through each resistor' is correct.",
-      "as": "শৃংখল বৰ্তনীত প্ৰবাহৰ বাবে কেৱল এটা পথ থাকে, সেয়ে প্ৰতিটো প্ৰতিৰোধৰ মাজেৰে একেই প্ৰবাহ প্ৰৱাহিত হয় আৰু ভল্টেজ বিভাজিত হয়। সেয়ে 'প্ৰতিটোতে একে' শুদ্ধ।"
+      "en": "The same current passes through each series resistor because the path has no branches. Charge cannot accumulate steadily between the resistors. Their voltage drops can differ, but a finite voltage across a finite positive total resistance gives neither zero nor infinite current.",
+      "as": "শ্ৰেণীবদ্ধভাৱে সংযুক্ত প্ৰতিটো ৰোধকৰ মাজেৰে একে প্ৰবাহ যায় কাৰণ পথটোত শাখা নাই। ৰোধকবোৰৰ মাজত আধান একেৰাহে জমা হৈ থাকিব নোৱাৰে। বিভৱ পতন বেলেগ হ’ব পাৰে। সসীম ধনাত্মক ৰোধত সসীম অশূন্য বিভৱ পাৰ্থক্য দিলে প্ৰবাহ শূন্য বা অসীম নহয়।"
     }
   },
   {
     "id": "physics-123",
     "q": {
-      "en": "In a parallel combination of resistors, the voltage is?",
-      "as": "প্ৰতিৰোধকৰ সমান্তৰাল সংযোগত ভল্টেজ কেনেকুৱা?"
+      "en": "Several resistors are connected in parallel across a nonzero battery voltage. How do their potential differences compare?",
+      "as": "বেটাৰীৰ অশূন্য বিভৱ পাৰ্থক্যৰ মাজত কেইবাটাও ৰোধক সমান্তৰালকৈ লগালে প্ৰতিটোৰ দুই মূৰৰ বিভৱ পাৰ্থক্য কেনে হয়?"
     },
     "options": [
       {
@@ -1135,15 +1135,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In a parallel combination all resistors are connected across the same two nodes, so the potential difference (voltage) across each resistor is the same while the current divides. Hence 'Same across each resistor' is correct.",
-      "as": "সমান্তৰাল সংযোগত সকলো প্ৰতিৰোধ একেই দুটা বিন্দুৰ মাজত সংযুক্ত থাকে, সেয়ে প্ৰতিটো প্ৰতিৰোধৰ দুই প্ৰান্তত ভল্টেজ একে হয় আৰু প্ৰবাহ বিভাজিত হয়। সেয়ে 'প্ৰতিটোতে একে' শুদ্ধ।"
+      "en": "Each parallel resistor has the same voltage across it. The two ends of every branch connect to the same pair of points, fixing the potential difference. Different resistances change branch currents, while the finite nonzero supply excludes zero and infinite voltages.",
+      "as": "সমান্তৰাল সংযোগত প্ৰতিটো ৰোধকৰ দুই মূৰৰ বিভৱ পাৰ্থক্য সমান। প্ৰতিটো শাখাৰ মূৰ দুটা একে দুটা বিন্দুত লগোৱা হয়। ৰোধ বেলেগ হ’লে শাখাবোৰৰ প্ৰবাহ বেলেগ হয়। উৎসৰ বিভৱ পাৰ্থক্য সসীম আৰু অশূন্য বাবে ই শূন্য বা অসীম হ’ব নোৱাৰে।"
     }
   },
   {
     "id": "physics-124",
     "q": {
-      "en": "The commercial unit of electrical energy is?",
-      "as": "বিদ্যুৎ শক্তিৰ ব্যৱসায়িক একক কি?"
+      "en": "Which unit is commonly used to bill households for electrical energy?",
+      "as": "ঘৰুৱা বিদ্যুতৰ বিলত ব্যৱহৃত শক্তিৰ পৰিমাণ সাধাৰণতে কোনটো এককত প্ৰকাশ কৰা হয়?"
     },
     "options": [
       {
@@ -1165,45 +1165,45 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Electrical energy is sold commercially in kilowatt-hour (kWh), the energy consumed by a 1 kW appliance in 1 hour. Hence 'Kilowatt-hour' is correct.",
-      "as": "বিদ্যুৎ শক্তি ব্যৱসায়িকভাৱে কিলোৱাট-ঘণ্টা (kWh) এককত বিক্ৰী কৰা হয়, যি 1 কি.ৱা. সৰঞ্জামে 1 ঘণ্টাত খৰচ কৰা শক্তি। সেয়ে 'কিলোৱাট-ঘণ্টা' শুদ্ধ।"
+      "en": "A kilowatt-hour is the energy used by a device drawing one kilowatt for one hour. This convenient unit keeps household meter readings manageable. A joule also measures energy but is much smaller, a watt measures power and a newton measures force.",
+      "as": "এক কিলোৱাট ক্ষমতাত এঘণ্টা চলা সঁজুলিয়ে এক কিলোৱাট ঘণ্টা শক্তি ব্যৱহাৰ কৰে। এই এককত ঘৰৰ মিটাৰৰ হিচাপ ৰখা সুবিধাজনক। জুলেও শক্তি জোখে যদিও ই বহুত সৰু একক। ৱাটে ক্ষমতাৰ মান আৰু নিউটনে বলৰ মান জোখে।"
     }
   },
   {
     "id": "physics-126",
     "q": {
-      "en": "The heating effect of current is given by?",
-      "as": "প্ৰবাহৰ তাপীয় প্ৰভাৱ কোন সূত্ৰৰে দিয়া হয়?"
+      "en": "Which expression gives heat released by a constant current I in resistance R over time t?",
+      "as": "স্থিৰ প্ৰবাহ I ৰোধ R ৰ মাজেৰে t সময় চলিলে উৎপন্ন তাপৰ ৰাশি কোনটো?"
     },
     "options": [
       {
         "en": "F = ma",
-        "as": "F = ma"
+        "as": "বলৰ সূত্ৰ (F = ma)"
       },
       {
         "en": "H = I²Rt",
-        "as": "H = I²Rt"
+        "as": "প্ৰবাহৰ বৰ্গ, ৰোধ আৰু সময়ৰ গুণফল (H = I²Rt)"
       },
       {
-        "en": "V = IR only",
-        "as": "কেৱল V = IR"
+        "en": "V = IR",
+        "as": "বিভৱ পাৰ্থক্যৰ সূত্ৰ (V = IR)"
       },
       {
-        "en": "P = mv",
-        "as": "P = mv"
+        "en": "p = mv",
+        "as": "ভৰবেগৰ সূত্ৰ (p = mv)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Joule's law of heating states H = I²Rt, the heat produced in a resistor of resistance R carrying current I for time t. Hence 'H = I²Rt' is correct.",
-      "as": "জুলৰ তাপীয় সূত্ৰ অনুসৰি H = I²Rt, অৰ্থাৎ R প্ৰতিৰোধৰ মাজেৰে t সময় ধৰি I প্ৰবাহ চলিলে উৎপন্ন হোৱা তাপ। সেয়ে 'H = I²Rt' শুদ্ধ।"
+      "en": "Joule heating gives H = I²Rt. Multiplying electrical power by time gives the heat released, so doubling current at fixed resistance and duration quadruples the heat. The other expressions describe force, potential difference and momentum rather than accumulated thermal energy.",
+      "as": "জুলৰ তাপীয় সূত্ৰ অনুসৰি H = I²Rt। বৈদ্যুতিক ক্ষমতাক সময়েৰে পূৰণ কৰিলে উৎপন্ন তাপ পোৱা যায়। ৰোধ আৰু সময় স্থিৰ ৰাখি প্ৰবাহ দুগুণ কৰিলে তাপ চাৰিগুণ হয়। আন ৰাশিকেইটাই মুঠ তাপৰ সলনি বল, বিভৱ পাৰ্থক্য আৰু ভৰবেগ প্ৰকাশ কৰে।"
     }
   },
   {
     "id": "physics-127",
     "q": {
-      "en": "Which of the following is used in electric heater coils?",
-      "as": "বিদ্যুৎ হিটাৰৰ কুণ্ডলীত তলৰ কোনটো ব্যৱহাৰ হয়?"
+      "en": "Which alloy is widely used for electric heating coils?",
+      "as": "বৈদ্যুতিক হিটাৰৰ কুণ্ডলীত কোনবিধ সংকৰ ধাতু বহুলভাৱে ব্যৱহাৰ কৰা হয়?"
     },
     "options": [
       {
@@ -1225,45 +1225,45 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Nichrome has high resistivity, a high melting point and does not oxidise easily, so it is used in electric heater coils. Hence 'Nichrome' is correct.",
-      "as": "নাইক্ৰোমৰ ৰোধাঙ্ক আৰু গলনাংক উচ্চ আৰু ই সহজে জাৰিত নহয়, সেয়ে বিদ্যুৎ হিটাৰৰ কুণ্ডলীত ব্যৱহাৰ হয়। সেয়ে 'নাইক্ৰোম' শুদ্ধ।"
+      "en": "Nichrome combines relatively high resistivity with the ability to withstand repeated heating. A protective oxide layer helps the wire survive hot conditions. Copper, silver and aluminium conduct electricity more readily and would offer much less resistance for the same wire dimensions.",
+      "as": "নাইক্ৰোমৰ ৰোধাংক তুলনামূলকভাৱে বেছি আৰু ই বাৰে বাৰে গৰম হ’লেও টিকি থাকে। অক্সাইডৰ আৱৰণে গৰম তাঁৰডালক সুৰক্ষা দিয়ে। তাম, ৰূপ আৰু এলুমিনিয়ামে সহজে বিদ্যুৎ পৰিবহণ কৰে। একে দৈৰ্ঘ্য আৰু প্ৰস্থচ্ছেদৰ তাঁৰ ল’লে ইহঁতৰ ৰোধ বহুত কম হ’ব।"
     }
   },
   {
     "id": "physics-130",
     "q": {
-      "en": "The voltage of household AC supply in India is about?",
-      "as": "ভাৰতত ঘৰুৱা AC যোগানৰ ভল্টেজ প্ৰায় কিমান?"
+      "en": "A sinusoidal household supply has an RMS voltage of 230 V. What is its approximate peak voltage?",
+      "as": "ছাইন আকৃতিৰ ঘৰুৱা পৰিৱৰ্তী যোগানৰ কাৰ্যকৰী বিভৱ পাৰ্থক্য 230 ভল্ট। ইয়াৰ শীৰ্ষ মান প্ৰায় কিমান?"
     },
     "options": [
       {
-        "en": "110 V",
-        "as": "110 ভল্ট"
+        "en": "163 V",
+        "as": "163 ভল্ট"
       },
       {
-        "en": "220 V",
-        "as": "220 ভল্ট"
+        "en": "325 V",
+        "as": "325 ভল্ট"
       },
       {
-        "en": "440 V only for homes",
-        "as": "ঘৰৰ বাবে কেৱল 440 ভল্ট"
+        "en": "460 V",
+        "as": "460 ভল্ট"
       },
       {
-        "en": "12 V",
-        "as": "12 ভল্ট"
+        "en": "115 V",
+        "as": "115 ভল্ট"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The domestic AC supply voltage in India is about 220 V with a frequency of 50 Hz. Hence '220 V' is correct.",
-      "as": "ভাৰতত ঘৰুৱা AC যোগানৰ ভল্টেজ প্ৰায় 220 ভল্ট আৰু কম্পাংক 50 হাৰ্টজ। সেয়ে '220 ভল্ট' শুদ্ধ।"
+      "en": "The peak is approximately 325 V. For a sine wave multiply the RMS value of 230 V by the square root of two. Dividing instead gives about 163 V. Doubling gives 460 V and halving gives 115 V, neither the required peak.",
+      "as": "শীৰ্ষ মান প্ৰায় 325 ভল্ট। ছাইন তৰংগৰ ক্ষেত্ৰত কাৰ্যকৰী মান 230 ভল্টক দুইৰ বৰ্গমূলেৰে পূৰণ কৰিব লাগে। ওলোটাকৈ ভাগ কৰিলে প্ৰায় 163 ভল্ট ওলায়। দুগুণ কৰিলে 460 ভল্ট আৰু আধা কৰিলে 115 ভল্ট হয়। কোনোটোৱেই শীৰ্ষ মান নহয়।"
     }
   },
   {
     "id": "physics-131",
     "q": {
-      "en": "Which of the following is a semiconductor?",
-      "as": "তলৰ কোনটো অৰ্ধপৰিবাহী?"
+      "en": "Which of these elements is normally classified as a semiconductor?",
+      "as": "তলৰ কোনটো মৌল সাধাৰণতে অৰ্ধপৰিবাহী হিচাপে শ্ৰেণীভুক্ত কৰা হয়?"
     },
     "options": [
       {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Germanium (like silicon) is a semiconductor whose resistivity lies between that of conductors and insulators, whereas copper, silver and gold are conductors. Hence 'Germanium' is correct.",
-      "as": "জাৰ্মেনিয়াম (ছিলিকনৰ দৰে) অৰ্ধপৰিবাহী, ইয়াৰ ৰোধাঙ্ক পৰিবাহী আৰু অৱৰোধকৰ মাজত থাকে; তাম, ৰূপ আৰু সোণ পৰিবাহী। সেয়ে 'জাৰ্মেনিয়াম' শুদ্ধ।"
+      "en": "Germanium is a semiconductor whose conductivity can be controlled by introducing small amounts of suitable impurities. This property makes it useful in electronic components. Copper, silver and gold are metals with many mobile electrons and normally conduct electricity readily.",
+      "as": "জাৰ্মেনিয়াম এবিধ অৰ্ধপৰিবাহী। উপযুক্ত অপদ্ৰব্য অতি কম পৰিমাণে মিহলাই ইয়াৰ বিদ্যুৎ পৰিবাহিতা নিয়ন্ত্ৰণ কৰিব পাৰি। এই ধৰ্মৰ বাবে ই ইলেক্ট্ৰনিক সঁজুলিত কামত আহে। তাম, ৰূপ আৰু সোণ ধাতু। যথেষ্ট মুক্ত ইলেক্ট্ৰন থকা বাবে ইহঁতে সহজে বিদ্যুৎ পৰিবহণ কৰে।"
     }
   }
 ]
