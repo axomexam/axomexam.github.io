@@ -1,0 +1,66 @@
+{
+ "batch": 1216,
+ "file": "data/exams/dhs-dme-technical/technical-science/computer-awareness/dbms-number-system/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "subject": "DHS/DME technical science computer awareness, DBMS and number system: 50 questions.",
+ "explanation_rewrites": 13,
+ "key_check": "No key was changed. Each key was read against its own option set: rows and columns for a table, 1010 for ten, unique identification for a primary key, 15 for 1111, SQL for queries, base 16 for hexadecimal, a foreign key for the column that points at another table, 1000 for 101 plus 11, SELECT for retrieval, four bits for a nibble, wasted space and inconsistent data for redundancy, 11001 for twenty five, storing and managing data for a DBMS, 10 for octal eight, NOT NULL for the null constraint, 32 for 100000, field for a column, 111 for 1000 minus 1, a stored query for a view, 15 for F, second normal form for partial dependency, 111 for seven, speed of retrieval for an index, F for 1111 in hexadecimal, spreadsheet model as the non-model, 1100100 for a hundred, no duplicate rows for a relation, 0.5 for the binary fraction 0.1, normalisation for the reduction of duplication, 0 and 1 for the binary digits, 101101 for forty five, 27 for 11011, alternate key for the unchosen candidate key, 47 for 2F, a unique constraint for roll numbers, 11000 for 1101 plus 1011, WHERE for filtering before grouping, transitive dependency for third normal form, 55 for the octal conversion, an update anomaly for a city repeated in every order, 11001000 for two hundred, HAVING for grouped filters, FF for 255, a parent value for a foreign key, 111 for 1000 minus 1, a WHERE clause for the two million row report, 1010 for the two's complement of 0110, an orphan row, 0.625 for 0.101 and second normal form for product_name in the order table.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 37 repeated row 20 (second normal form twice), so it now covers third normal form and transitive dependency, key still at option A",
+  "row 44 repeated row 17 exactly (1000 minus 1), so it now covers the value of 11111111, key still at option B",
+  "row 45 repeated row 22 (both about an index speeding searches), so it now covers a WHERE clause reducing the rows read, key still at option A",
+  "row 47 repeated row 18 (a view described twice), so it now covers the orphan child row, key still at option B",
+  "rows 14, 36 and 42 carried untranslated option sets (DEFAULT, INDEX, NOT NULL, the four SQL clauses and the four hexadecimal strings), so each now prints an Assamese gloss in brackets"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 7,
+   "note": "101 plus 11 is 1000, because the carry runs through every place"
+  },
+  {
+   "row": 17,
+   "note": "1000 minus 1 is 111; 0111 is the same value with a leading zero"
+  },
+  {
+   "row": 27,
+   "note": "the binary fraction 0.1 is one half, not one tenth"
+  },
+  {
+   "row": 38,
+   "note": "101101 is 45, and 45 in octal is 55"
+  },
+  {
+   "row": 46,
+   "note": "two's complement inverts the bits then adds one, so 0110 becomes 1010"
+  },
+  {
+   "row": 49,
+   "note": "product_name depends on product_id alone, which is part of the key, so 2NF breaks"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 50 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A13 B14 C11 D12",
+  "no_removal": "PASS 50->50 and 200->200",
+  "verified_coverage": "PASS 50/50 (29 page, 21 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 50 rows",
+  "quotes": "PASS 29 OK, 0 PART, 0 MISS, 0 ERR, 21 confirmed_by_rule"
+ },
+ "summary": {
+  "scanned": 50,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "explanation_rewrites": 13,
+  "already_correct": 37,
+  "removed": 0
+ },
+ "final_state": "50 rows, both languages complete, no wrong key; four rows that repeated another row were rebuilt in place on third normal form, 11111111, the WHERE clause and the orphan row, and three option sets were translated. Twenty nine rows carry a verbatim Wikipedia sentence and twenty one conversions rest on the positional arithmetic recorded in the note.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-computer-awareness-dbms-number-system-question-001.json"
+ }
+}
