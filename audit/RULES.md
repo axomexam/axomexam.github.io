@@ -733,6 +733,7 @@ Ledger entry shape:
 | 1237 | `rrb-ntpc/reasoning/verbal-reasoning/number-series/question-001.json` | 65 | 65 | 0 | 65 | 0 | PASS | OK 65/65 | `report-batch-1237.md` |
 | 1238 | `rrb-ntpc/reasoning/non-verbal-reasoning/embedded-figures/question-001.json` | 70 | 70 | 0 | 70 | 0 | PASS | OK 70/70 | `report-batch-1238.md` |
 | 1239 | `rrb-ntpc/reasoning/non-verbal-reasoning/figure-series/question-001.json` | 70 | 70 | 9 | 70 | 0 | PASS | OK 70/70 | `report-batch-1239.md` |
+| 1240 | `rrb-ntpc/reasoning/non-verbal-reasoning/mirror-water-image/question-001.json` | 70 | 70 | 50 | 70 | 0 | PASS | OK 70/70 | `report-batch-1240.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.

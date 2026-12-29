@@ -1,0 +1,57 @@
+{
+ "batch": 1240,
+ "file": "data/exams/rrb-ntpc/reasoning/non-verbal-reasoning/mirror-water-image/question-001.json",
+ "date": "2026-12-29",
+ "questions": 70,
+ "subject": "RRB NTPC non-verbal reasoning, mirror and water images: 70 rows, 35 mirror and 35 water.",
+ "explanation_rewrites": 70,
+ "key_check": "The keys were tested by drawing, not by reading prose. audit/reflectcheck.py takes the drawn parts of the given figure, skips the frame and the dashed guide line, scales the content into a 100 by 100 frame, reflects it left to right for a mirror row or top to bottom for a water row, and then compares the result with every option as an unordered set of segments and dots. It reports 70 of 70 rows where exactly one option matches the reflection and it is the key, so no key was wrong.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "fifty rows carried an Assamese explanation that only said how many parts the figure has and pointed back at the English (EXPL.as_stub_of_en); all 70 Assamese explanations were rewritten as a full translation of their own row",
+  "the English was rewritten at the same time so both languages name the parts, the swap the reflection makes and the option that fails, because six English explanations were shared by two rows each",
+  "the first pass still shared a sentence between four pairs of rows whose small shape sat in the same cell, so the small shape is now described with its own size in units"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 0,
+   "note": "square with a sloping line from the upper-left corner and a dot in the upper-left, so the mirror turns the slope and moves the dot to the upper-right"
+  },
+  {
+   "row": 8,
+   "note": "the dot sits above the bar, so a water row drops it below the bar"
+  },
+  {
+   "row": 32,
+   "note": "the small filled square is 19 by 42 units, so its mirror sits on the other side of the outline at the same height"
+  },
+  {
+   "row": 40,
+   "note": "hexagon with a single dot, the plainest row in the file; option B keeps the dot on the left and is the untouched figure"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 70 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B17 C17 D18",
+  "no_removal": "PASS 70->70 and 280->280",
+  "verified_coverage": "PASS 70/70 (0 page, 70 rule)",
+  "digits": "PASS 70 questions and 70 explanations, options carry no text",
+  "scan_quality": "PASS 70 rows, no reused reasoning cell",
+  "reflection": "PASS 70/70, the reflection picks exactly the key"
+ },
+ "summary": {
+  "scanned": 70,
+  "factual_wrong": 0,
+  "structural_fixes": 50,
+  "explanation_rewrites": 70,
+  "already_correct": 0,
+  "removed": 0
+ },
+ "final_state": "70 rows, both languages complete and nothing removed. No key was wrong: reflecting each figure picks the keyed option and no other. Fifty Assamese explanations were stubs and are now full translations, and all 70 explanations were rewritten from the drawing.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-reasoning-non-verbal-reasoning-mirror-water-image-question-001.json",
+  "tool": "audit/reflectcheck.py"
+ }
+}
