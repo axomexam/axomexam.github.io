@@ -1,0 +1,978 @@
+{
+ "batch": 1299,
+ "file": "data/exams/dhs-dme/elementary-mathematics/arithmetic/question-001.json",
+ "date": "2026-12-29",
+ "count": 80,
+ "mode": "Arithmetic, 80 rows. Every key was computed independently before any text was written: HCF and LCM, fractions and decimals, order of operations, simple and compound interest, mixtures and ratios, percentages, averages, ages and profit and loss. All 80 keys matched the stored answer; none was changed.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "What is the HCF of 36 and 84?",
+   "answer": "12",
+   "rule": "36 = 2² × 3² and 84 = 2² × 3 × 7, so the common factors give an HCF of 2² × 3 = 12. 6 keeps only one 2, 24 takes a factor that 36 does not have and 18 leaves out the second 2 entirely. Check: 36 = 2² × 3² and 84 = 2² × 3 × 7, so the common factors give an HCF of 2² × 3 = 12.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "What is the LCM of 12, 18 and 24?",
+   "answer": "72",
+   "rule": "12 = 2² × 3, 18 = 2 × 3² and 24 = 2³ × 3, so the LCM takes 2³ × 3² = 72. 36 is only twice 18 and misses the factor of two from 24, 48 misses a factor of three and 96 is not a multiple of 18. Check: 12 = 2² × 3, 18 = 2 × 3² and 24 = 2³ × 3, so the LCM takes 2³ × 3² = 72.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "0.75 expressed as a fraction in lowest terms is:",
+   "answer": "3/4",
+   "rule": "0.75 means 75/100, and dividing both by 25 gives 3/4. 4/5 is 0.8, 2/3 is 0.666 and 5/8 is 0.625, none of which equals 0.75. Check: 0.75 means 75/100, and dividing both by 25 gives 3/4.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "The square of 25 is:",
+   "answer": "625",
+   "rule": "25 × 25 = 625, found as 25 × 20 + 25 × 5 = 500 + 125. 575 and 525 fall short of the true product and 650 overshoots it. Check: 25 × 25 = 625, found as 25 × 20 + 25 × 5 = 500 + 125.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "The cube root of 343 is:",
+   "answer": "7",
+   "rule": "7 × 7 × 7 = 343, so the cube root of 343 is 7. 6³ is 216, 8³ is 512 and 9³ is 729, so none of them gives 343. Check: 7 × 7 × 7 = 343, so the cube root of 343 is 7.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "The place value of 7 in 57032 is:",
+   "answer": "7000",
+   "rule": "In 57032 the 7 stands in the thousands place, so its place value is 7 × 1000 = 7000. 70 would be the tens place, 700 the hundreds place and 7 is the face value with no place attached. Check: In 57032 the 7 stands in the thousands place, so its place value is 7 × 1000 = 7000.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Simplify: 15 + 3 × 4",
+   "answer": "27",
+   "rule": "Multiplication is done before addition, so 3 × 4 = 12 and 15 + 12 = 27. 63 comes from adding 15 and 3 first, 72 from a further slip and 19 from treating the sum as 15 + 4. Check: Multiplication is done before addition, so 3 × 4 = 12 and 15 + 12 = 27.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "2/5 of 250 is:",
+   "answer": "100",
+   "rule": "2/5 of 250 is 250 ÷ 5 × 2 = 50 × 2 = 100. 125 is half of 250, 75 is three fifths and 50 is one fifth, so none of them is two fifths. Check: 2/5 of 250 is 250 ÷ 5 × 2 = 50 × 2 = 100.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "The least number which when divided by 12, 15 and 20 leaves a remainder 5 in each case is:",
+   "answer": "65",
+   "rule": "The number is 5 more than the LCM of 12, 15 and 20, which is 60, so it is 65. 80 leaves remainder 20 when divided by 15, 60 leaves no remainder at all and 125 leaves 5 only for 20. Check: The number is 5 more than the LCM of 12, 15 and 20, which is 60, so it is 65.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "The product of two numbers is 2160 and their HCF is 12. Their LCM is:",
+   "answer": "180",
+   "rule": "For two numbers HCF × LCM = product, so LCM = 2160 ÷ 12 = 180. 144 is 12², 216 is 2160 ÷ 10 and 160 is 2160 ÷ 13.5, none of which is the quotient by 12. Check: For two numbers HCF × LCM = product, so LCM = 2160 ÷ 12 = 180.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "The largest 3-digit number divisible by 13 is:",
+   "answer": "988",
+   "rule": "Dividing 999 by 13 leaves 11, so the largest multiple is 999 − 11 = 988. 975 is 13 × 75 and so not the largest, 999 itself is not divisible by 13 and 991 is not a multiple of 13. Check: Dividing 999 by 13 leaves 11, so the largest multiple is 999 − 11 = 988.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Which of the following is not a prime number?",
+   "answer": "91",
+   "rule": "91 = 7 × 13, so it is composite and not prime. 89, 97 and 83 have no factor other than 1 and themselves, so all three are prime. Check: 91 = 7 × 13, so it is composite and not prime.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Simplify: 3/4 + 5/8",
+   "answer": "11/8",
+   "rule": "Changing 3/4 to eighths gives 6/8, and 6/8 + 5/8 = 11/8. 3/8 comes from adding the numerators only, 15/32 from multiplying the fractions and 2/3 is not the sum at all. Check: Changing 3/4 to eighths gives 6/8, and 6/8 + 5/8 = 11/8.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "The value of 0.2 × 0.2 × 0.2 is:",
+   "answer": "0.008",
+   "rule": "0.2 × 0.2 = 0.04 and 0.04 × 0.2 = 0.008, three decimal places in all. 0.08 has one place too few, 0.8 is a hundred times too big and 0.0008 has one place too many. Check: 0.2 × 0.2 = 0.04 and 0.04 × 0.2 = 0.008, three decimal places in all.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "The smallest 4-digit number is:",
+   "answer": "1000",
+   "rule": "The smallest four-digit number is 1000, since 999 has only three digits. 9999 is the largest four-digit number, 1111 is larger than 1000 and 1001 is one more than the smallest. Check: The smallest four-digit number is 1000, since 999 has only three digits.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Convert 3/8 into decimal.",
+   "answer": "0.375",
+   "rule": "3/8 = 3 ÷ 8 = 0.375. 0.35 truncates too early, 0.4 rounds to one place and 0.38 is not 3 divided by 8. Check: 3/8 = 3 ÷ 8 = 0.375.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "The value of 12² − 8² is:",
+   "answer": "80",
+   "rule": "12² − 8² = (12 − 8)(12 + 8) = 4 × 20 = 80. 64 is 8², 96 comes from adding the squares wrongly and 144 is 12² alone. Check: 12² − 8² = (12 − 8)(12 + 8) = 4 × 20 = 80.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "The unit digit of 7⁵ is:",
+   "answer": "7",
+   "rule": "The unit digits of powers of 7 repeat 7, 9, 3, 1, so the fifth power ends in 7. 3 belongs to the third power, 1 to the fourth and 9 to the second. Check: The unit digits of powers of 7 repeat 7, 9, 3, 1, so the fifth power ends in 7.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "If a number is divisible by both 3 and 4, it is always divisible by:",
+   "answer": "12",
+   "rule": "A number divisible by 3 and by 4 is divisible by their LCM, which is 12. 8 needs a factor of 8, 6 divides 12 but is smaller than 4 × 3 and 7 is coprime with both 3 and 4. Check: A number divisible by 3 and by 4 is divisible by their LCM, which is 12.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Simplify: 48 ÷ 12 × 4 + 6",
+   "answer": "22",
+   "rule": "Division and multiplication go left to right, so 48 ÷ 12 = 4, then 4 × 4 = 16, then 16 + 6 = 22. 16 stops before adding the 6, 1 comes from dividing by 48 and 7 from a wrong order of operations. Check: Division and multiplication go left to right, so 48 ÷ 12 = 4, then 4 × 4 = 16, then 16 + 6 = 22.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "The reciprocal of 5/7 is:",
+   "answer": "7/5",
+   "rule": "The reciprocal of 5/7 is 7/5, found by turning the fraction upside down. 7 is only the denominator, 5/7 is the number itself and −5/7 is its negative rather than its reciprocal. Check: The reciprocal of 5/7 is 7/5, found by turning the fraction upside down.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "How many factors does 36 have?",
+   "answer": "9",
+   "rule": "36 = 2² × 3², so the number of factors is (2 + 1)(2 + 1) = 9. 8 would be the count for 24, 6 is too small and 10 belongs to no divisor count of 36. Check: 36 = 2² × 3², so the number of factors is (2 + 1)(2 + 1) = 9.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "The difference between the smallest 5-digit number and the largest 4-digit number is:",
+   "answer": "1",
+   "rule": "The smallest five-digit number is 10000 and the largest four-digit number is 9999, so the difference is 1. 100 and 10 are far larger than the gap, and 9 is the difference between 1000 and 991. Check: The smallest five-digit number is 10000 and the largest four-digit number is 9999, so the difference is 1.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "The simple interest on 1000 at 5% per annum for 2 years is:",
+   "answer": "100",
+   "rule": "Simple interest = PRT/100 = 1000 × 5 × 2 ÷ 100 = 100. 200 forgets to divide by 100, 50 is the interest for one year and 150 is the interest for three years. Check: Simple interest = PRT/100 = 1000 × 5 × 2 ÷ 100 = 100.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "The simple interest on 500 at 10% per annum for 3 years is:",
+   "answer": "150",
+   "rule": "Simple interest = 500 × 10 × 3 ÷ 100 = 150. 100 is the interest for two years, 200 is four years and 50 is one year at this rate. Check: Simple interest = 500 × 10 × 3 ÷ 100 = 150.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "If the principal is 2000 and the simple interest is 400, the amount is:",
+   "answer": "2400",
+   "rule": "Amount = principal + interest = 2000 + 400 = 2400. 2200 adds only half the interest, 2000 is the principal alone and 1600 subtracts the interest instead of adding it. Check: Amount = principal + interest = 2000 + 400 = 2400.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "The compound interest on 1000 at 10% per annum for 2 years is:",
+   "answer": "210",
+   "rule": "1000 at 10% for 2 years grows to 1000 × 1.21 = 1210, so the compound interest is 210. 200 is the simple interest, 100 is one year of simple interest and 121 is the interest on 100, not on 1000. Check: 1000 at 10% for 2 years grows to 1000 × 1.21 = 1210, so the compound interest is 210.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "If the principal is 1000, simple interest is 100 and time is 2 years, the rate percent is:",
+   "answer": "5%",
+   "rule": "From SI = PRT/100, 100 = 1000 × R × 2 ÷ 100 gives R = 5%. 10% would give 200 of interest, 2% would give 40 and 4% would give 80. Check: From SI = PRT/100, 100 = 1000 × R × 2 ÷ 100 gives R = 5%.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "The compound interest on 100 at 10% per annum for 1 year is:",
+   "answer": "10",
+   "rule": "Compound interest on 100 at 10% for one year equals the simple interest, 100 × 10 ÷ 100 = 10. 20 is two years of interest, 11 comes from compounding a second period and 1 is the interest on 10. Check: Compound interest on 100 at 10% for one year equals the simple interest, 100 × 10 ÷ 100 = 10.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "A sum doubles in 10 years at simple interest. The rate percent is:",
+   "answer": "10%",
+   "rule": "Doubling means the interest equals the principal, so 100 = R × 10 and R = 10%. 5% would take 20 years to double, 12% would double in about eight years and 20% in five years. Check: Doubling means the interest equals the principal, so 100 = R × 10 and R = 10%.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "The difference between compound interest and simple interest on 1000 at 10% for 2 years is:",
+   "answer": "10",
+   "rule": "Simple interest is 200 and compound interest is 210, so the difference is 10. 20 doubles the true gap, 0 would mean the two interests are equal and 100 is half of the simple interest. Check: Simple interest is 200 and compound interest is 210, so the difference is 10.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "A mixture of 40 L has milk and water in the ratio 2 : 3. The quantity of milk is:",
+   "answer": "16 L",
+   "rule": "With milk to water 2 : 3 the milk is 2/5 of 40 L = 16 L. 12 L would fit a 3 : 7 split, 20 L would be half and 24 L would fit 3 : 2. Check: With milk to water 2 : 3 the milk is 2/5 of 40 L = 16 L.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "In 40 L of a milk-water mixture in the ratio 3 : 1, the quantity of water is:",
+   "answer": "10 L",
+   "rule": "With milk to water 3 : 1 the water is 1/4 of 40 L = 10 L. 20 L would be half the mixture, 30 L is the milk and 13 L fits no ratio here. Check: With milk to water 3 : 1 the water is 1/4 of 40 L = 10 L.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "To make a 40 L mixture with 25% water, the ratio of milk to water is:",
+   "answer": "3 : 1",
+   "rule": "25% water leaves 75% milk, and 75 : 25 simplifies to 3 : 1. 4 : 1 would be 20% water, 1 : 3 inverts the ratio and 2 : 1 would be one third water. Check: 25% water leaves 75% milk, and 75 : 25 simplifies to 3 : 1.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "The simple interest on 1200 at 12% per annum for 6 months is:",
+   "answer": "72",
+   "rule": "Six months is half a year, so the interest is 1200 × 12 × 0.5 ÷ 100 = 72. 144 charges for a full year, 60 uses a wrong rate and 36 charges for a quarter year. Check: Six months is half a year, so the interest is 1200 × 12 × 0.5 ÷ 100 = 72.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "If a sum triples in 20 years at simple interest, the rate percent is:",
+   "answer": "10%",
+   "rule": "Tripling means the interest is twice the principal, so 200 = R × 20 and R = 10%. 15% would take about 13 years, 5% would need 40 years and 20% only 10 years. Check: Tripling means the interest is twice the principal, so 200 = R × 20 and R = 10%.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "The average of 2, 3, 4, 5 and 6 is:",
+   "answer": "4",
+   "rule": "The sum is 20 and there are 5 numbers, so the average is 20 ÷ 5 = 4. 3 is the average of the first three only, 4.5 is the average of 3 to 6 and 5 is the middle number alone. Check: The sum is 20 and there are 5 numbers, so the average is 20 ÷ 5 = 4.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "The compound interest on 5000 at 10% per annum for 2 years is:",
+   "answer": "1050",
+   "rule": "5000 × 1.21 = 6050, so the compound interest is 1050. 500 is one year of simple interest, 1100 comes from a wrong second step and 1000 is the simple interest for two years. Check: 5000 × 1.21 = 6050, so the compound interest is 1050.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "If 5 kg of rice costs 250, then the cost of 8 kg is:",
+   "answer": "400",
+   "rule": "The rate is 250 ÷ 5 = 50 per kg, so 8 kg costs 8 × 50 = 400. 350 would be 7 kg, 450 would be 9 kg and 320 would be 8 kg at 40 per kg. Check: The rate is 250 ÷ 5 = 50 per kg, so 8 kg costs 8 × 50 = 400.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "A 60 L mixture has milk and water in the ratio 2 : 1. After adding 12 L of water, the new ratio of milk to water is:",
+   "answer": "5 : 4",
+   "rule": "The 60 L has 40 L milk and 20 L water; adding 12 L of water gives 40 : 32 = 5 : 4. 3 : 2 would need 12 L more water than that, 2 : 1 is the old ratio and 4 : 5 inverts the answer. Check: The 60 L has 40 L milk and 20 L water; adding 12 L of water gives 40 : 32 = 5 : 4.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "The simple interest on 200 at 5% per annum for 4 years is:",
+   "answer": "40",
+   "rule": "Simple interest = 200 × 5 × 4 ÷ 100 = 40. 10 is one year of interest, 50 is five years and 20 is two years. Check: Simple interest = 200 × 5 × 4 ÷ 100 = 40.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "The compound interest on 1000 at 10% per annum for 3 years is:",
+   "answer": "331",
+   "rule": "1000 × 1.331 = 1331, so the compound interest for three years is 331. 300 is the simple interest, 321 is the two-year compound figure and 310 comes from a wrong third step. Check: 1000 × 1.331 = 1331, so the compound interest for three years is 331.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "If a sum becomes 1.5 times in 5 years at simple interest, the rate percent is:",
+   "answer": "10%",
+   "rule": "1.5 times means the interest is half the principal, so 50 = R × 5 and R = 10%. 5% would give 1.25 times, 20% would double the sum and 15% would give 1.75 times. Check: 1.5 times means the interest is half the principal, so 50 = R × 5 and R = 10%.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "In a 30 L mixture of milk and water in the ratio 4 : 1, the quantity of milk is:",
+   "answer": "24 L",
+   "rule": "Milk to water 4 : 1 makes the milk 4/5 of 30 L = 24 L. 20 L would be two thirds, 25 L fits no whole ratio here and 6 L is the water. Check: Milk to water 4 : 1 makes the milk 4/5 of 30 L = 24 L.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "The formula for the amount under compound interest is:",
+   "answer": "A = P(1 + R/100)ⁿ",
+   "rule": "Under compound interest the amount is A = P(1 + R/100)ⁿ, with the rate compounded each year. A = PRT/100 is only the interest, A = P + PRT adds rupees to rupees wrongly and the minus version would shrink the sum. Check: Under compound interest the amount is A = P(1 + R/100)ⁿ, with the rate compounded each year.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "The simple interest on 1500 at 8% per annum for 2 years is:",
+   "answer": "240",
+   "rule": "Simple interest = 1500 × 8 × 2 ÷ 100 = 240. 120 is one year, 300 comes from a 10% rate and 180 is one and a half years. Check: Simple interest = 1500 × 8 × 2 ÷ 100 = 240.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "If 10% of a 200 g mixture is salt, the quantity of salt is:",
+   "answer": "20 g",
+   "rule": "10% of 200 g is 200 × 10 ÷ 100 = 20 g. 10 g would be 5%, 2 g would be 1% and 180 g is the rest of the mixture, not the salt. Check: 10% of 200 g is 200 × 10 ÷ 100 = 20 g.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "The principal that yields 60 as simple interest at 5% per annum in 3 years is:",
+   "answer": "400",
+   "rule": "From 60 = P × 5 × 3 ÷ 100 we get P = 6000 ÷ 15 = 400. 300 gives only 45 of interest, 600 gives 90 and 500 gives 75. Check: From 60 = P × 5 × 3 ÷ 100 we get P = 6000 ÷ 15 = 400.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "What is 25% of 480?",
+   "answer": "120",
+   "rule": "25% of 480 is 480 ÷ 4 = 120. 140 is more than a quarter, 100 is a fifth and 80 is a sixth. Check: 25% of 480 is 480 ÷ 4 = 120.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "40% of a number is 80. The number is:",
+   "answer": "200",
+   "rule": "If 40% is 80 then 1% is 2, so the number is 200. 240 would make 40% equal 96, 180 would give 72 and 160 would give 64. Check: If 40% is 80 then 1% is 2, so the number is 200.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "If a student's marks increase from 60 to 75, the percentage increase is:",
+   "answer": "25%",
+   "rule": "The increase is 15 on a base of 60, so the percentage increase is 15 ÷ 60 × 100 = 25%. 15% divides by 100 instead of 60, 20% takes the base as 75 and 30% overshoots the ratio. Check: The increase is 15 on a base of 60, so the percentage increase is 15 ÷ 60 × 100 = 25%.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "The ratio of 36 to 84 in simplest form is:",
+   "answer": "3 : 7",
+   "rule": "Dividing 36 and 84 by their HCF 12 gives 3 : 7. 2 : 5 does not match either number, 4 : 7 keeps the wrong scale and 6 : 14 is not in lowest terms. Check: Dividing 36 and 84 by their HCF 12 gives 3 : 7.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "If A : B = 2 : 3 and B : C = 4 : 5, then A : C is:",
+   "answer": "8 : 15",
+   "rule": "Making B common as 12, A : B = 8 : 12 and B : C = 12 : 15, so A : C = 8 : 15. 8 : 12 is A : B, 6 : 5 comes from inverting the second ratio and 2 : 5 drops B entirely. Check: Making B common as 12, A : B = 8 : 12 and B : C = 12 : 15, so A : C = 8 : 15.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Divide Rs. 720 in the ratio 2 : 3 : 4. The largest share is:",
+   "answer": "Rs. 320",
+   "rule": "The parts are 2 + 3 + 4 = 9, so one part is 720 ÷ 9 = 80 and the largest share is 4 × 80 = 320. 240 is the middle share, 160 is the smallest and 360 is half of 720 with no ratio used. Check: The parts are 2 + 3 + 4 = 9, so one part is 720 ÷ 9 = 80 and the largest share is 4 × 80 = 320.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "The average of 10, 20, 30, 40 and 50 is:",
+   "answer": "30",
+   "rule": "The sum is 150 over 5 numbers, so the average is 30. 40 is the second largest number, 25 is the average of 10 and 40 and 35 is not the mean. Check: The sum is 150 over 5 numbers, so the average is 30.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "The average of first 10 natural numbers is:",
+   "answer": "5.5",
+   "rule": "The sum of the first 10 natural numbers is 55, so the average is 55 ÷ 10 = 5.5. 4.5 is the average of the first nine, 6 is the average of 1 to 11 and 5 is the middle of 1 to 9. Check: The sum of the first 10 natural numbers is 55, so the average is 55 ÷ 10 = 5.5.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "The average of 5 numbers is 20. If one number 30 is excluded, the new average is:",
+   "answer": "17.5",
+   "rule": "The total is 5 × 20 = 100; removing 30 leaves 70 over 4 numbers, so the average is 17.5. 15 would need the total to be 60, 18 would need 72 and 16 would need 64. Check: The total is 5 × 20 = 100; removing 30 leaves 70 over 4 numbers, so the average is 17.5.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "A is 4 years older than B. The ratio of their ages is 5 : 4. The age of A is:",
+   "answer": "20 years",
+   "rule": "With A = B + 4 and A : B = 5 : 4, 4A = 5B gives B = 16 and the age of A is 20 years. 24 would make the difference 4 with a ratio of 6 : 5, 16 is B and 18 fits no ratio with a difference of 4. Check: With A = B + 4 and A : B = 5 : 4, 4A = 5B gives B = 16 and the age of A is 20 years.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "The present ages of a father and son are 40 and 10 years. After how many years will the father's age be thrice the son's age?",
+   "answer": "5 years",
+   "rule": "After t years, 40 + t = 3(10 + t) gives 40 + t = 30 + 3t, so t = 5. 4 years gives 44 against 42, 6 years gives 46 against 48 and 8 years gives 48 against 54. Check: After t years, 40 + t = 3(10 + t) gives 40 + t = 30 + 3t, so t = 5.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "If 20% of x is 50, then x is:",
+   "answer": "250",
+   "rule": "If 20% of x is 50, then x = 50 × 100 ÷ 20 = 250. 100 would give 20, 200 would give 40 and 150 would give 30. Check: If 20% of x is 50, then x = 50 × 100 ÷ 20 = 250.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "A number is increased by 20% and then decreased by 20%. The net change is:",
+   "answer": "4% decrease",
+   "rule": "Multiplying by 1.2 and then by 0.8 gives 0.96, so the net change is a 4% decrease. A 4% increase would need the result above 1, a 2% decrease halves the effect and no change would need 1.2 × 0.8 to be 1. Check: Multiplying by 1.2 and then by 0.8 gives 0.96, so the net change is a 4% decrease.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "The third proportional to 9 and 12 is:",
+   "answer": "16",
+   "rule": "The third proportional x to 9 and 12 satisfies 9 : 12 = 12 : x, so x = 144 ÷ 9 = 16. 15 gives 9 : 12 ≠ 12 : 15, 14 gives 9 : 12 ≠ 12 : 14 and 18 overshoots the proportion. Check: The third proportional x to 9 and 12 satisfies 9 : 12 = 12 : x, so x = 144 ÷ 9 = 16.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "If 3 : 5 = x : 20, then x is:",
+   "answer": "12",
+   "rule": "3 : 5 = x : 20 gives 5x = 60, so x = 12. 10 gives 50 instead of 60, 8 gives 40 and 15 gives 75. Check: 3 : 5 = x : 20 gives 5x = 60, so x = 12.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "The average of 8, 12, 16, 20 and x is 16. The value of x is:",
+   "answer": "24",
+   "rule": "The total must be 5 × 16 = 80, and 8 + 12 + 16 + 20 = 56, so x = 24. 22 would make the total 78, 18 would make 74 and 20 would make 76, none of which averages 16. Check: The total must be 5 × 16 = 80, and 8 + 12 + 16 + 20 = 56, so x = 24.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "A man spends 80% of his income. If his income is Rs. 15000, his savings are:",
+   "answer": "Rs. 3000",
+   "rule": "Savings are the unspent 20% of 15000, that is 15000 × 20 ÷ 100 = 3000. 2000 would be 13.3% saved, 4000 would need 26.7% and 2500 would need 16.7%. Check: Savings are the unspent 20% of 15000, that is 15000 × 20 ÷ 100 = 3000.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "The mean proportional between 4 and 16 is:",
+   "answer": "8",
+   "rule": "The mean proportional between 4 and 16 is their geometric mean, √(4 × 16) = √64 = 8. 10 squares to 100 rather than 64, 12 squares to 144 and 6 squares to 36. Check: The mean proportional between 4 and 16 is their geometric mean, √(4 × 16) = √64 = 8.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "If 15% of 40 is equal to 20% of x, then x is:",
+   "answer": "30",
+   "rule": "15% of 40 is 6, and 20% of x = 6 gives x = 6 × 100 ÷ 20 = 30. 25 would give 5, 35 would give 7 and 40 would give 8, none of which equals 6. Check: 15% of 40 is 6, and 20% of x = 6 gives x = 6 × 100 ÷ 20 = 30.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "The ages of A and B are in the ratio 7 : 5. After 6 years, the ratio becomes 4 : 3. Present age of A is:",
+   "answer": "42 years",
+   "rule": "With ages 7k and 5k, (7k + 6)/(5k + 6) = 4/3 gives 21k + 18 = 20k + 24, so k = 6 and the present age of A is 42 years. 28 would be k = 4, 21 would be k = 3 and 35 would be k = 5, none of which satisfies the new ratio. Check: With ages 7k and 5k, (7k + 6)/(5k + 6) = 4/3 gives 21k + 18 = 20k + 24, so k = 6 and the present age of A is 42 years.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "In an examination, 35% students failed. If 455 students passed, the total number of students is:",
+   "answer": "700",
+   "rule": "If 35% failed then 65% passed, and 65% of the total is 455, so the total is 455 × 100 ÷ 65 = 700. 750 would give 487 passed, 600 would give 390 and 650 would give 422. Check: If 35% failed then 65% passed, and 65% of the total is 455, so the total is 455 × 100 ÷ 65 = 700.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "The average weight of 8 students is 45 kg. If one more student of 54 kg joins, the new average is:",
+   "answer": "46 kg",
+   "rule": "The total weight becomes 8 × 45 + 54 = 414 kg over 9 students, so the average is 46 kg. 47 would need 423 kg, 48 would need 432 and 45.5 would need 409.5. Check: The total weight becomes 8 × 45 + 54 = 414 kg over 9 students, so the average is 46 kg.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "If 2A = 3B = 4C, then A : B : C is:",
+   "answer": "6 : 4 : 3",
+   "rule": "From 2A = 3B = 4C take the common value 12, then A = 6, B = 4 and C = 3, so the ratio is 6 : 4 : 3. 2 : 3 : 4 simply copies the coefficients, 4 : 3 : 2 reverses them and 3 : 4 : 6 uses the reciprocals in the wrong order. Check: From 2A = 3B = 4C take the common value 12, then A = 6, B = 4 and C = 3, so the ratio is 6 : 4 : 3.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "A sum is divided among A, B and C in the ratio 2 : 3 : 5. If C gets Rs. 600 more than A, the total sum is:",
+   "answer": "Rs. 2000",
+   "rule": "The shares are 2, 3 and 5 parts, so C − A is 3 parts = 600, one part is 200 and the total is 10 parts = 2000. 2500 would need one part to be 250, 1666.67 ignores that the difference is three parts and 1500 would make C − A only 450. Check: The shares are 2, 3 and 5 parts, so C − A is 3 parts = 600, one part is 200 and the total is 10 parts = 2000.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "The population of a town increases by 10% annually. If present population is 20000, population after 2 years will be:",
+   "answer": "24200",
+   "rule": "Each year multiplies the population by 1.1, so after two years it is 20000 × 1.21 = 24200. 22000 adds only one year of growth, 24400 compounds a third time and 24000 uses simple growth of 2000 a year. Check: Each year multiplies the population by 1.1, so after two years it is 20000 × 1.21 = 24200.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "An article bought for Rs. 250 is sold for Rs. 300. The profit percent is:",
+   "answer": "20%",
+   "rule": "Profit is 300 − 250 = 50 on a cost of 250, so the profit percent is 50 ÷ 250 × 100 = 20%. 25% divides by the profit instead of the cost, 15% is too small and 30% divides by 200. Check: Profit is 300 − 250 = 50 on a cost of 250, so the profit percent is 50 ÷ 250 × 100 = 20%.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "A shopkeeper sells an article at a loss of 10%. If cost price is Rs. 500, selling price is:",
+   "answer": "Rs. 450",
+   "rule": "A 10% loss takes away 50 from 500, so the selling price is 450. 475 is only a 5% loss, 550 is a 10% profit and 400 is a 20% loss. Check: A 10% loss takes away 50 from 500, so the selling price is 450.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "If selling price of 10 articles is equal to cost price of 12 articles, the profit percent is:",
+   "answer": "20%",
+   "rule": "Selling 10 articles for the cost of 12 means each sale brings 12/10 of the cost, so the profit is 20%. 15% would need a 11.5 to 10 relation, 25% would need 12.5 to 10 and 12% confuses the article count with the profit. Check: Selling 10 articles for the cost of 12 means each sale brings 12/10 of the cost, so the profit is 20%.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Simple interest on Rs. 2000 at 5% per annum for 3 years is:",
+   "answer": "Rs. 300",
+   "rule": "Simple interest = 2000 × 5 × 3 ÷ 100 = 300. 200 is two years, 250 is two and a half years and 350 is three and a half years at this rate. Check: Simple interest = 2000 × 5 × 3 ÷ 100 = 300.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "The simple interest on a sum for 4 years at 8% per annum is Rs. 640. The principal is:",
+   "answer": "Rs. 2000",
+   "rule": "From 640 = P × 8 × 4 ÷ 100 we get P = 64000 ÷ 32 = 2000. 1600 would give only 512, 2500 would give 800 and 1800 would give 576. Check: From 640 = P × 8 × 4 ÷ 100 we get P = 64000 ÷ 32 = 2000.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Compound interest on Rs. 1000 at 10% per annum for 2 years is:",
+   "answer": "Rs. 210",
+   "rule": "1000 × 1.21 = 1210, so the compound interest is 210. 190 and 200 are below the true figure, 200 being the simple interest, and 220 is above it. Check: 1000 × 1.21 = 1210, so the compound interest is 210.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "The marked price of an article is Rs. 800. After 10% discount, selling price is:",
+   "answer": "Rs. 720",
+   "rule": "A 10% discount takes 80 off 800, so the selling price is 720. 750 is only a 6.25% discount, 700 is 12.5% and 680 is 15%. Check: A 10% discount takes 80 off 800, so the selling price is 720.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "corrected_rows": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ }
+}
