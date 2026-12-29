@@ -1,0 +1,56 @@
+{
+ "batch": 1218,
+ "file": "data/exams/dhs-dme-technical/technical-science/computer-awareness/ms-office/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "subject": "DHS/DME technical science computer awareness, MS Office: 50 questions.",
+ "explanation_rewrites": 23,
+ "key_check": "No key was changed. Each key was read against its own option set: xlsx for an Excel file, Ctrl and S for save, column A and row 1 for A1, SUM for a total, Slide Show for an audience, docx for a Word file, Excel for a budget table, Ctrl and Z for undo, any of text numbers or formulas in a cell, slide for one page, Ctrl and C for copy, the equals sign to start a formula, Outlook for mail, the Review tab for spelling, AVERAGE for a mean, pptx for a deck, cell for the crossing of row and column, Ctrl and A for select all, mail merge for personalised letters, the dollar sign for an absolute reference, Access for a database, Ctrl and P for print, a transition for the change of slide, MAX for the largest value, the top of every page for a header, filter for matching rows, Shift and Enter for a line break, the notes pane for speaker notes, Publisher for a card, Ctrl and E for centring, leading zeros dropped for a number entry, a deleted cell for #REF!, print titles for repeated headings, an advanced filter for two criteria, different odd and even pages, SUBTOTAL for filtered rows, a footer for a closing line, paste special for a wide table, animation for bullet by bullet, PDF for a safe export, a table of contents built from heading styles, compare documents, IF for PASS/FAIL, freeze top row, a line chart for a trend, restrict editing for a locked document, the header for a repeated logo, remove duplicates, a number format for decimals and the unlock then protect sequence for a shared sheet.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 40 repeated row 18 (mail merge described twice), so it now covers the table of contents built from heading styles, key still at option B",
+  "row 14 had the answer printed in the stem ('average' in the stem, AVERAGE as the key), so the stem now asks for the arithmetic mean and the key is untouched (crosscheck A from 1 to 0)",
+  "row 26 carried an untranslated option set (Alt/Shift/Enter/Ctrl + Enter), so each now prints an Assamese gloss"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 26,
+   "note": "Shift + Enter keeps the same paragraph; Enter starts a new one"
+  },
+  {
+   "row": 35,
+   "note": "SUBTOTAL skips rows hidden by a filter, SUM does not"
+  },
+  {
+   "row": 49,
+   "note": "cells must be unlocked before the sheet is protected, or the lock wins"
+  },
+  {
+   "row": 30,
+   "note": "Excel drops leading zeros unless the cell is formatted as text"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 50 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A12 B12 C13 D13",
+  "no_removal": "PASS 50->50 and 200->200",
+  "verified_coverage": "PASS 50/50 (22 page, 28 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 50 rows",
+  "quotes": "PASS 22 OK, 0 PART, 0 MISS, 0 ERR, 28 confirmed_by_rule"
+ },
+ "summary": {
+  "scanned": 50,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 23,
+  "already_correct": 27,
+  "removed": 0
+ },
+ "final_state": "50 rows, both languages complete, no wrong key; the one repeated row was rebuilt on the table of contents, one stem was reworded to stop printing its own answer, and one option set was translated. Twenty two rows carry a verbatim Wikipedia sentence; twenty eight rest on the documented Office behaviour recorded in the note, because Wikipedia has no prose for a menu path or a shortcut.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-computer-awareness-ms-office-question-001.json"
+ }
+}

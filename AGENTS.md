@@ -26,21 +26,21 @@ all count.
 
 At batch 1200, DHS/DME Technical physics is complete. Electricity and Magnetism (1199) and Acids, Bases and Salts (1200) are live. For batch 1201, check current coverage first. The remaining DHS/DME Technical chemistry files at this handoff are `general-chemistry` (40 questions) and `metals-nonmetals` (37 questions).
 
-Current position after batch 1217, measured by `python3 audit/coverage.py`:
+Current position after batch 1218, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,156 | 92,873 |
-| Pending | 222 | 27,592 |
+| Audited (distinct) | 1,157 | 92,923 |
+| Pending | 221 | 27,542 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 220 files / 27,342 questions and `trending-topics` 2 files / 250 questions.
-The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the sixteen files
+Pending by folder: `exams` 219 files / 27,292 questions and `trending-topics` 2 files / 250 questions.
+The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the seventeen files
 closed since (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205,
 nutrition and vitamins 1206, plant and botany 1207, metals and non-metals 1208, diseases and health 1209,
 the cell 1210, microbiology and biotechnology 1211, general chemistry 1212, genetics and evolution 1213,
-computer fundamentals 1214, cyber security 1215, DBMS and number system 1216, hardware and software 1217) are
-the only entries gone from it, which is how a miss is ruled out.
+computer fundamentals 1214, cyber security 1215, DBMS and number system 1216, hardware and software 1217,
+MS Office 1218) are the only entries gone from it, which is how a miss is ruled out.
 
 The 23 Assam Police SI time-speed-distance entries remain in the tracker’s pending count.
 Their former batch 1088 record is in commit `995f039`. The vocabulary batch reused that number.
@@ -7286,6 +7286,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
 | Last push (batches 1199-1200) | Published on main at `9c8dace`. Both live files matched the audited copies (74 questions, 15 factual corrections). Counter reset to 0/100. |
+| Batch 1218 (2026-12-29) — **DHS/DME computer awareness, MS Office, 50 q** | Nineteen rows failed the gate and six more carried advice codes, so twenty-three explanations were rewritten. One fact was asked twice: 40=18 (mail merge), rebuilt in place on the table of contents with the key unmoved (R59). Row 14 printed its own answer in the stem (`average` / AVERAGE), so the stem now asks for the arithmetic mean and crosscheck A fell from 1 to 0. Row 26 had an untranslated option set. Wikipedia has no prose for a menu path or a shortcut, so twenty-eight rows carry `confirmed_by_rule` with the documented behaviour written into the note. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A12 B12 C13 D13, no_removal 50->50 and 200->200, verified coverage 50/50 (22 page, 28 rule), quotes 22 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1218.md` scan_quality PASS 50 rows, ledger `audit/ledger-1218.json` |
 | Batch 1217 (2026-12-29) — **DHS/DME computer awareness, hardware and software, 50 q** | Fifteen rows failed the gate and twelve more carried advice codes, so twenty-one explanations were rewritten. Five facts were asked twice: 12=0 (RAM), 31=3 (EPROM), 32=9 (compiler), 45=15 (bus width) and 46=28 (SSD speed). All five were rebuilt in place on the cache, the PROM, the linker, the graphics unit and the portable drive, keys unmoved (R59). Rows 4, 7, 8, 12, 20 and 37 had untranslated option sets (ports, BIOS, SSD/HDD, RAM, FAT32). Two rows needed the answer word itself in the explanation (20 `drive`, 42 `because`/`written`) because `mentions()` only keeps the distinctive stems of a long answer. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A13 B13 C12 D12, no_removal 50->50 and 200->200, verified coverage 50/50 (50 page, 0 rule), quotes 50 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1217.md` scan_quality PASS 50 rows, ledger `audit/ledger-1217.json` |
 | Batch 1216 (2026-12-29) — **DHS/DME computer awareness, DBMS and number system, 50 q** | Sixteen rows failed the gate and one more credited a wrong option, so thirteen explanations were rewritten. Four facts were asked twice: 37=20 (second normal form), 44=17 (1000 minus 1, word for word), 45=22 (an index speeding searches) and 47=18 (a view). All four were rebuilt in place on third normal form, 11111111, the WHERE clause and the orphan row, keys unmoved (R59). Rows 14, 36 and 42 had untranslated option sets (DEFAULT, INDEX, NOT NULL, the four SQL clauses, the four hex strings). Twenty one of the fifty rows are pure conversions, so they carry `confirmed_by_rule` with the positional arithmetic written into the note. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A13 B14 C11 D12, no_removal 50->50 and 200->200, verified coverage 50/50 (29 page, 21 rule), quotes 29 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1216.md` scan_quality PASS 50 rows, ledger `audit/ledger-1216.json` |
 | Batch 1215 (2026-12-29) — **DHS/DME computer awareness, cyber security, 50 q** | Nine rows failed the gate and eleven more carried advice codes (off-topic or crediting a wrong option), so sixteen explanations were rewritten. Six facts were asked twice: 14=0 (phishing), 26=3 (second factor), 32=28 (ransomware response), 35=27 (disk encryption), 39=3/26 (second factor) and 41=11 (spotting a fake site). All six were rebuilt in place on the vulnerability, the password manager, the zero day, disk disposal, salted hashing and the sandbox, keys unmoved (R59). Row 1's option `axomexam` was untranslated and now carries Assamese glosses. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A12 B12 C13 D13, no_removal 50->50 and 200->200, verified coverage 50/50 (50 page, 0 rule), quotes 50 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1215.md` scan_quality PASS 50 rows, ledger `audit/ledger-1215.json` |

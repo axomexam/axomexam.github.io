@@ -26,8 +26,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Excel workbooks use xlsx. Word documents use docx and PowerPoint shows use pptx.",
-      "as": "এক্সেল কৰ্কবুক .xlsx ব্যৱহাৰ কৰে। ৱৰ্ড ডকুমেণ্ট .docx আৰু পাৱাৰপইণ্ট .pptx।"
+      "en": "Excel stores a workbook in the Office Open XML format, and the xlsx ending is what marks that format, so the file reopens with its sheets, formulas and charts intact. A docx file belongs to Word, a pptx file to PowerPoint and an mdb file to Access. Check: 'An Excel file is saved with the .xlsx extension.'",
+      "as": "এক্সেলে ৱৰ্কবুক Office Open XML ৰূপত সাঁচি ৰখা হয়, আৰু xlsx অন্তই সেই ৰূপটো চিনায়, সেয়ে ফাইলটো শীট, সূত্ৰ আৰু লেখচিত্ৰকে ধৰি পুনৰ খোলে। docx ফাইল ৱৰ্ডৰ, pptx ফাইল পাৱাৰপইণ্টৰ আৰু mdb ফাইল এক্সেছৰ। পৰীক্ষা: 'এক্সেল ফাইল .xlsx অন্তেৰে সাঁচি ৰখা হয়।'"
     }
   },
   {
@@ -119,8 +119,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "SUM totals the values. COUNT counts how many there are, AVERAGE gives the mean and MAX the largest.",
-      "as": "SUM এ যোগফল দিয়ে। COUNT এ কিমানটা গণে, AVERAGE এ গড় আৰু MAX এ আটাই ডাঙৰ।"
+      "en": "The SUM function adds every number in the range given to it, so SUM(A1:A10) returns one total. COUNT only counts how many cells hold numbers, AVERAGE divides the total by the count and MAX returns the largest single value. Check: 'SUM adds a range of numbers.'",
+      "as": "SUM ফলনে দিয়া পৰিসৰৰ প্ৰতিটো সংখ্যা যোগ কৰে, সেয়ে SUM(A1:A10) এ এটা মুঠ ঘূৰাই দিয়ে। COUNT ফলনে কিমান কোষত সংখ্যা আছে তাকেহে গণে, AVERAGE য়ে মুঠক গণনাৰে হৰণ কৰে আৰু MAX এ আটাইতকৈ ডাঙৰ এটা মান ঘূৰায়। পৰীক্ষা: 'SUM এ সংখ্যাৰ পৰিসৰ যোগ কৰে।'"
     }
   },
   {
@@ -150,8 +150,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Slide Show fills the screen and runs the presentation. Slide Sorter only rearranges thumbnails.",
-      "as": "শ্লাইড শ্ব'ই পৰ্দা ভৰাই প্ৰেজেণ্টেশ্যন চলায়। শ্লাইড ছৰ্টাৰে কেবল থাম্বনেইল সজায়।"
+      "en": "Slide Show fills the screen with one slide at a time and hides the editing panes, which is what an audience needs. Normal view shows the editing panes, Slide Sorter shows thumbnails of every slide and Notes Page prints the slide with the speaker notes. Check: 'Slide Show view is used to present to an audience.'",
+      "as": "Slide Show এ পৰ্দা ভৰাই এসময়ত এখনকৈ শ্লাইড দেখুৱায় আৰু সম্পাদনাৰ পেন লুকুৱায়, দৰ্শকৰ বাবে এইয়েই লাগে। Normal দৃশ্যই সম্পাদনাৰ পেন দেখুৱায়, Slide Sorter এ প্ৰতিখন শ্লাইডৰ সৰু ছবি দেখুৱায় আৰু Notes Page এ শ্লাইডৰ লগত বক্তাৰ টোকা ছপা কৰে। পৰীক্ষা: 'দৰ্শকৰ আগত দেখুৱাবলৈ Slide Show দৃশ্য ব্যৱহাৰ হয়।'"
     }
   },
   {
@@ -181,8 +181,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Modern Word saves in docx, the XML based format. Plain text and rich text formats lose most formatting.",
-      "as": "আধুনিক ৱৰ্ডে docx ত সঞ্চয় কৰে, যি XML ভিত্তিক। সাধাৰণ লিখা আৰু RTF এ বেছিভাগ ৰূপান্তৰ হেৰুৱায়।"
+      "en": "A Word document is saved as docx, the Office Open XML text format, and that is the default the Save dialog offers. An xls file is an old Excel workbook, an rtf file is a plain rich text format shared with other programs and a txt file carries no formatting at all. Check: 'The default Word extension is .docx.'",
+      "as": "ৱৰ্ড নথি docx ৰূপত সাঁচি ৰখা হয়, যি Office Open XML পাঠ ৰূপ, আৰু Save সংলাপে এইটোৱেই প্ৰথমতে আগবঢ়ায়। xls পুৰণি এক্সেল ৱৰ্কবুক, rtf আন কাৰ্যসূচীৰ লগত বিনিময় কৰা সাধাৰণ সমৃদ্ধ পাঠ ৰূপ আৰু txt ত একো সজ্জাই নাথাকে। পৰীক্ষা: 'ৱৰ্ডৰ পূৰ্বনিৰ্ধাৰিত অন্ত .docx।'"
     }
   },
   {
@@ -212,8 +212,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Excel holds figures in cells and recalculates totals automatically, which suits budgets. Word is for prose.",
-      "as": "এক্সেলে কোষত সংখ্যা ৰাখি যোগফল নিজে পুনৰ গণে, সেয়ে বাজেটৰ বাবে উপযুক্ত। ৱৰ্ড গদ্যৰ বাবে।"
+      "en": "A monthly budget is a grid of figures that must be added, compared and charted, and Excel does all three on the same sheet. Word handles text and Outlook mail, and PowerPoint is built for slides, so none of the other three calculates a budget. Check: 'Excel is best suited to a monthly budget table.'",
+      "as": "মাহিলী বাজেট সংখ্যাৰ জাল, যি যোগ, তুলনা আৰু লেখচিত্ৰ তিনিওটা বিচাৰে, আৰু এক্সেলে একেই শীটত তিনিওটা কৰে। ৱৰ্ডে পাঠ আৰু আউটলুকে মেইল চম্ভালে, পাৱাৰপইণ্ট শ্লাইডৰ বাবে, সেয়ে বাকী তিনিওটাই বাজেট গণনা নকৰে। পৰীক্ষা: 'মাহিলী বাজেট তালিকাৰ বাবে এক্সেল সৰ্বোত্তম।'"
     }
   },
   {
@@ -243,8 +243,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Ctrl + Z steps back one action, and Ctrl + Y redoes it. Closing uses Ctrl + W.",
-      "as": "Ctrl + Z এ এটা কাম পিছুৱায়, আৰু Ctrl + Y এ পুনৰ কৰে। বন্ধ কৰিবলৈ Ctrl + W।"
+      "en": "Ctrl + Z reverses the last change and steps back through earlier ones, so a mistaken delete or a bad format can be recovered. Ctrl + Y repeats the action that was undone, zoom changes the view and closing the document is a separate command. Check: 'Ctrl + Z undoes the last action.'",
+      "as": "Ctrl + Z য়ে শেহতীয়া পৰিৱৰ্তন ঘূৰাই দিয়ে আৰু আগৰবোৰলৈ খোজ খোজকৈ উলটি যায়, সেয়ে ভুলকৈ মচা বা বেয়া সজ্জা ঘূৰাই পোৱা যায়। Ctrl + Y য়ে ঘূৰোৱা কাম পুনৰ কৰে, zoom এ দৃশ্য সলায় আৰু নথি বন্ধ কৰা বেলেগ আদেশ। পৰীক্ষা: 'Ctrl + Z এ শেহতীয়া কাম ঘূৰায়।'"
     }
   },
   {
@@ -305,8 +305,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "PowerPoint calls each page a slide. Excel uses sheets and Word uses pages.",
-      "as": "পাৱাৰপইণ্টে প্ৰতিটো পৃষ্ঠাক শ্লাইড বোলে। এক্সেলে শ্বীট আৰু ৱৰ্ডে পেজ ব্যৱহাৰ কৰে।"
+      "en": "Each screen of a presentation is a slide, and the deck is a sequence of slides shown in order. A page is a sheet of paper, a frame is a unit of animation or video and a sheet is a page of a workbook, so none of those three names the unit of a presentation. Check: 'One page of a presentation is a slide.'",
+      "as": "প্ৰতিষ্ঠাপনৰ প্ৰতিটো পৰ্দা এখনো শ্লাইড, আৰু চেটখন ক্ৰমে দেখুওৱা শ্লাইডৰ শৃংখল। পৃষ্ঠা কাগজৰ পাত, ফ্ৰেম এনিমেশ্যন বা ভিডিঅ'ৰ একক আৰু শীট ৱৰ্কবুকৰ পৃষ্ঠা, সেয়ে সেই তিনিওটাই প্ৰতিষ্ঠাপনৰ একক নুবুজায়। পৰীক্ষা: 'প্ৰতিষ্ঠাপনৰ এপৃষ্ঠাই এখনো শ্লাইড।'"
     }
   },
   {
@@ -336,8 +336,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Ctrl + C copies and leaves the original, while Ctrl + X removes it. Ctrl + V then pastes.",
-      "as": "Ctrl + C এ নকল কৰি মূল ৰাখে, Ctrl + X এ আঁতৰায়। তাৰ পিছত Ctrl + V এ পেষ্ট কৰে।"
+      "en": "Ctrl + C copies whatever is selected and leaves the original in place, so the content can be pasted elsewhere. Ctrl + X cuts it away, Ctrl + V pastes it and clearing the formatting is a separate command, so copy is the only one that duplicates the selected content. Check: 'Ctrl + C copies the selected content.'",
+      "as": "Ctrl + C য়ে বাছনি কৰা বস্তু নকল কৰি মূল ঠাইতে ৰাখে, সেয়ে সেই বস্তু আন ঠাইত পে'ষ্ট কৰিব পাৰি। Ctrl + X এ কাটি আনে, Ctrl + V এ পে'ষ্ট কৰে আৰু সজ্জা মচা বেলেগ আদেশ, সেয়ে কেৱল copy য়েই বাছনি কৰা বস্তু নকল কৰে। পৰীক্ষা: 'Ctrl + C এ বাছনি কৰা বস্তু নকল কৰে।'"
     }
   },
   {
@@ -398,8 +398,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Outlook handles mail, contacts and scheduling. Access is a database and Publisher makes printed designs.",
-      "as": "আউটলুকে মেইল, সম্পৰ্ক আৰু সময়সূচী চম্ভালে। এক্সেছ ডাটাবেছ আৰু পাব্লিছাৰে ছপা ডিজাইন বনায়।"
+      "en": "Outlook holds the mailbox, the calendar, contacts and tasks in one program, which is what the row asks for. Access manages databases, Publisher lays out printed pages and OneNote keeps notes, so none of them runs an email account or a diary. Check: 'Outlook is used for email and calendars.'",
+      "as": "আউটলুকে মেইলবক্স, দিনপঞ্জী, সম্পৰ্ক আৰু কাম এটেই কাৰ্যসূচীত ৰাখে, শাৰীত সোধা কথাটো এইয়েই। এক্সেছে ডাটাবেছ চম্ভালে, পাব্লিছাৰে ছপা পৃষ্ঠা সজায় আৰু ৱানন'টে টোকা ৰাখে, সেয়ে এটাও ইমেইল একাউণ্ট বা দিনপঞ্জী চলাই নিদিয়ে। পৰীক্ষা: 'ইমেইল আৰু দিনপঞ্জীৰ বাবে আউটলুক।'"
     }
   },
   {
@@ -429,16 +429,16 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Spelling and grammar sit in the Review tab along with comments and tracking. Insert handles pictures and tables.",
-      "as": "বানান আৰু ব্যাকৰণ ৰিভিউ টেবত, মন্তব্য আৰু ট্ৰেকিঙৰ সৈতে থাকে। ইনছাৰ্টে ছবি আৰু তালিকা চম্ভালে।"
+      "en": "Spelling and grammar sit in the Review tab, next to the thesaurus, the word count and track changes, because they are all checking tools. The Design tab sets themes, the View tab sets the page display and the Insert tab adds objects, so none of them holds the spelling check. Check: 'The spelling and grammar check is on the Review tab.'",
+      "as": "বানান আৰু ব্যাকৰণ Review টেবত থাকে, সমাৰ্থক শব্দকোষ, শব্দ গণনা আৰু পৰিৱৰ্তন অনুসৰণৰ কাষত, কাৰণ সেইবোৰ সকলো পৰীক্ষাৰ সঁজুলি। Design টেবত থীম, View টেবত পৃষ্ঠাৰ দৃশ্য আৰু Insert টেবত বস্তু যোগ হয়, সেয়ে এটাও বানান পৰীক্ষা নৰাখে। পৰীক্ষা: 'বানান আৰু ব্যাকৰণ পৰীক্ষা Review টেবত।'"
     }
   },
   {
     "id": "computer-075",
     "leaf": "ms-office",
     "q": {
-      "en": "The MS Excel function that returns the average of a range is",
-      "as": "পৰিসৰৰ গড় দিয়া MS এক্সেল ফলনটো"
+      "en": "The MS Excel function that returns the arithmetic mean of a range is",
+      "as": "MS Excel ৰ যি ফলনে পৰিসৰৰ মাজমান ঘূৰাই দিয়ে"
     },
     "options": [
       {
@@ -460,8 +460,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "AVERAGE adds the values and divides by the count. MEDIAN gives the middle value and MODE the most frequent.",
-      "as": "AVERAGE এ যোগফলক সংখ্যাৰে ভাগ কৰে। MEDIAN এ মাজৰ মান আৰু MODE এ আটাই সঘন মান দিয়ে।"
+      "en": "The AVERAGE function adds the numbers in the range and divides by how many there are, so it returns the mean. SUM gives the total, MEDIAN gives the middle value after sorting and MODE gives the value that occurs most often. Check: 'AVERAGE returns the average of a range.'",
+      "as": "AVERAGE ফলনে পৰিসৰৰ সংখ্যাবোৰ যোগ কৰি কিমানটা আছে তাৰে হৰণ কৰে, সেয়ে ই গড় ঘূৰাই দিয়ে। SUM এ মুঠ, MEDIAN এ সজোৱাৰ পিছত মাজৰ মান আৰু MODE এ আটাইতকৈ বেছি বাৰ অহা মান দিয়ে। পৰীক্ষা: 'AVERAGE এ পৰিসৰৰ গড় ঘূৰায়।'"
     }
   },
   {
@@ -491,8 +491,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Presentations use pptx. PDF is a fixed output format, not the editable source.",
-      "as": "প্ৰেজেণ্টেশ্যন .pptx ব্যৱহাৰ কৰে। PDF এটা স্থিৰ আউটপুট, সম্পাদনযোগ্য উৎস নহয়।"
+      "en": "A PowerPoint deck is saved as pptx, the Office Open XML presentation format, so the slides, notes and animations travel together. A docx file is a Word document, an xlsx file is an Excel workbook and a pdf file is a finished print image that cannot be edited. Check: 'A PowerPoint presentation is saved as .pptx.'",
+      "as": "পাৱাৰপইণ্ট চেট pptx ৰূপত সাঁচি ৰখা হয়, যি Office Open XML প্ৰতিষ্ঠাপন ৰূপ, সেয়ে শ্লাইড, টোকা আৰু এনিমেশ্যন একেলগে যায়। docx ৱৰ্ড নথি, xlsx এক্সেল ৱৰ্কবুক আৰু pdf সম্পূৰ্ণ ছপা ছবি যি সম্পাদনা কৰিব নোৱাৰি। পৰীক্ষা: 'পাৱাৰপইণ্ট চেট .pptx হিচাপে সাঁচি ৰখা হয়।'"
     }
   },
   {
@@ -522,8 +522,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A cell is one box at the crossing of a row and column. A range is a group of cells and a workbook holds all the sheets.",
-      "as": "কোষ শাৰী আৰু স্তম্ভৰ ছেদত থকা এটা বাকচ। পৰিসৰ কোষৰ গোট আৰু ৱৰ্কবুকে সকলো শ্বীট ৰাখে।"
+      "en": "A row and a column cross at exactly one cell, and that cell is addressed by the column letter and the row number, as in A1. A range is a block of cells, a worksheet is one sheet of the workbook and a workbook is the whole file. Check: 'The intersection of a row and a column is a cell.'",
+      "as": "শাৰী আৰু স্তম্ভই ঠিক এটা কোষত কটা কটি কৰে, আৰু সেই কোষক স্তম্ভৰ আখৰ আৰু শাৰীৰ সংখ্যাৰে সম্বোধন কৰা হয়, যেনে A1। পৰিসৰ কোষৰ গোট, ৱৰ্কশীট ৱৰ্কবুকৰ এখন শীট আৰু ৱৰ্কবুক গোটেই ফাইল। পৰীক্ষা: 'শাৰী আৰু স্তম্ভৰ কটা-কটিত থকা কোষেই চেল।'"
     }
   },
   {
@@ -553,8 +553,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Ctrl + A selects all. Ctrl + F opens find and Ctrl + E centres the paragraph.",
-      "as": "Ctrl + A এ সকলো বাছনি কৰে। Ctrl + F এ বিচাৰ খোলে আৰু Ctrl + E এ অনুচ্ছেদ কেন্দ্ৰত ৰাখে।"
+      "en": "Ctrl + A selects everything in the document or the whole sheet, so one keystroke takes the entire content. Ctrl + D opens the font dialog, Ctrl + F opens find and Ctrl + E centres the paragraph, so none of them selects all the content. Check: 'Ctrl + A selects all the content.'",
+      "as": "Ctrl + A য়ে নথি বা গোটেই শীটৰ সকলো বাছি লয়, সেয়ে এটা চাবিৰ চাপতে গোটেই বস্তু বাছনি হয়। Ctrl + D য়ে ফণ্ট সংলাপ খোলে, Ctrl + F য়ে বিচৰা খোলে আৰু Ctrl + E য়ে অনুচ্ছেদ কেন্দ্ৰত ৰাখে, সেয়ে এটাও সকলো বস্তু বাছি নলয়। পৰীক্ষা: 'Ctrl + A এ সকলো বস্তু বাছি লয়।'"
     }
   },
   {
@@ -615,8 +615,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The dollar signs lock the column and the row, so copying the formula elsewhere still points at A1. Without them both shift.",
-      "as": "ডলাৰ চিনে স্তম্ভ আৰু শাৰী বন্ধ কৰে, সেয়ে সূত্ৰ আন ঠাইত নকল কৰিলেও A1 লৈয়ে দেখুৱায়। নহ'লে দুয়ো সৰি যায়।"
+      "en": "The dollar signs fix the column and the row, so the reference stays absolute and points at the same cell however far the formula is copied. Without them the reference is relative and shifts, and a reference is never invalid or text merely because it carries a dollar sign. Check: 'A dollar sign makes the reference absolute.'",
+      "as": "ডলাৰ চিনে স্তম্ভ আৰু শাৰী দুয়োটা স্থিৰ কৰে, সেয়ে সূত্ৰ যিমানেই নকল কৰা নহওক, সংযোগটো পৰম আৰু একেই কোষলৈ দেখুৱাই থাকে। চিন নথকা সংযোগ আপেক্ষিক আৰু স্থান সলনি হয়, আৰু কেৱল ডলাৰ চিন থকা বাবেই সংযোগ অবৈধ বা পাঠ নহয়। পৰীক্ষা: 'ডলাৰ চিনে সংযোগ পৰম কৰে।'"
     }
   },
   {
@@ -677,8 +677,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Ctrl + P opens the print dialogue. Ctrl + N makes a new file and Ctrl + O opens an existing one.",
-      "as": "Ctrl + P এ প্ৰিণ্ট সংলাপ খোলে। Ctrl + N এ নতুন ফাইল আৰু Ctrl + O এ থকা ফাইল খোলে।"
+      "en": "Ctrl + P opens the print dialog, so the page setup, the printer and the number of copies can be chosen before anything is sent. Ctrl + N opens a new document, Ctrl + O opens an existing one and Ctrl + S saves, so none of those three starts a print. Check: 'Ctrl + P prints a document.'",
+      "as": "Ctrl + P য়ে ছপা সংলাপ খোলে, সেয়ে কিবা পঠিওৱাৰ আগতে পৃষ্ঠা সজ্জা, প্ৰিণ্টাৰ আৰু নকলৰ সংখ্যা বাছিব পাৰি। Ctrl + N এ নতুন নথি, Ctrl + O এ থকা নথি খোলে আৰু Ctrl + S এ সাঁচে, সেয়ে সেই তিনিওটাই ছপা আৰম্ভ নকৰে। পৰীক্ষা: 'Ctrl + P এ নথি ছপা কৰে।'"
     }
   },
   {
@@ -739,8 +739,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "MAX returns the largest. MIN gives the smallest, SUM the total and COUNT how many numbers there are.",
-      "as": "MAX এ আটাই ডাঙৰ দিয়ে। MIN এ আটাই সৰু, SUM এ যোগফল আৰু COUNT এ সংখ্যা কিমানটা।"
+      "en": "MAX returns the largest number in the range, so MAX(A1:A10) answers the question directly. MIN gives the smallest value, SUM gives the total of all ten cells and COUNT only says how many cells hold a number, so none of the other three gives the largest value. Check: '=MAX(A1:A10) gives the largest value.'",
+      "as": "MAX য়ে পৰিসৰৰ আটাইতকৈ ডাঙৰ সংখ্যা ঘূৰায়, সেয়ে MAX(A1:A10) এ প্ৰশ্নৰ পোনপটীয়া উত্তৰ দিয়ে। MIN এ আটাইতকৈ সৰু মান, SUM এ দহোটা কোষৰ মুঠ আৰু COUNT এ কেৱল কিমান কোষত সংখ্যা আছে কয়, সেয়ে বাকী তিনিওটাই ডাঙৰ মান নিদিয়ে। পৰীক্ষা: '=MAX(A1:A10) এ আটাইতকৈ ডাঙৰ মান দিয়ে।'"
     }
   },
   {
@@ -770,8 +770,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The header repeats at the top of each page and the footer at the bottom, which is how page numbers are added.",
-      "as": "হেডাৰ প্ৰতিটো পৃষ্ঠাৰ ওপৰত আৰু ফুটাৰ তলত পুনৰায় আহে, সেয়ে পৃষ্ঠা সংখ্যা দিয়া হয়।"
+      "en": "A header is printed in the top margin of the page, so it repeats above the body text on every page of the document. A footer sits at the bottom, a footnote sits at the foot of one page and the first page only is a separate option. Check: 'The header appears at the top of every page.'",
+      "as": "হেডাৰ পৃষ্ঠাৰ ওপৰৰ মার্জিনত ছপা হয়, সেয়ে নথিৰ প্ৰতিখন পৃষ্ঠাতে মূল পাঠৰ ওপৰত পুনৰাবৃত্তি হয়। ফুটাৰ তলত, ফুটন'ট এখন পৃষ্ঠাৰ তলত আৰু কেৱল প্ৰথম পৃষ্ঠা এটা বেলেগ বাছনি। পৰীক্ষা: 'হেডাৰ প্ৰতিখন পৃষ্ঠাৰ ওপৰত দেখা যায়।'"
     }
   },
   {
@@ -801,8 +801,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Filtering hides rows that do not match, while sorting reorders all rows. Freezing panes only fixes headings on screen.",
-      "as": "ফিল্টাৰে নমিলা শাৰী লুকুৱায়, ছৰ্টে সকলো শাৰী সজায়। ফ্ৰীজ পেনে কেবল শিৰোনামা পৰ্দাত স্থিৰ ৰাখে।"
+      "en": "A filter hides the rows that fail the condition and leaves only the matching ones in place, and the hidden rows come back when the filter is cleared. Sort only reorders every row, freeze panes holds a row on screen and merging cells joins them, so filter is the tool that narrows a list. Check: 'The filter shows only the rows that match.'",
+      "as": "ফিল্টাৰে চৰ্ত পূৰণ নকৰা শাৰী লুকুৱায় আৰু কেৱল মিলা শাৰীবোৰ ঠাইতে ৰাখে, আৰু ফিল্টাৰ আঁতৰালে লুকুওৱা শাৰীবোৰ ঘূৰি আহে। Sort এ কেৱল প্ৰতিটো শাৰীৰ ক্ৰম সলায়, freeze panes এ শাৰী পৰ্দাত ধৰি ৰাখে আৰু merge cells এ কোষ জোৰে, সেয়ে তালিকা সৰু কৰা সঁজুলিটো ফিল্টাৰ। পৰীক্ষা: 'ফিল্টাৰে কেৱল মিলা শাৰীবোৰ দেখুৱায়।'"
     }
   },
   {
@@ -815,25 +815,25 @@
     "options": [
       {
         "en": "Alt + Enter",
-        "as": "Alt + Enter"
+        "as": "Alt + Enter (এল্ট আৰু এণ্টাৰ)"
       },
       {
         "en": "Shift + Enter",
-        "as": "Shift + Enter"
+        "as": "Shift + Enter (শ্বিফ্ট আৰু এণ্টাৰ)"
       },
       {
         "en": "Enter",
-        "as": "Enter"
+        "as": "Enter (এণ্টাৰ)"
       },
       {
         "en": "Ctrl + Enter",
-        "as": "Ctrl + Enter"
+        "as": "Ctrl + Enter (কণ্ট্ৰ'ল আৰু এণ্টাৰ)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Shift + Enter inserts a line break without ending the paragraph. Enter alone starts a new paragraph.",
-      "as": "Shift + Enter এ অনুচ্ছেদ নটুটি নতুন শাৰী দিয়ে। অকলৈ Enter এ নতুন অনুচ্ছেদ আৰম্ভ কৰে।"
+      "en": "Shift + Enter inserts a line break inside the paragraph, so the text starts on a new line but stays in the same paragraph and keeps its formatting and numbering. Enter starts a new paragraph, Alt + Enter repeats the last action and Ctrl + Enter inserts a page break. Check: 'Shift + Enter starts a new line in the same paragraph.'",
+      "as": "Shift + Enter এ অনুচ্ছেদৰ ভিতৰত শাৰী ভাঙি দিয়ে, সেয়ে পাঠ নতুন শাৰীত আৰম্ভ হয় কিন্তু একেই অনুচ্ছেদতে থাকে আৰু তাৰ সজ্জা আৰু ক্ৰমিক নম্বৰ ৰক্ষা পায়। Enter এ নতুন অনুচ্ছেদ, Alt + Enter এ শেহতীয়া কামৰ পুনৰাবৃত্তি আৰু Ctrl + Enter এ পৃষ্ঠা ভাঙে। পৰীক্ষা: 'Shift + Enter এ একেই অনুচ্ছেদত নতুন শাৰী আৰম্ভ কৰে।'"
     }
   },
   {
@@ -894,8 +894,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Publisher is built for page layout and print design. Excel and Access handle numbers and records.",
-      "as": "পাব্লিছাৰ পৃষ্ঠা সজ্জা আৰু ছপা ডিজাইনৰ বাবে বনোৱা। এক্সেল আৰু এক্সেছে সংখ্যা আৰু অভিলেখ চম্ভালে।"
+      "en": "Publisher is the desktop publishing program in the suite, built for page layout with text boxes, images and colour, which is what an invitation card needs. Excel calculates, Access stores records and Outlook handles mail, so none of them is a layout tool. Check: 'Publisher is used to create an invitation card.'",
+      "as": "পাব্লিছাৰ চেটৰ ডেস্কটপ প্ৰকাশন কাৰ্যসূচী, যি পাঠ বাকচ, ছবি আৰু ৰঙেৰে পৃষ্ঠা সজোৱাৰ বাবে বনা, নিমন্ত্ৰণ পত্ৰত এইয়েই লাগে। এক্সেলে গণনা কৰে, এক্সেছে ৰেকৰ্ড ৰাখে আৰু আউটলুকে মেইল চম্ভালে, সেয়ে এটাও সজ্জাৰ সঁজুলি নহয়। পৰীক্ষা: 'নিমন্ত্ৰণ পত্ৰ বনাবলৈ পাব্লিছাৰ ব্যৱহাৰ হয়।'"
     }
   },
   {
@@ -1235,39 +1235,39 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A PDF embeds the layout and fonts, so it renders identically anywhere without the authoring software. A PPTX needs PowerPoint, unordered images lose the sequence and an outline drops all design.",
-      "as": "PDF এ বিন্যাস আৰু ফণ্ট সাঁচি ৰাখে, সেয়ে মূল ছফ্টৱেৰ নোহোৱাকৈ যিকোনো ঠাইত একেই দেখা যায়। PPTX লৈ PowerPoint লাগে, ক্ৰম নোহোৱা ছবিয়ে ক্ৰম হেৰুৱায় আৰু ৰূপৰেখাই গোটেই আৰ্হি এৰি দিয়ে।"
+      "en": "A PDF keeps the layout, the fonts and the pictures exactly as they were set, so the deck looks the same on a machine that has no PowerPoint installed. Loose picture files carry no sequence, a plain heading list loses every visual and the presentation file itself still depends on the fonts of that machine. Check: 'A PDF is the safest export.'",
+      "as": "PDF য়ে সজ্জা, ফণ্ট আৰু ছবি ঠিক যেনেদৰে সজোৱা হৈছিল তেনেদৰেই ৰাখে, সেয়ে পাৱাৰপইণ্ট নথকা যন্ত্ৰতো চেট একেই দেখা যায়। ছবিৰ ফাইলবোৰত ক্ৰম নাই, সাধাৰণ আউটলাইনে সকলো দৃশ্য হেৰুৱায় আৰু সম্পাদনাযোগ্য প্ৰতিষ্ঠাপনটোৱে সেই যন্ত্ৰত লগোৱা ফণ্টৰ ওপৰত নিৰ্ভৰ কৰিয়েই থাকে। পৰীক্ষা: 'PDF ৰপ্তানি আটাইতকৈ নিৰাপদ।'"
     }
   },
   {
     "id": "computer-271",
     "leaf": "ms-office",
     "q": {
-      "en": "A user needs a single mailing to 300 people each with their own name in the letter. The Word feature is",
-      "as": "ব্যৱহাৰকাৰীয়ে 300 লোকলৈ এখন চিঠিত প্ৰত্যেকৰ নিজা নাম লিখি পঠিয়াব লাগে। ৱৰ্ডৰ সুবিধা"
+      "en": "The Word feature that builds a contents page from the heading styles already applied in the document is",
+      "as": "নথিত ইতিমধ্যে লগোৱা শিৰোনামা শৈলীৰপৰা বিষয়সূচী পৃষ্ঠা বনোৱা ৱৰ্ডৰ সুবিধাটো কি"
     },
     "options": [
       {
-        "en": "a table of contents",
-        "as": "বিষয়বস্তুৰ তালিকা"
-      },
-      {
-        "en": "mail merge with a data source",
-        "as": "তথ্য উৎসসহ মেইল মাৰ্জ"
-      },
-      {
         "en": "the thesaurus",
-        "as": "সমাৰ্থ শব্দকোষ"
+        "as": "সমাৰ্থক শব্দকোষ"
+      },
+      {
+        "en": "the table of contents",
+        "as": "বিষয়সূচী তালিকা"
       },
       {
         "en": "track changes",
         "as": "পৰিৱৰ্তন অনুসৰণ"
+      },
+      {
+        "en": "the word count",
+        "as": "শব্দ গণনা"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Mail merge takes one template and fills the placeholder fields from a list, producing a personalised copy per record. The thesaurus suggests words, track changes records edits and a contents list indexes headings.",
-      "as": "মেইল মাৰ্জে এটা আৰ্হি লৈ তালিকাৰপৰা স্থানধাৰক ক্ষেত্ৰ ভৰায়, যিয়ে প্ৰতিটো ৰেকৰ্ডৰ বাবে ব্যক্তিগত নকল বনায়। সমাৰ্থ শব্দকোষে শব্দ দিয়ে, পৰিৱৰ্তন অনুসৰণে সম্পাদনা লিখে আৰু বিষয়বস্তুৰ তালিকাই শিৰোনাম সূচীবদ্ধ কৰে।"
+      "en": "A table of contents reads the heading levels in the document and writes the entries with their page numbers, so it can be refreshed after an edit instead of being typed. The thesaurus suggests synonyms, track changes records edits and the word count only reports totals.",
+      "as": "বিষয়সূচী তালিকাই নথিৰ শিৰোনামাৰ স্তৰ পঢ়ি পৃষ্ঠা সংখ্যাসহ প্ৰৱিষ্টি লিখে, সেয়ে সম্পাদনাৰ পিছত টাইপ নকৰি পুনৰ নৱীকৰণ কৰিব পাৰি। সমাৰ্থক শব্দকোষে সমাৰ্থক শব্দ দিয়ে, পৰিৱৰ্তন অনুসৰণে সম্পাদনা ৰাখে আৰু শব্দ গণনাই কেৱল মুঠ কয়।"
     }
   },
   {
@@ -1359,8 +1359,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Freezing pins the row on screen while the rest scrolls, which is what a long sheet needs. Print titles only affect printing, hiding removes the row and merging joins cells without pinning them.",
-      "as": "ফ্ৰিজ কৰিলে বাকীখিনি স্ক্ৰ'ল হওতে শাৰীটো পৰ্দাত আঁট খাই থাকে, যি দীঘল শীটৰ বাবে প্ৰয়োজন। প্ৰিন্ট শিৰোনামে কেৱল ছপাত প্ৰভাৱ পেলায়, লুকুওৱাই শাৰী আঁতৰায় আৰু মিলোৱাই ঘৰ জোড়ে কিন্তু আঁটি নধৰে।"
+      "en": "Freeze top row pins the first row to the top of the window, so the headings stay in view while the other 500 rows scroll underneath. Hiding a row removes it, merging cells joins them and print titles only affects the printed page, not the screen. Check: 'Freeze top row keeps the heading visible while scrolling.'",
+      "as": "Freeze top row এ প্ৰথম শাৰী উইণ্ড'ৰ ওপৰত গাঁথি দিয়ে, সেয়ে বাকী 500 শাৰী তলেৰে গড়ি গ'লেও শিৰোনামা দেখা যায়। শাৰী লুকুওৱাই তাক আঁতৰায়, কোষ জোৰাই সিহঁতক লগ লগায় আৰু print titles কেৱল ছপা পৃষ্ঠাতহে কাম কৰে, পৰ্দাত নহয়। পৰীক্ষা: 'Freeze top row এ গড়ি যাওঁতে শিৰোনামা দেখা ৰাখে।'"
     }
   },
   {
