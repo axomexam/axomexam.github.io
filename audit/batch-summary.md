@@ -335,7 +335,8 @@ duplicate option, language and layout defects.
 | 1183 | rrb-ntpc | 100 | 0 | 0 | 0 | 0 |
 | 1184 | rrb-ntpc | 100 | 0 | 0 | 2 | 0 |
 | 1185 | rrb-ntpc | 100 | 0 | 0 | 1 | 0 |
-| **total** | **327 batches** | **40659** | **304** | **478** | **39652** | **39240** |
+| 1186 | voice | 164 | 0 | 0 | 164 | 0 |
+| **total** | **328 batches** | **40823** | **304** | **478** | **39816** | **39240** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3281,6 +3282,11 @@ Source check: 45 of 253 confirmed on an article.
 |---|---|---|---|---|
 
 ## Batch 1185 — rrb-ntpc (100 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1186 — voice (164 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
