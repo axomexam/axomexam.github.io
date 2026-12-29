@@ -1,0 +1,63 @@
+{
+ "batch": 1217,
+ "file": "data/exams/dhs-dme-technical/technical-science/computer-awareness/hardware-software/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "subject": "DHS/DME technical science computer awareness, hardware and software: 50 questions.",
+ "explanation_rewrites": 21,
+ "key_check": "No key was changed. Each key was read against its own option set: the RAM module as the volatile part, the SMPS for power, a payroll package as application software, EPROM for the ultraviolet erase, HDMI for the display, software as the instruction set, a trackball as a pointing device, the BIOS for the start up test, the SSD as solid state, the compiler for the whole program, the Ethernet card for a wired network, physical touchability for hardware, the cache between the processor and main memory, a device driver as the bridge to a device, an antivirus scanner as a utility, bus width for the bits moved at once, LibreOffice as open source, the expansion slot for add on cards, magnetic platters for a hard disk, assembly to machine code for an assembler, the hard disk drive for permanent storage, the modem for digital to analog, designing a poster as the non function, the peripheral definition, remote servers for cloud storage, an error for a bug, the size unit order, the monitor as a graphic output device, speed without moving parts for the SSD, multi-user for several users at once, the device driver for blank pages, a user programmed PROM, the linker for joining object files, free and open source for the licence, the charger for a dead machine, the three two one rule, the power supply for the abrupt shutdown, FAT32 for the four gigabyte limit, the graphics unit for image work, software dependency for the missing library, lost battery capacity, disk imaging for 200 desktops, both directions for a USB drive, virtual memory for a small RAM, the live USB for the hardware or software test, the portable SSD for 200 GB, the hash with a signature for the unaltered document and the runtime for the missing library service.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 12 repeated row 0 (both about RAM), so it now covers where the cache sits, key still at option B",
+  "row 31 repeated row 3 (EPROM erased by ultraviolet light), so it now covers the PROM that is written once, key still at option C",
+  "row 32 repeated row 9 (what a compiler does), so it now covers the linker, key still at option B",
+  "row 45 repeated row 15 (bus width), so it now covers the graphics processing unit, key still at option A",
+  "row 46 repeated row 28 (why an SSD is faster), so it now covers the portable drive for a 200 GB folder, key still at option D",
+  "rows 4, 7, 8, 12, 20 and 37 carried untranslated option sets (PS/2, HDMI, RJ-45, USB-A, BIOS, SSD, HDD, CD-ROM, RAM, FAT32 and the other file systems), so each now prints a short Assamese gloss in brackets"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 3,
+   "note": "only EPROM is cleared by ultraviolet light; PROM cannot be erased"
+  },
+  {
+   "row": 31,
+   "note": "PROM is blank on delivery and burnt once by the user"
+  },
+  {
+   "row": 37,
+   "note": "FAT32 caps a single file at 4 GB, so a 4 GB file does not fit"
+  },
+  {
+   "row": 42,
+   "note": "a flash drive reads and writes, so it is input and output in turn"
+  },
+  {
+   "row": 46,
+   "note": "DVD-R holds about 5 GB and a floppy about 1 MB, so neither carries 200 GB"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 50 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A13 B13 C12 D12",
+  "no_removal": "PASS 50->50 and 200->200",
+  "verified_coverage": "PASS 50/50 (50 page, 0 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 50 rows",
+  "quotes": "PASS 50 OK, 0 PART, 0 MISS, 0 ERR"
+ },
+ "summary": {
+  "scanned": 50,
+  "factual_wrong": 0,
+  "structural_fixes": 5,
+  "explanation_rewrites": 21,
+  "already_correct": 29,
+  "removed": 0
+ },
+ "final_state": "50 rows, both languages complete, no wrong key; five rows that repeated another row were rebuilt in place on the cache, the PROM, the linker, the graphics unit and the portable drive, and six option sets were translated. Every row carries a verbatim Wikipedia sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-computer-awareness-hardware-software-question-001.json"
+ }
+}

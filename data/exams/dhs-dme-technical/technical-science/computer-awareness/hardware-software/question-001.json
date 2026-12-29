@@ -26,8 +26,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A RAM module holds charge that leaks away without power, so it is volatile. Disks and the BIOS chip keep their data.",
-      "as": "RAM মডিউলৰ আধান বিদ্যুৎ নোহোৱাকৈ লাহে লাহে যায়, সেয়ে ই অস্থিৰ। ডিস্ক আৰু BIOS চিপে তথ্য ৰাখে।"
+      "en": "A RAM module loses every bit the moment the supply is removed, because each cell is a charge held by a transistor. The BIOS chip, the hard disk and a DVD all keep their contents without power, so they are non volatile. Check: 'A RAM module is the volatile component.'",
+      "as": "পাৱাৰ বন্ধ হোৱা লগে লগে ৰেম মডিউলে প্ৰতিটো বিট হেৰুৱায়, কাৰণ প্ৰতিটো কোষ ট্ৰেনজিষ্টৰে ধৰি ৰখা আধান। BIOS চিপ, হাৰ্ড ডিস্ক আৰু ডিভিডিয়ে পাৱাৰ নোহোৱাকৈয়ো তথ্য ৰাখে, সেয়ে সেইবোৰ অসাময়িক। পৰীক্ষা: 'ৰেম মডিউলেই অস্থিৰ অংশ।'"
     }
   },
   {
@@ -57,8 +57,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The switched mode power supply converts mains AC into the low DC voltages the board needs. The CPU only consumes that power.",
-      "as": "SMPS এ মেইন AC ক বৰ্তনীৰ প্ৰয়োজনীয় কম DC ভল্টেজলৈ সলায়। CPU এ কেবল সেই শক্তি খৰচ কৰে।"
+      "en": "The switched mode power supply takes mains current and delivers the steady low voltages the board, the drives and the fans need. The processor computes, the graphics unit draws and the network card sends and receives frames, so none of them feeds the other parts. Check: 'The SMPS supplies power to all parts.'",
+      "as": "ছুইচড ম'ড পাৱাৰ চাপ্লাইয়ে মেইনৰ প্ৰবাহ লৈ ফলক, ড্ৰাইভ আৰু ফেনৰ বাবে প্ৰয়োজনীয় স্থিৰ কম ভল্টেজ দিয়ে। প্ৰচেছৰে গণনা কৰে, গ্ৰাফিক্স এককে আঁকে আৰু নেটৱৰ্ক কাৰ্ডে ফ্ৰেম পঠিয়ায়, সেয়ে এটাও আন অংশলৈ পাৱাৰ নিদিয়ে। পৰীক্ষা: 'SMPS য়ে সকলো অংশলৈ পাৱাৰ দিয়ে।'"
     }
   },
   {
@@ -119,8 +119,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Erasable programmable ROM clears under ultraviolet light. PROM can be written only once and cannot be erased.",
-      "as": "EPROM অতি-বেঙুনীয়া পোহৰত মচি যায়। PROM কেবল এবাৰ লিখা যায় আৰু মচিব নোৱাৰি।"
+      "en": "An EPROM is programmed electrically and cleared by shining ultraviolet light through a quartz window, which is what makes it reusable. DRAM and SRAM lose their contents with power, and a PROM can be written only once and never erased. Check: 'An EPROM is erased by ultraviolet light.'",
+      "as": "EPROM বৈদ্যুতিকভাৱে প্ৰগ্ৰাম কৰি কোৱাৰ্টজৰ খিৰিকিৰে অতি বেঙুনীয়া পোহৰ পেলাই মচা হয়, এই কাৰণেই ইয়াক পুনৰ ব্যৱহাৰ কৰিব পাৰি। DRAM আৰু SRAM পাৱাৰৰ লগে লগে তথ্য হেৰুৱায়, আৰু PROM কেৱল এবাৰ লিখি পিছত কেতিয়াও মচিব নোৱাৰি। পৰীক্ষা: 'EPROM অতি বেঙুনীয়া পোহৰেৰে মচা হয়।'"
     }
   },
   {
@@ -133,25 +133,25 @@
     "options": [
       {
         "en": "PS/2",
-        "as": "PS/2"
+        "as": "PS/2 (পিএছ/2)"
       },
       {
         "en": "HDMI",
-        "as": "HDMI"
+        "as": "HDMI (এইচডিএমআই)"
       },
       {
         "en": "RJ-45",
-        "as": "RJ-45"
+        "as": "RJ-45 (আৰজে-45)"
       },
       {
         "en": "USB-A",
-        "as": "USB-A"
+        "as": "USB-A (ইউএছবি-এ)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "HDMI carries digital video and audio to a display. RJ-45 is for network cable and PS/2 for old keyboards.",
-      "as": "HDMI এ ডিজিটেল ভিডিঅ' আৰু অডিঅ' ডিচপ্লেলৈ নিয়ে। RJ-45 নেটৱৰ্ক কেবলৰ আৰু PS/2 পুৰণি কীবৰ্ডৰ।"
+      "en": "HDMI carries a digital video and audio signal, so a single cable links a monitor or a television to the machine. PS/2 is the old keyboard and mouse socket, RJ-45 is the network jack and USB-A is the general purpose port, so none of them is the display link. Check: 'HDMI connects a monitor.'",
+      "as": "HDMI য়ে ডিজিটেল ভিডিঅ' আৰু শব্দ সংকেত কঢ়িয়ায়, সেয়ে এডাল কেবুলেই মনিটৰ বা টেলিভিছনক যন্ত্ৰৰ লগত জোৰে। PS/2 পুৰণি কীবৰ্ড আৰু মাউছৰ ছকেট, RJ-45 নেটৱৰ্কৰ জেক আৰু USB-A সাধাৰণ প'ৰ্ট, সেয়ে এটাও প্ৰদৰ্শনৰ সংযোগ নহয়। পৰীক্ষা: 'HDMI এ মনিটৰ জোৰে।'"
     }
   },
   {
@@ -181,8 +181,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Software is the general term for programs and the data they work on. Hardware is the physical equipment itself.",
-      "as": "ছফ্টৱেৰ প্ৰগ্ৰাম আৰু তাৰ তথ্যৰ সাধাৰণ নাম। হাৰ্ডৱেৰ শাৰীৰিক সজুলি।"
+      "en": "Software is the set of instructions, stored as files, that tells the hardware which operation to perform and in what order. Hardware is the physical part, firmware is the fixed code inside a chip and a peripheral is an attached device, so none of those three is the instruction set. Check: 'Software is the instruction set for the hardware.'",
+      "as": "ছফ্টৱেৰ হ'ল ফাইল হিচাপে ৰখা নিৰ্দেশৰ গোট, যি হাৰ্ডৱেৰক কোন কাম কি ক্ৰমত কৰিব কয়। হাৰ্ডৱেৰ ভৌতিক অংশ, ফাৰ্মৱেৰ চিপৰ ভিতৰৰ স্থিৰ ক'ড আৰু পেৰিফেৰেল লগোৱা যন্ত্ৰ, সেয়ে সেই তিনিওটা নিৰ্দেশৰ গোট নহয়। পৰীক্ষা: 'ছফ্টৱেৰেই হাৰ্ডৱেৰৰ বাবে নিৰ্দেশৰ গোট।'"
     }
   },
   {
@@ -212,8 +212,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A trackball moves a pointer on screen by rolling a ball, so it points. The rest produce output.",
-      "as": "ট্ৰেকবলে বল ঘূৰাই পৰ্দাত পইণ্টাৰ লৰায়, সেয়ে ই নিৰ্দেশ কৰে। বাকীবোৰে আউটপুট দিয়ে।"
+      "en": "A trackball is a ball turned by the fingers while the body of the device stays still, so it moves the pointer on the screen. A plotter draws on paper, a speaker produces sound and a projector throws an image on a wall, so all three are output devices. Check: 'A trackball is a pointing device.'",
+      "as": "ট্ৰেকবলে আঙুলিৰে ঘূৰোৱা বলৰ সহায়ত পৰ্দাৰ কাঁড় চালনা কৰে, আৰু যন্ত্ৰটো নিজে নচৰে। প্লটাৰে কাগজত আঁকে, স্পীকাৰে শব্দ কৰে আৰু প্ৰজেক্টৰে বেৰত ছবি পেলায়, সেয়ে তিনিওটাই আউটপুট যন্ত্ৰ। পৰীক্ষা: 'ট্ৰেকবল এটা নিৰ্দেশনা যন্ত্ৰ।'"
     }
   },
   {
@@ -234,7 +234,7 @@
       },
       {
         "en": "BIOS",
-        "as": "BIOS"
+        "as": "BIOS (বায়ছ)"
       },
       {
         "en": "driver",
@@ -243,8 +243,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The basic input output system runs a power-on self test and then loads the boot loader. The kernel comes later, inside the operating system.",
-      "as": "BIOS এ আৰম্ভণিৰ স্ব-পৰীক্ষা চলাই তাৰ পিছত বুট লোডাৰ লোড কৰে। কাৰ্নেল পিছত, অপাৰেটিং চিষ্টেমৰ ভিতৰত আহে।"
+      "en": "The BIOS runs the moment power is applied: it tests the memory, the disks and the other parts and then hands control to the boot loader. A kernel is the core of the running operating system, a shell reads typed commands and a driver talks to one device. Check: 'The BIOS starts the machine and tests the hardware.'",
+      "as": "পাৱাৰ দিয়াৰ লগে লগে BIOS চলি যায়: ই স্মৃতি, ডিস্ক আৰু আন অংশ পৰীক্ষা কৰি তাৰ পিছত নিয়ন্ত্ৰণ বুট ল'ডাৰলৈ দিয়ে। কাৰ্নেল চলি থকা অপাৰেটিং চিষ্টেমৰ মূল, শ্বেলে টাইপ কৰা আদেশ পঢ়ে আৰু ড্ৰাইভাৰে এটা যন্ত্ৰৰ লগত কথা পাতে। পৰীক্ষা: 'BIOS য়ে যন্ত্ৰ আৰম্ভ কৰি হাৰ্ডৱেৰ পৰীক্ষা কৰে।'"
     }
   },
   {
@@ -261,21 +261,21 @@
       },
       {
         "en": "SSD",
-        "as": "SSD"
+        "as": "SSD (এছএছডি)"
       },
       {
         "en": "HDD",
-        "as": "HDD"
+        "as": "HDD (এইচডিডি)"
       },
       {
         "en": "CD-ROM",
-        "as": "CD-ROM"
+        "as": "CD-ROM (চিডি ৰম)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A solid state drive stores data in flash chips with no moving parts. A hard disk spins magnetic platters.",
-      "as": "SSD এ চলন্ত অংশ নথকা ফ্লেশ্ব চিপত তথ্য ৰাখে। হাৰ্ড ডিস্কে চুম্বকীয় প্লেটাৰ ঘূৰায়।"
+      "en": "An SSD stores data in flash chips, so it has no platters and no head to move. A floppy disk, an HDD and a CD-ROM all read or write a spinning or moving medium, which is why they are not solid state devices. Check: 'An SSD is a solid state storage device.'",
+      "as": "SSD য়ে ফ্লেশ্ব চিপত তথ্য ৰাখে, সেয়ে ইয়াত নিপি নাই আৰু লৰচৰ কৰা মূৰ নাই। ফ্লপি ডিস্ক, HDD আৰু CD-ROM য়ে ঘূৰ্ণনশীল বা গতিশীল মাধ্যম পঢ়ে বা লিখে, সেয়ে সেইবোৰ কঠিন অৱস্থাৰ যন্ত্ৰ নহয়। পৰীক্ষা: 'SSD কঠিন অৱস্থাৰ সঁচয় যন্ত্ৰ।'"
     }
   },
   {
@@ -305,8 +305,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A compiler produces an executable file in one pass. An interpreter translates and runs line by line.",
-      "as": "কম্পাইলাৰে এবাৰতে চলনশীল ফাইল বনায়। ইন্টাৰপ্ৰেটৰে শাৰী শাৰী অনুবাদ কৰি চলে।"
+      "en": "A compiler reads the entire source file, checks it and produces machine code once, and the program then runs without the source present. An interpreter runs the source line by line, an assembler handles assembly language and a linker joins object files, so each has a different job. Check: 'A compiler translates the whole source at once.'",
+      "as": "কম্পাইলাৰে গোটেই উৎস ফাইল পঢ়ি পৰীক্ষা কৰে আৰু এবাৰতে মেছিন ক'ড বনায়, তাৰ পিছত উৎস নোহোৱাকৈয়ো কাৰ্যসূচী চলে। ইন্টাৰপ্ৰিটাৰে শাৰী শাৰীকৈ উৎস চলায়, এছেম্বলাৰে এছেম্বলি ভাষা চম্ভালে আৰু লিংকাৰে অবজেক্ট ফাইল জোৰে, সেয়ে প্ৰতিটোৰে কাম বেলেগ। পৰীক্ষা: 'কম্পাইলাৰে গোটেই উৎস একেলগে অনুবাদ কৰে।'"
     }
   },
   {
@@ -336,8 +336,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A network interface card provides the RJ-45 socket and handles packet traffic. Sound and graphics cards do entirely different jobs.",
-      "as": "নেটৱৰ্ক ইন্টাৰফেচ কাৰ্ডে RJ-45 ছকেট দিয়ে আৰু পেকেট চলায়। ছাউণ্ড আৰু গ্ৰাফিক্স কাৰ্ডে সম্পূৰ্ণ বেলেগ কাম কৰে।"
+      "en": "An Ethernet card holds the network interface, so the cable plugs into it and the machine joins the local network. A sound card handles audio, a graphics card drives the display and a TV tuner card receives broadcast channels, so none of them carries network traffic. Check: 'An Ethernet card connects the machine to a wired network.'",
+      "as": "ইথাৰনেট কাৰ্ডত নেটৱৰ্কৰ ইণ্টাৰফে'চ থাকে, সেয়ে কেবুল তাৰ লগত লগাই যন্ত্ৰটো স্থানীয় নেটৱৰ্কত সোমায়। চাউণ্ড কাৰ্ডে শব্দ চম্ভালে, গ্ৰাফিক্স কাৰ্ডে প্ৰদৰ্শন চলায় আৰু TV টিউনাৰ কাৰ্ডে সম্প্ৰচাৰ চেনেল লয়, সেয়ে এটাও নেটৱৰ্কৰ ট্ৰেফিক নিব নকৰে। পৰীক্ষা: 'ইথাৰনেট কাৰ্ডে যন্ত্ৰক তাৰযুক্ত নেটৱৰ্কত জোৰে।'"
     }
   },
   {
@@ -375,13 +375,13 @@
     "id": "computer-043",
     "leaf": "hardware-software",
     "q": {
-      "en": "Which of the following memories is read and written by the processor during execution?",
-      "as": "কাৰ্যকৰণৰ সময়ত প্ৰচেছৰে কোন স্মৃতি পঢ়ে আৰু লিখে"
+      "en": "The cache memory sits between",
+      "as": "কেশ্ব স্মৃতি কাৰ মাজত থাকে"
     },
     "options": [
       {
         "en": "BIOS",
-        "as": "BIOS"
+        "as": "BIOS (বায়ছ)"
       },
       {
         "en": "main memory",
@@ -389,7 +389,7 @@
       },
       {
         "en": "ROM",
-        "as": "ROM"
+        "as": "ROM (ৰম)"
       },
       {
         "en": "cache only",
@@ -398,8 +398,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Programs and working data sit in main memory while they run, so the processor reads and writes it constantly.",
-      "as": "চলি থকা অৱস্থাত প্ৰগ্ৰাম আৰু কামৰ তথ্য মূল স্মৃতিত থাকে, সেয়ে প্ৰচেছৰে ইয়াক নিৰন্তৰ পঢ়ে আৰু লিখে।"
+      "en": "The cache holds recently used bytes next to the processor, so a repeated read is served at processor speed instead of waiting for main memory. A disk and a printer, a keyboard and a monitor, and a router and a modem are all pairs that pass data at a far slower rate and none of them sits on the processor side of memory.",
+      "as": "কেশ্বে শেহতীয়াকৈ ব্যৱহৃত বাইট প্ৰচেছৰৰ কাষত ৰাখে, সেয়ে পুনৰ পঢ়া প্ৰচেছৰৰ গতিতেই হয়, মূল স্মৃতিৰ অপেক্ষা নালাগে। ডিস্ক আৰু প্ৰিণ্টাৰ, কীবৰ্ড আৰু মনিটৰ, ৰাউটাৰ আৰু মডেম — সবোৰ বহুত ধীৰ গতিত তথ্যৰ আদান-প্ৰদান কৰা যোৰ আৰু এটাও স্মৃতিৰ প্ৰচেছৰৰ ফালে নাই।"
     }
   },
   {
@@ -522,8 +522,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "LibreOffice publishes its source code and may be used and modified freely. The others are proprietary.",
-      "as": "লিব্ৰে অফিচে নিজৰ উৎস ক'ড প্ৰকাশ কৰে আৰু মুক্তভাৱে ব্যৱহাৰ তথা সলনি কৰিব পাৰি। বাকীবোৰ মালিকানাধীন।"
+      "en": "LibreOffice is published under a free licence and its source code is open, so anyone may use, copy and modify it. Windows 11, Microsoft Word and Adobe Photoshop are proprietary products sold under a licence that keeps the source closed. Check: 'LibreOffice is free and open source software.'",
+      "as": "লিব্ৰে অফিচ বিনামূলীয়া অনুজ্ঞাপত্ৰত ওলাই আৰু ইয়াৰ উৎস ক'ড মুকলি, সেয়ে যিকোনোৱে ব্যৱহাৰ, নকল আৰু সলনি কৰিব পাৰে। উইণ্ড'জ 11, মাইক্ৰ'ছফ্ট ৱৰ্ড আৰু এড'বি ফট'শ্বপ মালিকানাধীন সামগ্ৰী, যিবোৰৰ অনুজ্ঞাপত্ৰই উৎস বন্ধ ৰাখে। পৰীক্ষা: 'লিব্ৰে অফিচ বিনামূলীয়া আৰু মুক্ত উৎস ছফ্টৱেৰ।'"
     }
   },
   {
@@ -553,8 +553,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Expansion slots let you add capability the board did not ship with. Storage and cooling are handled elsewhere.",
-      "as": "বিস্তাৰণ স্লটে বৰ্তনীত নথকা ক্ষমতা যোগ কৰিব দিয়ে। সঞ্চয় আৰু শীতল কৰা আন ঠাইত হয়।"
+      "en": "An expansion slot is the socket on the board into which an add on card is seated, so a graphics, network or sound card can be added later. It does not store the operating system, cool the processor or carry mains power, since those are the jobs of the disk, the heat sink and the power supply. Check: 'An expansion slot holds add-on cards.'",
+      "as": "বিস্তাৰণ স্লট ফলকৰ সেই ছকেট য'ত পিছত যোগ কৰা কাৰ্ড বহুওৱা হয়, যেনে গ্ৰাফিক্স, নেটৱৰ্ক বা চাউণ্ড কাৰ্ড। ই অপাৰেটিং চিষ্টেম নৰাখে, প্ৰচেছৰ শীতল নকৰে আৰু মেইন পাৱাৰ নিব নকৰে, কাৰণ সেইবোৰ ডিস্ক, হিট ছিংক আৰু পাৱাৰ চাপ্লাইৰ কাম। পৰীক্ষা: 'বিস্তাৰণ স্লটত যোগ কৰা কাৰ্ড বহে।'"
     }
   },
   {
@@ -637,7 +637,7 @@
       },
       {
         "en": "RAM",
-        "as": "RAM"
+        "as": "RAM (ৰেম)"
       },
       {
         "en": "cache",
@@ -646,8 +646,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The hard disk keeps files when the machine is off. RAM, cache and registers all lose their contents on shutdown.",
-      "as": "যন্ত্ৰ বন্ধ থাকিলেও হাৰ্ড ডিস্কে ফাইল ৰাখে। RAM, কেশ্ব আৰু ৰেজিষ্টাৰে বন্ধ কৰিলে তথ্য হেৰুৱায়।"
+      "en": "The hard disk drive holds its data magnetically on spinning disks, so an installed program survives a shutdown with no power at all. A register and a cache hold bytes only while the processor is running, and RAM is wiped clean every time the machine goes off. Check: 'The hard disk drive is the permanent internal store.'",
+      "as": "হাৰ্ড ডিস্ক ড্ৰাইভে ঘূৰ্ণনশীল ডিস্কত চুম্বকীয়ভাৱে তথ্য ৰাখে, সেয়ে ইনষ্টল কৰা কাৰ্যসূচী পাৱাৰ নোহোৱাকৈয়ো বন্ধৰ পিছত থাকে। ৰেজিষ্টাৰ আৰু কেশ্বে প্ৰচেছৰ চলি থকা সময়তহে বাইট ৰাখে, আৰু যন্ত্ৰ বন্ধ কৰাৰ লগে লগে ৰেম মচি যায়। পৰীক্ষা: 'হাৰ্ড ডিস্ক ড্ৰাইভেই স্থায়ী ভিতৰৰ ভঁৰাল।'"
     }
   },
   {
@@ -677,8 +677,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A modem modulates and demodulates, which is where its name comes from. Routers and switches stay digital.",
-      "as": "মডেমে মডুলেট আৰু ডিমডুলেট কৰে, সেয়ে এই নাম। ৰাউটাৰ আৰু স্বিচ ডিজিটেলেই থাকে।"
+      "en": "A modem modulates the digital signal into an analog form that a telephone line can carry and demodulates the reply back into digital. A router forwards packets between networks, a switch joins machines inside one network and a hub repeats every frame to all ports. Check: 'A modem converts digital signals to analog for a telephone line.'",
+      "as": "মডেমে ডিজিটেল সংকেতক টেলিফোন লাইনে নিব পৰা এনালগ ৰূপলৈ ৰূপান্তৰ কৰি পঠিয়ায় আৰু ঘূৰি অহা সংকেত পুনৰ ডিজিটেললৈ আনে। ৰাউটাৰে নেটৱৰ্কৰ মাজত পেকেট আগবঢ়ায়, ছুইচে একেই নেটৱৰ্কৰ যন্ত্ৰ জোৰে আৰু হাবে প্ৰতিটো ফ্ৰেম সকলো প'ৰ্টলৈ দোহাৰে। পৰীক্ষা: 'মডেমে টেলিফোন লাইনৰ বাবে ডিজিটেল সংকেত এনালগ কৰে।'"
     }
   },
   {
@@ -739,8 +739,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Peripherals sit outside the core processing unit and add capability. The processor and board are the core, not peripherals.",
-      "as": "পেৰিফেৰেল মূল প্ৰচেছিং ইউনিটৰ বাহিৰত থাকে আৰু ক্ষমতা যোগ কৰে। প্ৰচেছৰ আৰু বৰ্তনী মূল, পেৰিফেৰেল নহয়।"
+      "en": "A peripheral is any device joined to the machine to add input, output or storage, such as a keyboard, a printer or an external disk. The operating system is software, the motherboard is the main board and the processor is the computing unit, so none of them is a peripheral. Check: 'A peripheral is a device attached for input, output or storage.'",
+      "as": "পেৰিফেৰেল হ'ল ইনপুট, আউটপুট বা সঁচয় যোগ কৰিবলৈ যন্ত্ৰত জোৰা যিকোনো সজুলি, যেনে কীবৰ্ড, প্ৰিণ্টাৰ বা বাহিৰা ডিস্ক। অপাৰেটিং চিষ্টেম ছফ্টৱেৰ, মাদাৰব'ৰ্ড প্ৰধান ফলক আৰু প্ৰচেছৰ গণনাৰ একক, সেয়ে এটাও পেৰিফেৰেল নহয়। পৰীক্ষা: 'ইনপুট, আউটপুট বা সঁচয়ৰ বাবে জোৰা সজুলিয়েই পেৰিফেৰেল।'"
     }
   },
   {
@@ -801,8 +801,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A bug is a defect in the code itself. A virus is separate malicious software that may exploit such defects.",
-      "as": "বাগ ক'ডৰ নিজৰ ত্ৰুটি। ভাইৰাছ বেলেগ ক্ষতিকাৰক ছফ্টৱেৰ যি এনে ত্ৰুটি ব্যৱহাৰ কৰিব পাৰে।"
+      "en": "A bug is a mistake in the code or the design that makes the program behave differently from what was intended, and it may simply give a wrong total. A virus is hostile code that spreads, a connector is hardware and a file format is a way of storing data. Check: 'A bug is an error that causes wrong behaviour.'",
+      "as": "বাগ হ'ল ক'ড বা আৰ্হিত থকা ভুল যি কাৰ্যসূচীক ইচ্ছাৰ বিৰুদ্ধে চলায়, আৰু ই কেৱল এটা ভুল যোগফলো দিব পাৰে। ভাইৰাছ বিয়পি পৰা শত্ৰু ক'ড, সংযোগক হাৰ্ডৱেৰ আৰু ফাইল ফৰ্মেট তথ্য ৰখাৰ ধৰণ। পৰীক্ষা: 'বাগ এটা ভুল যি অসৎ আচৰণ কৰায়।'"
     }
   },
   {
@@ -832,8 +832,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Eight bits make a byte, then each step multiplies by 1024 through kilo, mega and giga. Any other order misplaces a unit.",
-      "as": "আঠ বিটত এক বাইট, তাৰ পিছত কিল', মেগা, গিগা প্ৰতিটো খোজত 1024 গুণ। আন ক্ৰমত একক ঠাই সলনি হয়।"
+      "en": "A bit is one binary digit, eight of them make a byte, and each later unit is about a thousand times the one before, so the order runs bit, byte, kilobyte, megabyte, gigabyte. Any order that puts a byte before a bit or a megabyte before a kilobyte is wrong. Check: 'The units grow bit, byte, kilobyte, megabyte, gigabyte.'",
+      "as": "বিট এটা দ্বিমিক অংক, আঠোটা বিটে বাইট হয়, আৰু প্ৰতিটো পিছৰ একক আগৰটোতকৈ প্ৰায় এহেজাৰ গুণ, সেয়ে ক্ৰমটো বিট, বাইট, কিল'বাইট, মেগাবাইট, গিগাবাইট। বাইটক বিটৰ আগত বা মেগাবাইটক কিল'বাইটৰ আগত ৰখা যিকোনো ক্ৰম ভুল। পৰীক্ষা: 'এককবোৰ বিট, বাইট, কিল'বাইট, মেগাবাইট, গিগাবাইট ক্ৰমে বাঢ়ে।'"
     }
   },
   {
@@ -863,8 +863,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A monitor displays images and text, so it outputs graphics. The others are all input devices.",
-      "as": "মনিটৰে ছবি আৰু লিখা দেখুৱায়, সেয়ে ই গ্ৰাফিক আউটপুট। বাকীবোৰ ইনপুট সজুলি।"
+      "en": "A monitor turns the digital output of the graphics card into a picture, so it is a graphic output device. A joystick and a keyboard send commands into the machine and a microphone sends sound, so all three are input devices. Check: 'A monitor is a graphic output device.'",
+      "as": "মনিটৰে গ্ৰাফিক্স কাৰ্ডৰ ডিজিটেল আউটপুটক ছবিলৈ সলনি কৰে, সেয়ে ই গ্ৰাফিক আউটপুট যন্ত্ৰ। জয়ষ্টিক আৰু কীবৰ্ডে আদেশ ভিতৰলৈ পঠিয়ায় আৰু মাইক্ৰ'ফোনে শব্দ পঠিয়ায়, সেয়ে তিনিওটাই ইনপুট যন্ত্ৰ। পৰীক্ষা: 'মনিটৰ গ্ৰাফিক আউটপুট যন্ত্ৰ।'"
     }
   },
   {
@@ -894,8 +894,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With no platters to spin up, an SSD answers in microseconds. Hard disks still win on price per gigabyte.",
-      "as": "ঘূৰাবলগীয়া প্লেটাৰ নথকা বাবে SSD এ মাইক্ৰ'ছেকেণ্ডত উত্তৰ দিয়ে। দামত হাৰ্ড ডিস্ক এতিয়াও আগত।"
+      "en": "An SSD reaches its data in microseconds because there is no platter to spin up and no head to seek, which is the advantage the row names. It still needs power, it costs more per gigabyte than a hard disk and it is not always larger, so the other three are false. Check: 'Solid state storage is faster because it has no moving parts.'",
+      "as": "SSD য়ে মাইক্ৰ'ছেকেণ্ডত তথ্য পাওঁ‌ে কাৰণ ঘূৰিবলগীয়া প্লেটাৰ নাই আৰু মূৰে বিচাৰি যাব নালাগে, এইয়াই শাৰীত কোৱা সুবিধা। ইয়াক পাৱাৰ লাগে, প্ৰতি গিগাবাইটত হাৰ্ড ডিস্কতকৈ বেছি খৰচ পৰে আৰু সদায় ডাঙৰ নহয়, সেয়ে বাকী তিনিওটা অসত্য। পৰীক্ষা: 'চলন্ত অংশ নথকা বাবে কঠিন অৱস্থাৰ সঁচয় দ্ৰুত।'"
     }
   },
   {
@@ -964,21 +964,21 @@
     "id": "computer-202",
     "leaf": "hardware-software",
     "q": {
-      "en": "An EPROM chip is removed from a board, exposed to strong ultraviolet light through a quartz window and then reprogrammed. The property being exploited is that EPROM is",
-      "as": "এপ্ৰম চিপ ব'ৰ্ডৰপৰা খুলি কোৱাৰ্টজ খিৰিকীৰে প্ৰবল অতিৰক্ত ৰশ্মিত ৰাখি পুনৰ প্ৰ'গ্ৰাম কৰা হ'ল। ব্যৱহৃত ধৰ্মটো — এপ্ৰম"
+      "en": "A PROM chip differs from a factory masked ROM because a PROM is",
+      "as": "প্ৰম (PROM) চিপ কাৰখানাত বনা ৰমৰপৰা বেলেগ কাৰণ প্ৰম"
     },
     "options": [
       {
-        "en": "read only forever",
-        "as": "চিৰকাল কেৱল পঢ়াৰ"
+        "en": "erased with ultraviolet light",
+        "as": "অতি বেঙুনীয়া পোহৰেৰে মচা যায়"
       },
       {
-        "en": "magnetic",
-        "as": "চুম্বকীয়"
+        "en": "rewritable at any time",
+        "as": "যিকোনো সময়ত পুনৰ লিখা যায়"
       },
       {
-        "en": "erasable and rewritable",
-        "as": "মচিব পৰা আৰু পুনৰ লিখিব পৰা"
+        "en": "programmed once by the user after manufacture",
+        "as": "নিৰ্মাণৰ পিছত ব্যৱহাৰকাৰীয়ে এবাৰ প্ৰগ্ৰাম কৰে"
       },
       {
         "en": "volatile",
@@ -987,39 +987,39 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Ultraviolet light clears the floating gates of an erasable programmable read only memory so it can be written again, which is exactly what the window exists for. A volatile chip would lose its contents on power loss, a truly read only chip could never be rewritten and EPROM is not magnetic.",
-      "as": "অতিৰক্ত ৰশ্মিয়ে মচিব পৰা প্ৰ'গ্ৰামেবল ৰিড অ'নলি মেমৰিৰ ওপঙা গেট পৰিষ্কাৰ কৰে যাতে পুনৰ লিখিব পাৰি, খিৰিকী তাৰ বাবেই থাকে। অস্থিৰ চিপে পাৱাৰ যোৱাত বস্তু হেৰুৱালেহেঁতেন, সঁচাকৈ কেৱল পঢ়া চিপ কেতিয়াও পুনৰ লিখা নহ'লহেঁতেন আৰু এপ্ৰম চুম্বকীয় নহয়।"
+      "en": "A masked ROM is written at the factory and cannot be changed, while a PROM arrives blank and the user burns the program into it once with a programmer. Ultraviolet erasing belongs to EPROM, rewritable at any time describes flash, and neither PROM nor ROM loses its contents with power.",
+      "as": "মাস্কড ৰম কাৰখানাত লিখা হয় আৰু সলনি কৰিব নোৱাৰি, আনহাতে প্ৰম খালী অৱস্থাত আহে আৰু ব্যৱহাৰকাৰীয়ে প্ৰগ্ৰামাৰেৰে এবাৰ তাৰ ভিতৰত কাৰ্যসূচী লিখে। অতি বেঙুনীয়া পোহৰেৰে মচা EPROM ৰ বৈশিষ্ট্য, যিকোনো সময়ত পুনৰ লিখা ফ্লেশ্বৰ, আৰু প্ৰম বা ৰম — দুয়োটা পাৱাৰ গ'লে তথ্য নেহেৰুৱায়।"
     }
   },
   {
     "id": "computer-203",
     "leaf": "hardware-software",
     "q": {
-      "en": "A compiler is used rather than an interpreter for a program that must run as fast as possible in production. The reason is that a compiler",
-      "as": "উৎপাদনত যিমান পাৰি দ্ৰুত চলিবলগীয়া প্ৰ'গ্ৰামৰ বাবে ইন্টাৰপ্ৰেটৰৰ সলনি কম্পাইলাৰ ব্যৱহাৰ কৰা হয়। কাৰণ কম্পাইলাৰে"
+      "en": "The tool that joins several object files and the required libraries into one executable is the",
+      "as": "কেইবাটাও অবজেক্ট ফাইল আৰু প্ৰয়োজনীয় লাইব্ৰেৰী জোৰা দি এটা চলাব পৰা ফাইল বনোৱা সঁজুলিটো কি"
     },
     "options": [
       {
-        "en": "works only on interpreted languages",
-        "as": "কেৱল ইন্টাৰপ্ৰেটেড ভাষাত কাম কৰে"
+        "en": "compiler",
+        "as": "কম্পাইলাৰ"
       },
       {
-        "en": "translates the whole program once into machine code",
-        "as": "গোটেই প্ৰ'গ্ৰাম এবাৰ যন্ত্ৰ সংকেতলৈ সলায়"
+        "en": "linker",
+        "as": "লিংকাৰ"
       },
       {
-        "en": "runs the source line by line each time",
-        "as": "প্ৰতিবাৰ উৎস শাৰী শাৰী চলায়"
+        "en": "interpreter",
+        "as": "ইণ্টাৰপ্ৰিটাৰ"
       },
       {
-        "en": "needs no memory at all",
-        "as": "স্মৃতি একেবাৰে নালাগে"
+        "en": "loader",
+        "as": "ল'ডাৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A compiler produces an executable once, and the processor then runs machine code directly, which is why compiled programs are faster. Line by line execution is what an interpreter does, and no program runs without memory.",
-      "as": "কম্পাইলাৰে এবাৰ চলনযোগ্য ফাইল বনায়, আৰু তাৰ পিছত প্ৰচেছৰে পোনপটীয়াকৈ যন্ত্ৰ সংকেত চলায়, সেয়ে কম্পাইল কৰা প্ৰ'গ্ৰাম দ্ৰুত। শাৰী শাৰী চলোৱা ইন্টাৰপ্ৰেটৰৰ কাম, আৰু কোনো প্ৰ'গ্ৰাম স্মৃতি নোহোৱাকৈ নচলে।"
+      "en": "The linker resolves the references between separately compiled object files and pulls in the library code they call, which produces the single executable. A compiler makes each object file, an interpreter runs source directly and a loader copies the finished program into memory at run time.",
+      "as": "লিংকাৰে পৃথকে কম্পাইল কৰা অবজেক্ট ফাইলবোৰৰ মাজৰ সংযোগ মিলায় আৰু সিহঁতে মতা লাইব্ৰেৰীৰ ক'ড লৈ আহে, যাৰে এটা চলাব পৰা ফাইল ওলায়। কম্পাইলাৰে প্ৰতিটো অবজেক্ট ফাইল বনায়, ইণ্টাৰপ্ৰিটাৰে উৎস পোনপটীয়াকৈ চলায় আৰু ল'ডাৰে চূড়ান্ত কাৰ্যসূচী চলোৱাৰ সময়ত স্মৃতিলৈ নকল কৰে।"
     }
   },
   {
@@ -1156,19 +1156,19 @@
     "options": [
       {
         "en": "FAT32",
-        "as": "FAT32"
+        "as": "FAT32 (ফেট32)"
       },
       {
         "en": "NTFS",
-        "as": "NTFS"
+        "as": "NTFS (এনটিএফএছ)"
       },
       {
         "en": "exFAT",
-        "as": "exFAT"
+        "as": "exFAT (এক্সফেট)"
       },
       {
         "en": "ext4",
-        "as": "ext4"
+        "as": "ext4 (এক্সট4)"
       }
     ],
     "correct": 0,
@@ -1328,8 +1328,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The same device is an input when the computer reads from it and an output when it writes to it, so it is both depending on the direction of transfer. Calling it only input, only output or neither misreads how storage devices are classified.",
-      "as": "একেই যন্ত্ৰ কম্পিউটাৰে পঢ়িলে ইনপুট আৰু লিখিলে আউটপুট, সেয়ে স্থানান্তৰৰ দিশ অনুসৰি দুয়োটাই। কেৱল ইনপুট, কেৱল আউটপুট বা কোনোটোৱেই নহয় বুলিলে সংৰক্ষণ যন্ত্ৰৰ শ্ৰেণীবিভাগ ভুল বুজা যায়।"
+      "en": "A USB flash drive does both jobs, because data can be read from it and written to it, so it is an input device during a read and an output device during a write. Calling it only input, only output or mere storage leaves out one of the two directions. Check: 'A USB flash drive is both, because data can be read and written.'",
+      "as": "USB ফ্লেশ্ব ড্ৰাইভে দুয়োটা কাম কৰে, কাৰণ ইয়াৰপৰা তথ্য পঢ়িবও পাৰি আৰু ইয়াত লিখিবও পাৰি, সেয়ে পঢ়াৰ সময়ত ই ইনপুট আৰু লিখাৰ সময়ত আউটপুট যন্ত্ৰ। কেৱল ইনপুট, কেৱল আউটপুট বা কেৱল সঁচয় বুলিলে এটা দিশ বাদ পৰে। পৰীক্ষা: 'USB ফ্লেশ্ব ড্ৰাইভ দুয়োটা, কাৰণ তথ্য পঢ়িব আৰু লিখিব পাৰি।'"
     }
   },
   {
@@ -1398,62 +1398,62 @@
     "id": "computer-216",
     "leaf": "hardware-software",
     "q": {
-      "en": "A user is told that the machine's bus width is 64 bit. This means that",
-      "as": "ব্যৱহাৰকাৰীক কোৱা হ'ল যে যন্ত্ৰৰ বাছ প্ৰস্থ 64 বিট। ইয়াৰ অৰ্থ"
+      "en": "A graphics processing unit is used mainly to",
+      "as": "গ্ৰাফিক্স প্ৰচেছিং ইউনিট মূলতঃ কিমান কামত ব্যৱহাৰ হয়"
     },
     "options": [
       {
-        "en": "64 bits can move between components at one time",
-        "as": "একেসময়ত অংশবোৰৰ মাজত 64 বিট যাব পাৰে"
+        "en": "render images and video frames",
+        "as": "ছবি আৰু ভিডিঅ'ৰ ফ্ৰেম বনোৱাত"
       },
       {
-        "en": "the disk holds 64 bits",
-        "as": "ডিস্কত 64 বিট থাকে"
+        "en": "store the operating system",
+        "as": "অপাৰেটিং চিষ্টেম ৰখাত"
       },
       {
-        "en": "the screen shows 64 colours",
-        "as": "স্ক্ৰীণে 64 ৰং দেখুৱায়"
+        "en": "supply power to the board",
+        "as": "ফলকলৈ পাৱাৰ দিয়াত"
       },
       {
-        "en": "the machine has 64 ports",
-        "as": "যন্ত্ৰত 64 প'ৰ্ট আছে"
+        "en": "connect the machine to the internet",
+        "as": "যন্ত্ৰক ইণ্টাৰনেটত জোৰাত"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Bus width is the number of bits carried in parallel in one transfer, so a 64 bit bus moves more data per cycle than a 32 bit one. Disk capacity, colour depth and port count are separate specifications.",
-      "as": "বাছ প্ৰস্থ হ'ল এটা স্থানান্তৰত সমান্তৰালভাৱে কঢ়া বিটৰ সংখ্যা, সেয়ে 64 বিট বাছে 32 বিটতকৈ প্ৰতি চক্ৰত বেছি তথ্য নিয়ে। ডিস্কৰ ধাৰণক্ষমতা, ৰঙৰ গভীৰতা আৰু প'ৰ্ট সংখ্যা পৃথক নিৰ্দিষ্টতা।"
+      "en": "A graphics unit carries thousands of small cores that work on pixels in parallel, which is what drawing an image or a video frame needs. The operating system lives on the disk, power comes from the supply and the network link comes from the network card, so none of those three is its job.",
+      "as": "গ্ৰাফিক্স এককত হাজাৰ হাজাৰ সৰু কোৰ থাকে যি পিক্সেলত সমান্তৰালভাৱে কাম কৰে, ছবি বা ভিডিঅ'ৰ ফ্ৰেম বনোৱাত এইয়েই লাগে। অপাৰেটিং চিষ্টেম ডিস্কত থাকে, পাৱাৰ চাপ্লাইৰপৰা আহে আৰু নেটৱৰ্ক সংযোগ নেটৱৰ্ক কাৰ্ডৰপৰা, সেয়ে সেই তিনিওটা ইয়াৰ কাম নহয়।"
     }
   },
   {
     "id": "computer-217",
     "leaf": "hardware-software",
     "q": {
-      "en": "An office PC is used only for typing and email but has a 2 TB drive that is never more than a tenth full. The most useful upgrade for speed would be",
-      "as": "অফিচৰ পিচি কেৱল টাইপিং আৰু ইমেইলৰ বাবে ব্যৱহৃত কিন্তু 2 টেৰাবাইট ড্ৰাইভ কেতিয়াও দহ ভাগৰ এভাগৰ বেছি ভৰে নাই। গতিৰ বাবে আটাই উপযোগী উন্নয়ন"
+      "en": "A user must carry a 200 GB project folder between two offices. The most suitable device is",
+      "as": "ব্যৱহাৰকাৰীয়ে 200 GB ৰ এটা প্ৰজেক্ট ফোল্ডাৰ দুটা কাৰ্যালয়ৰ মাজত লৈ যাব লাগে। আটাইতকৈ উপযুক্ত সঁজুলি কি"
     },
     "options": [
       {
-        "en": "adding a second 2 TB hard disk",
-        "as": "দ্বিতীয় 2 টেৰাবাইট হাৰ্ড ডিস্ক যোগ কৰা"
+        "en": "an internal hard disk",
+        "as": "ভিতৰৰ হাৰ্ড ডিস্ক"
       },
       {
-        "en": "buying a larger monitor",
-        "as": "ডাঙৰ মণিটৰ কিনা"
+        "en": "a DVD-R",
+        "as": "এখন DVD-R"
       },
       {
-        "en": "installing more fonts",
-        "as": "বেছি ফণ্ট ইনষ্টল কৰা"
+        "en": "a floppy disk",
+        "as": "এটা ফ্লপি ডিস্ক"
       },
       {
-        "en": "replacing the hard disk with a solid state drive",
-        "as": "হাৰ্ড ডিস্কক ছলিড ষ্টেট ড্ৰাইভেৰে সলনি কৰা"
+        "en": "a portable solid state drive",
+        "as": "এটা লৈ ফুৰিব পৰা কঠিন অৱস্থাৰ ড্ৰাইভ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Typing and email feel slow because of random reads at startup and file open, and a solid state drive cuts those latencies sharply. More hard disk space adds capacity the user does not need, and a monitor or fonts do not change speed.",
-      "as": "আৰম্ভণি আৰু ফাইল খোলাৰ সময়ত যাদৃচ্ছিক পঢ়াৰ বাবে টাইপিং আৰু ইমেইল লেহেমীয়া লাগে, আৰু ছলিড ষ্টেট ড্ৰাইভে সেই বিলম্ব তীক্ষ্ণভাৱে কমায়। বেছি হাৰ্ড ডিস্ক স্থানে ব্যৱহাৰকাৰীৰ অপ্ৰয়োজনীয় ধাৰণক্ষমতা যোগ কৰে, আৰু মণিটৰ বা ফণ্টে গতি নসলায়।"
+      "en": "A portable solid state drive holds hundreds of gigabytes, survives the knocks of travel because it has no moving parts and needs only a USB port. An internal disk is not meant to be carried, a DVD-R holds about five gigabytes and a floppy disk about one megabyte.",
+      "as": "লৈ ফুৰিব পৰা কঠিন অৱস্থাৰ ড্ৰাইভে শ শ গিগাবাইট ধৰে, চলন্ত অংশ নথকা বাবে যাত্ৰাৰ আঘাত সহি থাকে আৰু কেৱল এটা USB প'ৰ্ট লাগে। ভিতৰৰ ডিস্ক লৈ ফুৰিবলৈ নহয়, DVD-R ত প্ৰায় পাঁচ গিগাবাইট আৰু ফ্লপি ডিস্কত প্ৰায় এটা মেগাবাইটহে ধৰে।"
     }
   },
   {
@@ -1483,8 +1483,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A hash changes completely if even one byte of the document changes, and signing the hash ties it to the signer's key, so any later edit is detectable. Compression, defragmentation and disk size protect nothing about integrity or authorship.",
-      "as": "নথিৰ এটা বাইট সলনিও হ'লে হেছ সম্পূৰ্ণ সলনি হয়, আৰু হেছত স্বাক্ষৰ কৰিলে তাক স্বাক্ষৰকৰ্তাৰ চাবিৰ লগত বান্ধে, সেয়ে পিছৰ যিকোনো সম্পাদনা ধৰা পৰে। কম্প্ৰেশন, ডিফ্ৰেগমেণ্টেশ্যন আৰু ডিস্কৰ আকাৰে অখণ্ডতা বা লেখকত্ব সুৰক্ষা নকৰে।"
+      "en": "A cryptographic hash reduces the document to a short fixed value, and any later change to even one character gives a different value, so comparing the hash proves nothing was altered. A digital signature, combined with that check, adds the identity of the signer, while defragmentation, a larger disk and compression prove nothing at all. Check: 'A hash combined with a digital signature proves the document was not altered.'",
+      "as": "ক্ৰিপ্ট'গ্ৰাফিক হেশে নথিখনক চুটি স্থিৰ মানলৈ নমাই আনে, আৰু পিছত এটা আখৰ সলনি হ'লেও বেলেগ মান ওলায়, সেয়ে হেশ মিলাই কোনো পৰিৱৰ্তন নোহোৱা প্ৰমাণ কৰিব পাৰি। সেই পৰীক্ষাৰ লগত জোৰা ডিজিটেল স্বাক্ষৰে স্বাক্ষৰকাৰীৰ পৰিচয় যোগ কৰে, আনহাতে ডিফ্ৰেগমেণ্টশ্যন, ডাঙৰ ডিস্ক আৰু কম্প্ৰেশ্বনে একো প্ৰমাণ নকৰে। পৰীক্ষা: 'হেশ আৰু ডিজিটেল স্বাক্ষৰ একেলগে নথি অপৰিৱৰ্তিত বুলি প্ৰমাণ কৰে।'"
     }
   },
   {
