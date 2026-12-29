@@ -21,13 +21,13 @@
       },
       {
         "en": "ALU",
-        "as": "ALU"
+        "as": "ALU (অংক যুক্তি একক)"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The arithmetic logic unit carries out addition, subtraction and comparisons. The control unit only directs traffic between the parts.",
-      "as": "অংকীয় যুক্তি ইউনিটে যোগ, বিয়োগ আৰু তুলনা কৰে। নিয়ন্ত্ৰণ ইউনিটে কেবল অংশবোৰৰ মাজত কাম চলায়।"
+      "en": "The arithmetic logic unit carries out addition, subtraction and the comparisons that decisions rest on. A control unit only sequences instructions, a memory unit only holds data and an input unit only brings data in. Check: 'Arithmetic and logical operations happen in the ALU.'",
+      "as": "অংক যুক্তি এককে যোগ, বিয়োগ আৰু সিদ্ধান্তৰ ভিত্তি হোৱা তুলনা সম্পন্ন হয়। নিয়ন্ত্ৰণ ইউনিটে কেৱল নিৰ্দেশৰ ক্ৰম ৰাখে, স্মৃতি ইউনিটে কেৱল তথ্য ধৰি ৰাখে আৰু ইনপুট ইউনিটে কেৱল তথ্য ভিতৰলৈ আনে। পৰীক্ষা: 'অংক আৰু যুক্তিৰ কাম অংক যুক্তি এককত হয়।'"
     }
   },
   {
@@ -102,7 +102,7 @@
     "options": [
       {
         "en": "CPU",
-        "as": "CPU"
+        "as": "CPU (কেন্দ্ৰীয় প্ৰচেছিং ইউনিট)"
       },
       {
         "en": "monitor",
@@ -164,7 +164,7 @@
     "options": [
       {
         "en": "IBM 360",
-        "as": "IBM 360"
+        "as": "IBM 360 (আই বি এম)"
       },
       {
         "en": "Altair",
@@ -172,11 +172,11 @@
       },
       {
         "en": "ENIAC",
-        "as": "ENIAC"
+        "as": "ENIAC (এনিয়াক)"
       },
       {
         "en": "UNIVAC",
-        "as": "UNIVAC"
+        "as": "UNIVAC (ইউনিভাক)"
       }
     ],
     "correct": 2,
@@ -226,11 +226,11 @@
     "options": [
       {
         "en": "RAM",
-        "as": "RAM"
+        "as": "RAM (প্ৰধান স্মৃতি)"
       },
       {
         "en": "ROM",
-        "as": "ROM"
+        "as": "ROM (কেৱল পঢ়াৰ স্মৃতি)"
       },
       {
         "en": "hard disk",
@@ -381,19 +381,19 @@
     "options": [
       {
         "en": "Random Only Memory",
-        "as": "Random Only Memory"
+        "as": "Random Only Memory (ৰেণ্ডম অ'নলি মেম'ৰী)"
       },
       {
         "en": "Read Open Memory",
-        "as": "Read Open Memory"
+        "as": "Read Open Memory (ৰিড অপেন মেম'ৰী)"
       },
       {
         "en": "Rapid Output Memory",
-        "as": "Rapid Output Memory"
+        "as": "Rapid Output Memory (ৰেপিড আউটপুট মেম'ৰী)"
       },
       {
         "en": "Read Only Memory",
-        "as": "Read Only Memory"
+        "as": "Read Only Memory (ৰিড অ'নলি মেম'ৰী)"
       }
     ],
     "correct": 3,
@@ -460,8 +460,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A scanner reads a printed page and stores it as an image. Printers and plotters go the other way, from digital to paper.",
-      "as": "স্কেনাৰে ছপা পৃষ্ঠা পঢ়ি ছবি হিচাপে ৰাখে। প্ৰিণ্টাৰ আৰু প্লটাৰে ওলোটা কৰে, ডিজিটেলৰপৰা কাগজলৈ।"
+      "en": "A scanner shines light on a printed page and records the reflected pattern as a picture file, which is why the copy cannot be searched as text. A printer and a plotter work the other way round, from a digital file to paper, and a speaker turns a file into sound. Check: 'A scanner turns a hard copy into a digital image.'",
+      "as": "স্কেনাৰে ছপা পৃষ্ঠাত পোহৰ পেলাই প্ৰতিফলিত আৰ্হি ছবি ফাইল হিচাপে ৰাখে, সেয়ে নকলটো পাঠ হিচাপে বিচাৰিব নোৱাৰি। প্ৰিণ্টাৰ আৰু প্লটাৰে ওলোটা কাম কৰে, ডিজিটেল ফাইলৰপৰা কাগজলৈ, আৰু স্পীকাৰে ফাইলক শব্দলৈ সলনি কৰে। পৰীক্ষা: 'স্কেনাৰে কাগজৰ নকলক ডিজিটেল ছবিলৈ সলনি কৰে।'"
     }
   },
   {
@@ -478,11 +478,11 @@
       },
       {
         "en": "DRAM",
-        "as": "DRAM"
+        "as": "DRAM (ডাইনামিক ৰেম)"
       },
       {
         "en": "SRAM",
-        "as": "SRAM"
+        "as": "SRAM (ষ্টেটিক ৰেম)"
       },
       {
         "en": "register",
@@ -646,8 +646,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The control unit reads each instruction and signals the other units in the right order. The ALU only does the arithmetic itself.",
-      "as": "নিয়ন্ত্ৰণ ইউনিটে প্ৰতিটো নিৰ্দেশ পঢ়ি শুদ্ধ ক্ৰমত আন ইউনিটলৈ সংকেত দিয়ে। ALU এ কেবল অংক কৰে।"
+      "en": "This unit fetches each instruction, decodes it and then signals the arithmetic, memory and input or output parts in the order the instruction demands. The arithmetic logic unit only does the sums it is told to do, and the memory and output units simply hold or deliver data. Check: 'Coordination of all parts is the job of the control unit.'",
+      "as": "এই ইউনিটে প্ৰতিটো নিৰ্দেশ আনিছে, তাৰ অৰ্থ উলিয়াইছে আৰু তাৰ পিছত নিৰ্দেশে বিচৰা ক্ৰমত অংক, স্মৃতি তথা ইনপুট বা আউটপুট অংশলৈ সংকেত দিয়ে। অংক যুক্তি এককে কেৱল কোৱা অংকবোৰ কৰে, আৰু স্মৃতি তথা আউটপুট ইউনিটে কেৱল তথ্য ধৰি ৰাখে বা দিয়ে। পৰীক্ষা: 'সকলো অংশ সমন্বয় কৰাটো নিয়ন্ত্ৰণ ইউনিটৰ কাম।'"
     }
   },
   {
@@ -708,8 +708,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The motherboard carries the processor, memory slots and expansion connectors. A heat sink only cools the processor.",
-      "as": "মাদাৰব'ৰ্ডে প্ৰচেছৰ, স্মৃতি স্লট আৰু বিস্তাৰণ সংযোগক ধৰি ৰাখে। হিট ছিংকে কেবল প্ৰচেছৰ শীতল কৰে।"
+      "en": "The main circuit board carries the processor socket, the memory slots, the chipset and the expansion connectors, and every other part reaches the processor through it. A heat sink cools the processor, a daughterboard plugs into the main board and an expansion card adds one function. Check: 'The main circuit board is the motherboard.'",
+      "as": "প্ৰধান বৰ্তনী ফলকত প্ৰচেছৰৰ ছকেট, স্মৃতিৰ স্লট, চিপছেট আৰু বিস্তাৰণ সংযোগক থাকে, আৰু আন প্ৰতিটো অংশই তাৰ মাজেদিয়েই প্ৰচেছৰলৈ যায়। হিট ছিংকে প্ৰচেছৰ শীতল কৰে, Daughterboard প্ৰধান ফলকত লগা উপফলক আৰু বিস্তাৰণ কাৰ্ডে এটা কাম যোগ কৰে। পৰীক্ষা: 'প্ৰধান বৰ্তনী ফলকেই মাদাৰব'ৰ্ড।'"
     }
   },
   {
@@ -739,8 +739,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Linux is a full operating system. Oracle is a database, Photoshop an image editor and Excel a spreadsheet.",
-      "as": "লিনাক্স সম্পূৰ্ণ অপাৰেটিং চিষ্টেম। অৰাকল ডাটাবেছ, ফট'শ্বপ ছবি এডিটৰ আৰু এক্সেল স্প্ৰেডশ্বীট।"
+      "en": "Linux is a complete operating system that manages the processor, memory and files, and Windows and macOS belong to the same class. Oracle is a database product, Photoshop an image editor and Excel a spreadsheet, so none of the three runs the machine itself. Check: 'Linux is an operating system.'",
+      "as": "লিনাক্স এটা সম্পূৰ্ণ অপাৰেটিং চিষ্টেম যি প্ৰচেছৰ, স্মৃতি আৰু ফাইল পৰিচালনা কৰে, আৰু উইণ্ড'জ তথা মেকঅ'এছ একেই শ্ৰেণীৰ। অৰাকল ডাটাবেছ সামগ্ৰী, ফট'শ্বপ ছবি এডিটৰ আৰু এক্সেল স্প্ৰেডশ্বীট, সেয়ে তিনিওটাৰ এটাও যন্ত্ৰটো চলাই নিদিয়ে। পৰীক্ষা: 'লিনাক্স এটা অপাৰেটিং চিষ্টেম।'"
     }
   },
   {
@@ -770,8 +770,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each step in memory is a factor of 1024, so a megabyte is 1024 kilobytes. A gigabyte would be 1024 megabytes.",
-      "as": "স্মৃতিৰ প্ৰতিটো খোজ 1024 গুণ, সেয়ে এক মেগাবাইট = 1024 কিল'বাইট। এক গিগাবাইট 1024 মেগাবাইট হ'ব।"
+      "en": "Memory is counted in steps of 1024, so a megabyte holds 1024 kilobytes and a gigabyte holds 1024 megabytes. A thousand kilobytes would be a decimal step, 1024 gigabytes is a terabyte and 1024 bytes is only a kilobyte. Check: 'One megabyte is 1024 kilobytes.'",
+      "as": "স্মৃতি 1024 ৰ খোজত গণা হয়, সেয়ে এটা মেগাবাইটত 1024 কিল'বাইট আৰু এটা গিগাবাইটত 1024 মেগাবাইট থাকে। এহেজাৰ কিল'বাইট দশমিক খোজ হ'ব, 1024 গিগাবাইট টেৰাবাইট আৰু 1024 বাইট কেৱল কিল'বাইট। পৰীক্ষা: 'এক মেগাবাইট 1024 কিল'বাইট।'"
     }
   },
   {
@@ -827,13 +827,13 @@
       },
       {
         "en": "ROM",
-        "as": "ROM"
+        "as": "ROM (কেৱল পঢ়াৰ স্মৃতি)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A buffer holds data briefly while a slow device catches up, as in printing. A register is inside the processor itself.",
-      "as": "বাফাৰে ধীৰ সজুলি আগবাঢ়োঁতে অলপ সময় তথ্য ৰাখে, যেনে প্ৰিণ্টত। ৰেজিষ্টাৰ প্ৰচেছৰৰ ভিতৰত থাকে।"
+      "en": "A buffer is a small holding area that takes data at the speed of a fast device and hands it on at the speed of a slow one, as when a document waits for a printer. A register sits inside the processor, firmware is fixed code and ROM is permanent storage. Check: 'A buffer smooths the transfer of data.'",
+      "as": "বাফাৰ এটা সৰু ধৰি ৰখা ঠাই যি দ্ৰুত সজুলিৰ গতিত তথ্য লৈ ধীৰ সজুলিৰ গতিত আগবঢ়ায়, যেনে প্ৰিণ্টাৰলৈ অপেক্ষা কৰা নথিপত্ৰ। ৰেজিষ্টাৰ প্ৰচেছৰৰ ভিতৰত থাকে, ফাৰ্মৱেৰ স্থিৰ ক'ড আৰু ROM স্থায়ী সঁচয়। পৰীক্ষা: 'বাফাৰে তথ্যৰ স্থানান্তৰ মসৃণ কৰে।'"
     }
   },
   {
@@ -846,25 +846,25 @@
     "options": [
       {
         "en": "Graphical User Interface",
-        "as": "Graphical User Interface"
+        "as": "Graphical User Interface (গ্ৰাফিকেল ইউজাৰ ইণ্টাৰফে'চ)"
       },
       {
         "en": "General User Input",
-        "as": "General User Input"
+        "as": "General User Input (জেনেৰেল ইউজাৰ ইনপুট)"
       },
       {
         "en": "Graphic Unit Interface",
-        "as": "Graphic Unit Interface"
+        "as": "Graphic Unit Interface (গ্ৰাফিক ইউনিট ইণ্টাৰফে'চ)"
       },
       {
         "en": "Guided User Interaction",
-        "as": "Guided User Interaction"
+        "as": "Guided User Interaction (গাইডেড ইউজাৰ ইণ্টাৰেকশ্যন)"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A graphical user interface lets you work with windows, icons and a pointer instead of typed commands.",
-      "as": "Graphical User Interface এ আদেশ টাইপ নকৰি উইণ্ড', আইকন আৰু পইণ্টাৰেৰে কাম কৰিব দিয়ে।"
+      "en": "The three letters stand for Graphical User Interface, a screen where windows, icons and a pointer replace typed commands. 'General User Input' describes typing, 'Graphic Unit Interface' names a display unit and 'Guided User Interaction' describes a tutorial, so none matches. Check: 'GUI means Graphical User Interface.'",
+      "as": "তিনি আখৰে Graphical User Interface বুজায়, এনে পৰ্দা য'ত উইণ্ড', আইকন আৰু পইণ্টাৰে টাইপ কৰা আদেশৰ ঠাই লয়। 'General User Input' য়ে টাইপ কৰা বুজায়, 'Graphic Unit Interface' য়ে প্ৰদৰ্শন একক আৰু 'Guided User Interaction' য়ে প্ৰশিক্ষণ বুজায়, সেয়ে এটাও নিমিলে। পৰীক্ষা: 'GUI ৰ অৰ্থ Graphical User Interface।'"
     }
   },
   {
@@ -894,8 +894,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A bit is a single binary digit, zero or one. A nibble is four bits and a byte is eight.",
-      "as": "বিট এটা অকলশৰীয়া দ্বিমিক অংক, শূন্য বা এক। নিবল চাৰি বিট আৰু বাইট আঠ।"
+      "en": "A bit is one binary digit, a zero or a one, and nothing smaller is stored. A nibble is four bits, a byte is eight bits and a word is the group a processor handles at one time, so all three are built from bits. Check: 'The bit is the smallest unit of data.'",
+      "as": "বিট এটা দ্বিমিক অংক, শূন্য বা এক, আৰু তাতকৈ সৰু একো ৰখা নহয়। নিবল চাৰিটা বিট, বাইট আঠটা বিট আৰু ৱৰ্ড হ'ল প্ৰচেছৰে এসময়ত চলোৱা গোট, সেয়ে তিনিওটা বিটৰপৰা গঢ়া। পৰীক্ষা: 'বিটেই তথ্যৰ আটাইতকৈ সৰু একক।'"
     }
   },
   {
@@ -970,19 +970,19 @@
     "options": [
       {
         "en": "30 MB",
-        "as": "30 MB"
+        "as": "30 MB (মেগাবাইট)"
       },
       {
         "en": "3 GB",
-        "as": "3 GB"
+        "as": "3 GB (গিগাবাইট)"
       },
       {
         "en": "3 MB",
-        "as": "3 MB"
+        "as": "3 MB (মেগাবাইট)"
       },
       {
         "en": "3 MiB",
-        "as": "3 MiB"
+        "as": "3 MiB (মেবিবাইট)"
       }
     ],
     "correct": 2,
@@ -1398,31 +1398,31 @@
     "id": "computer-196",
     "leaf": "computer-fundamentals",
     "q": {
-      "en": "A file of 1,024 bytes is copied and the copy is reported as exactly 1 KiB. This is correct because a kibibyte is",
-      "as": "1,024 বাইটৰ ফাইল নকল কৰি নকলটো ঠিক 1 KiB বুলি জনোৱা হ'ল। ই শুদ্ধ কাৰণ এটা কিবিবাইট"
+      "en": "The number of bits in one nibble is",
+      "as": "এটা নিবলত কিমান বিট থাকে"
     },
     "options": [
       {
-        "en": "1,024 bytes",
-        "as": "1,024 বাইট"
+        "en": "4",
+        "as": "4"
       },
       {
-        "en": "1,000 bytes",
-        "as": "1,000 বাইট"
+        "en": "8",
+        "as": "8"
       },
       {
-        "en": "1,024 bits",
-        "as": "1,024 বিট"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "1,000 bits",
-        "as": "1,000 বিট"
+        "en": "16",
+        "as": "16"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The binary prefixes kilo, mega and giga as kibi, mebi and gibi step by powers of 1,024, so one kibibyte is 1,024 bytes. A kilobyte in decimal is 1,000 bytes, and bits rather than bytes would be an eighth of the size.",
-      "as": "দ্বিমিক উপসৰ্গ কিল', মেগা আৰু গিগাৰ কিবি, মেবি আৰু গিবি 1,024 ৰ ঘাতত বাঢ়ে, সেয়ে এক কিবিবাইট 1,024 বাইট। দশমিক কিলোবাইট 1,000 বাইট, আৰু বিট হ'লে আকাৰৰ আঠ ভাগৰ এভাগ হ'লহেঁতেন।"
+      "en": "A nibble is half a byte, so it holds four bits, which is exactly one hexadecimal digit. Eight bits make a whole byte, two bits are a quarter of a byte and sixteen bits are two bytes.",
+      "as": "নিবল এটা বাইটৰ আধা, সেয়ে ই চাৰিটা বিট ধৰে, যি ঠিক এটা ষোল্ল-আধাৰিত অংক। আঠ বিটে গোটেই বাইট হয়, দুই বিট বাইটৰ চাৰিভাগৰ এভাগ আৰু ষোল্ল বিট দুই বাইট।"
     }
   },
   {

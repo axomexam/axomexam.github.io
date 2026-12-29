@@ -1,0 +1,66 @@
+{
+ "batch": 1214,
+ "file": "data/exams/dhs-dme-technical/technical-science/computer-awareness/computer-fundamentals/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "subject": "DHS/DME technical science computer awareness, computer fundamentals: 50 questions.",
+ "explanation_rewrites": 9,
+ "key_check": "No key was changed. Each key was read against its own option set: the arithmetic logic unit for arithmetic, third generation for integrated circuits, 1024 bytes for a kilobyte, the CPU as the brain, the plotter as an output device, ENIAC as the first electronic computer, eight bits in a byte, RAM as volatile, gigahertz for clock speed, the operating system as system software, base 2 for binary, cache as the fastest memory, Read Only Memory, a self-copying program for a virus, the scanner for hard copy to digital, flash as non-volatile, booting, word length, the terabyte as the largest unit, OMR for answer sheets, the control unit for coordination, Python as a high level language, the motherboard as the main board, Linux as an operating system, 1024 kilobytes in a megabyte, Ada Lovelace as the first programmer, the buffer for a temporary area, Graphical User Interface, the bit as the smallest unit, firmware as fixed code, the hard disk as the paging bottleneck, 3 MB in decimal units, portability, the block table that locates one file, the standby rail that drains the battery, optical character recognition, the kernel and background services, file locking, the solid state drive, the directory entry left behind on deletion, the printer driver, the CMOS battery, hardware compatibility, virtualisation, the larger address range of a 64 bit processor, four bits in a nibble, the wattage and rail current, a separate partition with a boot manager, dust on the heatsink and the restricted guest account.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 27 repeated row 3 (the most abundant gas); it now covers the gas that turns limewater milky, key still at option C",
+  "row 28 repeated row 4 (the hardest substance); it now covers silicon as a metalloid, key still at option A",
+  "row 29 repeated row 10 (aqua regia); it now covers pH 7 as neutral at 25 degrees, key still at option D",
+  "row 30 repeated row 11 (the O3 formula); it now covers the two oxygen atoms of one carbon dioxide molecule, key still at option A",
+  "row 31 repeated row 7 (the SI base unit for amount of substance); it now covers the pascal as the unit of pressure, key still at option D",
+  "row 33 repeated row 14 (the NH3 formula); it now covers Na2CO3 as washing soda, key still at option C",
+  "row 14 had to be rebuilt a second time because no Wikipedia article states the NH3 formula in plain text (the subscript is a template), so it now asks for the symbol of nitrogen, key still at option B",
+  "row 36's stem asked for the chemical formula of alum but its options were names, so the stem now asks for the double sulphate of potassium and aluminium; the key stayed at option D",
+  "rows 0, 12, 17, 18 and 22 carried untranslated Assamese options (So, NaOH, CaO, CaO, Po), so each now prints the Assamese name in brackets"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 10,
+   "note": "aqua regia is three parts concentrated hydrochloric to one part concentrated nitric acid"
+  },
+  {
+   "row": 21,
+   "note": "absolute zero is -273.15 degrees Celsius, so 0 degrees Celsius is 273 K"
+  },
+  {
+   "row": 23,
+   "note": "H2SO4 holds 2 hydrogen, 1 sulphur and 4 oxygen atoms, seven in all"
+  },
+  {
+   "row": 26,
+   "note": "in 0.00450 the leading zeros do not count but the trailing zero does, giving three figures"
+  },
+  {
+   "row": 36,
+   "note": "common alum is potash alum, the hydrated double sulphate of potassium and aluminium"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 40 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A10 B11 C9 D10",
+  "no_removal": "PASS 40->40 and 160->160",
+  "verified_coverage": "PASS 40/40",
+  "digits": "PASS",
+  "scan_quality": "PASS 40 rows",
+  "quotes": "PASS 40 OK, 0 PART, 0 MISS, 0 ERR"
+ },
+ "summary": {
+  "scanned": 50,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 9,
+  "already_correct": 40,
+  "removed": 0
+ },
+ "final_state": "40 rows, both languages complete, no wrong key; seven rows that repeated another row were rebuilt in place, one stem/option mismatch and five untranslated options fixed, and every row has a Wikipedia sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-chemistry-general-chemistry-question-001.json"
+ }
+}
