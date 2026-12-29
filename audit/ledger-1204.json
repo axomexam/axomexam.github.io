@@ -1,0 +1,45 @@
+{
+ "batch": 1204,
+ "file": "data/exams/dhs-dme-technical/technical-science/biology/ecology-environment/question-001.json",
+ "date": "2026-12-29",
+ "questions": 36,
+ "explanation_rewrites": 12,
+ "subject": "DHS/DME technical science biology, ecology and environment: 36 questions.",
+ "key_check": "No key was changed. Each key was read against its own option set: plants biotic among three abiotic factors, water abiotic among three living groups, Lindeman for the 10 percent law, food web for interconnected chains, ultraviolet for ozone, forests for Chipko, 5 June for World Environment Day, Guwahati for Deepor Beel, upright for the energy pyramid, producers at the first trophic level, fungi and bacteria as decomposers, Assam for Manas.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "12 explanations were stem repeats under 35 words in both languages and were rebuilt with the rule, the date or author behind it, the role of the three rejected options, and a Check line"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 2,
+   "note": "Odum worked on ecosystem energetics but the 10 percent law is Lindeman 1942"
+  },
+  {
+   "row": 6,
+   "note": "22 April is Earth Day and 16 September the Ozone Day, not World Environment Day"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 31 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 36->36 and 144->144",
+  "verified_coverage": "PASS 36/36",
+  "digits": "PASS",
+  "scan_quality": "PASS 36 rows"
+ },
+ "summary": {
+  "scanned": 36,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 12,
+  "already_correct": 23,
+  "removed": 0
+ },
+ "final_state": "36 rows, both languages complete, keys unchanged.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-biology-ecology-environment-question-001.json"
+ }
+}
