@@ -1,0 +1,978 @@
+{
+ "batch": 1298,
+ "file": "data/exams/dhs-dme/elementary-mathematics/advanced-math/question-001.json",
+ "date": "2026-12-29",
+ "count": 80,
+ "mode": "Advanced mathematics, 80 rows. Every key was solved independently before any text was written: the algebraic identities, the quadratic sum and product rules, the remainder theorem, surds, logarithms, coordinate geometry, differentiation and integration, limits, and the circle and triangle theorems with the trigonometric values. All 80 keys matched the stored answer; none was changed.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "If x + 1/x = 3, then the value of x² + 1/x² is:",
+   "answer": "7",
+   "rule": "Squaring x + 1/x = 3 gives x² + 2 + 1/x² = 9, so x² + 1/x² = 9 − 2 = 7. 11 would come from adding 2 instead of subtracting it, 5 from subtracting 4, and 9 is the square of 3 with nothing removed. Check: Squaring x + 1/x = 3 gives x² + 2 + 1/x² = 9, so x² + 1/x² = 9 − 2 = 7.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "The roots of the equation x² − 5x + 6 = 0 are:",
+   "answer": "2 and 3",
+   "rule": "x² − 5x + 6 factors as (x − 2)(x − 3), so the roots are 2 and 3. 5 and 1 multiply to 5, −2 and −3 sum to −5, and 1 and 6 multiply to 6 but sum to 7, so none of them fits. Check: x² − 5x + 6 factors as (x − 2)(x − 3), so the roots are 2 and 3.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "If a + b + c = 0, then a³ + b³ + c³ is equal to:",
+   "answer": "3abc",
+   "rule": "When a + b + c = 0 the identity a³ + b³ + c³ = 3abc holds, because c = −(a + b) makes the sum of cubes collapse to that product. 0 would need each cube to cancel, abc is too small by a factor of three and 2abc comes from a different identity. Check: When a + b + c = 0 the identity a³ + b³ + c³ = 3abc holds, because c = −(a + b) makes the sum of cubes collapse to that product.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "The quadratic equation whose roots are 2 and 5 is:",
+   "answer": "x² − 7x + 10 = 0",
+   "rule": "Roots 2 and 5 give sum 7 and product 10, so the equation is x² − 7x + 10 = 0. x² − 10x + 7 = 0 has sum 10 and product 7, the plus sign in x² + 7x + 10 gives negative roots, and x² − 7x − 10 gives product −10. Check: Roots 2 and 5 give sum 7 and product 10, so the equation is x² − 7x + 10 = 0.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "If 2x + 3y = 12 and 3x + 2y = 13, then x + y is:",
+   "answer": "5",
+   "rule": "Adding the two equations gives 5x + 5y = 25, so x + y = 5. 4 would come from halving the sum wrongly, 6 from adding an extra unit and 7 from ignoring the factor of five. Check: Adding the two equations gives 5x + 5y = 25, so x + y = 5.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "The value of (a + b)² − (a − b)² is:",
+   "answer": "4ab",
+   "rule": "Expanding both squares gives a² + 2ab + b² − a² + 2ab − b² = 4ab. a² − b² is a different identity, 0 would need the cross terms to cancel and 2ab keeps only half of them. Check: Expanding both squares gives a² + 2ab + b² − a² + 2ab − b² = 4ab.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "If α and β are the roots of x² − 7x + 12 = 0, then α + β is:",
+   "answer": "7",
+   "rule": "For x² − 7x + 12 = 0 the sum of the roots is −(−7)/1 = 7. 12 is the product of the roots, 5 is neither sum nor product and −7 forgets that the formula carries a minus sign. Check: For x² − 7x + 12 = 0 the sum of the roots is −(−7)/1 = 7.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "The remainder when x³ − 2x² + 3x − 4 is divided by (x − 1) is:",
+   "answer": "−2",
+   "rule": "By the remainder theorem the remainder is p(1) = 1 − 2 + 3 − 4 = −2. 2 is the same sum with the wrong sign, 0 would mean x − 1 divides exactly and −1 comes from dropping the constant term. Check: By the remainder theorem the remainder is p(1) = 1 − 2 + 3 − 4 = −2.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "If x = 2 + √3, then the value of x + 1/x is:",
+   "answer": "4",
+   "rule": "For x = 2 + √3 the reciprocal is 2 − √3, so x + 1/x = 4. √3 and 2√3 confuse the surd part with the whole sum, and 2 ignores the reciprocal term. Check: For x = 2 + √3 the reciprocal is 2 − √3, so x + 1/x = 4.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "The degree of the polynomial 5x³ + 2x² − 7x + 1 is:",
+   "answer": "3",
+   "rule": "The degree is the highest power of x in the polynomial, which here is 3. 1 and 2 are lower powers that also appear, and 5 is the coefficient of the leading term rather than its degree. Check: The degree is the highest power of x in the polynomial, which here is 3.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "The discriminant of x² − 4x + 4 = 0 is:",
+   "answer": "0",
+   "rule": "The discriminant is b² − 4ac = 16 − 16 = 0, so the two roots are equal. 4 is b alone, 16 is b² without subtracting 4ac and 2 is the coefficient of x with no working at all. Check: The discriminant is b² − 4ac = 16 − 16 = 0, so the two roots are equal.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "If one root of x² − 8x + k = 0 is 2, then k is:",
+   "answer": "12",
+   "rule": "Putting x = 2 into x² − 8x + k = 0 gives 4 − 16 + k = 0, so k = 12. 8 is the coefficient of x, 10 comes from adding instead of subtracting and 16 keeps the sign of −16 with no repair. Check: Putting x = 2 into x² − 8x + k = 0 gives 4 − 16 + k = 0, so k = 12.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "If 2ˣ = 32, then x is:",
+   "answer": "5",
+   "rule": "32 is 2 to the power 5, so 2ˣ = 32 gives x = 5. 6 gives 64, 4 gives 16 and 8 gives 256, so none of them reaches 32. Check: 32 is 2 to the power 5, so 2ˣ = 32 gives x = 5.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "If x + y = 10 and xy = 21, then x² + y² is:",
+   "answer": "58",
+   "rule": "x² + y² = (x + y)² − 2xy = 100 − 42 = 58. 42 is just 2xy, 100 forgets to subtract the cross term and 79 comes from subtracting 21 instead of 42. Check: x² + y² = (x + y)² − 2xy = 100 − 42 = 58.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "The factorization of x² − 9 is:",
+   "answer": "(x − 3)(x + 3)",
+   "rule": "x² − 9 is a difference of squares, a² − b² = (a − b)(a + b), so it is (x − 3)(x + 3). (x − 3)² gives x² − 6x + 9, and the other two products give x² − 8x − 9 and x² + 8x − 9. Check: x² − 9 is a difference of squares, a² − b² = (a − b)(a + b), so it is (x − 3)(x + 3).",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "The expansion of (a + b)³ is:",
+   "answer": "a³ + b³ + 3ab(a + b)",
+   "rule": "(a + b)³ = a³ + 3a²b + 3ab² + b³, which is written compactly as a³ + b³ + 3ab(a + b). The minus version belongs to (a − b)³, and the last two drop the 3ab(a + b) term altogether. Check: (a + b)³ = a³ + 3a²b + 3ab² + b³, which is written compactly as a³ + b³ + 3ab(a + b).",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "If the product of the roots of x² − 6x + k = 0 is 8, then k is:",
+   "answer": "8",
+   "rule": "The product of the roots of x² − 6x + k = 0 is k/1, so k = 8. 14 comes from mixing sum and product, −8 takes the wrong sign and 6 is the sum of the roots rather than their product. Check: The product of the roots of x² − 6x + k = 0 is k/1, so k = 8.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "The graph of a linear equation in two variables is a:",
+   "answer": "Straight line",
+   "rule": "A linear equation in two variables has degree one, so every solution lies on a straight line. A circle needs a squared term, a point is one solution rather than the whole set and a parabola needs a square. Check: A linear equation in two variables has degree one, so every solution lies on a straight line.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "If x − y = 3 and xy = 10, then x³ − y³ is:",
+   "answer": "117",
+   "rule": "x³ − y³ = (x − y)³ + 3xy(x − y) = 27 + 3 × 10 × 3 = 117. 27 is only (x − y)³, 63 comes from 3xy alone with no cube, and 90 is 3xy(x − y) with the cube left out. Check: x³ − y³ = (x − y)³ + 3xy(x − y) = 27 + 3 × 10 × 3 = 117.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "The zero of the polynomial p(x) = 2x − 8 is:",
+   "answer": "4",
+   "rule": "The zero is the x that makes 2x − 8 = 0, that is x = 4. −4 flips the sign, 2 is the coefficient and 8 is the constant term before dividing by two. Check: The zero is the x that makes 2x − 8 = 0, that is x = 4.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "If a : b = 3 : 4, then (3a + 2b) : (4a + 3b) is:",
+   "answer": "17 : 24",
+   "rule": "With a = 3 and b = 4, (3a + 2b) : (4a + 3b) = (9 + 8) : (12 + 12) = 17 : 24. 5 : 7 and 8 : 9 come from adding the ratio terms wrongly, and 3 : 4 is the ratio we started with, not the new one. Check: With a = 3 and b = 4, (3a + 2b) : (4a + 3b) = (9 + 8) : (12 + 12) = 17 : 24.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "The nature of roots of x² + 4x + 5 = 0 is:",
+   "answer": "Not real",
+   "rule": "The discriminant is 16 − 20 = −4, which is negative, so the roots are not real. Rational and equal needs a zero discriminant, real and unequal needs a positive one, and real and equal also needs zero. Check: The discriminant is 16 − 20 = −4, which is negative, so the roots are not real.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "If 3ˣ⁺¹ = 81, then x is:",
+   "answer": "3",
+   "rule": "81 is 3 to the power 4, so 3ˣ⁺¹ = 3⁴ gives x + 1 = 4 and x = 3. 4 forgets to subtract the one from the exponent, 2 gives 27 and 5 gives 729. Check: 81 is 3 to the power 4, so 3ˣ⁺¹ = 3⁴ gives x + 1 = 4 and x = 3.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "The value of (x + 4)(x − 4) is:",
+   "answer": "x² − 16",
+   "rule": "(x + 4)(x − 4) is a difference of squares, so it is x² − 16. x² − 8x + 16 is (x − 4)², x² + 16 adds the squares instead of subtracting them and x² − 8 loses the square of 4. Check: (x + 4)(x − 4) is a difference of squares, so it is x² − 16.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "If the sum and product of the roots of a quadratic equation are 5 and 6 respectively, the equation is:",
+   "answer": "x² − 5x + 6 = 0",
+   "rule": "With sum 5 and product 6 the equation is x² − 5x + 6 = 0, since x² − (sum)x + product = 0. x² + 5x + 6 has sum −5, x² − 5x − 6 has product −6 and x² + 6x + 5 has sum −6 and product 5. Check: With sum 5 and product 6 the equation is x² − 5x + 6 = 0, since x² − (sum)x + product = 0.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "The distance between the points (0, 0) and (3, 4) is:",
+   "answer": "5",
+   "rule": "The distance is √(3² + 4²) = √25 = 5. 1 is the difference of the coordinates, 25 forgets the square root and 7 adds the coordinates instead of squaring them. Check: The distance is √(3² + 4²) = √25 = 5.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "The slope of the line through (1, 2) and (3, 6) is:",
+   "answer": "2",
+   "rule": "The slope is (6 − 2)/(3 − 1) = 4/2 = 2. 1/2 inverts the fraction, 4 is the rise before dividing and −2 flips the sign. Check: The slope is (6 − 2)/(3 − 1) = 4/2 = 2.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "The midpoint of the segment joining (2, 4) and (6, 8) is:",
+   "answer": "(4, 6)",
+   "rule": "The midpoint is the average of the coordinates, ((2 + 6)/2, (4 + 8)/2) = (4, 6). (2, 2) and (3, 3) come from subtracting the coordinates, and (8, 12) is the sum with no halving. Check: The midpoint is the average of the coordinates, ((2 + 6)/2, (4 + 8)/2) = (4, 6).",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "The equation of the x-axis is:",
+   "answer": "y = 0",
+   "rule": "Every point on the x-axis has y = 0, so its equation is y = 0. y = 1 is a parallel line above the axis, x = 0 is the y-axis and x = y is a sloping line through the origin. Check: Every point on the x-axis has y = 0, so its equation is y = 0.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "The distance of the point (3, 4) from the origin is:",
+   "answer": "5",
+   "rule": "The distance from the origin is √(3² + 4²) = 5. 7 adds the coordinates, 1 takes their difference and 12 multiplies them. Check: The distance from the origin is √(3² + 4²) = 5.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "The slope of the line y = 2x + 3 is:",
+   "answer": "2",
+   "rule": "In y = mx + c the number multiplying x is the slope, so here it is 2. 3 is the intercept on the y-axis, 1/2 inverts the slope and −2 flips its sign. Check: In y = mx + c the number multiplying x is the slope, so here it is 2.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "The value of log₁₀ 100 is:",
+   "answer": "2",
+   "rule": "log₁₀ 100 asks for the power of ten that gives 100, and 10² = 100, so the answer is 2. 100 is the number itself, 1 would be the log of 10 and 10 is the base rather than the exponent. Check: log₁₀ 100 asks for the power of ten that gives 100, and 10² = 100, so the answer is 2.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "The value of log₂ 8 is:",
+   "answer": "3",
+   "rule": "log₂ 8 asks for the power of two that gives 8, and 2³ = 8, so the answer is 3. 8 is the number itself, 2 is the base and 4 would be the log of 16. Check: log₂ 8 asks for the power of two that gives 8, and 2³ = 8, so the answer is 3.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "The derivative of x² with respect to x is:",
+   "answer": "2x",
+   "rule": "The derivative of xⁿ is nxⁿ⁻¹, so for x² it is 2x. 2 drops the x, x² is the function itself and x comes from reducing the power twice. Check: The derivative of xⁿ is nxⁿ⁻¹, so for x² it is 2x.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "The derivative of sin x with respect to x is:",
+   "answer": "cos x",
+   "rule": "The derivative of sin x is cos x, a standard result. sin x is the function itself, −sin x is the derivative of cos x and −cos x is the derivative of −sin x. Check: The derivative of sin x is cos x, a standard result.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "The integral ∫ x dx is:",
+   "answer": "x²/2 + C",
+   "rule": "The integral of x is x²/2 + C, since the derivative of x²/2 is x. x² + C differentiates to 2x, 2x + C to 2 and x + C to 1, so none of them gives x. Check: The integral of x is x²/2 + C, since the derivative of x²/2 is x.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "The integral ∫ dx is:",
+   "answer": "x + C",
+   "rule": "The integral of dx, that is of 1, is x + C. x² + C differentiates to 2x, 1 + C to 0 and C to 0, so none of them gives 1. Check: The integral of dx, that is of 1, is x + C.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "The value of lim (x→1) (x² − 1)/(x − 1) is:",
+   "answer": "2",
+   "rule": "(x² − 1)/(x − 1) = x + 1 for x ≠ 1, so the limit as x tends to 1 is 2. 1 ignores the cancelled factor, 0 would need the numerator to vanish and the limit does exist because the factor cancels. Check: (x² − 1)/(x − 1) = x + 1 for x ≠ 1, so the limit as x tends to 1 is 2.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "The derivative of eˣ with respect to x is:",
+   "answer": "eˣ",
+   "rule": "The exponential eˣ is its own derivative, so the answer is eˣ. x eˣ comes from the product rule, eˣ/x from dividing by x and 1 would be the derivative of x. Check: The exponential eˣ is its own derivative, so the answer is eˣ.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "log a + log b is equal to:",
+   "answer": "log(ab)",
+   "rule": "The product rule of logarithms says log a + log b = log(ab). log a × log b is not a valid step, log(a/b) is the difference and log(a + b) is not a logarithm rule at all. Check: The product rule of logarithms says log a + log b = log(ab).",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "The value of log 1 is:",
+   "answer": "0",
+   "rule": "Any positive number to the power zero is 1, so log 1 = 0 in every base. ∞ is wrong because 1 is a fixed value, 1 would need the argument to equal the base and −1 is the log of the reciprocal of the base. Check: Any positive number to the power zero is 1, so log 1 = 0 in every base.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "The derivative of a constant is:",
+   "answer": "0",
+   "rule": "A constant does not change, so its rate of change, the derivative, is 0. Undefined is wrong because the derivative exists, 1 would be the derivative of x and the constant itself is the value, not its rate. Check: A constant does not change, so its rate of change, the derivative, is 0.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "The value of ∫₁² x dx is:",
+   "answer": "3/2",
+   "rule": "∫₁² x dx = [x²/2] from 1 to 2 = 2 − 1/2 = 3/2. 1/2 is the value at the lower limit alone, 2 is the value at the upper limit alone and 3 adds the two limits without halving. Check: ∫₁² x dx = [x²/2] from 1 to 2 = 2 − 1/2 = 3/2.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "The slope of the line 2x + 3y = 6 is:",
+   "answer": "−2/3",
+   "rule": "Rewriting 2x + 3y = 6 as y = (6 − 2x)/3 gives the slope −2/3. 2/3 loses the minus sign, −3/2 inverts the fraction and 3/2 does both mistakes at once. Check: Rewriting 2x + 3y = 6 as y = (6 − 2x)/3 gives the slope −2/3.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "The area of the triangle with vertices (0, 0), (4, 0) and (0, 3) is:",
+   "answer": "6",
+   "rule": "The area is half the product of the legs, 1/2 × 4 × 3 = 6, since the axes are perpendicular. 7 adds the legs, 12 forgets the half and 3 is one leg alone. Check: The area is half the product of the legs, 1/2 × 4 × 3 = 6, since the axes are perpendicular.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "The derivative of ln x with respect to x is:",
+   "answer": "1/x",
+   "rule": "The derivative of ln x is 1/x, the standard result for the natural logarithm. ln x is the function itself, x would be the integral of x and 1 is the derivative of x, not of ln x. Check: The derivative of ln x is 1/x, the standard result for the natural logarithm.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "The value of logₐ 1 (for a > 0, a ≠ 1) is:",
+   "answer": "0",
+   "rule": "a⁰ = 1 for every allowed base, so logₐ 1 = 0. a is the base itself, ∞ would need the argument to grow without bound and 1 would need the argument to equal the base. Check: a⁰ = 1 for every allowed base, so logₐ 1 = 0.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "The equation of the line with slope 2 and y-intercept 3 is:",
+   "answer": "y = 2x + 3",
+   "rule": "Slope-intercept form y = mx + c with m = 2 and c = 3 gives y = 2x + 3. y = −2x + 3 flips the slope, y = 2x − 3 flips the intercept and y = 3x + 2 swaps the two numbers. Check: Slope-intercept form y = mx + c with m = 2 and c = 3 gives y = 2x + 3.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "The integral ∫ cos x dx is:",
+   "answer": "sin x + C",
+   "rule": "The integral of cos x is sin x + C, because the derivative of sin x is cos x. −sin x + C differentiates to −cos x, −cos x + C to sin x and cos x + C to −sin x. Check: The integral of cos x is sin x + C, because the derivative of sin x is cos x.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "The value of lim (x→∞) 1/x is:",
+   "answer": "0",
+   "rule": "As x grows without bound 1/x shrinks towards 0, so the limit is 0. Undefined is wrong because the limit exists, 1 would be the limit of a constant and ∞ is the limit of x itself. Check: As x grows without bound 1/x shrinks towards 0, so the limit is 0.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "The sum of the interior angles of a triangle is:",
+   "answer": "180°",
+   "rule": "The three interior angles of a plane triangle add to 180°, a basic result of Euclidean geometry. 270° belongs to no triangle, 90° is one right angle and 360° is the full turn around a point. Check: The three interior angles of a plane triangle add to 180°, a basic result of Euclidean geometry.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "In a right-angled triangle, the side opposite to the right angle is called:",
+   "answer": "Hypotenuse",
+   "rule": "The side opposite the right angle is the hypotenuse, the longest side of a right triangle. A median joins a vertex to the midpoint, the base is a side we choose and an altitude is a perpendicular dropped to a side. Check: The side opposite the right angle is the hypotenuse, the longest side of a right triangle.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "If the sides of a triangle are 3 cm, 4 cm and 5 cm, it is a:",
+   "answer": "Right-angled triangle",
+   "rule": "3² + 4² = 9 + 16 = 25 = 5², so the triangle is right-angled, the converse of Pythagoras. An obtuse triangle would need the square of the longest side to exceed the sum, and the sides are all different, so it is neither equilateral nor isosceles. Check: 3² + 4² = 9 + 16 = 25 = 5², so the triangle is right-angled, the converse of Pythagoras.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "The number of sides of a regular hexagon is:",
+   "answer": "6",
+   "rule": "A regular hexagon has six equal sides, as the name hex means six. 8 belongs to an octagon, 5 to a pentagon and 4 to a square. Check: A regular hexagon has six equal sides, as the name hex means six.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Each interior angle of a regular hexagon is:",
+   "answer": "120°",
+   "rule": "Each interior angle of a regular n-gon is (n − 2)180/n, which for n = 6 gives 4 × 180/6 = 120°. 150° is the angle of a regular dodecagon, 108° is the pentagon angle and 135° is the octagon angle. Check: Each interior angle of a regular n-gon is (n − 2)180/n, which for n = 6 gives 4 × 180/6 = 120°.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "The angle in a semicircle is:",
+   "answer": "90°",
+   "rule": "The angle in a semicircle is a right angle, 90°, by the theorem on the angle subtended by a diameter. 180° is the straight angle of the diameter itself, 60° belongs to an equilateral triangle and 45° is half a right angle. Check: The angle in a semicircle is a right angle, 90°, by the theorem on the angle subtended by a diameter.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Two complementary angles add up to:",
+   "answer": "90°",
+   "rule": "Complementary angles are the pair whose sum is 90°. 360° is a full turn, 270° is three right angles and 180° is the sum of supplementary angles, not complementary ones. Check: Complementary angles are the pair whose sum is 90°.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "If two angles of a triangle are 50° and 70°, the third angle is:",
+   "answer": "60°",
+   "rule": "The third angle is 180° − 50° − 70° = 60°. 80° leaves out ten degrees, 70° repeats a given angle and 40° subtracts the wrong sum. Check: The third angle is 180° − 50° − 70° = 60°.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "The diagonals of a rhombus:",
+   "answer": "Bisect each other at right angles",
+   "rule": "The diagonals of a rhombus bisect each other at right angles, which is what separates it from a general parallelogram. Parallel diagonals are impossible in any quadrilateral, unequal diagonals that do not bisect belong to a general quadrilateral and equal diagonals belong to a rectangle. Check: The diagonals of a rhombus bisect each other at right angles, which is what separates it from a general parallelogram.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "The number of radii that can be drawn in a circle is:",
+   "answer": "Infinite",
+   "rule": "A radius can be drawn to any point of the circle, and the circle has infinitely many points, so the number of radii is infinite. 100 is a finite count, 2 would be the two radii along one diameter and 1 is a single radius. Check: A radius can be drawn to any point of the circle, and the circle has infinitely many points, so the number of radii is infinite.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "A tangent to a circle is perpendicular to the radius at the:",
+   "answer": "Point of contact",
+   "rule": "A tangent touches the circle at exactly one point and is perpendicular to the radius drawn to that point of contact. The centre is inside the circle and no tangent passes through it, a diameter is a chord and a chord is a segment inside, none of which is the point of touching. Check: A tangent touches the circle at exactly one point and is perpendicular to the radius drawn to that point of contact.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "The Pythagoras theorem is applicable to:",
+   "answer": "Right-angled triangles only",
+   "rule": "Pythagoras holds only for right-angled triangles, since it relates the two legs and the hypotenuse. All triangles would need the square relation to hold generally, which it does not, and equilateral and isosceles triangles without a right angle break it. Check: Pythagoras holds only for right-angled triangles, since it relates the two legs and the hypotenuse.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "If the hypotenuse of a right triangle is 13 cm and one side is 5 cm, the other side is:",
+   "answer": "12 cm",
+   "rule": "The other side is √(13² − 5²) = √(169 − 25) = √144 = 12 cm. 8 and 9 come from subtracting the sides instead of their squares, and 10 from guessing at half the hypotenuse. Check: The other side is √(13² − 5²) = √(169 − 25) = √144 = 12 cm.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "The sum of opposite angles of a cyclic quadrilateral is:",
+   "answer": "180°",
+   "rule": "In a cyclic quadrilateral the opposite angles are supplementary, so their sum is 180°. 360° is the sum of all four angles, 270° is three right angles and 90° would make both opposite angles right angles, which is only a special case. Check: In a cyclic quadrilateral the opposite angles are supplementary, so their sum is 180°.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "The centroid of a triangle divides each median in the ratio:",
+   "answer": "2 : 1",
+   "rule": "The centroid divides each median in the ratio 2 : 1, the longer part towards the vertex. 3 : 1 and 3 : 2 are not the median ratio, and 1 : 1 would put the centroid at the midpoint of the median. Check: The centroid divides each median in the ratio 2 : 1, the longer part towards the vertex.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "In similar triangles, corresponding sides are:",
+   "answer": "Proportional",
+   "rule": "In similar triangles the corresponding sides are in the same proportion, and the angles are equal. Corresponding sides are equal only when the triangles are congruent, perpendicular sides need a right angle and parallel sides would mean the triangles do not meet. Check: In similar triangles the corresponding sides are in the same proportion, and the angles are equal.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "The exterior angle of a triangle is equal to the sum of:",
+   "answer": "The two opposite interior angles",
+   "rule": "The exterior angle of a triangle equals the sum of the two interior angles that are not adjacent to it. The adjacent interior angle is supplementary to it, half of the opposite angle has no such rule and all interior angles sum to 180° rather than to the exterior angle. Check: The exterior angle of a triangle equals the sum of the two interior angles that are not adjacent to it.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "The longest chord of a circle is its:",
+   "answer": "Diameter",
+   "rule": "The diameter is the longest chord because it passes through the centre and so spans the greatest distance. An arc is part of the circle rather than a chord, the radius is half the diameter and a tangent touches only one point. Check: The diameter is the longest chord because it passes through the centre and so spans the greatest distance.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "If two circles touch internally, the distance between their centres is:",
+   "answer": "Difference of radii",
+   "rule": "When two circles touch internally the distance between their centres is the difference of their radii. The sum of the radii belongs to external touching, zero would mean the centres coincide and the product of radii has no geometric meaning here. Check: When two circles touch internally the distance between their centres is the difference of their radii.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "The number of triangles that can be formed by joining 6 points on a circle is:",
+   "answer": "20",
+   "rule": "Choosing 3 of 6 points on a circle gives C(6,3) = 20 triangles, since no three of them are collinear. 15 is C(6,2), 12 is 6 × 2 and 10 is C(5,3) or C(5,2), none of which counts triples from six points. Check: Choosing 3 of 6 points on a circle gives C(6,3) = 20 triangles, since no three of them are collinear.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "In an equilateral triangle of side 6 cm, the height is:",
+   "answer": "3√3 cm",
+   "rule": "The height of an equilateral triangle of side a is a√3/2, so for 6 cm it is 3√3 cm. 4√3 would need a side of 8 cm, 2√3 a side of 4 cm and 6√3 forgets the factor of one half. Check: The height of an equilateral triangle of side a is a√3/2, so for 6 cm it is 3√3 cm.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "The area of a parallelogram with base 10 cm and height 6 cm is:",
+   "answer": "60 cm²",
+   "rule": "The area of a parallelogram is base × height = 10 × 6 = 60 cm². 30 takes half of the product as if it were a triangle, 16 adds the two lengths and 32 comes from 4 × 8 style guessing. Check: The area of a parallelogram is base × height = 10 × 6 = 60 cm².",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "If the diagonals of a rhombus are 8 cm and 6 cm, its area is:",
+   "answer": "24 cm²",
+   "rule": "The area of a rhombus is half the product of its diagonals, 1/2 × 8 × 6 = 24 cm². 48 forgets the half, 36 comes from squaring the average diagonal and 14 adds the diagonals. Check: The area of a rhombus is half the product of its diagonals, 1/2 × 8 × 6 = 24 cm².",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Two supplementary angles add up to:",
+   "answer": "180°",
+   "rule": "Supplementary angles are the pair whose sum is 180°. 360° is a full turn, 45° is half a right angle and 90° is the sum of complementary angles. Check: Supplementary angles are the pair whose sum is 180°.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "The point of intersection of the altitudes of a triangle is called:",
+   "answer": "Orthocentre",
+   "rule": "The three altitudes of a triangle meet at the orthocentre. The centroid is where the medians meet, the circumcentre where the perpendicular bisectors meet and the incentre where the angle bisectors meet. Check: The three altitudes of a triangle meet at the orthocentre.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "The value of sin 90° is:",
+   "answer": "1",
+   "rule": "sin 90° = 1, the highest value the sine can take. 1/2 is sin 30°, 0 is sin 0° and √3/2 is sin 60°. Check: sin 90° = 1, the highest value the sine can take.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "The value of cos 0° is:",
+   "answer": "1",
+   "rule": "cos 0° = 1, since the adjacent side equals the hypotenuse at zero angle. 1/2 is cos 60°, 0 is cos 90° and √3/2 is cos 30°. Check: cos 0° = 1, since the adjacent side equals the hypotenuse at zero angle.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "The value of tan 45° is:",
+   "answer": "1",
+   "rule": "tan 45° = 1, because at 45° the two legs of the right triangle are equal. 1/√3 is tan 30°, √3 is tan 60° and 0 is tan 0°. Check: tan 45° = 1, because at 45° the two legs of the right triangle are equal.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "sin²θ + cos²θ is equal to:",
+   "answer": "1",
+   "rule": "sin²θ + cos²θ = 1 is the fundamental identity, coming from Pythagoras on the unit circle. 2 would exceed the maximum of either term, sin 2θ is a different quantity and 0 would make the sum vanish. Check: sin²θ + cos²θ = 1 is the fundamental identity, coming from Pythagoras on the unit circle.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "The value of sin 30° is:",
+   "answer": "1/2",
+   "rule": "sin 30° = 1/2, the standard value for the half angle of an equilateral triangle. 1 is sin 90°, √3/2 is sin 60° and 0 is sin 0°. Check: sin 30° = 1/2, the standard value for the half angle of an equilateral triangle.",
+   "source": {
+    "title": "worked solution recomputed for this row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "corrected_rows": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ }
+}
