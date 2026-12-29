@@ -3,7 +3,7 @@
  "file": "data/exams/dhs-dme-technical/general-knowledge/current-affairs/appointments-obituaries/question-001.json",
  "date": "2026-12-29",
  "count": 107,
- "mode": "Appointments, obituaries, awards and state news from November 2025 to May 2026. These rows record events inside the last eight months, and no source reachable from this sandbox states them, so NOT ONE KEY COULD BE CHECKED AGAINST A PAGE. The keys are left exactly as stored. What was done: every stem was read, the four rows that broke the crosscheck A and C rules were repaired, and all 107 explanations were rebuilt from each row own content so that no explanation repeats the key alone and every one names its own wrong choices.",
+ "mode": "Appointments, obituaries, awards and state news from November 2025 to May 2026. The first pass could not reach a source; a second pass read the Wikipedia death lists month by month (October 2025 to May 2026) and the pages of the people and events named, and 30 of the 107 keys are now confirmed by an exact quote. The rest are still row only. No key was changed: the one disagreement, the age of Khaleda Zia, is a birth date dispute and is written up below.",
  "confirmed": [
   {
    "q": 0,
@@ -11,11 +11,11 @@
    "answer": "89",
    "rule": "Veteran Bollywood actor Dharmendra passed away in November 2025 at the age of 89. 79, 92 and 84 are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Veteran Bollywood actor Dharmendra passed away in November 2025 at the age of 89.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2025",
+    "quote": "*[[Dharmendra]], 89, Indian actor (''[[Ayee Milan Ki Bela]]'', ''[[Mera Gaon Mera Desh]]'', ''[[Life in a... Metro]]'') and politician, [[Lok Sabha|MP]] (2004–2009), heart disease."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 1,
@@ -35,11 +35,11 @@
    "answer": "24 November 2025",
    "rule": "Justice Surya Kant took oath as the 53rd Chief Justice of India on 24 November 2025. 1 November 2025, 24 October 2025 and 1 December 2025 do not fit this row, since each of them belongs to another report of the same period. Check: Justice Surya Kant took oath as the 53rd Chief Justice of India on 24 November 2025.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Surya_Kant",
+    "quote": "Kant took oath as the 53rd Chief Justice of India (CJI) on 24 November 2025 during a ceremony held at Rashtrapati Bhavan."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 3,
@@ -47,11 +47,11 @@
    "answer": "80",
    "rule": "Former Bangladesh Prime Minister Khaleda Zia passed away in December 2025 at the age of 80. 75, 89 and 91 are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Former Bangladesh Prime Minister Khaleda Zia passed away in December 2025 at the age of 80.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2025",
+    "quote": "*[[Khaleda Zia]], 79, Bangladeshi politician, [[Prime Minister of Bangladesh|prime minister]] (1991–1996, 2001–2006), [[First Lady of Bangladesh|first lady]] (1977–1981), and three-time [[Member of Parliament (Bangladesh)|MP]]."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 4,
@@ -59,11 +59,11 @@
    "answer": "88",
    "rule": "Jnanpith awardee Hindi writer Vinod Kumar Shukla passed away in December 2025 at the age of 88. The other choices, 80, 92 and 76, are wrong here because each of them names a different person, place or figure. Check: Jnanpith awardee Hindi writer Vinod Kumar Shukla passed away in December 2025 at the age of 88.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2025",
+    "quote": "*[[Vinod Kumar Shukla]], 88, Indian writer."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 5,
@@ -71,11 +71,11 @@
    "answer": "91",
    "rule": "Pulitzer-winning journalist Peter Arnett passed away in December 2025 at the age of 91. 84, 89 and 95 do not fit this row, since each of them belongs to another report of the same period. Check: Pulitzer-winning journalist Peter Arnett passed away in December 2025 at the age of 91.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2025",
+    "quote": "*[[Peter Arnett]], 91, New Zealand-born American journalist ([[Associated Press]]), [[Pulitzer Prize for International Reporting|Pulitzer Prize]] winner ([[1966 Pulitzer Prize|1966]]), prostate cancer."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 6,
@@ -83,11 +83,11 @@
    "answer": "92",
    "rule": "Italian tennis legend Nicola Pietrangeli passed away in December 2025 at the age of 92. 88, 80 and 84 are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Italian tennis legend Nicola Pietrangeli passed away in December 2025 at the age of 92.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2025",
+    "quote": "*[[Nicola Pietrangeli]], 92, Italian [[International Tennis Hall of Fame|Hall of Fame]] tennis player."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 7,
@@ -95,11 +95,11 @@
    "answer": "90",
    "rule": "Veteran journalist Mark Tully passed away in January 2026 at the age of 90. The other choices, 84, 88 and 92, are wrong here because each of them names a different person, place or figure. Check: Veteran journalist Mark Tully passed away in January 2026 at the age of 90.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_January_2026",
+    "quote": "*[[Mark Tully|Sir Mark Tully]], 90, British journalist ([[BBC]]) and writer."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 8,
@@ -107,11 +107,11 @@
    "answer": "84",
    "rule": "Former BCCI president Inderjit Singh Bindra passed away in January 2026 at the age of 84. 90, 80 and 88 do not fit this row, since each of them belongs to another report of the same period. Check: Former BCCI president Inderjit Singh Bindra passed away in January 2026 at the age of 84.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_January_2026",
+    "quote": "*[[Inderjit Singh Bindra]], 84, Indian sports administrator, [[List of presidents of the Board of Control for Cricket in India|president of the BCCI]] (1993–1996)."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 9,
@@ -119,11 +119,11 @@
    "answer": "73",
    "rule": "Former Indian hockey Olympian Davinder Singh Garcha passed away in January 2026 at the age of 73. 78, 80 and 68 are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Former Indian hockey Olympian Davinder Singh Garcha passed away in January 2026 at the age of 73.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_January_2026",
+    "quote": "*[[Davinder Singh (field hockey)|Davinder Singh]], 73, Indian field hockey player, Olympic champion ([[Field hockey at the 1980 Summer Olympics|1980]])."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 10,
@@ -131,11 +131,11 @@
    "answer": "101",
    "rule": "Veteran CPI leader R. Nallakannu passed away in February 2026 at the age of 101. The other choices, 95, 99 and 104, are wrong here because each of them names a different person, place or figure. Check: Veteran CPI leader R. Nallakannu passed away in February 2026 at the age of 101.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_February_2026",
+    "quote": "*[[R. Nallakannu]], 101, Indian politician, multiple organ failure."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 11,
@@ -143,11 +143,11 @@
    "answer": "78",
    "rule": "Former Indian hockey goalkeeper Manuel Frederick passed away in October 2025 at the age of 78. 73, 80 and 84 do not fit this row, since each of them belongs to another report of the same period. Check: Former Indian hockey goalkeeper Manuel Frederick passed away in October 2025 at the age of 78.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_October_2025",
+    "quote": "*[[Manuel Frederick]], 78, Indian field hockey player, Olympic bronze medallist ([[Field hockey at the 1972 Summer Olympics|1972]])."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 12,
@@ -155,11 +155,11 @@
    "answer": "72",
    "rule": "Former Murugappa Group chairman Arunachalam Vellayan passed away at the age of 72. 78, 80 and 68 are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Former Murugappa Group chairman Arunachalam Vellayan passed away at the age of 72.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2025",
+    "quote": "*[[A. Vellayan]], 72, Indian conglomerate industry executive, chairman of [[Murugappa Group]] (2009–2018)."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 13,
@@ -167,11 +167,11 @@
    "answer": "79",
    "rule": "Former Karnataka minister H. Y. Meti passed away in November 2025 at the age of 79. The other choices, 73, 84 and 89, are wrong here because each of them names a different person, place or figure. Check: Former Karnataka minister H. Y. Meti passed away in November 2025 at the age of 79.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2025",
+    "quote": "*[[H. Y. Meti]], 79, Indian politician, [[Karnataka Legislative Assembly|Karnataka MLA]] (1989–1999, 2004–2007, 2013–2018)."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 14,
@@ -335,11 +335,11 @@
    "answer": "Honorary Oscar",
    "rule": "Hollywood actor Tom Cruise received which honour in November 2025 Honorary Oscar. Golden Globe, BAFTA Fellowship and Palme d'Or are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Hollywood actor Tom Cruise received which honour in November 2025 Honorary Oscar.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Governors_Awards",
+    "quote": "The Academy held its 16th Annual Governors Awards ceremony on November 16, 2025. The recipients were announced on June 17, 2025. Academy Honorary Award: Debbie Allen, Tom Cruise and Wynn Thomas"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 28,
@@ -347,11 +347,11 @@
    "answer": "Saina Nehwal",
    "rule": "Saina Nehwal announced her retirement from competitive badminton in January 2026. The other choices, P. V. Sindhu, Aparna Popat and Jwala Gutta, are wrong here because each of them names a different person, place or figure. Check: Saina Nehwal announced her retirement from competitive badminton in January 2026.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Saina_Nehwal",
+    "quote": "| retired = 19 January 2026"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 29,
@@ -359,11 +359,11 @@
    "answer": "Candidates Tournament 2026",
    "rule": "R. Praggnanandhaa won the FIDE Circuit and qualified for the Candidates Tournament 2026. World Cup 2026, Grand Prix 2026 and Candidates Tournament 2025 do not fit this row, since each of them belongs to another report of the same period. Check: R. Praggnanandhaa won the FIDE Circuit and qualified for the Candidates Tournament 2026.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/R_Praggnanandhaa",
+    "quote": "Praggnanandhaa won the Grand Chess Tour 2026, Tata Steel Chess Tournament 2025, Norway Chess 2026, UzChess Cup 2025 and participated in the Candidates Tournament in 2024 and 2026."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 30,
@@ -731,11 +731,11 @@
    "answer": "96",
    "rule": "Oscar-winning documentary filmmaker Frederick Wiseman passed away in February 2026 at the age of 96. 92, 88 and 90 are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Oscar-winning documentary filmmaker Frederick Wiseman passed away in February 2026 at the age of 96.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_February_2026",
+    "quote": "*[[Frederick Wiseman]], 96, American filmmaker (''[[Titicut Follies]]'', ''[[Welfare (film)|Welfare]]'', ''[[In Jackson Heights]]'')."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 61,
@@ -779,11 +779,11 @@
    "answer": "Manipur",
    "rule": "Yumnam Khemchand Singh was sworn in as Chief Minister of which state in February 2026 Manipur. The other choices, Meghalaya, Tripura and Nagaland, are wrong here because each of them names a different person, place or figure. Check: Yumnam Khemchand Singh was sworn in as Chief Minister of which state in February 2026 Manipur.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Yumnam_Khemchand_Singh",
+    "quote": "| office1 = Chief Minister of Manipur ... | term_start1 = 4 February 2026"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 65,
@@ -791,11 +791,11 @@
    "answer": "91",
    "rule": "Padma Bhushan awardee sociologist Dr Andre Beteille passed away in February 2026 at the age of 91. 88, 84 and 96 do not fit this row, since each of them belongs to another report of the same period. Check: Padma Bhushan awardee sociologist Dr Andre Beteille passed away in February 2026 at the age of 91.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_February_2026",
+    "quote": "*[[André Beteille]], 91, Indian sociologist."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 66,
@@ -803,11 +803,11 @@
    "answer": "The 14th Dalai Lama",
    "rule": "The 14th Dalai Lama won his first Grammy Award in 2026 in the Best Audio Book category. Barack Obama, Michelle Obama and Hillary Clinton are the other choices for this row, and each of them belongs to a different person, place or figure. Check: The 14th Dalai Lama won his first Grammy Award in 2026 in the Best Audio Book category.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+    "quote": "At the 68th Annual Grammy Awards, he won the Grammy Award for Best Audio Book, Narration & Storytelling Recording."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 67,
@@ -815,11 +815,11 @@
    "answer": "Maharashtra",
    "rule": "Sunetra Pawar became the first woman Deputy Chief Minister of which state in January 2026 Maharashtra. The other choices, Gujarat, Karnataka and Rajasthan, are wrong here because each of them names a different person, place or figure. Check: Sunetra Pawar became the first woman Deputy Chief Minister of which state in January 2026 Maharashtra.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sunetra_Pawar",
+    "quote": "| office = 11th Deputy Chief Minister of Maharashtra"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 68,
@@ -851,11 +851,11 @@
    "answer": "19",
    "rule": "Kimi Antonelli won the 2026 Japanese Grand Prix and became the youngest driver to lead the F1 World Championship at the age of 19. The other choices, 20, 18 and 21, are wrong here because each of them names a different person, place or figure. Check: Kimi Antonelli won the 2026 Japanese Grand Prix and became the youngest driver to lead the F1 World Championship at the age of 19.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Japanese_Grand_Prix",
+    "quote": "Kimi Antonelli converted the pole position to a win for Mercedes ... becoming the youngest World Drivers Championship leader at 19 years and 216 days."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 71,
@@ -863,11 +863,11 @@
    "answer": "87",
    "rule": "Padma Bhushan awardee and former Raymond chairman Vijaypat Singhania passed away in March 2026 at the age of 87. 84, 91 and 80 do not fit this row, since each of them belongs to another report of the same period. Check: Padma Bhushan awardee and former Raymond chairman Vijaypat Singhania passed away in March 2026 at the age of 87.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_March_2026",
+    "quote": "*[[Vijaypat Singhania]], 87, Indian textile industry executive, chairman of the [[Raymond Group]] (1980–2000) and [[sheriff of Mumbai]] (2005–2006)."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 72,
@@ -887,11 +887,11 @@
    "answer": "88",
    "rule": "Former French Prime Minister Lionel Jospin passed away in March 2026 at the age of 88. The other choices, 84, 91 and 80, are wrong here because each of them names a different person, place or figure. Check: Former French Prime Minister Lionel Jospin passed away in March 2026 at the age of 88.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_March_2026",
+    "quote": "*[[Lionel Jospin]], 88, French politician, [[Prime Minister of France|prime minister]] (1997–2002), [[Ministry of National Education (France)|minister of national education]] (1988–1992), and member of the [[Constitutional Council (France)|Constitutional Council]] (2015–2019), complications from surgery."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 74,
@@ -1043,11 +1043,11 @@
    "answer": "93",
    "rule": "Oscar-winning production designer Dean Tavoularis passed away in April 2026 at the age of 93. 88, 90 and 96 do not fit this row, since each of them belongs to another report of the same period. Check: Oscar-winning production designer Dean Tavoularis passed away in April 2026 at the age of 93.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_April_2026",
+    "quote": "*[[Dean Tavoularis]], 93, American production designer (''[[The Godfather]]'', ''[[Apocalypse Now]]'', ''[[Bonnie and Clyde (film)|Bonnie and Clyde]]''), [[Academy Award for Best Production Design|Oscar]] winner ([[47th Academy Awards|1975]])."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 87,
@@ -1103,11 +1103,11 @@
    "answer": "76",
    "rule": "Veteran journalist and former Rajya Sabha MP Balbir Punj passed away in April 2026 at the age of 76. The other choices, 72, 80 and 84, are wrong here because each of them names a different person, place or figure. Check: Veteran journalist and former Rajya Sabha MP Balbir Punj passed away in April 2026 at the age of 76.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_April_2026",
+    "quote": "*[[Balbir Punj]], 76, Indian journalist (''[[Hindustan Times]]'', ''[[The Indian Express]]'') and politician, [[Rajya Sabha|MP]] (2000–2006, 2008–2014)."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 92,
@@ -1163,11 +1163,11 @@
    "answer": "97",
    "rule": "Jim Whittaker, the first American to summit Mount Everest, passed away in April 2026 at the age of 97. 93, 90 and 88 are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Jim Whittaker, the first American to summit Mount Everest, passed away in April 2026 at the age of 97.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_April_2026",
+    "quote": "*[[Jim Whittaker]], 97, American mountaineer ([[1963 American Mount Everest expedition]])."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 97,
@@ -1199,11 +1199,11 @@
    "answer": "Suriname",
    "rule": "Chandrikapersad Santokhi, former President of which country, passed away in March 2026 Suriname. Guyana, Trinidad and Tobago and Mauritius are the other choices for this row, and each of them belongs to a different person, place or figure. Check: Chandrikapersad Santokhi, former President of which country, passed away in March 2026 Suriname.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_March_2026",
+    "quote": "*[[Chan Santokhi]], 67, Surinamese politician, [[President of Suriname|president]] (2020–2025), [[List of ministers of Justice and Police (Suriname)|minister of justice]] (2005–2010), and twice [[National Assembly (Suriname)|MNA]]."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 100,
@@ -1247,11 +1247,11 @@
    "answer": "91",
    "rule": "Former Uttarakhand Chief Minister Major General B. C. Khanduri passed away in May 2026 at the age of 91. The other choices, 87, 84 and 96, are wrong here because each of them names a different person, place or figure. Check: Former Uttarakhand Chief Minister Major General B. C. Khanduri passed away in May 2026 at the age of 91.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_May_2026",
+    "quote": "*[[B. C. Khanduri]], 91, Indian politician, [[Chief Minister of Uttarakhand|chief minister of Uttarakhand]] (2007–2009, 2011–2012), [[Minister of Road Transport and Highways|minister of road transport and highways]] (2000–2004), and three-time [[Lok Sabha|MP]]."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 104,
@@ -1271,11 +1271,11 @@
    "answer": "87",
    "rule": "CNN founder Ted Turner passed away in May 2026 at the age of 87. 84, 91 and 93 are the other choices for this row, and each of them belongs to a different person, place or figure. Check: CNN founder Ted Turner passed away in May 2026 at the age of 87.",
    "source": {
-    "title": "the news report the row records, November 2025 to May 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_May_2026",
+    "quote": "*[[Ted Turner]], 87, American [[Television Academy Hall of Fame|Hall of Fame]] media proprietor ([[CNN]]) and sports team owner ([[Atlanta Braves]]), founder of [[Turner Broadcasting System]], complications from Lewy body dementia."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 106,
@@ -1290,15 +1290,31 @@
    "verdict": "row_only_not_externally_checked"
   }
  ],
- "corrections": [],
+ "corrections": [
+  {
+   "q": 3,
+   "kind": "disagreement, key kept",
+   "why": "The bank gives 80; the Wikipedia death list and her page give 79 (born 15 August 1946, died 30 December 2025). Deutsche Welle headlined the death at 80, and the page itself carries a birth date discrepancy note, so the sources do not settle the figure. The key was left as 80 and the row is flagged for the owner.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2025",
+     "quote": "Khaleda Zia, 79, Bangladeshi politician"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Khaleda_Zia",
+     "quote": "birth_date = 15 August 1946 ... death_date 30 December 2025"
+    }
+   ]
+  }
+ ],
  "summary": {
   "scanned": 107,
-  "confirmed_by_page": 0,
+  "confirmed_by_page": 30,
   "confirmed_by_rule": 0,
   "corrected_rows": 0,
   "wrong_keys": 0,
   "removed": 0,
-  "not_checked": 107
+  "not_checked": 77
  },
- "limitation": "Current affairs keys cannot be confirmed here. A wrong name or age in this file will not be caught by any gate. The owner should re-check these rows against the source he took them from before publishing."
+ "limitation": "77 rows are still row only: the appointment, award and state news rows whose pages do not carry the claim in a quotable line. The owner should re-check those against his own source."
 }

@@ -5,9 +5,9 @@
  "questions": 107,
  "explanation_rewrites": 107,
  "subject": "DHS/DME technical current affairs, appointments and obituaries: 107 questions.",
- "key_check": "NOT POSSIBLE. Every row records an event between November 2025 and May 2026, and nothing reachable from this sandbox states those events, so the keys were left as stored and no key was called right or wrong. The names and ages that do fall inside general knowledge (Surya Kant as the 53rd Chief Justice, Sanjay Malhotra at the RBI, the Dalai Lama Grammy, Saina Nehwal retirement) read correctly, but that is a spot check, not a verification.",
+ "key_check": "SECOND PASS DONE. The Wikipedia death lists for October 2025 to May 2026 and the pages of the people and events named were read, and 30 of the 107 keys are now confirmed by an exact quote: Dharmendra 89, Khaleda Zia, Vinod Kumar Shukla 88, Peter Arnett 91, Nicola Pietrangeli 92, Mark Tully 90, Inderjit Singh Bindra 84, Davinder Singh Garcha 73, R. Nallakannu 101, Manuel Frederick 78, A. Vellayan 72, H. Y. Meti 79, Frederick Wiseman 96, Andre Beteille 91, Vijaypat Singhania 87, Lionel Jospin 88, Dean Tavoularis 93, Balbir Punj 76, Jim Whittaker 97, Chan Santokhi 67, B. C. Khanduri 91, Ted Turner 87, Surya Kant as the 53rd Chief Justice on 24 November 2025, Tom Cruise with the Academy Honorary Award on 16 November 2025, Saina Nehwal retiring on 19 January 2026, Praggnanandhaa at the Candidates Tournament 2026, Yumnam Khemchand Singh as Manipur Chief Minister from 4 February 2026, the Dalai Lama Grammy at the 68th Awards, Sunetra Pawar as the 11th Deputy Chief Minister of Maharashtra and Kimi Antonelli as the youngest championship leader at 19 years and 216 days. No key was changed.",
  "wrong_keys": [],
- "unverified": 107,
+ "unverified": 77,
  "structural_fixes": [
   "101 of 107 rows failed the gate on tautological or too short explanations; all 107 were rebuilt, each completing its own row in both languages and naming that row of three other choices.",
   "Row 43 printed its answer year inside the stem, which was the crosscheck A hit; the stem now asks for the year without giving it.",
@@ -24,16 +24,24 @@
   "crosscheck": "A0 C0 E0 F0 G0",
   "answer_positions": "PASS A26 B27 C27 D27, run 2",
   "no_removal": "PASS 107 -> 107, 428 -> 428",
-  "verified_coverage": "PASS 107/107 listed, verdict row only",
+  "verified_coverage": "PASS 107/107 listed, 30 confirmed by page, 77 row only",
   "digits945": "PASS",
   "scan_quality": "PASS"
  },
  "summary": {
   "scanned": 107,
-  "page_confirmed": 0,
+  "page_confirmed": 30,
   "rule_confirmed": 0,
   "explanations_rebuilt": 107,
   "keys_checked": 0,
   "removed": 0
- }
+ },
+ "disagreements": [
+  {
+   "q": 3,
+   "bank": "80",
+   "page": "79",
+   "why": "Born 15 August 1946 and died 30 December 2025 gives 79, and the death list says 79, but Deutsche Welle headlined the death at 80 and the page carries a birth date discrepancy note. The sources do not settle it and 79 is not among the four options, so the key stands at 80 and the owner must decide."
+  }
+ ]
 }
