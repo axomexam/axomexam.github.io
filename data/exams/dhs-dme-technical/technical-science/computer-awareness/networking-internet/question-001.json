@@ -26,8 +26,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A local area network spans one site. A wide area network joins sites across cities or countries.",
-      "as": "LAN এ এটা ঠাই সামৰে। WAN এ নগৰ বা দেশজুৰি ঠাই জোড়ে।"
+      "en": "A local area network stays inside one building or campus and is managed by one organisation, so it covers the shortest distance of the four. A PAN spans a few metres around one person, a MAN covers a whole city and a WAN crosses countries. Check: 'A network covering one building or campus is a LAN.'",
+      "as": "স্থানীয় এলেকা নেটৱৰ্ক এখন ভৱন বা চৌহদৰ ভিতৰতে থাকে আৰু এটা সংস্থাই চলায়, সেয়ে চাৰিওটাত ইয়াৰ দূৰত্ব আটাইতকৈ কম। PAN এ এজন মানুহৰ চাৰিওফালে কেইমিটাৰ, MAN এ গোটেই এখন চহৰ আৰু WAN এ দেশ সীমা পাৰ হয়। পৰীক্ষা: 'এখন ভৱন বা চৌহদৰ নেটৱৰ্কেই LAN।'"
     }
   },
   {
@@ -40,25 +40,25 @@
     "options": [
       {
         "en": "Uniform Resource Locator",
-        "as": "Uniform Resource Locator"
+        "as": "Uniform Resource Locator (ইউনিফৰ্ম ৰিছ'ৰ্ছ ল'কেটৰ)"
       },
       {
         "en": "Universal Reference Link",
-        "as": "Universal Reference Link"
+        "as": "Universal Reference Link (ইউনিভাৰ্ছেল ৰেফাৰেন্স লিংক)"
       },
       {
         "en": "Uniform Routing Layer",
-        "as": "Uniform Routing Layer"
+        "as": "Uniform Routing Layer (ইউনিফৰ্ম ৰাউটিং লেয়াৰ)"
       },
       {
         "en": "User Registered Location",
-        "as": "User Registered Location"
+        "as": "User Registered Location (ইউজাৰ ৰেজিষ্টাৰ্ড ল'কেশ্যন)"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A uniform resource locator is the address that tells a browser where a page lives and how to fetch it.",
-      "as": "Uniform Resource Locator হ'ল সেই ঠিকনা যি ব্ৰাউজাৰক পৃষ্ঠা ক'ত আছে আৰু কেনেকৈ আনিব কয়।"
+      "en": "The letters URL stand for Uniform Resource Locator, the full address that tells the browser which protocol, which server and which page to fetch. Universal Reference Link, Uniform Routing Layer and User Registered Location are invented expansions with no meaning in the standard. Check: 'URL is Uniform Resource Locator.'",
+      "as": "URL ৰ সম্পূৰ্ণ ৰূপ Uniform Resource Locator, যি সম্পূৰ্ণ ঠিকনাৰে ব্ৰাউজাৰক কোন প্ৰ'ট'কল, কোন ছাৰ্ভাৰ আৰু কোন পৃষ্ঠা আনিব লাগে কয়। Universal Reference Link, Uniform Routing Layer আৰু User Registered Location মানদণ্ডত অৰ্থ নথকা বনোৱা ৰূপ। পৰীক্ষা: 'URL ৰ সম্পূৰ্ণ ৰূপ Uniform Resource Locator।'"
     }
   },
   {
@@ -71,25 +71,25 @@
     "options": [
       {
         "en": "FTP",
-        "as": "FTP"
+        "as": "FTP (এফটিপি)"
       },
       {
         "en": "SMTP",
-        "as": "SMTP"
+        "as": "SMTP (এছএমটিপি)"
       },
       {
         "en": "TCP only",
-        "as": "কেৱল TCP"
+        "as": "কেৱল TCP (টিচিপি)"
       },
       {
         "en": "HTTP",
-        "as": "HTTP"
+        "as": "HTTP (এইচটিটিপি)"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Hypertext transfer protocol carries pages between server and browser. SMTP sends mail and FTP moves files.",
-      "as": "HTTP এ ছাৰ্ভাৰ আৰু ব্ৰাউজাৰৰ মাজত পৃষ্ঠা নিয়ে। SMTP এ মেইল পঠিয়ায় আৰু FTP এ ফাইল সৰায়।"
+      "en": "HTTP is the protocol a browser and a web server speak, so every page you open arrives over it. FTP moves files between hosts, SMTP carries mail and TCP is the transport layer beneath HTTP rather than a page protocol of its own. Check: 'HTTP transfers web pages.'",
+      "as": "HTTP হ'ল ব্ৰাউজাৰ আৰু ৱেব ছাৰ্ভাৰে কোৱা প্ৰ'ট'কল, সেয়ে আপুনি খোলা প্ৰতিখন পৃষ্ঠা ইয়াৰে আহে। FTP য়ে হ'ষ্টৰ মাজত ফাইল লৰায়, SMTP য়ে মেইল কঢ়িয়ায় আৰু TCP HTTP ৰ তলৰ পৰিবহন স্তৰ, নিজা পৃষ্ঠা প্ৰ'ট'কল নহয়। পৰীক্ষা: 'HTTP এ ৱেব পৃষ্ঠা স্থানান্তৰ কৰে।'"
     }
   },
   {
@@ -102,25 +102,25 @@
     "options": [
       {
         "en": "MAC",
-        "as": "MAC"
+        "as": "MAC (মেক)"
       },
       {
         "en": "URL",
-        "as": "URL"
+        "as": "URL (ইউআৰএল)"
       },
       {
         "en": "IPv4",
-        "as": "IPv4"
+        "as": "IPv4 (আইপিভি4)"
       },
       {
         "en": "IPv6",
-        "as": "IPv6"
+        "as": "IPv6 (আইপিভি6)"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "IPv4 uses four decimal groups of eight bits each. IPv6 uses hexadecimal groups and is much longer.",
-      "as": "IPv4 এ আঠ বিটৰ চাৰিটা দশমিক গোট ব্যৱহাৰ কৰে। IPv6 এ হেক্সাডেচিমেল গোট ব্যৱহাৰ কৰি বহু দীঘল।"
+      "en": "Four groups of numbers separated by dots, each between 0 and 255, is the dotted decimal form of a 32 bit IPv4 address. An IPv6 address is written in hexadecimal groups separated by colons, MAC is a hardware address and URL is a page address. Check: '192.168.1.1 is an IPv4 address.'",
+      "as": "বিন্দুৰে পৃথক চাৰিটা সংখ্যাৰ গোট, প্ৰতিটো 0 ৰপৰা 255 ৰ ভিতৰত, 32 বিট IPv4 ঠিকনাৰ বিন্দু-দশমিক ৰূপ। IPv6 ঠিকনা ক'লনৰে পৃথক হেক্সাডেছিমেল গোটত লিখা হয়, MAC হাৰ্ডৱেৰ ঠিকনা আৰু URL পৃষ্ঠাৰ ঠিকনা। পৰীক্ষা: '192.168.1.1 এটা IPv4 ঠিকনা।'"
     }
   },
   {
@@ -150,8 +150,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A router reads the destination address and chooses the next network. A hub only repeats signals to every port.",
-      "as": "ৰাউটাৰে গন্তব্য ঠিকনা পঢ়ি পৰৱৰ্তী নেটৱৰ্ক বাছে। হাবে কেবল প্ৰতিটো প'ৰ্টলৈ সংকেত পুনৰাবৃত্তি কৰে।"
+      "en": "A router reads the destination network of each packet and sends it on towards that network, which is how separate networks are joined. A hub repeats every bit to all ports, a repeater only restores a weak signal and a modem converts between line and digital signals. Check: 'A router forwards packets between different networks.'",
+      "as": "ৰাউটাৰে প্ৰতিটো পেকেটৰ গন্তব্য নেটৱৰ্ক পঢ়ি সেইফালে পঠিয়ায়, এইদৰেই বেলেগ নেটৱৰ্ক জোৰা লাগে। হাবে প্ৰতিটো বিট সকলো প'ৰ্টলৈ দোহাৰে, ৰিপিটাৰে কেৱল দুৰ্বল সংকেত সজীৱ কৰে আৰু মডেমে লাইন আৰু ডিজিটেল সংকেতৰ মাজত ৰূপান্তৰ কৰে। পৰীক্ষা: 'ৰাউটাৰে বেলেগ নেটৱৰ্কৰ মাজত পেকেট আগবঢ়ায়।'"
     }
   },
   {
@@ -164,25 +164,25 @@
     "options": [
       {
         "en": "World Wide Web",
-        "as": "World Wide Web"
+        "as": "World Wide Web (ৱৰ্ল্ড ৱাইড ৱেব)"
       },
       {
         "en": "Wide World Web",
-        "as": "Wide World Web"
+        "as": "Wide World Web (ৱাইড ৱৰ্ল্ড ৱেব)"
       },
       {
         "en": "World Web Wide",
-        "as": "World Web Wide"
+        "as": "World Web Wide (ৱৰ্ল্ড ৱেব ৱাইড)"
       },
       {
         "en": "Web World Wide",
-        "as": "Web World Wide"
+        "as": "Web World Wide (ৱেব ৱৰ্ল্ড ৱাইড)"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The world wide web is the collection of linked pages served over the internet. The internet itself is the underlying network.",
-      "as": "World Wide Web ইণ্টাৰনেটৰ ওপৰত দিয়া জড়িত পৃষ্ঠাৰ সমষ্টি। ইণ্টাৰনেট নিজেই তলৰ নেটৱৰ্ক।"
+      "en": "The three letters WWW stand for World Wide Web, the collection of linked pages served over the internet. The other three options only shuffle the same three words into an order that no standard uses, which is the trap in this row. Check: 'WWW is World Wide Web.'",
+      "as": "WWW ৰ তিনিটা আখৰে World Wide Web বুজায়, অৰ্থাৎ ইণ্টাৰনেটৰ ওপৰত দিয়া জোৰা লগা পৃষ্ঠাৰ সংগ্ৰহ। বাকী তিনিটা বাছনিত একেই তিনিটা শব্দ এনে ক্ৰমত সজোৱা হৈছে যি কোনো মানদণ্ডই ব্যৱহাৰ নকৰে, শাৰীৰ ফান্দ ইয়াতেই। পৰীক্ষা: 'WWW ৰ ৰূপ World Wide Web।'"
     }
   },
   {
@@ -212,8 +212,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Google indexes pages and answers queries. Chrome and Firefox are browsers that display the results.",
-      "as": "গুগলে পৃষ্ঠা সূচীবদ্ধ কৰি প্ৰশ্নৰ উত্তৰ দিয়ে। ক্ৰম আৰু ফায়াৰফক্সে ফল দেখুওৱা ব্ৰাউজাৰ।"
+      "en": "Google is a search engine: it crawls the web, indexes the pages and returns results for a query. Chrome and Firefox are browsers that display the pages and Windows is an operating system, so none of those three searches the web. Check: 'Google is a search engine.'",
+      "as": "গুগল এটা সন্ধান ইঞ্জিন: ই ৱেব গড়ি ফুৰি পৃষ্ঠা সূচীবদ্ধ কৰে আৰু প্ৰশ্নৰ উত্তৰ ঘূৰাই দিয়ে। ক্ৰ'ম আৰু ফায়াৰফক্স ব্ৰাউজাৰ যি পৃষ্ঠা দেখুৱায় আৰু ৱিণ্ড'জ এটা অপাৰেটিং চিষ্টেম, সেয়ে সেই তিনিওটাই ৱেব সন্ধান নকৰে। পৰীক্ষা: 'গুগল এটা সন্ধান ইঞ্জিন।'"
     }
   },
   {
@@ -243,8 +243,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "IPv6 uses 128 bits, giving an enormous address space. IPv4 uses only 32 bits, which is why addresses ran short.",
-      "as": "IPv6 এ 128 বিট ব্যৱহাৰ কৰে, সেয়ে বিশাল ঠিকনা স্থান। IPv4 ত কেবল 32 বিট, সেয়ে ঠিকনা কমি গৈছিল।"
+      "en": "An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. An IPv4 address is 32 bits, and 64 and 256 are neither the address length nor the number of bits in it, so only 128 fits the standard. Check: 'An IPv6 address is 128 bits.'",
+      "as": "IPv6 ঠিকনা 128 বিট দীঘল, চাৰিটা হেক্সাডেছিমেল অংকৰ আঠটা গোটত লিখা হয়। IPv4 ঠিকনা 32 বিট, আৰু 64 আৰু 256 — দুয়োটাই ঠিকনাৰ দীঘ বা তাত থকা বিটৰ সংখ্যা নহয়, সেয়ে কেৱল 128 য়েই মানদণ্ডত মিলে। পৰীক্ষা: 'IPv6 ঠিকনা 128 বিট।'"
     }
   },
   {
@@ -274,8 +274,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The media access control address is fixed at manufacture. An IP address is assigned and can change.",
-      "as": "MAC ঠিকনা নিৰ্মাণতে স্থিৰ হয়। IP ঠিকনা দিয়া হয় আৰু সলনি হ'ব পাৰে।"
+      "en": "The MAC address is set in the network card by the maker and travels with the hardware, so it identifies the card on the local link. An IP address is given by the network, a domain name belongs to a site and a port number names a service inside a host. Check: 'The address burned into a network card is the MAC address.'",
+      "as": "MAC ঠিকনা নিৰ্মাতাই নেটৱৰ্ক কাৰ্ডত গাঁথি দিয়ে আৰু হাৰ্ডৱেৰৰ লগতেই থাকে, সেয়ে ই স্থানীয় সংযোগত কাৰ্ডটো চিনায়। IP ঠিকনা নেটৱৰ্কে দিয়ে, ডমেইন নাম এটা ছাইটৰ আৰু প'ৰ্ট নম্বৰে হ'ষ্টৰ ভিতৰৰ এটা সেৱা চিনায়। পৰীক্ষা: 'নেটৱৰ্ক কাৰ্ডত গাঁথি দিয়া ঠিকনাই MAC ঠিকনা।'"
     }
   },
   {
@@ -319,25 +319,25 @@
     "options": [
       {
         "en": "POP3",
-        "as": "POP3"
+        "as": "POP3 (পপ3)"
       },
       {
         "en": "IMAP",
-        "as": "IMAP"
+        "as": "IMAP (আইমেপ)"
       },
       {
         "en": "HTTP",
-        "as": "HTTP"
+        "as": "HTTP (এইচটিটিপি)"
       },
       {
         "en": "SMTP",
-        "as": "SMTP"
+        "as": "SMTP (এছএমটিপি)"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Simple mail transfer protocol sends mail from client to server. POP3 and IMAP are for retrieving it.",
-      "as": "SMTP এ ক্লায়েণ্টৰপৰা ছাৰ্ভাৰলৈ মেইল পঠিয়ায়। POP3 আৰু IMAP ইয়াক অনিবলৈ।"
+      "en": "SMTP is the protocol that hands a message from the sender to the mail server and passes it on to the next server, so it is the sending protocol. POP3 and IMAP are used to collect mail from the mailbox, and HTTP has nothing to do with mail. Check: 'SMTP sends email.'",
+      "as": "SMTP হ'ল সেই প্ৰ'ট'কল যি প্ৰেৰকৰপৰা বাৰ্তা মেইল ছাৰ্ভাৰলৈ দি পৰৱৰ্তী ছাৰ্ভাৰলৈ আগবঢ়ায়, সেয়ে ই প্ৰেৰণৰ প্ৰ'ট'কল। POP3 আৰু IMAP মেইলবক্সৰপৰা মেইল সংগ্ৰহ কৰিবলৈ ব্যৱহাৰ হয়, আৰু HTTP ৰ মেইলৰ লগত একো সম্পৰ্ক নাই। পৰীক্ষা: 'SMTP য়ে ইমেইল পঠিয়ায়।'"
     }
   },
   {
@@ -398,8 +398,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The modem converts between digital data and the signals the line carries. A switch only links local ports.",
-      "as": "মডেমে ডিজিটেল তথ্য আৰু লাইনে কঢ়িয়া যোৱা সংকেতৰ মাজত সলায়। স্বিচে কেবল স্থানীয় প'ৰ্ট জোড়ে।"
+      "en": "A modem modulates the digital signal into a form the telephone line can carry and demodulates the reply, which is what connects a home or office network to the provider over that line. A switch joins machines inside one network, a bridge joins two segments and a gateway is the general exit point. Check: 'A modem links a local network to the internet over a telephone line.'",
+      "as": "মডেমে ডিজিটেল সংকেতক টেলিফোন লাইনে নিব পৰা ৰূপলৈ ৰূপান্তৰ কৰি পঠিয়ায় আৰু ঘূৰি অহা সংকেত আগৰ ৰূপলৈ আনে, এইদৰেই ঘৰ বা কাৰ্যালয়ৰ নেটৱৰ্ক লাইনৰ জৰিয়তে প্ৰদানকৰ্তাৰ লগত জোৰা লাগে। ছুইচে এখন নেটৱৰ্কৰ ভিতৰৰ যন্ত্ৰ জোৰে, ব্ৰিজে দুটা খণ্ড জোৰে আৰু গেটৱে সাধাৰণ ওলোৱা পথ। পৰীক্ষা: 'মডেমে টেলিফোন লাইনৰ জৰিয়তে স্থানীয় নেটৱৰ্ক ইণ্টাৰনেটত জোৰে।'"
     }
   },
   {
@@ -437,31 +437,31 @@
     "id": "computer-105",
     "leaf": "networking-internet",
     "q": {
-      "en": "The full form of DNS is",
-      "as": "DNS ৰ সম্পূৰ্ণ ৰূপ"
+      "en": "The MS Excel function that returns the arithmetic mean of a range is",
+      "as": "MS Excel ৰ যি ফলনে পৰিসৰৰ মাজমান ঘূৰাই দিয়ে"
     },
     "options": [
       {
         "en": "Digital Network Service",
-        "as": "Digital Network Service"
+        "as": "Digital Network Service (ডিজিটেল নেটৱৰ্ক চাৰ্ভিছ)"
       },
       {
         "en": "Data Node Server",
-        "as": "Data Node Server"
+        "as": "Data Node Server (ডাটা ন'ড ছাৰ্ভাৰ)"
       },
       {
         "en": "Direct Name Search",
-        "as": "Direct Name Search"
+        "as": "Direct Name Search (ডাইৰেক্ট নাম ছাৰ্চ)"
       },
       {
         "en": "Domain Name System",
-        "as": "Domain Name System"
+        "as": "Domain Name System (ডমেইন নাম চিষ্টেম)"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The domain name system turns a name such as axomexam.in into the numeric address the network needs.",
-      "as": "DNS এ axomexam.in ৰ দৰে নামক নেটৱৰ্কই প্ৰয়োজনীয় সংখ্যা ঠিকনালৈ সলায়।"
+      "en": "DNS stands for Domain Name System, the naming service that maps a name such as axomexam.in to the numeric address of the server. Digital Network Service, Data Node Server and Direct Name Search are invented expansions that describe nothing in the standard. Check: 'DNS is Domain Name System.'",
+      "as": "DNS ৰ ৰূপ Domain Name System, সেই নামকৰণ সেৱা যি axomexam.in ৰ দৰে নামক ছাৰ্ভাৰৰ সংখ্যা ঠিকনালৈ ৰূপান্তৰ কৰে। Digital Network Service, Data Node Server আৰু Direct Name Search — মানদণ্ডত একো নুবুজোৱা বনোৱা ৰূপ। পৰীক্ষা: 'DNS ৰ ৰূপ Domain Name System।'"
     }
   },
   {
@@ -474,11 +474,11 @@
     "options": [
       {
         "en": "USB",
-        "as": "USB"
+        "as": "USB (ইউএছবি)"
       },
       {
         "en": "HDMI",
-        "as": "HDMI"
+        "as": "HDMI (এইচডিএমআই)"
       },
       {
         "en": "Wi-Fi",
@@ -491,8 +491,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Wi-Fi carries data over radio waves. Ethernet needs cable, and USB and HDMI are short range device links.",
-      "as": "ৱাই-ফাইয়ে ৰেডিঅ' তৰংগেৰে তথ্য নিয়ে। ইথাৰনেটলৈ কেবল লাগে, আৰু USB তথা HDMI চমু দূৰত্বৰ সংযোগ।"
+      "en": "Wi-Fi carries data over radio waves, so the device joins the network with no cable at all. USB and HDMI are wired connectors for peripherals and video, and Ethernet is the wired networking standard, so none of those three is wireless. Check: 'Wi-Fi is a wireless networking technology.'",
+      "as": "ৱাই-ফাইয়ে ৰেডিঅ' তৰংগৰে তথ্য কঢ়িয়ায়, সেয়ে যন্ত্ৰটো একো কেবুল নোহোৱাকৈ নেটৱৰ্কত সোমায়। USB আৰু HDMI পেৰিফেৰেল আৰু ভিডিঅ'ৰ তাৰযুক্ত সংযোগক, আৰু ইথাৰনেট তাৰযুক্ত নেটৱৰ্কিং মানদণ্ড, সেয়ে সেই তিনিওটা তাৰবিহীন নহয়। পৰীক্ষা: 'ৱাই-ফাই তাৰবিহীন নেটৱৰ্কিং প্ৰযুক্তি।'"
     }
   },
   {
@@ -522,39 +522,39 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A website is the whole set of pages. A home page is only its first page, and a browser is the program used to view it.",
-      "as": "ৱেবচাইট গোটেই পৃষ্ঠাৰ সমষ্টি। হোম পেজ কেবল প্ৰথম পৃষ্ঠা, আৰু ব্ৰাউজাৰ চোৱা প্ৰগ্ৰাম।"
+      "en": "A website is the whole set of linked pages that one organisation or person publishes under one name. A home page is only the first page of that set, a browser is the program that displays it and a search engine only points at it. Check: 'A collection of web pages of one organisation is a website.'",
+      "as": "ৱেবছাইট এটা নামৰ তলত এটা সংস্থা বা ব্যক্তিয়ে প্ৰকাশ কৰা জোৰা লগা পৃষ্ঠাৰ গোটেই সংগ্ৰহ। হোম পেজ সেই সংগ্ৰহৰ কেৱল প্ৰথম পৃষ্ঠা, ব্ৰাউজাৰ তাক দেখুওৱা কাৰ্যসূচী আৰু সন্ধান ইঞ্জিনে কেৱল তালৈ দেখুৱায়। পৰীক্ষা: 'এটা সংস্থাৰ ৱেব পৃষ্ঠাৰ সংগ্ৰহেই ৱেবছাইট।'"
     }
   },
   {
     "id": "computer-108",
     "leaf": "networking-internet",
     "q": {
-      "en": "Bandwidth of a network connection is measured in",
-      "as": "নেটৱৰ্ক সংযোগৰ বেণ্ডৱিথ কিৰে জোখা হয়"
+      "en": "The time a packet takes to travel from the sender to the receiver is called",
+      "as": "পেকেট এটাই প্ৰেৰকৰপৰা গ্ৰাহকলৈ যাবলৈ লগা সময়ক কি বোলে"
     },
     "options": [
       {
-        "en": "bits per second",
-        "as": "প্ৰতি ছেকেণ্ডত বিট"
+        "en": "latency",
+        "as": "লেটেন্সি (পলম)"
       },
       {
-        "en": "hertz per metre",
-        "as": "প্ৰতি মিটাৰত হাৰ্টজ"
+        "en": "bandwidth",
+        "as": "বেণ্ডৱিথ"
       },
       {
-        "en": "bytes per metre",
-        "as": "প্ৰতি মিটাৰত বাইট"
+        "en": "throughput",
+        "as": "থ্ৰুপুট"
       },
       {
-        "en": "cycles per minute",
-        "as": "প্ৰতি মিনিটত চক্ৰ"
+        "en": "jitter",
+        "as": "জিটাৰ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Bandwidth counts how many bits can flow each second, so it is quoted in megabits per second. Storage is measured in bytes.",
-      "as": "বেণ্ডৱিথে প্ৰতি ছেকেণ্ডত কিমান বিট যাব পাৰে গণে, সেয়ে মেগাবিট প্ৰতি ছেকেণ্ডত দিয়া হয়। সঞ্চয় বাইটত জোখা হয়।"
+      "en": "Latency measures the delay of one packet on its way across, and it is quoted in milliseconds, so a satellite link can be slow even when it carries a lot. Bandwidth is how much can be carried per second, throughput is what really gets through and jitter is the variation of the delay.",
+      "as": "লেটেন্সিয়ে এটা পেকেটৰ বাটত হোৱা পলম জোখে, আৰু ইয়াক মিলিছেকেণ্ডত কোৱা হয়, সেয়ে উপগ্ৰহৰ সংযোগে বহুত কঢ়িয়াইও ধীৰ হ'ব পাৰে। বেণ্ডৱিথ প্ৰতি ছেকেণ্ডত কিমান যাব পাৰি, থ্ৰুপুটে আচলতে কিমান যায় আৰু জিটাৰে পলমৰ তাৰতম্য।"
     }
   },
   {
@@ -584,8 +584,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A cookie remembers state such as a login or a cart between visits. A cache stores copies of pages for speed.",
-      "as": "কুকিয়ে লগইন বা কাৰ্টৰ দৰে অৱস্থা পৰৱৰ্তী ভ্ৰমণলৈ মনত ৰাখে। কেশ্বে দ্ৰুততাৰ বাবে পৃষ্ঠাৰ নকল ৰাখে।"
+      "en": "A cookie is a small text file a site stores in the browser so it can recognise the same visitor on the next request and keep a login or a cart. A cache holds copies of pages, a plugin adds features to a program and a script is code that runs in the page. Check: 'A small text file stored by a website is a cookie.'",
+      "as": "কুকি ব্ৰাউজাৰত ছাইটে ৰখা সৰু পাঠ ফাইল, যাতে পৰৱৰ্তী অনুৰোধত একেই দৰ্শকক চিনি লৈ লগইন বা কাৰ্ট ধৰি ৰাখিব পাৰে। কেশ্বে পৃষ্ঠাৰ নকল ৰাখে, প্লাগিনে কাৰ্যসূচীত সুবিধা যোগ কৰে আৰু স্ক্ৰিপ্ট পৃষ্ঠাত চলা ক'ড। পৰীক্ষা: 'ৱেবছাইটে ৰখা সৰু পাঠ ফাইলেই কুকি।'"
     }
   },
   {
@@ -646,8 +646,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Dynamic host configuration protocol hands out addresses as devices join. DNS resolves names, not addresses.",
-      "as": "DHCP এ সজুলি যোগ দিয়েই ঠিকনা দিয়ে। DNS এ নাম সমাধান কৰে, ঠিকনা নহয়।"
+      "en": "DHCP hands each device an address, a subnet mask, a gateway and a name server from a pool, so nobody types them by hand. DNS only resolves names, FTP moves files and SNMP monitors devices, so none of those three gives out addresses. Check: 'DHCP assigns IP addresses automatically.'",
+      "as": "DHCP য়ে পুলৰপৰা প্ৰতিটো যন্ত্ৰক ঠিকনা, ছাবনেট মাস্ক, গেটৱে আৰু নাম ছাৰ্ভাৰ দিয়ে, সেয়ে কোনোৱে হাতেৰে টাইপ নকৰে। DNS য়ে কেৱল নাম ৰূপান্তৰ কৰে, FTP য়ে ফাইল লৰায় আৰু SNMP য়ে যন্ত্ৰ নিৰীক্ষণ কৰে, সেয়ে সেই তিনিওটাই ঠিকনা নিদিয়ে। পৰীক্ষা: 'DHCP য়ে স্বয়ংক্ৰিয়ভাৱে IP ঠিকনা দিয়ে।'"
     }
   },
   {
@@ -770,8 +770,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Downloading brings a file towards you, uploading sends it away. Streaming plays while it arrives.",
-      "as": "ডাউনলোডিঙে ফাইল আপোনাৰ ফালে আনে, আপলোডিঙে পঠিয়ায়। ষ্ট্ৰিমিঙে অহা অহা বজায়।"
+      "en": "Downloading means the file travels from the remote server to the local machine, which is the direction named in the row. Uploading is the opposite direction, streaming plays the data as it arrives and browsing only reads pages, so none of them copies a file down. Check: 'Bringing a file from a server to your computer is downloading.'",
+      "as": "ডাউনলোডিং মানে ফাইলটো দূৰৰ ছাৰ্ভাৰৰপৰা স্থানীয় যন্ত্ৰলৈ আহে, শাৰীত কোৱা দিশটো এইয়েই। আপলোডিং তাৰ ওলোটা দিশ, ষ্ট্ৰিমিঙে অহা লগে লগে ডাটা চলায় আৰু ব্ৰাউজিঙে কেৱল পৃষ্ঠা পঢ়ে, সেয়ে এটাও ফাইল তললৈ নানিয়ে। পৰীক্ষা: 'ছাৰ্ভাৰৰপৰা কম্পিউটাৰলৈ ফাইল অনাই ডাউনলোডিং।'"
     }
   },
   {
@@ -784,25 +784,25 @@
     "options": [
       {
         "en": "axomexam.in",
-        "as": "axomexam.in"
+        "as": "axomexam.in (এটা নাম আৰু .in প্ৰত্যয়)"
       },
       {
         "en": "192.168.0.1",
-        "as": "192.168.0.1"
+        "as": "192.168.0.1 (সংখ্যাৰে ঠিকনা)"
       },
       {
         "en": "ftp://files",
-        "as": "ftp://files"
+        "as": "ftp://files (স্কিম আৰু হ'ষ্ট)"
       },
       {
         "en": "00:1A:2B:3C:4D:5E",
-        "as": "00:1A:2B:3C:4D:5E"
+        "as": "00:1A:2B:3C:4D:5E (হাৰ্ডৱেৰ ঠিকনা)"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A domain name is readable text ending in a top level domain such as in or com. The others are an IP address, a URL and a MAC address.",
-      "as": "ডমেইন নাম পঢ়িব পৰা লিখা যি in বা com ৰ দৰে শীৰ্ষ স্তৰত শেষ হয়। বাকীবোৰ IP ঠিকনা, URL আৰু MAC ঠিকনা।"
+      "en": "axomexam.in follows the domain pattern of a name plus a top level suffix, with no scheme and no path, so it is a domain name. 192.168.0.1 is an IP address, ftp://files is a scheme with a host but no domain, and the colon separated pairs are a MAC address. Check: 'axomexam.in is a domain name.'",
+      "as": "axomexam.in এটা নাম আৰু ওপৰৰ স্তৰৰ প্ৰত্যয়ৰ ডমেইন আৰ্হি মানে, ইয়াত স্কিম বা পথ নাই, সেয়ে ই ডমেইন নাম। 192.168.0.1 IP ঠিকনা, ftp://files হ'ষ্ট থকা কিন্তু ডমেইন নথকা স্কিম, আৰু ক'লনৰে যোৰা লগা অংশবোৰ MAC ঠিকনা। পৰীক্ষা: 'axomexam.in এটা ডমেইন নাম।'"
     }
   },
   {
@@ -823,7 +823,7 @@
       },
       {
         "en": "WAN",
-        "as": "WAN"
+        "as": "WAN (ৱাইড এৰিয়া নেটৱৰ্ক)"
       },
       {
         "en": "intranet",
@@ -832,8 +832,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "An intranet is internal and closed to outsiders. An extranet extends part of it to trusted partners.",
-      "as": "ইণ্ট্ৰানেট ভিতৰুৱা আৰু বাহিৰৰ বাবে বন্ধ। এক্সট্ৰানেটে তাৰ অংশ বিশ্বাসী অংশীদাৰলৈ মেলি দিয়ে।"
+      "en": "An intranet uses the same web technology as the internet but is closed to the organisation and reachable only from inside. The internet is public, a WAN is a wide link between sites and an extranet is a controlled opening to outsiders. Check: 'A private network built on internet technology is an intranet.'",
+      "as": "ইণ্ট্ৰানেটে ইণ্টাৰনেটৰ দৰেই ৱেব প্ৰযুক্তি ব্যৱহাৰ কৰে কিন্তু সংস্থাটোৰ বাবে বন্ধ আৰু কেৱল ভিতৰৰপৰা পাওঁ‌ে। ইণ্টাৰনেট ৰাজহুৱা, WAN ছাইটৰ মাজৰ বহল সংযোগ আৰু এক্সট্ৰানেট বাহিৰৰ মানুহলৈ নিয়ন্ত্ৰিত দুৱাৰ। পৰীক্ষা: 'ইণ্টাৰনেট প্ৰযুক্তিৰ ব্যক্তিগত নেটৱৰ্কেই ইণ্ট্ৰানেট।'"
     }
   },
   {
@@ -863,8 +863,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Data rates count bits, so speeds are quoted in Mbps. Confusing bits with bytes makes a figure look eight times larger.",
-      "as": "তথ্য হাৰে বিট গণে, সেয়ে গতি Mbps ত দিয়া হয়। বিট আৰু বাইট মিলাই দিলে সংখ্যা আঠ গুণ ডাঙৰ দেখা যায়।"
+      "en": "Data rate is a count of bits moved in one second, so a link is quoted in megabits per second and a 100 Mbps line carries a hundred million bits each second. Hertz measures frequency, megapixels measure a camera and megabytes per hour is a storage rate, not a network rate. Check: 'Network data rate is expressed in megabits per second.'",
+      "as": "ডাটা হাৰ এছেকেণ্ডত লৰা বিটৰ গণনা, সেয়ে সংযোগক মেগাবিট প্ৰতি ছেকেণ্ডত কোৱা হয় আৰু 100 Mbps লাইনে প্ৰতি ছেকেণ্ডত দহ কোটি বিট কঢ়িয়ায়। হাৰ্টজে কম্পনাংক জোখে, মেগাপিক্সেলে কেমেৰা আৰু মেগাবাইট প্ৰতি ঘণ্টা সঁচয়ৰ হাৰ, নেটৱৰ্কৰ নহয়। পৰীক্ষা: 'নেটৱৰ্কৰ ডাটা হাৰ মেগাবিট প্ৰতি ছেকেণ্ডত কোৱা হয়।'"
     }
   },
   {
@@ -894,8 +894,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The domain name system is the internet's directory, matching names to numbers. DHCP assigns addresses instead.",
-      "as": "DNS ইণ্টাৰনেটৰ তালিকা, নামক সংখ্যাৰ সৈতে মিলায়। DHCP এ ঠিকনা দিয়ে।"
+      "en": "DNS keeps the mapping between names and numeric addresses, so a browser asks it which address belongs to the name typed in. DHCP hands out addresses, SMTP carries mail and FTP moves files, so none of them resolves a name. Check: 'DNS converts a web address into an IP address.'",
+      "as": "DNS য়ে নাম আৰু সংখ্যা ঠিকনাৰ মাজৰ সম্পৰ্ক ৰাখে, সেয়ে ব্ৰাউজাৰে টাইপ কৰা নামটোৰ ঠিকনা কোনটো সোধে। DHCP য়ে ঠিকনা বিলায়, SMTP য়ে মেইল কঢ়িয়ায় আৰু FTP য়ে ফাইল লৰায়, সেয়ে এটাও নাম ৰূপান্তৰ নকৰে। পৰীক্ষা: 'DNS য়ে ৱেব ঠিকনাক IP ঠিকনালৈ ৰূপান্তৰ কৰে।'"
     }
   },
   {
@@ -970,25 +970,25 @@
     "options": [
       {
         "en": "255.255.255.0",
-        "as": "255.255.255.0"
+        "as": "255.255.255.0 (মাস্ক 24 বিট)"
       },
       {
         "en": "255.255.255.192",
-        "as": "255.255.255.192"
+        "as": "255.255.255.192 (মাস্ক 26 বিট)"
       },
       {
         "en": "255.255.255.224",
-        "as": "255.255.255.224"
+        "as": "255.255.255.224 (মাস্ক 27 বিট)"
       },
       {
         "en": "255.255.255.240",
-        "as": "255.255.255.240"
+        "as": "255.255.255.240 (মাস্ক 28 বিট)"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A /27 mask leaves 32 addresses, of which 30 are usable after the network and broadcast addresses, which fits thirty devices exactly. A /28 gives only 14 usable, while /24 and /26 waste 222 and 30 addresses respectively.",
-      "as": "/27 মাস্কে 32 ঠিকনা এৰি দিয়ে, যাৰ পৰা নেটৱৰ্ক আৰু ব্ৰডকাষ্ট ঠিকনা বাদ দি 30 ব্যৱহাৰযোগ্য, যি ত্ৰিশ যন্ত্ৰৰ বাবে ঠিক মিলে। /28 ত কেৱল 14 ব্যৱহাৰযোগ্য, আৰু /24 আৰু /26 এ ক্ৰমে 222 আৰু 30 ঠিকনা অপচয় কৰে।"
+      "en": "Thirty devices need thirty usable addresses, and 255.255.255.224 leaves five host bits, which gives thirty two addresses, thirty of them usable after the network and broadcast addresses. The .0 mask gives 254 usable and wastes far more, .192 gives only 62 and .240 only 14, which is too few. Check: '255.255.255.224 is the smallest mask that holds 30 devices.'",
+      "as": "ত্ৰিশটা যন্ত্ৰলৈ ত্ৰিশটা ব্যৱহাৰযোগ্য ঠিকনা লাগে, আৰু 255.255.255.224 য়ে পাঁচটা হ'ষ্ট বিট ৰাখে, যাৰে 32 ঠিকনা হয় আৰু নেটৱৰ্ক আৰু ব্ৰডকাষ্ট ঠিকনা বাদ দি 30 টা ব্যৱহাৰ হয়। .0 মাস্কে 254 ব্যৱহাৰযোগ্য দি বহুত বেছি অপচয় কৰে, .192 য়ে কেৱল 62 আৰু .240 য়ে কেৱল 14 দিয়ে, যি কম। পৰীক্ষা: '30 যন্ত্ৰ ধৰিব পৰা আটাইতকৈ সৰু মাস্ক 255.255.255.224।'"
     }
   },
   {
@@ -1026,31 +1026,31 @@
     "id": "computer-224",
     "leaf": "networking-internet",
     "q": {
-      "en": "A company wants its branch office to appear on the same private network as headquarters over the internet. The technology used is",
-      "as": "কোম্পানীয়ে ইণ্টাৰনেটৰ জৰিয়তে শাখা কাৰ্যালয়ক মুখ্য কাৰ্যালয়ৰ একেই ব্যক্তিগত নেটৱৰ্কত দেখুৱাব বিচাৰে। ব্যৱহৃত প্ৰযুক্তি"
+      "en": "A private address range such as 10.0.0.0/8 is used inside offices because",
+      "as": "কাৰ্যালয়ৰ ভিতৰত 10.0.0.0/8 ৰ দৰে ব্যক্তিগত ঠিকনা পৰিসৰ ব্যৱহাৰ কৰা হয় কাৰণ"
     },
     "options": [
       {
-        "en": "a virtual private network tunnel",
-        "as": "ভাৰ্চুৱেল ব্যক্তিগত নেটৱৰ্ক সুৰংগ"
+        "en": "it is not routed on the public internet",
+        "as": "ই ৰাজহুৱা ইণ্টাৰনেটত ৰাউট নহয়"
       },
       {
-        "en": "a proxy server for web pages",
-        "as": "ৱেব পৃষ্ঠাৰ বাবে প্ৰক্সি চাৰ্ভাৰ"
+        "en": "it encrypts traffic automatically",
+        "as": "ই নিজে সংকেত এনক্ৰিপ্ট কৰে"
       },
       {
-        "en": "a content delivery network",
-        "as": "বিষয়বস্তু বিতৰণ নেটৱৰ্ক"
+        "en": "it is always faster than a public address",
+        "as": "ই ৰাজহুৱা ঠিকনাতকৈ সদায় দ্ৰুত"
       },
       {
-        "en": "a larger subnet mask",
-        "as": "ডাঙৰ ছাবনেট মাস্ক"
+        "en": "it needs no subnet mask",
+        "as": "ইয়াক ছাবনেট মাস্কৰ প্ৰয়োজন নাই"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A VPN encrypts traffic between two sites and gives branch hosts private addresses reachable from headquarters, which is exactly the requirement. A proxy caches web pages, a content network speeds delivery to the public and a mask alone cannot cross the internet.",
-      "as": "ভিপিএনে দুই স্থানৰ মাজৰ ট্ৰেফিক এনক্ৰিপ্ট কৰি শাখাৰ হ'ষ্টক মুখ্য কাৰ্যালয়ৰপৰা পোৱা ব্যক্তিগত ঠিকনা দিয়ে, যি ঠিক প্ৰয়োজন। প্ৰক্সিয়ে ৱেব পৃষ্ঠা কেশ কৰে, বিষয়বস্তু নেটৱৰ্কে ৰাজহুৱালৈ যোগান দ্ৰুত কৰে আৰু কেৱল মাস্কেৰে ইণ্টাৰনেট পাৰ হ'ব নোৱাৰি।"
+      "en": "The 10.0.0.0/8 block is reserved, so internet routers drop it and the addresses stay inside the office, which is why the same range can be reused everywhere. A private address encrypts nothing by itself, it is not faster and it still needs a subnet mask.",
+      "as": "10.0.0.0/8 খণ্ড সংৰক্ষিত, সেয়ে ইণ্টাৰনেট ৰাউটাৰে তাক এৰি দিয়ে আৰু ঠিকনাবোৰ কাৰ্যালয়ৰ ভিতৰতে থাকে, এই কাৰণেই একেই পৰিসৰ সকলোতে পুনৰ ব্যৱহাৰ কৰিব পাৰি। ব্যক্তিগত ঠিকনাই নিজে একো এনক্ৰিপ্ট নকৰে, ই দ্ৰুতো নহয় আৰু ইয়াক ছাবনেট মাস্ক লাগিয়েই।"
     }
   },
   {
@@ -1173,8 +1173,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Availability through a failure requires more than one independent copy, so traffic can move to a surviving site. One powerful server is still a single point of failure, and a domain name or monitor has no bearing on uptime.",
-      "as": "বিফলতাৰ মাজতো উপলব্ধতাৰ বাবে এটাৰ অধিক স্বতন্ত্ৰ নকল লাগে, যাতে ট্ৰেফিক জীয়াই থকা স্থানলৈ যাব পাৰে। এটাই শক্তিশালী চাৰ্ভাৰো একেই বিফলতাৰ বিন্দু, আৰু ডমেইন নাম বা মণিটৰৰ চলি থকাৰ সৈতে সম্পৰ্ক নাই।"
+      "en": "Redundancy across multiple locations means the site is served from more than one data centre, so a failure in one place leaves the others answering. One very powerful server is still a single point of failure, and a longer name or a bigger monitor does nothing for availability. Check: 'Availability across a failure needs redundancy across multiple locations.'",
+      "as": "একাধিক স্থানত প্ৰতিলিপি মানে ছাইট এটাৰ অধিক ডাটা চেণ্টাৰৰপৰা দিয়া হয়, সেয়ে এটা ঠাই বন্ধ হ'লেও বাকীবোৰে উত্তৰ দিয়েই থাকে। অতি শক্তিশালী এটা ছাৰ্ভাৰো বিফলতাৰ এটাই বিন্দু, আৰু দীঘল নাম বা ডাঙৰ মনিটৰে উপলব্ধতালৈ একো নকৰে। পৰীক্ষা: 'বিফলতাৰ মাজতো উপলব্ধতাৰ বাবে একাধিক স্থানত প্ৰতিলিপি লাগে।'"
     }
   },
   {
@@ -1305,31 +1305,31 @@
     "id": "computer-233",
     "leaf": "networking-internet",
     "q": {
-      "en": "An administrator must allow only web traffic into a server and block everything else. The device that does this is a",
-      "as": "প্ৰশাসকে চাৰ্ভাৰলৈ কেৱল ৱেব ট্ৰেফিক অনুমোদন কৰি বাকী সকলো বন্ধ কৰিব লাগে। এই কাম কৰা যন্ত্ৰ"
+      "en": "A busy website is served by three identical servers and the incoming requests must be shared between them. The device used is",
+      "as": "ব্যস্ত ৱেবছাইট তিনিাটা একেই ছাৰ্ভাৰেৰে চলি আছে আৰু অহা অনুৰোধবোৰ সিহঁতৰ মাজত ভগাই দিব লাগে। ব্যৱহাৰ কৰা যন্ত্ৰটো কি"
     },
     "options": [
       {
-        "en": "hub",
-        "as": "হাব"
+        "en": "a hub",
+        "as": "এটা হাব"
       },
       {
-        "en": "repeater",
-        "as": "ৰিপিটাৰ"
+        "en": "a repeater",
+        "as": "এটা ৰিপিটাৰ"
       },
       {
-        "en": "patch panel",
-        "as": "পেটচ পেনেল"
+        "en": "a patch panel",
+        "as": "এখন পেটচ পেনেল"
       },
       {
-        "en": "firewall with port rules",
-        "as": "প'ৰ্ট নিয়মযুক্ত ফায়াৰৱাল"
+        "en": "a load balancer",
+        "as": "এটা ল'ড বেলেন্সাৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A firewall filters by port and protocol, so allowing 443 and 80 while denying the rest meets the requirement. A hub repeats frames, a repeater extends a signal and a patch panel only terminates cabling.",
-      "as": "ফায়াৰৱালে প'ৰ্ট আৰু প্ৰ'ট'কল অনুসৰি ছাঁকি দিয়ে, সেয়ে 443 আৰু 80 অনুমোদন কৰি বাকী নাকচ কৰিলে প্ৰয়োজন পূৰ হয়। হাবে ফ্ৰেম পুনৰাবৃত্তি কৰে, ৰিপিটাৰে সংকেত বঢ়ায় আৰু পেটচ পেনেলে কেৱল কেবল লগায়।"
+      "en": "A load balancer sits in front of the servers and sends each request to whichever one is free, so no single machine is overwhelmed. A hub repeats bits, a repeater restores a weak signal and a patch panel only terminates cabling, so none of them shares traffic.",
+      "as": "ল'ড বেলেন্সাৰ ছাৰ্ভাৰবোৰৰ আগত থাকি প্ৰতিটো অনুৰোধ যিটো মুক্ত সেইটোলৈ পঠিয়ায়, সেয়ে এটা যন্ত্ৰও জুমি নাযায়। হাবে বিট দোহাৰে, ৰিপিটাৰে দুৰ্বল সংকেত সজীৱ কৰে আৰু পেটচ পেনেলে কেৱল কেবুলৰ মূৰ ধৰে, সেয়ে এটাও ট্ৰেফিক ভগাই নিদিয়ে।"
     }
   },
   {

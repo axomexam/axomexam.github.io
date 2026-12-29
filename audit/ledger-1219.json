@@ -1,0 +1,61 @@
+{
+ "batch": 1219,
+ "file": "data/exams/dhs-dme-technical/technical-science/computer-awareness/networking-internet/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "subject": "DHS/DME technical science computer awareness, networking and internet: 50 questions.",
+ "explanation_rewrites": 23,
+ "key_check": "No key was changed. Each key was read against its own option set: LAN for one building, Uniform Resource Locator, HTTP for web pages, IPv4 for the dotted form, the router for forwarding between networks, World Wide Web, Google as the search engine, 128 bits for IPv6, the MAC address burned into the card, twisted pair for wired local networks, SMTP for sending mail, encryption for https, the modem for a telephone line, star for one central device, Domain Name System, Wi-Fi as the wireless technology, website for a set of pages, bits per second for bandwidth, latency for travel time, a cookie for the small text file, Firefox as the browser, DHCP for automatic addresses, the client-server network, blocking for the firewall, the global network of networks, downloading for the remote to local copy, axomexam.in as the domain name, intranet for a private network, megabits per second for the data rate, DNS for name to address, a single common cable for a bus, DNS resolution for the name failure, 255.255.255.224 for 30 usable addresses, extra access points for coverage, a reserved range for the private block, SPF and DKIM for the missing mail, latency for the slow page, ping for reachability, redundancy across locations, encryption not honesty for the padlock, a wireless bridge for 500 metres, a CDN for far users, the laptop gateway or DNS for no internet, a load balancer for three servers, TCP for error detection, a proxy for filtered access, low latency for a video call, a VPN gateway for remote files, the A record for the moved server, printer discovery for the office print and a redundant switch for the floor.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 17 repeated row 27 (both asked the rate of a link), so row 17 now covers latency, key still at option A",
+  "row 33 repeated row 46 (a VPN asked twice), so row 33 now covers the reserved private range, key still at option A",
+  "row 42 repeated row 22 (the firewall asked twice), so row 42 now covers the load balancer, key still at option D",
+  "rows 1, 2, 3, 5, 10, 14, 15, 25, 26 and 31 carried untranslated option sets (the expansions of URL, WWW and DNS, the protocol names, the address examples and the four subnet masks), so each now prints an Assamese gloss in brackets"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 7,
+   "note": "IPv6 is 128 bits, IPv4 is 32"
+  },
+  {
+   "row": 31,
+   "note": "/27 gives 32 addresses and 30 usable, so 255.255.255.224 is the least wasteful fit"
+  },
+  {
+   "row": 33,
+   "note": "10.0.0.0/8 is reserved, so it is never routed on the public internet"
+  },
+  {
+   "row": 38,
+   "note": "HTTPS proves encryption, not the honesty of the seller"
+  },
+  {
+   "row": 43,
+   "note": "TCP retransmits lost segments; UDP does not"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 50 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A13 B13 C12 D12",
+  "no_removal": "PASS 50->50 and 200->200",
+  "verified_coverage": "PASS 50/50 (45 page, 5 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 50 rows",
+  "quotes": "PASS 45 OK, 0 PART, 0 MISS, 0 ERR, 5 confirmed_by_rule"
+ },
+ "summary": {
+  "scanned": 50,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "explanation_rewrites": 23,
+  "already_correct": 27,
+  "removed": 0
+ },
+ "final_state": "50 rows, both languages complete, no wrong key; three rows that repeated another row were rebuilt in place on latency, the reserved private range and the load balancer, and ten option sets were translated. Forty five rows carry a verbatim Wikipedia sentence and five rest on a recorded rule.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-computer-awareness-networking-internet-question-001.json"
+ }
+}
