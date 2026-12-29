@@ -26,15 +26,18 @@ all count.
 
 At batch 1200, DHS/DME Technical physics is complete. Electricity and Magnetism (1199) and Acids, Bases and Salts (1200) are live. For batch 1201, check current coverage first. The remaining DHS/DME Technical chemistry files at this handoff are `general-chemistry` (40 questions) and `metals-nonmetals` (37 questions).
 
-Current position after batch 1200, measured by `python3 audit/coverage.py`:
+Current position after batch 1205, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,139 | 92,202 |
-| Pending | 239 | 28,263 |
+| Audited (distinct) | 1,144 | 92,365 |
+| Pending | 234 | 28,100 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 237 files / 28,013 questions and `trending-topics` 2 files / 250 questions.
+Pending by folder: `exams` 232 files / 27,850 questions and `trending-topics` 2 files / 250 questions.
+The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the four files
+closed since (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205)
+are the only entries gone from it, which is how a miss is ruled out.
 
 The 23 Assam Police SI time-speed-distance entries remain in the tracker’s pending count.
 Their former batch 1088 record is in commit `995f039`. The vocabulary batch reused that number.
@@ -7280,6 +7283,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
 | Last push (batches 1199-1200) | Published on main at `9c8dace`. Both live files matched the audited copies (74 questions, 15 factual corrections). Counter reset to 0/100. |
+| Batch 1205 (2026-12-29) — **DHS/DME biology, human anatomy, 36 q** | 16 explanations repeated the stem in both languages (rows 0-14 and 18) and were rebuilt with the rule that settles each row, the role of the rejected options (the liver is the heaviest internal organ, the trachea, pharynx and oesophagus serve breathing and not the voice, 24 counts single ribs) and a Check line. **No key was wrong** in all 36. **Row 35 asked row 16's fact** — the mandible as the only movable skull bone — and was rebuilt in place on the hyoid, the bone with no joint (R59); row 20's Assamese option said কপালৰ হাড়, the forehead, for the skull bone; row 25's Assamese stem had no question ending; row 33's explanation named the hepatic portal vein and never the keyed left venous angle, which also cleared its two advisories. | gate PASS 36 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A9 B9 C9 D9, no_removal 36->36 and 144->144, verified coverage 36/36 (36 page, 0 rule), quotes 36 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1205.md` scan_quality PASS 36 rows, ledger `audit/ledger-1205.json` |
 | Batch 1204 (2026-12-29) — **DHS/DME biology, ecology and environment, 36 q** | 12 explanations repeated the stem in both languages; each was rebuilt around the rule and the role of the rejected options (soil, air and water are abiotic; 22 April is Earth Day; Odum worked on energetics but the 10 percent law is Lindeman 1942), plus a Check line. **No key was wrong.** | gate PASS 31 clean 0 failing, advice PASS, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal 36->36 and 144->144, verified coverage 36/36, digits PASS, deep scan `audit/deep-scan-1204.md` scan_quality PASS 36 rows, ledger `audit/ledger-1204.json` |
 | Batch 1203 (2026-12-29) — **DHS/DME biology, general biology, 34 q** | 7 explanations repeated the stem in both languages; each was rebuilt with its defining fact and what the other options actually are (grass is the producer, tiger a top carnivore; a sphygmomanometer reads pressure; Homo erectus is an ancestor), plus a Check line. **No key was wrong.** | gate PASS 34 clean 0 failing, advice PASS, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal 34->34 and 136->136, verified coverage 34/34, digits PASS, deep scan `audit/deep-scan-1203.md` scan_quality PASS 34 rows, ledger `audit/ledger-1203.json` |
 | Batch 1202 (2026-12-29) — **DHS/DME biology, animal zoology, 34 q** | 16 explanations were stem repeats under 35 words in both languages; each was rebuilt around its own fact and the titles the other options hold (peacock national bird, elephant national heritage animal, gorilla an African ape, langur a monkey), plus a Check line. Four Assamese explanations carried Assamese numerals and were converted to ASCII. **No key was wrong.** | gate PASS 33 clean 0 failing, advice PASS, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal 34->34 and 136->136, verified coverage 34/34, digits PASS, deep scan `audit/deep-scan-1202.md` scan_quality PASS 34 rows, ledger `audit/ledger-1202.json` |
