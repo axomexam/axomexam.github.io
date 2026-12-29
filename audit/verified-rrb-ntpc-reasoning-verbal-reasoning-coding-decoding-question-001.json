@@ -1,0 +1,529 @@
+{
+ "batch": 1236,
+ "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/coding-decoding/question-001.json",
+ "date": "2026-12-29",
+ "count": 65,
+ "mode": "verbal reasoning coding decoding: 33 alphabet position and shift codes, 11 reversal and swap codes and 21 number value codes. Rows 40, 48 and 62 were rebuilt because each repeated a fact already used earlier in the file.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "If CAT is coded as 3-1-20, then DOG is coded as:",
+   "answer": "4-15-7",
+   "rule": "Each letter is replaced by its alphabet position, so DOG gives 4-15-7.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 1,
+   "question": "If FACE is written as 6-1-3-5, how is BEAD written?",
+   "answer": "2-5-1-4",
+   "rule": "Each letter carries its position, so BEAD gives 2-5-1-4.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 2,
+   "question": "If BOOK is coded as 2-15-15-11, what does 3-1-20 decode to?",
+   "answer": "CAT",
+   "rule": "The numbers are alphabet places, so 3-1-20 reads as CAT.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 3,
+   "question": "If each letter is replaced by its position, how is DOOR written?",
+   "answer": "4-15-15-18",
+   "rule": "Each letter is written as its position, so DOOR gives 4-15-15-18.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 4,
+   "question": "If NOSE is coded as 14-15-19-5, which word is coded as 8-1-14-4?",
+   "answer": "HAND",
+   "rule": "The numbers are alphabet places, so 8-1-14-4 reads as HAND.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 5,
+   "question": "If ZEBRA is written by letter position, what is the code?",
+   "answer": "26-5-2-18-1",
+   "rule": "Each letter becomes its position number, so ZEBRA gives 26-5-2-18-1.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 6,
+   "question": "In a code, 20-8-5 means THE. What does 20-9-13-5 mean?",
+   "answer": "TIME",
+   "rule": "The numbers are alphabet places, so 20-9-13-5 reads as TIME.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 7,
+   "question": "If MOON is coded as 13-15-15-14, how is STAR coded?",
+   "answer": "19-20-1-18",
+   "rule": "Each letter is written as its position, so STAR gives 19-20-1-18.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 8,
+   "question": "If every letter is replaced by its position, what is the code for KING?",
+   "answer": "11-9-14-7",
+   "rule": "The positions of KING are 11, 9, 14 and 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 9,
+   "question": "If each letter of a word is moved one place forward, how is CAT coded?",
+   "answer": "DBU",
+   "rule": "Each letter moves one place forward, so CAT gives DBU.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 10,
+   "question": "If each letter is moved two places forward, what is the code for PEN?",
+   "answer": "RGP",
+   "rule": "Each letter moves two places forward, so PEN gives RGP.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 11,
+   "question": "In a code, each letter moves three places backward. What is the code for FISH?",
+   "answer": "CFPE",
+   "rule": "Each letter moves three places back, so FISH gives CFPE.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 12,
+   "question": "If DRIVE is coded as ESJWF by moving each letter one place forward, what does GMWF decode to?",
+   "answer": "FLVE",
+   "rule": "The code shifts one place forward, so GMWF decodes one place back to FLVE.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 13,
+   "question": "If each letter advances by two, what is the code for LAMP?",
+   "answer": "NCOR",
+   "rule": "Each letter advances two places, so LAMP gives NCOR.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 14,
+   "question": "In a certain code, each letter is shifted four places forward. What is the code for HOME?",
+   "answer": "LSQI",
+   "rule": "Each letter shifts four places forward, so HOME gives LSQI.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 15,
+   "question": "If ROAD is coded as URDG by a fixed forward shift, what is the code for MILK?",
+   "answer": "PLON",
+   "rule": "The sample shows a three place forward shift, so MILK gives PLON.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 16,
+   "question": "If letters are shifted one place backward, how is APPLE coded?",
+   "answer": "ZOOKD",
+   "rule": "Each letter moves one place back, so APPLE gives ZOOKD.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 17,
+   "question": "If each letter moves five places forward, what is the code for RAIN?",
+   "answer": "WFNS",
+   "rule": "Each letter moves five places forward, so RAIN gives WFNS.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 18,
+   "question": "In a code each letter is replaced by the one three places after it. What is the code for GOLD?",
+   "answer": "JROG",
+   "rule": "Each letter is replaced by the third letter after it, so GOLD gives JROG.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 19,
+   "question": "If each word is written in reverse, how is SMART coded?",
+   "answer": "TRAMS",
+   "rule": "The word is written in reverse, so SMART gives TRAMS.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 20,
+   "question": "If the letters of a word are reversed, what is the code for TIGER?",
+   "answer": "REGIT",
+   "rule": "The word is reversed, so TIGER gives REGIT.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 21,
+   "question": "In a code, the first and last letters of a word are swapped. How is COLD coded?",
+   "answer": "DOLC",
+   "rule": "The first and last letters swap, so COLD gives DOLC.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 22,
+   "question": "If each word is written backward, what is the code for PLANT?",
+   "answer": "TNALP",
+   "rule": "The word is written backward, so PLANT gives TNALP.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 23,
+   "question": "If a word is coded by writing it in reverse, what does DRIB decode to?",
+   "answer": "BIRD",
+   "rule": "The code is the reverse, so DRIB decodes to BIRD.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 24,
+   "question": "In a code, the middle two letters of a four-letter word are swapped. How is ROSE coded?",
+   "answer": "RSOE",
+   "rule": "The middle two letters swap, so ROSE gives RSOE.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 25,
+   "question": "If 1=A, 2=B and so on, what does 5-4-21-3-1-20-5 spell?",
+   "answer": "EDUCATE",
+   "rule": "The numbers are alphabet places, so 5-4-21-3-1-20-5 reads as EDUCATE.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 26,
+   "question": "If letters are numbered A=1 to Z=26, what number code represents CAB?",
+   "answer": "3-1-2",
+   "rule": "With A as 1, CAB gives 3-1-2.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 27,
+   "question": "If A=2, B=3, C=4 and so on, how is DOG coded?",
+   "answer": "5-16-8",
+   "rule": "With A as 2, each letter takes its place plus one, so DOG gives 5-16-8.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 28,
+   "question": "If A=1, B=2, C=3, what is the sum of the code numbers of the word BAD?",
+   "answer": "7",
+   "rule": "The positions of BAD are 2, 1 and 4, which add up to 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 29,
+   "question": "If each letter is given the number of its position, what is the total for the word CAT?",
+   "answer": "24",
+   "rule": "The positions of CAT are 3, 1 and 20, which add up to 24.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 30,
+   "question": "If A=1 to Z=26, what word is represented by 8-5-12-12-15?",
+   "answer": "HELLO",
+   "rule": "The numbers are alphabet places, so 8-5-12-12-15 reads as HELLO.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 31,
+   "question": "If the alphabet is numbered from 0, that is A=0, B=1, how is CAB coded?",
+   "answer": "2-0-1",
+   "rule": "Numbering from 0 gives CAB as 2-0-1.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 32,
+   "question": "If each letter stands for its position, what is the product of the code numbers of the word BED?",
+   "answer": "40",
+   "rule": "The positions of BED are 2, 5 and 4, whose product is 40.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 33,
+   "question": "If in a code RAM is written as SBN, how is SITA written?",
+   "answer": "TJUB",
+   "rule": "Each letter moves one place forward, so SITA gives TJUB.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 34,
+   "question": "If in a code BOOK is written as CPPL, how is PEN written?",
+   "answer": "QFO",
+   "rule": "The sample shows a one place forward shift, so PEN gives QFO.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 35,
+   "question": "If in a code TREE is written as USFF, how is FLOWER written?",
+   "answer": "GMPXFS",
+   "rule": "Each letter moves one place forward, so FLOWER gives GMPXFS.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 36,
+   "question": "In a code, if MOUSE is written as NPVTF, how is RAT written?",
+   "answer": "SBU",
+   "rule": "Each letter moves one place forward, so RAT gives SBU.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 37,
+   "question": "If in a code EARTH is written as FBSUI, how is WATER written?",
+   "answer": "XBUFS",
+   "rule": "Each letter moves one place forward, so WATER gives XBUFS.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 38,
+   "question": "If in a code LAMP is written as MBNQ, how is ROSE written?",
+   "answer": "SPTF",
+   "rule": "Each letter moves one place forward, so ROSE gives SPTF.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 39,
+   "question": "If in a code CHAIR is written as DIBJS, how is TABLE written?",
+   "answer": "UBCMF",
+   "rule": "Each letter moves one place forward, so TABLE gives UBCMF.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 40,
+   "question": "If in a code MOON is written as NPPO, which word is written as TUBS",
+   "answer": "STAR",
+   "rule": "The code adds one place, so TUBS decodes one place back to STAR.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 41,
+   "question": "If in a code each letter is replaced by the letter two places ahead, how is MILK coded?",
+   "answer": "OKNM",
+   "rule": "Each letter takes the second letter after it, so MILK gives OKNM.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 42,
+   "question": "If each letter is replaced by the letter three places behind, how is TIGER coded?",
+   "answer": "QFDBO",
+   "rule": "Each letter is replaced by the third letter before it, so TIGER gives QFDBO.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 43,
+   "question": "In a code, A is written as Z, B as Y, C as X and so on. How is CAT coded?",
+   "answer": "XZG",
+   "rule": "The mirror pairs A with Z, so CAT gives XZG.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 44,
+   "question": "If A=Z, B=Y and so on, how is DOG coded?",
+   "answer": "WLT",
+   "rule": "The mirror pairs A with Z, so DOG gives WLT.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 45,
+   "question": "If each letter is replaced by the one that is as far from Z as it is from A, how is SUN coded?",
+   "answer": "HFM",
+   "rule": "The mirror pairs each letter, so SUN gives HFM.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 46,
+   "question": "In a code, each letter is moved forward by the number of its position in the word. For the first letter of a word the shift is one. How is BAD coded?",
+   "answer": "CCG",
+   "rule": "Each letter moves forward by its position in the word, so BAD gives CCG.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 47,
+   "question": "If in a code the first letter is moved one place forward and the last one place backward, how is CAT coded?",
+   "answer": "DAS",
+   "rule": "Only the ends move, so CAT gives DAS.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 48,
+   "question": "If a word is reversed and then each letter moved one place back, how is STAR coded",
+   "answer": "QZSR",
+   "rule": "The word is reversed and then each letter moves one place back, so STAR gives QZSR.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 49,
+   "question": "If each letter of a word is moved two places backward, how is ROSE coded?",
+   "answer": "PMQC",
+   "rule": "Each letter moves two places back, so ROSE gives PMQC.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 50,
+   "question": "If A=1 to Z=26, what word is represented by 7-15-4?",
+   "answer": "GOD",
+   "rule": "The numbers are alphabet places, so 7-15-4 reads as GOD.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 51,
+   "question": "If in a code FRIEND is written as GSJFOE, how is FAMILY written?",
+   "answer": "GBNJMZ",
+   "rule": "Each letter moves one place forward, so FAMILY gives GBNJMZ.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 52,
+   "question": "In a code, each letter is replaced by the letter five places after it. How is BOOK coded?",
+   "answer": "GTTP",
+   "rule": "Each letter takes the fifth letter after it, so BOOK gives GTTP.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 53,
+   "question": "If in a code WATER is written as XBUFS, how is RIVER written?",
+   "answer": "SJWFS",
+   "rule": "Each letter moves one place forward, so RIVER gives SJWFS.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 54,
+   "question": "If each letter is moved one place backward, how is TRAIN coded?",
+   "answer": "SQZHM",
+   "rule": "Each letter moves one place back, so TRAIN gives SQZHM.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 55,
+   "question": "If A=1 to Z=26, what is the code for the word FAN?",
+   "answer": "6-1-14",
+   "rule": "The positions of FAN are 6, 1 and 14.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 56,
+   "question": "If in a code SUGAR is written as TVHBS, how is SPICE written?",
+   "answer": "TQJDF",
+   "rule": "Each letter moves one place forward, so SPICE gives TQJDF.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 57,
+   "question": "If the word MONEY is reversed and then each letter moved one place forward, what is the code?",
+   "answer": "ZFOPN",
+   "rule": "The word is reversed and then each letter moves one place forward, so MONEY gives ZFOPN.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 58,
+   "question": "If each letter is replaced by its opposite (A for Z, B for Y), how is LOVE coded?",
+   "answer": "OLEV",
+   "rule": "Each letter is replaced by its mirror, so LOVE gives OLEV.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 59,
+   "question": "If in a code NUMBER is written as OVNCFS, how is PLACE written?",
+   "answer": "QMBDF",
+   "rule": "Each letter moves one place forward, so PLACE gives QMBDF.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 60,
+   "question": "If A=1 to Z=26, what is the sum of the code numbers of the word CAB?",
+   "answer": "6",
+   "rule": "The positions of CAB are 3, 1 and 2, which add up to 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 61,
+   "question": "If each letter is moved four places forward, how is RAIN coded?",
+   "answer": "VEMR",
+   "rule": "Each letter moves four places forward, so RAIN gives VEMR.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 62,
+   "question": "If in a code LION is written as MJPO, how is TIGER coded",
+   "answer": "UJHFS",
+   "rule": "Each letter moves one place forward, so TIGER gives UJHFS.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 63,
+   "question": "Using A=1 to Z=26, which word is 20-1-2-12-5?",
+   "answer": "TABLE",
+   "rule": "The numbers are alphabet places, so 20-1-2-12-5 reads as TABLE.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  },
+  {
+   "q": 64,
+   "question": "If in a code each letter is moved two places backward, how is LEMON coded?",
+   "answer": "JCKML",
+   "rule": "Each letter moves two places back, so LEMON gives JCKML.",
+   "verdict": "confirmed_by_rule",
+   "note": "A code is checked by applying the stated rule to every letter, so the verdict rests on the transformation recorded in the rule."
+  }
+ ]
+}

@@ -25,8 +25,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each letter is replaced by its position: D=4, O=15, G=7.",
-      "as": "প্ৰতিটো আখৰ ইয়াৰ স্থানৰে সলনি হয়: D=4, O=15, G=7।"
+      "en": "Each letter is replaced by its place in the alphabet, because C is 3, A is 1 and T is 20, so D, O and G give 4, 15 and 7. The options 3-15-7 and 4-14-7 misread D as 3 or O as 14, so neither follows the position code. Check: 'DOG is coded as 4-15-7.'",
+      "as": "প্ৰতিটো আখৰক বৰ্ণমালাৰ স্থানেৰে সলনি কৰা হয়, কাৰণ C 3, A 1 আৰু T 20, সেয়ে D, O আৰু G য়ে 4, 15 আৰু 7 দিয়ে। 3-15-7 আৰু 4-14-7 য়ে D ক 3 বা O ক 14 বুলি ভুল পঢ়ে, সেয়ে এটাও স্থান সংকেত নমানি। পৰীক্ষা: 'DOG ৰ সংকেত 4-15-7।'"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each letter becomes its alphabet position: B=2, E=5, A=1, D=4.",
-      "as": "প্ৰতিটো আখৰ তাৰ বৰ্ণমালাৰ স্থান হয়: B=2, E=5, A=1, D=4।"
+      "en": "Each letter carries its alphabet position, because F is 6, A is 1, C is 3 and E is 5, so B, E, A and D give 2, 5, 1 and 4. The options 2-4-1-4 and 3-5-1-4 misplace E as 4 or B as 3, so neither matches the code. Check: 'BEAD is coded as 2-5-1-4.'",
+      "as": "প্ৰতিটো আখৰে বৰ্ণমালাৰ স্থান বহন কৰে, কাৰণ F 6, A 1, C 3 আৰু E 5, সেয়ে B, E, A আৰু D য়ে 2, 5, 1 আৰু 4 দিয়ে। 2-4-1-4 আৰু 3-5-1-4 য়ে E ক 4 বা B ক 3 ভুলকৈ ধৰে, সেয়ে এটাও সংকেতত নিমিলে। পৰীক্ষা: 'BEAD ৰ সংকেত 2-5-1-4।'"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "3=C, 1=A, 20=T, giving the word CAT.",
-      "as": "3=C, 1=A, 20=T, ফলত শব্দটো CAT।"
+      "en": "Reading each number as its alphabet place, 3 is C, 1 is A and 20 is T, so the code spells CAT. BAT would need 2 first, CAP would end at 16 and COT would use 15 for the middle letter, so none of them matches the three numbers. Check: '3-1-20 decodes to CAT.'",
+      "as": "প্ৰতিটো সংখ্যাক বৰ্ণমালাৰ স্থান ৰূপে পঢ়িলে 3 হৈছে C, 1 হৈছে A আৰু 20 হৈছে T, সেয়ে সংকেতটো CAT। BAT ৰ বাবে আৰম্ভণিত 2 লাগিব, CAP 16 ত শেষ হ'ব আৰু COT য়ে মাজৰ আখৰলৈ 15 ল'ব, সেয়ে এটাও তিনি সংখ্যাৰ লগত নিমিলে। পৰীক্ষা: '3-1-20 ৰ অৰ্থ CAT।'"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "D=4, O=15, O=15, R=18.",
-      "as": "D=4, O=15, O=15, R=18।"
+      "en": "Every letter is written as its alphabet position, because D is 4 and O is 15, so D, O, O and R give 4, 15, 15 and 18. The options 4-14-15-18 and 4-15-16-18 shift O or R by one place, so neither is the correct code. Check: 'DOOR is coded as 4-15-15-18.'",
+      "as": "প্ৰতিটো আখৰ বৰ্ণমালাৰ স্থান ৰূপে লিখা হয়, কাৰণ D 4 আৰু O 15, সেয়ে D, O, O আৰু R য়ে 4, 15, 15 আৰু 18 দিয়ে। 4-14-15-18 আৰু 4-15-16-18 য়ে O বা R ক এটা ঠাই সৰায়, সেয়ে এটাও শুদ্ধ সংকেত নহয়। পৰীক্ষা: 'DOOR ৰ সংকেত 4-15-15-18।'"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "8=H, 1=A, 14=N, 4=D, giving HAND.",
-      "as": "8=H, 1=A, 14=N, 4=D, ফলত HAND।"
+      "en": "The numbers stand for alphabet places, because 8 is H, 1 is A, 14 is N and 4 is D, so the code reads HAND. HANG would end at 7, LAND would begin at 12 and HARD would use 18 for the third letter, so none of them fits. Check: '8-1-14-4 decodes to HAND.'",
+      "as": "সংখ্যাবোৰে বৰ্ণমালাৰ স্থান বুজায়, কাৰণ 8 হৈছে H, 1 হৈছে A, 14 হৈছে N আৰু 4 হৈছে D, সেয়ে সংকেতটো HAND। HANG 7 ত শেষ হ'ব, LAND 12 ৰে আৰম্ভ হ'ব আৰু HARD য়ে তৃতীয় আখৰলৈ 18 ল'ব, সেয়ে এটাও নাখায়। পৰীক্ষা: '8-1-14-4 ৰ অৰ্থ HAND।'"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Z=26, E=5, B=2, R=18, A=1.",
-      "as": "Z=26, E=5, B=2, R=18, A=1।"
+      "en": "Each letter becomes its position number, because Z is 26, E is 5, B is 2, R is 18 and A is 1, so the code is 26-5-2-18-1. The options 26-5-2-17-1 and 25-5-2-18-1 shift R or Z by one place, so neither is right. Check: 'ZEBRA is coded as 26-5-2-18-1.'",
+      "as": "প্ৰতিটো আখৰ তাৰ স্থান সংখ্যা হয়, কাৰণ Z 26, E 5, B 2, R 18 আৰু A 1, সেয়ে সংকেত 26-5-2-18-1। 26-5-2-17-1 আৰু 25-5-2-18-1 য়ে R বা Z ক এটা ঠাই সৰায়, সেয়ে এটাও শুদ্ধ নহয়। পৰীক্ষা: 'ZEBRA ৰ সংকেত 26-5-2-18-1।'"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "20=T, 9=I, 13=M, 5=E, giving TIME.",
-      "as": "20=T, 9=I, 13=M, 5=E, ফলত TIME।"
+      "en": "The numbers are alphabet places, because 20 is T, 9 is I, 13 is M and 5 is E, so the code spells TIME. TIDE would need 4 for the third letter, TIRE would need 18 and TILE would need 12, so none of them matches 13. Check: '20-9-13-5 decodes to TIME.'",
+      "as": "সংখ্যাবোৰ বৰ্ণমালাৰ স্থান, কাৰণ 20 হৈছে T, 9 হৈছে I, 13 হৈছে M আৰু 5 হৈছে E, সেয়ে সংকেতটো TIME। TIDE ৰ তৃতীয় আখৰলৈ 4 লাগিব, TIRE লৈ 18 আৰু TILE লৈ 12 লাগিব, সেয়ে এটাও 13 ৰ লগত নিমিলে। পৰীক্ষা: '20-9-13-5 ৰ অৰ্থ TIME।'"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "S=19, T=20, A=1, R=18.",
-      "as": "S=19, T=20, A=1, R=18।"
+      "en": "Each letter is written as its position, because M is 13, O is 15 and N is 14, so S, T, A and R give 19, 20, 1 and 18. The options 18-20-1-18 and 19-20-2-18 shift S or A by one place, so neither follows the code. Check: 'STAR is coded as 19-20-1-18.'",
+      "as": "প্ৰতিটো আখৰ তাৰ স্থান ৰূপে লিখা হয়, কাৰণ M 13, O 15 আৰু N 14, সেয়ে S, T, A আৰু R য়ে 19, 20, 1 আৰু 18 দিয়ে। 18-20-1-18 আৰু 19-20-2-18 য়ে S বা A ক এটা ঠাই সৰায়, সেয়ে এটাও সংকেত নমানি। পৰীক্ষা: 'STAR ৰ সংকেত 19-20-1-18।'"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "K=11, I=9, N=14, G=7.",
-      "as": "K=11, I=9, N=14, G=7।"
+      "en": "The position numbers of K, I, N and G are 11, 9, 14 and 7, so the code is 11-9-14-7. The options 11-8-14-7 and 11-9-13-7 misplace I as 8 or N as 13, so neither matches the alphabet. Check: 'KING is coded as 11-9-14-7.'",
+      "as": "K, I, N আৰু G ৰ স্থান সংখ্যা ক্ৰমে 11, 9, 14 আৰু 7, সেয়ে সংকেত 11-9-14-7। 11-8-14-7 আৰু 11-9-13-7 য়ে I ক 8 বা N ক 13 ভুলকৈ ধৰে, সেয়ে এটাও বৰ্ণমালাৰ লগত নিমিলে। পৰীক্ষা: 'KING ৰ সংকেত 11-9-14-7।'"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "C→D, A→B, T→U, giving DBU.",
-      "as": "C→D, A→B, T→U, ফলত DBU।"
+      "en": "Each letter moves one place forward, because C becomes D, A becomes B and T becomes U, so CAT gives DBU. DBS would keep the last letter, EBU would move the first letter two places and DBV would overshoot the last, so none of them fits. Check: 'CAT is coded as DBU.'",
+      "as": "প্ৰতিটো আখৰ এটা ঠাই আগবাঢ়ে, কাৰণ C এ D হয়, A এ B হয় আৰু T এ U হয়, সেয়ে CAT এ DBU দিয়ে। DBS য়ে শেষ আখৰ ৰাখিব, EBU য়ে প্ৰথম আখৰ দুটা ঠাই নিব আৰু DBV য়ে শেষ আখৰ পাৰ হৈ যাব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'CAT ৰ সংকেত DBU।'"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P→R, E→G, N→P, giving RGP.",
-      "as": "P→R, E→G, N→P, ফলত RGP।"
+      "en": "The rule moves every letter two places forward, because P becomes R, E becomes G and N becomes P, so PEN gives RGP. RGQ would stop the last letter short and QGP would move the first letter only one place, so neither follows the rule. Check: 'PEN is coded as RGP.'",
+      "as": "নিয়মে প্ৰতিটো আখৰ দুটা ঠাই আগবঢ়ায়, কাৰণ P এ R হয়, E এ G হয় আৰু N এ P হয়, সেয়ে PEN এ RGP দিয়ে। RGQ য়ে শেষ আখৰ এটা কম নিব আৰু QGP য়ে প্ৰথম আখৰ মাত্ৰ এটা ঠাই নিব, সেয়ে এটাও নিয়ম নমানি। পৰীক্ষা: 'PEN ৰ সংকেত RGP।'"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "F→C, I→F, S→P, H→E, giving CFPE.",
-      "as": "F→C, I→F, S→P, H→E, ফলত CFPE।"
+      "en": "Each letter moves three places back, because F becomes C, I becomes F, S becomes P and H becomes E, so FISH gives CFPE. CFPF and CFOE would leave the last or third letter unshifted, so neither keeps the three place fall. Check: 'FISH is coded as CFPE.'",
+      "as": "প্ৰতিটো আখৰ তিনি ঠাই পিছলৈ যায়, কাৰণ F এ C হয়, I এ F হয়, S এ P হয় আৰু H এ E হয়, সেয়ে FISH এ CFPE দিয়ে। CFPF আৰু CFOE য়ে শেষ বা তৃতীয় আখৰ নসৰোৱাকৈ এৰি দিব, সেয়ে এটাও তিনি ঠাইৰ পতন ৰখা নাই। পৰীক্ষা: 'FISH ৰ সংকেত CFPE।'"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Move each letter one place back: G→F, M→L, W→V, F→E, giving FLVE.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান পিছলৈ লৈ যাওক: G→F, M→L, W→V, F→E, ফলত FLVE।"
+      "en": "The code moves each letter one place forward, because D becomes E and R becomes S, so decoding runs one place back and GMWF becomes FLVE. FLUF would shift the third letter twice and GLVE would leave the first letter forward, so neither is the decoded word. Check: 'GMWF decodes to FLVE.'",
+      "as": "সংকেতে প্ৰতিটো আখৰ এটা ঠাই আগবঢ়ায়, কাৰণ D এ E হয় আৰু R এ S হয়, সেয়ে ওলোটাই এটা ঠাই পিছলৈ গ'লে GMWF এ FLVE দিয়ে। FLUF য়ে তৃতীয় আখৰ দুবাৰ সৰায় আৰু GLVE য়ে প্ৰথম আখৰ আগলৈ এৰি দিব, সেয়ে এটাও শুদ্ধ শব্দ নহয়। পৰীক্ষা: 'GMWF ৰ অৰ্থ FLVE।'"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "L→N, A→C, M→O, P→R, giving NCOR.",
-      "as": "L→N, A→C, M→O, P→R, ফলত NCOR।"
+      "en": "Every letter advances two places, because L becomes N, A becomes C, M becomes O and P becomes R, so LAMP gives NCOR. NCPR would stop the last letter short and MCOR would leave the first letter unmoved, so neither matches. Check: 'LAMP is coded as NCOR.'",
+      "as": "প্ৰতিটো আখৰ দুটা ঠাই আগবাঢ়ে, কাৰণ L এ N হয়, A এ C হয়, M এ O হয় আৰু P এ R হয়, সেয়ে LAMP এ NCOR দিয়ে। NCPR য়ে শেষ আখৰ এটা কম নিব আৰু MCOR য়ে প্ৰথম আখৰ নসৰুৱাকৈ এৰি দিব, সেয়ে এটাও নিমিলে। পৰীক্ষা: 'LAMP ৰ সংকেত NCOR।'"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "H→L, O→S, M→Q, E→I, giving LSQI.",
-      "as": "H→L, O→S, M→Q, E→I, ফলত LSQI।"
+      "en": "A shift of four places forward turns H into L, O into S, M into Q and E into I, so HOME gives LSQI. LSQJ would overshoot the last letter and LRQI would move O by only three places, so neither keeps the four place shift. Check: 'HOME is coded as LSQI.'",
+      "as": "চাৰি ঠাই আগলৈ সৰকনত H এ L হয়, O এ S হয়, M এ Q হয় আৰু E এ I হয়, সেয়ে HOME এ LSQI দিয়ে। LSQJ য়ে শেষ আখৰ পাৰ হৈ যাব আৰু LRQI য়ে O ক মাত্ৰ তিনি ঠাই নিব, সেয়ে এটাও চাৰি ঠাইৰ সৰকন ৰখা নাই। পৰীক্ষা: 'HOME ৰ সংকেত LSQI।'"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The shift is three forward (R→U, O→R, A→D, D→G), so M→P, I→L, L→O, K→N, giving PLON.",
-      "as": "সৰকণ তিনি আগলৈ (R→U, O→R, A→D, D→G), গতিকে M→P, I→L, L→O, K→N, ফলত PLON।"
+      "en": "ROAD to URDG shows a shift of three places forward, because R becomes U and O becomes R, so MILK gives PLON. PLOM would stop the last letter short and QLON would move the first letter four places, so neither fits. Check: 'MILK is coded as PLON.'",
+      "as": "ROAD ৰপৰা URDG য়ে তিনি ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ R এ U হয় আৰু O এ R হয়, সেয়ে MILK এ PLON দিয়ে। PLOM য়ে শেষ আখৰ এটা কম নিব আৰু QLON য়ে প্ৰথম আখৰ চাৰি ঠাই নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'MILK ৰ সংকেত PLON।'"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A→Z, P→O, P→O, L→K, E→D, giving ZOOKD.",
-      "as": "A→Z, P→O, P→O, L→K, E→D, ফলত ZOOKD।"
+      "en": "Moving one place back turns A into Z, P into O and E into D, so APPLE gives ZOOKD. ZPPKD would leave the second letter unshifted and ZOOKE would leave the last letter unmoved, so neither keeps the backward step. Check: 'APPLE is coded as ZOOKD.'",
+      "as": "এটা ঠাই পিছলৈ গ'লে A এ Z হয়, P এ O হয় আৰু E এ D হয়, সেয়ে APPLE এ ZOOKD দিয়ে। ZPPKD য়ে দ্বিতীয় আখৰ নসৰুৱাকৈ এৰি দিব আৰু ZOOKE য়ে শেষ আখৰ নসৰায়, সেয়ে এটাও পিছলৈ যোৱা খোজ ৰখা নাই। পৰীক্ষা: 'APPLE ৰ সংকেত ZOOKD।'"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "R→W, A→F, I→N, S→X; here RAIN gives W→F→N→S, that is WFNS.",
-      "as": "R→W, A→F, I→N, N→S, ফলত WFNS।"
+      "en": "Every letter moves five places forward, because R becomes W, A becomes F, I becomes N and N becomes S, so RAIN gives WFNS. WFNR would stop the last letter short and VGNS would move R by only four places, so neither fits. Check: 'RAIN is coded as WFNS.'",
+      "as": "প্ৰতিটো আখৰ পাঁচ ঠাই আগবাঢ়ে, কাৰণ R এ W হয়, A এ F হয়, I এ N হয় আৰু N এ S হয়, সেয়ে RAIN এ WFNS দিয়ে। WFNR য়ে শেষ আখৰ এটা কম নিব আৰু VGNS য়ে R ক মাত্ৰ চাৰি ঠাই নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'RAIN ৰ সংকেত WFNS।'"
     }
   },
   {
@@ -565,8 +565,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "G→J, O→R, L→O, D→G, giving JROG.",
-      "as": "G→J, O→R, L→O, D→G, ফলত JROG।"
+      "en": "Each letter is replaced by the one three places after it, because G becomes J, O becomes R, L becomes O and D becomes G, so GOLD gives JROG. JRPG would leave the third letter short and JSOG would move O by four places, so neither fits. Check: 'GOLD is coded as JROG.'",
+      "as": "প্ৰতিটো আখৰক তাৰ তিনি ঠাই পিছৰ আখৰেৰে সলনি কৰা হয়, কাৰণ G এ J হয়, O এ R হয়, L এ O হয় আৰু D এ G হয়, সেয়ে GOLD এ JROG দিয়ে। JRPG য়ে তৃতীয় আখৰ এটা কম নিব আৰু JSOG য়ে O ক চাৰি ঠাই নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'GOLD ৰ সংকেত JROG।'"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Reading SMART backward gives TRAMS.",
-      "as": "SMART ওলোটা পঢ়িলে TRAMS।"
+      "en": "The rule writes the word from the last letter to the first, so SMART gives TRAMS. SRAMS would keep the first letter and TARMS would swap the last two, so neither is the true reverse. Check: 'SMART is coded as TRAMS.'",
+      "as": "নিয়মে শব্দটো শেষ আখৰৰপৰা প্ৰথমলৈ লিখে, সেয়ে SMART এ TRAMS দিয়ে। SRAMS য়ে প্ৰথম আখৰ ৰাখিব আৰু TARMS য়ে শেষৰ দুটা সলনি কৰিব, সেয়ে এটাও প্ৰকৃত ওলোটা নহয়। পৰীক্ষা: 'SMART ৰ সংকেত TRAMS।'"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Reversing TIGER gives REGIT.",
-      "as": "TIGER ওলোটা কৰিলে REGIT।"
+      "en": "Reading the word backward turns TIGER into REGIT. REGTI would swap the last two letters and REGIB would change the final letter, so neither is the reverse of the word. Check: 'TIGER is coded as REGIT.'",
+      "as": "শব্দটো ওলোটাই পঢ়িলে TIGER এ REGIT হয়। REGTI য়ে শেষৰ দুটা আখৰ সলনি কৰিব আৰু REGIB য়ে শেষ আখৰ সলাব, সেয়ে এটাও শব্দটোৰ ওলোটা নহয়। পৰীক্ষা: 'TIGER ৰ সংকেত REGIT।'"
     }
   },
   {
@@ -655,8 +655,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Swapping the first and last letters of COLD gives DOLC.",
-      "as": "COLD ৰ প্ৰথম আৰু শেষ আখৰ সলনি কৰিলে DOLC।"
+      "en": "The code swaps the first and the last letter and leaves the middle alone, so COLD becomes DOLC. CLOD would swap only the middle two and DLOC would move three letters, so neither follows the stated swap. Check: 'COLD is coded as DOLC.'",
+      "as": "সংকেতে প্ৰথম আৰু শেষ আখৰ সলনি হয় আৰু মাজৰটো অটুট থাকে, সেয়ে COLD এ DOLC হয়। CLOD য়ে মাজৰ দুটাহে সলনি কৰিব আৰু DLOC য়ে তিনি আখৰ লৰাব, সেয়ে এটাও কোৱা সলনিটো নমানি। পৰীক্ষা: 'COLD ৰ সংকেত DOLC।'"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Reading PLANT backward gives TNALP.",
-      "as": "PLANT পিছলৈ পঢ়িলে TNALP।"
+      "en": "Writing the word from the last letter to the first gives TNALP. TNAPL would swap the middle letters and SNALP would change the first letter, so neither is the true backward writing. Check: 'PLANT is coded as TNALP.'",
+      "as": "শব্দটো শেষ আখৰৰপৰা প্ৰথমলৈ লিখিলে TNALP পোৱা যায়। TNAPL য়ে মাজৰ আখৰ দুটা সলনি কৰিব আৰু SNALP য়ে প্ৰথম আখৰ সলাব, সেয়ে এটাও প্ৰকৃত ওলোটা লিখন নহয়। পৰীক্ষা: 'PLANT ৰ সংকেত TNALP।'"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Reversing DRIB gives BIRD.",
-      "as": "DRIB ওলোটা কৰিলে BIRD।"
+      "en": "The code writes the word in reverse, so DRIB reads back as BIRD. BRID would swap the middle two and BIRB would repeat the second letter at the end, so neither is the reverse of DRIB. Check: 'DRIB decodes to BIRD.'",
+      "as": "সংকেতে শব্দটো ওলোটাকৈ লিখা হয়, সেয়ে DRIB ওলোটাই পঢ়িলে BIRD হয়। BRID য়ে মাজৰ দুটা সলনি কৰিব আৰু BIRB য়ে দ্বিতীয় আখৰ শেষত পুনৰ দিব, সেয়ে এটাও DRIB ৰ ওলোটা নহয়। পৰীক্ষা: 'DRIB ৰ অৰ্থ BIRD।'"
     }
   },
   {
@@ -745,8 +745,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Swapping O and S in ROSE gives RSOE.",
-      "as": "ROSE ত O আৰু S সলনি কৰিলে RSOE।"
+      "en": "Only the two middle letters change place, so ROSE becomes RSOE. RSEO would swap the last two and RSED would change the final letter, so neither keeps the stated swap. Check: 'ROSE is coded as RSOE.'",
+      "as": "কেৱল মাজৰ দুটা আখৰে ঠাই সলনি কৰে, সেয়ে ROSE এ RSOE হয়। RSEO য়ে শেষৰ দুটা সলনি কৰিব আৰু RSED য়ে শেষ আখৰ সলাব, সেয়ে এটাও কোৱা সলনিটো ৰখা নাই। পৰীক্ষা: 'ROSE ৰ সংকেত RSOE।'"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "5=E, 4=D, 21=U, 3=C, 1=A, 20=T, 5=E, spelling EDUCATE.",
-      "as": "5=E, 4=D, 21=U, 3=C, 1=A, 20=T, 5=E, বানান EDUCATE।"
+      "en": "Reading each number as an alphabet place gives 5 as E, 4 as D, 21 as U, 3 as C, 1 as A, 20 as T and 5 as E, so the word is EDUCATE. EDUCATO would end at 15 and EDUCITE would use 9 for the fourth letter, so neither matches the numbers. Check: '5-4-21-3-1-20-5 spells EDUCATE.'",
+      "as": "প্ৰতিটো সংখ্যাক বৰ্ণমালাৰ স্থান ৰূপে পঢ়িলে 5 হৈছে E, 4 হৈছে D, 21 হৈছে U, 3 হৈছে C, 1 হৈছে A, 20 হৈছে T আৰু 5 হৈছে E, সেয়ে শব্দটো EDUCATE। EDUCATO 15 ত শেষ হ'ব আৰু EDUCITE য়ে চতুৰ্থ আখৰলৈ 9 ল'ব, সেয়ে এটাও সংখ্যাৰ লগত নিমিলে। পৰীক্ষা: '5-4-21-3-1-20-5 ৰ অৰ্থ EDUCATE।'"
     }
   },
   {
@@ -805,8 +805,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "C=3, A=1, B=2, giving 3-1-2.",
-      "as": "C=3, A=1, B=2, ফলত 3-1-2।"
+      "en": "With A as 1, C is 3, A is 1 and B is 2, so CAB gives 3-1-2. The options 3-2-1 and 2-1-3 put B or C in the wrong place, so neither follows the numbering. Check: 'CAB is coded as 3-1-2.'",
+      "as": "A ক 1 ধৰিলে C 3, A 1 আৰু B 2, সেয়ে CAB এ 3-1-2 দিয়ে। 3-2-1 আৰু 2-1-3 য়ে B বা C ক ভুল ঠাইত ৰাখে, সেয়ে এটাও সংখ্যাকৰণ নমানি। পৰীক্ষা: 'CAB ৰ সংকেত 3-1-2।'"
     }
   },
   {
@@ -835,8 +835,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "D=4 becomes 5, O=15 becomes 16, G=7 becomes 8, giving 5-16-8.",
-      "as": "D=4 হ'ল 5, O=15 হ'ল 16, G=7 হ'ল 8, ফলত 5-16-8।"
+      "en": "Here A is 2, so each letter takes its place plus one: D is 5, O is 16 and G is 8, which gives 5-16-8. The options 5-15-8 and 5-16-7 use the plain positions, so neither follows the plus one code. Check: 'DOG is coded as 5-16-8.'",
+      "as": "ইয়াত A 2, সেয়ে প্ৰতিটো আখৰে তাৰ স্থান যোগ এক লয়: D 5, O 16 আৰু G 8, যাৰ ফলত 5-16-8 পোৱা যায়। 5-15-8 আৰু 5-16-7 য়ে সাধাৰণ স্থান লয়, সেয়ে এটাও যোগ একৰ সংকেত নমানি। পৰীক্ষা: 'DOG ৰ সংকেত 5-16-8।'"
     }
   },
   {
@@ -865,8 +865,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "B=2, A=1 and D=4; the total is seven.",
-      "as": "B=2, A=1 আৰু D=4; মুঠ সাত।"
+      "en": "The letters of BAD stand at 2, 1 and 4, and adding them gives 7. Six would come from counting A as 0 and five or eight from misreading B or D, so none of them is the sum of the three positions. Check: 'The code numbers of BAD add up to 7.'",
+      "as": "BAD ৰ আখৰবোৰ 2, 1 আৰু 4 ত আছে, আৰু সেইবোৰ যোগ কৰিলে 7 পোৱা যায়। ছয় আহিব A ক 0 ধৰিলে, আৰু পাঁচ বা আঠ আহিব B বা D ভুল পঢ়িলে, সেয়ে এটাও তিনি স্থানৰ যোগফল নহয়। পৰীক্ষা: 'BAD ৰ সংকেত সংখ্যাৰ যোগফল 7।'"
     }
   },
   {
@@ -895,8 +895,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "C=3, A=1, T=20; the total is twenty-four.",
-      "as": "C=3, A=1, T=20; মুঠ চৌবিশ।"
+      "en": "C is 3, A is 1 and T is 20, so the three positions add up to 24. Twenty-three would come from counting A as 0 and twenty-five or twenty-six from misreading C or T, so none is the true total. Check: 'The position total for CAT is 24.'",
+      "as": "C 3, A 1 আৰু T 20, সেয়ে তিনি স্থানৰ যোগফল 24। তেইশ আহিব A ক 0 ধৰিলে, আৰু পঁচিশ বা ছাব্বিশ আহিব C বা T ভুল পঢ়িলে, সেয়ে এটাও প্ৰকৃত যোগফল নহয়। পৰীক্ষা: 'CAT ৰ স্থান যোগফল 24।'"
     }
   },
   {
@@ -925,8 +925,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "8=H, 5=E, 12=L, 12=L, 15=O, spelling HELLO.",
-      "as": "8=H, 5=E, 12=L, 12=L, 15=O, বানান HELLO।"
+      "en": "Reading the numbers as positions gives 8 as H, 5 as E, 12 as L, 12 as L and 15 as O, so the word is HELLO. HELLQ would end at 17 and HILLO would use 9 for the second letter, so neither matches the code. Check: '8-5-12-12-15 spells HELLO.'",
+      "as": "সংখ্যাবোৰ স্থান ৰূপে পঢ়িলে 8 হৈছে H, 5 হৈছে E, 12 হৈছে L, 12 হৈছে L আৰু 15 হৈছে O, সেয়ে শব্দটো HELLO। HELLQ 17 ত শেষ হ'ব আৰু HILLO য়ে দ্বিতীয় আখৰলৈ 9 ল'ব, সেয়ে এটাও সংকেতত নিমিলে। পৰীক্ষা: '8-5-12-12-15 ৰ অৰ্থ HELLO।'"
     }
   },
   {
@@ -955,8 +955,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With A=0, C=2, A=0, B=1, giving 2-0-1.",
-      "as": "A=0 হ'লে C=2, A=0, B=1, ফলত 2-0-1।"
+      "en": "Numbering from 0 makes A 0, B 1 and C 2, so CAB gives 2-0-1. The options 3-1-2 and 2-1-0 use the numbering from 1 or put B in the wrong place, so neither follows the code. Check: 'CAB is coded as 2-0-1.'",
+      "as": "0 ৰপৰা সংখ্যাকৰণ কৰিলে A 0, B 1 আৰু C 2 হয়, সেয়ে CAB এ 2-0-1 দিয়ে। 3-1-2 আৰু 2-1-0 য়ে 1 ৰপৰা সংখ্যাকৰণ লয় বা B ক ভুল ঠাইত ৰাখে, সেয়ে এটাও সংকেত নমানি। পৰীক্ষা: 'CAB ৰ সংকেত 2-0-1।'"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "B=2, E=5, D=4; the product is forty.",
-      "as": "B=2, E=5, D=4; গুণফল চল্লিশ।"
+      "en": "The positions of B, E and D are 2, 5 and 4, and multiplying them gives 40. Thirty would come from adding the three and forty-five from misreading E as 9, so neither is the product of the positions. Check: 'The product of the code numbers of BED is 40.'",
+      "as": "B, E আৰু D ৰ স্থান 2, 5 আৰু 4, আৰু সেইবোৰ পূৰণ কৰিলে 40 পোৱা যায়। ত্ৰিশ আহিব তিনিও যোগ কৰিলে আৰু পঁয়তাল্লিশ আহিব E ক 9 পঢ়িলে, সেয়ে এটাও স্থানৰ পূৰণফল নহয়। পৰীক্ষা: 'BED ৰ সংকেত সংখ্যাৰ পূৰণফল 40।'"
     }
   },
   {
@@ -1015,8 +1015,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each letter advances one place: S→T, I→J, T→U, A→B, giving TJUB.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: S→T, I→J, T→U, A→B, ফলত TJUB।"
+      "en": "Every letter moves one place forward, because R becomes S, A becomes B and M becomes N, so SITA gives TJUB. TITB would leave the third letter unshifted and TJUA would move the last letter backward, so neither keeps the step. Check: 'SITA is coded as TJUB.'",
+      "as": "প্ৰতিটো আখৰ এটা ঠাই আগবাঢ়ে, কাৰণ R এ S হয়, A এ B হয় আৰু M এ N হয়, সেয়ে SITA এ TJUB দিয়ে। TITB য়ে তৃতীয় আখৰ নসৰুৱাকৈ এৰি দিব আৰু TJUA য়ে শেষ আখৰ পিছলৈ নিব, সেয়ে এটাও খোজ ৰখা নাই। পৰীক্ষা: 'SITA ৰ সংকেত TJUB।'"
     }
   },
   {
@@ -1045,8 +1045,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each letter moves one place forward: P→Q, E→F, N→O, giving QFO.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগলৈ যায়: P→Q, E→F, N→O, ফলত QFO।"
+      "en": "BOOK to CPPL shows a shift of one place forward, because B becomes C and O becomes P, so PEN gives QFO. QFP would overshoot the last letter and PFO would leave the first letter unmoved, so neither fits the code. Check: 'PEN is coded as QFO.'",
+      "as": "BOOK ৰপৰা CPPL য়ে এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ B এ C হয় আৰু O এ P হয়, সেয়ে PEN এ QFO দিয়ে। QFP য়ে শেষ আখৰ পাৰ হৈ যাব আৰু PFO য়ে প্ৰথম আখৰ নসৰুৱাকৈ এৰি দিব, সেয়ে এটাও সংকেতত নাখায়। পৰীক্ষা: 'PEN ৰ সংকেত QFO।'"
     }
   },
   {
@@ -1075,8 +1075,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each letter advances one place: F→G, L→M, O→P, W→X, E→F, R→S, giving GMPXFS.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: F→G, L→M, O→P, W→X, E→F, R→S, ফলত GMPXFS।"
+      "en": "TREE to USFF shows one place forward for every letter, because T becomes U and R becomes S, so FLOWER gives GMPXFS. GMPXFR would leave the last letter short and GMOXFS would stop the third letter, so neither keeps the shift. Check: 'FLOWER is coded as GMPXFS.'",
+      "as": "TREE ৰপৰা USFF য়ে প্ৰতিটো আখৰ এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ T এ U হয় আৰু R এ S হয়, সেয়ে FLOWER এ GMPXFS দিয়ে। GMPXFR য়ে শেষ আখৰ এটা কম নিব আৰু GMOXFS য়ে তৃতীয় আখৰ ৰখাই দিব, সেয়ে এটাও সৰকন ৰখা নাই। পৰীক্ষা: 'FLOWER ৰ সংকেত GMPXFS।'"
     }
   },
   {
@@ -1105,8 +1105,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each letter advances one place: R→S, A→B, T→U, giving SBU.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: R→S, A→B, T→U, ফলত SBU।"
+      "en": "MOUSE to NPVTF moves each letter one place forward, because M becomes N and O becomes P, so RAT gives SBU. SBT would stop the last letter short and SAU would leave the second letter unmoved, so neither follows the code. Check: 'RAT is coded as SBU.'",
+      "as": "MOUSE ৰপৰা NPVTF য়ে প্ৰতিটো আখৰ এটা ঠাই আগবঢ়ায়, কাৰণ M এ N হয় আৰু O এ P হয়, সেয়ে RAT এ SBU দিয়ে। SBT য়ে শেষ আখৰ এটা কম নিব আৰু SAU য়ে দ্বিতীয় আখৰ নসৰায়, সেয়ে এটাও সংকেত নমানি। পৰীক্ষা: 'RAT ৰ সংকেত SBU।'"
     }
   },
   {
@@ -1135,8 +1135,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each letter advances one place: W→X, A→B, T→U, E→F, R→S, giving XBUFS.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: W→X, A→B, T→U, E→F, R→S, ফলত XBUFS।"
+      "en": "EARTH to FBSUI shows one place forward, because E becomes F and A becomes B, so WATER gives XBUFS. XBUFR would leave the last letter short and XBVFS would move the third letter twice, so neither fits. Check: 'WATER is coded as XBUFS.'",
+      "as": "EARTH ৰপৰা FBSUI য়ে এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ E এ F হয় আৰু A এ B হয়, সেয়ে WATER এ XBUFS দিয়ে। XBUFR য়ে শেষ আখৰ এটা কম নিব আৰু XBVFS য়ে তৃতীয় আখৰ দুবাৰ নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'WATER ৰ সংকেত XBUFS।'"
     }
   },
   {
@@ -1165,8 +1165,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each letter advances one place: R→S, O→P, S→T, E→F, giving SPTF.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: R→S, O→P, S→T, E→F, ফলত SPTF।"
+      "en": "LAMP to MBNQ shows each letter one place forward, because L becomes M and A becomes B, so ROSE gives SPTF. SPTE would leave the last letter short and SOTF would keep the second letter, so neither keeps the step. Check: 'ROSE is coded as SPTF.'",
+      "as": "LAMP ৰপৰা MBNQ য়ে প্ৰতিটো আখৰ এটা ঠাই আগবঢ়ায়, কাৰণ L এ M হয় আৰু A এ B হয়, সেয়ে ROSE এ SPTF দিয়ে। SPTE য়ে শেষ আখৰ এটা কম নিব আৰু SOTF য়ে দ্বিতীয় আখৰ ৰাখিব, সেয়ে এটাও খোজ ৰখা নাই। পৰীক্ষা: 'ROSE ৰ সংকেত SPTF।'"
     }
   },
   {
@@ -1195,38 +1195,38 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each letter advances one place: T→U, A→B, B→C, L→M, E→F, giving UBCMF.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: T→U, A→B, B→C, L→M, E→F, ফলত UBCMF।"
+      "en": "CHAIR to DIBJS shows one place forward, because C becomes D and H becomes I, so TABLE gives UBCMF. UBCNF would move the fourth letter twice and VBCMF would move the first letter two places, so neither fits. Check: 'TABLE is coded as UBCMF.'",
+      "as": "CHAIR ৰপৰা DIBJS য়ে এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ C এ D হয় আৰু H এ I হয়, সেয়ে TABLE এ UBCMF দিয়ে। UBCNF য়ে চতুৰ্থ আখৰ দুবাৰ নিব আৰু VBCMF য়ে প্ৰথম আখৰ দুটা ঠাই নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'TABLE ৰ সংকেত UBCMF।'"
     }
   },
   {
     "id": "coding-decoding-041",
     "q": {
-      "en": "If in a code NOTE is written as OPUF, how is PEN decoded if it is written as QFO?",
-      "as": "যদি এটা সংকেতত NOTE ক OPUF হিচাপে লিখা হয়, QFO হিচাপে লিখা PEN এ কি বুজায়?"
+      "en": "If in a code MOON is written as NPPO, which word is written as TUBS",
+      "as": "যদি সংকেতত MOON ক NPPO লিখা হয়, তেন্তে TUBS কোন শব্দৰ সংকেত"
     },
     "options": [
       {
-        "en": "PEN",
-        "as": "PEN"
+        "en": "STAR",
+        "as": "STAR"
       },
       {
-        "en": "QFO",
-        "as": "QFO"
+        "en": "TUBS",
+        "as": "TUBS"
       },
       {
-        "en": "PEO",
-        "as": "PEO"
+        "en": "STAB",
+        "as": "STAB"
       },
       {
-        "en": "PFN",
-        "as": "PFN"
+        "en": "STOR",
+        "as": "STOR"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The code moves each letter one place forward, so to decode QFO move back one: Q→P, F→E, O→N, giving PEN.",
-      "as": "সংকেতটোৱে প্ৰতিটো আখৰ এটা স্থান আগলৈ লৈ যায়, গতিকে QFO ডিক'ড কৰিবলৈ এটা পিছলৈ লৈ যাওক: Q→P, F→E, O→N, ফলত PEN।"
+      "en": "MOON to NPPO shows the code adds one place, so decoding takes one place back: T becomes S, U becomes T, B becomes A and S becomes R, which gives STAR. TUBS is the coded form itself and STAB would keep the third letter, so neither is the decoded word. Check: 'TUBS decodes to STAR.'",
+      "as": "MOON ৰপৰা NPPO য়ে সংকেতে এটা ঠাই যোগ কৰে, সেয়ে ওলোটাই এটা ঠাই পিছলৈ গ'লে T এ S হয়, U এ T হয়, B এ A হয় আৰু S এ R হয়, যাৰ ফলত STAR পোৱা যায়। TUBS নিজেই সংকেত আৰু STAB য়ে তৃতীয় আখৰ ৰাখিব, সেয়ে এটাও ওলোটা শব্দ নহয়। পৰীক্ষা: 'TUBS ৰ অৰ্থ STAR।'"
     }
   },
   {
@@ -1255,8 +1255,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "M→O, I→K, L→N, K→M, giving OKNM.",
-      "as": "M→O, I→K, L→N, K→M, ফলত OKNM।"
+      "en": "Every letter takes the second letter after it, because M becomes O, I becomes K, L becomes N and K becomes M, so MILK gives OKNM. OKNN would stop the last letter short and OKMM would move the third letter by one, so neither fits. Check: 'MILK is coded as OKNM.'",
+      "as": "প্ৰতিটো আখৰে তাৰ পিছৰ দ্বিতীয় আখৰ লয়, কাৰণ M এ O হয়, I এ K হয়, L এ N হয় আৰু K এ M হয়, সেয়ে MILK এ OKNM দিয়ে। OKNN য়ে শেষ আখৰ এটা কম নিব আৰু OKMM য়ে তৃতীয় আখৰ এক ঠাইহে নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'MILK ৰ সংকেত OKNM।'"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "T→Q, I→F, G→D, E→B, R→O, giving QFDBO.",
-      "as": "T→Q, I→F, G→D, E→B, R→O, ফলত QFDBO।"
+      "en": "Each letter is replaced by the third letter before it, because T becomes Q, I becomes F, G becomes D, E becomes B and R becomes O, so TIGER gives QFDBO. QFDBP would leave the last letter short and QFECO would stop the third letter, so neither fits. Check: 'TIGER is coded as QFDBO.'",
+      "as": "প্ৰতিটো আখৰক তাৰ আগৰ তৃতীয় আখৰেৰে সলনি কৰা হয়, কাৰণ T এ Q হয়, I এ F হয়, G এ D হয়, E এ B হয় আৰু R এ O হয়, সেয়ে TIGER এ QFDBO দিয়ে। QFDBP য়ে শেষ আখৰ এটা কম নিব আৰু QFECO য়ে তৃতীয় আখৰ ৰখাই দিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'TIGER ৰ সংকেত QFDBO।'"
     }
   },
   {
@@ -1315,8 +1315,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each letter is replaced by its opposite from the end: C→X, A→Z, T→G, giving XZG.",
-      "as": "প্ৰতিটো আখৰ শেষৰ পৰা তাৰ বিপৰীত আখৰেৰে সলনি হয়: C→X, A→Z, T→G, ফলত XZG।"
+      "en": "The code pairs each letter with its mirror in the alphabet, so A becomes Z and C becomes X, which turns CAT into XZG. XZH would leave the last letter unmirrored and YZG would keep the first letter, so neither follows the mirror rule. Check: 'CAT is coded as XZG.'",
+      "as": "সংকেতে প্ৰতিটো আখৰক বৰ্ণমালাৰ তাৰ প্ৰতিবিম্বৰ লগত যোৰা দিয়া হয়, সেয়ে A এ Z হয় আৰু C এ X হয়, যাৰ ফলত CAT এ XZG হয়। XZH য়ে শেষ আখৰৰ প্ৰতিবিম্ব নকৰিব আৰু YZG য়ে প্ৰথম আখৰ ৰাখিব, সেয়ে এটাও প্ৰতিবিম্ব নিয়ম নমানি। পৰীক্ষা: 'CAT ৰ সংকেত XZG।'"
     }
   },
   {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Opposite letters: D→W, O→L, G→T, giving WLT.",
-      "as": "বিপৰীত আখৰ: D→W, O→L, G→T, ফলত WLT।"
+      "en": "The mirror pairs A with Z, so D becomes W, O becomes L and G becomes T, which gives WLT. WMT would leave O unmirrored and VLT would keep D, so neither follows the code. Check: 'DOG is coded as WLT.'",
+      "as": "প্ৰতিবিম্বত A ৰ যোৰ Z, সেয়ে D এ W হয়, O এ L হয় আৰু G এ T হয়, যাৰ ফলত WLT পোৱা যায়। WMT য়ে O ৰ প্ৰতিবিম্ব নকৰিব আৰু VLT য়ে D ৰাখিব, সেয়ে এটাও সংকেত নমানি। পৰীক্ষা: 'DOG ৰ সংকেত WLT।'"
     }
   },
   {
@@ -1375,8 +1375,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The opposite letters are S→H, U→F, N→M, giving HFM.",
-      "as": "বিপৰীত আখৰ S→H, U→F, N→M, ফলত HFM।"
+      "en": "Each letter is replaced by the one as far from Z as it stands from A, which is the mirror pair, so S becomes H, U becomes F and N becomes M, giving HFM. HFN would leave the last letter unmirrored and IFM would keep S, so neither fits. Check: 'SUN is coded as HFM.'",
+      "as": "প্ৰতিটো আখৰক A ৰপৰা যিমান দূৰ, Z ৰপৰা সিমান দূৰত থকা আখৰেৰে সলনি কৰা হয়, যি প্ৰতিবিম্ব যোৰ, সেয়ে S এ H হয়, U এ F হয় আৰু N এ M হয়, যাৰ ফলত HFM পোৱা যায়। HFN য়ে শেষ আখৰৰ প্ৰতিবিম্ব নকৰিব আৰু IFM য়ে S ৰাখিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'SUN ৰ সংকেত HFM।'"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "B shifts one to C, A shifts two to C, D shifts three to G, giving CCG.",
-      "as": "B একেৰে C লৈ, A দুয়েৰে C লৈ, D তিনিৰে G লৈ, ফলত CCG।"
+      "en": "Each letter moves forward by its position in the word, so B moves one place to C, A moves two places to C and D moves three places to G, which gives CCG. CCF would leave the last letter short and DCG would move the first letter twice, so neither fits. Check: 'BAD is coded as CCG.'",
+      "as": "প্ৰতিটো আখৰ শব্দত তাৰ স্থানৰ সমান আগবাঢ়ে, সেয়ে B এ এটা ঠাই গৈ C হয়, A এ দুটা ঠাই গৈ C হয় আৰু D এ তিনি ঠাই গৈ G হয়, যাৰ ফলত CCG পোৱা যায়। CCF য়ে শেষ আখৰ এটা কম নিব আৰু DCG য়ে প্ৰথম আখৰ দুবাৰ নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'BAD ৰ সংকেত CCG।'"
     }
   },
   {
@@ -1435,38 +1435,38 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "C moves forward to D and T moves backward to S, so CAT becomes DAS.",
-      "as": "C আগলৈ D লৈ আৰু T পিছলৈ S লৈ যায়, গতিকে CAT হয় DAS।"
+      "en": "Only the two ends move here, so C steps forward to D and T steps back to S while A stays, which gives DAS. DBS would leave the last letter unmoved and DAT would move it forward, so neither follows the stated rule. Check: 'CAT is coded as DAS.'",
+      "as": "ইয়াত কেৱল দুয়ো মূৰৰ আখৰ লৰে, সেয়ে C এ আগবাঢ়ি D হয় আৰু T এ পিছলৈ গৈ S হয়, আনহাতে A অটুট থাকে, যাৰ ফলত DAS পোৱা যায়। DBS য়ে শেষ আখৰ নসৰুৱাকৈ এৰি দিব আৰু DAT য়ে তাক আগলৈ নিব, সেয়ে এটাও কোৱা নিয়ম নমানি। পৰীক্ষা: 'CAT ৰ সংকেত DAS।'"
     }
   },
   {
     "id": "coding-decoding-049",
     "q": {
-      "en": "If TABLE is coded as UBCMF, how is CHAIR coded?",
-      "as": "যদি TABLE ক UBCMF হিচাপে সংকেতিত কৰা হয়, CHAIR কেনেকৈ সংকেতিত হয়?"
+      "en": "If a word is reversed and then each letter moved one place back, how is STAR coded",
+      "as": "যদি শব্দ এটা ওলোটাই তাৰপিছত প্ৰতিটো আখৰ এটা ঠাই পিছলৈ নিয়া হয়, STAR ৰ সংকেত কি"
     },
     "options": [
       {
-        "en": "DIBJS",
-        "as": "DIBJS"
+        "en": "QZSR",
+        "as": "QZSR"
       },
       {
-        "en": "DIBJR",
-        "as": "DIBJR"
+        "en": "RATS",
+        "as": "RATS"
       },
       {
-        "en": "DIBKS",
-        "as": "DIBKS"
+        "en": "QZRR",
+        "as": "QZRR"
       },
       {
-        "en": "DHBJS",
-        "as": "DHBJS"
+        "en": "PZSR",
+        "as": "PZSR"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each letter advances one place: C→D, H→I, A→B, I→J, R→S, giving DIBJS.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: C→D, H→I, A→B, I→J, R→S, ফলত DIBJS।"
+      "en": "The word is first written backward, so STAR becomes RATS, and then each letter moves one place back, which gives QZSR. RATS would stop before the second step and QZRR would leave the last letter short, so neither fits. Check: 'STAR is coded as QZSR.'",
+      "as": "প্ৰথমে শব্দটো ওলোটাকৈ লিখা হয়, সেয়ে STAR এ RATS হয়, তাৰপিছত প্ৰতিটো আখৰ এটা ঠাই পিছলৈ যায়, যাৰ ফলত QZSR পোৱা যায়। RATS য়ে দ্বিতীয় খোজৰ আগতে ৰ'ব আৰু QZRR য়ে শেষ আখৰ এটা কম নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'STAR ৰ সংকেত QZSR।'"
     }
   },
   {
@@ -1495,8 +1495,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "R→P, O→M, S→Q, E→C, giving PMQC.",
-      "as": "R→P, O→M, S→Q, E→C, ফলত PMQC।"
+      "en": "Each letter moves two places back, because R becomes P, O becomes M, S becomes Q and E becomes C, so ROSE gives PMQC. PMQD would leave the last letter short and PNQC would move the second letter by one, so neither fits. Check: 'ROSE is coded as PMQC.'",
+      "as": "প্ৰতিটো আখৰ দুটা ঠাই পিছলৈ যায়, কাৰণ R এ P হয়, O এ M হয়, S এ Q হয় আৰু E এ C হয়, সেয়ে ROSE এ PMQC দিয়ে। PMQD য়ে শেষ আখৰ এটা কম নিব আৰু PNQC য়ে দ্বিতীয় আখৰ এটা ঠাইহে নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'ROSE ৰ সংকেত PMQC।'"
     }
   },
   {
@@ -1525,8 +1525,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "7=G, 15=O, 4=D, spelling GOD.",
-      "as": "7=G, 15=O, 4=D, বানান GOD।"
+      "en": "Reading 7, 15 and 4 as alphabet places gives G, O and D, so the code spells GOD. GAD would need 1 for the second letter and GOT would end at 20, so neither matches the three numbers. Check: '7-15-4 spells GOD.'",
+      "as": "7, 15 আৰু 4 ক বৰ্ণমালাৰ স্থান ৰূপে পঢ়িলে G, O আৰু D পোৱা যায়, সেয়ে সংকেতটো GOD। GAD ৰ দ্বিতীয় আখৰলৈ 1 লাগিব আৰু GOT 20 ত শেষ হ'ব, সেয়ে এটাও তিনি সংখ্যাৰ লগত নিমিলে। পৰীক্ষা: '7-15-4 ৰ অৰ্থ GOD।'"
     }
   },
   {
@@ -1555,8 +1555,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each letter advances one place: F→G, A→B, M→N, I→J, L→M, Y→Z, giving GBNJMZ.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: F→G, A→B, M→N, I→J, L→M, Y→Z, ফলত GBNJMZ।"
+      "en": "FRIEND to GSJFOE shows one place forward for every letter, because F becomes G and R becomes S, so FAMILY gives GBNJMZ. GBNJNZ would move the fifth letter twice and GAMJMZ would leave the second letter unmoved, so neither fits. Check: 'FAMILY is coded as GBNJMZ.'",
+      "as": "FRIEND ৰপৰা GSJFOE য়ে প্ৰতিটো আখৰ এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ F এ G হয় আৰু R এ S হয়, সেয়ে FAMILY এ GBNJMZ দিয়ে। GBNJNZ য়ে পঞ্চম আখৰ দুবাৰ নিব আৰু GAMJMZ য়ে দ্বিতীয় আখৰ নসৰায়, সেয়ে এটাও নাখায়। পৰীক্ষা: 'FAMILY ৰ সংকেত GBNJMZ।'"
     }
   },
   {
@@ -1585,8 +1585,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "B→G, O→T, O→T, K→P, giving GTTP.",
-      "as": "B→G, O→T, O→T, K→P, ফলত GTTP।"
+      "en": "Each letter takes the fifth letter after it, because B becomes G, O becomes T and K becomes P, so BOOK gives GTTP. GTTO would stop the last letter short and GUTP would move O by six places, so neither fits. Check: 'BOOK is coded as GTTP.'",
+      "as": "প্ৰতিটো আখৰে তাৰ পিছৰ পঞ্চম আখৰ লয়, কাৰণ B এ G হয়, O এ T হয় আৰু K এ P হয়, সেয়ে BOOK এ GTTP দিয়ে। GTTO য়ে শেষ আখৰ এটা কম নিব আৰু GUTP য়ে O ক ছয় ঠাই নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'BOOK ৰ সংকেত GTTP।'"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each letter advances one place: R→S, I→J, V→W, E→F, R→S, giving SJWFS.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: R→S, I→J, V→W, E→F, R→S, ফলত SJWFS।"
+      "en": "WATER to XBUFS shows one place forward, because W becomes X and A becomes B, so RIVER gives SJWFS. SJWFR would leave the last letter short and SIVFS would keep the third letter, so neither fits. Check: 'RIVER is coded as SJWFS.'",
+      "as": "WATER ৰপৰা XBUFS য়ে এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ W এ X হয় আৰু A এ B হয়, সেয়ে RIVER এ SJWFS দিয়ে। SJWFR য়ে শেষ আখৰ এটা কম নিব আৰু SIVFS য়ে তৃতীয় আখৰ ৰাখিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'RIVER ৰ সংকেত SJWFS।'"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "T→S, R→Q, A→Z, I→H, N→M, giving SQZHM.",
-      "as": "T→S, R→Q, A→Z, I→H, N→M, ফলত SQZHM।"
+      "en": "Every letter moves one place back, because T becomes S, R becomes Q, A becomes Z, I becomes H and N becomes M, so TRAIN gives SQZHM. SQZHL would leave the last letter short and SRZHM would keep the second letter, so neither fits. Check: 'TRAIN is coded as SQZHM.'",
+      "as": "প্ৰতিটো আখৰ এটা ঠাই পিছলৈ যায়, কাৰণ T এ S হয়, R এ Q হয়, A এ Z হয়, I এ H হয় আৰু N এ M হয়, সেয়ে TRAIN এ SQZHM দিয়ে। SQZHL য়ে শেষ আখৰ এটা কম নিব আৰু SRZHM য়ে দ্বিতীয় আখৰ ৰাখিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'TRAIN ৰ সংকেত SQZHM।'"
     }
   },
   {
@@ -1675,8 +1675,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "F=6, A=1, N=14, giving 6-1-14.",
-      "as": "F=6, A=1, N=14, ফলত 6-1-14।"
+      "en": "F, A and N stand at 6, 1 and 14, so the code is 6-1-14. The options 6-2-14 and 6-1-13 misplace A or N by one place, so neither follows the numbering. Check: 'FAN is coded as 6-1-14.'",
+      "as": "F, A আৰু N ক্ৰমে 6, 1 আৰু 14 ত আছে, সেয়ে সংকেত 6-1-14। 6-2-14 আৰু 6-1-13 য়ে A বা N ক এটা ঠাই সৰায়, সেয়ে এটাও সংখ্যাকৰণ নমানি। পৰীক্ষা: 'FAN ৰ সংকেত 6-1-14।'"
     }
   },
   {
@@ -1705,8 +1705,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each letter advances one place: S→T, P→Q, I→J, C→D, E→F, giving TQJDF.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: S→T, P→Q, I→J, C→D, E→F, ফলত TQJDF।"
+      "en": "SUGAR to TVHBS shows one place forward for each letter, because S becomes T and U becomes V, so SPICE gives TQJDF. TQJDE would leave the last letter short and TQJCF would stop the fourth letter, so neither fits. Check: 'SPICE is coded as TQJDF.'",
+      "as": "SUGAR ৰপৰা TVHBS য়ে প্ৰতিটো আখৰ এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ S এ T হয় আৰু U এ V হয়, সেয়ে SPICE এ TQJDF দিয়ে। TQJDE য়ে শেষ আখৰ এটা কম নিব আৰু TQJCF য়ে চতুৰ্থ আখৰ ৰখাই দিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'SPICE ৰ সংকেত TQJDF।'"
     }
   },
   {
@@ -1735,8 +1735,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Reversing MONEY gives YENOM, and moving each letter one place forward gives ZFOPN.",
-      "as": "MONEY ওলোটা কৰিলে YENOM, আৰু প্ৰতিটো আখৰ এটা স্থান আগলৈ লৈ গ'লে ZFOPN।"
+      "en": "The word is first written backward, so MONEY becomes YENOM, and then each letter moves one place forward, which gives ZFOPN. ZFPNO would stop before the second step and YFOPN would leave the first letter back, so neither fits. Check: 'MONEY is coded as ZFOPN.'",
+      "as": "প্ৰথমে শব্দটো ওলোটাকৈ লিখা হয়, সেয়ে MONEY এ YENOM হয়, তাৰপিছত প্ৰতিটো আখৰ এটা ঠাই আগবাঢ়ে, যাৰ ফলত ZFOPN পোৱা যায়। ZFPNO য়ে দ্বিতীয় খোজৰ আগতে ৰ'ব আৰু YFOPN য়ে প্ৰথম আখৰ পিছলৈ এৰি দিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'MONEY ৰ সংকেত ZFOPN।'"
     }
   },
   {
@@ -1765,8 +1765,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Opposite letters: L→O, O→L, V→E, E→V, giving OLEV.",
-      "as": "বিপৰীত আখৰ: L→O, O→L, V→E, E→V, ফলত OLEV।"
+      "en": "The code replaces each letter with its mirror, so L becomes O, O becomes L, V becomes E and E becomes V, which gives OLEV. OLEW would leave the last letter unmirrored and PLEV would keep L, so neither follows the rule. Check: 'LOVE is coded as OLEV.'",
+      "as": "সংকেতে প্ৰতিটো আখৰক তাৰ প্ৰতিবিম্বৰেৰে সলনি কৰা হয়, সেয়ে L এ O হয়, O এ L হয়, V এ E হয় আৰু E এ V হয়, যাৰ ফলত OLEV পোৱা যায়। OLEW য়ে শেষ আখৰৰ প্ৰতিবিম্ব নকৰিব আৰু PLEV য়ে L ৰাখিব, সেয়ে এটাও নিয়ম নমানি। পৰীক্ষা: 'LOVE ৰ সংকেত OLEV।'"
     }
   },
   {
@@ -1795,8 +1795,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each letter advances one place: P→Q, L→M, A→B, C→D, E→F, giving QMBDF.",
-      "as": "প্ৰতিটো আখৰ এটা স্থান আগুৱায়: P→Q, L→M, A→B, C→D, E→F, ফলত QMBDF।"
+      "en": "NUMBER to OVNCFS shows one place forward, because N becomes O and U becomes V, so PLACE gives QMBDF. QMBDE would leave the last letter short and PMBDF would keep the first letter, so neither fits. Check: 'PLACE is coded as QMBDF.'",
+      "as": "NUMBER ৰপৰা OVNCFS য়ে এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ N এ O হয় আৰু U এ V হয়, সেয়ে PLACE এ QMBDF দিয়ে। QMBDE য়ে শেষ আখৰ এটা কম নিব আৰু PMBDF য়ে প্ৰথম আখৰ ৰাখিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'PLACE ৰ সংকেত QMBDF।'"
     }
   },
   {
@@ -1825,8 +1825,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "C=3, A=1, B=2; the total is six.",
-      "as": "C=3, A=1, B=2; মুঠ ছয়।"
+      "en": "C is 3, A is 1 and B is 2, so the three positions add up to 6. Seven would come from counting A as 2 and five or eight from misreading C or B, so none is the sum of the three positions. Check: 'The code numbers of CAB add up to 6.'",
+      "as": "C 3, A 1 আৰু B 2, সেয়ে তিনি স্থানৰ যোগফল 6। সাত আহিব A ক 2 ধৰিলে, আৰু পাঁচ বা আঠ আহিব C বা B ভুল পঢ়িলে, সেয়ে এটাও তিনি স্থানৰ যোগফল নহয়। পৰীক্ষা: 'CAB ৰ সংকেত সংখ্যাৰ যোগফল 6।'"
     }
   },
   {
@@ -1855,38 +1855,38 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "R→V, A→E, I→M, N→R, giving VEMR.",
-      "as": "R→V, A→E, I→M, N→R, ফলত VEMR।"
+      "en": "A shift of four places forward turns R into V, A into E, I into M and N into R, so RAIN gives VEMR. VEMQ would leave the last letter short and WEMR would move the first letter five places, so neither fits. Check: 'RAIN is coded as VEMR.'",
+      "as": "চাৰি ঠাই আগলৈ সৰকনত R এ V হয়, A এ E হয়, I এ M হয় আৰু N এ R হয়, সেয়ে RAIN এ VEMR দিয়ে। VEMQ য়ে শেষ আখৰ এটা কম নিব আৰু WEMR য়ে প্ৰথম আখৰ পাঁচ ঠাই নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'RAIN ৰ সংকেত VEMR।'"
     }
   },
   {
     "id": "coding-decoding-063",
     "q": {
-      "en": "If in a code TABLE is written as UBCMF, how is PEN coded?",
-      "as": "যদি এটা সংকেতত TABLE ক UBCMF হিচাপে লিখা হয়, PEN কেনেকৈ সংকেতিত হয়?"
+      "en": "If in a code LION is written as MJPO, how is TIGER coded",
+      "as": "যদি সংকেতত LION ক MJPO লিখা হয়, TIGER ৰ সংকেত কি"
     },
     "options": [
       {
-        "en": "QFP",
-        "as": "QFP"
+        "en": "UJHFR",
+        "as": "UJHFR"
       },
       {
-        "en": "PFO",
-        "as": "PFO"
+        "en": "UJGFS",
+        "as": "UJGFS"
       },
       {
-        "en": "QGO",
-        "as": "QGO"
+        "en": "VJHFS",
+        "as": "VJHFS"
       },
       {
-        "en": "QFO",
-        "as": "QFO"
+        "en": "UJHFS",
+        "as": "UJHFS"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each letter advances one place: P→Q, E→F, N→O, giving QFO.",
-      "as": "P→Q, E→F, N→O, গতিকে সংকেত QFO।"
+      "en": "LION to MJPO shows one place forward, because L becomes M and I becomes J, so TIGER gives UJHFS. UJHFR would leave the last letter short and VJHFS would move the first letter two places, so neither fits. Check: 'TIGER is coded as UJHFS.'",
+      "as": "LION ৰপৰা MJPO য়ে এটা ঠাই আগলৈ সৰকন দেখুৱায়, কাৰণ L এ M হয় আৰু I এ J হয়, সেয়ে TIGER এ UJHFS দিয়ে। UJHFR য়ে শেষ আখৰ এটা কম নিব আৰু VJHFS য়ে প্ৰথম আখৰ দুটা ঠাই নিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'TIGER ৰ সংকেত UJHFS।'"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "20=T, 1=A, 2=B, 12=L, 5=E, spelling TABLE.",
-      "as": "20=T, 1=A, 2=B, 12=L, 5=E, বানান TABLE।"
+      "en": "Reading the numbers as alphabet places gives 20 as T, 1 as A, 2 as B, 12 as L and 5 as E, so the word is TABLE. TABLF would end at 6 and TABLR would end at 18, so neither matches the last number. Check: '20-1-2-12-5 spells TABLE.'",
+      "as": "সংখ্যাবোৰ স্থান ৰূপে পঢ়িলে 20 হৈছে T, 1 হৈছে A, 2 হৈছে B, 12 হৈছে L আৰু 5 হৈছে E, সেয়ে শব্দটো TABLE। TABLF 6 ত শেষ হ'ব আৰু TABLR 18 ত শেষ হ'ব, সেয়ে এটাও শেষ সংখ্যাৰ লগত নিমিলে। পৰীক্ষা: '20-1-2-12-5 ৰ অৰ্থ TABLE।'"
     }
   },
   {
@@ -1945,8 +1945,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "L→J, E→C, M→K, O→M, N→L, giving JCKML.",
-      "as": "L→J, E→C, M→K, O→M, N→L, ফলত JCKML।"
+      "en": "Each letter moves two places back, because L becomes J, E becomes C, M becomes K, O becomes M and N becomes L, so LEMON gives JCKML. JCKNL would leave the fourth letter short and KCKML would keep the first letter, so neither fits. Check: 'LEMON is coded as JCKML.'",
+      "as": "প্ৰতিটো আখৰ দুটা ঠাই পিছলৈ যায়, কাৰণ L এ J হয়, E এ C হয়, M এ K হয়, O এ M হয় আৰু N এ L হয়, সেয়ে LEMON এ JCKML দিয়ে। JCKNL য়ে চতুৰ্থ আখৰ এটা কম নিব আৰু KCKML য়ে প্ৰথম আখৰ ৰাখিব, সেয়ে এটাও নাখায়। পৰীক্ষা: 'LEMON ৰ সংকেত JCKML।'"
     }
   }
 ]
