@@ -1,0 +1,44 @@
+{
+ "batch": 1307,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/assam-gk/assam-tribes-communities/question-001.json",
+ "date": "2026-12-29",
+ "questions": 143,
+ "explanation_rewrites": 143,
+ "subject": "DHS/DME technical Assam GK, tribes and communities: 143 questions.",
+ "key_check": "All 143 keys were read before any text was written. The community rows were checked against where each community lives and what it is called (Bodo on the Brahmaputra plains with Tibeto Burman speech and the 92nd Amendment, Mising as Miri on the river banks with migration from the Arunachal hills, Karbi in Karbi Anglong with Roman script, Dimasa in Dima Hasao with the Kachari kingdom, Rabha, Tiwa as Lalung, Deori as priests of the Chutia kingdom, Sonowal Kachari, Chutia of Sadiya annexed in 1524, Koch under Naranarayan, Kalita, Kaibarta and Keot). The council rows were checked against the Sixth Schedule and the headquarters (MAC at Gogamukh, KAAC at Diphu, NCHAC at Haflong, BTC, Rabha Hasong in Goalpara and Kamrup). The census rows were checked against 2011 (3.1 crore, 72 per cent literacy, sex ratio 958, Nagaon the largest district, Dima Hasao the least dense, Kamrup Metropolitan the densest). One key contradicts itself and is reported, not changed: row 71.",
+ "wrong_keys": [
+  {
+   "q": 71,
+   "stored": "Bohagiyo Bisu",
+   "should_be": "Maghiyo Bisu",
+   "proof": "",
+   "status": "reported, not changed"
+  }
+ ],
+ "structural_fixes": [
+  "39 rows failed on tautological or too short explanations in either language and 62 more carried advisory warnings; all 143 explanations were rebuilt, each stating the completed sentence of its own row and naming that row of three other choices."
+ ],
+ "facts_needing_care": [
+  "Row 71 is self-contradicting: January is the Maghiyo Bisu month, but the stored key is Bohagiyo Bisu, the April festival. Reported to the owner; no change made because no page states the months.",
+  "Row 84 calls Sansi the Bodo chieftain while row 47 calls Sansi a Bodo clan; Sansi is a clan term, and the village head is the Gaon Bura. Only Sansi is a Bodo word among the four options, so the key was kept and the clash is noted here.",
+  "Row 90 calls the Mising transhumant with cattle; the Mising keep cattle on the riverine chars and move with the floods, which is seasonal movement rather than hill transhumance."
+ ],
+ "gates": {
+  "audit_file": "PASS 143 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A36 B35 C36 D36, run 1",
+  "no_removal": "PASS 143 -> 143, 572 -> 572",
+  "verified_coverage": "PASS 143/143 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 143,
+  "page_confirmed": 0,
+  "rule_confirmed": 143,
+  "explanations_rebuilt": 143,
+  "wrong_keys_reported": 1,
+  "removed": 0
+ }
+}
