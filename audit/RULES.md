@@ -722,6 +722,7 @@ Ledger entry shape:
 | 1226 | `dhs-dme-technical/technical-science/nursing-paramedical/medical-surgical-nursing/question-001.json` | 50 | 39 | 0 | 50 | 0 | PASS | OK 50/50 | `report-batch-1226.md` |
 | 1227 | `dhs-dme-technical/technical-science/nursing-paramedical/maternal-child-health/question-001.json` | 50 | 36 | 2 | 50 | 0 | PASS | OK 50/50 | `report-batch-1227.md` |
 | 1228 | `dhs-dme-technical/technical-science/nursing-paramedical/medical-terminology/question-001.json` | 50 | 50 | 6 | 50 | 1 | PASS | OK 50/50 | `report-batch-1228.md` |
+| 1229 | `dhs-dme-technical/technical-science/nursing-paramedical/pharmacology/question-001.json` | 50 | 42 | 2 | 50 | 0 | PASS | OK 50/50 | `report-batch-1229.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
