@@ -1,0 +1,47 @@
+{
+ "batch": 1187,
+ "file": "data/exams/dhs-dme-technical/general-english/vocabulary/antonyms/question-001.json",
+ "date": "2026-12-27",
+ "questions": 215,
+ "explanation_rewrites": 0,
+ "subject": "dhs-dme technical general English, vocabulary, antonyms: 215 questions.",
+ "key_check": "No key was changed. Every stem explanation already named the correct opposite and the rejected choices, and crosscheck reports G0 (no explanation naming another answer) and F0 (no duplicate option text).",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "600 option cells carried an English copy in the Assamese field; all are translated now, 185 distinct words, so each wrong choice reads as a real word in both languages",
+  "word glosses fixed by table, not by guessing per row: e.g. barren অনুর্বৰ, stingy কৃপণ, lenient ক্ষমাশীল, tempory অস্থায়ী, improbable অসম্ভাব্য"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 112,
+   "note": "sorrowful against joyful"
+  },
+  {
+   "row": 153,
+   "note": "conservative against progressive"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 215 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 215->215 and 860->860",
+  "verified_coverage": "PASS 215/215",
+  "digits": "PASS",
+  "scan_quality": "PASS 215 rows"
+ },
+ "summary": {
+  "scanned": 215,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 0,
+  "already_correct": 215,
+  "removed": 0
+ },
+ "notes": "The question shapes and the English were already sound; only the Assamese side of the options was missing.",
+ "final_state": "215 rows, both languages complete, keys unchanged.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-general-english-vocabulary-antonyms-question-001.json"
+ }
+}
