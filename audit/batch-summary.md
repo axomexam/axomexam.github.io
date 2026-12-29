@@ -347,7 +347,8 @@ duplicate option, language and layout defects.
 | 1195 | sound-waves | 30 | 7 | 0 | 30 | 46 |
 | 1196 | units-measurement | 30 | 5 | 0 | 30 | 40 |
 | 1197 | work-energy-power | 30 | 4 | 0 | 30 | 50 |
-| **total** | **339 batches** | **41516** | **345** | **478** | **40294** | **39514** |
+| 1198 | motion-force | 32 | 4 | 0 | 32 | 55 |
+| **total** | **340 batches** | **41548** | **349** | **478** | **40326** | **39569** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3592,4 +3593,38 @@ Source check: 30 of 30 confirmed on an article.
 | 23 | wording | 1 | Specify input power. | The machine uses 1 kWh. Convert 500 watts to 0.5 kilowatt and multiply by 2 hours. The product 1000 is in watt-hours before conversion. |
 | 24 | wording | 1 | Exclude drag. | The sum remains constant because gravity transfers energy between its potential and kinetic forms. Each loss of gravitational potential energy produce |
 | 25 | wording | 1 | Separate work on the bag from muscular effort. | The hand does zero mechanical work on the bag because the point of support never moves. Muscles can consume energy while maintaining the force. |
+
+## Batch 1198 — motion-force (32 q)
+Source check: 32 of 32 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 32 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | A single velocity times duration is not generally the area under a varying velocity curve. Signed contributions matter. | The signed area gives displacement. Over each short interval velocity multiplied by elapsed time contributes a small displacement. Areas below the tim |
+| 3 | factual_error | 1 | Acceleration uses the change in velocity rather than velocity itself. | Acceleration is measured in metres per second squared. Divide a change in velocity, measured in metres per second, by the elapsed time in seconds. The |
+| 4 | factual_error | 1 | Change of speed alone does not define vector acceleration in general. Specify the straight path and interval. | The average acceleration is 5 metres per second squared. Starting from rest makes the velocity change 20 metres per second over 4 seconds. |
+| 5 | factual_error | 1 | Individual external forces may act while their resultant remains zero. | The cart continues east at the same speed. With zero resultant force its velocity cannot change in an inertial frame. |
+| 6 | duplicate_fact | 1 | Replace a second zero-momentum calculation with conservation in collisions. | Total momentum remains unchanged because the two internal impulses cancel and the external impulse vanishes. The carts can exchange momentum, so their |
+| 7 | duplicate_fact | 1 | Apply the first law to a moving cart instead of naming it again. | The cart continues east at the same speed. With zero resultant force its velocity cannot change in an inertial frame. |
+| 8 | duplicate_fact | 1 | Test stopping impulse instead of another direct momentum calculation. | The impulse magnitude is 3 newton seconds. Multiply the mass of 0.15 kilogram by the speed change of 20 metres per second. The impulse opposes the ori |
+| 9 | wording | 1 | State the resultant in both languages. | Newton’s first law is called the law of inertia. It describes how an object retains its velocity when the resultant external force vanishes. |
+| 10 | wording | 1 | Give the reference direction and neglect drag. | The stone accelerates downwards at the local value of g. Its weight divided by its mass gives this acceleration. |
+| 11 | wording | 1 | Specify constant mass and net force. | The net force is F = ma for constant mass. Momentum changes as velocity changes, so its rate of change is mass times acceleration. Dividing either qua |
+| 12 | wording | 1 | Identify the two different bodies. | The two bodies exert equal and opposite forces on each other. A swimmer pushes water backwards and the water pushes the swimmer forwards. These forces |
+| 13 | wording | 1 | Exclude zero vectors. | An angle of 90° makes the force perpendicular to the displacement. Its component along the motion then vanishes. |
+| 14 | wording | 1 | State small oscillations. | Length and gravitational acceleration determine the period for small swings. The period varies as the square root of length divided by gravity. |
+| 15 | wording | 1 | Test square root scaling at fixed gravity. | The period doubles because the square root of four is two. A longer pendulum swings more slowly under the same gravity. A fourfold period would requir |
+| 16 | wording | 1 | Compare magnitudes with distinct endpoints. | A straight path without reversal gives the shortest distance between the endpoints. Its length equals the magnitude of displacement, which depends onl |
+| 17 | wording | 1 | Use the tangent for instantaneous acceleration. | The tangent slope gives instantaneous acceleration. It measures how rapidly velocity changes as the time interval shrinks towards zero. The vertical c |
+| 18 | wording | 1 | Replace unclear Assamese wording. | Applying a suitable lubricant forms a film between the moving metal surfaces. This limits direct contact between microscopic projections. |
+| 19 | wording | 1 | Identify translational inertia. | Mass measures translational inertia. Under the same net force, a loaded cart accelerates less than an empty cart because its mass is greater. |
+| 20 | wording | 1 | Specify the rest frame. | Momentum is zero in the specified frame. Multiplying any finite mass by the zero velocity of a resting object gives zero. |
+| 21 | wording | 1 | Exclude rest. | Equal time intervals give equal distances at constant speed. Multiplying the same speed by the same duration always gives the same path length. |
+| 22 | wording | 1 | Ask for magnitude. | The momentum magnitude is 6 kilogram metres per second. Multiply the mass of 2 kilograms by the speed of 3 metres per second. Adding gives 5 and divid |
+| 23 | wording | 1 | Specify the resultant. | The acceleration is 5 metres per second squared. Divide the net force of 10 newtons by the mass of 2 kilograms. Multiplying gives 20, reversing the ra |
+| 24 | wording | 1 | Apply inertia to a bus. | Inertia makes the passenger tend to retain the original forward velocity while the bus slows. Friction from the seat helps slow the passenger, weight  |
+| 25 | wording | 1 | Specify relative sliding. | Friction acts along the common surface against the relative sliding of the two materials. The normal reaction acts perpendicular to that surface. |
+| 26 | wording | 1 | Correct rolling terminology. | Rolling contact reduces resistance as the balls turn between the inner and outer rings. The balls still touch the rings and some energy is lost. |
+| 27 | wording | 1 | Provide gravity and remove an accidental answer cue. | The ball rises 45 metres. Equate initial kinetic energy to the gain in gravitational potential energy and cancel mass. Dividing the squared speed of 9 |
+| 28 | wording | 1 | Include gas as well as liquid. | Drag resists motion relative to a surrounding fluid. A parachute presents a large area to the air and increases this resistance. |
 

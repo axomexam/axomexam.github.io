@@ -710,6 +710,7 @@ Ledger entry shape:
 | 1195 | `dhs-dme-technical/technical-science/physics/sound-waves/question-001.json` | 30 | 7 | 16 | 30 | 0 | PASS | OK 30/30 | `report-batch-1195.md` |
 | 1196 | `dhs-dme-technical/technical-science/physics/units-measurement/question-001.json` | 30 | 5 | 10 | 30 | 0 | PASS | OK 30/30 | `report-batch-1196.md` |
 | 1197 | `dhs-dme-technical/technical-science/physics/work-energy-power/question-001.json` | 30 | 4 | 20 | 30 | 0 | PASS | OK 30/30 | `report-batch-1197.md` |
+| 1198 | `dhs-dme-technical/technical-science/physics/motion-force/question-001.json` | 32 | 4 | 23 | 32 | 0 | PASS | OK 32/32 | `report-batch-1198.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
