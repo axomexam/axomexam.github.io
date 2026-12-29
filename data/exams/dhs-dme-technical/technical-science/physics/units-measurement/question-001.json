@@ -2,8 +2,8 @@
   {
     "id": "physics-121",
     "q": {
-      "en": "The SI unit of potential difference is?",
-      "as": "বিভৱান্তৰৰ SI একক কি?"
+      "en": "What is the SI unit of electric potential difference?",
+      "as": "বৈদ্যুতিক বিভৱ পাৰ্থক্যৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -12,7 +12,7 @@
       },
       {
         "en": "Coulomb",
-        "as": "কুলম"
+        "as": "কুলম্ব"
       },
       {
         "en": "Ampere",
@@ -25,47 +25,47 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Potential difference is the work done per unit charge in moving a charge between two points, and its SI unit is the volt (1 V = 1 J/C). Hence 'Volt' is correct.",
-      "as": "বিভৱান্তৰ হৈছে একক আধান এটা দুই বিন্দুৰ মাজত স্থানান্তৰ কৰিবলৈ কৰা কাৰ্য, আৰু ইয়াৰ SI একক ভল্ট (1 V = 1 জুল/কুলম)। সেয়ে 'ভল্ট' শুদ্ধ উত্তৰ।"
+      "en": "The volt measures electric potential difference. A difference of one volt transfers one joule of energy for each coulomb of charge. The coulomb counts charge itself, the ampere describes its rate of flow and the ohm measures electrical resistance.",
+      "as": "বৈদ্যুতিক বিভৱ পাৰ্থক্য ভল্টত জোখা হয়। বিভৱ পাৰ্থক্য এক ভল্ট হ’লে প্ৰতি কুলম্ব আধানৰ বাবে এক জুল শক্তিৰ আদান প্ৰদান হয়। কুলম্বই আধানৰ পৰিমাণ জোখে। এম্পিয়াৰে আধান প্ৰবাহৰ হাৰ আৰু ওমে পৰিবাহীৰ বৈদ্যুতিক ৰোধৰ মান প্ৰকাশ কৰে।"
     }
   },
   {
     "id": "physics-171",
     "leaf": "units-measurement",
     "q": {
-      "en": "The SI unit of potential difference is",
-      "as": "বিভৱ পাৰ্থক্যৰ SI একক"
+      "en": "A source transfers 12 joules to 3 coulombs of charge. What potential difference does this represent?",
+      "as": "এটা উৎসই 3 কুলম্ব আধানলৈ 12 জুল শক্তি যোগায়। বিভৱ পাৰ্থক্য কিমান?"
     },
     "options": [
       {
-        "en": "watt",
-        "as": "ৱাট"
+        "en": "36 V",
+        "as": "36 ভল্ট"
       },
       {
-        "en": "volt",
-        "as": "ভল্ট"
+        "en": "4 V",
+        "as": "4 ভল্ট"
       },
       {
-        "en": "ampere",
-        "as": "এম্পিয়াৰ"
+        "en": "9 V",
+        "as": "9 ভল্ট"
       },
       {
-        "en": "ohm",
-        "as": "ওম"
+        "en": "0.25 V",
+        "as": "0.25 ভল্ট"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Potential difference is measured in volts, named after Volta. Ampere is current, ohm is resistance and watt is power.",
-      "as": "বিভৱ পাৰ্থক্য ভল্টত জোখা হয়, ভল্টাৰ নামেৰে। এম্পিয়াৰ প্ৰবাহ, ওম ৰোধ আৰু ৱাট ক্ষমতা।"
+      "en": "The potential difference is 4 V. Divide 12 joules by 3 coulombs to find the energy transferred per coulomb. Multiplication gives 36 and subtraction gives 9, neither with voltage units. Reversing the division gives 0.25 coulomb per joule.",
+      "as": "বিভৱ পাৰ্থক্য 4 ভল্ট। প্ৰতি কুলম্ব আধানৰ বাবে কিমান শক্তি যোগান ধৰা হৈছে জানিবলৈ 12 জুলক 3 কুলম্বেৰে ভাগ কৰিব লাগে। পূৰণ কৰিলে 36 আৰু বিয়োগ কৰিলে 9 ওলায় যদিও একক ভল্ট নহয়। ওলোটাকৈ ভাগ কৰিলে প্ৰতি জুলত 0.25 কুলম্ব পোৱা যায়।"
     }
   },
   {
     "id": "physics-172",
     "leaf": "units-measurement",
     "q": {
-      "en": "Which of the following is a fundamental SI unit?",
-      "as": "তলৰ কোনটো SI ৰ মূল একক"
+      "en": "Which of these is an SI base unit?",
+      "as": "তলৰ কোনটো আন্তঃৰাষ্ট্ৰীয় একক পদ্ধতিৰ মূল একক?"
     },
     "options": [
       {
@@ -87,16 +87,16 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The kilogram is the base unit of mass, one of the seven SI base units. Newton, joule and pascal are all derived from base units.",
-      "as": "কিলোগ্ৰাম ভৰৰ মূল একক, সাতটা SI মূল এককৰ এটা। নিউটন, জুল আৰু পাস্কেল মূল এককৰপৰা উৎপন্ন।"
+      "en": "The kilogram is the base unit for mass. The other units combine base units to describe different physical effects. A newton measures force, a pascal measures force per unit area and a joule measures work done by a force through a distance.",
+      "as": "কিলোগ্ৰাম ভৰৰ মূল একক। বাকী একককেইটা মূল এককবোৰ লগ লগাই গঠন কৰা হয়। নিউটনে বল জোখে। পাস্কেলে প্ৰতি একক ক্ষেত্ৰফলত লম্বভাৱে লগা বলৰ পৰিমাণ জোখে। বলে নিজৰ দিশত বস্তু এটা কিছু দূৰ নিলে কৰা কাম জুলত প্ৰকাশ কৰা হয়।"
     }
   },
   {
     "id": "physics-173",
     "leaf": "units-measurement",
     "q": {
-      "en": "The SI unit of pressure is",
-      "as": "চাপৰ SI একক"
+      "en": "What is the SI unit of pressure?",
+      "as": "চাপৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -118,47 +118,47 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "One pascal is one newton of force acting on one square metre. Newton alone measures force, not force per unit area.",
-      "as": "এক পাস্কেল মানে এক বৰ্গমিটাৰত এক নিউটন বল। অকলৈ নিউটনে বল জোখে, একক কালিত বল নহয়।"
+      "en": "The pascal measures pressure. One newton acting normally and uniformly over one square metre produces one pascal. The newton alone gives no information about area. A joule measures work and a watt measures the rate of doing work.",
+      "as": "চাপ পাস্কেল এককত জোখা হয়। এক বৰ্গমিটাৰ ক্ষেত্ৰফলত এক নিউটন বল লম্বভাৱে সমানে প্ৰয়োগ কৰিলে এক পাস্কেল চাপ হয়। কেৱল নিউটনৰ পৰা ক্ষেত্ৰফল জনা নাযায়। জুলে কৰা কামৰ পৰিমাণ জোখে আৰু ৱাটে সেই কাম কৰাৰ হাৰ জোখে।"
     }
   },
   {
     "id": "physics-174",
     "leaf": "units-measurement",
     "q": {
-      "en": "The dimension of force is",
-      "as": "বলৰ মাত্ৰা"
+      "en": "Using M for mass, L for length and T for time, which expression gives the dimensions of force?",
+      "as": "ভৰৰ বাবে M, দৈৰ্ঘ্যৰ বাবে L আৰু সময়ৰ বাবে T ল’লে বলৰ মাত্ৰা কোনটো?"
     },
     "options": [
       {
-        "en": "MLT",
-        "as": "MLT"
+        "en": "M L T",
+        "as": "ভৰ × দৈৰ্ঘ্য × সময় (M L T)"
       },
       {
-        "en": "MLT to the power minus two",
-        "as": "MLT ঘাত মাইনাছ দুই"
+        "en": "M L T^−2",
+        "as": "ভৰ × দৈৰ্ঘ্য ÷ সময়ৰ বৰ্গ (M L T^−2)"
       },
       {
-        "en": "MLT to the power minus one",
-        "as": "MLT ঘাত মাইনাছ এক"
+        "en": "M L T^−1",
+        "as": "ভৰ × দৈৰ্ঘ্য ÷ সময় (M L T^−1)"
       },
       {
-        "en": "ML squared T minus two",
-        "as": "ML বৰ্গ T মাইনাছ দুই"
+        "en": "M L^2 T^−2",
+        "as": "ভৰ × দৈৰ্ঘ্যৰ বৰ্গ ÷ সময়ৰ বৰ্গ (M L^2 T^−2)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Force is mass times acceleration, and acceleration is length per time squared, so the dimension is M L T to the power minus two.",
-      "as": "বল ভৰ গুণ ত্বৰণ, আৰু ত্বৰণ দীঘ ভাগ সময়ৰ বৰ্গ, সেয়ে মাত্ৰা M L T ঘাত মাইনাছ দুই।"
+      "en": "Force has dimensions M L T^−2 because it equals mass times acceleration. Velocity contains one inverse time factor and acceleration contributes another. A single inverse time gives momentum, an extra length gives work and positive time contradicts the acceleration factor.",
+      "as": "বলৰ মাত্ৰা M L T^−2 কাৰণ বল ভৰ আৰু ত্বৰণৰ গুণফলৰ সমান। বেগ উলিয়াওঁতে সময়েৰে এবাৰ আৰু ত্বৰণ উলিয়াওঁতে আকৌ এবাৰ ভাগ কৰা হয়। এবাৰ ভাগ কৰিলে ভৰবেগৰ মাত্ৰা হয়। অতিৰিক্ত দৈৰ্ঘ্যই কামৰ মাত্ৰা দিয়ে। সময়ৰ ধনাত্মক ঘাত ত্বৰণৰ লগত নিমিলে।"
     }
   },
   {
     "id": "physics-175",
     "leaf": "units-measurement",
     "q": {
-      "en": "One kilometre is equal to",
-      "as": "এক কিলোমিটাৰ কিৰ সমান"
+      "en": "How many metres make one kilometre?",
+      "as": "এক কিলোমিটাৰত কিমান মিটাৰ থাকে?"
     },
     "options": [
       {
@@ -180,16 +180,16 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The prefix kilo means a thousand, so one kilometre is one thousand metres. One hundred would be a hectometre.",
-      "as": "কিলো উপসৰ্গই হাজাৰ বুজায়, সেয়ে এক কিলোমিটাৰ এক হাজাৰ মিটাৰ। এশ হ'লে হেক্টোমিটাৰ।"
+      "en": "One kilometre contains 1000 metres because kilo multiplies the base unit by a thousand. A distance of 10 metres is a decametre and 100 metres is a hectometre. A distance of 10000 metres would cover ten kilometres instead of one.",
+      "as": "এক কিলোমিটাৰত 1000 মিটাৰ থাকে কাৰণ কিলো উপসৰ্গই মূল এককৰ হাজাৰ গুণ বুজায়। 10 মিটাৰ দূৰত্বক এক ডেকামিটাৰ আৰু 100 মিটাৰ দূৰত্বক এক হেক্টোমিটাৰ বোলে। 10000 মিটাৰ বাট গ’লে এক কিলোমিটাৰৰ সলনি দহ কিলোমিটাৰ বাট যোৱা হ’ব।"
     }
   },
   {
     "id": "physics-176",
     "leaf": "units-measurement",
     "q": {
-      "en": "The unit used to express the size of an atom is the",
-      "as": "পৰমাণুৰ আকাৰ প্ৰকাশ কৰিবলৈ ব্যৱহৃত একক"
+      "en": "Which of these units is convenient for expressing the width of an atom?",
+      "as": "পৰমাণু এটাৰ প্ৰস্থ প্ৰকাশ কৰিবলৈ তলৰ কোনটো একক সুবিধাজনক?"
     },
     "options": [
       {
@@ -211,16 +211,16 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "One angstrom is ten to the power minus ten metres, about the size of an atom. Light year and parsec measure huge distances.",
-      "as": "এক অ্যাংষ্ট্ৰম দহৰ ঘাত মাইনাছ দহ মিটাৰ, প্ৰায় পৰমাণুৰ আকাৰ। আলোক বৰ্ষ আৰু পাৰ্ছেকে বিশাল দূৰত্ব জোখে।"
+      "en": "The angstrom is convenient because atomic widths are often only a few angstroms. One angstrom is a tenth of a nanometre. Astronomical units suit planetary orbits, while light-years and parsecs are practical for the vastly greater distances between stars.",
+      "as": "পৰমাণুৰ প্ৰস্থ সাধাৰণতে কেইটামান এংষ্ট্ৰমৰ ভিতৰত থাকে বাবে এই এককটো সুবিধাজনক। এক এংষ্ট্ৰম এক নেনোমিটাৰৰ দহ ভাগৰ এভাগ। গ্ৰহৰ কক্ষপথৰ আকাৰ প্ৰকাশ কৰিবলৈ জ্যোতিৰ্বৈজ্ঞানিক একক আৰু তৰাবোৰৰ মাজৰ বিশাল দূৰত্ব প্ৰকাশ কৰিবলৈ আলোকবৰ্ষ বা পাৰ্ছেক ব্যৱহাৰ কৰা হয়।"
     }
   },
   {
     "id": "physics-177",
     "leaf": "units-measurement",
     "q": {
-      "en": "A light year is a unit of",
-      "as": "আলোক বৰ্ষ কিৰ একক"
+      "en": "What physical quantity does a light-year measure?",
+      "as": "আলোকবৰ্ষই কোনটো ভৌতিক ৰাশি জোখে?"
     },
     "options": [
       {
@@ -242,16 +242,16 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A light year is the distance light covers in one year, about nine point four six times ten to the twelve kilometres. It is not a time.",
-      "as": "আলোক বৰ্ষ মানে আলোকে এক বছৰত যোৱা দূৰত্ব, প্ৰায় 9.46 গুণ দহৰ ঘাত বাৰ কিলোমিটাৰ। ই সময় নহয়।"
+      "en": "A light-year measures distance. Multiply the speed of light in vacuum by the duration of one Julian year and the time units cancel. The year supplies the time interval and speed supplies the rate. Brightness plays no part in the calculation.",
+      "as": "আলোকবৰ্ষ দূৰত্বৰ একক। শূন্যস্থানত পোহৰৰ দ্ৰুতিক এক জুলিয়ান বছৰৰ সময়েৰে পূৰণ কৰিলে সময়ৰ একক কটা যায় আৰু দৈৰ্ঘ্যৰ একক থাকে। ইয়াত বছৰে সময়ৰ ব্যৱধান আৰু দ্ৰুতিয়ে দূৰত্ব অতিক্ৰম কৰাৰ হাৰ দিয়ে। উজ্জ্বলতাৰ লগত এই গণনাৰ কোনো সম্পৰ্ক নাই।"
     }
   },
   {
     "id": "physics-178",
     "leaf": "units-measurement",
     "q": {
-      "en": "The number of base units in the SI system is",
-      "as": "SI পদ্ধতিত মূল এককৰ সংখ্যা"
+      "en": "How many base units does the SI have?",
+      "as": "আন্তঃৰাষ্ট্ৰীয় একক পদ্ধতিত কিমানটা মূল একক আছে?"
     },
     "options": [
       {
@@ -273,47 +273,47 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are seven base units: metre, kilogram, second, ampere, kelvin, mole and candela. Every other unit is derived from these.",
-      "as": "সাতটা মূল একক: মিটাৰ, কিলোগ্ৰাম, ছেকেণ্ড, এম্পিয়াৰ, কেলভিন, মৌল আৰু কেন্দেলা। বাকী সকলো একক ইহঁতৰপৰা উৎপন্ন।"
+      "en": "The SI has 7 base units. They are the metre, kilogram, second, ampere, kelvin, mole and candela. Counting only the mechanical quantities gives 3. The larger counts of 9 and 12 incorrectly include units outside the base set.",
+      "as": "আন্তঃৰাষ্ট্ৰীয় পদ্ধতিত 7 টা মূল একক আছে। সেইবোৰ হৈছে মিটাৰ, কিলোগ্ৰাম, ছেকেণ্ড, এম্পিয়াৰ, কেলভিন, মোল আৰু কেণ্ডেলা। কেৱল দৈৰ্ঘ্য, ভৰ আৰু সময়ৰ একক গণনা কৰিলে 3 টা হয়। 9 বা 12 টা পাবলৈ মূল এককৰ বাহিৰৰ এককো গণনা কৰিব লাগিব।"
     }
   },
   {
     "id": "physics-179",
     "leaf": "units-measurement",
     "q": {
-      "en": "Which instrument is used to measure the diameter of a thin wire accurately?",
-      "as": "পাতল তাঁৰৰ ব্যাস সঠিকভাৱে জুখিবলৈ কোন যন্ত্ৰ ব্যৱহৃত হয়"
+      "en": "Which instrument uses a calibrated spindle to measure a thin wire’s outside diameter?",
+      "as": "পাতল তাঁৰৰ বাহিৰৰ ব্যাস জুখিবলৈ কোনটো যন্ত্ৰত মানাংকিত পেচযুক্ত দণ্ড ব্যৱহাৰ কৰা হয়?"
     },
     "options": [
       {
-        "en": "metre scale",
+        "en": "Metre scale",
         "as": "মিটাৰ স্কেল"
       },
       {
-        "en": "vernier caliper only",
-        "as": "কেৱল ভাৰ্নিয়াৰ কেলিপাৰ"
+        "en": "Standard sliding vernier caliper",
+        "as": "সাধাৰণ সৰকোৱা ভাৰ্নিয়াৰ কেলিপাৰ"
       },
       {
-        "en": "measuring tape",
+        "en": "Measuring tape",
         "as": "জোখা ফিতা"
       },
       {
-        "en": "screw gauge",
-        "as": "স্ক্ৰু গজ"
+        "en": "Micrometer screw gauge",
+        "as": "মাইক্ৰ’মিটাৰ স্ক্ৰু গজ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A screw gauge reads to a hundredth of a millimetre, which suits thin wire. A metre scale is far too coarse for this.",
-      "as": "স্ক্ৰু গজে মিলিমিটাৰৰ এশ ভাগৰ এক ভাগ পঢ়ে, যি পাতল তাঁৰৰ বাবে উপযুক্ত। মিটাৰ স্কেল ইয়াৰ বাবে অতি স্থূল।"
+      "en": "A micrometer screw gauge converts small rotations into precise movements of a spindle against the wire. A sliding vernier caliper compares two scales instead. A metre rule and measuring tape have neither the calibrated spindle nor the opposing measuring faces.",
+      "as": "মাইক্ৰ’মিটাৰ স্ক্ৰু গজৰ পেচ ঘূৰালে দণ্ডডাল তাঁৰৰ ফালে অলপ অলপকৈ আগবাঢ়ে। ঘূৰ্ণনৰ পৰা এই সৰু দূৰত্ব জুখিব পাৰি। ভাৰ্নিয়াৰ কেলিপাৰত দুডাল স্কেলৰ দাগ মিলোৱা হয়। মিটাৰ স্কেল আৰু জোখা ফিতাত এনে পেচযুক্ত দণ্ড বা মুখামুখি জোখা পৃষ্ঠ নাথাকে।"
     }
   },
   {
     "id": "physics-180",
     "leaf": "units-measurement",
     "q": {
-      "en": "The least count of an ordinary metre scale is",
-      "as": "সাধাৰণ মিটাৰ স্কেলৰ ন্যূনতম গণনা"
+      "en": "Each centimetre on a ruler is split into ten equal intervals. What is its smallest division?",
+      "as": "স্কেল এডালত প্ৰতিটো ছেণ্টিমিটাৰ দহটা সমান ভাগত ভগোৱা আছে। আটাইতকৈ সৰু ভাগটো কিমান?"
     },
     "options": [
       {
@@ -335,16 +335,16 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The smallest division on a metre scale is one millimetre, so that is its least count. A screw gauge reaches a hundredth of a millimetre.",
-      "as": "মিটাৰ স্কেলৰ আটাই সৰু ভাগ এক মিলিমিটাৰ, সেয়ে সেয়াই ন্যূনতম গণনা। স্ক্ৰু গজে মিলিমিটাৰৰ এশ ভাগৰ এক ভাগ পায়।"
+      "en": "The smallest division is 1 millimetre. A centimetre contains ten millimetres, so ten equal intervals each span one millimetre. A spacing of 0.1 millimetre would require finer markings. A centimetre covers the entire group and a metre is much longer.",
+      "as": "স্কেলডালৰ সৰু ভাগটো 1 মিলিমিটাৰ। এক ছেণ্টিমিটাৰত দহ মিলিমিটাৰ থাকে বাবে দহটা সমান ভাগৰ প্ৰতিটো এক মিলিমিটাৰ হয়। 0.1 মিলিমিটাৰ পাবলৈ আৰু মিহি দাগ লাগিব। এক ছেণ্টিমিটাৰে গোটেই দহটা ভাগ সামৰে আৰু এক মিটাৰ ইয়াতকৈ বহুত দীঘল।"
     }
   },
   {
     "id": "physics-181",
     "leaf": "units-measurement",
     "q": {
-      "en": "A scalar quantity has",
-      "as": "অদিশ ৰাশিত থাকে"
+      "en": "Which information describes a scalar quantity in a specified unit?",
+      "as": "একক নিৰ্দিষ্ট কৰি দিলে অদিশ ৰাশি এটা বৰ্ণনা কৰিবলৈ কি তথ্য লাগে?"
     },
     "options": [
       {
@@ -366,16 +366,16 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Scalars such as mass, time and temperature are fully described by size alone. Vectors need a direction as well.",
-      "as": "ভৰ, সময় আৰু উষ্ণতাৰ দৰে অদিশ ৰাশি কেবল পৰিমাণেৰে সম্পূৰ্ণ বৰ্ণনা হয়। সদিশ ৰাশিলৈ দিশও লাগে।"
+      "en": "Magnitude alone describes a scalar in a chosen unit. For example, the mass of a bag stays the same whichever way you face. Direction alone gives no mass, adding direction is unnecessary and omitting the magnitude leaves the measurement incomplete.",
+      "as": "একক নিৰ্দিষ্ট থাকিলে অদিশ ৰাশিৰ বাবে কেৱল পৰিমাণ জনালেই হয়। উদাহৰণস্বৰূপে তুমি যিফালেই মুখ নকৰা কিয় মোনাটোৰ ভৰ একেই থাকে। কেৱল দিশৰ পৰা ভৰ জনা নাযায়। পৰিমাণৰ লগত দিশ দিয়াৰো প্ৰয়োজন নাই। পৰিমাণ বাদ দিলে জোখটো অসম্পূৰ্ণ হৈ থাকে।"
     }
   },
   {
     "id": "physics-182",
     "leaf": "units-measurement",
     "q": {
-      "en": "Which of the following is a vector quantity?",
-      "as": "তলৰ কোনটো সদিশ ৰাশি"
+      "en": "Which of these quantities is a vector?",
+      "as": "তলৰ কোনটো ৰাশি সদিশ?"
     },
     "options": [
       {
@@ -397,16 +397,16 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Displacement has both size and direction, so it is a vector. Distance, speed and mass have size only.",
-      "as": "সৰণত পৰিমাণ আৰু দিশ দুয়োটা, সেয়ে সদিশ। দূৰত্ব, দ্ৰুতি আৰু ভৰত কেবল পৰিমাণ।"
+      "en": "Displacement is a vector directed from the starting point to the finishing point. Walking out and returning home gives zero displacement despite a positive distance travelled. Distance measures path length, speed measures its rate and mass measures inertia without requiring direction.",
+      "as": "সৰণ সদিশ ৰাশি কাৰণ ইয়াৰ দিশ আৰম্ভণিৰ বিন্দুৰ পৰা শেষৰ বিন্দুলৈ হয়। ঘৰৰ পৰা ওলাই ঘূৰি আহিলে দূৰত্ব অতিক্ৰম কৰিলেও সৰণ শূন্য হয়। দূৰত্বই পথৰ দৈৰ্ঘ্য, দ্ৰুতিয়ে দূৰত্ব অতিক্ৰম কৰাৰ হাৰ আৰু ভৰে জড়তা জোখে। এই তিনিটাৰ বাবে দিশ নালাগে।"
     }
   },
   {
     "id": "physics-183",
     "leaf": "units-measurement",
     "q": {
-      "en": "One nanometre is equal to",
-      "as": "এক নেনোমিটাৰ কিৰ সমান"
+      "en": "What fraction of a metre is one nanometre?",
+      "as": "এক নেনোমিটাৰ এক মিটাৰৰ কিমান অংশ?"
     },
     "options": [
       {
@@ -428,78 +428,78 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The prefix nano means one thousand millionth, so a nanometre is ten to the power minus nine metres. Micro is minus six.",
-      "as": "নেনো উপসৰ্গই এশ কোটিৰ এক ভাগ বুজায়, সেয়ে নেনোমিটাৰ দহৰ ঘাত মাইনাছ ন মিটাৰ। মাইক্ৰ' মাইনাছ ছয়।"
+      "en": "A nanometre is ten to the power minus nine metres. The prefix nano divides a metre into a thousand million equal parts. The exponent minus twelve denotes pico, minus three denotes milli and minus six denotes micro, each a different scale.",
+      "as": "এক নেনোমিটাৰ দহৰ ঋণাত্মক নৱম ঘাত মিটাৰৰ সমান। এক মিটাৰক এশ কোটি সমান ভাগত ভগালে এটা ভাগ এক নেনোমিটাৰ হয়। দহৰ ঘাত মাইনাছ বাৰ হ’লে পিকো, মাইনাছ তিনি হ’লে মিলি আৰু মাইনাছ ছয় হ’লে মাইক্ৰ’ উপসৰ্গ ব্যৱহাৰ কৰা হয়।"
     }
   },
   {
     "id": "physics-184",
     "leaf": "units-measurement",
     "q": {
-      "en": "The SI unit of temperature is",
-      "as": "উষ্ণতাৰ SI একক"
+      "en": "What is the SI base unit of thermodynamic temperature?",
+      "as": "তাপগতীয় উষ্ণতাৰ আন্তঃৰাষ্ট্ৰীয় মূল একক কি?"
     },
     "options": [
       {
-        "en": "kelvin",
+        "en": "Kelvin",
         "as": "কেলভিন"
       },
       {
-        "en": "joule",
+        "en": "Joule",
         "as": "জুল"
       },
       {
-        "en": "fahrenheit",
-        "as": "ফাৰেনহাইট"
+        "en": "Degree Fahrenheit",
+        "as": "ডিগ্ৰী ফাৰেনহাইট"
       },
       {
-        "en": "celsius",
-        "as": "ছেলছিয়াছ"
+        "en": "Degree Celsius",
+        "as": "ডিগ্ৰী ছেলছিয়াছ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The kelvin is the SI base unit of thermodynamic temperature. Celsius and Fahrenheit are scales in common use but not SI units.",
-      "as": "কেলভিন তাপগতীয় উষ্ণতাৰ SI মূল একক। ছেলছিয়াছ আৰু ফাৰেনহাইট প্ৰচলিত মাপকিন্তু SI একক নহয়।"
+      "en": "The kelvin is the SI base unit of thermodynamic temperature. The degree Celsius is a derived SI unit with the same interval size but a different zero. Fahrenheit uses a different interval size and the joule measures energy rather than temperature.",
+      "as": "কেলভিন হৈছে তাপগতীয় উষ্ণতাৰ আন্তঃৰাষ্ট্ৰীয় মূল একক। ডিগ্ৰী ছেলছিয়াছ হৈছে এই একক পদ্ধতিৰ এটা লব্ধ একক। দুয়োটা স্কেলত প্ৰতিটো ভাগ সমান যদিও শূন্য বিন্দু বেলেগ। ফাৰেনহাইট স্কেলত প্ৰতিটো ভাগৰ মান বেলেগ। জুলে উষ্ণতাৰ সলনি শক্তিৰ পৰিমাণ জোখে।"
     }
   },
   {
     "id": "physics-185",
     "leaf": "units-measurement",
     "q": {
-      "en": "Zero degree Celsius is equal to",
-      "as": "শূন্য ডিগ্ৰী ছেলছিয়াছ কিৰ সমান"
+      "en": "What is the exact kelvin equivalent of zero degrees Celsius?",
+      "as": "শূন্য ডিগ্ৰী ছেলছিয়াছৰ সঠিক মান কেলভিনত কিমান?"
     },
     "options": [
       {
-        "en": "273 kelvin",
-        "as": "273 কেলভিন"
+        "en": "273.15 K",
+        "as": "273.15 কেলভিন"
       },
       {
-        "en": "373 kelvin",
-        "as": "373 কেলভিন"
+        "en": "373.15 K",
+        "as": "373.15 কেলভিন"
       },
       {
-        "en": "0 kelvin",
+        "en": "0 K",
         "as": "0 কেলভিন"
       },
       {
-        "en": "100 kelvin",
+        "en": "100 K",
         "as": "100 কেলভিন"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The kelvin scale starts at absolute zero, which is minus 273 degrees Celsius, so zero Celsius is 273 kelvin. Zero kelvin is absolute zero itself.",
-      "as": "কেলভিন মাপক নিৰপেক্ষ শূন্যৰপৰা আৰম্ভ, যি মাইনাছ 273 ডিগ্ৰী ছেলছিয়াছ, সেয়ে শূন্য ছেলছিয়াছ 273 কেলভিন। শূন্য কেলভিন নিজেই নিৰপেক্ষ শূন্য।"
+      "en": "Zero degrees Celsius corresponds to exactly 273.15 K. Add the scale offset to the Celsius reading to obtain kelvin. The value 373.15 K is a hundred kelvin higher. Both 0 K and 100 K are far below the required temperature.",
+      "as": "শূন্য ডিগ্ৰী ছেলছিয়াছৰ সঠিক মান 273.15 কেলভিন। ছেলছিয়াছৰ মানৰ লগত স্কেল দুখনৰ শূন্য বিন্দুৰ ব্যৱধান যোগ কৰিলে কেলভিনত মান ওলায়। 373.15 কেলভিন ইয়াতকৈ এশ কেলভিন বেছি। আনহাতে 0 কেলভিন আৰু 100 কেলভিন দুয়োটাই বিচৰা উষ্ণতাতকৈ বহুত কম।"
     }
   },
   {
     "id": "physics-186",
     "leaf": "units-measurement",
     "q": {
-      "en": "The unit of power in the SI system is the",
-      "as": "SI পদ্ধতিত ক্ষমতাৰ একক"
+      "en": "What is the SI unit of power?",
+      "as": "ক্ষমতাৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -521,47 +521,47 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "One watt is one joule of energy per second. Joule measures energy and newton measures force.",
-      "as": "এক ৱাট মানে প্ৰতি ছেকেণ্ডত এক জুল শক্তি। জুলে শক্তি আৰু নিউটনে বল জোখে।"
+      "en": "Power is measured in watts. A device that transfers one joule of energy every second delivers one watt. The joule alone records energy without specifying time. The newton measures force and the coulomb measures the amount of electric charge transferred.",
+      "as": "ক্ষমতা ৱাট এককত জোখা হয়। যন্ত্ৰ এটাই প্ৰতি ছেকেণ্ডত এক জুল শক্তি সঞ্চাৰ কৰিলে তাৰ ক্ষমতা এক ৱাট হয়। কেৱল জুলত শক্তিৰ পৰিমাণ প্ৰকাশ পায় যদিও সময় জনা নাযায়। নিউটনে বল আৰু কুলম্বই সঞ্চাৰিত বৈদ্যুতিক আধানৰ পৰিমাণ জোখে।"
     }
   },
   {
     "id": "physics-187",
     "leaf": "units-measurement",
     "q": {
-      "en": "The instrument used to measure the thickness of a metal sheet is a",
-      "as": "ধাতুৰ চাদৰ বেধ জুখিবলৈ ব্যৱহৃত যন্ত্ৰ"
+      "en": "A micrometer spindle advances 0.5 mm per turn. Its thimble has 50 equal divisions. What movement corresponds to one division?",
+      "as": "মাইক্ৰ’মিটাৰৰ দণ্ডডাল এপাকত 0.5 মিলিমিটাৰ আগবাঢ়ে। বৃত্তাকাৰ স্কেলত 50 টা সমান ভাগ আছে। এটা ভাগত দণ্ডডাল কিমান আগবাঢ়ে?"
     },
     "options": [
       {
-        "en": "hydrometer",
-        "as": "হাইড্ৰ'মিটাৰ"
+        "en": "0.1 mm",
+        "as": "0.1 মিলিমিটাৰ"
       },
       {
-        "en": "screw gauge",
-        "as": "স্ক্ৰু গজ"
+        "en": "0.01 mm",
+        "as": "0.01 মিলিমিটাৰ"
       },
       {
-        "en": "hygrometer",
-        "as": "হাইগ্ৰ'মিটাৰ"
+        "en": "0.5 mm",
+        "as": "0.5 মিলিমিটাৰ"
       },
       {
-        "en": "barometer",
-        "as": "বেৰ'মিটাৰ"
+        "en": "25 mm",
+        "as": "25 মিলিমিটাৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A screw gauge measures small thicknesses to a hundredth of a millimetre. Barometer measures pressure and hydrometer relative density.",
-      "as": "স্ক্ৰু গজে সৰু বেধ মিলিমিটাৰৰ এশ ভাগৰ এক ভাগলৈ জোখে। বেৰ'মিটাৰে চাপ আৰু হাইড্ৰ'মিটাৰে আপেক্ষিক ঘনত্ব।"
+      "en": "Each division represents 0.01 mm of spindle travel. Divide the full advance of 0.5 mm by 50 equal parts. Multiplication gives the incorrect value 25 mm, while 0.1 mm would cover ten divisions and the full advance corresponds to one complete turn.",
+      "as": "এটা ভাগত দণ্ডডাল 0.01 মিলিমিটাৰ আগবাঢ়ে। এপাকত যোৱা 0.5 মিলিমিটাৰ দূৰত্বক 50 টা সমান ভাগত ভগাব লাগে। পূৰণ কৰিলে ভুলকৈ 25 মিলিমিটাৰ ওলায়। আনহাতে 0.1 মিলিমিটাৰে দহটা ভাগ সামৰে আৰু সম্পূৰ্ণ দূৰত্ব যাবলৈ এপাক ঘূৰাব লাগে।"
     }
   },
   {
     "id": "physics-188",
     "leaf": "units-measurement",
     "q": {
-      "en": "The prefix micro stands for",
-      "as": "মাইক্ৰ' উপসৰ্গই কি বুজায়"
+      "en": "What factor does the SI prefix micro represent?",
+      "as": "আন্তঃৰাষ্ট্ৰীয় একক পদ্ধতিত মাইক্ৰ’ উপসৰ্গই কি গুণক বুজায়?"
     },
     "options": [
       {
@@ -583,47 +583,47 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Micro means one millionth, that is ten to the power minus six. Milli is minus three and nano is minus nine.",
-      "as": "মাইক্ৰ' মানে দহ লাখৰ এক ভাগ, অৰ্থাৎ দহৰ ঘাত মাইনাছ ছয়। মিলি মাইনাছ তিনি আৰু নেনো মাইনাছ ন।"
+      "en": "Micro represents ten to the power minus six, or one millionth of a unit. The negative exponent makes the unit smaller. Positive six gives mega, negative three gives milli and negative nine gives nano. Only micro divides the unit into a million equal parts.",
+      "as": "মাইক্ৰ’ উপসৰ্গই দহৰ ঘাত মাইনাছ ছয় অৰ্থাৎ মূল এককৰ দহ লাখ ভাগৰ এভাগ বুজায়। ঋণাত্মক ঘাতৰ বাবে এককটো সৰু হয়। ঘাত ধনাত্মক ছয় হ’লে মেগা, ঋণাত্মক তিনি হ’লে মিলি আৰু ঋণাত্মক ন হ’লে নেনো উপসৰ্গ ব্যৱহাৰ কৰা হয়।"
     }
   },
   {
     "id": "physics-189",
     "leaf": "units-measurement",
     "q": {
-      "en": "One astronomical unit is the average distance between the",
-      "as": "এক জ্যোতিৰ্বৈজ্ঞানিক একক কিৰ মাজৰ গড় দূৰত্ব"
+      "en": "One astronomical unit approximates the mean distance between which two bodies?",
+      "as": "এক জ্যোতিৰ্বৈজ্ঞানিক একক কোন দুটা জ্যোতিষ্কৰ মাজৰ গড় দূৰত্বৰ প্ৰায় সমান?"
     },
     "options": [
       {
-        "en": "earth and the sun",
+        "en": "Earth and the Sun",
         "as": "পৃথিৱী আৰু সূৰ্য"
       },
       {
-        "en": "earth and the moon",
+        "en": "Earth and the Moon",
         "as": "পৃথিৱী আৰু চন্দ্ৰ"
       },
       {
-        "en": "sun and the nearest star",
-        "as": "সূৰ্য আৰু নিকটতম তৰা"
+        "en": "The Sun and the nearest other star",
+        "as": "সূৰ্য আৰু তাৰ আটাইতকৈ ওচৰৰ আন তৰা"
       },
       {
-        "en": "earth and mars",
+        "en": "Earth and Mars",
         "as": "পৃথিৱী আৰু মংগল"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "One astronomical unit is about one hundred and fifty million kilometres, the mean earth to sun distance. It is used for distances inside the solar system.",
-      "as": "এক জ্যোতিৰ্বৈজ্ঞানিক একক প্ৰায় পোন্ধৰ কোটি কিলোমিটাৰ, পৃথিৱীৰপৰা সূৰ্যলৈ গড় দূৰত্ব। ই সৌৰজগতৰ ভিতৰৰ দূৰত্বত ব্যৱহৃত।"
+      "en": "One astronomical unit approximates the mean separation of Earth and the Sun. It is now a fixed length even as Earth moves along its orbit. The Moon is much closer, other stars are vastly farther away and the distance to Mars varies with both planets’ positions.",
+      "as": "এক জ্যোতিৰ্বৈজ্ঞানিক একক পৃথিৱী আৰু সূৰ্যৰ গড় দূৰত্বৰ প্ৰায় সমান। কক্ষপথত পৃথিৱীৰ অৱস্থান সলনি হ’লেও এই এককৰ দৈৰ্ঘ্য এতিয়া নিৰ্দিষ্ট। চন্দ্ৰ বহুত ওচৰত আৰু আন তৰাবোৰ বহুত দূৰত। মংগললৈ দূৰত্ব দুয়োটা গ্ৰহৰ অৱস্থান অনুসৰি সলনি হয়।"
     }
   },
   {
     "id": "physics-190",
     "leaf": "units-measurement",
     "q": {
-      "en": "Which of the following is a derived unit?",
-      "as": "তলৰ কোনটো উৎপন্ন একক"
+      "en": "Which derived SI unit measures force?",
+      "as": "কোনটো লব্ধ আন্তঃৰাষ্ট্ৰীয় এককে বল জোখে?"
     },
     "options": [
       {
@@ -645,47 +645,47 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The newton is built from kilogram, metre and second, so it is derived. Metre, kilogram and second are base units.",
-      "as": "নিউটন কিলোগ্ৰাম, মিটাৰ আৰু ছেকেণ্ডৰপৰা গঠিত, সেয়ে উৎপন্ন। মিটাৰ, কিলোগ্ৰাম আৰু ছেকেণ্ড মূল একক।"
+      "en": "The newton is the derived unit of force. A force of one newton gives a mass of one kilogram an acceleration of one metre per second squared. Kilogram, metre and second separately measure mass, length and time, all base quantities.",
+      "as": "নিউটন হৈছে বলৰ লব্ধ একক। এক কিলোগ্ৰাম ভৰৰ বস্তু এটাৰ ওপৰত এক নিউটন লব্ধি বল প্ৰয়োগ কৰিলে প্ৰতি ছেকেণ্ডত তাৰ বেগ প্ৰতি ছেকেণ্ডত এক মিটাৰকৈ সলনি হয়। কিলোগ্ৰাম, মিটাৰ আৰু ছেকেণ্ডে পৃথকে ভৰ, দৈৰ্ঘ্য আৰু সময় জোখে। এইবোৰ মূল ৰাশি।"
     }
   },
   {
     "id": "physics-191",
     "leaf": "units-measurement",
     "q": {
-      "en": "The error caused by incorrect positioning of the eye while taking a reading is called",
-      "as": "পঢ়া লওঁতে চকুৰ ভুল অৱস্থানৰপৰা হোৱা ত্ৰুটিক কি বোলা হয়"
+      "en": "A pointer appears to shift against a scale as the observer moves sideways. What is this specific reading error called?",
+      "as": "কাষলৈ লৰিলে দৰ্শকে স্কেলৰ তুলনাত কাঁটাডাল সৰি যোৱা যেন দেখে। এই বিশেষ পঠন ত্ৰুটিক কি বোলে?"
     },
     "options": [
       {
-        "en": "zero error",
+        "en": "Zero error",
         "as": "শূন্য ত্ৰুটি"
       },
       {
-        "en": "systematic error",
-        "as": "ব্যৱস্থাগত ত্ৰুটি"
+        "en": "Rounding error",
+        "as": "মান ঘূৰণীয়া কৰাৰ ত্ৰুটি"
       },
       {
-        "en": "parallax error",
-        "as": "পেৰালাক্স ত্ৰুটি"
+        "en": "Parallax error",
+        "as": "দৃষ্টিভ্ৰমজনিত পেৰালাক্স ত্ৰুটি"
       },
       {
-        "en": "random error",
-        "as": "আকস্মিক ত্ৰুটি"
+        "en": "Unit conversion error",
+        "as": "একক সলনি কৰাৰ ত্ৰুটি"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Parallax error arises when the eye is not directly in line with the mark, so the reading appears shifted. Zero error is a fault of the instrument itself.",
-      "as": "চকু দাগৰ সোজা ৰেখাত নাথাকিলে পেৰালাক্স ত্ৰুটি হয়, সেয়ে পঢ়া সৰকা দেখা যায়। শূন্য ত্ৰুটি যন্ত্ৰৰ নিজৰ ত্ৰুটি।"
+      "en": "Parallax error occurs because the pointer and scale lie at different depths along the line of sight. Moving the eye changes their apparent alignment. Zero error concerns an incorrect starting reading, while rounding and conversion errors arise during numerical processing.",
+      "as": "দৃষ্টিৰ দিশত কাঁটাডাল আৰু স্কেলখন বেলেগ দূৰত্বত থকাৰ বাবে পেৰালাক্স ত্ৰুটি হয়। চকু লৰালে কাঁটাডাল বেলেগ দাগৰ লগত মিলা যেন লাগে। শূন্য ত্ৰুটিত আৰম্ভণিৰ পঠন ভুল হয়। মান ঘূৰণীয়া কৰা বা একক সলনি কৰাৰ ভুল গণনাৰ সময়ত হয়।"
     }
   },
   {
     "id": "physics-192",
     "leaf": "units-measurement",
     "q": {
-      "en": "The SI unit of electric charge is the",
-      "as": "বৈদ্যুতিক আধানৰ SI একক"
+      "en": "What is the SI unit of electric charge?",
+      "as": "বৈদ্যুতিক আধানৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -707,47 +707,47 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Charge is measured in coulombs, and one coulomb is one ampere flowing for one second. Ampere is the rate of flow, not the amount.",
-      "as": "আধান কুলম্বত জোখা হয়, আৰু এক কুলম্ব মানে এক এম্পিয়াৰ এক ছেকেণ্ড চলা। এম্পিয়াৰ প্ৰবাহৰ হাৰ, পৰিমাণ নহয়।"
+      "en": "The coulomb measures electric charge. A steady current of one ampere transfers one coulomb across a section of wire in one second. The ampere therefore measures charge flow per unit time. The ohm measures resistance and the volt measures potential difference.",
+      "as": "বৈদ্যুতিক আধান কুলম্বত জোখা হয়। এক এম্পিয়াৰ স্থিৰ প্ৰবাহ চলিলে তাঁৰৰ এটা প্ৰস্থচ্ছেদেৰে এক ছেকেণ্ডত এক কুলম্ব আধান পাৰ হয়। সেয়ে এম্পিয়াৰে প্ৰতি একক সময়ত আধান প্ৰবাহৰ হাৰ জোখে। ওমে ৰোধ আৰু ভল্টে বিভৱ পাৰ্থক্য জোখে।"
     }
   },
   {
     "id": "physics-193",
     "leaf": "units-measurement",
     "q": {
-      "en": "One micron is equal to",
-      "as": "এক মাইক্ৰ'ন কিৰ সমান"
+      "en": "How many millimetres equal one micron?",
+      "as": "এক মাইক্ৰন কিমান মিলিমিটাৰৰ সমান?"
     },
     "options": [
       {
-        "en": "one hundredth of a millimetre",
-        "as": "মিলিমিটাৰৰ এক এশ ভাগৰ এক ভাগ"
+        "en": "0.01 mm",
+        "as": "0.01 মিলিমিটাৰ"
       },
       {
-        "en": "one millionth of a metre",
-        "as": "মিটাৰৰ দহ লাখ ভাগৰ এক ভাগ"
+        "en": "0.0001 mm",
+        "as": "0.0001 মিলিমিটাৰ"
       },
       {
-        "en": "one thousandth of a millimetre",
-        "as": "মিলিমিটাৰৰ এক হাজাৰ ভাগৰ এক ভাগ"
+        "en": "0.001 mm",
+        "as": "0.001 মিলিমিটাৰ"
       },
       {
-        "en": "one thousandth of a metre",
-        "as": "মিটাৰৰ এক হাজাৰ ভাগৰ এক ভাগ"
+        "en": "1 mm",
+        "as": "1 মিলিমিটাৰ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A micron is a micrometre, ten to the power minus six metres, which is a thousandth of a millimetre. A millimetre is a thousandth of a metre.",
-      "as": "মাইক্ৰ'ন মানে মাইক্ৰ'মিটাৰ, দহৰ ঘাত মাইনাছ ছয় মিটাৰ, যি মিলিমিটাৰৰ এক হাজাৰ ভাগৰ এক ভাগ। মিলিমিটাৰ মিটাৰৰ এক হাজাৰ ভাগ।"
+      "en": "One micron equals 0.001 mm because a millimetre contains a thousand micrometres. Moving the decimal point one place either way gives 0.01 or 0.0001 mm, ten times too large or too small. A whole 1 mm contains a thousand microns.",
+      "as": "এক মাইক্ৰন 0.001 মিলিমিটাৰৰ সমান কাৰণ এক মিলিমিটাৰত এহাজাৰ মাইক্ৰ’মিটাৰ থাকে। দশমিক বিন্দু এঘৰ সোঁফালে বা বাওঁফালে লৰালে 0.01 বা 0.0001 মিলিমিটাৰ হয়। প্ৰথমটো দহগুণ বেছি আৰু দ্বিতীয়টো দহ ভাগৰ এভাগ। সম্পূৰ্ণ 1 মিলিমিটাৰত এহাজাৰ মাইক্ৰন থাকে।"
     }
   },
   {
     "id": "physics-194",
     "leaf": "units-measurement",
     "q": {
-      "en": "The measurement 5.00 m has how many significant figures?",
-      "as": "5.00 মিটাৰ জোখত কিমান উল্লেখযোগ্য অংক আছে"
+      "en": "How many significant figures are recorded in the measurement 5.00 m?",
+      "as": "5.00 মিটাৰ জোখটোত কিমানটা সাৰ্থক অংক আছে?"
     },
     "options": [
       {
@@ -769,16 +769,16 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Trailing zeros after a decimal point are significant, so all three digits count. Writing only 5 would give one figure.",
-      "as": "দশমিক বিন্দুৰ পিছৰ শেষৰ শূন্যবোৰ উল্লেখযোগ্য, সেয়ে তিনিওটা অংক গণা হয়। কেবল 5 লিখিলে এক অংক হ'ব।"
+      "en": "The measurement 5.00 m records 3 significant figures. Both zeros follow a nonzero digit after the decimal point and communicate precision to hundredths of a metre. Dropping either zero loses precision. The digit value does not tell us how many figures were recorded.",
+      "as": "জোখটো 5.00 মিটাৰ বুলি লিখিলে 3 টা সাৰ্থক অংক থাকে। অশূন্য অংকটোৰ পিছত দশমিকৰ সোঁফালে থকা দুয়োটা শূন্যই মিটাৰৰ এশ ভাগৰ এভাগলৈ জোখ লোৱা বুজায়। এটা শূন্য এৰিলেও সেই তথ্য হেৰায়। অংকৰ মান আৰু অংকৰ সংখ্যা একে কথা নহয়।"
     }
   },
   {
     "id": "physics-195",
     "leaf": "units-measurement",
     "q": {
-      "en": "Which of the following quantities has the same unit as work?",
-      "as": "তলৰ কোনটো ৰাশিৰ একক কামৰ এককৰ সৈতে একেই"
+      "en": "Which quantity shares the SI unit of work?",
+      "as": "তলৰ কোনটো ৰাশিৰ আন্তঃৰাষ্ট্ৰীয় একক কামৰ এককৰ সৈতে একে?"
     },
     "options": [
       {
@@ -800,47 +800,47 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Both work and energy are measured in joules because energy is the capacity to do work. Power is joules per second.",
-      "as": "কাম আৰু শক্তি দুয়োটা জুলত জোখা হয় কাৰণ শক্তি কাম কৰাৰ সামৰ্থ্য। ক্ষমতা জুল প্ৰতি ছেকেণ্ড।"
+      "en": "Energy and work are both measured in joules. Work transfers energy when a force moves an object along its direction. Power divides transferred energy by time, pressure divides normal force by area and force alone lacks the distance factor needed for work.",
+      "as": "শক্তি আৰু কাম দুয়োটা জুলত জোখা হয়। বলে নিজৰ দিশত বস্তু এটা লৰালে কামৰ জৰিয়তে শক্তি সঞ্চাৰ হয়। শক্তিক সময়েৰে ভাগ কৰিলে ক্ষমতা আৰু লম্ব বলক ক্ষেত্ৰফলেৰে ভাগ কৰিলে চাপ পোৱা যায়। কেৱল বলত কামৰ বাবে প্ৰয়োজনীয় দূৰত্বৰ গুণক নাথাকে।"
     }
   },
   {
     "id": "physics-196",
     "leaf": "units-measurement",
     "q": {
-      "en": "A body moving with uniform velocity has",
-      "as": "সুষম বেগেৰে গতি কৰা বস্তুৰ"
+      "en": "What follows when the velocity of an object remains uniform over an interval?",
+      "as": "এটা সময়ৰ ব্যৱধানত বস্তু এটাৰ বেগ সুষম হৈ থাকিলে কোনটো কথা সত্য হয়?"
     },
     "options": [
       {
-        "en": "increasing acceleration",
-        "as": "বাঢ়ি থকা ত্বৰণ"
+        "en": "Increasing acceleration",
+        "as": "বাঢ়ি অহা ত্বৰণ"
       },
       {
-        "en": "constant acceleration",
+        "en": "Constant nonzero acceleration",
         "as": "স্থিৰ অশূন্য ত্বৰণ"
       },
       {
-        "en": "zero acceleration",
+        "en": "Zero acceleration",
         "as": "শূন্য ত্বৰণ"
       },
       {
-        "en": "negative velocity only",
+        "en": "Only negative velocity",
         "as": "কেৱল ঋণাত্মক বেগ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Uniform velocity means the speed and direction do not change, so the rate of change of velocity is zero and acceleration is zero.",
-      "as": "সুষম বেগ মানে দ্ৰুতি আৰু দিশ নসলায়, সেয়ে বেগৰ পৰিৱৰ্তনৰ হাৰ শূন্য আৰু ত্বৰণ শূন্য।"
+      "en": "Uniform velocity implies zero acceleration. Both speed and direction remain fixed, so the velocity change over every time interval vanishes. Increasing or constant nonzero acceleration would change velocity. The velocity may be positive or negative depending on the chosen axis.",
+      "as": "সুষম বেগত ত্বৰণ শূন্য হয়। দ্ৰুতি আৰু দিশ দুয়োটা একে থাকে বাবে যিকোনো সময়ৰ ব্যৱধানত বেগৰ পৰিৱৰ্তন শূন্য হয়। ত্বৰণ বাঢ়িলে বা স্থিৰ অশূন্য ত্বৰণ থাকিলে বেগ সলনি হ’ব। বাছি লোৱা অক্ষ অনুসৰি বেগ ধনাত্মক বা ঋণাত্মক হ’ব পাৰে।"
     }
   },
   {
     "id": "physics-197",
     "leaf": "units-measurement",
     "q": {
-      "en": "The SI unit of momentum is",
-      "as": "ভৰবেগৰ SI একক"
+      "en": "Which combination of SI units expresses linear momentum?",
+      "as": "ৰৈখিক ভৰবেগ প্ৰকাশ কৰিবলৈ আন্তঃৰাষ্ট্ৰীয় এককৰ কোনটো সংযোগ ব্যৱহাৰ কৰা হয়?"
     },
     "options": [
       {
@@ -862,70 +862,70 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Momentum is mass times velocity, so its unit is kilogram metre per second. Newton second is the same unit for impulse.",
-      "as": "ভৰবেগ ভৰ গুণ বেগ, সেয়ে একক কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড। নিউটন ছেকেণ্ড আৱেগৰ একেই একক।"
+      "en": "Linear momentum has the unit kilogram metre per second. Multiply mass in kilograms by velocity in metres per second. Kilogram metre squared lacks inverse time, joule second contains an extra length and dividing newton second by metre removes a required length.",
+      "as": "ৰৈখিক ভৰবেগৰ একক কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড। কিলোগ্ৰামত ভৰক প্ৰতি ছেকেণ্ডত মিটাৰত প্ৰকাশ কৰা বেগেৰে পূৰণ কৰা হয়। কিলোগ্ৰাম বৰ্গমিটাৰত সময় নাই। জুল ছেকেণ্ডত এটা দৈৰ্ঘ্য বেছি থাকে আৰু নিউটন ছেকেণ্ডক মিটাৰেৰে ভাগ কৰিলে প্ৰয়োজনীয় দৈৰ্ঘ্যটো কটা যায়।"
     }
   },
   {
     "id": "physics-198",
     "leaf": "units-measurement",
     "q": {
-      "en": "Which of the following is used to measure very small time intervals accurately?",
-      "as": "অতি সৰু সময়ৰ অন্তৰাল সঠিকভাৱে জুখিবলৈ কোনটো ব্যৱহৃত হয়"
+      "en": "Which instrument has start and stop controls for timing a short race?",
+      "as": "চুটি দৌৰৰ সময় জুখিবলৈ কোনটো যন্ত্ৰত সময় গণনা আৰম্ভ আৰু বন্ধ কৰাৰ ব্যৱস্থা থাকে?"
     },
     "options": [
       {
-        "en": "stop watch",
-        "as": "ষ্টপ ৱাচ"
+        "en": "Stopwatch",
+        "as": "ষ্টপৱাচ"
       },
       {
-        "en": "sundial",
-        "as": "সূৰ্য ঘড়ী"
+        "en": "Sundial",
+        "as": "সূৰ্যঘড়ী"
       },
       {
-        "en": "sand clock",
-        "as": "বালি ঘড়ী"
+        "en": "Sandglass",
+        "as": "বালিঘড়ী"
       },
       {
-        "en": "wall clock",
-        "as": "বেৰৰ ঘড়ী"
+        "en": "Ordinary wall clock",
+        "as": "সাধাৰণ দেৱাল ঘড়ী"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A stop watch reads to a tenth or hundredth of a second, which suits laboratory timing. A wall clock reads only seconds.",
-      "as": "ষ্টপ ৱাচে ছেকেণ্ডৰ দহ বা এশ ভাগৰ এক ভাগ পঢ়ে, যি পৰীক্ষাগাৰৰ সময়ৰ বাবে উপযুক্ত। বেৰৰ ঘড়ীয়ে কেবল ছেকেণ্ড পঢ়ে।"
+      "en": "A stopwatch measures elapsed time between a start and a stop signal. Its display can retain the result for reading. A sundial follows the Sun, a sandglass marks a preset interval and a standard wall clock mainly displays the time of day.",
+      "as": "ষ্টপৱাচে আৰম্ভ আৰু বন্ধ কৰাৰ সংকেতৰ মাজৰ সময় জোখে। পিছত চাবলৈও জোখটো পৰ্দাত ৰাখিব পাৰি। সূৰ্যঘড়ীত সূৰ্যৰ অৱস্থান অনুসৰি সময় জনা যায়। বালিঘড়ীয়ে আগতে নিৰ্ধাৰিত সময়ৰ ব্যৱধান দেখুৱায় আৰু সাধাৰণ দেৱাল ঘড়ীয়ে দিনটোৰ চলিত সময় দেখুৱায়।"
     }
   },
   {
     "id": "physics-199",
     "leaf": "units-measurement",
     "q": {
-      "en": "The value of one standard atmosphere in pascal is about",
-      "as": "এক প্ৰামাণ্য বায়ুমণ্ডলৰ পাস্কেলত মান প্ৰায়"
+      "en": "What is one standard atmosphere in pascals, rounded to the nearest hundred?",
+      "as": "এক প্ৰামাণ্য বায়ুমণ্ডলীয় চাপৰ মান নিকটতম শতকলৈ ঘূৰণীয়া কৰিলে কিমান পাস্কেল হয়?"
     },
     "options": [
       {
-        "en": "1013",
-        "as": "1013"
+        "en": "1,000",
+        "as": "1,000"
       },
       {
-        "en": "10130",
-        "as": "10130"
+        "en": "10,100",
+        "as": "10,100"
       },
       {
-        "en": "1013000",
-        "as": "1013000"
+        "en": "1,013,000",
+        "as": "1,013,000"
       },
       {
-        "en": "101300",
-        "as": "101300"
+        "en": "101,300",
+        "as": "101,300"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Standard atmospheric pressure is about one hundred and one thousand three hundred pascal, that is 1.013 times ten to the five.",
-      "as": "প্ৰামাণ্য বায়ুমণ্ডলীয় চাপ প্ৰায় এক লাখ এক হাজাৰ তিনি শ পাস্কেল, অৰ্থাৎ 1.013 গুণ দহৰ ঘাত পাঁচ।"
+      "en": "One standard atmosphere rounds to 101,300 pascals. Its defined value is 101,325 pascals, so the final two digits place it closer to the lower hundred. The other choices shift the scale by factors of ten or more instead of rounding to the requested place.",
+      "as": "এক প্ৰামাণ্য বায়ুমণ্ডলীয় চাপ নিকটতম শতকত 101,300 পাস্কেল হয়। সংজ্ঞা অনুসৰি সঠিক মান 101,325 পাস্কেল। শেষৰ দুটা অংক চালে তলৰ শতকটো বেছি ওচৰত পৰে। বাকী মানবোৰত নিকটতম শতক লোৱাৰ সলনি দহগুণ বা তাতকৈ বেছি পৰিমাণে মান সলনি হৈছে।"
     }
   }
 ]

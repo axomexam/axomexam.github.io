@@ -345,7 +345,8 @@ duplicate option, language and layout defects.
 | 1193 | pressure-fluids | 30 | 2 | 0 | 30 | 21 |
 | 1194 | simple-machines | 30 | 5 | 0 | 30 | 43 |
 | 1195 | sound-waves | 30 | 7 | 0 | 30 | 46 |
-| **total** | **337 batches** | **41456** | **336** | **478** | **40234** | **39424** |
+| 1196 | units-measurement | 30 | 5 | 0 | 30 | 40 |
+| **total** | **338 batches** | **41486** | **341** | **478** | **40264** | **39464** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3537,4 +3538,26 @@ Source check: 30 of 30 confirmed on an article.
 | 22 | wording | 1 | Fix timbre spelling and state equal pitch and loudness. | The mixture of overtones helps give each instrument its timbre. A flute and a violin can produce the same fundamental note at equal loudness yet distr |
 | 23 | wording | 1 | Specify the normal and avoid ambiguous heat reflection. | The reflected ray makes an angle of 30° with the normal. Both angles are measured from the perpendicular to the surface. |
 | 24 | wording | 1 | Distinguish frequency from speed in Assamese. | Sound below 20 Hz is conventionally called infrasonic. These vibrations are slower than the lower edge of the usual human hearing range. |
+
+## Batch 1196 — units-measurement (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 30 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | The degree Celsius is a derived SI unit. The kelvin is the base unit. | The kelvin is the SI base unit of thermodynamic temperature. The degree Celsius is a derived SI unit with the same interval size but a different zero. |
+| 3 | factual_error | 1 | The original unqualified equality rounded off the 0.15 K offset. | Zero degrees Celsius corresponds to exactly 273.15 K. Add the scale offset to the Celsius reading to obtain kelvin. The value 373.15 K is a hundred ke |
+| 4 | factual_error | 1 | The present unit has a fixed length, not a varying orbital average. | One astronomical unit approximates the mean separation of Earth and the Sun. It is now a fixed length even as Earth moves along its orbit. |
+| 5 | factual_error | 1 | One millionth of a metre and one thousandth of a millimetre are identical. | One micron equals 0.001 mm because a millimetre contains a thousand micrometres. Moving the decimal point one place either way gives 0.01 or 0.0001 mm |
+| 6 | factual_error | 1 | Constant acceleration includes zero, while the Assamese already specified nonzero. | Uniform velocity implies zero acceleration. Both speed and direction remain fixed, so the velocity change over every time interval vanishes. Increasin |
+| 7 | duplicate_fact | 1 | Replaced the second voltage unit question with energy per charge. | The potential difference is 4 V. Divide 12 joules by 3 coulombs to find the energy transferred per coulomb. Multiplication gives 36 and subtraction gi |
+| 8 | duplicate_fact | 1 | Use screw pitch and graduations instead of repeating the instrument name. | Each division represents 0.01 mm of spindle travel. Divide the full advance of 0.5 mm by 50 equal parts. |
+| 9 | wording | 1 | Separate the time exponent from the rest of the dimension. | Force has dimensions M L T^−2 because it equals mass times acceleration. Velocity contains one inverse time factor and acceleration contributes anothe |
+| 10 | wording | 1 | Use a convenient scale. | The angstrom is convenient because atomic widths are often only a few angstroms. One angstrom is a tenth of a nanometre. |
+| 11 | wording | 1 | Use the Assamese unit name for mole. | The SI has 7 base units. They are the metre, kilogram, second, ampere, kelvin, mole and candela. Counting only the mechanical quantities gives 3. |
+| 12 | wording | 1 | Specify a calibrated spindle because calipers may also work. | A micrometer screw gauge converts small rotations into precise movements of a spindle against the wire. A sliding vernier caliper compares two scales  |
+| 13 | wording | 1 | Give the actual scale graduations. | The smallest division is 1 millimetre. A centimetre contains ten millimetres, so ten equal intervals each span one millimetre. A spacing of 0.1 millim |
+| 14 | wording | 1 | A consistent parallax bias can also be systematic. | Parallax error occurs because the pointer and scale lie at different depths along the line of sight. Moving the eye changes their apparent alignment. |
+| 15 | wording | 1 | Test elapsed time rather than promise arbitrary precision. | A stopwatch measures elapsed time between a start and a stop signal. Its display can retain the result for reading. |
+| 16 | wording | 1 | State the rounding place. | One standard atmosphere rounds to 101,300 pascals. Its defined value is 101,325 pascals, so the final two digits place it closer to the lower hundred. |
 

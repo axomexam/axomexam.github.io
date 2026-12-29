@@ -24,15 +24,15 @@ by `audit/report.py`.
 `data/current-affairs/` (45 files, 2,702 q) and `data/trending-topics/` (2 files, 250 q)
 all count.
 
-Current position after batch 1195, measured by `python3 audit/coverage.py`:
+Current position after batch 1196, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,134 | 92,036 |
-| Pending | 244 | 28,429 |
+| Audited (distinct) | 1,135 | 92,066 |
+| Pending | 243 | 28,399 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 242 files / 28,179 questions and `trending-topics` 2 files / 250 questions.
+Pending by folder: `exams` 241 files / 28,149 questions and `trending-topics` 2 files / 250 questions.
 
 The 23 Assam Police SI time-speed-distance entries remain in the tracker’s pending count.
 Their former batch 1088 record is in commit `995f039`. The vocabulary batch reused that number.
@@ -7276,6 +7276,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Wrong answers fixed | 1,382, as `python3 audit/progress.py` reports (batch 754 added **2**: Q65 `125^(1/3)` keyed 4 when the cube root is 5, and Q66 asked for `32^(1/2)` whose value 5.657 was in no option, so the stem became `32^(1/5) = 2`) (batch 753 added **4**: the four surd rationalisations `6/√3`, `10/√5`, `8/√2`, `12/√6` were keyed 2, 2, 4, 2 instead of `2√3`, `2√5`, `4√2`, `2√6`, and no option held the truth). Earlier: 1,376 (batch 715 added **none**: a mathematics file where a solver recomputed all 150 keys, 150/150 matched. Batch 714 added **none** - no wrong key in 200 questions; batch 713 added three: Q26 Book->Bag, Q49 North->South, Q72 Saturday->Friday; batch 712 added four: Q3 Sukapha->Suhungmung, Q27 Son Beel->Deepor Beel, Q116 Bangladesh->Bhutan, Q1 wrong figure 1550->1587; batch 710 added one: Q16 3:5 to 5:7 gives x = 2, keyed 1; batch 708 added one: Q114 keyed Manas as Assam's biggest park, Kaziranga is 1,090 km2 vs Manas 850 km2) |
 | Equal-valued options (same value, different name) | **0 live** (`audit/expr_values.py`); 10 found and fixed in the trigonometry file on 22 Dec (Q23 `sin 45` beside the key `cos 45`) |
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
+| Batch 1196 (2026-12-29) — **DHS/DME Technical, units-measurement, 30 q** | 5 factual corrections, 2 overlapping targets replaced. 30 rewrites per language. 30/30 shuffled answers matched. 120 choices retained. See `audit/report-batch-1196.md`. |
 | Batch 1195 (2026-12-29) — **DHS/DME Technical, sound-waves, 30 q** | 7 factual corrections, 5 overlapping targets replaced. 30 rewrites per language. 30/30 shuffled answers matched. 120 choices retained. See `audit/report-batch-1195.md`. |
 | Batch 1194 (2026-12-29) — **DHS/DME Technical, simple-machines, 30 q** | 5 factual corrections, 2 overlapping targets replaced. 30 rewrites per language. 30/30 shuffled answers matched. 120 choices retained. See `audit/report-batch-1194.md`. |
 | Batch 1193 (2026-12-29) — **DHS/DME Technical, Pressure & Fluids, 30 q** | Both passes complete. 2 factual corrections, 6 repeated or overlapping targets replaced. Rewrote all 30 explanations in each language. 30/30 shuffled answers matched. A0 C0 E0 F0 G0, 8/8/7/7, 120 options retained. See `audit/report-batch-1193.md`, `audit/deep-scan-1193.md` and `audit/ledger-1193.json`. |

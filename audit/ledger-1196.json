@@ -1,0 +1,174 @@
+{
+ "batch": 1196,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/units-measurement/question-001.json",
+ "date": "2026-12-29",
+ "questions": 30,
+ "explanation_rewrites": 30,
+ "subject": "DHS/DME Technical units-measurement",
+ "wrong_keys": [
+  15
+ ],
+ "defects": [
+  {
+   "q": 14,
+   "type": "factual_error",
+   "was": "The degree Celsius is a derived SI unit. The kelvin is the base unit.",
+   "now": "The kelvin is the SI base unit of thermodynamic temperature. The degree Celsius is a derived SI unit with the same interval size but a different zero."
+  },
+  {
+   "q": 15,
+   "type": "factual_error",
+   "was": "The original unqualified equality rounded off the 0.15 K offset.",
+   "now": "Zero degrees Celsius corresponds to exactly 273.15 K. Add the scale offset to the Celsius reading to obtain kelvin. The value 373.15 K is a hundred kelvin higher."
+  },
+  {
+   "q": 19,
+   "type": "factual_error",
+   "was": "The present unit has a fixed length, not a varying orbital average.",
+   "now": "One astronomical unit approximates the mean separation of Earth and the Sun. It is now a fixed length even as Earth moves along its orbit."
+  },
+  {
+   "q": 23,
+   "type": "factual_error",
+   "was": "One millionth of a metre and one thousandth of a millimetre are identical.",
+   "now": "One micron equals 0.001 mm because a millimetre contains a thousand micrometres. Moving the decimal point one place either way gives 0.01 or 0.0001 mm, ten times too large or too small."
+  },
+  {
+   "q": 26,
+   "type": "factual_error",
+   "was": "Constant acceleration includes zero, while the Assamese already specified nonzero.",
+   "now": "Uniform velocity implies zero acceleration. Both speed and direction remain fixed, so the velocity change over every time interval vanishes. Increasing or constant nonzero acceleration would change velocity."
+  },
+  {
+   "q": 1,
+   "type": "duplicate_fact",
+   "was": "Replaced the second voltage unit question with energy per charge.",
+   "now": "The potential difference is 4 V. Divide 12 joules by 3 coulombs to find the energy transferred per coulomb. Multiplication gives 36 and subtraction gives 9, neither with voltage units."
+  },
+  {
+   "q": 17,
+   "type": "duplicate_fact",
+   "was": "Use screw pitch and graduations instead of repeating the instrument name.",
+   "now": "Each division represents 0.01 mm of spindle travel. Divide the full advance of 0.5 mm by 50 equal parts."
+  },
+  {
+   "q": 4,
+   "type": "wording",
+   "was": "Separate the time exponent from the rest of the dimension.",
+   "now": "Force has dimensions M L T^−2 because it equals mass times acceleration. Velocity contains one inverse time factor and acceleration contributes another."
+  },
+  {
+   "q": 6,
+   "type": "wording",
+   "was": "Use a convenient scale.",
+   "now": "The angstrom is convenient because atomic widths are often only a few angstroms. One angstrom is a tenth of a nanometre."
+  },
+  {
+   "q": 8,
+   "type": "wording",
+   "was": "Use the Assamese unit name for mole.",
+   "now": "The SI has 7 base units. They are the metre, kilogram, second, ampere, kelvin, mole and candela. Counting only the mechanical quantities gives 3."
+  },
+  {
+   "q": 9,
+   "type": "wording",
+   "was": "Specify a calibrated spindle because calipers may also work.",
+   "now": "A micrometer screw gauge converts small rotations into precise movements of a spindle against the wire. A sliding vernier caliper compares two scales instead."
+  },
+  {
+   "q": 10,
+   "type": "wording",
+   "was": "Give the actual scale graduations.",
+   "now": "The smallest division is 1 millimetre. A centimetre contains ten millimetres, so ten equal intervals each span one millimetre. A spacing of 0.1 millimetre would require finer markings."
+  },
+  {
+   "q": 21,
+   "type": "wording",
+   "was": "A consistent parallax bias can also be systematic.",
+   "now": "Parallax error occurs because the pointer and scale lie at different depths along the line of sight. Moving the eye changes their apparent alignment."
+  },
+  {
+   "q": 28,
+   "type": "wording",
+   "was": "Test elapsed time rather than promise arbitrary precision.",
+   "now": "A stopwatch measures elapsed time between a start and a stop signal. Its display can retain the result for reading."
+  },
+  {
+   "q": 29,
+   "type": "wording",
+   "was": "State the rounding place.",
+   "now": "One standard atmosphere rounds to 101,300 pascals. Its defined value is 101,325 pascals, so the final two digits place it closer to the lower hundred."
+  },
+  {
+   "q": "0–29",
+   "type": "explanation_revision",
+   "rows": 30,
+   "was": "Short or incomplete teaching detail",
+   "now": "Expanded reasoning in both languages"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": [
+   8,
+   8,
+   7,
+   7
+  ],
+  "no_removal": "30->30 questions, 120->120 choices",
+  "verified_coverage": "30/30",
+  "verify_quotes": "30 verified",
+  "scan_quality": "PASS",
+  "digits": "PASS",
+  "exp_length": "PASS",
+  "duplicate_scan": "files scanned 221, duplicate questions with conflicting answers: 51"
+ },
+ "summary": {
+  "scanned": 30,
+  "wrong_key": 1,
+  "wrong_figure": 1,
+  "unsourced_claim": 0,
+  "structural": 8,
+  "duplicate_fact": 2,
+  "over_claim": 4,
+  "defects_total": 45,
+  "factual_wrong": 5,
+  "structural_fixes": 10,
+  "answer_option_mismatch": 0,
+  "question_level_fixes": 30,
+  "total_corrections": 30,
+  "explanation_rewrites": 30,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "30/30, seed 1196",
+  "gate": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": [
+    8,
+    8,
+    7,
+    7
+   ],
+   "after": [
+    8,
+    8,
+    7,
+    7
+   ]
+  },
+  "removal": "30->30 questions, 120->120 choices",
+  "confirmed_on_article": 30
+ },
+ "passes": {
+  "A": "Reviewed original questions, choices and explanations in both languages.",
+  "B": "Checked SI base versus derived units, dimensions, reading precision and equal options. Dividing 12 by 3 gives 4 volts. Dividing half a millimetre by 50 gives 0.01 millimetre. One thousandth of a millimetre is one millionth of a metre. Rounded 101,325 to 101,300."
+ },
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-physics-units-measurement-question-001.json",
+  "scan": "audit/deep-scan-1196.md",
+  "report": "audit/report-batch-1196.md"
+ }
+}
