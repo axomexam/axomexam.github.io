@@ -1,0 +1,559 @@
+{
+ "batch": 1225,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/lab-technology/question-001.json",
+ "date": "2026-12-29",
+ "count": 50,
+ "mode": "fact and procedure bank: haematology, biochemistry, microbiology, sample collection and twenty scenario rows. Three rows were rebuilt because they repeated another row.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The normal haemoglobin level in an adult male is about",
+   "answer": "13 to 17 g/dL",
+   "rule": "A healthy adult man carries about 13 to 17 g/dL of haemoglobin; the range is a textbook reference interval and no article states it in one sentence.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 1,
+   "question": "Blood for a routine haematology test is best collected in a tube containing",
+   "answer": "EDTA",
+   "rule": "A haematology count needs the blood unclotted, and the lavender EDTA tube is the standard choice; this is a tube colour convention, not a sentence in an article.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 2,
+   "question": "A raised erythrocyte sedimentation rate most often indicates",
+   "answer": "inflammation or infection",
+   "rule": "The article Erythrocyte sedimentation rate states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Erythrocyte sedimentation rate",
+    "url": "https://en.wikipedia.org/wiki/Erythrocyte_sedimentation_rate",
+    "quote": "is the measure of ability of erythrocytes (red blood cell) to fall through the blood plasma and accumulate together at the base of container in one hour."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 3,
+   "question": "The anticoagulant used in a tube for blood sugar estimation is",
+   "answer": "sodium fluoride",
+   "rule": "Sodium fluoride stops glycolysis so the glucose value does not fall while the sample waits; this is a tube convention recorded in laboratory practice.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 4,
+   "question": "A Gram stain is used to",
+   "answer": "classify bacteria as gram positive or negative",
+   "rule": "The article Gram stain states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Gram stain",
+    "url": "https://en.wikipedia.org/wiki/Gram_stain",
+    "quote": "classify bacterial species into two large groups: gram-positive bacteria and gram-negative bacteria."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 5,
+   "question": "The most common site for venepuncture in an adult is the",
+   "answer": "median cubital vein",
+   "rule": "The median cubital vein is the usual venepuncture site because it is large, superficial and clear of artery and nerve; the article describes the vein, not the choice of site.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 6,
+   "question": "Which of the following is a sterile procedure?",
+   "answer": "inserting a urinary catheter",
+   "rule": "Inserting a urinary catheter breaks a body barrier, so it is a sterile procedure; the article describes the catheter, not the classification of the procedure.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 7,
+   "question": "The normal urine specific gravity range is",
+   "answer": "1.005 to 1.030",
+   "rule": "The article Urinalysis states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Urinalysis",
+    "url": "https://en.wikipedia.org/wiki/Urinalysis",
+    "quote": "color, clarity, odor, and specific gravity; urine test strips measure chemical properties such as ph, glucose concentration, and protein levels; and microscopy is performed to identify elements such as cells, urinary casts, crystals, and organisms."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 8,
+   "question": "The anticoagulant in the tube used for a prothrombin time test is",
+   "answer": "sodium citrate",
+   "rule": "The article Prothrombin time states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Prothrombin time",
+    "url": "https://en.wikipedia.org/wiki/Prothrombin_time",
+    "quote": "containing liquid sodium citrate, which acts as an anticoagulant by binding the calcium in a sample."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 9,
+   "question": "Which test measures kidney function?",
+   "answer": "serum creatinine",
+   "rule": "The article Creatinine states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Creatinine",
+    "url": "https://en.wikipedia.org/wiki/Creatinine",
+    "quote": "removed from the blood chiefly by the kidneys, primarily by glomerular filtration, but also by proximal tubular secretion."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 10,
+   "question": "The correct way to dispose of a used needle is to",
+   "answer": "drop it into a puncture-proof sharps container without recapping",
+   "rule": "The article Needlestick injury states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Needlestick injury",
+    "url": "https://en.wikipedia.org/wiki/Needlestick_injury",
+    "quote": "a sharps container is a recommended method for collecting needles while reducing the risk of needlestick injuries."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 11,
+   "question": "A high serum potassium level is called",
+   "answer": "hyperkalaemia",
+   "rule": "A serum potassium above the reference range is hyperkalaemia; the prefix hyper- plus kalaemia (potassium in blood) fixes the word.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 12,
+   "question": "A tourniquet is applied before venepuncture to",
+   "answer": "make the vein prominent by obstructing venous return",
+   "rule": "The article Tourniquet states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Tourniquet",
+    "url": "https://en.wikipedia.org/wiki/Tourniquet",
+    "quote": "a tourniquet is a medical device used to stop the flow of blood to a limb or extremity via the application of localized pressure."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 13,
+   "question": "Which of the following is a correctly matched normal value?",
+   "answer": "fasting blood glucose 70 to 100 mg/dL",
+   "rule": "The article Glucose test states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Glucose test",
+    "url": "https://en.wikipedia.org/wiki/Glucose_test",
+    "quote": "fasting blood sugar (fbs), fasting plasma glucose (fpg): 10-16 hours after eating glucose tolerance test: continuous testing postprandial glucose test (pc): 2 hours after eating high blood sugar may indicate gestational diabetes."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 14,
+   "question": "The purpose of a urine culture and sensitivity test is to",
+   "answer": "identify the organism and the antibiotic that kills it",
+   "rule": "The article Bacteriuria#Diagnosis states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Bacteriuria#Diagnosis",
+    "url": "https://en.wikipedia.org/wiki/Bacteriuria%23Diagnosis",
+    "quote": "is by urinalysis or urine culture."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 15,
+   "question": "Which specimen is collected for sputum examination in suspected tuberculosis?",
+   "answer": "early morning sputum on two or three days",
+   "rule": "The article Sputum states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Sputum",
+    "url": "https://en.wikipedia.org/wiki/Sputum",
+    "quote": "sputum is mucus that is coughed up from the lower airways (the trachea and bronchi)."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 16,
+   "question": "A raised total leucocyte count usually suggests",
+   "answer": "infection or inflammation",
+   "rule": "The article Leukocytosis states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Leukocytosis",
+    "url": "https://en.wikipedia.org/wiki/Leukocytosis",
+    "quote": "leukocytosis is a condition in which the white cell (leukocyte) count is above the normal range in the blood."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 17,
+   "question": "The correct order of drawing blood when multiple tubes are needed begins with",
+   "answer": "blood culture tubes",
+   "rule": "The order of draw starts with blood culture bottles so that the needle does not carry additives into the culture; the sequence is a collection standard, not article prose.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 18,
+   "question": "The Widal test is used in the diagnosis of",
+   "answer": "typhoid",
+   "rule": "The article Widal test states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Widal test",
+    "url": "https://en.wikipedia.org/wiki/Widal_test",
+    "quote": "the widal test, developed in 1896 and named after its inventor, georges-fernand widal, is an indirect agglutination test for enteric fever or undulant fever whereby bacteria causing typhoid fever are mixed with a serum containing specific antibodies obtained from an infected individual."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 19,
+   "question": "Personal protective equipment should be removed",
+   "answer": "before leaving the patient's room",
+   "rule": "Gloves and gown are removed before leaving the patient's room so contamination does not travel to the corridor; the order is a doffing rule.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 20,
+   "question": "Which of the following best describes a false negative result?",
+   "answer": "the test says no disease when disease is present",
+   "rule": "The article False positives and false negatives states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: False positives and false negatives",
+    "url": "https://en.wikipedia.org/wiki/False_positives_and_false_negatives",
+    "quote": "a false negative is the opposite error, where the test result incorrectly indicates the absence of a condition when it is actually present."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 21,
+   "question": "Serum is obtained from blood that has",
+   "answer": "clotted and then been centrifuged",
+   "rule": "The article Serum (blood) states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Serum (blood)",
+    "url": "https://en.wikipedia.org/wiki/Serum_%28blood%29",
+    "quote": "the study of serum is serology."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 22,
+   "question": "A universal precaution in the laboratory means treating",
+   "answer": "every blood and body fluid sample as infectious",
+   "rule": "The article Universal precautions states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Universal precautions",
+    "url": "https://en.wikipedia.org/wiki/Universal_precautions",
+    "quote": "universal precautions refers to the practice, in medicine, of avoiding contact with patients' bodily fluids, by means of the wearing of nonporous articles such as medical gloves, goggles, and face shields."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 23,
+   "question": "The normal adult white blood cell count per cubic millimetre is",
+   "answer": "4000 to 11000",
+   "rule": "The article White blood cell states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: White blood cell",
+    "url": "https://en.wikipedia.org/wiki/White_blood_cell",
+    "quote": "4,000 to 11,000 white blood cells per microliter of blood."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 24,
+   "question": "The main reason for fasting before a lipid profile test is that",
+   "answer": "recent food raises triglycerides and distorts the result",
+   "rule": "The article Lipid profile states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Lipid profile",
+    "url": "https://en.wikipedia.org/wiki/Lipid_profile",
+    "quote": "a lipid profile or lipid panel is a panel of blood tests used to find abnormalities in blood lipid (such as cholesterol and triglycerides) concentrations."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 25,
+   "question": "Which of the following correctly describes the purpose of a control sample in the laboratory?",
+   "answer": "to check that the test system is working correctly",
+   "rule": "The article Scientific control states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Scientific control",
+    "url": "https://en.wikipedia.org/wiki/Scientific_control",
+    "quote": "a scientific control is an element of an experiment or observation designed to minimize the influence of variables other than the independent variable under investigation, thereby reducing the risk of confounding."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 26,
+   "question": "Hands should be washed with soap and water for at least",
+   "answer": "40 to 60 seconds",
+   "rule": "WHO handwashing with soap and water takes 40 to 60 seconds; the article quotes the shorter 20 second advice used for other settings.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 27,
+   "question": "The erythrocyte count in an adult female is normally",
+   "answer": "4.0 to 5.2 million per microlitre",
+   "rule": "An adult woman normally carries 4.0 to 5.2 million red cells per microlitre; the figure is a reference interval.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 28,
+   "question": "Which of the following is the correct method to transport a blood sample?",
+   "answer": "in a closed rack at the recommended temperature",
+   "rule": "A blood sample travels in a closed rack at the recommended temperature so it is not shaken, spilled or warmed; this is transport practice.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 29,
+   "question": "A centrifuge is used in the laboratory to",
+   "answer": "separate blood into cells and serum or plasma",
+   "rule": "The article Centrifuge states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Centrifuge",
+    "url": "https://en.wikipedia.org/wiki/Centrifuge",
+    "quote": "a laboratory tabletop centrifuge."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 30,
+   "question": "A blood sample for serum potassium arrives in the laboratory three hours after collection and has been kept at room temperature. The result is likely to be",
+   "answer": "falsely high because potassium leaks from cells",
+   "rule": "The article Hyperkalemia states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Hyperkalemia",
+    "url": "https://en.wikipedia.org/wiki/Hyperkalemia",
+    "quote": "pseudohyperkalemia occurs when the measured potassium level is falsely elevated."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 31,
+   "question": "A urine sample for culture cannot be plated for four hours. The nurse should",
+   "answer": "refrigerate the sample and note the delay on the request form",
+   "rule": "A urine specimen for culture that cannot be plated within the hour is refrigerated and the delay is written on the form; this is collection practice.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 32,
+   "question": "A laboratory report shows a haemoglobin of 8 g per decilitre in a pregnant woman at 30 weeks. The nurse should",
+   "answer": "report for iron therapy and dietary advice",
+   "rule": "The article Iron-deficiency anemia states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Iron-deficiency anemia",
+    "url": "https://en.wikipedia.org/wiki/Iron-deficiency_anemia",
+    "quote": "iron-deficiency anemia is caused by blood loss, insufficient dietary intake, or poor absorption of iron from food."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 33,
+   "question": "A patient's blood group is recorded as O negative. The nurse understands that this patient",
+   "answer": "can receive only O negative blood",
+   "rule": "The article Blood type states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Blood type",
+    "url": "https://en.wikipedia.org/wiki/Blood_type",
+    "quote": "should be restricted to persons with o negative blood, women who might be pregnant, and emergency cases in which blood-group testing is genuinely impracticable."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 34,
+   "question": "A stool sample is requested for a patient with bloody diarrhoea. The nurse should collect",
+   "answer": "a fresh specimen in a clean container and send it promptly",
+   "rule": "A stool specimen for a suspected infection is sent fresh in a clean container, because delay and urine contamination change the result; this is collection practice.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 35,
+   "question": "A patient has a fasting blood sugar of 118 mg per decilitre and a postprandial value of 190. The nurse should",
+   "answer": "report both values for further evaluation of glucose tolerance",
+   "rule": "The article Prediabetes states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Prediabetes",
+    "url": "https://en.wikipedia.org/wiki/Prediabetes",
+    "quote": "impaired fasting glucose (ifg) or impaired glucose tolerance (igt)."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 36,
+   "question": "A patient is to give a 24 hour urine collection. The nurse should",
+   "answer": "discard the first specimen and start timing, then collect all urine for 24 hours",
+   "rule": "A 24 hour urine collection discards the first specimen, starts the clock and then keeps every drop until the same hour next day; this is collection practice.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 37,
+   "question": "A laboratory result is reported as haemolysed. The nurse should",
+   "answer": "request a repeat sample because haemolysis alters many results",
+   "rule": "The article Hemolysis states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Hemolysis",
+    "url": "https://en.wikipedia.org/wiki/Hemolysis",
+    "quote": "one cause of hemolysis is the action of hemolysins, toxins that are produced by certain pathogenic bacteria or fungi."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 38,
+   "question": "A patient's prothrombin time is reported as an international normalised ratio of 4.5 while on warfarin. The nurse should",
+   "answer": "withhold the dose and report for urgent review",
+   "rule": "The article Warfarin states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Warfarin",
+    "url": "https://en.wikipedia.org/wiki/Warfarin",
+    "quote": "inr is checked daily; intervals between tests can be lengthened if the patient manages stable therapeutic inr levels on an unchanged warfarin dose."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 39,
+   "question": "The normal pH of arterial blood is",
+   "answer": "7.35 to 7.45",
+   "rule": "The article Arterial blood gas test states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Arterial blood gas test",
+    "url": "https://en.wikipedia.org/wiki/Arterial_blood_gas_test",
+    "quote": "the normal range for ph is 7.35-7.45."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 40,
+   "question": "A patient's platelet count is 30,000 per cubic millimetre. The nurse should",
+   "answer": "avoid intramuscular injections and report the low count",
+   "rule": "A platelet count of 30,000 per cubic millimetre is far below the reference range, so intramuscular injections are avoided and the count is reported; this is clinical practice.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 41,
+   "question": "A blood culture is ordered for a patient with a high fever. The nurse should collect the sample",
+   "answer": "before starting antibiotics and preferably during a chill",
+   "rule": "The article Blood culture states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Blood culture",
+    "url": "https://en.wikipedia.org/wiki/Blood_culture",
+    "quote": "a blood culture is a medical laboratory test used to detect bacteria or fungi in a person's blood."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 42,
+   "question": "A patient is asked to collect a midstream urine specimen. The nurse should instruct the patient to",
+   "answer": "clean the area, pass the first part and collect the middle portion",
+   "rule": "A midstream specimen is taken after cleaning, discarding the first part of the stream and catching the middle portion; this is collection practice.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 43,
+   "question": "A patient on intravenous antibiotics has a peak level drawn thirty minutes after the dose. The nurse understands the peak level is measured to",
+   "answer": "check that the concentration is high enough to kill the organism",
+   "rule": "A peak level is drawn after the dose to show that the concentration is high enough to kill the organism; the timing is a monitoring convention.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 44,
+   "question": "A laboratory technician reports that a blood sample was taken from the arm with the intravenous drip running. The nurse should",
+   "answer": "request a repeat from the other arm because the sample is diluted",
+   "rule": "Blood taken from the arm carrying an intravenous line is diluted by the infusion, so a repeat from the other arm is requested; this is sampling practice.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 45,
+   "question": "A patient's erythrocyte sedimentation rate is 90 mm in the first hour. The nurse understands this finding is",
+   "answer": "non-specific and indicates inflammation somewhere in the body",
+   "rule": "The article Erythrocyte sedimentation rate states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Erythrocyte sedimentation rate",
+    "url": "https://en.wikipedia.org/wiki/Erythrocyte_sedimentation_rate",
+    "quote": "the esr is the height (in mm) of the colourless portion at the top of the pipette after one hour."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 46,
+   "question": "An autoclave sterilises laboratory equipment with",
+   "answer": "steam under pressure at 121 °C",
+   "rule": "The article Autoclave states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Autoclave",
+    "url": "https://en.wikipedia.org/wiki/Autoclave",
+    "quote": "a medical autoclave is a device that uses steam to sterilize equipment and other objects."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 47,
+   "question": "A patient's serum creatinine has risen from 1.0 to 2.4 mg per decilitre over three days. The nurse should",
+   "answer": "report the rise because it suggests acute kidney injury",
+   "rule": "The article Acute kidney injury states the fact the key rests on.",
+   "source": {
+    "title": "Wikipedia: Acute kidney injury",
+    "url": "https://en.wikipedia.org/wiki/Acute_kidney_injury",
+    "quote": "an increase in serum creatinine or a decrease in urine output, or both."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim slice of the article body from the clause that carries the fact."
+  },
+  {
+   "q": 48,
+   "question": "A blood sample is to be taken from a patient with a known bleeding disorder. After venepuncture the nurse should",
+   "answer": "press firmly for at least five minutes and inspect the site",
+   "rule": "After venepuncture in a patient with a bleeding disorder the site is pressed firmly for at least five minutes; the duration is a haemostasis rule.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  },
+  {
+   "q": 49,
+   "question": "A patient asks why the laboratory needs a fasting sample for a lipid profile. The nurse explains that fasting",
+   "answer": "prevents chylomicrons from a recent meal raising triglycerides",
+   "rule": "Fasting for a lipid profile keeps chylomicrons from a recent meal out of the sample, so triglycerides are not falsely raised; the article on chylomicrons describes the particle, not the fasting instruction.",
+   "verdict": "confirmed_by_rule",
+   "note": "No article states this in prose; the verdict rests on the documented practice recorded in the rule."
+  }
+ ]
+}

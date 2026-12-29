@@ -28,7 +28,8 @@ def main():
     qs = json.load(open(a.data, encoding='utf8'))
     qs = qs['questions'] if isinstance(qs, dict) else qs
     v = json.load(open(a.verified, encoding='utf8'))
-    v = {r['q']: r for r in (v['questions'] if isinstance(v, dict) else v)}
+    rows = v.get('questions') or v.get('confirmed') if isinstance(v, dict) else v
+    v = {r['q']: r for r in rows}
     lines = ['# Deep scan - %s, %d questions' % (a.title or a.data.split('/')[-2].replace('-', ' '), len(qs)), '',
              '| # | stem | key | fact the answer rests on | rejected options | verdict |',
              '|---|---|---|---|---|---|']

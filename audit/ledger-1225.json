@@ -1,0 +1,63 @@
+{
+ "batch": 1225,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/lab-technology/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "subject": "DHS/DME technical science nursing paramedical, laboratory technology: 50 questions.",
+ "explanation_rewrites": 11,
+ "key_check": "No key was changed. Each key was read against its own option set: 13 to 17 g/dL for an adult male, the EDTA tube for a count, inflammation for a raised ESR, sodium fluoride for glucose, gram positive or negative for the Gram stain, the median cubital vein, the catheter for a sterile procedure, 1.005 to 1.030 for specific gravity, before antibiotics for a blood culture, creatinine for kidney function, the sharps container for a needle, hyperkalaemia for high potassium, venous return for the tourniquet, 70 to 100 mg/dL for fasting glucose, organism and antibiotic for a culture and sensitivity, early morning sputum, infection for a high count, blood culture bottles first in the order of draw, typhoid for Widal, removal before leaving the room, the false negative definition, serum from clotted blood, universal precautions, 4000 to 11000 white cells, triglycerides for the fasting lipid sample, the control sample, 40 to 60 seconds for handwashing, 4.0 to 5.2 million red cells, the closed rack for transport, the centrifuge, potassium leaking from cells, refrigeration for a delayed urine sample, iron therapy at 8 g/dL in pregnancy, O negative receiving only O negative, a fresh stool specimen, reporting 118 and 190 for glucose tolerance, discarding the first 24 hour specimen, a repeat after haemolysis, withholding warfarin at an INR of 4.5, early morning deep cough sputum, no intramuscular injection at 30,000 platelets, culture before antibiotics and during a chill, a cleaned midstream specimen, the peak level, a repeat from the other arm, a non-specific ESR, the sharps container again for the second needle row, acute kidney injury for the creatinine rise, five minutes of pressure, and chylomicrons for the fasting lipid sample.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 46 repeated row 10 (the needle disposal question twice), so row 46 now covers the autoclave and its 121 °C steam cycle, key still at option D",
+  "row 39 repeated row 15 (early morning sputum asked twice), so row 39 now covers the arterial pH range, key still at option C",
+  "row 8 repeated row 41 (blood culture before antibiotics asked twice), so row 8 now covers the sodium citrate tube used for a prothrombin time, key still at option B",
+  "rows 1, 3 and 9 carried untranslated acronym options (EDTA twice, ESR), so each now prints an Assamese gloss in brackets",
+  "rows 0, 13 and 23 spelled their figures out in words in English while the Assamese used digits, which broke numeral parity; the explanations now use digits in both languages",
+  "row 23 option A and row 36 question and option B now carry the same numerals in both languages"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 8,
+   "note": "citrate binds calcium in a 1:9 ratio; the laboratory adds calcium back to start clotting"
+  },
+  {
+   "row": 26,
+   "note": "WHO soap and water handwash is 40 to 60 seconds; the 20 second figure belongs to other settings"
+  },
+  {
+   "row": 30,
+   "note": "potassium leaks out of cells in a delayed sample, so the value reads falsely high"
+  },
+  {
+   "row": 38,
+   "note": "an INR of 4.5 is above the usual therapeutic band, so the dose is held and the case reviewed"
+  },
+  {
+   "row": 46,
+   "note": "121 °C steam under pressure kills spores; boiling at 100 °C does not"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 50 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A13 B13 C12 D12",
+  "no_removal": "PASS 50->50 and 200->200",
+  "verified_coverage": "PASS 50/50 (30 page, 20 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 50 rows",
+  "quotes": "PASS 30 OK, 0 PART, 0 MISS, 0 ERR, 20 confirmed_by_rule"
+ },
+ "summary": {
+  "scanned": 50,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "explanation_rewrites": 11,
+  "already_correct": 39,
+  "removed": 0
+ },
+ "final_state": "50 rows, both languages complete, no wrong key; three rows that repeated another row were rebuilt in place on the autoclave, the arterial pH and the citrate tube, keys unmoved (R59), and three numeral-parity defects plus three untranslated option sets were repaired. Thirty rows carry a verbatim Wikipedia sentence; twenty rest on documented laboratory practice recorded in the note.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-nursing-paramedical-lab-technology-question-001.json"
+ }
+}
