@@ -351,7 +351,8 @@ duplicate option, language and layout defects.
 | 1199 | electricity-magnetism | 43 | 6 | 0 | 43 | 64 |
 | 1200 | acids-bases-salts | 31 | 9 | 0 | 31 | 50 |
 | 1201 | time-speed-distance | 23 | 0 | 0 | 0 | 0 |
-| **total** | **343 batches** | **41645** | **364** | **478** | **40400** | **39683** |
+| 1202 | animal-zoology | 34 | 0 | 0 | 16 | 0 |
+| **total** | **344 batches** | **41679** | **364** | **478** | **40416** | **39683** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3701,6 +3702,11 @@ Source check: 31 of 31 confirmed on an article.
 | 29 | wording | 1 | Use the neutralisation mechanism and remove an unsupported safety assurance. | An antacid neutralises some stomach acid through an acid–base reaction. A basic ingredient reacts with hydrogen ions and reduces their activity. |
 
 ## Batch 1201 — time-speed-distance (23 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1202 — animal-zoology (34 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
