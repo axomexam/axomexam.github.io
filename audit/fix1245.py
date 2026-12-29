@@ -257,6 +257,40 @@ SPECIAL = {
 }
 
 
+# meanings that belong to no idiom in this file: each is described by what it literally is
+EN_EXTRA = {
+    'a bright light': 'the literal light of a flash', 'a clerk': 'a person who keeps office records',
+    'a happy event': 'an occasion of joy', 'a hunting trip': 'an outing to hunt animals',
+    'a journalist only': 'a newspaper writer and nobody else', 'a noisy quarrel': 'a loud argument',
+    'a planned action': 'a step decided in advance', 'a postman': 'a person who delivers letters',
+    'a quick success': 'a result reached fast', 'a very easy task': 'a job with no difficulty at all',
+    'confusing': 'unclear and hard to follow', 'doubtful': 'not certain',
+    'earth': "the sense of the root 'geo'", 'five': 'a number that is not in the proverb',
+    'illegal': 'against the law', 'in a state of fear': 'frightened',
+    'in colour': 'in hues rather than black and white', 'in darkness': 'the absence of light',
+    'in order': 'arranged properly, the opposite of confusion', 'in secret': "what 'behind the scenes' means",
+    'long and detailed': 'lengthy and full of detail', 'on friendly terms': 'on good terms with someone',
+    'polite and soft': 'gentle in tone', 'seven': 'a number that is not in the proverb',
+    'temporary': 'lasting only a short time', 'ten': 'a number that is not in the proverb',
+    'time': "the sense of the root 'chron'", 'to bathe': 'to wash the body',
+    'to be hungry': 'to need food', 'to buy a cat': 'to purchase an animal',
+    'to catch fish in a river': 'to take fish from water', 'to clean the floor': 'to sweep the floor',
+    'to cool something': 'to make an object cold', 'to dance': 'to move the body to music',
+    'to dig the earth': 'to break up soil with a spade', 'to encourage': 'to give someone confidence',
+    'to enjoy a concert': 'to take pleasure in music', 'to grow a plant': 'to make a plant bigger',
+    'to help others': 'to assist other people', 'to listen to a song': 'to hear music',
+    'to lose something': 'to be unable to find a thing', 'to make noise': 'to produce a loud sound',
+    'to play an instrument': 'to perform on a musical instrument', 'to play cards': 'to take part in a card game',
+    'to pluck flowers': 'to pick flowers', 'to remain calm': 'to stay peaceful',
+    'to remain silent': 'to say nothing', 'to speak loudly': 'to talk in a loud voice',
+    'to stand still': 'to stay on one spot', 'to tell a lie': 'to say something untrue',
+    'to wait for a long time': 'to stay on for hours', 'to walk slowly': 'to move at a slow pace',
+    'to waste milk': 'to spill milk for nothing', 'to write a letter': 'to put words on paper for someone',
+    'very rich': 'having much money', 'very tired': 'needing rest', 'water': "the sense of the root 'hydro'",
+    'win easily': 'to win without difficulty',
+}
+
+
 def idiom_of(stem):
     m = re.search(r"'([^']+)'", stem)
     return m.group(1) if m else None
@@ -291,6 +325,10 @@ def main():
         print('no Assamese meaning for:', sorted(set(missing))[:12])
         raise SystemExit(1)
 
+    owner = {}
+    for q in qs:
+        owner.setdefault(q['options'][q['correct']]['en'].strip().lower(), idiom_of(q['q']['en']))
+
     for i, q in enumerate(qs):
         if i in SPECIAL:
             q['explanation'] = dict(SPECIAL[i])
@@ -298,15 +336,22 @@ def main():
         idiom = idiom_of(q['q']['en'])
         key = q['options'][q['correct']]['en'].strip()
         d = [o['en'].strip() for j, o in enumerate(q['options']) if j != q['correct']]
-        en_claims = ', '.join(f"'{w}' would claim the idiom means {w.lower()}" for w in d[:-1])
-        en_claims += f" and '{d[-1]}' would claim it means {d[-1].lower()}"
-        as_claims = ', '.join(f"'{w}' বাছিলে অৰ্থ {eff[w]} বুলি ধৰা হয়" for w in d[:-1])
-        as_claims += f" আৰু '{d[-1]}' বাছিলে অৰ্থ {eff[d[-1]]} বুলি ধৰা হয়"
+        en_parts, as_parts = [], []
+        for w in d:
+            k = w.lower()
+            if k in owner and owner[k] != idiom:
+                en_parts.append(f"'{w}' is the meaning of '{owner[k]}'")
+                as_parts.append(f"'{w}' মানে '{owner[k]}'")
+            else:
+                en_parts.append(f"'{w}' means {EN_EXTRA[k]}")
+                as_parts.append(f"'{w}' মানে {eff[w]}")
+        en_join = ', '.join(en_parts[:-1]) + ' and ' + en_parts[-1]
+        as_join = ', '.join(as_parts[:-1]) + ' আৰু ' + as_parts[-1]
         en = (f"The idiom '{idiom}' is figurative, and its settled meaning is '{key}'. The other three options "
-              f"name ideas it does not carry: {en_claims}. None of them is what the idiom says. "
+              f"are other things: {en_join}. None of them is what the idiom says. "
               f"Check: '{idiom} means {key.lower()}.'")
         as_ = (f"'{idiom}' বাগধাৰাটো ৰূপক অৰ্থত ব্যৱহাৰ হয় আৰু ইয়াৰ স্থিৰ অৰ্থ '{eff[key]}'। বাকী তিনিওটা "
-               f"বিকল্পই বাগধাৰাটোৱে নুবুজোৱা ধাৰণা দিয়ে: {as_claims}। সিহঁতৰ এটাওৱে বাগধাৰাটোৰ অৰ্থ নহয়। "
+               f"বিকল্প বেলেগ অৰ্থৰ: {as_join}। সিহঁতৰ এটাওৱে বাগধাৰাটোৰ অৰ্থ নহয়। "
                f"পৰীক্ষা: '{idiom}' ৰ অৰ্থ {eff[key]}।")
         q['explanation'] = {'en': en, 'as': as_}
     render.save(P, qs)
