@@ -1,0 +1,46 @@
+{
+ "batch": 1253,
+ "file": "data/exams/rrb-ntpc/mathematics/percentage/question-001.json",
+ "date": "2026-12-29",
+ "questions": 71,
+ "explanation_rewrites": 71,
+ "subject": "RRB NTPC mathematics, percentage: 71 questions.",
+ "key_check": "All 71 keys were recomputed and every one stands; no key moved. Checked: 37.5% of 480 = 180, 5/16 = 31.25%, 480 from a 20% rise, 340 from a 15% fall, 1.2 x 1.25 = 1.5, 20/120 = 16 2/3%, 20/80 = 25%, 25/125 = 20% and 20/80 = 25% for the income comparisons, 1.1 squared = 1.21 and 1.2 squared = 1.44 for areas, 1.25 x 0.8 = 1 for the rectangle, 9240 and 40,500 for the two-year growth and depreciation, 35 + 45 - 20 = 60 so 40% passed both, 144/0.4 = 360, (1/4)/(2/5) = 62.5%, 45/0.15 = 300, 50/150 = 33 1/3%, 600 from the 10% gap of 60 marks, 2000/0.2 = 10000, 7200 x 0.6 = 4320, 0.85 x 0.8 = 0.68, 0.8 x 0.75 = 0.6, 1.10/1.25 = 0.88, 24, 2400, 4200, 1000, 16 : 15, 1.25 x 0.75 = 0.9375, 70 + 80 - 65 = 85 so 15% failed both, 500, 1.4 x 0.75 = 1.05, 1.5 x 0.8 = 1.2, 360, 40/60 = 66 2/3%, 300/1200 = 25%, 1.1 x 0.9 = 0.99, 1.2/0.8 = 1.5, 4 : 3, 36 boys, 20% savings rise, 800 votes, 25/75 = 33 1/3%, 80%, 19950, 55% passed both, 9 and 72, 475, 21,000, 50%, 600 marks, 800, 24 litres, 60, 600 marks from a 15% gap of 90, 20%, 10%, unchanged, 200, 4000, 2000, unchanged, 6%, 80%, 1920, 32%, 1000 and 15%.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "71 explanations were bare one-line workings under 35 words; each now gives the rule, the working, the error behind each of the three wrong options and a check line, in English and Assamese."
+ ],
+ "facts_needing_care": [
+  "A rise of r% needs a fall of 100r/(100 + r)% to restore the old expenditure, so 25% needs 20% and 20% needs 16 2/3%.",
+  "A fall of r% allows a rise of 100r/(100 - r)%, so 20% allows 25% and 25% allows 33 1/3%.",
+  "Successive changes multiply: 1.25 x 0.8 = 1 gives no change while 1.25 x 0.75 = 0.9375 gives a 6.25% fall.",
+  "Area scales as the square of a linear dimension, so 10% on the side is 21% on the area and 20% on the radius is 44%.",
+  "Rows 15, 32 and 48 need inclusion-exclusion: pass or fail at least one is the sum of the two rates minus the overlap.",
+  "Row 43: savings stay a fixed share of income, so the savings rise by the same 20% as the income.",
+  "Row 64: multiplying numerator and denominator by the same 1.2 leaves the fraction unchanged."
+ ],
+ "gates": {
+  "audit_file": "PASS 71 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C18 D17",
+  "no_removal": "PASS 71->71 and 284->284",
+  "verified_coverage": "PASS 71/71",
+  "digits": "PASS",
+  "scan_quality": "PASS 71 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 71,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 71,
+  "already_correct": 71,
+  "removed": 0
+ },
+ "final_state": "71 rows, both languages complete, keys unchanged.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-percentage-question-001.json",
+  "generator": "audit/fix1253.py",
+  "reasoning": "audit/reasons_1253.py"
+ }
+}
