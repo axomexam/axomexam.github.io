@@ -1,0 +1,978 @@
+{
+ "batch": 1296,
+ "file": "data/exams/dhs-dme/computer-knowledge/computer-fundamentals/question-001.json",
+ "date": "2026-12-29",
+ "count": 80,
+ "mode": "Computer fundamentals, 80 rows. Every key was read against its own option set before any text was written: the abbreviations (CPU, RAM, ROM, ALU, USB, HTTP, HTTPS, URL, GUI, LAN, WAN, MAN), the storage arithmetic (8 bits to a byte, 1024 bytes to a kilobyte, 4 bits to a nibble), the key bindings (F2 rename, F5 refresh, Ctrl+S save), the generation table (vacuum tube, transistor, integrated circuit, microprocessor) and the two attribution rows (Babbage, Berners-Lee). All 80 stood; none was changed.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "CPU stands for?",
+   "answer": "Central Processing Unit",
+   "rule": "CPU stands for Central Processing Unit, the chip that fetches and executes the instructions of a program. «Central Program Unit», «Computer Personal Unit» and «Control Processing Unit» reuse the same words but give the wrong expansion. Check: CPU stands for Central Processing Unit, the chip that fetches and executes the instructions of a program.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "The brain of the computer is?",
+   "answer": "CPU",
+   "rule": "The CPU is called the brain of the computer because every calculation and every instruction passes through it. A monitor only shows output, a keyboard only sends input and a mouse only points, so none of them computes anything. Check: The CPU is called the brain of the computer because every calculation and every instruction passes through it.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Which of the following is an input device?",
+   "answer": "Keyboard",
+   "rule": "A keyboard is an input device because it sends data from the user into the computer. A printer, a speaker and a monitor all carry results out of the computer, which makes them output devices. Check: A keyboard is an input device because it sends data from the user into the computer.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Which of the following is an output device?",
+   "answer": "Printer",
+   "rule": "A printer is an output device because it brings the result out of the computer in a form a person can read. A scanner, a mouse and a microphone all carry information into the machine, so they are input devices. Check: A printer is an output device because it brings the result out of the computer in a form a person can read.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "RAM stands for?",
+   "answer": "Random Access Memory",
+   "rule": "RAM stands for Random Access Memory, the working memory whose cells can be reached in any order. «Read Access Memory», «Ready Application Module» and «Run All Memory» are made-up expansions that match no standard term. Check: RAM stands for Random Access Memory, the working memory whose cells can be reached in any order.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "ROM stands for?",
+   "answer": "Read Only Memory",
+   "rule": "ROM stands for Read Only Memory, memory whose contents are written at manufacture and normally only read. «Random Only Memory», «Run Only Memory» and «Rapid Open Memory» reverse or invent words and name no real memory. Check: ROM stands for Read Only Memory, memory whose contents are written at manufacture and normally only read.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Which memory is volatile?",
+   "answer": "RAM",
+   "rule": "RAM is volatile because its contents vanish the moment the power is switched off. ROM keeps its contents without power, and a hard disk and a CD-ROM store data permanently on a magnetic or optical surface. Check: RAM is volatile because its contents vanish the moment the power is switched off.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "1 Byte is equal to?",
+   "answer": "8 bits",
+   "rule": "One byte is eight bits, the group that represents a single character such as a letter or a digit. Four bits make a nibble, two bits are half of that and sixteen bits make two bytes, so none of them is a byte. Check: One byte is eight bits, the group that represents a single character such as a letter or a digit.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "1 Kilobyte (KB) is equal to?",
+   "answer": "1024 bytes",
+   "rule": "One kilobyte is 1024 bytes in the binary counting that computers use, since 1024 is two to the power ten. 1000 bytes is the decimal rounded value, 1024 bits is a unit of bits and not of bytes, and 100 bytes is far too small. Check: One kilobyte is 1024 bytes in the binary counting that computers use, since 1024 is two to the power ten.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "The smallest unit of data in a computer is?",
+   "answer": "Bit",
+   "rule": "A bit is the smallest unit of data, holding a single 0 or 1. A byte is eight bits, a nibble is four and a word is a group of bytes, so all three are built out of bits. Check: A bit is the smallest unit of data, holding a single 0 or 1.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "MS Word is an example of?",
+   "answer": "Application software",
+   "rule": "MS Word is application software because it is written to do one job for the user, here preparing documents. An operating system runs the machine itself, hardware is the physical part and a compiler translates code, so none of them is a word processor. Check: MS Word is application software because it is written to do one job for the user, here preparing documents.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Windows is an example of?",
+   "answer": "Operating system",
+   "rule": "Windows is an operating system because it manages the hardware, the files and the programs that run on the machine. Application software does a user job, a programming language writes code and hardware is the physical machine, none of which describes Windows. Check: Windows is an operating system because it manages the hardware, the files and the programs that run on the machine.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Which of the following is hardware?",
+   "answer": "Mouse",
+   "rule": "A mouse is hardware because it is a physical object you can hold and plug in. MS Excel, Linux and Google Chrome are all programs, which makes them software and not hardware. Check: A mouse is hardware because it is a physical object you can hold and plug in.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "ALU stands for?",
+   "answer": "Arithmetic Logic Unit",
+   "rule": "ALU stands for Arithmetic Logic Unit, the part of the CPU that does the sums and the comparisons. «Application Logic Unit», «Array Logic Unit» and «Advanced Logic Unit» replace the word arithmetic with something else and so name nothing real. Check: ALU stands for Arithmetic Logic Unit, the part of the CPU that does the sums and the comparisons.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Which key is used to delete a character to the left of the cursor?",
+   "answer": "Backspace",
+   "rule": "The Backspace key removes the character just to the left of the cursor. Enter starts a new line, Shift changes the case of a letter and Tab jumps to the next stop, so none of them deletes. Check: The Backspace key removes the character just to the left of the cursor.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "The shortcut key for Copy in Windows is?",
+   "answer": "Ctrl + C",
+   "rule": "Ctrl + C copies the selected item into the clipboard without removing it from its place. Ctrl + V pastes, Ctrl + X cuts the item away and Ctrl + Z undoes the last action, so none of them copies. Check: Ctrl + C copies the selected item into the clipboard without removing it from its place.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "The shortcut key for Paste is?",
+   "answer": "Ctrl + V",
+   "rule": "Ctrl + V pastes whatever the clipboard is holding into the place where the cursor stands. Ctrl + C copies, Ctrl + A selects everything and Ctrl + S saves the file, none of which places the copied item. Check: Ctrl + V pastes whatever the clipboard is holding into the place where the cursor stands.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "WWW stands for?",
+   "answer": "World Wide Web",
+   "rule": "WWW stands for World Wide Web, the system of linked pages served over the internet. «World Wide Wait», «Web World Wide» and «Wide World Web» shuffle the three words into an order that names nothing. Check: WWW stands for World Wide Web, the system of linked pages served over the internet.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "HTTP stands for?",
+   "answer": "Hyper Text Transfer Protocol",
+   "rule": "HTTP stands for Hyper Text Transfer Protocol, the set of rules a browser and a server use to exchange pages. «Hyper Text Transfer Plan», «High Text Transfer Protocol» and «Hyper Tool Transfer Protocol» swap plan, high and tool for transfer words and name no protocol. Check: HTTP stands for Hyper Text Transfer Protocol, the set of rules a browser and a server use to exchange pages.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "A computer virus is?",
+   "answer": "A malicious program",
+   "rule": "A computer virus is a malicious program that copies itself into other files and damages them. A hardware part, a printer and an input device are all physical things, and a virus is code rather than a thing you can touch. Check: A computer virus is a malicious program that copies itself into other files and damages them.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Which of the following is an example of an operating system?",
+   "answer": "Linux",
+   "rule": "Linux is an operating system because it manages the processor, the memory, the files and the programs of the machine. PowerPoint and Photoshop are application programs and Chrome is a browser, so none of them runs the machine itself. Check: Linux is an operating system because it manages the processor, the memory, the files and the programs of the machine.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "The full form of USB is?",
+   "answer": "Universal Serial Bus",
+   "rule": "USB stands for Universal Serial Bus, the standard port used to attach devices to a computer. «United Serial Bus», «Universal System Bus» and «Unique Serial Bus» change one word each and name no standard. Check: USB stands for Universal Serial Bus, the standard port used to attach devices to a computer.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "IP in IP address stands for?",
+   "answer": "Internet Protocol",
+   "rule": "The IP in IP address stands for Internet Protocol, the addressing rule that lets packets find their destination. «Internal Protocol», «Internet Program» and «Input Protocol» sound close but none of them is the protocol that assigns addresses. Check: The IP in IP address stands for Internet Protocol, the addressing rule that lets packets find their destination.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Which storage is permanent among the following?",
+   "answer": "Hard disk",
+   "rule": "A hard disk is permanent storage because the data stays on its magnetic platters after the power goes off. RAM, cache and registers all lose their contents when the power is cut, which makes them volatile. Check: A hard disk is permanent storage because the data stays on its magnetic platters after the power goes off.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "The device used to connect a computer to the internet through a telephone line traditionally is?",
+   "answer": "Modem",
+   "rule": "A modem connects a computer to the internet over a telephone line by converting digital signals to analogue and back. A scanner copies paper into the machine, a plotter draws large drawings and a joystick plays games, none of which dials a line. Check: A modem connects a computer to the internet over a telephone line by converting digital signals to analogue and back.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Which is the smallest unit of data in a computer?",
+   "answer": "Bit",
+   "rule": "A bit is the smallest unit of data, one binary digit that is either 0 or 1. A byte is eight bits, a nibble is four and a kilobyte is 1024 bytes, so each of them is built from bits. Check: A bit is the smallest unit of data, one binary digit that is either 0 or 1.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "1 KB is equal to how many bytes?",
+   "answer": "1024 bytes",
+   "rule": "One kilobyte is 1024 bytes because storage is counted in powers of two and two to the tenth is 1024. 1000 bytes is the decimal approximation, 512 bytes is half a kilobyte and 2048 bytes is two kilobytes. Check: One kilobyte is 1024 bytes because storage is counted in powers of two and two to the tenth is 1024.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Which of the following is the fastest type of memory?",
+   "answer": "Register",
+   "rule": "A register is the fastest memory because it sits inside the processor and is read within a single clock cycle. Cache is fast but slower than a register, RAM is slower still and a hard disk is thousands of times slower. Check: A register is the fastest memory because it sits inside the processor and is read within a single clock cycle.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "The full form of CPU is?",
+   "answer": "Central Processing Unit",
+   "rule": "CPU stands for Central Processing Unit, the part that runs the instructions of every program. «Central Process Unit», «Computer Processing Unit» and «Central Program Unit» each drop or change a word of the real name. Check: CPU stands for Central Processing Unit, the part that runs the instructions of every program.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "The full form of RAM is?",
+   "answer": "Random Access Memory",
+   "rule": "RAM stands for Random Access Memory, memory that any program can read or write while the machine runs. «Rapid Access Memory», «Read Access Memory» and «Random Available Memory» use a wrong first or last word and name no standard memory. Check: RAM stands for Random Access Memory, memory that any program can read or write while the machine runs.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "BIOS settings are stored in which chip?",
+   "answer": "CMOS",
+   "rule": "BIOS settings are held in the CMOS chip, a small battery backed memory that keeps the clock and the boot order. RAM is wiped when the power goes, ROM cannot be rewritten by the setup screen and cache only speeds up the processor. Check: BIOS settings are held in the CMOS chip, a small battery backed memory that keeps the clock and the boot order.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Which device is used to produce a hard copy of a document?",
+   "answer": "Printer",
+   "rule": "A printer produces a hard copy because it puts the document on paper instead of on a screen. A monitor shows a soft copy, a speaker gives sound and a projector throws light on a wall, so none of them leaves paper. Check: A printer produces a hard copy because it puts the document on paper instead of on a screen.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "The full form of WWW is?",
+   "answer": "World Wide Web",
+   "rule": "WWW stands for World Wide Web, the pages and links that a browser fetches over the internet. «World Web Wide», «Wide World Web» and «Web World Wide» put the three words in an order that names no system. Check: WWW stands for World Wide Web, the pages and links that a browser fetches over the internet.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "The full form of HTTP is?",
+   "answer": "HyperText Transfer Protocol",
+   "rule": "HTTP stands for HyperText Transfer Protocol, the rule set that carries a web page from server to browser. «HyperText Transmission Protocol», «High Transfer Text Protocol» and «Hyper Transfer Text Protocol» change transfer into transmission or reorder the words. Check: HTTP stands for HyperText Transfer Protocol, the rule set that carries a web page from server to browser.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "The full form of HTTPS is?",
+   "answer": "HyperText Transfer Protocol Secure",
+   "rule": "HTTPS stands for HyperText Transfer Protocol Secure, the same protocol wrapped in encryption. «System», «Server» and «Standard» after the protocol name are invented endings, since the S stands for secure. Check: HTTPS stands for HyperText Transfer Protocol Secure, the same protocol wrapped in encryption.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "The full form of IP is?",
+   "answer": "Internet Protocol",
+   "rule": "IP stands for Internet Protocol, the rule that gives every device an address on the network. «Internet Program», «Internal Protocol» and «Internet Provider» name a program, a wrong first word and a company rather than the protocol. Check: IP stands for Internet Protocol, the rule that gives every device an address on the network.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "The full form of WiFi is?",
+   "answer": "Wireless Fidelity",
+   "rule": "WiFi stands for Wireless Fidelity, the radio standard that connects devices without a cable. «Wireless Finder», «Wire Fidelity» and «Wide Fidelity» replace wireless with wire or wide, which changes the meaning. Check: WiFi stands for Wireless Fidelity, the radio standard that connects devices without a cable.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Which symbol is present in every email address?",
+   "answer": "@",
+   "rule": "Every email address carries the @ sign between the user name and the domain, as in name@domain. The hash, the dollar and the percent signs have their own jobs in code and forms, and none of them separates a name from a domain. Check: Every email address carries the @ sign between the user name and the domain, as in name@domain.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Which function key is used to refresh a web page?",
+   "answer": "F5",
+   "rule": "F5 reloads the page that the browser is showing, which is why it is the refresh key. F1 opens help, F2 renames the selected file and F3 opens the search box in many programs. Check: F5 reloads the page that the browser is showing, which is why it is the refresh key.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Which function key is used to rename a selected file?",
+   "answer": "F2",
+   "rule": "F2 renames the file or folder that is selected in the file manager. F1 opens help, F3 starts a search and F5 refreshes the window, so none of them changes a name. Check: F2 renames the file or folder that is selected in the file manager.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Ctrl + Alt + Delete is commonly used to open?",
+   "answer": "Task Manager",
+   "rule": "Ctrl + Alt + Delete opens the security screen, from which the Task Manager is started to stop a stuck program. The Recycle Bin holds deleted files, the Control Panel holds settings and My Computer shows drives, none of which this key opens directly. Check: Ctrl + Alt + Delete opens the security screen, from which the Task Manager is started to stop a stuck program.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Which key is used to cancel an operation?",
+   "answer": "Esc",
+   "rule": "Esc cancels the operation that is under way and closes a dialog box without applying it. Enter confirms, Tab moves to the next field and Shift changes case, so none of them cancels anything. Check: Esc cancels the operation that is under way and closes a dialog box without applying it.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Which key moves the cursor to the end of a line?",
+   "answer": "End",
+   "rule": "End moves the cursor to the end of the current line. Home goes to the beginning of the line, Insert toggles overwrite mode and Page Up scrolls a screen upwards. Check: End moves the cursor to the end of the current line.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Which key deletes the character to the left of the cursor?",
+   "answer": "Backspace",
+   "rule": "Backspace deletes the character to the left of the cursor, while Delete removes the one to its right. Delete removes forward, Enter breaks the line and Tab indents, so none of them deletes backwards. Check: Backspace deletes the character to the left of the cursor, while Delete removes the one to its right.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Which software is used to create presentations?",
+   "answer": "MS PowerPoint",
+   "rule": "MS PowerPoint is the presentation program, built for slides with text, pictures and animation. Word makes documents, Excel makes spreadsheets and Access makes databases, so none of them is meant for slides. Check: MS PowerPoint is the presentation program, built for slides with text, pictures and animation.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Which software is mainly used for editing images?",
+   "answer": "Photoshop",
+   "rule": "Photoshop is an image editing program, made for retouching photographs and building graphics. Word and Notepad edit text, and Excel works on numbers in cells, so none of them edits a photograph. Check: Photoshop is an image editing program, made for retouching photographs and building graphics.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Which of the following is a search engine?",
+   "answer": "Google",
+   "rule": "Google is a search engine because it indexes the web and returns pages that match a query. Facebook is a social network, YouTube hosts videos and WhatsApp sends messages, so none of them searches the web. Check: Google is a search engine because it indexes the web and returns pages that match a query.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Which of the following is a markup language used to create web pages?",
+   "answer": "HTML",
+   "rule": "HTML is the markup language that gives a web page its structure through tags. Java, Python and C are general programming languages and none of them is used to mark up a page. Check: HTML is the markup language that gives a web page its structure through tags.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Which language is used for styling web pages?",
+   "answer": "CSS",
+   "rule": "CSS is the language used for styling, that is for colour, spacing, fonts and layout of a page. HTML gives structure, Java is a programming language and SQL queries databases, so none of them styles a page. Check: CSS is the language used for styling, that is for colour, spacing, fonts and layout of a page.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Which language is used to add interactivity to web pages?",
+   "answer": "JavaScript",
+   "rule": "JavaScript adds behaviour to a page, such as a button that responds or a form that checks itself. HTML is structure, CSS is style and SQL is for databases, so none of them makes the page respond. Check: JavaScript adds behaviour to a page, such as a button that responds or a form that checks itself.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "GUI stands for?",
+   "answer": "Graphical User Interface",
+   "rule": "GUI stands for Graphical User Interface, the screen of windows, icons and menus that a mouse can use. «General User Interface», «Graphical Universal Interface» and «Graphic Unique Input» change a word and describe no real interface. Check: GUI stands for Graphical User Interface, the screen of windows, icons and menus that a mouse can use.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "The first generation computers used?",
+   "answer": "Vacuum tubes",
+   "rule": "First generation computers used vacuum tubes, which were large, hot and unreliable. Transistors belong to the second generation, integrated circuits to the third and microprocessors to the fourth. Check: First generation computers used vacuum tubes, which were large, hot and unreliable.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Second generation computers used?",
+   "answer": "Transistors",
+   "rule": "Second generation computers used transistors, which replaced the bulky vacuum tube and made machines smaller. Vacuum tubes are the first generation, microprocessors the fourth and artificial intelligence chips come far later. Check: Second generation computers used transistors, which replaced the bulky vacuum tube and made machines smaller.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Third generation computers used?",
+   "answer": "Integrated circuits",
+   "rule": "Third generation computers used integrated circuits, many transistors built on one silicon chip. Vacuum tubes are first generation, single transistors second and magnetic drums were storage rather than the switching part. Check: Third generation computers used integrated circuits, many transistors built on one silicon chip.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Fourth generation computers are based on?",
+   "answer": "Microprocessors",
+   "rule": "Fourth generation computers are built on microprocessors, a whole processor on one chip. Vacuum tubes, transistors and steam engines are either earlier generations or not computing parts at all. Check: Fourth generation computers are built on microprocessors, a whole processor on one chip.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Who is known as the father of the computer?",
+   "answer": "Charles Babbage",
+   "rule": "Charles Babbage is called the father of the computer for the Difference Engine and the Analytical Engine. Bill Gates wrote software, Tim Berners-Lee built the web and Steve Jobs built a company, none of which designed the first computing engines. Check: Charles Babbage is called the father of the computer for the Difference Engine and the Analytical Engine.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Who is known as the father of the World Wide Web?",
+   "answer": "Tim Berners-Lee",
+   "rule": "Tim Berners-Lee is called the father of the World Wide Web because he proposed it at CERN in 1989. Babbage designed computing engines, Turing worked on computability and Napier on logarithms, none of which is the web. Check: Tim Berners-Lee is called the father of the World Wide Web because he proposed it at CERN in 1989.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "MS Excel is mainly used for?",
+   "answer": "Spreadsheet and calculations",
+   "rule": "MS Excel is a spreadsheet program, used for tables of numbers, formulas and charts. PowerPoint makes slides, a browser reaches the internet and email programs send mail, so none of them does arithmetic in cells. Check: MS Excel is a spreadsheet program, used for tables of numbers, formulas and charts.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "MS PowerPoint is used to create?",
+   "answer": "Presentations",
+   "rule": "MS PowerPoint is used to create presentations, that is a set of slides shown one after another. A database stores records, an operating system runs the machine and a chip is hardware, so none of them makes slides. Check: MS PowerPoint is used to create presentations, that is a set of slides shown one after another.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "The shortcut Ctrl + S is used to?",
+   "answer": "Save",
+   "rule": "Ctrl + S saves the file, keeping the current work on the disk. Ctrl + X cuts, Ctrl + P prints and Ctrl + Z undoes, so none of them writes the file to the disk. Check: Ctrl + S saves the file, keeping the current work on the disk.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "The shortcut Ctrl + Z is used to?",
+   "answer": "Undo",
+   "rule": "Ctrl + Z undoes the last action, stepping the document back one change. Ctrl + Y redoes, Ctrl + S saves and Ctrl + C copies, so none of them reverses a change. Check: Ctrl + Z undoes the last action, stepping the document back one change.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "The shortcut Ctrl + A is used to?",
+   "answer": "Select all",
+   "rule": "Ctrl + A selects everything in the current document, window or folder. Left alignment, opening a file and closing a window have their own commands, none of which is Ctrl + A. Check: Ctrl + A selects everything in the current document, window or folder.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "A nibble is equal to?",
+   "answer": "4 bits",
+   "rule": "A nibble is four bits, half of a byte. Eight bits is a byte, sixteen bits is two bytes and two bits is half a nibble. Check: A nibble is four bits, half of a byte.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "1 Megabyte (MB) is equal to?",
+   "answer": "1024 KB",
+   "rule": "One megabyte is 1024 kilobytes, following the same power of two step as a kilobyte. 1024 bytes is a kilobyte, 1024 gigabytes is a terabyte and 1000 bits is a count of bits, not of kilobytes. Check: One megabyte is 1024 kilobytes, following the same power of two step as a kilobyte.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "1 Gigabyte (GB) is equal to?",
+   "answer": "1024 MB",
+   "rule": "One gigabyte is 1024 megabytes, again a step of two to the power ten. 1024 kilobytes is a megabyte, 1024 bytes is a kilobyte and 1000 megabytes is only the decimal rounding. Check: One gigabyte is 1024 megabytes, again a step of two to the power ten.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Which of the following is a secondary storage device?",
+   "answer": "Pen drive",
+   "rule": "A pen drive is secondary storage because it keeps data without power and is not part of the processor. RAM, registers and cache are all primary memory inside the machine and all lose their contents when the power goes. Check: A pen drive is secondary storage because it keeps data without power and is not part of the processor.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Cache memory is?",
+   "answer": "A very fast memory between CPU and RAM",
+   "rule": "Cache is a small very fast memory that sits between the CPU and RAM and holds the data used most often. A printer, an output device and a programming language are three different kinds of thing, none of which is a memory. Check: Cache is a small very fast memory that sits between the CPU and RAM and holds the data used most often.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "URL stands for?",
+   "answer": "Uniform Resource Locator",
+   "rule": "URL stands for Uniform Resource Locator, the full address of a page on the web. «Uniform Resource Link», «Universal Record Locator» and «Unique Resource Locator» change locator into link or record and name no standard. Check: URL stands for Uniform Resource Locator, the full address of a page on the web.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "HTML is used to?",
+   "answer": "Create web pages",
+   "rule": "HTML is used to create web pages, marking headings, paragraphs and links with tags. Creating databases is SQL work, compiling C is a compiler job and scanning photographs needs a scanner, so none of them is HTML. Check: HTML is used to create web pages, marking headings, paragraphs and links with tags.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Which of the following is a web browser?",
+   "answer": "Google Chrome",
+   "rule": "Google Chrome is a web browser because it fetches pages over HTTP and displays them. Word is a word processor, Windows is an operating system and the Linux kernel is the core of an operating system, none of which is a browser. Check: Google Chrome is a web browser because it fetches pages over HTTP and displays them.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Email stands for?",
+   "answer": "Electronic mail",
+   "rule": "Email stands for electronic mail, messages sent from one computer account to another over a network. «Emergency mail», «Electric mail» and «Engine mail» begin with the wrong word and name no service. Check: Email stands for electronic mail, messages sent from one computer account to another over a network.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "The @ symbol is used in?",
+   "answer": "Email address",
+   "rule": "The @ symbol belongs in an email address, separating the user name from the domain name. A postal address, printer settings and RAM chips have no use for the sign, so none of them is where it belongs. Check: The @ symbol belongs in an email address, separating the user name from the domain name.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Which language is mainly used as a machine language of computers in binary form?",
+   "answer": "Binary (0 and 1)",
+   "rule": "Computers work in binary, that is in patterns of 0 and 1, because a circuit has two stable states. English and Hindi are human languages and Roman numbers are a writing system, none of which a processor executes. Check: Computers work in binary, that is in patterns of 0 and 1, because a circuit has two stable states.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Compiler is a program that?",
+   "answer": "Converts high-level language to machine language",
+   "rule": "A compiler translates a whole high-level program into machine language before the program is run. Printing, scanning and connecting to the internet are jobs of a printer, a scanner and a modem, not of a translator. Check: A compiler translates a whole high-level program into machine language before the program is run.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "An interpreter?",
+   "answer": "Translates and executes code line by line",
+   "rule": "An interpreter translates and runs the code one line at a time, stopping at the first error it meets. A fan is hardware, an input device feeds data and ROM only stores, so none of them translates code. Check: An interpreter translates and runs the code one line at a time, stopping at the first error it meets.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "LAN stands for?",
+   "answer": "Local Area Network",
+   "rule": "LAN stands for Local Area Network, a network that covers one building or campus. «Large Area Network», «Long Area Network» and «Light Area Network» replace local with a word of the wrong meaning. Check: LAN stands for Local Area Network, a network that covers one building or campus.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "WAN stands for?",
+   "answer": "Wide Area Network",
+   "rule": "WAN stands for Wide Area Network, a network spread over cities and countries. «Wide Access Node», «Wired Area Network» and «Web Area Network» change network into node or wired, which names no standard. Check: WAN stands for Wide Area Network, a network spread over cities and countries.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "MAN in computer networks stands for?",
+   "answer": "Metropolitan Area Network",
+   "rule": "MAN stands for Metropolitan Area Network, a network that spans a city and its suburbs. «Main Area Network», «Mini Area Network» and «Multiple Area Network» replace metropolitan with main, mini or multiple. Check: MAN stands for Metropolitan Area Network, a network that spans a city and its suburbs.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Which network covers a small office or building?",
+   "answer": "LAN",
+   "rule": "A LAN covers a small office or a single building, which is exactly the size it is designed for. A WAN spans cities, the internet is the largest WAN of all and a satellite link is a WAN medium, so none of them fits one office. Check: A LAN covers a small office or a single building, which is exactly the size it is designed for.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "The internet is an example of?",
+   "answer": "WAN",
+   "rule": "The internet is a WAN because it joins networks across the whole world. A LAN covers one building, a PAN covers a few metres around a person and a printer is a device, so none of them is the internet. Check: The internet is a WAN because it joins networks across the whole world.",
+   "source": {
+    "title": "standard computing definition, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "corrected_rows": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ }
+}
