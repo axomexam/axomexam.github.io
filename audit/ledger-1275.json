@@ -1,0 +1,44 @@
+{
+ "batch": 1275,
+ "file": "data/exams/rrb-ntpc/mathematics/work-wages/question-001.json",
+ "date": "2026-12-29",
+ "questions": 75,
+ "explanation_rewrites": 75,
+ "subject": "RRB NTPC mathematics, work and wages: 75 questions.",
+ "key_check": "Every key was recomputed with exact fractions as total × (one man's rate) / (sum of the rates), where the rate is the stated efficiency, or 1/days when the days alone are given, or the days worked when the daily wage is equal; the pair-total rows first recover the missing man's days as 1/(1/both − 1/given).",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "Row 36: the stem ran \"with the same daily wage... their efficiencies are equal\", an ellipsis left inside a question. It now reads \"at the same daily wage\" and the key ₹600 stands.",
+  "All 75 explanations were single-line restatements and were rewritten to show the ratio, the rule, each of the three wrong options with the figure the working gives, and a Check line, in English and Assamese."
+ ],
+ "facts_needing_care": [
+  "Wages follow the work done: the ratio of efficiencies, or 1/days, or the days worked at an equal wage — never the plain day ratio otherwise.",
+  "A three-man row has to state which share is wanted; the gap rows want the largest minus the smallest.",
+  "When the pair total and one man's days are given, the other man's days come from 1/(1/both − 1/given) before any share is taken."
+ ],
+ "gates": {
+  "audit_file": "PASS 75 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A19 B19 C19 D18",
+  "no_removal": "PASS 75->75 and 300->300",
+  "verified_coverage": "PASS 75/75 (0 page, 75 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 75 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 75,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 75,
+  "already_correct": 75,
+  "removed": 0,
+  "confirmed_by_rule": 75
+ },
+ "final_state": "75 rows, both languages complete, every key recomputed and every explanation rebuilt; one mangled stem written out plainly.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-work-wages-question-001.json",
+  "generator": "audit/fix1275.py",
+  "reasoning": "audit/check1275.py recomputes every row"
+ }
+}
