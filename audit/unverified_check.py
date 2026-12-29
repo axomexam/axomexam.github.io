@@ -47,6 +47,11 @@ def main():
         except Exception as e:
             bad_files.append((path, f'unreadable: {type(e).__name__}'))
             continue
+        if isinstance(rec, list):
+            continue  # per-question sheets are rows, not a claim record
+        if not isinstance(rec, dict):
+            bad_files.append((path, f'unknown shape: {type(rec).__name__}'))
+            continue
         claims = rec.get('unverified') or []
         if not claims:
             continue
