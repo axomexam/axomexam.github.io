@@ -26,19 +26,19 @@ all count.
 
 ## Latest audit handoff
 
-Completed through **batch 1222**. Nursing and paramedical files reviewed since 1219 include community-health-nursing, first-aid-emergency, fundamentals-nursing. These bring the count closed from the 238-file baseline to 21. See audit/report-batch-1222.md and audit/ledger-1222.json.
+Completed through **batch 1223**. Nursing and paramedical files reviewed since 1219 include community-health-nursing, first-aid-emergency, fundamentals-nursing, health-programmes-assam. These bring the count closed from the 238-file baseline to 22. See audit/report-batch-1223.md and audit/ledger-1223.json.
 
-Next is **batch 1223**. Check health-programmes-assam against current coverage before starting.
+Next is **batch 1224**. Check hospital-infection-control against current coverage before starting.
 
-Current position after batch 1222, measured by `python3 audit/coverage.py`:
+Current position after batch 1223, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,161 | 93,123 |
-| Pending | 217 | 27,342 |
+| Audited (distinct) | 1,162 | 93,173 |
+| Pending | 216 | 27,292 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 215 files / 27,092 questions and `trending-topics` 2 files / 250 questions.
+Pending by folder: `exams` 214 files / 27,042 questions and `trending-topics` 2 files / 250 questions.
 The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the eighteen files through batch 1219
 closed since (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205,
 nutrition and vitamins 1206, plant and botany 1207, metals and non-metals 1208, diseases and health 1209,
@@ -7289,6 +7289,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
 | Last push (batches 1199-1200) | Published on main at `9c8dace`. Both live files matched the audited copies (74 questions, 15 factual corrections). Counter reset to 0/100. |
+| Batch 1223 (2026-12-29) — **DHS/DME Technical, health-programmes-assam, 50 q** | 10 factual corrections, 9 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1223.md`. |
 | Batch 1222 (2026-12-29) — **DHS/DME Technical, fundamentals-nursing, 50 q** | 11 factual corrections, 1 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1222.md`. |
 | Batch 1221 (2026-12-29) — **DHS/DME Technical, first-aid-emergency, 50 q** | 13 factual corrections, 4 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1221.md`. |
 | Batch 1220 (2026-12-29) — **DHS/DME Technical, community-health-nursing, 50 q** | 8 factual corrections, 1 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1220.md`. |

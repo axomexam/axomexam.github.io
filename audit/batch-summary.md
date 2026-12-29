@@ -372,7 +372,8 @@ duplicate option, language and layout defects.
 | 1220 | community-health-nursing | 50 | 8 | 0 | 50 | 64 |
 | 1221 | first-aid-emergency | 50 | 13 | 0 | 50 | 70 |
 | 1222 | fundamentals-nursing | 50 | 11 | 0 | 50 | 66 |
-| **total** | **364 batches** | **42543** | **396** | **478** | **40870** | **39883** |
+| 1223 | health-programmes-assam | 50 | 10 | 0 | 50 | 67 |
+| **total** | **365 batches** | **42593** | **406** | **478** | **40920** | **39950** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3918,4 +3919,38 @@ Source check: 20 of 50 confirmed on an article.
 | 26 | wording | 1 | Scoped the signature witness role. | Verify the patient's identity and witness the voluntary signature. If concerns about understanding arise, pause and refer questions to the clinician r |
 | 27 | wording | 1 | Left timing to anaesthesia team. | Notify the anaesthesia and surgical teams promptly, including what was eaten and when. Solid food changes the aspiration risk during anaesthesia, so t |
 | 28 | wording | 1 | Specified exposure and avoided inferring a dosing error. | Suspect opioid-induced respiratory depression because slowed breathing follows opioid exposure and occurs with marked drowsiness and small pupils. Cal |
+
+## Batch 1223 — health-programmes-assam (50 q)
+Source check: 15 of 50 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 50 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | The child age group was missing. | Pulse Polio rounds offer oral polio vaccine to every child under five, including children already vaccinated through routine services. Reaching the wh |
+| 3 | factual_error | 1 | All Ayushman Bharat services were equated with a narrow poverty category. | PM-JAY provides cashless cover for eligible hospital care at empanelled hospitals. The hospital checks eligibility and whether the required admission  |
+| 4 | factual_error | 1 | Observation was claimed to guarantee completion and eliminate resistance. | Direct observation supported regular treatment and helped identify missed doses. A treatment supporter could discuss difficulties and help the patient |
+| 5 | factual_error | 1 | A nationally uniform help desk designation lacked clear evidence. Replaced it with the documented Assam health helpline. | Assam identifies its Sarathi health helpline by the number 104. Remember the service name alongside its number so that a request for health informatio |
+| 6 | factual_error | 1 | The name used for tea garden support did not match NHM Assam. | NHM Assam calls this initiative PPP with Tea Garden Hospitals. Agreements with participating garden hospitals help workers and their families obtain b |
+| 7 | factual_error | 1 | The wording implied primary centres provide definitive cancer treatment. | The programme supports screening for hypertension, diabetes and common cancers in primary care. Abnormal findings prompt further assessment, treatment |
+| 8 | factual_error | 1 | The prompt requested a programme but all options were actions. | Home-based geriatric assessment and care can reach an older person unable to travel. A visit can identify mobility limitations and care needs that wou |
+| 9 | factual_error | 1 | The national hepatitis C elimination target was not distinguished from broader hepatitis B objectives. | The national programme explicitly targets countrywide elimination of hepatitis C by 2030. It also addresses other forms of viral hepatitis, including  |
+| 10 | factual_error | 1 | The toddler scenario included preschool education outside the usual age band. | Supplementary nutrition and growth monitoring are appropriate for a child aged two. Regular measurements can help identify poor growth and prompt coun |
+| 11 | factual_error | 1 | The prompt requested a programme but none was named in the options. | The District Mental Health Programme trains general health personnel to recognise common mental disorders and connect patients with care. This helps p |
+| 12 | duplicate_fact | 1 | Distinguished the sick infant entitlement from maternal services at 47. | JSSK covers free treatment for sick infants during the first year of life at public health facilities. The entitlement extends beyond the newborn peri |
+| 13 | duplicate_fact | 1 | Repeated RBSK screening conditions at 41. | RBSK mobile teams visit Anganwadi centres and government or government-aided schools. These settings reach younger children and school pupils who may  |
+| 14 | duplicate_fact | 1 | Repeated the primary care remit at 27. | Repeat assessment and access to prescribed essential medicines support continued care for high blood pressure. Follow-up allows the team to review rea |
+| 15 | duplicate_fact | 1 | Repeated local management at 18. | Untied funds give the committee flexibility to address approved local needs. The committee still follows spending rules and records decisions so that  |
+| 16 | duplicate_fact | 1 | Repeated emergency transport at 28. | Mrityunjoy is the name used for Assam's integrated 108 emergency response service. It connects a request for urgent help with ambulance response. |
+| 17 | duplicate_fact | 1 | Repeated developmental delay services at 23. | Further evaluation helps confirm the concern and plan appropriate care. Screening identifies a child who may need support, and specialists can then as |
+| 18 | duplicate_fact | 1 | Repeated tobacco control objectives at 25. | Tobacco cessation counselling helps a person plan how to quit. A counsellor can discuss situations that trigger tobacco use, strategies for cravings a |
+| 19 | duplicate_fact | 1 | Repeated hepatitis treatment at 26. | The national programme explicitly targets countrywide elimination of hepatitis C by 2030. It also addresses other forms of viral hepatitis, including  |
+| 20 | duplicate_fact | 1 | Repeated teleconsultation at 20. | eSanjeevaniOPD was introduced for direct remote consultations between patients and doctors. A patient could seek outpatient advice from home through t |
+| 21 | wording | 1 | Identified sub-missions. | NRHM and NUHM are the rural and urban sub-missions of the National Health Mission. The distinction reflects the different service needs of village and |
+| 22 | wording | 1 | Translated expansion options. | ASHA stands for Accredited Social Health Activist. An ASHA is a trained village woman who links households to the health system, especially for matern |
+| 23 | wording | 1 | Translated programme names. | The National Tuberculosis Elimination Programme replaced the RNTCP name in 2020. The change highlighted India's aim of eliminating tuberculosis while  |
+| 24 | wording | 1 | Used the current programme title. | Cataract surgery and eye care help reduce avoidable visual impairment. A cataract clouds the natural lens, and appropriate surgery can improve sight w |
+| 25 | wording | 1 | Avoided claiming exclusive administration. | Assam's Directorate of Health Services has public health and service administration responsibilities within the state health system. A question about  |
+| 26 | wording | 1 | Qualified treatment by indication. | The programme offers free testing and indicated treatment for hepatitis B and C through designated services. Testing identifies who needs further eval |
+| 27 | wording | 1 | Specified standard family entitlement. | The standard PM-JAY limit is five lakh rupees per eligible family each year for covered hospitalisation. |
+| 28 | wording | 1 | Distinguished the historical goal from measured spending. | India's National Health Policy 2017 set a government health expenditure target of 2.5 per cent of GDP by 2025. The denominator is the country's econom |
 

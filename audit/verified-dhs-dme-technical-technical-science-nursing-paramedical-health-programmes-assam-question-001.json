@@ -1,0 +1,684 @@
+{
+ "batch": 1223,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/health-programmes-assam/question-001.json",
+ "date": "2026-12-29",
+ "count": 50,
+ "mode": "Bilingual review with cited evidence and case reasoning",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Which two sub-missions are part of India's National Health Mission?",
+   "answer": "NRHM and NUHM",
+   "rule": "NRHM and NUHM are the rural and urban sub-missions of the National Health Mission. The distinction reflects the different service needs of village and urban populations.",
+   "source": {
+    "title": "National Health Mission",
+    "url": "https://en.wikipedia.org/wiki/National_Health_Mission",
+    "quote": "(nrhm) and the later launched national urban health mission (nuhm)"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "ICDS focuses on child development, while NACP addresses HIV, so neither forms the urban counterpart of NRHM.",
+   "guidance": {
+    "title": "National Health Mission (NHM)",
+    "url": "https://nhm.gov.in/images/pdf/NHM/NHM_more_information.pdf#page=1"
+   }
+  },
+  {
+   "q": 1,
+   "question": "ASHA in the Indian health system stands for",
+   "answer": "Accredited Social Health Activist",
+   "rule": "ASHA stands for Accredited Social Health Activist. An ASHA is a trained village woman who links households to the health system, especially for maternal and child care.",
+   "source": {
+    "title": "Accredited Social Health Activist",
+    "url": "https://en.wikipedia.org/wiki/Accredited_Social_Health_Activist",
+    "quote": "accredited social health activist (asha) is a community health worker"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Helping a pregnant woman arrange a check-up illustrates this community role better than the administrative or school posts in the other choices.",
+   "guidance": {
+    "title": "About Accredited Social Health Activist (ASHA) :: National Health Mission",
+    "url": "https://nhm.gov.in/images/pdf/guidelines/nrhm-guidelines/arsh/index1.php?lang=1&level=1&lid=226&sublinkid=150"
+   }
+  },
+  {
+   "q": 2,
+   "question": "The Janani Suraksha Yojana is aimed at",
+   "answer": "promoting institutional delivery",
+   "rule": "Janani Suraksha Yojana promotes institutional delivery through financial assistance for eligible women. The incentive helps families plan childbirth where skilled staff can recognise complications and arrange further care.",
+   "source": {
+    "title": "National Health Mission",
+    "url": "https://en.wikipedia.org/wiki/National_Health_Mission",
+    "quote": "it aims to promote institutional delivery among poor pregnant women"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Spectacles, road construction and water supply do not address the scheme's maternity objective.",
+   "guidance": {
+    "title": "Janani Suraksha Yojana :: National Health Mission",
+    "url": "https://nhm.gov.in/index1.php/nhm/nhm/index1.php?lang=1&level=3&lid=309&sublinkid=841"
+   }
+  },
+  {
+   "q": 3,
+   "question": "The Revised National Tuberculosis Control Programme is now known as",
+   "answer": "National Tuberculosis Elimination Programme",
+   "rule": "The National Tuberculosis Elimination Programme replaced the RNTCP name in 2020. The change highlighted India's aim of eliminating tuberculosis while continuing services for diagnosis and care.",
+   "source": {
+    "title": "National Tuberculosis Elimination Programme",
+    "url": "https://dghs.mohfw.gov.in/national-tuberculosis-elimination-programme.php"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Programmes addressing malaria, leprosy or HIV have distinct disease targets and were not this programme's new name."
+  },
+  {
+   "q": 4,
+   "question": "The main objective of the Pulse Polio programme is to",
+   "answer": "give polio drops to all children under five during a round",
+   "rule": "Pulse Polio rounds offer oral polio vaccine to every child under five, including children already vaccinated through routine services. Reaching the whole age group helps close gaps in population protection.",
+   "source": {
+    "title": "Pulse Polio",
+    "url": "https://en.wikipedia.org/wiki/Pulse_Polio",
+    "quote": "vaccinating all children under the age of five years"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The drops prevent infection and cannot reverse paralysis that has already developed.",
+   "guidance": {
+    "title": "Pulse Polio Programme :: National Health Mission",
+    "url": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=380&sublinkid=441"
+   }
+  },
+  {
+   "q": 5,
+   "question": "Which service is part of the National Programme for Control of Blindness and Visual Impairment?",
+   "answer": "cataract surgery and eye care",
+   "rule": "Cataract surgery and eye care help reduce avoidable visual impairment. A cataract clouds the natural lens, and appropriate surgery can improve sight when that clouding limits vision.",
+   "source": {
+    "title": "Opthalmology Division (NPCBVI)",
+    "url": "https://dghs.mohfw.gov.in/opthalmology-division.php"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Hearing aids address hearing loss and dental treatment serves a separate health need."
+  },
+  {
+   "q": 6,
+   "question": "Mission Indradhanush is concerned with",
+   "answer": "improving full immunisation coverage",
+   "rule": "Mission Indradhanush improves full immunisation coverage by reaching children and pregnant women who missed scheduled vaccinations. Teams identify gaps and organise additional sessions to deliver doses that are due.",
+   "source": {
+    "title": "Mission Indradhanush",
+    "url": "https://en.wikipedia.org/wiki/Mission_Indradhanush",
+    "quote": "full immunisation coverage of india"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Water purification and road safety cannot complete a child's vaccination schedule.",
+   "guidance": {
+    "title": "Immunization of Children",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1704820&lang=2&reg=48"
+   }
+  },
+  {
+   "q": 7,
+   "question": "Which benefit is offered under Ayushman Bharat PM-JAY?",
+   "answer": "cashless cover for eligible hospital care at empanelled hospitals",
+   "rule": "PM-JAY provides cashless cover for eligible hospital care at empanelled hospitals. The hospital checks eligibility and whether the required admission falls within a covered package.",
+   "source": {
+    "title": "Ayushman Bharat Yojana",
+    "url": "https://en.wikipedia.org/wiki/Ayushman_Bharat_Yojana",
+    "quote": "tertiary health care for those requiring hospitalization"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "This protection concerns hospital expenses, while crop insurance and pensions address different financial needs.",
+   "guidance": {
+    "title": "PM-JAY Letter_Revised-11-08",
+    "url": "https://nha.gov.in/img/resources/Adhikar-Patra.pdf#page=2"
+   }
+  },
+  {
+   "q": 8,
+   "question": "The main function of a Primary Health Centre is to",
+   "answer": "provide basic curative and preventive services",
+   "rule": "A Primary Health Centre combines basic treatment with prevention. Staff can assess common illnesses, provide maternal care and organise immunisation or referral for more complex problems.",
+   "source": {
+    "title": "INDIAN PUBLIC HEALTH STANDARDS FOR PRIMARY HEALTH CENTRES",
+    "url": "https://www.nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/primay-health-centres.pdf#page=15"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Open heart surgery needs specialist facilities, and manufacturing drugs is outside the centre's usual service role."
+  },
+  {
+   "q": 9,
+   "question": "The National AIDS Control Programme focuses on",
+   "answer": "prevention, testing and treatment of HIV",
+   "rule": "The National AIDS Control Programme links HIV prevention, testing and treatment. Counselling can help a person decide to test, and a confirmed diagnosis allows referral for antiretroviral care.",
+   "source": {
+    "title": "National AIDS Control Organisation",
+    "url": "https://en.wikipedia.org/wiki/National_AIDS_Control_Organisation",
+    "quote": "indian organization for control of hiv/aids"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Dental camps or eye donation alone would leave this sequence of HIV services unmet.",
+   "guidance": {
+    "title": "NACO",
+    "url": "https://naco.mohfw.gov.in/nacp/"
+   }
+  },
+  {
+   "q": 10,
+   "question": "The main aim of the National Leprosy Eradication Programme is to",
+   "answer": "detect and treat leprosy early to reduce disability",
+   "rule": "Detecting and treating leprosy early reduces the risk of disability. Nerve involvement can reduce sensation, making injuries harder to notice, so timely assessment and follow-up matter.",
+   "source": {
+    "title": "NLEP",
+    "url": "https://dghs.mohfw.gov.in/nlep.php"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Stopping medication or banning physiotherapy would undermine treatment and support for affected people."
+  },
+  {
+   "q": 11,
+   "question": "Which of these Assam government bodies administers public health services?",
+   "answer": "the Directorate of Health Services",
+   "rule": "Assam's Directorate of Health Services has public health and service administration responsibilities within the state health system. A question about managing health services therefore points to this directorate.",
+   "source": {
+    "title": "About the Department - Directorate of Health Service - Government Of Assam, India",
+    "url": "https://dhs.assam.gov.in/about-us/about-the-department"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Public Works may handle construction, but building a facility is different from administering care."
+  },
+  {
+   "q": 12,
+   "question": "The National Rural Health Mission was launched mainly to",
+   "answer": "strengthen rural health infrastructure and services",
+   "rule": "The National Rural Health Mission aimed to strengthen rural health infrastructure and services, particularly in underserved areas. Supporting local facilities and community health workers can bring care closer to villages.",
+   "source": {
+    "title": "National Health Mission",
+    "url": "https://en.wikipedia.org/wiki/National_Health_Mission",
+    "quote": "address the health needs of under-served rural areas"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Tourism promotion or airport construction would not directly address these service gaps.",
+   "guidance": {
+    "title": "National Rural Health Mission :: National Health Mission",
+    "url": "https://www.nhm.gov.in/nhm/about-nhm/index1.php?lang=1&level=1&lid=49&sublinkid=969"
+   }
+  },
+  {
+   "q": 13,
+   "question": "Which benefit does Janani Shishu Suraksha Karyakram provide for a sick infant at a public health facility?",
+   "answer": "free treatment during the first year of life",
+   "rule": "JSSK covers free treatment for sick infants during the first year of life at public health facilities. The entitlement extends beyond the newborn period, so a sick older infant may also qualify.",
+   "source": {
+    "title": "Janani Shishu Suraksha Karyakram (JSSK) :: National Health Mission",
+    "url": "https://nhm.gov.in/index4.php?lang=1&level=0&lid=758&linkid=487"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Bicycles, laptops and seeds have no role in this clinical benefit."
+  },
+  {
+   "q": 14,
+   "question": "The main purpose of the Integrated Child Development Services scheme is to",
+   "answer": "improve nutrition and health of children and mothers",
+   "rule": "Integrated Child Development Services supports the health and nutrition of young children and mothers. Anganwadi services combine supplementary nutrition, early learning and links to health checks so different developmental needs can be addressed together.",
+   "source": {
+    "title": "Integrated Child Development Services",
+    "url": "https://en.wikipedia.org/wiki/Integrated_Child_Development_Services",
+    "quote": "nutritional meals, preschool education, primary healthcare"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Engineering training and highway construction serve unrelated purposes.",
+   "guidance": {
+    "title": "Saksham Anganwadi and POSHAN 2.0",
+    "url": "https://wcd.gov.in/documents/uploaded/Mission%20Saksham%20Anganwadi%20and%20Poshan%202.0%20scheme%20guidelines.pdf?v=1#page=21"
+   }
+  },
+  {
+   "q": 15,
+   "question": "Why was directly observed treatment part of the earlier RNTCP approach to tuberculosis?",
+   "answer": "it supports regular treatment and helps identify missed doses",
+   "rule": "Direct observation supported regular treatment and helped identify missed doses. A treatment supporter could discuss difficulties and help the patient continue care.",
+   "source": {
+    "title": "Directly observed treatment, short-course",
+    "url": "https://en.wikipedia.org/wiki/Directly_observed_treatment%2C_short-course",
+    "quote": "directly observed therapy (dot)"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Observation neither replaces diagnosis nor guarantees that resistance will never occur, since other factors also influence treatment outcomes.",
+   "guidance": {
+    "title": "The Adherence support strategy includes three components.",
+    "url": "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/NTEPTrainingModules5to9.pdf#page=73"
+   }
+  },
+  {
+   "q": 16,
+   "question": "Which group consists entirely of diseases covered by India's national vector-borne disease programme?",
+   "answer": "malaria, dengue, chikungunya and Japanese encephalitis",
+   "rule": "Malaria, dengue, chikungunya and Japanese encephalitis are all mosquito-borne diseases covered by the programme. Different mosquito species can transmit different diseases, so the appropriate control measures vary.",
+   "source": {
+    "title": "National Vector Borne Disease Control Programme",
+    "url": "https://nhm.hp.gov.in/storage/app/media/uploaded-files/Management%20of%20Communicable%20Diseases%20Training%20Manual%20for%20CHO.pdf#page=7"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Tuberculosis spreads through the air and does not belong in this vector-borne group."
+  },
+  {
+   "q": 17,
+   "question": "The main role of an ANM at a sub-centre is to",
+   "answer": "provide maternal and child health services and referrals",
+   "rule": "An auxiliary nurse midwife provides maternal and child health services and makes referrals. Antenatal checks and childhood immunisation are examples of routine work, while danger signs require timely referral.",
+   "source": {
+    "title": "Auxiliary nurse midwife",
+    "url": "https://en.wikipedia.org/wiki/Auxiliary_nurse_midwife",
+    "quote": "anm-related work includes maternal and child health"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Major surgery and management of district accounts are outside that frontline role.",
+   "guidance": {
+    "title": "Multi-Purpose Worker-Female (MPW-F) /Auxiliary Nurse Mid Wife (ANM) of HWC-SHC",
+    "url": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/04-SHC_HWC_UHWC_IPHS_Guidelines-2022.pdf#page=90"
+   }
+  },
+  {
+   "q": 18,
+   "question": "The Rogi Kalyan Samiti in a government hospital is responsible for",
+   "answer": "local management and patient welfare",
+   "rule": "Rogi Kalyan Samiti supports local hospital management and patient welfare. The committee of staff and local representatives oversees cleanliness, services and small improvements at the facility.",
+   "source": {
+    "title": "RKS Funds and Utilization",
+    "url": "https://nhm.gov.in/images/pdf/NHM/NHM-Guidelines/Rogi_Kalyan-Samities.pdf#page=25"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Feedback about drinking water or waiting areas can inform local decisions, whereas collecting income tax or issuing passports requires entirely different public authorities."
+  },
+  {
+   "q": 19,
+   "question": "The main objective of the National Mental Health Programme is to",
+   "answer": "make mental health care available at primary level",
+   "rule": "Making mental health care available at primary level improves access for people living far from specialist centres. A trained local team can recognise common problems and arrange referral when needed.",
+   "source": {
+    "title": "National Mental Health Programme",
+    "url": "https://www.dghs.mohfw.gov.in/national-mental-health-programme.php"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Restricting care to city hospitals would increase travel barriers for rural families."
+  },
+  {
+   "q": 20,
+   "question": "The eSanjeevani platform in India provides",
+   "answer": "teleconsultation with doctors",
+   "rule": "eSanjeevani provides teleconsultation with doctors. A patient can discuss symptoms or follow-up questions remotely and receive advice on whether an in-person examination is needed.",
+   "source": {
+    "title": "B. eSanjeevani – National Telemedicine Service",
+    "url": "https://www.mohfw.gov.in/sites/default/files/Publication%20Health%20and%20Family%20Welfare%20Statistics%20in%20India%202023.pdf#page=290"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Tracking an ambulance gives transport information, while sending medicines alone offers no opportunity for clinical discussion."
+  },
+  {
+   "q": 21,
+   "question": "The primary aim of the National Programme for Health Care of the Elderly is to",
+   "answer": "provide accessible geriatric care",
+   "rule": "Accessible geriatric care is the aim of NPHCE. Older adults may need long-term monitoring, treatment and rehabilitation to maintain independence in daily activities.",
+   "source": {
+    "title": "National Programme for Health Care of the Elderly",
+    "url": "https://www.mohfw.gov.in/sites/default/files/52386925Operational%20Guidelines%20for%20NPHCE_0.pdf#page=17"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Maternity services address pregnancy, while sports camps alone cannot meet the varied health needs of older people."
+  },
+  {
+   "q": 22,
+   "question": "Where do RBSK mobile health teams conduct outreach screening for children?",
+   "answer": "Anganwadi centres and government or government-aided schools",
+   "rule": "RBSK mobile teams visit Anganwadi centres and government or government-aided schools. These settings reach younger children and school pupils who may need referral even without a clinic visit.",
+   "source": {
+    "title": "6.3 Mobile Health Teams (MHTs)",
+    "url": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=57"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Adult cardiac wards and veterinary hospitals would miss the intended child population."
+  },
+  {
+   "q": 23,
+   "question": "Which service is offered at a District Early Intervention Centre under RBSK?",
+   "answer": "assess and manage children with developmental delay",
+   "rule": "A District Early Intervention Centre assesses and manages children with developmental delay. A child with difficulty communicating may need coordinated hearing, speech and developmental assessments.",
+   "source": {
+    "title": "4.2 DISTRICT EARLY INTERVENTION CENTRES (DEICs)",
+    "url": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=44"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Maintaining roads or distributing grain cannot provide the individual clinical evaluation and therapy involved."
+  },
+  {
+   "q": 24,
+   "question": "Which number identifies Assam's Sarathi health helpline?",
+   "answer": "104",
+   "rule": "Assam identifies its Sarathi health helpline by the number 104. Remember the service name alongside its number so that a request for health information reaches the intended helpline.",
+   "source": {
+    "title": "Sarathi 104 - National Health Mission - Government Of Assam, India",
+    "url": "https://nhm.assam.gov.in/information-services/sarathi-104"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The separate 108 service is associated with emergency ambulance response."
+  },
+  {
+   "q": 25,
+   "question": "The main goal of the National Tobacco Control Programme is to",
+   "answer": "reduce tobacco use and its health effects",
+   "rule": "The National Tobacco Control Programme aims to reduce tobacco use and related illness. Prevention helps people avoid starting, while support for quitting helps existing users reduce exposure.",
+   "source": {
+    "title": "National Tobacco Control Programme",
+    "url": "https://ntcp.mohfw.gov.in/faqs"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Subsidising cigarettes or encouraging sales would work against both of these public health goals."
+  },
+  {
+   "q": 26,
+   "question": "The National Viral Hepatitis Control Programme mainly provides",
+   "answer": "free testing and indicated treatment for hepatitis B and C",
+   "rule": "The programme offers free testing and indicated treatment for hepatitis B and C through designated services. Testing identifies who needs further evaluation, and clinical findings guide treatment decisions.",
+   "source": {
+    "title": "National Viral Hepatitis Control Programme",
+    "url": "https://nvhcp.mohfw.gov.in/about_us"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Dental implants and hearing examinations cannot assess the liver disease involved."
+  },
+  {
+   "q": 27,
+   "question": "What is the main function of an Ayushman Arogya Mandir, formerly called a Health and Wellness Centre?",
+   "answer": "deliver comprehensive primary care close to home",
+   "rule": "Ayushman Arogya Mandirs bring comprehensive primary care close to home. Families can receive preventive services, assessment of common illnesses and follow-up at the local level.",
+   "source": {
+    "title": "Official Website Ayushman Arogya Mandir",
+    "url": "https://aam.mohfw.gov.in/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A transplant requires a specialised hospital and falls outside routine primary care at these centres."
+  },
+  {
+   "q": 28,
+   "question": "The 108 ambulance service in Assam is used mainly for",
+   "answer": "emergency transport of patients",
+   "rule": "Assam's 108 ambulance service provides emergency transport for patients. After a serious road accident, a caller can report the location and nature of the emergency so an appropriate response can be arranged.",
+   "source": {
+    "title": "Integrated 108 Mrityunjoy Emergency Response Service - National Health Mission - Government Of Assam, India",
+    "url": "https://nhm.assam.gov.in/information-services/detail/integrated-108-mrityunjoy-emergency-response-service"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Routine school journeys and goods transport serve unrelated purposes."
+  },
+  {
+   "q": 29,
+   "question": "The main aim of the National Iodine Deficiency Disorders Control Programme is to",
+   "answer": "ensure iodised salt consumption",
+   "rule": "Adequately iodised salt supplies iodine needed for thyroid hormone production. Monitoring salt quality helps prevent deficiency disorders such as goitre and supports normal development.",
+   "source": {
+    "title": "Iodised salt",
+    "url": "https://en.wikipedia.org/wiki/Iodised_salt",
+    "quote": "the ingestion of iodine prevents iodine deficiency"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The aim is to use iodised salt in appropriate amounts, so increasing total salt intake is unnecessary.",
+   "guidance": {
+    "title": "National Goitre Control Programme (NGCP)",
+    "url": "https://dghs.mohfw.gov.in/national-goitre-control-programme.php"
+   }
+  },
+  {
+   "q": 30,
+   "question": "What is the standard annual family cover under PM-JAY for eligible secondary and tertiary hospitalisation?",
+   "answer": "five lakh rupees",
+   "rule": "The standard PM-JAY limit is five lakh rupees per eligible family each year for covered hospitalisation.",
+   "source": {
+    "title": "Ayushman Bharat Yojana",
+    "url": "https://en.wikipedia.org/wiki/Ayushman_Bharat_Yojana",
+    "quote": "coverage of up to ₹5 lakh per eligible family per year"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The family shares this protection across eligible admissions, so it is neither a cash payment nor a fresh allowance for every hospital visit.",
+   "guidance": {
+    "title": "PM-JAY Letter_Revised-11-08",
+    "url": "https://nha.gov.in/img/resources/Adhikar-Patra.pdf#page=2"
+   }
+  },
+  {
+   "q": 31,
+   "question": "The main purpose of the Nikshay portal in India is to",
+   "answer": "register TB notifications and monitor treatment outcomes",
+   "rule": "Nikshay supports TB notification and tracking of treatment outcomes. Linking follow-up information to the same record allows health workers to review progress and identify patients needing further support.",
+   "source": {
+    "title": "Nikshay & TB Surveillance",
+    "url": "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/India-TB-Report-2020.pdf#page=89"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Births and deaths are registered elsewhere and it is not a booking system."
+  },
+  {
+   "q": 32,
+   "question": "The Jan Aushadhi scheme is intended to",
+   "answer": "provide quality generic medicines at low cost",
+   "rule": "Jan Aushadhi makes quality generic medicines available at affordable prices through dedicated outlets. Lower medicine costs can help patients who need regular refills for chronic conditions.",
+   "source": {
+    "title": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Bharatiya_Janaushadhi_Pariyojana",
+    "quote": "providing quality generic medicines at affordable prices"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Banning branded products or training doctors overseas is unnecessary to achieve this access objective.",
+   "guidance": {
+    "title": "JANAUSHADHI",
+    "url": "https://www.janaushadhi.gov.in/about-pmbjp"
+   }
+  },
+  {
+   "q": 33,
+   "question": "Which NHM Assam initiative supports basic health care through agreements with plantation hospitals?",
+   "answer": "PPP with Tea Garden Hospitals",
+   "rule": "NHM Assam calls this initiative PPP with Tea Garden Hospitals. Agreements with participating garden hospitals help workers and their families obtain basic health services locally.",
+   "source": {
+    "title": "NHM Assam PPP with Tea Garden Hospitals",
+    "url": "https://nhm.assam.gov.in/schemes/ppp-with-tea-garden-hospitals"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A cancer registry records information about cancer and cannot substitute for this arrangement for general care."
+  },
+  {
+   "q": 34,
+   "question": "The main objective of the National Programme for Prevention and Control of Non-Communicable Diseases is to",
+   "answer": "screen for hypertension, diabetes and common cancers and arrange care or referral",
+   "rule": "The programme supports screening for hypertension, diabetes and common cancers in primary care. Abnormal findings prompt further assessment, treatment or referral according to the patient's needs.",
+   "source": {
+    "title": "NP-NCD operational guidelines",
+    "url": "https://www.mohfw.gov.in/sites/default/files/NP-NCD%20Operational%20Guidelines.pdf#page=49"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Malaria belongs to vector-borne disease control and requires a different public health response."
+  },
+  {
+   "q": 35,
+   "question": "A patient at an Ayushman Arogya Mandir needs follow-up after a high blood pressure reading. Which service supports continued care?",
+   "answer": "repeat assessment and access to essential medicines when prescribed",
+   "rule": "Repeat assessment and access to prescribed essential medicines support continued care for high blood pressure. Follow-up allows the team to review readings and discuss difficulties taking medicines.",
+   "source": {
+    "title": "Official Website Ayushman Arogya Mandir",
+    "url": "https://aam.mohfw.gov.in/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Immunisation or ambulance transport alone cannot monitor whether blood pressure is improving."
+  },
+  {
+   "q": 36,
+   "question": "The purpose of the Maternal and Child Tracking System is to",
+   "answer": "track services due for registered pregnant women and children",
+   "rule": "The Maternal and Child Tracking System follows services due for registered pregnant women and children. A worker can use dates already recorded to identify an upcoming antenatal visit or missed vaccination.",
+   "source": {
+    "title": "Maternal and child service tracking",
+    "url": "https://shs.bihar.gov.in/shs/nhm_programme/Immunization/Immunization_Handbook_for_Health_Workers-English.pdf#page=151"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Stock, staff attendance and hospital income require separate administrative records."
+  },
+  {
+   "q": 37,
+   "question": "What government health spending target for 2025 was set in India's National Health Policy 2017?",
+   "answer": "2.5 per cent of GDP",
+   "rule": "India's National Health Policy 2017 set a government health expenditure target of 2.5 per cent of GDP by 2025. The denominator is the country's economic output.",
+   "source": {
+    "title": "NATIONAL HEALTH POLICY, 2017",
+    "url": "https://infrastructureinindia.gov.in/documents/20121/42406/1687514102207_-_National%20Health%20Policy%202017.pdf?download=true#page=8"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The target describes intended public spending and does not establish how much was actually spent."
+  },
+  {
+   "q": 38,
+   "question": "Which funding mechanism gives a Rogi Kalyan Samiti flexibility to address permitted local facility needs under NHM?",
+   "answer": "untied funds subject to programme guidelines",
+   "rule": "Untied funds give the committee flexibility to address approved local needs. The committee still follows spending rules and records decisions so that use of public money can be reviewed.",
+   "source": {
+    "title": "RKS Funds and Utilization",
+    "url": "https://nhm.gov.in/images/pdf/NHM/NHM-Guidelines/Rogi_Kalyan-Samities.pdf#page=25"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Personal loans to employees would serve individuals rather than the facility's patients."
+  },
+  {
+   "q": 39,
+   "question": "What name does NHM Assam use for its integrated 108 emergency response service?",
+   "answer": "Mrityunjoy",
+   "rule": "Mrityunjoy is the name used for Assam's integrated 108 emergency response service. It connects a request for urgent help with ambulance response.",
+   "source": {
+    "title": "Integrated 108 Mrityunjoy Emergency Response Service - National Health Mission - Government Of Assam, India",
+    "url": "https://nhm.assam.gov.in/schemes/mrityunjoy-%E2%80%93-108"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Sarathi identifies a separate helpline, while Nikshay is used for tuberculosis records and Indradhanush concerns immunisation."
+  },
+  {
+   "q": 40,
+   "question": "An older man is housebound and cannot reach the PHC. Which NPHCE service directly addresses his travel difficulty?",
+   "answer": "home-based geriatric assessment and care",
+   "rule": "Home-based geriatric assessment and care can reach an older person unable to travel. A visit can identify mobility limitations and care needs that would otherwise go unreviewed.",
+   "source": {
+    "title": "National Programme for Health Care of the Elderly",
+    "url": "https://www.mohfw.gov.in/sites/default/files/52386925Operational%20Guidelines%20for%20NPHCE_0.pdf#page=17"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A pension may help with expenses but cannot provide a clinical assessment at home."
+  },
+  {
+   "q": 41,
+   "question": "The Rashtriya Bal Swasthya Karyakram is designed to screen children for",
+   "answer": "defects at birth, deficiencies, diseases and developmental delay",
+   "rule": "RBSK groups screening into four Ds covering defects at birth, deficiencies, diseases and developmental delays including disability. These categories help teams look beyond one organ or symptom.",
+   "source": {
+    "title": "6.3 Mobile Health Teams (MHTs)",
+    "url": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=57"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Dental, vision or hearing checks alone would miss other conditions needing early intervention."
+  },
+  {
+   "q": 42,
+   "question": "A child's screening suggests a developmental delay. What should the nurse explain about the referral to a District Early Intervention Centre?",
+   "answer": "further evaluation helps confirm the concern and plan care",
+   "rule": "Further evaluation helps confirm the concern and plan appropriate care. Screening identifies a child who may need support, and specialists can then assess the child's particular needs.",
+   "source": {
+    "title": "4.2 DISTRICT EARLY INTERVENTION CENTRES (DEICs)",
+    "url": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=44"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A screening result alone cannot prove permanent disability or justify waiting until adulthood."
+  },
+  {
+   "q": 43,
+   "question": "A tobacco user asks for help quitting. Which NTCP service directly addresses this request?",
+   "answer": "tobacco cessation counselling",
+   "rule": "Tobacco cessation counselling helps a person plan how to quit. A counsellor can discuss situations that trigger tobacco use, strategies for cravings and follow-up support.",
+   "source": {
+    "title": "National Tobacco Control Programme",
+    "url": "https://ntcp.mohfw.gov.in/faqs"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Agricultural subsidies or export promotion would affect tobacco supply without helping this individual stop using it."
+  },
+  {
+   "q": 44,
+   "question": "Under the National Health Mission, a First Referral Unit at a district hospital is expected to provide",
+   "answer": "comprehensive emergency obstetric and newborn care with surgery and blood",
+   "rule": "A functional First Referral Unit provides comprehensive emergency obstetric and newborn care, including caesarean capability and access to blood. These services matter when a delivery becomes complicated and rapid intervention is needed.",
+   "source": {
+    "title": "First Referral Units (FRUs)",
+    "url": "https://www.mohfw.gov.in/sites/default/files/RHS%202019-20_2.pdf#page=80"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Outpatient consultations or ambulance parking cannot meet those requirements."
+  },
+  {
+   "q": 45,
+   "question": "Which countrywide elimination target for 2030 is explicitly stated in India's National Viral Hepatitis Control Programme?",
+   "answer": "hepatitis C",
+   "rule": "The national programme explicitly targets countrywide elimination of hepatitis C by 2030. It also addresses other forms of viral hepatitis, including reducing illness and deaths associated with hepatitis B.",
+   "source": {
+    "title": "National Viral Hepatitis Control Programme",
+    "url": "https://nvhcp.mohfw.gov.in/about_us"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Measles, malaria and tetanus belong to separate disease control efforts."
+  },
+  {
+   "q": 46,
+   "question": "Which eSanjeevani service was introduced for patients to consult doctors directly from home?",
+   "answer": "eSanjeevaniOPD",
+   "rule": "eSanjeevaniOPD was introduced for direct remote consultations between patients and doctors. A patient could seek outpatient advice from home through this service.",
+   "source": {
+    "title": "eSanjeevani – National telemedicine Service",
+    "url": "https://www.mohfw.gov.in/sites/default/files/san.pdf#page=2"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The original eSanjeevaniAB-HWC model instead linked providers at local health centres with doctors at referral hubs."
+  },
+  {
+   "q": 47,
+   "question": "The Janani Shishu Suraksha Karyakram entitles a pregnant woman delivering in a public facility to",
+   "answer": "free delivery, drugs, diagnostics, diet and transport",
+   "rule": "JSSK covers free delivery, medicines, diagnostics, diet and specified transport at public facilities. The entitlement includes caesarean delivery when required and helps reduce expenses around childbirth.",
+   "source": {
+    "title": "Janani Shishu Suraksha Karyakram (JSSK) :: National Health Mission",
+    "url": "https://nhm.gov.in/index4.php?lang=1&level=0&lid=758&linkid=487"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A cash prize alone would not ensure access to these specific services."
+  },
+  {
+   "q": 48,
+   "question": "A mother asks what the anganwadi centre near her home can offer her two year old child. The correct answer is",
+   "answer": "supplementary nutrition and growth monitoring",
+   "rule": "Supplementary nutrition and growth monitoring are appropriate for a child aged two. Regular measurements can help identify poor growth and prompt counselling or referral.",
+   "source": {
+    "title": "Anganwadi",
+    "url": "https://en.wikipedia.org/wiki/Anganwadi",
+    "quote": "nutrition education and supplementation, as well as pre-school activities"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Preschool education generally begins at age three, while pensions and adult employment are unrelated to this child's needs.",
+   "guidance": {
+    "title": "Saksham Anganwadi and POSHAN 2.0",
+    "url": "https://wcd.gov.in/documents/uploaded/Mission%20Saksham%20Anganwadi%20and%20Poshan%202.0%20scheme%20guidelines.pdf?v=1#page=21"
+   }
+  },
+  {
+   "q": 49,
+   "question": "Which district programme under the National Mental Health Programme trains general health personnel to recognise common mental disorders?",
+   "answer": "District Mental Health Programme",
+   "rule": "The District Mental Health Programme trains general health personnel to recognise common mental disorders and connect patients with care. This helps people obtain support through nearby services.",
+   "source": {
+    "title": "National Mental Health Programme",
+    "url": "https://www.dghs.mohfw.gov.in/national-mental-health-programme.php"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The leprosy, tobacco and hepatitis programmes have different objectives and do not coordinate district mental health training."
+  }
+ ]
+}
