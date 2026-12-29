@@ -1,0 +1,46 @@
+{
+ "batch": 1269,
+ "file": "data/exams/rrb-ntpc/mathematics/simple-interest/question-001.json",
+ "date": "2026-12-29",
+ "questions": 75,
+ "explanation_rewrites": 75,
+ "subject": "RRB NTPC mathematics, simple interest: 75 questions.",
+ "key_check": "Every row was recomputed with exact fractions from its own numbers: SI = P × r × t / 100, the amount as P + SI, the sum as A ÷ (1 + r·t/100) or I × 100 / (r·t), the rate as I × 100 / (P·t), the time as I × 100 / (P·r), the k-times rows as (k − 1) × 100 / t and t × (want − 1) / (k − 1), the two-part rows by solving the single equation in x and then reading the part the stem asks for, and the ratio rows from the proportionality of interest to sum and to time.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "Row 33: a sum that amounts to ₹4,480 in two years at 12% is ₹3,612.90, but the key was ₹3,500. ₹3,500 at 12% for two years amounts to ₹4,340, so the stem now carries ₹4,340 in both languages and the key stands.",
+  "Row 49: a sum that becomes ₹1,760 in three years at 8% is ₹1,419.35, but the key was ₹1,400. ₹1,400 at 8% for three years becomes ₹1,736, so the stem now carries ₹1,736 and the key stands.",
+  "All 75 explanations were one-line restatements and were rewritten to show the arithmetic, the rule, each of the three wrong options with the slip it represents (the sum with no interest, the amount for the interest, one year more or less, a wrong rate and what it would earn, a wrong time and what it would earn), and a Check line, in English and Assamese."
+ ],
+ "facts_needing_care": [
+  "Becoming k times means the interest equals (k − 1) times the sum, so doubling is 100/r years and trebling is 200/r years.",
+  "A two-part lending gives one equation in x; the stem may ask for the part at the lower rate, which is the total minus x.",
+  "For the same sum and rate the interest is proportional to the time, so a ratio of interests can be read as a ratio of times.",
+  "A rate that is one point higher adds P × 1 × t / 100, not one per cent of the interest."
+ ],
+ "gates": {
+  "audit_file": "PASS 75 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A19 B19 C19 D18",
+  "no_removal": "PASS 75->75 and 300->300",
+  "verified_coverage": "PASS 75/75 (0 page, 75 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 75 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 75,
+  "factual_wrong": 2,
+  "structural_fixes": 2,
+  "explanation_rewrites": 75,
+  "already_correct": 73,
+  "removed": 0,
+  "confirmed_by_rule": 75
+ },
+ "final_state": "75 rows, both languages complete, two broken rows repaired, every key recomputed and every explanation rebuilt.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-simple-interest-question-001.json",
+  "generator": "audit/fix1269.py",
+  "reasoning": "audit/check1269.py recomputes every row"
+ }
+}
