@@ -350,7 +350,8 @@ duplicate option, language and layout defects.
 | 1198 | motion-force | 32 | 4 | 0 | 32 | 55 |
 | 1199 | electricity-magnetism | 43 | 6 | 0 | 43 | 64 |
 | 1200 | acids-bases-salts | 31 | 9 | 0 | 31 | 50 |
-| **total** | **342 batches** | **41622** | **364** | **478** | **40400** | **39683** |
+| 1201 | time-speed-distance | 23 | 0 | 0 | 0 | 0 |
+| **total** | **343 batches** | **41645** | **364** | **478** | **40400** | **39683** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3698,4 +3699,9 @@ Source check: 31 of 31 confirmed on an article.
 | 27 | wording | 1 | Clarify charge carriers. | Mobile ions carry charge through an aqueous acid solution. Positive and negative ions move in opposite directions under an electric field. Free electr |
 | 28 | wording | 1 | Ask about successive proton donation. | Sulphuric acid can donate two protons in stages. The first transfer leaves hydrogen sulphate, which can lose another proton to form sulphate. Nitric a |
 | 29 | wording | 1 | Use the neutralisation mechanism and remove an unsupported safety assurance. | An antacid neutralises some stomach acid through an acid–base reaction. A basic ingredient reacts with hydrogen ions and reduces their activity. |
+
+## Batch 1201 — time-speed-distance (23 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
 
