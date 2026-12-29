@@ -1,0 +1,55 @@
+{
+ "batch": 1282,
+ "file": "data/exams/rrb-ntpc/mathematics/height-distance/question-001.json",
+ "date": "2026-12-29",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "subject": "RRB NTPC mathematics, height and distance: 80 questions.",
+ "key_check": "Every key was recomputed from the row's own numbers with tan 30° = 1/√3, tan 45° = 1 and tan 60° = √3: distance × tan θ for a height, height ÷ tan θ for a distance, L sin θ for a ladder or kite, √(L² − d²) by Pythagoras, d ÷ cos θ for the broken part, h ÷ (cot α − cot β) for the two readings and the two points, the two-pole difference with Pythagoras, and the window and building differences. Each option text was read back as a number before the comparison.",
+ "wrong_keys": [
+  {
+   "q": 64,
+   "was": "15√3 m",
+   "now": "5√3 m",
+   "reason": "L(1 + sin 30°) = 15 gives L = 10 m and the distance L cos 30° = 5√3 m; 15√3 m would need the whole height to be the broken part. 5√3 m was already an option, so the key moved from A to B with no option text change."
+  }
+ ],
+ "structural_fixes": [
+  "Twelve 45° rows printed their own answer in the stem (\"a point 30 m away ... the height is 30 m\"). Each was turned to 30° or 60° and the keyed option follows the new answer; the old number stays in the stem as a distractor and no option was removed.",
+  "All 320 option rows were plain English (\"30 m\", \"20/√3 m\", \"10(√3 + 1) m\", \"60°\") and now carry an Assamese reading (\"30 মি.\", \"20/√3 মি.\", \"10(√3 + 1) মি.\", \"60°\").",
+  "All 80 explanations were one-line restatements and were rewritten to show the formula, the substitution, each of the three wrong options and a Check line, in English and Assamese."
+ ],
+ "facts_needing_care": [
+  "tan θ = height ÷ distance: a height is distance × tan θ and a distance is height ÷ tan θ, never the other way round.",
+  "A ladder against a wall uses sin θ for the height reached and cos θ for the foot distance.",
+  "In a broken tree the broken part is the hypotenuse, so its length is the ground distance ÷ cos θ, and the standing part is L sin θ.",
+  "Two readings after walking towards the tower differ by the walk, so h = walk ÷ (cot α − cot β) with α the farther angle.",
+  "An angle of depression from the top equals the angle of elevation from the point below.",
+  "The two poles problem uses the height difference with the ground distance, not the sum of the heights."
+ ],
+ "gates": {
+  "audit_file": "PASS 80 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A20 B20 C20 D20",
+  "no_removal": "PASS 80->80 and 320->320",
+  "verified_coverage": "PASS 80/80 (0 page, 80 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 80 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 80,
+  "factual_wrong": 1,
+  "structural_fixes": 13,
+  "explanation_rewrites": 80,
+  "already_correct": 79,
+  "removed": 0,
+  "confirmed_by_rule": 80
+ },
+ "final_state": "80 rows, both languages complete; one wrong key corrected, twelve stems re-angled so no answer is printed in its own stem, every explanation rebuilt and every option given an Assamese reading.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-height-distance-question-001.json",
+  "generator": "audit/fix1282.py",
+  "reasoning": "audit/check1282.py recomputes every row"
+ }
+}
