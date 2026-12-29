@@ -1,0 +1,67 @@
+{
+ "batch": 1209,
+ "file": "data/exams/dhs-dme-technical/technical-science/biology/diseases-health/question-001.json",
+ "date": "2026-12-29",
+ "questions": 38,
+ "explanation_rewrites": 15,
+ "subject": "DHS/DME technical science biology, diseases and health: 38 questions.",
+ "key_check": "No key was changed. Each key was read against its own option set: Plasmodium and the female Anopheles mosquito for malaria, Aedes for dengue, Mycobacterium tuberculosis for tuberculosis, HIV for AIDS, a virus for polio, virology for the study of viruses, Rhizobium in legume nodules, Trypanosoma brucei for sleeping sickness, hepatitis A for the water-borne viral liver disease, ascariasis for the worm disease, Culex for filariasis, Vibrio cholerae for cholera, kala-azar for the protozoan disease, BCG for tuberculosis, helper T cells for what AIDS destroys, the liver and then red cells for malaria, diabetes for the non-communicable disease, the sandfly for kala-azar, Entamoeba histolytica for amoebic dysentery, vitamin C for antibody support, type 1 diabetes for insulin lack, ringworm for the fungal disease, the pathogen-to-symptom interval for incubation, breeding-site control and nets for malaria, cholera for water-borne spread, a soil-contaminated deep wound for tetanus, early detection and full treatment for tuberculosis, bilirubin for jaundice, the Culex mosquito underwriting filariasis as the vector-borne disease, platelet fall with capillary leak for dengue bleeding, the upper lobe cavity for pulmonary tuberculosis, the sporozoite for the stage injected, corneal damage for the measles complication treated with vitamin A, dehydration and electrolyte loss for cholera death, the bile duct for jaundice with pale stools, and wound washing before the virus reaches nerve endings for rabies.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 9 repeated row 31 word for word (acid-fast bacilli, upper lobe cavity, pulmonary tuberculosis); it now covers hepatitis A as the water-borne viral liver disease, key still at option D",
+  "row 10 repeated row 30 (dengue haemorrhagic bleeding from platelets and capillary leak); it now covers ascariasis as the worm disease, key still at option A",
+  "row 11 repeated row 1 and row 32 (the malaria mosquito); it now covers Culex as the vector of filariasis, key still at option A",
+  "row 18 repeated row 2 (the dengue mosquito); it now covers the sandfly as the vector of kala-azar, key still at option B",
+  "row 32 repeated rows 1 and 11 (Anopheles again); it now covers the sporozoite as the stage the mosquito injects, key still at option A",
+  "row 4's HIV option carried no Assamese text; it now reads HIV with the Assamese name in brackets (LANG.option_1_untranslated)"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 1,
+   "note": "only the female Anopheles takes a blood meal, so only she transmits the parasite"
+  },
+  {
+   "row": 15,
+   "note": "HIV binds the CD4 receptor of helper T cells, which is why those cells fall and immunity collapses"
+  },
+  {
+   "row": 20,
+   "note": "vitamin C supports immune cell function; vitamin K acts in clotting and B12 in nerve and red cell formation"
+  },
+  {
+   "row": 30,
+   "note": "dengue haemorrhagic fever shows plasma leakage with a falling platelet count, not a rise"
+  },
+  {
+   "row": 32,
+   "note": "sporozoites form in the mosquito gut, reach the salivary glands and are injected at the next bite"
+  },
+  {
+   "row": 36,
+   "note": "washing the bite removes virus-laden saliva before it reaches nerve endings; vaccine follows at once"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 38 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A10 B10 C9 D9",
+  "no_removal": "PASS 38->38 and 152->152",
+  "verified_coverage": "PASS 38/38",
+  "digits": "PASS",
+  "scan_quality": "PASS 38 rows",
+  "quotes": "PASS 38 OK, 0 PART, 0 MISS, 0 ERR"
+ },
+ "summary": {
+  "scanned": 38,
+  "factual_wrong": 0,
+  "structural_fixes": 6,
+  "explanation_rewrites": 15,
+  "already_correct": 23,
+  "removed": 0
+ },
+ "final_state": "38 rows, both languages complete, no wrong key; five rows that repeated another row were rebuilt in place onto their own facts, the untranslated HIV option now carries Assamese, and every row has a Wikipedia sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-biology-diseases-health-question-001.json"
+ }
+}
