@@ -2,8 +2,8 @@
   {
     "id": "physics-002",
     "q": {
-      "en": "The SI unit of work is?",
-      "as": "কামৰ SI একক কি?"
+      "en": "What is the SI unit of mechanical work?",
+      "as": "যান্ত্ৰিক কামৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -25,15 +25,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Work is the product of force and displacement (W = F·d), and its SI unit is the joule (J), where 1 J = 1 N·m.",
-      "as": "কাম = বল × সৰণ (W = F·d), ইয়াৰ SI একক জুল (J); 1 জুল = 1 নিউটন·মিটাৰ।"
+      "en": "Mechanical work is measured in joules. When a force of one newton moves an object one metre along its direction, it transfers one joule. Newton measures force alone, ampere measures electric current and volt measures potential difference between two points.",
+      "as": "যান্ত্ৰিক কাম জুলত জোখা হয়। এক নিউটন বলে নিজৰ দিশত বস্তু এটা এক মিটাৰ লৰালে এক জুল শক্তি সঞ্চাৰ হয়। নিউটনে কেৱল বল জোখে। এম্পিয়াৰে বৈদ্যুতিক প্ৰবাহ আৰু ভল্টে দুটা বিন্দুৰ মাজৰ বৈদ্যুতিক বিভৱ পাৰ্থক্য জোখে।"
     }
   },
   {
     "id": "physics-015",
     "q": {
-      "en": "The SI unit of power is?",
-      "as": "ক্ষমতাৰ SI একক কি?"
+      "en": "What is the SI unit of power?",
+      "as": "ক্ষমতাৰ আন্তঃৰাষ্ট্ৰীয় একক কি?"
     },
     "options": [
       {
@@ -55,75 +55,75 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Power is the rate of doing work, P = W/t, and its SI unit is the watt (W); 1 W = 1 J/s.",
-      "as": "ক্ষমতা হৈছে কাম কৰাৰ হাৰ, P = W/t; ইয়াৰ SI একক ৱাট (W), 1 ৱাট = 1 জুল/ছে।"
+      "en": "The watt is the SI unit of power. A machine delivering one joule of work each second has an output of one watt. Joules count the work itself, newtons measure force and pascals describe pressure on a surface.",
+      "as": "ক্ষমতাৰ আন্তঃৰাষ্ট্ৰীয় একক ৱাট। যন্ত্ৰ এটাই প্ৰতি ছেকেণ্ডত এক জুলকৈ কাম কৰিলে তাৰ ক্ষমতা এক ৱাট হয়। কেৱল কামৰ পৰিমাণ জুলত প্ৰকাশ কৰা হয়। নিউটনে বলৰ মান আৰু পাস্কেলে কোনো পৃষ্ঠত প্ৰয়োগ কৰা চাপৰ মান জোখে।"
     }
   },
   {
     "id": "physics-050",
     "q": {
-      "en": "Kinetic energy of a body is given by?",
-      "as": "এটা বস্তুৰ গতিশক্তিৰ সূত্ৰ কি?"
+      "en": "For a particle of mass m moving at ordinary speed v, which expression gives its kinetic energy?",
+      "as": "সাধাৰণ দ্ৰুতি v ৰে চলা m ভৰৰ কণা এটাৰ গতিশক্তিৰ ৰাশি কোনটো?"
     },
     "options": [
       {
         "en": "mgh",
-        "as": "mgh"
+        "as": "ভৰ × মহাকৰ্ষণজনিত ত্বৰণ × উচ্চতা (mgh)"
       },
       {
         "en": "mv",
-        "as": "mv"
+        "as": "ভৰ × বেগ (mv)"
       },
       {
         "en": "½ mv²",
-        "as": "½ mv²"
+        "as": "ভৰ আৰু দ্ৰুতিৰ বৰ্গৰ গুণফলৰ আধা (½ mv²)"
       },
       {
         "en": "ma",
-        "as": "ma"
+        "as": "ভৰ × ত্বৰণ (ma)"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The kinetic energy of a moving body is given by KE = ½ mv², where m is mass and v is velocity. Thus ½ mv² is the correct formula.",
-      "as": "গতিশীল বস্তু এটাৰ গতিশক্তি KE = ½ mv², য'ত m হ'ল ভৰ আৰু v হ'ল বেগ। সেয়ে ½ mv² শুদ্ধ সূত্ৰ।"
+      "en": "Kinetic energy equals half the mass times the square of speed. Squaring speed accounts for the rapidly increasing work needed to accelerate a particle. Mass times velocity gives momentum, mass times acceleration gives force and the height expression gives gravitational energy.",
+      "as": "গতিশক্তি ভৰ আৰু দ্ৰুতিৰ বৰ্গৰ গুণফলৰ আধা। দ্ৰুতি বঢ়োৱাৰ লগে লগে প্ৰয়োজনীয় কাম দ্ৰুতভাৱে বঢ়াৰ কাৰণ এই বৰ্গ। ভৰক বেগেৰে পূৰণ কৰিলে ভৰবেগ আৰু ত্বৰণেৰে পূৰণ কৰিলে বল পোৱা যায়। উচ্চতা থকা ৰাশিটোৱে মহাকৰ্ষণীয় স্থিতিশক্তিৰ পৰিৱৰ্তন দিয়ে।"
     }
   },
   {
     "id": "physics-051",
     "q": {
-      "en": "Potential energy of a body at height h is?",
-      "as": "h উচ্চতাত থকা বস্তুৰ স্থিতিশক্তি কি?"
+      "en": "In uniform gravity g, what is the gain in gravitational potential energy when mass m rises through height h?",
+      "as": "সমান মহাকৰ্ষণজনিত ত্বৰণ g থকা ঠাইত m ভৰৰ বস্তু এটা h উচ্চতালৈ তুলিলে মহাকৰ্ষণীয় স্থিতিশক্তি কিমান বাঢ়ে?"
     },
     "options": [
       {
         "en": "½ mv²",
-        "as": "½ mv²"
+        "as": "ভৰ আৰু দ্ৰুতিৰ বৰ্গৰ গুণফলৰ আধা (½ mv²)"
       },
       {
         "en": "mv",
-        "as": "mv"
+        "as": "ভৰ × বেগ (mv)"
       },
       {
         "en": "ma",
-        "as": "ma"
+        "as": "ভৰ × ত্বৰণ (ma)"
       },
       {
         "en": "mgh",
-        "as": "mgh"
+        "as": "ভৰ × মহাকৰ্ষণজনিত ত্বৰণ × উচ্চতা (mgh)"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Gravitational potential energy of a body raised to height h is PE = mgh, where g is acceleration due to gravity. Hence mgh is correct.",
-      "as": "h উচ্চতালৈ তোলা বস্তু এটাৰ মহাকৰ্ষণীয় স্থিতিশক্তি PE = mgh, য'ত g হ'ল মহাকৰ্ষণজনিত ত্বৰণ। সেয়ে mgh শুদ্ধ।"
+      "en": "The gain is mgh because the weight mg acts through a vertical height h against the lift. Only the vertical rise matters in a uniform field. The speed squared expression describes kinetic energy, while mass times velocity gives momentum and mass times acceleration gives force.",
+      "as": "স্থিতিশক্তিৰ বৃদ্ধি mgh হয় কাৰণ h উচ্চতালৈ তোলাৰ সময়ত mg ওজনৰ বিপৰীতে কাম কৰা হয়। সুষম ক্ষেত্ৰত কেৱল উলম্ব উচ্চতাৰ বৃদ্ধিহে প্ৰাসংগিক। দ্ৰুতিৰ বৰ্গ থকা ৰাশিটোৱে গতিশক্তি দিয়ে। ভৰক বেগেৰে পূৰণ কৰিলে ভৰবেগ আৰু ত্বৰণেৰে পূৰণ কৰিলে বল পোৱা যায়।"
     }
   },
   {
     "id": "physics-063",
     "q": {
-      "en": "Which law states that energy can neither be created nor destroyed?",
-      "as": "শক্তি সৃষ্টি বা ধ্বংস কৰিব নোৱাৰি বুলি কোন সূত্ৰই কয়?"
+      "en": "Which law explains why the total energy of an isolated system remains constant?",
+      "as": "বিচ্ছিন্ন তন্ত্ৰ এটাৰ মুঠ শক্তি কিয় একে থাকে সেই কথা কোনটো সূত্ৰই বুজায়?"
     },
     "options": [
       {
@@ -145,45 +145,45 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The law of conservation of energy states that energy can neither be created nor destroyed, only converted from one form to another. Hence this is the correct law.",
-      "as": "শক্তি সংৰক্ষণৰ সূত্ৰ অনুসৰি শক্তি সৃষ্টি বা ধ্বংস কৰিব নোৱাৰি, কেৱল এটা ৰূপৰ পৰা আন ৰূপলৈ ৰূপান্তৰিত হয়। সেয়ে এইটোৱে শুদ্ধ সূত্ৰ।"
+      "en": "The law of conservation of energy allows changes of form while keeping the total fixed in an isolated system. Newton’s third law relates paired forces, Boyle’s law connects gas pressure and volume at constant temperature and Ohm’s law relates voltage and current.",
+      "as": "শক্তি সংৰক্ষণৰ সূত্ৰ অনুসৰি বিচ্ছিন্ন তন্ত্ৰত শক্তিৰ ৰূপ সলনি হ’লেও মুঠ পৰিমাণ একে থাকে। নিউটনৰ তৃতীয় সূত্ৰই ক্ৰিয়া আৰু প্ৰতিক্ৰিয়া বলৰ সম্পৰ্ক দিয়ে। বয়েলৰ সূত্ৰই স্থিৰ উষ্ণতাত গেছৰ চাপ আৰু আয়তনৰ আৰু ওমৰ সূত্ৰই বিভৱ পাৰ্থক্য আৰু প্ৰবাহৰ সম্পৰ্ক দিয়ে।"
     }
   },
   {
     "id": "physics-072",
     "q": {
-      "en": "The SI unit of energy is?",
-      "as": "শক্তিৰ SI একক কি?"
+      "en": "Which combination of SI base units represents a joule of energy?",
+      "as": "এক জুল শক্তিক মূল এককৰ কোনটো সংযোগেৰে প্ৰকাশ কৰিব পাৰি?"
     },
     "options": [
       {
-        "en": "Ampere",
-        "as": "এম্পিয়াৰ"
+        "en": "kg m per second",
+        "as": "কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"
       },
       {
-        "en": "Pascal",
-        "as": "পাস্কেল"
+        "en": "kg m per second squared",
+        "as": "কিলোগ্ৰাম মিটাৰ ভাগ ছেকেণ্ডৰ বৰ্গ"
       },
       {
-        "en": "Joule",
-        "as": "জুল"
+        "en": "kg m² per second squared",
+        "as": "কিলোগ্ৰাম বৰ্গমিটাৰ ভাগ ছেকেণ্ডৰ বৰ্গ"
       },
       {
-        "en": "Newton",
-        "as": "নিউটন"
+        "en": "kg m² per second cubed",
+        "as": "কিলোগ্ৰাম বৰ্গমিটাৰ ভাগ ছেকেণ্ডৰ ঘন"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Energy is the capacity to do work and its SI unit is the joule (J), where 1 J = 1 N·m = 1 kg·m²/s². Newton is the unit of force, pascal of pressure and ampere of current.",
-      "as": "শক্তি হ'ল কাম কৰাৰ সামৰ্থ্য, ইয়াৰ SI একক জুল (J); 1 জুল = 1 নিউটন·মিটাৰ। নিউটন বলৰ, পাস্কেল চাপৰ আৰু এম্পিয়াৰ প্ৰৱাহৰ একক।"
+      "en": "One joule equals a kilogram times a square metre divided by a second squared. Multiply the force unit by a metre to obtain the extra length. The other combinations describe momentum, force and power, the last involving another division by time.",
+      "as": "এক জুল পাবলৈ এক কিলোগ্ৰাম আৰু এক বৰ্গমিটাৰৰ গুণফলক এক ছেকেণ্ডৰ বৰ্গৰে ভাগ কৰা হয়। বলৰ এককক দৈৰ্ঘ্যৰে পূৰণ কৰা বাবে দ্বিতীয়টো দৈৰ্ঘ্য আহে। আন এককবোৰ ভৰবেগ, বল আৰু ক্ষমতাৰ। ক্ষমতাৰ ক্ষেত্ৰত সময়েৰে আৰু এবাৰ ভাগ কৰিব লাগে।"
     }
   },
   {
     "id": "physics-074",
     "q": {
-      "en": "Power is defined as?",
-      "as": "ক্ষমতাৰ সংজ্ঞা কি?"
+      "en": "What does mechanical power measure?",
+      "as": "যান্ত্ৰিক ক্ষমতাই কি জোখে?"
     },
     "options": [
       {
@@ -191,29 +191,29 @@
         "as": "কাম কৰাৰ হাৰ"
       },
       {
-        "en": "Force × distance",
-        "as": "বল × দূৰত্ব"
+        "en": "Force times distance",
+        "as": "বল আৰু দূৰত্বৰ গুণফল"
       },
       {
-        "en": "Mass × acceleration",
-        "as": "ভৰ × ত্বাৰণ"
+        "en": "Mass times acceleration",
+        "as": "ভৰ আৰু ত্বৰণৰ গুণফল"
       },
       {
-        "en": "Work × time",
-        "as": "কাম × সময়"
+        "en": "Work times time",
+        "as": "কাম আৰু সময়ৰ গুণফল"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Power is the rate of doing work, P = W/t, and its SI unit is the watt (1 W = 1 J/s). Work × time and force × distance do not define power.",
-      "as": "ক্ষমতা হ'ল কাম কৰাৰ হাৰ, P = W/t; ইয়াৰ SI একক ৱাট (1 ৱাট = 1 জুল/ছে.)।"
+      "en": "Mechanical power measures the rate of doing work. Two machines lifting the same load through the same height do equal work, but the faster one delivers more power. Force times distance along it gives work, mass times acceleration gives force and multiplying work by time gives no rate.",
+      "as": "যান্ত্ৰিক ক্ষমতাই কাম কৰাৰ হাৰ জোখে। একে ভাৰ একে উচ্চতালৈ তোলা দুটা যন্ত্ৰই সমান কাম কৰিলেও কম সময় লোৱাটোৰ ক্ষমতা বেছি। বল আৰু তাৰ দিশৰ দূৰত্বৰ গুণফলে কাম দিয়ে। ভৰ আৰু ত্বৰণৰ গুণফলে বল দিয়ে। কামক সময়েৰে পূৰণ কৰিলে হাৰ নোলায়।"
     }
   },
   {
     "id": "physics-075",
     "q": {
-      "en": "1 horsepower is equal to?",
-      "as": "1 হৰ্চপাৱাৰ কিমানৰ সমান?"
+      "en": "To the nearest watt, what is one mechanical horsepower?",
+      "as": "এক যান্ত্ৰিক অশ্বশক্তিৰ মান নিকটতম ৱাটত কিমান?"
     },
     "options": [
       {
@@ -235,15 +235,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "One horsepower (1 hp) is equal to exactly 746 watts in the metric (SI) convention, a unit originally defined for comparing engines.",
-      "as": "এক হৰ্চপাৱাৰ (1 hp) = 746 ৱাট। ইঞ্জিনৰ ক্ষমতা তুলনা কৰিবলৈ এই একক ব্যৱহাৰ হয়।"
+      "en": "One mechanical horsepower rounds to 746 W because its value is about 745.7 W. Metric horsepower uses a different definition. A kilowatt equals 1000 W, so 746 kW is far too large and 76 W is much too small.",
+      "as": "এক যান্ত্ৰিক অশ্বশক্তিৰ মান নিকটতম ৱাটত 746 ৱাট হয় কাৰণ ইয়াৰ মান প্ৰায় 745.7 ৱাট। মেট্ৰিক অশ্বশক্তিৰ সংজ্ঞা বেলেগ। এক কিলোৱাটত 1000 ৱাট থাকে। গতিকে 746 কিলোৱাট বিচৰা মানতকৈ বহুত বেছি আৰু 76 ৱাট বিচৰা মানতকৈ বহুত কম।"
     }
   },
   {
     "id": "physics-111",
     "q": {
-      "en": "The energy of the Sun is produced mainly by?",
-      "as": "সূৰ্যৰ শক্তি মূলতঃ কিৰ দ্বাৰা উৎপন্ন হয়?"
+      "en": "What is the main source of energy in the Sun’s core?",
+      "as": "সূৰ্যৰ কেন্দ্ৰভাগত শক্তিৰ মূল উৎস কি?"
     },
     "options": [
       {
@@ -265,15 +265,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The Sun's energy is produced mainly by nuclear fusion, in which hydrogen nuclei combine to form helium and release enormous energy.",
-      "as": "সূৰ্যৰ শক্তি মূলতঃ নিউক্লীয় সংযোজনৰ দ্বাৰা উৎপন্ন হয়, য'ত হাইড্ৰ'জেন নিউক্লিয়াছ মিলি হিলিয়াম গঠন কৰে আৰু বিপুল শক্তি মুক্ত কৰে।"
+      "en": "Nuclear fusion powers the Sun as hydrogen nuclei combine to produce helium and release energy. The mass difference supplies the released energy. Fission splits heavy nuclei, while burning coal is a chemical process involving electrons rather than the rearrangement of nuclei.",
+      "as": "সূৰ্যৰ কেন্দ্ৰত নিউক্লীয় সংযোজনৰ ফলত হাইড্ৰ’জেনৰ কেন্দ্ৰক লগ লাগি হিলিয়াম গঠন কৰে আৰু শক্তি ওলায়। ভৰৰ পাৰ্থক্যৰ পৰা এই শক্তি পোৱা যায়। নিউক্লীয় বিভাজনত গধুৰ কেন্দ্ৰক ভাগ হয়। কয়লা দহন ইলেক্ট্ৰনৰ লগত জড়িত ৰাসায়নিক বিক্ৰিয়া, ইয়াত কেন্দ্ৰকৰ পুনৰ্বিন্যাস নহয়।"
     }
   },
   {
     "id": "physics-140",
     "q": {
-      "en": "Which of the following is not a unit of energy?",
-      "as": "তলৰ কোনটো শক্তিৰ একক নহয়?"
+      "en": "Which of these units measures force?",
+      "as": "তলৰ কোনটো এককে বল জোখে?"
     },
     "options": [
       {
@@ -295,78 +295,78 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Newton is the SI unit of force, not of energy; joule, calorie and kilowatt-hour are all units of energy. Hence 'Newton' is correct.",
-      "as": "নিউটন বলৰ SI একক, শক্তিৰ নহয়; জুল, কেলৰি আৰু কিলোৱাট-ঘণ্টা সকলো শক্তিৰ একক। সেয়ে 'নিউটন' শুদ্ধ উত্তৰ।"
+      "en": "The newton measures force. A force must also act through a displacement to transfer energy as mechanical work. The joule is the SI energy unit, the calorie is often used for heat and the kilowatt-hour records energy consumed over time.",
+      "as": "নিউটন বলৰ একক। যান্ত্ৰিক কামৰ জৰিয়তে শক্তি সঞ্চাৰ হ’বলৈ বলৰ দিশত সৰণৰ উপাংশও লাগিব। জুল শক্তিৰ আন্তঃৰাষ্ট্ৰীয় একক। তাপৰ পৰিমাণ প্ৰকাশ কৰিবলৈ কেলৰি ব্যৱহাৰ কৰা হয়। এটা সময়ৰ ভিতৰত ব্যৱহাৰ কৰা বৈদ্যুতিক শক্তি কিলোৱাট ঘণ্টাত জোখা হয়।"
     }
   },
   {
     "id": "physics-284",
     "leaf": "work-energy-power",
     "q": {
-      "en": "Work is said to be done when a force",
-      "as": "কাম কৰা বোলা হয় যেতিয়া বলে"
+      "en": "When does a constant force do positive work on an object?",
+      "as": "স্থিৰ বল এটাই বস্তু এটাৰ ওপৰত কেতিয়া ধনাত্মক কাম কৰে?"
     },
     "options": [
       {
-        "en": "acts perpendicular to the displacement",
-        "as": "সৰণৰ লম্বভাৱে ক্ৰিয়া কৰে"
+        "en": "Displacement is perpendicular to the force",
+        "as": "সৰণ বলৰ লম্ব দিশত হ’লে"
       },
       {
-        "en": "acts on a stationary body",
-        "as": "স্থিৰ বস্তুৰ ওপৰত ক্ৰিয়া কৰে"
+        "en": "The object remains at rest",
+        "as": "বস্তুটো স্থিৰ হৈ থাকিলে"
       },
       {
-        "en": "produces a displacement in its own direction",
-        "as": "নিজৰ দিশত সৰণ ঘটায়"
+        "en": "Displacement has a component along the force",
+        "as": "বলৰ দিশত সৰণৰ উপাংশ থাকিলে"
       },
       {
-        "en": "is balanced by another force",
-        "as": "আন এটা বলে ভাৰসাম্য কৰে"
+        "en": "The object moves directly against the force",
+        "as": "বস্তুটো বলৰ ঠিক বিপৰীত দিশত গ’লে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Work needs both a force and a displacement along that force, so pushing a wall that does not move does no work. A perpendicular force also does no work.",
-      "as": "কামলৈ বল আৰু সেই বলৰ দিশত সৰণ দুয়োটা লাগে, সেয়ে নলৰা বেৰ ঠেলিলে কাম নহয়। লম্ব বলেও কাম নকৰে।"
+      "en": "Work is positive when displacement has a component along the force. Pulling a trolley forward with an inclined handle illustrates this. Perpendicular motion or no displacement gives zero work, while a force directly opposing motion does negative work.",
+      "as": "বলৰ দিশত সৰণৰ উপাংশ থাকিলে কৰা কাম ধনাত্মক হয়। হেলনীয়া হাতলত ধৰি সৰু গাড়ী এখন আগলৈ টনা ইয়াৰ উদাহৰণ। সৰণ নাথাকিলে বা সৰণ বলৰ লম্ব দিশত হ’লে কাম শূন্য হয়। গতিৰ ঠিক বিপৰীত দিশত লগা বলে ঋণাত্মক কাম কৰে।"
     }
   },
   {
     "id": "physics-285",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The work done when a force of 10 N moves a body through 5 m in the direction of the force is",
-      "as": "10 নিউটন বলে বস্তু এটাক বলৰ দিশত 5 মিটাৰ লৰালে কৰা কাম"
+      "en": "A constant force of 10 N moves a box 5 m along the force. How much work does it do?",
+      "as": "10 নিউটন স্থিৰ বলে বাকচ এটা বলৰ দিশত 5 মিটাৰ লৰায়। বলটোৱে কিমান কাম কৰে?"
     },
     "options": [
       {
-        "en": "0.5 joule",
+        "en": "0.5 J",
         "as": "0.5 জুল"
       },
       {
-        "en": "15 joule",
+        "en": "15 J",
         "as": "15 জুল"
       },
       {
-        "en": "2 joule",
+        "en": "2 J",
         "as": "2 জুল"
       },
       {
-        "en": "50 joule",
+        "en": "50 J",
         "as": "50 জুল"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Work is force times displacement when both are in the same direction, so ten times five gives fifty joule. Dividing would give the wrong two.",
-      "as": "বল আৰু সৰণ একেই দিশত হ'লে কাম = বল গুণ সৰণ, সেয়ে দহ গুণ পাঁচ = পঞ্চাশ জুল। ভাগ কৰিলে ভুলকৈ দুই হয়।"
+      "en": "The force does 50 J of work. Multiply 10 newtons by 5 metres because the force and displacement point the same way. Adding gives 15 and dividing gives 2 or 0.5, but none of those operations produces the required force times distance.",
+      "as": "বলটোৱে 50 জুল কাম কৰে। বল আৰু সৰণ একে দিশত হোৱা বাবে 10 নিউটনক 5 মিটাৰেৰে পূৰণ কৰা হয়। যোগ কৰিলে 15 আৰু ভাগ কৰিলে 2 বা 0.5 ওলায়। এইবোৰৰ কোনোটোৰ পৰাই বল আৰু দূৰত্বৰ প্ৰয়োজনীয় গুণফলটো পোৱা নাযায়।"
     }
   },
   {
     "id": "physics-286",
     "leaf": "work-energy-power",
     "q": {
-      "en": "One joule of work is done when a force of one newton moves a body through",
-      "as": "এক নিউটন বলে বস্তু এটা কিমান দূৰ লৰালে এক জুল কাম হয়"
+      "en": "How far along a constant force of one newton must an object move for the force to do one joule of work?",
+      "as": "এক নিউটন স্থিৰ বলে এক জুল কাম কৰিবলৈ বস্তুটো বলৰ দিশত কিমান দূৰ যাব লাগিব?"
     },
     "options": [
       {
@@ -388,140 +388,140 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The joule is defined as one newton acting over one metre, so the displacement must be exactly one metre in the direction of the force.",
-      "as": "জুলক এক নিউটনে এক মিটাৰত ক্ৰিয়া কৰা বুলি সংজ্ঞায়িত কৰা হয়, সেয়ে সৰণ বলৰ দিশত ঠিক এক মিটাৰ হ'ব লাগে।"
+      "en": "The object must move one metre along the force. Divide one joule by one newton to obtain this distance. A centimetre would give only a hundredth of the work, ten metres would multiply it by ten and a kilometre by a thousand.",
+      "as": "বস্তুটো বলৰ দিশত এক মিটাৰ যাব লাগিব। এক জুল কামক এক নিউটন বলেৰে ভাগ কৰিলে এই দূৰত্ব ওলায়। এক ছেণ্টিমিটাৰ গ’লে কামৰ এশ ভাগৰ এভাগহে হ’ব। দহ মিটাৰ গ’লে দহগুণ আৰু এক কিলোমিটাৰ গ’লে হাজাৰ গুণ কাম হ’ব।"
     }
   },
   {
     "id": "physics-287",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The kinetic energy of a body of mass 2 kg moving at 10 metres per second is",
-      "as": "10 মিটাৰ প্ৰতি ছেকেণ্ডে চলা 2 কিলোগ্ৰাম ভৰৰ বস্তুৰ গতিশক্তি"
+      "en": "What is the kinetic energy of a 2 kg object travelling at 10 metres per second?",
+      "as": "প্ৰতি ছেকেণ্ডত 10 মিটাৰ দ্ৰুতিৰে চলা 2 কিলোগ্ৰাম ভৰৰ বস্তু এটাৰ গতিশক্তি কিমান?"
     },
     "options": [
       {
-        "en": "200 joule",
+        "en": "200 J",
         "as": "200 জুল"
       },
       {
-        "en": "20 joule",
+        "en": "20 J",
         "as": "20 জুল"
       },
       {
-        "en": "50 joule",
+        "en": "50 J",
         "as": "50 জুল"
       },
       {
-        "en": "100 joule",
+        "en": "100 J",
         "as": "100 জুল"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Kinetic energy is half the mass times velocity squared, so half of two times one hundred gives one hundred joule.",
-      "as": "গতিশক্তি আধা গুণ ভৰ গুণ বেগৰ বৰ্গ, সেয়ে আধা গুণ দুই গুণ এশ = এশ জুল।"
+      "en": "The kinetic energy is 100 J. Half the mass of 2 kg is one kilogram and squaring the speed of 10 gives 100. Omitting the half gives 200, using momentum gives 20 and halving the result again gives 50.",
+      "as": "গতিশক্তি 100 জুল হয়। 2 কিলোগ্ৰাম ভৰৰ আধা এক কিলোগ্ৰাম আৰু দ্ৰুতিৰ মান 10 ৰ বৰ্গ 100 হয়। আধা নকৰিলে 200 ওলায়। ভৰবেগৰ হিচাপ কৰিলে 20 পোৱা যায় আৰু শুদ্ধ ফলটো আকৌ আধা কৰিলে 50 ওলায়।"
     }
   },
   {
     "id": "physics-288",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The potential energy of a body of mass 5 kg raised to a height of 4 m is about",
-      "as": "5 কিলোগ্ৰাম ভৰৰ বস্তু 4 মিটাৰ উচ্চতালৈ তোলা হ'লে স্থিতিশক্তি প্ৰায়"
+      "en": "A 5 kg load rises by 4 m. Taking g as 9.8 metres per second squared, what gravitational potential energy does it gain?",
+      "as": "5 কিলোগ্ৰাম ভৰৰ বোজা এটা 4 মিটাৰ ওপৰলৈ উঠে। মহাকৰ্ষণজনিত ত্বৰণ 9.8 মিটাৰ প্ৰতি বৰ্গছেকেণ্ড ধৰিলে স্থিতিশক্তি কিমান বাঢ়ে?"
     },
     "options": [
       {
-        "en": "392 joule",
+        "en": "392 J",
         "as": "392 জুল"
       },
       {
-        "en": "196 joule",
+        "en": "196 J",
         "as": "196 জুল"
       },
       {
-        "en": "20 joule",
+        "en": "20 J",
         "as": "20 জুল"
       },
       {
-        "en": "9.8 joule",
+        "en": "9.8 J",
         "as": "9.8 জুল"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Potential energy is mass times g times height, so five times nine point eight times four gives about one hundred and ninety-six joule.",
-      "as": "স্থিতিশক্তি ভৰ গুণ g গুণ উচ্চতা, সেয়ে পাঁচ গুণ ন দশমিক আঠ গুণ চাৰি = প্ৰায় এশ ছয়ানব্বৈ জুল।"
+      "en": "The load gains 196 J. Multiplying 5 by 9.8 gives a weight of 49 newtons, which acts over a rise of 4 metres. Doubling the result gives 392 in error. The product 20 omits gravity and the acceleration alone cannot measure energy.",
+      "as": "বোজাটোৰ স্থিতিশক্তি 196 জুল বাঢ়ে। ভৰ 5 ক ত্বৰণ 9.8 ৰে পূৰণ কৰিলে ওজন 49 নিউটন হয়। এই ওজনৰ বিপৰীতে 4 মিটাৰ তোলা হয়। ফলটো দুগুণ কৰিলে ভুলকৈ 392 ওলায়। 20 উলিয়াওঁতে ত্বৰণ বাদ পৰে। কেৱল ত্বৰণে শক্তি নুজুখে।"
     }
   },
   {
     "id": "physics-289",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The power of a machine that does 600 joule of work in 3 seconds is",
-      "as": "3 ছেকেণ্ডত 600 জুল কাম কৰা যন্ত্ৰৰ ক্ষমতা"
+      "en": "A machine does 600 J of work in 3 seconds. What is its average power?",
+      "as": "যন্ত্ৰ এটাই 3 ছেকেণ্ডত 600 জুল কাম কৰে। ইয়াৰ গড় ক্ষমতা কিমান?"
     },
     "options": [
       {
-        "en": "1800 watt",
+        "en": "1800 W",
         "as": "1800 ৱাট"
       },
       {
-        "en": "600 watt",
+        "en": "600 W",
         "as": "600 ৱাট"
       },
       {
-        "en": "5 watt",
+        "en": "5 W",
         "as": "5 ৱাট"
       },
       {
-        "en": "200 watt",
+        "en": "200 W",
         "as": "200 ৱাট"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Power is work divided by time, so six hundred divided by three gives two hundred watt. Multiplying gives the wrong eighteen hundred.",
-      "as": "ক্ষমতা কাম ভাগ সময়, সেয়ে ছশ ভাগ তিনি = দুই শ ৱাট। পূৰণ কৰিলে ভুলকৈ আঠাৰ শ হয়।"
+      "en": "The average power is 200 W. Spread 600 joules evenly over 3 seconds to find the work per second. Multiplying gives 1800 with incorrect units. The total work alone omits time and 5 watts would deliver only 15 joules in that interval.",
+      "as": "গড় ক্ষমতা 200 ৱাট। প্ৰতি ছেকেণ্ডৰ কাম জানিবলৈ 600 জুলক 3 ছেকেণ্ডেৰে ভাগ কৰা হয়। পূৰণ কৰিলে 1800 পোৱা যায় যদিও একক ভুল হয়। মুঠ কামৰ মানত সময়ৰ হিচাপ নাই। 5 ৱাট ক্ষমতাত এইখিনি সময়ত মাত্ৰ 15 জুল কাম হ’ব।"
     }
   },
   {
     "id": "physics-290",
     "leaf": "work-energy-power",
     "q": {
-      "en": "One horsepower is equal to about",
-      "as": "এক অশ্বশক্তি প্ৰায় কিৰ সমান"
+      "en": "Using 746 watts per mechanical horsepower, how much work does a one-horsepower motor deliver in 2 seconds at full output?",
+      "as": "প্ৰতি যান্ত্ৰিক অশ্বশক্তি 746 ৱাট ধৰি এক অশ্বশক্তিৰ মটৰে সম্পূৰ্ণ ক্ষমতাত 2 ছেকেণ্ডত কিমান কাম কৰে?"
     },
     "options": [
       {
-        "en": "100 watt",
-        "as": "100 ৱাট"
+        "en": "373 J",
+        "as": "373 জুল"
       },
       {
-        "en": "746 watt",
-        "as": "746 ৱাট"
+        "en": "1,492 J",
+        "as": "1,492 জুল"
       },
       {
-        "en": "74.6 watt",
-        "as": "74.6 ৱাট"
+        "en": "746 J",
+        "as": "746 জুল"
       },
       {
-        "en": "1000 watt",
-        "as": "1000 ৱাট"
+        "en": "2,000 J",
+        "as": "2,000 জুল"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "One horsepower, a unit from early steam engine practice, is about seven hundred and forty-six watt.",
-      "as": "এক অশ্বশক্তি, প্ৰাৰম্ভিক ভাপ ইঞ্জিনৰ প্ৰচলিত একক, প্ৰায় সাত শ ছয়চল্লিছ ৱাট।"
+      "en": "The motor delivers 1,492 J because each second contributes 746 joules for 2 seconds. Dividing by the duration gives 373 instead of the accumulated work. The single second value is insufficient and 2,000 joules would require a full kilowatt of output.",
+      "as": "মটৰটোৱে 1,492 জুল কাম কৰে কাৰণ প্ৰতি ছেকেণ্ডত 746 জুলকৈ 2 ছেকেণ্ড কাম হয়। সময়েৰে ভাগ কৰিলে 373 ওলায় যদিও সেয়া মুঠ কাম নহয়। এক ছেকেণ্ডৰ মান ল’লে কম হয় আৰু 2,000 জুল পাবলৈ সম্পূৰ্ণ এক কিলোৱাট ক্ষমতা লাগিব।"
     }
   },
   {
     "id": "physics-291",
     "leaf": "work-energy-power",
     "q": {
-      "en": "When the velocity of a body is doubled, its kinetic energy becomes",
-      "as": "বস্তু এটাৰ বেগ দুগুণ কৰিলে তাৰ গতিশক্তি হয়"
+      "en": "For a fixed mass at ordinary speeds, how does kinetic energy change when speed doubles?",
+      "as": "সাধাৰণ দ্ৰুতিত চলা নিৰ্দিষ্ট ভৰৰ বস্তু এটাৰ দ্ৰুতি দুগুণ কৰিলে গতিশক্তি কেনেকৈ সলনি হয়?"
     },
     "options": [
       {
@@ -543,16 +543,16 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Kinetic energy varies as the square of the velocity, so doubling the speed multiplies the energy by four. Momentum would only double.",
-      "as": "গতিশক্তি বেগৰ বৰ্গৰ সৈতে বাঢ়ে, সেয়ে বেগ দুগুণ কৰিলে শক্তি চাৰিগুণ হয়। ভৰবেগ কেবল দুগুণ হ'ব।"
+      "en": "Kinetic energy becomes four times as large. The mass stays fixed and the doubled speed appears twice when squared. Momentum would only double because it contains speed once. Neither an unchanged value nor a decrease to half follows from increasing speed.",
+      "as": "গতিশক্তি আগৰ চাৰিগুণ হয়। ভৰ একে থাকে আৰু দ্ৰুতিৰ বৰ্গ লওঁতে দুগুণ হোৱা মানটো দুবাৰ গুণ হয়। ভৰবেগত দ্ৰুতি এবাৰহে আহে বাবে তাৰ মান দুগুণহে হ’ব। দ্ৰুতি বঢ়ালে ইয়াত গতিশক্তি একে থকা বা আধালৈ কমি যোৱা সম্ভৱ নহয়।"
     }
   },
   {
     "id": "physics-292",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The energy possessed by a body due to its position is called",
-      "as": "অৱস্থানৰ বাবে বস্তু এটাৰ থকা শক্তিক কি বোলা হয়"
+      "en": "What form of energy does a stationary stone gain when raised above the ground?",
+      "as": "শিল এটা মাটিৰ পৰা ওপৰলৈ তুলি স্থিৰ কৰি ৰাখিলে উচ্চতাৰ বাবে ই কি শক্তি লাভ কৰে?"
     },
     "options": [
       {
@@ -574,16 +574,16 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A raised stone or a stretched spring stores potential energy because of where it is or how it is deformed. Motion gives kinetic energy.",
-      "as": "ওপৰত থকা শিল বা টনা স্প্ৰিঙে নিজৰ অৱস্থান বা বিকৃতিৰ বাবে স্থিতিশক্তি সাঁচি ৰাখে। গতিয়ে গতিশক্তি দিয়ে।"
+      "en": "The stone gains gravitational potential energy because work has been done against gravity. That energy can become kinetic energy as the stone falls. The stationary stone has no translational motion, and raising it requires neither heating nor a chemical reaction in the stone.",
+      "as": "শিলটো মাধ্যাকৰ্ষণৰ বিপৰীতে ওপৰলৈ তোলাত কাম কৰা বাবে মহাকৰ্ষণীয় স্থিতিশক্তি বাঢ়ে। শিলটো পৰিলে এই শক্তি গতিশক্তিলৈ পৰিৱৰ্তিত হ’ব পাৰে। স্থিৰ শিলটোৰ স্থানান্তৰ গতি নাই। শিলটো ওপৰলৈ তুলিবলৈ ইয়াক গৰম কৰা বা ইয়াৰ ভিতৰত ৰাসায়নিক বিক্ৰিয়া ঘটোৱাৰ প্ৰয়োজন নাই।"
     }
   },
   {
     "id": "physics-293",
     "leaf": "work-energy-power",
     "q": {
-      "en": "Which of the following is a non-renewable source of energy?",
-      "as": "তলৰ কোনটো নৱীকৰণযোগ্য নহয় শক্তিৰ উৎস"
+      "en": "Which source is a fossil fuel formed over geological time?",
+      "as": "তলৰ কোনটো উৎস দীৰ্ঘ ভূতাত্ত্বিক সময়ত গঠিত হোৱা জীৱাশ্ম ইন্ধন?"
     },
     "options": [
       {
@@ -605,16 +605,16 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Coal took millions of years to form and will not be replaced in human time, so it is non-renewable. Sun, wind and tides are continuously available.",
-      "as": "কয়লা গঠন হ'বলৈ কোটি বছৰ লাগিছিল আৰু মানুহৰ সময়ত পুনৰ নহ'ব, সেয়ে ই নৱীকৰণযোগ্য নহয়। সূৰ্য, বায়ু আৰু জোৱাৰ নিৰন্তৰ পোৱা যায়।"
+      "en": "Coal is a fossil fuel formed from buried plant material over millions of years. Mining consumes these deposits much faster than nature replaces them. Sunlight, winds and tides are replenished by natural processes, although their available power can vary with time.",
+      "as": "কয়লা এবিধ জীৱাশ্ম ইন্ধন। মাটিৰ তলত পোত খোৱা উদ্ভিদৰ অৱশেষৰ পৰা লাখ লাখ বছৰত ই গঠন হয়। নতুন কয়লা গঠন হোৱাতকৈ খননৰ গতি বহুত বেছি। সূৰ্যৰ পোহৰ, বতাহ আৰু জোৱাৰৰ শক্তি প্ৰাকৃতিকভাৱে পুনৰ পোৱা যায় যদিও সময় অনুসৰি উপলব্ধ ক্ষমতা সলনি হয়।"
     }
   },
   {
     "id": "physics-294",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The work-energy theorem states that the work done on a body equals the change in its",
-      "as": "কাম-শক্তি উপপাদ্যই কয় যে বস্তু এটাৰ ওপৰত কৰা কাম তাৰ কিৰ পৰিৱৰ্তনৰ সমান"
+      "en": "The net work done on a particle equals the change in which quantity?",
+      "as": "কণা এটাৰ ওপৰত কৰা মুঠ কাম কোনটো ৰাশিৰ পৰিৱৰ্তনৰ সমান?"
     },
     "options": [
       {
@@ -636,16 +636,16 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The net work done changes the kinetic energy by exactly that amount, which is why a braking car loses kinetic energy equal to the work friction does.",
-      "as": "মুঠ কামে ঠিক সিমানখিনি গতিশক্তি সলায়, সেয়ে ব্ৰেক লগা গাড়ীয়ে ঘৰ্ষণে কৰা কামৰ সমান গতিশক্তি হেৰুৱায়।"
+      "en": "Net work equals the change in kinetic energy. Adding the work of all forces accounts for both speeding up and slowing down. Impulse changes momentum, potential energy tracks configuration and the particle’s mass need not change when it accelerates.",
+      "as": "কণাটোৰ ওপৰত কৰা মুঠ কাম গতিশক্তিৰ পৰিৱৰ্তনৰ সমান। সকলো বলৰ কাম যোগ কৰিলে দ্ৰুতি বঢ়া আৰু কমা দুয়োটাৰে হিচাপ পোৱা যায়। বলৰ ঘাতৰ ফলত ভৰবেগ সলনি হয়। স্থিতিশক্তি বিন্যাসৰ ওপৰত নিৰ্ভৰ কৰে আৰু ত্বৰণ হ’লেও ভৰ সলনি হোৱাটো প্ৰয়োজনীয় নহয়।"
     }
   },
   {
     "id": "physics-295",
     "leaf": "work-energy-power",
     "q": {
-      "en": "A body of mass 1 kg has a kinetic energy of 50 joule. Its speed is about",
-      "as": "1 কিলোগ্ৰাম ভৰৰ বস্তুৰ গতিশক্তি 50 জুল। তাৰ দ্ৰুতি প্ৰায়"
+      "en": "A 1 kg object has 50 J of kinetic energy. What is its speed?",
+      "as": "1 কিলোগ্ৰাম ভৰৰ বস্তু এটাৰ গতিশক্তি 50 জুল। ইয়াৰ দ্ৰুতি কিমান?"
     },
     "options": [
       {
@@ -667,16 +667,16 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Kinetic energy is half m v squared, so v squared is twice the energy divided by the mass, giving one hundred and hence ten metres per second.",
-      "as": "গতিশক্তি আধা m v বৰ্গ, সেয়ে v বৰ্গ = দুই গুণ শক্তি ভাগ ভৰ = এশ, সেয়ে দহ মিটাৰ প্ৰতি ছেকেণ্ড।"
+      "en": "The speed is 10 metres per second. Double the kinetic energy of 50 joules and divide by the mass of 1 kilogram to obtain 100 for speed squared. Taking the positive square root gives the speed. A speed of 5 would give only a quarter of the stated energy.",
+      "as": "দ্ৰুতি প্ৰতি ছেকেণ্ডত 10 মিটাৰ। গতিশক্তি 50 জুলক দুগুণ কৰি 1 কিলোগ্ৰাম ভৰেৰে ভাগ কৰিলে দ্ৰুতিৰ বৰ্গৰ মান 100 ওলায়। ধনাত্মক বৰ্গমূল ল’লেই দ্ৰুতি পোৱা যায়। দ্ৰুতিৰ মান 5 হ’লে দিয়া শক্তিৰ চাৰি ভাগৰ এভাগহে পোৱা গ’লহেঁতেন।"
     }
   },
   {
     "id": "physics-296",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The energy stored in a stretched bow is",
-      "as": "টনা ধনুত সাঁচি থকা শক্তি"
+      "en": "What energy is stored in the bent limbs of a drawn bow held at rest?",
+      "as": "ধনুৰ গুণ টানি স্থিৰ কৰি ৰাখিলে বেঁকা হোৱা বাহু দুটাত কি শক্তি জমা হয়?"
     },
     "options": [
       {
@@ -698,16 +698,16 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Work done in deforming the bow is stored as elastic potential energy and released as kinetic energy when the arrow flies.",
-      "as": "ধনু বিকৃত কৰাত কৰা কাম স্থিতিস্থাপক স্থিতিশক্তি হিচাপে সাঁচি থাকে আৰু কাঁড় উৰিলে গতিশক্তি হিচাপে ওলায়।"
+      "en": "The bent limbs store elastic potential energy. Drawing the string does work against their restoring force. When released, the limbs straighten and transfer energy to the arrow. The held bow is motionless and storage requires neither chemical reactions nor changes in atomic nuclei.",
+      "as": "বেঁকা হোৱা বাহু দুটাত স্থিতিস্থাপক স্থিতিশক্তি জমা হয়। গুণ টানোতে বাহু দুটা পোন হ’বলৈ বিচৰা বলৰ বিপৰীতে কাম কৰা হয়। এৰি দিলে বাহু দুটা পোন হৈ কাঁড়লৈ শক্তি দিয়ে। ধৰি ৰখা ধনুখন স্থিৰ আৰু ইয়াত ৰাসায়নিক বিক্ৰিয়া বা পৰমাণুৰ কেন্দ্ৰকৰ পৰিৱৰ্তন নালাগে।"
     }
   },
   {
     "id": "physics-297",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The commercial unit of electrical energy is the",
-      "as": "বৈদ্যুতিক শক্তিৰ বাণিজ্যিক একক"
+      "en": "Which energy unit is commonly used on household electricity bills?",
+      "as": "ঘৰুৱা বিদ্যুতৰ বিলত সাধাৰণতে শক্তিৰ কোনটো একক ব্যৱহাৰ কৰা হয়?"
     },
     "options": [
       {
@@ -729,47 +729,47 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "One kilowatt hour is the energy used by a one kilowatt appliance for one hour, which is why electricity bills are in units of this size.",
-      "as": "এক কিল'ৱাট ঘণ্টা মানে এক কিল'ৱাটৰ সজুলিয়ে এক ঘণ্টাত ব্যৱহাৰ কৰা শক্তি, সেয়ে বিদ্যুৎ বিল এই এককতে হয়।"
+      "en": "The kilowatt-hour is a common billing unit for electrical energy. A device drawing one kilowatt for one hour uses one such unit. Joules also measure energy but are much smaller. Watts measure power and amperes measure the current through a circuit.",
+      "as": "কিলোৱাট ঘণ্টা ঘৰুৱা বিদ্যুতৰ বিলত ব্যৱহৃত শক্তিৰ একক। এক কিলোৱাট ক্ষমতাত এঘণ্টা চলা সঁজুলি এটাই এনে এক একক শক্তি খৰচ কৰে। জুলেও শক্তি জোখে যদিও ই বহুত সৰু একক। ৱাটে ক্ষমতা আৰু এম্পিয়াৰে বৰ্তনীৰ মাজেৰে যোৱা প্ৰবাহ জোখে।"
     }
   },
   {
     "id": "physics-298",
     "leaf": "work-energy-power",
     "q": {
-      "en": "A machine of power 500 W runs for 2 hours. The energy consumed is",
-      "as": "500 ৱাট ক্ষমতাৰ সজুলি 2 ঘণ্টা চলিলে ব্যৱহৃত শক্তি"
+      "en": "A machine draws a constant 500 W for 2 hours. How much electrical energy does it use?",
+      "as": "যন্ত্ৰ এটাই 2 ঘণ্টা ধৰি একেৰাহে 500 ৱাট ক্ষমতাত বিদ্যুৎ লয়। ই কিমান বৈদ্যুতিক শক্তি ব্যৱহাৰ কৰে?"
     },
     "options": [
       {
-        "en": "1 kilowatt hour",
-        "as": "1 কিল'ৱাট ঘণ্টা"
+        "en": "1 kWh",
+        "as": "1 কিলোৱাট ঘণ্টা"
       },
       {
-        "en": "250 kilowatt hour",
-        "as": "250 কিল'ৱাট ঘণ্টা"
+        "en": "250 kWh",
+        "as": "250 কিলোৱাট ঘণ্টা"
       },
       {
-        "en": "1000 kilowatt hour",
-        "as": "1000 কিল'ৱাট ঘণ্টা"
+        "en": "1000 kWh",
+        "as": "1000 কিলোৱাট ঘণ্টা"
       },
       {
-        "en": "0.25 kilowatt hour",
-        "as": "0.25 কিল'ৱাট ঘণ্টা"
+        "en": "0.25 kWh",
+        "as": "0.25 কিলোৱাট ঘণ্টা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Energy in kilowatt hour is power in kilowatt times time in hours, so zero point five times two gives one unit.",
-      "as": "কিল'ৱাট ঘণ্টাত শক্তি = কিল'ৱাটত ক্ষমতা গুণ ঘণ্টাত সময়, সেয়ে 0.5 গুণ 2 = এক একক।"
+      "en": "The machine uses 1 kWh. Convert 500 watts to 0.5 kilowatt and multiply by 2 hours. The product 1000 is in watt-hours before conversion. Dividing the power by time gives 250 or 0.25 depending on the power unit, neither an energy.",
+      "as": "যন্ত্ৰটোৱে 1 কিলোৱাট ঘণ্টা শক্তি ব্যৱহাৰ কৰে। 500 ৱাটক 0.5 কিলোৱাটলৈ সলনি কৰি 2 ঘণ্টাৰে পূৰণ কৰা হয়। একক সলোৱাৰ আগৰ গুণফল 1000 ৱাট ঘণ্টা। ক্ষমতাক সময়েৰে ভাগ কৰিলে একক অনুসৰি 250 বা 0.25 ওলায় যদিও কোনোটোৱেই শক্তি নহয়।"
     }
   },
   {
     "id": "physics-299",
     "leaf": "work-energy-power",
     "q": {
-      "en": "When a body falls freely, its total mechanical energy",
-      "as": "বস্তু এটা মুক্তভাৱে পৰিলে তাৰ মুঠ যান্ত্ৰিক শক্তি"
+      "en": "During free fall under gravity alone, what happens to the sum of kinetic and gravitational potential energy?",
+      "as": "কেৱল মাধ্যাকৰ্ষণৰ প্ৰভাৱত মুক্তভাৱে পৰোঁতে গতিশক্তি আৰু মহাকৰ্ষণীয় স্থিতিশক্তিৰ যোগফলৰ কি হয়?"
     },
     "options": [
       {
@@ -791,78 +791,78 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Potential energy turns into kinetic energy as it falls, so the sum stays the same if air resistance is ignored. That is conservation of mechanical energy.",
-      "as": "পৰোতে স্থিতিশক্তি গতিশক্তিলৈ যায়, সেয়ে বায়ুৰ বাধা উপেক্ষা কৰিলে যোগফল একেই থাকে। সেয়া যান্ত্ৰিক শক্তি সংৰক্ষণ।"
+      "en": "The sum remains constant because gravity transfers energy between its potential and kinetic forms. Each loss of gravitational potential energy produces an equal gain in kinetic energy. With no air resistance the total neither rises nor falls, and falling does not force it to zero.",
+      "as": "মাধ্যাকৰ্ষণৰ ফলত স্থিতিশক্তি আৰু গতিশক্তিৰ মাজত শক্তিৰ আদান প্ৰদান হোৱাত যোগফল স্থিৰ থাকে। মহাকৰ্ষণীয় স্থিতিশক্তি যিমান কমে গতিশক্তি সিমানেই বাঢ়ে। বায়ুৰ বাধা নথকাত মুঠ যান্ত্ৰিক শক্তি নাবাঢ়ে আৰু নকমেও। কেৱল বস্তুটো পৰাৰ বাবেই যোগফল শূন্য হৈ নাযায়।"
     }
   },
   {
     "id": "physics-300",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The SI unit of work and the SI unit of energy are",
-      "as": "কামৰ SI একক আৰু শক্তিৰ SI একক"
+      "en": "How many megajoules are equivalent to one kilowatt-hour?",
+      "as": "এক কিলোৱাট ঘণ্টা কিমান মেগাজুলৰ সমান?"
     },
     "options": [
       {
-        "en": "different, joule and watt",
-        "as": "বেলেগ, জুল আৰু ৱাট"
+        "en": "0.36 MJ",
+        "as": "0.36 মেগাজুল"
       },
       {
-        "en": "different, newton and joule",
-        "as": "বেলেগ, নিউটন আৰু জুল"
+        "en": "36 MJ",
+        "as": "36 মেগাজুল"
       },
       {
-        "en": "the same, the joule",
-        "as": "একেই, জুল"
+        "en": "3.6 MJ",
+        "as": "3.6 মেগাজুল"
       },
       {
-        "en": "the same, the newton",
-        "as": "একেই, নিউটন"
+        "en": "1 MJ",
+        "as": "1 মেগাজুল"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Work is a transfer of energy, so both are measured in joule. The watt is power, which is energy per unit time.",
-      "as": "কাম শক্তিৰ হস্তান্তৰ, সেয়ে দুয়োটা জুলত জোখা হয়। ৱাট ক্ষমতা, অৰ্থাৎ প্ৰতি একক সময়ত শক্তি।"
+      "en": "One kilowatt-hour equals 3.6 megajoules. A kilowatt supplies a thousand joules per second, and an hour contains sixty times sixty seconds. The values 0.36 and 36 misplace the decimal point. A single megajoule accounts for only part of the energy.",
+      "as": "এক কিলোৱাট ঘণ্টা 3.6 মেগাজুলৰ সমান। এক কিলোৱাট ক্ষমতাত প্ৰতি ছেকেণ্ডত এহাজাৰ জুল শক্তি পোৱা যায় আৰু এঘণ্টাত ষাঠি পূৰণ ষাঠি ছেকেণ্ড থাকে। দশমিক বিন্দুৰ ভুলত 0.36 আৰু 36 ওলায়। এক মেগাজুলে মুঠ শক্তিৰ এটা অংশহে সামৰে।"
     }
   },
   {
     "id": "physics-301",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The energy of a body of mass 2 kg moving at 5 metres per second is",
-      "as": "5 মিটাৰ প্ৰতি ছেকেণ্ডে চলা 2 কিলোগ্ৰাম ভৰৰ বস্তুৰ শক্তি"
+      "en": "Braking reduces a cart’s kinetic energy from 35 J to 10 J. What is the net work done on the cart?",
+      "as": "ব্ৰেক লগালে গাড়ী এখনৰ গতিশক্তি 35 জুলৰ পৰা 10 জুললৈ কমে। গাড়ীখনৰ ওপৰত কৰা মুঠ কাম কিমান?"
     },
     "options": [
       {
-        "en": "10 joule",
-        "as": "10 জুল"
+        "en": "+25 J",
+        "as": "+25 জুল"
       },
       {
-        "en": "50 joule",
-        "as": "50 জুল"
+        "en": "+45 J",
+        "as": "+45 জুল"
       },
       {
-        "en": "5 joule",
-        "as": "5 জুল"
+        "en": "−45 J",
+        "as": "−45 জুল"
       },
       {
-        "en": "25 joule",
-        "as": "25 জুল"
+        "en": "−25 J",
+        "as": "−25 জুল"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Kinetic energy is half the mass times velocity squared, so half of two times twenty-five gives twenty-five joule.",
-      "as": "গতিশক্তি আধা গুণ ভৰ গুণ বেগৰ বৰ্গ, সেয়ে আধা গুণ দুই গুণ পঁচিশ = পঁচিশ জুল।"
+      "en": "The net work is −25 J. Subtract the initial 35 joules from the final 10 joules. The negative sign indicates a loss of kinetic energy during braking. A positive difference reverses the subtraction and either sign of 45 uses the sum instead.",
+      "as": "মুঠ কাম −25 জুল। শেষৰ 10 জুলৰ পৰা আৰম্ভণিৰ 35 জুল বিয়োগ কৰা হয়। ঋণাত্মক চিহ্নই ব্ৰেক লগাওঁতে গতিশক্তি কমা বুজায়। ওলোটাকৈ বিয়োগ কৰিলে ধনাত্মক মান ওলায়। দুয়োটা মান যোগ কৰিলেহে 45 পোৱা যায়, সেয়ে চিহ্ন সলালেও সেই উত্তৰ ভুল।"
     }
   },
   {
     "id": "physics-302",
     "leaf": "work-energy-power",
     "q": {
-      "en": "A device that converts mechanical energy into electrical energy is a",
-      "as": "যান্ত্ৰিক শক্তিক বৈদ্যুতিক শক্তিলৈ সলনি কৰা যন্ত্ৰটো"
+      "en": "Which device is designed to convert shaft rotation into electrical energy?",
+      "as": "ঘূৰি থকা দণ্ডৰ যান্ত্ৰিক শক্তিক বৈদ্যুতিক শক্তিলৈ সলনি কৰিবলৈ কোনটো যন্ত্ৰ তৈয়াৰ কৰা হয়?"
     },
     "options": [
       {
@@ -884,16 +884,16 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A generator turns a coil in a magnetic field and induces a current. A motor does the opposite and a battery stores chemical energy.",
-      "as": "জেনেৰেটৰে চুম্বক ক্ষেত্ৰত কুণ্ডলী ঘূৰাই প্ৰবাহ উৎপন্ন কৰে। মটৰে ওলোটা কৰে আৰু বেটেৰীয়ে ৰাসায়নিক শক্তি সাঁচে।"
+      "en": "A generator converts mechanical rotation into electrical energy by electromagnetic induction. Changing magnetic flux through a coil produces a voltage. A motor normally drives a shaft, a transformer changes alternating voltage and a battery supplies electricity through chemical reactions.",
+      "as": "জেনেৰেটৰে বিদ্যুৎচুম্বকীয় আবেশৰ দ্বাৰা ঘূৰ্ণনৰ যান্ত্ৰিক শক্তিক বৈদ্যুতিক শক্তিলৈ সলনি কৰে। কুণ্ডলীৰ মাজেৰে যোৱা চুম্বকীয় ফ্লাক্স সলনি হ’লে বিভৱ পাৰ্থক্য সৃষ্টি হয়। মটৰে সাধাৰণতে দণ্ড ঘূৰায়, ট্ৰান্সফৰ্মাৰে পৰিৱৰ্তী বিভৱ সলায় আৰু বেটেৰীয়ে ৰাসায়নিক বিক্ৰিয়াৰে বিদ্যুৎ যোগায়।"
     }
   },
   {
     "id": "physics-303",
     "leaf": "work-energy-power",
     "q": {
-      "en": "The work done in holding a heavy bag stationary for a long time is",
-      "as": "গধুৰ মোনা বহু সময় স্থিৰভাৱে ধৰি ৰখাত কৰা কাম"
+      "en": "How much mechanical work does the supporting hand do on a bag held motionless?",
+      "as": "মোনা এটা স্থিৰভাৱে ধৰি ৰাখোঁতে হাতখনে মোনাটোৰ ওপৰত কিমান যান্ত্ৰিক কাম কৰে?"
     },
     "options": [
       {
@@ -915,8 +915,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Work needs displacement along the force, and the bag does not move, so no work is done on it although the muscles tire.",
-      "as": "কামলৈ বলৰ দিশত সৰণ লাগে, আৰু মোনাটো নলৰে, সেয়ে তাৰ ওপৰত কাম নহয় যদিও পেশী ভাগৰে।"
+      "en": "The hand does zero mechanical work on the bag because the point of support never moves. Muscles can consume energy while maintaining the force. The weight is a force, and increasing the holding time cannot produce large or infinite work without displacement.",
+      "as": "মোনাটো ধৰি থকা বিন্দুটোৰ সৰণ নোহোৱাত হাতখনে মোনাটোৰ ওপৰত কৰা যান্ত্ৰিক কাম শূন্য। বল বজাই ৰাখোঁতে পেশীয়ে শক্তি খৰচ কৰিব পাৰে। ওজন এটা বল। সৰণ নাথাকিলে বেছি সময় ধৰি ৰাখিলেও কামৰ পৰিমাণ বহুত বেছি বা অসীম হ’ব নোৱাৰে।"
     }
   }
 ]

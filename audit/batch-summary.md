@@ -346,7 +346,8 @@ duplicate option, language and layout defects.
 | 1194 | simple-machines | 30 | 5 | 0 | 30 | 43 |
 | 1195 | sound-waves | 30 | 7 | 0 | 30 | 46 |
 | 1196 | units-measurement | 30 | 5 | 0 | 30 | 40 |
-| **total** | **338 batches** | **41486** | **341** | **478** | **40264** | **39464** |
+| 1197 | work-energy-power | 30 | 4 | 0 | 30 | 50 |
+| **total** | **339 batches** | **41516** | **345** | **478** | **40294** | **39514** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3560,4 +3561,35 @@ Source check: 30 of 30 confirmed on an article.
 | 14 | wording | 1 | A consistent parallax bias can also be systematic. | Parallax error occurs because the pointer and scale lie at different depths along the line of sight. Moving the eye changes their apparent alignment. |
 | 15 | wording | 1 | Test elapsed time rather than promise arbitrary precision. | A stopwatch measures elapsed time between a start and a stop signal. Its display can retain the result for reading. |
 | 16 | wording | 1 | State the rounding place. | One standard atmosphere rounds to 101,300 pascals. Its defined value is 101,325 pascals, so the final two digits place it closer to the lower hundred. |
+
+## Batch 1197 — work-energy-power (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 30 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | The text called 746 W an exact metric SI conversion. It approximates mechanical horsepower. | One mechanical horsepower rounds to 746 W because its value is about 745.7 W. Metric horsepower uses a different definition. |
+| 3 | factual_error | 1 | Renewable sources do not deliver uninterrupted power. | Coal is a fossil fuel formed from buried plant material over millions of years. Mining consumes these deposits much faster than nature replaces them. |
+| 4 | factual_error | 1 | The theorem requires net work, not any single contribution. | Net work equals the change in kinetic energy. Adding the work of all forces accounts for both speeding up and slowing down. |
+| 5 | factual_error | 1 | A generator need not rotate its coil and can induce voltage with no load current. | A generator converts mechanical rotation into electrical energy by electromagnetic induction. Changing magnetic flux through a coil produces a voltage |
+| 6 | duplicate_fact | 1 | Express the joule in base units. | One joule equals a kilogram times a square metre divided by a second squared. Multiply the force unit by a metre to obtain the extra length. |
+| 7 | duplicate_fact | 1 | Convert the stated power into work over time. | The motor delivers 1,492 J because each second contributes 746 joules for 2 seconds. Dividing by the duration gives 373 instead of the accumulated wor |
+| 8 | duplicate_fact | 1 | Convert a billing unit instead of naming the joule again. | One kilowatt-hour equals 3.6 megajoules. A kilowatt supplies a thousand joules per second, and an hour contains sixty times sixty seconds. The values  |
+| 9 | duplicate_fact | 1 | Use signed braking work instead of repeating a speed substitution. | The net work is −25 J. Subtract the initial 35 joules from the final 10 joules. The negative sign indicates a loss of kinetic energy during braking. |
+| 10 | wording | 1 | Specify work and displacement direction. | Mechanical work is measured in joules. When a force of one newton moves an object one metre along its direction, it transfers one joule. |
+| 11 | wording | 1 | Limit the formula to ordinary speeds. | Kinetic energy equals half the mass times the square of speed. Squaring speed accounts for the rapidly increasing work needed to accelerate a particle |
+| 12 | wording | 1 | Make this a change in uniform gravity. | The gain is mgh because the weight mg acts through a vertical height h against the lift. Only the vertical rise matters in a uniform field. |
+| 13 | wording | 1 | Correct the acceleration spelling. | Mechanical power measures the rate of doing work. Two machines lifting the same load through the same height do equal work, but the faster one deliver |
+| 14 | wording | 1 | Ask directly for force. | The newton measures force. A force must also act through a displacement to transfer energy as mechanical work. |
+| 15 | wording | 1 | Balancing another force does not determine the sign of individual work. | Work is positive when displacement has a component along the force. Pulling a trolley forward with an inclined handle illustrates this. |
+| 16 | wording | 1 | Include the movement direction. | The object must move one metre along the force. Divide one joule by one newton to obtain this distance. |
+| 17 | wording | 1 | Supply the acceleration used. | The load gains 196 J. Multiplying 5 by 9.8 gives a weight of 49 newtons, which acts over a rise of 4 metres. Doubling the result gives 392 in error. |
+| 18 | wording | 1 | Specify average power. | The average power is 200 W. Spread 600 joules evenly over 3 seconds to find the work per second. Multiplying gives 1800 with incorrect units. |
+| 19 | wording | 1 | Hold mass fixed. | Kinetic energy becomes four times as large. The mass stays fixed and the doubled speed appears twice when squared. Momentum would only double because  |
+| 20 | wording | 1 | Identify height and rest. | The stone gains gravitational potential energy because work has been done against gravity. That energy can become kinetic energy as the stone falls. |
+| 21 | wording | 1 | Identify bent limbs. | The bent limbs store elastic potential energy. Drawing the string does work against their restoring force. When released, the limbs straighten and tra |
+| 22 | wording | 1 | Set a billing context. | The kilowatt-hour is a common billing unit for electrical energy. A device drawing one kilowatt for one hour uses one such unit. Joules also measure e |
+| 23 | wording | 1 | Specify input power. | The machine uses 1 kWh. Convert 500 watts to 0.5 kilowatt and multiply by 2 hours. The product 1000 is in watt-hours before conversion. |
+| 24 | wording | 1 | Exclude drag. | The sum remains constant because gravity transfers energy between its potential and kinetic forms. Each loss of gravitational potential energy produce |
+| 25 | wording | 1 | Separate work on the bag from muscular effort. | The hand does zero mechanical work on the bag because the point of support never moves. Muscles can consume energy while maintaining the force. |
 

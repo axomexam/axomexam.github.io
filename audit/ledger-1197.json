@@ -1,0 +1,226 @@
+{
+ "batch": 1197,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/work-energy-power/question-001.json",
+ "date": "2026-12-29",
+ "questions": 30,
+ "explanation_rewrites": 30,
+ "subject": "DHS/DME Technical work-energy-power",
+ "wrong_keys": [],
+ "defects": [
+  {
+   "q": 7,
+   "type": "factual_error",
+   "was": "The text called 746 W an exact metric SI conversion. It approximates mechanical horsepower.",
+   "now": "One mechanical horsepower rounds to 746 W because its value is about 745.7 W. Metric horsepower uses a different definition."
+  },
+  {
+   "q": 19,
+   "type": "factual_error",
+   "was": "Renewable sources do not deliver uninterrupted power.",
+   "now": "Coal is a fossil fuel formed from buried plant material over millions of years. Mining consumes these deposits much faster than nature replaces them."
+  },
+  {
+   "q": 20,
+   "type": "factual_error",
+   "was": "The theorem requires net work, not any single contribution.",
+   "now": "Net work equals the change in kinetic energy. Adding the work of all forces accounts for both speeding up and slowing down."
+  },
+  {
+   "q": 28,
+   "type": "factual_error",
+   "was": "A generator need not rotate its coil and can induce voltage with no load current.",
+   "now": "A generator converts mechanical rotation into electrical energy by electromagnetic induction. Changing magnetic flux through a coil produces a voltage."
+  },
+  {
+   "q": 5,
+   "type": "duplicate_fact",
+   "was": "Express the joule in base units.",
+   "now": "One joule equals a kilogram times a square metre divided by a second squared. Multiply the force unit by a metre to obtain the extra length."
+  },
+  {
+   "q": 16,
+   "type": "duplicate_fact",
+   "was": "Convert the stated power into work over time.",
+   "now": "The motor delivers 1,492 J because each second contributes 746 joules for 2 seconds. Dividing by the duration gives 373 instead of the accumulated work."
+  },
+  {
+   "q": 26,
+   "type": "duplicate_fact",
+   "was": "Convert a billing unit instead of naming the joule again.",
+   "now": "One kilowatt-hour equals 3.6 megajoules. A kilowatt supplies a thousand joules per second, and an hour contains sixty times sixty seconds. The values 0.36 and 36 misplace the decimal point."
+  },
+  {
+   "q": 27,
+   "type": "duplicate_fact",
+   "was": "Use signed braking work instead of repeating a speed substitution.",
+   "now": "The net work is −25 J. Subtract the initial 35 joules from the final 10 joules. The negative sign indicates a loss of kinetic energy during braking."
+  },
+  {
+   "q": 0,
+   "type": "wording",
+   "was": "Specify work and displacement direction.",
+   "now": "Mechanical work is measured in joules. When a force of one newton moves an object one metre along its direction, it transfers one joule."
+  },
+  {
+   "q": 2,
+   "type": "wording",
+   "was": "Limit the formula to ordinary speeds.",
+   "now": "Kinetic energy equals half the mass times the square of speed. Squaring speed accounts for the rapidly increasing work needed to accelerate a particle."
+  },
+  {
+   "q": 3,
+   "type": "wording",
+   "was": "Make this a change in uniform gravity.",
+   "now": "The gain is mgh because the weight mg acts through a vertical height h against the lift. Only the vertical rise matters in a uniform field."
+  },
+  {
+   "q": 6,
+   "type": "wording",
+   "was": "Correct the acceleration spelling.",
+   "now": "Mechanical power measures the rate of doing work. Two machines lifting the same load through the same height do equal work, but the faster one delivers more power."
+  },
+  {
+   "q": 9,
+   "type": "wording",
+   "was": "Ask directly for force.",
+   "now": "The newton measures force. A force must also act through a displacement to transfer energy as mechanical work."
+  },
+  {
+   "q": 10,
+   "type": "wording",
+   "was": "Balancing another force does not determine the sign of individual work.",
+   "now": "Work is positive when displacement has a component along the force. Pulling a trolley forward with an inclined handle illustrates this."
+  },
+  {
+   "q": 12,
+   "type": "wording",
+   "was": "Include the movement direction.",
+   "now": "The object must move one metre along the force. Divide one joule by one newton to obtain this distance."
+  },
+  {
+   "q": 14,
+   "type": "wording",
+   "was": "Supply the acceleration used.",
+   "now": "The load gains 196 J. Multiplying 5 by 9.8 gives a weight of 49 newtons, which acts over a rise of 4 metres. Doubling the result gives 392 in error."
+  },
+  {
+   "q": 15,
+   "type": "wording",
+   "was": "Specify average power.",
+   "now": "The average power is 200 W. Spread 600 joules evenly over 3 seconds to find the work per second. Multiplying gives 1800 with incorrect units."
+  },
+  {
+   "q": 17,
+   "type": "wording",
+   "was": "Hold mass fixed.",
+   "now": "Kinetic energy becomes four times as large. The mass stays fixed and the doubled speed appears twice when squared. Momentum would only double because it contains speed once."
+  },
+  {
+   "q": 18,
+   "type": "wording",
+   "was": "Identify height and rest.",
+   "now": "The stone gains gravitational potential energy because work has been done against gravity. That energy can become kinetic energy as the stone falls."
+  },
+  {
+   "q": 22,
+   "type": "wording",
+   "was": "Identify bent limbs.",
+   "now": "The bent limbs store elastic potential energy. Drawing the string does work against their restoring force. When released, the limbs straighten and transfer energy to the arrow."
+  },
+  {
+   "q": 23,
+   "type": "wording",
+   "was": "Set a billing context.",
+   "now": "The kilowatt-hour is a common billing unit for electrical energy. A device drawing one kilowatt for one hour uses one such unit. Joules also measure energy but are much smaller."
+  },
+  {
+   "q": 24,
+   "type": "wording",
+   "was": "Specify input power.",
+   "now": "The machine uses 1 kWh. Convert 500 watts to 0.5 kilowatt and multiply by 2 hours. The product 1000 is in watt-hours before conversion."
+  },
+  {
+   "q": 25,
+   "type": "wording",
+   "was": "Exclude drag.",
+   "now": "The sum remains constant because gravity transfers energy between its potential and kinetic forms. Each loss of gravitational potential energy produces an equal gain in kinetic energy."
+  },
+  {
+   "q": 29,
+   "type": "wording",
+   "was": "Separate work on the bag from muscular effort.",
+   "now": "The hand does zero mechanical work on the bag because the point of support never moves. Muscles can consume energy while maintaining the force."
+  },
+  {
+   "q": "0–29",
+   "type": "explanation_revision",
+   "rows": 30,
+   "was": "Short or incomplete teaching detail",
+   "now": "Expanded reasoning in both languages"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": [
+   8,
+   8,
+   7,
+   7
+  ],
+  "no_removal": "30->30 questions, 120->120 choices",
+  "verified_coverage": "30/30",
+  "verify_quotes": "30 verified",
+  "scan_quality": "PASS",
+  "digits": "PASS",
+  "exp_length": "PASS",
+  "duplicate_scan": "files scanned 221, duplicate questions with conflicting answers: 51"
+ },
+ "summary": {
+  "scanned": 30,
+  "wrong_key": 0,
+  "wrong_figure": 1,
+  "unsourced_claim": 0,
+  "structural": 16,
+  "duplicate_fact": 4,
+  "over_claim": 4,
+  "defects_total": 54,
+  "factual_wrong": 4,
+  "structural_fixes": 20,
+  "answer_option_mismatch": 0,
+  "question_level_fixes": 30,
+  "total_corrections": 30,
+  "explanation_rewrites": 30,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "30/30, seed 1197",
+  "gate": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": [
+    8,
+    8,
+    7,
+    7
+   ],
+   "after": [
+    8,
+    8,
+    7,
+    7
+   ]
+  },
+  "removal": "30->30 questions, 120->120 choices",
+  "confirmed_on_article": 30
+ },
+ "passes": {
+  "A": "Reviewed original questions, choices and explanations in both languages.",
+  "B": "Recalculated the force, energy, power, horsepower and billing examples. A drop from 35 to 10 joules gives negative work. Rechecked gravitational energy as a change and work as a signed quantity."
+ },
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-physics-work-energy-power-question-001.json",
+  "scan": "audit/deep-scan-1197.md",
+  "report": "audit/report-batch-1197.md"
+ }
+}
