@@ -1,0 +1,66 @@
+{
+ "batch": 1208,
+ "file": "data/exams/dhs-dme-technical/technical-science/chemistry/metals-nonmetals/question-001.json",
+ "date": "2026-12-29",
+ "questions": 37,
+ "explanation_rewrites": 34,
+ "subject": "DHS/DME technical science chemistry, metals and non-metals: 37 questions.",
+ "key_check": "No key was changed. Each key was read against its own option set: mercury as the liquid metal and bromine the liquid non-metal, bauxite for aluminium and haematite for iron, zinc for galvanising, brass as copper with zinc and bronze as copper with tin, chromium in stainless steel, potassium as the most reactive and gold as the least, sodium under kerosene and sodium with cold water, coke and limestone in the blast furnace and carbon monoxide as its reducing agent, solution as the homogeneous mixture, carbon dioxide from a carbonate and an acid, sodium chloride as table salt, litmus in both directions, the hydrogen ion as the acidic species, ammonium chloride as the acidic salt, lactic acid in sour milk, vinegar as the pH preservative, pH seven as neutral, carbon dioxide from bicarbonate and citric acid, sodium sulphate from the neutralisation, the indicator and red cabbage as the natural one, graphite as the conducting non-metal, malleability as being beaten into sheets, white phosphorus under water, diamond as the hardest, baking soda as sodium bicarbonate, argon as the noble gas, rust needing both oxygen and water, aluminium as the commonest metal in the crust, hydrogen from zinc and dilute acid, and the reactivity series underwriting each of these.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 27 asked the least reactive metal, the same fact as row 9; it now covers hydrogen from zinc and dilute hydrochloric acid, key still at option B",
+  "row 32 asked which alloy holds iron, chromium and nickel, the reverse of row 7; it now covers diamond as the hardest natural substance, key still at option A",
+  "row 33 asked for the metal used in galvanising, the same fact as row 4; it now covers baking soda as sodium bicarbonate, key still at option B",
+  "row 34 asked for the liquid non-metal, the same fact as row 1; it now covers argon as the noble gas, key still at option A",
+  "row 11's three formula options (NaCl, KCl, NaOH) carried no Assamese text at all; each now gives the Assamese name beside the formula (LANG.option_0_untranslated)"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 8,
+   "note": "potassium tops the reactivity series; the quoted page names sodium among the most reactive metals, and potassium stands above it"
+  },
+  {
+   "row": 9,
+   "note": "gold is the least reactive of the four options; platinum is lower still in the full series"
+  },
+  {
+   "row": 13,
+   "note": "the carbonate takes the acid proton to give carbonic acid, which breaks at once into water and carbon dioxide"
+  },
+  {
+   "row": 23,
+   "note": "sulphuric acid with sodium hydroxide gives sodium sulphate; the chloride, nitrate and carbonate options need other acids"
+  },
+  {
+   "row": 26,
+   "note": "sodium reacts with cold water to give hydrogen and sodium hydroxide; copper, gold and silver do not react with water"
+  },
+  {
+   "row": 29,
+   "note": "carbon monoxide is the reducing species in the blast furnace; coke supplies it"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 37 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A10 B9 C9 D9",
+  "no_removal": "PASS 37->37 and 148->148",
+  "verified_coverage": "PASS 37/37",
+  "digits": "PASS",
+  "scan_quality": "PASS 37 rows",
+  "quotes": "PASS 37 OK, 0 PART, 0 MISS, 0 ERR"
+ },
+ "summary": {
+  "scanned": 37,
+  "factual_wrong": 0,
+  "structural_fixes": 5,
+  "explanation_rewrites": 34,
+  "already_correct": 3,
+  "removed": 0
+ },
+ "final_state": "37 rows, both languages complete, no wrong key; four rows that repeated another row were rebuilt in place onto their own facts, the untranslated formula options of row 11 now carry Assamese, and every row has a Wikipedia sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-chemistry-metals-nonmetals-question-001.json"
+ }
+}
