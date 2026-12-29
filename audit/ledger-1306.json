@@ -1,0 +1,35 @@
+{
+ "batch": 1306,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/assam-gk/assam-economy/question-001.json",
+ "date": "2026-12-29",
+ "questions": 106,
+ "explanation_rewrites": 106,
+ "subject": "DHS/DME technical Assam GK, economy: 106 questions.",
+ "key_check": "All 106 keys were read before any text was written: the tea rows against the industry record (over half of the national crop, the Singpho lead, Robert Bruce, the Assam Tea Company of 1839, Tocklai at Jorhat, Guwahati auction), the oil rows (Digboi the oldest, Numaligarh in Golaghat, Bongaigaon in Chirang, Namrup fertiliser, the gas cracker at Lepetkata), the crop rows (rice first, mustard the leading oilseed, jute in the Barak valley), the bridge rows (Bogibeel, Saraighat at Guwahati, Naranarayan at Jogighopa, Kolia Bhomora at Tezpur), the state schemes, and the budget and public finance rules (Finance Commission, Article 293, GSDP as the deficit base). No key was wrong, so no key changed.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "11 rows failed on tautological or too short Assamese explanations and 40 more carried advisory warnings; all 106 explanations were rebuilt, each stating the completed sentence of its own row and naming that row of three other choices."
+ ],
+ "facts_needing_care": [
+  "Row 15 calls mustard a food crop; mustard is the leading oilseed of the state, so the stem wording is loose. The key was left unchanged because no page states the second food crop outright, and the owner may wish to reword the stem.",
+  "Row 0 asks for a share and the answer is over half; row 26 says tea is the largest employer, which is a different claim from the largest producer.",
+  "Rows 9 and 10 place the Numaligarh refinery in Golaghat and the Bongaigaon refinery in Chirang, which are the districts of the plants, not of the towns of the same name."
+ ],
+ "gates": {
+  "audit_file": "PASS 106 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A27 B26 C26 D27, run 1",
+  "no_removal": "PASS 106 -> 106, 424 -> 424",
+  "verified_coverage": "PASS 106/106 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 106,
+  "page_confirmed": 0,
+  "rule_confirmed": 106,
+  "explanations_rebuilt": 106,
+  "removed": 0
+ }
+}
