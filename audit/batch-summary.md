@@ -349,7 +349,8 @@ duplicate option, language and layout defects.
 | 1197 | work-energy-power | 30 | 4 | 0 | 30 | 50 |
 | 1198 | motion-force | 32 | 4 | 0 | 32 | 55 |
 | 1199 | electricity-magnetism | 43 | 6 | 0 | 43 | 64 |
-| **total** | **341 batches** | **41591** | **355** | **478** | **40369** | **39633** |
+| 1200 | acids-bases-salts | 31 | 9 | 0 | 31 | 50 |
+| **total** | **342 batches** | **41622** | **364** | **478** | **40400** | **39683** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3662,4 +3663,39 @@ Source check: 43 of 43 confirmed on an article.
 | 26 | wording | 1 | Use a nonzero supply. | Each parallel resistor has the same voltage across it. The two ends of every branch connect to the same pair of points, fixing the potential differenc |
 | 27 | wording | 1 | Make heating conditions explicit. | Joule heating gives H = I²Rt. Multiplying electrical power by time gives the heat released, so doubling current at fixed resistance and duration quadr |
 | 28 | wording | 1 | Replace an approximate household figure with an explicit sinusoidal RMS conversion. | The peak is approximately 325 V. For a sine wave multiply the RMS value of 230 V by the square root of two. Dividing instead gives about 163 V. |
+
+## Batch 1200 — acids-bases-salts (31 q)
+Source check: 31 of 31 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 31 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | The neutral pH depends on temperature. | At 25 °C the neutral pH is approximately 7. Water produces equal amounts of hydronium and hydroxide ions at neutrality. Values of 0 and 1 indicate aci |
+| 3 | factual_error | 1 | The pH cutoff for acidity needs a temperature. | An acidic aqueous solution has a pH below 7 at 25 °C. Its hydrogen ion activity exceeds the neutral value, so the negative logarithm decreases. |
+| 4 | factual_error | 1 | Wood ants spray formic acid. This is not a general claim about all ant stings. | Formic acid is a defensive secretion of these wood ants. They can spray it to protect the nest, so describing every ant as delivering the same acid th |
+| 5 | factual_error | 1 | Acid and base reactions do not universally give salt and water. Specify an aqueous hydroxide. | Complete neutralisation gives a salt and water. Hydrogen ions react with hydroxide ions to form water, leaving potassium and nitrate ions in solution. |
+| 6 | factual_error | 1 | Phenolphthalein is not always pink in all alkaline conditions. | Phenolphthalein appears pink at pH 10. Loss of protons changes its molecular structure so that the coloured form absorbs visible light. The indicator  |
+| 7 | factual_error | 1 | Methyl orange can be yellow in a mildly acidic solution. | Methyl orange is red at pH 2, below its transition interval of about 3.1 to 4.4. The indicator becomes yellow above that interval, even in a mildly ac |
+| 8 | factual_error | 1 | Aqueous ammonia accepts protons from water rather than simply dissociating as a hydroxide salt. | Ammonia acts as a weak base because only a fraction of its molecules accept protons from water, producing ammonium and hydroxide ions. Sodium and pota |
+| 9 | factual_error | 1 | pH alone does not determine intrinsic base strength. | The solution is alkaline because 9 exceeds the neutral pH of about 7 at 25 °C. It is therefore neither acidic nor neutral. |
+| 10 | factual_error | 1 | Strong acids and bases need not be at the endpoints. Values beyond the classroom scale exist. | The usual classroom chart spans 0 to 14. At room temperature it shows acidic and alkaline regions on opposite sides of neutral. A half scale omits one |
+| 11 | wording | 1 | Set an unambiguous pH. | Blue litmus turns red at pH 2 because the acidic solution favours the red form of the indicator. The paper would stay blue in an alkaline solution. |
+| 12 | wording | 1 | Translate the options and specify the main compound. | Common salt is mainly sodium chloride, NaCl. One sodium ion balances one chloride ion because their charges are equal and opposite. |
+| 13 | wording | 1 | Ask for the principal source of sourness. | Citric acid supplies most of the characteristic sourness of lemon juice. It releases hydrogen ions in water, making the juice acidic. |
+| 14 | wording | 1 | Specify characteristic acidity. | Acetic acid gives vinegar its characteristic sharp taste and smell. During vinegar production, ethanol is oxidised to this acid. |
+| 15 | wording | 1 | Ask for the complete group. | The carboxyl group is –COOH. Its carbon atom has a double bond to one oxygen and a single bond to a hydroxyl group. |
+| 16 | wording | 1 | Translate the formula choices. | Sulphuric acid has the formula H2SO4. One molecule contains two hydrogen atoms, one sulphur atom and four oxygen atoms. Nitric acid contains nitrogen, |
+| 17 | wording | 1 | Use a definite alkaline pH. | Red litmus becomes blue at pH 11. The alkaline solution favours the blue form of the dye as it loses protons. In acid the red form would persist. |
+| 18 | wording | 1 | Distinguish a tartrate salt from tartaric acid. | Cream of tartar is potassium hydrogen tartrate, an acidic salt. It reacts with bicarbonate in moist batter to release carbon dioxide. |
+| 19 | wording | 1 | Mark the aqueous state. | Hydrochloric acid is represented by HCl(aq). The letters in parentheses show that hydrogen chloride is dissolved in water, where it forms hydronium an |
+| 20 | wording | 1 | Identify the elements in both languages. | Nitric acid is HNO3. Removing its acidic proton leaves a nitrate ion containing one nitrogen and three oxygen atoms. Hydrochloric acid gives chloride, |
+| 21 | wording | 1 | Specify lactose fermentation. | Curd contains lactic acid produced when bacteria ferment the milk sugar lactose. The resulting acidity helps milk proteins coagulate. |
+| 22 | wording | 1 | Ask for the characteristic acid. | Tartaric acid contributes strongly to the sour taste of tamarind pulp. It is also found in grapes. |
+| 23 | wording | 1 | Use a direct proton transfer question. | An acid donates a proton to a base in this model. After donation the remaining species is its conjugate base. |
+| 24 | wording | 1 | State the dilute approximation and correct the Assamese term for mole. | The approximate pH is 3. The decimal 0.001 equals ten raised to the power minus three, so changing the sign of its logarithm gives three. |
+| 25 | wording | 1 | Differentiate sodium salts. | Sodium hydroxide has the formula NaOH. A positively charged sodium ion balances a single negatively charged hydroxide ion. |
+| 26 | wording | 1 | Set a dilute aqueous context. | Hydrochloric acid transfers protons to water almost completely in dilute solution. Carbonic, acetic and citric acids establish equilibria with appreci |
+| 27 | wording | 1 | Clarify charge carriers. | Mobile ions carry charge through an aqueous acid solution. Positive and negative ions move in opposite directions under an electric field. Free electr |
+| 28 | wording | 1 | Ask about successive proton donation. | Sulphuric acid can donate two protons in stages. The first transfer leaves hydrogen sulphate, which can lose another proton to form sulphate. Nitric a |
+| 29 | wording | 1 | Use the neutralisation mechanism and remove an unsupported safety assurance. | An antacid neutralises some stomach acid through an acid–base reaction. A basic ingredient reacts with hydrogen ions and reduces their activity. |
 

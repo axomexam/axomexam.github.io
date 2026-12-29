@@ -1,0 +1,252 @@
+{
+ "batch": 1200,
+ "file": "data/exams/dhs-dme-technical/technical-science/chemistry/acids-bases-salts/question-001.json",
+ "date": "2026-12-29",
+ "questions": 31,
+ "explanation_rewrites": 31,
+ "subject": "DHS/DME Technical acids-bases-salts",
+ "wrong_keys": [
+  24
+ ],
+ "defects": [
+  {
+   "q": 0,
+   "type": "factual_error",
+   "was": "The neutral pH depends on temperature.",
+   "now": "At 25 °C the neutral pH is approximately 7. Water produces equal amounts of hydronium and hydroxide ions at neutrality. Values of 0 and 1 indicate acidic conditions, while 14 indicates alkaline conditions."
+  },
+  {
+   "q": 7,
+   "type": "factual_error",
+   "was": "The pH cutoff for acidity needs a temperature.",
+   "now": "An acidic aqueous solution has a pH below 7 at 25 °C. Its hydrogen ion activity exceeds the neutral value, so the negative logarithm decreases."
+  },
+  {
+   "q": 12,
+   "type": "factual_error",
+   "was": "Wood ants spray formic acid. This is not a general claim about all ant stings.",
+   "now": "Formic acid is a defensive secretion of these wood ants. They can spray it to protect the nest, so describing every ant as delivering the same acid through a sting is misleading."
+  },
+  {
+   "q": 17,
+   "type": "factual_error",
+   "was": "Acid and base reactions do not universally give salt and water. Specify an aqueous hydroxide.",
+   "now": "Complete neutralisation gives a salt and water. Hydrogen ions react with hydroxide ions to form water, leaving potassium and nitrate ions in solution."
+  },
+  {
+   "q": 18,
+   "type": "factual_error",
+   "was": "Phenolphthalein is not always pink in all alkaline conditions.",
+   "now": "Phenolphthalein appears pink at pH 10. Loss of protons changes its molecular structure so that the coloured form absorbs visible light. The indicator is colourless in ordinary acidic solutions."
+  },
+  {
+   "q": 19,
+   "type": "factual_error",
+   "was": "Methyl orange can be yellow in a mildly acidic solution.",
+   "now": "Methyl orange is red at pH 2, below its transition interval of about 3.1 to 4.4. The indicator becomes yellow above that interval, even in a mildly acidic solution."
+  },
+  {
+   "q": 22,
+   "type": "factual_error",
+   "was": "Aqueous ammonia accepts protons from water rather than simply dissociating as a hydroxide salt.",
+   "now": "Ammonia acts as a weak base because only a fraction of its molecules accept protons from water, producing ammonium and hydroxide ions. Sodium and potassium hydroxides dissociate readily."
+  },
+  {
+   "q": 24,
+   "type": "factual_error",
+   "was": "pH alone does not determine intrinsic base strength.",
+   "now": "The solution is alkaline because 9 exceeds the neutral pH of about 7 at 25 °C. It is therefore neither acidic nor neutral."
+  },
+  {
+   "q": 29,
+   "type": "factual_error",
+   "was": "Strong acids and bases need not be at the endpoints. Values beyond the classroom scale exist.",
+   "now": "The usual classroom chart spans 0 to 14. At room temperature it shows acidic and alkaline regions on opposite sides of neutral. A half scale omits one region and the narrower interval misses both ends."
+  },
+  {
+   "q": 1,
+   "type": "wording",
+   "was": "Set an unambiguous pH.",
+   "now": "Blue litmus turns red at pH 2 because the acidic solution favours the red form of the indicator. The paper would stay blue in an alkaline solution."
+  },
+  {
+   "q": 2,
+   "type": "wording",
+   "was": "Translate the options and specify the main compound.",
+   "now": "Common salt is mainly sodium chloride, NaCl. One sodium ion balances one chloride ion because their charges are equal and opposite."
+  },
+  {
+   "q": 3,
+   "type": "wording",
+   "was": "Ask for the principal source of sourness.",
+   "now": "Citric acid supplies most of the characteristic sourness of lemon juice. It releases hydrogen ions in water, making the juice acidic."
+  },
+  {
+   "q": 4,
+   "type": "wording",
+   "was": "Specify characteristic acidity.",
+   "now": "Acetic acid gives vinegar its characteristic sharp taste and smell. During vinegar production, ethanol is oxidised to this acid."
+  },
+  {
+   "q": 5,
+   "type": "wording",
+   "was": "Ask for the complete group.",
+   "now": "The carboxyl group is –COOH. Its carbon atom has a double bond to one oxygen and a single bond to a hydroxyl group."
+  },
+  {
+   "q": 6,
+   "type": "wording",
+   "was": "Translate the formula choices.",
+   "now": "Sulphuric acid has the formula H2SO4. One molecule contains two hydrogen atoms, one sulphur atom and four oxygen atoms. Nitric acid contains nitrogen, carbonic acid contains carbon and hydrochloric acid contains chlorine."
+  },
+  {
+   "q": 8,
+   "type": "wording",
+   "was": "Use a definite alkaline pH.",
+   "now": "Red litmus becomes blue at pH 11. The alkaline solution favours the blue form of the dye as it loses protons. In acid the red form would persist."
+  },
+  {
+   "q": 9,
+   "type": "wording",
+   "was": "Distinguish a tartrate salt from tartaric acid.",
+   "now": "Cream of tartar is potassium hydrogen tartrate, an acidic salt. It reacts with bicarbonate in moist batter to release carbon dioxide."
+  },
+  {
+   "q": 10,
+   "type": "wording",
+   "was": "Mark the aqueous state.",
+   "now": "Hydrochloric acid is represented by HCl(aq). The letters in parentheses show that hydrogen chloride is dissolved in water, where it forms hydronium and chloride ions."
+  },
+  {
+   "q": 11,
+   "type": "wording",
+   "was": "Identify the elements in both languages.",
+   "now": "Nitric acid is HNO3. Removing its acidic proton leaves a nitrate ion containing one nitrogen and three oxygen atoms. Hydrochloric acid gives chloride, sulphuric acid can give sulphate and phosphoric acid can give phosphate."
+  },
+  {
+   "q": 13,
+   "type": "wording",
+   "was": "Specify lactose fermentation.",
+   "now": "Curd contains lactic acid produced when bacteria ferment the milk sugar lactose. The resulting acidity helps milk proteins coagulate."
+  },
+  {
+   "q": 14,
+   "type": "wording",
+   "was": "Ask for the characteristic acid.",
+   "now": "Tartaric acid contributes strongly to the sour taste of tamarind pulp. It is also found in grapes."
+  },
+  {
+   "q": 15,
+   "type": "wording",
+   "was": "Use a direct proton transfer question.",
+   "now": "An acid donates a proton to a base in this model. After donation the remaining species is its conjugate base."
+  },
+  {
+   "q": 16,
+   "type": "wording",
+   "was": "State the dilute approximation and correct the Assamese term for mole.",
+   "now": "The approximate pH is 3. The decimal 0.001 equals ten raised to the power minus three, so changing the sign of its logarithm gives three."
+  },
+  {
+   "q": 20,
+   "type": "wording",
+   "was": "Differentiate sodium salts.",
+   "now": "Sodium hydroxide has the formula NaOH. A positively charged sodium ion balances a single negatively charged hydroxide ion."
+  },
+  {
+   "q": 21,
+   "type": "wording",
+   "was": "Set a dilute aqueous context.",
+   "now": "Hydrochloric acid transfers protons to water almost completely in dilute solution. Carbonic, acetic and citric acids establish equilibria with appreciable amounts of un-ionised acid remaining."
+  },
+  {
+   "q": 26,
+   "type": "wording",
+   "was": "Clarify charge carriers.",
+   "now": "Mobile ions carry charge through an aqueous acid solution. Positive and negative ions move in opposite directions under an electric field. Free electrons carry current through metals."
+  },
+  {
+   "q": 27,
+   "type": "wording",
+   "was": "Ask about successive proton donation.",
+   "now": "Sulphuric acid can donate two protons in stages. The first transfer leaves hydrogen sulphate, which can lose another proton to form sulphate. Nitric and hydrochloric acids each supply one proton per molecule."
+  },
+  {
+   "q": 30,
+   "type": "wording",
+   "was": "Use the neutralisation mechanism and remove an unsupported safety assurance.",
+   "now": "An antacid neutralises some stomach acid through an acid–base reaction. A basic ingredient reacts with hydrogen ions and reduces their activity."
+  },
+  {
+   "q": "0–30",
+   "type": "explanation_revision",
+   "rows": 31,
+   "was": "Short or incomplete teaching detail",
+   "now": "Expanded reasoning in both languages"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": [
+   8,
+   8,
+   8,
+   7
+  ],
+  "no_removal": "31->31 questions, 124->124 choices",
+  "verified_coverage": "31/31",
+  "verify_quotes": "31 verified",
+  "scan_quality": "PASS",
+  "digits": "PASS",
+  "exp_length": "PASS",
+  "duplicate_scan": "files scanned 221, duplicate questions with conflicting answers: 51"
+ },
+ "summary": {
+  "scanned": 31,
+  "wrong_key": 1,
+  "wrong_figure": 0,
+  "unsourced_claim": 0,
+  "structural": 19,
+  "duplicate_fact": 0,
+  "over_claim": 8,
+  "defects_total": 59,
+  "factual_wrong": 9,
+  "structural_fixes": 19,
+  "answer_option_mismatch": 0,
+  "question_level_fixes": 31,
+  "total_corrections": 31,
+  "explanation_rewrites": 31,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "31/31, seed 1200",
+  "gate": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": [
+    8,
+    8,
+    8,
+    7
+   ],
+   "after": [
+    8,
+    8,
+    8,
+    7
+   ]
+  },
+  "removal": "31->31 questions, 124->124 choices",
+  "confirmed_on_article": 31
+ },
+ "passes": {
+  "A": "Reviewed original questions, choices and explanations in both languages.",
+  "B": "Checked dissociation, the temperature of neutrality, indicator intervals and the common pH chart. The negative decimal logarithm of 0.001 is 3. At pH 2 methyl orange is below its transition interval. Rechecked formula choices and the species in each reaction."
+ },
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-chemistry-acids-bases-salts-question-001.json",
+  "scan": "audit/deep-scan-1200.md",
+  "report": "audit/report-batch-1200.md"
+ }
+}

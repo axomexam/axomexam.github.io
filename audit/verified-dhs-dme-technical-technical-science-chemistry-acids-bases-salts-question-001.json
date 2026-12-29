@@ -1,0 +1,412 @@
+{
+ "batch": 1200,
+ "file": "data/exams/dhs-dme-technical/technical-science/chemistry/acids-bases-salts/question-001.json",
+ "date": "2026-12-29",
+ "count": 31,
+ "mode": "Article evidence with bilingual explanations and worked applications",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "At 25 °C, what is the approximate pH of a neutral aqueous solution?",
+   "answer": "7",
+   "rule": "At 25 °C the neutral pH is approximately 7. Water produces equal amounts of hydronium and hydroxide ions at neutrality. Values of 0 and 1 indicate acidic conditions, while 14 indicates alkaline conditions.",
+   "source": {
+    "title": "Wikipedia: PH",
+    "url": "https://en.wikipedia.org/wiki/PH",
+    "quote": "pure water has a ph of 7 at 25 °c"
+   },
+   "verdict": "article and application",
+   "note": "The neutral value changes with temperature."
+  },
+  {
+   "q": 1,
+   "question": "What colour does blue litmus paper turn in a solution of pH 2?",
+   "answer": "Red",
+   "rule": "Blue litmus turns red at pH 2 because the acidic solution favours the red form of the indicator. The paper would stay blue in an alkaline solution.",
+   "source": {
+    "title": "Wikipedia: Litmus",
+    "url": "https://en.wikipedia.org/wiki/Litmus",
+    "quote": "blue litmus paper turns red"
+   },
+   "verdict": "article and application",
+   "note": "Green and colourless are not the normal endpoints for this indicator."
+  },
+  {
+   "q": 2,
+   "question": "Which formula represents the principal compound in ordinary table salt?",
+   "answer": "NaCl",
+   "rule": "Common salt is mainly sodium chloride, NaCl. One sodium ion balances one chloride ion because their charges are equal and opposite.",
+   "source": {
+    "title": "Wikipedia: Sodium chloride",
+    "url": "https://en.wikipedia.org/wiki/Sodium_chloride",
+    "quote": "chemical compound with formula nacl"
+   },
+   "verdict": "article and application",
+   "note": "Potassium chloride contains a different metal, while calcium carbonate and sodium carbonate contain carbonate ions instead of chloride."
+  },
+  {
+   "q": 3,
+   "question": "Which acid is chiefly responsible for the sour taste of lemon juice?",
+   "answer": "Citric acid",
+   "rule": "Citric acid supplies most of the characteristic sourness of lemon juice. It releases hydrogen ions in water, making the juice acidic.",
+   "source": {
+    "title": "Wikipedia: Lemon",
+    "url": "https://en.wikipedia.org/wiki/Lemon",
+    "quote": "citric acid, giving it a sour taste"
+   },
+   "verdict": "article and application",
+   "note": "Tartaric acid is associated with tamarind, acetic acid with vinegar and lactic acid with fermented milk."
+  },
+  {
+   "q": 4,
+   "question": "Which acid gives ordinary vinegar its characteristic acidity?",
+   "answer": "Acetic acid",
+   "rule": "Acetic acid gives vinegar its characteristic sharp taste and smell. During vinegar production, ethanol is oxidised to this acid.",
+   "source": {
+    "title": "Wikipedia: Vinegar",
+    "url": "https://en.wikipedia.org/wiki/Vinegar",
+    "quote": "consisting mainly of acetic acid and water"
+   },
+   "verdict": "article and application",
+   "note": "Citric acid is prominent in citrus fruits, formic acid occurs in some ant secretions and oxalic acid occurs in plants such as spinach."
+  },
+  {
+   "q": 5,
+   "question": "Which complete functional group defines a carboxylic acid?",
+   "answer": "–COOH",
+   "rule": "The carboxyl group is –COOH. Its carbon atom has a double bond to one oxygen and a single bond to a hydroxyl group.",
+   "source": {
+    "title": "Wikipedia: Carboxylic acid",
+    "url": "https://en.wikipedia.org/wiki/Carboxylic_acid",
+    "quote": "acid that contains a carboxyl group"
+   },
+   "verdict": "article and application",
+   "note": "A carbonyl or hydroxyl alone gives only part of this structure, while an aldehyde has hydrogen directly attached to the carbonyl carbon."
+  },
+  {
+   "q": 6,
+   "question": "What is the molecular formula of sulphuric acid?",
+   "answer": "H2SO4",
+   "rule": "Sulphuric acid has the formula H2SO4. One molecule contains two hydrogen atoms, one sulphur atom and four oxygen atoms. Nitric acid contains nitrogen, carbonic acid contains carbon and hydrochloric acid contains chlorine.",
+   "source": {
+    "title": "Wikipedia: Sulfuric acid",
+    "url": "https://en.wikipedia.org/wiki/Sulfuric_acid",
+    "quote": "formula chem2 h2so4"
+   },
+   "verdict": "article and application",
+   "note": "None of these alternatives contains sulphur."
+  },
+  {
+   "q": 7,
+   "question": "At 25 °C, which pH condition identifies an acidic aqueous solution?",
+   "answer": "Less than 7",
+   "rule": "An acidic aqueous solution has a pH below 7 at 25 °C. Its hydrogen ion activity exceeds the neutral value, so the negative logarithm decreases.",
+   "source": {
+    "title": "Wikipedia: PH",
+    "url": "https://en.wikipedia.org/wiki/PH",
+    "quote": "ph of 7 at 25 °c, meaning it is neutral"
+   },
+   "verdict": "article and application",
+   "note": "A reading of 7 is approximately neutral, while higher readings including 14 indicate alkaline conditions."
+  },
+  {
+   "q": 8,
+   "question": "What colour does red litmus paper turn in a solution of pH 11?",
+   "answer": "Blue",
+   "rule": "Red litmus becomes blue at pH 11. The alkaline solution favours the blue form of the dye as it loses protons. In acid the red form would persist.",
+   "source": {
+    "title": "Wikipedia: Litmus",
+    "url": "https://en.wikipedia.org/wiki/Litmus",
+    "quote": "red litmus paper turns blue"
+   },
+   "verdict": "article and application",
+   "note": "Yellow and colourless are associated with other indicators rather than this litmus transition."
+  },
+  {
+   "q": 9,
+   "question": "Which acidic salt is used in some traditional baking powders?",
+   "answer": "Cream of tartar",
+   "rule": "Cream of tartar is potassium hydrogen tartrate, an acidic salt. It reacts with bicarbonate in moist batter to release carbon dioxide.",
+   "source": {
+    "title": "Wikipedia: Baking powder",
+    "url": "https://en.wikipedia.org/wiki/Baking_powder",
+    "quote": "acid salts include cream of tartar"
+   },
+   "verdict": "article and application",
+   "note": "Sodium chloride supplies no suitable acidic proton, while sodium hydroxide and calcium oxide are basic rather than acidic ingredients."
+  },
+  {
+   "q": 10,
+   "question": "Which formula represents hydrochloric acid in water?",
+   "answer": "HCl(aq)",
+   "rule": "Hydrochloric acid is represented by HCl(aq). The letters in parentheses show that hydrogen chloride is dissolved in water, where it forms hydronium and chloride ions.",
+   "source": {
+    "title": "Wikipedia: Hydrochloric acid",
+    "url": "https://en.wikipedia.org/wiki/Hydrochloric_acid",
+    "quote": "formula hcl(aq)"
+   },
+   "verdict": "article and application",
+   "note": "Nitric, carbonic and sulphuric acids all contain oxygen and produce different anions."
+  },
+  {
+   "q": 11,
+   "question": "Which formula represents nitric acid?",
+   "answer": "HNO3",
+   "rule": "Nitric acid is HNO3. Removing its acidic proton leaves a nitrate ion containing one nitrogen and three oxygen atoms. Hydrochloric acid gives chloride, sulphuric acid can give sulphate and phosphoric acid can give phosphate.",
+   "source": {
+    "title": "Wikipedia: Nitric acid",
+    "url": "https://en.wikipedia.org/wiki/Nitric_acid",
+    "quote": "formula chem2 hno3"
+   },
+   "verdict": "article and application",
+   "note": "None supplies the required nitrate group."
+  },
+  {
+   "q": 12,
+   "question": "Which acid do wood ants of the genus Formica spray in defence?",
+   "answer": "Formic acid",
+   "rule": "Formic acid is a defensive secretion of these wood ants. They can spray it to protect the nest, so describing every ant as delivering the same acid through a sting is misleading.",
+   "source": {
+    "title": "Wikipedia: Formic acid",
+    "url": "https://en.wikipedia.org/wiki/Formic_acid",
+    "quote": "wood ants from the genus formica can spray formic acid"
+   },
+   "verdict": "article and application",
+   "note": "Acetic, lactic and citric acids are associated with vinegar, fermented milk and citrus respectively."
+  },
+  {
+   "q": 13,
+   "question": "In which of these foods does bacterial fermentation of lactose produce lactic acid?",
+   "answer": "Curd",
+   "rule": "Curd contains lactic acid produced when bacteria ferment the milk sugar lactose. The resulting acidity helps milk proteins coagulate.",
+   "source": {
+    "title": "Wikipedia: Lactic acid",
+    "url": "https://en.wikipedia.org/wiki/Lactic_acid",
+    "quote": "lactic acid in 1780 from sour milk"
+   },
+   "verdict": "article and application",
+   "note": "By contrast, vinegar contains mainly acetic acid, tamarind owes much of its sourness to tartaric acid and lemon juice contains citric acid."
+  },
+  {
+   "q": 14,
+   "question": "Which organic acid is especially associated with the sour pulp of tamarind?",
+   "answer": "Tartaric acid",
+   "rule": "Tartaric acid contributes strongly to the sour taste of tamarind pulp. It is also found in grapes.",
+   "source": {
+    "title": "Wikipedia: Tartaric acid",
+    "url": "https://en.wikipedia.org/wiki/Tartaric_acid",
+    "quote": "notably in grapes but also in tamarinds"
+   },
+   "verdict": "article and application",
+   "note": "Formic acid occurs in certain ant secretions, acetic acid gives vinegar its characteristic acidity and hydrochloric acid is an inorganic acid found in gastric juice."
+  },
+  {
+   "q": 15,
+   "question": "In the Brønsted–Lowry model, what does an acid do in a reaction?",
+   "answer": "donates a proton",
+   "rule": "An acid donates a proton to a base in this model. After donation the remaining species is its conjugate base.",
+   "source": {
+    "title": "Wikipedia: Brønsted–Lowry acid–base theory",
+    "url": "https://en.wikipedia.org/wiki/Br%C3%B8nsted%E2%80%93Lowry_acid%E2%80%93base_theory",
+    "quote": "acids donate protons"
+   },
+   "verdict": "article and application",
+   "note": "Accepting a proton describes a base, donating an electron pair describes a Lewis base and releasing hydroxide is associated with aqueous bases."
+  },
+  {
+   "q": 16,
+   "question": "For a dilute solution, approximate hydrogen ion activity by the concentration value of 0.001 mol per litre. What is the pH?",
+   "answer": "3",
+   "rule": "The approximate pH is 3. The decimal 0.001 equals ten raised to the power minus three, so changing the sign of its logarithm gives three.",
+   "source": {
+    "title": "Wikipedia: PH",
+    "url": "https://en.wikipedia.org/wiki/PH",
+    "quote": "negative decimal logarithm"
+   },
+   "verdict": "article and application",
+   "note": "Values of 2 and 4 differ by a factor of ten in activity, while 11 indicates alkaline conditions at room temperature."
+  },
+  {
+   "q": 17,
+   "question": "Which products result from complete neutralisation of nitric acid with potassium hydroxide in water?",
+   "answer": "a salt and water",
+   "rule": "Complete neutralisation gives a salt and water. Hydrogen ions react with hydroxide ions to form water, leaving potassium and nitrate ions in solution.",
+   "source": {
+    "title": "Wikipedia: Neutralization (chemistry)",
+    "url": "https://en.wikipedia.org/wiki/Neutralization_%28chemistry%29",
+    "quote": "salt + water"
+   },
+   "verdict": "article and application",
+   "note": "No excess base remains in the stated reaction, and neither hydrogen gas nor a metal oxide is a product."
+  },
+  {
+   "q": 18,
+   "question": "What colour does phenolphthalein show in a solution of pH 10?",
+   "answer": "pink",
+   "rule": "Phenolphthalein appears pink at pH 10. Loss of protons changes its molecular structure so that the coloured form absorbs visible light. The indicator is colourless in ordinary acidic solutions.",
+   "source": {
+    "title": "Wikipedia: Phenolphthalein",
+    "url": "https://en.wikipedia.org/wiki/Phenolphthalein",
+    "quote": "turns pink in basic solution"
+   },
+   "verdict": "article and application",
+   "note": "Blue and yellow are not its usual colours in this transition."
+  },
+  {
+   "q": 19,
+   "question": "What colour does methyl orange show in a solution of pH 2?",
+   "answer": "red",
+   "rule": "Methyl orange is red at pH 2, below its transition interval of about 3.1 to 4.4. The indicator becomes yellow above that interval, even in a mildly acidic solution.",
+   "source": {
+    "title": "Wikipedia: Methyl orange",
+    "url": "https://en.wikipedia.org/wiki/Methyl_orange",
+    "quote": "red color in acidic medium ... 3.1-4.4"
+   },
+   "verdict": "article and application",
+   "note": "Neither green nor colourless describes the ordinary acid form."
+  },
+  {
+   "q": 20,
+   "question": "Which formula represents sodium hydroxide?",
+   "answer": "NaOH",
+   "rule": "Sodium hydroxide has the formula NaOH. A positively charged sodium ion balances a single negatively charged hydroxide ion.",
+   "source": {
+    "title": "Wikipedia: Sodium hydroxide",
+    "url": "https://en.wikipedia.org/wiki/Sodium_hydroxide",
+    "quote": "caustic soda, with formula naoh"
+   },
+   "verdict": "article and application",
+   "note": "Sodium bicarbonate and sodium carbonate both contain carbon, while sodium chloride contains a chloride ion in place of the hydroxide ion."
+  },
+  {
+   "q": 21,
+   "question": "Which acid ionises essentially completely in dilute aqueous solution?",
+   "answer": "hydrochloric acid",
+   "rule": "Hydrochloric acid transfers protons to water almost completely in dilute solution. Carbonic, acetic and citric acids establish equilibria with appreciable amounts of un-ionised acid remaining.",
+   "source": {
+    "title": "Wikipedia: Acid strength",
+    "url": "https://en.wikipedia.org/wiki/Acid_strength",
+    "quote": "examples of strong acids are hydrochloric acid"
+   },
+   "verdict": "article and application",
+   "note": "The number of possible acidic protons does not determine how completely the first transfer occurs."
+  },
+  {
+   "q": 22,
+   "question": "Which substance acts as a weak base in water?",
+   "answer": "Ammonia",
+   "rule": "Ammonia acts as a weak base because only a fraction of its molecules accept protons from water, producing ammonium and hydroxide ions. Sodium and potassium hydroxides dissociate readily.",
+   "source": {
+    "title": "Wikipedia: Weak base",
+    "url": "https://en.wikipedia.org/wiki/Weak_base",
+    "quote": "ammonia is put in water"
+   },
+   "verdict": "article and application",
+   "note": "Calcium hydroxide has limited solubility, but its dissolved portion dissociates extensively."
+  },
+  {
+   "q": 23,
+   "question": "Which products form when zinc metal reacts with dilute hydrochloric acid?",
+   "answer": "zinc chloride and hydrogen",
+   "rule": "Zinc chloride and hydrogen form when zinc reacts with dilute hydrochloric acid. Zinc loses electrons and hydrogen ions gain them to form gas. Chloride ions remain in solution with zinc ions.",
+   "source": {
+    "title": "Wikipedia: Zinc chloride",
+    "url": "https://en.wikipedia.org/wiki/Zinc_chloride",
+    "quote": "reaction of hydrochloric acid with zinc metal"
+   },
+   "verdict": "article and application",
+   "note": "The acid supplies no sulphate, and neither oxygen nor zinc oxide is produced."
+  },
+  {
+   "q": 24,
+   "question": "At 25 °C, what can be concluded from a measured pH of 9 alone?",
+   "answer": "The solution is alkaline",
+   "rule": "The solution is alkaline because 9 exceeds the neutral pH of about 7 at 25 °C. It is therefore neither acidic nor neutral.",
+   "source": {
+    "title": "Wikipedia: PH",
+    "url": "https://en.wikipedia.org/wiki/PH",
+    "quote": "ph of 7 at 25 °c"
+   },
+   "verdict": "article and application",
+   "note": "Concentration also affects pH, so this single reading cannot establish whether the dissolved base is strong or weak."
+  },
+  {
+   "q": 25,
+   "question": "Which salt forms when hydrochloric acid neutralises sodium hydroxide?",
+   "answer": "sodium chloride",
+   "rule": "Sodium chloride is the salt formed. Sodium ions come from the base and chloride ions come from the acid, while hydrogen and hydroxide ions combine to make water.",
+   "source": {
+    "title": "Wikipedia: Neutralization (chemistry)",
+    "url": "https://en.wikipedia.org/wiki/Neutralization_%28chemistry%29",
+    "quote": "hcl + naoh -> nacl + h2o"
+   },
+   "verdict": "article and application",
+   "note": "Carbonate, sulphate and nitrate would require elements absent from the two reactants."
+  },
+  {
+   "q": 26,
+   "question": "Why can an aqueous acid solution conduct electricity?",
+   "answer": "It contains mobile ions",
+   "rule": "Mobile ions carry charge through an aqueous acid solution. Positive and negative ions move in opposite directions under an electric field. Free electrons carry current through metals.",
+   "source": {
+    "title": "Wikipedia: Electrolyte",
+    "url": "https://en.wikipedia.org/wiki/Electrolyte",
+    "quote": "dissolved ions conduct electricity"
+   },
+   "verdict": "article and application",
+   "note": "A low pH is a measurement, and being liquid alone does not guarantee conductivity."
+  },
+  {
+   "q": 27,
+   "question": "Which acid can donate two protons per molecule in successive steps?",
+   "answer": "sulphuric acid",
+   "rule": "Sulphuric acid can donate two protons in stages. The first transfer leaves hydrogen sulphate, which can lose another proton to form sulphate. Nitric and hydrochloric acids each supply one proton per molecule.",
+   "source": {
+    "title": "Wikipedia: Sulfuric acid",
+    "url": "https://en.wikipedia.org/wiki/Sulfuric_acid",
+    "quote": "bisulfate is a far weaker acid"
+   },
+   "verdict": "article and application",
+   "note": "In acetic acid only the carboxyl hydrogen normally ionises in water."
+  },
+  {
+   "q": 28,
+   "question": "Which gas released by the thermal decomposition of baking soda helps batter rise?",
+   "answer": "carbon dioxide",
+   "rule": "Carbon dioxide forms bubbles that expand in the batter. Heating sodium bicarbonate also produces sodium carbonate and water.",
+   "source": {
+    "title": "Wikipedia: Sodium bicarbonate",
+    "url": "https://en.wikipedia.org/wiki/Sodium_bicarbonate",
+    "quote": "thermal decomposition, releasing carbon dioxide"
+   },
+   "verdict": "article and application",
+   "note": "The hydrogen remains in water, the compound contains no nitrogen to form ammonia and the reaction releases no molecular oxygen."
+  },
+  {
+   "q": 29,
+   "question": "Which interval is commonly shown on a school pH chart for aqueous solutions?",
+   "answer": "0 to 14",
+   "rule": "The usual classroom chart spans 0 to 14. At room temperature it shows acidic and alkaline regions on opposite sides of neutral. A half scale omits one region and the narrower interval misses both ends.",
+   "source": {
+    "title": "Wikipedia: PH",
+    "url": "https://en.wikipedia.org/wiki/PH",
+    "quote": "range is commonly given as 0 to 14"
+   },
+   "verdict": "article and application",
+   "note": "Concentrated solutions can fall outside the displayed limits."
+  },
+  {
+   "q": 30,
+   "question": "Which chemical action explains how an antacid reduces acidity in the stomach?",
+   "answer": "Neutralising some acid",
+   "rule": "An antacid neutralises some stomach acid through an acid–base reaction. A basic ingredient reacts with hydrogen ions and reduces their activity.",
+   "source": {
+    "title": "Wikipedia: Antacid",
+    "url": "https://en.wikipedia.org/wiki/Antacid",
+    "quote": "neutralizes stomach acidity"
+   },
+   "verdict": "article and application",
+   "note": "Adding a neutral salt alone does not accomplish this, while releasing strong acid or more hydrogen ions would increase acidity."
+  }
+ ]
+}
