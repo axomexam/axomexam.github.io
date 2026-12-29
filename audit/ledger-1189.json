@@ -1,0 +1,235 @@
+{
+ "batch": 1189,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/gravitation/question-001.json",
+ "date": "2026-12-29",
+ "questions": 30,
+ "explanation_rewrites": 30,
+ "subject": "DHS/DME Technical gravitation",
+ "key_check": "All 30 answer indices retained. Factual issues in scope or explanation are counted separately.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "Surface and negligible drag",
+  "Escape without air or spin",
+  "Same object and stationary support",
+  "Spherical symmetry",
+  "Point masses and bilingual formulas",
+  "Fixed separation",
+  "Equal drop time in vacuum",
+  "Separate spherical masses",
+  "Positive stem concerning cancellation",
+  "Units for G and precise exponent",
+  "Ideal surface limit",
+  "Gravitational force convention",
+  "Point masses",
+  "Sea level and rotation"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 12,
+   "note": "Matching the period alone does not ensure a fixed position. The orbit must also be circular, equatorial and prograde."
+  },
+  {
+   "row": 25,
+   "note": "The old explanation extended the decrease in gravity to every depth below the surface. That assumes an interior model. The question now concerns only the exterior."
+  }
+ ],
+ "defects": [
+  {
+   "q": 12,
+   "type": "factual_error",
+   "rows": 1,
+   "was": "Matching the period alone does not ensure a fixed position. The orbit must also be circular, equatorial and prograde.",
+   "now": "Impose zero inclination and eccentricity as well as matching angular velocity."
+  },
+  {
+   "q": 25,
+   "type": "factual_error",
+   "rows": 1,
+   "was": "The old explanation extended the decrease in gravity to every depth below the surface. That assumes an interior model. The question now concerns only the exterior.",
+   "now": "Moving radially outward increases the denominator of surface gravity."
+  },
+  {
+   "q": 11,
+   "type": "duplicate_fact",
+   "rows": 1,
+   "was": "Repeated or overlapped row 1. The escape velocity from the Earth is about",
+   "now": "Equate the work of escape with twice circular kinetic energy."
+  },
+  {
+   "q": 15,
+   "type": "duplicate_fact",
+   "rows": 1,
+   "was": "Repeated or overlapped row 3. The weight of a body at the centre of the Earth would be",
+   "now": "Divide enclosed mass proportional to radius cubed by radius squared."
+  },
+  {
+   "q": 0,
+   "type": "scope",
+   "rows": 1,
+   "was": "The acceleration due to gravity on Earth is approximately? — Surface and negligible drag",
+   "now": "Surface free fall rounds to the familiar terrestrial value."
+  },
+  {
+   "q": 1,
+   "type": "scope",
+   "rows": 1,
+   "was": "The escape velocity from the Earth's surface is about? — Escape without air or spin",
+   "now": "Set kinetic energy equal to the work against gravity."
+  },
+  {
+   "q": 2,
+   "type": "scope",
+   "rows": 1,
+   "was": "The weight of a body is maximum at? — Same object and stationary support",
+   "now": "Compare support forces at equal mass and equal sea level."
+  },
+  {
+   "q": 3,
+   "type": "scope",
+   "rows": 1,
+   "was": "The value of g is zero at? — Spherical symmetry",
+   "now": "Pair every mass element with its opposite about the centre."
+  },
+  {
+   "q": 4,
+   "type": "scope",
+   "rows": 1,
+   "was": "The gravitational force between two bodies is given by? — Point masses and bilingual formulas",
+   "now": "Select the interaction law with two masses and inverse squared separation."
+  },
+  {
+   "q": 8,
+   "type": "scope",
+   "rows": 1,
+   "was": "The universal law of gravitation states that the force between two bodies is directly proportional to — Fixed separation",
+   "now": "Double both inputs and check for a fourfold response."
+  },
+  {
+   "q": 10,
+   "type": "scope",
+   "rows": 1,
+   "was": "A body taken to the Moon from the Earth has the same — Equal drop time in vacuum",
+   "now": "Hold the object fixed and compare inertia across both locations."
+  },
+  {
+   "q": 13,
+   "type": "scope",
+   "rows": 1,
+   "was": "The gravitational force between two bodies is called a central force because it acts — Separate spherical masses",
+   "now": "Spherical symmetry puts the attraction on the radial line."
+  },
+  {
+   "q": 17,
+   "type": "scope",
+   "rows": 1,
+   "was": "The acceleration due to gravity does not depend on — Positive stem concerning cancellation",
+   "now": "Dividing the force by inertial mass removes the test mass."
+  },
+  {
+   "q": 18,
+   "type": "scope",
+   "rows": 1,
+   "was": "The gravitational constant G has the value — Units for G and precise exponent",
+   "now": "Check the negative exponent in SI using the CODATA value."
+  },
+  {
+   "q": 21,
+   "type": "scope",
+   "rows": 1,
+   "was": "The time period of a satellite close to the Earth's surface is about — Ideal surface limit",
+   "now": "Divide the limiting circumference by the circular speed ignoring drag."
+  },
+  {
+   "q": 22,
+   "type": "scope",
+   "rows": 1,
+   "was": "Weight is a — Gravitational force convention",
+   "now": "A gravitational force needs both magnitude and direction in SI."
+  },
+  {
+   "q": 28,
+   "type": "scope",
+   "rows": 1,
+   "was": "The gravitational force between two one kilogram bodies placed one metre apart is about — Point masses",
+   "now": "Insert unit masses and unit separation into the attraction law."
+  },
+  {
+   "q": 29,
+   "type": "scope",
+   "rows": 1,
+   "was": "A body weighs more at the poles than at the equator because — Sea level and rotation",
+   "now": "Account for both smaller polar radius and vanishing centrifugal reduction."
+  },
+  {
+   "q": "0–29",
+   "type": "explanation_stub",
+   "rows": 30,
+   "was": "Short or incomplete explanation in at least one language.",
+   "now": "Full item-specific explanations in both languages."
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 30 clean",
+  "audit_advice": "PASS 0 warnings",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A8 B8 C7 D7",
+  "no_removal": "30->30 questions, 120->120 choices",
+  "verified_coverage": "30/30",
+  "verify_quotes": "30 primary excerpts reproduced with verify_quotes.check",
+  "scan_quality": "30 distinct tests",
+  "digits": "PASS",
+  "exp_length": "PASS",
+  "duplicate_scan": "435 pairs, no repeated target left within the file. 12 physics files scanned, zero conflicting duplicates."
+ },
+ "summary": {
+  "scanned": 30,
+  "wrong_key": 0,
+  "wrong_figure": 0,
+  "unsourced_claim": 0,
+  "structural": 14,
+  "duplicate_fact": 2,
+  "over_claim": 2,
+  "defects_total": 48,
+  "factual_wrong": 2,
+  "structural_fixes": 16,
+  "answer_option_mismatch": 0,
+  "question_level_fixes": 30,
+  "total_corrections": 30,
+  "explanation_rewrites": 30,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "30/30, seed 1189",
+  "gate": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": [
+    8,
+    8,
+    7,
+    7
+   ],
+   "after": [
+    8,
+    8,
+    7,
+    7
+   ]
+  },
+  "removal": "30->30 questions, 120->120 choices",
+  "pass_a_defects": 30,
+  "pass_b_defects": 6,
+  "confirmed_on_article": 30
+ },
+ "passes": {
+  "A": "Read all original stems and options with keys hidden first. Reviewed the existing keys and both language versions against the article evidence.",
+  "B": "Checked the inverse square law and mass units, the uniform interior and real Earth distinction, orbital direction and period, competing options for the law of attraction, orbital height, free fall versus weight, and Assamese formula labels. Refined 4, 13, 16, 17, 18 and 28."
+ },
+ "notes": "All questions checked twice. Categories overlap.",
+ "final_state": "30 bilingual items. No question or option slot removed.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-physics-gravitation-question-001.json",
+  "scan": "audit/deep-scan-1189.md",
+  "report": "audit/report-batch-1189.md"
+ }
+}

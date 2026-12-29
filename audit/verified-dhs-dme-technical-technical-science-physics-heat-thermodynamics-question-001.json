@@ -1,0 +1,1423 @@
+{
+ "batch": 1190,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/heat-thermodynamics/question-001.json",
+ "date": "2026-12-29",
+ "count": 30,
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "When heat passes between two objects at different temperatures, what physical quantity is transferred as heat?",
+   "answer": "Energy",
+   "source": {
+    "title": "Wikipedia: Heat",
+    "url": "https://en.wikipedia.org/wiki/Heat",
+    "quote": "heat is defined as energy in transfer between a body and its surroundings"
+   },
+   "rule": "The spoon can warm water by energy exchange across their boundary.",
+   "note": "No matter need cross, so mass need not flow. Neutral objects exchange heat without charge transfer. Momentum tracks motion.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 1,
+   "question": "At a pressure of one atmosphere, what is the boiling point of pure water to the nearest degree Celsius?",
+   "answer": "100°C",
+   "source": {
+    "title": "Wikipedia: Boiling point",
+    "url": "https://en.wikipedia.org/wiki/Boiling_point",
+    "quote": "water boils at 100 °C, rounded from scientific precision ... under standard pressure at sea level"
+   },
+   "rule": "Round the normal boiling point of pure water at one atmosphere.",
+   "note": "0°C marks melting, 32°C is too cool and 273°C far exceeds the required temperature.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 2,
+   "question": "Which process turns water at the surface of a puddle into vapour below the boiling point?",
+   "answer": "Evaporation",
+   "source": {
+    "title": "Wikipedia: Evaporation",
+    "url": "https://en.wikipedia.org/wiki/Evaporation",
+    "quote": "Evaporation is a type of vaporization that occurs on the surface of a liquid as it changes into the gas phase."
+   },
+   "rule": "Molecules escape directly from the exposed puddle surface below boiling.",
+   "note": "Condensation reverses this direction. Freezing produces ice and melting consumes ice.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 3,
+   "question": "Which Celsius reading corresponds to absolute zero?",
+   "answer": "−273.15°C",
+   "source": {
+    "title": "Wikipedia: Absolute zero",
+    "url": "https://en.wikipedia.org/wiki/Absolute_zero",
+    "quote": "Kelvin (−273.15 °C) is defined as absolute zero."
+   },
+   "rule": "Subtract the Celsius offset of 273.15 from zero kelvin.",
+   "note": "0°C and 100°C are water reference points. Positive 273°C has the wrong sign.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 4,
+   "question": "Which instrument measures the temperature of a glowing furnace lining from a distance using the radiation it emits?",
+   "answer": "Pyrometer",
+   "source": {
+    "title": "Wikipedia: Pyrometer",
+    "url": "https://en.wikipedia.org/wiki/Pyrometer",
+    "quote": "A pyrometer, or radiation thermometer, is a type of remote sensing thermometer used to measure the temperature of distant objects."
+   },
+   "rule": "Look for a remote detector of the furnace lining’s thermal emission.",
+   "note": "A hygrometer senses humidity, a clinical thermometer covers body temperatures and a barometer reads pressure.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Pyrometer",
+    "url": "https://en.wikipedia.org/wiki/Pyrometer",
+    "quote": "determines the temperature of a surface from the amount of the thermal radiation it emits"
+   }
+  },
+  {
+   "q": 5,
+   "question": "Near room temperature at atmospheric pressure, what is the approximate specific heat capacity of liquid water?",
+   "answer": "1 cal/(g·°C)",
+   "source": {
+    "title": "Wikipedia: Specific heat capacity",
+    "url": "https://en.wikipedia.org/wiki/Specific_heat_capacity",
+    "quote": "the specific heat capacity of liquid water would be 1 cal/(°C⋅g)"
+   },
+   "rule": "One gram of water needs about 4.18 joules per degree near room temperature.",
+   "note": "1 joule is insufficient. 2 calories double the required energy and 0.5 calorie halves it.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 6,
+   "question": "Which penetrating electromagnetic radiation is emitted when an excited atomic nucleus drops to a lower energy level?",
+   "answer": "Gamma rays",
+   "source": {
+    "title": "Wikipedia: Gamma ray",
+    "url": "https://en.wikipedia.org/wiki/Gamma_ray",
+    "quote": "a penetrating form of electromagnetic radiation arising from high-energy interactions like the radioactive decay of atomic nuclei"
+   },
+   "rule": "A nuclear transition can release energy as a penetrating photon.",
+   "note": "Alpha particles are helium nuclei. Beta particles are electrons or positrons. Ordinary infrared photons have far less energy.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Gamma ray",
+    "url": "https://en.wikipedia.org/wiki/Gamma_ray",
+    "quote": "It can then decay to a lower energy state by emitting a gamma ray photon"
+   }
+  },
+  {
+   "q": 7,
+   "question": "Which mode of heat transfer carries energy from the Sun to Earth across the vacuum of space?",
+   "answer": "radiation",
+   "source": {
+    "title": "Wikipedia: Heat transfer",
+    "url": "https://en.wikipedia.org/wiki/Heat_transfer",
+    "quote": "Thermal radiation occurs through a vacuum or any transparent medium"
+   },
+   "rule": "Sunlight crosses empty space as an electromagnetic wave.",
+   "note": "Conduction needs matter, convection needs bulk fluid movement and matter diffusion requires particles.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 8,
+   "question": "Which process transfers heat along the interior of a solid metal rod when one end is heated?",
+   "answer": "conduction",
+   "source": {
+    "title": "Wikipedia: Thermal conduction",
+    "url": "https://en.wikipedia.org/wiki/Thermal_conduction",
+    "quote": "Conduction is the main mode of heat transfer for solid materials ... the vibrations of particles to be easily transmitted"
+   },
+   "rule": "Mobile electrons and lattice vibrations transport energy inside a stationary metal rod.",
+   "note": "Convection needs moving fluid, radiation leaves the surface and evaporation needs a liquid.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Thermal conduction",
+    "url": "https://en.wikipedia.org/wiki/Thermal_conduction",
+    "quote": "free-moving electrons that transfer thermal energy rapidly"
+   }
+  },
+  {
+   "q": 9,
+   "question": "What drives natural convection in a pan of water heated from below, well above room temperature and below boiling?",
+   "answer": "warmer liquid is less dense and rises",
+   "source": {
+    "title": "Wikipedia: Convection",
+    "url": "https://en.wikipedia.org/wiki/Convection",
+    "quote": "buoyancy causes less-dense fluid to rise and denser fluid to sink"
+   },
+   "rule": "Buoyancy lifts the less dense warm water and cooler water sinks.",
+   "note": "Conductivity of electricity cannot drive this loop. An open vessel works. Random motion alone gives no organised current.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 10,
+   "question": "Which property is obtained by dividing the heat capacity of a sample by its mass?",
+   "answer": "specific heat capacity",
+   "source": {
+    "title": "Wikipedia: Specific heat capacity",
+    "url": "https://en.wikipedia.org/wiki/Specific_heat_capacity",
+    "quote": "the heat capacity of a sample of the substance divided by the mass of the sample"
+   },
+   "rule": "Normalising the sample’s heat capacity by mass gives a material property.",
+   "note": "Whole-sample capacity scales with mass. Conductivity concerns transport and latent heat concerns changes of phase.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 11,
+   "question": "Which property allows a given mass of water in an engine cooling system to absorb considerable heat with only a small temperature rise?",
+   "answer": "high specific heat capacity",
+   "source": {
+    "title": "Wikipedia: Coolant",
+    "url": "https://en.wikipedia.org/wiki/Coolant",
+    "quote": "Water is the most common coolant. Its high heat capacity and low cost make it a suitable heat-transfer medium."
+   },
+   "rule": "For fixed mass and heat input, a larger specific capacity limits warming.",
+   "note": "Density converts volume to mass. Low conductivity impedes transfer. A low boiling point limits the liquid range.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 12,
+   "question": "At constant pressure, what does the latent heat of fusion enable a pure substance to do?",
+   "answer": "change a solid into liquid at its melting point without changing temperature",
+   "source": {
+    "title": "Wikipedia: Enthalpy of fusion",
+    "url": "https://en.wikipedia.org/wiki/Enthalpy_of_fusion",
+    "quote": "the heat energy needed to change the substance from solid to liquid does not cause any increase in temperature"
+   },
+   "rule": "Melting absorbs energy while the solid and liquid coexist at one temperature.",
+   "note": "Vapour production is boiling or evaporation. Warming liquid and heating gas at constant volume raise temperature.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 13,
+   "question": "Which principle underlies the first law of thermodynamics?",
+   "answer": "conservation of energy",
+   "source": {
+    "title": "Wikipedia: First law of thermodynamics",
+    "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics",
+    "quote": "The first law of thermodynamics is a formulation of the law of conservation of energy in the context of thermodynamic processes."
+   },
+   "rule": "Subtract work done by the closed system from heat supplied to it.",
+   "note": "Mass and momentum balances do not account for work in joules. Entropy increase concerns irreversibility.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 14,
+   "question": "Which difference between the bonded metals makes a bimetallic strip bend as it warms?",
+   "answer": "coefficients of expansion",
+   "source": {
+    "title": "Wikipedia: Bimetallic strip",
+    "url": "https://en.wikipedia.org/wiki/Bimetallic_strip",
+    "quote": "two strips of different metals which expand at different rates as they are heated"
+   },
+   "rule": "Bonding prevents two unequal free expansions and forces the strip to curve.",
+   "note": "Colour cannot set the difference in elongation. Density and melting point alone cannot predict it either.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 15,
+   "question": "Which feature of an insulated flask sharply reduces both conduction and convection across the gap around its inner vessel?",
+   "answer": "a vacuum between double walls",
+   "source": {
+    "title": "Wikipedia: Vacuum flask",
+    "url": "https://en.wikipedia.org/wiki/Vacuum_flask",
+    "quote": "a near-vacuum which significantly reduces heat transfer by conduction or convection"
+   },
+   "rule": "Removing gas from the interwall gap limits both particle collisions and circulation.",
+   "note": "A metal shell protects the vessel. Filling it alters its contents. Thick glass leaves gas in the gap.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Vacuum flask",
+    "url": "https://en.wikipedia.org/wiki/Vacuum_flask",
+    "quote": "Heat transfer by thermal radiation may be minimized by silvering flask surfaces facing the gap"
+   }
+  },
+  {
+   "q": 16,
+   "question": "At what temperature do thermometers marked in Celsius and Fahrenheit show the same number?",
+   "answer": "minus 40 degrees",
+   "source": {
+    "title": "Wikipedia: Fahrenheit",
+    "url": "https://en.wikipedia.org/wiki/Fahrenheit",
+    "quote": "the correspondence −40 °F ≘ −40 °C"
+   },
+   "rule": "Substitute −40 into the conversion and recover the same number.",
+   "note": "0 gives 32, 100 gives 212 and 32 gives 89.6 on the Fahrenheit scale.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 17,
+   "question": "Which mode of heat transfer combines molecular conduction with the transport of energy by flowing water?",
+   "answer": "convection",
+   "source": {
+    "title": "Wikipedia: Convection (heat transfer)",
+    "url": "https://en.wikipedia.org/wiki/Convection_%28heat_transfer%29",
+    "quote": "convective heat transfer involves the combined processes of conduction (heat diffusion) and advection (heat transfer by bulk fluid flow)"
+   },
+   "rule": "A current carries warmed water away from the heater alongside local diffusion.",
+   "note": "Conduction alone omits flow, radiation uses waves and sublimation requires a solid.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 18,
+   "question": "How much energy is exactly equivalent to one thermochemical kilocalorie?",
+   "answer": "4184 joules",
+   "source": {
+    "title": "Wikipedia: Calorie",
+    "url": "https://en.wikipedia.org/wiki/Calorie",
+    "quote": "one (small) calorie (thermochemical calorie) is equal to exactly 4.184 J, and therefore one kilocalorie (one large calorie) is 4184 J"
+   },
+   "rule": "Multiply 4.184 joules by the thousand calories in a thermochemical kilocalorie.",
+   "note": "4.186 is near one small calorie. 100 and 1000 both fall short after multiplying by the conversion factor.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 19,
+   "question": "In a simple electric heater, which device can use a bimetallic strip to switch the heating element off at a chosen temperature?",
+   "answer": "a thermostat",
+   "source": {
+    "title": "Wikipedia: Thermostat",
+    "url": "https://en.wikipedia.org/wiki/Thermostat",
+    "quote": "thermostats commonly use bimetallic strips, converting a temperature change into mechanical displacement, to actuate control of the heating or cooling sources"
+   },
+   "rule": "A temperature-sensitive switch interrupts the heater circuit at its set point.",
+   "note": "An ammeter reads current, a barometer reads pressure and a hydrometer measures liquid density.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Hydrometer",
+    "url": "https://en.wikipedia.org/wiki/Hydrometer",
+    "quote": "device used to measure density of liquids"
+   },
+   "alternative_source": {
+    "title": "Wikipedia: Ammeter",
+    "url": "https://en.wikipedia.org/wiki/Ammeter",
+    "quote": "In a hot-wire ammeter, a current passes through a wire which expands as it heats."
+   }
+  },
+  {
+   "q": 20,
+   "question": "Why does the same pure water normally boil at a lower temperature in an open pan on a mountain than at sea level?",
+   "answer": "atmospheric pressure is lower there",
+   "source": {
+    "title": "Wikipedia: Boiling point",
+    "url": "https://en.wikipedia.org/wiki/Boiling_point",
+    "quote": "at which the vapor pressure of a liquid equals the pressure surrounding the liquid"
+   },
+   "rule": "A lower external pressure lets vapour bubbles grow at a lower temperature.",
+   "note": "Purity is fixed, gravity is no stronger and cool air affects heating time.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Atmospheric pressure",
+    "url": "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+    "quote": "air pressure on mountains is usually lower than air pressure at sea level"
+   }
+  },
+  {
+   "q": 21,
+   "question": "What is the SI unit for the quantity of heat transferred in a calorimeter?",
+   "answer": "joule",
+   "source": {
+    "title": "Wikipedia: Joule",
+    "url": "https://en.wikipedia.org/wiki/Joule",
+    "quote": "is the unit of energy in the International System of Units (SI)"
+   },
+   "rule": "Measure transferred energy in the same SI unit as work.",
+   "note": "A watt is energy per second. Pascal denotes pressure and newton denotes force.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 22,
+   "question": "Which condition defines an isothermal process in thermodynamics?",
+   "answer": "temperature remains constant",
+   "source": {
+    "title": "Wikipedia: Isothermal process",
+    "url": "https://en.wikipedia.org/wiki/Isothermal_process",
+    "quote": "the temperature T of a system remains constant"
+   },
+   "rule": "The defining constraint holds the thermal reading fixed throughout.",
+   "note": "Fixed pressure is isobaric, fixed volume is isochoric and zero heat transfer is adiabatic.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 23,
+   "question": "Which of these materials has the greatest thermal conductivity at room temperature and atmospheric pressure?",
+   "answer": "copper",
+   "source": {
+    "title": "Wikipedia: Thermal conductivity and resistivity",
+    "url": "https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity",
+    "quote": "a highly conductive metal such as copper"
+   },
+   "rule": "Compare conductivity at room temperature with equal sample dimensions.",
+   "note": "Plastic and dry wood lack mobile metal electrons. Still air has very weak conduction.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 24,
+   "question": "Why does a dry wooden or heat-resistant plastic pan handle usually warm more slowly than a metal handle of similar shape?",
+   "answer": "poor conductors of heat",
+   "source": {
+    "title": "Wikipedia: Cookware and bakeware",
+    "url": "https://en.wikipedia.org/wiki/Cookware_and_bakeware",
+    "quote": "handles or knobs made of low thermal conductance materials such as Bakelite, plastic or wood"
+   },
+   "rule": "A low conductivity limits heat flow from the pan toward the grip.",
+   "note": "A good conductor heats the grip readily. Strength and price do not measure heat flow.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 25,
+   "question": "According to the second law of thermodynamics, in which direction does net heat flow spontaneously between two bodies at different temperatures?",
+   "answer": "a hotter body to a colder body",
+   "source": {
+    "title": "Wikipedia: Second law of thermodynamics",
+    "url": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics",
+    "quote": "heat always flows spontaneously from hotter to colder regions of matter"
+   },
+   "rule": "The second law determines the spontaneous direction of net transfer.",
+   "note": "Cold to hot requires another change. Two touching solids need neither a gas nor a vacuum.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 26,
+   "question": "Compared with a perfect reflector under identical illumination, what does an ideal black body do with the incident energy?",
+   "answer": "It absorbs more radiation",
+   "source": {
+    "title": "Wikipedia: Black body",
+    "url": "https://en.wikipedia.org/wiki/Black_body",
+    "quote": "an idealized physical body that absorbs all incident electromagnetic radiation, regardless of frequency or angle of incidence"
+   },
+   "rule": "Ideal absorption retains all incident energy while perfect reflection returns it.",
+   "note": "Conduction and convection concern transport after absorption. Mass per volume gives no optical response.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Emissivity",
+    "url": "https://en.wikipedia.org/wiki/Emissivity",
+    "quote": "the face of the cube that has been painted (black vs. white paint has negligible effect) has a large emissivity"
+   }
+  },
+  {
+   "q": 27,
+   "question": "At constant pressure, converting a kilogram of liquid at its boiling point to gas at the same temperature requires the specific latent heat of which process?",
+   "answer": "vaporisation",
+   "source": {
+    "title": "Wikipedia: Enthalpy of vaporization",
+    "url": "https://en.wikipedia.org/wiki/Enthalpy_of_vaporization",
+    "quote": "the (latent) heat of vaporization ... added to a liquid substance to transform a quantity of that substance into a gas"
+   },
+   "rule": "Identify the latent energy of the liquid to gas change per kilogram.",
+   "note": "Sublimation begins with solid, fusion ends in liquid and conduction describes energy transport.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Enthalpy of vaporization",
+    "url": "https://en.wikipedia.org/wiki/Enthalpy_of_vaporization",
+    "quote": "these forces may persist to an extent in the gas phase"
+   }
+  },
+  {
+   "q": 28,
+   "question": "Why does the temperature of a fixed mass of ideal gas rise during rapid compression with negligible heat exchange?",
+   "answer": "work done on the gas raises its internal energy",
+   "source": {
+    "title": "Wikipedia: Adiabatic process",
+    "url": "https://en.wikipedia.org/wiki/Adiabatic_process",
+    "quote": "work is done on the parcel of air, thus increasing its internal energy, which manifests itself by a rise in the temperature"
+   },
+   "rule": "Compression adds work while energy loss as heat is negligible.",
+   "note": "Density rises as volume shrinks. Mass stays fixed. Heat loss would oppose warming.",
+   "verdict": "confirmed_by_article"
+  },
+  {
+   "q": 29,
+   "question": "What is the traditional reference value for normal human body temperature on the Celsius scale?",
+   "answer": "37 degrees",
+   "source": {
+    "title": "Wikipedia: Human body temperature",
+    "url": "https://en.wikipedia.org/wiki/Human_body_temperature",
+    "quote": "37 °C is equal to 98.6 °F"
+   },
+   "rule": "Convert the conventional reference to 98.6 degrees Fahrenheit and allow natural variation.",
+   "note": "98 suggests Fahrenheit. On the Celsius scale 27 is too low and 47 too high.",
+   "verdict": "confirmed_by_article",
+   "additional_source": {
+    "title": "Wikipedia: Human body temperature",
+    "url": "https://en.wikipedia.org/wiki/Human_body_temperature",
+    "quote": "the average internal temperature is widely cited as ... 37 °C is equal to 98.6 °F"
+   },
+   "reference": "https://medlineplus.gov/ency/article/003400.htm"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 0,
+   "was": {
+    "en": "Heat is a form of?",
+    "as": "তাপ কিৰ এটা ৰূপ?"
+   },
+   "now": {
+    "en": "When heat passes between two objects at different temperatures, what physical quantity is transferred as heat?",
+    "as": "ভিন ভিন উষ্ণতাৰ দুটা বস্তুৰ মাজত তাপৰ আদান-প্ৰদান হ’লে কোনটো ভৌতিক ৰাশি তাপ হিচাপে সঞ্চাৰিত হয়?"
+   },
+   "corrected": "The spoon can warm water by energy exchange across their boundary."
+  },
+  {
+   "q": 1,
+   "was": {
+    "en": "The boiling point of water at standard pressure is?",
+    "as": "মানক চাপত পানীৰ উতলাংক কিমান?"
+   },
+   "now": {
+    "en": "At a pressure of one atmosphere, what is the boiling point of pure water to the nearest degree Celsius?",
+    "as": "এক বায়ুমণ্ডল চাপত বিশুদ্ধ পানীৰ উতলাংক নিকটতম পূৰ্ণ ডিগ্ৰী ছেলছিয়াছত কিমান?"
+   },
+   "corrected": "Round the normal boiling point of pure water at one atmosphere."
+  },
+  {
+   "q": 2,
+   "was": {
+    "en": "The process by which a liquid changes into vapour at any temperature is?",
+    "as": "যিকোনো উষ্ণতাত তৰল বাষ্পলৈ পৰিণত হোৱা প্ৰক্ৰিয়া কি?"
+   },
+   "now": {
+    "en": "Which process turns water at the surface of a puddle into vapour below the boiling point?",
+    "as": "উতলাংকতকৈ কম উষ্ণতাত ডোঙাৰ পানীৰ ওপৰিভাগৰ পৰা কোনটো প্ৰক্ৰিয়াৰে জলীয় বাষ্প উৎপন্ন হয়?"
+   },
+   "corrected": "Molecules escape directly from the exposed puddle surface below boiling.",
+   "options_before": [
+    {
+     "en": "Condensation",
+     "as": "ঘনীভৱন"
+    },
+    {
+     "en": "Evaporation",
+     "as": "বাষ্পীভৱন"
+    },
+    {
+     "en": "Freezing",
+     "as": "হিমাংকন"
+    },
+    {
+     "en": "Melting",
+     "as": "গলন"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "Condensation",
+     "as": "ঘনীভৱন"
+    },
+    {
+     "en": "Evaporation",
+     "as": "বাষ্পীভৱন"
+    },
+    {
+     "en": "Freezing",
+     "as": "হিমীভৱন"
+    },
+    {
+     "en": "Melting",
+     "as": "গলন"
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "was": {
+    "en": "Absolute zero temperature is?",
+    "as": "পৰম শূন্য উষ্ণতা কিমান?"
+   },
+   "now": {
+    "en": "Which Celsius reading corresponds to absolute zero?",
+    "as": "পৰম শূন্য উষ্ণতাৰ মান ছেলছিয়াছ স্কেলত কিমান?"
+   },
+   "corrected": "Subtract the Celsius offset of 273.15 from zero kelvin.",
+   "options_before": [
+    {
+     "en": "0°C",
+     "as": "0°C"
+    },
+    {
+     "en": "100°C",
+     "as": "100°C"
+    },
+    {
+     "en": "–273.15°C",
+     "as": "–273.15°C"
+    },
+    {
+     "en": "273°C",
+     "as": "273°C"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "0°C",
+     "as": "0°C"
+    },
+    {
+     "en": "100°C",
+     "as": "100°C"
+    },
+    {
+     "en": "−273.15°C",
+     "as": "−273.15°C"
+    },
+    {
+     "en": "273°C",
+     "as": "273°C"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "was": {
+    "en": "The thermometer used to measure high temperature of furnaces is?",
+    "as": "চুলিৰ উচ্চ উষ্ণতা জুখিবলৈ ব্যৱহাৰ কৰা থাৰ্মোমিটাৰ কি?"
+   },
+   "now": {
+    "en": "Which instrument measures the temperature of a glowing furnace lining from a distance using the radiation it emits?",
+    "as": "ভাঁটীৰ ভিতৰৰ উত্তপ্ত আৱৰণৰ পৰা ওলোৱা বিকিৰণৰ সহায়ত দূৰৰ পৰাই তাৰ উষ্ণতা কোনটো যন্ত্ৰৰে জুখিব পাৰি?"
+   },
+   "corrected": "Look for a remote detector of the furnace lining’s thermal emission."
+  },
+  {
+   "q": 5,
+   "was": {
+    "en": "The specific heat of water is?",
+    "as": "পানীৰ আপেক্ষিক তাপ কিমান?"
+   },
+   "now": {
+    "en": "Near room temperature at atmospheric pressure, what is the approximate specific heat capacity of liquid water?",
+    "as": "বায়ুমণ্ডলীয় চাপত কোঠাৰ সাধাৰণ উষ্ণতাৰ ওচৰত তৰল পানীৰ বিশিষ্ট তাপ ধাৰকত্ব প্ৰায় কিমান?"
+   },
+   "corrected": "One gram of water needs about 4.18 joules per degree near room temperature.",
+   "options_before": [
+    {
+     "en": "1 J/g°C only in CGS wrongly stated as 4.2",
+     "as": "কেৱল 1 জুল/গ্ৰাম°C"
+    },
+    {
+     "en": "2 cal/g°C",
+     "as": "2 কেলৰি/গ্ৰাম°C"
+    },
+    {
+     "en": "0.5 cal/g°C",
+     "as": "0.5 কেলৰি/গ্ৰাম°C"
+    },
+    {
+     "en": "1 cal/g°C",
+     "as": "1 কেলৰি/গ্ৰাম°C"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "1 J/(g·°C)",
+     "as": "1 জুল/(গ্ৰাম·°C)"
+    },
+    {
+     "en": "2 cal/(g·°C)",
+     "as": "2 কেলৰি/(গ্ৰাম·°C)"
+    },
+    {
+     "en": "0.5 cal/(g·°C)",
+     "as": "0.5 কেলৰি/(গ্ৰাম·°C)"
+    },
+    {
+     "en": "1 cal/(g·°C)",
+     "as": "1 কেলৰি/(গ্ৰাম·°C)"
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "was": {
+    "en": "Which radiation has the highest penetrating power?",
+    "as": "কোন ৰশ্মিৰ ভেদন ক্ষমতা সৰ্বাধিক?"
+   },
+   "now": {
+    "en": "Which penetrating electromagnetic radiation is emitted when an excited atomic nucleus drops to a lower energy level?",
+    "as": "উত্তেজিত পৰমাণু কেন্দ্ৰক এটা নিম্ন শক্তিস্তৰলৈ আহিলে কোনবিধ ভেদনক্ষম বিদ্যুৎচুম্বকীয় বিকিৰণ নিৰ্গত হয়?"
+   },
+   "corrected": "A nuclear transition can release energy as a penetrating photon.",
+   "options_before": [
+    {
+     "en": "Alpha rays",
+     "as": "আলফা ৰশ্মি"
+    },
+    {
+     "en": "Infrared rays",
+     "as": "অন্তৰক্তি ৰশ্মি"
+    },
+    {
+     "en": "Beta rays",
+     "as": "বিটা ৰশ্মি"
+    },
+    {
+     "en": "Gamma rays",
+     "as": "গামা ৰশ্মি"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "Alpha rays",
+     "as": "আলফা ৰশ্মি"
+    },
+    {
+     "en": "Infrared rays",
+     "as": "অৱলোহিত ৰশ্মি"
+    },
+    {
+     "en": "Beta rays",
+     "as": "বিটা ৰশ্মি"
+    },
+    {
+     "en": "Gamma rays",
+     "as": "গামা ৰশ্মি"
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "was": {
+    "en": "The mode of heat transfer that does not require any medium is",
+    "as": "যি তাপ সঞ্চাৰণ পদ্ধতিত কোনো মাধ্যমৰ প্ৰয়োজন নহয়"
+   },
+   "now": {
+    "en": "Which mode of heat transfer carries energy from the Sun to Earth across the vacuum of space?",
+    "as": "মহাকাশৰ শূন্যস্থানৰ মাজেৰে সূৰ্যৰ পৰা পৃথিৱীলৈ কোনটো তাপ সঞ্চালন পদ্ধতিৰে শক্তি আহে?"
+   },
+   "corrected": "Sunlight crosses empty space as an electromagnetic wave.",
+   "options_before": [
+    {
+     "en": "radiation",
+     "as": "বিকিৰণ"
+    },
+    {
+     "en": "convection",
+     "as": "পৰিচলন"
+    },
+    {
+     "en": "conduction",
+     "as": "পৰিবহন"
+    },
+    {
+     "en": "diffusion",
+     "as": "বিস্তাৰ"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "radiation",
+     "as": "বিকিৰণ"
+    },
+    {
+     "en": "convection",
+     "as": "পৰিচলন"
+    },
+    {
+     "en": "conduction",
+     "as": "পৰিবহন"
+    },
+    {
+     "en": "diffusion of matter",
+     "as": "পদাৰ্থৰ ব্যাপন"
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "was": {
+    "en": "Heat transfer in solids takes place mainly by",
+    "as": "কঠিন পদাৰ্থত তাপ সঞ্চাৰণ মূলতঃ কিৰে হয়"
+   },
+   "now": {
+    "en": "Which process transfers heat along the interior of a solid metal rod when one end is heated?",
+    "as": "গোটা ধাতুৰ দণ্ড এডালৰ এটা মূৰ গৰম কৰিলে দণ্ডডালৰ ভিতৰেদি আনটো মূৰলৈ কোনটো প্ৰক্ৰিয়াৰে তাপ যায়?"
+   },
+   "corrected": "Mobile electrons and lattice vibrations transport energy inside a stationary metal rod."
+  },
+  {
+   "q": 9,
+   "was": {
+    "en": "Convection currents in a liquid arise because",
+    "as": "জুলীয়াত পৰিচলন প্ৰবাহ ওলায় কাৰণ"
+   },
+   "now": {
+    "en": "What drives natural convection in a pan of water heated from below, well above room temperature and below boiling?",
+    "as": "কেৰাহীত তলৰ পৰা গৰম কৰা পানীৰ উষ্ণতা কোঠাৰ উষ্ণতাতকৈ যথেষ্ট বেছি কিন্তু উতলাংকতকৈ কম। ইয়াত স্বাভাৱিক পৰিচলন কিয় হয়?"
+   },
+   "corrected": "Buoyancy lifts the less dense warm water and cooler water sinks.",
+   "options_before": [
+    {
+     "en": "warmer liquid is less dense and rises",
+     "as": "গৰম জুলীয়া কম ঘন আৰু ওপৰলৈ যায়"
+    },
+    {
+     "en": "the liquid conducts electricity",
+     "as": "জুলীয়াই বিদ্যুৎ পৰিবহন কৰে"
+    },
+    {
+     "en": "the container is closed",
+     "as": "পাত্ৰ বন্ধ"
+    },
+    {
+     "en": "liquid particles move at random",
+     "as": "জুলীয়াৰ কণিকা যাদৃচ্ছিকভাৱে চলে"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "warmer liquid is less dense and rises",
+     "as": "অধিক গৰম পানীৰ ঘনত্ব কম আৰু ই ওপৰলৈ উঠে"
+    },
+    {
+     "en": "the liquid conducts electricity",
+     "as": "পানীয়ে বিদ্যুৎ পৰিবহন কৰে"
+    },
+    {
+     "en": "the container is closed",
+     "as": "পাত্ৰটো ঢাকি থোৱা আছে"
+    },
+    {
+     "en": "liquid particles move at random",
+     "as": "পানীৰ কণিকাবোৰে বিশৃংখলভাৱে গতি কৰে"
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "was": {
+    "en": "The quantity of heat needed to raise the temperature of one kilogram of a substance by one kelvin is called its",
+    "as": "পদাৰ্থ এটাৰ এক কিলোগ্ৰামৰ উষ্ণতা এক কেলভিন বঢ়াবলৈ প্ৰয়োজনীয় তাপক কি বোলা হয়"
+   },
+   "now": {
+    "en": "Which property is obtained by dividing the heat capacity of a sample by its mass?",
+    "as": "নমুনা এটাৰ তাপ ধাৰকত্বক তাৰ ভৰেৰে ভাগ কৰিলে কোনটো ধৰ্মৰ মান পোৱা যায়?"
+   },
+   "corrected": "Normalising the sample’s heat capacity by mass gives a material property.",
+   "options_before": [
+    {
+     "en": "latent heat",
+     "as": "সুপ্ত তাপ"
+    },
+    {
+     "en": "thermal conductivity",
+     "as": "তাপ পৰিবাহিতা"
+    },
+    {
+     "en": "heat capacity only",
+     "as": "কেৱল তাপ ধাৰকত্ব"
+    },
+    {
+     "en": "specific heat capacity",
+     "as": "বিশিষ্ট তাপ ধাৰকত্ব"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "latent heat",
+     "as": "সুপ্ত তাপ"
+    },
+    {
+     "en": "thermal conductivity",
+     "as": "তাপ পৰিবাহিতা"
+    },
+    {
+     "en": "heat capacity of the whole sample",
+     "as": "গোটেই নমুনাটোৰ তাপ ধাৰকত্ব"
+    },
+    {
+     "en": "specific heat capacity",
+     "as": "বিশিষ্ট তাপ ধাৰকত্ব"
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "was": {
+    "en": "Water is used as a coolant in car radiators because it has",
+    "as": "গাড়ীৰ ৰেডিয়েটৰত পানী শীতলক হিচাপে ব্যৱহৃত হয় কাৰণ ইয়াৰ"
+   },
+   "now": {
+    "en": "Which property allows a given mass of water in an engine cooling system to absorb considerable heat with only a small temperature rise?",
+    "as": "ইঞ্জিন শীতল কৰা ব্যৱস্থাত নিৰ্দিষ্ট ভৰৰ পানীয়ে কোনটো ধৰ্মৰ বাবে বহু তাপ শোষণ কৰিলেও তাৰ উষ্ণতা সামান্যহে বাঢ়ে?"
+   },
+   "corrected": "For fixed mass and heat input, a larger specific capacity limits warming."
+  },
+  {
+   "q": 12,
+   "was": {
+    "en": "The latent heat of fusion is the heat required to",
+    "as": "গলনৰ সুপ্ত তাপ সেই তাপ যি প্ৰয়োজন"
+   },
+   "now": {
+    "en": "At constant pressure, what does the latent heat of fusion enable a pure substance to do?",
+    "as": "চাপ স্থিৰ থাকিলে গলনৰ সুপ্ত তাপে বিশুদ্ধ পদাৰ্থ এটাৰ কি পৰিৱৰ্তন ঘটায়?"
+   },
+   "corrected": "Melting absorbs energy while the solid and liquid coexist at one temperature.",
+   "options_before": [
+    {
+     "en": "change a solid into liquid at its melting point without changing temperature",
+     "as": "গলনাংকত উষ্ণতা নসলোৱাকৈ কঠিনক জুলীয়ালৈ সলনি কৰিবলৈ"
+    },
+    {
+     "en": "change a liquid into vapour",
+     "as": "জুলীয়াক ভাপলৈ সলনি কৰিবলৈ"
+    },
+    {
+     "en": "raise the temperature of a liquid",
+     "as": "জুলীয়াৰ উষ্ণতা বঢ়াবলৈ"
+    },
+    {
+     "en": "heat a gas at constant volume",
+     "as": "স্থিৰ আয়তনত গেছ গৰম কৰিবলৈ"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "change a solid into liquid at its melting point without changing temperature",
+     "as": "গলনাংকত উষ্ণতা নসলোৱাকৈ কঠিন পদাৰ্থক তৰললৈ সলনি কৰে"
+    },
+    {
+     "en": "change a liquid into vapour",
+     "as": "তৰলক বাষ্পলৈ সলনি কৰে"
+    },
+    {
+     "en": "raise the temperature of a liquid",
+     "as": "তৰলৰ উষ্ণতা বঢ়ায়"
+    },
+    {
+     "en": "heat a gas at constant volume",
+     "as": "স্থিৰ আয়তনত গেছ গৰম কৰে"
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "was": {
+    "en": "The first law of thermodynamics is a statement of the",
+    "as": "তাপগতি বিজ্ঞানৰ প্ৰথম সূত্ৰ কিৰ বিবৃতি"
+   },
+   "now": {
+    "en": "Which principle underlies the first law of thermodynamics?",
+    "as": "তাপগতিবিজ্ঞানৰ প্ৰথম সূত্ৰ কোনটো নীতিৰ ওপৰত প্ৰতিষ্ঠিত?"
+   },
+   "corrected": "Subtract work done by the closed system from heat supplied to it."
+  },
+  {
+   "q": 14,
+   "was": {
+    "en": "A bimetallic strip bends on heating because the two metals have different",
+    "as": "গৰম কৰিলে দ্বিধাতৱীয় পটি বেঁকা হয় কাৰণ দুয়ো ধাতুৰ কি বেলেগ"
+   },
+   "now": {
+    "en": "Which difference between the bonded metals makes a bimetallic strip bend as it warms?",
+    "as": "দ্বিধাতৱ পটি এখন গৰম কৰিলে লগ লগাই ৰখা ধাতু দুবিধৰ কোনটো ধৰ্মৰ পাৰ্থক্যৰ বাবে পটিখন বেঁকা হয়?"
+   },
+   "corrected": "Bonding prevents two unequal free expansions and forces the strip to curve."
+  },
+  {
+   "q": 15,
+   "was": {
+    "en": "The transfer of heat in a vacuum flask is minimised by",
+    "as": "ভেকুৱাম ফ্লাস্কত তাপ সঞ্চাৰণ কমোৱা হয় কিৰে"
+   },
+   "now": {
+    "en": "Which feature of an insulated flask sharply reduces both conduction and convection across the gap around its inner vessel?",
+    "as": "তাপৰোধী ফ্লাস্কত ভিতৰৰ পাত্ৰটোৰ চাৰিওফালৰ ফাঁকেৰে হোৱা পৰিবহন আৰু পৰিচলন একেলগে বহুখিনি কমায় কিহে?"
+   },
+   "corrected": "Removing gas from the interwall gap limits both particle collisions and circulation.",
+   "options_before": [
+    {
+     "en": "a metal outer case",
+     "as": "ধাতুৰ বাহিৰা খোলা"
+    },
+    {
+     "en": "filling it completely",
+     "as": "সম্পূৰ্ণ ভৰাই"
+    },
+    {
+     "en": "a vacuum between double walls",
+     "as": "দুটা বেৰৰ মাজত শূন্য"
+    },
+    {
+     "en": "a thick glass wall",
+     "as": "ডাঙৰ কাচৰ বেৰ"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "a metal outer case",
+     "as": "ধাতুৰ বাহিৰৰ খোলা"
+    },
+    {
+     "en": "filling it completely",
+     "as": "পাত্ৰটো সম্পূৰ্ণকৈ ভৰোৱা"
+    },
+    {
+     "en": "a vacuum between double walls",
+     "as": "দুখন বেৰৰ মাজত প্ৰায় শূন্যস্থান"
+    },
+    {
+     "en": "a thick glass wall",
+     "as": "ডাঠ কাচৰ বেৰ"
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "was": {
+    "en": "The temperature at which the reading on the Celsius and Fahrenheit scales is the same is",
+    "as": "যি উষ্ণতাত ছেলছিয়াছ আৰু ফাৰেনহাইট মাপকৰ পঢ়া একেই"
+   },
+   "now": {
+    "en": "At what temperature do thermometers marked in Celsius and Fahrenheit show the same number?",
+    "as": "কিমান উষ্ণতাত ছেলছিয়াছ আৰু ফাৰেনহাইট স্কেলৰ থাৰ্মোমিটাৰ দুটাত একে সংখ্যা দেখা যায়?"
+   },
+   "corrected": "Substitute −40 into the conversion and recover the same number."
+  },
+  {
+   "q": 17,
+   "was": {
+    "en": "The process by which heat is transferred in a liquid by the actual movement of the liquid is called",
+    "as": "জুলীয়াৰ প্ৰকৃত চলাচলেৰে তাপ সঞ্চাৰিত হোৱা প্ৰক্ৰিয়াক কি বোলা হয়"
+   },
+   "now": {
+    "en": "Which mode of heat transfer combines molecular conduction with the transport of energy by flowing water?",
+    "as": "অণুৰ মাজৰ পৰিবহনৰ লগতে পানীৰ সোঁতে শক্তি কঢ়িয়াই নিয়া তাপ সঞ্চালন পদ্ধতিটোক কি বোলে?"
+   },
+   "corrected": "A current carries warmed water away from the heater alongside local diffusion.",
+   "options_before": [
+    {
+     "en": "conduction",
+     "as": "পৰিবহন"
+    },
+    {
+     "en": "convection",
+     "as": "পৰিচলন"
+    },
+    {
+     "en": "radiation",
+     "as": "বিকিৰণ"
+    },
+    {
+     "en": "sublimation",
+     "as": "উৎপতন"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "conduction",
+     "as": "পৰিবহন"
+    },
+    {
+     "en": "convection",
+     "as": "পৰিচলন"
+    },
+    {
+     "en": "radiation",
+     "as": "বিকিৰণ"
+    },
+    {
+     "en": "sublimation",
+     "as": "ঊৰ্ধ্বপাতন"
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "was": {
+    "en": "One kilocalorie is equal to about",
+    "as": "এক কিল'কেলৰি প্ৰায় কিৰ সমান"
+   },
+   "now": {
+    "en": "How much energy is exactly equivalent to one thermochemical kilocalorie?",
+    "as": "এক তাপৰাসায়নিক কিলোকেলৰিৰ শক্তি ঠিক কিমান?"
+   },
+   "corrected": "Multiply 4.184 joules by the thousand calories in a thermochemical kilocalorie.",
+   "options_before": [
+    {
+     "en": "4186 joule",
+     "as": "4186 জুল"
+    },
+    {
+     "en": "1000 joule",
+     "as": "1000 জুল"
+    },
+    {
+     "en": "100 joule",
+     "as": "100 জুল"
+    },
+    {
+     "en": "4.186 joule",
+     "as": "4.186 জুল"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "4184 joules",
+     "as": "4184 জুল"
+    },
+    {
+     "en": "1000 joules",
+     "as": "1000 জুল"
+    },
+    {
+     "en": "100 joules",
+     "as": "100 জুল"
+    },
+    {
+     "en": "4.186 joules",
+     "as": "4.186 জুল"
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "was": {
+    "en": "The expansion of a metal on heating is used in",
+    "as": "গৰম কৰিলে ধাতু বিস্তৃত হোৱা কিৰ কামত ব্যৱহৃত হয়"
+   },
+   "now": {
+    "en": "In a simple electric heater, which device can use a bimetallic strip to switch the heating element off at a chosen temperature?",
+    "as": "সাধাৰণ বৈদ্যুতিক হিটাৰত নিৰ্দিষ্ট উষ্ণতা পালে কোনটো যন্ত্ৰই দ্বিধাতৱ পটিৰ সহায়ত তাপ উৎপাদক অংশটোৰ বিদ্যুৎ সংযোগ বিচ্ছিন্ন কৰিব পাৰে?"
+   },
+   "corrected": "A temperature-sensitive switch interrupts the heater circuit at its set point.",
+   "options_before": [
+    {
+     "en": "an ammeter",
+     "as": "এমিটাৰ"
+    },
+    {
+     "en": "a barometer",
+     "as": "বেৰ'মিটাৰ"
+    },
+    {
+     "en": "a thermostat",
+     "as": "থাৰ্মষ্টেট"
+    },
+    {
+     "en": "a hydrometer",
+     "as": "হাইড্ৰ'মিটাৰ"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "an ammeter",
+     "as": "এমিটাৰ"
+    },
+    {
+     "en": "a barometer",
+     "as": "বেৰোমিটাৰ"
+    },
+    {
+     "en": "a thermostat",
+     "as": "থাৰ্মষ্টেট"
+    },
+    {
+     "en": "a hydrometer",
+     "as": "হাইড্ৰোমিটাৰ"
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "was": {
+    "en": "Water boils at a lower temperature on a hill top because",
+    "as": "পাহাৰৰ ওপৰত পানী কম উষ্ণতাত উতলে কাৰণ"
+   },
+   "now": {
+    "en": "Why does the same pure water normally boil at a lower temperature in an open pan on a mountain than at sea level?",
+    "as": "একে বিশুদ্ধ পানী মুকলি পাত্ৰত সাধাৰণতে সাগৰপৃষ্ঠতকৈ পাহাৰৰ ওপৰত কম উষ্ণতাত কিয় উতলে?"
+   },
+   "corrected": "A lower external pressure lets vapour bubbles grow at a lower temperature."
+  },
+  {
+   "q": 21,
+   "was": {
+    "en": "The unit in which the heat energy of a body is usually expressed in the laboratory is the",
+    "as": "পৰীক্ষাগাৰত বস্তুৰ তাপ শক্তি সাধাৰণতে যি এককত প্ৰকাশ কৰা হয়"
+   },
+   "now": {
+    "en": "What is the SI unit for the quantity of heat transferred in a calorimeter?",
+    "as": "কেলৰিমিটাৰত আদান-প্ৰদান হোৱা তাপৰ পৰিমাণৰ এছ আই (SI) একক কি?"
+   },
+   "corrected": "Measure transferred energy in the same SI unit as work."
+  },
+  {
+   "q": 22,
+   "was": {
+    "en": "An isothermal process is one in which the",
+    "as": "সমোষ্ণ প্ৰক্ৰিয়া এনে এটা প্ৰক্ৰিয়া য'ত"
+   },
+   "now": {
+    "en": "Which condition defines an isothermal process in thermodynamics?",
+    "as": "তাপগতিবিজ্ঞানত কোনটো চৰ্তৰ আধাৰত সমোষ্ণ প্ৰক্ৰিয়াৰ সংজ্ঞা দিয়া হয়?"
+   },
+   "corrected": "The defining constraint holds the thermal reading fixed throughout.",
+   "options_before": [
+    {
+     "en": "temperature remains constant",
+     "as": "উষ্ণতা স্থিৰ থাকে"
+    },
+    {
+     "en": "pressure remains constant",
+     "as": "চাপ স্থিৰ থাকে"
+    },
+    {
+     "en": "heat is zero",
+     "as": "তাপ শূন্য"
+    },
+    {
+     "en": "volume remains constant",
+     "as": "আয়তন স্থিৰ থাকে"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "temperature remains constant",
+     "as": "উষ্ণতা স্থিৰ থাকে"
+    },
+    {
+     "en": "pressure remains constant",
+     "as": "চাপ স্থিৰ থাকে"
+    },
+    {
+     "en": "heat transfer is zero",
+     "as": "তাপৰ আদান-প্ৰদান শূন্য"
+    },
+    {
+     "en": "volume remains constant",
+     "as": "আয়তন স্থিৰ থাকে"
+    }
+   ]
+  },
+  {
+   "q": 23,
+   "was": {
+    "en": "Which of the following is a good conductor of heat?",
+    "as": "তলৰ কোনটো তাপৰ ভাল পৰিবাহী"
+   },
+   "now": {
+    "en": "Which of these materials has the greatest thermal conductivity at room temperature and atmospheric pressure?",
+    "as": "কোঠাৰ সাধাৰণ উষ্ণতা আৰু বায়ুমণ্ডলীয় চাপত এই পদাৰ্থকেইবিধৰ ভিতৰত কোনবিধৰ তাপ পৰিবাহিতা আটাইতকৈ বেছি?"
+   },
+   "corrected": "Compare conductivity at room temperature with equal sample dimensions.",
+   "options_before": [
+    {
+     "en": "plastic",
+     "as": "প্লাষ্টিক"
+    },
+    {
+     "en": "air",
+     "as": "বায়ু"
+    },
+    {
+     "en": "copper",
+     "as": "তাম"
+    },
+    {
+     "en": "wood",
+     "as": "কাঠ"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "ordinary plastic",
+     "as": "সাধাৰণ প্লাষ্টিক"
+    },
+    {
+     "en": "still air",
+     "as": "স্থিৰ বায়ু"
+    },
+    {
+     "en": "copper",
+     "as": "তাম"
+    },
+    {
+     "en": "dry wood",
+     "as": "শুকান কাঠ"
+    }
+   ]
+  },
+  {
+   "q": 24,
+   "was": {
+    "en": "Cooking utensils are given wooden or plastic handles because these materials are",
+    "as": "ৰন্ধন পাত্ৰত কাঠ বা প্লাষ্টিকৰ হাতল দিয়া হয় কাৰণ এই পদাৰ্থবোৰ"
+   },
+   "now": {
+    "en": "Why does a dry wooden or heat-resistant plastic pan handle usually warm more slowly than a metal handle of similar shape?",
+    "as": "একে আকৃতিৰ ধাতুৰ হাতলতকৈ শুকান কাঠ বা তাপ সহ্য কৰিব পৰা প্লাষ্টিকৰ হাতল সাধাৰণতে কিয় লাহে লাহে গৰম হয়?"
+   },
+   "corrected": "A low conductivity limits heat flow from the pan toward the grip."
+  },
+  {
+   "q": 25,
+   "was": {
+    "en": "The second law of thermodynamics implies that heat flows spontaneously from",
+    "as": "তাপগতি বিজ্ঞানৰ দ্বিতীয় সূত্ৰই বুজায় যে তাপ নিজে নিজে যায়"
+   },
+   "now": {
+    "en": "According to the second law of thermodynamics, in which direction does net heat flow spontaneously between two bodies at different temperatures?",
+    "as": "তাপগতিবিজ্ঞানৰ দ্বিতীয় সূত্ৰ অনুসৰি ভিন ভিন উষ্ণতাৰ দুটা বস্তুৰ মাজত স্বতঃস্ফূৰ্তভাৱে তাপৰ মুঠ প্ৰবাহ কোন দিশে হয়?"
+   },
+   "corrected": "The second law determines the spontaneous direction of net transfer."
+  },
+  {
+   "q": 26,
+   "was": {
+    "en": "Black surfaces are better absorbers of heat than white surfaces because they",
+    "as": "ক'লা পৃষ্ঠ বগাতকৈ তাপ ভাল শোষে কাৰণ সেইবোৰে"
+   },
+   "now": {
+    "en": "Compared with a perfect reflector under identical illumination, what does an ideal black body do with the incident energy?",
+    "as": "একে পৰিমাণৰ পোহৰ পৰিলে পূৰ্ণ প্ৰতিফলকৰ তুলনাত আদৰ্শ কৃষ্ণবস্তুৱে আপতিত শক্তিৰ ক্ষেত্ৰত কি কৰে?"
+   },
+   "corrected": "Ideal absorption retains all incident energy while perfect reflection returns it.",
+   "options_before": [
+    {
+     "en": "conduct more heat",
+     "as": "বেছি তাপ পৰিবহন কৰে"
+    },
+    {
+     "en": "absorb more radiation",
+     "as": "বেছি বিকিৰণ শোষে"
+    },
+    {
+     "en": "have higher density",
+     "as": "ঘনত্ব বেছি"
+    },
+    {
+     "en": "convect more heat",
+     "as": "বেছি তাপ পৰিচলন কৰে"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "It conducts more heat",
+     "as": "ই বেছি তাপ পৰিবহন কৰে"
+    },
+    {
+     "en": "It absorbs more radiation",
+     "as": "ই বেছি বিকিৰণ শোষণ কৰে"
+    },
+    {
+     "en": "It has higher density",
+     "as": "ইয়াৰ ঘনত্ব বেছি"
+    },
+    {
+     "en": "It transfers more heat by convection",
+     "as": "ই পৰিচলনৰ দ্বাৰা বেছি তাপ সঞ্চালন কৰে"
+    }
+   ]
+  },
+  {
+   "q": 27,
+   "was": {
+    "en": "The heat required to change one kilogram of a liquid into vapour at its boiling point is called the latent heat of",
+    "as": "উতলাংকত এক কিলোগ্ৰাম জুলীয়াক ভাপলৈ সলনি কৰিবলৈ প্ৰয়োজনীয় তাপক কি সুপ্ত তাপ বোলা হয়"
+   },
+   "now": {
+    "en": "At constant pressure, converting a kilogram of liquid at its boiling point to gas at the same temperature requires the specific latent heat of which process?",
+    "as": "চাপ স্থিৰ ৰাখি উতলাংকত থকা এক কিলোগ্ৰাম তৰলক একে উষ্ণতাতে গেছলৈ সলনি কৰিবলৈ কোনটো প্ৰক্ৰিয়াৰ বিশিষ্ট সুপ্ত তাপ লাগে?"
+   },
+   "corrected": "Identify the latent energy of the liquid to gas change per kilogram.",
+   "options_before": [
+    {
+     "en": "vaporisation",
+     "as": "বাষ্পীভৱন"
+    },
+    {
+     "en": "sublimation",
+     "as": "উৎপতন"
+    },
+    {
+     "en": "fusion",
+     "as": "গলন"
+    },
+    {
+     "en": "conduction",
+     "as": "পৰিবহন"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "vaporisation",
+     "as": "বাষ্পীভৱন"
+    },
+    {
+     "en": "sublimation",
+     "as": "ঊৰ্ধ্বপাতন"
+    },
+    {
+     "en": "fusion",
+     "as": "গলন"
+    },
+    {
+     "en": "conduction",
+     "as": "পৰিবহন"
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "was": {
+    "en": "When a gas is compressed rapidly it becomes hot because",
+    "as": "গেছ দ্ৰুতভাৱে সংকুচিত কৰিলে গৰম হয় কাৰণ"
+   },
+   "now": {
+    "en": "Why does the temperature of a fixed mass of ideal gas rise during rapid compression with negligible heat exchange?",
+    "as": "তাপৰ আদান-প্ৰদান নগণ্য হ’লে নিৰ্দিষ্ট ভৰৰ আদৰ্শ গেছ দ্ৰুতভাৱে সংকুচিত কৰোঁতে উষ্ণতা কিয় বাঢ়ে?"
+   },
+   "corrected": "Compression adds work while energy loss as heat is negligible.",
+   "options_before": [
+    {
+     "en": "its density falls",
+     "as": "তাৰ ঘনত্ব কমে"
+    },
+    {
+     "en": "work done on the gas raises its internal energy",
+     "as": "গেছত কৰা কামে আভ্যন্তৰীণ শক্তি বঢ়ায়"
+    },
+    {
+     "en": "the gas loses heat",
+     "as": "গেছে তাপ হেৰুৱায়"
+    },
+    {
+     "en": "its mass increases",
+     "as": "তাৰ ভৰ বাঢ়ে"
+    }
+   ],
+   "options_after": [
+    {
+     "en": "its density falls",
+     "as": "তাৰ ঘনত্ব কমে"
+    },
+    {
+     "en": "work done on the gas raises its internal energy",
+     "as": "গেছৰ ওপৰত কৰা কাৰ্যই তাৰ আভ্যন্তৰীণ শক্তি বঢ়ায়"
+    },
+    {
+     "en": "the gas loses heat",
+     "as": "গেছটোৱে তাপ হেৰুৱায়"
+    },
+    {
+     "en": "its mass increases",
+     "as": "তাৰ ভৰ বাঢ়ে"
+    }
+   ]
+  },
+  {
+   "q": 29,
+   "was": {
+    "en": "The normal temperature of the human body on the Celsius scale is about",
+    "as": "ছেলছিয়াছ মাপকত মানুহৰ শৰীৰৰ স্বাভাৱিক উষ্ণতা প্ৰায়"
+   },
+   "now": {
+    "en": "What is the traditional reference value for normal human body temperature on the Celsius scale?",
+    "as": "মানুহৰ শৰীৰৰ স্বাভাৱিক উষ্ণতাৰ প্ৰচলিত মান ছেলছিয়াছ স্কেলত কিমান?"
+   },
+   "corrected": "Convert the conventional reference to 98.6 degrees Fahrenheit and allow natural variation."
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "batch": 1190,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/heat-thermodynamics/question-001.json",
+ "date": "2026-12-29",
+ "questions": 30,
+ "explanation_rewrites": 30,
+ "subject": "DHS/DME Technical, Heat and Thermodynamics",
+ "key_check": "All intended keys matched. The original stem at 19 admitted an alternative. The original value at 18 was approximate and is now exact under the thermochemical convention.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "0 Heat needed a transfer context.",
+  "1 The water purity, pressure convention and rounding were implicit.",
+  "2 Any temperature ignored the conditions for evaporation.",
+  "4 The Assamese wording confused the furnace with hair.",
+  "5 An editorial note appeared inside a distractor and its translation did not agree.",
+  "6 No energy or material was fixed for a universal penetration ranking.",
+  "8 The mechanism depends on the medium and location.",
+  "9 The stem omitted buoyancy and the water temperature range.",
+  "10 A one-kilogram sample obscured the distinction from total heat capacity.",
+  "11 Density could matter for a fixed coolant volume.",
+  "12 The melting conditions were implicit.",
+  "15 The original wording did not isolate the paths affected by evacuation.",
+  "18 The approximate calorie conversion lacked a convention.",
+  "19 The original expansion question also admitted a hot-wire ammeter.",
+  "20 The container and purity were unspecified.",
+  "21 Laboratory custom did not specify an SI quantity.",
+  "22 Zero heat was ambiguous about transfer.",
+  "23 The conductivity comparison lacked material conditions.",
+  "24 Material purpose needed a thermal criterion.",
+  "25 Spontaneous flow needed the net direction.",
+  "26 The comparison assumed a universal relation between visible colour and heat absorption.",
+  "27 The latent heat per kilogram needed explicit pressure and mass conventions.",
+  "28 Rapid compression needed a fixed mass and negligible heat exchange.",
+  "29 The customary reference needed to be distinguished from individual measurements."
+ ],
+ "facts_needing_care": [
+  {
+   "row": 8,
+   "note": "A metal lattice vibrates and mobile electrons also transport energy."
+  },
+  {
+   "row": 15,
+   "note": "Evacuation reduces transfer. Radiation and the solid supports still carry energy."
+  },
+  {
+   "row": 19,
+   "note": "A hydrometer measures liquid density. A hot-wire ammeter also uses expansion, so the stem now specifies heater control."
+  },
+  {
+   "row": 26,
+   "note": "The question now compares an ideal black body with a perfect reflector. Visible colour alone cannot establish infrared absorption."
+  },
+  {
+   "row": 27,
+   "note": "The explanation describes energy supplied during the change of state. Intermolecular forces can persist in a gas."
+  }
+ ],
+ "defects": [
+  {
+   "q": 8,
+   "type": "factual_error",
+   "rows": 1,
+   "was": "The particles in a solid were described as motionless.",
+   "now": "A metal lattice vibrates and mobile electrons also transport energy."
+  },
+  {
+   "q": 15,
+   "type": "factual_error",
+   "rows": 1,
+   "was": "A flask was said to block all three heat-transfer routes.",
+   "now": "Evacuation reduces transfer. Radiation and the solid supports still carry energy."
+  },
+  {
+   "q": 19,
+   "type": "factual_error",
+   "rows": 1,
+   "was": "All distractors supposedly measured pressure or current.",
+   "now": "A hydrometer measures liquid density. A hot-wire ammeter also uses expansion, so the stem now specifies heater control."
+  },
+  {
+   "q": 26,
+   "type": "factual_error",
+   "rows": 1,
+   "was": "All visibly black surfaces were treated as nearly perfect absorbers across the spectrum.",
+   "now": "The question now compares an ideal black body with a perfect reflector. Visible colour alone cannot establish infrared absorption."
+  },
+  {
+   "q": 27,
+   "type": "factual_error",
+   "rows": 1,
+   "was": "Vaporisation was said to separate molecules completely and leave steam holding heat.",
+   "now": "The explanation describes energy supplied during the change of state. Intermolecular forces can persist in a gas."
+  },
+  {
+   "q": 0,
+   "type": "scope",
+   "rows": 1,
+   "was": "Heat needed a transfer context.",
+   "now": "When heat passes between two objects at different temperatures, what physical quantity is transferred as heat?"
+  },
+  {
+   "q": 1,
+   "type": "scope",
+   "rows": 1,
+   "was": "The water purity, pressure convention and rounding were implicit.",
+   "now": "At a pressure of one atmosphere, what is the boiling point of pure water to the nearest degree Celsius?"
+  },
+  {
+   "q": 2,
+   "type": "scope",
+   "rows": 1,
+   "was": "Any temperature ignored the conditions for evaporation.",
+   "now": "Which process turns water at the surface of a puddle into vapour below the boiling point?"
+  },
+  {
+   "q": 4,
+   "type": "scope",
+   "rows": 1,
+   "was": "The Assamese wording confused the furnace with hair.",
+   "now": "Which instrument measures the temperature of a glowing furnace lining from a distance using the radiation it emits?"
+  },
+  {
+   "q": 5,
+   "type": "scope",
+   "rows": 1,
+   "was": "An editorial note appeared inside a distractor and its translation did not agree.",
+   "now": "Near room temperature at atmospheric pressure, what is the approximate specific heat capacity of liquid water?"
+  },
+  {
+   "q": 6,
+   "type": "scope",
+   "rows": 1,
+   "was": "No energy or material was fixed for a universal penetration ranking.",
+   "now": "Which penetrating electromagnetic radiation is emitted when an excited atomic nucleus drops to a lower energy level?"
+  },
+  {
+   "q": 8,
+   "type": "scope",
+   "rows": 1,
+   "was": "The mechanism depends on the medium and location.",
+   "now": "Which process transfers heat along the interior of a solid metal rod when one end is heated?"
+  },
+  {
+   "q": 9,
+   "type": "scope",
+   "rows": 1,
+   "was": "The stem omitted buoyancy and the water temperature range.",
+   "now": "What drives natural convection in a pan of water heated from below, well above room temperature and below boiling?"
+  },
+  {
+   "q": 10,
+   "type": "scope",
+   "rows": 1,
+   "was": "A one-kilogram sample obscured the distinction from total heat capacity.",
+   "now": "Which property is obtained by dividing the heat capacity of a sample by its mass?"
+  },
+  {
+   "q": 11,
+   "type": "scope",
+   "rows": 1,
+   "was": "Density could matter for a fixed coolant volume.",
+   "now": "Which property allows a given mass of water in an engine cooling system to absorb considerable heat with only a small temperature rise?"
+  },
+  {
+   "q": 12,
+   "type": "scope",
+   "rows": 1,
+   "was": "The melting conditions were implicit.",
+   "now": "At constant pressure, what does the latent heat of fusion enable a pure substance to do?"
+  },
+  {
+   "q": 15,
+   "type": "scope",
+   "rows": 1,
+   "was": "The original wording did not isolate the paths affected by evacuation.",
+   "now": "Which feature of an insulated flask sharply reduces both conduction and convection across the gap around its inner vessel?"
+  },
+  {
+   "q": 18,
+   "type": "scope",
+   "rows": 1,
+   "was": "The approximate calorie conversion lacked a convention.",
+   "now": "How much energy is exactly equivalent to one thermochemical kilocalorie?"
+  },
+  {
+   "q": 19,
+   "type": "scope",
+   "rows": 1,
+   "was": "The original expansion question also admitted a hot-wire ammeter.",
+   "now": "In a simple electric heater, which device can use a bimetallic strip to switch the heating element off at a chosen temperature?"
+  },
+  {
+   "q": 20,
+   "type": "scope",
+   "rows": 1,
+   "was": "The container and purity were unspecified.",
+   "now": "Why does the same pure water normally boil at a lower temperature in an open pan on a mountain than at sea level?"
+  },
+  {
+   "q": 21,
+   "type": "scope",
+   "rows": 1,
+   "was": "Laboratory custom did not specify an SI quantity.",
+   "now": "What is the SI unit for the quantity of heat transferred in a calorimeter?"
+  },
+  {
+   "q": 22,
+   "type": "scope",
+   "rows": 1,
+   "was": "Zero heat was ambiguous about transfer.",
+   "now": "Which condition defines an isothermal process in thermodynamics?"
+  },
+  {
+   "q": 23,
+   "type": "scope",
+   "rows": 1,
+   "was": "The conductivity comparison lacked material conditions.",
+   "now": "Which of these materials has the greatest thermal conductivity at room temperature and atmospheric pressure?"
+  },
+  {
+   "q": 24,
+   "type": "scope",
+   "rows": 1,
+   "was": "Material purpose needed a thermal criterion.",
+   "now": "Why does a dry wooden or heat-resistant plastic pan handle usually warm more slowly than a metal handle of similar shape?"
+  },
+  {
+   "q": 25,
+   "type": "scope",
+   "rows": 1,
+   "was": "Spontaneous flow needed the net direction.",
+   "now": "According to the second law of thermodynamics, in which direction does net heat flow spontaneously between two bodies at different temperatures?"
+  },
+  {
+   "q": 26,
+   "type": "scope",
+   "rows": 1,
+   "was": "The comparison assumed a universal relation between visible colour and heat absorption.",
+   "now": "Compared with a perfect reflector under identical illumination, what does an ideal black body do with the incident energy?"
+  },
+  {
+   "q": 27,
+   "type": "scope",
+   "rows": 1,
+   "was": "The latent heat per kilogram needed explicit pressure and mass conventions.",
+   "now": "At constant pressure, converting a kilogram of liquid at its boiling point to gas at the same temperature requires the specific latent heat of which process?"
+  },
+  {
+   "q": 28,
+   "type": "scope",
+   "rows": 1,
+   "was": "Rapid compression needed a fixed mass and negligible heat exchange.",
+   "now": "Why does the temperature of a fixed mass of ideal gas rise during rapid compression with negligible heat exchange?"
+  },
+  {
+   "q": 29,
+   "type": "scope",
+   "rows": 1,
+   "was": "The customary reference needed to be distinguished from individual measurements.",
+   "now": "What is the traditional reference value for normal human body temperature on the Celsius scale?"
+  },
+  {
+   "q": "0–29",
+   "type": "explanation_stub",
+   "rows": 30,
+   "was": "Every English explanation had fewer than 35 words.",
+   "now": "Both languages give the mechanism and distinguish the distractors."
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 30 clean",
+  "audit_advice": "PASS 0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A8 B8 C7 D7, longest run 2",
+  "no_removal": "30->30 questions, 120->120 choices",
+  "verified_coverage": "PASS 30/30",
+  "verify_quotes": "40 OK, 0 PART, 0 MISS, 0 ERR. Nested sources checked as URL and quote pairs.",
+  "scan_quality": "PASS 30 rows, distinct tests",
+  "digits": "PASS",
+  "exp_length": "PASS minimum EN 39, AS 36",
+  "overlap": "435 pairs without duplicates. No conflicting answer across the 12 physics files."
+ },
+ "summary": {
+  "scanned": 30,
+  "wrong_key": 0,
+  "wrong_figure": 0,
+  "unsourced_claim": 0,
+  "over_claim": 0,
+  "structural": 24,
+  "duplicate_fact": 0,
+  "defects_total": 59,
+  "factual_wrong": 5,
+  "structural_fixes": 24,
+  "answer_option_mismatch": 0,
+  "question_level_fixes": 30,
+  "total_corrections": 30,
+  "explanation_rewrites": 30,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "30/30, seed 1190",
+  "gate": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": [
+    8,
+    8,
+    7,
+    7
+   ],
+   "after": [
+    8,
+    8,
+    7,
+    7
+   ]
+  },
+  "removal": "30->30 questions, 120->120 choices",
+  "pass_a_defects": 30,
+  "pass_b_defects": 6,
+  "confirmed_on_article": 30
+ },
+ "passes": {
+  "A": "Indices 0–29 in order. Hidden-key choices CABCBDDABADDABDCABACDCACCDBABB. All explanations were short.",
+  "B": "All seven tests on 0–29 are recorded in deep-scan-1190.md. Refined six rows at 6, 11, 15, 18, 26 and 28. Same reviewer, independently shuffled choices CDAACCBBBDBADDCBAAAAACDCDACCDA."
+ },
+ "notes": "Categories overlap. Five corrections affect explanatory facts. The other changes concern wording, source conditions, translation and teaching quality.",
+ "final_state": "30 bilingual items, original ID order, original correct indices and four choices each.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-physics-heat-thermodynamics-question-001.json",
+  "scan": "audit/deep-scan-1190.md",
+  "report": "audit/report-batch-1190.md"
+ }
+}

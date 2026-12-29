@@ -1,0 +1,802 @@
+{
+ "batch": 1191,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/light-optics/question-001.json",
+ "date": "2026-12-29",
+ "count": 30,
+ "mode": "Short excerpts from English Wikipedia checked with verify_quotes. Formula and table fragments are normalized. Calculations appear in the scan and in the bilingual explanations.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "What is the approximate speed of light in a vacuum in metres per second?",
+   "answer": "3 × 10^8 m/s",
+   "rule": "Round the defined vacuum speed to one significant digit in metres per second.",
+   "source": {
+    "title": "Wikipedia: Speed of light",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "quote": "the speed of light in vacuum is a universal physical constant ... 299792458 ... m/s"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "10^5 belongs with kilometres per second. Exponents 6 and 3 undershoot by factors of a hundred and a hundred thousand.",
+   "corrected": "Rephrased the speed request and separated kilometres from metres."
+  },
+  {
+   "q": 1,
+   "question": "What separates white light into a spectrum when different wavelengths refract at different angles in a glass prism?",
+   "answer": "Dispersion",
+   "rule": "Use the dependence of glass index on wavelength to explain the continuous spectrum.",
+   "source": {
+    "title": "Wikipedia: Dispersion (optics)",
+    "url": "https://en.wikipedia.org/wiki/Dispersion_%28optics%29",
+    "quote": "material dispersion (a wavelength-dependent refractive index) causes different colors to refract at different angles, splitting white light into a spectrum."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Reflection reverses the normal component. Diffraction and interference can separate colours in a grating, a different apparatus.",
+   "corrected": "Replaced the fixed seven-colour wording with wavelength-dependent separation in glass."
+  },
+  {
+   "q": 2,
+   "question": "Which three additive primary colours are standard in a typical colour television display?",
+   "answer": "Red, green, blue",
+   "rule": "Identify the three light channels mixed additively in a conventional display.",
+   "source": {
+    "title": "Wikipedia: RGB color model",
+    "url": "https://en.wikipedia.org/wiki/RGB_color_model",
+    "quote": "To form a color with RGB, three light beams (one red, one green, and one blue) must be superimposed"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Red-green-yellow lacks blue. Red-yellow-blue lacks green. Cyan-magenta-yellow describes subtractive mixing.",
+   "corrected": "Specified additive primaries on a television screen."
+  },
+  {
+   "q": 3,
+   "question": "Which phenomenon describes the build-up of separated charges in a storm cloud before a lightning flash?",
+   "answer": "Static electricity",
+   "rule": "Separate charge accumulation before breakdown from the conducting discharge itself.",
+   "source": {
+    "title": "Wikipedia: Static electricity",
+    "url": "https://en.wikipedia.org/wiki/Static_electricity",
+    "quote": "Lightning is a dramatic natural example of static discharge."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Current electricity describes the subsequent flow. Magnetism accompanies it. Sound is thunder.",
+   "corrected": "Separated charge build-up from the current during discharge."
+  },
+  {
+   "q": 4,
+   "question": "How does a thin biconcave glass lens in air act on a beam parallel to its axis?",
+   "answer": "Diverging lens",
+   "rule": "Trace axial parallel rays through a biconcave lens of higher index than air.",
+   "source": {
+    "title": "Wikipedia: Lens",
+    "url": "https://en.wikipedia.org/wiki/Lens",
+    "quote": "For a biconcave or plano-concave lens in a lower-index medium, a collimated beam of light passing through the lens is diverged"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Converging predicts a real focus. A cylinder singles out a direction. A flat plate preserves parallelism.",
+   "corrected": "Specified a thin biconcave glass element in air."
+  },
+  {
+   "q": 5,
+   "question": "What kind of image does a plane mirror form of an upright candle placed in front of it?",
+   "answer": "Virtual and erect",
+   "rule": "Locate the apparent flame by extending the reflected rays behind the plane.",
+   "source": {
+    "title": "Wikipedia: Plane mirror",
+    "url": "https://en.wikipedia.org/wiki/Plane_mirror",
+    "quote": "The image formed by a plane mirror is a virtual ... The image is always upright"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Both real alternatives require actual intersection. Virtual inverted would put the flame below the base.",
+   "corrected": "Used an upright real object to set image orientation."
+  },
+  {
+   "q": 6,
+   "question": "Which processes separate the colours and return sunlight towards an observer in a primary rainbow?",
+   "answer": "Dispersion, refraction and reflection of light",
+   "rule": "Trace entry refraction, wavelength separation, partial internal reflection and exit refraction.",
+   "source": {
+    "title": "Wikipedia: Rainbow",
+    "url": "https://en.wikipedia.org/wiki/Rainbow",
+    "quote": "caused by refraction, internal reflection and dispersion of light in water droplets ... does not undergo total internal reflection"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Reflection alone misses the colour sorting. Diffraction alone omits the return path. Sound interference is acoustic.",
+   "corrected": "Corrected total to partial internal reflection at the back of the drop."
+  },
+  {
+   "q": 7,
+   "question": "Which spectacle lens corrects simple myopia without astigmatism?",
+   "answer": "Concave lens",
+   "rule": "Reduce the excessive convergence of distant rays in a myopic eye.",
+   "source": {
+    "title": "Wikipedia: Myopia",
+    "url": "https://en.wikipedia.org/wiki/Myopia",
+    "quote": "Kepler also showed that myopia could be corrected by concave lenses."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Convex power adds convergence. Plane glass adds none. Cylinder alone leaves one meridian uncorrected.",
+   "corrected": "Excluded astigmatism so that a cylinder alone cannot serve.",
+   "reference": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
+  },
+  {
+   "q": 8,
+   "question": "Which spectacle lens supplies the extra focusing power needed for simple hypermetropia?",
+   "answer": "Convex lens",
+   "rule": "Add positive power for a focus that would lie behind the retina.",
+   "source": {
+    "title": "Wikipedia: Farsightedness",
+    "url": "https://en.wikipedia.org/wiki/Farsightedness",
+    "quote": "Eyeglasses used to correct far-sightedness have convex lenses."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A concave lens has the opposite sign. Convex and concave mirrors redirect light by reflection.",
+   "corrected": "Asked for a spectacle correction and specified extra convergence.",
+   "reference": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia"
+  },
+  {
+   "q": 9,
+   "question": "Which unit do opticians commonly use to express the optical power of a spectacle lens?",
+   "answer": "Dioptre",
+   "rule": "Distinguish the customary name of reciprocal metres from power in energy transfer.",
+   "source": {
+    "title": "Wikipedia: Dioptre",
+    "url": "https://en.wikipedia.org/wiki/Dioptre",
+    "quote": "normally used to express the optical power of a lens ... specified explicitly as the inverse metre"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Watt measures energy rate, hertz counts cycles per second and lux measures illuminance.",
+   "corrected": "Distinguished the conventional dioptre from its SI expression in inverse metres."
+  },
+  {
+   "q": 10,
+   "question": "Which physical quantity do astronomers express in light-years?",
+   "answer": "Distance",
+   "rule": "Multiply the vacuum speed by the duration of a Julian year.",
+   "source": {
+    "title": "Wikipedia: Light-year",
+    "url": "https://en.wikipedia.org/wiki/Light-year",
+    "quote": "a light-year is the distance that light travels in vacuum in one Julian year"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Speed and time are the two factors. Mass does not enter the product.",
+   "corrected": "Identified the astronomical distance and the Julian year used to define it."
+  },
+  {
+   "q": 11,
+   "question": "Which condition produces total internal reflection at a flat boundary between two transparent media?",
+   "answer": "Higher to lower refractive index, incidence above the critical angle",
+   "rule": "Require a drop in refractive index and incidence above the critical angle.",
+   "source": {
+    "title": "Wikipedia: Total internal reflection",
+    "url": "https://en.wikipedia.org/wiki/Total_internal_reflection",
+    "quote": "lower refractive index) than the first ... The total internal reflection occurs when the critical angle is exceeded."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Rarer to denser reverses the condition. Vacuum on both sides gives equal indices. Metals are unnecessary.",
+   "corrected": "Replaced ambiguous density wording with refractive index and incidence from the normal."
+  },
+  {
+   "q": 12,
+   "question": "In the ray model of a step-index optical fibre, what keeps suitably inclined light rays inside the higher-index core?",
+   "answer": "Total internal reflection",
+   "rule": "Inspect a guided ray incident on the cladding above the critical angle.",
+   "source": {
+    "title": "Wikipedia: Optical fiber",
+    "url": "https://en.wikipedia.org/wiki/Optical_fiber",
+    "quote": "Light is kept in the core by the phenomenon of total internal reflection"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Interference selects modes. Diffraction spreads beams. Polarisation alone provides no boundary return.",
+   "corrected": "Specified step-index guidance in the ray model."
+  },
+  {
+   "q": 13,
+   "question": "A light ray strikes a smooth mirror and leaves at the same angle to the normal on the opposite side. Which law applies?",
+   "answer": "Law of reflection",
+   "rule": "Measure the incident and returning directions from the same surface normal.",
+   "source": {
+    "title": "Wikipedia: Specular reflection",
+    "url": "https://en.wikipedia.org/wiki/Specular_reflection",
+    "quote": "a reflected ray of light emerges from the reflecting surface at the same angle to the surface normal as the incident ray"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Refraction concerns transmission, dispersion separates wavelengths and diffraction spreads waves at edges.",
+   "corrected": "Removed the law’s name from the stem and defined both angles."
+  },
+  {
+   "q": 14,
+   "question": "How does a thin biconvex glass lens in air act on light parallel to its principal axis?",
+   "answer": "converging lens",
+   "rule": "Follow parallel paraxial rays through the two convex glass surfaces.",
+   "source": {
+    "title": "Wikipedia: Lens",
+    "url": "https://en.wikipedia.org/wiki/Lens",
+    "quote": "a biconvex or plano-convex lens in a lower-index medium ... converges to a spot"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A diverging lens spreads the beam. A plane mirror returns it. A simple prism deflects without focusing.",
+   "corrected": "Specified glass in air to fix the direction of refraction."
+  },
+  {
+   "q": 15,
+   "question": "An upright object is more than twice the focal length from a thin converging lens. What image forms in the paraxial approximation?",
+   "answer": "real, inverted and diminished",
+   "rule": "For object distance u above 2f, magnification f/(f−u) lies strictly between −1 and zero.",
+   "source": {
+    "title": "Wikipedia: Lens",
+    "url": "https://en.wikipedia.org/wiki/Lens",
+    "quote": "the linear magnification of an imaging system using a single lens is given by m - \\frac{s_2}{s_1} \\frac{f}{f - s_1}"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Neither virtual choice can reach a screen. A real erect enlarged image has both the wrong sign and size.",
+   "corrected": "Restricted the thin lens calculation to paraxial rays.",
+   "reference": "https://openstax.org/books/university-physics-volume-3/pages/2-key-equations"
+  },
+  {
+   "q": 16,
+   "question": "What makes a concave mirror useful for shaving at close range?",
+   "answer": "A magnified erect image with the face inside the focal length",
+   "rule": "Place the face between the pole and focus to locate an upright enlarged virtual image.",
+   "source": {
+    "title": "Wikipedia: Curved mirror",
+    "url": "https://en.wikipedia.org/wiki/Curved_mirror",
+    "quote": "(Object between focal point and mirror) Virtual Upright Magnified (larger)"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The backward extensions give an image. Real inversion needs another distance. Constant reduction would defeat magnification.",
+   "corrected": "Repaired the Assamese shaving term and stated where the face must be."
+  },
+  {
+   "q": 17,
+   "question": "A converging lens in air has a focal length of +25 cm. What is its optical power?",
+   "answer": "4 dioptres",
+   "rule": "Convert centimetres to metres and evaluate the positive reciprocal of 0.25.",
+   "source": {
+    "title": "Wikipedia: Optical power",
+    "url": "https://en.wikipedia.org/wiki/Optical_power",
+    "quote": "It is equal to the reciprocal of the focal length of the device"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "25 and 0.25 are lengths in different units. 0.04 is a reciprocal centimetre value.",
+   "corrected": "Specified positive focal length and converted centimetres before inversion."
+  },
+  {
+   "q": 18,
+   "question": "A ray in water hits a water–air interface exactly at the critical angle. In ray optics, which way does the limiting refracted ray travel?",
+   "answer": "Along the boundary",
+   "rule": "At the critical limit Snell’s law gives a refraction angle of a right angle.",
+   "source": {
+    "title": "Wikipedia: Snell's law",
+    "url": "https://en.wikipedia.org/wiki/Snell%27s_law",
+    "quote": "the critical angle ... in this case the refracted ray travels along the boundary between the two media."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Normal transmission has zero angle. Return into water describes reflection. Oblique transmission into air occurs below the limit.",
+   "corrected": "Replaced the repeated condition from 11 with the limiting ray direction at equality."
+  },
+  {
+   "q": 19,
+   "question": "Light enters the large face of a standard glass Porro prism normally. What turns the beam at each of the two uncoated sloping faces in air?",
+   "answer": "total internal reflection",
+   "rule": "Track two successive turns inside the prism before emergence through the entry face.",
+   "source": {
+    "title": "Wikipedia: Porro prism",
+    "url": "https://en.wikipedia.org/wiki/Porro_prism",
+    "quote": "undergoes total internal reflection twice from the sloped faces"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Absorption loses energy. Refraction alone permits exit through a slope. Dispersion sorts wavelengths.",
+   "corrected": "Replaced the repeated fibre question from 12 with two turns in a Porro prism."
+  },
+  {
+   "q": 20,
+   "question": "A short optical pulse spreads in time because its frequency components travel at different group velocities. What is this effect called?",
+   "answer": "dispersion",
+   "rule": "Compare arrival times of components with frequency-dependent group velocities.",
+   "source": {
+    "title": "Wikipedia: Group-velocity dispersion",
+    "url": "https://en.wikipedia.org/wiki/Group-velocity_dispersion",
+    "quote": "dependence of group velocity on frequency ... how the medium affects the duration of an optical pulse traveling through it"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Diffraction describes spatial spreading, reflection returns a beam and polarisation concerns field orientation.",
+   "corrected": "Replaced the repeated prism spectrum from 1 with pulse spreading in time."
+  },
+  {
+   "q": 21,
+   "question": "How should AMBULANCE be painted on the front of the vehicle so that a driver ahead can read it after a single reflection from a flat surface?",
+   "answer": "Use mirror writing",
+   "rule": "Apply a second mirror reversal to pre-reversed ambulance lettering to restore its reading order.",
+   "source": {
+    "title": "Wikipedia: Mirror writing",
+    "url": "https://en.wikipedia.org/wiki/Mirror_writing",
+    "quote": "written in very large mirrored text, so that drivers see the word the right way around in their rear-view mirrors."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Enlargement changes size. Upside-down lettering changes vertical orientation. Colour changes contrast.",
+   "corrected": "Separated the image description in 5 from the application to ambulance lettering."
+  },
+  {
+   "q": 22,
+   "question": "For light of a given frequency, the absolute refractive index is the vacuum speed of light divided by which quantity?",
+   "answer": "the speed of light in the medium",
+   "rule": "Use the phase velocity of the same light in the medium to form the ratio.",
+   "source": {
+    "title": "Wikipedia: Refractive index",
+    "url": "https://en.wikipedia.org/wiki/Refractive_index",
+    "quote": "the ratio of the speed of light in vacuum (c) to the speed of light in a given optical medium (v)"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Sound would compare unrelated waves. Frequency leaves a length. Vacuum wavelength leaves inverse time.",
+   "corrected": "Specified absolute index and the phase speed at a given frequency."
+  },
+  {
+   "q": 23,
+   "question": "Which task typically becomes difficult with mild uncorrected myopia?",
+   "answer": "Seeing distant objects clearly",
+   "rule": "Test distance acuity against near reading in mild uncorrected myopia.",
+   "source": {
+    "title": "Wikipedia: Myopia",
+    "url": "https://en.wikipedia.org/wiki/Myopia",
+    "quote": "distant objects appear blurry, while close objects appear normal."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Nearby print can remain clear. Colour discrimination is a separate function. Total loss of vision is not implied.",
+   "corrected": "Recast the negative blanket claim as difficulty with distance vision.",
+   "reference": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
+  },
+  {
+   "q": 24,
+   "question": "What is the focal length of an ideal plane mirror?",
+   "answer": "infinite",
+   "rule": "Follow two parallel rays after reflection from the same flat surface.",
+   "source": {
+    "title": "Wikipedia: Plane mirror",
+    "url": "https://en.wikipedia.org/wiki/Plane_mirror",
+    "quote": "the focal length of a plane mirror is infinity"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Zero is the power. Object distance fixes image distance. One metre would require a finite focus.",
+   "corrected": "Distinguished focal length from optical power in a plane mirror."
+  },
+  {
+   "q": 25,
+   "question": "What is the darker strip of sky between the primary and secondary rainbows called?",
+   "answer": "Alexander’s band",
+   "rule": "Identify the darker region between the two bows by its angular position.",
+   "source": {
+    "title": "Wikipedia: Alexander's band",
+    "url": "https://en.wikipedia.org/wiki/Alexander%27s_band",
+    "quote": "Between the two bows lies an area of unlit sky referred to as Alexander's band."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A halo surrounds a light source. A sun pillar is vertical. A glory surrounds the antisolar point with coloured rings.",
+   "corrected": "Replaced the repeated rainbow mechanism from 6 with the dark band between bows."
+  },
+  {
+   "q": 26,
+   "question": "Which process returns some incident white light from an opaque, non-luminous painted card to your eyes and lets you see its colour?",
+   "answer": "Reflection",
+   "rule": "Follow only incident light returned by an opaque non-luminous surface.",
+   "source": {
+    "title": "Wikipedia: Color",
+    "url": "https://en.wikipedia.org/wiki/Color",
+    "quote": "an opaque object does not allow light to transmit through and instead absorbs or reflects the light it receives."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Absorption removes energy. Refraction concerns transmission. Self-emission is unnecessary for a painted card.",
+   "corrected": "Limited the colour claim to incident light returned by an opaque non-luminous card."
+  },
+  {
+   "q": 27,
+   "question": "A concave spherical mirror has a paraxial focal length of 10 cm. What is the magnitude of its radius of curvature?",
+   "answer": "20 cm",
+   "rule": "Double the paraxial focal length to reach the centre of curvature from the pole.",
+   "source": {
+    "title": "Wikipedia: Curved mirror",
+    "url": "https://en.wikipedia.org/wiki/Curved_mirror",
+    "quote": "2f (Object at centre of curvature)"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "5 cm halves the distance. 10 cm stops at the focus. 40 cm doubles it twice.",
+   "corrected": "Specified spherical shape, paraxial rays and a radius magnitude.",
+   "reference": "https://openstax.org/books/university-physics-volume-3/pages/2-key-equations"
+  },
+  {
+   "q": 28,
+   "question": "Which of these colours deviates most when white light passes through a glass prism in air under normal dispersion?",
+   "answer": "violet",
+   "rule": "Order the four wavelengths and apply normal dispersion for transmitted light.",
+   "source": {
+    "title": "Wikipedia: Dispersive prism",
+    "url": "https://en.wikipedia.org/wiki/Dispersive_prism",
+    "quote": "Generally, longer wavelengths (red) undergo a smaller deviation than shorter wavelengths (blue)."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Green and yellow have intermediate wavelengths. Red has the longest wavelength and least deviation.",
+   "corrected": "Scoped the colour comparison to glass with normal dispersion.",
+   "additional_source": {
+    "title": "Wikipedia: Violet (color)",
+    "url": "https://en.wikipedia.org/wiki/Violet_%28color%29",
+    "quote": "Violet is the color of light at the short wavelength end of the visible spectrum."
+   },
+   "reference": "https://openstax.org/books/college-physics/pages/25-5-dispersion-the-rainbow-and-prisms"
+  },
+  {
+   "q": 29,
+   "question": "Which optical element forms a simple handheld magnifying glass for reading small print?",
+   "answer": "convex lens",
+   "rule": "Place the print inside a positive lens’s focal length for upright virtual magnification.",
+   "source": {
+    "title": "Wikipedia: Magnifying glass",
+    "url": "https://en.wikipedia.org/wiki/Magnifying_glass",
+    "quote": "A magnifying glass is a convex lens"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A concave lens and convex mirror diminish the image. A plane mirror preserves its size.",
+   "corrected": "Specified a simple magnifier and the position of the print."
+  }
+ ],
+ "corrections": [
+  {
+   "q": 0,
+   "was": {
+    "en": "Speed of light in vacuum is approximately?",
+    "as": "শূন্যত পোহৰৰ বেগ প্ৰায় কিমান?"
+   },
+   "now": {
+    "en": "What is the approximate speed of light in a vacuum in metres per second?",
+    "as": "শূন্যস্থানত পোহৰৰ দ্ৰুতি প্ৰতি ছেকেণ্ডত প্ৰায় কিমান মিটাৰ?"
+   },
+   "corrected": "Rephrased the speed request and separated kilometres from metres."
+  },
+  {
+   "q": 1,
+   "was": {
+    "en": "The phenomenon of splitting of white light into seven colours is called?",
+    "as": "বগা পোহৰ সাতোটা ৰঙত বিভক্ত হোৱা পৰিঘটনাক কি বোলে?"
+   },
+   "now": {
+    "en": "What separates white light into a spectrum when different wavelengths refract at different angles in a glass prism?",
+    "as": "কাচৰ প্ৰিজমত বিভিন্ন তৰংগদৈৰ্ঘ্যৰ পোহৰ বিভিন্ন কোণত প্ৰতিসৰিত হৈ বগা পোহৰৰ পৰা বৰ্ণালী সৃষ্টি হোৱা পৰিঘটনাক কি বোলে?"
+   },
+   "corrected": "Replaced the fixed seven-colour wording with wavelength-dependent separation in glass."
+  },
+  {
+   "q": 2,
+   "was": {
+    "en": "The primary colours of light are?",
+    "as": "পোহৰৰ মুখ্য ৰং কেইটা কি?"
+   },
+   "now": {
+    "en": "Which three additive primary colours are standard in a typical colour television display?",
+    "as": "সাধাৰণ ৰঙীন টেলিভিছনৰ পৰ্দাত পোহৰ যোগ কৰি বিভিন্ন ৰং সৃষ্টি কৰিবলৈ কোন তিনিটা প্ৰাথমিক ৰং ব্যৱহাৰ কৰা হয়?"
+   },
+   "corrected": "Specified additive primaries on a television screen."
+  },
+  {
+   "q": 3,
+   "was": {
+    "en": "Lightning is a large-scale example of?",
+    "as": "বিজুলী কিৰ ডাঙৰ পৰিসৰৰ উদাহৰণ?"
+   },
+   "now": {
+    "en": "Which phenomenon describes the build-up of separated charges in a storm cloud before a lightning flash?",
+    "as": "বিজুলী চমকোৱাৰ আগতে ধুমুহাৰ ডাৱৰত বিপৰীত আধান পৃথকে পৃথকে জমা হোৱা পৰিঘটনাটো কিহৰ উদাহৰণ?"
+   },
+   "corrected": "Separated charge build-up from the current during discharge."
+  },
+  {
+   "q": 4,
+   "was": {
+    "en": "A concave lens is also known as?",
+    "as": "অৱতল লেন্সক আন কি নামেৰে জনা যায়?"
+   },
+   "now": {
+    "en": "How does a thin biconcave glass lens in air act on a beam parallel to its axis?",
+    "as": "বায়ুত থকা পাতল দ্বি-অৱতল কাচৰ লেন্সে ইয়াৰ অক্ষৰ সমান্তৰাল ৰশ্মিগুচ্ছৰ ক্ষেত্ৰত কি ধৰণৰ লেন্স হিচাপে কাম কৰে?"
+   },
+   "corrected": "Specified a thin biconcave glass element in air."
+  },
+  {
+   "q": 5,
+   "was": {
+    "en": "The image formed by a plane mirror is?",
+    "as": "সমতল দৰ্পণত গঠিত প্ৰতিবিম্ব কেনেকুৱা?"
+   },
+   "now": {
+    "en": "What kind of image does a plane mirror form of an upright candle placed in front of it?",
+    "as": "সমতল দাপোণ এখনৰ সন্মুখত থিয়কৈ ৰখা মমবাতি এডালৰ প্ৰতিবিম্ব কেনেকুৱা হয়?"
+   },
+   "corrected": "Used an upright real object to set image orientation."
+  },
+  {
+   "q": 6,
+   "was": {
+    "en": "A rainbow is formed due to?",
+    "as": "ৰামধেনু কিৰ বাবে গঠিত হয়?"
+   },
+   "now": {
+    "en": "Which processes separate the colours and return sunlight towards an observer in a primary rainbow?",
+    "as": "প্ৰাথমিক ৰামধেনুত কোনবোৰ প্ৰক্ৰিয়াৰ ফলত সূৰ্যৰ পোহৰৰ ৰংবোৰ পৃথক হয় আৰু পোহৰ দৰ্শকৰ ফালে ঘূৰি আহে?"
+   },
+   "corrected": "Corrected total to partial internal reflection at the back of the drop."
+  },
+  {
+   "q": 7,
+   "was": {
+    "en": "Myopia (short-sightedness) is corrected by using?",
+    "as": "মায়োপিয়া (চমু দৃষ্টি) শুধৰাবলৈ কি ব্যৱহাৰ কৰা হয়?"
+   },
+   "now": {
+    "en": "Which spectacle lens corrects simple myopia without astigmatism?",
+    "as": "বিষমদৃষ্টি নথকা চকুৰ নিকটদৃষ্টি দোষ (মায়’পিয়া) শুধৰাবলৈ চশমাত কেনে লেন্স ব্যৱহাৰ কৰা হয়?"
+   },
+   "corrected": "Excluded astigmatism so that a cylinder alone cannot serve."
+  },
+  {
+   "q": 8,
+   "was": {
+    "en": "Hypermetropia (long-sightedness) is corrected by?",
+    "as": "হাইপাৰমেট্ৰপিয়া (দীৰ্ঘ দৃষ্টি) কিৰে শুধৰোৱা হয়?"
+   },
+   "now": {
+    "en": "Which spectacle lens supplies the extra focusing power needed for simple hypermetropia?",
+    "as": "দূৰদৃষ্টি দোষ (হাইপাৰমেট্ৰপিয়া) শুধৰাবলৈ চশমাত কিহে চকুক প্ৰয়োজনীয় অতিৰিক্ত অভিসৰণ ক্ষমতা যোগায়?"
+   },
+   "corrected": "Asked for a spectacle correction and specified extra convergence."
+  },
+  {
+   "q": 9,
+   "was": {
+    "en": "The power of a lens is measured in?",
+    "as": "লেন্সৰ ক্ষমতা কি এককত জোখা হয়?"
+   },
+   "now": {
+    "en": "Which unit do opticians commonly use to express the optical power of a spectacle lens?",
+    "as": "চশমাৰ লেন্সৰ আলোকীয় ক্ষমতা প্ৰকাশ কৰিবলৈ সাধাৰণতে কোনটো একক ব্যৱহাৰ কৰা হয়?"
+   },
+   "corrected": "Distinguished the conventional dioptre from its SI expression in inverse metres."
+  },
+  {
+   "q": 10,
+   "was": {
+    "en": "Light year is a unit of?",
+    "as": "আলোকবৰ্ষ কিৰ একক?"
+   },
+   "now": {
+    "en": "Which physical quantity do astronomers express in light-years?",
+    "as": "জ্যোতিৰ্বিজ্ঞানীসকলে কোনটো ভৌতিক ৰাশি আলোকবৰ্ষত প্ৰকাশ কৰে?"
+   },
+   "corrected": "Identified the astronomical distance and the Julian year used to define it."
+  },
+  {
+   "q": 11,
+   "was": {
+    "en": "Total internal reflection occurs when light travels from?",
+    "as": "সম্পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন কেতিয়া হয়?"
+   },
+   "now": {
+    "en": "Which condition produces total internal reflection at a flat boundary between two transparent media?",
+    "as": "দুটা স্বচ্ছ মাধ্যমৰ সমতল সীমাত কোনটো চৰ্তত পোহৰৰ পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন ঘটে?"
+   },
+   "corrected": "Replaced ambiguous density wording with refractive index and incidence from the normal."
+  },
+  {
+   "q": 12,
+   "was": {
+    "en": "Optical fibre works on the principle of?",
+    "as": "অপটিকেল ফাইবাৰ কোন নীতিৰ ওপৰত কাম কৰে?"
+   },
+   "now": {
+    "en": "In the ray model of a step-index optical fibre, what keeps suitably inclined light rays inside the higher-index core?",
+    "as": "দুটা স্তৰৰ প্ৰতিসৰণাংক পৃথক হোৱা আলোকীয় আঁহত ৰশ্মি আৰ্হি অনুসৰি উপযুক্ত কোণত পৰা পোহৰ কিহে অধিক প্ৰতিসৰণাংক থকা কেন্দ্ৰীয় অংশত আবদ্ধ ৰাখে?"
+   },
+   "corrected": "Specified step-index guidance in the ray model."
+  },
+  {
+   "q": 13,
+   "was": {
+    "en": "The angle of incidence is always equal to the angle of reflection. This is the law of",
+    "as": "আপতন কোণ সদায় প্ৰতিফলন কোণৰ সমান। এইয়া কি সূত্ৰ"
+   },
+   "now": {
+    "en": "A light ray strikes a smooth mirror and leaves at the same angle to the normal on the opposite side. Which law applies?",
+    "as": "মসৃণ দাপোণত পোহৰৰ ৰশ্মি এটা পৰি অভিলম্বৰ আনফালে সমান কোণ কৰি উভতি আহে। ইয়াত কোনটো সূত্ৰ প্ৰযোজ্য?"
+   },
+   "corrected": "Removed the law’s name from the stem and defined both angles."
+  },
+  {
+   "q": 14,
+   "was": {
+    "en": "A convex lens is also called a",
+    "as": "উত্তল লেন্সক আন কি বোলা হয়"
+   },
+   "now": {
+    "en": "How does a thin biconvex glass lens in air act on light parallel to its principal axis?",
+    "as": "বায়ুত থকা পাতল দ্বি-উত্তল কাচৰ লেন্সে মুখ্য অক্ষৰ সমান্তৰাল পোহৰৰ ক্ষেত্ৰত কিহৰ দৰে কাম কৰে?"
+   },
+   "corrected": "Specified glass in air to fix the direction of refraction."
+  },
+  {
+   "q": 15,
+   "was": {
+    "en": "The image formed by a convex lens when the object is beyond twice the focal length is",
+    "as": "বস্তু ফ'কাছ দৈৰ্ঘ্যৰ দুগুণতকৈ দূৰত থাকিলে উত্তল লেন্সে গঠন কৰা প্ৰতিবিম্ব"
+   },
+   "now": {
+    "en": "An upright object is more than twice the focal length from a thin converging lens. What image forms in the paraxial approximation?",
+    "as": "পাতল অভিসাৰী লেন্সৰ পৰা ফ’কাছ দৈৰ্ঘ্যৰ দুগুণতকৈ অধিক দূৰত্বত এটা বস্তু থিয়কৈ ৰখা হৈছে। অক্ষৰ ওচৰৰ ৰশ্মি বিবেচনা কৰিলে কেনে প্ৰতিবিম্ব পোৱা যায়?"
+   },
+   "corrected": "Restricted the thin lens calculation to paraxial rays."
+  },
+  {
+   "q": 16,
+   "was": {
+    "en": "A concave mirror is used as a shaving mirror because it forms",
+    "as": "অৱতল দাপোণ সখা কৰাৰ দাপোণ হিচাপে ব্যৱহৃত হয় কাৰণ ই গঠন কৰে"
+   },
+   "now": {
+    "en": "What makes a concave mirror useful for shaving at close range?",
+    "as": "ওচৰৰ পৰা দাড়ি খুৰাবলৈ অৱতল দাপোণ কিয় উপযোগী?"
+   },
+   "corrected": "Repaired the Assamese shaving term and stated where the face must be."
+  },
+  {
+   "q": 17,
+   "was": {
+    "en": "The power of a lens of focal length 25 cm is",
+    "as": "25 ছেন্টিমিটাৰ ফ'কাছ দৈৰ্ঘ্যৰ লেন্সৰ ক্ষমতা"
+   },
+   "now": {
+    "en": "A converging lens in air has a focal length of +25 cm. What is its optical power?",
+    "as": "বায়ুত অভিসাৰী লেন্স এখনৰ ফ’কাছ দৈৰ্ঘ্য +25 ছেণ্টিমিটাৰ। লেন্সখনৰ আলোকীয় ক্ষমতা কিমান?"
+   },
+   "corrected": "Specified positive focal length and converted centimetres before inversion."
+  },
+  {
+   "q": 18,
+   "was": {
+    "en": "Total internal reflection can occur only when light passes from",
+    "as": "পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন কেবল তেতিয়াহে হয় যেতিয়া পোহৰ যায়"
+   },
+   "now": {
+    "en": "A ray in water hits a water–air interface exactly at the critical angle. In ray optics, which way does the limiting refracted ray travel?",
+    "as": "পানীৰ ভিতৰৰ ৰশ্মি এটা পানী আৰু বায়ুৰ সীমাত ঠিক সংকট কোণত পৰে। ৰশ্মি আলোকবিজ্ঞান অনুসৰি এই সীমা অৱস্থাত প্ৰতিসৰিত ৰশ্মি কোন দিশে যায়?"
+   },
+   "corrected": "Replaced the repeated condition from 11 with the limiting ray direction at equality."
+  },
+  {
+   "q": 19,
+   "was": {
+    "en": "Optical fibres are used in communication because light inside them undergoes",
+    "as": "যোগাযোগত অপটিকেল ফাইবাৰ ব্যৱহৃত হয় কাৰণ ভিতৰৰ পোহৰে অনুভৱ কৰে"
+   },
+   "now": {
+    "en": "Light enters the large face of a standard glass Porro prism normally. What turns the beam at each of the two uncoated sloping faces in air?",
+    "as": "সাধাৰণ কাচৰ প’ৰ’ প্ৰিজমৰ ডাঙৰ পৃষ্ঠত পোহৰ লম্বভাৱে পৰে। বায়ুৰ সংস্পৰ্শত থকা আৱৰণবিহীন হেলনীয়া পৃষ্ঠ দুটাৰ প্ৰতিটোত কিহে ৰশ্মিগুচ্ছৰ দিশ সলনি কৰে?"
+   },
+   "corrected": "Replaced the repeated fibre question from 12 with two turns in a Porro prism."
+  },
+  {
+   "q": 20,
+   "was": {
+    "en": "The splitting of white light into its component colours by a prism is called",
+    "as": "প্ৰিজমে বগা পোহৰক উপাদান ৰঙত বিভক্ত কৰাক কি বোলা হয়"
+   },
+   "now": {
+    "en": "A short optical pulse spreads in time because its frequency components travel at different group velocities. What is this effect called?",
+    "as": "চুটি আলোক স্পন্দন এটাৰ বিভিন্ন কম্পনাংকৰ উপাদানৰ গোট দ্ৰুতি বেলেগ হোৱা বাবে স্পন্দনটোৰ সময়সীমা বাঢ়ে। এই পৰিঘটনাক কি বোলে?"
+   },
+   "corrected": "Replaced the repeated prism spectrum from 1 with pulse spreading in time."
+  },
+  {
+   "q": 21,
+   "was": {
+    "en": "The image formed by a plane mirror is always",
+    "as": "সমতল দাপোণে গঠন কৰা প্ৰতিবিম্ব সদায়"
+   },
+   "now": {
+    "en": "How should AMBULANCE be painted on the front of the vehicle so that a driver ahead can read it after a single reflection from a flat surface?",
+    "as": "সমতল পৃষ্ঠত এবাৰ প্ৰতিফলনৰ পিছত আগৰ গাড়ীৰ চালকে যাতে সহজে পঢ়িব পাৰে তাৰ বাবে এম্বুলেন্সৰ সন্মুখত ‘এম্বুলেন্স’ শব্দটো কেনেকৈ লিখিব লাগে?"
+   },
+   "corrected": "Separated the image description in 5 from the application to ambulance lettering."
+  },
+  {
+   "q": 22,
+   "was": {
+    "en": "The refractive index of a medium is the ratio of the speed of light in vacuum to",
+    "as": "মাধ্যম এটাৰ প্ৰতিসৰণাংক শূন্যত পোহৰৰ গতি আৰু কিৰ অনুপাত"
+   },
+   "now": {
+    "en": "For light of a given frequency, the absolute refractive index is the vacuum speed of light divided by which quantity?",
+    "as": "নিৰ্দিষ্ট কম্পনাংকৰ পোহৰৰ বাবে মাধ্যম এটাৰ নিৰপেক্ষ প্ৰতিসৰণাংক পাবলৈ শূন্যস্থানত পোহৰৰ দ্ৰুতিক কিহেৰে ভাগ কৰিব লাগে?"
+   },
+   "corrected": "Specified absolute index and the phase speed at a given frequency."
+  },
+  {
+   "q": 23,
+   "was": {
+    "en": "A person suffering from myopia cannot see",
+    "as": "মায়'পিয়া ৰোগীয়ে দেখিব নোৱাৰে"
+   },
+   "now": {
+    "en": "Which task typically becomes difficult with mild uncorrected myopia?",
+    "as": "সামান্য নিকটদৃষ্টি দোষ থকা ব্যক্তিয়ে চশমা বা লেন্স অবিহনে সাধাৰণতে কোনটো কামত অসুবিধা পায়?"
+   },
+   "corrected": "Recast the negative blanket claim as difficulty with distance vision."
+  },
+  {
+   "q": 24,
+   "was": {
+    "en": "The focal length of a plane mirror is",
+    "as": "সমতল দাপোণৰ ফ'কাছ দৈৰ্ঘ্য"
+   },
+   "now": {
+    "en": "What is the focal length of an ideal plane mirror?",
+    "as": "আদৰ্শ সমতল দাপোণৰ ফ’কাছ দৈৰ্ঘ্য কিমান?"
+   },
+   "corrected": "Distinguished focal length from optical power in a plane mirror."
+  },
+  {
+   "q": 25,
+   "was": {
+    "en": "A rainbow is formed by",
+    "as": "ৰামধেনু গঠিত হয় কিৰে"
+   },
+   "now": {
+    "en": "What is the darker strip of sky between the primary and secondary rainbows called?",
+    "as": "প্ৰাথমিক আৰু গৌণ ৰামধেনুৰ মাজৰ আকাশৰ তুলনামূলকভাৱে আন্ধাৰ অংশটোক কি বোলে?"
+   },
+   "corrected": "Replaced the repeated rainbow mechanism from 6 with the dark band between bows."
+  },
+  {
+   "q": 26,
+   "was": {
+    "en": "The colour of an object we see is the colour it",
+    "as": "বস্তু এটাৰ যি ৰং আমি দেখোঁ সেয়া সেই ৰং যি ই"
+   },
+   "now": {
+    "en": "Which process returns some incident white light from an opaque, non-luminous painted card to your eyes and lets you see its colour?",
+    "as": "অস্বচ্ছ আৰু নিজে পোহৰ নিদিয়া ৰং কৰা কাৰ্ড এখনত বগা পোহৰ পৰে। কোনটো প্ৰক্ৰিয়াৰে সেই পোহৰৰ এটা অংশ চকুলৈ উভতি আহি কাৰ্ডখনৰ ৰং দেখুৱায়?"
+   },
+   "corrected": "Limited the colour claim to incident light returned by an opaque non-luminous card."
+  },
+  {
+   "q": 27,
+   "was": {
+    "en": "The focal length of a concave mirror is 10 cm. Its radius of curvature is",
+    "as": "অৱতল দাপোণৰ ফ'কাছ দৈৰ্ঘ্য 10 ছেন্টিমিটাৰ। তাৰ বক্ৰতা ব্যাসাৰ্ধ"
+   },
+   "now": {
+    "en": "A concave spherical mirror has a paraxial focal length of 10 cm. What is the magnitude of its radius of curvature?",
+    "as": "অৱতল গোলীয় দাপোণ এখনৰ অক্ষৰ ওচৰৰ ৰশ্মিৰ বাবে ফ’কাছ দৈৰ্ঘ্য 10 ছেণ্টিমিটাৰ। ইয়াৰ বক্ৰতা ব্যাসাৰ্ধৰ মান কিমান?"
+   },
+   "corrected": "Specified spherical shape, paraxial rays and a radius magnitude."
+  },
+  {
+   "q": 28,
+   "was": {
+    "en": "Which colour of light is deviated the most by a prism?",
+    "as": "প্ৰিজমে কোন ৰঙৰ পোহৰ আটাই বেছি বেঁকা কৰে"
+   },
+   "now": {
+    "en": "Which of these colours deviates most when white light passes through a glass prism in air under normal dispersion?",
+    "as": "স্বাভাৱিক বৰ্ণবিক্ষেপণৰ অৱস্থাত বায়ুত থকা কাচৰ প্ৰিজমৰ মাজেৰে বগা পোহৰ পাৰ হ’লে এই ৰংবোৰৰ ভিতৰত কোনটোৰ বিচ্যুতি সৰ্বাধিক হয়?"
+   },
+   "corrected": "Scoped the colour comparison to glass with normal dispersion."
+  },
+  {
+   "q": 29,
+   "was": {
+    "en": "A magnifying glass is a",
+    "as": "বৰ্দ্ধিত কাচ এটা"
+   },
+   "now": {
+    "en": "Which optical element forms a simple handheld magnifying glass for reading small print?",
+    "as": "সৰু আখৰ ডাঙৰকৈ চাবলৈ হাতেৰে ধৰি ব্যৱহাৰ কৰা সাধাৰণ বিবৰ্ধক কাচত কোনটো আলোকীয় উপাদান থাকে?"
+   },
+   "corrected": "Specified a simple magnifier and the position of the print."
+  }
+ ]
+}

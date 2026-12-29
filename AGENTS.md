@@ -24,15 +24,15 @@ by `audit/report.py`.
 `data/current-affairs/` (45 files, 2,702 q) and `data/trending-topics/` (2 files, 250 q)
 all count.
 
-Current position after batch 1188, measured by `python3 audit/coverage.py`:
+Current position after batch 1193, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,127 | 91,826 |
-| Pending | 251 | 28,639 |
+| Audited (distinct) | 1,132 | 91,976 |
+| Pending | 246 | 28,489 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 249 files / 28,389 questions and `trending-topics` 2 files / 250 questions.
+Pending by folder: `exams` 244 files / 28,239 questions and `trending-topics` 2 files / 250 questions.
 
 The 23 Assam Police SI time-speed-distance entries remain in the tracker’s pending count.
 Their former batch 1088 record is in commit `995f039`. The vocabulary batch reused that number.
@@ -7275,6 +7275,11 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
 | Wrong answers fixed | 1,382, as `python3 audit/progress.py` reports (batch 754 added **2**: Q65 `125^(1/3)` keyed 4 when the cube root is 5, and Q66 asked for `32^(1/2)` whose value 5.657 was in no option, so the stem became `32^(1/5) = 2`) (batch 753 added **4**: the four surd rationalisations `6/√3`, `10/√5`, `8/√2`, `12/√6` were keyed 2, 2, 4, 2 instead of `2√3`, `2√5`, `4√2`, `2√6`, and no option held the truth). Earlier: 1,376 (batch 715 added **none**: a mathematics file where a solver recomputed all 150 keys, 150/150 matched. Batch 714 added **none** - no wrong key in 200 questions; batch 713 added three: Q26 Book->Bag, Q49 North->South, Q72 Saturday->Friday; batch 712 added four: Q3 Sukapha->Suhungmung, Q27 Son Beel->Deepor Beel, Q116 Bangladesh->Bhutan, Q1 wrong figure 1550->1587; batch 710 added one: Q16 3:5 to 5:7 gives x = 2, keyed 1; batch 708 added one: Q114 keyed Manas as Assam's biggest park, Kaziranga is 1,090 km2 vs Manas 850 km2) |
 | Equal-valued options (same value, different name) | **0 live** (`audit/expr_values.py`); 10 found and fixed in the trigonometry file on 22 Dec (Q23 `sin 45` beside the key `cos 45`) |
+| Batch 1193 (2026-12-29) — **DHS/DME Technical, Pressure & Fluids, 30 q** | Both passes complete. 2 factual corrections, 6 repeated or overlapping targets replaced. Rewrote all 30 explanations in each language. 30/30 shuffled answers matched. A0 C0 E0 F0 G0, 8/8/7/7, 120 options retained. See `audit/report-batch-1193.md`, `audit/deep-scan-1193.md` and `audit/ledger-1193.json`. |
+| Batch 1192 (2026-12-29) — **DHS/DME Technical, Modern & Nuclear Physics, 30 q** | Both passes complete. 8 factual corrections, 4 repeated or overlapping targets replaced. Rewrote all 30 explanations in each language. 30/30 shuffled answers matched. A0 C0 E0 F0 G0, 8/8/7/7, 120 options retained. See `audit/report-batch-1192.md`, `audit/deep-scan-1192.md` and `audit/ledger-1192.json`. |
+| Batch 1191 (2026-12-29) — **DHS/DME Technical, Light & Optics, 30 q** | Both passes complete. 2 factual corrections, 5 repeated or overlapping targets replaced. Rewrote all 30 explanations in each language. 30/30 shuffled answers matched. A0 C0 E0 F0 G0, 8/8/7/7, 120 options retained. See `audit/report-batch-1191.md`, `audit/deep-scan-1191.md` and `audit/ledger-1191.json`. |
+| Batch 1190 (2026-12-29) — **DHS/DME Technical, Heat & Thermodynamics, 30 q** | Both passes complete. 5 factual corrections, 0 repeated or overlapping targets replaced. Rewrote all 30 explanations in each language. 30/30 shuffled answers matched. A0 C0 E0 F0 G0, 8/8/7/7, 120 options retained. See `audit/report-batch-1190.md`, `audit/deep-scan-1190.md` and `audit/ledger-1190.json`. |
+| Batch 1189 (2026-12-29) — **DHS/DME Technical, Gravitation, 30 q** | Both passes complete. 2 factual corrections, 2 repeated or overlapping targets replaced. Rewrote all 30 explanations in each language. 30/30 shuffled answers matched. A0 C0 E0 F0 G0, 8/8/7/7, 120 options retained. See `audit/report-batch-1189.md`, `audit/deep-scan-1189.md` and `audit/ledger-1189.json`. |
 | Batch 1188 (2026-12-29) — **DHS/DME Technical, General Physics, 30 q** | All 30 explanations rewritten in both languages. No incorrect option index. Corrected the infrared claim, replaced four repeated facts, and checked all 120 choices. Both passes covered the full file. Shuffled recheck 30/30. 33 source excerpts verified, 0 misses. Gate PASS, crosscheck A0 C0 E0 F0 G0, answer spread 8/8/7/7. See `audit/report-batch-1188.md`, `audit/deep-scan-1188.md` and `audit/ledger-1188.json`. |
 | Batch 1187 (closed 27 Dec 2026) — **dhs-dme general English antonyms, 215 q** | Stems, keys and explanations were already sound; the defect was the Assamese side of the options — 600 cells held the English copy. All 600 are translated now, from a 185-word gloss table so the same word reads identically everywhere. **No key was wrong.** | gate PASS 215 clean, advice PASS, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal 215->215 and 860->860, verified coverage 215/215, digits PASS, deep scan `audit/deep-scan-1187.md` scan_quality PASS 215 rows, ledger `audit/ledger-1187.json`, report `audit/report-batch-1187.md` |
 | Batch 1186 (closed 27 Dec 2026) — **dhs-dme general English voice, 164 q** | The whole file failed on arrival: no Assamese on any of the 656 options, and 76 rows with stub or sub-35-word Assamese. **No key was wrong** — each passive was recomputed from its active tense and had to match the printed key before a row was touched, and all 164 matched. Rows 0-39 written by hand (imperative Let-be, by whom, eight tenses of write/eat/play/read); rows 40-163 by a builder over 16 verbs x 8 tenses with exact-match verification; two Assamese word-order slips found in spot-check and fixed. | gate PASS 164 clean, advice PASS, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal 164->164 and 656->656, verified coverage 164/164, digits PASS, deep scan `audit/deep-scan-1186.md` scan_quality PASS 164 rows, ledger `audit/ledger-1186.json`, report `audit/report-batch-1186.md` |

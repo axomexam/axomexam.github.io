@@ -338,7 +338,12 @@ duplicate option, language and layout defects.
 | 1186 | voice | 164 | 0 | 0 | 164 | 0 |
 | 1187 | antonyms | 215 | 0 | 0 | 0 | 0 |
 | 1188 | general-physics | 30 | 1 | 0 | 30 | 14 |
-| **total** | **330 batches** | **41246** | **305** | **478** | **40024** | **39231** |
+| 1189 | gravitation | 30 | 2 | 0 | 30 | 16 |
+| 1190 | heat-thermodynamics | 30 | 5 | 0 | 30 | 24 |
+| 1191 | light-optics | 30 | 2 | 0 | 30 | 24 |
+| 1192 | modern-nuclear-physics | 30 | 8 | 0 | 30 | 19 |
+| 1193 | pressure-fluids | 30 | 2 | 0 | 30 | 21 |
+| **total** | **335 batches** | **41396** | **324** | **478** | **40174** | **39335** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3317,4 +3322,162 @@ Source check: 30 of 30 confirmed on an article.
 | 14 | scope | 1 | The medium for the speed comparison was missing. | Specified light in vacuum and the medium for each competing choice. |
 | 15 | scope | 1 | A mass alone does not determine gravitational force. | Specified the location near Earth. |
 | 16 | scope | 1 | The original mass comparison lacked a fixed-object condition. | Held the object unchanged and varied the local gravity. |
+
+## Batch 1189 — gravitation (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 30 | Short or incomplete explanation in at least one language. | Full item-specific explanations in both languages. |
+| 2 | factual_error | 1 | Matching the period alone does not ensure a fixed position. The orbit must also be circular, equatorial and prograde. | Impose zero inclination and eccentricity as well as matching angular velocity. |
+| 3 | factual_error | 1 | The old explanation extended the decrease in gravity to every depth below the surface. That assumes an interior model. The question now concerns only  | Moving radially outward increases the denominator of surface gravity. |
+| 4 | duplicate_fact | 1 | Repeated or overlapped row 1. The escape velocity from the Earth is about | Equate the work of escape with twice circular kinetic energy. |
+| 5 | duplicate_fact | 1 | Repeated or overlapped row 3. The weight of a body at the centre of the Earth would be | Divide enclosed mass proportional to radius cubed by radius squared. |
+| 6 | scope | 1 | The acceleration due to gravity on Earth is approximately? — Surface and negligible drag | Surface free fall rounds to the familiar terrestrial value. |
+| 7 | scope | 1 | The escape velocity from the Earth's surface is about? — Escape without air or spin | Set kinetic energy equal to the work against gravity. |
+| 8 | scope | 1 | The weight of a body is maximum at? — Same object and stationary support | Compare support forces at equal mass and equal sea level. |
+| 9 | scope | 1 | The value of g is zero at? — Spherical symmetry | Pair every mass element with its opposite about the centre. |
+| 10 | scope | 1 | The gravitational force between two bodies is given by? — Point masses and bilingual formulas | Select the interaction law with two masses and inverse squared separation. |
+| 11 | scope | 1 | The universal law of gravitation states that the force between two bodies is directly proportional to — Fixed separation | Double both inputs and check for a fourfold response. |
+| 12 | scope | 1 | A body taken to the Moon from the Earth has the same — Equal drop time in vacuum | Hold the object fixed and compare inertia across both locations. |
+| 13 | scope | 1 | The gravitational force between two bodies is called a central force because it acts — Separate spherical masses | Spherical symmetry puts the attraction on the radial line. |
+| 14 | scope | 1 | The acceleration due to gravity does not depend on — Positive stem concerning cancellation | Dividing the force by inertial mass removes the test mass. |
+| 15 | scope | 1 | The gravitational constant G has the value — Units for G and precise exponent | Check the negative exponent in SI using the CODATA value. |
+| 16 | scope | 1 | The time period of a satellite close to the Earth's surface is about — Ideal surface limit | Divide the limiting circumference by the circular speed ignoring drag. |
+| 17 | scope | 1 | Weight is a — Gravitational force convention | A gravitational force needs both magnitude and direction in SI. |
+| 18 | scope | 1 | The gravitational force between two one kilogram bodies placed one metre apart is about — Point masses | Insert unit masses and unit separation into the attraction law. |
+| 19 | scope | 1 | A body weighs more at the poles than at the equator because — Sea level and rotation | Account for both smaller polar radius and vanishing centrifugal reduction. |
+
+## Batch 1190 — heat-thermodynamics (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 30 | Every English explanation had fewer than 35 words. | Both languages give the mechanism and distinguish the distractors. |
+| 2 | factual_error | 1 | The particles in a solid were described as motionless. | A metal lattice vibrates and mobile electrons also transport energy. |
+| 3 | factual_error | 1 | A flask was said to block all three heat-transfer routes. | Evacuation reduces transfer. Radiation and the solid supports still carry energy. |
+| 4 | factual_error | 1 | All distractors supposedly measured pressure or current. | A hydrometer measures liquid density. A hot-wire ammeter also uses expansion, so the stem now specifies heater control. |
+| 5 | factual_error | 1 | All visibly black surfaces were treated as nearly perfect absorbers across the spectrum. | The question now compares an ideal black body with a perfect reflector. Visible colour alone cannot establish infrared absorption. |
+| 6 | factual_error | 1 | Vaporisation was said to separate molecules completely and leave steam holding heat. | The explanation describes energy supplied during the change of state. Intermolecular forces can persist in a gas. |
+| 7 | scope | 1 | Heat needed a transfer context. | When heat passes between two objects at different temperatures, what physical quantity is transferred as heat? |
+| 8 | scope | 1 | The water purity, pressure convention and rounding were implicit. | At a pressure of one atmosphere, what is the boiling point of pure water to the nearest degree Celsius? |
+| 9 | scope | 1 | Any temperature ignored the conditions for evaporation. | Which process turns water at the surface of a puddle into vapour below the boiling point? |
+| 10 | scope | 1 | The Assamese wording confused the furnace with hair. | Which instrument measures the temperature of a glowing furnace lining from a distance using the radiation it emits? |
+| 11 | scope | 1 | An editorial note appeared inside a distractor and its translation did not agree. | Near room temperature at atmospheric pressure, what is the approximate specific heat capacity of liquid water? |
+| 12 | scope | 1 | No energy or material was fixed for a universal penetration ranking. | Which penetrating electromagnetic radiation is emitted when an excited atomic nucleus drops to a lower energy level? |
+| 13 | scope | 1 | The mechanism depends on the medium and location. | Which process transfers heat along the interior of a solid metal rod when one end is heated? |
+| 14 | scope | 1 | The stem omitted buoyancy and the water temperature range. | What drives natural convection in a pan of water heated from below, well above room temperature and below boiling? |
+| 15 | scope | 1 | A one-kilogram sample obscured the distinction from total heat capacity. | Which property is obtained by dividing the heat capacity of a sample by its mass? |
+| 16 | scope | 1 | Density could matter for a fixed coolant volume. | Which property allows a given mass of water in an engine cooling system to absorb considerable heat with only a small temperature rise? |
+| 17 | scope | 1 | The melting conditions were implicit. | At constant pressure, what does the latent heat of fusion enable a pure substance to do? |
+| 18 | scope | 1 | The original wording did not isolate the paths affected by evacuation. | Which feature of an insulated flask sharply reduces both conduction and convection across the gap around its inner vessel? |
+| 19 | scope | 1 | The approximate calorie conversion lacked a convention. | How much energy is exactly equivalent to one thermochemical kilocalorie? |
+| 20 | scope | 1 | The original expansion question also admitted a hot-wire ammeter. | In a simple electric heater, which device can use a bimetallic strip to switch the heating element off at a chosen temperature? |
+| 21 | scope | 1 | The container and purity were unspecified. | Why does the same pure water normally boil at a lower temperature in an open pan on a mountain than at sea level? |
+| 22 | scope | 1 | Laboratory custom did not specify an SI quantity. | What is the SI unit for the quantity of heat transferred in a calorimeter? |
+| 23 | scope | 1 | Zero heat was ambiguous about transfer. | Which condition defines an isothermal process in thermodynamics? |
+| 24 | scope | 1 | The conductivity comparison lacked material conditions. | Which of these materials has the greatest thermal conductivity at room temperature and atmospheric pressure? |
+| 25 | scope | 1 | Material purpose needed a thermal criterion. | Why does a dry wooden or heat-resistant plastic pan handle usually warm more slowly than a metal handle of similar shape? |
+| 26 | scope | 1 | Spontaneous flow needed the net direction. | According to the second law of thermodynamics, in which direction does net heat flow spontaneously between two bodies at different temperatures? |
+| 27 | scope | 1 | The comparison assumed a universal relation between visible colour and heat absorption. | Compared with a perfect reflector under identical illumination, what does an ideal black body do with the incident energy? |
+| 28 | scope | 1 | The latent heat per kilogram needed explicit pressure and mass conventions. | At constant pressure, converting a kilogram of liquid at its boiling point to gas at the same temperature requires the specific latent heat of which p |
+| 29 | scope | 1 | Rapid compression needed a fixed mass and negligible heat exchange. | Why does the temperature of a fixed mass of ideal gas rise during rapid compression with negligible heat exchange? |
+| 30 | scope | 1 | The customary reference needed to be distinguished from individual measurements. | What is the traditional reference value for normal human body temperature on the Celsius scale? |
+
+## Batch 1191 — light-optics (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 30 | Below 35 words in both languages. | Item-specific reasons for the key and the three alternatives. |
+| 2 | factual_error | 1 | A rainbow is formed when sunlight undergoes refraction and dispersion inside water droplets and then total internal reflection, followed by refraction | Corrected total to partial internal reflection at the back of the drop. |
+| 3 | factual_error | 1 | The power of a lens is the reciprocal of its focal length in metres, P = 1/f, and its SI unit is the dioptre (D). | Distinguished the conventional dioptre from its SI expression in inverse metres. |
+| 4 | duplicate_fact | 1 | Total internal reflection can occur only when light passes from | Replaced the repeated condition from 11 with the limiting ray direction at equality. |
+| 5 | duplicate_fact | 1 | Optical fibres are used in communication because light inside them undergoes | Replaced the repeated fibre question from 12 with two turns in a Porro prism. |
+| 6 | duplicate_fact | 1 | The splitting of white light into its component colours by a prism is called | Replaced the repeated prism spectrum from 1 with pulse spreading in time. |
+| 7 | duplicate_fact | 1 | The image formed by a plane mirror is always | Separated the image description in 5 from the application to ambulance lettering. |
+| 8 | duplicate_fact | 1 | A rainbow is formed by | Replaced the repeated rainbow mechanism from 6 with the dark band between bows. |
+| 9 | scope_or_structure | 1 | The phenomenon of splitting of white light into seven colours is called? | Replaced the fixed seven-colour wording with wavelength-dependent separation in glass. |
+| 10 | scope_or_structure | 1 | The primary colours of light are? | Specified additive primaries on a television screen. |
+| 11 | scope_or_structure | 1 | Lightning is a large-scale example of? | Separated charge build-up from the current during discharge. |
+| 12 | scope_or_structure | 1 | A concave lens is also known as? | Specified a thin biconcave glass element in air. |
+| 13 | scope_or_structure | 1 | The image formed by a plane mirror is? | Used an upright real object to set image orientation. |
+| 14 | scope_or_structure | 1 | Myopia (short-sightedness) is corrected by using? | Excluded astigmatism so that a cylinder alone cannot serve. |
+| 15 | scope_or_structure | 1 | Hypermetropia (long-sightedness) is corrected by? | Asked for a spectacle correction and specified extra convergence. |
+| 16 | scope_or_structure | 1 | Total internal reflection occurs when light travels from? | Replaced ambiguous density wording with refractive index and incidence from the normal. |
+| 17 | scope_or_structure | 1 | Optical fibre works on the principle of? | Specified step-index guidance in the ray model. |
+| 18 | scope_or_structure | 1 | The angle of incidence is always equal to the angle of reflection. This is the law of | Removed the law’s name from the stem and defined both angles. |
+| 19 | scope_or_structure | 1 | A convex lens is also called a | Specified glass in air to fix the direction of refraction. |
+| 20 | scope_or_structure | 1 | The image formed by a convex lens when the object is beyond twice the focal length is | Restricted the thin lens calculation to paraxial rays. |
+| 21 | scope_or_structure | 1 | A concave mirror is used as a shaving mirror because it forms | Repaired the Assamese shaving term and stated where the face must be. |
+| 22 | scope_or_structure | 1 | The power of a lens of focal length 25 cm is | Specified positive focal length and converted centimetres before inversion. |
+| 23 | scope_or_structure | 1 | The refractive index of a medium is the ratio of the speed of light in vacuum to | Specified absolute index and the phase speed at a given frequency. |
+| 24 | scope_or_structure | 1 | A person suffering from myopia cannot see | Recast the negative blanket claim as difficulty with distance vision. |
+| 25 | scope_or_structure | 1 | The colour of an object we see is the colour it | Limited the colour claim to incident light returned by an opaque non-luminous card. |
+| 26 | scope_or_structure | 1 | The focal length of a concave mirror is 10 cm. Its radius of curvature is | Specified spherical shape, paraxial rays and a radius magnitude. |
+| 27 | scope_or_structure | 1 | Which colour of light is deviated the most by a prism? | Scoped the colour comparison to glass with normal dispersion. |
+
+## Batch 1192 — modern-nuclear-physics (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 30 | Each English explanation had fewer than 35 words. | Each row explains the mechanism and competing choices in English and Assamese. |
+| 2 | factual_error | 1 | Generalized the presence of neutrons to all nuclei and pictured electrons in classical orbits. | Carbon excludes the single proton exception for ordinary hydrogen. |
+| 3 | factual_error | 1 | Asserted zero capture by heavy water. The Assamese choice for lead meant a sign. | CANDU uses liquid heavy water containing deuterium as moderator. |
+| 4 | factual_error | 1 | Excluded positrons from beta radiation. | A neutron becomes a proton in beta-minus decay and releases an electron. |
+| 5 | factual_error | 1 | Treated the continuous expectation as a guarantee that a finite sample never runs out of parent nuclei. | Conditioning on survival leaves the exponential decay probability unchanged. |
+| 6 | factual_error | 1 | Repeated the electron-only claim about beta particles in the alpha note. | The lost cluster removes four nucleons from the mass number. |
+| 7 | factual_error | 1 | Required a shorter gamma wavelength even though the energy ranges overlap. | A fall between nuclear energy levels can emit gamma radiation. |
+| 8 | factual_error | 1 | Treated all beta particles as negatively charged. | The negative electron beam is attracted to the positive plate. |
+| 9 | factual_error | 1 | Excluded chemical effects on electron capture and said only the number of nuclei matters. | An unstable nucleus can release radiation spontaneously without an external trigger. |
+| 10 | scope | 1 | India's first atomic power station was established at? | Distinguished commercial operation from research. |
+| 11 | scope | 1 | The number of electrons in a neutral atom is equal to? | Asked for a count guaranteed by neutrality. |
+| 12 | scope | 1 | The unit of radioactivity is? | Specified SI activity. |
+| 13 | scope | 1 | Alpha particles are? | Specified helium-4. |
+| 14 | scope | 1 | The half-life of a radioactive substance is? | Added the statistical condition for one isotope. |
+| 15 | scope | 1 | The number of protons in a nucleus of an atom of carbon, atomic number six, is | Removed the answer in words from the question. |
+| 16 | scope | 1 | In nuclear fusion, energy is released because the new nucleus has | Compared all products for an energy-releasing reaction. |
+| 17 | scope | 1 | After two half-lives the fraction of a radioactive sample remaining is | Counted the surviving parent nuclei only. |
+| 18 | scope | 1 | The isotope used in the treatment of thyroid disease is | Specified selective uptake in hyperthyroidism. |
+| 19 | scope | 1 | Which of the following is used in carbon dating to find the age of ancient objects? | Separated radioactive clock from stable isotope reference. |
+| 20 | scope | 1 | The energy released in a nuclear reaction is given by | Specified the decrease in rest mass. |
+| 21 | scope | 1 | India's first nuclear reactor was named | Distinguished research from power generation. |
+| 22 | scope | 1 | Nuclear fusion reactions require very high temperature because | Limited the question to stellar fusion and included tunnelling. |
+| 23 | scope | 1 | Which particle was discovered by Chadwick? | Replaced the Assamese word for calm with the word for uncharged. |
+| 24 | scope | 1 | In a nuclear reactor, the energy released appears mainly as | Identified the coolant as the energy recipient. |
+| 25 | duplicate_fact | 1 | Repeated row 10. | Which element did Hahn and Strassmann identify as evidence that uranium nuclei had split in their 1938 experiment? |
+| 26 | duplicate_fact | 1 | Repeated row 6. | What is the main effect of a moderator on fast neutrons in a thermal reactor? |
+| 27 | duplicate_fact | 1 | Repeated row 9. | Under the exponential decay law, how does a surviving nucleus's chance of decay in the next hour change as it ages? |
+| 28 | duplicate_fact | 1 | Repeated row 7. | How does a nucleus's mass number change when it emits a single alpha particle? |
+
+## Batch 1193 — pressure-fluids (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 30 | Short or incomplete explanation in at least one language. | Full item-specific explanations in both languages. |
+| 2 | factual_error | 1 | The depth term alone is the increase over the surface pressure. The original note treated it as the total pressure. | Take the weight of a column per unit horizontal area. |
+| 3 | factual_error | 1 | Equal pressure on every wall is too general in a gravitational field. Isotropy applies to directions at one point. | Compare differently oriented surfaces at one location in a static gas. |
+| 4 | duplicate_fact | 1 | Repeated or overlapped row 6. A hydraulic press works on the principle of | Hold pressure fixed while quadrupling output piston area. |
+| 5 | duplicate_fact | 1 | Repeated or overlapped row 5. A hydrometer is used to measure the | A fixed instrument weight needs greater displaced volume at lower density. |
+| 6 | duplicate_fact | 1 | Repeated or overlapped row 0. A barometer is used to measure | Track mechanical deflection inside an aneroid instrument as pressure changes. |
+| 7 | duplicate_fact | 1 | Repeated or overlapped row 9. The pressure exerted by a liquid at a given depth is independent of | Integrate equal normal pressure over unequal base areas. |
+| 8 | duplicate_fact | 1 | Repeated or overlapped row 6. A device used to lift a car using a small force applied to a small piston is a | Equal swept volumes require greater travel on the narrower side. |
+| 9 | duplicate_fact | 1 | Repeated or overlapped row 4. The buoyant force on a floating body is equal to | Set the mass of displaced water equal to the block mass. |
+| 10 | scope | 1 | Which instrument is used to measure atmospheric pressure? — Mercury model specified in explanation | Balance air pressure against the head of a mercury column. |
+| 11 | scope | 1 | The density of water is maximum at? — Normal pressure and pure liquid | Look for minimum volume of a fixed mass of pure water. |
+| 12 | scope | 1 | Archimedes' principle is related to? — Assamese name for buoyancy | An immersed ball receives a resultant lift from displaced water. |
+| 13 | scope | 1 | A body floats in a liquid when? — Free equilibrium | Zero vertical acceleration requires equal opposing force magnitudes. |
+| 14 | scope | 1 | Pressure is defined as — Normal force | Divide the normal component by the loaded surface area. |
+| 15 | scope | 1 | The pressure at a point inside a liquid depends on — Uniform gravity and fixed liquid | Compare stationary points at different vertical distances below the surface. |
+| 16 | scope | 1 | Pascal's law states that pressure applied to an enclosed liquid is — Imposed increment | Separate a uniform imposed increment from the baseline hydrostatic gradient. |
+| 17 | scope | 1 | Archimedes' principle states that the upthrust on a body immersed in a fluid equals the weight of — Weight of displaced fluid | Replace the submerged part conceptually with fluid at rest. |
+| 18 | scope | 1 | A body will float in a liquid if its density is — Partial flotation versus neutral suspension | Partial exposure requires less displaced volume than total volume. |
+| 19 | scope | 1 | The atmospheric pressure at sea level is about — Standard conditions | Convert the reference mercury height from millimetres to centimetres. |
+| 20 | scope | 1 | An object weighs less in water than in air because — Apparent spring reading | Subtract buoyancy from gravitational weight to obtain the spring tension. |
+| 21 | scope | 1 | The relative density of a substance is the ratio of its density to the density of — Conventional solid reference | Specify the conventional reference for a solid and cancel density units. |
+| 22 | scope | 1 | A manometer is used to measure the — Direct manometer reading | Balance the gas pressure difference with liquid column head. |
+| 23 | scope | 1 | The upthrust on a body depends on — Fixed fluid density | Keep fluid density fixed and vary the volume displaced. |
+| 24 | scope | 1 | Water in a tank has greater pressure at the bottom than at the top because — Weight of overlying water | Account for support of overlying fluid per unit area. |
 
