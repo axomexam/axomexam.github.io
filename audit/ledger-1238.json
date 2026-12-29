@@ -1,0 +1,53 @@
+{
+ "batch": 1238,
+ "file": "data/exams/rrb-ntpc/reasoning/non-verbal-reasoning/embedded-figures/question-001.json",
+ "date": "2026-12-29",
+ "questions": 70,
+ "subject": "RRB NTPC non-verbal reasoning, embedded figures: 70 drawn figures with four option shapes each.",
+ "explanation_rewrites": 70,
+ "key_check": "This file cannot be checked by reading text, because every option is an SVG drawing. A geometry checker was written for it (audit/geomcheck.py): it reads the drawn segments of the given figure and the outline of each option, then asks whether every edge of the option lies on a drawn segment. In all 70 rows exactly one option passes that test and it is the key, so all 70 keys stand.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "thirty-one rows had an Assamese explanation that was a stub of the English one and failed EXPL.as_stub_of_en; all 70 explanations were then rewritten from the geometry of their own figure, naming the segment count, the failing edge of one wrong option and the edges that carry the key",
+  "the first pass of those rewrites was still templated, so scan_quality caught reused reasoning cells; each explanation now opens with its own figure's coordinates",
+  "audit/digits1238.py was written separately, because figure options carry no text to compare and the shared digits script expects option text"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 0,
+   "note": "eleven drawn segments, and option B's long diagonal is not among them"
+  },
+  {
+   "row": 6,
+   "note": "the square closes on the top, right, middle and left lines"
+  },
+  {
+   "row": 8,
+   "note": "the keyed triangle uses the left edge, the bottom edge and the sloping line"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 70 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B17 C17 D18",
+  "no_removal": "PASS 70->70 and 280->280",
+  "verified_coverage": "PASS 70/70 (0 page, 70 rule)",
+  "digits": "PASS 70 questions and 70 explanations, options carry no text",
+  "scan_quality": "PASS 70 rows, no reused reasoning cell",
+  "geometry": "PASS 70/70, the unique embeddable option is the key in every row"
+ },
+ "summary": {
+  "scanned": 70,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 70,
+  "already_correct": 0,
+  "removed": 0
+ },
+ "final_state": "70 rows, both languages complete and nothing removed. No key was wrong: the geometry checker confirms the unique embeddable option in every row. All 70 explanations were rewritten from their own figure, and the Assamese now stands as a full translation rather than a stub.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-reasoning-non-verbal-reasoning-embedded-figures-question-001.json",
+  "tool": "audit/geomcheck.py"
+ }
+}
