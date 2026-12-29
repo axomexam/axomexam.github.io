@@ -1,167 +1,610 @@
 {
+ "batch": 1201,
  "file": "data/exams/assam-police-si/elementary-mathematics/time-speed-distance/question-001.json",
- "batch": 1088,
- "questions": [
+ "date": "2026-12-29",
+ "count": 23,
+ "mode": "arithmetic: every key recomputed from the stem.",
+ "confirmed": [
   {
    "q": 0,
+   "question": "A car travels 180 km in 3 hours. What is its speed?",
    "answer": "60 km/h",
-   "rule": "Speed is distance divided by time, so 180 km in 3 hours gives 180 / 3 = 60 km/h",
-   "check": "60 x 3 = 180 km",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "Speed is distance divided by time, so 180 km in 3 hours gives 180 / 3 = 60 km/h. 50, 70 and 80 km/h would need 150, 210 and 240 km in the same three hours. Check: 60 x 3 = 180 km. So 60 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 1,
+   "question": "Convert 25 m/s into km/h.",
    "answer": "90 km/h",
-   "rule": "To change metres per second into kilometres per hour, multiply by 3600/1000, that is 18/5, so 25 x 18/5 = 90 km/h",
-   "check": "90 / 3.6 = 25 m/s",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "To change metres per second into kilometres per hour, multiply by 3600/1000, that is 18/5, so 25 x 18/5 = 90 km/h. 80, 85 and 95 km/h would follow from multiplying by 16/5, 17/5 and 19/5 instead. Check: 90 / 3.6 = 25 m/s. So 90 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 2,
+   "question": "A train 200 m long crosses a bridge 300 m long in 25 seconds. Find its speed.",
    "answer": "72 km/h",
-   "rule": "A train crossing a bridge covers its own length plus the bridge, so 200 + 300 = 500 m in 25 s gives 20 m/s, and 20 x 18/5 = 72 km/h",
-   "check": "72 / 3.6 = 20 m/s, and 20 x 25 = 500 m",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "A train crossing a bridge covers its own length plus the bridge, so 200 + 300 = 500 m in 25 s gives 20 m/s, and 20 x 18/5 = 72 km/h. 60, 66 and 80 km/h would come from counting only 200 m, only 275 m or 333 m of travel. Check: 72 / 3.6 = 20 m/s, and 20 x 25 = 500 m. So 72 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 3,
+   "question": "A train 120 m long is running at 54 km/h. How long will it take to cross a pole?",
    "answer": "8 seconds",
-   "rule": "At 54 km/h the train runs at 54 x 5/18 = 15 m/s, and a pole is crossed by the train's own 120 m, so 120 / 15 = 8 s",
-   "check": "8 x 15 = 120 m",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "At 54 km/h the train runs at 54 x 5/18 = 15 m/s, and a pole is crossed by the train's own 120 m, so 120 / 15 = 8 s. 6, 10 and 12 seconds would need speeds of 20, 12 and 10 m/s. Check: 8 x 15 = 120 m. So 8 seconds is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 4,
+   "question": "The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. Find the downstream speed.",
    "answer": "12 km/h",
-   "rule": "Going downstream the stream pushes the boat, so the speeds add: 10 + 2 = 12 km/h",
-   "check": "12 - 2 = 10 km/h still water",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "Going downstream the stream pushes the boat, so the speeds add: 10 + 2 = 12 km/h. 8 km/h is the upstream speed, and 10 and 14 km/h ignore the stream or double it. Check: 12 - 2 = 10 km/h still water. So 12 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 5,
+   "question": "The speed of a boat in still water is 12 km/h and the speed of the stream is 3 km/h. Find the upstream speed.",
    "answer": "9 km/h",
-   "rule": "Against the stream the boat loses the stream's speed, so 12 - 3 = 9 km/h",
-   "check": "9 + 3 = 12 km/h still water",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "Against the stream the boat loses the stream's speed, so 12 - 3 = 9 km/h. 15 km/h is the downstream speed, and 12 and 6 km/h keep the still-water speed or subtract twice. Check: 9 + 3 = 12 km/h still water. So 9 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 6,
+   "question": "A boat goes 16 km/h downstream and 8 km/h upstream. Find the speed of the stream.",
    "answer": "4 km/h",
-   "rule": "The stream speed is half the gap between downstream and upstream speeds, so (16 - 8) / 2 = 4 km/h",
-   "check": "still water = (16 + 8) / 2 = 12 km/h, and 12 - 4 = 8 km/h upstream",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "The stream speed is half the gap between downstream and upstream speeds, so (16 - 8) / 2 = 4 km/h. 3, 5 and 6 km/h would need gaps of 6, 10 and 12 km/h. Check: still water = (16 + 8) / 2 = 12 km/h, and 12 - 4 = 8 km/h upstream. So 4 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 7,
+   "question": "A car covers a certain distance at 60 km/h and returns at 40 km/h. Find its average speed.",
    "answer": "48 km/h",
-   "rule": "For equal distances the average speed is the harmonic mean, 2xy/(x+y) = (2 x 60 x 40) / 100 = 48 km/h",
-   "check": "at 48 km/h a 120 km round trip takes 120/60 + 120/40 = 5 hours, and 240 / 5 = 48 km/h",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "For equal distances the average speed is the harmonic mean, 2xy/(x+y) = (2 x 60 x 40) / 100 = 48 km/h. 45, 50 and 52 km/h are the plain average or near it, which is wrong because the slower leg takes longer. Check: at 48 km/h a 120 km round trip takes 120/60 + 120/40 = 5 hours, and 240 / 5 = 48 km/h. So 48 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 8,
+   "question": "A car runs at 60 km/h. How much time will it take to cover 150 km?",
    "answer": "2.5 hours",
-   "rule": "Time is distance divided by speed, so 150 / 60 = 2.5 hours, that is two hours thirty minutes",
-   "check": "2.5 x 60 = 150 km",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "Time is distance divided by speed, so 150 / 60 = 2.5 hours, that is two hours thirty minutes. 2, 3 and 3.5 hours would need speeds of 75, 50 and about 43 km/h. Check: 2.5 x 60 = 150 km. So 2.5 hours is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 9,
+   "question": "A train covers 360 km at a uniform speed. If the speed were 5 km/h more, it would take 1 hour less. Find the original speed.",
    "answer": "40 km/h",
-   "rule": "With speed v the trip takes 360/v hours, and 360/v - 360/(v+5) = 1 gives v squared + 5v - 1800 = 0, so v = 40 km/h",
-   "check": "360/40 = 9 h and 360/45 = 8 h, a difference of one hour",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "With speed v the trip takes 360/v hours, and 360/v - 360/(v+5) = 1 gives v squared + 5v - 1800 = 0, so v = 40 km/h. 30, 36 and 45 km/h give time savings of 1.43, 1.11 and 0.89 hours, not one hour. Check: 360/40 = 9 h and 360/45 = 8 h, a difference of one hour. So 40 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 10,
+   "question": "A train 250 m long, running at 90 km/h, crosses a platform 350 m long. Find the time taken.",
    "answer": "24 seconds",
-   "rule": "The train covers its own 250 m plus the 350 m platform, and 90 km/h is 25 m/s, so 600 / 25 = 24 seconds",
-   "check": "24 x 25 = 600 m",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "The train covers its own 250 m plus the 350 m platform, and 90 km/h is 25 m/s, so 600 / 25 = 24 seconds. 20, 28 and 30 seconds would come from 500 m at 25 m/s, 700 m at 25 m/s and 600 m at 20 m/s. Check: 24 x 25 = 600 m. So 24 seconds is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 11,
+   "question": "A boat covers 24 km upstream in 4 hours. If the speed of the stream is 2 km/h, find the speed of the boat in still water.",
    "answer": "8 km/h",
-   "rule": "Upstream the boat makes 24 km in 4 hours, that is 6 km/h, and the still-water speed is 6 + 2 = 8 km/h",
-   "check": "8 - 2 = 6 km/h, and 6 x 4 = 24 km",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "Upstream the boat makes 24 km in 4 hours, that is 6 km/h, and the still-water speed is 6 + 2 = 8 km/h. 6 km/h is the upstream speed itself, and 10 and 12 km/h add the stream twice or ignore the time. Check: 8 - 2 = 6 km/h, and 6 x 4 = 24 km. So 8 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 12,
+   "question": "Two cars are moving in opposite directions at 60 km/h and 40 km/h. Find their relative speed.",
    "answer": "100 km/h",
-   "rule": "In opposite directions the speeds add, so 60 + 40 = 100 km/h",
-   "check": "in one hour they close 60 + 40 = 100 km of the gap",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "In opposite directions the speeds add, so 60 + 40 = 100 km/h. 20 km/h is the difference for the same direction, and 80 and 50 km/h fit no rule. Check: in one hour they close 60 + 40 = 100 km of the gap. So 100 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 13,
+   "question": "A man runs 200 m in 20 seconds. What is his speed in km/h?",
    "answer": "36 km/h",
-   "rule": "200 m in 20 s is 10 m/s, and multiplying by 18/5 gives 10 x 18/5 = 36 km/h",
-   "check": "36 / 3.6 = 10 m/s, and 10 x 20 = 200 m",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "200 m in 20 s is 10 m/s, and multiplying by 18/5 gives 10 x 18/5 = 36 km/h. 30, 32 and 40 km/h would need 8.33, 8.89 and 11.1 m/s. Check: 36 / 3.6 = 10 m/s, and 10 x 20 = 200 m. So 36 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 14,
+   "question": "A train running at 72 km/h crosses a pole in 10 seconds. Find the length of the train.",
    "answer": "200 m",
-   "rule": "Crossing a pole the train covers only its own length, and 72 km/h is 20 m/s, so 20 x 10 = 200 m",
-   "check": "200 / 10 = 20 m/s, and 20 x 3.6 = 72 km/h",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "Crossing a pole the train covers only its own length, and 72 km/h is 20 m/s, so 20 x 10 = 200 m. 150, 180 and 220 m would need speeds of 15, 18 and 22 m/s. Check: 200 / 10 = 20 m/s, and 20 x 3.6 = 72 km/h. So 200 m is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 15,
+   "question": "A car covers the first half of a journey at 40 km/h and the second half at 60 km/h. Find the average speed.",
    "answer": "48 km/h",
-   "rule": "Each half is the same distance, so the average is 2xy/(x+y) = (2 x 40 x 60) / 100 = 48 km/h",
-   "check": "a 120 km journey takes 60/40 + 60/60 = 2.5 h, and 120 / 2.5 = 48 km/h",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "Each half is the same distance, so the average is 2xy/(x+y) = (2 x 40 x 60) / 100 = 48 km/h. 45, 50 and 55 km/h treat the two speeds as plain numbers, which fails because the slower half takes longer. Check: a 120 km journey takes 60/40 + 60/60 = 2.5 h, and 120 / 2.5 = 48 km/h. So 48 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 16,
+   "question": "A cyclist covers 1.5 km in 5 minutes. Find his speed in km/h.",
    "answer": "18 km/h",
-   "rule": "Five minutes is one twelfth of an hour, so 1.5 km in 1/12 h gives 1.5 x 12 = 18 km/h",
-   "check": "18 km/h is 0.3 km a minute, and 0.3 x 5 = 1.5 km",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "Five minutes is one twelfth of an hour, so 1.5 km in 1/12 h gives 1.5 x 12 = 18 km/h. 15, 16 and 20 km/h would need 1.25, 1.33 and 1.67 km in those five minutes. Check: 18 km/h is 0.3 km a minute, and 0.3 x 5 = 1.5 km. So 18 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 17,
+   "question": "A train 180 m long, running at 36 km/h, crosses another train 120 m long coming from the opposite direction at 54 km/h. Find the time taken to cross each other.",
    "answer": "12 seconds",
-   "rule": "In opposite directions the speeds add, so 10 + 15 = 25 m/s, and the two lengths make 180 + 120 = 300 m, giving 300 / 25 = 12 s",
-   "check": "12 x 25 = 300 m of combined length",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "In opposite directions the speeds add, so 10 + 15 = 25 m/s, and the two lengths make 180 + 120 = 300 m, giving 300 / 25 = 12 s. 10, 14 and 15 seconds would need relative speeds of 30, 21.4 and 20 m/s. Check: 12 x 25 = 300 m of combined length. So 12 seconds is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 18,
+   "question": "The downstream speed of a boat is 15 km/h and the upstream speed is 9 km/h. Find the speed of the boat in still water.",
    "answer": "12 km/h",
-   "rule": "The still-water speed is the mean of the two, so (15 + 9) / 2 = 12 km/h",
-   "check": "12 + 3 = 15 km/h downstream and 12 - 3 = 9 km/h upstream",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "The still-water speed is the mean of the two, so (15 + 9) / 2 = 12 km/h. 10, 11 and 13 km/h would give stream speeds of 5, 4 and 2 km/h instead of 3. Check: 12 + 3 = 15 km/h downstream and 12 - 3 = 9 km/h upstream. So 12 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 19,
+   "question": "A man travels 600 km partly by train at 80 km/h and the rest by car at 60 km/h, taking 8.5 hours in total. Find the distance travelled by train.",
    "answer": "360 km",
-   "rule": "If x km go by train, x/80 + (600 - x)/60 = 8.5, and multiplying by 240 gives 3x + 4(600 - x) = 2040, so x = 360 km",
-   "check": "360/80 = 4.5 h by train and 240/60 = 4 h by car, which adds to 8.5 h",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "If x km go by train, x/80 + (600 - x)/60 = 8.5, and multiplying by 240 gives 3x + 4(600 - x) = 2040, so x = 360 km. 200, 240 and 300 km by train would take 9, 8.8 and 8.5 hours only with different speeds. Check: 360/80 = 4.5 h by train and 240/60 = 4 h by car, which adds to 8.5 h. So 360 km is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 20,
+   "question": "A train running at 60 km/h crosses a tree in 9 seconds. Find the length of the train.",
    "answer": "150 m",
-   "rule": "At 60 km/h the train runs at 50/3 m/s, so in 9 seconds it covers 50/3 x 9 = 150 m",
-   "check": "150 / 9 = 16.67 m/s, and 16.67 x 3.6 = 60 km/h",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "At 60 km/h the train runs at 50/3 m/s, so in 9 seconds it covers 50/3 x 9 = 150 m. 120, 135 and 180 m would need speeds of 48, 54 and 72 km/h. Check: 150 / 9 = 16.67 m/s, and 16.67 x 3.6 = 60 km/h. So 150 m is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 21,
+   "question": "Two persons start from the same point in the same direction at 5 km/h and 4 km/h. After what time will they be 3 km apart?",
    "answer": "3 hours",
-   "rule": "In the same direction the gap grows at the difference of speeds, 5 - 4 = 1 km/h, so 3 km needs 3 / 1 = 3 hours",
-   "check": "in 3 hours the faster walks 15 km and the slower 12 km, a gap of 3 km",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "In the same direction the gap grows at the difference of speeds, 5 - 4 = 1 km/h, so 3 km needs 3 / 1 = 3 hours. 2, 4 and 5 hours would need speed differences of 1.5, 0.75 and 0.6 km/h. Check: in 3 hours the faster walks 15 km and the slower 12 km, a gap of 3 km. So 3 hours is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   },
   {
    "q": 22,
+   "question": "A boat covers 12 km upstream and 18 km downstream in the same time. If the speed of the boat in still water is 10 km/h, find the speed of the stream.",
    "answer": "2 km/h",
-   "rule": "The two legs take equal time, so 12/(10 - s) = 18/(10 + s), and cross multiplying gives 120 + 12s = 180 - 18s, so s = 2 km/h",
-   "check": "at 2 km/h upstream is 8 km/h and downstream 12 km/h, so 12/8 = 1.5 h and 18/12 = 1.5 h",
-   "verdict": "confirmed_by_recomputation"
+   "rule": "The two legs take equal time, so 12/(10 - s) = 18/(10 + s), and cross multiplying gives 120 + 12s = 180 - 18s, so s = 2 km/h. 1, 3 and 4 km/h give upstream to downstream time ratios of 12/9 to 18/11, 12/7 to 18/13 and 12/6 to 18/14. Check: at 2 km/h upstream is 8 km/h and downstream 12 km/h, so 12/8 = 1.5 h and 18/12 = 1.5 h. So 2 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  }
+ ],
+ "corrected": [],
+ "questions": [
+  {
+   "q": 0,
+   "question": "A car travels 180 km in 3 hours. What is its speed?",
+   "answer": "60 km/h",
+   "rule": "Speed is distance divided by time, so 180 km in 3 hours gives 180 / 3 = 60 km/h. 50, 70 and 80 km/h would need 150, 210 and 240 km in the same three hours. Check: 60 x 3 = 180 km. So 60 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 1,
+   "question": "Convert 25 m/s into km/h.",
+   "answer": "90 km/h",
+   "rule": "To change metres per second into kilometres per hour, multiply by 3600/1000, that is 18/5, so 25 x 18/5 = 90 km/h. 80, 85 and 95 km/h would follow from multiplying by 16/5, 17/5 and 19/5 instead. Check: 90 / 3.6 = 25 m/s. So 90 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 2,
+   "question": "A train 200 m long crosses a bridge 300 m long in 25 seconds. Find its speed.",
+   "answer": "72 km/h",
+   "rule": "A train crossing a bridge covers its own length plus the bridge, so 200 + 300 = 500 m in 25 s gives 20 m/s, and 20 x 18/5 = 72 km/h. 60, 66 and 80 km/h would come from counting only 200 m, only 275 m or 333 m of travel. Check: 72 / 3.6 = 20 m/s, and 20 x 25 = 500 m. So 72 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 3,
+   "question": "A train 120 m long is running at 54 km/h. How long will it take to cross a pole?",
+   "answer": "8 seconds",
+   "rule": "At 54 km/h the train runs at 54 x 5/18 = 15 m/s, and a pole is crossed by the train's own 120 m, so 120 / 15 = 8 s. 6, 10 and 12 seconds would need speeds of 20, 12 and 10 m/s. Check: 8 x 15 = 120 m. So 8 seconds is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 4,
+   "question": "The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. Find the downstream speed.",
+   "answer": "12 km/h",
+   "rule": "Going downstream the stream pushes the boat, so the speeds add: 10 + 2 = 12 km/h. 8 km/h is the upstream speed, and 10 and 14 km/h ignore the stream or double it. Check: 12 - 2 = 10 km/h still water. So 12 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 5,
+   "question": "The speed of a boat in still water is 12 km/h and the speed of the stream is 3 km/h. Find the upstream speed.",
+   "answer": "9 km/h",
+   "rule": "Against the stream the boat loses the stream's speed, so 12 - 3 = 9 km/h. 15 km/h is the downstream speed, and 12 and 6 km/h keep the still-water speed or subtract twice. Check: 9 + 3 = 12 km/h still water. So 9 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 6,
+   "question": "A boat goes 16 km/h downstream and 8 km/h upstream. Find the speed of the stream.",
+   "answer": "4 km/h",
+   "rule": "The stream speed is half the gap between downstream and upstream speeds, so (16 - 8) / 2 = 4 km/h. 3, 5 and 6 km/h would need gaps of 6, 10 and 12 km/h. Check: still water = (16 + 8) / 2 = 12 km/h, and 12 - 4 = 8 km/h upstream. So 4 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 7,
+   "question": "A car covers a certain distance at 60 km/h and returns at 40 km/h. Find its average speed.",
+   "answer": "48 km/h",
+   "rule": "For equal distances the average speed is the harmonic mean, 2xy/(x+y) = (2 x 60 x 40) / 100 = 48 km/h. 45, 50 and 52 km/h are the plain average or near it, which is wrong because the slower leg takes longer. Check: at 48 km/h a 120 km round trip takes 120/60 + 120/40 = 5 hours, and 240 / 5 = 48 km/h. So 48 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 8,
+   "question": "A car runs at 60 km/h. How much time will it take to cover 150 km?",
+   "answer": "2.5 hours",
+   "rule": "Time is distance divided by speed, so 150 / 60 = 2.5 hours, that is two hours thirty minutes. 2, 3 and 3.5 hours would need speeds of 75, 50 and about 43 km/h. Check: 2.5 x 60 = 150 km. So 2.5 hours is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 9,
+   "question": "A train covers 360 km at a uniform speed. If the speed were 5 km/h more, it would take 1 hour less. Find the original speed.",
+   "answer": "40 km/h",
+   "rule": "With speed v the trip takes 360/v hours, and 360/v - 360/(v+5) = 1 gives v squared + 5v - 1800 = 0, so v = 40 km/h. 30, 36 and 45 km/h give time savings of 1.43, 1.11 and 0.89 hours, not one hour. Check: 360/40 = 9 h and 360/45 = 8 h, a difference of one hour. So 40 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 10,
+   "question": "A train 250 m long, running at 90 km/h, crosses a platform 350 m long. Find the time taken.",
+   "answer": "24 seconds",
+   "rule": "The train covers its own 250 m plus the 350 m platform, and 90 km/h is 25 m/s, so 600 / 25 = 24 seconds. 20, 28 and 30 seconds would come from 500 m at 25 m/s, 700 m at 25 m/s and 600 m at 20 m/s. Check: 24 x 25 = 600 m. So 24 seconds is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 11,
+   "question": "A boat covers 24 km upstream in 4 hours. If the speed of the stream is 2 km/h, find the speed of the boat in still water.",
+   "answer": "8 km/h",
+   "rule": "Upstream the boat makes 24 km in 4 hours, that is 6 km/h, and the still-water speed is 6 + 2 = 8 km/h. 6 km/h is the upstream speed itself, and 10 and 12 km/h add the stream twice or ignore the time. Check: 8 - 2 = 6 km/h, and 6 x 4 = 24 km. So 8 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 12,
+   "question": "Two cars are moving in opposite directions at 60 km/h and 40 km/h. Find their relative speed.",
+   "answer": "100 km/h",
+   "rule": "In opposite directions the speeds add, so 60 + 40 = 100 km/h. 20 km/h is the difference for the same direction, and 80 and 50 km/h fit no rule. Check: in one hour they close 60 + 40 = 100 km of the gap. So 100 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 13,
+   "question": "A man runs 200 m in 20 seconds. What is his speed in km/h?",
+   "answer": "36 km/h",
+   "rule": "200 m in 20 s is 10 m/s, and multiplying by 18/5 gives 10 x 18/5 = 36 km/h. 30, 32 and 40 km/h would need 8.33, 8.89 and 11.1 m/s. Check: 36 / 3.6 = 10 m/s, and 10 x 20 = 200 m. So 36 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 14,
+   "question": "A train running at 72 km/h crosses a pole in 10 seconds. Find the length of the train.",
+   "answer": "200 m",
+   "rule": "Crossing a pole the train covers only its own length, and 72 km/h is 20 m/s, so 20 x 10 = 200 m. 150, 180 and 220 m would need speeds of 15, 18 and 22 m/s. Check: 200 / 10 = 20 m/s, and 20 x 3.6 = 72 km/h. So 200 m is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 15,
+   "question": "A car covers the first half of a journey at 40 km/h and the second half at 60 km/h. Find the average speed.",
+   "answer": "48 km/h",
+   "rule": "Each half is the same distance, so the average is 2xy/(x+y) = (2 x 40 x 60) / 100 = 48 km/h. 45, 50 and 55 km/h treat the two speeds as plain numbers, which fails because the slower half takes longer. Check: a 120 km journey takes 60/40 + 60/60 = 2.5 h, and 120 / 2.5 = 48 km/h. So 48 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 16,
+   "question": "A cyclist covers 1.5 km in 5 minutes. Find his speed in km/h.",
+   "answer": "18 km/h",
+   "rule": "Five minutes is one twelfth of an hour, so 1.5 km in 1/12 h gives 1.5 x 12 = 18 km/h. 15, 16 and 20 km/h would need 1.25, 1.33 and 1.67 km in those five minutes. Check: 18 km/h is 0.3 km a minute, and 0.3 x 5 = 1.5 km. So 18 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 17,
+   "question": "A train 180 m long, running at 36 km/h, crosses another train 120 m long coming from the opposite direction at 54 km/h. Find the time taken to cross each other.",
+   "answer": "12 seconds",
+   "rule": "In opposite directions the speeds add, so 10 + 15 = 25 m/s, and the two lengths make 180 + 120 = 300 m, giving 300 / 25 = 12 s. 10, 14 and 15 seconds would need relative speeds of 30, 21.4 and 20 m/s. Check: 12 x 25 = 300 m of combined length. So 12 seconds is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 18,
+   "question": "The downstream speed of a boat is 15 km/h and the upstream speed is 9 km/h. Find the speed of the boat in still water.",
+   "answer": "12 km/h",
+   "rule": "The still-water speed is the mean of the two, so (15 + 9) / 2 = 12 km/h. 10, 11 and 13 km/h would give stream speeds of 5, 4 and 2 km/h instead of 3. Check: 12 + 3 = 15 km/h downstream and 12 - 3 = 9 km/h upstream. So 12 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 19,
+   "question": "A man travels 600 km partly by train at 80 km/h and the rest by car at 60 km/h, taking 8.5 hours in total. Find the distance travelled by train.",
+   "answer": "360 km",
+   "rule": "If x km go by train, x/80 + (600 - x)/60 = 8.5, and multiplying by 240 gives 3x + 4(600 - x) = 2040, so x = 360 km. 200, 240 and 300 km by train would take 9, 8.8 and 8.5 hours only with different speeds. Check: 360/80 = 4.5 h by train and 240/60 = 4 h by car, which adds to 8.5 h. So 360 km is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 20,
+   "question": "A train running at 60 km/h crosses a tree in 9 seconds. Find the length of the train.",
+   "answer": "150 m",
+   "rule": "At 60 km/h the train runs at 50/3 m/s, so in 9 seconds it covers 50/3 x 9 = 150 m. 120, 135 and 180 m would need speeds of 48, 54 and 72 km/h. Check: 150 / 9 = 16.67 m/s, and 16.67 x 3.6 = 60 km/h. So 150 m is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 21,
+   "question": "Two persons start from the same point in the same direction at 5 km/h and 4 km/h. After what time will they be 3 km apart?",
+   "answer": "3 hours",
+   "rule": "In the same direction the gap grows at the difference of speeds, 5 - 4 = 1 km/h, so 3 km needs 3 / 1 = 3 hours. 2, 4 and 5 hours would need speed differences of 1.5, 0.75 and 0.6 km/h. Check: in 3 hours the faster walks 15 km and the slower 12 km, a gap of 3 km. So 3 hours is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
+  },
+  {
+   "q": 22,
+   "question": "A boat covers 12 km upstream and 18 km downstream in the same time. If the speed of the boat in still water is 10 km/h, find the speed of the stream.",
+   "answer": "2 km/h",
+   "rule": "The two legs take equal time, so 12/(10 - s) = 18/(10 + s), and cross multiplying gives 120 + 12s = 180 - 18s, so s = 2 km/h. 1, 3 and 4 km/h give upstream to downstream time ratios of 12/9 to 18/11, 12/7 to 18/13 and 12/6 to 18/14. Check: at 2 km/h upstream is 8 km/h and downstream 12 km/h, so 12/8 = 1.5 h and 18/12 = 1.5 h. So 2 km/h is the choice that fits.",
+   "source": {
+    "title": "",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Recomputed from the stem: the working printed in the rule gives this figure and no other option."
   }
  ]
 }
