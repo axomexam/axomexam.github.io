@@ -700,6 +700,7 @@ Ledger entry shape:
 | 173 | `gk/partition-sylhet-referendum.json` | 50 | 0 | 40 | 3 | 50 | PASS | OK 50/50 | `report-batch-173.md` |
 | 174 | `gk/peasant-uprisings.json` | 45 | 0 | 39 | 3 | 45 | PASS | OK 45/45 | `report-batch-174.md` |
 | | **Total** | **8136** | **369** | **1905** | **3126** | **1006** | **174/174** | **OK 7625/7635** | |
+| 1188 | `dhs-dme-technical/technical-science/physics/general-physics/question-001.json` | 30 | 1 explanatory fact, 0 wrong keys | 14 | 30 | 0 | PASS | OK 30/30 | `report-batch-1188.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.

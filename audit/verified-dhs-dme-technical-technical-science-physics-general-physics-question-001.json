@@ -1,0 +1,417 @@
+{
+ "batch": 1188,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/general-physics/question-001.json",
+ "date": "2026-12-29",
+ "count": 30,
+ "mode": "Two passes over all 30 items. Each source is a checked excerpt. The rule explains how it applies to the options.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "How are household appliances normally connected across the same pair of supply wires?",
+   "answer": "Parallel",
+   "rule": "Trace both terminals of each appliance back to the same two nodes. That is the parallel topology.",
+   "source": {
+    "title": "Wikipedia: Series and parallel circuits",
+    "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits",
+    "quote": "Components connected in parallel are connected along multiple paths, and each component has the same voltage across it"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A star shares a centre, series has one path and a mixed network needs a series section."
+  },
+  {
+   "q": 1,
+   "question": "Which star is nearest to the Sun?",
+   "answer": "Proxima Centauri",
+   "rule": "Rank the stellar distances from the Sun. The faint red dwarf in the Alpha Centauri system is the nearest neighbour.",
+   "source": {
+    "title": "Wikipedia: Proxima Centauri",
+    "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+    "quote": "Proxima Centauri is the nearest star to the Solar System"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Sirius is farther away, as are the much more distant Betelgeuse and Polaris."
+  },
+  {
+   "q": 2,
+   "question": "Which harmful rays from the Sun does the ozone layer absorb most of?",
+   "answer": "Harmful ultraviolet rays",
+   "rule": "Match the strong solar absorption band of ozone to ultraviolet radiation. Keep the qualifier because some ultraviolet reaches the ground.",
+   "source": {
+    "title": "Wikipedia: Ozone layer",
+    "url": "https://en.wikipedia.org/wiki/Ozone_layer",
+    "quote": "a region of Earth's stratosphere that absorbs most of the Sun's ultraviolet radiation"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Sound is mechanical. Earth is the wrong source for the X-rays, and infrared alone misses the strong solar UV absorption.",
+   "additional_source": {
+    "title": "Wikipedia: Ozone",
+    "url": "https://en.wikipedia.org/wiki/Ozone",
+    "quote": "Ozone acts as a greenhouse gas, absorbing some of the infrared energy emitted by the Earth."
+   }
+  },
+  {
+   "q": 3,
+   "question": "Which material forms the light-absorbing semiconductor junction in a conventional crystalline solar cell?",
+   "answer": "Silicon",
+   "rule": "Identify the junction material rather than any part of a panel. Crystalline silicon forms the active semiconductor.",
+   "source": {
+    "title": "Wikipedia: Solar cell",
+    "url": "https://en.wikipedia.org/wiki/Solar_cell",
+    "quote": "The most commonly known solar cell is configured as a large-area p-n junction made from silicon"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Iron and copper are conductors. A copper contact is a plausible component, so specify the junction. Wood is insulating."
+  },
+  {
+   "q": 4,
+   "question": "Which expression defines the absolute refractive index of a medium at a given light frequency?",
+   "answer": "Speed of light in vacuum / speed of light in medium",
+   "rule": "Use the phase speed at fixed frequency. Halving the speed doubles the refractive index, which fixes the order of division.",
+   "source": {
+    "title": "Wikipedia: Refractive index",
+    "url": "https://en.wikipedia.org/wiki/Refractive_index",
+    "quote": "the ratio of the speed of light in vacuum ... to the speed of light in a given optical medium"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The inverted ratio would give half. Mass per volume is density and the index is unity only for equal speeds."
+  },
+  {
+   "q": 5,
+   "question": "What makes a clear daytime sky appear blue away from the Sun?",
+   "answer": "Scattering of sunlight by atmosphere",
+   "rule": "Looking away from the Sun selects light redirected by molecules. Rayleigh scattering favours blue over red in the visible range.",
+   "source": {
+    "title": "Wikipedia: Rayleigh scattering",
+    "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+    "quote": "Since blue light wavelengths scatter more, the diffuse sky seen in daytime is blue"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A sea or rain is unnecessary on a clear inland day. Absorption cannot supply the sideways beam."
+  },
+  {
+   "q": 6,
+   "question": "What does the slope of a straight segment on a graph of total distance travelled against time represent?",
+   "answer": "Speed",
+   "rule": "Divide the increase in path length by the elapsed time on a straight segment. The resulting unit is metres per second.",
+   "source": {
+    "title": "Wikipedia: Speed",
+    "url": "https://en.wikipedia.org/wiki/Speed",
+    "quote": "speed of a moving object is the rate at which the distance travelled by the object changes with time"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Momentum needs mass, force has units of newtons, and acceleration contains a second time divisor."
+  },
+  {
+   "q": 7,
+   "question": "How much energy does 1 kilowatt-hour represent in joules?",
+   "answer": "3.6 × 10^6 J",
+   "rule": "Convert the hour to seconds before multiplying power by duration. One thousand joules each second for an hour yields 3.6 megajoules.",
+   "source": {
+    "title": "Wikipedia: Kilowatt-hour",
+    "url": "https://en.wikipedia.org/wiki/Kilowatt-hour",
+    "quote": "a non-SI unit of energy equal to 3.6 megajoules"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "One second gives 1000 J, one watt-hour gives 3600 J and 360 J is too small for either."
+  },
+  {
+   "q": 8,
+   "question": "Which marking identifies an insulated protective earth conductor under the harmonised IEC colour code?",
+   "answer": "Green and yellow together",
+   "rule": "The harmonised marking is the pair of colours on one protective conductor. Restrict the question to that convention since legacy schemes differ.",
+   "source": {
+    "title": "Wikipedia: Electrical wiring",
+    "url": "https://en.wikipedia.org/wiki/Electrical_wiring",
+    "quote": "protective earth (PE) conductor be sheathed in green/yellow insulating tubing"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Blue serves neutral in the stated scheme. Plain black and plain red each lack the two-colour marking.",
+   "reference": "https://www.itu.int/epublications/publication/itu-t-l-1203-2026-07-colour-and-marking-identification-of-up-to-400-vdc-power-distribution-for-information-and-communication-technology-systems/en"
+  },
+  {
+   "q": 9,
+   "question": "What is the full form of LED in electronics?",
+   "answer": "Light Emitting Diode",
+   "rule": "Expand the initials by naming both the semiconductor component and the light it emits. The last letter denotes a diode.",
+   "source": {
+    "title": "Wikipedia: Light-emitting diode",
+    "url": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+    "quote": "A light-emitting diode (LED) is an electronic component that uses a semiconductor to emit light"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "An energy device is generic, a display is an application and low electric loses the emission mechanism."
+  },
+  {
+   "q": 10,
+   "question": "In which year was the Indian Space Research Organisation (ISRO) formed?",
+   "answer": "1969",
+   "rule": "Distinguish the formation of ISRO from the founding of its predecessor INCOSPAR. ISRO's own history puts the transition in August 1969.",
+   "source": {
+    "title": "Wikipedia: ISRO",
+    "url": "https://en.wikipedia.org/wiki/ISRO",
+    "quote": "It was renamed as ISRO in 1969"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "1962 dates INCOSPAR. Both 1975 and 1984 are later than the transition to ISRO.",
+   "reference": "https://www.isro.gov.in/profile.html"
+  },
+  {
+   "q": 11,
+   "question": "Why does the setting Sun often look red near the horizon?",
+   "answer": "A longer path through air scatters more blue light out of the direct beam",
+   "rule": "Compare the low Sun's direct beam with the shorter midday path. Preferential removal of blue along the longer path leaves a redder disc.",
+   "source": {
+    "title": "Wikipedia: Sunset",
+    "url": "https://en.wikipedia.org/wiki/Sunset",
+    "quote": "Because the shorter wavelength components, such as blue and green, scatter more strongly"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Solar emission stays broad, the sea is incidental, and stronger red scattering would reverse the effect."
+  },
+  {
+   "q": 12,
+   "question": "Which atmospheric layer contains most of Earth's ozone?",
+   "answer": "Stratosphere",
+   "rule": "Locate the layer of concentrated ozone between the troposphere and mesosphere. The item tests location rather than absorption.",
+   "source": {
+    "title": "Wikipedia: Ozone",
+    "url": "https://en.wikipedia.org/wiki/Ozone",
+    "quote": "the ozone layer of the stratosphere, which absorbs most of the Sun's ultraviolet (UV) radiation"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Some ozone occurs in the troposphere. Both the mesosphere and the thermosphere are higher than the main layer. The former infrared claim was too broad. Ozone also absorbs infrared radiation.",
+   "additional_source": {
+    "title": "Wikipedia: Ozone",
+    "url": "https://en.wikipedia.org/wiki/Ozone",
+    "quote": "Ozone acts as a greenhouse gas, absorbing some of the infrared energy emitted by the Earth."
+   }
+  },
+  {
+   "q": 13,
+   "question": "Which energy conversion occurs directly in a photovoltaic cell delivering power?",
+   "answer": "light energy into electrical energy",
+   "rule": "Follow the useful output at the cell terminals. Incident photons produce a voltage that can drive current through a load.",
+   "source": {
+    "title": "Wikipedia: Photovoltaic effect",
+    "url": "https://en.wikipedia.org/wiki/Photovoltaic_effect",
+    "quote": "a semiconductor material generates electric energy upon being exposed to light"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A hot emitter gives light, a thermal collector gives heat, and a powered lamp reverses the energy flow."
+  },
+  {
+   "q": 14,
+   "question": "Which star appears brightest in Earth's night sky when seen with the unaided eye?",
+   "answer": "Sirius",
+   "rule": "Rank by apparent visual brightness at Earth rather than by distance or intrinsic luminosity. Sirius heads the stellar list at night.",
+   "source": {
+    "title": "Wikipedia: Sirius",
+    "url": "https://en.wikipedia.org/wiki/Sirius",
+    "quote": "Sirius is the brightest star in the night sky"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Polaris indicates north, Betelgeuse is intrinsically luminous, and the nearer Alpha Centauri A still looks fainter."
+  },
+  {
+   "q": 15,
+   "question": "Which of these materials is commonly doped to make a transistor?",
+   "answer": "silicon",
+   "rule": "Test for controllable carrier concentration in a transistor substrate. Silicon accepts donor and acceptor impurities to form different regions.",
+   "source": {
+    "title": "Wikipedia: Semiconductor",
+    "url": "https://en.wikipedia.org/wiki/Semiconductor",
+    "quote": "Some examples of semiconductors are silicon, germanium, gallium arsenide"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Copper and aluminium are metals. Ordinary window glass lacks the semiconductor behaviour required here."
+  },
+  {
+   "q": 16,
+   "question": "What does the slope of a straight segment of a velocity–time graph represent?",
+   "answer": "Acceleration",
+   "rule": "The vertical axis now measures velocity. A flat segment can represent nonzero motion but its slope must give zero acceleration.",
+   "source": {
+    "title": "Wikipedia: Acceleration",
+    "url": "https://en.wikipedia.org/wiki/Acceleration",
+    "quote": "Acceleration is the rate of change of velocity"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Displacement is a signed area. Neither momentum nor net force follows from slope alone without the mass."
+  },
+  {
+   "q": 17,
+   "question": "Two resistive appliances operate in parallel at a fixed voltage. How is the total supply current related to the two branch currents?",
+   "answer": "The sum of the branch currents",
+   "rule": "Apply conservation of charge at the junction with two resistive loads. The two in-phase branch currents add at the supply.",
+   "source": {
+    "title": "Wikipedia: Series and parallel circuits",
+    "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits",
+    "quote": "The current through the network is equal to the sum of the currents through each component"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The difference cancels incoming current, the average halves it and the maximum neglects one operating branch."
+  },
+  {
+   "q": 18,
+   "question": "What approximate acceleration does a freely falling object have near Earth's surface when air resistance is negligible?",
+   "answer": "9.8 metres per second squared",
+   "rule": "Specify free fall near Earth with negligible drag. The local gravitational acceleration rounds to 9.8 metres per second squared.",
+   "source": {
+    "title": "Wikipedia: Gravity of Earth",
+    "url": "https://en.wikipedia.org/wiki/Gravity_of_Earth",
+    "quote": "the acceleration due to gravity, accurate to 2 significant figures, is ... 9.8 m/s2"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "3 and 6.67 underestimate the fall rate. The decimal shift to 98 makes the value tenfold too large."
+  },
+  {
+   "q": 19,
+   "question": "Two nonzero forces keep a particle in mechanical equilibrium. What is the magnitude of their resultant?",
+   "answer": "Zero",
+   "rule": "A particle avoids the extra torque condition for an extended body. The vector sum must vanish for equilibrium.",
+   "source": {
+    "title": "Wikipedia: Mechanical equilibrium",
+    "url": "https://en.wikipedia.org/wiki/Mechanical_equilibrium",
+    "quote": "a particle is in mechanical equilibrium if the net force on that particle is zero"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "An infinite resultant cannot balance, and neither one force alone nor a sum of absolute magnitudes respects direction."
+  },
+  {
+   "q": 20,
+   "question": "What is the SI unit of frequency?",
+   "answer": "hertz",
+   "rule": "Count completed oscillations per second. The reciprocal of the period has the SI unit hertz.",
+   "source": {
+    "title": "Wikipedia: Hertz",
+    "url": "https://en.wikipedia.org/wiki/Hertz",
+    "quote": "The hertz (symbol: Hz) is the unit of frequency in the International System of Units (SI)"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The second belongs to the period, the newton to force and the metre to length."
+  },
+  {
+   "q": 21,
+   "question": "Which of these physical quantities is a scalar?",
+   "answer": "work",
+   "rule": "A scalar product yields a number even when the force opposes the displacement. Negative work still has no spatial direction.",
+   "source": {
+    "title": "Wikipedia: Work (physics)",
+    "url": "https://en.wikipedia.org/wiki/Work_%28physics%29",
+    "quote": "the work done is given by the dot product of the two vectors, where the result is a scalar"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Velocity, acceleration and force each need a direction as well as a magnitude."
+  },
+  {
+   "q": 22,
+   "question": "As a person moves through still air, in which direction does atmospheric pressure normally decrease?",
+   "answer": "upwards from sea level",
+   "rule": "Consider the weight of the air column above a unit area. As elevation rises there is less air above that area.",
+   "source": {
+    "title": "Wikipedia: Atmospheric pressure",
+    "url": "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+    "quote": "atmospheric pressure decreases with increasing elevation"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Descending into a mine adds overlying air. Travel towards the equator or sea does not specify a gain in height."
+  },
+  {
+   "q": 23,
+   "question": "What is the protective function of a fuse in a circuit?",
+   "answer": "break the circuit when the current is too high",
+   "rule": "Follow the temperature of the fusible link under sustained overcurrent. Melting opens the path and stops the current.",
+   "source": {
+    "title": "Wikipedia: Fuse (electrical)",
+    "url": "https://en.wikipedia.org/wiki/Fuse_%28electrical%29",
+    "quote": "a metal wire or strip that melts when too much current flows through it"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Rectification and charge storage require other components. Increasing current would aggravate heating."
+  },
+  {
+   "q": 24,
+   "question": "Which energy conversion supplies power from a discharging torch cell?",
+   "answer": "chemical to electrical",
+   "rule": "Isolate the discharging cell from the lamp. Reactions supply electrical energy before the bulb or diode produces light.",
+   "source": {
+    "title": "Wikipedia: Electric battery",
+    "url": "https://en.wikipedia.org/wiki/Electric_battery",
+    "quote": "Batteries convert chemical energy directly to electrical energy"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Electrical input to chemical storage describes charging. Heat and light are the inputs to different generators."
+  },
+  {
+   "q": 25,
+   "question": "Which travels fastest under the conditions stated?",
+   "answer": "Light in vacuum",
+   "rule": "Specify vacuum for the optical path. The limiting signal speed exceeds that of elastic disturbances and material projectiles.",
+   "source": {
+    "title": "Wikipedia: Speed of light",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "quote": "the speed of light in vacuum is the upper limit for the speed at which information, matter, or energy can travel through space"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The jet and the bullet are massive objects. Sound propagates by mechanical coupling through steel."
+  },
+  {
+   "q": 26,
+   "question": "What is the approximate weight of a 1 kg object near Earth’s surface?",
+   "answer": "9.8 N",
+   "rule": "Calculate the force by multiplying one kilogram by the approximate surface gravitational acceleration. The product has the dimensions of newtons.",
+   "source": {
+    "title": "Wikipedia: Weight",
+    "url": "https://en.wikipedia.org/wiki/Weight",
+    "quote": "the weight of a body is the product of its mass and the acceleration due to gravity"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The bare mass numeral omits gravity. One decimal shift gives 98 and the other gives 0.98.",
+   "additional_source": {
+    "title": "Wikipedia: Gravity of Earth",
+    "url": "https://en.wikipedia.org/wiki/Gravity_of_Earth",
+    "quote": "the acceleration due to gravity, accurate to 2 significant figures, is ... 9.8 m/s2"
+   }
+  },
+  {
+   "q": 27,
+   "question": "Which device uses electrical energy to produce rotation of a shaft?",
+   "answer": "motor",
+   "rule": "Use the specified input and output at the shaft. Electrical input producing rotation identifies operation as a motor.",
+   "source": {
+    "title": "Wikipedia: Electric motor",
+    "url": "https://en.wikipedia.org/wiki/Electric_motor",
+    "quote": "An electric motor is a machine that converts electrical energy into mechanical energy"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A generator takes shaft work as input. A rectifier and a transformer both deliver electrical outputs."
+  },
+  {
+   "q": 28,
+   "question": "What is the approximate speed of light in vacuum in metres per second?",
+   "answer": "3 × 10^8 m/s",
+   "rule": "Round the defined vacuum speed of 299792458 metres per second to one significant figure. Its leading power of ten is eight.",
+   "source": {
+    "title": "Wikipedia: Speed of light",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "quote": "the speed of light in vacuum is a universal physical constant ... 299792458 ... m/s"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The exponent six loses a factor of one hundred. Both four-digit and three-digit speeds are far smaller.",
+   "reference": "https://www.nist.gov/si-redefinition/meter"
+  },
+  {
+   "q": 29,
+   "question": "For an unchanged object moved between locations with different gravitational acceleration g, which statement is correct?",
+   "answer": "mass is constant everywhere while weight changes with g",
+   "rule": "Hold the object fixed and reduce the local value of gravity. Its gravitational weight falls in proportion while mass is invariant.",
+   "source": {
+    "title": "Wikipedia: Mass versus weight",
+    "url": "https://en.wikipedia.org/wiki/Mass_versus_weight",
+    "quote": "Weight varies due to different amount of gravitational acceleration whereas mass stays the same"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Changing mass contradicts the fixed object. Constant weight and both constant contradict the dependence on local gravity."
+  }
+ ]
+}

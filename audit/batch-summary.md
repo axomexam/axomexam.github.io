@@ -337,7 +337,8 @@ duplicate option, language and layout defects.
 | 1185 | rrb-ntpc | 100 | 0 | 0 | 1 | 0 |
 | 1186 | voice | 164 | 0 | 0 | 164 | 0 |
 | 1187 | antonyms | 215 | 0 | 0 | 0 | 0 |
-| **total** | **329 batches** | **41216** | **304** | **478** | **39994** | **39217** |
+| 1188 | general-physics | 30 | 1 | 0 | 30 | 14 |
+| **total** | **330 batches** | **41246** | **305** | **478** | **40024** | **39231** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3294,4 +3295,26 @@ Source check: 45 of 253 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
+
+## Batch 1188 — general-physics (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_stub | 30 | All 30 explanations fell short of 35 words in English. | Detailed bilingual explanations with item-specific mechanisms, examples and distractors. |
+| 2 | factual_error | 1 | The former note equated infrared with heat and said it is not blocked. | Ozone absorbs some terrestrial infrared. Correct distinction added at row 2 while replacing the repeated UV item at 12. |
+| 3 | duplicate_fact | 1 | Repeated row 5. The sky appears blue because | Why does the setting Sun often look red near the horizon? |
+| 4 | duplicate_fact | 1 | Repeated row 2. The ozone layer protects living things from | Which atmospheric layer contains most of Earth's ozone? |
+| 5 | duplicate_fact | 1 | Repeated row 1. The nearest star to the Earth after the Sun is | Which star appears brightest in Earth's night sky when seen with the unaided eye? |
+| 6 | duplicate_fact | 1 | Repeated row 6. The slope of a distance-time graph gives | What does the slope of a straight segment of a velocity–time graph represent? |
+| 7 | scope | 1 | Any material used in a solar cell could include contact metals. | Asked specifically about the crystalline semiconductor junction. |
+| 8 | scope | 1 | The ratio did not specify an absolute index or fixed frequency. | Specified absolute index and corrected both Assamese speed labels. |
+| 9 | scope | 1 | Type of slope and definition of distance were implicit. | Specified total distance travelled and a straight segment. |
+| 10 | scope | 1 | Green or green-yellow varied by wiring convention. | Specified the harmonised IEC scheme and the paired colour marking. |
+| 11 | scope | 1 | The answer was already taught in the household connection item. | Tested current conservation in parallel resistive branches instead. |
+| 12 | scope | 1 | No location or free-fall condition for gravitational acceleration. | Specified near Earth and negligible air resistance. |
+| 13 | scope | 1 | A body in equilibrium could still need a torque condition. | Asked for the resultant on a particle subject to two nonzero forces. |
+| 14 | scope | 1 | The medium for the speed comparison was missing. | Specified light in vacuum and the medium for each competing choice. |
+| 15 | scope | 1 | A mass alone does not determine gravitational force. | Specified the location near Earth. |
+| 16 | scope | 1 | The original mass comparison lacked a fixed-object condition. | Held the object unchanged and varied the local gravity. |
 

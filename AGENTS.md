@@ -14,26 +14,29 @@ same standard in both English and Assamese (bilingual parity, rule R12 — an
 English-only fix is an unfinished fix); every batch ends with a report generated
 by `audit/report.py`.
 
-### Owner scope — every one of the 1,19,865 question-answer entries (owner rule, 19 December 2026)
+### Owner scope — every one of the 1,20,465 question-answer entries (owner rule, 19 December 2026)
 
 **The audit target is the whole site question bank, not a subset.** Under `data/` there are
-2,956 JSON files; **1,372 of them are question-answer files holding 1,19,865 questions**.
+2,962 JSON files; **1,378 of them are question-answer files holding 1,20,465 questions**.
 `index.json` and other metadata files are not question files. No folder is out of scope:
-`data/exams/` (637 files, 78,638 q), `data/exam-mock-sets/` (105 files, 11,174 q),
+`data/exams/` (637 files, 78,638 q), `data/exam-mock-sets/` (111 files, 11,774 q),
 `data/content/` (335 files, 20,901 q), `data/mock-test/` (248 files, 6,200 q),
 `data/current-affairs/` (45 files, 2,702 q) and `data/trending-topics/` (2 files, 250 q)
 all count.
 
-Current position, from `python3 audit/coverage.py`:
+Current position after batch 1188, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 696 | 36,190 |
-| Pending | 676 | 83,675 |
-| **Total** | **1,372** | **1,19,865** |
+| Audited (distinct) | 1,127 | 91,826 |
+| Pending | 251 | 28,639 |
+| **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 629 files / 78,601 q, `exam-mock-sets` 45 / 4,824,
-`trending-topics` 2 / 250.
+Pending by folder: `exams` 249 files / 28,389 questions and `trending-topics` 2 files / 250 questions.
+
+The 23 Assam Police SI time-speed-distance entries remain in the tracker’s pending count.
+Their former batch 1088 record is in commit `995f039`. The vocabulary batch reused that number.
+Reconcile the records before assigning the SI file again.
 
 **How the work is done:** one file is one batch, and every question in that file is
 checked one by one — stem, key, all distractors, English and Assamese explanation,
@@ -7261,6 +7264,8 @@ every mistake that cost a session.
 
 ## Where the audit stands
 
+For current coverage see the owner scope at the top. The totals below for earlier sessions are historical.
+
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
@@ -7270,6 +7275,7 @@ every mistake that cost a session.
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
 | Wrong answers fixed | 1,382, as `python3 audit/progress.py` reports (batch 754 added **2**: Q65 `125^(1/3)` keyed 4 when the cube root is 5, and Q66 asked for `32^(1/2)` whose value 5.657 was in no option, so the stem became `32^(1/5) = 2`) (batch 753 added **4**: the four surd rationalisations `6/√3`, `10/√5`, `8/√2`, `12/√6` were keyed 2, 2, 4, 2 instead of `2√3`, `2√5`, `4√2`, `2√6`, and no option held the truth). Earlier: 1,376 (batch 715 added **none**: a mathematics file where a solver recomputed all 150 keys, 150/150 matched. Batch 714 added **none** - no wrong key in 200 questions; batch 713 added three: Q26 Book->Bag, Q49 North->South, Q72 Saturday->Friday; batch 712 added four: Q3 Sukapha->Suhungmung, Q27 Son Beel->Deepor Beel, Q116 Bangladesh->Bhutan, Q1 wrong figure 1550->1587; batch 710 added one: Q16 3:5 to 5:7 gives x = 2, keyed 1; batch 708 added one: Q114 keyed Manas as Assam's biggest park, Kaziranga is 1,090 km2 vs Manas 850 km2) |
 | Equal-valued options (same value, different name) | **0 live** (`audit/expr_values.py`); 10 found and fixed in the trigonometry file on 22 Dec (Q23 `sin 45` beside the key `cos 45`) |
+| Batch 1188 (2026-12-29) — **DHS/DME Technical, General Physics, 30 q** | All 30 explanations rewritten in both languages. No incorrect option index. Corrected the infrared claim, replaced four repeated facts, and checked all 120 choices. Both passes covered the full file. Shuffled recheck 30/30. 33 source excerpts verified, 0 misses. Gate PASS, crosscheck A0 C0 E0 F0 G0, answer spread 8/8/7/7. See `audit/report-batch-1188.md`, `audit/deep-scan-1188.md` and `audit/ledger-1188.json`. |
 | Batch 1187 (closed 27 Dec 2026) — **dhs-dme general English antonyms, 215 q** | Stems, keys and explanations were already sound; the defect was the Assamese side of the options — 600 cells held the English copy. All 600 are translated now, from a 185-word gloss table so the same word reads identically everywhere. **No key was wrong.** | gate PASS 215 clean, advice PASS, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal 215->215 and 860->860, verified coverage 215/215, digits PASS, deep scan `audit/deep-scan-1187.md` scan_quality PASS 215 rows, ledger `audit/ledger-1187.json`, report `audit/report-batch-1187.md` |
 | Batch 1186 (closed 27 Dec 2026) — **dhs-dme general English voice, 164 q** | The whole file failed on arrival: no Assamese on any of the 656 options, and 76 rows with stub or sub-35-word Assamese. **No key was wrong** — each passive was recomputed from its active tense and had to match the printed key before a row was touched, and all 164 matched. Rows 0-39 written by hand (imperative Let-be, by whom, eight tenses of write/eat/play/read); rows 40-163 by a builder over 16 verbs x 8 tenses with exact-match verification; two Assamese word-order slips found in spot-check and fixed. | gate PASS 164 clean, advice PASS, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal 164->164 and 656->656, verified coverage 164/164, digits PASS, deep scan `audit/deep-scan-1186.md` scan_quality PASS 164 rows, ledger `audit/ledger-1186.json`, report `audit/report-batch-1186.md` |
 | Batch 1185 (closed 27 Dec 2026) — **rrb-ntpc mock set-18, 100 q** | The bank arrived clean at 99 clean and 0 failing, every key following from its own computation or fact. **No key was wrong.** Row 45 printed its answer because A capital and the key were both 40,000 rupees, so the stem now says forty thousand rupees, and the split was recomputed (40000x12, 60000x8, 80000x6 all 480000, so C takes 40000). Row 89 was off topic and named the city the FAO left; it now explains the Rome base. | gate PASS 100 clean, advice PASS, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal 100->100 and 400->400, verified coverage 100/100, digits PASS, deep scan `audit/deep-scan-1185.md` scan_quality PASS 100 rows, ledger `audit/ledger-1185.json`, report `audit/report-batch-1185.md` |
