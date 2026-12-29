@@ -4,6 +4,9 @@ Static bilingual (English + Assamese) exam-prep site served from the repository
 root by GitHub Pages at https://axomexam.in. There is no build step at deploy
 time: the committed `index.html` files are what GitHub Pages serves.
 
+
+> **Owner instruction (2026-12-29):** do not push after every batch. Commit locally and keep working; push in one go after 10-12 batches. While in local mode skip the push, the CI wait and the live-site check, and say so in the batch report.
+
 ## Standing rule — question-bank audit (owner rule, 15 December 2026)
 
 All question-bank auditing follows `audit/RULES.md`. Read that file before
