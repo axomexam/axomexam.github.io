@@ -1,0 +1,53 @@
+{
+ "batch": 1271,
+ "file": "data/exams/rrb-ntpc/mathematics/problems-on-ages/question-001.json",
+ "date": "2026-12-29",
+ "questions": 75,
+ "explanation_rewrites": 75,
+ "subject": "RRB NTPC mathematics, problems on ages: 75 questions.",
+ "key_check": "Every key was recomputed with exact fractions: the ratio unit k from d(a·k ± t) = c(b·k ± t), the younger age t(m − 1)/(k − m) for k times now and m times after, the same with the sign turned for years ago, the younger age (S + t(k − 1))/(k + 1) for a sum with a multiple t years ago, (S + t − kt)/(k + 1) after t years, the gap split by the ratio, the chain sums, x + D = kx for a fixed age gap, the quadratic for a product or a sum of squares, and the averages as totals over counts.",
+ "wrong_keys": [
+  "Row 20: three times now and 2.5 times in five years makes the son 15, but the options were 6, 4, 8 and 5 and the key pointed at 5, so the question had no right option. Option B now carries 15 years and is the key.",
+  "Row 62: the same question as row 20, with the same missing answer. Option B now carries 15 years and is the key.",
+  "Row 36: a sum of 60 with three times in five years makes the father 47.5, which was not offered. The multiple is now 2.5, which gives the father 45, an existing option."
+ ],
+ "structural_fixes": [
+  "Row 3: three times now and twice in 12 years makes the son equal to the span, so the answer was printed in the stem. It is now four times now and twice in 20 years, and the son is 10, an existing option.",
+  "Row 44: the two leavers averaged the group average, so the new average was always the old one. The leavers are now 20 and 24, and the new average is 32, an existing option.",
+  "Row 52: a father 28 at the birth is always twice the son after 28 years, so the answer was printed in the stem. The question now asks for three times, and the answer is 14, an existing option.",
+  "Row 57: 2 : 3 becoming 4 : 5 in 12 years makes A equal to the span; the row now reads 3 : 4 becoming 5 : 6, and A is 18, an existing option.",
+  "Row 67: five times with a sum of 80 after 10 years makes B equal to the span; the span is now 4 years and B is 12, an existing option.",
+  "All 75 explanations were one-line restatements and were rewritten to show the equation, the rule, each of the three wrong options with the figure it would need, and a Check line, in English and Assamese."
+ ],
+ "facts_needing_care": [
+  "For \"k times now and m times in t years\" the younger age is always t(m − 1)/(k − m); when m = k − 1 it equals t, so the answer is printed in the stem.",
+  "A father who was D years old at the birth is twice the son after exactly D years, so the \"twice\" version of that row always answers with D.",
+  "Two people leaving a group whose ages average the group average leave the average unchanged.",
+  "When both ages move by the same number of years their difference does not change."
+ ],
+ "gates": {
+  "audit_file": "PASS 75 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A20 B21 C19 D15",
+  "no_removal": "PASS 75->75 and 300->300",
+  "verified_coverage": "PASS 75/75 (0 page, 75 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 75 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 75,
+  "factual_wrong": 3,
+  "structural_fixes": 5,
+  "explanation_rewrites": 75,
+  "already_correct": 67,
+  "removed": 0,
+  "confirmed_by_rule": 75
+ },
+ "final_state": "75 rows, both languages complete, three keys corrected against their own options and five stems moved so no answer sits in its own stem; every explanation rebuilt.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-problems-on-ages-question-001.json",
+  "generator": "audit/fix1271.py",
+  "reasoning": "audit/check1271.py recomputes every row"
+ }
+}
