@@ -1,0 +1,36 @@
+{
+ "batch": 1300,
+ "file": "data/exams/dhs-dme/elementary-mathematics/statistics-and-data-interpretation/question-001.json",
+ "date": "2026-12-29",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "subject": "DHS/DME elementary mathematics, statistics and data interpretation: 80 questions.",
+ "key_check": "All 80 keys were recomputed before any explanation was written, in the order the owner fixed on 2026-12-29: arithmetic means and combined means, geometric and harmonic means, pie chart angles, percentage steps, variance and standard deviation of the stated data, the coefficients, quartiles and skewness orders. No key was wrong, so no key changed.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "Six option fields held quartile expressions in English in the Assamese slot; each now carries an Assamese gloss.",
+  "The answer positions had a run of six at one index; answer_positions --rebalance permuted option order and the run is now 1, with no option text, key or explanation changed."
+ ],
+ "facts_needing_care": [
+  "Row 49 uses the population variance, dividing by 5, so the variance of 2, 4, 6, 8, 10 is 8 and the standard deviation is √8.",
+  "Row 66: multiplying by 3 multiplies the SD by 3 while adding 2 leaves it unchanged, so SD(3x + 2) = 15.",
+  "Row 71: a positive skew puts the mean above the median and the median above the mode, the opposite of a negative skew."
+ ],
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS after rebalance, run 1",
+  "no_removal": "PASS 80 -> 80, 320 -> 320",
+  "verified_coverage": "PASS 80/80 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 80,
+  "page_confirmed": 0,
+  "rule_confirmed": 80,
+  "explanations_rebuilt": 80,
+  "removed": 0
+ }
+}

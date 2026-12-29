@@ -7,6 +7,23 @@ time: the committed `index.html` files are what GitHub Pages serves.
 
 > **Owner instruction (2026-12-29):** do not push after every batch. Commit locally and keep working; push in one go after 10-12 batches. While in local mode skip the push, the CI wait and the live-site check, and say so in the batch report.
 
+## Owner instruction (2026-12-29) — wrong keys are the first priority
+
+**Finding a wrong answer comes first in every batch, before any explanation work.**
+A clean explanation sitting on a wrong key is worse than a short one, because it teaches the
+wrong fact with confidence. So the order inside a batch is fixed:
+
+1. Read every key against its own option set and decide it independently — recompute the
+   arithmetic, re-solve the equation, re-check the fact, re-classify the reasoning row.
+2. Only after every row is decided, write the explanations.
+3. Record the key check in `audit/ledger-<batch>.json` (`key_check`, `wrong_keys`) and in
+   `audit/verified-<slug>.json`, stating how many keys were read and how many changed.
+
+A key may be changed only with proof under the standing rule below (exact source URL and a
+verbatim quote, or an explicit rule-based derivation written into the verified file). Shape
+gates passing is never evidence that a key is right: `audit_file.py --check` does not read
+facts, and the crosscheck only catches keys that contradict their own stem text.
+
 ## Standing rule — question-bank audit (owner rule, 15 December 2026)
 
 All question-bank auditing follows `audit/RULES.md`. Read that file before
@@ -7297,6 +7314,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Batch 1223 (2026-12-29) — **DHS/DME Technical, health-programmes-assam, 50 q** | 10 factual corrections, 9 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1223.md`. |
 | Batch 1222 (2026-12-29) — **DHS/DME Technical, fundamentals-nursing, 50 q** | 11 factual corrections, 1 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1222.md`. |
 | Batch 1221 (2026-12-29) — **DHS/DME Technical, first-aid-emergency, 50 q** | 13 factual corrections, 4 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1221.md`. |
+| Batch 1300 (2026-12-29) — **DHS/DME statistics and data interpretation, 80 q** | Under the owner rule of today, all 80 keys were recomputed before any text was written: means (arithmetic, combined, geometric, harmonic, weighted), median, mode, range, pie chart angles and shares, percentage steps, variance and standard deviation, the coefficients, quartiles, percentiles and skewness orders. All 80 matched, so no key changed and no wrong answer was found in this file. Every explanation was rebuilt with its own working, six quartile options were glossed in Assamese, and the answer run of six was broken by `answer_positions --rebalance`. | gate PASS 80 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS after rebalance with run 1, no_removal 80->80 and 320->320, verified coverage 80/80 by rule, digits PASS, deep scan `audit/deep-scan-1300.md` scan_quality PASS 80 rows, ledger `audit/ledger-1300.json`, report `audit/report-batch-1300.md` |
 | Batch 1299 (2026-12-29) — **DHS/DME arithmetic, 80 q** | All 80 rows failed the shape gates. Every key was computed from scratch first — HCF and LCM, place value, order of operations, simple and compound interest and their inverses, mixture ratios, percentage change, averages, age equations, profit and discount — and all 80 matched, so no key changed. Each explanation now carries the arithmetic of its own row. Four interest formulas that were still English in the Assamese slot are glossed. | gate PASS 80 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A20 B20 C20 D20 with run 4, no_removal 80->80 and 320->320, verified coverage 80/80 by rule, digits PASS, deep scan `audit/deep-scan-1299.md` scan_quality PASS 80 rows, ledger `audit/ledger-1299.json`, report `audit/report-batch-1299.md` |
 | Batch 1298 (2026-12-29) — **DHS/DME advanced mathematics, 80 q** | 79 rows failed the shape gates and 98 option fields held English in the Assamese slot. All 80 keys were solved from scratch first — identities, sum and product of roots, remainder theorem, logarithms, slope and distance, derivatives and integrals, limits, polygon and circle theorems, standard trigonometric values — and all 80 matched the stored answer, so no key changed. Every explanation now carries the arithmetic of its own row. Options were glossed per kind and the answer run of six was broken by `answer_positions --rebalance`. | gate PASS 80 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A20 B20 C20 D20 with run 1, no_removal 80->80 and 320->320, verified coverage 80/80 by rule, digits PASS, deep scan `audit/deep-scan-1298.md` scan_quality PASS 80 rows, ledger `audit/ledger-1298.json`, report `audit/report-batch-1298.md` |
 | Batch 1297 (2026-12-29) — **DHS/DME MS Office, 80 q** | 79 rows failed the shape gates, 172 option fields held English in the Assamese slot and three stems printed their own answer (crosscheck A = 3). All 80 keys were read against their option sets first and stood. Rows 18, 37 and 77 were reworded so the answer word no longer appears, the options were rendered in Assamese and all 80 explanations rebuilt with the row's own fact and its own wrong choices. The three repaired facts name the answer explicitly, since the explanation may say what the stem may not. | gate PASS 80 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A25 B18 C18 D19, no_removal 80->80 and 320->320, verified coverage 80/80 by rule, digits PASS, deep scan `audit/deep-scan-1297.md` scan_quality PASS 80 rows, ledger `audit/ledger-1297.json`, report `audit/report-batch-1297.md` |
