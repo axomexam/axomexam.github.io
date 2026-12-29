@@ -1,0 +1,61 @@
+{
+ "batch": 1230,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/physiotherapy-rehabilitation/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "subject": "DHS/DME technical science nursing paramedical, physiotherapy and rehabilitation: 50 questions.",
+ "explanation_rewrites": 40,
+ "key_check": "No key was wrong and none was changed. Every key was read against its own option set: restore movement for the aim after a stroke, the therapist moves the joint for a passive movement, support and rest for a splint, short wave diathermy as the modality, range of motion exercises against a contracture, alignment and spasm relief for traction, the patient moving himself for active exercise, the stronger side for a stick, pain and scar softening for ultrasound, no bending past ninety degrees after a hip replacement, the highest function as the goal, a wrapped pack with a skin check, a wheelchair as the assistive device, full joint movement for range of motion, standing and walking for a prosthesis, cold for cryotherapy, spinal alignment during a transfer, contraction without movement for isometric work, pressure sore risk for the mattress, stopping at chest pain, daily tasks for occupational therapy, fewer chest infections and clots for early mobilisation, electrical pain relief for TENS, locked wheels with an explanation, grasping for a below elbow prosthesis, fixation of a joint for ankylosis, the crutch top below the armpit, swelling limitation for a compression bandage, the stump and pressure points for skin checks, load close with leg muscles, a distally firm stump wrap, a supported arm that is never pulled, grips at wrist level, safe walking for gait training, the toes for colour and warmth, a flexion contracture, a sliding board, tone loss for flaccid paralysis, no vigorous massage with a clot, the continued programme after a knee replacement, the walker forward first, repositioning with heel offloading, nil by mouth with a swallow assessment, a hand on the abdomen for diaphragmatic breathing, heat before exercise, goal based rehabilitation, fifteen to twenty minutes of cold, daily stump inspection, occupational therapy for feeding, and an activity log in cardiac rehabilitation.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 33 asked what a passive movement is, which is the fact of row 1, so it was rebuilt on gait training with the key still at option A",
+  "row 37 asked what an isometric exercise is, which is the fact of row 17, so it was rebuilt on flaccid paralysis with the key still at option A",
+  "row 41 wrote forty-five in words in English while the Assamese option carried 45, which broke numeral parity; both now use words",
+  "all fifty explanations were rewritten because every one was under the owner's 35 words"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 7,
+   "note": "a walking stick is held on the stronger side, not the weak side"
+  },
+  {
+   "row": 9,
+   "note": "the hip is not flexed past ninety degrees after a replacement"
+  },
+  {
+   "row": 26,
+   "note": "the crutch top sits two to three fingers below the armpit to protect the brachial plexus"
+  },
+  {
+   "row": 30,
+   "note": "the stump bandage is firm distally and looser proximally"
+  },
+  {
+   "row": 38,
+   "note": "no vigorous massage or resisted work in a recent deep vein thrombosis"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 50 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A13 B13 C12 D12",
+  "no_removal": "PASS 50->50 and 200->200",
+  "verified_coverage": "PASS 50/50 (12 page, 38 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 50 rows",
+  "quotes": "PASS 12 OK, 0 PART, 0 MISS, 0 ERR, 38 confirmed_by_rule"
+ },
+ "summary": {
+  "scanned": 50,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 40,
+  "already_correct": 10,
+  "removed": 0
+ },
+ "final_state": "50 rows, both languages complete and nothing removed. Two rows that repeated an earlier row were rebuilt in place with their key index unmoved, one numeral mismatch was repaired, and all fifty explanations were rewritten to the owner's shape. Twelve rows carry a verbatim Wikipedia sentence and thirty-eight rest on documented physiotherapy and nursing practice.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-nursing-paramedical-physiotherapy-rehabilitation-question-001.json"
+ }
+}
