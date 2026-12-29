@@ -1,0 +1,37 @@
+{
+ "batch": 1315,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/geography/assam-geography/question-001.json",
+ "date": "2026-12-29",
+ "questions": 304,
+ "explanation_rewrites": 115,
+ "subject": "DHS/DME technical geography, Assam geography: 304 questions.",
+ "key_check": "Every stem was read against its own option set. Six keys are confirmed by an exact Wikipedia quote: eight national parks, Kaziranga as a national park from 11 February 1974, Manas established 1990, Manas a world heritage site from 1985, 78,438 sq km and 35 districts. The Brahmaputra, Barak, Majuli, the sanctuaries and the district ranks all stand as the standard reference states them. No key was changed. Row 96 keeps 72.19 per cent, the census figure, against the 73.18 per cent printed on the Wikipedia page, and is flagged for the owner.",
+ "wrong_keys": [],
+ "unverified": 298,
+ "structural_fixes": [
+  "115 rows failed the gate or the advice pass on tautological or too short explanations; each was rebuilt from its own row in both languages, naming that row of three other choices.",
+  "Row 26 failed crosscheck A because the answer word Barak sat in the stem as the valley name; the stem was reworded to name the Surma instead and the options are untouched.",
+  "Row 5 had Assamese numerals in the stem, which fails LANG.as_non_ascii_digits; the stem now uses ASCII digits."
+ ],
+ "facts_needing_care": [
+  "Row 96: 72.19 per cent against 73.18 per cent on the Wikipedia page; the census figure is kept.",
+  "Row 30: eight national parks follows the Wikipedia list; some state sources count seven because Dehing Patkai and Raimona are recent."
+ ],
+ "gates": {
+  "audit_file": "PASS 304 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A77 B75 C76 D76, run 3",
+  "no_removal": "PASS 304 -> 304, 1216 -> 1216",
+  "verified_coverage": "PASS 304/304 listed, 6 by page, 298 row only",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 304,
+  "page_confirmed": 6,
+  "rule_confirmed": 0,
+  "explanations_rebuilt": 115,
+  "removed": 0
+ }
+}
