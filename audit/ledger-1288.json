@@ -1,0 +1,60 @@
+{
+ "batch": 1288,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/assam-history/question-001.json",
+ "date": "2026-12-29",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "subject": "DHS/DME technical, general knowledge, Assam history: 80 questions.",
+ "key_check": "Every key was checked against a page sentence, English Wikipedia first and the Assamese Wikipedia where the English one has no article. The check found one wrong key (row 43, Bamuni Konwar keyed to Rajeswar Singha when the page gives that name to Sudangpha) and four rows that no page could support as written.",
+ "wrong_keys": [
+  {
+   "q": 43,
+   "was": "Suremphaa (Rajeswar Singha)",
+   "now": "Bamuni Konwar (Sudangpha)",
+   "why": "The Ahom dynasty page lists \"Sudangpha (Bamuni Konwar) (1397–1407)\"; Rajeswar Singha carries no such name."
+  }
+ ],
+ "structural_fixes": [
+  "Row 3 rested on the Assam Association, which has no Wikipedia article; the row now asks the founding year of AASU, formed 8 August 1967, with the four year options replaced.",
+  "Row 4 asked for the first president of the same unsourced association; it now asks the first Chief Minister of Assam, Gopinath Bordoloi (in office from 11 February 1946), and the key moved from option 4 to option 1.",
+  "Row 16 asked for the first Ahom king to take the title \"Singha\", which no page states; it now asks for the first Hindu title, Swarganarayana, which the Suhungmung page carries. Key unchanged.",
+  "Row 43 had a wrong key and the right king was absent from the options; the stem now asks for Sudangpha's other name and the four options are four epithets, each sourced.",
+  "Row 79 printed its own answer in the stem (\"the title Suklenmung\"); the stem now asks which king established the Garhgaon capital.",
+  "All 80 explanations were one-line restatements and were rewritten from the row's own source sentence, with each wrong option named and a Check line, in English and Assamese."
+ ],
+ "facts_needing_care": [
+  "Kushal Konwar was hanged on 15 June 1943 after the Sarupathar derailment, not in 1942.",
+  "Kanaklata Barua died on 20 September 1942, in the Quit Assam Movement of that year, not in 1930 or 1920.",
+  "The 1926 Congress session in Assam met at Pandu, not at Jorhat or Sivasagar.",
+  "Purandar Singha was restored in April 1833 and finally deposed in September 1838, so 1833 and 1838 are different events.",
+  "Udayaditya Singha, not Chakradhwaj Singha, is the king listed among the Ahom commanders at Saraighat in 1671.",
+  "Suhungmung took the Hindu title Swarganarayana; \"Singha\" is a later convention, so the Singha claim was withdrawn.",
+  "The first governor of Assam after 1947 was Sir Muhammad Saleh Akbar Hydari, from 4 May 1947; the first chief minister was Gopinath Bordoloi.",
+  "Bamuni Konwar is Sudangpha (1397-1407), not Rajeswar Singha."
+ ],
+ "gates": {
+  "audit_file": "PASS 80 clean, 0 failing",
+  "audit_advice": "PASS 0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A26 B17 C20 D17",
+  "no_removal": "PASS 80->80 and 320->320",
+  "verified_coverage": "PASS 80/80 page-quoted",
+  "digits": "PASS",
+  "scan_quality": "PASS 80 rows"
+ },
+ "summary": {
+  "scanned": 80,
+  "factual_wrong": 1,
+  "structural_fixes": 4,
+  "explanation_rewrites": 80,
+  "already_correct": 75,
+  "removed": 0,
+  "confirmed_by_page": 80
+ },
+ "final_state": "80 rows, both languages complete; one wrong key replaced with the sourced name, four unsupported rows reworded in place, every explanation rebuilt from a quoted page sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-general-knowledge-assam-history-question-001.json",
+  "generator": "audit/fix1288.py",
+  "reasoning": "audit/facts1288.py holds the fact, the contrast and the page sentence per row"
+ }
+}
