@@ -24,6 +24,8 @@ by `audit/report.py`.
 `data/current-affairs/` (45 files, 2,702 q) and `data/trending-topics/` (2 files, 250 q)
 all count.
 
+At batch 1200, DHS/DME Technical physics is complete. Electricity and Magnetism (1199) and Acids, Bases and Salts (1200) are live. For batch 1201, check current coverage first. The remaining DHS/DME Technical chemistry files at this handoff are `general-chemistry` (40 questions) and `metals-nonmetals` (37 questions).
+
 Current position after batch 1200, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
@@ -7277,6 +7279,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Equal-valued options (same value, different name) | **0 live** (`audit/expr_values.py`); 10 found and fixed in the trigonometry file on 22 Dec (Q23 `sin 45` beside the key `cos 45`) |
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
+| Last push (batches 1199-1200) | Published on main at `9c8dace`. Both live files matched the audited copies (74 questions, 15 factual corrections). Counter reset to 0/100. |
 | Batch 1200 (2026-12-29) — **DHS/DME Technical, acids-bases-salts, 31 q** | 9 factual corrections, 0 overlapping targets replaced. 31 rewrites per language. 31/31 shuffled answers matched. 124 choices retained. See `audit/report-batch-1200.md`. |
 | Batch 1199 (2026-12-29) — **DHS/DME Technical, electricity-magnetism, 43 q** | 6 factual corrections, 2 overlapping targets replaced. 43 rewrites per language. 43/43 shuffled answers matched. 172 choices retained. See `audit/report-batch-1199.md`. |
 | Batch 1198 (2026-12-29) — **DHS/DME Technical, motion-force, 32 q** | 4 factual corrections, 3 overlapping targets replaced. 32 rewrites per language. 32/32 shuffled answers matched. 128 choices retained. See `audit/report-batch-1198.md`. |
