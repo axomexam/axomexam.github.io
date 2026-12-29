@@ -156,3 +156,119 @@ OVERRIDE = {
  129: ('Article 248 vests residuary powers in the Union, and that choice follows Canada rather than the looser federation of the American model',
        'অনুচ্ছেদ ২৪৮ ৰ মতে অৱশিষ্ট ক্ষমতা সংঘৰ হাতত, আৰু এইটো আমেৰিকান আৰ্হিৰ দুৰ্বল সংঘৰ পৰিৱৰ্তে কানাডাৰ পৰা লোৱা'),
 }
+CONTRAST[244] = ('Ten was the 1976 count, twelve and nine have never stood, and the eleventh duty came with the 86th Amendment in 2002',
+ '১৯৭৬ ত দহ আছিল, বাৰ আৰু ন কেতিয়াও নাছিল, এঘাৰতম কৰ্তব্য ২০০২ ৰ ৮৬ সংখ্যকৰ পৰা')
+CONTRAST[247] = ('Four, six and seven years match no office in the Union, while Article 56 fixes the term at five years from the date of entering office',
+ 'চাৰি, ছয় আৰু সাত বছৰ সংঘৰ কোনো পদৰ নহয়, অনুচ্ছেদ ৫৬ য়ে পাঁচ বছৰ নিৰ্ধাৰণ কৰে')
+CONTRAST[260] = ('Ten, twenty and thirty per cent are not the ceiling, because the 91st Amendment capped the Council at fifteen per cent of the Lok Sabha',
+ 'দহ, বিশ আৰু ত্ৰিশ শতাংশ সীমা নহয়, ৯১ সংখ্যকে লোকসভাৰ পোন্ধৰ শতাংশত সীমাবদ্ধ কৰিছে')
+CONTRAST[261] = ('One year, two years and three months are not the window, because Article 75(5) allows a non-member six months and no more',
+ 'এবছৰ, দুবছৰ আৰু তিনি মাহ সময়সীমা নহয়, অনুচ্ছেদ ৭৫(৫) য়ে ছমাহহে দিয়ে')
+CONTRAST[262] = ('Fourteen, twelve and ten belong to other categories of nomination, while the Anglo Indian seats were two, one for each community',
+ 'চৈধ্য, বাৰ আৰু দহ আন শ্ৰেণীৰ মনোনয়ন, এংলো ইণ্ডিয়ান আসন দুটা আছিল')
+CONTRAST[263] = ('Two was the Anglo Indian figure, ten and six are not in Article 80, and twelve is the nominated maximum the clause allows',
+ 'দুই এংলো ইণ্ডিয়ানৰ, দহ আৰু ছয় অনুচ্ছেদ ৮০ ত নাই, বাৰ হৈছে সৰ্বোচ্চ')
+CONTRAST[280] = ('Ten per cent, twenty per cent and no limit are not the cap, because Article 164(1A) fixes fifteen per cent of the Assembly strength',
+ 'দহ, বিশ শতাংশ আৰু সীমাহীনতা সীমা নহয়, অনুচ্ছেদ ১৬৪(১ক) য়ে পোন্ধৰ শতাংশ নিৰ্ধাৰণ কৰে')
+CONTRAST[281] = ('One year, two years and three months are not the window, because Article 164(4) gives a non-member six months to get elected',
+ 'এবছৰ, দুবছৰ আৰু তিনি মাহ সময়সীমা নহয়, অনুচ্ছেদ ১৬৪(৪) য়ে ছমাহ দিয়ে')
+CONTRAST[282] = ('Seven hundred is the present House after delimitation, five hundred and forty five was the pre-2020 figure and two hundred and fifty is the Rajya Sabha, so none is the ceiling in the article',
+ 'সাতশ বৰ্তমানৰ, পাঁচশ পঞ্চল্লিশ ২০২০ ৰ আগৰ আৰু দুশ পঞ্চাশ ৰাজ্যসভাৰ, সেয়ে সীমা সেইবোৰ নহয়')
+CONTRAST[283] = ('Five hundred and fifty is the Lok Sabha, two hundred and forty five is the present capacity after the Jammu and Kashmir reorganisation and three hundred is above the article, so none is the ceiling',
+ 'পাঁচশ পঞ্চাশ লোকসভাৰ, দুশ পঞ্চল্লিশ বৰ্তমান ধাৰণক্ষমতা আৰু তিনিশ অনুচ্ছেদতকৈ বেছি')
+CONTRAST[284] = ('Four, six and two years are not the term, because Article 83 runs the House for five years from the date of its first sitting',
+ 'চাৰি, ছয় আৰু দুবছৰ কাৰ্যকাল নহয়, অনুচ্ছেদ ৮৩ য়ে প্ৰথম বৈঠকৰ পৰা পাঁচ বছৰ দিয়ে')
+CONTRAST[285] = ('Four, three and five years are not the term, because Article 83(1) gives a Rajya Sabha member six years from the date he is elected',
+ 'চাৰি, তিনি আৰু পাঁচ বছৰ কাৰ্যকাল নহয়, অনুচ্ছেদ ৮৩(১) য়ে ছবছৰ দিয়ে')
+CONTRAST[286] = ('Six, three and five years are the full term and the gaps between retirements, not the retirement interval, which Article 83(1) fixes at two years',
+ 'ছয়, তিনি আৰু পাঁচ বছৰ সম্পূৰ্ণ কাৰ্যকাল, অৱসৰৰ ব্যৱধান নহয়, যি দুই বছৰ')
+CONTRAST[290] = ('One year, thirty days and six months are not the limit, because Article 109 lets the Rajya Sabha keep a Money Bill for fourteen days only',
+ 'এবছৰ, ত্ৰিশ দিন আৰু ছমাহ সীমা নহয়, অনুচ্ছেদ ১০৯ য়ে চৈধ্য দিনহে দিয়ে')
+CONTRAST[292] = ('An ordinary bill, a financial bill and a private member bill can all be sent to a joint sitting, so none of them is barred by Article 108',
+ 'সাধাৰণ, বিত্তীয় আৰু ব্যক্তিগত সদস্যৰ বিধেয়ক যুটীয়া বৈঠকলৈ যাব পাৰে, অনুচ্ছেদ ১০৮ য়ে সেইবোৰ বাধা নিদিয়ে')
+CONTRAST[296] = ('The Finance Commission advises on shares, the Reserve Bank manages the currency and the Election Commission runs polls, so none of them audits the accounts',
+ 'বিত্ত আয়োগে অংশৰ পৰামৰ্শ দিয়ে, ৰিজাৰ্ভ বেংকে মুদ্ৰা চলায় আৰু নিৰ্বাচন আয়োগে নিৰ্বাচন চলায়')
+CONTRAST[300] = ('1985 brought the anti-defection law, 2001 brought nothing of this kind and 1976 was the 42nd Amendment, so none of them is the year the committees began',
+ '১৯৮৫ ত দলত্যাগ বিৰোধী আইন, ২০০১ ত এনে একো নহয় আৰু ১৯৭৬ ৪২ সংখ্যক সংশোধন')
+CONTRAST[306] = ('Electing the Speaker, amending the Constitution and passing the budget are other procedures with their own motions, so none of them is the purpose of this one',
+ 'অধ্যক্ষ নিৰ্বাচন, সংবিধান সংশোধন আৰু বাজেট পাছ কৰা অন্য প্ৰক্ৰিয়া')
+CONTRAST[307] = ('Question Hour, the election of the Speaker and the oath of members carry no demands for grants, so none of them is where a cut motion can lie',
+ 'প্ৰশ্নকাল, অধ্যক্ষ নিৰ্বাচন আৰু শপত গ্ৰহণত অনুদানৰ দাবি নাই')
+CONTRAST[308] = ('Meeting every day, having no members and being elected directly are not reasons, because the House is permanent since one third retires and it is never dissolved',
+ 'প্ৰতিদিন বৈঠক, সদস্য নথকা আৰু প্ৰত্যক্ষ নিৰ্বাচন কাৰণ নহয়, এখণ্ড অৱসৰ আৰু কেতিয়াও ভংগ নহয়')
+CONTRAST[310] = ('The Council of Ministers is not a House, the President does not choose the Deputy Chairman and a joint vote of both Houses is not how he is picked, so none of them elects him',
+ 'মন্ত্ৰী পৰিষদ সদন নহয়, ৰাষ্ট্ৰপতিয়ে উপাধ্যক্ষ বাছনি নকৰে আৰু দুয়ো সদনৰ যুটীয়া ভোটেৰে তেওঁক বাছনি নকৰে')
+CONTRAST[313] = ('An absolute veto refuses the bill at once, judicial review belongs to the courts and a suspensive veto sends the bill back, none of which is sitting on it without a decision',
+ 'চৰম ভেটোৱে তৎক্ষণাত নাকচ কৰে, ন্যায়িক পুনৰীক্ষণ আদালতৰ আৰু স্থগিত ভেটোৱে বিধেয়ক ঘূৰাই পঠিয়ায়')
+CONTRAST[317] = ('26 November 1949 is the day of adoption, 1 January 1950 and 26 January 1950 are other dates of that winter, and the court itself opened on 28 January 1950',
+ '১৯৪৯ ৰ ২৬ নৱেম্বৰ গ্ৰহণৰ দিন, ১৯৫০ ৰ ১ জানুৱাৰী আৰু ২৬ জানুৱাৰী সেই শীতৰ আন তাৰিখ')
+CONTRAST[327] = ('Article 368 only lays down the amending procedure, the President issues no such order and an Act of Parliament cannot confer review on the courts, so none of them is the source',
+ 'অনুচ্ছেদ ৩৬৮ কেৱল সংশোধন পদ্ধতি, ৰাষ্ট্ৰপতিৰ এনে আদেশ নাই আৰু সংসদৰ আইনে পুনৰীক্ষণ দিব নোৱাৰে')
+CONTRAST[334] = ('Maneka Gandhi came in 1978 on procedure, Berubari Union in 1960 on cession of territory and Golaknath in 1967 on amendment, so none of them fixed the basic structure',
+ 'মেনেকা গান্ধী ১৯৭৮ ত পদ্ধতি, বেৰুবাৰী ১৯৬০ ত ভূখণ্ড আৰু গোলকনাথ ১৯৬৭ ত সংশোধন সম্পৰ্কে')
+CONTRAST[336] = ('Free amendment, no existence at all and a reach limited to the states are the readings the court rejected, because the rights stand above ordinary amendment',
+ 'মুক্ত সংশোধন, অস্তিত্বহীনতা আৰু কেৱল ৰাজ্যলৈ সীমিত — এই ব্যাখ্যা আদালতে নাকচ কৰিছিল')
+CONTRAST[338] = ('It removed no right wholesale, abolished nothing and created no new Constitution, so the name comes from the number and reach of the changes it made',
+ 'ই কোনো অধিকাৰ সম্পূৰ্ণৰূপে আঁতৰোৱা নাই, একো বিলোপ নকৰে আৰু নতুন সংবিধান স্ৰজন নকৰে')
+CONTRAST[341] = ('Anti-defection came with the 52nd Amendment in 1985, education with the 86th in 2002 and municipalities with the 74th, so none of them is this amendment',
+ 'দলত্যাগ বিৰোধী ১৯৮৫ ৰ ৫২ সংখ্যক, শিক্ষা ২০০২ ৰ ৮৬ সংখ্যক আৰু পৌৰসভা ৭৪ সংখ্যক')
+CONTRAST[342] = ('The goods and services tax came with the 101st in 2016, panchayats with the 73rd and anti-defection with the 52nd, so none of them is this amendment',
+ 'জিএছটি ২০১৬ ৰ ১০১ সংখ্যক, পঞ্চায়ত ৭৩ সংখ্যক আৰু দলত্যাগ বিৰোধী ৫২ সংখ্যক')
+CONTRAST[343] = ('Panchayats came with the 73rd in 1992, education with the 86th in 2002 and anti-defection with the 52nd in 1985, so none of them is this amendment',
+ 'পঞ্চায়ত ১৯৯২ ৰ ৭৩ সংখ্যক, শিক্ষা ২০০২ ৰ ৮৬ সংখ্যক আৰু দলত্যাগ বিৰোধী ১৯৮৫ ৰ ৫২ সংখ্যক')
+CONTRAST[351] = ('The 52nd brought anti-defection in 1985, the 42nd the mini constitution in 1976 and the 44th the property change in 1978, so none of them lowered the voting age',
+ '৫২ সংখ্যকে ১৯৮৫ ত দলত্যাগ বিৰোধী, ৪২ সংখ্যকে ১৯৭৬ ত আৰু ৪৪ সংখ্যকে ১৯৭৮ ত সম্পত্তি সলনি কৰিছিল')
+CONTRAST[356] = ('Two and three years are too short for a five year award cycle and ten years is longer than the award period itself, so Article 280 provides five',
+ 'দুই আৰু তিনি বছৰ পাঁচ বছৰৰ চক্ৰতকৈ চুটি আৰু দহ বছৰ চক্ৰতকৈ দীঘল, অনুচ্ছেদ ২৮০ য়ে পাঁচ বছৰ দিয়ে')
+CONTRAST[357] = ('The interest rate and the exchange rate belong to the Reserve Bank and the budget size to the government, so none of them is the Commission business',
+ 'সুদৰ হাৰ আৰু বিনিময় হাৰ ৰিজাৰ্ভ বেংকৰ আৰু বাজেটৰ আকাৰ চৰকাৰৰ')
+CONTRAST[363] = ('Private companies are audited by chartered accountants, and the railways and defence are only parts of the Union accounts, so none of them is the full scope',
+ 'ব্যক্তিগত কোম্পানী চাৰ্টাৰ্ড একাউণ্টেণ্টে পৰীক্ষা কৰে, ৰে’ল আৰু প্ৰতিৰক্ষা সংঘৰ হিচাপৰ অংশহে')
+CONTRAST[368] = ('The Constitution does not name the agency, the Penal Code only defines offences and the Evidence Act governs proof, so none of them gives it power',
+ 'সংবিধানে সংস্থাটোৰ নাম নলয়, দণ্ড সংহিতাই কেৱল অপৰাধ আৰু সাক্ষ্য আইনে প্ৰমাণ নিয়ন্ত্ৰণ কৰে')
+CONTRAST[370] = ('2015 is later than the Act, 2000 is the year of the Freedom of Information Act it replaced and 2010 is between them, so none of them is the year',
+ '২০১৫ আইনৰ পাছৰ, ২০০০ ইয়াৰ পূৰ্বৰ স্বাধীনতা তথ্য আইন আৰু ২০১০ তাৰ মাজৰ')
+CONTRAST[371] = ('2005 is the Right to Information Act, 2010 is later than the movement and 2017 is later than the Act, so none of them is the year of the Lokpal law',
+ '২০০৫ তথ্য অধিকাৰ আইন, ২০১০ আন্দোলনৰ পাছৰ আৰু ২০১৭ আইনৰ পাছৰ')
+CONTRAST[377] = ('Article 324 is the Election Commission, Article 356 is President rule and Article 280 the Finance Commission, so none of them creates the Council',
+ 'অনুচ্ছেদ ৩২৪ নিৰ্বাচন আয়োগ, ৩৫৬ ৰাষ্ট্ৰপতি শাসন আৰু ২৮০ বিত্ত আয়োগ')
+CONTRAST[383] = ('Article 155 is the appointment of a Governor, Article 213 is his ordinance power and Article 356 is President rule, so none of them allows one person to hold two states',
+ 'অনুচ্ছেদ ১৫৫ ৰাজ্যপাল নিযুক্তি, ২১৩ তেওঁৰ অধ্যাদেশ আৰু ৩৫৬ ৰাষ্ট্ৰপতি শাসন')
+CONTRAST[390] = ('A gram sabha alone is one tier, a ward, block and district set is the urban pattern and village, town and city mixes the two systems, so none of them is the rural three tier chain',
+ 'গাঁও সভা একেই স্তৰ, ৱাৰ্ড-ব্লক-জিলা চহৰীয়া আৰ্হি আৰু গাঁও-নগৰ-চহৰ দুয়ো মিহলি')
+CONTRAST[393] = ('Six, two and three years are not the term, because Article 243E runs a panchayat for five years from its first meeting unless it is dissolved earlier',
+ 'ছয়, দুই আৰু তিনি বছৰ কাৰ্যকাল নহয়, অনুচ্ছেদ ২৪৩ঙ য়ে প্ৰথম বৈঠকৰ পৰা পাঁচ বছৰ দিয়ে')
+CONTRAST[416] = ('Two private parties, two companies and two citizens are matters for the ordinary courts, so none of them is the dispute the article places before the Supreme Court',
+ 'দুই ব্যক্তি, দুই কোম্পানী আৰু দুই নাগৰিক সাধাৰণ আদালতৰ বিষয়')
+CONTRAST[419] = ('Satyameva Jayate is the national motto on the emblem, Vasudhaiva Kutumbakam is a verse and Ahimsa Paramo Dharma is a maxim, so none of them is the court motto',
+ 'সত্যমেৱ জয়তে ৰাষ্ট্ৰীয় আদৰ্শ, বাসুধৈৱ কুটুম্বকম শ্লোক আৰু অহিংসা পৰমো ধৰ্ম বচন')
+CONTRAST[427] = ('The Constitution does not name the Commission, the Representation of the People Act deals with elections and the Evidence Act with proof, so none of them creates it',
+ 'সংবিধানে আয়োগৰ নাম নলয়, জনপ্ৰতিনিধিত্ব আইন নিৰ্বাচনৰ আৰু সাক্ষ্য আইন প্ৰমাণৰ')
+CONTRAST[429] = ('Ten years, five years and no limit are not the bar, because Section 36 of the Act allows an inquiry only into a violation alleged within one year',
+ 'দহ বছৰ, পাঁচ বছৰ আৰু সীমাহীনতা বাধা নহয়, আইনৰ ৩৬ ধাৰাই এবছৰৰ ভিতৰৰ উল্লংঘনহে লয়')
+CONTRAST[432] = ('Six months, two months and six weeks are the windows of the other two proclamations, while Article 352 gives Parliament one month for this one',
+ 'ছমাহ, দুই মাহ আৰু ছসপ্তাহ আন দুটা ঘোষণাৰ সময়সীমা, অনুচ্ছেদ ৩৫২ য়ে এমাহ দিয়ে')
+CONTRAST[433] = ('Six months, six weeks and one month belong to other provisions, because Article 356 gives Parliament two months to approve President rule',
+ 'ছমাহ, ছসপ্তাহ আৰু এমাহ আন বিধানৰ, অনুচ্ছেদ ৩৫৬ য়ে দুই মাহ দিয়ে')
+CONTRAST[434] = ('One year, one month and six months are not the window, because Article 360 gives Parliament two months for a financial emergency',
+ 'এবছৰ, এমাহ আৰু ছমাহ সময়সীমা নহয়, অনুচ্ছেদ ৩৬০ য়ে দুই মাহ দিয়ে')
+CONTRAST[436] = ('Kesavananda dealt with amendment, Golaknath with the amendability of rights and Maneka Gandhi with procedure, so none of them is the case on the emergency proclamation',
+ 'কেশৱানন্দ সংশোধন, গোলকনাথ অধিকাৰৰ সংশোধনযোগ্যতা আৰু মেনেকা গান্ধী পদ্ধতি সম্পৰ্কে')
+CONTRAST[438] = ('Natural disaster, internal disturbance and financial crisis were either dropped or shifted to other articles, so none of them is what the 44th Amendment kept',
+ 'প্ৰাকৃতিক দুৰ্যোগ, অন্তৰ্ভাগৰ অশান্তি আৰু বিত্তীয় সংকট — এইবোৰ বাদ পৰিছে বা আন অনুচ্ছেদলৈ গৈছে')
+CONTRAST[439] = ('Article 352 alone is the proclamation, Article 356 is President rule and Article 360 the financial emergency, so none of them suspends enforcement',
+ 'অনুচ্ছেদ ৩৫২ ঘোষণা, ৩৫৬ ৰাষ্ট্ৰপতি শাসন আৰু ৩৬০ বিত্তীয় আপাতকাল')
+CONTRAST[448] = ('The President alone does not remove him, the Supreme Court holds no such power and no referendum exists in the Constitution, so none of them is the route',
+ 'ৰাষ্ট্ৰপতিয়ে অকলে আঁতৰাব নোৱাৰে, সৰ্বোচ্চ ন্যায়ালয়ৰ এনে ক্ষমতা নাই আৰু জনমত সংবিধানত নাই')
+CONTRAST[451] = ('One year, three months and two years are not the outer limit, because Article 65 lets the Vice President act for six months at most',
+ 'এবছৰ, তিনি মাহ আৰু দুবছৰ সীমা নহয়, অনুচ্ছেদ ৬৫ য়ে ছমাহহে দিয়ে')
+CONTRAST[452] = ('A money bill and a Constitution amendment bill cannot be withheld, and no bill at all is not an answer, so the only class left is the ordinary private member bill',
+ 'ধন বিধেয়ক আৰু সংবিধান সংশোধন বাধিত ৰখা নাযায়, আৰু কোনো বিধেয়ক নহয় বুলি কোৱাও উত্তৰ নহয়')
+CONTRAST[453] = ('A demand by the states, a money bill label and a Supreme Court order are not conditions, because Article 368 makes assent mandatory for a Constitution amendment',
+ 'ৰাজ্যৰ দাবী, ধন বিধেয়কৰ লেবেল আৰু সৰ্বোচ্চ ন্যায়ালয়ৰ আদেশ চৰ্ত নহয়, অনুচ্ছেদ ৩৬৮ য়ে বাধ্যতামূলক কৰে')
+CONTRAST[454] = ('Women, scheduled castes and scheduled tribes have reserved seats and general representation, so none of them is the category filled by nomination',
+ 'মহিলা, অনুসূচিত জাতি আৰু জনজাতিৰ সংৰক্ষিত আসন আছে, মনোনয়নেৰে তেওঁলোকক নিয়া নহয়')
+CONTRAST[275] = ('Scheduled castes and scheduled tribes are represented by reserved seats and minorities by their own members, so none of them was a nomination the Governor made',
+ 'অনুসূচিত জাতি আৰু জনজাতিৰ সংৰক্ষিত আসন আৰু সংখ্যালঘুৰ নিজৰ সদস্য, সেইবোৰ ৰাজ্যপালে মনোনয়ন নকৰিছিল')
+CONTRAST[297] = ('A committee of only Rajya Sabha members would leave the money oversight to the smaller House, ministers cannot sit on it at all and a Lok Sabha only committee would drop seven members, so none of them fits',
+ 'কেৱল ৰাজ্যসভাৰ সদস্যৰ সমিতি, মন্ত্ৰীয়ে তাত বহিব নোৱাৰে আৰু কেৱল লোকসভাৰ হ’লে সাত সদস্য বাদ পৰে')

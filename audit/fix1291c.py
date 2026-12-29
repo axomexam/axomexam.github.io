@@ -32,8 +32,8 @@ def main():
     for i, (en, as_) in sorted(facts1291b.CONTRAST.items()):
         fact_en, fact_as = facts1291b.OVERRIDE.get(i, facts1291.ROWS[i][:2])
         qs[i]['explanation'] = {
-            'en': f'{fact_en} {en}. Check: {clause(fact_en)}.',
-            'as': f'{fact_as}। {as_}। পৰীক্ষা: {clause(fact_as)}।'.translate(ASSAMESE_DIGITS),
+            'en': f'{fact_en.rstrip(".")}. {en}. Check: {clause(fact_en)}.',
+            'as': f'{fact_as.rstrip("।")}। {as_}। পৰীক্ষা: {clause(fact_as)}।'.translate(ASSAMESE_DIGITS),
         }
         done += 1
     render.save(P, qs)
