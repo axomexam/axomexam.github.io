@@ -313,9 +313,15 @@ const output = {
   topicsTotal,
 };
 
-fs.writeFileSync(OUT_FILE, JSON.stringify(output, null, 2) + "\n");
+// Do not generate a timestamp-only change when syncing an edited question.
+const previous = process.argv.includes("--if-changed") && readJSON(OUT_FILE);
+if (previous && JSON.stringify({ ...output, generatedAt: previous.generatedAt }) === JSON.stringify(previous)) {
+  console.log("Question counts unchanged");
+} else {
+  fs.writeFileSync(OUT_FILE, JSON.stringify(output, null, 2) + "\n");
+}
 console.log(
-  `Wrote ${path.relative(ROOT, OUT_FILE)} — ` +
+  `${path.relative(ROOT, OUT_FILE)} — ` +
   `${Object.keys(topicCounts).length} topics, ` +
   `${Object.keys(examSectionCounts).length} exam sections, ` +
   `examsTotal=${examsTotal}, topicsTotal=${topicsTotal}` +
