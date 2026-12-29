@@ -1,0 +1,217 @@
+{
+ "batch": 1220,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/community-health-nursing/question-001.json",
+ "date": "2026-12-29",
+ "questions": 50,
+ "explanation_rewrites": 50,
+ "subject": "DHS/DME Technical community-health-nursing",
+ "wrong_keys": [
+  16
+ ],
+ "defects": [
+  {
+   "q": 16,
+   "type": "factual_error",
+   "was": "A live birth was categorically labelled abortion by gestational age alone.",
+   "now": "WHO classifies a live birth before 28 completed weeks as extremely preterm. The very preterm category starts at 28 weeks and ends before 32 weeks."
+  },
+  {
+   "q": 20,
+   "type": "factual_error",
+   "was": "The minimum was given as four without identifying the care model. The question now explicitly uses WHO guidance.",
+   "now": "WHO recommends a minimum of eight antenatal contacts for an uncomplicated pregnancy. Repeated contacts allow the team to review blood pressure, fetal growth and concerns as pregnancy progresses."
+  },
+  {
+   "q": 33,
+   "type": "factual_error",
+   "was": "The answer required a sputum test for a toddler and assumed a household source.",
+   "now": "Arrange prompt evaluation for tuberculosis and ask about close contacts. Persistent cough, fever and weight loss together merit assessment even if a young child cannot produce sputum."
+  },
+  {
+   "q": 36,
+   "type": "factual_error",
+   "was": "Only delivery was used as the end point and the causal condition was missing.",
+   "now": "Count deaths caused or aggravated by pregnancy or its management during pregnancy or within 42 days after it ends. The pregnancy need not have resulted in a live birth."
+  },
+  {
+   "q": 37,
+   "type": "factual_error",
+   "was": "Automatic separation replaced assessment of exposed household members.",
+   "now": "Arrange prompt evaluation of household contacts, especially the newborn. Very young infants can become seriously ill after exposure, and a clinician must assess for disease before deciding on preventive care."
+  },
+  {
+   "q": 39,
+   "type": "factual_error",
+   "was": "All biscuits were described as containing no protein or micronutrients.",
+   "now": "Discuss affordable local foods such as soft rice with dal, vegetables and egg where available, alongside continued breastfeeding. Tea and biscuits alone provide too little dietary variety for a growing child."
+  },
+  {
+   "q": 46,
+   "type": "factual_error",
+   "was": "An absolute age cutoff and guaranteed prevention of visual loss overstated the evidence.",
+   "now": "Refer the child promptly for an eye examination. A squint can cause the developing brain to rely more on one eye, leading to amblyopia."
+  },
+  {
+   "q": 49,
+   "type": "factual_error",
+   "was": "The explanation assumed who recorded the entries without evidence.",
+   "now": "Check how birth records are linked to immunisation follow-up. Match eligible children against cards and clinic records, accounting for age and doses given elsewhere."
+  },
+  {
+   "q": 17,
+   "type": "duplicate_fact",
+   "was": "Repeated the removal of standing water tested by the dengue item.",
+   "now": "An insecticide-treated net provides a barrier between the sleeper and mosquitoes. The insecticide adds protection when mosquitoes touch the netting."
+  },
+  {
+   "q": 1,
+   "type": "wording",
+   "was": "Clarified live births, time scale and reference population.",
+   "now": "Report annual live births per 1,000 people. Divide the number of babies born alive during the year by the population at midyear, then multiply by 1,000."
+  },
+  {
+   "q": 5,
+   "type": "wording",
+   "was": "An unspecified legal reporting rule obscured recognition of a suspected outbreak.",
+   "now": "Suspect cholera when several people develop profuse watery diarrhoea after sharing unsafe water. Notify the public health team promptly so it can investigate while patients receive care."
+  },
+  {
+   "q": 7,
+   "type": "wording",
+   "was": "Unqualified claim of a best indicator.",
+   "now": "The infant mortality rate records an outcome experienced by families. It reflects how often babies die before their first birthday relative to live births."
+  },
+  {
+   "q": 8,
+   "type": "wording",
+   "was": "High risk without an acute indication made the referral question imprecise.",
+   "now": "Arrange immediate referral to a facility with emergency obstetric care. Heavy bleeding can cause shock, and the woman may need rapid assessment, blood products or surgery."
+  },
+  {
+   "q": 25,
+   "type": "wording",
+   "was": "Sanitation safety depends on use and management.",
+   "now": "A safely managed latrine limits faecal contamination by keeping human waste away from soil and drinking water. Safe containment and disposal interrupt a route by which germs reach hands and food."
+  },
+  {
+   "q": 30,
+   "type": "wording",
+   "was": "Removed an irrelevant total population and explained the arithmetic.",
+   "now": "The infant mortality rate is 50 per 1,000 live births. Divide the 6 infant deaths by the 120 live births and multiply by 1,000 to express the result on the standard scale."
+  },
+  {
+   "q": 31,
+   "type": "wording",
+   "was": "Individual well treatment omitted immediate safe water and notification.",
+   "now": "Alert the public health team and arrange safe drinking water immediately. The shared well is a plausible source that needs investigation while sick children receive assessment and rehydration."
+  },
+  {
+   "q": 35,
+   "type": "wording",
+   "was": "Made urgent referral and safe warming explicit.",
+   "now": "Keep the newborn warm and arrange urgent referral. Poor feeding with a temperature of 35.2 degrees Celsius can signal serious illness. Safe skin-to-skin contact with a clear airway helps conserve heat during transfer."
+  },
+  {
+   "q": 40,
+   "type": "wording",
+   "was": "Distinguished prevention from treatment and periodic from weekly dosing.",
+   "now": "Weekly iron and folic acid supplements and periodic deworming are preventive components of WIFS. The two interventions follow different schedules."
+  },
+  {
+   "q": 42,
+   "type": "wording",
+   "was": "Set a common denominator and avoided inferring motives.",
+   "now": "The gap between toilet access and regular use needs investigation. It amounts to 40 percentage points because both figures refer to all households. Subtract 40 from 80 to find the gap."
+  },
+  {
+   "q": 44,
+   "type": "wording",
+   "was": "Named the affected child as well as contacts.",
+   "now": "Treat affected children and household contacts together because scabies can spread before itching begins. Wash recently used clothes and bedding in hot water and dry them thoroughly."
+  },
+  {
+   "q": 47,
+   "type": "wording",
+   "was": "Focused specifically on weekly source reduction.",
+   "now": "Empty and scrub water containers weekly and cover stored water. Scrubbing removes eggs that can remain attached to container walls even after water is poured away."
+  },
+  {
+   "q": 48,
+   "type": "wording",
+   "was": "Avoid delay for ancillary procedures.",
+   "now": "Arrange immediate transfer for emergency obstetric care. A placenta still undelivered an hour after birth can lead to severe postpartum bleeding even if the woman initially appears well."
+  },
+  {
+   "q": "0–49",
+   "type": "explanation_revision",
+   "rows": 50,
+   "was": "Short or incomplete teaching detail",
+   "now": "Expanded reasoning in both languages"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": [
+   13,
+   13,
+   12,
+   12
+  ],
+  "no_removal": "50->50 questions, 200->200 choices",
+  "verified_coverage": "50/50",
+  "verify_quotes": "28 verified",
+  "scan_quality": "PASS",
+  "digits": "PASS",
+  "exp_length": "PASS",
+  "duplicate_scan": "files scanned 221, duplicate questions with conflicting answers: 51"
+ },
+ "summary": {
+  "scanned": 50,
+  "wrong_key": 1,
+  "wrong_figure": 0,
+  "unsourced_claim": 0,
+  "structural": 13,
+  "duplicate_fact": 1,
+  "over_claim": 7,
+  "defects_total": 72,
+  "factual_wrong": 8,
+  "structural_fixes": 14,
+  "answer_option_mismatch": 0,
+  "question_level_fixes": 44,
+  "total_corrections": 50,
+  "explanation_rewrites": 50,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "50/50, seed 1220",
+  "gate": "PASS",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": [
+    13,
+    13,
+    12,
+    12
+   ],
+   "after": [
+    13,
+    13,
+    12,
+    12
+   ]
+  },
+  "removal": "50->50 questions, 200->200 choices",
+  "confirmed_on_article": 28,
+  "confirmed_by_rule": 22
+ },
+ "passes": {
+  "A": "Reviewed original questions, choices and explanations in both languages.",
+  "B": "Checked live-birth denominators, age bands, ANC contacts, referral urgency and programme scope. Recomputed the infant rate from six deaths among 120 births. Clinical applications use linked guidance and case-specific reasoning."
+ },
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-nursing-paramedical-community-health-nursing-question-001.json",
+  "scan": "audit/deep-scan-1220.md",
+  "report": "audit/report-batch-1220.md"
+ }
+}

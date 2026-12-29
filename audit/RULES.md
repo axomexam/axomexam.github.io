@@ -713,6 +713,7 @@ Ledger entry shape:
 | 1198 | `dhs-dme-technical/technical-science/physics/motion-force/question-001.json` | 32 | 4 | 23 | 32 | 0 | PASS | OK 32/32 | `report-batch-1198.md` |
 | 1199 | `dhs-dme-technical/technical-science/physics/electricity-magnetism/question-001.json` | 43 | 6 | 21 | 43 | 0 | PASS | OK 43/43 | `report-batch-1199.md` |
 | 1200 | `dhs-dme-technical/technical-science/chemistry/acids-bases-salts/question-001.json` | 31 | 9 | 19 | 31 | 0 | PASS | OK 31/31 | `report-batch-1200.md` |
+| 1220 | `dhs-dme-technical/technical-science/nursing-paramedical/community-health-nursing/question-001.json` | 50 | 8 | 14 | 50 | 0 | PASS | OK 50/50 | `report-batch-1220.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.

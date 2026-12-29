@@ -353,7 +353,24 @@ duplicate option, language and layout defects.
 | 1201 | time-speed-distance | 23 | 0 | 0 | 0 | 0 |
 | 1202 | animal-zoology | 34 | 0 | 0 | 16 | 0 |
 | 1203 | general-biology | 34 | 0 | 0 | 8 | 0 |
-| **total** | **345 batches** | **41713** | **364** | **478** | **40424** | **39683** |
+| 1204 | ecology-environment | 36 | 0 | 0 | 12 | 0 |
+| 1205 | human-anatomy | 36 | 0 | 0 | 19 | 0 |
+| 1206 | nutrition-vitamins | 36 | 0 | 0 | 22 | 0 |
+| 1207 | plant-botany | 37 | 0 | 0 | 18 | 0 |
+| 1208 | metals-nonmetals | 37 | 0 | 0 | 34 | 0 |
+| 1209 | diseases-health | 38 | 0 | 0 | 15 | 0 |
+| 1210 | cell-biology | 39 | 0 | 0 | 19 | 0 |
+| 1211 | microbiology-biotechnology | 40 | 0 | 0 | 10 | 0 |
+| 1212 | general-chemistry | 40 | 0 | 0 | 32 | 0 |
+| 1213 | genetics-evolution | 41 | 0 | 0 | 10 | 0 |
+| 1214 | computer-fundamentals | 50 | 0 | 0 | 9 | 0 |
+| 1215 | cyber-security | 50 | 0 | 0 | 16 | 0 |
+| 1216 | dbms-number-system | 50 | 0 | 0 | 13 | 0 |
+| 1217 | hardware-software | 50 | 0 | 0 | 21 | 0 |
+| 1218 | ms-office | 50 | 0 | 0 | 23 | 0 |
+| 1219 | networking-internet | 50 | 0 | 0 | 23 | 0 |
+| 1220 | community-health-nursing | 50 | 8 | 0 | 50 | 64 |
+| **total** | **362 batches** | **42443** | **372** | **478** | **40770** | **39747** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3716,4 +3733,113 @@ Source check: 31 of 31 confirmed on an article.
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
+
+## Batch 1204 — ecology-environment (36 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1205 — human-anatomy (36 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1206 — nutrition-vitamins (36 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1207 — plant-botany (37 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1208 — metals-nonmetals (37 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1209 — diseases-health (38 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1210 — cell-biology (39 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1211 — microbiology-biotechnology (40 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1212 — general-chemistry (40 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1213 — genetics-evolution (41 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1214 — computer-fundamentals (50 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1215 — cyber-security (50 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1216 — dbms-number-system (50 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1217 — hardware-software (50 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1218 — ms-office (50 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1219 — networking-internet (50 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1220 — community-health-nursing (50 q)
+Source check: 28 of 50 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 50 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | A live birth was categorically labelled abortion by gestational age alone. | WHO classifies a live birth before 28 completed weeks as extremely preterm. The very preterm category starts at 28 weeks and ends before 32 weeks. |
+| 3 | factual_error | 1 | The minimum was given as four without identifying the care model. The question now explicitly uses WHO guidance. | WHO recommends a minimum of eight antenatal contacts for an uncomplicated pregnancy. Repeated contacts allow the team to review blood pressure, fetal  |
+| 4 | factual_error | 1 | The answer required a sputum test for a toddler and assumed a household source. | Arrange prompt evaluation for tuberculosis and ask about close contacts. Persistent cough, fever and weight loss together merit assessment even if a y |
+| 5 | factual_error | 1 | Only delivery was used as the end point and the causal condition was missing. | Count deaths caused or aggravated by pregnancy or its management during pregnancy or within 42 days after it ends. The pregnancy need not have resulte |
+| 6 | factual_error | 1 | Automatic separation replaced assessment of exposed household members. | Arrange prompt evaluation of household contacts, especially the newborn. Very young infants can become seriously ill after exposure, and a clinician m |
+| 7 | factual_error | 1 | All biscuits were described as containing no protein or micronutrients. | Discuss affordable local foods such as soft rice with dal, vegetables and egg where available, alongside continued breastfeeding. Tea and biscuits alo |
+| 8 | factual_error | 1 | An absolute age cutoff and guaranteed prevention of visual loss overstated the evidence. | Refer the child promptly for an eye examination. A squint can cause the developing brain to rely more on one eye, leading to amblyopia. |
+| 9 | factual_error | 1 | The explanation assumed who recorded the entries without evidence. | Check how birth records are linked to immunisation follow-up. Match eligible children against cards and clinic records, accounting for age and doses g |
+| 10 | duplicate_fact | 1 | Repeated the removal of standing water tested by the dengue item. | An insecticide-treated net provides a barrier between the sleeper and mosquitoes. The insecticide adds protection when mosquitoes touch the netting. |
+| 11 | wording | 1 | Clarified live births, time scale and reference population. | Report annual live births per 1,000 people. Divide the number of babies born alive during the year by the population at midyear, then multiply by 1,00 |
+| 12 | wording | 1 | An unspecified legal reporting rule obscured recognition of a suspected outbreak. | Suspect cholera when several people develop profuse watery diarrhoea after sharing unsafe water. Notify the public health team promptly so it can inve |
+| 13 | wording | 1 | Unqualified claim of a best indicator. | The infant mortality rate records an outcome experienced by families. It reflects how often babies die before their first birthday relative to live bi |
+| 14 | wording | 1 | High risk without an acute indication made the referral question imprecise. | Arrange immediate referral to a facility with emergency obstetric care. Heavy bleeding can cause shock, and the woman may need rapid assessment, blood |
+| 15 | wording | 1 | Sanitation safety depends on use and management. | A safely managed latrine limits faecal contamination by keeping human waste away from soil and drinking water. Safe containment and disposal interrupt |
+| 16 | wording | 1 | Removed an irrelevant total population and explained the arithmetic. | The infant mortality rate is 50 per 1,000 live births. Divide the 6 infant deaths by the 120 live births and multiply by 1,000 to express the result o |
+| 17 | wording | 1 | Individual well treatment omitted immediate safe water and notification. | Alert the public health team and arrange safe drinking water immediately. The shared well is a plausible source that needs investigation while sick ch |
+| 18 | wording | 1 | Made urgent referral and safe warming explicit. | Keep the newborn warm and arrange urgent referral. Poor feeding with a temperature of 35.2 degrees Celsius can signal serious illness. Safe skin-to-sk |
+| 19 | wording | 1 | Distinguished prevention from treatment and periodic from weekly dosing. | Weekly iron and folic acid supplements and periodic deworming are preventive components of WIFS. The two interventions follow different schedules. |
+| 20 | wording | 1 | Set a common denominator and avoided inferring motives. | The gap between toilet access and regular use needs investigation. It amounts to 40 percentage points because both figures refer to all households. Su |
+| 21 | wording | 1 | Named the affected child as well as contacts. | Treat affected children and household contacts together because scabies can spread before itching begins. Wash recently used clothes and bedding in ho |
+| 22 | wording | 1 | Focused specifically on weekly source reduction. | Empty and scrub water containers weekly and cover stored water. Scrubbing removes eggs that can remain attached to container walls even after water is |
+| 23 | wording | 1 | Avoid delay for ancillary procedures. | Arrange immediate transfer for emergency obstetric care. A placenta still undelivered an hour after birth can lead to severe postpartum bleeding even  |
 

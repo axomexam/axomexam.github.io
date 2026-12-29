@@ -1,0 +1,677 @@
+{
+ "batch": 1220,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/community-health-nursing/question-001.json",
+ "date": "2026-12-29",
+ "count": 50,
+ "mode": "Bilingual review with cited evidence and case reasoning",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "What is the main aim of community health nursing?",
+   "answer": "health promotion and disease prevention in the community",
+   "rule": "Community health nursing promotes health and prevents disease across a population. A nurse may map missed vaccinations, visit families and organise outreach before children fall ill.",
+   "source": {
+    "title": "Public health nursing",
+    "url": "https://en.wikipedia.org/wiki/Public_health_nursing",
+    "quote": "prevent illness in individuals and promote healthy lifestyle"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Purchasing equipment and managing accounts support a service but do not define its public health purpose."
+  },
+  {
+   "q": 1,
+   "question": "Which population and time scale are used to report the crude birth rate?",
+   "answer": "1,000 people per year",
+   "rule": "Report annual live births per 1,000 people. Divide the number of babies born alive during the year by the population at midyear, then multiply by 1,000.",
+   "source": {
+    "title": "Birth rate",
+    "url": "https://en.wikipedia.org/wiki/Birth_rate",
+    "quote": "estimated average population may be taken as the mid-year population"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A monthly count or a denominator restricted to women would describe a different measure."
+  },
+  {
+   "q": 2,
+   "question": "Which listed facility is closest to the village level in India's rural public health system?",
+   "answer": "sub-centre",
+   "rule": "The sub-centre is the most peripheral facility among these choices. It brings routine services such as immunisation and pregnancy follow-up close to rural households.",
+   "source": {
+    "title": "INDIAN PUBLIC HEALTH STANDARDS FOR SUB-CENTRES",
+    "url": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/sub-centers.pdf#page=15"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A district hospital or teaching institution serves a wider area and receives referrals for more specialised care."
+  },
+  {
+   "q": 3,
+   "question": "Where does a domiciliary delivery take place?",
+   "answer": "at the mother's home",
+   "rule": "A domiciliary delivery takes place at the mother's home. The term identifies the setting of birth, irrespective of who attends or where pregnancy check-ups occurred.",
+   "source": {
+    "title": "Home birth",
+    "url": "https://en.wikipedia.org/wiki/Home_birth",
+    "quote": "a birth that takes place in a residence"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A woman who receives home visits but gives birth in hospital has an institutional delivery."
+  },
+  {
+   "q": 4,
+   "question": "The main purpose of a house-to-house survey in community nursing is to",
+   "answer": "identify health needs and at-risk families",
+   "rule": "A household survey identifies health needs and families at risk. Asking about missed antenatal appointments can reveal transport difficulties even among people who never reach the clinic.",
+   "source": {
+    "title": "INDIAN PUBLIC HEALTH STANDARDS FOR SUB-CENTRES",
+    "url": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/sub-centers.pdf#page=15"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Road repairs, tax collection and livestock counts would provide little information about unmet clinical needs."
+  },
+  {
+   "q": 5,
+   "question": "Which disease should be suspected and reported promptly when many villagers develop profuse watery diarrhoea after drinking unsafe water?",
+   "answer": "cholera",
+   "rule": "Suspect cholera when several people develop profuse watery diarrhoea after sharing unsafe water. Notify the public health team promptly so it can investigate while patients receive care.",
+   "source": {
+    "title": "Cholera",
+    "url": "https://en.wikipedia.org/wiki/Cholera",
+    "quote": "symptom is large amounts of watery diarrhea lasting a few days. skin, decreased"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A cold, acne or dandruff would not explain this cluster of acute intestinal illness.",
+   "guidance": {
+    "title": "Cholera",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+   }
+  },
+  {
+   "q": 6,
+   "question": "Which scale is used to express the maternal mortality ratio?",
+   "answer": "100,000 live births",
+   "rule": "The maternal mortality ratio expresses maternal deaths per 100,000 live births. Count both events in the same area over the same period before scaling the result.",
+   "source": {
+    "title": "Maternal mortality ratio",
+    "url": "https://en.wikipedia.org/wiki/Maternal_mortality_ratio",
+    "quote": "number of female deaths per 100,000 live births from any cause related to"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Using all residents changes the denominator, while using only a hundred births changes the reporting scale.",
+   "guidance": {
+    "title": "Maternal mortality ratio (per 100 000 live births)",
+    "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/26"
+   }
+  },
+  {
+   "q": 7,
+   "question": "Which measure describes a community health outcome rather than the availability of services?",
+   "answer": "infant mortality rate",
+   "rule": "The infant mortality rate records an outcome experienced by families. It reflects how often babies die before their first birthday relative to live births.",
+   "source": {
+    "title": "Infant mortality",
+    "url": "https://en.wikipedia.org/wiki/Infant_mortality",
+    "quote": "one year of age per 1,000 live births"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Counting doctors, hospitals or pharmacies describes available resources without showing what happened to children receiving care."
+  },
+  {
+   "q": 8,
+   "question": "A pregnant woman has heavy vaginal bleeding. Where should the nurse arrange emergency referral?",
+   "answer": "a facility with emergency obstetric care",
+   "rule": "Arrange immediate referral to a facility with emergency obstetric care. Heavy bleeding can cause shock, and the woman may need rapid assessment, blood products or surgery.",
+   "source": {
+    "title": "Integrated Management Of Pregnancy And Childbirth",
+    "url": "https://iris.who.int/bitstream/handle/10665/255760/9789241565493-eng.pdf#page=199"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A stop at a shop, school or post office would delay access to those services."
+  },
+  {
+   "q": 9,
+   "question": "In community health, a group at increased risk is one that is",
+   "answer": "more likely to develop a health problem",
+   "rule": "A group at increased risk is more likely to develop a particular health problem than a comparison group. For instance, households lacking safe water may face more diarrhoeal illness.",
+   "source": {
+    "title": "Risk factor",
+    "url": "https://en.wikipedia.org/wiki/Risk_factor",
+    "quote": "description variable associated with an increased risk of disease or infection about the concept"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "An address or occupation alone says little unless linked to a relevant exposure."
+  },
+  {
+   "q": 10,
+   "question": "Which intervention is an example of primary prevention?",
+   "answer": "immunisation",
+   "rule": "Immunisation is primary prevention because it prepares the immune system before illness develops. A vaccinated person can respond faster on later exposure.",
+   "source": {
+    "title": "Preventive healthcare",
+    "url": "https://en.wikipedia.org/wiki/Preventive_healthcare",
+    "quote": "immunization against diseases is a key preventive"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Screening looks for disease or complications already present, while rehabilitation helps someone recover function after an injury or stroke."
+  },
+  {
+   "q": 11,
+   "question": "The nurse's role in a school health programme includes",
+   "answer": "health screening and health education",
+   "rule": "Health screening and health education are complementary school nursing duties. A nurse might detect poor vision, arrange an eye assessment and explain to pupils how to report difficulty seeing the board.",
+   "source": {
+    "title": "School nursing",
+    "url": "https://en.wikipedia.org/wiki/School_nursing",
+    "quote": "health interventions such as health screenings"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Teaching mathematics or managing school funds does not address that health need."
+  },
+  {
+   "q": 12,
+   "question": "Which of the following best defines epidemiology?",
+   "answer": "the study of disease distribution and its determinants",
+   "rule": "Epidemiology studies how disease is distributed and what determines its occurrence in populations. Comparing illness by age, place and time can suggest a common exposure worth investigating.",
+   "source": {
+    "title": "Epidemiology",
+    "url": "https://en.wikipedia.org/wiki/Epidemiology",
+    "quote": "study of health outcomes and diseases in specific populations"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Studying medicines, bones or individual mental processes alone cannot explain that population pattern."
+  },
+  {
+   "q": 13,
+   "question": "Which problem does oral rehydration solution (ORS) address?",
+   "answer": "diarrhoeal dehydration",
+   "rule": "Oral rehydration solution replaces fluid and salts lost through diarrhoea. In the small intestine, glucose helps sodium enter the body and water follows.",
+   "source": {
+    "title": "Oral rehydration therapy",
+    "url": "https://en.wikipedia.org/wiki/Oral_rehydration_therapy",
+    "quote": "prevent and treat dehydration, especially due to diarrhea"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The purpose is to correct dehydration, so the solution cannot set a broken bone or relieve narrowed airways in asthma.",
+   "guidance": {
+    "title": "WHO/EVD/Manual/ECU/15.1",
+    "url": "https://iris.who.int/bitstream/handle/10665/149781/WHO_EVD_Manual_ECU_15.1_eng.pdf#page=19"
+   }
+  },
+  {
+   "q": 14,
+   "question": "The nurse advises a family to boil drinking water mainly to",
+   "answer": "kill pathogens causing water-borne disease",
+   "rule": "Boiling kills disease-causing germs in drinking water. After cooling, keeping the water in a clean covered container helps prevent fresh contamination.",
+   "source": {
+    "title": "How to Make Water Safe in an Emergency - Water, Sanitation, and Hygiene (WASH)-related Emergencies and Outbreaks - CDC",
+    "url": "https://www.cdc.gov/water-emergency/about/index.html"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Heat does not reliably remove harmful chemicals, add useful minerals or guarantee an improvement in taste."
+  },
+  {
+   "q": 15,
+   "question": "Which of the following is a component of primary health care as declared at Alma-Ata?",
+   "answer": "health education",
+   "rule": "Health education appears among the primary health care activities identified at Alma-Ata. It helps communities recognise common local problems and learn ways to prevent or control them.",
+   "source": {
+    "title": "Declaration of Alma-Ata",
+    "url": "https://cdn.who.int/media/docs/default-source/documents/almaata-declaration-en.pdf?sfvrsn%E2%80%89=%E2%80%897b3c2167_2#page=2"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A transplant, specialised scan or reconstructive operation requires a different level of clinical service."
+  },
+  {
+   "q": 16,
+   "question": "According to WHO, how is a baby born alive before 28 completed weeks of pregnancy classified by gestational age?",
+   "answer": "extremely preterm",
+   "rule": "WHO classifies a live birth before 28 completed weeks as extremely preterm. The very preterm category starts at 28 weeks and ends before 32 weeks.",
+   "source": {
+    "title": "Preterm birth",
+    "url": "https://en.wikipedia.org/wiki/Preterm_birth",
+    "quote": "positive pressure ventilation (nppv). for extremely preterm babies (born before 28 weeks' gestation), targeting"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Signs of life establish a live birth, so short gestation alone cannot establish pregnancy loss.",
+   "guidance": {
+    "title": "Preterm birth",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/preterm-birth/"
+   }
+  },
+  {
+   "q": 17,
+   "question": "Which measure protects a sleeping person against bites from malaria vectors at night?",
+   "answer": "sleeping under an insecticide-treated net",
+   "rule": "An insecticide-treated net provides a barrier between the sleeper and mosquitoes. The insecticide adds protection when mosquitoes touch the netting.",
+   "source": {
+    "title": "Mosquito net",
+    "url": "https://en.wikipedia.org/wiki/Mosquito_net",
+    "quote": "such preventable insect-borne diseases include malaria"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Closing a window at noon leaves the night exposure unresolved, and perfume or dark clothing offers no comparable barrier."
+  },
+  {
+   "q": 18,
+   "question": "A village health register is maintained mainly to",
+   "answer": "track families, births, deaths and immunisations",
+   "rule": "The village health register tracks families, births, deaths and immunisations over time. A nurse can compare the number of children due for a service with the number reached during outreach.",
+   "source": {
+    "title": "INDIAN PUBLIC HEALTH STANDARDS FOR SUB-CENTRES",
+    "url": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/sub-centers.pdf#page=15"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Rainfall, shopkeeper lists and cattle counts cannot provide that follow-up information."
+  },
+  {
+   "q": 19,
+   "question": "Which action illustrates secondary prevention of disease?",
+   "answer": "early diagnosis and prompt treatment",
+   "rule": "Early diagnosis and prompt treatment constitute secondary prevention. A screening visit may uncover high blood pressure before symptoms appear, allowing timely assessment and care to limit progression.",
+   "source": {
+    "title": "Preventive healthcare",
+    "url": "https://en.wikipedia.org/wiki/Preventive_healthcare",
+    "quote": "secondary prevention methods to detect and address an existing disease"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Safe water and vaccination before exposure mainly reduce the chance of illness beginning."
+  },
+  {
+   "q": 20,
+   "question": "Under the WHO model for an uncomplicated pregnancy, what is the minimum number of antenatal contacts?",
+   "answer": "Eight",
+   "rule": "WHO recommends a minimum of eight antenatal contacts for an uncomplicated pregnancy. Repeated contacts allow the team to review blood pressure, fetal growth and concerns as pregnancy progresses.",
+   "source": {
+    "title": "Antenatal care for a positive",
+    "url": "https://iris.who.int/bitstream/handle/10665/379574/WHO-AFRO-ULC-2024-08-eng.pdf?sequence=1#page=37"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Four visits describe an older model, and complications may require additional assessment."
+  },
+  {
+   "q": 21,
+   "question": "The main aim of a nutrition programme in the community is to",
+   "answer": "prevent malnutrition among vulnerable groups",
+   "rule": "Community nutrition programmes aim to prevent malnutrition among vulnerable groups. Monitoring growth can identify a child who needs closer assessment, and counselling can help a family choose affordable nutritious meals.",
+   "source": {
+    "title": "Malnutrition",
+    "url": "https://en.wikipedia.org/wiki/Malnutrition",
+    "quote": "the highest mortality rate in children"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Raising prices or closing food shops could make access to food harder.",
+   "guidance": {
+    "title": "Infant and young child feeding",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding/"
+   }
+  },
+  {
+   "q": 22,
+   "question": "A nurse working in a rural sub-centre is expected to",
+   "answer": "provide maternal, child and basic curative services",
+   "rule": "Maternal care, child health and basic treatment are routine sub-centre services. A nurse may check a pregnant woman's blood pressure, review vaccination records and recognise illness needing referral.",
+   "source": {
+    "title": "INDIAN PUBLIC HEALTH STANDARDS FOR SUB-CENTRES",
+    "url": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/sub-centers.pdf#page=15"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Major operations and intensive care require staff and facilities beyond a routine sub-centre."
+  },
+  {
+   "q": 23,
+   "question": "Which of the following best describes health education?",
+   "answer": "helping people adopt healthy behaviour voluntarily",
+   "rule": "Health education helps people choose healthy behaviour voluntarily. For example, after discussing safe water storage, a family can select a covered container and explain why it matters.",
+   "source": {
+    "title": "Health education",
+    "url": "https://en.wikipedia.org/wiki/Health_education",
+    "quote": "a profession of educating people about health"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Issuing orders or distributing medicines alone gives little opportunity to understand and practise the behaviour."
+  },
+  {
+   "q": 24,
+   "question": "In community nursing, a 'family folder' is used to",
+   "answer": "keep one record of every member's health",
+   "rule": "A family folder brings together the health records of members of one household. Reviewing it before a visit helps the nurse plan a pregnancy check for one member and a vaccination reminder for another.",
+   "source": {
+    "title": "Medical record",
+    "url": "https://en.wikipedia.org/wiki/Medical_record",
+    "quote": "documentation of a patient's medical history"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Money and medicine samples belong in separate storage."
+  },
+  {
+   "q": 25,
+   "question": "How does a properly used and safely managed latrine protect health?",
+   "answer": "It limits faecal contamination of water and soil",
+   "rule": "A safely managed latrine limits faecal contamination by keeping human waste away from soil and drinking water. Safe containment and disposal interrupt a route by which germs reach hands and food.",
+   "source": {
+    "title": "Sanitation",
+    "url": "https://en.wikipedia.org/wiki/Sanitation",
+    "quote": "to clean water and proper excreta and sewage disposal distinguish sanitization (disambiguation) !"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A change in appearance or property value cannot explain this protective effect.",
+   "guidance": {
+    "title": "GUIDELINES ON SANITATION",
+    "url": "https://iris.who.int/bitstream/handle/10665/274939/9789241514705-eng.pdf#page=17"
+   }
+  },
+  {
+   "q": 26,
+   "question": "Which of the following is the correct definition of infant mortality rate?",
+   "answer": "deaths under one year of age per 1000 live births",
+   "rule": "The infant mortality rate counts deaths before the first birthday per 1000 live births in the same reporting period. Infants who die in the first month form only part of that total.",
+   "source": {
+    "title": "Infant mortality",
+    "url": "https://en.wikipedia.org/wiki/Infant_mortality",
+    "quote": "one year of age per 1,000 live births"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Stillbirths are excluded because the infant must have been born alive."
+  },
+  {
+   "q": 27,
+   "question": "How should a community nurse begin a routine home visit?",
+   "answer": "introducing oneself, explaining the purpose and seeking permission",
+   "rule": "Start by introducing yourself, explaining the purpose of the visit and asking permission to continue. The family can then decide whether the time is suitable and where to talk privately.",
+   "source": {
+    "title": "Informed consent",
+    "url": "https://en.wikipedia.org/wiki/Informed_consent",
+    "quote": "a person must have sufficient information and understanding"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Inspecting the kitchen immediately would disregard that choice and could undermine trust."
+  },
+  {
+   "q": 28,
+   "question": "Which condition should be referred urgently from a sub-centre?",
+   "answer": "eclampsia in a pregnant woman",
+   "rule": "Eclampsia is an obstetric emergency involving seizures that threaten both the woman and her baby. Activate emergency care and arrange urgent transfer while trained staff begin stabilisation according to protocol.",
+   "source": {
+    "title": "Eclampsia",
+    "url": "https://en.wikipedia.org/wiki/Eclampsia",
+    "quote": "characterized by the presence of seizures infobox medical condition name eclampsia image eclampsia"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "An isolated small bruise carries no comparable immediate threat in this scenario.",
+   "guidance": {
+    "title": "Pre-eclampsia",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
+   }
+  },
+  {
+   "q": 29,
+   "question": "The nurse teaches a mother to prepare oral rehydration solution by",
+   "answer": "mixing the full sachet in the stated volume of clean water",
+   "rule": "Mix the entire ORS sachet with the exact volume of safe water printed on its label. Packets can differ in size, so measuring water preserves the intended salt and glucose concentrations.",
+   "source": {
+    "title": "GIVE EXTRA FLUID FOR DIARRHOEA AND CONTINUE FEEDING",
+    "url": "https://cdn.who.int/media/docs/default-source/2021-dha-docs/pnadk428.pdf#page=33"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Halving the water or adding sugar makes the mixture too concentrated."
+  },
+  {
+   "q": 30,
+   "question": "A village records 120 live births and 6 deaths of infants in one year. What is its infant mortality rate?",
+   "answer": "50 per 1,000 live births",
+   "rule": "The infant mortality rate is 50 per 1,000 live births. Divide the 6 infant deaths by the 120 live births and multiply by 1,000 to express the result on the standard scale.",
+   "source": {
+    "title": "Infant mortality",
+    "url": "https://en.wikipedia.org/wiki/Infant_mortality",
+    "quote": "one year of age per 1,000 live births"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The total village population is irrelevant to this denominator."
+  },
+  {
+   "q": 31,
+   "question": "Several children with diarrhoea share an open well near a pit latrine. Alongside individual care, what should the nurse do for the community?",
+   "answer": "alert public health staff and arrange safe water while the well is investigated",
+   "rule": "Alert the public health team and arrange safe drinking water immediately. The shared well is a plausible source that needs investigation while sick children receive assessment and rehydration.",
+   "source": {
+    "title": "Cholera",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Occasional boiling leaves days of exposure, and indiscriminate antibiotics cannot make the water safe."
+  },
+  {
+   "q": 32,
+   "question": "The nurse is calculating the crude death rate for a district. The denominator used is",
+   "answer": "the mid-year total population",
+   "rule": "Use the total midyear population as the denominator for the annual crude death rate. It approximates the average number of residents exposed to the risk of dying during the year.",
+   "source": {
+    "title": "Mortality rate",
+    "url": "https://en.wikipedia.org/wiki/Mortality_rate",
+    "quote": "give detailed information about the population at risk of death"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Registered deaths supply the numerator, whereas admissions count only people entering hospital."
+  },
+  {
+   "q": 33,
+   "question": "A mother brings a two-year-old with a cough for three weeks, evening fever and weight loss. The nurse should",
+   "answer": "arrange prompt evaluation for tuberculosis and ask about close contacts",
+   "rule": "Arrange prompt evaluation for tuberculosis and ask about close contacts. Persistent cough, fever and weight loss together merit assessment even if a young child cannot produce sputum.",
+   "source": {
+    "title": "2.3.1.1. Symptom screening - TB Knowledge Sharing",
+    "url": "https://tbksp.who.int/en/node/2040"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "These symptoms alone cannot confirm the diagnosis, and waiting a month on cough syrup risks delay."
+  },
+  {
+   "q": 34,
+   "question": "Which method allows caregivers with limited reading skills to practise preparing complementary foods?",
+   "answer": "a cooking demonstration using local ingredients",
+   "rule": "A cooking demonstration using local ingredients makes the texture and portion visible. Caregivers can practise mashing the food and show how they would feed it safely at home.",
+   "source": {
+    "title": "Complementary feeding",
+    "url": "https://www.who.int/health-topics/complementary-feeding?trk=article-ssr-frontend-pulse_little-text-block"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A written list or textbook lecture alone cannot show whether they can reproduce that texture."
+  },
+  {
+   "q": 35,
+   "question": "During a house visit the nurse finds a newborn with a feeding problem and a temperature of 35.2 degrees Celsius. The correct action is to",
+   "answer": "keep the baby warm with safe skin-to-skin contact and refer urgently",
+   "rule": "Keep the newborn warm and arrange urgent referral. Poor feeding with a temperature of 35.2 degrees Celsius can signal serious illness. Safe skin-to-skin contact with a clear airway helps conserve heat during transfer.",
+   "source": {
+    "title": "Essential Newborn Care Course – Keeping the newborn warm",
+    "url": "https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/modules/6-facilitator-notes-keeping-the-newborn-warm-15.03.22.pdf#page=20"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A hot bottle can burn the skin, and bathing increases heat loss."
+  },
+  {
+   "q": 36,
+   "question": "Which deaths count in the numerator of the standard maternal mortality ratio?",
+   "answer": "deaths due to or aggravated by pregnancy or its management during pregnancy or within 42 days of its end",
+   "rule": "Count deaths caused or aggravated by pregnancy or its management during pregnancy or within 42 days after it ends. The pregnancy need not have resulted in a live birth.",
+   "source": {
+    "title": "Maternal mortality ratio (per 100 000 live births)",
+    "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/26"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Incidental or accidental deaths are excluded even if they occur within that interval."
+  },
+  {
+   "q": 37,
+   "question": "A newborn and a pregnant woman live with someone diagnosed with infectious pulmonary tuberculosis. What should the community nurse arrange first?",
+   "answer": "prompt household contact evaluation with priority for the newborn",
+   "rule": "Arrange prompt evaluation of household contacts, especially the newborn. Very young infants can become seriously ill after exposure, and a clinician must assess for disease before deciding on preventive care.",
+   "source": {
+    "title": "1.2 TB screening and ruling out TB disease - TB Knowledge Sharing",
+    "url": "https://tbksp.who.int/en/node/39"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Moving house or giving an arbitrary antibiotic does not establish what care is needed."
+  },
+  {
+   "q": 38,
+   "question": "The nurse is preparing a community diagnosis for a village with poor sanitation. The statement should include",
+   "answer": "the problem, the population affected and the evidence",
+   "rule": "A community diagnosis identifies the problem, the affected population and supporting evidence. For example, a survey can document how many households in a particular neighbourhood lack safe sanitation.",
+   "source": {
+    "title": "GUIDELINES ON SANITATION",
+    "url": "https://iris.who.int/bitstream/handle/10665/274939/9789241514705-eng.pdf#page=17"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Naming individual families adds a privacy risk, while an unsupported opinion provides no baseline for comparison."
+  },
+  {
+   "q": 39,
+   "question": "A mother says she gives her one-year-old tea and biscuits instead of breast milk because it is cheaper. The nurse's best response is to",
+   "answer": "discuss the nutrient gap and suggest affordable local foods",
+   "rule": "Discuss affordable local foods such as soft rice with dal, vegetables and egg where available, alongside continued breastfeeding. Tea and biscuits alone provide too little dietary variety for a growing child.",
+   "source": {
+    "title": "Infant and young child feeding",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Blaming the mother ignores the cost concern and makes practical planning harder."
+  },
+  {
+   "q": 40,
+   "question": "Which measure is part of India's WIFS programme for preventing anaemia in adolescents?",
+   "answer": "weekly iron and folic acid supplements with periodic deworming",
+   "rule": "Weekly iron and folic acid supplements and periodic deworming are preventive components of WIFS. The two interventions follow different schedules.",
+   "source": {
+    "title": "Technical Handbook on Anaemia in Adolescents",
+    "url": "https://nhm.gov.in/images/pdf/programmes/wifs/guidelines/technical_handbook_on_anaemia.pdf#page=10"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Adolescents with suspected significant anaemia need assessment and appropriate referral, while routine transfusion of every adolescent has no place in this prevention programme."
+  },
+  {
+   "q": 41,
+   "question": "The nurse is told that a family has stopped attending the antenatal clinic after the second visit. The best follow-up is to",
+   "answer": "offer a home visit to understand barriers and help her resume care",
+   "rule": "Offer a home visit and ask the woman privately what made attendance difficult. If transport is the barrier, the nurse can help her plan a feasible return appointment.",
+   "source": {
+    "title": "Antenatal care for a positive",
+    "url": "https://iris.who.int/bitstream/handle/10665/379574/WHO-AFRO-ULC-2024-08-eng.pdf?sequence=1#page=37"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Removing her record interrupts follow-up, and a letter alone may leave the difficulty unresolved."
+  },
+  {
+   "q": 42,
+   "question": "In a survey, 80 per cent of all households have a toilet and 40 per cent of all households regularly use their own toilet. What should the nurse conclude?",
+   "answer": "there is a gap between access and use that needs investigation",
+   "rule": "The gap between toilet access and regular use needs investigation. It amounts to 40 percentage points because both figures refer to all households. Subtract 40 from 80 to find the gap.",
+   "source": {
+    "title": "GUIDELINES ON SANITATION",
+    "url": "https://iris.who.int/bitstream/handle/10665/274939/9789241514705-eng.pdf#page=17"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Ask about water, privacy and repairs before attributing the difference to unwillingness or faulty data."
+  },
+  {
+   "q": 43,
+   "question": "A community health nurse is asked to screen for hypertension at a village fair. The most practical approach is to",
+   "answer": "set up a stall and measure blood pressure of adults who consent",
+   "rule": "Offer blood pressure measurement to consenting adults in a quiet area where they can rest first. Explain abnormal readings and arrange appropriate reassessment, since a single screening reading generally needs confirmation.",
+   "source": {
+    "title": "Hypertension",
+    "url": "https://www.who.int/en/news-room/fact-sheets/detail/hypertension"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Inviting only known patients would miss people unaware of high blood pressure."
+  },
+  {
+   "q": 44,
+   "question": "The nurse observes that a village has many cases of scabies in children. The correct community approach is to",
+   "answer": "treat affected children and their household contacts together and hot-wash used clothing and bedding",
+   "rule": "Treat affected children and household contacts together because scabies can spread before itching begins. Wash recently used clothes and bedding in hot water and dry them thoroughly.",
+   "source": {
+    "title": "Scabies",
+    "url": "https://en.wikipedia.org/wiki/Scabies",
+    "quote": "in the same house should also be treated at the same time"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Treating only the child with a rash leaves untreated contacts who can pass the infestation back.",
+   "guidance": {
+    "title": "Scabies",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/scabies"
+   }
+  },
+  {
+   "q": 45,
+   "question": "The nurse is asked to explain the difference between incidence and prevalence. The correct explanation is that incidence measures",
+   "answer": "new cases arising in a period, while prevalence counts all existing cases",
+   "rule": "Incidence counts new cases arising over a specified period in a population at risk. Point prevalence includes everyone with the condition on a chosen date.",
+   "source": {
+    "title": "Incidence (epidemiology)",
+    "url": "https://en.wikipedia.org/wiki/Incidence_%28epidemiology%29",
+    "quote": "incidence reflects the number of new cases of a given medical condition in a"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Someone diagnosed last year who remains ill contributes to today's prevalence but is not a new case this year."
+  },
+  {
+   "q": 46,
+   "question": "During a school health check the nurse finds a child with a squint and poor vision in one eye. The nurse should",
+   "answer": "refer promptly for an eye examination to reduce the risk of lasting visual impairment",
+   "rule": "Refer the child promptly for an eye examination. A squint can cause the developing brain to rely more on one eye, leading to amblyopia.",
+   "source": {
+    "title": "Amblyopia",
+    "url": "https://en.wikipedia.org/wiki/Amblyopia",
+    "quote": "that interferes with focusing during early childhood. this can occur from poor alignment"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Early treatment improves the chance of better vision, while a front seat alone cannot correct unequal visual development.",
+   "guidance": {
+    "title": "Amblyopia (Lazy Eye) - National Eye Institute",
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye"
+   }
+  },
+  {
+   "q": 47,
+   "question": "Which weekly activity reduces dengue mosquito breeding around homes?",
+   "answer": "empty and scrub water containers and cover stored water",
+   "rule": "Empty and scrub water containers weekly and cover stored water. Scrubbing removes eggs that can remain attached to container walls even after water is poured away.",
+   "source": {
+    "title": "Dengue and severe dengue",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/dengue-and-severe-dengue"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Sleeping under a net at night alone leaves daytime bites and nearby breeding sites unaddressed."
+  },
+  {
+   "q": 48,
+   "question": "A community nurse is told that a woman in the village delivered at home and the placenta has not come out after one hour. The nurse should",
+   "answer": "arrange immediate emergency transfer for obstetric care",
+   "rule": "Arrange immediate transfer for emergency obstetric care. A placenta still undelivered an hour after birth can lead to severe postpartum bleeding even if the woman initially appears well.",
+   "source": {
+    "title": "Retained placenta",
+    "url": "https://en.wikipedia.org/wiki/Retained_placenta",
+    "quote": "commonly a cause of postpartum haemorrhage"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Waiting until tomorrow is unsafe, and forceful pulling on the cord can cause serious injury.",
+   "guidance": {
+    "title": "WHO recommendations on maternal health",
+    "url": "https://iris.who.int/bitstream/handle/10665/380666/9789240080591-eng.pdf?sequence=1#page=155"
+   }
+  },
+  {
+   "q": 49,
+   "question": "A village register shows many births but few immunisation entries. What should the nurse investigate first?",
+   "answer": "possible gaps in record linkage and follow-up of eligible children",
+   "rule": "Check how birth records are linked to immunisation follow-up. Match eligible children against cards and clinic records, accounting for age and doses given elsewhere.",
+   "source": {
+    "title": "Immunization registry",
+    "url": "https://en.wikipedia.org/wiki/Immunization_registry",
+    "quote": "geographic area. it consolidates the immunization records from multiple sources for each person living"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A blank entry could reflect missed documentation or a missed appointment and tells us nothing about vaccine effectiveness."
+  }
+ ]
+}
