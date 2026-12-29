@@ -17146,3 +17146,34 @@ url: "https://en.wikipedia.org/wiki/<Article>", quote: "<verbatim sentence from 
 carries wikitext crud (`]]`, `thumb`, `|`) is rejected, not trimmed by hand, and a row that finds no clean
 sentence keeps `confirmed_by_rule` and is counted as such in the ledger. Never invent a quote (R55).
 Batch 982 was brought up to this standard after it closed: 60 of 60 rows carry a quote.
+
+## Handoff — remaining batches to GPT (owner instruction, 29 Dec 2026)
+The audit continues from **batch 1220** under GPT. Nothing about the method changes: `audit/RULES.md`
+(R57, R58, R59, R55, R9), the per-batch order of work above, the gates below and the "one file, one batch"
+rule all stay in force. A batch is not done while any gate fails, and no key is changed without proof.
+
+State at handoff, measured by `python3 audit/coverage.py --check`:
+
+| | Files | Questions |
+|---|---:|---:|
+| Audited (distinct) | 1,158 | 92,973 |
+| Pending | 220 | 27,492 |
+| **Total** | **1,378** | **1,20,465** |
+
+- Batches 1205-1219 are committed on local `main` (the run's history) and are the last work of the previous
+  agent. `audit/pending-baseline-238.json` is the 238-file baseline; 18 of its entries are now closed, and
+  any other entry leaving the list is a miss.
+- The `computer-awareness` folder is closed. There is no `operating-system` file in it.
+- Next smallest pending files: `nursing-paramedical/community-health-nursing`, `first-aid-emergency`,
+  `fundamentals-nursing`, `health-programmes-assam`, `hospital-infection-control` (50 q each), then
+  `general-english/vocabulary/word-formation-roots` (203 q).
+- Before writing any explanation, read that row's stem, key and options (`git show origin/main:<file>` into
+  `/tmp/b<batch>.json` first, then `audit_file.py --check`). Write data modules with a heredoc, never
+  `printf`, and render through `audit/render.py`.
+- A row whose fact no article states in prose takes `confirmed_by_rule` with the reason in the note.
+  Never invent a quote (R55), never delete a question or an option (R59).
+- The gates, in order: `audit_file.py --check`, `--check --advice`, `crosscheck.py --file`,
+  `answer_positions.py`, `no_removal.py --base /tmp/b<batch>.json`, `verified_coverage.py --check`,
+  `digits945.py`, `scan_quality.py audit/deep-scan-<batch>.md --file`, `report.py`.
+- Publishing needs the owner's PAT: the sandbox token can read only. Keep the remote URL token free
+  afterwards, and the exposed PAT `ghp_PY7...` still has to be revoked by the owner.
