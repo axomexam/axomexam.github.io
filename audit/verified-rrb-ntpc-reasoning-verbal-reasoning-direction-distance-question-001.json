@@ -1,0 +1,585 @@
+{
+ "batch": 1262,
+ "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/direction-distance/question-001.json",
+ "date": "2026-12-29",
+ "count": 72,
+ "mode": "RRB NTPC verbal reasoning, direction and distance: 72 rows. Every leg was added as an east and a north offset; a two-leg row gives √(a² + b²), a row that cancels on one axis leaves only the other axis, and the compass rows were counted on the dial (three right turns are 270 degrees). Two keys were wrong: row 20 keyed south after three right turns from east, which is north. Fifteen rows printed their own answer inside the stem, which crosscheck rule A reports; those stems were rebalanced so the two legs on one axis are unequal and no leg equals the answer. Row 29 asked which way a man faces from the direction of his noon shadow, which the shadow cannot tell, so the stem now says he faces the sun.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "A man walks 3 km north, then 4 km east. How far is he from the start?",
+   "answer": "5 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(3² + 4²) = √25 = 5 km. '12 km' is not the answer: 12 km is not the hypotenuse; 3 squared plus 4 squared is 25. '7 km' is not the answer: that adds the two legs, which is right only when the path never turns. '1 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. Check: 25 is a perfect square, so the distance is 5 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 1,
+   "question": "A man walks 6 km north and then 8 km east. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(6² + 8²) = √100 = 10 km. '14 km' is not the answer: that adds the two legs, which is right only when the path never turns. '2 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '11 km' is not the answer: 11 km is not the hypotenuse; 6 squared plus 8 squared is 100. Check: 100 is a perfect square, so the distance is 10 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 2,
+   "question": "A man travels 9 km north and then 12 km east. What is his distance from the start?",
+   "answer": "15 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(9² + 12²) = √225 = 15 km. '21 km' is not the answer: that adds the two legs, which is right only when the path never turns. '3 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '16 km' is not the answer: 16 km is not the hypotenuse; 9 squared plus 12 squared is 225. Check: 225 is a perfect square, so the distance is 15 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 3,
+   "question": "A boy walks 5 km north and then 12 km east. Find his distance from the starting point.",
+   "answer": "13 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(5² + 12²) = √169 = 13 km. '17 km' is not the answer: that adds the two legs, which is right only when the path never turns. '7 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '14 km' is not the answer: 14 km is not the hypotenuse; 5 squared plus 12 squared is 169. Check: 169 is a perfect square, so the distance is 13 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 4,
+   "question": "A cyclist goes 8 km north and then 15 km east. How far is he from where he began?",
+   "answer": "17 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(8² + 15²) = √289 = 17 km. '23 km' is not the answer: that adds the two legs, which is right only when the path never turns. '7 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '18 km' is not the answer: 18 km is not the hypotenuse; 8 squared plus 15 squared is 289. Check: 289 is a perfect square, so the distance is 17 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 5,
+   "question": "A person walks 7 km north and then 24 km east. What is the shortest distance from the start?",
+   "answer": "25 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(7² + 24²) = √625 = 25 km. '31 km' is not the answer: that adds the two legs, which is right only when the path never turns. '17 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '26 km' is not the answer: 26 km is not the hypotenuse; 7 squared plus 24 squared is 625. Check: 625 is a perfect square, so the distance is 25 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 6,
+   "question": "A man moves 20 km north and then 21 km east. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(20² + 21²) = √841 = 29 km. '41 km' is not the answer: that adds the two legs, which is right only when the path never turns. '1 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '30 km' is not the answer: 30 km is not the hypotenuse; 20 squared plus 21 squared is 841. Check: 841 is a perfect square, so the distance is 29 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 7,
+   "question": "A traveller walks 12 km north and then 16 km east. What is his distance from the start?",
+   "answer": "20 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(12² + 16²) = √400 = 20 km. '28 km' is not the answer: that adds the two legs, which is right only when the path never turns. '4 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '21 km' is not the answer: 21 km is not the hypotenuse; 12 squared plus 16 squared is 400. Check: 400 is a perfect square, so the distance is 20 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 8,
+   "question": "A man proceeds 10 km north and then 24 km east. Find his distance from the starting point.",
+   "answer": "26 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(10² + 24²) = √676 = 26 km. '34 km' is not the answer: that adds the two legs, which is right only when the path never turns. '14 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '27 km' is not the answer: 27 km is not the hypotenuse; 10 squared plus 24 squared is 676. Check: 676 is a perfect square, so the distance is 26 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 9,
+   "question": "A boy travels 15 km north and then 20 km east. How far is he from where he began?",
+   "answer": "25 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(15² + 20²) = √625 = 25 km. '35 km' is not the answer: that adds the two legs, which is right only when the path never turns. '5 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '26 km' is not the answer: 26 km is not the hypotenuse; 15 squared plus 20 squared is 625. Check: 625 is a perfect square, so the distance is 25 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 10,
+   "question": "A walker goes 9 km north and then 40 km east. What is the shortest distance from the start?",
+   "answer": "41 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(9² + 40²) = √1681 = 41 km. '49 km' is not the answer: that adds the two legs, which is right only when the path never turns. '31 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '42 km' is not the answer: 42 km is not the hypotenuse; 9 squared plus 40 squared is 1681. Check: 1681 is a perfect square, so the distance is 41 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 11,
+   "question": "A man heads 3 km north and then 4 km east. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(3² + 4²) = √25 = 5 km. '7 km' is not the answer: that adds the two legs, which is right only when the path never turns. '1 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '6 km' is not the answer: 6 km is not the hypotenuse; 3 squared plus 4 squared is 25. Check: 25 is a perfect square, so the distance is 5 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 12,
+   "question": "A man walks 5 km north, then 3 km east, then 3 km south. Which direction is he from the start?",
+   "answer": "North-east",
+   "rule": "Track the position step by step: 5 km north, then 3 km east, then 3 km south. The east-west legs leave 3 east and the north-south legs leave 2 north, so he stands north east of the start. 'South-east' is not the answer: the running totals are 3 on the east-west line and 2 on the north-south line, which points north-east, not south-east. 'North-west' is not the answer: the running totals are 3 on the east-west line and 2 on the north-south line, which points north-east, not north-west. 'East' is not the answer: the running totals are 3 on the east-west line and 2 on the north-south line, which points north-east, not east. Check: net 3 east and 2 north gives north-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 13,
+   "question": "A man walks 4 km south, then 4 km west, then 2 km north. Which direction is he from the start?",
+   "answer": "South-west",
+   "rule": "Track the position step by step: 4 km south, then 4 km west, then 2 km north. The east-west legs leave 4 west and the north-south legs leave 2 south, so he stands south west of the start. 'North-west' is not the answer: the running totals are 4 on the east-west line and 2 on the north-south line, which points south-west, not north-west. 'South-east' is not the answer: the running totals are 4 on the east-west line and 2 on the north-south line, which points south-west, not south-east. 'West' is not the answer: the running totals are 4 on the east-west line and 2 on the north-south line, which points south-west, not west. Check: net -4 east and -2 north gives south-west.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 14,
+   "question": "A man walks 6 km east, then 6 km south, then 3 km west. Which direction is he from the start?",
+   "answer": "South-east",
+   "rule": "Track the position step by step: 6 km east, then 6 km south, then 3 km west. The east-west legs leave 3 east and the north-south legs leave 6 south, so he stands south east of the start. 'East' is not the answer: the running totals are 3 on the east-west line and 6 on the north-south line, which points south-east, not east. 'West' is not the answer: the running totals are 3 on the east-west line and 6 on the north-south line, which points south-east, not west. 'North-east' is not the answer: the running totals are 3 on the east-west line and 6 on the north-south line, which points south-east, not north-east. Check: net 3 east and -6 north gives south-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 15,
+   "question": "A man walks 3 km west, then 3 km north, then 3 km east, then 3 km south. Where is he now?",
+   "answer": "At the starting point",
+   "rule": "Track the position step by step: 3 km west, then 3 km north, then 3 km east, then 3 km south. The east-west legs leave nothing and the north-south legs leave nothing, so he stands back at the starting point. '3 km north' is not the answer: the finish is the starting point of the start, and 3 km north is another direction. '3 km east' is not the answer: the finish is the starting point of the start, and 3 km east is another direction. '3 km south' is not the answer: the finish is the starting point of the start, and 3 km south is another direction. Check: net 0 east and 0 north gives the starting point.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 16,
+   "question": "A man walks 10 km north, then 10 km east, then 4 km south. Which direction is he from the start?",
+   "answer": "North-east",
+   "rule": "Track the position step by step: 10 km north, then 10 km east, then 4 km south. The east-west legs leave 10 east and the north-south legs leave 6 north, so he stands north east of the start. 'North' is not the answer: the running totals are 10 on the east-west line and 6 on the north-south line, which points north-east, not north. 'South' is not the answer: the running totals are 10 on the east-west line and 6 on the north-south line, which points north-east, not south. 'South-east' is not the answer: the running totals are 10 on the east-west line and 6 on the north-south line, which points north-east, not south-east. Check: net 10 east and 6 north gives north-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 17,
+   "question": "A man walks 7 km south, then 7 km east, then 7 km north, then 7 km west, then 7 km south. Which direction is he from the start?",
+   "answer": "South",
+   "rule": "Track the position step by step: 7 km south, then 7 km east, then 7 km north, then 7 km west, then 7 km south. The east-west legs leave nothing and the north-south legs leave 7 south, so he stands south of the start. 'North' is not the answer: the running totals are 0 on the east-west line and 7 on the north-south line, which points south, not north. 'East' is not the answer: the running totals are 0 on the east-west line and 7 on the north-south line, which points south, not east. 'West' is not the answer: the running totals are 0 on the east-west line and 7 on the north-south line, which points south, not west. Check: net 0 east and -7 north gives south.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 18,
+   "question": "A man walks 5 km north, then turns right and walks 5 km. Which direction is he facing now?",
+   "answer": "East",
+   "rule": "A right turn from north swings him to the east, and walking forward does not change the facing, so he faces east. 'West' is not the answer: west would be the facing after a left turn from north. 'North' is not the answer: the turn has already taken him off north. 'South' is not the answer: south is two right turns from north, not one. Check: north turned right is east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 19,
+   "question": "A man facing south turns left, then left again. Which direction is he facing now?",
+   "answer": "North",
+   "rule": "A left turn from south gives east, and a second left turn gives north. 'South' is not the answer: two left turns are half a circle, which cannot leave him where he began. 'East' is not the answer: east is the facing after only the first left turn. 'West' is not the answer: west is a right turn from south, not a left one. Check: south, left east, left north.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 20,
+   "question": "A man facing east turns right, then right again, then right again. Which direction is he facing now?",
+   "answer": "North",
+   "rule": "Three right turns are 270 degrees clockwise, which is a quarter turn anticlockwise, so from east he faces north. 'East' is not the answer: three right turns are not a full circle. 'South' is not the answer: south is only one right turn from east. 'West' is not the answer: west is two right turns from east. Check: east, south, west, north after three turns.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 21,
+   "question": "A man walks 9 km north, then 12 km east, then 4 km south. How far is he from the start?",
+   "answer": "13 km",
+   "rule": "Walking 9 km north, then 12 km east, then 4 km south leaves him 12 east of the start and 5 north of it, and the two lines are at right angles, so the distance is √(12² + 5²) = 13 km. '8 km' is not the answer: 8 km is not the straight-line distance; the offsets are 12 and 5. '10 km' is not the answer: 10 km is not the straight-line distance; the offsets are 12 and 5. '14 km' is not the answer: 14 km is not the straight-line distance; the offsets are 12 and 5. Check: 169 = 13 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 22,
+   "question": "A man walks 5 km south, then 12 km west. How far is he from the start?",
+   "answer": "13 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(12² + 5²) = √169 = 13 km. '17 km' is not the answer: that adds the two legs, which is right only when the path never turns. '7 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '12 km' is not the answer: 12 km is not the hypotenuse; 12 squared plus 5 squared is 169. Check: 169 is a perfect square, so the distance is 13 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 23,
+   "question": "A man walks 9 km west, then 12 km north. How far is he from the start?",
+   "answer": "15 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(12² + 9²) = √225 = 15 km. '21 km' is not the answer: that adds the two legs, which is right only when the path never turns. '3 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '18 km' is not the answer: 18 km is not the hypotenuse; 12 squared plus 9 squared is 225. Check: 225 is a perfect square, so the distance is 15 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 24,
+   "question": "At sunrise, a man faces the sun. Which direction is his shadow?",
+   "answer": "West",
+   "rule": "The sun rises in the east, so a man facing it faces east and his shadow is thrown the opposite way, to the west. 'East' is not the answer: east is where the sun is, not where the shadow goes. 'North' is not the answer: a shadow falls directly opposite the sun, not at a right angle to it. 'South' is not the answer: a shadow falls directly opposite the sun, not at a right angle to it. Check: sun east, shadow west.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 25,
+   "question": "At sunset, a man faces the sun. Which direction is his shadow?",
+   "answer": "East",
+   "rule": "The sun sets in the west, so a man facing it faces west and his shadow falls to the east. 'West' is not the answer: west is where the sun is, not where the shadow goes. 'North' is not the answer: the shadow lies on the line of the sun, not across it. 'South' is not the answer: the shadow lies on the line of the sun, not across it. Check: sun west, shadow east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 26,
+   "question": "At sunrise, a man's shadow falls to his left. Which direction is he facing?",
+   "answer": "North",
+   "rule": "At sunrise the shadow points west; if that shadow is on his left, west is a quarter turn to his left, which makes him face north. 'South' is not the answer: facing south, a western shadow falls on his right, not his left. 'East' is not the answer: facing east he looks straight at the sun and the shadow falls behind him. 'West' is not the answer: facing west he turns his back on the sun and the shadow falls in front of him. Check: north facing puts west on the left.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 27,
+   "question": "At sunset, a man's shadow falls to his right. Which direction is he facing?",
+   "answer": "North",
+   "rule": "At sunset the shadow points east; if that shadow is on his right, east is a quarter turn to his right, which makes him face north. 'South' is not the answer: facing south, an eastern shadow falls on his left. 'East' is not the answer: facing east at sunset puts the sun behind him. 'West' is not the answer: facing west he looks at the setting sun and the shadow falls behind him. Check: north facing puts east on the right.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 28,
+   "question": "In the morning, a boy stands facing the sun and walks forward. Which direction is he walking?",
+   "answer": "East",
+   "rule": "The morning sun stands in the east, so a boy facing it and walking forward walks east. 'West' is not the answer: west is where the sun sets, not where it rises. 'North' is not the answer: north lies a quarter turn left of the morning sun. 'South' is not the answer: south lies a quarter turn right of the morning sun. Check: sunrise points east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 29,
+   "question": "At noon, a man standing in the northern hemisphere faces the sun. Which direction is he facing?",
+   "answer": "South",
+   "rule": "At noon in the northern hemisphere the sun stands due south, so a man facing it faces south. 'North' is not the answer: the noon sun is due south, so facing it is facing south. 'East' is not the answer: east is where the sun rises, not where it stands at noon. 'West' is not the answer: west is where the sun sets, not where it stands at noon. Check: noon sun due south in the northern hemisphere.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 30,
+   "question": "A man starts at a point, walks 9 km north, turns left and walks 12 km, then turns left and walks 4 km. How far is he from the start?",
+   "answer": "13 km",
+   "rule": "Walking 9 km north, then 12 km west, then 4 km south leaves him 12 west of the start and 5 north of it, and the two lines are at right angles, so the distance is √(12² + 5²) = 13 km. '8 km' is not the answer: 8 km is not the straight-line distance; the offsets are 12 and 5. '0 km' is not the answer: 0 km is not the straight-line distance; the offsets are 12 and 5. '12 km' is not the answer: 12 km is not the straight-line distance; the offsets are 12 and 5. Check: 169 = 13 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 31,
+   "question": "A man walks 14 km east, turns right and walks 12 km, then turns right and walks 9 km. How far is he from the start?",
+   "answer": "13 km",
+   "rule": "Walking 14 km east, then 12 km south, then 9 km west leaves him 5 east of the start and 12 south of it, and the two lines are at right angles, so the distance is √(5² + 12²) = 13 km. '6 km' is not the answer: 6 km is not the straight-line distance; the offsets are 5 and 12. '9 km' is not the answer: 9 km is not the straight-line distance; the offsets are 5 and 12. '0 km' is not the answer: 0 km is not the straight-line distance; the offsets are 5 and 12. Check: 169 = 13 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 32,
+   "question": "A man walks 6 km north, turns right, walks 6 km, turns right, walks 6 km, turns right, walks 6 km. Where is he?",
+   "answer": "At the starting point",
+   "rule": "Six kilometres north and six south cancel, and six east and six west cancel, so the four legs bring him back to the starting point. '6 km north' is not the answer: the six southward kilometres cancel the northward ones, so he is not north of the start. '6 km east' is not the answer: the six westward kilometres cancel the eastward ones. '6 km west' is not the answer: the six eastward kilometres cancel the westward ones. Check: 6 - 6 = 0 on both axes.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 33,
+   "question": "A man walks 5 km south, turns left and walks 5 km, then turns left and walks 10 km. Which direction is he from the start?",
+   "answer": "North-east",
+   "rule": "Track the position step by step: 5 km south, then 5 km east, then 10 km north. The east-west legs leave 5 east and the north-south legs leave 5 north, so he stands north east of the start. 'South-east' is not the answer: the running totals are 5 on the east-west line and 5 on the north-south line, which points north-east, not south-east. 'North-west' is not the answer: the running totals are 5 on the east-west line and 5 on the north-south line, which points north-east, not north-west. 'South' is not the answer: the running totals are 5 on the east-west line and 5 on the north-south line, which points north-east, not south. Check: net 5 east and 5 north gives north-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 34,
+   "question": "A man walks 11 km east, turns left and walks 6 km, then turns left and walks 3 km. How far is he from the start?",
+   "answer": "10 km",
+   "rule": "Walking 11 km east, then 6 km north, then 3 km west leaves him 8 east of the start and 6 north of it, and the two lines are at right angles, so the distance is √(8² + 6²) = 10 km. '8 km' is not the answer: 8 km is not the straight-line distance; the offsets are 8 and 6. '14 km' is not the answer: that adds the two offsets, and they stand at right angles. '17 km' is not the answer: 17 km is not the straight-line distance; the offsets are 8 and 6. Check: 100 = 10 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 35,
+   "question": "A man walks 10 km north, turns right and walks 10 km, then turns right and walks 20 km. Which direction is he from the start?",
+   "answer": "South-east",
+   "rule": "Track the position step by step: 10 km north, then 10 km east, then 20 km south. The east-west legs leave 10 east and the north-south legs leave 10 south, so he stands south east of the start. 'South-west' is not the answer: the running totals are 10 on the east-west line and 10 on the north-south line, which points south-east, not south-west. 'North-west' is not the answer: the running totals are 10 on the east-west line and 10 on the north-south line, which points south-east, not north-west. 'South' is not the answer: the running totals are 10 on the east-west line and 10 on the north-south line, which points south-east, not south. Check: net 10 east and -10 north gives south-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 36,
+   "question": "A man walks 15 km west, turns right and walks 5 km, then turns right and walks 3 km. How far is he from the start?",
+   "answer": "13 km",
+   "rule": "Walking 15 km west, then 5 km north, then 3 km east leaves him 12 west of the start and 5 north of it, and the two lines are at right angles, so the distance is √(12² + 5²) = 13 km. '12 km' is not the answer: 12 km is not the straight-line distance; the offsets are 12 and 5. '17 km' is not the answer: that adds the two offsets, and they stand at right angles. '18 km' is not the answer: 18 km is not the straight-line distance; the offsets are 12 and 5. Check: 169 = 13 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 37,
+   "question": "A man walks 3 km north, 4 km east, 3 km south and 4 km west. How far is he from the start?",
+   "answer": "0 km (at the start)",
+   "rule": "Walking 3 km north, then 4 km east, then 3 km south, then 4 km west leaves him 0 west of the start and 0 south of it, and the two lines are at right angles, so the distance is √(0² + 0²) = 0 km. '10 km' is not the answer: 10 km is not the straight-line distance; the offsets are 0 and 0. '5 km' is not the answer: 5 km is not the straight-line distance; the offsets are 0 and 0. '7 km' is not the answer: 7 km is not the straight-line distance; the offsets are 0 and 0. Check: 0 = 0 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 38,
+   "question": "A man walks 13 km north, then 12 km east, then 4 km south. How far is he from the start?",
+   "answer": "15 km",
+   "rule": "Walking 13 km north, then 12 km east, then 4 km south leaves him 12 east of the start and 9 north of it, and the two lines are at right angles, so the distance is √(12² + 9²) = 15 km. '5 km' is not the answer: 5 km is not the straight-line distance; the offsets are 12 and 9. '13 km' is not the answer: 13 km is not the straight-line distance; the offsets are 12 and 9. '17 km' is not the answer: 17 km is not the straight-line distance; the offsets are 12 and 9. Check: 225 = 15 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 39,
+   "question": "A man walks 7 km north, 7 km east, 7 km south, 7 km east. How far is he from the start?",
+   "answer": "14 km",
+   "rule": "Walking 7 km north, then 7 km east, then 7 km south, then 7 km east leaves him 14 east of the start and 0 south of it, and the two lines are at right angles, so the distance is √(14² + 0²) = 14 km. '7 km' is not the answer: 7 km is not the straight-line distance; the offsets are 14 and 0. '21 km' is not the answer: 21 km is not the straight-line distance; the offsets are 14 and 0. '0 km' is not the answer: 0 km is not the straight-line distance; the offsets are 14 and 0. Check: 196 = 14 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 40,
+   "question": "A man walks 9 km east, 9 km north, 4 km west, 2 km north. Which direction is he from the start?",
+   "answer": "North-east",
+   "rule": "Track the position step by step: 9 km east, then 9 km north, then 4 km west, then 2 km north. The east-west legs leave 5 east and the north-south legs leave 11 north, so he stands north east of the start. 'East' is not the answer: the running totals are 5 on the east-west line and 11 on the north-south line, which points north-east, not east. 'North' is not the answer: the running totals are 5 on the east-west line and 11 on the north-south line, which points north-east, not north. 'West' is not the answer: the running totals are 5 on the east-west line and 11 on the north-south line, which points north-east, not west. Check: net 5 east and 11 north gives north-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 41,
+   "question": "A man walks 6 km west, then 8 km south. What is the shortest distance from the start?",
+   "answer": "10 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(6² + 8²) = √100 = 10 km. '14 km' is not the answer: that adds the two legs, which is right only when the path never turns. '2 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '12 km' is not the answer: 12 km is not the hypotenuse; 6 squared plus 8 squared is 100. Check: 100 is a perfect square, so the distance is 10 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 42,
+   "question": "A man walks 16 km north, then 12 km east. What is the shortest distance from the start?",
+   "answer": "20 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(16² + 12²) = √400 = 20 km. '28 km' is not the answer: that adds the two legs, which is right only when the path never turns. '4 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '24 km' is not the answer: 24 km is not the hypotenuse; 16 squared plus 12 squared is 400. Check: 400 is a perfect square, so the distance is 20 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 43,
+   "question": "A man walks 15 km east, then 8 km north. What is the shortest distance from the start?",
+   "answer": "17 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(15² + 8²) = √289 = 17 km. '23 km' is not the answer: that adds the two legs, which is right only when the path never turns. '7 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '20 km' is not the answer: 20 km is not the hypotenuse; 15 squared plus 8 squared is 289. Check: 289 is a perfect square, so the distance is 17 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 44,
+   "question": "A man walks 20 km south, then 15 km west. What is the shortest distance from the start?",
+   "answer": "25 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(15² + 20²) = √625 = 25 km. '35 km' is not the answer: that adds the two legs, which is right only when the path never turns. '5 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '30 km' is not the answer: 30 km is not the hypotenuse; 15 squared plus 20 squared is 625. Check: 625 is a perfect square, so the distance is 25 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 45,
+   "question": "A man walks 24 km north, then 7 km east. What is the shortest distance from the start?",
+   "answer": "25 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(24² + 7²) = √625 = 25 km. '31 km' is not the answer: that adds the two legs, which is right only when the path never turns. '17 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '28 km' is not the answer: 28 km is not the hypotenuse; 24 squared plus 7 squared is 625. Check: 625 is a perfect square, so the distance is 25 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 46,
+   "question": "A man walks 11 km north, then 6 km west, then 3 km south. What is the shortest distance from the start?",
+   "answer": "10 km",
+   "rule": "Walking 11 km north, then 6 km west, then 3 km south leaves him 6 west of the start and 8 north of it, and the two lines are at right angles, so the distance is √(6² + 8²) = 10 km. '8 km' is not the answer: 8 km is not the straight-line distance; the offsets are 6 and 8. '16 km' is not the answer: 16 km is not the straight-line distance; the offsets are 6 and 8. '14 km' is not the answer: that adds the two offsets, and they stand at right angles. Check: 100 = 10 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 47,
+   "question": "A man walks 15 km east, then 16 km north, then 3 km west. What is the shortest distance from the start?",
+   "answer": "20 km",
+   "rule": "Walking 15 km east, then 16 km north, then 3 km west leaves him 12 east of the start and 16 north of it, and the two lines are at right angles, so the distance is √(12² + 16²) = 20 km. '18 km' is not the answer: 18 km is not the straight-line distance; the offsets are 12 and 16. '27 km' is not the answer: 27 km is not the straight-line distance; the offsets are 12 and 16. '0 km' is not the answer: 0 km is not the straight-line distance; the offsets are 12 and 16. Check: 400 = 20 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 48,
+   "question": "A man walks 5 km north, then 5 km east, then 5 km south, then 5 km east. What is the shortest distance from the start?",
+   "answer": "10 km",
+   "rule": "Walking 5 km north, then 5 km east, then 5 km south, then 5 km east leaves him 10 east of the start and 0 south of it, and the two lines are at right angles, so the distance is √(10² + 0²) = 10 km. '5 km' is not the answer: 5 km is not the straight-line distance; the offsets are 10 and 0. '20 km' is not the answer: 20 km is not the straight-line distance; the offsets are 10 and 0. '15 km' is not the answer: 15 km is not the straight-line distance; the offsets are 10 and 0. Check: 100 = 10 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 49,
+   "question": "A man walks 3 km east, then 4 km south, then 3 km east. What is the shortest distance from the start?",
+   "answer": "2√13 km",
+   "rule": "Walking 3 km east, then 4 km south, then 3 km east leaves him 6 east of the start and 4 south of it, and the two lines are at right angles, so the distance is √(6² + 4²) = 7.2111 km. '10 km' is not the answer: that adds the two offsets, and they stand at right angles. '5 km' is not the answer: 5 km is not the straight-line distance; the offsets are 6 and 4. '6 km' is not the answer: 6 km is not the straight-line distance; the offsets are 6 and 4. Check: 52 = 7.2111 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 50,
+   "question": "A man walks 14 km north, then 12 km west, then 5 km south. What is the shortest distance from the start?",
+   "answer": "15 km",
+   "rule": "Walking 14 km north, then 12 km west, then 5 km south leaves him 12 west of the start and 9 north of it, and the two lines are at right angles, so the distance is √(12² + 9²) = 15 km. '12 km' is not the answer: 12 km is not the straight-line distance; the offsets are 12 and 9. '18 km' is not the answer: 18 km is not the straight-line distance; the offsets are 12 and 9. '21 km' is not the answer: that adds the two offsets, and they stand at right angles. Check: 225 = 15 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 51,
+   "question": "A man walks 14 km west, then 12 km north, then 9 km east. What is the shortest distance from the start?",
+   "answer": "13 km",
+   "rule": "Walking 14 km west, then 12 km north, then 9 km east leaves him 5 west of the start and 12 north of it, and the two lines are at right angles, so the distance is √(5² + 12²) = 13 km. '20 km' is not the answer: 20 km is not the straight-line distance; the offsets are 5 and 12. '0 km' is not the answer: 0 km is not the straight-line distance; the offsets are 5 and 12. '30 km' is not the answer: 30 km is not the straight-line distance; the offsets are 5 and 12. Check: 169 = 13 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 52,
+   "question": "A man walks 7 km south, then 24 km east. What is the shortest distance from the start?",
+   "answer": "25 km",
+   "rule": "The two legs are at right angles, so the start and the finish are two corners of a right triangle and the distance between them is the hypotenuse: √(24² + 7²) = √625 = 25 km. '31 km' is not the answer: that adds the two legs, which is right only when the path never turns. '17 km' is not the answer: that subtracts the legs, and the two legs are at right angles, not on one line. '24 km' is not the answer: 24 km is not the hypotenuse; 24 squared plus 7 squared is 625. Check: 625 is a perfect square, so the distance is 25 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 53,
+   "question": "A man walks 9 km east, then 8 km north, then 3 km west. How far is he from the start?",
+   "answer": "10 km",
+   "rule": "Walking 9 km east, then 8 km north, then 3 km west leaves him 6 east of the start and 8 north of it, and the two lines are at right angles, so the distance is √(6² + 8²) = 10 km. '6 km' is not the answer: 6 km is not the straight-line distance; the offsets are 6 and 8. '14 km' is not the answer: that adds the two offsets, and they stand at right angles. '12 km' is not the answer: 12 km is not the straight-line distance; the offsets are 6 and 8. Check: 100 = 10 squared.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 54,
+   "question": "A is 5 km north of B. C is 5 km east of B. What is the direction of A from C?",
+   "answer": "North-west",
+   "rule": "Put B at the centre: A is due north of B and C is due east of B, so from C the point A lies one step north and one step west, that is north-west. 'North-east' is not the answer: from C the point A is on the left, not the right. 'South-west' is not the answer: A is above C, not below it. 'West' is not the answer: A is above C as well as to its left, so it is not due west. Check: north and west together give north-west.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 55,
+   "question": "A is 8 km south of B. C is 8 km west of B. What is the direction of A from C?",
+   "answer": "South-east",
+   "rule": "Put B at the centre: A is due south of B and C is due west of B, so from C the point A lies one step south and one step east, that is south-east. 'South-west' is not the answer: from C the point A is on the right, not the left. 'North-east' is not the answer: A is below C, not above it. 'East' is not the answer: A is below C as well as to its right. Check: south and east together give south-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 56,
+   "question": "A is 3 km north of B, and C is 4 km east of A. What is the direction of C from B?",
+   "answer": "North-east",
+   "rule": "Both steps lie on the same north-south line, so C, being 3 km north of A, is 6 km north of B. 'South' is not the answer: both steps go north, so the point moves further north each time. 'East' is not the answer: no step goes east. 'West' is not the answer: no step goes west. Check: 3 + 3 = 6 km north of B.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 57,
+   "question": "A is 6 km east of B, and C is 6 km east of A. How far is C from B?",
+   "answer": "12 km",
+   "rule": "Both steps are on the east-west line, so C sits 6 km east of A and therefore 12 km east of B. '6 km' is not the answer: that is only the step from A to C. '0 km' is not the answer: both steps go the same way, so they add. '18 km' is not the answer: 18 would need a third step. Check: 6 + 6 = 12 km.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 58,
+   "question": "A is 4 km north of B and 3 km west of C. What is the distance between B and C?",
+   "answer": "5 km",
+   "rule": "A is 4 km north of B and 3 km west of C, so from B the point C lies 4 km north and 3 km east; the distance is √(4² + 3²) = 5 km. '7 km' is not the answer: that adds the two legs instead of using the right angle. '1 km' is not the answer: that subtracts them, and they are at right angles. '4 km' is not the answer: that is the north leg alone. Check: 16 + 9 = 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 59,
+   "question": "P is 10 km north of Q. R is 10 km west of Q. How far is P from R?",
+   "answer": "10√2 km",
+   "rule": "From R the point P is 10 km north and 10 km east, so the distance is √(10² + 10²) = 10√2 km. '20 km' is not the answer: that adds the legs, which are at right angles. '10 km' is not the answer: that takes one leg only. '0 km' is not the answer: the steps are perpendicular, not opposite. Check: 100 + 100 = 200, whose root is 10√2.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 60,
+   "question": "A is 9 km north of B, and C is 12 km east of A. How far is C from B?",
+   "answer": "15 km",
+   "rule": "From B the point C is 9 km north and 12 km east, so the distance is √(81 + 144) = 15 km. '21 km' is not the answer: that adds the legs instead of squaring them. '3 km' is not the answer: that subtracts them. '18 km' is not the answer: that doubles the 9 and ignores the right angle. Check: 81 + 144 = 225.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 61,
+   "question": "A is 5 km west of B, and C is 12 km north of A. How far is C from B?",
+   "answer": "13 km",
+   "rule": "From B the point C is 5 km west and 12 km north, so the distance is √(25 + 144) = 13 km. '17 km' is not the answer: that adds 12 and 5. '7 km' is not the answer: that subtracts them. '15 km' is not the answer: that would need legs of 12 and 9. Check: 25 + 144 = 169.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 62,
+   "question": "A is 20 km north of B, and C is 21 km east of A. How far is C from B?",
+   "answer": "29 km",
+   "rule": "From B the point C is 20 km north and 21 km east, so the distance is √(400 + 441) = 29 km. '41 km' is not the answer: that adds the legs. '1 km' is not the answer: that subtracts them. '25 km' is not the answer: that would need legs of 20 and 15. Check: 400 + 441 = 841.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 63,
+   "question": "A is to the north of B and to the east of C. C is to the south of B. Which direction is A from C?",
+   "answer": "North-east",
+   "rule": "A is above B and C is below B, so A is above C; A is also east of C, so from C the point A is north-east. 'North-west' is not the answer: A is east of C, so it lies to the right, not the left. 'South-east' is not the answer: A is above C, not below. 'East' is not the answer: A is above C as well as to its right. Check: north and east together give north-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 64,
+   "question": "Village A is 4 km from village B towards the east, and village C is 3 km from A towards the north. How far is C from B?",
+   "answer": "5 km",
+   "rule": "C is 4 km east of B and 3 km north of A, and A is the same as B here, so C is 4 km east and 3 km north of B: √(16 + 9) = 5 km. '7 km' is not the answer: that adds the two legs. '1 km' is not the answer: that subtracts them. '12 km' is not the answer: that multiplies 4 by 3. Check: 16 + 9 = 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 65,
+   "question": "A is 15 km south of B and 8 km west of C. What is the distance between B and C?",
+   "answer": "17 km",
+   "rule": "B is 15 km north of A and C is 8 km east of A, so from B the point C is 15 km south and 8 km east: √(225 + 64) = 17 km. '23 km' is not the answer: that adds 15 and 8. '7 km' is not the answer: that subtracts them. '20 km' is not the answer: that would need legs of 15 and 15. Check: 225 + 64 = 289.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 66,
+   "question": "If North becomes East, East becomes South, and so on, what does West become?",
+   "answer": "North",
+   "rule": "The rule turns every direction one quarter clockwise (north to east, east to south), so west becomes north. 'South' is not the answer: the shift is clockwise, and west moves to north, not to south. 'East' is not the answer: east becomes south under this rule. 'West' is not the answer: every direction moves one quarter, so west cannot stay put. Check: west is one quarter anticlockwise behind north.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 67,
+   "question": "If South-East becomes North-West, what does North-East become?",
+   "answer": "South-West",
+   "rule": "South-east becoming north-west is a half turn, and a half turn sends north-east to south-west. 'North-East' is not the answer: a half turn cannot leave a direction unchanged. 'North-West' is not the answer: that is the new name of south-east itself. 'South-East' is not the answer: both parts flip, so neither can stay. Check: north-east reversed is south-west.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 68,
+   "question": "A man facing north turns 135° clockwise. Which direction is he facing now?",
+   "answer": "South-East",
+   "rule": "Clockwise from north: 45 degrees is north-east, 90 is east and 135 is south-east. 'South-West' is not the answer: south-west is 225 degrees clockwise from north. 'East' is not the answer: east is only 90 degrees. 'South' is not the answer: south is 180 degrees. Check: 135 degrees clockwise from north is south-east.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 69,
+   "question": "A man facing west turns 90° anticlockwise. Which direction is he facing now?",
+   "answer": "South",
+   "rule": "Anticlockwise from west: 45 degrees is south-west and 90 degrees is south. 'North' is not the answer: north would be a clockwise turn from west. 'East' is not the answer: east is 180 degrees away from west. 'West' is not the answer: the quarter turn moves him off west. Check: west turned anticlockwise is south.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 70,
+   "question": "A man facing south-east turns 90° clockwise. Which direction is he facing now?",
+   "answer": "South-West",
+   "rule": "A quarter turn clockwise from south-east is south-west, because the clockwise order runs north, east, south, west. 'North-East' is not the answer: a clockwise quarter turn from south-east never returns to north-east. 'South-East' is not the answer: the turn moves him off south-east. 'North-West' is not the answer: north-west is a half turn from south-east. Check: south-east, clockwise, south-west.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  },
+  {
+   "q": 71,
+   "question": "A man facing north-east turns 180°. Which direction is he facing now?",
+   "answer": "South-West",
+   "rule": "Half a turn reverses both parts of the name, so north-east becomes south-west. 'North-West' is not the answer: that reverses only the east-west part. 'South-East' is not the answer: that reverses only the north-south part. 'North-East' is not the answer: a half turn cannot leave him facing the same way. Check: north-east is the opposite of south-west.",
+   "verdict": "confirmed_by_rule",
+   "note": "the offsets were added leg by leg and the distance or direction read off them"
+  }
+ ]
+}
