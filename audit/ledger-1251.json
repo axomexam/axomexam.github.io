@@ -1,0 +1,53 @@
+{
+ "batch": 1251,
+ "file": "data/exams/rrb-ntpc/mathematics/lcm-hcf/question-001.json",
+ "date": "2026-12-29",
+ "questions": 71,
+ "explanation_rewrites": 71,
+ "subject": "RRB NTPC mathematics, LCM and HCF: 71 questions.",
+ "key_check": "Every key was recomputed by prime factorisation and by the standard rules: LCM and HCF of integers (36, 72, 240, 48, 42, 27, 1440, 5940, 2145, 6930), the relation HCF × LCM = product (rows 5, 6, 7, 47, 56), LCM of fractions as LCM(numerators)/HCF(denominators) (8/3, 10, 36, 15/2) and HCF of fractions as HCF(numerators)/LCM(denominators) (6/35, 3/1400), decimal LCM and HCF by clearing the point (1.8, 0.12, 1.5), same-remainder problems by the HCF of the differences (35, 52, 48), remainder problems by LCM plus the remainder (151, 1580, 129, 183, 365) and by LCM minus one (89), greatest and least four or five digit multiples (9720, 9900, 10080), ratio problems by k times the ratio terms (180, 10, 144, 2145, 72, 8) and the m in 65m − 117 (m = 2).",
+ "wrong_keys": [
+  {
+   "q": 61,
+   "stem": "The LCM of 0.25, 0.5 and 0.75 is:",
+   "was": "0.75",
+   "now": "1.5",
+   "why": "0.75 ÷ 0.5 = 1.5, so 0.75 is not a multiple of 0.5; 1.5 is the least number that 0.25, 0.5 and 0.75 all divide"
+  }
+ ],
+ "structural_fixes": [
+  "71 explanations were bare one-line workings under 35 words; each now gives the method, the working, the error behind each of the three wrong options and a check line, in English and Assamese.",
+  "Row 10 wrote the answer as \"18/10 = 1.8\", which crosscheck G read as the answer \"1\"; the rule now says \"eighteen tenths is 1.8\"."
+ ],
+ "facts_needing_care": [
+  "Row 48: the LCM of 1/2 and 1/3 is 1, from LCM(1,1)/HCF(2,3); 6 is the common wrong answer.",
+  "Row 47: the HCF of 6/15 and 4/25 is 2/75, from HCF(6,4)/LCM(15,25); 2/5 is the common wrong answer.",
+  "Row 45: 45H + H = 46H = 1150 gives H = 25, not 45.",
+  "Row 44 and 55: the number of pairs is the count of co-prime pairs with the right sum, four and two respectively.",
+  "Row 61: 0.75 is not a multiple of 0.5, so the LCM of 0.25, 0.5 and 0.75 is 1.5."
+ ],
+ "gates": {
+  "audit_file": "PASS 71 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A19 B18 C18 D16",
+  "no_removal": "PASS 71->71 and 284->284",
+  "verified_coverage": "PASS 71/71",
+  "digits": "PASS",
+  "scan_quality": "PASS 71 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 71,
+  "factual_wrong": 1,
+  "structural_fixes": 2,
+  "explanation_rewrites": 71,
+  "already_correct": 70,
+  "removed": 0
+ },
+ "final_state": "71 rows, both languages complete, one key corrected at row 61, one rule reworded at row 10.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-lcm-hcf-question-001.json",
+  "generator": "audit/fix1251.py",
+  "reasoning": "audit/reasons_1251.py"
+ }
+}
