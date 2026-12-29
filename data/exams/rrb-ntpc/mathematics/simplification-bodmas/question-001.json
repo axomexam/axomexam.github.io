@@ -25,8 +25,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "By BODMAS: 6÷3=2, 4×2=8, so 8+8−2=14.",
-      "as": "BODMAS অনুসৰি: 6÷3=2, 4×2=8, গতিকে 8+8−2=14।"
+      "en": "Multiplication and division come before addition and subtraction: 4 × 2 = 8 and 6 ÷ 3 = 2, so 8 + 8 − 2 = 14. '16' is not the answer: it adds 8 + 4 + 2 + 6 and then takes 6 off wrongly. '10' is not the answer: it subtracts before dividing: 8 + 8 − 6 = 10 with the 3 ignored. '12' is not the answer: it works strictly left to right: (8 + 4) × 2 = 24, then 24 − 6 = 18 is not used either. Check: 8 + 8 − 2 = 14.",
+      "as": "পূৰণ আৰু হৰণ আগে: 4 × 2 = 8, 6 ÷ 3 = 2, গতিকে 8 + 8 − 2 = 14। '16' উত্তৰ নহয়: ই 8 + 4 + 2 + 6 যোগ কৰি 6 বিয়োগ কৰে। '10' উত্তৰ নহয়: ই হৰণৰ আগে বিয়োগ কৰি 3 পাহৰে। '12' উত্তৰ নহয়: ই কেৱল বাওঁৰ পৰা সোঁলৈ কৰি 8 + 4 = 12 লয়। পৰীক্ষা: 8 + 8 − 2 = 14।"
     }
   },
   {
@@ -54,8 +54,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "By BODMAS: 12-8=4, 3x4=12, so 5+12-6=11.",
-      "as": "BODMAS অনুসৰি: 12−8=4, 3×4=12, গতিকে 5+12−6=11।"
+      "en": "Brackets first: 12 − 8 = 4, then 3 × 4 = 12, so 5 + 12 − 6 = 11. '17' is not the answer: it takes 12 − 8 as 4 but then adds the 6 instead of subtracting. '5' is not the answer: it subtracts both the 4 and the 6 from 15. '23' is not the answer: it adds 3 × 12 first and ignores the bracket. Check: 5 + 12 − 6 = 11.",
+      "as": "প্ৰথমে বন্ধনী: 12 − 8 = 4, তাৰ পিছত 3 × 4 = 12, গতিকে 5 + 12 − 6 = 11। '17' উত্তৰ নহয়: ই 12 − 8 = 4 লৈ 6 বিয়োগ নকৰি যোগ কৰে। '5' উত্তৰ নহয়: ই 15 ৰ পৰা 4 আৰু 6 দুয়ো বিয়োগ কৰে। '23' উত্তৰ নহয়: ই বন্ধনী পাহৰি 3 × 12 যোগ কৰে। পৰীক্ষা: 5 + 12 − 6 = 11।"
     },
     "id": "simplification-bodmas-002"
   },
@@ -84,8 +84,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "By BODMAS: 24÷6=4, 4x3=12, so 4+12-5=11.",
-      "as": "BODMAS অনুসৰি: 24÷6=4, 4×3=12, গতিকে 4+12−5=11।"
+      "en": "Division and multiplication first, left to right: 24 ÷ 6 = 4 and 4 × 3 = 12, so 4 + 12 − 5 = 11. '13' is not the answer: it adds 24 ÷ 6 as 4 and then counts the 3 twice. '17' is not the answer: it adds 4 + 3 × 3 + 4 instead of 4 + 12 − 5. '9' is not the answer: it subtracts the 5 from 4 before adding 12. Check: 4 + 12 − 5 = 11.",
+      "as": "প্ৰথমে হৰণ আৰু পূৰণ, বাওঁৰ পৰা সোঁলৈ: 4 আৰু 12, গতিকে 4 + 12 − 5 = 11। '13' উত্তৰ নহয়: ই 3 ক দুবাৰ গণে। '17' উত্তৰ নহয়: ই 4 + 12 − 5 ৰ সলনি 4 + 9 + 4 কৰে। '9' উত্তৰ নহয়: ই 12 যোগ কৰাৰ আগে 4 ৰ পৰা 5 বিয়োগ কৰে। পৰীক্ষা: 4 + 12 − 5 = 11।"
     },
     "id": "simplification-bodmas-003"
   },
@@ -114,8 +114,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "By BODMAS: 4x3=12, 24÷8=3, so 18-12+3=9.",
-      "as": "BODMAS অনুসৰি: 4×3=12, 24÷8=3, গতিকে 18−12+3=9।"
+      "en": "Multiply and divide before adding or subtracting: 4 × 3 = 12 and 24 ÷ 8 = 3, so 18 − 12 + 3 = 9. '15' is not the answer: it adds 3 instead of subtracting 12 and keeps the sign wrong twice. '3' is not the answer: it subtracts 18 − 12 − 3. '12' is not the answer: it subtracts 24 ÷ 8 from 12. Check: 18 − 12 + 3 = 9.",
+      "as": "পূৰণ আৰু হৰণ আগে: 12 আৰু 3, গতিকে 18 − 12 + 3 = 9। '15' উত্তৰ নহয়: ই 12 বিয়োগ নকৰি যোগ কৰে। '3' উত্তৰ নহয়: ই 18 − 12 − 3 কৰে। '12' উত্তৰ নহয়: ই 12 ৰ পৰা 24 ÷ 8 বিয়োগ কৰে। পৰীক্ষা: 18 − 12 + 3 = 9।"
     },
     "id": "simplification-bodmas-004"
   },
@@ -144,8 +144,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Division is done left to right: 50÷5=10, then 10÷2=5.",
-      "as": "হৰণ বাওঁৰ পৰা সোঁৱে কৰা হয়: 50÷5=10, তাৰ পিছত 10÷2=5।"
+      "en": "Two divisions in a row go left to right: 50 ÷ 5 = 10 and 10 ÷ 2 = 5. '20' is not the answer: it multiplies instead of dividing the second time. '2' is not the answer: it divides 5 by 2 first and then 50 by 2.5. '10' is not the answer: it stops after the first division. Check: 10 ÷ 2 = 5.",
+      "as": "দুটা হৰণ বাওঁৰ পৰা সোঁলৈ: 50 ÷ 5 = 10, 10 ÷ 2 = 5। '20' উত্তৰ নহয়: ই দ্বিতীয়বাৰ হৰণ নকৰি পূৰণ কৰে। '2' উত্তৰ নহয়: ই প্ৰথমে 5 ক 2 ৰে ভাগ কৰে। '10' উত্তৰ নহয়: ই প্ৰথম হৰণৰ পিছত ৰয়। পৰীক্ষা: 10 ÷ 2 = 5।"
     },
     "id": "simplification-bodmas-005"
   },
@@ -174,8 +174,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Division and multiplication are equal in order: 72÷8=9, then 9x3=27.",
-      "as": "হৰণ আৰু পূৰণৰ ক্ৰম সমান: 72÷8=9, তাৰ পিছত 9×3=27।"
+      "en": "Division and multiplication have equal rank, so work left to right: 72 ÷ 8 = 9 and 9 × 3 = 27. '3' is not the answer: it multiplies 8 × 3 first and then divides. '9' is not the answer: it stops after the division. '192' is not the answer: it multiplies 72 by 3 and divides by 8 in the wrong order. Check: 9 × 3 = 27.",
+      "as": "হৰণ আৰু পূৰণ সমান, গতিকে বাওঁৰ পৰা সোঁলৈ: 9 × 3 = 27। '3' উত্তৰ নহয়: ই প্ৰথমে 8 × 3 কৰি পিছত হৰণ কৰে। '9' উত্তৰ নহয়: ই হৰণৰ পিছত ৰয়। '192' উত্তৰ নহয়: ই 72 ক 3 ৰে পূৰণ কৰি ভুল ক্ৰমত 8 ৰে ভাগ কৰে। পৰীক্ষা: 9 × 3 = 27।"
     },
     "id": "simplification-bodmas-006"
   },
@@ -204,8 +204,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "By BODMAS: 6x8=48, 4x9=36, so 48-36=12.",
-      "as": "BODMAS অনুসৰি: 6×8=48, 4×9=36, গতিকে 48−36=12।"
+      "en": "Both products are worked out before the subtraction: 6 × 8 = 48 and 4 × 9 = 36, so 48 − 36 = 12. '48' is not the answer: it stops after the first product. '84' is not the answer: it adds the two products. '6' is not the answer: it subtracts 8 − 4 first and then multiplies by 9. Check: 48 − 36 = 12.",
+      "as": "দুয়ো গুণফল আগে: 48 আৰু 36, গতিকে 48 − 36 = 12। '48' উত্তৰ নহয়: ই প্ৰথম গুণফলৰ পিছত ৰয়। '84' উত্তৰ নহয়: ই দুয়ো গুণফল যোগ কৰে। '6' উত্তৰ নহয়: ই প্ৰথমে 8 − 4 কৰি 9 ৰে পূৰণ কৰে। পৰীক্ষা: 48 − 36 = 12।"
     },
     "id": "simplification-bodmas-007"
   },
@@ -234,8 +234,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Brackets first: 15-7=8 and 9-5=4, so 8x4=32.",
-      "as": "প্ৰথমে বন্ধনী: 15−7=8 আৰু 9−5=4, গতিকে 8×4=32।"
+      "en": "Each bracket is settled first: 15 − 7 = 8 and 9 − 5 = 4, so 8 × 4 = 32. '28' is not the answer: it adds the four numbers of the brackets as 8 + 8 + 8 + 4. '64' is not the answer: it takes the second bracket as 8. '24' is not the answer: it takes the first bracket as 6. Check: 8 × 4 = 32.",
+      "as": "প্ৰতিটো বন্ধনী আগে: 8 আৰু 4, গতিকে 8 × 4 = 32। '28' উত্তৰ নহয়: ই বন্ধনীৰ সংখ্যাবোৰ যোগ কৰে। '64' উত্তৰ নহয়: ই দ্বিতীয় বন্ধনী 8 ধৰে। '24' উত্তৰ নহয়: ই প্ৰথম বন্ধনী 6 ধৰে। পৰীক্ষা: 8 × 4 = 32।"
     },
     "id": "simplification-bodmas-008"
   },
@@ -264,8 +264,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "By BODMAS: 30÷6=5, 5x2=10, so 100-10=90.",
-      "as": "BODMAS অনুসৰি: 30÷6=5, 5×2=10, গতিকে 100−10=90।"
+      "en": "Division and multiplication come first and go left to right: 30 ÷ 6 = 5 and 5 × 2 = 10, so 100 − 10 = 90. '80' is not the answer: it takes 30 ÷ 6 × 2 as 30 ÷ 12. '70' is not the answer: it subtracts 30 and then adds 6 × 2. '95' is not the answer: it divides 30 by 6 × 2 = 12 and then takes half. Check: 100 − 10 = 90.",
+      "as": "প্ৰথমে হৰণ আৰু পূৰণ বাওঁৰ পৰা সোঁলৈ: 5 × 2 = 10, গতিকে 100 − 10 = 90। '80' উত্তৰ নহয়: ই 30 ÷ 6 × 2 ক 30 ÷ 12 ধৰে। '70' উত্তৰ নহয়: ই 30 বিয়োগ কৰি 6 × 2 যোগ কৰে। '95' উত্তৰ নহয়: ই 30 ক 12 ৰে ভাগ কৰি আধা কৰে। পৰীক্ষা: 100 − 10 = 90।"
     },
     "id": "simplification-bodmas-009"
   },
@@ -294,8 +294,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "By BODMAS: 16÷4=4, 2x3=6, so 8+4-6=6.",
-      "as": "BODMAS অনুসৰি: 16÷4=4, 2×3=6, গতিকে 8+4−6=6।"
+      "en": "Divide and multiply before adding or subtracting: 16 ÷ 4 = 4 and 2 × 3 = 6, so 8 + 4 − 6 = 6. '10' is not the answer: it adds the 4 and the 6 instead of subtracting. '12' is not the answer: it adds 8 + 4 and ignores the 6. '18' is not the answer: it adds both the 4 and the 6 to 8. Check: 8 + 4 − 6 = 6.",
+      "as": "হৰণ আৰু পূৰণ আগে: 4 আৰু 6, গতিকে 8 + 4 − 6 = 6। '10' উত্তৰ নহয়: ই 6 বিয়োগ নকৰি যোগ কৰে। '12' উত্তৰ নহয়: ই 8 + 4 কৰি 6 পাহৰে। '18' উত্তৰ নহয়: ই 8 ত 4 আৰু 6 দুয়ো যোগ কৰে। পৰীক্ষা: 8 + 4 − 6 = 6।"
     },
     "id": "simplification-bodmas-010"
   },
@@ -324,8 +324,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Innermost first: 4+3=7, then 10-7=3, then 2x3=6, so 7+6=13.",
-      "as": "আটাইতকৈ ভিতৰৰ পৰা: 4+3=7, তাৰ পিছত 10−7=3, তাৰ পিছত 2×3=6, গতিকে 7+6=13।"
+      "en": "Innermost bracket first: 4 + 3 = 7, then the square bracket 10 − 7 = 3, so 7 + 2 × 3 = 13. '19' is not the answer: it adds 7 + 2 + 10 and ignores the subtraction inside. '11' is not the answer: it takes 10 − 7 as 2. '27' is not the answer: it multiplies (7 + 2) by the 3. Check: 7 + 6 = 13.",
+      "as": "আটাইতকৈ ভিতৰৰ বন্ধনী আগে: 4 + 3 = 7, তাৰ পিছত 10 − 7 = 3, গতিকে 7 + 6 = 13। '19' উত্তৰ নহয়: ই ভিতৰৰ বিয়োগ পাহৰি যোগ কৰে। '11' উত্তৰ নহয়: ই 10 − 7 ক 2 ধৰে। '27' উত্তৰ নহয়: ই (7 + 2) ক 3 ৰে পূৰণ কৰে। পৰীক্ষা: 7 + 6 = 13।"
     },
     "id": "simplification-bodmas-011"
   },
@@ -354,8 +354,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Innermost first: 8-3=5, 5x2=10, 6+10=16, so 3+16=19.",
-      "as": "আটাইতকৈ ভিতৰৰ পৰা: 8−3=5, 5×2=10, 6+10=16, গতিকে 3+16=19।"
+      "en": "Round bracket first: 8 − 3 = 5, then 5 × 2 = 10, then 6 + 10 = 16, so 3 + 16 = 19. '23' is not the answer: it adds 6 + 5 + 2 + 3 before multiplying. '17' is not the answer: it takes 8 − 3 as 5 but multiplies by 1 only. '13' is not the answer: it drops the 6 inside the brace. Check: 3 + 16 = 19.",
+      "as": "সৰু বন্ধনী আগে: 5, তাৰ পিছত 10, 6 + 10 = 16, গতিকে 3 + 16 = 19। '23' উত্তৰ নহয়: ই পূৰণৰ আগে আটাইবোৰ যোগ কৰে। '17' উত্তৰ নহয়: ই 5 ক 1 ৰে পূৰণ কৰে। '13' উত্তৰ নহয়: ই বন্ধনীৰ ভিতৰৰ 6 পাহৰে। পৰীক্ষা: 3 + 16 = 19।"
     },
     "id": "simplification-bodmas-012"
   },
@@ -384,8 +384,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Innermost first: 5-2=3, 10-3=7, 20-7=13, so 45-13=32.",
-      "as": "আটাইতকৈ ভিতৰৰ পৰা: 5−2=3, 10−3=7, 20−7=13, গতিকে 45−13=32।"
+      "en": "Work outwards from the round bracket: 5 − 2 = 3, then 10 − 3 = 7, then 20 − 7 = 13, so 45 − 13 = 32. '28' is not the answer: it takes the inner bracket as 5 + 2 = 7 and the sign chain breaks. '38' is not the answer: it subtracts 7 only once. '35' is not the answer: it takes 20 − 10 = 10 and adds 5 − 2. Check: 45 − 13 = 32.",
+      "as": "ভিতৰৰ পৰা বাহিৰলৈ: 3, তাৰ পিছত 7, তাৰ পিছত 13, গতিকে 45 − 13 = 32। '28' উত্তৰ নহয়: ই ভিতৰৰ বন্ধনী 5 + 2 = 7 ধৰে। '38' উত্তৰ নহয়: ই 7 ক মাথোঁ এবাৰ বিয়োগ কৰে। '35' উত্তৰ নহয়: ই 20 − 10 = 10 লৈ 5 − 2 যোগ কৰে। পৰীক্ষা: 45 − 13 = 32।"
     },
     "id": "simplification-bodmas-013"
   },
@@ -414,8 +414,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The LCM of 5 and 10 is 10, so 4/10 + 3/10 = 7/10.",
-      "as": "5 আৰু 10 ৰ ল.সা.গু. 10, গতিকে 4/10 + 3/10 = 7/10।"
+      "en": "Take the LCM of the denominators, 10: 2/5 = 4/10, so 4/10 + 3/10 = 7/10. '5/15' is not the answer: it adds the numerators and the denominators straight across. '1/2' is not the answer: it takes the sum as 5/10 and reduces it wrongly. '6/10' is not the answer: it adds 3/10 twice. Check: 4/10 + 3/10 = 7/10.",
+      "as": "হৰ 10 ৰ ল.সা.গু লোৱা: 2/5 = 4/10, গতিকে 4/10 + 3/10 = 7/10। '5/15' উত্তৰ নহয়: ই লৱণক আৰু হৰ পোনপটীয়াকৈ যোগ কৰে। '1/2' উত্তৰ নহয়: ই যোগফল 5/10 ধৰি ভুলকৈ সৰল কৰে। '6/10' উত্তৰ নহয়: ই 3/10 দুবাৰ যোগ কৰে। পৰীক্ষা: 4/10 + 3/10 = 7/10।"
     },
     "id": "simplification-bodmas-014"
   },
@@ -444,8 +444,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The LCM of 4 and 6 is 12, so 9/12 + 2/12 = 11/12.",
-      "as": "4 আৰু 6 ৰ ল.সা.গু. 12, গতিকে 9/12 + 2/12 = 11/12।"
+      "en": "Take the LCM of 4 and 6, which is 12: 3/4 = 9/12 and 1/6 = 2/12, so the sum is 11/12. '4/10' is not the answer: it adds the numerators and the denominators straight across. '7/12' is not the answer: it takes 1/6 as 3/12. '5/6' is not the answer: it takes 3/4 as 3/4 and adds 1/12. Check: 9/12 + 2/12 = 11/12.",
+      "as": "4 আৰু 6 ৰ ল.সা.গু 12: 9/12 আৰু 2/12, যোগফল 11/12। '4/10' উত্তৰ নহয়: ই লৱণক আৰু হৰ পোনপটীয়াকৈ যোগ কৰে। '7/12' উত্তৰ নহয়: ই 1/6 ক 3/12 ধৰে। '5/6' উত্তৰ নহয়: ই 3/4 ৰ লগত 1/12 যোগ কৰে। পৰীক্ষা: 9/12 + 2/12 = 11/12।"
     },
     "id": "simplification-bodmas-015"
   },
@@ -474,8 +474,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With denominator 8: 7/8 - 4/8 = 3/8.",
-      "as": "8 হৰণৰ সৈতে: 7/8 − 4/8 = 3/8।"
+      "en": "Write 1/2 as 4/8, so 7/8 − 4/8 = 3/8. '1/8' is not the answer: it subtracts 7 − 1 and 8 − 2 straight across. '5/8' is not the answer: it subtracts 7 − 2. '6/8' is not the answer: it takes 1/2 as 1/8. Check: 7/8 − 4/8 = 3/8.",
+      "as": "1/2 = 4/8, গতিকে 7/8 − 4/8 = 3/8। '1/8' উত্তৰ নহয়: ই 7 − 1 আৰু 8 − 2 পোনপটীয়াকৈ কৰে। '5/8' উত্তৰ নহয়: ই 7 − 2 কৰে। '6/8' উত্তৰ নহয়: ই 1/2 ক 1/8 ধৰে। পৰীক্ষা: 7/8 − 4/8 = 3/8।"
     },
     "id": "simplification-bodmas-016"
   },
@@ -504,8 +504,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Multiply across: (2x9)/(3x4) = 18/12, which reduces to 3/2.",
-      "as": "কাষে কাষে পূৰণ কৰক: (2×9)/(3×4) = 18/12, যি 3/2 লৈ সৰল হয়।"
+      "en": "Multiply across: (2 × 9)/(3 × 4) = 18/12, which reduces to 3/2. '2/3' is not the answer: it cancels the 9 with the 3 and leaves 2/3. '18/12' is not the answer: it leaves the product unreduced. '3/4' is not the answer: it cancels the 2 with the 4 and keeps 9/12 as 3/4. Check: 18/12 = 3/2.",
+      "as": "পোনপটীয়াকৈ পূৰণ: 18/12 = 3/2। '2/3' উত্তৰ নহয়: ই 9 ক 3 ৰ লগত বাতিল কৰি 2/3 ৰখে। '18/12' উত্তৰ নহয়: ই গুণফল সৰল নকৰে। '3/4' উত্তৰ নহয়: ই 2 ক 4 ৰ লগত বাতিল কৰে। পৰীক্ষা: 18/12 = 3/2।"
     },
     "id": "simplification-bodmas-017"
   },
@@ -534,8 +534,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "5/6 x 3/10 = 15/60 = 1/4.",
-      "as": "5/6 × 3/10 = 15/60 = 1/4।"
+      "en": "Dividing by a fraction multiplies by its reciprocal: 5/6 × 3/10 = 15/60 = 1/4. '4' is not the answer: it divides the numerators and the denominators straight across and inverts. '25/18' is not the answer: it multiplies by 10/3 without inverting correctly. '1/2' is not the answer: it takes 15/60 as 30/60. Check: 15/60 = 1/4.",
+      "as": "ভগ্নাংশৰে হৰণ = ওলোটা ভগ্নাংশৰে পূৰণ: 5/6 × 3/10 = 15/60 = 1/4। '4' উত্তৰ নহয়: ই ওলোটা কৰি পোনপটীয়াকৈ ভাগে। '25/18' উত্তৰ নহয়: ই 10/3 ৰে ভুলকৈ পূৰণ কৰে। '1/2' উত্তৰ নহয়: ই 15/60 ক 30/60 ধৰে। পৰীক্ষা: 15/60 = 1/4।"
     },
     "id": "simplification-bodmas-018"
   },
@@ -564,8 +564,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Whole numbers give 1+2=3 and fractions give 1/2+1/4=3/4, so 3 3/4.",
-      "as": "পূৰ্ণসংখ্যা 1+2=3 আৰু ভগ্নাংশ 1/2+1/4=3/4, গতিকে 3 3/4।"
+      "en": "Add the whole numbers and the fractions separately: 1 + 2 = 3 and 1/2 + 1/4 = 3/4, so the total is 3 3/4. '3 1/2' is not the answer: it adds 1/2 and 1/4 as 1/2. '3 1/4' is not the answer: it adds 1/2 and 1/4 as 1/4. '4' is not the answer: it rounds 3 3/4 up to 4. Check: 3 + 3/4 = 3 3/4.",
+      "as": "পূৰ্ণসংখ্যা আৰু ভগ্নাংশ বেলেগে যোগ: 3 আৰু 3/4, গতিকে 3 3/4। '3 1/2' উত্তৰ নহয়: ই 1/2 + 1/4 ক 1/2 ধৰে। '3 1/4' উত্তৰ নহয়: ই 1/2 + 1/4 ক 1/4 ধৰে। '4' উত্তৰ নহয়: ই 3 3/4 ক 4 লৈ ঘূৰায়। পৰীক্ষা: 3 + 3/4 = 3 3/4।"
     },
     "id": "simplification-bodmas-019"
   },
@@ -594,8 +594,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "As improper fractions: 14/3 - 11/6 = 28/6 - 11/6 = 17/6 = 2 5/6.",
-      "as": "অনুচিত ভগ্নাংশ হিচাপে: 14/3 − 11/6 = 28/6 − 11/6 = 17/6 = 2 5/6।"
+      "en": "Change to improper fractions: 14/3 − 11/6 = 28/6 − 11/6 = 17/6 = 2 5/6. '2 1/6' is not the answer: it subtracts the fractions as 2/3 − 5/6 and borrows wrongly. '3 5/6' is not the answer: it subtracts 4 − 1 and adds the fractions. '2 1/2' is not the answer: it takes 17/6 as 15/6. Check: 17/6 = 2 5/6.",
+      "as": "অশুদ্ধ ভগ্নাংশ: 28/6 − 11/6 = 17/6 = 2 5/6। '2 1/6' উত্তৰ নহয়: ই ভগ্নাংশ 2/3 − 5/6 কৰি ভুলকৈ ধাৰ লয়। '3 5/6' উত্তৰ নহয়: ই 4 − 1 কৰি ভগ্নাংশ যোগ কৰে। '2 1/2' উত্তৰ নহয়: ই 17/6 ক 15/6 ধৰে। পৰীক্ষা: 17/6 = 2 5/6।"
     },
     "id": "simplification-bodmas-020"
   },
@@ -624,8 +624,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "3/5 of 45 is 27 and 2/7 of 21 is 6, so the total is 33.",
-      "as": "45 ৰ 3/5 = 27 আৰু 21 ৰ 2/7 = 6, গতিকে মুঠ 33।"
+      "en": "The word of means multiply: 3/5 of 45 = 27 and 2/7 of 21 = 6, so 27 + 6 = 33. '27' is not the answer: it stops after the first of. '39' is not the answer: it takes 3/5 of 45 as 33. '30' is not the answer: it takes 2/7 of 21 as 3. Check: 27 + 6 = 33.",
+      "as": "of ৰ অৰ্থ পূৰণ: 3/5 × 45 = 27, 2/7 × 21 = 6, গতিকে 27 + 6 = 33। '27' উত্তৰ নহয়: ই প্ৰথম of ৰ পিছত ৰয়। '39' উত্তৰ নহয়: ই 45 ৰ 3/5 ক 33 ধৰে। '30' উত্তৰ নহয়: ই 21 ৰ 2/7 ক 3 ধৰে। পৰীক্ষা: 27 + 6 = 33।"
     },
     "id": "simplification-bodmas-021"
   },
@@ -654,8 +654,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Aligning the decimal points: 0.700 + 0.070 + 0.007 = 0.777.",
-      "as": "দশমিক বিন্দু মিলাই: 0.700 + 0.070 + 0.007 = 0.777।"
+      "en": "Line up the decimal points and add: 0.700 + 0.070 + 0.007 = 0.777. '0.77' is not the answer: it drops the thousandths digit. '7.77' is not the answer: it shifts the first number to 7. '0.707' is not the answer: it adds 0.7 and 0.007 only. Check: 0.700 + 0.070 + 0.007 = 0.777.",
+      "as": "দশমিক বিন্দু এক শাৰীত ৰাখি যোগ: 0.700 + 0.070 + 0.007 = 0.777। '0.77' উত্তৰ নহয়: ই সহস্ৰাংশৰ অংক পেলায়। '7.77' উত্তৰ নহয়: ই প্ৰথম সংখ্যা 7 কৰি লয়। '0.707' উত্তৰ নহয়: ই মাথোঁ 0.7 আৰু 0.007 যোগ কৰে। পৰীক্ষা: 0.777।"
     },
     "id": "simplification-bodmas-022"
   },
@@ -684,8 +684,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "2.5x0.4=1.0 and 1.5x0.2=0.3, so the sum is 1.3.",
-      "as": "2.5×0.4=1.0 আৰু 1.5×0.2=0.3, গতিকে যোগফল 1.3।"
+      "en": "Multiplication first: 2.5 × 0.4 = 1.0 and 1.5 × 0.2 = 0.3, so the sum is 1.3. '1.5' is not the answer: it adds 2.5 + 0.4 as 2.9 and 1.5 + 0.2 as 1.7. '0.8' is not the answer: it takes 2.5 × 0.4 as 0.5. '13' is not the answer: it loses the decimal point. Check: 1.0 + 0.3 = 1.3.",
+      "as": "প্ৰথমে পূৰণ: 1.0 আৰু 0.3, গতিকে যোগফল 1.3। '1.5' উত্তৰ নহয়: ই 2.5 + 0.4 আৰু 1.5 + 0.2 যোগ কৰে। '0.8' উত্তৰ নহয়: ই 2.5 × 0.4 ক 0.5 ধৰে। '13' উত্তৰ নহয়: ই দশমিক বিন্দু হেৰুৱায়। পৰীক্ষা: 1.0 + 0.3 = 1.3।"
     },
     "id": "simplification-bodmas-023"
   },
@@ -714,8 +714,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "9.6 / 0.12 = 960 / 12 = 80.",
-      "as": "9.6 / 0.12 = 960 / 12 = 80।"
+      "en": "Move both decimal points two places to make the divisor a whole number: 9.6 ÷ 0.12 = 960 ÷ 12 = 80. '8' is not the answer: it divides 9.6 by 1.2. '800' is not the answer: it moves the point one place too far. '0.8' is not the answer: it divides 0.096 by 0.12. Check: 80 × 0.12 = 9.6.",
+      "as": "দুয়ো দশমিক দুস্থান আগবঢ়োৱা: 960 ÷ 12 = 80। '8' উত্তৰ নহয়: ই 9.6 ক 1.2 ৰে ভাগ কৰে। '800' উত্তৰ নহয়: ই দশমিক বিন্দু এস্থান বেছি আগবঢ়ায়। '0.8' উত্তৰ নহয়: ই 0.096 ক 0.12 ৰে ভাগ কৰে। পৰীক্ষা: 80 × 0.12 = 9.6।"
     },
     "id": "simplification-bodmas-024"
   },
@@ -744,8 +744,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "0.5 x 0.5 = 0.25 and 0.25 x 0.5 = 0.125.",
-      "as": "0.5 × 0.5 = 0.25 আৰু 0.25 × 0.5 = 0.125।"
+      "en": "Three factors of 5 give 125, and three decimal places give 0.125. '0.15' is not the answer: it adds the three 0.5s. '1.25' is not the answer: it puts the point in the wrong place. '0.0125' is not the answer: it shifts the point one place too far. Check: 0.125 = 5/40.",
+      "as": "তিনিটা 5 ৰ গুণফল 125, তিনিটা দশমিক স্থান গতিকে 0.125। '0.15' উত্তৰ নহয়: ই তিনিটা 0.5 যোগ কৰে। '1.25' উত্তৰ নহয়: ই দশমিক বিন্দু ভুল স্থানত ৰাখে। '0.0125' উত্তৰ নহয়: ই দশমিক বিন্দু এস্থান বেছি আগবঢ়ায়। পৰীক্ষা: 0.125 = 5/40।"
     },
     "id": "simplification-bodmas-025"
   },
@@ -774,8 +774,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "sqrt(169) = 13 and sqrt(196) = 14, so the sum is 27.",
-      "as": "√169 = 13 আৰু √196 = 14, গতিকে যোগফল 27।"
+      "en": "Take each square root: √169 = 13 and √196 = 14, so the sum is 27. '25' is not the answer: it adds 169 and 196 as 365 and takes a wrong root. '29' is not the answer: it takes √196 as 16. '23' is not the answer: it takes √169 as 11. Check: 13 + 14 = 27.",
+      "as": "প্ৰতিটো বৰ্গমূল: 13 আৰু 14, যোগফল 27। '25' উত্তৰ নহয়: ই 365 ৰ ভুল মূল লয়। '29' উত্তৰ নহয়: ই √196 ক 16 ধৰে। '23' উত্তৰ নহয়: ই √169 ক 11 ধৰে। পৰীক্ষা: 13 + 14 = 27।"
     },
     "id": "simplification-bodmas-026"
   },
@@ -804,8 +804,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "81x16 = 1296 and sqrt(1296) = 36.",
-      "as": "81×16 = 1296 আৰু √1296 = 36।"
+      "en": "Multiply first and then take the root: 81 × 16 = 1296 and √1296 = 36. '48' is not the answer: it adds 81 and 16 and takes half. '54' is not the answer: it takes √81 × 16 as 9 × 6. '18' is not the answer: it takes √324. Check: 36² = 1296.",
+      "as": "প্ৰথমে পূৰণ, তাৰ পিছত মূল: 1296, √1296 = 36। '48' উত্তৰ নহয়: ই 81 আৰু 16 যোগ কৰি আধা কৰে। '54' উত্তৰ নহয়: ই √81 × 16 ক 9 × 6 ধৰে। '18' উত্তৰ নহয়: ই √324 লয়। পৰীক্ষা: 36² = 1296।"
     },
     "id": "simplification-bodmas-027"
   },
@@ -834,8 +834,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "3^3 = 27 and 2^4 = 16, so 27-16 = 11.",
-      "as": "3³ = 27 আৰু 2⁴ = 16, গতিকে 27−16 = 11।"
+      "en": "Work out the powers first: 3³ = 27 and 2⁴ = 16, so 27 − 16 = 11. '17' is not the answer: it takes 3³ as 9 and 2⁴ as 16, then subtracts the wrong way. '13' is not the answer: it takes 3³ as 27 and 2⁴ as 14. '19' is not the answer: it takes 3³ as 27 and 2⁴ as 8. Check: 27 − 16 = 11.",
+      "as": "প্ৰথমে ঘাত: 27 আৰু 16, গতিকে 27 − 16 = 11। '17' উত্তৰ নহয়: ই 3³ ক 9 ধৰি ভুল দিশত বিয়োগ কৰে। '13' উত্তৰ নহয়: ই 2⁴ ক 14 ধৰে। '19' উত্তৰ নহয়: ই 2⁴ ক 8 ধৰে। পৰীক্ষা: 27 − 16 = 11।"
     },
     "id": "simplification-bodmas-028"
   },
@@ -864,8 +864,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Subtract the powers: 3^(5-3) = 3^2 = 9.",
-      "as": "ঘাতবোৰ বিয়োগ কৰক: 3^(5−3) = 3² = 9।"
+      "en": "Powers with the same base divide by subtracting the indices: 3⁵ ÷ 3³ = 3² = 9. '3' is not the answer: it subtracts 5 − 3 and leaves the base as the answer. '27' is not the answer: it takes 3⁵ ÷ 3³ as 3³. '81' is not the answer: it takes the result as 3⁴. Check: 243 ÷ 27 = 9.",
+      "as": "একে ভিত্তিৰ ঘাত হৰণত ঘাত বিয়োগ হয়: 3² = 9। '3' উত্তৰ নহয়: ই ভিত্তিটোৱেই উত্তৰ দিয়ে। '27' উত্তৰ নহয়: ই 3⁵ ÷ 3³ ক 3³ ধৰে। '81' উত্তৰ নহয়: ই ফল 3⁴ ধৰে। পৰীক্ষা: 243 ÷ 27 = 9।"
     },
     "id": "simplification-bodmas-029"
   },
@@ -894,8 +894,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "25% means one-fourth, so 240/4 = 60.",
-      "as": "25% মানে এটা-চতুৰ্থাংশ, গতিকে 240/4 = 60।"
+      "en": "Twenty-five per cent is a quarter, so 240 ÷ 4 = 60. '24' is not the answer: it takes 10% of 240. '48' is not the answer: it takes 20% of 240. '120' is not the answer: it takes half of 240. Check: 60 is one quarter of 240.",
+      "as": "25% = 1/4, গতিকে 240 ÷ 4 = 60। '24' উত্তৰ নহয়: ই 240 ৰ 10% লয়। '48' উত্তৰ নহয়: ই 240 ৰ 20% লয়। '120' উত্তৰ নহয়: ই 240 ৰ আধা লয়। পৰীক্ষা: 240 ৰ এচতুৰ্থাংশ 60।"
     },
     "id": "simplification-bodmas-030"
   },
@@ -924,8 +924,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "20% of 150 is 30 and 10% of 200 is 20, so the total is 50.",
-      "as": "150 ৰ 20% = 30 আৰু 200 ৰ 10% = 20, গতিকে মুঠ 50।"
+      "en": "Take each percentage: 20% of 150 = 30 and 10% of 200 = 20, so the total is 50. '35' is not the answer: it takes 10% of 150 as 15. '45' is not the answer: it takes 20% of 200 as 40. '55' is not the answer: it takes 20% of 150 as 35. Check: 30 + 20 = 50.",
+      "as": "প্ৰতিটো শতাংশ: 30 আৰু 20, মুঠ 50। '35' উত্তৰ নহয়: ই 150 ৰ 10% ক 15 ধৰে। '45' উত্তৰ নহয়: ই 200 ৰ 20% ক 40 ধৰে। '55' উত্তৰ নহয়: ই 150 ৰ 20% ক 35 ধৰে। পৰীক্ষা: 30 + 20 = 50।"
     },
     "id": "simplification-bodmas-031"
   },
@@ -954,8 +954,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "12 1/2% = 1/8, so 800/8 = 100.",
-      "as": "12 1/2% = 1/8, গতিকে 800/8 = 100।"
+      "en": "Twelve and a half per cent is one eighth, so 800 ÷ 8 = 100. '96' is not the answer: it takes 12% of 800. '104' is not the answer: it takes 13% of 800. '80' is not the answer: it takes 10% of 800. Check: 100 is one eighth of 800.",
+      "as": "12 1/2% = 1/8, গতিকে 800 ÷ 8 = 100। '96' উত্তৰ নহয়: ই 800 ৰ 12% লয়। '104' উত্তৰ নহয়: ই 800 ৰ 13% লয়। '80' উত্তৰ নহয়: ই 800 ৰ 10% লয়। পৰীক্ষা: 800 ৰ এক অষ্টমাংশ 100।"
     },
     "id": "simplification-bodmas-032"
   },
@@ -984,8 +984,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "x^2 = 16 and y^2 = 9, so the sum is 25.",
-      "as": "x² = 16 আৰু y² = 9, গতিকে যোগফল 25।"
+      "en": "Put the values in: 4² + 3² = 16 + 9 = 25. '49' is not the answer: it squares the sum 4 + 3. '7' is not the answer: it adds 4 and 3 without squaring. '12' is not the answer: it takes 4 × 3. Check: 16 + 9 = 25.",
+      "as": "মান বহুওৱা: 16 + 9 = 25। '49' উত্তৰ নহয়: ই যোগফল 4 + 3 ৰ বৰ্গ কৰে। '7' উত্তৰ নহয়: ই বৰ্গ নকৰি 4 আৰু 3 যোগ কৰে। '12' উত্তৰ নহয়: ই 4 × 3 লয়। পৰীক্ষা: 16 + 9 = 25।"
     },
     "id": "simplification-bodmas-033"
   },
@@ -1014,8 +1014,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "3a = 15, so 15 - 7 = 8.",
-      "as": "3a = 15, গতিকে 15 − 7 = 8।"
+      "en": "Substitute a = 5: 3 × 5 = 15, then 15 − 7 = 8. '22' is not the answer: it adds the 7 instead of subtracting it. '15' is not the answer: it stops after multiplying. '11' is not the answer: it takes 3 × 5 as 18. Check: 15 − 7 = 8.",
+      "as": "a = 5 বহুওৱা: 15 − 7 = 8। '22' উত্তৰ নহয়: ই 7 বিয়োগ নকৰি যোগ কৰে। '15' উত্তৰ নহয়: ই পূৰণৰ পিছত ৰয়। '11' উত্তৰ নহয়: ই 3 × 5 ক 18 ধৰে। পৰীক্ষা: 15 − 7 = 8।"
     },
     "id": "simplification-bodmas-034"
   },
@@ -1044,8 +1044,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "(4+6)^2 = 100 and 4^2+6^2 = 52, so 100-52 = 48.",
-      "as": "(4+6)² = 100 আৰু 4²+6² = 52, গতিকে 100−52 = 48।"
+      "en": "The bracket gives 10² = 100 and the squares give 16 + 36 = 52, so 100 − 52 = 48. '0' is not the answer: it assumes (a + b)² equals a² + b². '52' is not the answer: it gives the sum of the two squares. '100' is not the answer: it stops after squaring the bracket. Check: 100 − 52 = 48.",
+      "as": "বন্ধনী 10² = 100, বৰ্গ 16 + 36 = 52, গতিকে 100 − 52 = 48। '0' উত্তৰ নহয়: ই (a + b)² = a² + b² বুলি ধৰে। '52' উত্তৰ নহয়: ই দুয়ো বৰ্গৰ যোগফল দিয়ে। '100' উত্তৰ নহয়: ই বন্ধনীৰ বৰ্গৰ পিছত ৰয়। পৰীক্ষা: 100 − 52 = 48।"
     },
     "id": "simplification-bodmas-035"
   },
@@ -1074,8 +1074,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "4-2=2, 3x2=6, so 15-6+5=14.",
-      "as": "4−2=2, 3×2=6, গতিকে 15−6+5=14।"
+      "en": "Bracket first: 4 − 2 = 2, then 3 × 2 = 6, so 15 − 6 + 5 = 14. '20' is not the answer: it adds 15 + 5 and ignores the product. '8' is not the answer: it subtracts 15 − 6 − 5. '26' is not the answer: it adds 6 instead of subtracting it. Check: 15 − 6 + 5 = 14.",
+      "as": "প্ৰথমে বন্ধনী: 2, তাৰ পিছত 6, গতিকে 15 − 6 + 5 = 14। '20' উত্তৰ নহয়: ই 15 + 5 কৰি গুণফল পাহৰে। '8' উত্তৰ নহয়: ই 15 − 6 − 5 কৰে। '26' উত্তৰ নহয়: ই 6 বিয়োগ নকৰি যোগ কৰে। পৰীক্ষা: 15 − 6 + 5 = 14।"
     },
     "id": "simplification-bodmas-036"
   },
@@ -1104,8 +1104,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Bracket first: 2+4=6, then 36÷6=6, then 6x3=18.",
-      "as": "প্ৰথমে বন্ধনী: 2+4=6, তাৰ পিছত 36÷6=6, তাৰ পিছত 6×3=18।"
+      "en": "Bracket first, then divide and multiply left to right: 2 + 4 = 6, 36 ÷ 6 = 6 and 6 × 3 = 18. '6' is not the answer: it stops after the division. '54' is not the answer: it multiplies 36 by 3 before dividing. '2' is not the answer: it divides 36 by 6 × 3. Check: 36 ÷ 6 × 3 = 18.",
+      "as": "বন্ধনী আগে, তাৰ পিছত বাওঁৰ পৰা সোঁলৈ: 6, 6, 18। '6' উত্তৰ নহয়: ই হৰণৰ পিছত ৰয়। '54' উত্তৰ নহয়: ই হৰণৰ আগে 36 ক 3 ৰে পূৰণ কৰে। '2' উত্তৰ নহয়: ই 36 ক 6 × 3 ৰে ভাগ কৰে। পৰীক্ষা: 36 ÷ 6 × 3 = 18।"
     },
     "id": "simplification-bodmas-037"
   },
@@ -1134,8 +1134,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "By BODMAS: 4x5=20, 6x2=12, so 20+12-8=24.",
-      "as": "BODMAS অনুসৰি: 4×5=20, 6×2=12, গতিকে 20+12−8=24।"
+      "en": "Both products first: 4 × 5 = 20 and 6 × 2 = 12, so 20 + 12 − 8 = 24. '32' is not the answer: it adds 20 + 12 and ignores the subtraction. '20' is not the answer: it stops after the first product. '28' is not the answer: it takes 6 × 2 as 16. Check: 20 + 12 − 8 = 24.",
+      "as": "দুয়ো গুণফল আগে: 20 আৰু 12, গতিকে 20 + 12 − 8 = 24। '32' উত্তৰ নহয়: ই 20 + 12 কৰি বিয়োগ পাহৰে। '20' উত্তৰ নহয়: ই প্ৰথম গুণফলৰ পিছত ৰয়। '28' উত্তৰ নহয়: ই 6 × 2 ক 16 ধৰে। পৰীক্ষা: 20 + 12 − 8 = 24।"
     },
     "id": "simplification-bodmas-038"
   },
@@ -1164,8 +1164,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "By BODMAS: 3÷3=1, 3x3=9, so 3-1+9=11.",
-      "as": "BODMAS অনুসৰি: 3÷3=1, 3×3=9, গতিকে 3−1+9=11।"
+      "en": "Divide and multiply before adding: 3 ÷ 3 = 1 and 3 × 3 = 9, so 3 − 1 + 9 = 11. '9' is not the answer: it takes 3 − 1 + 9 as 9. '3' is not the answer: it works left to right as (3 − 3) ÷ 3 + 3 × 3 with the signs broken. '13' is not the answer: it adds 3 + 1 + 9. Check: 3 − 1 + 9 = 11.",
+      "as": "হৰণ আৰু পূৰণ আগে: 1 আৰু 9, গতিকে 3 − 1 + 9 = 11। '9' উত্তৰ নহয়: ই 3 − 1 + 9 ক 9 ধৰে। '3' উত্তৰ নহয়: ই বাওঁৰ পৰা সোঁলৈ কৰি চিহ্ন ভাঙে। '13' উত্তৰ নহয়: ই 3 + 1 + 9 কৰে। পৰীক্ষা: 3 − 1 + 9 = 11।"
     },
     "id": "simplification-bodmas-039"
   },
@@ -1194,8 +1194,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Left to right: 2400÷60=40, then 40÷8=5.",
-      "as": "বাওঁৰ পৰা সোঁৱে: 2400÷60=40, তাৰ পিছত 40÷8=5।"
+      "en": "Two divisions go left to right: 2400 ÷ 60 = 40 and 40 ÷ 8 = 5. '40' is not the answer: it stops after the first division. '8' is not the answer: it divides 60 by 8 first. '400' is not the answer: it moves a decimal place. Check: 40 ÷ 8 = 5.",
+      "as": "দুটা হৰণ বাওঁৰ পৰা সোঁলৈ: 40, তাৰ পিছত 5। '40' উত্তৰ নহয়: ই প্ৰথম হৰণৰ পিছত ৰয়। '8' উত্তৰ নহয়: ই প্ৰথমে 60 ক 8 ৰে ভাগ কৰে। '400' উত্তৰ নহয়: ই দশমিক স্থান সলনি কৰে। পৰীক্ষা: 40 ÷ 8 = 5।"
     },
     "id": "simplification-bodmas-040"
   },
@@ -1224,8 +1224,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "5/8 + 3/8 = 1 and 1 - 1/4 = 3/4.",
-      "as": "5/8 + 3/8 = 1 আৰু 1 − 1/4 = 3/4।"
+      "en": "The first two fractions share the denominator: 5/8 + 3/8 = 1, so 1 − 1/4 = 3/4. '1/2' is not the answer: it subtracts 1/4 from 3/8. '7/8' is not the answer: it adds 1/4 instead of subtracting it. '1' is not the answer: it stops after the first addition. Check: 1 − 1/4 = 3/4.",
+      "as": "প্ৰথম দুটা ভগ্নাংশৰ হৰ একে: 5/8 + 3/8 = 1, গতিকে 1 − 1/4 = 3/4। '1/2' উত্তৰ নহয়: ই 3/8 ৰ পৰা 1/4 বিয়োগ কৰে। '7/8' উত্তৰ নহয়: ই 1/4 বিয়োগ নকৰি যোগ কৰে। '1' উত্তৰ নহয়: ই প্ৰথম যোগৰ পিছত ৰয়। পৰীক্ষা: 1 − 1/4 = 3/4।"
     },
     "id": "simplification-bodmas-041"
   },
@@ -1254,8 +1254,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With denominator 24: 8/24 + 4/24 + 2/24 + 1/24 = 15/24 = 5/8.",
-      "as": "24 হৰণৰ সৈতে: 8/24 + 4/24 + 2/24 + 1/24 = 15/24 = 5/8।"
+      "en": "Take the LCM 24: 8/24 + 4/24 + 2/24 + 1/24 = 15/24 = 5/8. '7/12' is not the answer: it adds 1/3 + 1/6 + 1/12 only. '2/3' is not the answer: it takes the sum as 16/24. '3/4' is not the answer: it takes the sum as 18/24. Check: 15/24 = 5/8.",
+      "as": "ল.সা.গু 24: 8/24 + 4/24 + 2/24 + 1/24 = 15/24 = 5/8। '7/12' উত্তৰ নহয়: ই 1/24 বাদ দি বাকী তিনিটা যোগ কৰে। '2/3' উত্তৰ নহয়: ই যোগফল 16/24 ধৰে। '3/4' উত্তৰ নহয়: ই যোগফল 18/24 ধৰে। পৰীক্ষা: 15/24 = 5/8।"
     },
     "id": "simplification-bodmas-042"
   },
@@ -1284,8 +1284,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "2 1/2 = 5/2, and 5/2 x 4/5 = 2.",
-      "as": "2 1/2 = 5/2, আৰু 5/2 × 4/5 = 2।"
+      "en": "Change to an improper fraction: 5/2 × 4/5 = 20/10 = 2. '1' is not the answer: it cancels 5 with 5 and 4 with 2 wrongly. '3' is not the answer: it takes 5/2 as 3/2. '4' is not the answer: it multiplies 5 × 4 and divides by 5 only. Check: 20/10 = 2.",
+      "as": "অশুদ্ধ ভগ্নাংশ: 5/2 × 4/5 = 20/10 = 2। '1' উত্তৰ নহয়: ই 5 আৰু 2 ক ভুলকৈ বাতিল কৰে। '3' উত্তৰ নহয়: ই 5/2 ক 3/2 ধৰে। '4' উত্তৰ নহয়: ই 5 × 4 কৰি মাথোঁ 5 ৰে ভাগ কৰে। পৰীক্ষা: 20/10 = 2।"
     },
     "id": "simplification-bodmas-043"
   },
@@ -1314,8 +1314,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "7/9 x 27/14 = 189/126 = 3/2.",
-      "as": "7/9 × 27/14 = 189/126 = 3/2।"
+      "en": "Multiply by the reciprocal: 7/9 × 27/14 = 189/126 = 3/2. '2/3' is not the answer: it inverts the second fraction the wrong way. '1' is not the answer: it cancels 27 with 9 and 14 with 7 and loses a factor. '9/4' is not the answer: it multiplies 7/9 by 27/21. Check: 189/126 = 3/2.",
+      "as": "ওলোটাৰে পূৰণ: 7/9 × 27/14 = 189/126 = 3/2। '2/3' উত্তৰ নহয়: ই দ্বিতীয় ভগ্নাংশ ওলোটা কৰি ভুল কৰে। '1' উত্তৰ নহয়: ই 27 আৰু 14 বাতিল কৰি এটা গুণক হেৰুৱায়। '9/4' উত্তৰ নহয়: ই 7/9 ক 27/21 ৰে পূৰণ কৰে। পৰীক্ষা: 189/126 = 3/2।"
     },
     "id": "simplification-bodmas-044"
   },
@@ -1344,8 +1344,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "0.5x0.4=0.2, so 0.25+0.2=0.45.",
-      "as": "0.5×0.4=0.2, গতিকে 0.25+0.2=0.45।"
+      "en": "Multiply before adding: 0.5 × 0.4 = 0.2, so 0.25 + 0.2 = 0.45. '0.3' is not the answer: it adds 0.25 + 0.5 first and takes 40% of that. '0.75' is not the answer: it adds 0.25 + 0.5 and ignores the 0.4. '0.9' is not the answer: it adds 0.25 + 0.5 + 0.4 as decimals of one place. Check: 0.25 + 0.2 = 0.45.",
+      "as": "যোগৰ আগে পূৰণ: 0.2, গতিকে 0.25 + 0.2 = 0.45। '0.3' উত্তৰ নহয়: ই প্ৰথমে 0.25 + 0.5 কৰি 40% লয়। '0.75' উত্তৰ নহয়: ই 0.25 + 0.5 কৰি 0.4 পাহৰে। '0.9' উত্তৰ নহয়: ই 0.25 + 0.5 + 0.4 যোগ কৰে। পৰীক্ষা: 0.25 + 0.2 = 0.45।"
     },
     "id": "simplification-bodmas-045"
   },
@@ -1374,8 +1374,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "3.6÷0.6=6 and 2.4÷0.4=6, so the sum is 12.",
-      "as": "3.6÷0.6=6 আৰু 2.4÷0.4=6, গতিকে যোগফল 12।"
+      "en": "Each division is done first: 3.6 ÷ 0.6 = 6 and 2.4 ÷ 0.4 = 6, so the total is 12. '6' is not the answer: it stops after the first division. '18' is not the answer: it takes 3.6 ÷ 0.6 as 12. '24' is not the answer: it adds 3.6 + 2.4 and divides by 0.25. Check: 6 + 6 = 12.",
+      "as": "প্ৰতিটো হৰণ আগে: 6 আৰু 6, মুঠ 12। '6' উত্তৰ নহয়: ই প্ৰথম হৰণৰ পিছত ৰয়। '18' উত্তৰ নহয়: ই 3.6 ÷ 0.6 ক 12 ধৰে। '24' উত্তৰ নহয়: ই 3.6 + 2.4 যোগ কৰি 0.25 ৰে ভাগ কৰে। পৰীক্ষা: 6 + 6 = 12।"
     },
     "id": "simplification-bodmas-046"
   },
@@ -1404,8 +1404,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With denominator 16: 16/16 - 8/16 - 4/16 - 1/16 = 3/16.",
-      "as": "16 হৰণৰ সৈতে: 16/16 − 8/16 − 4/16 − 1/16 = 3/16।"
+      "en": "Put everything over 16: 16/16 − 8/16 − 4/16 − 1/16 = 3/16. '1/16' is not the answer: it takes 1 − 1/2 − 1/4 − 1/8. '1/4' is not the answer: it subtracts only 1/2 and 1/4. '5/16' is not the answer: it takes 1 − 1/2 − 1/4 − 1/16 as 5/16 with a slip in the last term. Check: 3/16 = 0.1875.",
+      "as": "সবাকে 16 ৰ ওপৰত: 16/16 − 8/16 − 4/16 − 1/16 = 3/16। '1/16' উত্তৰ নহয়: ই 1/16 ৰ সলনি 1/8 বিয়োগ কৰে। '1/4' উত্তৰ নহয়: ই মাথোঁ 1/2 আৰু 1/4 বিয়োগ কৰে। '5/16' উত্তৰ নহয়: ই শেষ পদত ভুল কৰি 5/16 পায়। পৰীক্ষা: 3/16 = 0.1875।"
     },
     "id": "simplification-bodmas-047"
   },
@@ -1434,8 +1434,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Multiply across: (1 × 3 × 4)/(3 × 4 × 5); the 3s and 4s cancel, leaving 1/5.",
-      "as": "লৱ-হৰ পূৰণ কৰিলে (1 × 3 × 4)/(3 × 4 × 5); 3 আৰু 4 কটা কাটি যায়, 1/5 থাকে।"
+      "en": "Cancel as you multiply: (1/3) × (3/4) × (4/5), the 3s and 4s cancel, leaving 1/5. '1/3' is not the answer: it stops after cancelling the 3. '3/5' is not the answer: it cancels the 4s only. '4/15' is not the answer: it multiplies the first two only. Check: 1/5 = 0.2.",
+      "as": "পূৰ্ণ কৰোঁতে বাতিল: 3 আৰু 4 বাতিল হৈ 1/5 থাকে। '1/3' উত্তৰ নহয়: ই 3 বাতিল কৰি ৰয়। '3/5' উত্তৰ নহয়: ই মাথোঁ 4 বাতিল কৰে। '4/15' উত্তৰ নহয়: ই মাথোঁ প্ৰথম দুটা পূৰণ কৰে। পৰীক্ষা: 1/5 = 0.2।"
     },
     "id": "simplification-bodmas-048"
   },
@@ -1464,8 +1464,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Bracket first: 1+2=3, then 6÷2=3, then 3x3=9.",
-      "as": "প্ৰথমে বন্ধনী: 1+2=3, তাৰ পিছত 6÷2=3, তাৰ পিছত 3×3=9।"
+      "en": "Bracket first, then divide and multiply left to right: 1 + 2 = 3, 6 ÷ 2 = 3 and 3 × 3 = 9. '1' is not the answer: it divides 6 by 2 × 3 = 6. '3' is not the answer: it stops after the division. '6' is not the answer: it takes 6 ÷ 2 × 3 as 6 ÷ 6 × 3 with a slip. Check: 6 ÷ 2 × 3 = 9.",
+      "as": "বন্ধনী আগে, তাৰ পিছত বাওঁৰ পৰা সোঁলৈ: 3, 3, 9। '1' উত্তৰ নহয়: ই 6 ক 2 × 3 ৰে ভাগ কৰে। '3' উত্তৰ নহয়: ই হৰণৰ পিছত ৰয়। '6' উত্তৰ নহয়: ই 6 ÷ 2 × 3 ক 6 ÷ 6 × 3 ধৰে। পৰীক্ষা: 6 ÷ 2 × 3 = 9।"
     },
     "id": "simplification-bodmas-049"
   },
@@ -1494,8 +1494,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "8-5=3, 2x3=6, 6x3=18, so 10+18=28.",
-      "as": "8−5=3, 2×3=6, 6×3=18, গতিকে 10+18=28।"
+      "en": "Bracket first, then multiply, then add: 8 − 5 = 3, 2 × 3 × 3 = 18, so 10 + 18 = 28. '18' is not the answer: it stops after the product. '36' is not the answer: it multiplies 2 × 3 as 6 and doubles it again. '22' is not the answer: it takes 8 − 5 as 2. Check: 10 + 18 = 28.",
+      "as": "বন্ধনী আগে, তাৰ পিছত পূৰণ, তাৰ পিছত যোগ: 3, 18, গতিকে 28। '18' উত্তৰ নহয়: ই গুণফলৰ পিছত ৰয়। '36' উত্তৰ নহয়: ই 2 × 3 ক 6 ধৰি পুনৰ দুগুণ কৰে। '22' উত্তৰ নহয়: ই 8 − 5 ক 2 ধৰে। পৰীক্ষা: 10 + 18 = 28।"
     },
     "id": "simplification-bodmas-050"
   },
@@ -1524,8 +1524,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "14÷7=2 and 3x3=9, so 2+9-4=7.",
-      "as": "14÷7=2 আৰু 3×3=9, গতিকে 2+9−4=7।"
+      "en": "Divide and multiply first: 14 ÷ 7 = 2 and 3 × 3 = 9, so 2 + 9 − 4 = 7. '9' is not the answer: it adds 2 + 9 and ignores the 4. '5' is not the answer: it subtracts 9 − 4 before adding 2. '11' is not the answer: it adds the 4 instead of subtracting. Check: 2 + 9 − 4 = 7.",
+      "as": "হৰণ আৰু পূৰণ আগে: 2 আৰু 9, গতিকে 2 + 9 − 4 = 7। '9' উত্তৰ নহয়: ই 2 + 9 কৰি 4 পাহৰে। '5' উত্তৰ নহয়: ই 2 যোগ কৰাৰ আগে 9 − 4 কৰে। '11' উত্তৰ নহয়: ই 4 বিয়োগ নকৰি যোগ কৰে। পৰীক্ষা: 2 + 9 − 4 = 7।"
     },
     "id": "simplification-bodmas-051"
   },
@@ -1554,8 +1554,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With denominator 6: 4/6 + 5/6 - 3/6 = 6/6 = 1.",
-      "as": "6 হৰণৰ সৈতে: 4/6 + 5/6 − 3/6 = 6/6 = 1।"
+      "en": "Take the LCM 6: 4/6 + 5/6 − 3/6 = 6/6 = 1. '7/6' is not the answer: it adds 4/6 + 5/6 and forgets to subtract. '5/6' is not the answer: it subtracts 3/6 from 4/6 and adds the 5/6 wrongly. '2/3' is not the answer: it takes the sum as 4/6. Check: 6/6 = 1.",
+      "as": "ল.সা.গু 6: 4/6 + 5/6 − 3/6 = 6/6 = 1। '7/6' উত্তৰ নহয়: ই 4/6 + 5/6 কৰি বিয়োগ পাহৰে। '5/6' উত্তৰ নহয়: ই 4/6 ৰ পৰা 3/6 বিয়োগ কৰি 5/6 ভুলকৈ যোগ কৰে। '2/3' উত্তৰ নহয়: ই যোগফল 4/6 ধৰে। পৰীক্ষা: 6/6 = 1।"
     },
     "id": "simplification-bodmas-052"
   },
@@ -1584,8 +1584,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "9x9=81 and there are three decimal places, so 0.081.",
-      "as": "9×9=81 আৰু তিনিটা দশমিক স্থান আছে, গতিকে 0.081।"
+      "en": "Multiply the digits 9 × 9 = 81 and add the decimal places 1 + 2 = 3, so the answer is 0.081. '0.81' is not the answer: it counts only one decimal place. '0.0081' is not the answer: it counts four decimal places. '8.1' is not the answer: it loses the decimal places altogether. Check: 0.081 = 81/1000.",
+      "as": "অংক 9 × 9 = 81, দশমিক স্থান 1 + 2 = 3, গতিকে 0.081। '0.81' উত্তৰ নহয়: ই মাথোঁ এটা দশমিক স্থান গণে। '0.0081' উত্তৰ নহয়: ই চাৰিটা দশমিক স্থান গণে। '8.1' উত্তৰ নহয়: ই দশমিক স্থান সম্পূৰ্ণ হেৰুৱায়। পৰীক্ষা: 0.081 = 81/1000।"
     },
     "id": "simplification-bodmas-053"
   },
@@ -1614,8 +1614,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "4x4=16 and 4÷4=1, so 16-1=15.",
-      "as": "4×4=16 আৰু 4÷4=1, গতিকে 16−1=15।"
+      "en": "Multiply and divide before subtracting: 4 × 4 = 16 and 4 ÷ 4 = 1, so 16 − 1 = 15. '12' is not the answer: it subtracts 4 − 4 inside and multiplies by 4. '3' is not the answer: it subtracts 16 − 4 and divides by 4. '0' is not the answer: it subtracts 4 − 4 = 0 and stops. Check: 16 − 1 = 15.",
+      "as": "পূৰণ আৰু হৰণ আগে: 16 আৰু 1, গতিকে 16 − 1 = 15। '12' উত্তৰ নহয়: ই ভিতৰত 4 − 4 কৰি 4 ৰে পূৰণ কৰে। '3' উত্তৰ নহয়: ই 16 − 4 কৰি 4 ৰে ভাগ কৰে। '0' উত্তৰ নহয়: ই 4 − 4 = 0 কৰি ৰয়। পৰীক্ষা: 16 − 1 = 15।"
     },
     "id": "simplification-bodmas-054"
   },
@@ -1644,8 +1644,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Bracket first: 6÷2=3, then 18÷3=6, so 6+5=11.",
-      "as": "প্ৰথমে বন্ধনী: 6÷2=3, তাৰ পিছত 18÷3=6, গতিকে 6+5=11।"
+      "en": "The inner bracket is worked out first: 6 ÷ 2 = 3, then 18 ÷ 3 = 6, so 6 + 5 = 11. '8' is not the answer: it divides 18 by 6 first and then by 2. '14' is not the answer: it divides 18 by 2 and adds 5. '6' is not the answer: it stops after the division. Check: 18 ÷ 3 + 5 = 11.",
+      "as": "ভিতৰৰ বন্ধনী আগে: 3, তাৰ পিছত 6, গতিকে 6 + 5 = 11। '8' উত্তৰ নহয়: ই প্ৰথমে 18 ক 6 ৰে ভাগি পিছত 2 ৰে ভাগ কৰে। '14' উত্তৰ নহয়: ই 18 ক 2 ৰে ভাগি 5 যোগ কৰে। '6' উত্তৰ নহয়: ই হৰণৰ পিছত ৰয়। পৰীক্ষা: 18 ÷ 3 + 5 = 11।"
     },
     "id": "simplification-bodmas-055"
   },
@@ -1674,8 +1674,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "sqrt(0.25)=0.5 and sqrt(0.16)=0.4, so the sum is 0.9.",
-      "as": "√0.25=0.5 আৰু √0.16=0.4, গতিকে যোগফল 0.9।"
+      "en": "Take each root: √0.25 = 0.5 and √0.16 = 0.4, so the sum is 0.9. '0.09' is not the answer: it adds 0.25 + 0.16 as 0.41 and takes a wrong root. '9' is not the answer: it drops the decimal point. '0.45' is not the answer: it adds 0.25 + 0.16 and takes half. Check: 0.5 + 0.4 = 0.9.",
+      "as": "প্ৰতিটো মূল: 0.5 আৰু 0.4, যোগফল 0.9। '0.09' উত্তৰ নহয়: ই 0.41 ৰ ভুল মূল লয়। '9' উত্তৰ নহয়: ই দশমিক বিন্দু পেলায়। '0.45' উত্তৰ নহয়: ই 0.25 + 0.16 কৰি আধা কৰে। পৰীক্ষা: 0.5 + 0.4 = 0.9।"
     },
     "id": "simplification-bodmas-056"
   },
@@ -1704,8 +1704,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Add the powers for the product (5) and subtract the divisor (4): 2^1 = 2.",
-      "as": "গুণফলৰ বাবে ঘাত যোগ কৰক (5) আৰু হৰণক বিয়োগ কৰক (4): 2¹ = 2।"
+      "en": "Same base: 2² × 2³ = 2⁵ = 32, and 32 ÷ 2⁴ = 32 ÷ 16 = 2. '4' is not the answer: it adds the indices as 2 + 3 and ignores the division. '8' is not the answer: it subtracts the indices as 5 − 2. '1' is not the answer: it takes the indices as 2 + 3 − 4 = 1 and answers 2⁰. Check: 32 ÷ 16 = 2.",
+      "as": "একে ভিত্তি: 2² × 2³ = 2⁵ = 32, 32 ÷ 16 = 2। '4' উত্তৰ নহয়: ই ঘাত 2 + 3 কৰি হৰণ পাহৰে। '8' উত্তৰ নহয়: ই ঘাত 5 − 2 কৰে। '1' উত্তৰ নহয়: ই ঘাত 1 ধৰি 2⁰ লয়। পৰীক্ষা: 32 ÷ 16 = 2।"
     },
     "id": "simplification-bodmas-057"
   },
@@ -1734,8 +1734,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "5x6=30, 30÷3=10, 2x4=8, so 10+8=18.",
-      "as": "5×6=30, 30÷3=10, 2×4=8, গতিকে 10+8=18।"
+      "en": "Divide and multiply first, left to right: 5 × 6 ÷ 3 = 30 ÷ 3 = 10 and 2 × 4 = 8, so 10 + 8 = 18. '16' is not the answer: it takes 5 × 6 ÷ 3 as 5 × 2. '14' is not the answer: it takes 2 × 4 as 4. '22' is not the answer: it adds 10 + 8 + 4. Check: 10 + 8 = 18.",
+      "as": "হৰণ আৰু পূৰণ আগে: 30 ÷ 3 = 10 আৰু 8, গতিকে 18। '16' উত্তৰ নহয়: ই 5 × 6 ÷ 3 ক 5 × 2 ধৰে। '14' উত্তৰ নহয়: ই 2 × 4 ক 4 ধৰে। '22' উত্তৰ নহয়: ই 10 + 8 + 4 যোগ কৰে। পৰীক্ষা: 10 + 8 = 18।"
     },
     "id": "simplification-bodmas-058"
   },
@@ -1764,8 +1764,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "7÷7=1 and 7x7=49, so 7+1+49=57.",
-      "as": "7÷7=1 আৰু 7×7=49, গতিকে 7+1+49=57।"
+      "en": "Divide and multiply first: 7 ÷ 7 = 1 and 7 × 7 = 49, so 7 + 1 + 49 = 57. '56' is not the answer: it drops the 7 ÷ 7 term. '49' is not the answer: it takes 7 + 7 ÷ 7 + 7 as 7 × 7. '64' is not the answer: it adds 7 + 1 + 49 + 7. Check: 7 + 1 + 49 = 57.",
+      "as": "হৰণ আৰু পূৰণ আগে: 1 আৰু 49, গতিকে 7 + 1 + 49 = 57। '56' উত্তৰ নহয়: ই 7 ÷ 7 পদটো পাহৰে। '49' উত্তৰ নহয়: ই 7 × 7 লয়। '64' উত্তৰ নহয়: ই 7 + 1 + 49 + 7 কৰে। পৰীক্ষা: 7 + 1 + 49 = 57।"
     },
     "id": "simplification-bodmas-059"
   },
@@ -1794,8 +1794,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "56÷8=7 and 3x2=6, so 7-6=1.",
-      "as": "56÷8=7 আৰু 3×2=6, গতিকে 7−6=1।"
+      "en": "Multiply and divide first: 56 ÷ 8 = 7 and 3 × 2 = 6, so 7 − 6 = 1. '8' is not the answer: it adds 7 + 1. '4' is not the answer: it subtracts 8 − 6 and adds 2. '2' is not the answer: it subtracts 56 ÷ 8 from 8. Check: 7 − 6 = 1.",
+      "as": "পূৰণ আৰু হৰণ আগে: 7 আৰু 6, গতিকে 7 − 6 = 1। '8' উত্তৰ নহয়: ই 7 + 1 কৰে। '4' উত্তৰ নহয়: ই 8 − 6 কৰি 2 যোগ কৰে। '2' উত্তৰ নহয়: ই 8 ৰ পৰা 56 ÷ 8 বিয়োগ কৰে। পৰীক্ষা: 7 − 6 = 1।"
     },
     "id": "simplification-bodmas-060"
   },
@@ -1824,8 +1824,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "3/4 of 60 is 45 and 1/2 of 30 is 15, so 45-15=30.",
-      "as": "60 ৰ 3/4 = 45 আৰু 30 ৰ 1/2 = 15, গতিকে 45−15=30।"
+      "en": "The word of means multiply: 3/4 of 60 = 45 and 1/2 of 30 = 15, so 45 − 15 = 30. '45' is not the answer: it stops after the first of. '15' is not the answer: it gives only the second of. '25' is not the answer: it takes 3/4 of 60 as 40. Check: 45 − 15 = 30.",
+      "as": "of = পূৰণ: 45 আৰু 15, গতিকে 45 − 15 = 30। '45' উত্তৰ নহয়: ই প্ৰথম of ৰ পিছত ৰয়। '15' উত্তৰ নহয়: ই মাথোঁ দ্বিতীয় of দিয়ে। '25' উত্তৰ নহয়: ই 60 ৰ 3/4 ক 40 ধৰে। পৰীক্ষা: 45 − 15 = 30।"
     },
     "id": "simplification-bodmas-061"
   },
@@ -1854,8 +1854,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "2.4x5=12 and 1.4x5=7, so 12-7=5.",
-      "as": "2.4×5=12 আৰু 1.4×5=7, গতিকে 12−7=5।"
+      "en": "Both products are worked out first: 2.4 × 5 = 12 and 1.4 × 5 = 7, so 12 − 7 = 5. '7' is not the answer: it gives the second product only. '19' is not the answer: it adds the two products. '0.5' is not the answer: it subtracts 2.4 − 1.4 and divides by 5 the wrong way. Check: 12 − 7 = 5.",
+      "as": "দুয়ো গুণফল আগে: 12 আৰু 7, গতিকে 12 − 7 = 5। '7' উত্তৰ নহয়: ই মাথোঁ দ্বিতীয় গুণফল দিয়ে। '19' উত্তৰ নহয়: ই দুয়ো গুণফল যোগ কৰে। '0.5' উত্তৰ নহয়: ই 2.4 − 1.4 কৰি ভুলকৈ 5 ৰে ভাগ কৰে। পৰীক্ষা: 12 − 7 = 5।"
     },
     "id": "simplification-bodmas-062"
   },
@@ -1884,8 +1884,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Left to right: 1/2 ÷ 1/4 = 2, then 2 x 1/2 = 1.",
-      "as": "বাওঁৰ পৰা সোঁৱে: 1/2 ÷ 1/4 = 2, তাৰ পিছত 2 × 1/2 = 1।"
+      "en": "Divide and multiply go left to right: 1/2 ÷ 1/4 = 2 and 2 × 1/2 = 1. '1/4' is not the answer: it multiplies 1/2 × 1/4 first and then divides. '1/2' is not the answer: it stops after the first product. '2' is not the answer: it stops after the division. Check: 2 × 1/2 = 1.",
+      "as": "হৰণ আৰু পূৰণ বাওঁৰ পৰা সোঁলৈ: 1/2 ÷ 1/4 = 2, 2 × 1/2 = 1। '1/4' উত্তৰ নহয়: ই প্ৰথমে 1/2 × 1/4 কৰি পিছত ভাগে। '1/2' উত্তৰ নহয়: ই প্ৰথম গুণফলৰ পিছত ৰয়। '2' উত্তৰ নহয়: ই হৰণৰ পিছত ৰয়। পৰীক্ষা: 2 × 1/2 = 1।"
     },
     "id": "simplification-bodmas-063"
   },
@@ -1914,8 +1914,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "4x3=12, 12÷2=6, so 6+6-1=11.",
-      "as": "4×3=12, 12÷2=6, গতিকে 6+6−1=11।"
+      "en": "Multiply and divide first: 4 × 3 = 12 and 12 ÷ 2 = 6, so 6 + 6 − 1 = 11. '14' is not the answer: it adds 6 + 4 + 3 + 1. '17' is not the answer: it adds 6 + 12 − 1. '9' is not the answer: it subtracts the 1 before adding 6. Check: 6 + 6 − 1 = 11.",
+      "as": "পূৰণ আৰু হৰণ আগে: 12 ÷ 2 = 6, গতিকে 6 + 6 − 1 = 11। '14' উত্তৰ নহয়: ই 6 + 4 + 3 + 1 যোগ কৰে। '17' উত্তৰ নহয়: ই 6 + 12 − 1 কৰে। '9' উত্তৰ নহয়: ই 6 যোগ কৰাৰ আগে 1 বিয়োগ কৰে। পৰীক্ষা: 6 + 6 − 1 = 11।"
     },
     "id": "simplification-bodmas-064"
   },
@@ -1944,8 +1944,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Innermost first: 7-3=4, 5+4=9, so 12-9=3.",
-      "as": "আটাইতকৈ ভিতৰৰ পৰা: 7−3=4, 5+4=9, গতিকে 12−9=3।"
+      "en": "Inner bracket first: 7 − 3 = 4, then 5 + 4 = 9, so 12 − 9 = 3. '7' is not the answer: it takes 7 − 3 as 3. '1' is not the answer: it subtracts 12 − 5 − 4 − 3. '5' is not the answer: it subtracts 12 − 7. Check: 12 − 9 = 3.",
+      "as": "ভিতৰৰ বন্ধনী আগে: 4, তাৰ পিছত 9, গতিকে 12 − 9 = 3। '7' উত্তৰ নহয়: ই 7 − 3 ক 3 ধৰে। '1' উত্তৰ নহয়: ই 12 − 5 − 4 − 3 কৰে। '5' উত্তৰ নহয়: ই 12 − 7 কৰে। পৰীক্ষা: 12 − 9 = 3।"
     },
     "id": "simplification-bodmas-065"
   },
@@ -1974,8 +1974,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Bracket first: 5+3=8, then 8x8=64, then 64÷16=4.",
-      "as": "প্ৰথমে বন্ধনী: 5+3=8, তাৰ পিছত 8×8=64, তাৰ পিছত 64÷16=4।"
+      "en": "Bracket first, then multiply and divide left to right: 5 + 3 = 8, 8 × 8 = 64 and 64 ÷ 16 = 4. '8' is not the answer: it stops after the bracket. '2' is not the answer: it divides 8 by 16 before multiplying. '16' is not the answer: it multiplies 8 × 8 and takes half. Check: 64 ÷ 16 = 4.",
+      "as": "বন্ধনী আগে, তাৰ পিছত বাওঁৰ পৰা সোঁলৈ: 8, 64, 4। '8' উত্তৰ নহয়: ই বন্ধনীৰ পিছত ৰয়। '2' উত্তৰ নহয়: ই পূৰণৰ আগে 8 ক 16 ৰে ভাগ কৰে। '16' উত্তৰ নহয়: ই 8 × 8 কৰি আধা কৰে। পৰীক্ষা: 64 ÷ 16 = 4।"
     },
     "id": "simplification-bodmas-066"
   },
@@ -2004,8 +2004,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "1/2 x 4/5 = 2/5, so 2/5 + 2/5 = 4/5.",
-      "as": "1/2 × 4/5 = 2/5, গতিকে 2/5 + 2/5 = 4/5।"
+      "en": "Multiplication before addition: 1/2 × 4/5 = 2/5, so 2/5 + 2/5 = 4/5. '3/5' is not the answer: it adds 2/5 + 1/2 as 3/5. '1' is not the answer: it adds 2/5 + 4/5. '2/5' is not the answer: it stops after the product. Check: 2/5 + 2/5 = 4/5.",
+      "as": "যোগৰ আগে পূৰণ: 2/5, গতিকে 2/5 + 2/5 = 4/5। '3/5' উত্তৰ নহয়: ই 2/5 + 1/2 ক 3/5 ধৰে। '1' উত্তৰ নহয়: ই 2/5 + 4/5 কৰে। '2/5' উত্তৰ নহয়: ই গুণফলৰ পিছত ৰয়। পৰীক্ষা: 2/5 + 2/5 = 4/5।"
     },
     "id": "simplification-bodmas-067"
   },
@@ -2034,8 +2034,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "10x5=50 and 25÷5=5, so 100-50+5=55.",
-      "as": "10×5=50 আৰু 25÷5=5, গতিকে 100−50+5=55।"
+      "en": "Multiply and divide before adding or subtracting: 10 × 5 = 50 and 25 ÷ 5 = 5, so 100 − 50 + 5 = 55. '50' is not the answer: it stops after the product. '75' is not the answer: it subtracts 100 − 25. '60' is not the answer: it subtracts 100 − 50 + 10. Check: 100 − 50 + 5 = 55.",
+      "as": "পূৰণ আৰু হৰণ আগে: 50 আৰু 5, গতিকে 100 − 50 + 5 = 55। '50' উত্তৰ নহয়: ই গুণফলৰ পিছত ৰয়। '75' উত্তৰ নহয়: ই 100 − 25 কৰে। '60' উত্তৰ নহয়: ই 100 − 50 + 10 কৰে। পৰীক্ষা: 100 − 50 + 5 = 55।"
     },
     "id": "simplification-bodmas-068"
   },
@@ -2064,8 +2064,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "3/7 x 7/9 = 1/3, then 1/3 ÷ 1/3 = 1.",
-      "as": "3/7 × 7/9 = 1/3, তাৰ পিছত 1/3 ÷ 1/3 = 1।"
+      "en": "Multiply first: 3/7 × 7/9 = 1/3, then 1/3 ÷ 1/3 = 1. '3' is not the answer: it multiplies 3/7 by 7/9 and then by 3 without dividing. '1/3' is not the answer: it stops after the product. '7/9' is not the answer: it takes the second fraction as the answer. Check: 1/3 ÷ 1/3 = 1.",
+      "as": "প্ৰথমে পূৰণ: 1/3, তাৰ পিছত 1/3 ÷ 1/3 = 1। '3' উত্তৰ নহয়: ই হৰণ নকৰি পুনৰ 3 ৰে পূৰণ কৰে। '1/3' উত্তৰ নহয়: ই গুণফলৰ পিছত ৰয়। '7/9' উত্তৰ নহয়: ই দ্বিতীয় ভগ্নাংশটোৱেই উত্তৰ দিয়ে। পৰীক্ষা: 1/3 ÷ 1/3 = 1।"
     },
     "id": "simplification-bodmas-069"
   },
@@ -2094,8 +2094,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "25 - 9 + 4 = 20.",
-      "as": "25 − 9 + 4 = 20।"
+      "en": "Work out the squares first: 25 − 9 + 4 = 20. '18' is not the answer: it takes 2² as 2. '16' is not the answer: it subtracts 25 − 9 and forgets the 4. '24' is not the answer: it adds 25 − 9 + 8. Check: 25 − 9 + 4 = 20.",
+      "as": "প্ৰথমে বৰ্গ: 25 − 9 + 4 = 20। '18' উত্তৰ নহয়: ই 2² ক 2 ধৰে। '16' উত্তৰ নহয়: ই 25 − 9 কৰি 4 পাহৰে। '24' উত্তৰ নহয়: ই 25 − 9 + 8 কৰে। পৰীক্ষা: 25 − 9 + 4 = 20।"
     },
     "id": "simplification-bodmas-070"
   },
@@ -2124,8 +2124,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "0.4 / 0.008 = 400 / 8 = 50.",
-      "as": "0.4 / 0.008 = 400 / 8 = 50।"
+      "en": "Make the divisor a whole number: 0.4 ÷ 0.008 = 400 ÷ 8 = 50. '5' is not the answer: it divides 0.4 by 0.08. '500' is not the answer: it moves the point one place too far. '0.5' is not the answer: it divides 0.004 by 0.008. Check: 50 × 0.008 = 0.4.",
+      "as": "হৰ পূৰ্ণসংখ্যা কৰা: 400 ÷ 8 = 50। '5' উত্তৰ নহয়: ই 0.4 ক 0.08 ৰে ভাগ কৰে। '500' উত্তৰ নহয়: ই দশমিক বিন্দু এস্থান বেছি আগবঢ়ায়। '0.5' উত্তৰ নহয়: ই 0.004 ক 0.008 ৰে ভাগ কৰে। পৰীক্ষা: 50 × 0.008 = 0.4।"
     },
     "id": "simplification-bodmas-071"
   }
