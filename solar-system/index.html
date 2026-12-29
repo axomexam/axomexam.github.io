@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en" data-base="/solar-system/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D solar system map: planets, orbits, live zoom | axomexam</title>
+<meta name="description" content="Interactive 3D solar system map for ADRE, APSC and Assam Police exams: zoom to any planet, read its distance, diameter and moons, then revise the table.">
+<meta name="theme-color" content="#4f46e5">
+<!-- the site stores the theme choice under this key; reading it before the
+     stylesheets paint keeps a dark-mode visitor from seeing a white flash -->
+<script>try{if(localStorage.getItem("axomexam-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+
+<link rel="canonical" href="https://axomexam.in/solar-system/">
+<link rel="alternate" hreflang="en" href="https://axomexam.in/solar-system/">
+<link rel="alternate" hreflang="as" href="https://axomexam.in/as/solar-system/">
+<link rel="alternate" hreflang="x-default" href="https://axomexam.in/solar-system/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="axomexam">
+<meta property="og:url" content="https://axomexam.in/solar-system/">
+<meta property="og:title" content="3D solar system map for competitive exams">
+<meta property="og:description" content="Zoom into any planet, read its distance, diameter, orbit and moons, and revise the whole solar system in one table. Built for ADRE, APSC and Assam Police.">
+<meta property="og:image" content="https://axomexam.in/solar-system/assets/og-solar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Saturn with its rings on a 3D solar system map, with the Sun and the inner planets behind it">
+<meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="as_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://axomexam.in/solar-system/assets/og-solar.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/style.css?v=5c6aa15e">
+<link rel="stylesheet" href="/solar-system/css/styles.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://axomexam.in/solar-system/#webpage",
+      "url": "https://axomexam.in/solar-system/",
+      "name": "3D solar system map: planets, orbits, live zoom",
+      "description": "Interactive 3D solar system map for ADRE, APSC and Assam Police exams, with planet facts and a revision table checked against Wikipedia and NASA.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://axomexam.in/#website" },
+      "publisher": { "@id": "https://axomexam.in/#organization" },
+      "breadcrumb": { "@id": "https://axomexam.in/solar-system/#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://axomexam.in/solar-system/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://axomexam.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Solar system map", "item": "https://axomexam.in/solar-system/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which planet is nearest to the Sun?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Mercury, at 5.79 crore km (0.39 AU) from the Sun. It is also the smallest planet and the fastest, finishing one revolution in 88 days." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which planet is the hottest in the solar system?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Venus, at about 465 °C. Its thick carbon-dioxide atmosphere traps heat, so it is hotter than Mercury even though Mercury is closer to the Sun." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does light take to reach the Earth from the Sun?",
+          "acceptedAnswer": { "@type": "Answer", "text": "About 8 minutes 20 seconds, because the Earth is one astronomical unit (14.96 crore km) from the Sun." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the distances in this 3D map to scale?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The sizes and orbits are compressed so that all eight planets fit on one screen. The figures in the table and the panel are the real NASA values." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Google AdSense: the site runs Auto Ads only, so this page just loads the
+     loader and reserves height for the placements, exactly like every other
+     page. The Assamese twin /as/solar-system/ carries no ad code at all. -->
+<style id="axo-layout-reserve">
+  ins.adsbygoogle:not(.adsbygoogle-noablate):not([data-anchor-status]),
+  .google-auto-placed { min-height: 280px; }
+  @media (min-width: 768px) {
+    ins.adsbygoogle:not(.adsbygoogle-noablate):not([data-anchor-status]),
+    .google-auto-placed { min-height: 250px; }
+  }
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4574824794620382" crossorigin="anonymous"></script>
+<!-- Cookie consent (DPDP Act 2023 / GDPR): GA4 and AdSense stay cookieless
+     until the visitor chooses. Logic lives in js/consent.src.js. -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500});gtag("set","ads_data_redaction",true);gtag("set","url_passthrough",true);</script>
+<script src="/js/consent.js?v=a2766afa" defer></script>
+</head>
+<body class="axm-page ss-page">
+<div id="preloader" aria-hidden="true">
+    <div class="loader-logo">axomexam</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+<header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="axomexam home">
+        <span class="brand-mark">A</span>
+        <span class="brand-text">axomexam.in</span>
+      </a>
+
+      <!-- Master Search + theme toggle (desktop) -->
+      <div class="header-center">
+        <div class="search-wrap" role="search">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="master-search" type="search" autocomplete="off" spellcheck="false"
+                 placeholder="Search questions, topics, keywords..." aria-label="Search" />
+          <div id="search-results" class="search-results" hidden></div>
+        </div>
+
+        <!-- Theme toggle (desktop) -->
+        <div class="desktop-lang-toggle" data-lang-switch="1"><span class="lang-link is-active" lang="en">EN</span><a class="lang-link" href="/as/solar-system/" hreflang="as" lang="as" title="অসমীয়াত পঢ়ক">অসমীয়া</a></div>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+        </button>
+      </div>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="main-nav" aria-label="Primary navigation">
+      <div class="container nav-inner">
+        <ul class="nav-list" id="nav-list"><li><a class="nav-link" href="/">Home</a></li><li class="has-drop"><a class="nav-link" href="/category/gk/"><span>General Knowledge</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/math/"><span>Mathematics</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/science/"><span>General Science</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/reasoning/"><span>Reasoning Ability</span><span class="caret"></span></a></li><li><a class="nav-link" href="/mock-test/">Mock Test</a></li><li><a class="nav-link" href="/exams/">Your Exams</a></li><li><a class="nav-link" href="/downloads/">Downloads</a></li><li><a class="nav-link" href="/leaderboard/">Leaderboard</a></li><li class="nav-break" aria-hidden="true"></li><li class="has-drop"><a class="nav-link" href="/category/english/"><span>General English</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/computer/"><span>Computer Awareness</span><span class="caret"></span></a></li><li><a class="nav-link" href="/current-affairs/">Current Affairs</a></li><li><a class="nav-link" href="/exam-wise-mock-test/">Exam-wise Mock Test</a></li><li><a class="nav-link" href="/short-notes/">Short Notes</a></li><li><a class="nav-link" href="/previous-year/">Previous Year papers</a></li><li><a class="nav-link" href="/contact/">Contact Us</a></li><li class="has-drop"><a class="nav-link" href="/categories/"><span>More</span><span class="caret"></span></a><div class="dropdown"><div class="has-drop"><a href="/category/articles/"><span>Articles</span><span class="d-caret"></span></a><div class="dropdown"><a href="/category/articles/gk/"><span>General Knowledge</span></a><a href="/category/articles/math/"><span>Mathematics</span></a><a href="/category/articles/science/"><span>General Science</span></a><a href="/category/articles/reasoning/"><span>Reasoning Ability</span></a><a href="/category/articles/english/"><span>General English</span></a><a href="/category/articles/computer/"><span>Computer Awareness</span></a></div></div><a href="/submit/">Submit Q&amp;A</a><a href="/ebooks/">E-Books</a><a href="/download-app/">Download App</a></div></li></ul>
+      </div>
+    </nav>
+
+    <!-- Mobile App Tab Bar (in header, mobile only) -->
+    <nav class="tabbar" id="tabbar" aria-label="App navigation">
+      <a href="/" class="tab-item" data-tab="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        <span data-i18n="tab.home">Home</span>
+      </a>
+      <a href="/mock-test/" class="tab-item" data-tab="mock">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31"/><path d="M14 9.3V2"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/></svg>
+        <span data-i18n="tab.mock">Mock Test</span>
+      </a>
+      <a href="/categories/" class="tab-item" data-tab="categories">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        <span data-i18n="tab.categories">Practice</span>
+      </a>
+      <a href="/search/" class="tab-item" id="tab-search" data-tab="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <span data-i18n="tab.search">Search</span>
+      </a>
+      <button class="tab-item" id="tab-menu" data-tab="menu" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16"/><path d="M4 12h16"/><path d="M4 20h16"/></svg>
+        <span data-i18n="tab.menu">Menu</span>
+      </button>
+    </nav>
+  </header>
+<div id="mobile-menu" class="mobile-menu" hidden>
+    <div class="mobile-menu-head">
+      <span class="brand-mark">A</span>
+      <span class="brand-text">axomexam</span>
+      <button class="theme-toggle m-theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+      </button>
+      <button id="mobile-close" class="m-close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <ul class="mobile-nav" id="mobile-nav">
+<li><a href="/">Home</a></li>
+        <li><a href="/category/gk/">General Knowledge</a></li>
+        <li><a href="/category/math/">Mathematics</a></li>
+        <li><a href="/category/science/">General Science</a></li>
+        <li><a href="/category/reasoning/">Reasoning Ability</a></li>
+        <li><a href="/mock-test/">Mock Test</a></li>
+        <li><a href="/exams/">Your Exams</a></li>
+        <li><a href="/downloads/">Downloads</a></li>
+        <li><a href="/leaderboard/">Leaderboard</a></li>
+        <li><a href="/category/english/">General English</a></li>
+        <li><a href="/category/computer/">Computer Awareness</a></li>
+        <li><a href="/current-affairs/">Current Affairs</a></li>
+    </ul>
+  </div>
+  <div id="mobile-backdrop" class="mobile-backdrop" hidden></div>
+
+<main class="container axm-main" id="axm">
+    <nav class="axm-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">›</span>
+      <a href="/map/">Assam map</a><span aria-hidden="true">›</span>
+      <span aria-current="page">Solar system map</span>
+    </nav>
+
+    <header class="ss-lead">
+      <h1>3D solar system map for competitive exams</h1>
+      <p>Space and solar-system questions come up every year in ADRE, APSC CCE, Assam Police, SSC and Railway general knowledge — the order of the planets, the hottest and the coldest, the largest moon, the year a planet was discovered. This page puts the whole system in one rotatable, zoomable 3D view.</p>
+      <p>Drag to swing the camera around the Sun, scroll or pinch to zoom, and tap a planet to open its figures: distance from the Sun, diameter, one revolution, one rotation, moons and temperature. The same numbers are in the table below, so you can revise without the animation.</p>
+    </header>
+
+    <section class="ss-shell" id="ssApp" aria-label="Interactive 3D solar system">
+      <div class="ss-toolbar" role="toolbar" aria-label="Map controls">
+        <div class="ss-group" role="group" aria-label="Zoom">
+          <button type="button" class="ss-btn icon" id="ssZoomOut" aria-label="Zoom out" title="Zoom out">−</button>
+          <input type="range" id="ssZoom" class="ss-zoom" min="0" max="100" value="30" aria-label="Zoom level">
+          <button type="button" class="ss-btn icon" id="ssZoomIn" aria-label="Zoom in" title="Zoom in">+</button>
+        </div>
+
+        <button type="button" class="ss-btn is-on" id="ssPlay" aria-pressed="true" title="Pause or play the orbits">
+          <span id="ssPlayIcon" aria-hidden="true">❚❚</span><span>Orbit motion</span>
+        </button>
+
+        <div class="ss-adv" id="ssAdv">
+        <label class="ss-field" for="ssSpeed">Speed
+          <input type="range" id="ssSpeed" class="ss-zoom" min="0.25" max="6" step="0.25" value="1" aria-label="Orbit speed">
+          <output id="ssSpeedVal" for="ssSpeed">1×</output>
+        </label>
+
+        <label class="ss-field" for="ssFocus">Jump to
+          <select id="ssFocus" aria-label="Jump to a planet"></select>
+        </label>
+
+        </div>
+
+        <span class="ss-spacer"></span>
+
+        <label class="ss-check adv"><input type="checkbox" id="ssLabels" checked> Names</label>
+        <label class="ss-check adv"><input type="checkbox" id="ssOrbits" checked> Orbits</label>
+        <button type="button" class="ss-btn" id="ssReset">Reset view</button>
+        <button type="button" class="ss-btn icon ss-fs-btn" id="ssFs" aria-pressed="false" aria-label="Full screen" title="Full screen"><svg id="ssFsIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg id="ssFsExit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button>
+      </div>
+
+      <div class="ss-stage" id="ssStage">
+        <canvas id="ssCanvas" tabindex="0" role="img" aria-label="3D view of the Sun, the eight planets and the Moon, seen from an orbiting camera. The same figures are listed in the table below the map."></canvas>
+        <p class="ss-hint" id="ssHint">Drag to rotate · scroll or pinch to zoom · tap a planet</p>
+        <aside class="ss-panel" id="ssPanel" aria-live="polite"></aside>
+        <noscript>
+          <div class="ss-nojs">
+            <strong>The 3D view needs JavaScript.</strong> Every figure it shows — distance, diameter, one revolution, one rotation, moons — is in the table below, so nothing is lost with scripting off.
+          </div>
+        </noscript>
+      </div>
+
+      <div class="ss-chips" id="ssChips" aria-label="Planet shortcuts"></div>
+      <p class="ss-note">Sizes and orbits are compressed to fit one screen; the numbers in the panel and the table are the real mean values. One full orbit of the Earth takes about ten seconds at 1x speed. Tap the full-screen button for a bigger map. </p>
+    </section>
+
+    <section class="ss-block" aria-labelledby="ssTableH">
+      <h2 id="ssTableH">The solar system at a glance</h2>
+      <p class="sec-sub">Standard values, NASA planetary fact sheet. Tap a row to jump to that body in the 3D view.</p>
+      <div class="ss-table-wrap">
+        <table class="ss-table">
+          <thead>
+            <tr>
+              <th scope="col">Body</th>
+              <th scope="col">Type</th>
+              <th scope="col">Distance from the Sun</th>
+              <th scope="col">Diameter</th>
+              <th scope="col">One revolution</th>
+              <th scope="col">Moons</th>
+            </tr>
+          </thead>
+          <tbody id="ssFactsBody">
+          <tr data-id="sun">
+            <th scope="row"><span class="ss-dot sm" style="--c:#ffcf5c"></span>Sun</th>
+            <td>Star</td>
+            <td>Centre of the solar system</td>
+            <td>13,91,400 km</td>
+            <td>One orbit of the Milky Way: 225-250 million years</td>
+            <td>8 planets and 5 dwarf planets orbit it</td>
+          </tr>
+          <tr data-id="mercury">
+            <th scope="row"><span class="ss-dot sm" style="--c:#b9b4ab"></span>Mercury</th>
+            <td>Planet</td>
+            <td>5.79 crore km (0.39 AU)</td>
+            <td>4,879 km</td>
+            <td>88 Earth days</td>
+            <td>0</td>
+          </tr>
+          <tr data-id="venus">
+            <th scope="row"><span class="ss-dot sm" style="--c:#f6d9a0"></span>Venus</th>
+            <td>Planet</td>
+            <td>10.82 crore km (0.72 AU)</td>
+            <td>12,104 km</td>
+            <td>224.7 Earth days</td>
+            <td>0</td>
+          </tr>
+          <tr data-id="earth">
+            <th scope="row"><span class="ss-dot sm" style="--c:#6fb7f0"></span>Earth</th>
+            <td>Planet</td>
+            <td>14.96 crore km (1 AU)</td>
+            <td>12,742 km</td>
+            <td>365.25 days</td>
+            <td>1 (the Moon)</td>
+          </tr>
+          <tr data-id="moon">
+            <th scope="row"><span class="ss-dot sm" style="--c:#d8d8d8"></span>Moon</th>
+            <td>Satellite</td>
+            <td>3,84,400 km from the Earth</td>
+            <td>3,474 km</td>
+            <td>27.3 days around the Earth</td>
+            <td>—</td>
+          </tr>
+          <tr data-id="mars">
+            <th scope="row"><span class="ss-dot sm" style="--c:#e2764f"></span>Mars</th>
+            <td>Planet</td>
+            <td>22.79 crore km (1.52 AU)</td>
+            <td>6,779 km</td>
+            <td>687 Earth days</td>
+            <td>2 (Phobos, Deimos)</td>
+          </tr>
+          <tr data-id="jupiter">
+            <th scope="row"><span class="ss-dot sm" style="--c:#e8c39e"></span>Jupiter</th>
+            <td>Planet</td>
+            <td>77.85 crore km (5.2 AU)</td>
+            <td>1,39,772 km</td>
+            <td>11.86 Earth years</td>
+            <td>115 known (2026)</td>
+          </tr>
+          <tr data-id="saturn">
+            <th scope="row"><span class="ss-dot sm" style="--c:#f0dcae"></span>Saturn</th>
+            <td>Planet</td>
+            <td>143.4 crore km (9.6 AU)</td>
+            <td>1,16,464 km</td>
+            <td>29.45 Earth years</td>
+            <td>293 known (2026)</td>
+          </tr>
+          <tr data-id="uranus">
+            <th scope="row"><span class="ss-dot sm" style="--c:#a9e7ea"></span>Uranus</th>
+            <td>Planet</td>
+            <td>287.1 crore km (19.2 AU)</td>
+            <td>50,724 km</td>
+            <td>84 Earth years</td>
+            <td>29 known (2026)</td>
+          </tr>
+          <tr data-id="neptune">
+            <th scope="row"><span class="ss-dot sm" style="--c:#7aa5f2"></span>Neptune</th>
+            <td>Planet</td>
+            <td>449.5 crore km (30.1 AU)</td>
+            <td>49,244 km</td>
+            <td>164.8 Earth years</td>
+            <td>16 known (2026)</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="ss-block ss-faq" aria-labelledby="ssFaqH">
+      <h2 id="ssFaqH">Frequently asked</h2>
+      <details>
+        <summary>Which planet is nearest to the Sun?</summary>
+        <p>Mercury, at 5.79 crore km (0.39 AU) from the Sun. It is also the smallest planet and the fastest — one revolution in 88 days.</p>
+      </details>
+      <details>
+        <summary>Which planet is the hottest in the solar system?</summary>
+        <p>Venus, at about 464 °C. Its thick carbon-dioxide atmosphere traps heat, so it is hotter than Mercury even though Mercury is closer to the Sun.</p>
+      </details>
+      <details>
+        <summary>How long does light take to reach the Earth from the Sun?</summary>
+        <p>About 8 minutes 20 seconds, because the Earth is one astronomical unit (14.96 crore km) from the Sun.</p>
+      </details>
+      <details>
+        <summary>Are the distances in this 3D map to scale?</summary>
+        <p>No. The sizes and orbits are compressed so that all eight planets fit on one screen; the numbers in the panel and the table are the real mean values.</p>
+      </details>
+    </section>
+
+    <section class="ss-block" aria-labelledby="ssSrcH">
+      <h2 id="ssSrcH">Sources</h2>
+      <p class="ss-sources">Figures are the mean values printed in the English Wikipedia planet articles, which follow the <a href="https://en.wikipedia.org/wiki/Solar_System" rel="noopener nofollow" target="_blank">Solar System</a> and individual planet pages, and the <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener nofollow" target="_blank">NASA Planetary Fact Sheet</a>. Moon counts are the totals known in December 2026: Saturn 293, Jupiter 115, Uranus 29, Neptune 16.</p>
+      <p class="ss-sources">Planning a state-geography revision next? The <a href="/map/">interactive Assam map</a> carries the districts, rivers, parks and borders, and the <a href="/category/gk/">general knowledge practice</a> bank has the matching questions.</p>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">A</span>
+        <span class="brand-text">axomexam</span>
+        <p id="footer-tagline" class="footer-tagline">Comprehensive Preparation Portal for Assam Competitive Exams</p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@axomexam.in">contact@axomexam.in</a></p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4 data-i18n="footer.exam">Exams</h4>
+          <ul>
+            <li><a href="/previous-year/ssc/">SSC</a></li>
+            <li><a href="/previous-year/railway/">Railway</a></li>
+            <li><a href="/previous-year/assam-police/">Assam Police</a></li>
+            <li><a href="/previous-year/guwahati-hc/">Guwahati High Court</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.quick">Quick Links</h4>
+          <ul>
+            <li><a href="/" data-i18n="footer.home">Home</a></li>
+            <li><a href="/previous-year/">Previous Papers</a></li>
+            <li><a href="/editorial-policy/" class="axo-editorial-link">Editorial Policy</a></li>
+            <li><a href="/editorial-team/" class="axo-editorial-link">Editorial Team</a></li>
+            <li><a href="/sources/" class="axo-editorial-link">Official Sources</a></li>
+            <li><a href="/updates/" class="axo-editorial-link">Content Updates</a></li>
+            <li><a href="/download-app/" data-i18n="nav.downloadApp">Download App</a></li>
+            <li><a href="/exams/" data-i18n="nav.exams">Your Exams</a></li>
+            <li><a href="/submit/" data-i18n="nav.submit">Submit Q&A</a></li>
+            <li><a href="/trending/" data-i18n="footer.trending">Trending Topics</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.legal">Legal & Info</h4>
+          <ul>
+            <li><a href="/about/" data-i18n="footer.about">About Us</a></li>
+            <li><a href="/contact/" data-i18n="footer.contact">Contact Us</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms & Conditions</a></li>
+            <li><a href="/disclaimer/">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <div class="footer-bottom-bar">
+        <span class="fbb-made">Made for Assam Competitive Aspirants</span>
+        <span class="fbb-contact">Contact us : <a href="mailto:contact@axomexam.in">contact@axomexam.in</a></span>
+        <span class="fbb-copy">&copy; 2026 <strong>axomexam.in</strong>. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* The site header's preloader is cleared by the main bundle; this page does not
+   load that bundle, so clear it here once the page is painted. */
+(function () {
+  function hide() {
+    var p = document.getElementById("preloader");
+    if (p) p.classList.add("done");
+  }
+  window.addEventListener("load", function () { setTimeout(hide, 400); });
+  setTimeout(hide, 3000);
+})();
+</script>
+<script src="/solar-system/js/data.js?v=1"></script>
+<script src="/solar-system/js/space.js?v=1"></script>
+<script src="/js/config.js?v=e2efee2e" defer></script>
+<script src="/map/js/shell.js?v=3" defer></script>
+</body>
+</html>

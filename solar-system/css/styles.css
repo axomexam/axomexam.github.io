@@ -1,0 +1,392 @@
+/* ============================================================
+   Axom Space Map — page styles
+   ------------------------------------------------------------
+   The stage keeps its own dark palette in both themes: a starfield on a
+   white card reads as a printing error, not as space. Everything around it
+   uses the site tokens so the page still belongs to axomexam.
+   ============================================================ */
+
+/* the same Assamese face the Assam map page ships, so the twin reads right */
+@font-face {
+  font-family: "Assamese";
+  src: url("/map/assets/fonts/assamese.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.ss-page .axm-main { padding-top: 8px; }
+.ss-page[data-lang="as"],
+.ss-page[data-lang="as"] .ss-btn,
+.ss-page[data-lang="as"] .ss-chip,
+.ss-page[data-lang="as"] .ss-field select { font-family: "Assamese", var(--font-as); }
+
+.ss-lead { max-width: 78ch; }
+.ss-lead h1 { margin: 0 0 10px; }
+.ss-lead p { margin: 0 0 10px; color: var(--muted, #4b5563); }
+
+/* ---- the card that holds the sky ------------------------------------- */
+.ss-shell {
+  margin: 18px 0 34px;
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 20px;
+  background: var(--bg, #fff);
+  box-shadow: 0 22px 48px -30px rgba(15, 23, 42, .45);
+  overflow: hidden;
+}
+
+.ss-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line, #e2e8f0);
+  background: var(--bg-soft, #f8fafc);
+}
+
+.ss-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 12px;
+  background: var(--bg, #fff);
+}
+
+.ss-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 10px;
+  background: var(--bg, #fff);
+  color: var(--fg, #0f172a);
+  font: inherit;
+  font-size: .85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color .18s, background .18s, transform .18s;
+}
+.ss-btn:hover { border-color: #38bdf8; color: #0284c7; }
+.ss-btn:active { transform: scale(.97); }
+.ss-btn.icon { width: 36px; padding: 0; font-size: 1rem; }
+.ss-btn.ghost { background: transparent; }
+
+.ss-zoom {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 118px;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0ea5e9, #6366f1);
+  outline: none;
+}
+.ss-zoom::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #0ea5e9;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, .45);
+  cursor: pointer;
+}
+.ss-zoom::-moz-range-thumb {
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #0ea5e9;
+  cursor: pointer;
+}
+
+.ss-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--muted, #475569);
+}
+.ss-field select {
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 10px;
+  background: var(--bg, #fff);
+  color: var(--fg, #0f172a);
+  font: inherit;
+  font-size: .85rem;
+}
+.ss-check { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.ss-check input { accent-color: #0ea5e9; width: 15px; height: 15px; }
+.ss-spacer { flex: 1 1 auto; }
+.ss-adv { display: contents; }
+
+
+/* ---- full screen ------------------------------------------------------ */
+/* The Fullscreen API is used where it exists; the same layout is applied as a
+   fixed overlay so the button also works on iPhone Safari, which only allows
+   full screen for video. */
+.ss-shell.is-fullscreen,
+.ss-shell:fullscreen,
+.ss-shell:-webkit-full-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  background: #05070f;
+  overflow: hidden;
+}
+.ss-shell.is-fullscreen .ss-toolbar,
+.ss-shell:fullscreen .ss-toolbar,
+.ss-shell:-webkit-full-screen .ss-toolbar {
+  flex: 0 0 auto;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line, #e2e8f0);
+}
+.ss-shell.is-fullscreen .ss-stage,
+.ss-shell:fullscreen .ss-stage,
+.ss-shell:-webkit-full-screen .ss-stage {
+  flex: 1 1 auto;
+  height: auto;
+  min-height: 0;
+  border-radius: 0;
+}
+.ss-shell.is-fullscreen .ss-hint,
+.ss-shell:fullscreen .ss-hint,
+.ss-shell:-webkit-full-screen .ss-hint,
+.ss-shell.is-fullscreen .ss-note,
+.ss-shell:fullscreen .ss-note,
+.ss-shell:-webkit-full-screen .ss-note { display: none; }
+body.ss-fs-locked { overflow: hidden; }
+.ss-fs-btn svg { width: 17px; height: 17px; }
+.ss-fs-btn #ssFsExit { display: none; }
+.ss-fs-btn.is-on #ssFsIcon { display: none; }
+.ss-fs-btn.is-on #ssFsExit { display: block; }
+
+/* ---- stage ----------------------------------------------------------- */
+.ss-stage {
+  position: relative;
+  height: clamp(420px, 64vh, 660px);
+  background: #05070f;
+  touch-action: none;
+}
+#ssCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  outline: none;
+}
+#ssCanvas:active { cursor: grabbing; }
+#ssCanvas:focus-visible { box-shadow: inset 0 0 0 3px #38bdf8; }
+
+.ss-hint {
+  position: absolute;
+  left: 14px;
+  top: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(8, 12, 28, .62);
+  border: 1px solid rgba(255, 255, 255, .14);
+  color: #cfe0ff;
+  font-size: .72rem;
+  letter-spacing: .2px;
+  pointer-events: none;
+  transition: opacity .5s;
+}
+.ss-hint.is-gone { opacity: 0; }
+
+.ss-panel {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  width: min(310px, 44%);
+  max-height: calc(100% - 24px);
+  overflow: auto;
+  padding: 14px 15px;
+  border-radius: 14px;
+  border: 1px solid rgba(120, 170, 255, .22);
+  background: rgba(9, 14, 30, .82);
+  backdrop-filter: blur(9px);
+  color: #e7efff;
+  box-shadow: 0 18px 40px -22px #000;
+}
+.ss-panel-head { display: flex; gap: 10px; align-items: flex-start; }
+.ss-panel-head h2 { margin: 0; font-size: 1.06rem; line-height: 1.2; color: #fff; }
+.ss-panel-head p { margin: 2px 0 0; font-size: .76rem; color: #9fb4dd; }
+.ss-dot {
+  flex: 0 0 auto;
+  width: 12px; height: 12px;
+  margin-top: 3px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, #fff, var(--c) 62%);
+  box-shadow: 0 0 12px -1px var(--c);
+}
+.ss-dot.sm { display: inline-block; width: 9px; height: 9px; margin: 0 6px 0 0; vertical-align: middle; }
+.ss-dot.xs { display: inline-block; width: 8px; height: 8px; margin: 0 5px 0 0; vertical-align: middle; }
+
+.ss-panel-facts { width: 100%; margin: 10px 0 8px; border-collapse: collapse; font-size: .78rem; }
+.ss-panel-facts th,
+.ss-panel-facts td { padding: 5px 0; vertical-align: top; text-align: left; border-top: 1px solid rgba(255, 255, 255, .08); }
+.ss-panel-facts th { width: 44%; color: #93a9d4; font-weight: 600; }
+.ss-panel-facts td { color: #eef4ff; font-variant-numeric: tabular-nums; }
+
+.ss-exam {
+  margin: 6px 0 0;
+  padding: 9px 10px;
+  border-radius: 10px;
+  background: rgba(56, 189, 248, .1);
+  border: 1px solid rgba(56, 189, 248, .28);
+  font-size: .78rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+.ss-exam b { display: block; color: #7dd3fc; font-size: .7rem; text-transform: uppercase; letter-spacing: .7px; }
+
+/* planet picker under the stage */
+.ss-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--line, #e2e8f0);
+  background: var(--bg-soft, #f8fafc);
+}
+.ss-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 999px;
+  background: var(--bg, #fff);
+  color: var(--fg, #0f172a);
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color .18s, color .18s, transform .18s;
+}
+.ss-chip:hover { border-color: #38bdf8; color: #0284c7; transform: translateY(-1px); }
+
+.ss-note {
+  margin: 0;
+  padding: 10px 14px 14px;
+  font-size: .74rem;
+  line-height: 1.55;
+  color: var(--muted, #64748b);
+  background: var(--bg-soft, #f8fafc);
+}
+
+.ss-nojs {
+  padding: 18px;
+  color: #e7efff;
+  font-size: .86rem;
+  line-height: 1.6;
+}
+
+/* ---- the revision table --------------------------------------------- */
+.ss-block { margin: 0 0 34px; }
+.ss-block > h2 { margin: 0 0 6px; font-size: 1.35rem; }
+.ss-block > p.sec-sub { margin: 0 0 14px; color: var(--muted, #64748b); font-size: .9rem; }
+
+.ss-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 16px;
+  background: var(--bg, #fff);
+}
+.ss-table { width: 100%; border-collapse: collapse; font-size: .84rem; min-width: 720px; }
+.ss-table thead th {
+  position: sticky;
+  top: 0;
+  padding: 11px 12px;
+  text-align: left;
+  font-size: .72rem;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  color: var(--muted, #64748b);
+  background: var(--bg-soft, #f8fafc);
+  border-bottom: 1px solid var(--line, #e2e8f0);
+  white-space: nowrap;
+}
+.ss-table tbody th,
+.ss-table tbody td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line, #e2e8f0);
+  text-align: left;
+  vertical-align: top;
+  font-variant-numeric: tabular-nums;
+}
+.ss-table tbody th { font-weight: 700; white-space: nowrap; }
+.ss-table tbody tr { cursor: pointer; transition: background .16s; }
+.ss-table tbody tr:hover { background: color-mix(in srgb, #0ea5e9 8%, transparent); }
+.ss-table tbody tr:last-child th,
+.ss-table tbody tr:last-child td { border-bottom: 0; }
+
+/* ---- FAQ + sources --------------------------------------------------- */
+.ss-faq details {
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 12px;
+  background: var(--bg, #fff);
+  padding: 12px 14px;
+  margin-bottom: 8px;
+}
+.ss-faq summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: .92rem;
+  list-style: none;
+}
+.ss-faq summary::-webkit-details-marker { display: none; }
+.ss-faq summary::before { content: "+ "; color: #0ea5e9; font-weight: 800; }
+.ss-faq details[open] summary::before { content: "− "; }
+.ss-faq details p { margin: 8px 0 0; font-size: .87rem; line-height: 1.6; color: var(--muted, #334155); }
+
+.ss-sources { font-size: .84rem; line-height: 1.7; color: var(--muted, #475569); }
+.ss-sources a { color: #0284c7; text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---- mobile ---------------------------------------------------------- */
+/* every control stays on screen; the rows just get tighter */
+@media (max-width: 700px) {
+  .ss-toolbar { gap: 6px; padding: 8px; }
+  .ss-toolbar .ss-spacer { display: none; }
+  .ss-group { flex: 1 1 100%; }
+  .ss-group .ss-zoom { flex: 1 1 auto; width: auto; min-width: 0; }
+  .ss-btn { min-height: 30px; padding: 0 9px; font-size: .76rem; }
+  .ss-btn.icon { width: 30px; }
+  .ss-field { font-size: .72rem; gap: 5px; }
+  .ss-field .ss-zoom { width: 68px; }
+  .ss-field output { min-width: 26px; }
+  .ss-field select { padding: 4px 6px; font-size: .76rem; }
+  .ss-check { font-size: .74rem; gap: 4px; }
+  .ss-check input { width: 14px; height: 14px; }
+  #ssPlay { flex: 0 0 auto; }
+  #ssReset { flex: 0 0 auto; }
+}
+
+@media (max-width: 760px) {
+  .ss-toolbar { gap: 8px; padding: 10px; }
+  .ss-zoom { width: 78px; }
+  .ss-stage { height: clamp(380px, 58vh, 520px); }
+  .ss-panel {
+    left: 8px; right: 8px; top: auto; bottom: 8px;
+    width: auto;
+    max-height: 46%;
+    padding: 11px 12px;
+  }
+  .ss-panel-facts { font-size: .74rem; }
+  .ss-hint { font-size: .66rem; padding: 5px 8px; }
+  .ss-table { min-width: 640px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ss-chip, .ss-btn { transition: none; }
+}

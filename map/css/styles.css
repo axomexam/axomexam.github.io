@@ -1133,3 +1133,45 @@ body.axm-fs-lock { overflow: hidden; }
 [data-theme="dark"] .fs-toggle,
 [data-theme="dark"] .reset-view { background: rgba(15, 23, 42, .95); color: var(--site-ink); }
 [data-theme="dark"] .facts-view { background: var(--site-card); }
+
+/* ---- the way across to the 3D solar-system map ---------------------- */
+.axm-crosslink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding: 13px 15px;
+  border: 1px solid var(--site-line);
+  border-radius: 14px;
+  background: linear-gradient(120deg, color-mix(in srgb, var(--site-primary) 8%, var(--site-card)), var(--site-card));
+  box-shadow: var(--shadow-sm);
+  transition: border-color .2s, transform .2s, box-shadow .2s;
+}
+.axm-crosslink:hover {
+  border-color: color-mix(in srgb, var(--site-primary) 45%, var(--site-line));
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.axm-crosslink:focus-visible {
+  outline: 2px solid var(--site-primary);
+  outline-offset: 2px;
+}
+.axm-crosslink-ico {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  color: #fff;
+  background: linear-gradient(145deg, #6366f1, #4338ca);
+}
+.axm-crosslink-ico svg { width: 21px; height: 21px; }
+.axm-crosslink-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.axm-crosslink-body b { font-size: .95rem; color: var(--site-ink); }
+.axm-crosslink-body span { font-size: .84rem; line-height: 1.45; color: var(--site-ink-soft); }
+.axm-crosslink-go { margin-left: auto; font-weight: 800; font-size: 1.1rem; color: var(--site-primary); }
+@media (max-width: 560px) {
+  .axm-crosslink { align-items: flex-start; }
+  .axm-crosslink-go { display: none; }
+}
