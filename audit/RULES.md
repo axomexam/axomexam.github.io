@@ -706,6 +706,7 @@ Ledger entry shape:
 | 1191 | `dhs-dme-technical/technical-science/physics/light-optics/question-001.json` | 30 | 2 | 24 | 30 | 0 | PASS | OK 30/30 | `report-batch-1191.md` |
 | 1192 | `dhs-dme-technical/technical-science/physics/modern-nuclear-physics/question-001.json` | 30 | 8 | 19 | 30 | 0 | PASS | OK 30/30 | `report-batch-1192.md` |
 | 1193 | `dhs-dme-technical/technical-science/physics/pressure-fluids/question-001.json` | 30 | 2 | 21 | 30 | 0 | PASS | OK 30/30 | `report-batch-1193.md` |
+| 1194 | `dhs-dme-technical/technical-science/physics/simple-machines/question-001.json` | 30 | 5 | 13 | 30 | 0 | PASS | OK 30/30 | `report-batch-1194.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.

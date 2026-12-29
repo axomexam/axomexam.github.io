@@ -343,7 +343,8 @@ duplicate option, language and layout defects.
 | 1191 | light-optics | 30 | 2 | 0 | 30 | 24 |
 | 1192 | modern-nuclear-physics | 30 | 8 | 0 | 30 | 19 |
 | 1193 | pressure-fluids | 30 | 2 | 0 | 30 | 21 |
-| **total** | **335 batches** | **41396** | **324** | **478** | **40174** | **39335** |
+| 1194 | simple-machines | 30 | 5 | 0 | 30 | 43 |
+| **total** | **336 batches** | **41426** | **329** | **478** | **40204** | **39378** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3480,4 +3481,29 @@ Source check: 30 of 30 confirmed on an article.
 | 22 | scope | 1 | A manometer is used to measure the — Direct manometer reading | Balance the gas pressure difference with liquid column head. |
 | 23 | scope | 1 | The upthrust on a body depends on — Fixed fluid density | Keep fluid density fixed and vary the volume displaced. |
 | 24 | scope | 1 | Water in a tank has greater pressure at the bottom than at the top because — Weight of overlying water | Account for support of overlying fluid per unit area. |
+
+## Batch 1194 — simple-machines (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 30 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | The original universal efficiency claim omitted the ideal limiting case. | Friction heats the surfaces as they slide against each other. The energy transferred to microscopic motion is unavailable for lifting the load. Gravit |
+| 3 | factual_error | 1 | The forces do not have to be on opposite sides of the pivot. | The fulcrum supports the lever and allows it to turn. In a seesaw this is the support under the plank. Effort turns the plank against the load. |
+| 4 | factual_error | 1 | The original explanation attributed 6.25 to multiplication instead of division. | The mechanical advantage is 4. An efficiency of 80 percent means that the actual gain is 0.8 times the ideal gain of 5. |
+| 5 | factual_error | 1 | Counting wheels alone does not determine support. | The required effort is one third of the load. Each of the three supporting strands carries the same tension as the free end. Half the load corresponds |
+| 6 | factual_error | 1 | Input need not be strictly larger in an ideal machine. | Useful output work equals the load multiplied by its vertical rise. This measures energy gained by the load. Effort times effort distance measures inp |
+| 7 | duplicate_fact | 1 | Test direction of movement instead of another first-class identification. | Move the handle downwards to make the opposite end rise. The block acts as a pivot between the two ends. |
+| 8 | duplicate_fact | 1 | Compute rope travel instead of repeating the gain in row 7. | Pull 2 m of rope. Each supporting segment shortens by 1 m when the moving block rises that far. The fixed wheel redirects the rope without taking up l |
+| 9 | wording | 1 | Specify end-joined tongs. | Each arm acts as a third-class lever because the fingers apply effort between the fixed joint and the object. A first-class lever has a central pivot, |
+| 10 | wording | 1 | Specify ideal conditions. | Only the direction changes in this ideal arrangement. Tension has the same magnitude on both sides of the light rope. Your downward pull therefore giv |
+| 11 | wording | 1 | State the supporting strands. | The advantage is 2 because each vertical strand supplies the same upward tension. A pull of 1 newton can balance 2 newtons. |
+| 12 | wording | 1 | Remove a competing direction-change option. | A ramp reduces the necessary force by increasing the distance over which it acts. For the same vertical rise the gain in gravitational potential energ |
+| 13 | wording | 1 | Compare over the same interval. | Divide the distance travelled by the effort by the distance travelled by the load. The common time cancels when comparing their speeds. |
+| 14 | wording | 1 | Direction change can also describe a wedge. | The wedge splits wood by forcing the sides of a cut apart. As the thin edge enters, the thicker portion presses sideways against the fibres. |
+| 15 | wording | 1 | Correct the Assamese example of a nutcracker. | The load lies between the fulcrum and the effort. In a hinged nutcracker the nut sits between the hinge and your fingers. Putting the effort in the mi |
+| 16 | wording | 1 | Exclude ambiguous tongs. | Scissors rotate around the screw between the finger loops and blades. Closing the handles makes the two cutting edges approach each other. A wheelbarr |
+| 17 | wording | 1 | Hold the load arm fixed. | The effort decreases when its arm becomes longer. The balancing moment must still equal the unchanged load moment. Doubling the arm therefore halves t |
+| 18 | wording | 1 | Identify the transmission clearly. | Two pulleys linked by a belt transfer rotation. The driving pulley moves the belt, which turns the pulley on the second shaft. |
+| 19 | wording | 1 | Ask about a possible loss. | Friction consumes some input work, leaving less for the load. The ratio of mechanical advantage to velocity ratio then falls below unity. An ideal mac |
 
