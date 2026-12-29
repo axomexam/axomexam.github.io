@@ -237,7 +237,7 @@ duplicate option, language and layout defects.
 | 1085 | assam-culture | 128 | 0 | 0 | 128 | 132 |
 | 1086 | assam-geography | 199 | 0 | 0 | 199 | 205 |
 | 1087 | assam-history | 200 | 0 | 0 | 200 | 201 |
-| 1088 | time-speed-distance | 23 | 0 | 0 | 23 | 23 |
+| 1088 | general-vocabulary | 201 | 0 | 0 | 201 | 0 |
 | 1089 | current-affairs | 136 | 2 | 0 | 136 | 142 |
 | 1090 | general-science-technology | 200 | 0 | 0 | 200 | 205 |
 | 1091 | indian-history-national-movement | 70 | 0 | 0 | 70 | 70 |
@@ -337,7 +337,7 @@ duplicate option, language and layout defects.
 | 1185 | rrb-ntpc | 100 | 0 | 0 | 1 | 0 |
 | 1186 | voice | 164 | 0 | 0 | 164 | 0 |
 | 1187 | antonyms | 215 | 0 | 0 | 0 | 0 |
-| **total** | **329 batches** | **41038** | **304** | **478** | **39816** | **39240** |
+| **total** | **329 batches** | **41216** | **304** | **478** | **39994** | **39217** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -2536,12 +2536,10 @@ Source check: 47 of 200 confirmed on an article.
 | 1 | explanation_too_short | 200 | None | None |
 | 2 | stem_not_answered_by_key | 1 | None | None |
 
-## Batch 1088 — time-speed-distance (23 q)
-Source check: 0 of 23 confirmed on an article.
+## Batch 1088 — general-vocabulary (201 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
-| 1 | explanation_too_short | 23 | None | None |
 
 ## Batch 1089 — current-affairs (136 q)
 Source check: 30 of 136 confirmed on an article.
