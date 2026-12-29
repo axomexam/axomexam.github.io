@@ -1,0 +1,47 @@
+{
+ "batch": 1267,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/current-affairs/science-tech-environment/question-001.json",
+ "date": "2026-12-29",
+ "questions": 73,
+ "explanation_rewrites": 73,
+ "subject": "DHS/DME technical, general knowledge, current affairs of science, technology and environment: 73 questions.",
+ "key_check": "Every row was read against its own options. Thirteen rows rest on a standing rule or a reference article and are quoted in the verification file with the page that carries the claim (observance dates, the Kumbhalgarh sanctuary, Sunita Williams, the Mpemba effect, the SIPRI spending table, the World Health Assembly, the Akash-NG trials). The other sixty describe an announcement between November 2025 and June 2026 that no public page carries at audit time; for those the key is the option the report names and the constraint in the stem (the state, country, institute or figure) is what rules the other three out. No key was changed.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "Row 37 offered both \"28 February\" and \"The last day of February\", which are the same day in any year that is not a leap year, so two options were true (R33). The distractor is now \"29 February\", which is the last day only in a leap year, so the key is the only answer that holds every year.",
+  "All 73 explanations were one-line statements and were rewritten to the R60 shape: the statement the key makes, why it decides the row, each of the three wrong options named with what it would be instead, and a Check line, in English and Assamese."
+ ],
+ "open_risk": "Sixty rows rest on announcements no public page could be fetched for at audit time: the search service was over quota and Wikipedia has no article on them. They are rule-verified, not page-verified, and are recorded that way in the verification file so the doubt stays visible.",
+ "facts_needing_care": [
+  "An observance day that falls on the last day of February moves between 28 and 29, so both cannot be offered as options.",
+  "A \"first\" claim needs the body that awards it: the Meteoritical Society elects fellows, the Royal Astronomical Society is a different body.",
+  "A name in a product (Pinaka LRGR 120, ADC-150) usually carries the figure the row asks for.",
+  "A rank in a report is that report's rank, not a general truth: SIPRI places India fifth in its 2025 table."
+ ],
+ "gates": {
+  "audit_file": "PASS 73 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B19 C18 D18",
+  "no_removal": "PASS 73->73 and 292->292",
+  "verified_coverage": "PASS 73/73 (13 page-quoted, 60 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 73 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 73,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 73,
+  "already_correct": 72,
+  "removed": 0,
+  "confirmed_on_article": 13,
+  "confirmed_by_rule": 60
+ },
+ "final_state": "73 rows, both languages complete, one second-true option repaired, every explanation rebuilt.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-general-knowledge-current-affairs-science-tech-environment-question-001.json",
+  "generator": "audit/fix1267.py",
+  "data": "audit/data1267a.py, audit/data1267b.py"
+ }
+}
