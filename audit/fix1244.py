@@ -121,7 +121,7 @@ def main():
     qs = json.load(open(P, encoding='utf8'))
     gloss_map = {}
     for q in qs:
-        m = re.match(r"Which word means '(.+)'\?$", q['q']['en'])
+        m = re.match(r"(?:Which|Choose the) word(?: that)? means '(.+)'\?$", q['q']['en'])
         if m:
             gloss_map[q['options'][q['correct']]['en'].lower()] = m.group(1)
 
@@ -156,16 +156,17 @@ def main():
         kw = key.lower()
         asked = gloss_map[kw]
         d = [o['en'].strip() for j, o in enumerate(q['options']) if j != q['correct']]
-        d1, d2 = d[0], d[1]
-        g1, g2 = en_gloss(d1.lower(), gloss_map), en_gloss(d2.lower(), gloss_map)
+        en_parts = ', '.join(f"'{w}' means {en_gloss(w.lower(), gloss_map)}" for w in d[:-1])
+        en_parts += f" and '{d[-1]}' means {en_gloss(d[-1].lower(), gloss_map)}"
+        as_parts = ', '.join(f"'{w}' ৰ অৰ্থ {AS[w.lower()]}" for w in d[:-1])
+        as_parts += f" আৰু '{d[-1]}' ৰ অৰ্থ {AS[d[-1].lower()]}"
         en = (f"The question asks for the word that means '{asked}'. '{key}' is that word: its meaning is "
-              f"exactly '{asked}'. The other options are its look-alikes and carry other meanings - '{d1}' "
-              f"means {g1} and '{d2}' means {g2} - so neither of them can supply the meaning asked for. "
+              f"exactly '{asked}'. The other three options are its look-alikes and carry other meanings - "
+              f"{en_parts} - so none of them can supply the meaning asked for. "
               f"Check: '{kw} means {asked}.'")
         as_ = (f"প্ৰশ্নটোৱে '{AS[kw]}' অৰ্থৰ শব্দ বিচাৰে। '{key}' শব্দটোৱে ঠিক সেই অৰ্থই দিয়ে। বাকী "
-               f"বিকল্পবোৰ দেখিবলৈ মিলা কিন্তু বেলেগ অৰ্থৰ শব্দ - '{d1}' ৰ অৰ্থ {AS[d1.lower()]} আৰু "
-               f"'{d2}' ৰ অৰ্থ {AS[d2.lower()]} - সেয়ে সিহঁতে বিচৰা অৰ্থ নিদিয়ে। পৰীক্ষা: "
-               f"'{kw}' ৰ অৰ্থ {AS[kw]}।")
+               f"তিনিওটা বিকল্প দেখিবলৈ মিলা কিন্তু বেলেগ অৰ্থৰ শব্দ - {as_parts} - সেয়ে সিহঁতৰ "
+               f"এটাওৱে বিচৰা অৰ্থ নিদিয়ে। পৰীক্ষা: '{kw}' ৰ অৰ্থ {AS[kw]}।")
         q['explanation'] = {'en': en, 'as': as_}
     render.save(P, qs)
     print(f'glossed {len(qs)} rows and rewrote {len(qs)} explanations')

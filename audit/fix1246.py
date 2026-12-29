@@ -198,14 +198,16 @@ def main():
         key = q['options'][q['correct']]['en'].strip()
         kw = key.lower()
         d = [o['en'].strip() for j, o in enumerate(q['options']) if j != q['correct']]
-        d1, d2 = d[0], d[1]
-        g1, g2 = lower_first(gloss[d1.lower()]), lower_first(gloss[d2.lower()])
-        en = (f"The definition asked for is {defn}, and '{key}' is the one word for it. The other options "
-              f"name something else: '{d1}' is {g1}, and '{d2}' is {g2}, so neither of them describes what "
-              f"the stem asks for. Check: '{defn}' is {key.lower()}.")
-        as_ = (f"বিচৰা অৰ্থটো হ'ল {eff[kw]}, যাৰ বাবে এটা শব্দ '{key}'। বাকী বিকল্পবোৰে বেলেগ বস্তু বুজায়: "
-               f"'{d1}' মানে {eff[d1.lower()]}, আৰু '{d2}' মানে {eff[d2.lower()]}, সেয়ে সিহঁতৰ কোনো এটাই "
-               f"প্ৰশ্নত বৰ্ণনা কৰা বস্তুটোৰ নাম নহয়। পৰীক্ষা: {eff[kw]} -> {key}।")
+        en_parts = ', '.join(f"'{w}' is {lower_first(gloss[w.lower()])}" for w in d[:-1])
+        en_parts += f" and '{d[-1]}' is {lower_first(gloss[d[-1].lower()])}"
+        as_parts = ', '.join(f"'{w}' মানে {eff[w.lower()]}" for w in d[:-1])
+        as_parts += f" আৰু '{d[-1]}' মানে {eff[d[-1].lower()]}"
+        en = (f"The definition asked for is {defn}, and '{key}' is the one word for it. The other three "
+              f"options name something else: {en_parts}. None of them describes what the stem asks for. "
+              f"Check: '{defn}' is {key.lower()}.")
+        as_ = (f"বিচৰা অৰ্থটো হ'ল {eff[kw]}, যাৰ বাবে এটা শব্দ '{key}'। বাকী তিনিওটা বিকল্পই বেলেগ বস্তু "
+               f"বুজায়: {as_parts}। সিহঁতৰ এটাওৱে প্ৰশ্নত বৰ্ণনা কৰা বস্তুটোৰ নাম নহয়। "
+               f"পৰীক্ষা: {eff[kw]} -> {key}।")
         q['explanation'] = {'en': en, 'as': as_}
     render.save(P, qs)
     print(f'glossed and rewrote {len(qs)} rows, replaced {len(SWAP)} ambiguous options')

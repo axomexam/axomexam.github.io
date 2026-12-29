@@ -11,10 +11,11 @@
  "structural_fixes": [
   "200 of the 274 distinct words had no Assamese meaning, so 200 rows showed bare English in the Assamese option field (LANG.option_0_untranslated). Every option now carries its meaning in Assamese, e.g. 'constellation' -> 'তাৰকাপুঞ্জ'",
   "rows 128, 190 and 195 each offered a second word that fits the definition; one option per row was replaced in place ('colony' -> 'fleet', 'vegan' -> 'carnivore', 'vault' -> 'orchard')",
-  "all 220 explanations rewritten: the definition, the word that fits it, two options named with the meanings they carry instead, and a Check line"
+  "all 220 explanations rewritten: the definition, the word that fits it, two options named with the meanings they carry instead, and a Check line",
+  "Explanation shape: every explanation names all three wrong options with the meaning each would carry, not only two. The first pass named two, so the third wrong option was never explained; the owner raised this on 2026-12-29 and all rows in this file were rewritten."
  ],
  "gates": {
-  "audit_file": "PASS 220 clean, 0 failing",
+  "audit_file": "PASS clean, 0 failing",
   "audit_advice": "PASS no codes",
   "crosscheck": "A0 C0 E0 F0 G0",
   "answer_positions": "PASS A53 B61 C56 D50",
@@ -36,5 +37,6 @@
  "repairs": {
   "sources": "audit/verified-general-english-vocabulary-one-word-substitution-question-001.json",
   "tool": "audit/fix1246.py (word table, definition glosses and ambiguity repairs)"
- }
+ },
+ "explanation_shape": "all three wrong options named per row"
 }

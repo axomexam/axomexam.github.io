@@ -265,6 +265,8 @@ def idiom_of(stem):
 def main():
     qs = json.load(open(P, encoding='utf8'))
     for i, (old, new) in SWAP.items():
+        if any(o['en'].strip() == new for o in qs[i]['options']):
+            continue  # already applied
         hit = [o for o in qs[i]['options'] if o['en'].strip() == old]
         if not hit:
             raise SystemExit(f'row {i}: option {old!r} not found')
@@ -296,13 +298,16 @@ def main():
         idiom = idiom_of(q['q']['en'])
         key = q['options'][q['correct']]['en'].strip()
         d = [o['en'].strip() for j, o in enumerate(q['options']) if j != q['correct']]
-        d1, d2 = d[0], d[1]
-        en = (f"The idiom '{idiom}' is figurative, and its settled meaning is '{key}'. Choosing '{d1}' would "
-              f"claim that the idiom means {d1.lower()}, and choosing '{d2}' would claim that it means "
-              f"{d2.lower()}; the idiom says neither of those things. Check: '{idiom} means {key.lower()}.'")
-        as_ = (f"'{idiom}' বাগধাৰাটো ৰূপক অৰ্থত ব্যৱহাৰ হয় আৰু ইয়াৰ স্থিৰ অৰ্থ '{eff[key]}'। '{d1}' বাছিলে "
-               f"বাগধাৰাটোৰ অৰ্থ {eff[d1]} বুলি ধৰা হয়, '{d2}' বাছিলে {eff[d2]} বুলি ধৰা হয়; বাগধাৰাটোৱে "
-               f"এই দুয়োটাৰ এটাও নুবুজায়। পৰীক্ষা: '{idiom}' ৰ অৰ্থ {eff[key]}।")
+        en_claims = ', '.join(f"'{w}' would claim the idiom means {w.lower()}" for w in d[:-1])
+        en_claims += f" and '{d[-1]}' would claim it means {d[-1].lower()}"
+        as_claims = ', '.join(f"'{w}' বাছিলে অৰ্থ {eff[w]} বুলি ধৰা হয়" for w in d[:-1])
+        as_claims += f" আৰু '{d[-1]}' বাছিলে অৰ্থ {eff[d[-1]]} বুলি ধৰা হয়"
+        en = (f"The idiom '{idiom}' is figurative, and its settled meaning is '{key}'. The other three options "
+              f"name ideas it does not carry: {en_claims}. None of them is what the idiom says. "
+              f"Check: '{idiom} means {key.lower()}.'")
+        as_ = (f"'{idiom}' বাগধাৰাটো ৰূপক অৰ্থত ব্যৱহাৰ হয় আৰু ইয়াৰ স্থিৰ অৰ্থ '{eff[key]}'। বাকী তিনিওটা "
+               f"বিকল্পই বাগধাৰাটোৱে নুবুজোৱা ধাৰণা দিয়ে: {as_claims}। সিহঁতৰ এটাওৱে বাগধাৰাটোৰ অৰ্থ নহয়। "
+               f"পৰীক্ষা: '{idiom}' ৰ অৰ্থ {eff[key]}।")
         q['explanation'] = {'en': en, 'as': as_}
     render.save(P, qs)
     print(f'glossed and rewrote {len(qs)} rows, replaced {len(SWAP)} ambiguous options')

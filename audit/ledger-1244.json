@@ -13,10 +13,11 @@
   "rows 0 and 2 had two options with the same Assamese gloss ('সেইবোৰৰ' twice, 'তাৰ' twice); the word is now printed with its gloss, so all four options differ in both languages",
   "row 184 glossed tide as 'sea level', which is loose; the stem now asks for 'rise and fall of the sea', which is what tide means and the key is unchanged",
   "rows 141, 148 and 196 printed their own answer: 'past of read' contained read, 'bread roll' contained roll, and the question line 'Which word ...' contained which. The first two glosses now read 'the past tense of the verb that sounds like red' and 'a small round loaf', and row 196 starts 'Choose the word that means ...'. All three keys stand",
-  "all 218 explanations were rewritten to the owner's shape: the meaning that decides it, two wrong options with their own meanings, and a Check line"
+  "all 218 explanations were rewritten to the owner's shape: the meaning that decides it, two wrong options with their own meanings, and a Check line",
+  "Explanation shape: every explanation names all three wrong options with the meaning each would carry, not only two. The first pass named two, so the third wrong option was never explained; the owner raised this on 2026-12-29 and all rows in this file were rewritten."
  ],
  "gates": {
-  "audit_file": "PASS 218 clean, 0 failing",
+  "audit_file": "PASS clean, 0 failing",
   "audit_advice": "PASS no codes",
   "crosscheck": "A0 C0 E0 F0 G0",
   "answer_positions": "PASS A55 B55 C54 D54",
@@ -38,5 +39,6 @@
  "repairs": {
   "sources": "audit/verified-general-english-vocabulary-homonyms-confusables-question-001.json",
   "tool": "audit/confusable_check.py"
- }
+ },
+ "explanation_shape": "all three wrong options named per row"
 }

@@ -61,35 +61,48 @@ def side_as(side):
     return 'বাওঁফাল' if side == 'left' else 'সোঁফাল'
 
 
-def wrong_note(row, s, correct, want):
-    """one wrong option, described by what it would answer"""
+def wrong_notes(row, s, want, correct):
+    """every wrong option, each described by what it would answer instead"""
+    out = []
     for j, o in enumerate(row['options']):
         if j == row['correct']:
             continue
         val = o['en'].strip()
         if want == 'letter' and val.isalpha() and val.upper() in s:
             p = letter_place(s, val.upper())
-            return (f'Option {val} sits at place {p} in this row, so it is not the letter this position '
-                    f'asks for',
-                    f'বিকল্প {val} এই শাৰীত {p} নং স্থানত, সেয়ে এই স্থানৰ বিচৰা আখৰ নহয়')
-        if want == 'number' and val.isdigit():
-            return (f'Option {val} is a different count and cannot be the number of letters strictly '
-                    f'between',
-                    f'বিকল্প {val} বেলেগ গণনা, সেয়ে মাজৰ আখৰৰ সংখ্যা হ\'ব নোৱাৰে')
-    return ('The other options do not follow from the same count',
-            'আন বিকল্পসমূহ একে গণনাৰপৰা নাহে')
+            out.append((f'option {val} sits at place {p} of that row, so it is not the letter this '
+                        f'position asks for',
+                        f'বিকল্প {val} সেই শাৰীত {p} নং স্থানত, সেয়ে এই স্থানৰ বিচৰা আখৰ নহয়'))
+        elif want == 'letter' and val.isalpha():
+            out.append((f'option {val} does not even appear in that row, so it cannot be the letter asked '
+                        f'for',
+                        f'বিকল্প {val} সেই শাৰীত নাইয়েই, সেয়ে বিচৰা আখৰ হ\'ব নোৱাৰে'))
+        elif want == 'number' and val.isdigit() and str(correct).isdigit():
+            diff = int(val) - int(correct)
+            word_en = f'{abs(diff)} more than the count' if diff > 0 else f'{abs(diff)} short of the count'
+            word_as = f'গণনাতকৈ {abs(diff)} বেছি' if diff > 0 else f'গণনাতকৈ {abs(diff)} কম'
+            out.append((f'option {val} is {word_en}', f'বিকল্প {val} {word_as}'))
+        else:
+            out.append((f'option {val} does not follow from this row at all',
+                        f'বিকল্প {val} এই শাৰীৰপৰা একোকে নিদিয়ে'))
+    return out
 
 
 def finish(row, en, as_, s, want, correct):
     letter = row['options'][row['correct']]['en'].strip()
-    w_en, w_as = wrong_note(row, s, correct, want)
+    notes = wrong_notes(row, s, want, correct)
+    w_en = ', '.join(n[0] for n in notes[:-1]) + ' and ' + notes[-1][0]
+    w_as = ', '.join(n[1] for n in notes[:-1]) + ' আৰু ' + notes[-1][1]
     if want == 'number':
-        en = (f'{en} {w_en}, and only {letter} is that count. Check: \'the answer is {letter}.\'')
-        as_ = (f'{as_} {w_as}, আৰু কেৱল {letter} য়েই সেই সংখ্যা। পৰীক্ষা: \'উত্তৰ {letter}।\'')
-    else:
-        en = (f'{en} {w_en}, so option {letter} is the only one that follows. '
+        en = (f'{en} Of the other choices, {w_en}, and only {letter} is that count. '
               f'Check: \'the answer is {letter}.\'')
-        as_ = (f'{as_} {w_as}, সেয়ে কেৱল বিকল্প {letter} শুদ্ধ। পৰীক্ষা: \'উত্তৰ {letter}।\'')
+        as_ = (f'{as_} বাকী বিকল্পবোৰৰ ভিতৰত {w_as}, আৰু কেৱল {letter} য়েই সেই সংখ্যা। '
+               f'পৰীক্ষা: \'উত্তৰ {letter}।\'')
+    else:
+        en = (f'{en} Of the other choices, {w_en}, so option {letter} is the only one that follows. '
+              f'Check: \'the answer is {letter}.\'')
+        as_ = (f'{as_} বাকী বিকল্পবোৰৰ ভিতৰত {w_as}, সেয়ে কেৱল বিকল্প {letter} শুদ্ধ। '
+               f'পৰীক্ষা: \'উত্তৰ {letter}।\'')
     return {'en': en, 'as': as_}
 
 
@@ -102,7 +115,7 @@ def word_explain(row, w, s):
               f'consonant as a vowel.')
         as_ = (f'{w} ত থকা স্বৰবৰ্ণ {" আৰু ".join(v)}, আন স্বৰবৰ্ণ নাই, সেয়ে সংখ্যা {len(v)}। শব্দৰ '
                f'ব্যঞ্জনবৰ্ণ গণনা নহয়, ডাঙৰ সংখ্যা ললে ব্যঞ্জনবৰ্ণক স্বৰবৰ্ণ ধৰা হ\'ব।')
-        return finish(row, en, as_, s, 'number', str(len(v)))
+        return finish(row, en, as_, w, 'number', str(len(v)))
     if 'moved two places forward' in t:
         w2 = ''.join(chr((ord(c) - 65 + 2) % 26 + 65) for c in w)
         srt = ''.join(sorted(w2))
@@ -110,13 +123,13 @@ def word_explain(row, w, s):
               f'{", ".join(srt)}, so the first letter of the sorted row is {srt[0]}.')
         as_ = (f'{w} ৰ প্ৰতিটো আখৰ দুস্থান আগবঢ়ালে {w2} হয়। সেই আখৰসমূহ সজালে {", ".join(srt)}, সেয়ে '
                f'সজোৱা শাৰীৰ প্ৰথম আখৰ {srt[0]}।')
-        return finish(row, en, as_, s, 'letter', srt[0])
+        return finish(row, en, as_, srt, 'letter', srt[0])
     if 'same position as in the alphabet' in t:
         en = (f'Comparing {w} with the alphabet place by place, A is place 1, B is place 2 and so on. No '
               f'letter of {w} stands at its own alphabet place, so the count is 0.')
         as_ = (f'{w} ক বৰ্ণমালাৰ সৈতে স্থান অনুসৰি মিলাই চালে A 1 নং স্থানত, B 2 নং স্থানত আদি। {w} ৰ একো '
                f'আখৰ নিজৰ বৰ্ণমালাৰ স্থানত নাই, সেয়ে সংখ্যা 0।')
-        return finish(row, en, as_, s, 'number', '0')
+        return finish(row, en, as_, w, 'number', '0')
     if 'first and last letters are interchanged' in t:
         w2 = w[-1] + w[1:-1] + w[0]
         m2 = re.search(rf'{POS} (?:letter )?from the (left|right)', t)
@@ -125,7 +138,7 @@ def word_explain(row, w, s):
               f'{m2.group(1)} from the {m2.group(2)} of that word gives {got}.')
         as_ = (f'{w} ৰ প্ৰথম আৰু শেষ আখৰ সলনি কৰিলে {w2} হয়। সেই শব্দৰ {m2.group(2)}ৰ পৰা '
                f'{m2.group(1)}সং আখৰ {got}।')
-        return finish(row, en, as_, s, 'letter', got)
+        return finish(row, en, as_, w2, 'letter', got)
     if 'alphabetical' in t:
         srt = ''.join(sorted(w))
         m2 = re.search(rf'{POS} (?:letter )?from the (left|right)', t)
@@ -135,13 +148,13 @@ def word_explain(row, w, s):
                   f'{m2.group(2)} of that sorted row gives {got}.')
             as_ = (f'{w} ৰ আখৰসমূহ সজালে {", ".join(srt)} হয়। সেই সজোৱা শাৰীৰ {side_as(m2.group(2))}ৰ পৰা '
                    f'{m2.group(1)}সং আখৰ {got}।')
-            return finish(row, en, as_, s, 'letter', got)
+            return finish(row, en, as_, srt, 'letter', got)
         got = srt[len(srt) // 2]
         en = (f'Sorting the letters of {w} gives {", ".join(srt)}. The word has {len(srt)} letters, so the '
               f'middle one is the {len(srt) // 2 + 1}th, which is {got}.')
         as_ = (f'{w} ৰ আখৰসমূহ সজালে {", ".join(srt)} হয়। শব্দটোত {len(srt)} টা আখৰ, সেয়ে মাজৰটো '
                f'{len(srt) // 2 + 1}সং, অৰ্থাৎ {got}।')
-        return finish(row, en, as_, s, 'letter', got)
+        return finish(row, en, as_, srt, 'letter', got)
     m2 = re.search(rf'{POS} to the (left|right) of the {POS} letter from the (left|right)', t)
     if m2:
         k, d, n, side = int(m2.group(1)), m2.group(2), int(m2.group(3)), m2.group(4)
@@ -151,14 +164,14 @@ def word_explain(row, w, s):
               f'{k} place{"s" if k != 1 else ""} to the {d} of it lands on {w[i]}.')
         as_ = (f'{w} ত {side_as(side)}ৰ পৰা {n}সং আখৰ {start}, আৰু তাৰপৰা {k} স্থান {side_as(d)} লৈ গলে '
                f'{w[i]} ত পৰে।')
-        return finish(row, en, as_, s, 'letter', w[i])
+        return finish(row, en, as_, w, 'letter', w[i])
     if 'sum of the values' in t:
         vals = [ord(c) - 64 for c in w]
         en = (f'With A as 1, the letters of {w} are worth '
               f'{", ".join(f"{c} {v}" for c, v in zip(w, vals))}. Adding those values gives {sum(vals)}.')
         as_ = (f'A ক 1 ধৰিলে {w} ৰ আখৰসমূহৰ মান {", ".join(f"{c} {v}" for c, v in zip(w, vals))}। '
                f'সেইবোৰ যোগ কৰিলে {sum(vals)} হয়।')
-        return finish(row, en, as_, s, 'number', str(sum(vals)))
+        return finish(row, en, as_, w, 'number', str(sum(vals)))
     return None
 
 

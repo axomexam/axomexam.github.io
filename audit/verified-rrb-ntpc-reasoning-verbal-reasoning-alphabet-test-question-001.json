@@ -3,13 +3,13 @@
  "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/alphabet-test/question-001.json",
  "date": "2026-12-29",
  "count": 72,
- "mode": "verbal reasoning, alphabet test: 72 rows, keys recomputed from the English alphabet with audit/alpha_check.py.",
+ "mode": "verbal reasoning, alphabet test: 72 rows, keys recomputed from the English alphabet with audit/alpha_check.py. Every explanation names all three wrong options with the meaning each would carry.",
  "confirmed": [
   {
    "q": 0,
    "question": "How many letters are there between the 5th letter from the left and the 5th letter from the right in the English alphabet?",
    "answer": "16",
-   "rule": "In this row the alphabet runs A to Z. The 5th letter from the left is E, at place 5, and the 5th letter from the right is V, at place 22. Only the places strictly between them count, so 22 minus 5 minus 1 gives 16. Option 18 is a different count and cannot be the number of letters strictly between, and only 16 is that count. Check: 'the answer is 16.'",
+   "rule": "In this row the alphabet runs A to Z. The 5th letter from the left is E, at place 5, and the 5th letter from the right is V, at place 22. Only the places strictly between them count, so 22 minus 5 minus 1 gives 16. Of the other choices, option 18 is 2 more than the count, option 17 is 1 more than the count and option 15 is 1 short of the count, and only 16 is that count. Check: 'the answer is 16.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -17,7 +17,7 @@
    "q": 1,
    "question": "Which letter is the 11th from the left in the English alphabet?",
    "answer": "K",
-   "rule": "In this row the alphabet runs A to Z. Counting 11 letters from the left lands on K, which stands at place 11 of this row. Option J sits at place 10 in this row, so it is not the letter this position asks for, so option K is the only one that follows. Check: 'the answer is K.'",
+   "rule": "In this row the alphabet runs A to Z. Counting 11 letters from the left lands on K, which stands at place 11 of this row. Of the other choices, option J sits at place 10 of that row, so it is not the letter this position asks for, option L sits at place 12 of that row, so it is not the letter this position asks for and option I sits at place 9 of that row, so it is not the letter this position asks for, so option K is the only one that follows. Check: 'the answer is K.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -25,7 +25,7 @@
    "q": 2,
    "question": "Which letter is the 9th from the right in the English alphabet?",
    "answer": "R",
-   "rule": "In this row the alphabet runs A to Z. Counting 9 letters from the right lands on R, which stands at place 18 of this row. Option Q sits at place 17 in this row, so it is not the letter this position asks for, so option R is the only one that follows. Check: 'the answer is R.'",
+   "rule": "In this row the alphabet runs A to Z. Counting 9 letters from the right lands on R, which stands at place 18 of this row. Of the other choices, option Q sits at place 17 of that row, so it is not the letter this position asks for, option S sits at place 19 of that row, so it is not the letter this position asks for and option P sits at place 16 of that row, so it is not the letter this position asks for, so option R is the only one that follows. Check: 'the answer is R.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -33,7 +33,7 @@
    "q": 3,
    "question": "What is the 15th letter from the left?",
    "answer": "O",
-   "rule": "In this row the alphabet runs A to Z. Counting 15 letters from the left lands on O, which stands at place 15 of this row. Option N sits at place 14 in this row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
+   "rule": "In this row the alphabet runs A to Z. Counting 15 letters from the left lands on O, which stands at place 15 of this row. Of the other choices, option N sits at place 14 of that row, so it is not the letter this position asks for, option P sits at place 16 of that row, so it is not the letter this position asks for and option M sits at place 13 of that row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -41,7 +41,7 @@
    "q": 4,
    "question": "Which letter is the 6th from the right?",
    "answer": "U",
-   "rule": "In this row the alphabet runs A to Z. Counting 6 letters from the right lands on U, which stands at place 21 of this row. Option T sits at place 20 in this row, so it is not the letter this position asks for, so option U is the only one that follows. Check: 'the answer is U.'",
+   "rule": "In this row the alphabet runs A to Z. Counting 6 letters from the right lands on U, which stands at place 21 of this row. Of the other choices, option T sits at place 20 of that row, so it is not the letter this position asks for, option V sits at place 22 of that row, so it is not the letter this position asks for and option S sits at place 19 of that row, so it is not the letter this position asks for, so option U is the only one that follows. Check: 'the answer is U.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -49,7 +49,7 @@
    "q": 5,
    "question": "The 4th letter to the left of the 16th letter from the left is:",
    "answer": "L",
-   "rule": "In this row the alphabet runs A to Z. The 16th letter from the left is P, at place 16. Stepping 4 places to the left of it gives L. Option K sits at place 11 in this row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
+   "rule": "In this row the alphabet runs A to Z. The 16th letter from the left is P, at place 16. Stepping 4 places to the left of it gives L. Of the other choices, option K sits at place 11 of that row, so it is not the letter this position asks for, option M sits at place 13 of that row, so it is not the letter this position asks for and option J sits at place 10 of that row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -57,7 +57,7 @@
    "q": 6,
    "question": "The 7th letter to the right of the 8th letter from the left is:",
    "answer": "O",
-   "rule": "In this row the alphabet runs A to Z. The 8th letter from the left is H, at place 8. Stepping 7 places to the right of it gives O. Option N sits at place 14 in this row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
+   "rule": "In this row the alphabet runs A to Z. The 8th letter from the left is H, at place 8. Stepping 7 places to the right of it gives O. Of the other choices, option N sits at place 14 of that row, so it is not the letter this position asks for, option P sits at place 16 of that row, so it is not the letter this position asks for and option M sits at place 13 of that row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -65,7 +65,7 @@
    "q": 7,
    "question": "If the first 10 letters of the alphabet are removed, which is the 5th letter of the remainder?",
    "answer": "O",
-   "rule": "In this row the row starts at K because A to J have been removed. Counting 5 from the first letter of that row gives O, which is the letter asked for. Option N sits at place 4 in this row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
+   "rule": "In this row the row starts at K because A to J have been removed. Counting 5 from the first letter of that row gives O, which is the letter asked for. Of the other choices, option N sits at place 4 of that row, so it is not the letter this position asks for, option P sits at place 6 of that row, so it is not the letter this position asks for and option M sits at place 3 of that row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -73,7 +73,7 @@
    "q": 8,
    "question": "The 3rd letter to the left of the 20th letter from the left is:",
    "answer": "Q",
-   "rule": "In this row the alphabet runs A to Z. The 20th letter from the left is T, at place 20. Stepping 3 places to the left of it gives Q. Option P sits at place 16 in this row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
+   "rule": "In this row the alphabet runs A to Z. The 20th letter from the left is T, at place 20. Stepping 3 places to the left of it gives Q. Of the other choices, option P sits at place 16 of that row, so it is not the letter this position asks for, option R sits at place 18 of that row, so it is not the letter this position asks for and option O sits at place 15 of that row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -81,7 +81,7 @@
    "q": 9,
    "question": "The 5th letter to the right of the 21st letter from the right is:",
    "answer": "K",
-   "rule": "In this row the alphabet runs A to Z. The 21st letter from the right is F, at place 6. Stepping 5 places to the right of it gives K. Option J sits at place 10 in this row, so it is not the letter this position asks for, so option K is the only one that follows. Check: 'the answer is K.'",
+   "rule": "In this row the alphabet runs A to Z. The 21st letter from the right is F, at place 6. Stepping 5 places to the right of it gives K. Of the other choices, option J sits at place 10 of that row, so it is not the letter this position asks for, option L sits at place 12 of that row, so it is not the letter this position asks for and option I sits at place 9 of that row, so it is not the letter this position asks for, so option K is the only one that follows. Check: 'the answer is K.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -89,7 +89,7 @@
    "q": 10,
    "question": "Which letter is 12th to the left of the 3rd letter from the right?",
    "answer": "L",
-   "rule": "In this row the alphabet runs A to Z. The 3rd letter from the right is X, at place 24. Stepping 12 places to the left of it gives L. Option K sits at place 11 in this row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
+   "rule": "In this row the alphabet runs A to Z. The 3rd letter from the right is X, at place 24. Stepping 12 places to the left of it gives L. Of the other choices, option K sits at place 11 of that row, so it is not the letter this position asks for, option M sits at place 13 of that row, so it is not the letter this position asks for and option J sits at place 10 of that row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -97,7 +97,7 @@
    "q": 11,
    "question": "Which is the 8th letter from the left of the alphabet written in reverse order?",
    "answer": "S",
-   "rule": "In this row the reversed alphabet runs Z down to A. Counting 8 letters from the left lands on S, which stands at place 8 of this row. Option R sits at place 9 in this row, so it is not the letter this position asks for, so option S is the only one that follows. Check: 'the answer is S.'",
+   "rule": "In this row the reversed alphabet runs Z down to A. Counting 8 letters from the left lands on S, which stands at place 8 of this row. Of the other choices, option R sits at place 9 of that row, so it is not the letter this position asks for, option T sits at place 7 of that row, so it is not the letter this position asks for and option Q sits at place 10 of that row, so it is not the letter this position asks for, so option S is the only one that follows. Check: 'the answer is S.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -105,7 +105,7 @@
    "q": 12,
    "question": "Which letter is exactly 13 places to the right of the 13th letter from the left?",
    "answer": "Z",
-   "rule": "In this row the alphabet runs A to Z. The 13th letter from the left is M. Moving 13 places to the right lands on Z, so that is the letter asked for. Option Y sits at place 25 in this row, so it is not the letter this position asks for, so option Z is the only one that follows. Check: 'the answer is Z.'",
+   "rule": "In this row the alphabet runs A to Z. The 13th letter from the left is M. Moving 13 places to the right lands on Z, so that is the letter asked for. Of the other choices, option Y sits at place 25 of that row, so it is not the letter this position asks for, option X sits at place 24 of that row, so it is not the letter this position asks for and option W sits at place 23 of that row, so it is not the letter this position asks for, so option Z is the only one that follows. Check: 'the answer is Z.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -113,7 +113,7 @@
    "q": 13,
    "question": "How many letters are there between D and O in the alphabet?",
    "answer": "10",
-   "rule": "The plain alphabet runs A to Z. D stands at place 4 and O at place 15, so the letters strictly between them are the 10 letters that follow D up to the one before O. Option 9 is a different count and cannot be the number of letters strictly between, and only 10 is that count. Check: 'the answer is 10.'",
+   "rule": "The plain alphabet runs A to Z. D stands at place 4 and O at place 15, so the letters strictly between them are the 10 letters that follow D up to the one before O. Of the other choices, option 9 is 1 short of the count, option 11 is 1 more than the count and option 8 is 2 short of the count, and only 10 is that count. Check: 'the answer is 10.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -121,7 +121,7 @@
    "q": 14,
    "question": "How many letters are there between K and T?",
    "answer": "8",
-   "rule": "The plain alphabet runs A to Z. K stands at place 11 and T at place 20, so the letters strictly between them are the 8 letters that follow K up to the one before T. Option 7 is a different count and cannot be the number of letters strictly between, and only 8 is that count. Check: 'the answer is 8.'",
+   "rule": "The plain alphabet runs A to Z. K stands at place 11 and T at place 20, so the letters strictly between them are the 8 letters that follow K up to the one before T. Of the other choices, option 7 is 1 short of the count, option 9 is 1 more than the count and option 6 is 2 short of the count, and only 8 is that count. Check: 'the answer is 8.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -129,7 +129,7 @@
    "q": 15,
    "question": "How many letters are between the 4th letter from the left and the 4th letter from the right?",
    "answer": "18",
-   "rule": "In this row the alphabet runs A to Z. The 4th letter from the left is D, at place 4, and the 4th letter from the right is W, at place 23. Only the places strictly between them count, so 23 minus 4 minus 1 gives 18. Option 17 is a different count and cannot be the number of letters strictly between, and only 18 is that count. Check: 'the answer is 18.'",
+   "rule": "In this row the alphabet runs A to Z. The 4th letter from the left is D, at place 4, and the 4th letter from the right is W, at place 23. Only the places strictly between them count, so 23 minus 4 minus 1 gives 18. Of the other choices, option 17 is 1 short of the count, option 19 is 1 more than the count and option 16 is 2 short of the count, and only 18 is that count. Check: 'the answer is 18.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -137,7 +137,7 @@
    "q": 16,
    "question": "How many letters are there between M and Z?",
    "answer": "12",
-   "rule": "The plain alphabet runs A to Z. M stands at place 13 and Z at place 26, so the letters strictly between them are the 12 letters that follow M up to the one before Z. Option 11 is a different count and cannot be the number of letters strictly between, and only 12 is that count. Check: 'the answer is 12.'",
+   "rule": "The plain alphabet runs A to Z. M stands at place 13 and Z at place 26, so the letters strictly between them are the 12 letters that follow M up to the one before Z. Of the other choices, option 11 is 1 short of the count, option 13 is 1 more than the count and option 10 is 2 short of the count, and only 12 is that count. Check: 'the answer is 12.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -145,7 +145,7 @@
    "q": 17,
    "question": "How many letters are between the 7th letter from the left and the 7th letter from the right?",
    "answer": "12",
-   "rule": "In this row the alphabet runs A to Z. The 7th letter from the left is G, at place 7, and the 7th letter from the right is T, at place 20. Only the places strictly between them count, so 20 minus 7 minus 1 gives 12. Option 11 is a different count and cannot be the number of letters strictly between, and only 12 is that count. Check: 'the answer is 12.'",
+   "rule": "In this row the alphabet runs A to Z. The 7th letter from the left is G, at place 7, and the 7th letter from the right is T, at place 20. Only the places strictly between them count, so 20 minus 7 minus 1 gives 12. Of the other choices, option 11 is 1 short of the count, option 13 is 1 more than the count and option 10 is 2 short of the count, and only 12 is that count. Check: 'the answer is 12.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -153,7 +153,7 @@
    "q": 18,
    "question": "How many letters are there between B and H?",
    "answer": "5",
-   "rule": "The plain alphabet runs A to Z. B stands at place 2 and H at place 8, so the letters strictly between them are the 5 letters that follow B up to the one before H. Option 4 is a different count and cannot be the number of letters strictly between, and only 5 is that count. Check: 'the answer is 5.'",
+   "rule": "The plain alphabet runs A to Z. B stands at place 2 and H at place 8, so the letters strictly between them are the 5 letters that follow B up to the one before H. Of the other choices, option 4 is 1 short of the count, option 6 is 1 more than the count and option 3 is 2 short of the count, and only 5 is that count. Check: 'the answer is 5.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -161,7 +161,7 @@
    "q": 19,
    "question": "How many letters lie between the 10th letter from the left and the 10th letter from the right?",
    "answer": "6",
-   "rule": "In this row the alphabet runs A to Z. The 10th letter from the left is J, at place 10, and the 10th letter from the right is Q, at place 17. Only the places strictly between them count, so 17 minus 10 minus 1 gives 6. Option 5 is a different count and cannot be the number of letters strictly between, and only 6 is that count. Check: 'the answer is 6.'",
+   "rule": "In this row the alphabet runs A to Z. The 10th letter from the left is J, at place 10, and the 10th letter from the right is Q, at place 17. Only the places strictly between them count, so 17 minus 10 minus 1 gives 6. Of the other choices, option 5 is 1 short of the count, option 7 is 1 more than the count and option 4 is 2 short of the count, and only 6 is that count. Check: 'the answer is 6.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -169,7 +169,7 @@
    "q": 20,
    "question": "How many letters are there between P and X?",
    "answer": "7",
-   "rule": "The plain alphabet runs A to Z. P stands at place 16 and X at place 24, so the letters strictly between them are the 7 letters that follow P up to the one before X. Option 6 is a different count and cannot be the number of letters strictly between, and only 7 is that count. Check: 'the answer is 7.'",
+   "rule": "The plain alphabet runs A to Z. P stands at place 16 and X at place 24, so the letters strictly between them are the 7 letters that follow P up to the one before X. Of the other choices, option 6 is 1 short of the count, option 8 is 1 more than the count and option 5 is 2 short of the count, and only 7 is that count. Check: 'the answer is 7.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -177,7 +177,7 @@
    "q": 21,
    "question": "How many letters are between the 2nd letter from the right and the 2nd letter from the left?",
    "answer": "22",
-   "rule": "In this row the alphabet runs A to Z. The 2nd letter from the right is Y, at place 2, and the 2nd letter from the left is B, at place 25. Only the places strictly between them count, so 25 minus 2 minus 1 gives 22. Option 21 is a different count and cannot be the number of letters strictly between, and only 22 is that count. Check: 'the answer is 22.'",
+   "rule": "In this row the alphabet runs A to Z. The 2nd letter from the right is Y, at place 2, and the 2nd letter from the left is B, at place 25. Only the places strictly between them count, so 25 minus 2 minus 1 gives 22. Of the other choices, option 21 is 1 short of the count, option 23 is 1 more than the count and option 20 is 2 short of the count, and only 22 is that count. Check: 'the answer is 22.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -185,7 +185,7 @@
    "q": 22,
    "question": "How many letters are there between G and N?",
    "answer": "6",
-   "rule": "The plain alphabet runs A to Z. G stands at place 7 and N at place 14, so the letters strictly between them are the 6 letters that follow G up to the one before N. Option 5 is a different count and cannot be the number of letters strictly between, and only 6 is that count. Check: 'the answer is 6.'",
+   "rule": "The plain alphabet runs A to Z. G stands at place 7 and N at place 14, so the letters strictly between them are the 6 letters that follow G up to the one before N. Of the other choices, option 5 is 1 short of the count, option 7 is 1 more than the count and option 4 is 2 short of the count, and only 6 is that count. Check: 'the answer is 6.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -193,7 +193,7 @@
    "q": 23,
    "question": "Which letter is exactly midway between B and J?",
    "answer": "F",
-   "rule": "B is 2 and J is 10. A letter midway between two places sits at their average: 2 plus 10 is 12, half of which is 6, and the 6th letter of the alphabet is F. Option E sits at place 5 in this row, so it is not the letter this position asks for, so option F is the only one that follows. Check: 'the answer is F.'",
+   "rule": "B is 2 and J is 10. A letter midway between two places sits at their average: 2 plus 10 is 12, half of which is 6, and the 6th letter of the alphabet is F. Of the other choices, option E sits at place 5 of that row, so it is not the letter this position asks for, option G sits at place 7 of that row, so it is not the letter this position asks for and option D sits at place 4 of that row, so it is not the letter this position asks for, so option F is the only one that follows. Check: 'the answer is F.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -201,7 +201,7 @@
    "q": 24,
    "question": "Which letter is exactly midway between F and P?",
    "answer": "K",
-   "rule": "F is 6 and P is 16. A letter midway between two places sits at their average: 6 plus 16 is 22, half of which is 11, and the 11th letter of the alphabet is K. Option J sits at place 10 in this row, so it is not the letter this position asks for, so option K is the only one that follows. Check: 'the answer is K.'",
+   "rule": "F is 6 and P is 16. A letter midway between two places sits at their average: 6 plus 16 is 22, half of which is 11, and the 11th letter of the alphabet is K. Of the other choices, option J sits at place 10 of that row, so it is not the letter this position asks for, option L sits at place 12 of that row, so it is not the letter this position asks for and option I sits at place 9 of that row, so it is not the letter this position asks for, so option K is the only one that follows. Check: 'the answer is K.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -209,7 +209,7 @@
    "q": 25,
    "question": "Which letter is exactly midway between C and K?",
    "answer": "G",
-   "rule": "C is 3 and K is 11. A letter midway between two places sits at their average: 3 plus 11 is 14, half of which is 7, and the 7th letter of the alphabet is G. Option F sits at place 6 in this row, so it is not the letter this position asks for, so option G is the only one that follows. Check: 'the answer is G.'",
+   "rule": "C is 3 and K is 11. A letter midway between two places sits at their average: 3 plus 11 is 14, half of which is 7, and the 7th letter of the alphabet is G. Of the other choices, option F sits at place 6 of that row, so it is not the letter this position asks for, option H sits at place 8 of that row, so it is not the letter this position asks for and option E sits at place 5 of that row, so it is not the letter this position asks for, so option G is the only one that follows. Check: 'the answer is G.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -217,7 +217,7 @@
    "q": 26,
    "question": "Which letter is exactly midway between D and T?",
    "answer": "L",
-   "rule": "D is 4 and T is 20. A letter midway between two places sits at their average: 4 plus 20 is 24, half of which is 12, and the 12th letter of the alphabet is L. Option K sits at place 11 in this row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
+   "rule": "D is 4 and T is 20. A letter midway between two places sits at their average: 4 plus 20 is 24, half of which is 12, and the 12th letter of the alphabet is L. Of the other choices, option K sits at place 11 of that row, so it is not the letter this position asks for, option M sits at place 13 of that row, so it is not the letter this position asks for and option J sits at place 10 of that row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -225,7 +225,7 @@
    "q": 27,
    "question": "Which letter is exactly midway between H and R?",
    "answer": "M",
-   "rule": "H is 8 and R is 18. A letter midway between two places sits at their average: 8 plus 18 is 26, half of which is 13, and the 13th letter of the alphabet is M. Option L sits at place 12 in this row, so it is not the letter this position asks for, so option M is the only one that follows. Check: 'the answer is M.'",
+   "rule": "H is 8 and R is 18. A letter midway between two places sits at their average: 8 plus 18 is 26, half of which is 13, and the 13th letter of the alphabet is M. Of the other choices, option L sits at place 12 of that row, so it is not the letter this position asks for, option N sits at place 14 of that row, so it is not the letter this position asks for and option K sits at place 11 of that row, so it is not the letter this position asks for, so option M is the only one that follows. Check: 'the answer is M.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -233,7 +233,7 @@
    "q": 28,
    "question": "Which letter is exactly midway between A and M?",
    "answer": "G",
-   "rule": "A is 1 and M is 13. A letter midway between two places sits at their average: 1 plus 13 is 14, half of which is 7, and the 7th letter of the alphabet is G. Option F sits at place 6 in this row, so it is not the letter this position asks for, so option G is the only one that follows. Check: 'the answer is G.'",
+   "rule": "A is 1 and M is 13. A letter midway between two places sits at their average: 1 plus 13 is 14, half of which is 7, and the 7th letter of the alphabet is G. Of the other choices, option F sits at place 6 of that row, so it is not the letter this position asks for, option H sits at place 8 of that row, so it is not the letter this position asks for and option E sits at place 5 of that row, so it is not the letter this position asks for, so option G is the only one that follows. Check: 'the answer is G.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -241,7 +241,7 @@
    "q": 29,
    "question": "Which letter is exactly midway between E and S?",
    "answer": "L",
-   "rule": "E is 5 and S is 19. A letter midway between two places sits at their average: 5 plus 19 is 24, half of which is 12, and the 12th letter of the alphabet is L. Option K sits at place 11 in this row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
+   "rule": "E is 5 and S is 19. A letter midway between two places sits at their average: 5 plus 19 is 24, half of which is 12, and the 12th letter of the alphabet is L. Of the other choices, option K sits at place 11 of that row, so it is not the letter this position asks for, option M sits at place 13 of that row, so it is not the letter this position asks for and option J sits at place 10 of that row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -249,7 +249,7 @@
    "q": 30,
    "question": "Which letter is midway between the 4th letter from the left and the 5th letter from the right?",
    "answer": "M",
-   "rule": "In this row the alphabet runs A to Z. The 4th letter from the left is D at place 4, and the 5th letter from the right is V at place 22. The average of 4 and 22 is 13, and the 13th letter of the alphabet is M. Option L sits at place 12 in this row, so it is not the letter this position asks for, so option M is the only one that follows. Check: 'the answer is M.'",
+   "rule": "In this row the alphabet runs A to Z. The 4th letter from the left is D at place 4, and the 5th letter from the right is V at place 22. The average of 4 and 22 is 13, and the 13th letter of the alphabet is M. Of the other choices, option L sits at place 12 of that row, so it is not the letter this position asks for, option N sits at place 14 of that row, so it is not the letter this position asks for and option K sits at place 11 of that row, so it is not the letter this position asks for, so option M is the only one that follows. Check: 'the answer is M.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -257,7 +257,7 @@
    "q": 31,
    "question": "If the alphabet is written in reverse order, which is the 5th letter from the left?",
    "answer": "V",
-   "rule": "In this row the reversed alphabet runs Z down to A. Counting 5 letters from the left lands on V, which stands at place 5 of this row. Option U sits at place 6 in this row, so it is not the letter this position asks for, so option V is the only one that follows. Check: 'the answer is V.'",
+   "rule": "In this row the reversed alphabet runs Z down to A. Counting 5 letters from the left lands on V, which stands at place 5 of this row. Of the other choices, option U sits at place 6 of that row, so it is not the letter this position asks for, option W sits at place 4 of that row, so it is not the letter this position asks for and option T sits at place 7 of that row, so it is not the letter this position asks for, so option V is the only one that follows. Check: 'the answer is V.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -265,7 +265,7 @@
    "q": 32,
    "question": "If the alphabet is written in reverse, which letter is 10th from the right?",
    "answer": "J",
-   "rule": "In this row the reversed alphabet runs Z down to A. Counting 10 letters from the right lands on J, which stands at place 17 of this row. Option I sits at place 18 in this row, so it is not the letter this position asks for, so option J is the only one that follows. Check: 'the answer is J.'",
+   "rule": "In this row the reversed alphabet runs Z down to A. Counting 10 letters from the right lands on J, which stands at place 17 of this row. Of the other choices, option I sits at place 18 of that row, so it is not the letter this position asks for, option K sits at place 16 of that row, so it is not the letter this position asks for and option H sits at place 19 of that row, so it is not the letter this position asks for, so option J is the only one that follows. Check: 'the answer is J.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -273,7 +273,7 @@
    "q": 33,
    "question": "If the first 13 letters are written in reverse and the last 13 kept as they are, what is the 3rd letter from the left?",
    "answer": "K",
-   "rule": "In this row the first thirteen letters are turned round, so the row runs M to A and then N to Z. Counting 3 letters from the left lands on K, which stands at place 3 of this row. Option J sits at place 4 in this row, so it is not the letter this position asks for, so option K is the only one that follows. Check: 'the answer is K.'",
+   "rule": "In this row the first thirteen letters are turned round, so the row runs M to A and then N to Z. Counting 3 letters from the left lands on K, which stands at place 3 of this row. Of the other choices, option J sits at place 4 of that row, so it is not the letter this position asks for, option L sits at place 2 of that row, so it is not the letter this position asks for and option I sits at place 5 of that row, so it is not the letter this position asks for, so option K is the only one that follows. Check: 'the answer is K.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -281,7 +281,7 @@
    "q": 34,
    "question": "If the first 13 letters are reversed and the rest kept, what is the 15th letter from the left?",
    "answer": "O",
-   "rule": "In this row the first thirteen letters are turned round, so the row runs M to A and then N to Z. Counting 15 letters from the left lands on O, which stands at place 15 of this row. Option N sits at place 14 in this row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
+   "rule": "In this row the first thirteen letters are turned round, so the row runs M to A and then N to Z. Counting 15 letters from the left lands on O, which stands at place 15 of this row. Of the other choices, option N sits at place 14 of that row, so it is not the letter this position asks for, option P sits at place 16 of that row, so it is not the letter this position asks for and option M sits at place 1 of that row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -289,7 +289,7 @@
    "q": 35,
    "question": "If the second half of the alphabet is written in reverse, which is the 14th letter from the left?",
    "answer": "Z",
-   "rule": "In this row the second thirteen letters are turned round, so the row runs A to M and then Z to N. Counting 14 letters from the left lands on Z, which stands at place 14 of this row. Option Y sits at place 15 in this row, so it is not the letter this position asks for, so option Z is the only one that follows. Check: 'the answer is Z.'",
+   "rule": "In this row the second thirteen letters are turned round, so the row runs A to M and then Z to N. Counting 14 letters from the left lands on Z, which stands at place 14 of this row. Of the other choices, option Y sits at place 15 of that row, so it is not the letter this position asks for, option X sits at place 16 of that row, so it is not the letter this position asks for and option W sits at place 17 of that row, so it is not the letter this position asks for, so option Z is the only one that follows. Check: 'the answer is Z.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -297,7 +297,7 @@
    "q": 36,
    "question": "If the second half of the alphabet is reversed, which is the 26th letter from the left?",
    "answer": "N",
-   "rule": "In this row the second thirteen letters are turned round, so the row runs A to M and then Z to N. Counting 26 letters from the left lands on N, which stands at place 26 of this row. Option M sits at place 13 in this row, so it is not the letter this position asks for, so option N is the only one that follows. Check: 'the answer is N.'",
+   "rule": "In this row the second thirteen letters are turned round, so the row runs A to M and then Z to N. Counting 26 letters from the left lands on N, which stands at place 26 of this row. Of the other choices, option M sits at place 13 of that row, so it is not the letter this position asks for, option O sits at place 25 of that row, so it is not the letter this position asks for and option L sits at place 12 of that row, so it is not the letter this position asks for, so option N is the only one that follows. Check: 'the answer is N.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -305,7 +305,7 @@
    "q": 37,
    "question": "If the two halves of the alphabet are interchanged, which is the 5th letter from the left?",
    "answer": "R",
-   "rule": "In this row the two halves trade places, so the row runs N to Z and then A to M. Counting 5 letters from the left lands on R, which stands at place 5 of this row. Option Q sits at place 4 in this row, so it is not the letter this position asks for, so option R is the only one that follows. Check: 'the answer is R.'",
+   "rule": "In this row the two halves trade places, so the row runs N to Z and then A to M. Counting 5 letters from the left lands on R, which stands at place 5 of this row. Of the other choices, option Q sits at place 4 of that row, so it is not the letter this position asks for, option S sits at place 6 of that row, so it is not the letter this position asks for and option P sits at place 3 of that row, so it is not the letter this position asks for, so option R is the only one that follows. Check: 'the answer is R.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -313,7 +313,7 @@
    "q": 38,
    "question": "If the two halves of the alphabet are interchanged, which is the 20th letter from the left?",
    "answer": "G",
-   "rule": "In this row the two halves trade places, so the row runs N to Z and then A to M. Counting 20 letters from the left lands on G, which stands at place 20 of this row. Option F sits at place 19 in this row, so it is not the letter this position asks for, so option G is the only one that follows. Check: 'the answer is G.'",
+   "rule": "In this row the two halves trade places, so the row runs N to Z and then A to M. Counting 20 letters from the left lands on G, which stands at place 20 of this row. Of the other choices, option F sits at place 19 of that row, so it is not the letter this position asks for, option H sits at place 21 of that row, so it is not the letter this position asks for and option E sits at place 18 of that row, so it is not the letter this position asks for, so option G is the only one that follows. Check: 'the answer is G.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -321,7 +321,7 @@
    "q": 39,
    "question": "In the reversed alphabet, which letter is 3rd to the right of the 7th letter from the left?",
    "answer": "Q",
-   "rule": "In this row the reversed alphabet runs Z down to A. The 7th letter from the left is T, at place 7. Stepping 3 places to the right of it gives Q. Option P sits at place 11 in this row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
+   "rule": "In this row the reversed alphabet runs Z down to A. The 7th letter from the left is T, at place 7. Stepping 3 places to the right of it gives Q. Of the other choices, option P sits at place 11 of that row, so it is not the letter this position asks for, option R sits at place 9 of that row, so it is not the letter this position asks for and option O sits at place 12 of that row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -329,7 +329,7 @@
    "q": 40,
    "question": "In the reversed alphabet, which letter is 4th to the left of the 10th letter from the left?",
    "answer": "U",
-   "rule": "In this row the reversed alphabet runs Z down to A. The 10th letter from the left is Q, at place 10. Stepping 4 places to the left of it gives U. Option T sits at place 7 in this row, so it is not the letter this position asks for, so option U is the only one that follows. Check: 'the answer is U.'",
+   "rule": "In this row the reversed alphabet runs Z down to A. The 10th letter from the left is Q, at place 10. Stepping 4 places to the left of it gives U. Of the other choices, option T sits at place 7 of that row, so it is not the letter this position asks for, option V sits at place 5 of that row, so it is not the letter this position asks for and option S sits at place 8 of that row, so it is not the letter this position asks for, so option U is the only one that follows. Check: 'the answer is U.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -337,7 +337,7 @@
    "q": 41,
    "question": "In the reversed alphabet, how many letters lie between the 4th and the 9th letters from the left?",
    "answer": "4",
-   "rule": "In this row the reversed alphabet runs Z down to A. Counting from the left, the 4th letter is W at place 4 and the 9th letter is R at place 9. The letters between them number 9 minus 4 minus 1, so 4 letters lie between. Option 3 is a different count and cannot be the number of letters strictly between, and only 4 is that count. Check: 'the answer is 4.'",
+   "rule": "In this row the reversed alphabet runs Z down to A. Counting from the left, the 4th letter is W at place 4 and the 9th letter is R at place 9. The letters between them number 9 minus 4 minus 1, so 4 letters lie between. Of the other choices, option 3 is 1 short of the count, option 5 is 1 more than the count and option 2 is 2 short of the count, and only 4 is that count. Check: 'the answer is 4.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -345,7 +345,7 @@
    "q": 42,
    "question": "If the second half of the alphabet is written in reverse, which letter is the 20th from the left?",
    "answer": "T",
-   "rule": "In this row the second thirteen letters are turned round, so the row runs A to M and then Z to N. Counting 20 letters from the left lands on T, which stands at place 20 of this row. Option S sits at place 21 in this row, so it is not the letter this position asks for, so option T is the only one that follows. Check: 'the answer is T.'",
+   "rule": "In this row the second thirteen letters are turned round, so the row runs A to M and then Z to N. Counting 20 letters from the left lands on T, which stands at place 20 of this row. Of the other choices, option S sits at place 21 of that row, so it is not the letter this position asks for, option U sits at place 19 of that row, so it is not the letter this position asks for and option R sits at place 22 of that row, so it is not the letter this position asks for, so option T is the only one that follows. Check: 'the answer is T.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -353,7 +353,7 @@
    "q": 43,
    "question": "Which letter is 5th to the right of the 11th letter from the left?",
    "answer": "P",
-   "rule": "In this row the alphabet runs A to Z. The 11th letter from the left is K, at place 11. Stepping 5 places to the right of it gives P. Option O sits at place 15 in this row, so it is not the letter this position asks for, so option P is the only one that follows. Check: 'the answer is P.'",
+   "rule": "In this row the alphabet runs A to Z. The 11th letter from the left is K, at place 11. Stepping 5 places to the right of it gives P. Of the other choices, option O sits at place 15 of that row, so it is not the letter this position asks for, option Q sits at place 17 of that row, so it is not the letter this position asks for and option N sits at place 14 of that row, so it is not the letter this position asks for, so option P is the only one that follows. Check: 'the answer is P.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -361,7 +361,7 @@
    "q": 44,
    "question": "Which letter is 6th to the left of the 20th letter from the left?",
    "answer": "N",
-   "rule": "In this row the alphabet runs A to Z. The 20th letter from the left is T, at place 20. Stepping 6 places to the left of it gives N. Option M sits at place 13 in this row, so it is not the letter this position asks for, so option N is the only one that follows. Check: 'the answer is N.'",
+   "rule": "In this row the alphabet runs A to Z. The 20th letter from the left is T, at place 20. Stepping 6 places to the left of it gives N. Of the other choices, option M sits at place 13 of that row, so it is not the letter this position asks for, option O sits at place 15 of that row, so it is not the letter this position asks for and option L sits at place 12 of that row, so it is not the letter this position asks for, so option N is the only one that follows. Check: 'the answer is N.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -369,7 +369,7 @@
    "q": 45,
    "question": "Which letter is 3rd to the right of the 5th letter from the right?",
    "answer": "Y",
-   "rule": "In this row the alphabet runs A to Z. The 5th letter from the right is V, at place 22. Stepping 3 places to the right of it gives Y. Option X sits at place 24 in this row, so it is not the letter this position asks for, so option Y is the only one that follows. Check: 'the answer is Y.'",
+   "rule": "In this row the alphabet runs A to Z. The 5th letter from the right is V, at place 22. Stepping 3 places to the right of it gives Y. Of the other choices, option X sits at place 24 of that row, so it is not the letter this position asks for, option Z sits at place 26 of that row, so it is not the letter this position asks for and option W sits at place 23 of that row, so it is not the letter this position asks for, so option Y is the only one that follows. Check: 'the answer is Y.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -377,7 +377,7 @@
    "q": 46,
    "question": "Which letter is 4th to the left of the 6th letter from the right?",
    "answer": "Q",
-   "rule": "In this row the alphabet runs A to Z. The 6th letter from the right is U, at place 21. Stepping 4 places to the left of it gives Q. Option P sits at place 16 in this row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
+   "rule": "In this row the alphabet runs A to Z. The 6th letter from the right is U, at place 21. Stepping 4 places to the left of it gives Q. Of the other choices, option P sits at place 16 of that row, so it is not the letter this position asks for, option R sits at place 18 of that row, so it is not the letter this position asks for and option O sits at place 15 of that row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -385,7 +385,7 @@
    "q": 47,
    "question": "Which letter is 8th to the right of the 2nd letter from the left?",
    "answer": "J",
-   "rule": "In this row the alphabet runs A to Z. The 2nd letter from the left is B, at place 2. Stepping 8 places to the right of it gives J. Option I sits at place 9 in this row, so it is not the letter this position asks for, so option J is the only one that follows. Check: 'the answer is J.'",
+   "rule": "In this row the alphabet runs A to Z. The 2nd letter from the left is B, at place 2. Stepping 8 places to the right of it gives J. Of the other choices, option I sits at place 9 of that row, so it is not the letter this position asks for, option K sits at place 11 of that row, so it is not the letter this position asks for and option H sits at place 8 of that row, so it is not the letter this position asks for, so option J is the only one that follows. Check: 'the answer is J.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -393,7 +393,7 @@
    "q": 48,
    "question": "Which letter is 7th to the left of the 3rd letter from the right?",
    "answer": "Q",
-   "rule": "In this row the alphabet runs A to Z. The 3rd letter from the right is X, at place 24. Stepping 7 places to the left of it gives Q. Option P sits at place 16 in this row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
+   "rule": "In this row the alphabet runs A to Z. The 3rd letter from the right is X, at place 24. Stepping 7 places to the left of it gives Q. Of the other choices, option P sits at place 16 of that row, so it is not the letter this position asks for, option R sits at place 18 of that row, so it is not the letter this position asks for and option O sits at place 15 of that row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -401,7 +401,7 @@
    "q": 49,
    "question": "Which letter is 2nd to the right of the 10th letter from the right?",
    "answer": "S",
-   "rule": "In this row the alphabet runs A to Z. The 10th letter from the right is Q, at place 17. Stepping 2 places to the right of it gives S. Option R sits at place 18 in this row, so it is not the letter this position asks for, so option S is the only one that follows. Check: 'the answer is S.'",
+   "rule": "In this row the alphabet runs A to Z. The 10th letter from the right is Q, at place 17. Stepping 2 places to the right of it gives S. Of the other choices, option R sits at place 18 of that row, so it is not the letter this position asks for, option T sits at place 20 of that row, so it is not the letter this position asks for and option Q sits at place 17 of that row, so it is not the letter this position asks for, so option S is the only one that follows. Check: 'the answer is S.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -409,7 +409,7 @@
    "q": 50,
    "question": "Which letter is 9th to the left of the 15th letter from the left?",
    "answer": "F",
-   "rule": "In this row the alphabet runs A to Z. The 15th letter from the left is O, at place 15. Stepping 9 places to the left of it gives F. Option E sits at place 5 in this row, so it is not the letter this position asks for, so option F is the only one that follows. Check: 'the answer is F.'",
+   "rule": "In this row the alphabet runs A to Z. The 15th letter from the left is O, at place 15. Stepping 9 places to the left of it gives F. Of the other choices, option E sits at place 5 of that row, so it is not the letter this position asks for, option G sits at place 7 of that row, so it is not the letter this position asks for and option D sits at place 4 of that row, so it is not the letter this position asks for, so option F is the only one that follows. Check: 'the answer is F.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -417,7 +417,7 @@
    "q": 51,
    "question": "Which letter is 6th to the left of the 4th letter from the right?",
    "answer": "Q",
-   "rule": "In this row the alphabet runs A to Z. The 4th letter from the right is W, at place 23. Stepping 6 places to the left of it gives Q. Option P sits at place 16 in this row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
+   "rule": "In this row the alphabet runs A to Z. The 4th letter from the right is W, at place 23. Stepping 6 places to the left of it gives Q. Of the other choices, option P sits at place 16 of that row, so it is not the letter this position asks for, option R sits at place 18 of that row, so it is not the letter this position asks for and option O sits at place 15 of that row, so it is not the letter this position asks for, so option Q is the only one that follows. Check: 'the answer is Q.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -425,7 +425,7 @@
    "q": 52,
    "question": "Which letter is 4th to the right of the 6th letter from the right?",
    "answer": "Y",
-   "rule": "In this row the alphabet runs A to Z. The 6th letter from the right is U, at place 21. Stepping 4 places to the right of it gives Y. Option X sits at place 24 in this row, so it is not the letter this position asks for, so option Y is the only one that follows. Check: 'the answer is Y.'",
+   "rule": "In this row the alphabet runs A to Z. The 6th letter from the right is U, at place 21. Stepping 4 places to the right of it gives Y. Of the other choices, option X sits at place 24 of that row, so it is not the letter this position asks for, option Z sits at place 26 of that row, so it is not the letter this position asks for and option W sits at place 23 of that row, so it is not the letter this position asks for, so option Y is the only one that follows. Check: 'the answer is Y.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -433,7 +433,7 @@
    "q": 53,
    "question": "If the letters of the word TRIANGLE are arranged in alphabetical order, which letter is 4th from the left?",
    "answer": "I",
-   "rule": "Sorting the letters of TRIANGLE gives A, E, G, I, L, N, R, T. Counting 4 from the left of that sorted row gives I. Option H sits at place 8 in this row, so it is not the letter this position asks for, so option I is the only one that follows. Check: 'the answer is I.'",
+   "rule": "Sorting the letters of TRIANGLE gives A, E, G, I, L, N, R, T. Counting 4 from the left of that sorted row gives I. Of the other choices, option H does not even appear in that row, so it cannot be the letter asked for, option J does not even appear in that row, so it cannot be the letter asked for and option G sits at place 3 of that row, so it is not the letter this position asks for, so option I is the only one that follows. Check: 'the answer is I.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -441,7 +441,7 @@
    "q": 54,
    "question": "If the letters of the word COUNTRY are arranged alphabetically, which is the 3rd from the right?",
    "answer": "T",
-   "rule": "Sorting the letters of COUNTRY gives C, N, O, R, T, U, Y. Counting 3 from the right of that sorted row gives T. Option S sits at place 19 in this row, so it is not the letter this position asks for, so option T is the only one that follows. Check: 'the answer is T.'",
+   "rule": "Sorting the letters of COUNTRY gives C, N, O, R, T, U, Y. Counting 3 from the right of that sorted row gives T. Of the other choices, option S does not even appear in that row, so it cannot be the letter asked for, option U sits at place 6 of that row, so it is not the letter this position asks for and option R sits at place 4 of that row, so it is not the letter this position asks for, so option T is the only one that follows. Check: 'the answer is T.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -449,7 +449,7 @@
    "q": 55,
    "question": "Arrange the letters of PAINTER alphabetically; which letter is in the middle?",
    "answer": "N",
-   "rule": "Sorting the letters of PAINTER gives A, E, I, N, P, R, T. The word has 7 letters, so the middle one is the 4th, which is N. Option M sits at place 13 in this row, so it is not the letter this position asks for, so option N is the only one that follows. Check: 'the answer is N.'",
+   "rule": "Sorting the letters of PAINTER gives A, E, I, N, P, R, T. The word has 7 letters, so the middle one is the 4th, which is N. Of the other choices, option M does not even appear in that row, so it cannot be the letter asked for, option O does not even appear in that row, so it cannot be the letter asked for and option L does not even appear in that row, so it cannot be the letter asked for, so option N is the only one that follows. Check: 'the answer is N.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -457,7 +457,7 @@
    "q": 56,
    "question": "If the letters of DIGEST are arranged alphabetically, what is the 5th letter from the left?",
    "answer": "S",
-   "rule": "Sorting the letters of DIGEST gives D, E, G, I, S, T. Counting 5 from the left of that sorted row gives S. Option R sits at place 18 in this row, so it is not the letter this position asks for, so option S is the only one that follows. Check: 'the answer is S.'",
+   "rule": "Sorting the letters of DIGEST gives D, E, G, I, S, T. Counting 5 from the left of that sorted row gives S. Of the other choices, option R does not even appear in that row, so it cannot be the letter asked for, option T sits at place 6 of that row, so it is not the letter this position asks for and option Q does not even appear in that row, so it cannot be the letter asked for, so option S is the only one that follows. Check: 'the answer is S.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -465,7 +465,7 @@
    "q": 57,
    "question": "If the letters of PRODUCTION are sorted alphabetically, which letter is 5th from the right?",
    "answer": "O",
-   "rule": "Sorting the letters of PRODUCTION gives C, D, I, N, O, O, P, R, T, U. Counting 5 from the right of that sorted row gives O. Option N sits at place 14 in this row, so it is not the letter this position asks for, so option O is the only one that follows. Check: 'the answer is O.'",
+   "rule": "Sorting the letters of PRODUCTION gives C, D, I, N, O, O, P, R, T, U. Counting 5 from the right of that sorted row gives O. Of the other choices, option N sits at place 4 of that row, so it is not the letter this position asks for, option P sits at place 7 of that row, so it is not the letter this position asks for and option M does not even appear in that row, so it cannot be the letter asked for, so option O is the only one that follows. Check: 'the answer is O.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -473,7 +473,7 @@
    "q": 58,
    "question": "The letters of MONKEY are arranged in alphabetical order; which letter is 4th from the left?",
    "answer": "N",
-   "rule": "Sorting the letters of MONKEY gives E, K, M, N, O, Y. Counting 4 from the left of that sorted row gives N. Option M sits at place 13 in this row, so it is not the letter this position asks for, so option N is the only one that follows. Check: 'the answer is N.'",
+   "rule": "Sorting the letters of MONKEY gives E, K, M, N, O, Y. Counting 4 from the left of that sorted row gives N. Of the other choices, option M sits at place 3 of that row, so it is not the letter this position asks for, option O sits at place 5 of that row, so it is not the letter this position asks for and option L does not even appear in that row, so it cannot be the letter asked for, so option N is the only one that follows. Check: 'the answer is N.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -481,7 +481,7 @@
    "q": 59,
    "question": "In the word EXAMINATION, which letter is 3rd to the left of the 5th letter from the right?",
    "answer": "M",
-   "rule": "In EXAMINATION the 5th letter from the right is A, and stepping 3 places to the left of it lands on M. Option L sits at place 12 in this row, so it is not the letter this position asks for, so option M is the only one that follows. Check: 'the answer is M.'",
+   "rule": "In EXAMINATION the 5th letter from the right is A, and stepping 3 places to the left of it lands on M. Of the other choices, option L does not even appear in that row, so it cannot be the letter asked for, option N sits at place 6 of that row, so it is not the letter this position asks for and option K does not even appear in that row, so it cannot be the letter asked for, so option M is the only one that follows. Check: 'the answer is M.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -489,7 +489,7 @@
    "q": 60,
    "question": "In the word COMPUTER, if the first and last letters are interchanged, which letter is 3rd from the left?",
    "answer": "M",
-   "rule": "Interchanging the first and the last letter of COMPUTER gives ROMPUTEC. Counting 3 from the left of that word gives M. Option L sits at place 12 in this row, so it is not the letter this position asks for, so option M is the only one that follows. Check: 'the answer is M.'",
+   "rule": "Interchanging the first and the last letter of COMPUTER gives ROMPUTEC. Counting 3 from the left of that word gives M. Of the other choices, option L does not even appear in that row, so it cannot be the letter asked for, option N does not even appear in that row, so it cannot be the letter asked for and option K does not even appear in that row, so it cannot be the letter asked for, so option M is the only one that follows. Check: 'the answer is M.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -497,7 +497,7 @@
    "q": 61,
    "question": "If each letter of WATER is moved two places forward and the result is sorted alphabetically, which is the 1st letter?",
    "answer": "C",
-   "rule": "Moving each letter of WATER two places forward gives YCVGT. Sorting those letters gives C, G, T, V, Y, so the first letter of the sorted row is C. Option B sits at place 2 in this row, so it is not the letter this position asks for, so option C is the only one that follows. Check: 'the answer is C.'",
+   "rule": "Moving each letter of WATER two places forward gives YCVGT. Sorting those letters gives C, G, T, V, Y, so the first letter of the sorted row is C. Of the other choices, option B does not even appear in that row, so it cannot be the letter asked for, option D does not even appear in that row, so it cannot be the letter asked for and option A does not even appear in that row, so it cannot be the letter asked for, so option C is the only one that follows. Check: 'the answer is C.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -505,7 +505,7 @@
    "q": 62,
    "question": "How many vowels are there in the word BEAUTIFUL?",
    "answer": "5",
-   "rule": "BEAUTIFUL holds the vowels E and A and U and I and U and no other vowel, so the count is 5. The consonants of the word are not counted, and a larger number would mean treating a consonant as a vowel. Option 4 is a different count and cannot be the number of letters strictly between, and only 5 is that count. Check: 'the answer is 5.'",
+   "rule": "BEAUTIFUL holds the vowels E and A and U and I and U and no other vowel, so the count is 5. The consonants of the word are not counted, and a larger number would mean treating a consonant as a vowel. Of the other choices, option 4 is 1 short of the count, option 6 is 1 more than the count and option 3 is 2 short of the count, and only 5 is that count. Check: 'the answer is 5.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -513,7 +513,7 @@
    "q": 63,
    "question": "If A=1 and so on, which letter's value equals the sum of the values of C and G?",
    "answer": "10",
-   "rule": "With A as 1, C is 3 and G is 7. Their sum is 3 plus 7, which is 10, and the letter carrying that value is J. Option 9 is a different count and cannot be the number of letters strictly between, and only 10 is that count. Check: 'the answer is 10.'",
+   "rule": "With A as 1, C is 3 and G is 7. Their sum is 3 plus 7, which is 10, and the letter carrying that value is J. Of the other choices, option 9 is 1 short of the count, option 11 is 1 more than the count and option 8 is 2 short of the count, and only 10 is that count. Check: 'the answer is 10.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -521,7 +521,7 @@
    "q": 64,
    "question": "If the alphabet is numbered 1 to 26, what is the difference between the values of R and G?",
    "answer": "11",
-   "rule": "With A as 1, R is 18 and G is 7. The difference is the larger value minus the smaller, 18 minus 7, which is 11. Option 10 is a different count and cannot be the number of letters strictly between, and only 11 is that count. Check: 'the answer is 11.'",
+   "rule": "With A as 1, R is 18 and G is 7. The difference is the larger value minus the smaller, 18 minus 7, which is 11. Of the other choices, option 10 is 1 short of the count, option 12 is 1 more than the count and option 9 is 2 short of the count, and only 11 is that count. Check: 'the answer is 11.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -529,7 +529,7 @@
    "q": 65,
    "question": "How many letters lie between the 6th letter from the left and the 6th letter from the right?",
    "answer": "14",
-   "rule": "In this row the alphabet runs A to Z. The 6th letter from the left is F, at place 6, and the 6th letter from the right is U, at place 21. Only the places strictly between them count, so 21 minus 6 minus 1 gives 14. Option 13 is a different count and cannot be the number of letters strictly between, and only 14 is that count. Check: 'the answer is 14.'",
+   "rule": "In this row the alphabet runs A to Z. The 6th letter from the left is F, at place 6, and the 6th letter from the right is U, at place 21. Only the places strictly between them count, so 21 minus 6 minus 1 gives 14. Of the other choices, option 13 is 1 short of the count, option 15 is 1 more than the count and option 12 is 2 short of the count, and only 14 is that count. Check: 'the answer is 14.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -537,7 +537,7 @@
    "q": 66,
    "question": "How many letters are there between the 3rd letter and the 9th letter, both counted from the right, in the English alphabet?",
    "answer": "5",
-   "rule": "Both counts start at the right end, so the 3rd letter from the right is X at place 18 and the 9th letter from the right is R at place 24. The letters strictly between them are 24 minus 18 minus 1, which is 5. Option 4 is a different count and cannot be the number of letters strictly between, and only 5 is that count. Check: 'the answer is 5.'",
+   "rule": "Both counts start at the right end, so the 3rd letter from the right is X at place 18 and the 9th letter from the right is R at place 24. The letters strictly between them are 24 minus 18 minus 1, which is 5. Of the other choices, option 4 is 1 short of the count, option 6 is 1 more than the count and option 3 is 2 short of the count, and only 5 is that count. Check: 'the answer is 5.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -545,7 +545,7 @@
    "q": 67,
    "question": "If the alphabet is written in reverse, which letter is 3rd to the right of the 12th letter from the left?",
    "answer": "L",
-   "rule": "In this row the reversed alphabet runs Z down to A. The 12th letter from the left is O, at place 12. Stepping 3 places to the right of it gives L. Option K sits at place 16 in this row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
+   "rule": "In this row the reversed alphabet runs Z down to A. The 12th letter from the left is O, at place 12. Stepping 3 places to the right of it gives L. Of the other choices, option K sits at place 16 of that row, so it is not the letter this position asks for, option M sits at place 14 of that row, so it is not the letter this position asks for and option J sits at place 17 of that row, so it is not the letter this position asks for, so option L is the only one that follows. Check: 'the answer is L.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -553,7 +553,7 @@
    "q": 68,
    "question": "If the two halves of the alphabet are interchanged, which letter is 3rd to the right of the 8th letter from the left?",
    "answer": "X",
-   "rule": "In this row the two halves trade places, so the row runs N to Z and then A to M. The 8th letter from the left is U, at place 8. Stepping 3 places to the right of it gives X. Option W sits at place 10 in this row, so it is not the letter this position asks for, so option X is the only one that follows. Check: 'the answer is X.'",
+   "rule": "In this row the two halves trade places, so the row runs N to Z and then A to M. The 8th letter from the left is U, at place 8. Stepping 3 places to the right of it gives X. Of the other choices, option W sits at place 10 of that row, so it is not the letter this position asks for, option Y sits at place 12 of that row, so it is not the letter this position asks for and option V sits at place 9 of that row, so it is not the letter this position asks for, so option X is the only one that follows. Check: 'the answer is X.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -561,7 +561,7 @@
    "q": 69,
    "question": "In the word CHAIRS, how many letters occupy the same position as in the alphabet?",
    "answer": "0",
-   "rule": "Comparing CHAIRS with the alphabet place by place, A is place 1, B is place 2 and so on. No letter of CHAIRS stands at its own alphabet place, so the count is 0. Option 1 is a different count and cannot be the number of letters strictly between, and only 0 is that count. Check: 'the answer is 0.'",
+   "rule": "Comparing CHAIRS with the alphabet place by place, A is place 1, B is place 2 and so on. No letter of CHAIRS stands at its own alphabet place, so the count is 0. Of the other choices, option 1 is 1 more than the count, option 2 is 2 more than the count and option 3 is 3 more than the count, and only 0 is that count. Check: 'the answer is 0.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -569,7 +569,7 @@
    "q": 70,
    "question": "If A=1, what is the sum of the values of the letters of the word JAR?",
    "answer": "29",
-   "rule": "With A as 1, the letters of JAR are worth J 10, A 1, R 18. Adding those values gives 29. Option 28 is a different count and cannot be the number of letters strictly between, and only 29 is that count. Check: 'the answer is 29.'",
+   "rule": "With A as 1, the letters of JAR are worth J 10, A 1, R 18. Adding those values gives 29. Of the other choices, option 28 is 1 short of the count, option 30 is 1 more than the count and option 27 is 2 short of the count, and only 29 is that count. Check: 'the answer is 29.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   },
@@ -577,7 +577,7 @@
    "q": 71,
    "question": "Which letter is 10 places to the left of the 26th letter from the left?",
    "answer": "P",
-   "rule": "In this row the alphabet runs A to Z. The 26th letter from the left is Z. Moving 10 places to the left lands on P, so that is the letter asked for. Option O sits at place 15 in this row, so it is not the letter this position asks for, so option P is the only one that follows. Check: 'the answer is P.'",
+   "rule": "In this row the alphabet runs A to Z. The 26th letter from the left is Z. Moving 10 places to the left lands on P, so that is the letter asked for. Of the other choices, option O sits at place 15 of that row, so it is not the letter this position asks for, option Q sits at place 17 of that row, so it is not the letter this position asks for and option N sits at place 14 of that row, so it is not the letter this position asks for, so option P is the only one that follows. Check: 'the answer is P.'",
    "verdict": "confirmed_by_rule",
    "note": "The answer was recomputed from the alphabet by arithmetic (place of each letter, step, average, count between, or the stated rearrangement of the alphabet), and the key is the value that the arithmetic gives."
   }
