@@ -1,0 +1,46 @@
+{
+ "batch": 1254,
+ "file": "data/exams/rrb-ntpc/mathematics/partnership/question-001.json",
+ "date": "2026-12-29",
+ "questions": 71,
+ "explanation_rewrites": 71,
+ "subject": "RRB NTPC mathematics, partnership: 71 questions.",
+ "key_check": "All 71 keys were recomputed and every one stands; no key moved. Checked: equal-period capital ratios (5 : 4, 3 : 2), capital x months (60000 against 48000 = 5 : 4, 60000 against 96000 = 5 : 8, 60000 against 36000 = 5 : 3, 30 : 72 : 63 = 10 : 24 : 21, 6 : 16 : 36 = 3 : 8 : 18, 12 : 24 : 40 = 3 : 6 : 10, 200000 against 144000 = 25 : 18, 200000 against 280000 = 5 : 7), shares of a total (18000 x 2/9 = 4000, 27000 x 3/9 = 9000, 3000 x 5/15 = 1000, 3700 x 24/37 = 2400, 6300 x 9/21 = 2700, 7400 x 16/37 = 3200, 5400 x 6/18 = 1800, 8800 x 28/88 = 2800, 5500 x 6/11 = 3000, 27000 x 3/9 = 9000, 36000 x 5/20 = 9000, 4000 x 3/5 = 2400, 5000 x 2/5 = 2000, 1000 x 2/5 = 400), totals from one share (4000 x 5/2 = 10000, 5000 x 12/5 = 12000, 2400 x 5/2 = 6000, 8000 x 9/4 = 18000, 6000 x 5/3 = 10000), salaries and commissions set aside first (800 + 2700 = 3500, 1100 + 10450 = 11550, 2000 + 4800 = 6800, 125 + 1425 = 1550, 2200 + 9000 = 11200, 1200 + 4080 = 5280, 840 + 3520 = 4360, 600 + 1350 = 1950), periods from equal profits (180000/20000 = 9 months) and from a profit ratio (8/4 : 3/3 = 2 : 1), capital from a ratio (45000 x 2/3 = 30000), mid-year changes (90000 against 180000 = 1 : 2, 42000 against 36000 = 7 : 6, 200000 against 144000 = 25 : 18, 1 : 1 rows) and the fraction-of-capital rows (1/2, 1/3, 1/6 gives 2000; 1/3, 1/4, 5/12 gives 20000).",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "67 explanations were bare one-line workings under 35 words; each now gives the rule, the working, the error behind each of the three wrong options and a check line, in English and Assamese.",
+  "crosscheck A fired on rows 23, 59, 66 and 70 because the answer value also stood in the stem as a capital. The capitals were changed so the coincidence disappears: row 23 now ₹12,000 and ₹24,000, row 59 now ₹8,000 and ₹12,000, row 70 now ₹18,000 and ₹12,000, and row 66 now has a total of ₹36,000 with A on ₹9,000 and the other two shares ₹12,600 and ₹14,400 as the wrong options. The method and the key position of each row are unchanged."
+ ],
+ "facts_needing_care": [
+  "Profit is shared in the ratio of capital x time, so a partner who leaves early or adds capital needs his own product.",
+  "A working partner's salary or commission comes off the top: only the balance is divided in the capital ratio.",
+  "Rows 15 and 41 work backwards: equal profits mean equal capital x time, and a known profit ratio divided by a known capital ratio gives the period ratio.",
+  "Rows 18 and 42 use fractions of the capital: the remainder after the named fractions belongs to the third partner.",
+  "Row 46: doubling the capital after 4 months means ₹10,000 for 4 months plus ₹20,000 for 8 months."
+ ],
+ "gates": {
+  "audit_file": "PASS 71 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C18 D17",
+  "no_removal": "PASS 71->71 and 284->284",
+  "verified_coverage": "PASS 71/71",
+  "digits": "PASS",
+  "scan_quality": "PASS 71 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 71,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 71,
+  "already_correct": 71,
+  "removed": 0
+ },
+ "final_state": "71 rows, both languages complete, keys unchanged, four stems repaired for the answer leak.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-partnership-question-001.json",
+  "generator": "audit/fix1254.py",
+  "reasoning": "audit/reasons_1254.py",
+  "stem_repair": "audit/patch1254.py"
+ }
+}
