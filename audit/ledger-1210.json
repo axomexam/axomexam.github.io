@@ -1,0 +1,61 @@
+{
+ "batch": 1210,
+ "file": "data/exams/dhs-dme-technical/technical-science/biology/cell-biology/question-001.json",
+ "date": "2026-12-29",
+ "questions": 39,
+ "subject": "DHS/DME technical science biology, the cell: 39 questions.",
+ "explanation_rewrites": 19,
+ "key_check": "No key was changed. Each key was read against its own option set: the cell as the basic unit, the mitochondrion as the powerhouse and as the site where the Krebs cycle runs in the matrix, the nucleus as the control centre, red bone marrow for red cell production, the cell wall as the plant difference, the ribosome for protein synthesis and as the only listed structure a prokaryote owns, 46 chromosomes in the human karyotype, mitosis for identical daughters, cytology as the study of cells, pseudopodia for Amoeba and cilia for Paramoecium, Schleiden and Schwann for cell theory, the lysosome as the suicide bag, the Golgi for packaging and secretion, vacuoles for water and dissolved substances, the smooth reticulum for drug detoxification and steroid synthesis, Singer and Nicolson for the fluid mosaic model, the gap junction for connexin channels, chitin in the fungal wall, cristae as the folds of the inner membrane, the nucleolus for ribosomal RNA, leucoplasts as the colourless storage plastids, 70S ribosomes in prokaryotes, chromatin as DNA with histones, prokaryote for the cell without a nucleus, cellulose as the wall polysaccharide, cytoplasm for glycolysis, the S phase for DNA replication, the tight junction as the seal, the peroxisome for fatty acid breakdown and catalase, selective permeability for the swelling of a red cell, the centrosome for the spindle, peptide bond formation as the step the large subunit performs, rough reticulum and Golgi for enzyme export, turgor pressure for the push on the wall, and isotonic for the solution in which no net water moves.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 30 asked which organelle is called the suicide bag, the same fact as row 12; it now covers the Krebs cycle running in the mitochondrial matrix, key still at option C",
+  "row 32 asked which organelle carries catalase, the same function as row 29 (peroxisome); it now covers the centrosome that organises the spindle, key still at option B",
+  "row 38 asked for the polysaccharide of the fungal wall, the same fact as row 18; it now covers the ribosome as the one listed structure present in a prokaryotic cell, key still at option A",
+  "row 26's explanation never used the word cytoplasm and named mitochondria, so the off-topic and credits-wrong-option advisories cleared once the sentence was rewritten"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 22,
+   "note": "prokaryotes carry 70S ribosomes made of 50S and 30S; eukaryotic cytoplasmic ribosomes are 80S"
+  },
+  {
+   "row": 27,
+   "note": "the S phase is the synthesis phase of interphase; M phase is the division itself"
+  },
+  {
+   "row": 31,
+   "note": "the bilayer passes water freely but restricts solutes, which is why a red cell bursts in distilled water and holds shape in 0.9 per cent saline"
+  },
+  {
+   "row": 33,
+   "note": "peptidyl transferase activity sits on the large ribosomal subunit"
+  },
+  {
+   "row": 37,
+   "note": "a mature mammalian red cell has expelled its nucleus, so it cannot make protein, repair or divide"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 39 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A10 B10 C10 D9",
+  "no_removal": "PASS 39->39 and 156->156",
+  "verified_coverage": "PASS 39/39",
+  "digits": "PASS",
+  "scan_quality": "PASS 39 rows",
+  "quotes": "PASS 39 OK, 0 PART, 0 MISS, 0 ERR"
+ },
+ "summary": {
+  "scanned": 39,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "explanation_rewrites": 19,
+  "already_correct": 20,
+  "removed": 0
+ },
+ "final_state": "39 rows, both languages complete, no wrong key; three rows that repeated another row were rebuilt in place onto their own facts, the off-topic advisory on the glycolysis row cleared, and every row has a Wikipedia sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-biology-cell-biology-question-001.json"
+ }
+}
