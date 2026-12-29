@@ -1,0 +1,45 @@
+{
+ "batch": 1252,
+ "file": "data/exams/rrb-ntpc/mathematics/number-system/question-001.json",
+ "date": "2026-12-29",
+ "questions": 71,
+ "explanation_rewrites": 71,
+ "subject": "RRB NTPC mathematics, number system: 71 questions.",
+ "key_check": "All 71 keys were recomputed and every one stands; no key moved. Checked: primality and composites (2, 31 and 37, 10, 91 = 7 x 13, 196 = 14 squared, 216 = 6 cubed), twin primes (5 and 7), place value 40,000 and place minus face 495, divisibility by 6 (2 and 3) and by 8 (last three digits), largest three-digit multiple of 7 (994) and smallest four-digit multiple of 8 (1000), factor counts 12 for 60 and 72, sum of the factors of 28 (56), HCF x LCM = product, LCM(15, 20) = 60, HCF(36, 84) = 12, other number 45, remainder problems 67 and 36, unit digits 4, 4, 9 and 0, remainder of 3^40 by 5 (1), trailing zeros 4 and 24, CD and XL, sums 120, 144, 156, 650 and 100, squares and roots 1225 and 44, cubes and roots 3375 and 12, 0.375 = 3/8, 5/8 = 0.625, 0.666... = 2/3, 2/3 as greatest (41) and least (42), 0.3 x 0.03 = 0.009, 1.2 / 0.04 = 30, multipliers 5 and 2, digit arrangements 96420 and 20469, counts 10, 28 and 225, absolute value 23, 7 integers between -4 and 4, -13 and 42, successor 10,100 and predecessor 7,999, 7 digits in 10^6, 100000 and 99999, identities with zero, the only even prime, HCF of consecutive numbers 1, and 81 as the largest two-digit square.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "70 explanations were bare one-line workings under 35 words; each now gives the rule or fact, the working, the error behind each of the three wrong options and a check line, in English and Assamese.",
+  "Row 46 keeps the answer 2 although 8 also leaves a square (49); the explanation says so and gives 2 as the smallest divisor."
+ ],
+ "facts_needing_care": [
+  "1 is neither prime nor composite, and 0 is not prime, so the smallest prime is 2.",
+  "Row 8: the test for 8 uses the last three digits, not two.",
+  "Row 46: 392 ÷ 8 = 49 is a square too, but the question asks for the smallest divisor, which is 2.",
+  "Row 50: 1 to 200 holds 28 multiples of 7, since 29 × 7 = 203.",
+  "Row 63: 0 is an integer but not a natural number under the usual counting definition."
+ ],
+ "gates": {
+  "audit_file": "PASS 71 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C18 D17",
+  "no_removal": "PASS 71->71 and 284->284",
+  "verified_coverage": "PASS 71/71",
+  "digits": "PASS",
+  "scan_quality": "PASS 71 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 71,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 71,
+  "already_correct": 71,
+  "removed": 0
+ },
+ "final_state": "71 rows, both languages complete, keys unchanged.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-number-system-question-001.json",
+  "generator": "audit/fix1252.py",
+  "reasoning": "audit/reasons_1252.py"
+ }
+}

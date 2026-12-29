@@ -25,8 +25,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "2 is the smallest prime number; 1 is neither prime nor composite.",
-      "as": "2 হ'ল আটাইতকৈ সৰু মৌলিক সংখ্যা; 1 মৌলিকো নহয় যৌগিকো নহয়।"
+      "en": "A prime has exactly two divisors, 1 and itself, so 1 is not prime (one divisor) and 0 is not prime; the smallest prime is 2. '3' is not the answer: it is prime but larger than 2. '1' is not the answer: it has only one divisor, itself, so it is neither prime nor composite. '0' is not the answer: 0 is divisible by every number, so it has no fixed pair of divisors. Check: 2 is the smallest prime number.",
+      "as": "মৌলিক সংখ্যাৰ ঠিক দুটা হৰণক, 1 আৰু নিজে; 1 মৌলিক নহয় (এটা হৰণক), 0 ও নহয়; আটাইতকৈ সৰু মৌলিক 2। '3' উত্তৰ নহয়: ই মৌলিক কিন্তু 2 তকৈ ডাঙৰ। '1' উত্তৰ নহয়: ইয়াৰ মাথোঁ এটা হৰণক, নিজে, গতিকে মৌলিকও নহয় যৌগিকও নহয়। '0' উত্তৰ নহয়: 0 প্ৰতিটো সংখ্যাৰে বিভাজ্য, গতিকে ইয়াৰ নিৰ্দিষ্ট দুটা হৰণক নাই। পৰীক্ষা: 2 আটাইতকৈ সৰু মৌলিক সংখ্যা।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The primes between 30 and 40 are 31 and 37, so there are two of them.",
-      "as": "30 আৰু 40 ৰ মাজৰ মৌলিক সংখ্যা হৈছে 31 আৰু 37, গতিকে দুটা।"
+      "en": "List the numbers 31 to 39: 33 = 3 × 11, 35 = 5 × 7 and 39 = 3 × 13 are composite, so only 31 and 37 are prime, two in all. '3' is not the answer: 33, 35 and 39 are composite, so no third prime exists in that range. '4' is not the answer: it counts 33 or 35 as prime, but both have factors. '1' is not the answer: 31 and 37 are both prime, so there are two. Check: two primes, 31 and 37, lie between 30 and 40.",
+      "as": "31 ৰ পৰা 39 লৈ চোৱা: 33, 35, 39 যৌগিক, গতিকে মাথোঁ 31 আৰু 37 মৌলিক, দুটা। '3' উত্তৰ নহয়: 33, 35 আৰু 39 যৌগিক, গতিকে তৃতীয় মৌলিক নাই। '4' উত্তৰ নহয়: ই 33 বা 35 ক মৌলিক ধৰে, কিন্তু দুয়োৰে গুণনীয়ক আছে। '1' উত্তৰ নহয়: 31 আৰু 37 দুয়োটাই মৌলিক, গতিকে দুটা। পৰীক্ষা: 30 আৰু 40 ৰ মাজত 31 আৰু 37, দুটা মৌলিক আছে।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Twin primes differ by 2; 5 and 7 are both prime and differ by 2.",
-      "as": "যুগল মৌলিকে 2 ৰ ব্যৱধান ৰাখে; 5 আৰু 7 দুয়োটা মৌলিক আৰু ব্যৱধান 2।"
+      "en": "Twin primes differ by 2 and both are prime, and 7 − 5 = 2 with both prime, so 5 and 7 is the pair. '11 and 15' is not the answer: 15 = 3 × 5 is not prime. '9 and 11' is not the answer: 9 = 3 × 3 is not prime. '13 and 17' is not the answer: they are both prime but differ by 4, not 2. Check: 5 and 7 are both prime and differ by 2.",
+      "as": "যমজ মৌলিকৰ অন্তৰ 2 আৰু দুয়োটাই মৌলিক; 7 − 5 = 2, গতিকে 5 আৰু 7। '11 and 15' উত্তৰ নহয়: 15 = 3 × 5 মৌলিক নহয়। '9 and 11' উত্তৰ নহয়: 9 = 3 × 3 মৌলিক নহয়। '13 and 17' উত্তৰ নহয়: দুয়োটাই মৌলিক কিন্তু অন্তৰ 4, 2 নহয়। পৰীক্ষা: 5 আৰু 7 দুয়োটাই মৌলিক আৰু অন্তৰ 2।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "10 is the first two-digit number and it has factors other than 1 and itself.",
-      "as": "10 প্ৰথম দুটা অংকৰ সংখ্যা আৰু ইয়াৰ 1 আৰু নিজৰ বাহিৰেও উৎপাদক আছে।"
+      "en": "The smallest two-digit number is 10, and 10 = 2 × 5, so it is composite. '12' is not the answer: it is composite but larger than 10. '14' is not the answer: it is composite but larger still. '9' is not the answer: it is composite but has only one digit. Check: 10 is the smallest two-digit composite number.",
+      "as": "আটাইতকৈ সৰু দুটা অংকৰ সংখ্যা 10, আৰু 10 = 2 × 5, গতিকে যৌগিক। '12' উত্তৰ নহয়: ই যৌগিক কিন্তু 10 তকৈ ডাঙৰ। '14' উত্তৰ নহয়: ই যৌগিক কিন্তু আৰু ডাঙৰ। '9' উত্তৰ নহয়: ই যৌগিক কিন্তু এটা অংকৰ। পৰীক্ষা: 10 আটাইতকৈ সৰু দুটা অংকৰ যৌগিক সংখ্যা।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "From 0 to 50 there are 50 - 0 + 1 = 51 whole numbers.",
-      "as": "0 ৰ পৰা 50 লৈ 50 − 0 + 1 = 51 টা পূৰ্ণসংখ্যা আছে।"
+      "en": "Counting from 0 to 50 both included gives 50 − 0 + 1 = 51 numbers. '50' is not the answer: it leaves out the 0. '49' is not the answer: it drops both the 0 and the 50. '52' is not the answer: it counts one number twice. Check: 0 to 50 inclusive holds 51 whole numbers.",
+      "as": "0 ৰ পৰা 50 লৈ দুয়োটাকে ধৰি গণনা কৰিলে 50 − 0 + 1 = 51। '50' উত্তৰ নহয়: ই 0 এৰি দিয়ে। '49' উত্তৰ নহয়: ই 0 আৰু 50 দুয়োটাই এৰি দিয়ে। '52' উত্তৰ নহয়: ই এটা সংখ্যা দুবাৰ গণে। পৰীক্ষা: 0 ৰ পৰা 50 লৈ 51 টা পূৰ্ণ সংখ্যা আছে।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The digit 4 sits in the ten-thousands column, so its place value is 40,000.",
-      "as": "4 অংকটো দহ-হাজাৰ স্তম্ভত আছে, গতিকে ইয়াৰ স্থানীয় মান 40,000।"
+      "en": "Read the places from the right: 0 is units, 2 tens, 3 hundreds, 7 thousands and 4 ten-thousands, so the 4 stands for 40,000. '4,000' is not the answer: it puts the 4 in the thousands place. '400' is not the answer: it puts the 4 in the hundreds place. '4' is not the answer: it gives the face value of the digit, not its place value. Check: the 4 in 5,47,320 has place value 40,000.",
+      "as": "সোঁফালৰ পৰা স্থান পঢ়া: 4 দশ হাজাৰ স্থানত, গতিকে ইয়াৰ স্থানমূল্য 40,000। '4,000' উত্তৰ নহয়: ই 4 ক হাজাৰ স্থানত ৰাখে। '400' উত্তৰ নহয়: ই 4 ক শত স্থানত ৰাখে। '4' উত্তৰ নহয়: ই অংকটোৰ স্থানমূল্য নহয়, অভিহিত মূল্য দিয়ে। পৰীক্ষা: 5,47,320 ত 4 ৰ স্থানমূল্য 40,000।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The place value is 500 and the face value is 5, so the difference is 495.",
-      "as": "স্থানীয় মান 500 আৰু অভিহিত মান 5, গতিকে পাৰ্থক্য 495।"
+      "en": "The 5 in 2,573 stands in the hundreds place, so its place value is 500 and its face value is 5, and 500 − 5 = 495. '505' is not the answer: it adds the face value instead of subtracting it. '500' is not the answer: it gives the place value alone and forgets the face value. '450' is not the answer: it takes the face value as 50. Check: 500 − 5 = 495.",
+      "as": "2,573 ত 5 শতিক স্থানত, স্থানমূল্য 500 আৰু অভিহিত মূল্য 5, গতিকে 500 − 5 = 495। '505' উত্তৰ নহয়: ই বিয়োগ নকৰি অভিহিত মূল্য যোগ কৰে। '500' উত্তৰ নহয়: ই মাথোঁ স্থানমূল্য দিয়ে, অভিহিত মূল্য পাহৰে। '450' উত্তৰ নহয়: ই অভিহিত মূল্য 50 ধৰে। পৰীক্ষা: 500 − 5 = 495।"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "6 = 2 x 3, so a number divisible by both 2 and 3 is divisible by 6.",
-      "as": "6 = 2 × 3, গতিকে 2 আৰু 3 দুয়োটাৰে বিভাজ্য সংখ্যা 6 ৰেও বিভাজ্য।"
+      "en": "Since 6 = 2 × 3 and 2 and 3 are co-prime, a number is divisible by 6 exactly when it is divisible by both 2 and 3. '3 and 4' is not the answer: 4 does not divide 6, so this tests divisibility by 12. '2 and 5' is not the answer: 5 does not divide 6, so this tests divisibility by 10. '5 and 6' is not the answer: 5 does not divide 6 at all. Check: a number divisible by 2 and 3 is divisible by 6.",
+      "as": "6 = 2 × 3 আৰু 2, 3 সহ-মৌলিক, গতিকে 2 আৰু 3 ৰে বিভাজ্য হ'লে সংখ্যাটো 6 ৰে বিভাজ্য। '3 and 4' উত্তৰ নহয়: 4 এ 6 নাভাগে, গতিকে ই 12 ৰে বিভাজ্যতা পৰীক্ষা কৰে। '2 and 5' উত্তৰ নহয়: 5 এ 6 নাভাগে, গতিকে ই 10 ৰে বিভাজ্যতা পৰীক্ষা কৰে। '5 and 6' উত্তৰ নহয়: 5 এ 6 নাভাগেই। পৰীক্ষা: 2 আৰু 3 ৰে বিভাজ্য সংখ্যা 6 ৰে বিভাজ্য।"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The divisibility test for 8 looks at the last three digits of the number.",
-      "as": "8 ৰ বিভাজ্যতা পৰীক্ষাই সংখ্যাটোৰ শেষৰ তিনিটা অংক চায়।"
+      "en": "The test for 8 looks at the last three digits, because 1000 is divisible by 8 and only the last three digits can affect the remainder. 'two' is not the answer: two digits are the test for 4, not for 8. 'four' is not the answer: no standard test uses four digits for 8. 'one' is not the answer: the last digit alone tests divisibility by 2 or by 5. Check: the last three digits decide divisibility by 8.",
+      "as": "8 ৰ পৰীক্ষাই শেষৰ তিনি অংক চায়, কাৰণ 1000, 8 ৰে বিভাজ্য। 'two' উত্তৰ নহয়: দুটা অংক 8 ৰ নহয়, 4 ৰ পৰীক্ষা। 'four' উত্তৰ নহয়: 8 ৰ বাবে চাৰি অংকৰ পৰীক্ষা নাই। 'one' উত্তৰ নহয়: শেষৰ এটা অংকই 2 বা 5 ৰ বিভাজ্যতা পৰীক্ষা কৰে। পৰীক্ষা: শেষৰ তিনি অংকে 8 ৰে বিভাজ্যতা নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "7 x 142 = 994, and the next multiple 1001 has four digits.",
-      "as": "7 × 142 = 994, আৰু পৰৱৰ্তী গুণিতক 1001 চাৰিটা অংকৰ।"
+      "en": "Divide 999 by 7: 7 × 142 = 994 and 7 × 143 = 1001, which is four digits, so the largest three-digit multiple is 994. '996' is not the answer: 996 ÷ 7 = 142.28, not a whole number. '999' is not the answer: 999 ÷ 7 leaves remainder 5. '989' is not the answer: 989 ÷ 7 = 141.28, not a whole number. Check: 994 = 7 × 142 is the largest three-digit multiple of 7.",
+      "as": "999 ক 7 ৰে ভাগ কৰা: 7 × 142 = 994, 7 × 143 = 1001 যি চাৰি অংকৰ, গতিকে 994। '996' উত্তৰ নহয়: 996 ÷ 7 = 142.28, পূৰ্ণ সংখ্যা নহয়। '999' উত্তৰ নহয়: 999 ÷ 7 ত ভাগশেষ 5। '989' উত্তৰ নহয়: 989 ÷ 7 = 141.28, পূৰ্ণ সংখ্যা নহয়। পৰীক্ষা: 994 = 7 × 142, 7 ৰ আটাইতকৈ ডাঙৰ তিনি অংকৰ গুণিতক।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "1000 = 8 x 125, so 1000 is the smallest four-digit multiple of 8.",
-      "as": "1000 = 8 × 125, গতিকে 1000 হৈছে 8 ৰ আটাইতকৈ সৰু চাৰিটা অংকৰ গুণিতক।"
+      "en": "The smallest four-digit number is 1000, and 1000 ÷ 8 = 125 exactly, so it is already divisible by 8. '1008' is not the answer: it is divisible by 8 but larger than 1000. '1004' is not the answer: 1004 ÷ 8 = 125.5, not a whole number. '1002' is not the answer: 1002 ÷ 8 = 125.25, not a whole number. Check: 1000 = 8 × 125.",
+      "as": "আটাইতকৈ সৰু চাৰি অংকৰ সংখ্যা 1000, আৰু 1000 ÷ 8 = 125, গতিকে ই ইতিমধ্যে 8 ৰে বিভাজ্য। '1008' উত্তৰ নহয়: ই 8 ৰে বিভাজ্য কিন্তু 1000 তকৈ ডাঙৰ। '1004' উত্তৰ নহয়: 1004 ÷ 8 = 125.5, পূৰ্ণ সংখ্যা নহয়। '1002' উত্তৰ নহয়: 1002 ÷ 8 = 125.25, পূৰ্ণ সংখ্যা নহয়। পৰীক্ষা: 1000 = 8 × 125।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "60 = 2^2 x 3 x 5, so the number of factors is (2+1)(1+1)(1+1) = 12.",
-      "as": "60 = 2² × 3 × 5, গতিকে উৎপাদকৰ সংখ্যা (2+1)(1+1)(1+1) = 12।"
+      "en": "Factorise: 60 = 2² × 3 × 5, and the number of factors is the product of one more than each exponent, so 3 × 2 × 2 = 12. '10' is not the answer: it misses two of the divisors. '8' is not the answer: it counts only the divisors below 10. '16' is not the answer: it overcounts by treating 4 and 6 as separate primes. Check: 60 has 12 factors.",
+      "as": "উৎপাদক বিশ্লেষণ: 60 = 2² × 3 × 5, প্ৰতিটো ঘাততকৈ এক বেছিৰ গুণফল: 3 × 2 × 2 = 12। '10' উত্তৰ নহয়: ই দুটা হৰণক পাহৰে। '8' উত্তৰ নহয়: ই মাথোঁ 10 তকৈ সৰু হৰণকবোৰ গণে। '16' উত্তৰ নহয়: ই 4 আৰু 6 ক বেলেগ মৌলিক ধৰি বেছি গণে। পৰীক্ষা: 60 ৰ 12 টা উৎপাদক আছে।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "72 = 2^3 x 3^2, so the number of factors is (3+1)(2+1) = 12.",
-      "as": "72 = 2³ × 3², গতিকে উৎপাদকৰ সংখ্যা (3+1)(2+1) = 12।"
+      "en": "Factorise: 72 = 2³ × 3², so the number of factors is (3 + 1)(2 + 1) = 12. '10' is not the answer: it misses the divisor 72 itself and one more. '9' is not the answer: it counts only 3 × 3 and drops a factor 2. '15' is not the answer: it takes (3 + 1)(2 + 2) and adds one too many. Check: 72 has 12 factors.",
+      "as": "উৎপাদক বিশ্লেষণ: 72 = 2³ × 3², গতিকে উৎপাদকৰ সংখ্যা (3 + 1)(2 + 1) = 12। '10' উত্তৰ নহয়: ই 72 আৰু আৰু এটা হৰণক পাহৰে। '9' উত্তৰ নহয়: ই 3 × 3 গণি এটা 2 ৰ গুণনীয়ক পেলায়। '15' উত্তৰ নহয়: ই (3 + 1)(2 + 2) লৈ এটা বেছি যোগ কৰে। পৰীক্ষা: 72 ৰ 12 টা উৎপাদক আছে।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The factors of 28 are 1, 2, 4, 7, 14 and 28, and their sum is 56.",
-      "as": "28 ৰ উৎপাদক 1, 2, 4, 7, 14 আৰু 28, আৰু সিহঁতৰ যোগফল 56।"
+      "en": "The factors of 28 are 1, 2, 4, 7, 14 and 28, and their sum is 56. '28' is not the answer: it counts the number itself and drops the proper factors. '42' is not the answer: it adds only 28 and 14. '48' is not the answer: it drops the factor 4 and one more. Check: 1 + 2 + 4 + 7 + 14 + 28 = 56.",
+      "as": "28 ৰ উৎপাদক 1, 2, 4, 7, 14 আৰু 28, যোগফল 56। '28' উত্তৰ নহয়: ই নিজেই সংখ্যাটো ধৰি বাকী উৎপাদক পেলায়। '42' উত্তৰ নহয়: ই মাথোঁ 28 আৰু 14 যোগ কৰে। '48' উত্তৰ নহয়: ই 4 আৰু এটা উৎপাদক পেলায়। পৰীক্ষা: 1 + 2 + 4 + 7 + 14 + 28 = 56।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For two numbers, the HCF and the LCM multiply together to give the product of the numbers.",
-      "as": "দুটা সংখ্যাৰ ক্ষেত্ৰত, গ.সা.গু. আৰু ল.সা.গু. পূৰণ কৰিলে সংখ্যা দুটাৰ গুণফল পোৱা যায়।"
+      "en": "For any two numbers the product of their HCF and LCM equals the product of the numbers themselves, as 4 and 6 show: 2 × 12 = 24 = 4 × 6. 'the sum of the two numbers' is not the answer: a sum has no such relation with the HCF and LCM. 'the difference of the two numbers' is not the answer: a difference is smaller than the larger number and cannot match the product. 'the ratio of the two numbers' is not the answer: a ratio is a quotient, not a product. Check: HCF × LCM equals the product of the two numbers.",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. × ল.সা.গু. = সংখ্যাৰ গুণফল, যেনে 4 আৰু 6: 2 × 12 = 24 = 4 × 6। 'the sum of the two numbers' উত্তৰ নহয়: যোগফলৰ গ.সা.গু. আৰু ল.সা.গু. ৰে এনে সম্পৰ্ক নাই। 'the difference of the two numbers' উত্তৰ নহয়: অন্তৰ গুণফলৰ সমান হ'ব নোৱাৰে। 'the ratio of the two numbers' উত্তৰ নহয়: অনুপাত এটা ভাগফল, গুণফল নহয়। পৰীক্ষা: গ.সা.গু. × ল.সা.গু. = দুয়ো সংখ্যাৰ গুণফল।"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "15 = 3 x 5 and 20 = 2^2 x 5, so the LCM is 2^2 x 3 x 5 = 60.",
-      "as": "15 ৰ উৎপাদক 3 × 5 আৰু 20 ৰ 2² × 5; সাধাৰণ উৎপাদকবোৰ লৈ ল.সা.গু. = 60 পোৱা যায়।"
+      "en": "15 = 3 × 5 and 20 = 2² × 5, so the LCM takes 2² × 3 × 5 = 60. '300' is not the answer: it is the product 15 × 20, a common multiple but not the least. '45' is not the answer: it is not a multiple of 20. '120' is not the answer: it is twice the least common multiple. Check: LCM(15, 20) = 60.",
+      "as": "15 = 3 × 5 আৰু 20 = 2² × 5, ল.সা.গু. = 2² × 3 × 5 = 60। '300' উত্তৰ নহয়: ই 15 × 20 ৰ গুণফল, সাধাৰণ গুণিতক কিন্তু লঘিষ্ঠ নহয়। '45' উত্তৰ নহয়: ই 20 ৰ গুণিতক নহয়। '120' উত্তৰ নহয়: ই লঘিষ্ঠ সাধাৰণ গুণিতকৰ দুগুণ। পৰীক্ষা: ল.সা.গু.(15, 20) = 60।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "36 = 2^2 x 3^2 and 84 = 2^2 x 3 x 7, so the HCF is 2^2 x 3 = 12.",
-      "as": "36 = 2² × 3² আৰু 84 = 2² × 3 × 7, গতিকে গ.সা.গু. = 2² × 3 = 12।"
+      "en": "36 = 2² × 3² and 84 = 2² × 3 × 7, so the HCF keeps 2² × 3 = 12. '6' is not the answer: it divides both but is smaller than the greatest. '18' is not the answer: 84 ÷ 18 is not a whole number. '24' is not the answer: 84 ÷ 24 = 3.5, so 24 does not divide 84. Check: HCF(36, 84) = 12.",
+      "as": "36 = 2² × 3² আৰু 84 = 2² × 3 × 7, গ.সা.গু. = 2² × 3 = 12। '6' উত্তৰ নহয়: ই দুয়োটাকে ভাগ কৰে কিন্তু আটাইতকৈ ডাঙৰটোতকৈ সৰু। '18' উত্তৰ নহয়: 84 ÷ 18 পূৰ্ণ সংখ্যা নহয়। '24' উত্তৰ নহয়: 84 ÷ 24 = 3.5, গতিকে 24 এ 84 নাভাগে। পৰীক্ষা: গ.সা.গু.(36, 84) = 12।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The other number = (9 x 90) / 18 = 45.",
-      "as": "আনটো সংখ্যা = (9 × 90) / 18 = 45।"
+      "en": "The other number is HCF × LCM ÷ known number = 9 × 90 ÷ 18 = 45. '30' is not the answer: 18 × 30 = 540, not 9 × 90 = 810. '54' is not the answer: 18 × 54 = 972, above the required product. '36' is not the answer: 18 × 36 = 648, below the required product. Check: the other number is 45, since 18 × 45 = 9 × 90.",
+      "as": "অন্য সংখ্যা = গ.সা.গু. × ল.সা.গু. ÷ জনা সংখ্যা = 9 × 90 ÷ 18 = 45। '30' উত্তৰ নহয়: 18 × 30 = 540, 9 × 90 = 810 নহয়। '54' উত্তৰ নহয়: 18 × 54 = 972, প্ৰয়োজনীয় গুণফলতকৈ বেছি। '36' উত্তৰ নহয়: 18 × 36 = 648, প্ৰয়োজনীয় গুণফলতকৈ কম। পৰীক্ষা: অন্য সংখ্যা 45, কাৰণ 18 × 45 = 9 × 90।"
     }
   },
   {
@@ -565,8 +565,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "LCM(10, 15, 20) = 60, and adding the common remainder gives 60 + 7 = 67.",
-      "as": "ল.সা.গু.(10, 15, 20) = 60, আৰু সাধাৰণ ভাগশেষ যোগ কৰিলে 60 + 7 = 67।"
+      "en": "A number leaving remainder 7 is LCM(10, 15, 20) + 7; the LCM is 60, so the number is 67. '60' is not the answer: it is the LCM itself and leaves remainder 0. '53' is not the answer: it subtracts 7 from the LCM instead of adding. '127' is not the answer: it is 120 + 7, twice the LCM and not the least. Check: 67 ÷ 10, ÷ 15 and ÷ 20 each leave 7.",
+      "as": "ভাগশেষ 7 ৰাখা সংখ্যা = ল.সা.গু.(10, 15, 20) + 7; ল.সা.গু. 60, গতিকে 67। '60' উত্তৰ নহয়: ই নিজেই ল.সা.গু. আৰু ভাগশেষ 0 ৰাখে। '53' উত্তৰ নহয়: ই যোগ নকৰি ল.সা.গু. ৰ পৰা 7 বিয়োগ কৰে। '127' উত্তৰ নহয়: ই 120 + 7, ল.সা.গু. ৰ দুগুণ, লঘিষ্ঠ নহয়। পৰীক্ষা: 67 ÷ 10, ÷ 15 আৰু ÷ 20 ত প্ৰত্যেকতে ভাগশেষ 7।"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "It is the HCF of the differences 36, 36 and 72, which is 36.",
-      "as": "ই পাৰ্থক্য 36, 36 আৰু 72 ৰ গ.সা.গু., যি 36।"
+      "en": "With the same remainder the divisor divides the differences: 79 − 43 = 36, 115 − 79 = 36 and 115 − 43 = 72, and HCF(36, 36, 72) = 36. '18' is not the answer: it divides all three differences but is not the greatest. '12' is not the answer: it is a common divisor but smaller still. '9' is not the answer: it is a common divisor but much smaller. Check: 43, 79 and 115 each leave remainder 7 with 36.",
+      "as": "একে ভাগশেষ হ'লে হৰণকে অন্তৰবোৰ ভাগ কৰে: 36, 36 আৰু 72, গ.সা.গু. = 36। '18' উত্তৰ নহয়: ই তিনিওটা অন্তৰ ভাগ কৰে কিন্তু আটাইতকৈ ডাঙৰ নহয়। '12' উত্তৰ নহয়: ই সাধাৰণ হৰণক কিন্তু আৰু সৰু। '9' উত্তৰ নহয়: ই সাধাৰণ হৰণক কিন্তু বহু সৰু। পৰীক্ষা: 36 ৰে ভাগ কৰিলে 43, 79 আৰু 115 ৰ প্ৰত্যেকতে ভাগশেষ 7।"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The unit digits of powers of 2 repeat as 2, 4, 8, 6; since 50 mod 4 = 2, the unit digit is 4.",
-      "as": "2 ৰ ঘাতৰ একক অংক 2, 4, 8, 6 হিচাপে পুনৰাবৃত্তি হয়; 50 mod 4 = 2, গতিকে একক অংক 4।"
+      "en": "The unit digits of powers of 2 repeat 2, 4, 8, 6 in a cycle of four; 50 ÷ 4 leaves 2, so the second digit of the cycle, 4. '2' is not the answer: it takes the first digit of the cycle, as if 50 ÷ 4 left 1. '8' is not the answer: it takes the third digit of the cycle. '6' is not the answer: it takes the fourth digit, as if 50 were a multiple of 4. Check: the unit digit of 2^50 is 4.",
+      "as": "2 ৰ ঘাতৰ একক অংক 2, 4, 8, 6 চক্ৰত ঘূৰে; 50 ÷ 4 ত ভাগশেষ 2, গতিকে চক্ৰৰ দ্বিতীয় অংক 4। '2' উত্তৰ নহয়: ই 50 ÷ 4 ত 1 ভাগশেষ ধৰি চক্ৰৰ প্ৰথম অংক লয়। '8' উত্তৰ নহয়: ই চক্ৰৰ তৃতীয় অংক লয়। '6' উত্তৰ নহয়: ই 50 ক 4 ৰ গুণিতক ধৰি চতুৰ্থ অংক লয়। পৰীক্ষা: 2^50 ৰ একক অংক 4।"
     }
   },
   {
@@ -655,8 +655,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The unit digit of a power of 4 is 4 for odd powers and 6 for even powers.",
-      "as": "4 ৰ ঘাতৰ একক অংক অযুগ্ম ঘাতত 4 আৰু যুগ্ম ঘাতত 6 হয়।"
+      "en": "Powers of 4 end in 4 for odd exponents and 6 for even ones, and 37 is odd, so the unit digit is 4. '6' is not the answer: it is the unit digit for an even exponent. '2' is not the answer: 2 belongs to the cycle of 2, not of 4. '8' is not the answer: 8 never appears as a unit digit of a power of 4. Check: the unit digit of 4^37 is 4.",
+      "as": "4 ৰ ঘাতৰ একক অংক বিজোড় ঘাতত 4, যুগ্ম ঘাতত 6; 37 বিজোড়, গতিকে 4। '6' উত্তৰ নহয়: ই যুগ্ম ঘাতৰ একক অংক। '2' উত্তৰ নহয়: 2, 4 ৰ চক্ৰৰ নহয়, 2 ৰ চক্ৰৰ। '8' উত্তৰ নহয়: 4 ৰ ঘাতৰ একক অংকত 8 কেতিয়াও নাহে। পৰীক্ষা: 4^37 ৰ একক অংক 4।"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The unit digit of a power of 9 is 9 for odd powers and 1 for even powers.",
-      "as": "9 ৰ ঘাতৰ একক অংক অযুগ্ম ঘাতত 9 আৰু যুগ্ম ঘাতত 1 হয়।"
+      "en": "Powers of 9 end in 9 for odd exponents and 1 for even ones, and 63 is odd, so the unit digit is 9. '1' is not the answer: it is the unit digit for an even exponent. '3' is not the answer: 3 never appears as a unit digit of a power of 9. '7' is not the answer: 7 belongs to the cycle of 7, not of 9. Check: the unit digit of 9^63 is 9.",
+      "as": "9 ৰ ঘাতৰ একক অংক বিজোড় ঘাতত 9, যুগ্ম ঘাতত 1; 63 বিজোড়, গতিকে 9। '1' উত্তৰ নহয়: ই যুগ্ম ঘাতৰ একক অংক। '3' উত্তৰ নহয়: 9 ৰ ঘাতৰ একক অংকত 3 নাহে। '7' উত্তৰ নহয়: 7, 9 ৰ নহয়, 7 ৰ চক্ৰৰ। পৰীক্ষা: 9^63 ৰ একক অংক 9।"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The unit digits 2, 3, 4, 5 multiply to 120, so the unit digit is 0.",
-      "as": "একক অংক 2, 3, 4, 5 ৰ গুণফল 120, গতিকে একক অংক 0।"
+      "en": "Multiply the unit digits only: 2 × 3 = 6, 6 × 4 = 24 so the digit is 4, and 4 × 5 = 20, which ends in 0, so the product ends in 0. '5' is not the answer: it looks at the 55 alone and ignores the even numbers before it. '4' is not the answer: it stops before multiplying by 55. '6' is not the answer: it multiplies only 22 and 33. Check: the product 22 × 33 × 44 × 55 ends in 0.",
+      "as": "মাথোঁ একক অংক পূৰণ কৰা: 2 × 3 = 6, 6 × 4 = 24 (একক 4), 4 × 5 = 20, গতিকে গুণফল 0 ত শেষ হয়। '5' উত্তৰ নহয়: ই মাথোঁ 55 চাই আগৰ যুগ্ম সংখ্যাবোৰ পাহৰে। '4' উত্তৰ নহয়: ই 55 ৰে পূৰণ কৰাৰ আগতে ৰয়। '6' উত্তৰ নহয়: ই মাথোঁ 22 আৰু 33 পূৰণ কৰে। পৰীক্ষা: 22 × 33 × 44 × 55 ৰ গুণফল 0 ত শেষ হয়।"
     }
   },
   {
@@ -745,8 +745,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "3^4 = 81 leaves remainder 1 on division by 5, and 40 is a multiple of 4.",
-      "as": "3⁴ = 81 ক 5 ৰে হৰণ কৰিলে ভাগশেষ 1, আৰু 40 হৈছে 4 ৰ গুণিতক।"
+      "en": "By Fermat, 3⁴ = 81 leaves remainder 1 on division by 5, and 40 = 4 × 10, so 3⁴⁰ = (3⁴)¹⁰ leaves 1. '3' is not the answer: it is the remainder of 3¹, not of 3⁴⁰. '4' is not the answer: it is the remainder of 3² = 9. '2' is not the answer: it is the remainder of 3³ = 27. Check: 3⁴⁰ leaves remainder 1 on division by 5.",
+      "as": "ফাৰ্মাৰ অনুসৰি 3⁴ = 81, 5 ৰে ভাগ কৰিলে ভাগশেষ 1, আৰু 40 = 4 × 10, গতিকে 3⁴⁰ ৰ ভাগশেষ 1। '3' উত্তৰ নহয়: ই 3⁴⁰ ৰ নহয়, 3¹ ৰ ভাগশেষ। '4' উত্তৰ নহয়: ই 3² = 9 ৰ ভাগশেষ। '2' উত্তৰ নহয়: ই 3³ = 27 ৰ ভাগশেষ। পৰীক্ষা: 5 ৰে ভাগ কৰিলে 3⁴⁰ ত ভাগশেষ 1।"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The number of trailing zeros is the count of 5s in 20!, which is 20/5 = 4.",
-      "as": "শেষৰ শূন্যৰ সংখ্যা 20! ত 5 ৰ গণনা, যি 20/5 = 4।"
+      "en": "A trailing zero needs a factor 5 and a factor 2, and 20! has more 2s than 5s, so count the 5s: 20 ÷ 5 = 4. '5' is not the answer: it divides 20 by 4 instead of by 5. '3' is not the answer: it drops the factor 5 of 15. '6' is not the answer: it counts the multiples of 5 up to 25. Check: 20! ends in 4 zeros.",
+      "as": "শেষৰ শূন্যৰ বাবে 5 আৰু 2 লাগে, 20! ত 2 বেছি, গতিকে 5 গণা: 20 ÷ 5 = 4। '5' উত্তৰ নহয়: ই 5 ৰ সলনি 4 ৰে ভাগ কৰে। '3' উত্তৰ নহয়: ই 15 ৰ 5 পেলায়। '6' উত্তৰ নহয়: ই 25 লৈকে 5 ৰ গুণিতক গণে। পৰীক্ষা: 20! ৰ শেষত 4 টা শূন্য।"
     }
   },
   {
@@ -805,8 +805,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Count the 5s: 100/5 + 100/25 = 20 + 4 = 24.",
-      "as": "5 ৰ গণনা: 100/5 + 100/25 = 20 + 4 = 24।"
+      "en": "Count the 5s in 100!: 100 ÷ 5 = 20 and 100 ÷ 25 = 4, so there are 24 factors of 5 and the number ends in 24 zeros. '20' is not the answer: it counts only the multiples of 5 and forgets the multiples of 25. '25' is not the answer: it counts 100 ÷ 4 instead of the factors of 5. '23' is not the answer: it drops one of the four extra 5s from the multiples of 25. Check: 100! ends in 24 zeros.",
+      "as": "100! ত 5 গণা: 100 ÷ 5 = 20, 100 ÷ 25 = 4, মুঠ 24, গতিকে 24 টা শূন্য। '20' উত্তৰ নহয়: ই মাথোঁ 5 ৰ গুণিতক গণি 25 ৰ গুণিতক পাহৰে। '25' উত্তৰ নহয়: ই 5 ৰ গুণনীয়কৰ সলনি 100 ÷ 4 গণে। '23' উত্তৰ নহয়: ই 25 ৰ গুণিতকৰ পৰা অহা চাৰি 5 ৰ এটা পেলায়। পৰীক্ষা: 100! ৰ শেষত 24 টা শূন্য।"
     }
   },
   {
@@ -835,8 +835,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In Roman numerals, CD means 500 - 100 = 400.",
-      "as": "ৰোমান অংকত CD ৰ অৰ্থ 500 − 100 = 400।"
+      "en": "In Roman numerals a smaller symbol before a larger one is subtracted: C before D means 500 − 100 = 400, so CD. 'C' is not the answer: it stands for 100. 'D' is not the answer: it stands for 500. 'CC' is not the answer: two hundreds make 200. Check: 400 is written CD in Roman numerals.",
+      "as": "ৰোমান অংকত সৰু চিহ্ন ডাঙৰৰ আগত হ'লে বিয়োগ হয়: D ৰ আগত C মানে 500 − 100 = 400, গতিকে CD। 'C' উত্তৰ নহয়: ই 100 বুজায়। 'D' উত্তৰ নহয়: ই 500 বুজায়। 'CC' উত্তৰ নহয়: দুটা শত মানে 200। পৰীক্ষা: ৰোমানত 400 = CD।"
     }
   },
   {
@@ -865,8 +865,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "X is 10 and L is 50; XL means 50 - 10 = 40.",
-      "as": "X হৈছে 10 আৰু L হৈছে 50; XL ৰ অৰ্থ 50 − 10 = 40।"
+      "en": "X is 10 and L is 50, and X before L is subtracted, so XL = 50 − 10 = 40. '60' is not the answer: that is LX, with the larger symbol first. '90' is not the answer: that is XC. '14' is not the answer: that is XIV. Check: XL stands for 40.",
+      "as": "X = 10, L = 50, L ৰ আগত X বিয়োগ হয়, গতিকে XL = 40। '60' উত্তৰ নহয়: সেইটো LX, ডাঙৰ চিহ্ন আগত। '90' উত্তৰ নহয়: সেইটো XC। '14' উত্তৰ নহয়: সেইটো XIV। পৰীক্ষা: XL মানে 40।"
     }
   },
   {
@@ -895,8 +895,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The sum is n(n+1)/2 = 15 x 16 / 2 = 120.",
-      "as": "যোগফল n(n+1)/2 = 15 × 16 / 2 = 120।"
+      "en": "The sum of the first n natural numbers is n(n + 1)/2, so for n = 15 it is 15 × 16 ÷ 2 = 120. '105' is not the answer: it sums only the first 14 numbers. '115' is not the answer: it loses 5 in the multiplication. '125' is not the answer: it adds 5 to the correct total. Check: 1 + 2 + ... + 15 = 120.",
+      "as": "প্ৰথম n স্বাভাৱিক সংখ্যাৰ যোগফল n(n + 1)/2, n = 15 ৰ বাবে 15 × 16 ÷ 2 = 120। '105' উত্তৰ নহয়: ই মাথোঁ প্ৰথম 14 সংখ্যা যোগ কৰে। '115' উত্তৰ নহয়: ই পূৰণত 5 হেৰুৱায়। '125' উত্তৰ নহয়: ই শুদ্ধ যোগফলত 5 যোগ কৰে। পৰীক্ষা: 1 + 2 + ... + 15 = 120।"
     }
   },
   {
@@ -925,8 +925,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The sum of the first n odd numbers is n^2, so it is 12^2 = 144.",
-      "as": "প্ৰথম n টা অযুগ্ম সংখ্যাৰ যোগফল n², গতিকে 12² = 144।"
+      "en": "The sum of the first n odd numbers is n², so for n = 12 it is 144. '132' is not the answer: it is 12 × 11, the sum of the first 11 even numbers. '156' is not the answer: it is the sum of the first 12 even numbers. '169' is not the answer: it is 13², the sum of the first 13 odd numbers. Check: 1 + 3 + ... + 23 = 144.",
+      "as": "প্ৰথম n অযুগ্ম সংখ্যাৰ যোগফল n², n = 12 ৰ বাবে 144। '132' উত্তৰ নহয়: ই 12 × 11, প্ৰথম 11 যুগ্ম সংখ্যাৰ যোগফল। '156' উত্তৰ নহয়: ই প্ৰথম 12 যুগ্ম সংখ্যাৰ যোগফল। '169' উত্তৰ নহয়: ই 13², প্ৰথম 13 অযুগ্ম সংখ্যাৰ যোগফল। পৰীক্ষা: 1 + 3 + ... + 23 = 144।"
     }
   },
   {
@@ -955,8 +955,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The sum is 2(1 + 2 + ... + 12) = 2 x 78 = 156.",
-      "as": "যোগফল 2(1 + 2 + ... + 12) = 2 × 78 = 156।"
+      "en": "The sum of the first n even numbers is n(n + 1), so for n = 12 it is 12 × 13 = 156. '144' is not the answer: it is 12², the sum of the first 12 odd numbers. '132' is not the answer: it is 12 × 11, the sum of the first 11 even numbers. '168' is not the answer: it is 12 × 14 and counts one term too many. Check: 2 + 4 + ... + 24 = 156.",
+      "as": "প্ৰথম n যুগ্ম সংখ্যাৰ যোগফল n(n + 1), n = 12 ৰ বাবে 12 × 13 = 156। '144' উত্তৰ নহয়: ই 12², প্ৰথম 12 অযুগ্ম সংখ্যাৰ যোগফল। '132' উত্তৰ নহয়: ই 12 × 11, প্ৰথম 11 যুগ্ম সংখ্যাৰ যোগফল। '168' উত্তৰ নহয়: ই 12 × 14, এটা পদ বেছি গণে। পৰীক্ষা: 2 + 4 + ... + 24 = 156।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The formula n(n+1)(2n+1)/6 gives 12 x 13 x 25 / 6 = 650.",
-      "as": "সূত্ৰ n(n+1)(2n+1)/6 ৰ পৰা 12 × 13 × 25 / 6 = 650।"
+      "en": "The sum of the squares of the first n natural numbers is n(n + 1)(2n + 1)/6, so for n = 12 it is 12 × 13 × 25 ÷ 6 = 650. '506' is not the answer: it is the sum up to 11. '620' is not the answer: it loses 30 in the multiplication. '660' is not the answer: it adds 10 to the correct total. Check: 1² + 2² + ... + 12² = 650.",
+      "as": "প্ৰথম n স্বাভাৱিক সংখ্যাৰ বৰ্গৰ যোগফল n(n + 1)(2n + 1)/6, n = 12 ৰ বাবে 12 × 13 × 25 ÷ 6 = 650। '506' উত্তৰ নহয়: ই 11 লৈকে যোগফল। '620' উত্তৰ নহয়: ই পূৰণত 30 হেৰুৱায়। '660' উত্তৰ নহয়: ই শুদ্ধ যোগফলত 10 যোগ কৰে। পৰীক্ষা: 1² + 2² + ... + 12² = 650।"
     }
   },
   {
@@ -1015,8 +1015,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The sum of cubes of the first n natural numbers is (n(n+1)/2)^2 = 10^2 = 100.",
-      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ ঘনৰ যোগফল (n(n+1)/2)² = 10² = 100।"
+      "en": "The sum of the cubes of the first n natural numbers is the square of n(n + 1)/2, so for n = 4 it is 10² = 100. '90' is not the answer: it drops the 10 of 2³ and 4³. '110' is not the answer: it adds 10 to the correct total. '64' is not the answer: it is only 4³. Check: 1 + 8 + 27 + 64 = 100.",
+      "as": "প্ৰথম n স্বাভাৱিক সংখ্যাৰ ঘনৰ যোগফল [n(n + 1)/2]², n = 4 ৰ বাবে 10² = 100। '90' উত্তৰ নহয়: ই 2³ আৰু 4³ ৰ 10 পেলায়। '110' উত্তৰ নহয়: ই শুদ্ধ যোগফলত 10 যোগ কৰে। '64' উত্তৰ নহয়: ই মাথোঁ 4³। পৰীক্ষা: 1 + 8 + 27 + 64 = 100।"
     }
   },
   {
@@ -1045,8 +1045,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "35 x 35 = 1225.",
-      "as": "35 × 35 = 1225।"
+      "en": "35² = 35 × 35, and using (30 + 5)² = 900 + 300 + 25 = 1225. '1125' is not the answer: it loses 100 in the middle term. '1325' is not the answer: it adds 100 to the correct square. '925' is not the answer: it adds 30² and 5² but drops the cross term. Check: 35² = 1225.",
+      "as": "35² = 35 × 35, (30 + 5)² = 900 + 300 + 25 = 1225। '1125' উত্তৰ নহয়: ই মধ্যম পদত 100 হেৰুৱায়। '1325' উত্তৰ নহয়: ই শুদ্ধ বৰ্গত 100 যোগ কৰে। '925' উত্তৰ নহয়: ই 30² আৰু 5² যোগ কৰি মধ্যম পদ পেলায়। পৰীক্ষা: 35² = 1225।"
     }
   },
   {
@@ -1075,8 +1075,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "44 x 44 = 1936, so the square root is 44.",
-      "as": "44 × 44 = 1936, গতিকে বৰ্গমূল 44।"
+      "en": "Since 44 × 44 = 1936, the square root of 1936 is 44. '46' is not the answer: 46² = 2116, above 1936. '42' is not the answer: 42² = 1764, below 1936. '48' is not the answer: 48² = 2304, well above 1936. Check: √1936 = 44.",
+      "as": "44 × 44 = 1936, গতিকে √1936 = 44। '46' উত্তৰ নহয়: 46² = 2116, 1936 তকৈ বেছি। '42' উত্তৰ নহয়: 42² = 1764, 1936 তকৈ কম। '48' উত্তৰ নহয়: 48² = 2304, 1936 তকৈ বহু বেছি। পৰীক্ষা: √1936 = 44।"
     }
   },
   {
@@ -1105,8 +1105,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "15 x 15 x 15 = 3375.",
-      "as": "15 × 15 × 15 = 3375।"
+      "en": "15³ = 15 × 15 × 15 = 225 × 15 = 3375. '3250' is not the answer: it loses 125 in the last multiplication. '3125' is not the answer: it is 5⁵, not 15³. '3475' is not the answer: it adds 100 to the correct cube. Check: 15³ = 3375.",
+      "as": "15³ = 15 × 15 × 15 = 225 × 15 = 3375। '3250' উত্তৰ নহয়: ই শেষ পূৰণত 125 হেৰুৱায়। '3125' উত্তৰ নহয়: ই 15³ নহয়, 5⁵। '3475' উত্তৰ নহয়: ই শুদ্ধ ঘনত 100 যোগ কৰে। পৰীক্ষা: 15³ = 3375।"
     }
   },
   {
@@ -1135,8 +1135,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "12 x 12 x 12 = 1728, so the cube root is 12.",
-      "as": "12 × 12 × 12 = 1728, গতিকে ঘনমূল 12।"
+      "en": "Since 12 × 12 × 12 = 1728, the cube root of 1728 is 12. '14' is not the answer: 14³ = 2744, above 1728. '16' is not the answer: 16³ = 4096, far above 1728. '18' is not the answer: 18³ = 5832, far above 1728. Check: ∛1728 = 12.",
+      "as": "12 × 12 × 12 = 1728, গতিকে ∛1728 = 12। '14' উত্তৰ নহয়: 14³ = 2744, 1728 তকৈ বেছি। '16' উত্তৰ নহয়: 16³ = 4096, 1728 তকৈ বহু বেছি। '18' উত্তৰ নহয়: 18³ = 5832, 1728 তকৈ বহু বেছি। পৰীক্ষা: ∛1728 = 12।"
     }
   },
   {
@@ -1165,8 +1165,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "0.375 = 375/1000, which reduces to 3/8.",
-      "as": "0.375 = 375/1000, যি 3/8 লৈ সৰল হয়।"
+      "en": "0.375 is 375 thousandths, so 375/1000, and dividing both terms by 125 gives 3/8. '375/1000' is not the answer: it is the same value left unreduced. '15/32' is not the answer: it equals about 0.469, not 0.375. '1/3' is not the answer: it equals 0.333..., below 0.375. Check: 0.375 = 3/8.",
+      "as": "0.375 মানে 375 সহস্ৰাংশ, গতিকে 375/1000, দুয়ো পদ 125 ৰে হৰণ কৰিলে 3/8। '375/1000' উত্তৰ নহয়: ই একেই মূল্য, সৰল কৰা নাই। '15/32' উত্তৰ নহয়: ই প্ৰায় 0.469, 0.375 নহয়। '1/3' উত্তৰ নহয়: ই 0.333..., 0.375 তকৈ কম। পৰীক্ষা: 0.375 = 3/8।"
     }
   },
   {
@@ -1195,8 +1195,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "5 divided by 8 gives 0.625.",
-      "as": "5 ক 8 ৰে হৰণ কৰিলে 0.625 পোৱা যায়।"
+      "en": "Divide 5 by 8: 5 ÷ 8 = 0.625. '0.58' is not the answer: it writes the digits 5 and 8 in order instead of dividing. '0.65' is not the answer: it writes the digits in reverse order. '0.685' is not the answer: it adds a digit that the division does not give. Check: 5/8 = 0.625.",
+      "as": "5 ক 8 ৰে ভাগ কৰা: 5 ÷ 8 = 0.625। '0.58' উত্তৰ নহয়: ই ভাগ নকৰি 5 আৰু 8 ক্ৰমে লেখে। '0.65' উত্তৰ নহয়: ই অংক দুটা ওভোটাকৈ লেখে। '0.685' উত্তৰ নহয়: ই ভাগে নিদিয়া এটা অংক যোগ কৰে। পৰীক্ষা: 5/8 = 0.625।"
     }
   },
   {
@@ -1225,8 +1225,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The recurring decimal 0.666... equals 2/3.",
-      "as": "আৱৰ্ত দশমিক 0.666... সমান 2/3।"
+      "en": "For the repeating decimal let x = 0.666..., then 10x − x = 6, so 9x = 6 and x = 2/3. '3/5' is not the answer: it equals 0.6 exactly, with no repetition. '1/6' is not the answer: it equals 0.1666..., a quarter of the value. '6/11' is not the answer: it equals 0.5454..., not 0.666.... Check: 0.666... = 2/3.",
+      "as": "পুনৰাবৃত্তি দশমিকৰ বাবে x = 0.666... ধৰা, 10x − x = 6, গতিকে 9x = 6 আৰু x = 2/3। '3/5' উত্তৰ নহয়: ই ঠিক 0.6, পুনৰাবৃত্তি নাই। '1/6' উত্তৰ নহয়: ই 0.1666..., মূল্যৰ চাৰিভাগৰ এভাগ। '6/11' উত্তৰ নহয়: ই 0.5454..., 0.666... নহয়। পৰীক্ষা: 0.666... = 2/3।"
     }
   },
   {
@@ -1255,8 +1255,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "As decimals they are 0.667, 0.583, 0.625 and 0.6, so 2/3 is the greatest.",
-      "as": "দশমিক হিচাপে সিহঁত 0.667, 0.583, 0.625 আৰু 0.6, গতিকে 2/3 আটাইতকৈ ডাঙৰ।"
+      "en": "Write each as a decimal: 7/12 = 0.583, 5/8 = 0.625, 2/3 = 0.667 and 3/5 = 0.6, so 2/3 is the greatest. '7/12' is not the answer: it equals 0.583, the smallest of the four. '5/8' is not the answer: it equals 0.625, below 0.667. '3/5' is not the answer: it equals 0.6, below 0.667. Check: 2/3 = 0.667 is the greatest of the four.",
+      "as": "প্ৰতিটো দশমিকলৈ লেখা: 7/12 = 0.583, 5/8 = 0.625, 2/3 = 0.667, 3/5 = 0.6, গতিকে 2/3 আটাইতকৈ ডাঙৰ। '7/12' উত্তৰ নহয়: ই 0.583, চাৰিওটাৰ ভিতৰত সৰু। '5/8' উত্তৰ নহয়: ই 0.625, 0.667 তকৈ কম। '3/5' উত্তৰ নহয়: ই 0.6, 0.667 তকৈ কম। পৰীক্ষা: 2/3 = 0.667, চাৰিওটাৰ ভিতৰত ডাঙৰ।"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "As decimals they are 0.667, 0.75, 0.714 and 0.778, so 2/3 is the smallest.",
-      "as": "দশমিক হিচাপে সিহঁত 0.667, 0.75, 0.714 আৰু 0.778, গতিকে 2/3 আটাইতকৈ সৰু।"
+      "en": "Write each as a decimal: 3/4 = 0.75, 5/7 = 0.714, 7/9 = 0.778 and 2/3 = 0.667, so 2/3 is the least. '3/4' is not the answer: it equals 0.75, above 0.667. '5/7' is not the answer: it equals 0.714, above 0.667. '7/9' is not the answer: it equals 0.778, the greatest of the four. Check: 2/3 = 0.667 is the least of the four.",
+      "as": "প্ৰতিটো দশমিকলৈ লেখা: 3/4 = 0.75, 5/7 = 0.714, 7/9 = 0.778, 2/3 = 0.667, গতিকে 2/3 আটাইতকৈ সৰু। '3/4' উত্তৰ নহয়: ই 0.75, 0.667 তকৈ ওপৰত। '5/7' উত্তৰ নহয়: ই 0.714, 0.667 তকৈ ওপৰত। '7/9' উত্তৰ নহয়: ই 0.778, চাৰিওটাৰ ভিতৰত ডাঙৰ। পৰীক্ষা: 2/3 = 0.667, চাৰিওটাৰ ভিতৰত সৰু।"
     }
   },
   {
@@ -1315,8 +1315,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "3 x 3 = 9 and there are three decimal places, so the product is 0.009.",
-      "as": "3 × 3 = 9 আৰু তিনিটা দশমিক স্থান আছে, গতিকে গুণফল 0.009।"
+      "en": "Multiply 3 by 3 to get 9, and the two factors carry two decimal places in all, so 0.3 × 0.03 = 0.009. '0.09' is not the answer: it counts one decimal place instead of two. '0.0009' is not the answer: it counts three decimal places. '0.9' is not the answer: it drops both decimal places. Check: 0.3 × 0.03 = 0.009.",
+      "as": "3 × 3 = 9, দুয়ো গুণকত মুঠ দুটা দশমিক স্থান, গতিকে 0.3 × 0.03 = 0.009। '0.09' উত্তৰ নহয়: ই দুটাৰ সলনি এটা দশমিক স্থান গণে। '0.0009' উত্তৰ নহয়: ই তিনি দশমিক স্থান গণে। '0.9' উত্তৰ নহয়: ই দুয়ো দশমিক স্থান পেলায়। পৰীক্ষা: 0.3 × 0.03 = 0.009।"
     }
   },
   {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "1.2 / 0.04 = 120 / 4 = 30.",
-      "as": "1.2 / 0.04 = 120 / 4 = 30।"
+      "en": "Make the divisor a whole number: 1.2 ÷ 0.04 = 120 ÷ 4 = 30. '3' is not the answer: it divides 1.2 by 0.4, not by 0.04. '300' is not the answer: it moves the point one place too far. '0.3' is not the answer: it moves the point two places the wrong way. Check: 1.2 ÷ 0.04 = 30.",
+      "as": "হৰণক পূৰ্ণ সংখ্যা কৰা: 1.2 ÷ 0.04 = 120 ÷ 4 = 30। '3' উত্তৰ নহয়: ই 0.04 ৰ সলনি 1.2 ক 0.4 ৰে ভাগ কৰে। '300' উত্তৰ নহয়: ই বিন্দু এটা স্থান বেছি আগবঢ়ায়। '0.3' উত্তৰ নহয়: ই বিন্দু দুটা স্থান ওভোতাকৈ লৈ যায়। পৰীক্ষা: 1.2 ÷ 0.04 = 30।"
     }
   },
   {
@@ -1375,8 +1375,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "180 = 2^2 x 3^2 x 5, so multiplying by 5 makes it 2^2 x 3^2 x 5^2.",
-      "as": "180 = 2² × 3² × 5, গতিকে 5 ৰে পূৰণ কৰিলে ই 2² × 3² × 5² হয়।"
+      "en": "180 = 2² × 3² × 5, so the unpaired 5 must be supplied and the smallest multiplier is 5. '3' is not the answer: it leaves the 5 unpaired, so 540 is still not a square. '2' is not the answer: it leaves the 5 unpaired as well. '10' is not the answer: it pairs the 5 but adds an unpaired 2, so 1800 is not a square. Check: 180 × 5 = 900 = 30².",
+      "as": "180 = 2² × 3² × 5, একমাত্ৰ অযুগ্ম 5 যোগ কৰিব লাগে, গতিকে আটাইতকৈ সৰু গুণক 5। '3' উত্তৰ নহয়: ই 5 অযুগ্ম এৰি দিয়ে, 540 এতিয়াও বৰ্গ নহয়। '2' উত্তৰ নহয়: ইও 5 অযুগ্ম এৰি দিয়ে। '10' উত্তৰ নহয়: ই 5 ৰ যোৰ কৰে কিন্তু অযুগ্ম 2 যোগ কৰে, 1800 বৰ্গ নহয়। পৰীক্ষা: 180 × 5 = 900 = 30²।"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "392 = 2^3 x 7^2, so dividing by 2 leaves 2^2 x 7^2.",
-      "as": "392 = 2³ × 7², গতিকে 2 ৰে হৰণ কৰিলে 2² × 7² থাকে।"
+      "en": "392 = 2³ × 7², so one 2 is unpaired and dividing by 2 gives 196 = 14², the smallest such divisor. '7' is not the answer: 392 ÷ 7 = 56, which is not a perfect square. '4' is not the answer: 392 ÷ 4 = 98, which is not a perfect square. '8' is not the answer: 392 ÷ 8 = 49 is a square, but 8 is not the smallest divisor that works. Check: 392 ÷ 2 = 196 = 14².",
+      "as": "392 = 2³ × 7², এটা 2 অযুগ্ম, 2 ৰে হৰণ কৰিলে 196 = 14², যি আটাইতকৈ সৰু। '7' উত্তৰ নহয়: 392 ÷ 7 = 56, যি বৰ্গ নহয়। '4' উত্তৰ নহয়: 392 ÷ 4 = 98, যি বৰ্গ নহয়। '8' উত্তৰ নহয়: 392 ÷ 8 = 49 বৰ্গ হয়, কিন্তু 8 আটাইতকৈ সৰু নহয়। পৰীক্ষা: 392 ÷ 2 = 196 = 14²।"
     }
   },
   {
@@ -1435,8 +1435,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Arrange the digits in descending order: 9, 6, 4, 2, 0 gives 96420.",
-      "as": "অংকবোৰ অৱৰোহী ক্ৰমত সজাওক: 9, 6, 4, 2, 0 লে 96420 পোৱা যায়।"
+      "en": "For the greatest number put the digits in descending order: 9, 6, 4, 2, 0, giving 96420. '96240' is not the answer: it puts 2 before 4 and so is smaller. '96402' is not the answer: it puts 0 before 2 and so is smaller. '94260' is not the answer: it puts 2 before 4 as well. Check: 96420 is the greatest arrangement of 4, 0, 9, 2, 6.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যাৰ বাবে অংকবোৰ অৱৰোহী ক্ৰমত ৰাখা: 9, 6, 4, 2, 0 → 96420। '96240' উত্তৰ নহয়: ই 4 ৰ আগত 2 ৰাখি সৰু হয়। '96402' উত্তৰ নহয়: ই 2 ৰ আগত 0 ৰাখি সৰু হয়। '94260' উত্তৰ নহয়: ইও 4 ৰ আগত 2 ৰাখে। পৰীক্ষা: 4, 0, 9, 2, 6 ৰে গঠিত আটাইতকৈ ডাঙৰ সংখ্যা 96420।"
     }
   },
   {
@@ -1465,8 +1465,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Put 2 first (0 cannot lead), then the rest ascending: 20469.",
-      "as": "2 প্ৰথমে ৰাখক (0 আগত থাকিব নোৱাৰে), তাৰ পিছত বাকীবোৰ ঊৰ্ধ্বক্ৰমে: 20469।"
+      "en": "For the smallest number put the digits in ascending order but keep 0 off the front: 2, 0, 4, 6, 9, giving 20469. '02469' is not the answer: a leading zero makes it the four-digit number 2469. '24690' is not the answer: it puts the 0 at the end and so is larger. '20496' is not the answer: it puts 9 before 6 and so is larger. Check: 20469 is the smallest five-digit arrangement.",
+      "as": "আটাইতকৈ সৰু সংখ্যাৰ বাবে অংকবোৰ আৰোহী ক্ৰমত ৰাখা কিন্তু আগত 0 নিদিব: 2, 0, 4, 6, 9 → 20469। '02469' উত্তৰ নহয়: আগত 0 থাকিলে ই চাৰি অংকৰ 2469 হয়। '24690' উত্তৰ নহয়: ই 0 ক শেষত ৰাখি ডাঙৰ হয়। '20496' উত্তৰ নহয়: ই 6 ৰ আগত 9 ৰাখি ডাঙৰ হয়। পৰীক্ষা: 20469 আটাইতকৈ সৰু পাঁচ অংকৰ বিন্যাস।"
     }
   },
   {
@@ -1495,8 +1495,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The two-digit multiples of 9 run from 18 to 99, which is 10 numbers.",
-      "as": "9 ৰ দুটা অংকৰ গুণিতক 18 ৰ পৰা 99 লৈ, যি 10 টা সংখ্যা।"
+      "en": "The two-digit multiples of 9 run from 18 to 99, and (99 − 18) ÷ 9 + 1 = 10 of them. '9' is not the answer: it leaves out 99. '11' is not the answer: it counts 9 itself, which has one digit. '12' is not the answer: it counts 108, which has three digits. Check: ten two-digit numbers are divisible by 9.",
+      "as": "9 ৰ দুটা অংকৰ গুণিতক 18 ৰ পৰা 99 লৈ, (99 − 18) ÷ 9 + 1 = 10। '9' উত্তৰ নহয়: ই 99 এৰি দিয়ে। '11' উত্তৰ নহয়: ই এটা অংকৰ 9 ক ধৰি লয়। '12' উত্তৰ নহয়: ই তিনি অংকৰ 108 ধৰি লয়। পৰীক্ষা: 9 ৰে বিভাজ্য দুটা অংকৰ সংখ্যা দহটা।"
     }
   },
   {
@@ -1525,8 +1525,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The count is the greatest integer in 200/7, which is 28.",
-      "as": "গণনা 200/7 ৰ আটাইতকৈ ডাঙৰ পূৰ্ণসংখ্যা, যি 28।"
+      "en": "Divide 200 by 7: 200 ÷ 7 = 28 remainder 4, so 28 numbers from 1 to 200 are divisible by 7. '29' is not the answer: 29 × 7 = 203, which is above 200. '27' is not the answer: 27 × 7 = 189, so it drops the multiple 196. '30' is not the answer: 30 × 7 = 210, well above 200. Check: 28 multiples of 7 lie from 1 to 200.",
+      "as": "200 ক 7 ৰে ভাগ কৰা: 200 ÷ 7 = 28 ভাগশেষ 4, গতিকে 28 টা। '29' উত্তৰ নহয়: 29 × 7 = 203, 200 তকৈ বেছি। '27' উত্তৰ নহয়: 27 × 7 = 189, ই 196 পেলায়। '30' উত্তৰ নহয়: 30 × 7 = 210, 200 তকৈ বহু বেছি। পৰীক্ষা: 1 ৰ পৰা 200 লৈ 7 ৰ 28 টা গুণিতক আছে।"
     }
   },
   {
@@ -1555,8 +1555,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "They run from 100 to 996, so the count is (996 - 100)/4 + 1 = 225.",
-      "as": "সিহঁত 100 ৰ পৰা 996 লৈ, গতিকে গণনা (996 − 100)/4 + 1 = 225।"
+      "en": "The three-digit multiples of 4 run from 100 to 996, and (996 − 100) ÷ 4 + 1 = 225 of them. '224' is not the answer: it drops the last multiple 996. '226' is not the answer: it counts one multiple twice. '250' is not the answer: it divides 1000 by 4 and ignores the three-digit limit. Check: 225 three-digit numbers are divisible by 4.",
+      "as": "4 ৰ তিনি অংকৰ গুণিতক 100 ৰ পৰা 996 লৈ, (996 − 100) ÷ 4 + 1 = 225। '224' উত্তৰ নহয়: ই শেষৰ গুণিতক 996 পেলায়। '226' উত্তৰ নহয়: ই এটা গুণিতক দুবাৰ গণে। '250' উত্তৰ নহয়: ই 1000 ক 4 ৰে ভাগি তিনি অংকৰ সীমা পাহৰে। পৰীক্ষা: 4 ৰে বিভাজ্য তিনি অংকৰ সংখ্যা 225 টা।"
     }
   },
   {
@@ -1585,8 +1585,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The absolute value of a number is its distance from zero, so |-23| = 23.",
-      "as": "সংখ্যাৰ পৰম মান শূন্যৰ পৰা ইয়াৰ দূৰত্ব, গতিকে |−23| = 23।"
+      "en": "Absolute value is the distance from zero, so the sign is dropped: |-23| = 23. '-23' is not the answer: an absolute value is never negative. '0' is not the answer: only the absolute value of 0 is 0. '1' is not the answer: 1 has nothing to do with the distance of -23 from zero. Check: |-23| = 23.",
+      "as": "পৰম মান শূন্যৰ পৰা দূৰত্ব, গতিকে চিহ্ন পেলোৱা হয়: |-23| = 23। '-23' উত্তৰ নহয়: পৰম মান কেতিয়াও ঋণাত্মক নহয়। '0' উত্তৰ নহয়: মাথোঁ 0 ৰ পৰম মান 0। '1' উত্তৰ নহয়: 1 ৰ -23 ৰ দূৰত্বৰ লগত সম্পৰ্ক নাই। পৰীক্ষা: |-23| = 23।"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "They are -3, -2, -1, 0, 1, 2, 3, which is 7 integers.",
-      "as": "সিহঁত −3, −2, −1, 0, 1, 2, 3, যি 7 টা পূৰ্ণসংখ্যা।"
+      "en": "The integers strictly between -4 and 4 are -3, -2, -1, 0, 1, 2 and 3, seven in all. '8' is not the answer: it counts -4 and 4 as well. '9' is not the answer: it counts both ends and adds one more. '6' is not the answer: it drops the 0. Check: seven integers lie between -4 and 4.",
+      "as": "-4 আৰু 4 ৰ মাজৰ পূৰ্ণ সংখ্যা -3, -2, -1, 0, 1, 2, 3, মুঠ সাত। '8' উত্তৰ নহয়: ই -4 আৰু 4 দুয়োটাকে ধৰি লয়। '9' উত্তৰ নহয়: ই দুয়ো মূৰ ধৰি এটা বেছি যোগ কৰে। '6' উত্তৰ নহয়: ই 0 পেলায়। পৰীক্ষা: -4 আৰু 4 ৰ মাজত সাতটা পূৰ্ণ সংখ্যা আছে।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The successor is obtained by adding 1, so it is 10,099 + 1 = 10,100.",
-      "as": "পৰৱৰ্তী সংখ্যা 1 যোগ কৰি পোৱা যায়, গতিকে 10,099 + 1 = 10,100।"
+      "en": "The successor is one more than the number, so 10,099 + 1 = 10,100. '10,098' is not the answer: it is the predecessor, one less. '10,101' is not the answer: it adds 2 instead of 1. '10,099' is not the answer: it is the number itself. Check: the successor of 10,099 is 10,100.",
+      "as": "উত্তৰসূৰী সংখ্যাতকৈ এক বেছি, গতিকে 10,099 + 1 = 10,100। '10,098' উত্তৰ নহয়: ই পূৰ্বসূৰী, এক কম। '10,101' উত্তৰ নহয়: ই 1 ৰ সলনি 2 যোগ কৰে। '10,099' উত্তৰ নহয়: ই নিজেই সংখ্যাটো। পৰীক্ষা: 10,099 ৰ উত্তৰসূৰী 10,100।"
     }
   },
   {
@@ -1675,8 +1675,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The predecessor is obtained by subtracting 1, so it is 8,000 - 1 = 7,999.",
-      "as": "পূৰ্বৱৰ্তী সংখ্যা 1 বিয়োগ কৰি পোৱা যায়, গতিকে 8,000 − 1 = 7,999।"
+      "en": "The predecessor is one less than the number, so 8,000 − 1 = 7,999. '8,001' is not the answer: it is the successor, one more. '7,998' is not the answer: it subtracts 2 instead of 1. '8,000' is not the answer: it is the number itself. Check: the predecessor of 8,000 is 7,999.",
+      "as": "পূৰ্বসূৰী সংখ্যাতকৈ এক কম, গতিকে 8,000 − 1 = 7,999। '8,001' উত্তৰ নহয়: ই উত্তৰসূৰী, এক বেছি। '7,998' উত্তৰ নহয়: ই 1 ৰ সলনি 2 বিয়োগ কৰে। '8,000' উত্তৰ নহয়: ই নিজেই সংখ্যাটো। পৰীক্ষা: 8,000 ৰ পূৰ্বসূৰী 7,999।"
     }
   },
   {
@@ -1705,8 +1705,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Adding two negative numbers adds their values and keeps the negative sign.",
-      "as": "দুটা ঋণাত্মক সংখ্যা যোগ কৰিলে সিহঁতৰ মান যোগ হয় আৰু ঋণাত্মক চিন থাকে।"
+      "en": "Adding two negative numbers adds their values and keeps the minus sign: 8 + 5 = 13, so the sum is -13. '13' is not the answer: it drops the minus sign of both numbers. '-3' is not the answer: it subtracts 5 from 8 instead of adding. '3' is not the answer: it subtracts and also drops the sign. Check: (-8) + (-5) = -13.",
+      "as": "দুটা ঋণাত্মক সংখ্যা যোগ কৰিলে মান যোগ হৈ ঋণচিহ্ন থাকে: 8 + 5 = 13, গতিকে -13। '13' উত্তৰ নহয়: ই দুয়ো সংখ্যাৰ ঋণচিহ্ন পেলায়। '-3' উত্তৰ নহয়: ই যোগ নকৰি 8 ৰ পৰা 5 বিয়োগ কৰে। '3' উত্তৰ নহয়: ই বিয়োগ কৰি চিহ্নও পেলায়। পৰীক্ষা: (-8) + (-5) = -13।"
     }
   },
   {
@@ -1735,8 +1735,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The product of two negative numbers is positive, so it is 42.",
-      "as": "দুটা ঋণাত্মক সংখ্যাৰ গুণফল ধনাত্মক, গতিকে 42।"
+      "en": "The product of two negative numbers is positive: 6 × 7 = 42, so (-6) × (-7) = 42. '-42' is not the answer: it keeps one minus sign after multiplying two negatives. '-13' is not the answer: it adds the numbers and keeps the sign. '13' is not the answer: it adds the numbers. Check: (-6) × (-7) = 42.",
+      "as": "দুটা ঋণাত্মক সংখ্যাৰ গুণফল ধনাত্মক: 6 × 7 = 42, গতিকে (-6) × (-7) = 42। '-42' উত্তৰ নহয়: ই দুটা ঋণাত্মক পূৰণ কৰি এটা ঋণচিহ্ন ৰাখে। '-13' উত্তৰ নহয়: ই সংখ্যা যোগ কৰি চিহ্ন ৰাখে। '13' উত্তৰ নহয়: ই সংখ্যা যোগ কৰে। পৰীক্ষা: (-6) × (-7) = 42।"
     }
   },
   {
@@ -1765,8 +1765,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "10^6 = 1,000,000, which has seven digits.",
-      "as": "10⁶ = 10,00,000, য'ত সাতটা অংক আছে।"
+      "en": "10⁶ is 1 followed by six zeros, which is 1,000,000, so it has 7 digits. '6' is not the answer: it counts the zeros instead of the digits. '5' is not the answer: that is the digit count of 10⁵. '8' is not the answer: that is the digit count of 10⁷. Check: 10⁶ = 1,000,000 has 7 digits.",
+      "as": "10⁶ মানে 1 ৰ পিছত ছটা শূন্য, অৰ্থাৎ 1,000,000, গতিকে 7 টা অংক। '6' উত্তৰ নহয়: ই অংকৰ সলনি শূন্যসমূহ গণে। '5' উত্তৰ নহয়: সেইটো 10⁵ ৰ অংকৰ সংখ্যা। '8' উত্তৰ নহয়: সেইটো 10⁷ ৰ অংকৰ সংখ্যা। পৰীক্ষা: 10⁶ = 1,000,000 ত 7 টা অংক আছে।"
     }
   },
   {
@@ -1795,8 +1795,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The smallest six-digit number is 1 followed by five zeros, that is 100000.",
-      "as": "আটাইতকৈ সৰু ছয়টা অংকৰ সংখ্যা 1 ৰ পিছত পাঁচটা শূন্য, অৰ্থাৎ 100000।"
+      "en": "The smallest six-digit number is 1 followed by five zeros, which is 100000. '111111' is not the answer: it is larger than 100000. '999999' is not the answer: it is the largest six-digit number. '100001' is not the answer: it is one more than the smallest. Check: 100000 is the smallest six-digit number.",
+      "as": "আটাইতকৈ সৰু ছঅংকৰ সংখ্যা 1 ৰ পিছত পাঁচ শূন্য, অৰ্থাৎ 100000। '111111' উত্তৰ নহয়: ই 100000 তকৈ ডাঙৰ। '999999' উত্তৰ নহয়: ই আটাইতকৈ ডাঙৰ ছঅংকৰ সংখ্যা। '100001' উত্তৰ নহয়: ই আটাইতকৈ সৰুটোতকৈ এক বেছি। পৰীক্ষা: 100000 আটাইতকৈ সৰু ছঅংকৰ সংখ্যা।"
     }
   },
   {
@@ -1825,8 +1825,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The largest five-digit number is made of five nines, that is 99999.",
-      "as": "আটাইতকৈ ডাঙৰ পাঁচটা অংকৰ সংখ্যা পাঁচটা ন ৰে গঠিত, অৰ্থাৎ 99999।"
+      "en": "The largest five-digit number is made of five nines, which is 99999. '100000' is not the answer: it has six digits. '99990' is not the answer: it is smaller than 99999. '98765' is not the answer: it uses different digits and is smaller. Check: 99999 is the largest five-digit number.",
+      "as": "আটাইতকৈ ডাঙৰ পাঁচঅংকৰ সংখ্যা পাঁচটা নৱৰে গঠিত, অৰ্থাৎ 99999। '100000' উত্তৰ নহয়: ই ছঅংকৰ। '99990' উত্তৰ নহয়: ই 99999 তকৈ সৰু। '98765' উত্তৰ নহয়: ই বেলেগ অংক ব্যৱহাৰ কৰি সৰু হয়। পৰীক্ষা: 99999 আটাইতকৈ ডাঙৰ পাঁচঅংকৰ সংখ্যা।"
     }
   },
   {
@@ -1855,8 +1855,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "196 = 14 x 14, so it is a perfect square.",
-      "as": "196 = 14 × 14, গতিকে ই এটা পূৰ্ণবৰ্গ।"
+      "en": "Check the squares: 14 × 14 = 196, so 196 is a perfect square and the others lie between squares. '180' is not the answer: it lies between 13² = 169 and 14² = 196. '200' is not the answer: it lies between 14² = 196 and 15² = 225. '215' is not the answer: it lies between 14² = 196 and 15² = 225 as well. Check: 196 = 14².",
+      "as": "বৰ্গ চোৱা: 14 × 14 = 196, গতিকে 196 বৰ্গ, বাকীবোৰ বৰ্গৰ মাজত। '180' উত্তৰ নহয়: ই 13² = 169 আৰু 14² = 196 ৰ মাজত। '200' উত্তৰ নহয়: ই 14² = 196 আৰু 15² = 225 ৰ মাজত। '215' উত্তৰ নহয়: ইও 196 আৰু 225 ৰ মাজত। পৰীক্ষা: 196 = 14²।"
     }
   },
   {
@@ -1885,8 +1885,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "216 = 6 x 6 x 6, so it is a perfect cube.",
-      "as": "216 = 6 × 6 × 6, গতিকে ই এটা পূৰ্ণঘন।"
+      "en": "Check the cubes: 6 × 6 × 6 = 216, so 216 is a perfect cube. '100' is not the answer: it is 10², a square but not a cube. '144' is not the answer: it is 12², a square but not a cube. '225' is not the answer: it is 15², a square but not a cube. Check: 216 = 6³.",
+      "as": "ঘন চোৱা: 6 × 6 × 6 = 216, গতিকে 216 ঘন। '100' উত্তৰ নহয়: ই 10², বৰ্গ কিন্তু ঘন নহয়। '144' উত্তৰ নহয়: ই 12², বৰ্গ কিন্তু ঘন নহয়। '225' উত্তৰ নহয়: ই 15², বৰ্গ কিন্তু ঘন নহয়। পৰীক্ষা: 216 = 6³।"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "0 is an integer; it is neither a natural number nor a prime number.",
-      "as": "0 এটা পূৰ্ণসংখ্যা; ই স্বাভাৱিক সংখ্যাও নহয় মৌলিক সংখ্যাও নহয়।"
+      "en": "The integers are the whole numbers with their negatives, and 0 belongs to them, while natural numbers start at 1. 'a natural number' is not the answer: natural numbers begin at 1, so 0 is outside them. 'a prime number' is not the answer: a prime needs exactly two divisors and 0 has none. 'an irrational number' is not the answer: 0 can be written as 0/1, so it is rational. Check: 0 is an integer.",
+      "as": "পূৰ্ণ সংখ্যাৰ লগত ঋণাত্মক সংখ্যা থাকে, 0 তেওঁলোকৰ ভিতৰত, কিন্তু স্বাভাৱিক সংখ্যা 1 ৰ পৰা আৰম্ভ হয়। 'a natural number' উত্তৰ নহয়: স্বাভাৱিক সংখ্যা 1 ৰ পৰা আৰম্ভ, গতিকে 0 তাৰ বাহিৰত। 'a prime number' উত্তৰ নহয়: মৌলিকৰ দুটা হৰণক লাগে, 0 ৰ এটাও নাই। 'an irrational number' উত্তৰ নহয়: 0 ক 0/1 হিচাপে লেখিব পাৰি, গতিকে ই পৰিমেয়। পৰীক্ষা: 0 এটা পূৰ্ণ সংখ্যা।"
     }
   },
   {
@@ -1945,8 +1945,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Multiplying any number by zero always gives zero.",
-      "as": "যিকোনো সংখ্যাক শূন্যৰে পূৰণ কৰিলে সদায় শূন্য পোৱা যায়।"
+      "en": "Zero is the absorbing element of multiplication: any number times 0 is 0. '1' is not the answer: 1 is the result of multiplying by 1, not by 0. 'the number itself' is not the answer: that is the result of multiplying by 1. 'undefined' is not the answer: only division by zero is undefined. Check: any number multiplied by 0 gives 0.",
+      "as": "শূন্য পূৰণৰ শোষক উপাদান: যিকোনো সংখ্যা × 0 = 0। '1' উত্তৰ নহয়: 1, 1 ৰে পূৰণৰ ফল, 0 ৰে নহয়। 'the number itself' উত্তৰ নহয়: সেইটো 1 ৰে পূৰণৰ ফল। 'undefined' উত্তৰ নহয়: মাথোঁ শূন্যৰে হৰণ অসংজ্ঞায়িত। পৰীক্ষা: যিকোনো সংখ্যা × 0 = 0।"
     }
   },
   {
@@ -1975,8 +1975,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Zero is the additive identity, so adding it leaves the number unchanged.",
-      "as": "শূন্য হৈছে যোগাত্মক অভেদ, গতিকে ইয়াক যোগ কৰিলে সংখ্যা অপৰিৱৰ্তিত থাকে।"
+      "en": "Zero is the additive identity, so adding it changes nothing: 5 + 0 = 5. 'zero' is not the answer: that is the result of multiplying by zero. 'one' is not the answer: adding 1 changes the number. 'twice the number' is not the answer: that is the result of adding the number to itself. Check: any number plus 0 is the number itself.",
+      "as": "শূন্য যোগৰ অভেদক, গতিকে যোগ কৰিলে একো নসলনি: 5 + 0 = 5। 'zero' উত্তৰ নহয়: সেইটো শূন্যৰে পূৰণৰ ফল। 'one' উত্তৰ নহয়: 1 যোগ কৰিলে সংখ্যা সলনি হয়। 'twice the number' উত্তৰ নহয়: সেইটো সংখ্যাটো নিজেৰে যোগ কৰাৰ ফল। পৰীক্ষা: যিকোনো সংখ্যা + 0 = সংখ্যাটোৱেই।"
     }
   },
   {
@@ -2005,8 +2005,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "2 is the only even prime number; all other even numbers are composite.",
-      "as": "2 একমাত্ৰ যুগ্ম মৌলিক সংখ্যা; আন সকলো যুগ্ম সংখ্যা যৌগিক।"
+      "en": "The only even prime is 2, because every other even number has 2 as a divisor and so has more than two divisors. '3' is not the answer: it is prime but odd. '5' is not the answer: it is prime but odd. '7' is not the answer: it is prime but odd. Check: 2 is the only even prime number.",
+      "as": "একমাত্ৰ যুগ্ম মৌলিক 2, কাৰণ বাকী যুগ্ম সংখ্যাৰ 2 এটা হৰণক, গতিকে দুটাতকৈ বেছি হৰণক থাকে। '3' উত্তৰ নহয়: ই মৌলিক কিন্তু অযুগ্ম। '5' উত্তৰ নহয়: ই মৌলিক কিন্তু অযুগ্ম। '7' উত্তৰ নহয়: ই মৌলিক কিন্তু অযুগ্ম। পৰীক্ষা: 2 এয়েই একমাত্ৰ যুগ্ম মৌলিক।"
     }
   },
   {
@@ -2035,8 +2035,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Consecutive numbers have no common factor except 1, so their HCF is 1.",
-      "as": "ক্ৰমিক সংখ্যাৰ 1 ৰ বাহিৰে সাধাৰণ উৎপাদক নাথাকে, গতিকে গ.সা.গু. 1।"
+      "en": "Two consecutive numbers differ by 1, so any common divisor divides 1, and the HCF is 1. '2' is not the answer: one of two consecutive numbers is odd, so 2 cannot divide both. '0' is not the answer: no HCF is 0, because 0 divides nothing. 'equal to the smaller number' is not the answer: that happens only when the smaller divides the larger. Check: HCF(9, 10) = 1 and HCF(20, 21) = 1.",
+      "as": "দুটা ক্ৰমিক সংখ্যাৰ অন্তৰ 1, গতিকে সাধাৰণ হৰণকে 1 ক ভাগ কৰে, গ.সা.গু. 1। '2' উত্তৰ নহয়: দুটা ক্ৰমিক সংখ্যাৰ এটা অযুগ্ম, গতিকে 2 এ দুয়োটাকে নাভাগে। '0' উত্তৰ নহয়: কোনো গ.সা.গু. 0 নহয়, কাৰণ 0 এ একোকে নাভাগে। 'equal to the smaller number' উত্তৰ নহয়: ই তেতিয়া হয় যেতিয়া সৰুটোৱে ডাঙৰটো ভাগ কৰে। পৰীক্ষা: গ.সা.গু.(9, 10) = 1 আৰু গ.সা.গু.(20, 21) = 1।"
     }
   },
   {
@@ -2065,8 +2065,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "91 = 7 x 13, so it has factors other than 1 and itself.",
-      "as": "91 = 7 × 13, গতিকে ইয়াৰ 1 আৰু নিজৰ বাহিৰেও উৎপাদক আছে।"
+      "en": "91 = 7 × 13, so it has divisors other than 1 and itself and is composite. 'a prime number' is not the answer: it has the factors 7 and 13. 'neither prime nor composite' is not the answer: that describes only 1. 'a perfect square' is not the answer: the square root of 91 is between 9 and 10, not a whole number. Check: 91 = 7 × 13 is composite.",
+      "as": "91 = 7 × 13, গতিকে 1 আৰু নিজৰ বাহিৰেও হৰণক আছে, ই যৌগিক। 'a prime number' উত্তৰ নহয়: ইয়াৰ 7 আৰু 13 গুণনীয়ক আছে। 'neither prime nor composite' উত্তৰ নহয়: সেইটো মাথোঁ 1 ৰ ক্ষেত্ৰত। 'a perfect square' উত্তৰ নহয়: 91 ৰ বৰ্গমূল 9 আৰু 10 ৰ মাজত, পূৰ্ণ সংখ্যা নহয়। পৰীক্ষা: 91 = 7 × 13, যৌগিক।"
     }
   },
   {
@@ -2095,8 +2095,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "9 x 9 = 81, and 10 x 10 = 100 has three digits.",
-      "as": "9 × 9 = 81, আৰু 10 × 10 = 100 তিনিটা অংকৰ।"
+      "en": "The perfect squares below 100 are 1, 4, 9, 16, 25, 36, 49, 64 and 81, so the largest two-digit one is 81. '64' is not the answer: it is a perfect square but smaller than 81. '99' is not the answer: it lies between 9² = 81 and 10² = 100. '90' is not the answer: it lies between 81 and 100 as well. Check: 81 = 9² is the largest two-digit perfect square.",
+      "as": "100 তকৈ সৰু বৰ্গ 1, 4, 9, 16, 25, 36, 49, 64, 81, গতিকে আটাইতকৈ ডাঙৰ দুটা অংকৰ 81। '64' উত্তৰ নহয়: ই বৰ্গ কিন্তু 81 তকৈ সৰু। '99' উত্তৰ নহয়: ই 81 আৰু 100 ৰ মাজত। '90' উত্তৰ নহয়: ইও 81 আৰু 100 ৰ মাজত। পৰীক্ষা: 81 = 9², আটাইতকৈ ডাঙৰ দুটা অংকৰ বৰ্গ।"
     }
   },
   {
@@ -2125,8 +2125,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "7^2 = 49 and 8^2 = 64, so the sum is 49 + 64 = 113.",
-      "as": "7² = 49 আৰু 8² = 64, গতিকে যোগফল 49 + 64 = 113।"
+      "en": "Square each term and add: 7² = 49 and 8² = 64, so 49 + 64 = 113. '105' is not the answer: it takes 8² as 56. '115' is not the answer: it adds 2 to the correct sum. '121' is not the answer: it is 11², not the sum of the two squares. Check: 7² + 8² = 49 + 64 = 113.",
+      "as": "প্ৰতিটো পদৰ বৰ্গ কৰি যোগ কৰা: 49 + 64 = 113। '105' উত্তৰ নহয়: ই 8² ক 56 ধৰে। '115' উত্তৰ নহয়: ই শুদ্ধ যোগফলত 2 যোগ কৰে। '121' উত্তৰ নহয়: ই 11², দুয়ো বৰ্গৰ যোগফল নহয়। পৰীক্ষা: 7² + 8² = 49 + 64 = 113।"
     }
   }
 ]
