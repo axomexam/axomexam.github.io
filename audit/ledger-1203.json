@@ -1,0 +1,42 @@
+{
+ "batch": 1203,
+ "file": "data/exams/dhs-dme-technical/technical-science/biology/general-biology/question-001.json",
+ "date": "2026-12-29",
+ "questions": 34,
+ "explanation_rewrites": 8,
+ "subject": "DHS/DME technical science biology, general biology: 34 questions.",
+ "key_check": "No key was changed. Each key was read against its own option set: deer as primary consumer among grass, eagle and tiger; conservation among three destructive processes; hollong as Assam state tree; reproductive cells as the site of meiosis; stethoscope among three measuring instruments; Homo sapiens among cat, Homo erectus and chimpanzee; respiration among photosynthesis, transpiration and excretion.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "7 explanations were stem repeats under 35 words in both languages and were rebuilt with the defining fact, what the other three options actually are, and a Check line",
+  "row 27, the only negative stem, now says in both languages that crystallisation is not a life process, which also clears crosscheck E"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 5,
+   "note": "Homo erectus is an ancestor, not the modern species"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 34 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 34->34 and 136->136",
+  "verified_coverage": "PASS 34/34",
+  "digits": "PASS",
+  "scan_quality": "PASS 34 rows"
+ },
+ "summary": {
+  "scanned": 34,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 8,
+  "already_correct": 27,
+  "removed": 0
+ },
+ "final_state": "34 rows, both languages complete, keys unchanged.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-biology-general-biology-question-001.json"
+ }
+}

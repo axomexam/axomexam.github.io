@@ -352,7 +352,8 @@ duplicate option, language and layout defects.
 | 1200 | acids-bases-salts | 31 | 9 | 0 | 31 | 50 |
 | 1201 | time-speed-distance | 23 | 0 | 0 | 0 | 0 |
 | 1202 | animal-zoology | 34 | 0 | 0 | 16 | 0 |
-| **total** | **344 batches** | **41679** | **364** | **478** | **40416** | **39683** |
+| 1203 | general-biology | 34 | 0 | 0 | 8 | 0 |
+| **total** | **345 batches** | **41713** | **364** | **478** | **40424** | **39683** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3707,6 +3708,11 @@ Source check: 31 of 31 confirmed on an article.
 |---|---|---|---|---|
 
 ## Batch 1202 — animal-zoology (34 q)
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+
+## Batch 1203 — general-biology (34 q)
 
 | # | type | rows | what was wrong | what it is now |
 |---|---|---|---|---|
