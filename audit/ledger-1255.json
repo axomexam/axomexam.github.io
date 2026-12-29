@@ -1,0 +1,55 @@
+{
+ "batch": 1255,
+ "file": "data/exams/rrb-ntpc/mathematics/ratio-proportion/question-001.json",
+ "date": "2026-12-29",
+ "questions": 71,
+ "explanation_rewrites": 71,
+ "subject": "RRB NTPC mathematics, ratio and proportion: 71 questions.",
+ "key_check": "All 71 keys were recomputed. Seventy stand and one was wrong: row 18 asks for (4a + 5b) : (4a - 5b) with a : b = 3 : 4, which is 32k : 8k = 4 : 1, but the options held only 1 : 8, 8 : 1, 8 : 3 and 3 : 8, so the keyed 8 : 1 had no support. Its option set was rebuilt as 8 : 1, 4 : 1, 1 : 4 and 3 : 4 with 4 : 1 as the key at the same position, so the answer spread is unchanged. Other checks: 2/3 x 4/5 = 8/15 and 2/3 x 4/5 x 6/7 = 16/35, 735/9 x 3 = 245, 4500/12 x 5 = 1875, 9300/9 x 4 = 4133.33, 144/12 x 7 = 84, 125/5 x 3 = 75, fourth proportional 4x = 60 gives 15 and 5x = 120 gives 24, mean proportional sqrt(225) = 15 and sqrt(1225) = 35, third proportional 4x = 36 gives 9, 15x = 525 gives 35, 20x = 60 gives 3, 4x = 100 gives 25, the age rows give k = 4, 4, 8, 4, 4, 6, 5 and 12, the saving rows give k = 400 and 600, LCM 15k = 150 gives 30 and 12k = 84 gives HCF 7, the coin rows give 315 and 40, the mixtures give 45 and 9 litres, the speeds are 70 and 75 km/h, and 24 : 74 reduces to 12 : 37.",
+ "wrong_keys": [
+  {
+   "row": 18,
+   "was": "8 : 1",
+   "now": "4 : 1",
+   "why": "(4a + 5b) : (4a - 5b) with a : b = 3 : 4 is 32k : -8k, so the size of the ratio is 4 : 1; no option held that value, and the keyed 8 : 1 comes from taking the difference as 4k."
+  }
+ ],
+ "structural_fixes": [
+  "67 explanations were bare one-line workings under 35 words; each now gives the rule, the working, the error behind each of the three wrong options and a check line, in English and Assamese.",
+  "Row 18 option set rebuilt around the true value 4 : 1 (audit/patch1255.py).",
+  "Row 23 options carried English text in the Assamese field (\"24 and 30\"); they now read \"24 আৰু 30\" and the other three in the same style."
+ ],
+ "facts_needing_care": [
+  "Ratios chain by multiplication, not by joining the end terms: a : c = (a/b) x (b/c).",
+  "To join two ratios into three terms, make the shared middle term equal first (3 : 4 and 8 : 9 become 6 : 8 : 9).",
+  "Mean proportional is the square root of the product; third proportional to a and b is b squared over a.",
+  "Ages: write ak and bk, then apply the shift to both terms and solve for k; the same pattern solves the class-strength row.",
+  "Income rows need two unknowns, income k and expenditure m, and the saving equation for each person.",
+  "Coins of different denominations need the value ratio (number x denomination), not the number ratio."
+ ],
+ "gates": {
+  "audit_file": "PASS 71 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C18 D17",
+  "no_removal": "PASS 71->71 and 284->284",
+  "verified_coverage": "PASS 71/71",
+  "digits": "PASS",
+  "scan_quality": "PASS 71 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 71,
+  "factual_wrong": 1,
+  "structural_fixes": 3,
+  "explanation_rewrites": 71,
+  "already_correct": 70,
+  "removed": 0
+ },
+ "final_state": "71 rows, both languages complete, one key repaired (row 18).",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-ratio-proportion-question-001.json",
+  "generator": "audit/fix1255.py",
+  "reasoning": "audit/reasons_1255.py",
+  "key_repair": "audit/patch1255.py"
+ }
+}

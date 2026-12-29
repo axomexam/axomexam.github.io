@@ -25,8 +25,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "a : b : c = 8 : 12 : 15, so a : c = 8 : 15.",
-      "as": "a : b : c = 8 : 12 : 15, গতিকে a : c = 8 : 15।"
+      "en": "Chain the two ratios by multiplying: a/c = (a/b) × (b/c) = (2/3) × (4/5) = 8/15, so a : c is 8 : 15. '3 : 5' is not the answer: it pairs the second term of a : b with the second term of b : c. '2 : 5' is not the answer: it pairs the first term of a : b with the second term of b : c. '6 : 5' is not the answer: it multiplies the two first terms but takes 5 as the denominator. Check: a/c = 2/3 × 4/5 = 8/15.",
+      "as": "দুয়ো অনুপাত পূৰণ কৰা: a/c = (2/3) × (4/5) = 8/15, গতিকে a : c = 8 : 15। '3 : 5' উত্তৰ নহয়: ই a : b ৰ দ্বিতীয় পদ b : c ৰ দ্বিতীয় পদৰ লগত যোৰায়। '2 : 5' উত্তৰ নহয়: ই a : b ৰ প্ৰথম পদ b : c ৰ দ্বিতীয় পদৰ লগত যোৰায়। '6 : 5' উত্তৰ নহয়: ই দুয়ো প্ৰথম পদ পূৰণ কৰি 5 ক হৰ ধৰে। পৰীক্ষা: a/c = 2/3 × 4/5 = 8/15।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "a : b : c = 18 : 24 : 28, so a : c = 18 : 28 = 9 : 14.",
-      "as": "a : b : c = 18 : 24 : 28, গতিকে a : c = 18 : 28 = 9 : 14।"
+      "en": "Chain the ratios: a/c = (3/4) × (6/7) = 18/28 = 9/14, so a : c is 9 : 14. '18 : 28' is not the answer: it leaves the product unreduced. '3 : 7' is not the answer: it cancels the two 4s and the two 3s wrongly. '2 : 3' is not the answer: it has no basis in 18/28. Check: 3/4 × 6/7 = 9/14.",
+      "as": "অনুপাত শৃংখলাবদ্ধ কৰা: (3/4) × (6/7) = 18/28 = 9/14। '18 : 28' উত্তৰ নহয়: ই গুণফল সৰল নকৰে। '3 : 7' উত্তৰ নহয়: ই চাৰি আৰু তিনি ভুলকৈ বাতিল কৰে। '2 : 3' উত্তৰ নহয়: 18/28 ৰ লগত সম্পৰ্ক নাই। পৰীক্ষা: 3/4 × 6/7 = 9/14।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "a : d = (2 × 4 × 6) : (3 × 5 × 7) = 48 : 105 = 16 : 35.",
-      "as": "a : d = (2 × 4 × 6) : (3 × 5 × 7) = 48 : 105 = 16 : 35।"
+      "en": "Multiply all three links: a/d = (2/3) × (4/5) × (6/7) = 48/105 = 16/35. '8 : 35' is not the answer: it drops the first link and multiplies only 4/5 by 6/7. '16 : 21' is not the answer: it multiplies 2/3 by 8/7. '12 : 35' is not the answer: it multiplies 2/5 by 6/7. Check: 2/3 × 4/5 × 6/7 = 16/35.",
+      "as": "তিনিওটো যোগ পূৰণ কৰা: (2/3) × (4/5) × (6/7) = 48/105 = 16/35। '8 : 35' উত্তৰ নহয়: ই প্ৰথম যোগ পাহৰি মাথোঁ 4/5 × 6/7 কৰে। '16 : 21' উত্তৰ নহয়: ই 2/3 ক 8/7 ৰে পূৰণ কৰে। '12 : 35' উত্তৰ নহয়: ই 2/5 ক 6/7 ৰে পূৰণ কৰে। পৰীক্ষা: 2/3 × 4/5 × 6/7 = 16/35।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "B's share = (3/9) × 735 = ₹245.",
-      "as": "B ৰ অংশ = (3/9) × 735 = ₹245।"
+      "en": "The ratio 2 : 3 : 4 has nine parts, so one part is 735 ÷ 9 = ₹81.67 and B takes 3 × 81.67 = ₹245. '₹210' is not the answer: it gives B the two parts that belong to A. '₹280' is not the answer: it gives B the four parts that belong to C. '₹315' is not the answer: it takes 3/7 of ₹735. Check: ₹163.33 + ₹245 + ₹326.67 = ₹735.",
+      "as": "2 : 3 : 4 ৰ মুঠ ন খণ্ড, এখণ্ড 735 ÷ 9 = ₹81.67, B = 3 × 81.67 = ₹245। '₹210' উত্তৰ নহয়: ই A ৰ দুই খণ্ড B ক দিয়ে। '₹280' উত্তৰ নহয়: ই C ৰ চাৰি খণ্ড B ক দিয়ে। '₹315' উত্তৰ নহয়: ই ₹735 ৰ 3/7 লয়। পৰীক্ষা: ₹163.33 + ₹245 + ₹326.67 = ₹735।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A's share = (5/12) × 4500 = ₹1,875.",
-      "as": "A ৰ অংশ = (5/12) × 4500 = ₹1,875।"
+      "en": "The ratio 5 : 4 : 3 has twelve parts, so one part is 4500 ÷ 12 = ₹375 and the largest share is 5 × 375 = ₹1,875. '₹1,500' is not the answer: it takes 1/3 of the sum as if the shares were equal. '₹1,125' is not the answer: it gives the smallest share. '₹1,800' is not the answer: it takes 12% off ₹2,000 with no ratio. Check: ₹1,875 + ₹1,500 + ₹1,125 = ₹4,500.",
+      "as": "5 : 4 : 3 ৰ মুঠ বাৰ খণ্ড, এখণ্ড ₹375, ডাঙৰ ভাগ 5 × 375 = ₹1,875। '₹1,500' উত্তৰ নহয়: ই ভাগ সমান ধৰি মুঠৰ 1/3 লয়। '₹1,125' উত্তৰ নহয়: ই আটাইতকৈ সৰু ভাগ দিয়ে। '₹1,800' উত্তৰ নহয়: ই অনুপাত নোহোৱাকৈ ₹2,000 ৰ পৰা 12% কমায়। পৰীক্ষা: ₹1,875 + ₹1,500 + ₹1,125 = ₹4,500।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The larger number = (7/12) × 144 = 84.",
-      "as": "ডাঙৰ সংখ্যাটো = (7/12) × 144 = 84।"
+      "en": "The ratio 5 : 7 has twelve parts, so one part is 144 ÷ 12 = 12 and the larger number is 7 × 12 = 84. '60' is not the answer: it gives the smaller number. '72' is not the answer: it splits 144 into two equal halves. '90' is not the answer: it takes 5/8 of 144. Check: 60 + 84 = 144 in the ratio 5 : 7.",
+      "as": "5 : 7 ৰ মুঠ বাৰ খণ্ড, এখণ্ড 12, ডাঙৰ সংখ্যা 7 × 12 = 84। '60' উত্তৰ নহয়: ই সৰু সংখ্যাটো দিয়ে। '72' উত্তৰ নহয়: ই 144 ক দুভাগত সমান কৰে। '90' উত্তৰ নহয়: ই 144 ৰ 5/8 লয়। পৰীক্ষা: 60 + 84 = 144, অনুপাত 5 : 7।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The smaller number = (3/5) × 125 = 75.",
-      "as": "সৰু সংখ্যাটো = (3/5) × 125 = 75।"
+      "en": "The difference is 8 − 3 = 5 parts and it equals 125, so one part is 25 and the smaller number is 3 × 25 = 75. '200' is not the answer: it gives the larger number. '50' is not the answer: it divides 125 by 2.5. '100' is not the answer: it takes 4 parts of 25. Check: 200 − 75 = 125.",
+      "as": "পাৰ্থক্য 5 খণ্ড = 125, এখণ্ড 25, সৰু সংখ্যা 3 × 25 = 75। '200' উত্তৰ নহয়: ই ডাঙৰ সংখ্যাটো দিয়ে। '50' উত্তৰ নহয়: ই 125 ক 2.5 ৰে ভাগ কৰে। '100' উত্তৰ নহয়: ই 25 ৰ চাৰি খণ্ড লয়। পৰীক্ষা: 200 − 75 = 125।"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "4 : 6 = 10 : x gives x = (6 × 10) ÷ 4 = 15.",
-      "as": "4 : 6 = 10 : x ৰ পৰা x = (6 × 10) ÷ 4 = 15।"
+      "en": "The fourth proportional x satisfies 4 : 6 = 10 : x, so 4x = 60 and x = 15. '12' is not the answer: it sets 4 : 6 = x : 10. '18' is not the answer: it solves 4x = 72. '20' is not the answer: it doubles the 10. Check: 4 : 6 = 10 : 15.",
+      "as": "চতুৰ্থ সমানুপাতী x: 4 : 6 = 10 : x, গতিকে 4x = 60, x = 15। '12' উত্তৰ নহয়: ই 4 : 6 = x : 10 ধৰে। '18' উত্তৰ নহয়: ই 4x = 72 সমাধান কৰে। '20' উত্তৰ নহয়: ই 10 ক দুগুণ কৰে। পৰীক্ষা: 4 : 6 = 10 : 15।"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "x = (8 × 15) ÷ 5 = 24.",
-      "as": "x = (8 × 15) ÷ 5 = 24।"
+      "en": "The fourth proportional x satisfies 5 : 8 = 15 : x, so 5x = 120 and x = 24. '20' is not the answer: it sets 5 : 8 = x : 15. '30' is not the answer: it doubles the 15. '18' is not the answer: it solves 5x = 90. Check: 5 : 8 = 15 : 24.",
+      "as": "চতুৰ্থ সমানুপাতী x: 5 : 8 = 15 : x, 5x = 120, x = 24। '20' উত্তৰ নহয়: ই 5 : 8 = x : 15 ধৰে। '30' উত্তৰ নহয়: ই 15 ক দুগুণ কৰে। '18' উত্তৰ নহয়: ই 5x = 90 সমাধান কৰে। পৰীক্ষা: 5 : 8 = 15 : 24।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Mean proportional = √(9 × 25) = 15.",
-      "as": "মধ্যসমানুপাতী = √(9 × 25) = 15।"
+      "en": "The mean proportional is the square root of the product: √(9 × 25) = √225 = 15. '17' is not the answer: it takes the average 34/2 as the answer. '12' is not the answer: it takes √144. '20' is not the answer: it takes √400. Check: 9 : 15 = 15 : 25.",
+      "as": "মধ্যসমানুপাতী = √(9 × 25) = √225 = 15। '17' উত্তৰ নহয়: ই 34/2 গড়টোৱেই উত্তৰ দিয়ে। '12' উত্তৰ নহয়: ই √144 লয়। '20' উত্তৰ নহয়: ই √400 লয়। পৰীক্ষা: 9 : 15 = 15 : 25।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Mean proportional = √(25 × 49) = 35.",
-      "as": "মধ্যসমানুপাতী = √(25 × 49) = 35।"
+      "en": "The mean proportional is √(25 × 49) = √1225 = 35. '30' is not the answer: it takes √900. '40' is not the answer: it takes √1600. '25' is not the answer: it copies the first number. Check: 25 : 35 = 35 : 49.",
+      "as": "মধ্যসমানুপাতী = √(25 × 49) = √1225 = 35। '30' উত্তৰ নহয়: ই √900 লয়। '40' উত্তৰ নহয়: ই √1600 লয়। '25' উত্তৰ নহয়: ই প্ৰথম সংখ্যাটোৱেই দিয়ে। পৰীক্ষা: 25 : 35 = 35 : 49।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "4 : 6 = 6 : x gives x = (6 × 6) ÷ 4 = 9.",
-      "as": "4 : 6 = 6 : x ৰ পৰা x = (6 × 6) ÷ 4 = 9।"
+      "en": "The third proportional x satisfies 4 : 6 = 6 : x, so 4x = 36 and x = 9. '8' is not the answer: it adds the 4 to the 6 and subtracts 2. '12' is not the answer: it doubles the 6. '6' is not the answer: it copies the middle term. Check: 4 : 6 = 6 : 9.",
+      "as": "তৃতীয় সমানুপাতী x: 4 : 6 = 6 : x, 4x = 36, x = 9। '8' উত্তৰ নহয়: ই 6 ৰ লগত 4 যোগ কৰি 2 বিয়োগ কৰে। '12' উত্তৰ নহয়: ই 6 ক দুগুণ কৰে। '6' উত্তৰ নহয়: ই মধ্যপদটোৱেই দিয়ে। পৰীক্ষা: 4 : 6 = 6 : 9।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "x = (25 × 21) ÷ 15 = 35.",
-      "as": "x = (25 × 21) ÷ 15 = 35।"
+      "en": "Cross-multiply 15 : 25 = 21 : x to get 15x = 525, so x = 35. '30' is not the answer: it solves 15x = 450. '40' is not the answer: it solves 15x = 600. '28' is not the answer: it takes the ratio as 3 : 4 and solves 3x = 84. Check: 15 : 25 = 21 : 35.",
+      "as": "বজ্ৰগুণন: 15x = 25 × 21 = 525, x = 35। '30' উত্তৰ নহয়: ই 15x = 450 সমাধান কৰে। '40' উত্তৰ নহয়: ই 15x = 600 সমাধান কৰে। '28' উত্তৰ নহয়: ই অনুপাত 3 : 4 ধৰি 3x = 84 সমাধান কৰে। পৰীক্ষা: 15 : 25 = 21 : 35।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Compound ratio = (2 × 4) : (3 × 5) = 8 : 15.",
-      "as": "যৌগিক অনুপাত = (2 × 4) : (3 × 5) = 8 : 15।"
+      "en": "A compound ratio multiplies the corresponding terms: (2 × 4) : (3 × 5) = 8 : 15. '6 : 20' is not the answer: it multiplies 2 by 3 and 4 by 5. '2 : 5' is not the answer: it cancels the 3 and the 4 away. '4 : 15' is not the answer: it squares the first term only. Check: 8 : 15.",
+      "as": "যৌগিক অনুপাতত পদবোৰ পূৰণ কৰা: (2 × 4) : (3 × 5) = 8 : 15। '6 : 20' উত্তৰ নহয়: ই 2 × 3 আৰু 4 × 5 কৰে। '2 : 5' উত্তৰ নহয়: ই 3 আৰু 4 বাতিল কৰে। '4 : 15' উত্তৰ নহয়: ই মাথোঁ প্ৰথম পদৰ বৰ্গ কৰে। পৰীক্ষা: 8 : 15।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Duplicate ratio = 4² : 5² = 16 : 25.",
-      "as": "দ্বিগুণ অনুপাত = 4² : 5² = 16 : 25।"
+      "en": "The duplicate ratio squares each term: 4² : 5² = 16 : 25. '8 : 10' is not the answer: it doubles the terms instead of squaring them. '2 : 5' is not the answer: it takes the square root of the first term only. '64 : 125' is not the answer: it cubes the terms. Check: 16 : 25.",
+      "as": "দ্বিগুণ অনুপাতত প্ৰতিটো পদৰ বৰ্গ: 16 : 25। '8 : 10' উত্তৰ নহয়: ই বৰ্গ নকৰি দুগুণ কৰে। '2 : 5' উত্তৰ নহয়: ই মাথোঁ প্ৰথম পদৰ বৰ্গমূল লয়। '64 : 125' উত্তৰ নহয়: ই পদবোৰৰ ঘন কৰে। পৰীক্ষা: 16 : 25।"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Sub-duplicate ratio = √81 : √49 = 9 : 7.",
-      "as": "উপ-দ্বিগুণ অনুপাত = √81 : √49 = 9 : 7।"
+      "en": "The sub-duplicate ratio takes the square root of each term: √81 : √49 = 9 : 7. '81 : 49' is not the answer: it repeats the given ratio. '3 : 7' is not the answer: it takes the square root of the first term only. '9 : 49' is not the answer: it takes the square root of the first term only and leaves the second. Check: 9 : 7.",
+      "as": "উপ-দ্বিগুণ অনুপাতত প্ৰতিটো পদৰ বৰ্গমূল: 9 : 7। '81 : 49' উত্তৰ নহয়: ই দিয়া অনুপাতটোৱেই পুনৰায় দিয়ে। '3 : 7' উত্তৰ নহয়: ই মাথোঁ প্ৰথম পদৰ বৰ্গমূল লয়। '9 : 49' উত্তৰ নহয়: ই প্ৰথম পদৰ বৰ্গমূল লৈ দ্বিতীয়টো ৰাখে। পৰীক্ষা: 9 : 7।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Triplicate ratio = 2³ : 3³ = 8 : 27.",
-      "as": "ত্ৰিগুণ অনুপাত = 2³ : 3³ = 8 : 27।"
+      "en": "The triplicate ratio cubes each term: 2³ : 3³ = 8 : 27. '6 : 9' is not the answer: it triples the terms instead of cubing them. '4 : 9' is not the answer: it squares the terms. '8 : 9' is not the answer: it cubes the first term only. Check: 8 : 27.",
+      "as": "ত্ৰিগুণ অনুপাতত প্ৰতিটো পদৰ ঘন: 8 : 27। '6 : 9' উত্তৰ নহয়: ই ঘন নকৰি তিনি গুণ কৰে। '4 : 9' উত্তৰ নহয়: ই পদবোৰৰ বৰ্গ কৰে। '8 : 9' উত্তৰ নহয়: ই মাথোঁ প্ৰথম পদৰ ঘন কৰে। পৰীক্ষা: 8 : 27।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Put a = 2, b = 3: (10 + 9) : (10 − 9) = 19 : 1.",
-      "as": "a = 2, b = 3 ধৰক: (10 + 9) : (10 − 9) = 19 : 1।"
+      "en": "Put a = 2k and b = 3k: 5a + 3b = 10k + 9k = 19k and 5a − 3b = 10k − 9k = k, so the ratio is 19 : 1. '1 : 19' is not the answer: it reverses the order of the two results. '19 : 11' is not the answer: it takes the difference as 11k. '11 : 19' is not the answer: it adds the coefficients 5 and 6. Check: 19k : k = 19 : 1.",
+      "as": "a = 2k, b = 3k ধৰা: 19k আৰু k, গতিকে 19 : 1। '1 : 19' উত্তৰ নহয়: ই দুয়ো ফলৰ ক্ৰম ওভোতায়। '19 : 11' উত্তৰ নহয়: ই পাৰ্থক্য 11k ধৰে। '11 : 19' উত্তৰ নহয়: ই 5 আৰু 6 সহগ যোগ কৰে। পৰীক্ষা: 19k : k = 19 : 1।"
     }
   },
   {
@@ -547,26 +547,26 @@
     },
     "options": [
       {
-        "en": "1 : 8",
-        "as": "1 : 8"
-      },
-      {
         "en": "8 : 1",
         "as": "8 : 1"
       },
       {
-        "en": "8 : 3",
-        "as": "8 : 3"
+        "en": "4 : 1",
+        "as": "4 : 1"
       },
       {
-        "en": "3 : 8",
-        "as": "3 : 8"
+        "en": "1 : 4",
+        "as": "1 : 4"
+      },
+      {
+        "en": "3 : 4",
+        "as": "3 : 4"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Put a = 3, b = 4: (12 + 20) : (12 − 20) = 32 : −8 = 8 : 1 in magnitude.",
-      "as": "a = 3, b = 4 ধৰক: (12 + 20) : (12 − 20) = 32 : −8, পৰিমাণত 8 : 1।"
+      "en": "Put a = 3k and b = 4k: 4a + 5b = 12k + 20k = 32k and 4a − 5b = 12k − 20k = −8k, so the ratio has the size 32 : 8 = 4 : 1. '8 : 1' is not the answer: it takes the difference as 4k instead of 8k. '1 : 4' is not the answer: it reverses the order of the two results. '3 : 4' is not the answer: it repeats the given ratio. Check: 32k against 8k gives 4 : 1.",
+      "as": "a = 3k, b = 4k ধৰা: 32k আৰু −8k, গতিকে অনুপাতৰ মান 4 : 1। '8 : 1' উত্তৰ নহয়: ই পাৰ্থক্য 8k ৰ সলনি 4k ধৰে। '1 : 4' উত্তৰ নহয়: ই দুয়ো ফলৰ ক্ৰম ওভোতায়। '3 : 4' উত্তৰ নহয়: ই দিয়া অনুপাতটোৱেই দিয়ে। পৰীক্ষা: 32k আৰু 8k ৰ অনুপাত 4 : 1।"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = (1/15) × 1050 = ₹70.",
-      "as": "পাৰ্থক্য = (1/15) × 1050 = ₹70।"
+      "en": "The ratio 7 : 8 has fifteen parts, so one part is 1050 ÷ 15 = ₹70 and the difference of one part is ₹70. '₹140' is not the answer: it takes the difference as two parts. '₹50' is not the answer: it divides ₹1,050 by 21. '₹80' is not the answer: it takes 8% of ₹1,000. Check: ₹490 and ₹560 differ by ₹70.",
+      "as": "7 : 8 ৰ পোন্ধৰ খণ্ড, এখণ্ড ₹70, পাৰ্থক্য এখণ্ড = ₹70। '₹140' উত্তৰ নহয়: ই পাৰ্থক্য দুই খণ্ড ধৰে। '₹50' উত্তৰ নহয়: ই ₹1,050 ক 21 ৰে ভাগ কৰে। '₹80' উত্তৰ নহয়: ই ₹1,000 ৰ 8% লয়। পৰীক্ষা: ₹490 আৰু ₹560 ৰ পাৰ্থক্য ₹70।"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "B's age = (5/4) × 20 = 25 years.",
-      "as": "B ৰ বয়স = (5/4) × 20 = 25 বছৰ।"
+      "en": "Four parts of the ratio stand for 20 years, so one part is 5 years and B is 5 × 5 = 25 years. '24 years' is not the answer: it adds 4 years to the 20. '30 years' is not the answer: it adds 10 years to the 20. '28 years' is not the answer: it adds 8 years to the 20. Check: 20 : 25 = 4 : 5.",
+      "as": "অনুপাতৰ চাৰি খণ্ড = 20 বছৰ, এখণ্ড 5 বছৰ, B = 25 বছৰ। '24 years' উত্তৰ নহয়: ই 20 ত 4 বছৰ যোগ কৰে। '30 years' উত্তৰ নহয়: ই 20 ত 10 বছৰ যোগ কৰে। '28 years' উত্তৰ নহয়: ই 20 ত 8 বছৰ যোগ কৰে। পৰীক্ষা: 20 : 25 = 4 : 5।"
     }
   },
   {
@@ -655,8 +655,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "(3x + 8) : (2x + 8) = 5 : 4 gives 12x + 32 = 10x + 40, so x = 4 and A is 12.",
-      "as": "(3x + 8) : (2x + 8) = 5 : 4 ৰ পৰা 12x + 32 = 10x + 40, গতিকে x = 4 আৰু A ৰ বয়স 12।"
+      "en": "Write the ages as 3k and 2k; then (3k + 8)/(2k + 8) = 5/4 gives 12k + 32 = 10k + 40, so k = 4 and A is 12 years. '16 years' is not the answer: it solves 12k + 32 = 10k + 48. '20 years' is not the answer: it takes 5 parts of 4 years. '8 years' is not the answer: it takes 2 parts of 4 years. Check: 12 + 8 = 20 and 8 + 8 = 16, a ratio of 5 : 4.",
+      "as": "বয়স 3k আৰু 2k; (3k + 8)/(2k + 8) = 5/4 → 12k + 32 = 10k + 40 → k = 4, A = 12 বছৰ। '16 years' উত্তৰ নহয়: ই 12k + 32 = 10k + 48 সমাধান কৰে। '20 years' উত্তৰ নহয়: ই 4 বছৰৰ পাঁচ খণ্ড লয়। '8 years' উত্তৰ নহয়: ই 4 বছৰৰ দুই খণ্ড লয়। পৰীক্ষা: 20 আৰু 16 ৰ অনুপাত 5 : 4।"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(7x + 12) : (9x + 12) = 5 : 6 gives 42x + 72 = 45x + 60, so x = 4 and the numbers are 28 and 36.",
-      "as": "(7x + 12) : (9x + 12) = 5 : 6 ৰ পৰা 42x + 72 = 45x + 60, গতিকে x = 4 আৰু সংখ্যা 28 আৰু 36।"
+      "en": "Write the numbers as 7k and 9k; then (7k + 12)/(9k + 12) = 5/6 gives 42k + 72 = 45k + 60, so k = 4 and the smaller number is 28. '36' is not the answer: it gives the larger number. '63' is not the answer: it takes 9 parts of 7. '84' is not the answer: it takes 7 parts of 12. Check: 28 + 12 = 40 and 36 + 12 = 48, a ratio of 5 : 6.",
+      "as": "সংখ্যা 7k, 9k; (7k + 12)/(9k + 12) = 5/6 → 42k + 72 = 45k + 60 → k = 4, সৰু সংখ্যা 28। '36' উত্তৰ নহয়: ই ডাঙৰ সংখ্যাটো দিয়ে। '63' উত্তৰ নহয়: ই 7 ৰ ন খণ্ড লয়। '84' উত্তৰ নহয়: ই 12 ৰ সাত খণ্ড লয়। পৰীক্ষা: 40 আৰু 48 ৰ অনুপাত 5 : 6।"
     }
   },
   {
@@ -698,25 +698,25 @@
     "options": [
       {
         "en": "24 and 30",
-        "as": "24 and 30"
+        "as": "24 আৰু 30"
       },
       {
         "en": "40 and 50",
-        "as": "40 and 50"
+        "as": "40 আৰু 50"
       },
       {
         "en": "32 and 40",
-        "as": "32 and 40"
+        "as": "32 আৰু 40"
       },
       {
         "en": "16 and 20",
-        "as": "16 and 20"
+        "as": "16 আৰু 20"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "(4x − 8) : (5x − 8) = 3 : 4 gives 16x − 32 = 15x − 24, so x = 8 and the numbers are 32 and 40.",
-      "as": "(4x − 8) : (5x − 8) = 3 : 4 ৰ পৰা 16x − 32 = 15x − 24, গতিকে x = 8 আৰু সংখ্যা 32 আৰু 40।"
+      "en": "Write the numbers as 4k and 5k; then (4k − 8)/(5k − 8) = 3/4 gives 16k − 32 = 15k − 24, so k = 8 and the numbers are 32 and 40. '24 and 30' is not the answer: it takes k = 6. '40 and 50' is not the answer: it takes k = 10. '16 and 20' is not the answer: it takes k = 4. Check: 24 : 32 = 3 : 4 after subtracting 8 from 32 and 40.",
+      "as": "সংখ্যা 4k, 5k; (4k − 8)/(5k − 8) = 3/4 → 16k − 32 = 15k − 24 → k = 8, সংখ্যা 32 আৰু 40। '24 and 30' উত্তৰ নহয়: ই k = 6 ধৰে। '40 and 50' উত্তৰ নহয়: ই k = 10 ধৰে। '16 and 20' উত্তৰ নহয়: ই k = 4 ধৰে। পৰীক্ষা: 32 আৰু 40 ৰ পৰা 8 বিয়োগ কৰিলে 24 : 32 = 3 : 4।"
     }
   },
   {
@@ -745,8 +745,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With 5k, 6k and 8k coins the value is 5k + 3k + 2k = 10k = 630, so k = 63 and the ₹1 coins number 5 × 63 = 315.",
-      "as": "5k, 6k আৰু 8k মুদ্ৰাৰ মান 5k + 3k + 2k = 10k = 630, গতিকে k = 63 আৰু ₹1 মুদ্ৰাৰ সংখ্যা 5 × 63 = 315।"
+      "en": "The value ratio is 5 × 100 : 6 × 50 : 8 × 25 = 500 : 300 : 200, that is 10 units of ₹63, so the ₹1 coins number 5 × 63 = 315. '240' is not the answer: it takes the number of 50-paise coins as 6 × 40. '360' is not the answer: it takes 8 × 45 of the 25-paise coins as the answer. '180' is not the answer: it counts 3 units of 60. Check: 315 + 378 + 504 coins of 50 and 25 paise give ₹630.",
+      "as": "মূল্যৰ অনুপাত 500 : 300 : 200 = 10 একক; 630/10 = 63, ₹1 মুদ্ৰা 5 × 63 = 315। '240' উত্তৰ নহয়: ই 6 × 40 য়ে 50 পইচাৰ মুদ্ৰা ধৰে। '360' উত্তৰ নহয়: ই 25 পইচাৰ 8 × 45 মুদ্ৰা উত্তৰ দিয়ে। '180' উত্তৰ নহয়: ই 60 ৰ তিনি একক গণে। পৰীক্ষা: 315, 378 আৰু 504 মুদ্ৰাৰে মুঠ ₹630 হয়।"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A : B : C = 2 : 3 : 12, so C = (12/17) × 680 = ₹480.",
-      "as": "A : B : C = 2 : 3 : 12, গতিকে C = (12/17) × 680 = ₹480।"
+      "en": "C is 4B and A is 2B/3, so A : B : C = 2 : 3 : 12, seventeen parts in all, and C takes 680 × 12/17 = ₹480. '₹360' is not the answer: it takes C as 3 parts of 40 with B. '₹120' is not the answer: it gives C 3 parts of 40. '₹240' is not the answer: it takes C as 6 parts of 40. Check: ₹80 + ₹120 + ₹480 = ₹680.",
+      "as": "C = 4B, A = 2B/3, গতিকে A : B : C = 2 : 3 : 12, মুঠ 17 খণ্ড, C = 680 × 12/17 = ₹480। '₹360' উত্তৰ নহয়: ই B ৰ সৈতে C ক 3 খণ্ড ধৰে। '₹120' উত্তৰ নহয়: ই C ক 40 ৰ তিনি খণ্ড দিয়ে। '₹240' উত্তৰ নহয়: ই C ক 40 ৰ ছয় খণ্ড ধৰে। পৰীক্ষা: ₹80 + ₹120 + ₹480 = ₹680।"
     }
   },
   {
@@ -805,8 +805,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Divide by LCM 60: A : B : C = 60/3 : 60/4 : 60/5 = 20 : 15 : 12.",
-      "as": "ল.সা.গু. 60 ৰে হৰণ কৰক: A : B : C = 60/3 : 60/4 : 60/5 = 20 : 15 : 12।"
+      "en": "Take the common value as the LCM 60: A = 60/3 = 20, B = 60/4 = 15 and C = 60/5 = 12, so A : B : C is 20 : 15 : 12. '3 : 4 : 5' is not the answer: it copies the coefficients instead of their reciprocals. '5 : 4 : 3' is not the answer: it reverses the coefficients. '12 : 15 : 20' is not the answer: it takes the reciprocals in the wrong order. Check: 3 × 20 = 4 × 15 = 5 × 12 = 60.",
+      "as": "সাধাৰণ মান 60 ধৰা: A = 20, B = 15, C = 12, গতিকে 20 : 15 : 12। '3 : 4 : 5' উত্তৰ নহয়: ই সহগবোৰৰ ওলোটা নলৈ সহগবোৰেই দিয়ে। '5 : 4 : 3' উত্তৰ নহয়: ই সহগবোৰ ওভোতায়। '12 : 15 : 20' উত্তৰ নহয়: ই ওলোটা মান ভুল ক্ৰমত লয়। পৰীক্ষা: 3 × 20 = 4 × 15 = 5 × 12 = 60।"
     }
   },
   {
@@ -835,8 +835,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A : D = (1 × 3 × 5) : (2 × 4 × 6) = 15 : 48 = 5 : 16.",
-      "as": "A : D = (1 × 3 × 5) : (2 × 4 × 6) = 15 : 48 = 5 : 16।"
+      "en": "Chain the three links: a/d = (1/2) × (3/4) × (5/6) = 15/48 = 5/16. '1 : 6' is not the answer: it multiplies the two last terms and ignores the middle link. '5 : 12' is not the answer: it drops the b : c link. '3 : 16' is not the answer: it multiplies 3/4 by 5/6 only. Check: 1/2 × 3/4 × 5/6 = 5/16.",
+      "as": "তিনিওটো যোগ: (1/2) × (3/4) × (5/6) = 15/48 = 5/16। '1 : 6' উত্তৰ নহয়: ই শেষৰ দুটা পদ পূৰণ কৰি মাজৰ যোগ পাহৰে। '5 : 12' উত্তৰ নহয়: ই b : c যোগটো পাহৰে। '3 : 16' উত্তৰ নহয়: ই মাথোঁ 3/4 × 5/6 কৰে। পৰীক্ষা: 1/2 × 3/4 × 5/6 = 5/16।"
     }
   },
   {
@@ -865,8 +865,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Boys = (7/5) × 300 = 420.",
-      "as": "ল'ৰা = (7/5) × 300 = 420।"
+      "en": "Five parts of the ratio stand for 300 girls, so one part is 60 and the boys are 7 × 60 = 420. '360' is not the answer: it takes the boys as 6 parts of 60. '400' is not the answer: it adds 100 to the 300. '350' is not the answer: it adds 50 to the 300. Check: 420 : 300 = 7 : 5.",
+      "as": "অনুপাতৰ পাঁচ খণ্ড = 300, এখণ্ড 60, ল'ৰা 7 × 60 = 420। '360' উত্তৰ নহয়: ই ল'ৰাক 60 ৰ ছয় খণ্ড ধৰে। '400' উত্তৰ নহয়: ই 300 ত 100 যোগ কৰে। '350' উত্তৰ নহয়: ই 300 ত 50 যোগ কৰে। পৰীক্ষা: 420 : 300 = 7 : 5।"
     }
   },
   {
@@ -895,8 +895,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The numbers are 3x and 5x with LCM 15x = 150, so x = 10 and the smaller is 30.",
-      "as": "সংখ্যা দুটা 3x আৰু 5x, ল.সা.গু. 15x = 150, গতিকে x = 10 আৰু সৰুটো 30।"
+      "en": "Write the numbers as 3k and 5k; their LCM is 15k = 150, so k = 10 and the smaller number is 3 × 10 = 30. '45' is not the answer: it takes the LCM as 10k. '60' is not the answer: it gives the larger number. '15' is not the answer: it takes k as the answer. Check: LCM of 30 and 50 is 150.",
+      "as": "সংখ্যা 3k, 5k; LCM = 15k = 150, k = 10, সৰু সংখ্যা 30। '45' উত্তৰ নহয়: ই LCM = 10k ধৰে। '60' উত্তৰ নহয়: ই ডাঙৰ সংখ্যাটো দিয়ে। '15' উত্তৰ নহয়: ই k ৰ মানটোৱেই উত্তৰ দিয়ে। পৰীক্ষা: 30 আৰু 50 ৰ LCM = 150।"
     }
   },
   {
@@ -925,8 +925,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "5x − 2y = 1200 and 4x − y = 1200 give x = 400, so A's income = ₹2,000.",
-      "as": "5x − 2y = 1200 আৰু 4x − y = 1200 ৰ পৰা x = 400, গতিকে A ৰ আয় = ₹2,000।"
+      "en": "Write the incomes as 5k and 4k and the expenditures as 2m and m; then 5k − 2m = 1200 and 4k − m = 1200 give k = 400, so A earns 5 × 400 = ₹2,000. '₹2,400' is not the answer: it takes k = 480. '₹1,600' is not the answer: it gives B's income. '₹1,800' is not the answer: it takes k = 360. Check: ₹2,000 − ₹800 = ₹1,200 saved by A.",
+      "as": "আয় 5k, 4k আৰু খৰচ 2m, m; 5k − 2m = 1200, 4k − m = 1200 → k = 400, A = ₹2,000। '₹2,400' উত্তৰ নহয়: ই k = 480 ধৰে। '₹1,600' উত্তৰ নহয়: ই B ৰ আয় দিয়ে। '₹1,800' উত্তৰ নহয়: ই k = 360 ধৰে। পৰীক্ষা: A ৰ সাঁচ ₹2,000 − ₹800 = ₹1,200।"
     }
   },
   {
@@ -955,8 +955,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "4x − 3y = 600 and 3x − 2y = 600 give x = 600, so A's income = ₹2,400.",
-      "as": "4x − 3y = 600 আৰু 3x − 2y = 600 ৰ পৰা x = 600, গতিকে A ৰ আয় = ₹2,400।"
+      "en": "Write the incomes as 4k and 3k and the expenditures as 3m and 2m; then 4k − 3m = 600 and 3k − 2m = 600 give k = 600, so A earns 4 × 600 = ₹2,400. '₹1,800' is not the answer: it takes k = 450. '₹3,000' is not the answer: it takes k = 750. '₹2,000' is not the answer: it takes k = 500. Check: ₹2,400 − ₹1,800 = ₹600 saved by A.",
+      "as": "আয় 4k, 3k আৰু খৰচ 3m, 2m; 4k − 3m = 600, 3k − 2m = 600 → k = 600, A = ₹2,400। '₹1,800' উত্তৰ নহয়: ই k = 450 ধৰে। '₹3,000' উত্তৰ নহয়: ই k = 750 ধৰে। '₹2,000' উত্তৰ নহয়: ই k = 500 ধৰে। পৰীক্ষা: A ৰ সাঁচ ₹2,400 − ₹1,800 = ₹600।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Second speed = 450 ÷ 5 = 90 km/h, so the first is (7/9) × 90 = 70 km/h.",
-      "as": "দ্বিতীয় গতি = 450 ÷ 5 = 90 কিমি/ঘণ্টা, গতিকে প্ৰথম = (7/9) × 90 = 70 কিমি/ঘণ্টা।"
+      "en": "The second train runs 450 km in 5 hours, so its speed is 90 km/h; the first is 7/9 of that, 70 km/h. '63 km/h' is not the answer: it takes 7/10 of 90. '81 km/h' is not the answer: it takes 9/10 of 90. '75 km/h' is not the answer: it takes 5/6 of 90. Check: 70 : 90 = 7 : 9.",
+      "as": "দ্বিতীয় ৰে'লগাড়ীৰ গতি 450/5 = 90 km/h; প্ৰথমৰ গতি 7/9 × 90 = 70 km/h। '63 km/h' উত্তৰ নহয়: ই 90 ৰ 7/10 লয়। '81 km/h' উত্তৰ নহয়: ই 90 ৰ 9/10 লয়। '75 km/h' উত্তৰ নহয়: ই 90 ৰ 5/6 লয়। পৰীক্ষা: 70 : 90 = 7 : 9।"
     }
   },
   {
@@ -1015,8 +1015,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "C's share = (4/9) × 9300 = ₹4,133.33.",
-      "as": "C ৰ অংশ = (4/9) × 9300 = ₹4,133.33।"
+      "en": "The ratio 2 : 3 : 4 has nine parts, so one part is 9300 ÷ 9 = ₹1,033.33 and C takes 4 × 1,033.33 = ₹4,133.33. '₹3,100' is not the answer: it gives C the three parts that belong to B. '₹4,650' is not the answer: it takes C as half of ₹9,300. '₹2,325' is not the answer: it takes C as a quarter of ₹9,300. Check: ₹2,066.67 + ₹3,100 + ₹4,133.33 = ₹9,300.",
+      "as": "2 : 3 : 4 ৰ ন খণ্ড, এখণ্ড ₹1,033.33, C = 4 × 1,033.33 = ₹4,133.33। '₹3,100' উত্তৰ নহয়: ই B ৰ তিনি খণ্ড C ক দিয়ে। '₹4,650' উত্তৰ নহয়: ই C ক ₹9,300 ৰ আধা দিয়ে। '₹2,325' উত্তৰ নহয়: ই C ক ₹9,300 ৰ চতুৰ্থাংশ দিয়ে। পৰীক্ষা: ₹2,066.67 + ₹3,100 + ₹4,133.33 = ₹9,300।"
     }
   },
   {
@@ -1045,8 +1045,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "x : z = (5 × 8) : (6 × 9) = 40 : 54 = 20 : 27.",
-      "as": "x : z = (5 × 8) : (6 × 9) = 40 : 54 = 20 : 27।"
+      "en": "Chain the ratios: x/z = (5/6) × (8/9) = 40/54 = 20/27. '5 : 9' is not the answer: it cancels the two 8s and keeps 5 over 9. '40 : 54' is not the answer: it leaves the product unreduced. '15 : 16' is not the answer: it adds the two ratios. Check: 5/6 × 8/9 = 20/27.",
+      "as": "শৃংখল: (5/6) × (8/9) = 40/54 = 20/27। '5 : 9' উত্তৰ নহয়: ই 8 বাতিল কৰি 5/9 ধৰে। '40 : 54' উত্তৰ নহয়: ই গুণফল সৰল নকৰে। '15 : 16' উত্তৰ নহয়: ই দুয়ো অনুপাত যোগ কৰে। পৰীক্ষা: 5/6 × 8/9 = 20/27।"
     }
   },
   {
@@ -1075,8 +1075,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "(6x − 4) : (7x − 4) = 5 : 6 gives 36x − 24 = 35x − 20, so x = 4 and A is 24.",
-      "as": "(6x − 4) : (7x − 4) = 5 : 6 ৰ পৰা 36x − 24 = 35x − 20, গতিকে x = 4 আৰু A ৰ বয়স 24।"
+      "en": "Write the ages as 6k and 7k; four years ago (6k − 4)/(7k − 4) = 5/6 gives 36k − 24 = 35k − 20, so k = 4 and A is 24 years. '18 years' is not the answer: it takes k = 3. '28 years' is not the answer: it gives B's age. '30 years' is not the answer: it takes k = 5. Check: 20 : 24 = 5 : 6 four years ago.",
+      "as": "বয়স 6k, 7k; (6k − 4)/(7k − 4) = 5/6 → 36k − 24 = 35k − 20 → k = 4, A = 24 বছৰ। '18 years' উত্তৰ নহয়: ই k = 3 ধৰে। '28 years' উত্তৰ নহয়: ই B ৰ বয়স দিয়ে। '30 years' উত্তৰ নহয়: ই k = 5 ধৰে। পৰীক্ষা: চাৰি বছৰ আগে 20 : 24 = 5 : 6।"
     }
   },
   {
@@ -1105,8 +1105,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A : B : C = 1 : 2 : 4, so B = (2/7) × 1750 = ₹500.",
-      "as": "A : B : C = 1 : 2 : 4, গতিকে B = (2/7) × 1750 = ₹500।"
+      "en": "A is half of B and B is half of C, so A : B : C = 1 : 2 : 4, seven parts in all, and B takes 1750 × 2/7 = ₹500. '₹250' is not the answer: it gives A's share. '₹1,000' is not the answer: it gives C's share. '₹450' is not the answer: it takes 18% of ₹1,750. Check: ₹250 + ₹500 + ₹1,000 = ₹1,750.",
+      "as": "A = B/2, B = C/2 → 1 : 2 : 4, সাত খণ্ড, B = 1750 × 2/7 = ₹500। '₹250' উত্তৰ নহয়: ই A ৰ ভাগ দিয়ে। '₹1,000' উত্তৰ নহয়: ই C ৰ ভাগ দিয়ে। '₹450' উত্তৰ নহয়: ই ₹1,750 ৰ 18% লয়। পৰীক্ষা: ₹250 + ₹500 + ₹1,000 = ₹1,750।"
     }
   },
   {
@@ -1135,8 +1135,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Multiply both terms by 12: (3/4) × 12 : (5/6) × 12 = 9 : 10.",
-      "as": "দুয়োটা পদ 12 ৰে পূৰণ কৰক: (3/4) × 12 : (5/6) × 12 = 9 : 10।"
+      "en": "Clear the fractions: (3/4) : (5/6) = 18 : 20 = 9 : 10. '5 : 6' is not the answer: it keeps only the second fraction. '3 : 5' is not the answer: it cancels the 4 and the 6 and pairs the numerators. '10 : 9' is not the answer: it inverts the true ratio. Check: 9/10 = 0.9 = 0.75/0.8333.",
+      "as": "ভগ্নাংশ আঁতৰোৱা: (3/4) : (5/6) = 18 : 20 = 9 : 10। '5 : 6' উত্তৰ নহয়: ই মাথোঁ দ্বিতীয় ভগ্নাংশটো ৰাখে। '3 : 5' উত্তৰ নহয়: ই 4 আৰু 6 বাতিল কৰি লৱণকবোৰ যোৰায়। '10 : 9' উত্তৰ নহয়: ই শুদ্ধ অনুপাতটো ওভোতায়। পৰীক্ষা: 9/10 = 0.9, যি 0.75 : 0.8333 ৰ সমান।"
     }
   },
   {
@@ -1165,8 +1165,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "0.6 : 0.8 = 6 : 8 = 3 : 4.",
-      "as": "0.6 : 0.8 = 6 : 8 = 3 : 4।"
+      "en": "Multiply both terms by 10 to get 6 : 8, then divide by 2 for 3 : 4. '6 : 8' is not the answer: it stops before reducing the ratio. '2 : 3' is not the answer: it inverts the ratio. '4 : 5' is not the answer: it rounds 0.6 and 0.8 upwards. Check: 0.6 : 0.8 = 3 : 4.",
+      "as": "দুয়ো পদ 10 ৰে পূৰণ কৰি 6 : 8, তাৰ পিছত 2 ৰে ভাগ কৰি 3 : 4। '6 : 8' উত্তৰ নহয়: ই অনুপাত সৰল নকৰাকৈ ৰখে। '2 : 3' উত্তৰ নহয়: ই অনুপাত ওভোতায়। '4 : 5' উত্তৰ নহয়: ই 0.6 আৰু 0.8 ওপৰলৈ ঘূৰায়। পৰীক্ষা: 0.6 : 0.8 = 3 : 4।"
     }
   },
   {
@@ -1195,8 +1195,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(4x + 8) : (3x + 8) = 6 : 5 gives 20x + 40 = 18x + 48, so x = 4 and B is 12.",
-      "as": "(4x + 8) : (3x + 8) = 6 : 5 ৰ পৰা 20x + 40 = 18x + 48, গতিকে x = 4 আৰু B ৰ বয়স 12।"
+      "en": "Write the ages as 4k and 3k; after 8 years (4k + 8)/(3k + 8) = 6/5 gives 20k + 40 = 18k + 48, so k = 4 and B is 12 years. '16 years' is not the answer: it gives A's age. '20 years' is not the answer: it takes k = 5. '15 years' is not the answer: it takes k = 3.75. Check: 24 : 20 = 6 : 5 after eight years.",
+      "as": "বয়স 4k, 3k; (4k + 8)/(3k + 8) = 6/5 → 20k + 40 = 18k + 48 → k = 4, B = 12 বছৰ। '16 years' উত্তৰ নহয়: ই A ৰ বয়স দিয়ে। '20 years' উত্তৰ নহয়: ই k = 5 ধৰে। '15 years' উত্তৰ নহয়: ই k = 3.75 ধৰে। পৰীক্ষা: আঠ বছৰৰ পিছত 24 : 20 = 6 : 5।"
     }
   },
   {
@@ -1225,8 +1225,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total = (12/3) × 600 = ₹2,400.",
-      "as": "মুঠ = (12/3) × 600 = ₹2,400।"
+      "en": "Three parts stand for ₹600, so one part is ₹200 and the whole of twelve parts is 12 × 200 = ₹2,400. '₹1,800' is not the answer: it takes nine parts of 200. '₹2,000' is not the answer: it takes ten parts of 200. '₹2,200' is not the answer: it takes eleven parts of 200. Check: ₹600 + ₹800 + ₹1,000 = ₹2,400.",
+      "as": "তিনি খণ্ড = ₹600, এখণ্ড ₹200, মুঠ বাৰ খণ্ড = ₹2,400। '₹1,800' উত্তৰ নহয়: ই 200 ৰ ন খণ্ড লয়। '₹2,000' উত্তৰ নহয়: ই 200 ৰ দহ খণ্ড লয়। '₹2,200' উত্তৰ নহয়: ই 200 ৰ এঘাৰ খণ্ড লয়। পৰীক্ষা: ₹600 + ₹800 + ₹1,000 = ₹2,400।"
     }
   },
   {
@@ -1255,8 +1255,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The numbers are 21 and 28, whose HCF is 7.",
-      "as": "সংখ্যা দুটা 21 আৰু 28, যাৰ গ.সা.গু. 7।"
+      "en": "Write the numbers as 3k and 4k; their LCM is 12k = 84, so k = 7 and the HCF, which is k, is 7. '12' is not the answer: it takes k as 12. '14' is not the answer: it takes 2k. '21' is not the answer: it takes 3k. Check: 21 and 28 have LCM 84 and HCF 7.",
+      "as": "সংখ্যা 3k, 4k; LCM = 12k = 84, k = 7, HCF = k = 7। '12' উত্তৰ নহয়: ই k = 12 ধৰে। '14' উত্তৰ নহয়: ই 2k ধৰে। '21' উত্তৰ নহয়: ই 3k ধৰে। পৰীক্ষা: 21 আৰু 28 ৰ LCM 84 আৰু HCF 7।"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Make b equal: a : b = 6 : 8 and b : c = 8 : 9, so a : b : c = 6 : 8 : 9.",
-      "as": "b সমান কৰক: a : b = 6 : 8 আৰু b : c = 8 : 9, গতিকে a : b : c = 6 : 8 : 9।"
+      "en": "Make b the same in both ratios: a : b = 3 : 4 = 6 : 8 and b : c = 8 : 9, so a : b : c is 6 : 8 : 9. '3 : 8 : 9' is not the answer: it takes the first term of a : b with the terms of b : c. '24 : 32 : 27' is not the answer: it multiplies the b-terms to 32. '3 : 4 : 9' is not the answer: it ignores the 8 that b already has. Check: 6/8 = 3/4 and 8/9 stay as given.",
+      "as": "b সমান কৰা: 3 : 4 = 6 : 8 আৰু b : c = 8 : 9, গতিকে 6 : 8 : 9। '3 : 8 : 9' উত্তৰ নহয়: ই a : b ৰ প্ৰথম পদ b : c ৰ পদৰ লগত লয়। '24 : 32 : 27' উত্তৰ নহয়: ই b ৰ পদ 32 লৈ বঢ়ায়। '3 : 4 : 9' উত্তৰ নহয়: ই b ৰ 8 পাহৰে। পৰীক্ষা: 6/8 = 3/4 আৰু 8/9 অটুট।"
     }
   },
   {
@@ -1315,8 +1315,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Value ratio = 2 : 3; the 50-paise coins hold 2/5 of ₹50 = ₹20, that is 40 coins.",
-      "as": "মানৰ অনুপাত = 2 : 3; 50 পইচা মুদ্ৰাই ₹50 ৰ 2/5 = ₹20 ধৰে, অৰ্থাৎ 40 টা মুদ্ৰা।"
+      "en": "Four 50-paise coins are worth ₹2 and three ₹1 coins ₹3, so five units of value equal ₹50, one unit is ₹10 and the 50-paise coins number 4 × 10 = 40. '30' is not the answer: it takes the number of ₹1 coins. '20' is not the answer: it takes 2 units of 10. '50' is not the answer: it takes 5 units of 10. Check: 40 coins of 50 paise and 30 of ₹1 make ₹50.",
+      "as": "চাৰি 50 পইচা = ₹2, তিনি ₹1 = ₹3, গতিকে 5 একক = ₹50, একক ₹10, 50 পইচাৰ মুদ্ৰা 4 × 10 = 40। '30' উত্তৰ নহয়: ই ₹1 ৰ মুদ্ৰাৰ সংখ্যা লয়। '20' উত্তৰ নহয়: ই 10 ৰ দুই একক লয়। '50' উত্তৰ নহয়: ই 10 ৰ পাঁচ একক লয়। পৰীক্ষা: 40 টা 50 পইচা আৰু 30 টা ₹1 ৰে মুঠ ₹50।"
     }
   },
   {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A's share = (5/9) × 3600 = ₹2,000.",
-      "as": "A ৰ অংশ = (5/9) × 3600 = ₹2,000।"
+      "en": "The ratio 5 : 4 has nine parts, so one part is 3600 ÷ 9 = ₹400 and A takes 5 × 400 = ₹2,000. '₹1,600' is not the answer: it gives B's share. '₹1,800' is not the answer: it splits the profit equally. '₹2,200' is not the answer: it takes 11 parts of 200. Check: ₹2,000 + ₹1,600 = ₹3,600.",
+      "as": "5 : 4 ৰ ন খণ্ড, এখণ্ড ₹400, A = ₹2,000। '₹1,600' উত্তৰ নহয়: ই B ৰ ভাগ দিয়ে। '₹1,800' উত্তৰ নহয়: ই লাভ সমানকৈ ভাগ কৰে। '₹2,200' উত্তৰ নহয়: ই 200 ৰ 11 খণ্ড লয়। পৰীক্ষা: ₹2,000 + ₹1,600 = ₹3,600।"
     }
   },
   {
@@ -1375,8 +1375,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "x = (4 × 15) ÷ 20 = 3.",
-      "as": "x = (4 × 15) ÷ 20 = 3।"
+      "en": "Cross-multiply x : 4 = 15 : 20 to get 20x = 60, so x = 3. '5' is not the answer: it solves 20x = 100. '12' is not the answer: it solves 20x = 240. '9' is not the answer: it solves 20x = 180. Check: 3 : 4 = 15 : 20.",
+      "as": "বজ্ৰগুণন: 20x = 60, x = 3। '5' উত্তৰ নহয়: ই 20x = 100 সমাধান কৰে। '12' উত্তৰ নহয়: ই 20x = 240 সমাধান কৰে। '9' উত্তৰ নহয়: ই 20x = 180 সমাধান কৰে। পৰীক্ষা: 3 : 4 = 15 : 20।"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "(5x + 5) : (6x + 5) = 6 : 7 gives 35x + 35 = 36x + 30, so x = 5 and B is 30.",
-      "as": "(5x + 5) : (6x + 5) = 6 : 7 ৰ পৰা 35x + 35 = 36x + 30, গতিকে x = 5 আৰু B ৰ বয়স 30।"
+      "en": "Write the ages as 5k and 6k; five years hence (5k + 5)/(6k + 5) = 6/7 gives 35k + 35 = 36k + 30, so k = 5 and B is 30 years. '24 years' is not the answer: it takes k = 4. '36 years' is not the answer: it takes k = 6. '25 years' is not the answer: it gives A's age. Check: 30 : 35 = 6 : 7 after five years.",
+      "as": "বয়স 5k, 6k; (5k + 5)/(6k + 5) = 6/7 → 35k + 35 = 36k + 30 → k = 5, B = 30 বছৰ। '24 years' উত্তৰ নহয়: ই k = 4 ধৰে। '36 years' উত্তৰ নহয়: ই k = 6 ধৰে। '25 years' উত্তৰ নহয়: ই A ৰ বয়স দিয়ে। পৰীক্ষা: পাঁচ বছৰৰ পিছত 30 : 35 = 6 : 7।"
     }
   },
   {
@@ -1435,8 +1435,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(2x + 12) : (3x + 12) = 3 : 4 gives 8x + 48 = 9x + 36, so x = 12 and the first class had 2 × 12 = 24 students.",
-      "as": "(2x + 12) : (3x + 12) = 3 : 4 ৰ পৰা 8x + 48 = 9x + 36, গতিকে x = 12 আৰু প্ৰথম শ্ৰেণীত 2 × 12 = 24 জন আছিল।"
+      "en": "Write the numbers as 2k, 3k and 4k; then (2k + 12)/(3k + 12) = 3/4 gives 8k + 48 = 9k + 36, so k = 12 and the first class had 24. '18' is not the answer: it takes k = 9. '36' is not the answer: it takes k = 18. '30' is not the answer: it takes k = 15. Check: 36 : 48 : 60 = 3 : 4 : 5 after adding 12 to each.",
+      "as": "সংখ্যা 2k, 3k, 4k; (2k + 12)/(3k + 12) = 3/4 → 8k + 48 = 9k + 36 → k = 12, প্ৰথম শ্ৰেণী 24। '18' উত্তৰ নহয়: ই k = 9 ধৰে। '36' উত্তৰ নহয়: ই k = 18 ধৰে। '30' উত্তৰ নহয়: ই k = 15 ধৰে। পৰীক্ষা: 12 যোগ কৰিলে 36 : 48 : 60 = 3 : 4 : 5।"
     }
   },
   {
@@ -1465,8 +1465,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Milk = (5/8) × 72 = 45 litres.",
-      "as": "গাখীৰ = (5/8) × 72 = 45 লিটাৰ।"
+      "en": "The ratio 5 : 3 has eight parts, so one part is 72 ÷ 8 = 9 litres and the milk is 5 × 9 = 45 litres. '27 litres' is not the answer: it gives the water. '40 litres' is not the answer: it takes 5/9 of 72. '36 litres' is not the answer: it splits the mixture equally. Check: 45 + 27 = 72 litres.",
+      "as": "5 : 3 ৰ আঠ খণ্ড, এখণ্ড 9 লিটাৰ, গাখীৰ 45 লিটাৰ। '27 litres' উত্তৰ নহয়: ই পানীৰ পৰিমাণ দিয়ে। '40 litres' উত্তৰ নহয়: ই 72 ৰ 5/9 লয়। '36 litres' উত্তৰ নহয়: ই মিশ্ৰণ সমানকৈ ভাগ কৰে। পৰীক্ষা: 45 + 27 = 72 লিটাৰ।"
     }
   },
   {
@@ -1495,8 +1495,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Water = (1/5) × 45 = 9 litres.",
-      "as": "পানী = (1/5) × 45 = 9 লিটাৰ।"
+      "en": "The ratio 4 : 1 has five parts, so one part is 45 ÷ 5 = 9 litres and the water is 1 × 9 = 9 litres. '12 litres' is not the answer: it takes 4/15 of 45. '15 litres' is not the answer: it takes 1/3 of 45. '18 litres' is not the answer: it takes 2/5 of 45. Check: 36 + 9 = 45 litres.",
+      "as": "4 : 1 ৰ পাঁচ খণ্ড, এখণ্ড 9 লিটাৰ, পানী 9 লিটাৰ। '12 litres' উত্তৰ নহয়: ই 45 ৰ 4/15 লয়। '15 litres' উত্তৰ নহয়: ই 45 ৰ 1/3 লয়। '18 litres' উত্তৰ নহয়: ই 45 ৰ 2/5 লয়। পৰীক্ষা: 36 + 9 = 45 লিটাৰ।"
     }
   },
   {
@@ -1525,8 +1525,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "0.30A = 0.40B gives A/B = 0.40/0.30 = 4/3.",
-      "as": "0.30A = 0.40B ৰ পৰা A/B = 0.40/0.30 = 4/3।"
+      "en": "From 0.3A = 0.4B we get A/B = 0.4/0.3 = 4/3, so A : B is 4 : 3. '3 : 4' is not the answer: it inverts the ratio. '2 : 3' is not the answer: it takes the percentages as 30 and 45. '3 : 2' is not the answer: it inverts 2 : 3. Check: 30% of 4 equals 40% of 3.",
+      "as": "0.3A = 0.4B → A/B = 4/3, গতিকে 4 : 3। '3 : 4' উত্তৰ নহয়: ই অনুপাত ওভোতায়। '2 : 3' উত্তৰ নহয়: ই শতাংশ 30 আৰু 45 ধৰে। '3 : 2' উত্তৰ নহয়: ই 2 : 3 ওভোতায়। পৰীক্ষা: 4 ৰ 30% = 3 ৰ 40%।"
     }
   },
   {
@@ -1555,8 +1555,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The numbers are 35 and 63, so the difference is 28.",
-      "as": "সংখ্যা দুটা 35 আৰু 63, গতিকে পাৰ্থক্য 28।"
+      "en": "The ratio 5 : 9 has fourteen parts, so one part is 98 ÷ 14 = 7 and the difference of four parts is 4 × 7 = 28. '35' is not the answer: it gives the smaller number. '21' is not the answer: it takes three parts of 7. '42' is not the answer: it takes six parts of 7. Check: 63 − 35 = 28.",
+      "as": "5 : 9 ৰ চৈধ্য খণ্ড, এখণ্ড 7, পাৰ্থক্য 4 × 7 = 28। '35' উত্তৰ নহয়: ই সৰু সংখ্যাটো দিয়ে। '21' উত্তৰ নহয়: ই 7 ৰ তিনি খণ্ড লয়। '42' উত্তৰ নহয়: ই 7 ৰ ছয় খণ্ড লয়। পৰীক্ষা: 63 − 35 = 28।"
     }
   },
   {
@@ -1585,8 +1585,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "a : b = 8 : 12 and b : c = 12 : 15, so a : b : c = 8 : 12 : 15.",
-      "as": "a : b = 8 : 12 আৰু b : c = 12 : 15, গতিকে a : b : c = 8 : 12 : 15।"
+      "en": "Make b the same: a : b = 2 : 3 = 8 : 12 and b : c = 4 : 5 = 12 : 15, so a : b : c is 8 : 12 : 15. '2 : 3 : 5' is not the answer: it joins the first terms of both ratios. '8 : 12 : 20' is not the answer: it multiplies c by 4 instead of 3. '4 : 6 : 5' is not the answer: it doubles the first ratio only. Check: 8/12 = 2/3 and 12/15 = 4/5.",
+      "as": "b সমান কৰা: 2 : 3 = 8 : 12 আৰু 4 : 5 = 12 : 15, গতিকে 8 : 12 : 15। '2 : 3 : 5' উত্তৰ নহয়: ই দুয়ো অনুপাতৰ প্ৰথম পদ যোৰায়। '8 : 12 : 20' উত্তৰ নহয়: ই c ক 3 ৰ সলনি 4 ৰে পূৰণ কৰে। '4 : 6 : 5' উত্তৰ নহয়: ই মাথোঁ প্ৰথম অনুপাত দুগুণ কৰে। পৰীক্ষা: 8/12 = 2/3 আৰু 12/15 = 4/5।"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(3x − 6) : (4x − 6) = 2 : 3 gives 9x − 18 = 8x − 12, so x = 6 and A is 18.",
-      "as": "(3x − 6) : (4x − 6) = 2 : 3 ৰ পৰা 9x − 18 = 8x − 12, গতিকে x = 6 আৰু A ৰ বয়স 18।"
+      "en": "Write the ages as 3k and 4k; six years ago (3k − 6)/(4k − 6) = 2/3 gives 9k − 18 = 8k − 12, so k = 6 and A is 18 years. '24 years' is not the answer: it gives B's age. '12 years' is not the answer: it takes k = 4. '30 years' is not the answer: it takes k = 10. Check: 12 : 18 = 2 : 3 six years ago.",
+      "as": "বয়স 3k, 4k; (3k − 6)/(4k − 6) = 2/3 → 9k − 18 = 8k − 12 → k = 6, A = 18 বছৰ। '24 years' উত্তৰ নহয়: ই B ৰ বয়স দিয়ে। '12 years' উত্তৰ নহয়: ই k = 4 ধৰে। '30 years' উত্তৰ নহয়: ই k = 10 ধৰে। পৰীক্ষা: ছয় বছৰ আগে 12 : 18 = 2 : 3।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The ratio is 6 : 4 : 3, so A = (6/13) × 5200 = ₹2,400.",
-      "as": "অনুপাতটো 6 : 4 : 3, গতিকে A = (6/13) × 5200 = ₹2,400।"
+      "en": "Clear the fractions: 1/2 : 1/3 : 1/4 = 6 : 4 : 3, thirteen parts in all, so A takes 5200 × 6/13 = ₹2,400. '₹1,600' is not the answer: it gives B's share. '₹1,200' is not the answer: it gives C's share. '₹2,000' is not the answer: it splits the sum into 2.6 equal parts. Check: ₹2,400 + ₹1,600 + ₹1,200 = ₹5,200.",
+      "as": "ভগ্নাংশ আঁতৰোৱা: 6 : 4 : 3, মুঠ 13 খণ্ড, A = 5200 × 6/13 = ₹2,400। '₹1,600' উত্তৰ নহয়: ই B ৰ ভাগ দিয়ে। '₹1,200' উত্তৰ নহয়: ই C ৰ ভাগ দিয়ে। '₹2,000' উত্তৰ নহয়: ই ধন 2.6 ভাগত সমান কৰে। পৰীক্ষা: ₹2,400 + ₹1,600 + ₹1,200 = ₹5,200।"
     }
   },
   {
@@ -1675,8 +1675,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Girls = (2/3) × 24 = 16, so the total is 40.",
-      "as": "ছোৱালী = (2/3) × 24 = 16, গতিকে মুঠ 40।"
+      "en": "Three parts stand for 24 boys, so one part is 8 and the whole class of five parts is 5 × 8 = 40. '36' is not the answer: it takes 4.5 parts of 8. '48' is not the answer: it takes six parts of 8. '30' is not the answer: it takes 3.75 parts of 8. Check: 24 boys and 16 girls make 40 students.",
+      "as": "তিনি খণ্ড = 24, এখণ্ড 8, মুঠ পাঁচ খণ্ড = 40। '36' উত্তৰ নহয়: ই 8 ৰ 4.5 খণ্ড লয়। '48' উত্তৰ নহয়: ই 8 ৰ ছয় খণ্ড লয়। '30' উত্তৰ নহয়: ই 8 ৰ 3.75 খণ্ড লয়। পৰীক্ষা: 24 ল'ৰা আৰু 16 ছোৱালী, মুঠ 40 ছাত্ৰ।"
     }
   },
   {
@@ -1705,8 +1705,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A : C = (3 × 10) : (5 × 13) = 30 : 65 = 6 : 13.",
-      "as": "A : C = (3 × 10) : (5 × 13) = 30 : 65 = 6 : 13।"
+      "en": "Make b the same: a : b = 3 : 5 = 6 : 10 and b : c = 10 : 13, so a : c is 6 : 13. '3 : 13' is not the answer: it joins the first term of a : b with the last term of b : c. '30 : 65' is not the answer: it leaves the product unreduced. '5 : 13' is not the answer: it cancels the 10 and keeps 5. Check: 6/10 = 3/5 and 10/13 stay as given.",
+      "as": "b সমান কৰা: 3 : 5 = 6 : 10 আৰু b : c = 10 : 13, গতিকে a : c = 6 : 13। '3 : 13' উত্তৰ নহয়: ই a : b ৰ প্ৰথম পদ b : c ৰ শেষ পদৰ লগত যোৰায়। '30 : 65' উত্তৰ নহয়: ই গুণফল সৰল নকৰে। '5 : 13' উত্তৰ নহয়: ই 10 বাতিল কৰি 5 ধৰে। পৰীক্ষা: 6/10 = 3/5 আৰু 10/13 অটুট।"
     }
   },
   {
@@ -1735,8 +1735,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The difference of 1 part = ₹240, so the total of 11 parts = ₹2,640.",
-      "as": "1 অংশৰ পাৰ্থক্য = ₹240, গতিকে 11 অংশৰ মুঠ = ₹2,640।"
+      "en": "The difference is one part and it equals ₹240, so one part is ₹240 and the whole of eleven parts is 11 × 240 = ₹2,640. '₹2,400' is not the answer: it takes ten parts of 240. '₹2,880' is not the answer: it takes twelve parts of 240. '₹3,000' is not the answer: it adds ₹360 to ₹2,640. Check: ₹1,200 and ₹1,440 differ by ₹240.",
+      "as": "পাৰ্থক্য এখণ্ড = ₹240, মুঠ 11 খণ্ড = ₹2,640। '₹2,400' উত্তৰ নহয়: ই 240 ৰ দহ খণ্ড লয়। '₹2,880' উত্তৰ নহয়: ই 240 ৰ বাৰ খণ্ড লয়। '₹3,000' উত্তৰ নহয়: ই ₹2,640 ত ₹360 যোগ কৰে। পৰীক্ষা: ₹1,200 আৰু ₹1,440 ৰ পাৰ্থক্য ₹240।"
     }
   },
   {
@@ -1765,8 +1765,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "First speed = 60 km/h, so the second is (5/4) × 60 = 75 km/h.",
-      "as": "প্ৰথম গতি = 60 কিমি/ঘণ্টা, গতিকে দ্বিতীয় = (5/4) × 60 = 75 কিমি/ঘণ্টা।"
+      "en": "The first car runs 240 km in 4 hours, so its speed is 60 km/h; the second is 5/4 of that, 75 km/h. '60 km/h' is not the answer: it gives the speed of the first car. '80 km/h' is not the answer: it takes 4/3 of 60. '72 km/h' is not the answer: it takes 6/5 of 60. Check: 60 : 75 = 4 : 5.",
+      "as": "প্ৰথম গাড়ীৰ গতি 240/4 = 60 km/h; দ্বিতীয়ৰ গতি 5/4 × 60 = 75 km/h। '60 km/h' উত্তৰ নহয়: ই প্ৰথম গাড়ীৰ গতি দিয়ে। '80 km/h' উত্তৰ নহয়: ই 60 ৰ 4/3 লয়। '72 km/h' উত্তৰ নহয়: ই 60 ৰ 6/5 লয়। পৰীক্ষা: 60 : 75 = 4 : 5।"
     }
   },
   {
@@ -1795,8 +1795,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "x² = 49 and y² = 25, so (49 − 25) : (49 + 25) = 24 : 74 = 12 : 37.",
-      "as": "x² = 49 আৰু y² = 25, গতিকে (49 − 25) : (49 + 25) = 24 : 74 = 12 : 37।"
+      "en": "Put x = 7k and y = 5k: x² − y² = 49k² − 25k² = 24k² and x² + y² = 49k² + 25k² = 74k², so the ratio is 24 : 74 = 12 : 37. '12 : 25' is not the answer: it divides 24 by 2 but leaves 25. '7 : 5' is not the answer: it repeats the given ratio. '24 : 37' is not the answer: it halves only the numerator. Check: 24/74 = 12/37.",
+      "as": "x = 7k, y = 5k: 24k² আৰু 74k², গতিকে 12 : 37। '12 : 25' উত্তৰ নহয়: ই 24 ক 2 ৰে ভাগি 25 ৰখে। '7 : 5' উত্তৰ নহয়: ই দিয়া অনুপাতটোৱেই দিয়ে। '24 : 37' উত্তৰ নহয়: ই মাথোঁ লৱণক আধা কৰে। পৰীক্ষা: 24/74 = 12/37।"
     }
   },
   {
@@ -1825,8 +1825,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "2x × 5x = 10x² = 360 gives x = 6, so the numbers are 12 and 30.",
-      "as": "2x × 5x = 10x² = 360 ৰ পৰা x = 6, গতিকে সংখ্যা 12 আৰু 30।"
+      "en": "Write the numbers as 2k and 5k; their product is 10k² = 360, so k = 6 and the larger number is 5 × 6 = 30. '12' is not the answer: it gives the smaller number. '24' is not the answer: it takes k = 12 for the smaller number. '36' is not the answer: it takes 6k. Check: 12 × 30 = 360.",
+      "as": "সংখ্যা 2k, 5k; গুণফল 10k² = 360, k = 6, ডাঙৰ সংখ্যা 30। '12' উত্তৰ নহয়: ই সৰু সংখ্যাটো দিয়ে। '24' উত্তৰ নহয়: ই সৰু সংখ্যাৰ বাবে k = 12 ধৰে। '36' উত্তৰ নহয়: ই 6k ধৰে। পৰীক্ষা: 12 × 30 = 360।"
     }
   },
   {
@@ -1855,8 +1855,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The side ratio is the square root of the area ratio: √16 : √25 = 4 : 5.",
-      "as": "বাহুৰ অনুপাত কালিৰ অনুপাতৰ বৰ্গমূল: √16 : √25 = 4 : 5।"
+      "en": "Areas of similar squares go as the square of the side, so the side ratio is the square root of 16 : 25, that is 4 : 5. '16 : 25' is not the answer: it repeats the area ratio as the side ratio. '2 : 5' is not the answer: it takes the square root of the first term only. '8 : 25' is not the answer: it halves only the first term. Check: 4² : 5² = 16 : 25.",
+      "as": "বৰ্গৰ কালি বাহুৰ বৰ্গৰ অনুপাতত, গতিকে বাহুৰ অনুপাত √16 : √25 = 4 : 5। '16 : 25' উত্তৰ নহয়: ই কালিৰ অনুপাতটোৱেই বাহুৰ অনুপাত দিয়ে। '2 : 5' উত্তৰ নহয়: ই মাথোঁ প্ৰথম পদৰ বৰ্গমূল লয়। '8 : 25' উত্তৰ নহয়: ই মাথোঁ প্ৰথম পদ আধা কৰে। পৰীক্ষা: 4² : 5² = 16 : 25।"
     }
   },
   {
@@ -1885,8 +1885,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A : D = (2 × 4 × 6) : (3 × 5 × 7) = 48 : 105 = 16 : 35.",
-      "as": "A : D = (2 × 4 × 6) : (3 × 5 × 7) = 48 : 105 = 16 : 35।"
+      "en": "Chain all three links: a/d = (2/3) × (4/5) × (6/7) = 48/105 = 16/35. '2 : 7' is not the answer: it cancels the 3 with the 6 and the 5 with nothing. '48 : 105' is not the answer: it leaves the product unreduced. '8 : 35' is not the answer: it drops the first link. Check: 2/3 × 4/5 × 6/7 = 16/35.",
+      "as": "তিনিওটো যোগ: (2/3) × (4/5) × (6/7) = 48/105 = 16/35। '2 : 7' উত্তৰ নহয়: ই 3 ক 6 ৰ লগত ভুলকৈ বাতিল কৰে। '48 : 105' উত্তৰ নহয়: ই গুণফল সৰল নকৰে। '8 : 35' উত্তৰ নহয়: ই প্ৰথম যোগটো পাহৰে। পৰীক্ষা: 2/3 × 4/5 × 6/7 = 16/35।"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A gets ₹600 and B ₹400, so the excess is ₹200.",
-      "as": "A এ ₹600 আৰু B এ ₹400 পায়, গতিকে বেছি ₹200।"
+      "en": "The ratio 3 : 2 has five parts, so one part is 1000 ÷ 5 = ₹200 and the excess of one part is ₹200. '₹400' is not the answer: it takes the excess as two parts. '₹600' is not the answer: it gives A's whole share. '₹300' is not the answer: it takes the excess as 1.5 parts. Check: ₹600 − ₹400 = ₹200.",
+      "as": "3 : 2 ৰ পাঁচ খণ্ড, এখণ্ড ₹200, বেছি এখণ্ড = ₹200। '₹400' উত্তৰ নহয়: ই বেছি অংশ দুই খণ্ড ধৰে। '₹600' উত্তৰ নহয়: ই A ৰ গোটেই ভাগ দিয়ে। '₹300' উত্তৰ নহয়: ই বেছি অংশ 1.5 খণ্ড ধৰে। পৰীক্ষা: ₹600 − ₹400 = ₹200।"
     }
   },
   {
@@ -1945,8 +1945,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Son's age = (3/8) × 40 = 15 years.",
-      "as": "পুত্ৰৰ বয়স = (3/8) × 40 = 15 বছৰ।"
+      "en": "Eight parts stand for 40 years, so one part is 5 years and the son is 3 × 5 = 15 years. '12 years' is not the answer: it takes 3/10 of 40. '18 years' is not the answer: it takes 3/8 of 48. '10 years' is not the answer: it takes a quarter of 40. Check: 40 : 15 = 8 : 3.",
+      "as": "আঠ খণ্ড = 40 বছৰ, এখণ্ড 5 বছৰ, পুত্ৰ 3 × 5 = 15 বছৰ। '12 years' উত্তৰ নহয়: ই 40 ৰ 3/10 লয়। '18 years' উত্তৰ নহয়: ই 48 ৰ 3/8 লয়। '10 years' উত্তৰ নহয়: ই 40 ৰ চতুৰ্থাংশ লয়। পৰীক্ষা: 40 : 15 = 8 : 3।"
     }
   },
   {
@@ -1975,8 +1975,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "x = (5 × 20) ÷ 4 = 25.",
-      "as": "x = (5 × 20) ÷ 4 = 25।"
+      "en": "Cross-multiply 4 : 5 = 20 : x to get 4x = 100, so x = 25. '16' is not the answer: it solves 5x = 80. '24' is not the answer: it solves 4x = 96. '30' is not the answer: it adds 10 to the 20. Check: 4 : 5 = 20 : 25.",
+      "as": "বজ্ৰগুণন: 4x = 100, x = 25। '16' উত্তৰ নহয়: ই 5x = 80 সমাধান কৰে। '24' উত্তৰ নহয়: ই 4x = 96 সমাধান কৰে। '30' উত্তৰ নহয়: ই 20 ত 10 যোগ কৰে। পৰীক্ষা: 4 : 5 = 20 : 25।"
     }
   },
   {
@@ -2005,8 +2005,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Women = (4/9) × 36 = 16.",
-      "as": "মহিলা = (4/9) × 36 = 16।"
+      "en": "The ratio 5 : 4 has nine parts, so one part is 36 ÷ 9 = 4 and the women are 4 × 4 = 16. '20' is not the answer: it gives the number of men. '18' is not the answer: it splits the committee equally. '24' is not the answer: it takes six parts of 4. Check: 20 + 16 = 36 members.",
+      "as": "5 : 4 ৰ ন খণ্ড, এখণ্ড 4, মহিলা 4 × 4 = 16। '20' উত্তৰ নহয়: ই পুৰুষৰ সংখ্যা দিয়ে। '18' উত্তৰ নহয়: ই সমিতি সমানকৈ ভাগ কৰে। '24' উত্তৰ নহয়: ই 4 ৰ ছয় খণ্ড লয়। পৰীক্ষা: 20 + 16 = 36 সদস্য।"
     }
   },
   {
@@ -2035,8 +2035,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "C's income = (12/9) × 18000 = ₹24,000.",
-      "as": "C ৰ আয় = (12/9) × 18000 = ₹24,000।"
+      "en": "Nine parts stand for ₹18,000, so one part is ₹2,000 and C's twelve parts are 12 × 2,000 = ₹24,000. '₹21,000' is not the answer: it takes 10.5 parts of 2,000. '₹27,000' is not the answer: it takes 13.5 parts of 2,000. '₹20,000' is not the answer: it takes ten parts of 2,000. Check: ₹14,000 + ₹18,000 + ₹24,000 = ₹56,000 in 7 : 9 : 12.",
+      "as": "ন খণ্ড = ₹18,000, এখণ্ড ₹2,000, C = 12 × 2,000 = ₹24,000। '₹21,000' উত্তৰ নহয়: ই 2,000 ৰ 10.5 খণ্ড লয়। '₹27,000' উত্তৰ নহয়: ই 2,000 ৰ 13.5 খণ্ড লয়। '₹20,000' উত্তৰ নহয়: ই 2,000 ৰ দহ খণ্ড লয়। পৰীক্ষা: ₹14,000 + ₹18,000 + ₹24,000 = ₹56,000, অনুপাত 7 : 9 : 12।"
     }
   },
   {
@@ -2065,8 +2065,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the same time, distance is proportional to speed, so the ratio is 5 : 4.",
-      "as": "একে সময়ৰ বাবে দূৰত্ব গতিৰ সমানুপাতী, গতিকে অনুপাত 5 : 4।"
+      "en": "When they finish together the times are equal, so the distances are in the ratio of the speeds, 5 : 4, and B starts 1/5 of the course ahead. '4 : 5' is not the answer: it reverses the order of the speeds. '25 : 16' is not the answer: it squares the speeds. '1 : 1' is not the answer: it assumes equal distances because the times are equal. Check: 5 : 4 is the ratio of the distances run.",
+      "as": "একে সময়ত শেষ হ'লে দূৰত্ব গতিৰ অনুপাতত, 5 : 4, আৰু B য়ে পথৰ 1/5 আগত আৰম্ভ কৰে। '4 : 5' উত্তৰ নহয়: ই গতিৰ ক্ৰম ওভোতায়। '25 : 16' উত্তৰ নহয়: ই গতিৰ বৰ্গ কৰে। '1 : 1' উত্তৰ নহয়: সময় সমান বাবে দূৰত্বও সমান ধৰে। পৰীক্ষা: দূৰত্বৰ অনুপাত 5 : 4।"
     }
   },
   {
@@ -2095,8 +2095,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Boys = (5/11) × 1320 = 600.",
-      "as": "ল'ৰা = (5/11) × 1320 = 600।"
+      "en": "The ratio 5 : 6 has eleven parts, so one part is 1320 ÷ 11 = 120 and the boys are 5 × 120 = 600. '720' is not the answer: it gives the number of girls. '660' is not the answer: it splits the school equally. '540' is not the answer: it takes 4.5 parts of 120. Check: 600 + 720 = 1,320 students.",
+      "as": "5 : 6 ৰ এঘাৰ খণ্ড, এখণ্ড 120, ল'ৰা 5 × 120 = 600। '720' উত্তৰ নহয়: ই ছোৱালীৰ সংখ্যা দিয়ে। '660' উত্তৰ নহয়: ই বিদ্যালয় সমানকৈ ভাগ কৰে। '540' উত্তৰ নহয়: ই 120 ৰ 4.5 খণ্ড লয়। পৰীক্ষা: 600 + 720 = 1,320 ছাত্ৰ।"
     }
   },
   {
@@ -2125,8 +2125,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The ratio is 6 : 4 : 3, so C = (3/13) × 2600 = ₹600.",
-      "as": "অনুপাতটো 6 : 4 : 3, গতিকে C = (3/13) × 2600 = ₹600।"
+      "en": "Clear the fractions: 1/2 : 1/3 : 1/4 = 6 : 4 : 3, thirteen parts in all, so C takes 2600 × 3/13 = ₹600. '₹1,200' is not the answer: it gives A's share. '₹800' is not the answer: it gives B's share. '₹900' is not the answer: it takes C as 4.5 parts of 200. Check: ₹1,200 + ₹800 + ₹600 = ₹2,600.",
+      "as": "ভগ্নাংশ আঁতৰোৱা: 6 : 4 : 3, মুঠ 13 খণ্ড, C = 2600 × 3/13 = ₹600। '₹1,200' উত্তৰ নহয়: ই A ৰ ভাগ দিয়ে। '₹800' উত্তৰ নহয়: ই B ৰ ভাগ দিয়ে। '₹900' উত্তৰ নহয়: ই C ক 200 ৰ 4.5 খণ্ড ধৰে। পৰীক্ষা: ₹1,200 + ₹800 + ₹600 = ₹2,600।"
     }
   }
 ]

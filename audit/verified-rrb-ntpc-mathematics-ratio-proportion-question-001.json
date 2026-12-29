@@ -1,0 +1,577 @@
+{
+ "batch": 1255,
+ "file": "data/exams/rrb-ntpc/mathematics/ratio-proportion/question-001.json",
+ "date": "2026-12-29",
+ "count": 71,
+ "mode": "RRB NTPC mathematics, ratio and proportion: 71 rows. Every key was recomputed: chained ratios (8/15, 9/14, 16/35, 20/27, 5/16, 6/13, 8 : 12 : 15, 6 : 8 : 9), shares of a total (245, 1875, 2000, 4133.33, 2400, 480, 500, 600, 2700, 2400, 4500, 600), one part found from a sum, a difference or a single share (84, 75, 70, 28, 200, 2400, 40, 420, 600, 12000, 15000, 16, 15, 18), the fourth, third and mean proportionals (15, 24, 9, 15, 35), compound, duplicate, sub-duplicate and triplicate ratios (8 : 15, 16 : 25, 9 : 7, 8 : 27), the linear forms (19 : 1, 4 : 1, 12 : 37), the age rows solved for k (12, 28, 24, 12, 18, 30, 24), the income-and-saving rows (2000, 2400), LCM and HCF rows (30, 7), the coin and mixture rows (315, 40, 45, 9), the speeds (70 km/h, 75 km/h), the fraction ratios (9 : 10, 3 : 4, 4 : 3, 6 : 4 : 3 rows) and the product row (30). Row 18 was wrong and is repaired.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "If a : b = 2 : 3 and b : c = 4 : 5, then a : c is:",
+   "answer": "8 : 15",
+   "rule": "Chain the two ratios by multiplying: a/c = (a/b) × (b/c) = (2/3) × (4/5) = 8/15, so a : c is 8 : 15. '3 : 5' is not the answer: it pairs the second term of a : b with the second term of b : c. '2 : 5' is not the answer: it pairs the first term of a : b with the second term of b : c. '6 : 5' is not the answer: it multiplies the two first terms but takes 5 as the denominator. Check: a/c = 2/3 × 4/5 = 8/15.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 1,
+   "question": "If a : b = 3 : 4 and b : c = 6 : 7, then a : c is:",
+   "answer": "9 : 14",
+   "rule": "Chain the ratios: a/c = (3/4) × (6/7) = 18/28 = 9/14, so a : c is 9 : 14. '18 : 28' is not the answer: it leaves the product unreduced. '3 : 7' is not the answer: it cancels the two 4s and the two 3s wrongly. '2 : 3' is not the answer: it has no basis in 18/28. Check: 3/4 × 6/7 = 9/14.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 2,
+   "question": "If a : b = 2 : 3, b : c = 4 : 5 and c : d = 6 : 7, then a : d is:",
+   "answer": "16 : 35",
+   "rule": "Multiply all three links: a/d = (2/3) × (4/5) × (6/7) = 48/105 = 16/35. '8 : 35' is not the answer: it drops the first link and multiplies only 4/5 by 6/7. '16 : 21' is not the answer: it multiplies 2/3 by 8/7. '12 : 35' is not the answer: it multiplies 2/5 by 6/7. Check: 2/3 × 4/5 × 6/7 = 16/35.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 3,
+   "question": "₹735 is divided among A, B and C in the ratio 2 : 3 : 4. The share of B is:",
+   "answer": "₹245",
+   "rule": "The ratio 2 : 3 : 4 has nine parts, so one part is 735 ÷ 9 = ₹81.67 and B takes 3 × 81.67 = ₹245. '₹210' is not the answer: it gives B the two parts that belong to A. '₹280' is not the answer: it gives B the four parts that belong to C. '₹315' is not the answer: it takes 3/7 of ₹735. Check: ₹163.33 + ₹245 + ₹326.67 = ₹735.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 4,
+   "question": "₹4,500 is divided among A, B and C in the ratio 5 : 4 : 3. The largest share is:",
+   "answer": "₹1,875",
+   "rule": "The ratio 5 : 4 : 3 has twelve parts, so one part is 4500 ÷ 12 = ₹375 and the largest share is 5 × 375 = ₹1,875. '₹1,500' is not the answer: it takes 1/3 of the sum as if the shares were equal. '₹1,125' is not the answer: it gives the smallest share. '₹1,800' is not the answer: it takes 12% off ₹2,000 with no ratio. Check: ₹1,875 + ₹1,500 + ₹1,125 = ₹4,500.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 5,
+   "question": "Two numbers are in the ratio 5 : 7 and their sum is 144. The larger number is:",
+   "answer": "84",
+   "rule": "The ratio 5 : 7 has twelve parts, so one part is 144 ÷ 12 = 12 and the larger number is 7 × 12 = 84. '60' is not the answer: it gives the smaller number. '72' is not the answer: it splits 144 into two equal halves. '90' is not the answer: it takes 5/8 of 144. Check: 60 + 84 = 144 in the ratio 5 : 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 6,
+   "question": "Two numbers are in the ratio 3 : 8 and their difference is 125. The smaller number is:",
+   "answer": "75",
+   "rule": "The difference is 8 − 3 = 5 parts and it equals 125, so one part is 25 and the smaller number is 3 × 25 = 75. '200' is not the answer: it gives the larger number. '50' is not the answer: it divides 125 by 2.5. '100' is not the answer: it takes 4 parts of 25. Check: 200 − 75 = 125.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 7,
+   "question": "The fourth proportional to 4, 6 and 10 is:",
+   "answer": "15",
+   "rule": "The fourth proportional x satisfies 4 : 6 = 10 : x, so 4x = 60 and x = 15. '12' is not the answer: it sets 4 : 6 = x : 10. '18' is not the answer: it solves 4x = 72. '20' is not the answer: it doubles the 10. Check: 4 : 6 = 10 : 15.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 8,
+   "question": "The fourth proportional to 5, 8 and 15 is:",
+   "answer": "24",
+   "rule": "The fourth proportional x satisfies 5 : 8 = 15 : x, so 5x = 120 and x = 24. '20' is not the answer: it sets 5 : 8 = x : 15. '30' is not the answer: it doubles the 15. '18' is not the answer: it solves 5x = 90. Check: 5 : 8 = 15 : 24.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 9,
+   "question": "The mean proportional between 9 and 25 is:",
+   "answer": "15",
+   "rule": "The mean proportional is the square root of the product: √(9 × 25) = √225 = 15. '17' is not the answer: it takes the average 34/2 as the answer. '12' is not the answer: it takes √144. '20' is not the answer: it takes √400. Check: 9 : 15 = 15 : 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 10,
+   "question": "The mean proportional between 25 and 49 is:",
+   "answer": "35",
+   "rule": "The mean proportional is √(25 × 49) = √1225 = 35. '30' is not the answer: it takes √900. '40' is not the answer: it takes √1600. '25' is not the answer: it copies the first number. Check: 25 : 35 = 35 : 49.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 11,
+   "question": "The third proportional to 4 and 6 is:",
+   "answer": "9",
+   "rule": "The third proportional x satisfies 4 : 6 = 6 : x, so 4x = 36 and x = 9. '8' is not the answer: it adds the 4 to the 6 and subtracts 2. '12' is not the answer: it doubles the 6. '6' is not the answer: it copies the middle term. Check: 4 : 6 = 6 : 9.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 12,
+   "question": "If 15 : 25 = 21 : x, then x is:",
+   "answer": "35",
+   "rule": "Cross-multiply 15 : 25 = 21 : x to get 15x = 525, so x = 35. '30' is not the answer: it solves 15x = 450. '40' is not the answer: it solves 15x = 600. '28' is not the answer: it takes the ratio as 3 : 4 and solves 3x = 84. Check: 15 : 25 = 21 : 35.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 13,
+   "question": "The compound ratio of 2 : 3 and 4 : 5 is:",
+   "answer": "8 : 15",
+   "rule": "A compound ratio multiplies the corresponding terms: (2 × 4) : (3 × 5) = 8 : 15. '6 : 20' is not the answer: it multiplies 2 by 3 and 4 by 5. '2 : 5' is not the answer: it cancels the 3 and the 4 away. '4 : 15' is not the answer: it squares the first term only. Check: 8 : 15.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 14,
+   "question": "The duplicate ratio of 4 : 5 is:",
+   "answer": "16 : 25",
+   "rule": "The duplicate ratio squares each term: 4² : 5² = 16 : 25. '8 : 10' is not the answer: it doubles the terms instead of squaring them. '2 : 5' is not the answer: it takes the square root of the first term only. '64 : 125' is not the answer: it cubes the terms. Check: 16 : 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 15,
+   "question": "The sub-duplicate ratio of 81 : 49 is:",
+   "answer": "9 : 7",
+   "rule": "The sub-duplicate ratio takes the square root of each term: √81 : √49 = 9 : 7. '81 : 49' is not the answer: it repeats the given ratio. '3 : 7' is not the answer: it takes the square root of the first term only. '9 : 49' is not the answer: it takes the square root of the first term only and leaves the second. Check: 9 : 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 16,
+   "question": "The triplicate ratio of 2 : 3 is:",
+   "answer": "8 : 27",
+   "rule": "The triplicate ratio cubes each term: 2³ : 3³ = 8 : 27. '6 : 9' is not the answer: it triples the terms instead of cubing them. '4 : 9' is not the answer: it squares the terms. '8 : 9' is not the answer: it cubes the first term only. Check: 8 : 27.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 17,
+   "question": "If a : b = 2 : 3, then (5a + 3b) : (5a − 3b) is:",
+   "answer": "19 : 1",
+   "rule": "Put a = 2k and b = 3k: 5a + 3b = 10k + 9k = 19k and 5a − 3b = 10k − 9k = k, so the ratio is 19 : 1. '1 : 19' is not the answer: it reverses the order of the two results. '19 : 11' is not the answer: it takes the difference as 11k. '11 : 19' is not the answer: it adds the coefficients 5 and 6. Check: 19k : k = 19 : 1.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 18,
+   "question": "If a : b = 3 : 4, then (4a + 5b) : (4a − 5b) is:",
+   "answer": "4 : 1",
+   "rule": "Put a = 3k and b = 4k: 4a + 5b = 12k + 20k = 32k and 4a − 5b = 12k − 20k = −8k, so the ratio has the size 32 : 8 = 4 : 1. '8 : 1' is not the answer: it takes the difference as 4k instead of 8k. '1 : 4' is not the answer: it reverses the order of the two results. '3 : 4' is not the answer: it repeats the given ratio. Check: 32k against 8k gives 4 : 1.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 19,
+   "question": "A sum of ₹1,050 is divided between A and B in the ratio 7 : 8. The difference of their shares is:",
+   "answer": "₹70",
+   "rule": "The ratio 7 : 8 has fifteen parts, so one part is 1050 ÷ 15 = ₹70 and the difference of one part is ₹70. '₹140' is not the answer: it takes the difference as two parts. '₹50' is not the answer: it divides ₹1,050 by 21. '₹80' is not the answer: it takes 8% of ₹1,000. Check: ₹490 and ₹560 differ by ₹70.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 20,
+   "question": "The ages of A and B are in the ratio 4 : 5. If A is 20 years old, the age of B is:",
+   "answer": "25 years",
+   "rule": "Four parts of the ratio stand for 20 years, so one part is 5 years and B is 5 × 5 = 25 years. '24 years' is not the answer: it adds 4 years to the 20. '30 years' is not the answer: it adds 10 years to the 20. '28 years' is not the answer: it adds 8 years to the 20. Check: 20 : 25 = 4 : 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 21,
+   "question": "The present ages of A and B are in the ratio 3 : 2. After 8 years the ratio becomes 5 : 4. The present age of A is:",
+   "answer": "12 years",
+   "rule": "Write the ages as 3k and 2k; then (3k + 8)/(2k + 8) = 5/4 gives 12k + 32 = 10k + 40, so k = 4 and A is 12 years. '16 years' is not the answer: it solves 12k + 32 = 10k + 48. '20 years' is not the answer: it takes 5 parts of 4 years. '8 years' is not the answer: it takes 2 parts of 4 years. Check: 12 + 8 = 20 and 8 + 8 = 16, a ratio of 5 : 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 22,
+   "question": "Two numbers are in the ratio 7 : 9. If 12 is added to each, the ratio becomes 5 : 6. The smaller number is:",
+   "answer": "28",
+   "rule": "Write the numbers as 7k and 9k; then (7k + 12)/(9k + 12) = 5/6 gives 42k + 72 = 45k + 60, so k = 4 and the smaller number is 28. '36' is not the answer: it gives the larger number. '63' is not the answer: it takes 9 parts of 7. '84' is not the answer: it takes 7 parts of 12. Check: 28 + 12 = 40 and 36 + 12 = 48, a ratio of 5 : 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 23,
+   "question": "Two numbers are in the ratio 4 : 5. If 8 is subtracted from each, the ratio becomes 3 : 4. The numbers are:",
+   "answer": "32 and 40",
+   "rule": "Write the numbers as 4k and 5k; then (4k − 8)/(5k − 8) = 3/4 gives 16k − 32 = 15k − 24, so k = 8 and the numbers are 32 and 40. '24 and 30' is not the answer: it takes k = 6. '40 and 50' is not the answer: it takes k = 10. '16 and 20' is not the answer: it takes k = 4. Check: 24 : 32 = 3 : 4 after subtracting 8 from 32 and 40.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 24,
+   "question": "A bag contains ₹1, 50-paise and 25-paise coins in the ratio 5 : 6 : 8. If the total is ₹630, the number of ₹1 coins is:",
+   "answer": "315",
+   "rule": "The value ratio is 5 × 100 : 6 × 50 : 8 × 25 = 500 : 300 : 200, that is 10 units of ₹63, so the ₹1 coins number 5 × 63 = 315. '240' is not the answer: it takes the number of 50-paise coins as 6 × 40. '360' is not the answer: it takes 8 × 45 of the 25-paise coins as the answer. '180' is not the answer: it counts 3 units of 60. Check: 315 + 378 + 504 coins of 50 and 25 paise give ₹630.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 25,
+   "question": "₹680 is divided among A, B and C such that A gets 2/3 of B and B gets 1/4 of C. The share of C is:",
+   "answer": "₹480",
+   "rule": "C is 4B and A is 2B/3, so A : B : C = 2 : 3 : 12, seventeen parts in all, and C takes 680 × 12/17 = ₹480. '₹360' is not the answer: it takes C as 3 parts of 40 with B. '₹120' is not the answer: it gives C 3 parts of 40. '₹240' is not the answer: it takes C as 6 parts of 40. Check: ₹80 + ₹120 + ₹480 = ₹680.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 26,
+   "question": "If 3A = 4B = 5C, then A : B : C is:",
+   "answer": "20 : 15 : 12",
+   "rule": "Take the common value as the LCM 60: A = 60/3 = 20, B = 60/4 = 15 and C = 60/5 = 12, so A : B : C is 20 : 15 : 12. '3 : 4 : 5' is not the answer: it copies the coefficients instead of their reciprocals. '5 : 4 : 3' is not the answer: it reverses the coefficients. '12 : 15 : 20' is not the answer: it takes the reciprocals in the wrong order. Check: 3 × 20 = 4 × 15 = 5 × 12 = 60.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 27,
+   "question": "If A : B = 1 : 2, B : C = 3 : 4 and C : D = 5 : 6, then A : D is:",
+   "answer": "5 : 16",
+   "rule": "Chain the three links: a/d = (1/2) × (3/4) × (5/6) = 15/48 = 5/16. '1 : 6' is not the answer: it multiplies the two last terms and ignores the middle link. '5 : 12' is not the answer: it drops the b : c link. '3 : 16' is not the answer: it multiplies 3/4 by 5/6 only. Check: 1/2 × 3/4 × 5/6 = 5/16.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 28,
+   "question": "The ratio of the number of boys to girls in a school is 7 : 5. If there are 300 girls, the number of boys is:",
+   "answer": "420",
+   "rule": "Five parts of the ratio stand for 300 girls, so one part is 60 and the boys are 7 × 60 = 420. '360' is not the answer: it takes the boys as 6 parts of 60. '400' is not the answer: it adds 100 to the 300. '350' is not the answer: it adds 50 to the 300. Check: 420 : 300 = 7 : 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 29,
+   "question": "The ratio of two numbers is 3 : 5 and their LCM is 150. The smaller number is:",
+   "answer": "30",
+   "rule": "Write the numbers as 3k and 5k; their LCM is 15k = 150, so k = 10 and the smaller number is 3 × 10 = 30. '45' is not the answer: it takes the LCM as 10k. '60' is not the answer: it gives the larger number. '15' is not the answer: it takes k as the answer. Check: LCM of 30 and 50 is 150.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 30,
+   "question": "The ratio of the incomes of A and B is 5 : 4 and of their expenditures is 2 : 1. If each saves ₹1,200, the income of A is:",
+   "answer": "₹2,000",
+   "rule": "Write the incomes as 5k and 4k and the expenditures as 2m and m; then 5k − 2m = 1200 and 4k − m = 1200 give k = 400, so A earns 5 × 400 = ₹2,000. '₹2,400' is not the answer: it takes k = 480. '₹1,600' is not the answer: it gives B's income. '₹1,800' is not the answer: it takes k = 360. Check: ₹2,000 − ₹800 = ₹1,200 saved by A.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 31,
+   "question": "The ratio of the incomes of A and B is 4 : 3 and their expenditures are in the ratio 3 : 2. If each saves ₹600, the income of A is:",
+   "answer": "₹2,400",
+   "rule": "Write the incomes as 4k and 3k and the expenditures as 3m and 2m; then 4k − 3m = 600 and 3k − 2m = 600 give k = 600, so A earns 4 × 600 = ₹2,400. '₹1,800' is not the answer: it takes k = 450. '₹3,000' is not the answer: it takes k = 750. '₹2,000' is not the answer: it takes k = 500. Check: ₹2,400 − ₹1,800 = ₹600 saved by A.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 32,
+   "question": "The speed of two trains is in the ratio 7 : 9. If the second train runs 450 km in 5 hours, the speed of the first train is:",
+   "answer": "70 km/h",
+   "rule": "The second train runs 450 km in 5 hours, so its speed is 90 km/h; the first is 7/9 of that, 70 km/h. '63 km/h' is not the answer: it takes 7/10 of 90. '81 km/h' is not the answer: it takes 9/10 of 90. '75 km/h' is not the answer: it takes 5/6 of 90. Check: 70 : 90 = 7 : 9.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 33,
+   "question": "A sum of ₹9,300 is divided among A, B and C in the ratio 2 : 3 : 4. The share of C is:",
+   "answer": "₹4,133.33",
+   "rule": "The ratio 2 : 3 : 4 has nine parts, so one part is 9300 ÷ 9 = ₹1,033.33 and C takes 4 × 1,033.33 = ₹4,133.33. '₹3,100' is not the answer: it gives C the three parts that belong to B. '₹4,650' is not the answer: it takes C as half of ₹9,300. '₹2,325' is not the answer: it takes C as a quarter of ₹9,300. Check: ₹2,066.67 + ₹3,100 + ₹4,133.33 = ₹9,300.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 34,
+   "question": "If x : y = 5 : 6 and y : z = 8 : 9, then x : z is:",
+   "answer": "20 : 27",
+   "rule": "Chain the ratios: x/z = (5/6) × (8/9) = 40/54 = 20/27. '5 : 9' is not the answer: it cancels the two 8s and keeps 5 over 9. '40 : 54' is not the answer: it leaves the product unreduced. '15 : 16' is not the answer: it adds the two ratios. Check: 5/6 × 8/9 = 20/27.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 35,
+   "question": "The present ages of A and B are in the ratio 6 : 7. Four years ago the ratio was 5 : 6. The present age of A is:",
+   "answer": "24 years",
+   "rule": "Write the ages as 6k and 7k; four years ago (6k − 4)/(7k − 4) = 5/6 gives 36k − 24 = 35k − 20, so k = 4 and A is 24 years. '18 years' is not the answer: it takes k = 3. '28 years' is not the answer: it gives B's age. '30 years' is not the answer: it takes k = 5. Check: 20 : 24 = 5 : 6 four years ago.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 36,
+   "question": "₹1,750 is divided among A, B and C such that A gets half of B and B gets half of C. The share of B is:",
+   "answer": "₹500",
+   "rule": "A is half of B and B is half of C, so A : B : C = 1 : 2 : 4, seven parts in all, and B takes 1750 × 2/7 = ₹500. '₹250' is not the answer: it gives A's share. '₹1,000' is not the answer: it gives C's share. '₹450' is not the answer: it takes 18% of ₹1,750. Check: ₹250 + ₹500 + ₹1,000 = ₹1,750.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 37,
+   "question": "The ratio 3/4 : 5/6 is the same as:",
+   "answer": "9 : 10",
+   "rule": "Clear the fractions: (3/4) : (5/6) = 18 : 20 = 9 : 10. '5 : 6' is not the answer: it keeps only the second fraction. '3 : 5' is not the answer: it cancels the 4 and the 6 and pairs the numerators. '10 : 9' is not the answer: it inverts the true ratio. Check: 9/10 = 0.9 = 0.75/0.8333.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 38,
+   "question": "If 0.6 : 0.8 is written as a ratio of whole numbers, it is:",
+   "answer": "3 : 4",
+   "rule": "Multiply both terms by 10 to get 6 : 8, then divide by 2 for 3 : 4. '6 : 8' is not the answer: it stops before reducing the ratio. '2 : 3' is not the answer: it inverts the ratio. '4 : 5' is not the answer: it rounds 0.6 and 0.8 upwards. Check: 0.6 : 0.8 = 3 : 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 39,
+   "question": "The ratio of the present ages of A and B is 4 : 3 and after 8 years it will be 6 : 5. The present age of B is:",
+   "answer": "12 years",
+   "rule": "Write the ages as 4k and 3k; after 8 years (4k + 8)/(3k + 8) = 6/5 gives 20k + 40 = 18k + 48, so k = 4 and B is 12 years. '16 years' is not the answer: it gives A's age. '20 years' is not the answer: it takes k = 5. '15 years' is not the answer: it takes k = 3.75. Check: 24 : 20 = 6 : 5 after eight years.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 40,
+   "question": "A sum of money is divided among A, B and C in the ratio 3 : 4 : 5. If A's share is ₹600, the total sum is:",
+   "answer": "₹2,400",
+   "rule": "Three parts stand for ₹600, so one part is ₹200 and the whole of twelve parts is 12 × 200 = ₹2,400. '₹1,800' is not the answer: it takes nine parts of 200. '₹2,000' is not the answer: it takes ten parts of 200. '₹2,200' is not the answer: it takes eleven parts of 200. Check: ₹600 + ₹800 + ₹1,000 = ₹2,400.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 41,
+   "question": "Two numbers are in the ratio 3 : 4 and their LCM is 84. Their HCF is:",
+   "answer": "7",
+   "rule": "Write the numbers as 3k and 4k; their LCM is 12k = 84, so k = 7 and the HCF, which is k, is 7. '12' is not the answer: it takes k as 12. '14' is not the answer: it takes 2k. '21' is not the answer: it takes 3k. Check: 21 and 28 have LCM 84 and HCF 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 42,
+   "question": "If a : b = 3 : 4 and b : c = 8 : 9, then a : b : c is:",
+   "answer": "6 : 8 : 9",
+   "rule": "Make b the same in both ratios: a : b = 3 : 4 = 6 : 8 and b : c = 8 : 9, so a : b : c is 6 : 8 : 9. '3 : 8 : 9' is not the answer: it takes the first term of a : b with the terms of b : c. '24 : 32 : 27' is not the answer: it multiplies the b-terms to 32. '3 : 4 : 9' is not the answer: it ignores the 8 that b already has. Check: 6/8 = 3/4 and 8/9 stay as given.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 43,
+   "question": "The ratio of the number of 50-paise coins and ₹1 coins with a person is 4 : 3. If the total money is ₹50, the number of 50-paise coins is:",
+   "answer": "40",
+   "rule": "Four 50-paise coins are worth ₹2 and three ₹1 coins ₹3, so five units of value equal ₹50, one unit is ₹10 and the 50-paise coins number 4 × 10 = 40. '30' is not the answer: it takes the number of ₹1 coins. '20' is not the answer: it takes 2 units of 10. '50' is not the answer: it takes 5 units of 10. Check: 40 coins of 50 paise and 30 of ₹1 make ₹50.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 44,
+   "question": "A and B share a profit of ₹3,600 in the ratio 5 : 4. The share of A is:",
+   "answer": "₹2,000",
+   "rule": "The ratio 5 : 4 has nine parts, so one part is 3600 ÷ 9 = ₹400 and A takes 5 × 400 = ₹2,000. '₹1,600' is not the answer: it gives B's share. '₹1,800' is not the answer: it splits the profit equally. '₹2,200' is not the answer: it takes 11 parts of 200. Check: ₹2,000 + ₹1,600 = ₹3,600.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 45,
+   "question": "If x : 4 = 15 : 20, then x is:",
+   "answer": "3",
+   "rule": "Cross-multiply x : 4 = 15 : 20 to get 20x = 60, so x = 3. '5' is not the answer: it solves 20x = 100. '12' is not the answer: it solves 20x = 240. '9' is not the answer: it solves 20x = 180. Check: 3 : 4 = 15 : 20.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 46,
+   "question": "The ratio of the present ages of A and B is 5 : 6. Five years hence the ratio will be 6 : 7. The present age of B is:",
+   "answer": "30 years",
+   "rule": "Write the ages as 5k and 6k; five years hence (5k + 5)/(6k + 5) = 6/7 gives 35k + 35 = 36k + 30, so k = 5 and B is 30 years. '24 years' is not the answer: it takes k = 4. '36 years' is not the answer: it takes k = 6. '25 years' is not the answer: it gives A's age. Check: 30 : 35 = 6 : 7 after five years.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 47,
+   "question": "The ratio of the number of students in three classes is 2 : 3 : 4. If 12 students are added to each class, the ratio becomes 3 : 4 : 5. The number of students in the first class originally is:",
+   "answer": "24",
+   "rule": "Write the numbers as 2k, 3k and 4k; then (2k + 12)/(3k + 12) = 3/4 gives 8k + 48 = 9k + 36, so k = 12 and the first class had 24. '18' is not the answer: it takes k = 9. '36' is not the answer: it takes k = 18. '30' is not the answer: it takes k = 15. Check: 36 : 48 : 60 = 3 : 4 : 5 after adding 12 to each.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 48,
+   "question": "A mixture of 72 litres contains milk and water in the ratio 5 : 3. The quantity of milk is:",
+   "answer": "45 litres",
+   "rule": "The ratio 5 : 3 has eight parts, so one part is 72 ÷ 8 = 9 litres and the milk is 5 × 9 = 45 litres. '27 litres' is not the answer: it gives the water. '40 litres' is not the answer: it takes 5/9 of 72. '36 litres' is not the answer: it splits the mixture equally. Check: 45 + 27 = 72 litres.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 49,
+   "question": "In a mixture of 45 litres, milk and water are in the ratio 4 : 1. The quantity of water is:",
+   "answer": "9 litres",
+   "rule": "The ratio 4 : 1 has five parts, so one part is 45 ÷ 5 = 9 litres and the water is 1 × 9 = 9 litres. '12 litres' is not the answer: it takes 4/15 of 45. '15 litres' is not the answer: it takes 1/3 of 45. '18 litres' is not the answer: it takes 2/5 of 45. Check: 36 + 9 = 45 litres.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 50,
+   "question": "If 30% of A is equal to 40% of B, then A : B is:",
+   "answer": "4 : 3",
+   "rule": "From 0.3A = 0.4B we get A/B = 0.4/0.3 = 4/3, so A : B is 4 : 3. '3 : 4' is not the answer: it inverts the ratio. '2 : 3' is not the answer: it takes the percentages as 30 and 45. '3 : 2' is not the answer: it inverts 2 : 3. Check: 30% of 4 equals 40% of 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 51,
+   "question": "The ratio of two numbers is 5 : 9 and their sum is 98. Their difference is:",
+   "answer": "28",
+   "rule": "The ratio 5 : 9 has fourteen parts, so one part is 98 ÷ 14 = 7 and the difference of four parts is 4 × 7 = 28. '35' is not the answer: it gives the smaller number. '21' is not the answer: it takes three parts of 7. '42' is not the answer: it takes six parts of 7. Check: 63 − 35 = 28.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 52,
+   "question": "If a : b = 2 : 3 and b : c = 4 : 5, then a : b : c is:",
+   "answer": "8 : 12 : 15",
+   "rule": "Make b the same: a : b = 2 : 3 = 8 : 12 and b : c = 4 : 5 = 12 : 15, so a : b : c is 8 : 12 : 15. '2 : 3 : 5' is not the answer: it joins the first terms of both ratios. '8 : 12 : 20' is not the answer: it multiplies c by 4 instead of 3. '4 : 6 : 5' is not the answer: it doubles the first ratio only. Check: 8/12 = 2/3 and 12/15 = 4/5.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 53,
+   "question": "The ratio of the present ages of A and B is 3 : 4. Six years ago the ratio was 2 : 3. The present age of A is:",
+   "answer": "18 years",
+   "rule": "Write the ages as 3k and 4k; six years ago (3k − 6)/(4k − 6) = 2/3 gives 9k − 18 = 8k − 12, so k = 6 and A is 18 years. '24 years' is not the answer: it gives B's age. '12 years' is not the answer: it takes k = 4. '30 years' is not the answer: it takes k = 10. Check: 12 : 18 = 2 : 3 six years ago.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 54,
+   "question": "₹5,200 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. The share of A is:",
+   "answer": "₹2,400",
+   "rule": "Clear the fractions: 1/2 : 1/3 : 1/4 = 6 : 4 : 3, thirteen parts in all, so A takes 5200 × 6/13 = ₹2,400. '₹1,600' is not the answer: it gives B's share. '₹1,200' is not the answer: it gives C's share. '₹2,000' is not the answer: it splits the sum into 2.6 equal parts. Check: ₹2,400 + ₹1,600 + ₹1,200 = ₹5,200.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 55,
+   "question": "The ratio of the number of boys to girls in a class is 3 : 2. If the number of boys is 24, the total number of students is:",
+   "answer": "40",
+   "rule": "Three parts stand for 24 boys, so one part is 8 and the whole class of five parts is 5 × 8 = 40. '36' is not the answer: it takes 4.5 parts of 8. '48' is not the answer: it takes six parts of 8. '30' is not the answer: it takes 3.75 parts of 8. Check: 24 boys and 16 girls make 40 students.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 56,
+   "question": "If A : B = 3 : 5 and B : C = 10 : 13, then A : C is:",
+   "answer": "6 : 13",
+   "rule": "Make b the same: a : b = 3 : 5 = 6 : 10 and b : c = 10 : 13, so a : c is 6 : 13. '3 : 13' is not the answer: it joins the first term of a : b with the last term of b : c. '30 : 65' is not the answer: it leaves the product unreduced. '5 : 13' is not the answer: it cancels the 10 and keeps 5. Check: 6/10 = 3/5 and 10/13 stay as given.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 57,
+   "question": "A certain sum is divided between A and B in the ratio 5 : 6. If B gets ₹240 more than A, the total sum is:",
+   "answer": "₹2,640",
+   "rule": "The difference is one part and it equals ₹240, so one part is ₹240 and the whole of eleven parts is 11 × 240 = ₹2,640. '₹2,400' is not the answer: it takes ten parts of 240. '₹2,880' is not the answer: it takes twelve parts of 240. '₹3,000' is not the answer: it adds ₹360 to ₹2,640. Check: ₹1,200 and ₹1,440 differ by ₹240.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 58,
+   "question": "The ratio of the speeds of two cars is 4 : 5. If the first car covers 240 km in 4 hours, the speed of the second car is:",
+   "answer": "75 km/h",
+   "rule": "The first car runs 240 km in 4 hours, so its speed is 60 km/h; the second is 5/4 of that, 75 km/h. '60 km/h' is not the answer: it gives the speed of the first car. '80 km/h' is not the answer: it takes 4/3 of 60. '72 km/h' is not the answer: it takes 6/5 of 60. Check: 60 : 75 = 4 : 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 59,
+   "question": "If x : y = 7 : 5, then (x² − y²) : (x² + y²) is:",
+   "answer": "12 : 37",
+   "rule": "Put x = 7k and y = 5k: x² − y² = 49k² − 25k² = 24k² and x² + y² = 49k² + 25k² = 74k², so the ratio is 24 : 74 = 12 : 37. '12 : 25' is not the answer: it divides 24 by 2 but leaves 25. '7 : 5' is not the answer: it repeats the given ratio. '24 : 37' is not the answer: it halves only the numerator. Check: 24/74 = 12/37.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 60,
+   "question": "If the ratio of two numbers is 2 : 5 and their product is 360, the larger number is:",
+   "answer": "30",
+   "rule": "Write the numbers as 2k and 5k; their product is 10k² = 360, so k = 6 and the larger number is 5 × 6 = 30. '12' is not the answer: it gives the smaller number. '24' is not the answer: it takes k = 12 for the smaller number. '36' is not the answer: it takes 6k. Check: 12 × 30 = 360.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 61,
+   "question": "The ratio of the areas of two squares is 16 : 25. The ratio of their sides is:",
+   "answer": "4 : 5",
+   "rule": "Areas of similar squares go as the square of the side, so the side ratio is the square root of 16 : 25, that is 4 : 5. '16 : 25' is not the answer: it repeats the area ratio as the side ratio. '2 : 5' is not the answer: it takes the square root of the first term only. '8 : 25' is not the answer: it halves only the first term. Check: 4² : 5² = 16 : 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 62,
+   "question": "If A : B = 2 : 3, B : C = 4 : 5 and C : D = 6 : 7, then A : D is:",
+   "answer": "16 : 35",
+   "rule": "Chain all three links: a/d = (2/3) × (4/5) × (6/7) = 48/105 = 16/35. '2 : 7' is not the answer: it cancels the 3 with the 6 and the 5 with nothing. '48 : 105' is not the answer: it leaves the product unreduced. '8 : 35' is not the answer: it drops the first link. Check: 2/3 × 4/5 × 6/7 = 16/35.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 63,
+   "question": "If ₹1,000 is divided between A and B in the ratio 3 : 2, A's share exceeds B's share by:",
+   "answer": "₹200",
+   "rule": "The ratio 3 : 2 has five parts, so one part is 1000 ÷ 5 = ₹200 and the excess of one part is ₹200. '₹400' is not the answer: it takes the excess as two parts. '₹600' is not the answer: it gives A's whole share. '₹300' is not the answer: it takes the excess as 1.5 parts. Check: ₹600 − ₹400 = ₹200.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 64,
+   "question": "The ratio of the ages of a father and his son is 8 : 3. If the father is 40 years old, the son's age is:",
+   "answer": "15 years",
+   "rule": "Eight parts stand for 40 years, so one part is 5 years and the son is 3 × 5 = 15 years. '12 years' is not the answer: it takes 3/10 of 40. '18 years' is not the answer: it takes 3/8 of 48. '10 years' is not the answer: it takes a quarter of 40. Check: 40 : 15 = 8 : 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 65,
+   "question": "If 4 : 5 = 20 : x, then x is:",
+   "answer": "25",
+   "rule": "Cross-multiply 4 : 5 = 20 : x to get 4x = 100, so x = 25. '16' is not the answer: it solves 5x = 80. '24' is not the answer: it solves 4x = 96. '30' is not the answer: it adds 10 to the 20. Check: 4 : 5 = 20 : 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 66,
+   "question": "The ratio of the number of men to women in a committee is 5 : 4. If there are 36 members, the number of women is:",
+   "answer": "16",
+   "rule": "The ratio 5 : 4 has nine parts, so one part is 36 ÷ 9 = 4 and the women are 4 × 4 = 16. '20' is not the answer: it gives the number of men. '18' is not the answer: it splits the committee equally. '24' is not the answer: it takes six parts of 4. Check: 20 + 16 = 36 members.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 67,
+   "question": "The ratio of the incomes of A, B and C is 7 : 9 : 12 and the income of B is ₹18,000. The income of C is:",
+   "answer": "₹24,000",
+   "rule": "Nine parts stand for ₹18,000, so one part is ₹2,000 and C's twelve parts are 12 × 2,000 = ₹24,000. '₹21,000' is not the answer: it takes 10.5 parts of 2,000. '₹27,000' is not the answer: it takes 13.5 parts of 2,000. '₹20,000' is not the answer: it takes ten parts of 2,000. Check: ₹14,000 + ₹18,000 + ₹24,000 = ₹56,000 in 7 : 9 : 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 68,
+   "question": "A and B run a race and the ratio of their speeds is 5 : 4. If A gives B a start so that they finish together, the ratio of the distances run is:",
+   "answer": "5 : 4",
+   "rule": "When they finish together the times are equal, so the distances are in the ratio of the speeds, 5 : 4, and B starts 1/5 of the course ahead. '4 : 5' is not the answer: it reverses the order of the speeds. '25 : 16' is not the answer: it squares the speeds. '1 : 1' is not the answer: it assumes equal distances because the times are equal. Check: 5 : 4 is the ratio of the distances run.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 69,
+   "question": "The ratio of the number of boys to girls in a school is 5 : 6. If the total number of students is 1,320, the number of boys is:",
+   "answer": "600",
+   "rule": "The ratio 5 : 6 has eleven parts, so one part is 1320 ÷ 11 = 120 and the boys are 5 × 120 = 600. '720' is not the answer: it gives the number of girls. '660' is not the answer: it splits the school equally. '540' is not the answer: it takes 4.5 parts of 120. Check: 600 + 720 = 1,320 students.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  },
+  {
+   "q": 70,
+   "question": "A sum of ₹2,600 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. The share of C is:",
+   "answer": "₹600",
+   "rule": "Clear the fractions: 1/2 : 1/3 : 1/4 = 6 : 4 : 3, thirteen parts in all, so C takes 2600 × 3/13 = ₹600. '₹1,200' is not the answer: it gives A's share. '₹800' is not the answer: it gives B's share. '₹900' is not the answer: it takes C as 4.5 parts of 200. Check: ₹1,200 + ₹800 + ₹600 = ₹2,600.",
+   "verdict": "confirmed_by_rule",
+   "note": "the working is in the explanation and the value was recomputed by hand"
+  }
+ ]
+}
