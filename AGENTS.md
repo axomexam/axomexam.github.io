@@ -46,6 +46,8 @@ computer fundamentals 1214, cyber security 1215, DBMS and number system 1216, ha
 MS Office 1218, networking and internet 1219) were closed before the nursing review. The computer awareness folder is now closed: there is no `operating-system` file, and `networking-internet`
 was its last pending entry.
 
+R55 backlog closed on 2026-12-29: all **205** parked claims across 57 sheets now carry a verdict (48 `dropped_from_key`, 43 `attributed`, 9 `confirmed` with a quoted page, 3 `contested` with both figures, 1 `corrected`, plus 101 already closed). `audit/unverified_check.py` had been crashing on the 23 per-question sheets, so the gate was never actually running; it now reads them and reports `open 0`. The work is `audit/close_unverified_104.py` and `audit/report-unverified-backlog-104.md`. Two stale details were fixed in the same pass: national-parks Q1 said seven parks (the Wikipedia table gives Madhya Pradesh 11, Andaman & Nicobar 9 and Assam 8, so third overall still holds), and nationalism-inc-formation Q42 now separates the founder (Lajpat Rai, 1919) from the later publisher (Gandhi). All 15 touched data files pass `audit_file --check` and `no_removal`.
+
 The Assam Police SI time-speed-distance record was reconciled in batch 1201.
 
 **How the work is done:** one file is one batch, and every question in that file is

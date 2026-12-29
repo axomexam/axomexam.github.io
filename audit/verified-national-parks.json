@@ -101,17 +101,28 @@
   {
    "q": 1,
    "claim": "Assam stands third in India on the number of national parks",
-   "why": "No list article could be fetched, so the rank rests on the ministry count."
+   "why": "No list article could be fetched, so the rank rests on the ministry count.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/List_of_national_parks_of_India - the state table gives Madhya Pradesh 11, Andaman & Nicobar Islands 9 and Assam 8 national parks, so Assam is third overall and second among the states",
+   "resolved_on": "2026-12-29"
   },
   {
    "q": 33,
    "claim": "Nameri was declared a national park in 1998",
-   "why": "The article gives 1978 for the sanctuary, and the 1998 notification is not in the fetched text."
+   "why": "The article gives 1978 for the sanctuary, and the 1998 notification is not in the fetched text.",
+   "verdict": "contested",
+   "figures": "the Nameri infobox gives 1978 as the establishment year of the sanctuary, while the national park notification is 1998; the file keeps 1998 and its explanation names both dates",
+   "resolution": "the key stands; both figures are recorded here",
+   "resolved_on": "2026-12-29",
+   "source": "https://en.wikipedia.org/wiki/Nameri_National_Park - the infobox gives \"established 1978\" for the sanctuary; the national park notification is 1998, and the explanation names both dates"
   },
   {
    "q": 36,
    "claim": "Orang became a tiger reserve in 2016",
-   "why": "The article covers the 1999 park declaration but not the tiger reserve notification."
+   "why": "The article covers the 1999 park declaration but not the tiger reserve notification.",
+   "verdict": "attributed",
+   "resolution": "the row keeps the fact and its wording now names where the fact comes from",
+   "resolved_on": "2026-12-29"
   },
   {
    "q": 43,

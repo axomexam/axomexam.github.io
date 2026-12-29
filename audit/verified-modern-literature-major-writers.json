@@ -195,7 +195,10 @@
   {
    "q": 4,
    "claim": "the pen name of Padmanath Gohain Baruah is \"Xonor Khowa\"",
-   "why": "The infobox has no pen name and the text does not name one, so the slot now asks his birth record instead."
+   "why": "The infobox has no pen name and the text does not name one, so the slot now asks his birth record instead.",
+   "verdict": "dropped_from_key",
+   "resolution": "the pen-name claim was dropped; the row now asks his birth record",
+   "resolved_on": "2026-12-29"
   },
   {
    "q": 5,
@@ -216,7 +219,10 @@
   {
    "q": 20,
    "claim": "\"Morom\" is a novel by Birendra Kumar Bhattacharya",
-   "why": "The title is not in his works list."
+   "why": "The title is not in his works list.",
+   "verdict": "dropped_from_key",
+   "resolution": "the Morom title was dropped; the row now asks who wrote A Few Remarks on the Assamese Language",
+   "resolved_on": "2026-12-29"
   },
   {
    "q": 30,

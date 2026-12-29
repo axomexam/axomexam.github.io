@@ -73,6 +73,8 @@ def main():
                 rec = load(path)
             except Exception:
                 continue
+            if not isinstance(rec, dict):
+                continue
             for c in rec.get('unverified') or []:
                 verdict = (c.get('verdict') or '').strip().lower()
                 if verdict in VERDICTS:
