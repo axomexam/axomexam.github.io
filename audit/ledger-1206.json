@@ -1,0 +1,60 @@
+{
+ "batch": 1206,
+ "file": "data/exams/dhs-dme-technical/technical-science/biology/nutrition-vitamins/question-001.json",
+ "date": "2026-12-29",
+ "questions": 36,
+ "explanation_rewrites": 22,
+ "subject": "DHS/DME technical science biology, nutrition and vitamins: 36 questions.",
+ "key_check": "No key was changed. Each key was read against its own option set: vitamin C and scurvy, vitamin D and rickets, vitamin A and night blindness, thiamine and beriberi, iodine and goitre, iron and anaemia, sunlight and vitamin D, vitamin K and clotting, vitamin C as the water-soluble one, vitamin A as the fat-soluble one, protein and kwashiorkor, marasmus from protein plus calorie lack, insulin and diabetes, ascorbic acid and cooking, niacin and pellagra, calcium and tetany, iron in haemoglobin, iodine in thyroxine, vitamin A for vision and epithelium, soybean as the plant protein source, fat as the densest energy source, tocopherol as vitamin E, fibre and gut movement, vitamin A storage and toxicity, the balanced diet, calcium for bone and teeth, vitamin D for calcium absorption, zinc for healing and taste, riboflavin for lips and tongue, cereals as the staple energy source, bran and germ lost in polishing, fluoride excess and dental fluorosis, vitamin A with Bitot spots, B12 from animal foods, kwashiorkor with oedema and the intrinsic factor.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 20 asked the same protein-and-calorie lack as row 11 but keyed the opposite disease (kwashiorkor, while its own explanation said calories were adequate); it now covers fat as the densest energy source, with the key kept at option A (R57 duplicate and contradiction test, R59)",
+  "row 15 asked thiamine to beriberi, the reverse of row 3, and now covers calcium and tetany, key still at option C",
+  "row 26 asked vitamin K for clotting, the same fact as row 7, and now covers vitamin D and calcium absorption, key still at option D",
+  "row 27 asked calcium for bones and teeth, the same fact as row 25, and now covers zinc for wound healing and taste, key still at option C",
+  "row 28 asked night blindness to vitamin A, the same fact as row 2, and now covers riboflavin deficiency signs, key still at option B",
+  "row 31 asked why vitamin C is destroyed in cooking, the same fact as row 13, and now covers dental fluorosis from excess fluoride, key still at option C",
+  "rows 13, 22 and 32 carried advisory codes because the explanation never named the keyed answer (it said ascorbic acid, fibre and retinol); each now names vitamin C, vitamin A and the keyed phrase about the movement of food through the gut"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 10,
+   "note": "kwashiorkor is a protein shortage with calories near adequate, so oedema appears; the older one-line rule that it is 'protein and calorie deficiency' is what made row 20 contradict row 11"
+  },
+  {
+   "row": 11,
+   "note": "marasmus is the shortage of energy and protein together, giving wasting without oedema"
+  },
+  {
+   "row": 2,
+   "note": "row 32 asks the same vitamin again but through xerophthalmia and Bitot spots; kept as the clinical variant, not a repeat of the plain stem"
+  },
+  {
+   "row": 30,
+   "note": "polishing removes the bran and germ where thiamine sits, and the remaining endosperm is starch; the starch is not the cause"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 36 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A9 B9 C9 D9, longest run 3",
+  "no_removal": "PASS 36->36 and 144->144",
+  "verified_coverage": "PASS 36/36",
+  "digits": "PASS",
+  "scan_quality": "PASS 36 rows",
+  "quotes": "PASS 36 OK, 0 PART, 0 MISS, 0 ERR"
+ },
+ "summary": {
+  "scanned": 36,
+  "factual_wrong": 0,
+  "structural_fixes": 6,
+  "explanation_rewrites": 22,
+  "already_correct": 14,
+  "removed": 0
+ },
+ "final_state": "36 rows, both languages complete, no key was wrong; six rows that repeated another row of the file were rebuilt onto their own facts in place, and every row carries a Wikipedia sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-biology-nutrition-vitamins-question-001.json"
+ }
+}
