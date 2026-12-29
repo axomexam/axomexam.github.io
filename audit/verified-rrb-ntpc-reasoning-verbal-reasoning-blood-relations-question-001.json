@@ -1,0 +1,585 @@
+{
+ "batch": 1260,
+ "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/blood-relations/question-001.json",
+ "date": "2026-12-29",
+ "count": 72,
+ "mode": "RRB NTPC verbal reasoning, blood relations: 72 rows, every key read off its chain. Nineteen rows are chained statements (A brother of B, B sister of C, C father of D), eleven are symbol rows (A + B means A is the father of B), and forty-two are quoted-speech rows (he is the son of the only son of my father). Each key was derived one link at a time and checked against its own option set. Three keys needed repair: row 19 and row 22 asked for a grandchild and offered no such option, and rows 4, 5, 8, 9, 26, 32, 59, 60, 67 printed the answer word in the stem. Rows 23 and 60 were coded rows whose answer was one of the two relations the stem defines, so the chain was moved one step further out to father-in-law and grandfather.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Pointing to a man, a woman said, 'He is the son of my mother.' The man is her:",
+   "answer": "Brother",
+   "rule": "The son of her mother is her brother, because they share the same mother. 'Uncle' is not the answer: an uncle would be the brother of her father or mother. 'Father' is not the answer: a father is a generation above her. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: mother's son = brother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 1,
+   "question": "Pointing at a portrait, a man remarked, 'She is the daughter of the only son of my grandfather.' How is she related to him?",
+   "answer": "Sister",
+   "rule": "My grandfather's only son is my father, and the daughter of my father is my sister. 'Cousin' is not the answer: a cousin would come from an uncle, not from the only son. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Niece' is not the answer: a niece is the daughter of a brother or sister. Check: grandfather → father → sister.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 2,
+   "question": "Pointing to a woman, a man said, 'Her mother is the only daughter of my mother.' How is the woman related to him?",
+   "answer": "Niece",
+   "rule": "The only daughter of his mother is his sister, and the daughter of his sister is his niece. 'Daughter' is not the answer: a daughter belongs to the next generation down from him. 'Sister' is not the answer: the sister is the mother here, not the woman pointed at. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: his sister's daughter = his niece.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 3,
+   "question": "Pointing to a boy, a girl said, 'He is the son of my grandmother's only child.' How is the boy related to her?",
+   "answer": "Brother",
+   "rule": "My grandmother's only child is one of my parents, and the son of my parent is my brother. 'Cousin' is not the answer: a cousin would need an uncle or aunt, and there is only one child. 'Uncle' is not the answer: an uncle is a generation above her. 'Nephew' is not the answer: a nephew is the son of a brother or sister. Check: grandmother → parent → brother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 4,
+   "question": "A man said, 'This woman is the mother of my nephew.' How is the woman related to the man?",
+   "answer": "Sister",
+   "rule": "The son of his sister is his nephew, and the mother of that nephew is his sister. 'Mother' is not the answer: his mother is a generation above him. 'Aunt' is not the answer: an aunt is the sister of a parent, not of him. 'Wife' is not the answer: a wife is not named by a sister's child. Check: sister → her son → his mother is the sister.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 5,
+   "question": "Pointing to a man, a woman said, 'He is the brother of my paternal aunt.' How is the man related to her?",
+   "answer": "Father",
+   "rule": "The sister of his father is his aunt, and her brother is his father. 'Uncle' is not the answer: the brother of the father is the father here, keep following the words. 'Brother' is not the answer: a brother shares the same parents as the woman, and this man is one step up. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: father's sister's brother = father.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 6,
+   "question": "Introducing a man, a woman said, 'He is the only son of my mother's mother.' How is he related to her?",
+   "answer": "Maternal uncle",
+   "rule": "Her mother's mother is her grandmother, and the only son of her grandmother is her maternal uncle. 'Father' is not the answer: her father is the husband of her mother, not the son of her grandmother. 'Brother' is not the answer: a brother would share her mother, and this man is a step above. 'Cousin' is not the answer: the only son of the grandmother cannot be a cousin. Check: mother's mother → her only son = maternal uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 7,
+   "question": "Pointing to a photograph, a woman said, 'He is the son of the only daughter of my grandfather.' How is he related to her?",
+   "answer": "Brother",
+   "rule": "My grandfather's only daughter is my mother, and the son of my mother is my brother. 'Cousin' is not the answer: a cousin would need an aunt as the daughter, and there is only one daughter. 'Uncle' is not the answer: an uncle is a generation above her. 'Nephew' is not the answer: a nephew is the son of her brother or sister. Check: grandfather → mother → brother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 8,
+   "question": "A man pointed to a lady and said, 'She is the child of the only son of my father.' How is the lady related to the man?",
+   "answer": "Daughter",
+   "rule": "The only son of the man's father is the man himself, so the daughter of that son is his daughter. 'Sister' is not the answer: a sister would be the daughter of his father, not of himself. 'Niece' is not the answer: a niece is the daughter of his brother or sister. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: only son = himself, his daughter = daughter.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 9,
+   "question": "Pointing to a woman, a man said, 'She gave birth to my sister's only brother.' How is the woman related to the man?",
+   "answer": "Mother",
+   "rule": "The only brother of his sister is the man himself, so the mother of that brother is his mother. 'Sister' is not the answer: a sister is the one named in the stem, not the woman pointed at. 'Aunt' is not the answer: an aunt is the sister of his parents. 'Wife' is not the answer: a wife is not reached through a sister's brother. Check: sister's only brother = himself, his mother = mother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 10,
+   "question": "A woman said, 'The father of his son is the son of my father.' How is the man related to the woman?",
+   "answer": "Brother",
+   "rule": "The father of his son is the man himself, so the man is the son of the woman's father, that is her brother. 'Father' is not the answer: a father is a generation above her. 'Uncle' is not the answer: an uncle is the brother of her parents, not her own brother. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: son of my father = my brother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 11,
+   "question": "Pointing to a boy, a man said, 'He is the son of my father's only son.' How is the boy related to the man?",
+   "answer": "Son",
+   "rule": "The only son of his father is the man himself, so the son of that son is his own son. 'Nephew' is not the answer: a nephew is the son of his brother or sister. 'Brother' is not the answer: a brother is the son of the same father, not of himself. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: father's only son = himself, his son = son.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 12,
+   "question": "If 'A + B' means A is the father of B, and 'A - B' means A is the mother of B, then in 'P - Q + R', how is P related to R?",
+   "answer": "Grandmother",
+   "rule": "P − Q makes P the mother of Q, and Q + R makes Q the father of R, so P is the grandmother of R. 'Mother' is not the answer: a mother is one step above R, and P stands two steps up. 'Grandfather' is not the answer: P is a woman, so she cannot be a grandfather. 'Aunt' is not the answer: an aunt is the sister of a parent. Check: mother of the father = grandmother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 13,
+   "question": "If 'X × Y' means X is the son of Y, then in 'A × B × C', how is A related to C?",
+   "answer": "Grandson",
+   "rule": "A × B makes A the son of B, and B × C makes B the son of C, so A is the grandson of C. 'Son' is not the answer: a son is one step down, and A stands two steps down. 'Nephew' is not the answer: a nephew is the son of a brother or sister. 'Brother' is not the answer: a brother shares the same father, not the grandfather. Check: son of the son = grandson.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 14,
+   "question": "If 'A ÷ B' means A is the brother of B, and 'A × B' means A is the father of B, then in 'P ÷ Q × R', how is P related to R?",
+   "answer": "Uncle",
+   "rule": "P ÷ Q makes P the brother of Q, and Q × R makes Q the father of R, so P is the uncle of R. 'Father' is not the answer: a father of R would be Q, who is named separately. 'Brother' is not the answer: a brother of R would share R's parents. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: brother of the father = uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 15,
+   "question": "If 'A $ B' means A is the wife of B, and 'A # B' means A is the mother of B, then in 'P # Q $ R', how is P related to R?",
+   "answer": "Mother-in-law",
+   "rule": "P # Q makes P the mother of Q, and Q $ R makes Q the wife of R, so P is the mother-in-law of R. 'Mother' is not the answer: a mother is the relation to Q, not to R. 'Grandmother' is not the answer: a grandmother would be two steps up, and P is one. 'Sister' is not the answer: a sister of R would share R's parents. Check: mother of the wife = mother-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 16,
+   "question": "If 'A + B' means A is the sister of B, and 'A - B' means A is the husband of B, then in 'P + Q - R', how is P related to R?",
+   "answer": "Sister-in-law",
+   "rule": "P + Q makes P the sister of Q, and Q − R makes Q the husband of R, so P is the sister-in-law of R. 'Sister' is not the answer: a sister of R would share R's parents. 'Wife' is not the answer: a wife of R is not possible, and P is R's husband's sister. 'Mother' is not the answer: a mother is one step above R. Check: sister of the husband = sister-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 17,
+   "question": "If 'M @ N' means M is the father of N, and 'M % N' means M is the sister of N, then in 'A % B @ C', how is A related to C?",
+   "answer": "Aunt",
+   "rule": "A % B makes A the sister of B, and B @ C makes B the father of C, so A is the aunt of C. 'Mother' is not the answer: a mother of C would be B's wife. 'Sister' is not the answer: a sister of C would share C's parents. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: sister of the father = aunt.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 18,
+   "question": "If 'A · B' means A is the mother of B, and 'A * B' means A is the brother of B, then in 'P * Q · R', how is P related to R?",
+   "answer": "Maternal uncle",
+   "rule": "P * Q makes P the brother of Q, and Q · R makes Q the mother of R, so P is the maternal uncle of R. 'Father' is not the answer: a father of R would be Q's husband. 'Brother' is not the answer: a brother of R would share R's mother. 'Uncle' is not the answer: the brother of a father is a paternal uncle, and here the link runs through the mother. Check: brother of the mother = maternal uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 19,
+   "question": "If 'A > B' means A is the daughter of B, and 'A < B' means A is the son of B, then in 'P > Q < R', how is P related to R?",
+   "answer": "Granddaughter",
+   "rule": "P > Q makes P the daughter of Q, and Q < R makes Q the son of R, so P is the granddaughter of R. 'Daughter' is not the answer: a daughter is one step down, and P stands two steps down. 'Cousin' is not the answer: a cousin would need R to be an uncle or aunt. 'Niece' is not the answer: a niece is the daughter of a brother or sister. Check: daughter of the son = granddaughter.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 20,
+   "question": "If 'A Δ B' means A is the father of B, and 'A ○ B' means A is the wife of B, then in 'P Δ Q ○ R', how is P related to R?",
+   "answer": "Father-in-law",
+   "rule": "P Δ Q makes P the father of Q, and Q ○ R makes Q the wife of R, so P is the father-in-law of R. 'Father' is not the answer: a father of R would be named separately. 'Grandfather' is not the answer: a grandfather would be two steps up. 'Uncle' is not the answer: an uncle is the brother of a parent. Check: father of the wife = father-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 21,
+   "question": "If 'A ∪ B' means A is the sister of B, and 'A ∩ B' means A is the mother of B, then in 'P ∪ Q ∩ R', how is P related to R?",
+   "answer": "Aunt",
+   "rule": "P ∪ Q makes P the sister of Q, and Q ∩ R makes Q the mother of R, so P is the aunt of R. 'Mother' is not the answer: a mother of R is Q. 'Sister' is not the answer: a sister of R would share R's mother. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: sister of the mother = aunt.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 22,
+   "question": "If 'A → B' means A is the son of B, and 'A ← B' means A is the daughter of B, then in 'P → Q ← R', how is P related to R?",
+   "answer": "Grandson",
+   "rule": "P → Q makes P the son of Q, and Q ← R makes Q the daughter of R, so P is the grandson of R. 'Son' is not the answer: a son is one step down, and P stands two steps down. 'Cousin' is not the answer: a cousin would need R to be an uncle or aunt. 'Nephew' is not the answer: a nephew is the son of a brother or sister. Check: son of the daughter = grandson.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 23,
+   "question": "If 'A ~ B' means A is the husband of B, and 'A ^ B' means A is the father of B, then in 'Q ^ P ~ R', how is Q related to R?",
+   "answer": "Father-in-law",
+   "rule": "Q ^ P makes Q the father of P, and P ~ R makes P the husband of R, so Q is the father-in-law of R. 'Uncle' is not the answer: an uncle is the brother of a parent, and Q is the father of R's husband. 'Brother' is not the answer: a brother of R would share R's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: father of the husband = father-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 24,
+   "question": "A is the brother of B. B is the sister of C. C is the father of D. How is A related to D?",
+   "answer": "Uncle",
+   "rule": "A is the brother of B and B the sister of C, so A is the brother of C, which makes him the uncle of D. 'Father' is not the answer: D's father is C, who is named in the stem. 'Brother' is not the answer: a brother of D would share D's parents. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: brother of the father = uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 25,
+   "question": "P is the father of Q. Q is the sister of R. R is the mother of S. How is P related to S?",
+   "answer": "Grandfather",
+   "rule": "Q is the sister of R, so P is the father of R, which makes P the grandfather of S. 'Father' is not the answer: a father of S is not named, and P is one step higher. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Brother' is not the answer: a brother of S would share S's parents. Check: father of the mother = grandfather.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 26,
+   "question": "M gave birth to N. N is the son of O. O is the father of P. How is M related to P?",
+   "answer": "Mother",
+   "rule": "M is the mother of N and O is the father of N, so M and O are the parents of N, and M is the mother of P as well. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of P would share P's parents. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: mother of N and father of N belong to the same couple.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 27,
+   "question": "X is the wife of Y. Y is the brother of Z. Z is the daughter of W. How is X related to W?",
+   "answer": "Daughter-in-law",
+   "rule": "Y is the son of W through Z, so X, the wife of Y, is the daughter-in-law of W. 'Daughter' is not the answer: a daughter would be born to W, and X married in. 'Sister' is not the answer: a sister of W would share W's parents. 'Mother' is not the answer: a mother of W is also one step up, but X is the wife of W's son. Check: wife of the son = daughter-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 28,
+   "question": "A is the son of B. B is the sister of C. C is the son of D. How is A related to D?",
+   "answer": "Grandson",
+   "rule": "B is the sister of C, so A is the son of C's sister, and C is the son of D, which makes A the grandson of D. 'Son' is not the answer: a son of D is C. 'Nephew' is not the answer: a nephew of D would be the son of D's brother or sister. 'Brother' is not the answer: a brother of C would share C's parents. Check: son of the son = grandson.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 29,
+   "question": "E is the father of F. F is the wife of G. G is the son of H. How is E related to G?",
+   "answer": "Father-in-law",
+   "rule": "F is the child of E and the wife of G, so E is the father of G's wife, that is his father-in-law. 'Father' is not the answer: a father of G would be named separately. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Brother' is not the answer: a brother of G would share G's parents. Check: father of the wife = father-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 30,
+   "question": "K is the daughter of L. L is the son of M. M is the father of N. How is K related to N?",
+   "answer": "Niece",
+   "rule": "L is the son of M and M is the father of N, so L and N are brother and sister, which makes K, L's daughter, the niece of N. 'Daughter' is not the answer: a daughter of N would be born to N. 'Sister' is not the answer: a sister of N would share N's parents. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt of the same generation. Check: daughter of the brother = niece.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 31,
+   "question": "S is the brother of T. T is the mother of U. U is the son of V. How is S related to V?",
+   "answer": "Brother-in-law",
+   "rule": "T is the mother of U and U is the son of V, so T and V are husband and wife, and S, T's brother, is the brother-in-law of V. 'Brother' is not the answer: a brother of V would share V's parents. 'Father' is not the answer: a father of V would be one step up. 'Uncle' is not the answer: an uncle is the brother of a parent. Check: brother of the wife = brother-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 32,
+   "question": "A is the father of B and C. D gave birth to B. How is D related to C?",
+   "answer": "Mother",
+   "rule": "A is the father of both B and C, and D is the mother of B, so D is the mother of C too. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of C would share C's parents but D is a generation up. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: the mother of one child of A is the mother of the other.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 33,
+   "question": "P is the son of Q. R is the father of Q. S is the brother of R. How is S related to P?",
+   "answer": "Grand-uncle",
+   "rule": "R is the father of P's father Q, and S is the brother of R, so S is the grand-uncle of P. 'Uncle' is not the answer: an uncle is the brother of P's father, and S is a step higher. 'Father' is not the answer: a father of P is Q. 'Brother' is not the answer: a brother of P would share P's parents. Check: brother of the grandfather = grand-uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 34,
+   "question": "M is the mother of N and O. N is the sister of P. How is P related to M?",
+   "answer": "Son or daughter",
+   "rule": "M is the mother of N and O, and N is the sister of P, so P is another child of M; the stem never says whether P is a son or a daughter. 'Son' is not the answer: the stem never says P is male. 'Daughter' is not the answer: the stem never says P is female. 'Nephew' is not the answer: a nephew of M would be the son of M's brother or sister. Check: N is a sister of P, so P is a child of N's mother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 35,
+   "question": "A and B are brothers. C and D are sisters. A's son is D's brother. How is B related to C?",
+   "answer": "Uncle",
+   "rule": "A's son is D's brother, so D is a daughter of A, and C, her sister, is also a daughter of A; B, A's brother, is the uncle of C. 'Father' is not the answer: C's father is A. 'Brother' is not the answer: a brother of C would share C's parents. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: brother of the father = uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 36,
+   "question": "A's mother is the only daughter of B. How is B related to A?",
+   "answer": "Grandparent",
+   "rule": "A's mother is a daughter of B, so B is a parent of A's mother, that is a grandparent of A. 'Parent' is not the answer: a parent of A is A's mother or father, and B is one step higher. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Sibling' is not the answer: a sibling shares A's parents. Check: parent of the mother = grandparent.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 37,
+   "question": "Pointing to a photograph, a woman said, 'He is the only son of my mother's mother.' How is he related to the woman's mother?",
+   "answer": "Brother",
+   "rule": "The only son of the woman's grandmother is the woman's maternal uncle, so he is the brother of the woman's mother. 'Father' is not the answer: a father of the woman is her mother's husband. 'Son' is not the answer: the son of the woman's mother would be her brother, not her mother's brother. 'Husband' is not the answer: a husband of the woman's mother is her father. Check: the only son of the grandmother is the mother's brother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 38,
+   "question": "P's father is the brother of Q's mother. How is P related to Q?",
+   "answer": "Cousin",
+   "rule": "P's father and Q's mother are brother and sister, so P and Q are children of siblings, that is cousins. 'Brother' is not the answer: a brother of Q would share Q's parents. 'Uncle' is not the answer: an uncle of Q is one generation up, and P is of Q's generation. 'Nephew' is not the answer: a nephew of Q would be the child of Q's brother or sister. Check: children of siblings are cousins.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 39,
+   "question": "A is the maternal uncle of B. How is A's sister related to B?",
+   "answer": "Mother",
+   "rule": "A maternal uncle is the brother of B's mother, so his sister is B's mother. 'Aunt' is not the answer: an aunt is the sister of B's father, and here the uncle is maternal. 'Sister' is not the answer: a sister of B would share B's parents, and this woman is a generation up. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: the sister of the maternal uncle is the mother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 40,
+   "question": "R is the son of S. T is the mother of S. U is the mother of T. How is U related to R?",
+   "answer": "Great-grandmother",
+   "rule": "T is the mother of S and U is the mother of T, so U is two generations above R: his great-grandmother. 'Grandmother' is not the answer: a grandmother would be one generation up, and U is two. 'Mother' is not the answer: a mother of R is not named, and U is higher still. 'Aunt' is not the answer: an aunt is the sister of a parent. Check: mother of the grandmother = great-grandmother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 41,
+   "question": "A woman introduces a man as 'the son of the brother of my grandfather'. How is the man related to the woman?",
+   "answer": "Father or uncle",
+   "rule": "The brother of the woman's grandfather is a grand-uncle, and his son is either her father or her uncle, so the stem cannot decide between the two. 'Brother' is not the answer: a brother would share her parents. 'Cousin' is not the answer: a cousin would be the son of an aunt, and the stem names a grandfather's brother. 'Nephew' is not the answer: a nephew is the son of her brother or sister. Check: grand-uncle's son is a father or an uncle, never a brother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 42,
+   "question": "If P is the brother of the son of Q's son, how is P related to Q?",
+   "answer": "Grandson",
+   "rule": "The son of Q's son is a grandson of Q, and P, his brother, is another grandson of Q. 'Son' is not the answer: a son of Q is one step up, and P is the son of that son. 'Brother' is not the answer: a brother of Q would share Q's parents. 'Nephew' is not the answer: a nephew of Q would be the son of Q's brother or sister. Check: brother of the grandson is also a grandson.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 43,
+   "question": "S is the daughter of T. T is the sister of U. U is the father of V. How is S related to V?",
+   "answer": "Cousin",
+   "rule": "T is the sister of U and U is the father of V, so S, the daughter of T, is the cousin of V. 'Sister' is not the answer: a sister of V would share V's parents. 'Niece' is not the answer: a niece of V would be the daughter of V's brother or sister. 'Aunt' is not the answer: an aunt of V is one generation up, and S is of V's generation. Check: children of siblings are cousins.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 44,
+   "question": "A is B's father's sister's son. How is A related to B?",
+   "answer": "Cousin",
+   "rule": "The sister of B's father is B's aunt, and her son is the cousin of B. 'Brother' is not the answer: a brother of B would share B's parents. 'Uncle' is not the answer: an uncle is one generation up, and A is of B's generation. 'Nephew' is not the answer: a nephew of B would be the son of B's brother or sister. Check: son of the aunt = cousin.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 45,
+   "question": "Pointing to a man, a woman said, 'His mother is the only daughter of my mother.' How is the man related to the woman?",
+   "answer": "Son",
+   "rule": "The only daughter of the woman's mother is the woman herself, so the man's mother is the woman, and he is her son. 'Nephew' is not the answer: a nephew would be the son of her brother or sister. 'Brother' is not the answer: a brother would have the same mother, not her as mother. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: only daughter = herself, her son = son.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 46,
+   "question": "Q is the brother of R. R is the sister of S. S is the mother of T. How is Q related to T?",
+   "answer": "Maternal uncle",
+   "rule": "Q is the brother of R and R is the sister of S, so Q is the brother of S, which makes him the maternal uncle of T. 'Father' is not the answer: T's father is not named. 'Brother' is not the answer: a brother of T would share T's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: brother of the mother = maternal uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 47,
+   "question": "A is the father of B. B is the sister of C. C is the mother of D. How is A related to D?",
+   "answer": "Grandfather",
+   "rule": "B is the sister of C, so A is the father of C as well, and C is the mother of D, which makes A the grandfather of D. 'Father' is not the answer: D's father is not named. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Brother' is not the answer: a brother of D would share D's parents. Check: father of the mother = grandfather.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 48,
+   "question": "In a family, A is the father of B, B is the father of C, and C is the father of D. How many generations are represented?",
+   "answer": "Four",
+   "rule": "Each link father-of moves down one generation: A to B, B to C, C to D, which is four people in four generations. 'Two' is not the answer: two generations would stop at B. 'Three' is not the answer: three generations would stop at C. 'Five' is not the answer: a fifth generation would need one more father. Check: A, B, C and D are four people in a straight line.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 49,
+   "question": "If A is the son of B, B is the daughter of C, and C is the mother of D, how is D related to A?",
+   "answer": "Uncle or aunt",
+   "rule": "B is the daughter of C and the mother of A, and D is another child of C, so D is a brother or sister of B, that is an uncle or aunt of A. 'Brother' is not the answer: a brother of A would be a child of B, not of C. 'Father' is not the answer: a father of A would be B's husband. 'Cousin' is not the answer: a cousin would be the child of C's sibling, and D is the child of C. Check: C's children are B and D, so D is A's uncle or aunt.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 50,
+   "question": "P is the husband of Q. R is the brother of Q. S is the mother of R. How is P related to S?",
+   "answer": "Son-in-law",
+   "rule": "Q is the daughter of S through R, so P, the husband of Q, is the son-in-law of S. 'Son' is not the answer: a son of S is R, who is named. 'Brother' is not the answer: a brother of S would share S's parents. 'Father' is not the answer: a father of S would be one step up. Check: husband of the daughter = son-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 51,
+   "question": "A is the son of B and C is the daughter of B. D is the mother of B. How is D related to C?",
+   "answer": "Grandmother",
+   "rule": "C is a daughter of B and D is the mother of B, so D is the grandmother of C. 'Mother' is not the answer: C's mother is not named, and D is a step higher. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of C would share C's parents. Check: mother of the father = grandmother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 52,
+   "question": "M is the brother of N. N is the wife of O. P is the son of O. How is M related to P?",
+   "answer": "Maternal uncle",
+   "rule": "N is the wife of O and P is the son of O, so P is also the son of N, and M, N's brother, is the maternal uncle of P. 'Father' is not the answer: P's father is O. 'Brother' is not the answer: a brother of P would share P's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: brother of the mother = maternal uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 53,
+   "question": "If X is the father of Y, Y is the brother of Z, and Z is the daughter of W, how is W related to X?",
+   "answer": "Wife",
+   "rule": "Y and Z are children of W, and X is the father of Y, so W is the mother of Y and therefore the wife of X. 'Sister' is not the answer: a sister of X would share X's parents. 'Mother' is not the answer: a mother of X would be one step up. 'Daughter' is not the answer: a daughter of someone would be one step down. Check: mother of his child = wife.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 54,
+   "question": "A is the daughter of B. B is the son of C. C is the father of D. How is A related to D?",
+   "answer": "Niece",
+   "rule": "B is the son of C and D is also a child of C, so B and D are siblings and A, B's daughter, is the niece of D. 'Daughter' is not the answer: a daughter of D would be born to D. 'Sister' is not the answer: a sister of D would share D's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle of the same generation. Check: daughter of the brother = niece.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 55,
+   "question": "T is the son of U. U is the sister of V. V is the father of W. How is T related to W?",
+   "answer": "Cousin",
+   "rule": "U is the sister of V and T is the son of U, so T and W, the child of V, are cousins. 'Brother' is not the answer: a brother of W would share W's parents. 'Nephew' is not the answer: a nephew of W would be the son of W's brother or sister. 'Uncle' is not the answer: an uncle of W is one generation up. Check: children of siblings are cousins.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 56,
+   "question": "A is B's mother's brother's wife. How is A related to B?",
+   "answer": "Aunt",
+   "rule": "The brother of B's mother is B's maternal uncle, and his wife is the aunt of B. 'Mother' is not the answer: a mother of B is the sister of that uncle, not his wife. 'Sister' is not the answer: a sister of B would share B's parents. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: wife of the maternal uncle = aunt.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 57,
+   "question": "P is the father of Q and R. S is the mother of Q. T is the son of R. How is S related to T?",
+   "answer": "Grandmother",
+   "rule": "P is the father of R and S is the mother of Q, who shares the father P with R, so S is a parent of R and the grandmother of T. 'Mother' is not the answer: a mother of T is R's wife, not S. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of T would share T's parents. Check: mother of the father = grandmother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 58,
+   "question": "A man's son's paternal grandfather is the man's father. Which relation does the son's paternal grandmother have to the man?",
+   "answer": "Mother",
+   "rule": "The paternal grandfather of the son is the father of the man, so the paternal grandmother of the son is the mother of the man. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of the man would share his parents. 'Grandmother' is not the answer: the grandmother of the son is the man's mother, and the question asks for her relation to the man. Check: the father's wife and mother of his child is his mother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 59,
+   "question": "Pointing to a woman, a man said, 'She is married to my father's only son.' How is the woman related to the man?",
+   "answer": "Wife",
+   "rule": "The only son of the man's father is the man himself, so the wife of that son is his own wife. 'Sister' is not the answer: a sister would be a daughter of his father. 'Sister-in-law' is not the answer: a sister-in-law would be the sister of his wife or the wife of his brother. 'Mother' is not the answer: a mother is a generation above him. Check: wife of the only son = his wife.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 60,
+   "question": "If 'A + B' means A is the father of B, and 'A × B' means A is the mother of B, then in 'P + Q × R', how is P related to R?",
+   "answer": "Grandfather",
+   "rule": "P + Q makes P the father of Q, and Q × R makes Q the mother of R, so P is the grandfather of R. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of R would share R's parents. 'Grandmother' is not the answer: that would be the mother of R's mother, and P is a man. Check: father of the mother = grandfather.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 61,
+   "question": "A is the brother of B. C is the father of A. D is the brother of C. How is D related to B?",
+   "answer": "Uncle",
+   "rule": "C is the father of A and D is the brother of C, so D is the uncle of A and therefore of B, A's sister. 'Father' is not the answer: B's father is C. 'Brother' is not the answer: a brother of B would share B's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: brother of the father = uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 62,
+   "question": "M is the sister of N. N is the son of O. O is the wife of P. How is M related to P?",
+   "answer": "Daughter",
+   "rule": "N is the son of O and O is the wife of P, so N is the son of P too, and M, N's sister, is the daughter of P. 'Sister' is not the answer: a sister of P would share P's parents. 'Niece' is not the answer: a niece of P would be the daughter of P's brother or sister. 'Mother' is not the answer: a mother of P would be one step up. Check: the daughter of O and P is the daughter of P.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 63,
+   "question": "Q is the mother of R. R is the father of S. S is the brother of T. How is Q related to T?",
+   "answer": "Grandmother",
+   "rule": "R is the father of S and S is the brother of T, so R is the father of T as well, and Q, R's mother, is the grandmother of T. 'Mother' is not the answer: a mother of T is not named, and Q is a step higher. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of T would share T's parents. Check: mother of the father = grandmother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 64,
+   "question": "A is the son of B. B is the brother of C. C is the sister of D. How is A related to D?",
+   "answer": "Nephew",
+   "rule": "B is the brother of C and C is the sister of D, so B and D are siblings, and A, B's son, is the nephew of D. 'Son' is not the answer: a son of D would be born to D. 'Brother' is not the answer: a brother of D would share D's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle of the same generation. Check: son of the brother = nephew.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 65,
+   "question": "P's sister's father's only son is Q. How is Q related to P?",
+   "answer": "Brother",
+   "rule": "Her sister's father is her own father, whose only son is her brother, so Q is the brother of P. 'Father' is not the answer: a father of P is the very person whose son is Q. 'Uncle' is not the answer: an uncle would be a brother of P's father. 'Cousin' is not the answer: a cousin would be the son of an uncle or aunt. Check: the only son of the father = brother.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 66,
+   "question": "If A is the wife of B, and B is the son of C, how is A related to C?",
+   "answer": "Daughter-in-law",
+   "rule": "A is the wife of B and B is the son of C, so A is the wife of C's son, that is the daughter-in-law of C. 'Daughter' is not the answer: a daughter of C would be born to C. 'Sister' is not the answer: a sister of C would share C's parents. 'Mother' is not the answer: a mother of C would be one step up. Check: wife of the son = daughter-in-law.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 67,
+   "question": "R is the son of S. T is the daughter of S. U is the male sibling of R. How is U related to T?",
+   "answer": "Brother",
+   "rule": "R is the son of S and T is the daughter of S, so they are brother and sister, and U, the brother of R, is the brother of T. 'Father' is not the answer: a father of T is S. 'Uncle' is not the answer: an uncle of T would be a brother of S. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: all three are children of S.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 68,
+   "question": "A is the father of B and C is the son of B. How is A related to C?",
+   "answer": "Grandfather",
+   "rule": "A is the father of B and C is the son of B, so A is the father of C's father, that is the grandfather of C. 'Father' is not the answer: C's father is B. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Brother' is not the answer: a brother of C would share C's parents. Check: father of the father = grandfather.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 69,
+   "question": "M is the daughter of N. N is the wife of O. O is the son of P. How is M related to P?",
+   "answer": "Granddaughter",
+   "rule": "N is the wife of O and O is the son of P, so M, the daughter of N, is a grandchild of P: his granddaughter. 'Daughter' is not the answer: a daughter of P would be born to P. 'Niece' is not the answer: a niece of P would be the daughter of P's brother or sister. 'Sister' is not the answer: a sister of P would share P's parents. Check: daughter of the son = granddaughter.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 70,
+   "question": "A's brother's father is the son of B. How is B related to A?",
+   "answer": "Grandparent",
+   "rule": "A's brother's father is A's own father, and he is the son of B, so B is a parent of A's father, that is a grandparent of A. 'Parent' is not the answer: a parent of A is the father just named, not his parent. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Sibling' is not the answer: a sibling shares A's parents. Check: parent of the father = grandparent.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  },
+  {
+   "q": 71,
+   "question": "A is the brother of B. B is the mother of C. C is the sister of D. How is A related to D?",
+   "answer": "Maternal uncle",
+   "rule": "A is the brother of B and B is the mother of C, so A is the maternal uncle of C and of D, C's sister. 'Father' is not the answer: a father of D is not named. 'Brother' is not the answer: a brother of D would share D's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: brother of the mother = maternal uncle.",
+   "verdict": "confirmed_by_rule",
+   "note": "the chain of relations is spelled out in the explanation and was read step by step"
+  }
+ ]
+}

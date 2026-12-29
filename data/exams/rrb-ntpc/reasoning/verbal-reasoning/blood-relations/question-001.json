@@ -25,8 +25,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The son of her mother is her brother.",
-      "as": "তাইৰ মাকৰ পুত্ৰ হ'ল তাইৰ ভাই।"
+      "en": "The son of her mother is her brother, because they share the same mother. 'Uncle' is not the answer: an uncle would be the brother of her father or mother. 'Father' is not the answer: a father is a generation above her. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: mother's son = brother.",
+      "as": "মাকৰ পুত্ৰ মানে তাইৰ ভাই, কাৰণ দুয়োৰে মাক একেই। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই হয়। 'Father' উত্তৰ নহয়: পিতৃ ওপৰৰ প্ৰজন্ম। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: মাকৰ পুত্ৰ = ভাই।"
     }
   },
   {
@@ -38,25 +38,25 @@
     "options": [
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The grandfather's only son is the man's father, so his daughter is the man's sister.",
-      "as": "ককাকৰ একমাত্ৰ পুত্ৰ মানুহজনৰ পিতৃ, গতিকে তেওঁৰ জীয়েক মানুহজনৰ ভগ্নী।"
+      "en": "My grandfather's only son is my father, and the daughter of my father is my sister. 'Cousin' is not the answer: a cousin would come from an uncle, not from the only son. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Niece' is not the answer: a niece is the daughter of a brother or sister. Check: grandfather → father → sister.",
+      "as": "ককাকৰ একমাত্ৰ পুত্ৰ মোৰ দেউতা, তেওঁৰ জীয়েক মোৰ ভনী। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰাৰ পৰা হয়, একমাত্ৰ পুত্ৰৰ পৰা নহয়। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Niece' উত্তৰ নহয়: ভতিজী ভাই-ভনীৰ জীয়েক। পৰীক্ষা: ককাক → দেউতা → ভনী।"
     }
   },
   {
@@ -68,25 +68,25 @@
     "options": [
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The only daughter of his mother is his sister; her daughter is his niece.",
-      "as": "তেওঁৰ মাকৰ একমাত্ৰ জীয়েক তেওঁৰ ভগ্নী; তাইৰ জীয়েক তেওঁৰ ভাগিনী।"
+      "en": "The only daughter of his mother is his sister, and the daughter of his sister is his niece. 'Daughter' is not the answer: a daughter belongs to the next generation down from him. 'Sister' is not the answer: the sister is the mother here, not the woman pointed at. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: his sister's daughter = his niece.",
+      "as": "মাকৰ একমাত্ৰ জীয়েক তেওঁৰ ভনী, ভনীৰ জীয়েক ভতিজী। 'Daughter' উত্তৰ নহয়: জীয়েক তেওঁৰ তলৰ প্ৰজন্ম। 'Sister' উত্তৰ নহয়: ভনী ইয়াত মাক, দেখুওৱা মহিলা নহয়। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: ভনীৰ জীয়েক = ভতিজী।"
     }
   },
   {
@@ -98,85 +98,85 @@
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The grandmother's only child is the girl's parent, so the son of that parent is her brother.",
-      "as": "আইতাকৰ একমাত্ৰ সন্তান ছোৱালীজনীৰ পিতৃ-মাতৃ, গতিকে সেই সন্তানৰ পুত্ৰ তাইৰ ভাই।"
+      "en": "My grandmother's only child is one of my parents, and the son of my parent is my brother. 'Cousin' is not the answer: a cousin would need an uncle or aunt, and there is only one child. 'Uncle' is not the answer: an uncle is a generation above her. 'Nephew' is not the answer: a nephew is the son of a brother or sister. Check: grandmother → parent → brother.",
+      "as": "আইতাৰ একমাত্ৰ সন্তান মোৰ মাক বা দেউতা, তেওঁলোকৰ পুত্ৰ মোৰ ভাই। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰৰ বাবে খুৰা-পেহী লাগে, ইয়াত এজনেহে সন্তান। 'Uncle' উত্তৰ নহয়: খুৰা ওপৰৰ প্ৰজন্ম। 'Nephew' উত্তৰ নহয়: ভতিজা ভাই-ভনীৰ পুত্ৰ। পৰীক্ষা: আইতা → মাক-দেউতা → ভাই।"
     }
   },
   {
     "id": "blood-relations-005",
     "q": {
-      "en": "A man said, 'This woman is the mother of the son of my sister.' How is the woman related to the man?",
-      "as": "এজনে ক'লে, 'এই মহিলাগৰাকী মোৰ ভনীয়েকৰ পুত্ৰৰ মাক।' মহিলাগৰাকী তেওঁৰ কি হয়?"
+      "en": "A man said, 'This woman is the mother of my nephew.' How is the woman related to the man?",
+      "as": "এজনে ক'লে, 'এই মহিলাগৰাকী মোৰ ভতিজাৰ মাক।' মহিলাগৰাকী তেওঁৰ কি হয়?"
     },
     "options": [
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Wife",
-        "as": "Wife"
+        "as": "পত্নী"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The son of his sister is his nephew; the mother of his nephew is his own sister.",
-      "as": "তেওঁৰ ভনীয়েকৰ পুত্ৰ তেওঁৰ ভাগিন; ভাগিনৰ মাক তেওঁৰ নিজৰ ভনীয়েক।"
+      "en": "The son of his sister is his nephew, and the mother of that nephew is his sister. 'Mother' is not the answer: his mother is a generation above him. 'Aunt' is not the answer: an aunt is the sister of a parent, not of him. 'Wife' is not the answer: a wife is not named by a sister's child. Check: sister → her son → his mother is the sister.",
+      "as": "ভনীৰ পুত্ৰ ভতিজা, তাৰ মাক তেওঁৰ ভনী। 'Mother' উত্তৰ নহয়: মাক তেওঁৰ ওপৰৰ প্ৰজন্ম। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Wife' উত্তৰ নহয়: পত্নীক ভনীৰ সন্তানে নুবুজায়। পৰীক্ষা: ভনী → পুত্ৰ → মাক = ভনী।"
     }
   },
   {
     "id": "blood-relations-006",
     "q": {
-      "en": "Pointing to a man, a woman said, 'He is the brother of my father's sister.' How is the man related to her?",
-      "as": "এজন মানুহলৈ আঙুলিয়াই এগৰাকী মহিলাই ক'লে, 'তেওঁ মোৰ পিতৃৰ ভগ্নীৰ ভাই।' মানুহজন তাইৰ কি হয়?"
+      "en": "Pointing to a man, a woman said, 'He is the brother of my paternal aunt.' How is the man related to her?",
+      "as": "এজন মানুহলৈ আঙুলিয়াই এগৰাকী মহিলাই ক'লে, 'তেওঁ মোৰ পেহীৰ ভাই।' মানুহজন তাইৰ কি হয়?"
     },
     "options": [
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The father's sister is her aunt; the brother of her aunt is her father.",
-      "as": "পিতৃৰ ভগ্নী তাইৰ খুৰী; খুৰীৰ ভাই তাইৰ পিতৃ।"
+      "en": "The sister of his father is his aunt, and her brother is his father. 'Uncle' is not the answer: the brother of the father is the father here, keep following the words. 'Brother' is not the answer: a brother shares the same parents as the woman, and this man is one step up. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: father's sister's brother = father.",
+      "as": "দেউতাৰ ভগ্নী পেহী, তাইৰ ভাই দেউতা। 'Uncle' উত্তৰ নহয়: দেউতাৰ ভাই ইয়াত দেউতাই। 'Brother' উত্তৰ নহয়: ভাই একেই মাক-দেউতাৰ, এই মানুহ এখোপ ওপৰত। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: দেউতাৰ ভগ্নীৰ ভাই = দেউতা।"
     }
   },
   {
@@ -188,115 +188,115 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Maternal uncle",
-        "as": "Maternal uncle"
+        "as": "মোমাই"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Her mother's mother is her grandmother; her grandmother's only son is her mother's brother, her maternal uncle.",
-      "as": "তাইৰ মাকৰ মাক তাইৰ আইতাক; আইতাকৰ একমাত্ৰ পুত্ৰ তাইৰ মাকৰ ভাই, তাইৰ মামা।"
+      "en": "Her mother's mother is her grandmother, and the only son of her grandmother is her maternal uncle. 'Father' is not the answer: her father is the husband of her mother, not the son of her grandmother. 'Brother' is not the answer: a brother would share her mother, and this man is a step above. 'Cousin' is not the answer: the only son of the grandmother cannot be a cousin. Check: mother's mother → her only son = maternal uncle.",
+      "as": "মাকৰ মাক আইতা, আইতাৰ একমাত্ৰ পুত্ৰ মোমাই। 'Father' উত্তৰ নহয়: দেউতা মাকৰ স্বামী, আইতাৰ পুত্ৰ নহয়। 'Brother' উত্তৰ নহয়: ভাই মাক একেই, এই মানুহ এখোপ ওপৰত। 'Cousin' উত্তৰ নহয়: আইতাৰ একমাত্ৰ পুত্ৰ খুৰা-পুত্ৰ নহয়। পৰীক্ষা: মাকৰ মাকৰ একমাত্ৰ পুত্ৰ = মোমাই।"
     }
   },
   {
     "id": "blood-relations-008",
     "q": {
-      "en": "Pointing to a photograph, a woman said, 'He is the son of the daughter of my grandfather.' How is he related to her?",
-      "as": "এখন ফটোলৈ আঙুলিয়াই এগৰাকী মহিলাই ক'লে, 'তেওঁ মোৰ ককাকৰ জীয়েকৰ পুত্ৰ।' তেওঁ তাইৰ কি হয়?"
+      "en": "Pointing to a photograph, a woman said, 'He is the son of the only daughter of my grandfather.' How is he related to her?",
+      "as": "এখন ফটোলৈ আঙুলিয়াই এগৰাকী মহিলাই ক'লে, 'তেওঁ মোৰ ককাকৰ একমাত্ৰ জীয়েকৰ পুত্ৰ।' তেওঁ তাইৰ কি হয়?"
     },
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The daughter of her grandfather is her mother or aunt; in the usual reading she is the woman's mother, so her son is the woman's brother.",
-      "as": "তাইৰ ককাকৰ জীয়েক তাইৰ মাক বা খুৰী; সাধাৰণ পাঠত তাই তাইৰ মাক, গতিকে তাইৰ পুত্ৰ তাইৰ ভাই।"
+      "en": "My grandfather's only daughter is my mother, and the son of my mother is my brother. 'Cousin' is not the answer: a cousin would need an aunt as the daughter, and there is only one daughter. 'Uncle' is not the answer: an uncle is a generation above her. 'Nephew' is not the answer: a nephew is the son of her brother or sister. Check: grandfather → mother → brother.",
+      "as": "ককাকৰ একমাত্ৰ জীয়েক মোৰ মাক, মাকৰ পুত্ৰ মোৰ ভাই। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰৰ বাবে পেহী লাগে, ইয়াত এগৰাকীহে জীয়েক। 'Uncle' উত্তৰ নহয়: খুৰা ওপৰৰ প্ৰজন্ম। 'Nephew' উত্তৰ নহয়: ভতিজা ভাই-ভনীৰ পুত্ৰ। পৰীক্ষা: ককাক → মাক → ভাই।"
     }
   },
   {
     "id": "blood-relations-009",
     "q": {
-      "en": "A man pointed to a lady and said, 'She is the daughter of the only son of my father.' How is the lady related to the man?",
-      "as": "এজনে এগৰাকী মহিলালৈ আঙুলিয়াই ক'লে, 'তেওঁ মোৰ পিতৃৰ একমাত্ৰ পুত্ৰৰ জীয়েক।' মহিলাগৰাকী তেওঁৰ কি হয়?"
+      "en": "A man pointed to a lady and said, 'She is the child of the only son of my father.' How is the lady related to the man?",
+      "as": "এজনে এগৰাকী মহিলালৈ আঙুলিয়াই ক'লে, 'তেওঁ মোৰ পিতৃৰ একমাত্ৰ পুত্ৰৰ সন্তান।' মহিলাগৰাকী তেওঁৰ কি হয়?"
     },
     "options": [
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The only son of his father is himself, so the lady is his daughter.",
-      "as": "তেওঁৰ পিতৃৰ একমাত্ৰ পুত্ৰ তেওঁ নিজেই (বা তেওঁৰ ভাই); সাধাৰণ পাঠত নিজেই, গতিকে মহিলাগৰাকী তেওঁৰ জীয়েক।"
+      "en": "The only son of the man's father is the man himself, so the daughter of that son is his daughter. 'Sister' is not the answer: a sister would be the daughter of his father, not of himself. 'Niece' is not the answer: a niece is the daughter of his brother or sister. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: only son = himself, his daughter = daughter.",
+      "as": "দেউতাৰ একমাত্ৰ পুত্ৰ তেওঁ নিজেই, গতিকে তেওঁৰ জীয়েক তেওঁৰ জীয়েক। 'Sister' উত্তৰ নহয়: ভনী দেউতাৰ জীয়েক হয়। 'Niece' উত্তৰ নহয়: ভতিজী ভাই-ভনীৰ জীয়েক। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: একমাত্ৰ পুত্ৰ = নিজেই।"
     }
   },
   {
     "id": "blood-relations-010",
     "q": {
-      "en": "Pointing to a woman, a man said, 'She is the mother of my sister's only brother.' How is the woman related to the man?",
-      "as": "এগৰাকী মহিলালৈ আঙুলিয়াই এজনে ক'লে, 'তেওঁ মোৰ ভনীয়েকৰ একমাত্ৰ ভাইৰ মাক।' মহিলাগৰাকী তেওঁৰ কি হয়?"
+      "en": "Pointing to a woman, a man said, 'She gave birth to my sister's only brother.' How is the woman related to the man?",
+      "as": "এগৰাকী মহিলালৈ আঙুলিয়াই এজনে ক'লে, 'তেওঁ মোৰ ভনীয়েকৰ একমাত্ৰ ভাইৰ জন্ম দিছে।' মহিলাগৰাকী তেওঁৰ কি হয়?"
     },
     "options": [
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Wife",
-        "as": "Wife"
+        "as": "পত্নী"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The only brother of his sister is himself, so the woman is his mother.",
-      "as": "তেওঁৰ ভনীয়েকৰ একমাত্ৰ ভাই তেওঁ নিজেই, গতিকে মহিলাগৰাকী তেওঁৰ মাক।"
+      "en": "The only brother of his sister is the man himself, so the mother of that brother is his mother. 'Sister' is not the answer: a sister is the one named in the stem, not the woman pointed at. 'Aunt' is not the answer: an aunt is the sister of his parents. 'Wife' is not the answer: a wife is not reached through a sister's brother. Check: sister's only brother = himself, his mother = mother.",
+      "as": "ভনীৰ একমাত্ৰ ভাই তেওঁ নিজেই, গতিকে তেওঁৰ মাক তেওঁৰ মাক। 'Sister' উত্তৰ নহয়: ভনী stem ত উল্লেখ কৰা জনী। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Wife' উত্তৰ নহয়: ভনীৰ ভাইৰ জৰিয়তে পত্নী নাহে। পৰীক্ষা: ভনীৰ একমাত্ৰ ভাই = নিজেই।"
     }
   },
   {
@@ -308,25 +308,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The son of her father is her brother; so the man is her brother.",
-      "as": "তাইৰ পিতৃৰ পুত্ৰ তাইৰ ভাই; গতিকে মানুহজন তাইৰ ভাই।"
+      "en": "The father of his son is the man himself, so the man is the son of the woman's father, that is her brother. 'Father' is not the answer: a father is a generation above her. 'Uncle' is not the answer: an uncle is the brother of her parents, not her own brother. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: son of my father = my brother.",
+      "as": "পুত্ৰৰ পিতৃ সেই মানুহজনেই, তেওঁ মাকৰ পুত্ৰ, গতিকে ভাই। 'Father' উত্তৰ নহয়: পিতৃ ওপৰৰ প্ৰজন্ম। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: মোৰ দেউতাৰ পুত্ৰ = ভাই।"
     }
   },
   {
@@ -338,25 +338,25 @@
     "options": [
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       },
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "His father's only son is himself, so the boy is his son.",
-      "as": "তেওঁৰ পিতৃৰ একমাত্ৰ পুত্ৰ তেওঁ নিজেই, গতিকে ল'ৰাজন তেওঁৰ পুত্ৰ।"
+      "en": "The only son of his father is the man himself, so the son of that son is his own son. 'Nephew' is not the answer: a nephew is the son of his brother or sister. 'Brother' is not the answer: a brother is the son of the same father, not of himself. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: father's only son = himself, his son = son.",
+      "as": "দেউতাৰ একমাত্ৰ পুত্ৰ তেওঁ নিজেই, গতিকে তেওঁৰ পুত্ৰ তেওঁৰ পুত্ৰ। 'Nephew' উত্তৰ নহয়: ভতিজা ভাই-ভনীৰ পুত্ৰ। 'Brother' উত্তৰ নহয়: ভাই একেই দেউতাৰ পুত্ৰ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: দেউতাৰ একমাত্ৰ পুত্ৰ = নিজেই।"
     }
   },
   {
@@ -368,25 +368,25 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Grandfather",
-        "as": "Grandfather"
+        "as": "ককাক"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Q + R means Q is R's father; P - Q means P is Q's mother; so P is R's grandmother.",
-      "as": "Q + R ৰ অৰ্থ Q, R ৰ পিতৃ; P - Q ৰ অৰ্থ P, Q ৰ মাতৃ; গতিকে P, R ৰ আইতাক।"
+      "en": "P − Q makes P the mother of Q, and Q + R makes Q the father of R, so P is the grandmother of R. 'Mother' is not the answer: a mother is one step above R, and P stands two steps up. 'Grandfather' is not the answer: P is a woman, so she cannot be a grandfather. 'Aunt' is not the answer: an aunt is the sister of a parent. Check: mother of the father = grandmother.",
+      "as": "P, Q ৰ মাতৃ; Q, R ৰ পিতৃ; গতিকে P, R ৰ আইতা। 'Mother' উত্তৰ নহয়: মাতৃ এখোপ ওপৰত, P দুখোপ ওপৰত। 'Grandfather' উত্তৰ নহয়: P মহিলা, ককাক নহয়। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। পৰীক্ষা: পিতৃৰ মাতৃ = আইতা।"
     }
   },
   {
@@ -398,25 +398,25 @@
     "options": [
       {
         "en": "Grandson",
-        "as": "Grandson"
+        "as": "নাতি"
       },
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A is the son of B, and B is the son of C; so A is C's grandson.",
-      "as": "A, B ৰ পুত্ৰ, আৰু B, C ৰ পুত্ৰ; গতিকে A, C ৰ নাতি।"
+      "en": "A × B makes A the son of B, and B × C makes B the son of C, so A is the grandson of C. 'Son' is not the answer: a son is one step down, and A stands two steps down. 'Nephew' is not the answer: a nephew is the son of a brother or sister. 'Brother' is not the answer: a brother shares the same father, not the grandfather. Check: son of the son = grandson.",
+      "as": "A, B ৰ পুত্ৰ; B, C ৰ পুত্ৰ; গতিকে A, C ৰ নাতি। 'Son' উত্তৰ নহয়: পুত্ৰ এখোপ তলত, A দুখোপ তলত। 'Nephew' উত্তৰ নহয়: ভতিজা ভাই-ভনীৰ পুত্ৰ। 'Brother' উত্তৰ নহয়: ভাই একেই পিতৃৰ পুত্ৰ। পৰীক্ষা: পুত্ৰৰ পুত্ৰ = নাতি।"
     }
   },
   {
@@ -428,25 +428,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Q × R means Q is R's father; P ÷ Q means P is Q's brother; so P is R's uncle.",
-      "as": "Q × R ৰ অৰ্থ Q, R ৰ পিতৃ; P ÷ Q ৰ অৰ্থ P, Q ৰ ভাই; গতিকে P, R ৰ খুৰা।"
+      "en": "P ÷ Q makes P the brother of Q, and Q × R makes Q the father of R, so P is the uncle of R. 'Father' is not the answer: a father of R would be Q, who is named separately. 'Brother' is not the answer: a brother of R would share R's parents. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: brother of the father = uncle.",
+      "as": "P, Q ৰ ভাই; Q, R ৰ পিতৃ; গতিকে P, R ৰ খুৰা। 'Father' উত্তৰ নহয়: R ৰ পিতৃ Q। 'Brother' উত্তৰ নহয়: ভাই R ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: পিতৃৰ ভাই = খুৰা।"
     }
   },
   {
@@ -458,25 +458,25 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Mother-in-law",
-        "as": "Mother-in-law"
+        "as": "শাহু"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Q $ R means Q is R's wife, so R is Q's husband; P # Q means P is Q's mother; so P is R's mother-in-law.",
-      "as": "Q $ R ৰ অৰ্থ Q, R ৰ পত্নী, গতিকে R, Q ৰ স্বামী; P # Q ৰ অৰ্থ P, Q ৰ মাতৃ; গতিকে P, R ৰ শাহু।"
+      "en": "P # Q makes P the mother of Q, and Q $ R makes Q the wife of R, so P is the mother-in-law of R. 'Mother' is not the answer: a mother is the relation to Q, not to R. 'Grandmother' is not the answer: a grandmother would be two steps up, and P is one. 'Sister' is not the answer: a sister of R would share R's parents. Check: mother of the wife = mother-in-law.",
+      "as": "P, Q ৰ মাতৃ; Q, R ৰ পত্নী; গতিকে P, R ৰ শাহু। 'Mother' উত্তৰ নহয়: মাতৃ Q ৰ সৈতে সম্পৰ্ক। 'Grandmother' উত্তৰ নহয়: আইতা দুখোপ ওপৰত। 'Sister' উত্তৰ নহয়: ভনী R ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: পত্নীৰ মাক = শাহু।"
     }
   },
   {
@@ -488,25 +488,25 @@
     "options": [
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Wife",
-        "as": "Wife"
+        "as": "পত্নী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Sister-in-law",
-        "as": "Sister-in-law"
+        "as": "ননদ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Q - R means Q is R's husband; P + Q means P is Q's sister; so P is R's sister-in-law.",
-      "as": "Q - R ৰ অৰ্থ Q, R ৰ স্বামী; P + Q ৰ অৰ্থ P, Q ৰ ভগ্নী; গতিকে P, R ৰ ননদ।"
+      "en": "P + Q makes P the sister of Q, and Q − R makes Q the husband of R, so P is the sister-in-law of R. 'Sister' is not the answer: a sister of R would share R's parents. 'Wife' is not the answer: a wife of R is not possible, and P is R's husband's sister. 'Mother' is not the answer: a mother is one step above R. Check: sister of the husband = sister-in-law.",
+      "as": "P, Q ৰ ভনী; Q, R ৰ স্বামী; গতিকে P, R ৰ ননদ। 'Sister' উত্তৰ নহয়: ভনী R ৰ একেই পিতৃ-মাতৃ। 'Wife' উত্তৰ নহয়: পত্নী হ'ব নোৱাৰে, P স্বামীৰ ভনী। 'Mother' উত্তৰ নহয়: মাতৃ এখোপ ওপৰত। পৰীক্ষা: স্বামীৰ ভনী = ননদ।"
     }
   },
   {
@@ -518,25 +518,25 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "B @ C means B is C's father; A % B means A is B's sister; so A is C's aunt.",
-      "as": "B @ C ৰ অৰ্থ B, C ৰ পিতৃ; A % B ৰ অৰ্থ A, B ৰ ভগ্নী; গতিকে A, C ৰ খুৰী।"
+      "en": "A % B makes A the sister of B, and B @ C makes B the father of C, so A is the aunt of C. 'Mother' is not the answer: a mother of C would be B's wife. 'Sister' is not the answer: a sister of C would share C's parents. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: sister of the father = aunt.",
+      "as": "A, B ৰ ভনী; B, C ৰ পিতৃ; গতিকে A, C ৰ পেহী। 'Mother' উত্তৰ নহয়: C ৰ মাতৃ B ৰ পত্নী। 'Sister' উত্তৰ নহয়: ভনী C ৰ একেই পিতৃ-মাতৃ। 'Grandmother' উত্তৰ নহয়: আইতা দুখোপ ওপৰত। পৰীক্ষা: পিতৃৰ ভগ্নী = পেহী।"
     }
   },
   {
@@ -548,25 +548,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Maternal uncle",
-        "as": "Maternal uncle"
+        "as": "মোমাই"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Q · R means Q is R's mother; P * Q means P is Q's brother; so P is R's maternal uncle.",
-      "as": "Q · R ৰ অৰ্থ Q, R ৰ মাতৃ; P * Q ৰ অৰ্থ P, Q ৰ ভাই; গতিকে P, R ৰ মামা।"
+      "en": "P * Q makes P the brother of Q, and Q · R makes Q the mother of R, so P is the maternal uncle of R. 'Father' is not the answer: a father of R would be Q's husband. 'Brother' is not the answer: a brother of R would share R's mother. 'Uncle' is not the answer: the brother of a father is a paternal uncle, and here the link runs through the mother. Check: brother of the mother = maternal uncle.",
+      "as": "P, Q ৰ ভাই; Q, R ৰ মাতৃ; গতিকে P, R ৰ মোমাই। 'Father' উত্তৰ নহয়: R ৰ পিতৃ Q ৰ স্বামী। 'Brother' উত্তৰ নহয়: ভাই R ৰ একেই মাক। 'Uncle' উত্তৰ নহয়: পিতৃৰ ভাই খুৰা, ইয়াত সম্পৰ্ক মাকৰ জৰিয়তে। পৰীক্ষা: মাকৰ ভাই = মোমাই।"
     }
   },
   {
@@ -578,25 +578,25 @@
     "options": [
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
-        "en": "Sister",
-        "as": "Sister"
+        "en": "Granddaughter",
+        "as": "নাতিনী"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Q < R means Q is R's son, so R is Q's parent; P > Q means P is Q's daughter; so P and Q are siblings and P is R's daughter, i.e. R is P's parent and P is Q's sister.",
-      "as": "Q < R ৰ অৰ্থ Q, R ৰ পুত্ৰ, গতিকে R, Q ৰ পিতৃ-মাতৃ; P > Q ৰ অৰ্থ P, Q ৰ জীয়েক; গতিকে P আৰু Q সহোদৰ আৰু P, Q ৰ ভগ্নী।"
+      "en": "P > Q makes P the daughter of Q, and Q < R makes Q the son of R, so P is the granddaughter of R. 'Daughter' is not the answer: a daughter is one step down, and P stands two steps down. 'Cousin' is not the answer: a cousin would need R to be an uncle or aunt. 'Niece' is not the answer: a niece is the daughter of a brother or sister. Check: daughter of the son = granddaughter.",
+      "as": "P, Q ৰ জীয়েক; Q, R ৰ পুত্ৰ; গতিকে P, R ৰ নাতিনী। 'Daughter' উত্তৰ নহয়: জীয়েক এখোপ তলত, P দুখোপ তলত। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰৰ বাবে R খুৰা-পেহী হ'ব লাগে। 'Niece' উত্তৰ নহয়: ভতিজী ভাই-ভনীৰ জীয়েক। পৰীক্ষা: পুত্ৰৰ জীয়েক = নাতিনী।"
     }
   },
   {
@@ -608,25 +608,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Grandfather",
-        "as": "Grandfather"
+        "as": "ককাক"
       },
       {
         "en": "Father-in-law",
-        "as": "Father-in-law"
+        "as": "শাহু-দেউতা"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Q ○ R means Q is R's wife, so R is Q's husband; P Δ Q means P is Q's father; so P is R's father-in-law.",
-      "as": "Q ○ R ৰ অৰ্থ Q, R ৰ পত্নী, গতিকে R, Q ৰ স্বামী; P Δ Q ৰ অৰ্থ P, Q ৰ পিতৃ; গতিকে P, R ৰ শহুৰ।"
+      "en": "P Δ Q makes P the father of Q, and Q ○ R makes Q the wife of R, so P is the father-in-law of R. 'Father' is not the answer: a father of R would be named separately. 'Grandfather' is not the answer: a grandfather would be two steps up. 'Uncle' is not the answer: an uncle is the brother of a parent. Check: father of the wife = father-in-law.",
+      "as": "P, Q ৰ পিতৃ; Q, R ৰ পত্নী; গতিকে P, R ৰ শাহু-দেউতা। 'Father' উত্তৰ নহয়: R ৰ পিতৃ সুকীয়াকৈ উল্লেখ থাকিলহেঁতেন। 'Grandfather' উত্তৰ নহয়: ককাক দুখোপ ওপৰত। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। পৰীক্ষা: পত্নীৰ পিতৃ = শাহু-দেউতা।"
     }
   },
   {
@@ -638,25 +638,25 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Q ∩ R means Q is R's mother; P ∪ Q means P is Q's sister; so P is R's aunt.",
-      "as": "Q ∩ R ৰ অৰ্থ Q, R ৰ মাতৃ; P ∪ Q ৰ অৰ্থ P, Q ৰ ভগ্নী; গতিকে P, R ৰ খুৰী।"
+      "en": "P ∪ Q makes P the sister of Q, and Q ∩ R makes Q the mother of R, so P is the aunt of R. 'Mother' is not the answer: a mother of R is Q. 'Sister' is not the answer: a sister of R would share R's mother. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: sister of the mother = aunt.",
+      "as": "P, Q ৰ ভনী; Q, R ৰ মাতৃ; গতিকে P, R ৰ পেহী। 'Mother' উত্তৰ নহয়: R ৰ মাতৃ Q। 'Sister' উত্তৰ নহয়: ভনী R ৰ একেই মাক। 'Grandmother' উত্তৰ নহয়: আইতা দুখোপ ওপৰত। পৰীক্ষা: মাকৰ ভগ্নী = পেহী।"
     }
   },
   {
@@ -667,56 +667,56 @@
     },
     "options": [
       {
-        "en": "Brother",
-        "as": "Brother"
+        "en": "Grandson",
+        "as": "নাতি"
       },
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Q ← R means Q is R's daughter, so R is Q's parent; P → Q means P is Q's son; so P is R's son, and P is Q's brother.",
-      "as": "Q ← R ৰ অৰ্থ Q, R ৰ জীয়েক, গতিকে R, Q ৰ পিতৃ-মাতৃ; P → Q ৰ অৰ্থ P, Q ৰ পুত্ৰ; গতিকে P, R ৰ পুত্ৰ আৰু P, Q ৰ ভাই।"
+      "en": "P → Q makes P the son of Q, and Q ← R makes Q the daughter of R, so P is the grandson of R. 'Son' is not the answer: a son is one step down, and P stands two steps down. 'Cousin' is not the answer: a cousin would need R to be an uncle or aunt. 'Nephew' is not the answer: a nephew is the son of a brother or sister. Check: son of the daughter = grandson.",
+      "as": "P, Q ৰ পুত্ৰ; Q, R ৰ জীয়েক; গতিকে P, R ৰ নাতি। 'Son' উত্তৰ নহয়: পুত্ৰ এখোপ তলত, P দুখোপ তলত। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰৰ বাবে R খুৰা-পেহী হ'ব লাগে। 'Nephew' উত্তৰ নহয়: ভতিজা ভাই-ভনীৰ পুত্ৰ। পৰীক্ষা: জীয়েকৰ পুত্ৰ = নাতি।"
     }
   },
   {
     "id": "blood-relations-024",
     "q": {
-      "en": "If 'A ~ B' means A is the husband of B, and 'A ^ B' means A is the father of B, then in 'P ~ Q ^ R', how is P related to R?",
-      "as": "যদি 'A ~ B' ৰ অৰ্থ A, B ৰ স্বামী, আৰু 'A ^ B' ৰ অৰ্থ A, B ৰ পিতৃ, তেন্তে 'P ~ Q ^ R' ত P, R ৰ কি হয়?"
+      "en": "If 'A ~ B' means A is the husband of B, and 'A ^ B' means A is the father of B, then in 'Q ^ P ~ R', how is Q related to R?",
+      "as": "যদি 'A ~ B' ৰ অৰ্থ A, B ৰ স্বামী, আৰু 'A ^ B' ৰ অৰ্থ A, B ৰ পিতৃ, তেন্তে 'Q ^ P ~ R' ত Q, R ৰ কি হয়?"
     },
     "options": [
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
-        "en": "Father",
-        "as": "Father"
+        "en": "Father-in-law",
+        "as": "শাহু-দেউতা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Q ^ R means Q is R's father; P ~ Q means P is Q's husband; so P and Q are R's parents and P is R's father.",
-      "as": "Q ^ R ৰ অৰ্থ Q, R ৰ পিতৃ; P ~ Q ৰ অৰ্থ P, Q ৰ স্বামী; গতিকে P আৰু Q, R ৰ পিতৃ-মাতৃ আৰু P, R ৰ পিতৃ।"
+      "en": "Q ^ P makes Q the father of P, and P ~ R makes P the husband of R, so Q is the father-in-law of R. 'Uncle' is not the answer: an uncle is the brother of a parent, and Q is the father of R's husband. 'Brother' is not the answer: a brother of R would share R's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: father of the husband = father-in-law.",
+      "as": "Q, P ৰ পিতৃ; P, R ৰ স্বামী; গতিকে Q, R ৰ শাহু-দেউতা। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই, Q স্বামীৰ পিতৃ। 'Brother' উত্তৰ নহয়: ভাই R ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহী-খুৰাৰ সন্তান। পৰীক্ষা: স্বামীৰ পিতৃ = শাহু-দেউতা।"
     }
   },
   {
@@ -728,25 +728,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A, B and C are siblings; C is D's father; so A is D's uncle.",
-      "as": "A, B আৰু C সহোদৰ; C, D ৰ পিতৃ; গতিকে A, D ৰ খুৰা।"
+      "en": "A is the brother of B and B the sister of C, so A is the brother of C, which makes him the uncle of D. 'Father' is not the answer: D's father is C, who is named in the stem. 'Brother' is not the answer: a brother of D would share D's parents. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: brother of the father = uncle.",
+      "as": "A, B ৰ ভাই; B, C ৰ ভগ্নী; গতিকে A, C ৰ ভাই আৰু D ৰ খুৰা। 'Father' উত্তৰ নহয়: D ৰ পিতৃ C। 'Brother' উত্তৰ নহয়: ভাই D ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: পিতৃৰ ভাই = খুৰা।"
     }
   },
   {
@@ -758,55 +758,55 @@
     "options": [
       {
         "en": "Grandfather",
-        "as": "Grandfather"
+        "as": "ককাক"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "P is the father of Q and R (they are siblings); R is S's mother; so P is S's grandfather.",
-      "as": "P, Q আৰু R ৰ পিতৃ (তেওঁলোক সহোদৰ); R, S ৰ মাতৃ; গতিকে P, S ৰ ককাক।"
+      "en": "Q is the sister of R, so P is the father of R, which makes P the grandfather of S. 'Father' is not the answer: a father of S is not named, and P is one step higher. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Brother' is not the answer: a brother of S would share S's parents. Check: father of the mother = grandfather.",
+      "as": "Q, R ৰ ভগ্নী; গতিকে P, R ৰ পিতৃ আৰু S ৰ ককাক। 'Father' উত্তৰ নহয়: S ৰ পিতৃ উল্লেখ নাই, P এখোপ ওপৰত। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। 'Brother' উত্তৰ নহয়: ভাই S ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: মাকৰ পিতৃ = ককাক।"
     }
   },
   {
     "id": "blood-relations-027",
     "q": {
-      "en": "M is the mother of N. N is the son of O. O is the father of P. How is M related to P?",
-      "as": "M, N ৰ মাতৃ। N, O ৰ পুত্ৰ। O, P ৰ পিতৃ। M, P ৰ কি হয়?"
+      "en": "M gave birth to N. N is the son of O. O is the father of P. How is M related to P?",
+      "as": "M এ N ৰ জন্ম দিছে। N, O ৰ পুত্ৰ। O, P ৰ পিতৃ। M, P ৰ কি হয়?"
     },
     "options": [
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "N is the son of M and O, so M and O are the parents of N and P; M is P's mother.",
-      "as": "N, M আৰু O ৰ পুত্ৰ, গতিকে M আৰু O, N আৰু P ৰ পিতৃ-মাতৃ; M, P ৰ মাতৃ।"
+      "en": "M is the mother of N and O is the father of N, so M and O are the parents of N, and M is the mother of P as well. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of P would share P's parents. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: mother of N and father of N belong to the same couple.",
+      "as": "M, N ৰ মাতৃ; O, N ৰ পিতৃ; গতিকে M আৰু O দুয়োৰে সন্তান P, M তাৰ মাতৃ। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Sister' উত্তৰ নহয়: ভনী P ৰ একেই পিতৃ-মাতৃ। 'Grandmother' উত্তৰ নহয়: আইতা দুখোপ ওপৰত। পৰীক্ষা: N ৰ মাক আৰু পিতৃ একেই দম্পতী।"
     }
   },
   {
@@ -818,25 +818,25 @@
     "options": [
       {
         "en": "Daughter-in-law",
-        "as": "Daughter-in-law"
+        "as": "বোৱাৰী"
       },
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Y is Z's brother and Z is W's daughter, so Y is W's son; X is Y's wife, so X is W's daughter-in-law.",
-      "as": "Y, Z ৰ ভাই আৰু Z, W ৰ জীয়েক, গতিকে Y, W ৰ পুত্ৰ; X, Y ৰ পত্নী, গতিকে X, W ৰ বোৱাৰী।"
+      "en": "Y is the son of W through Z, so X, the wife of Y, is the daughter-in-law of W. 'Daughter' is not the answer: a daughter would be born to W, and X married in. 'Sister' is not the answer: a sister of W would share W's parents. 'Mother' is not the answer: a mother of W is also one step up, but X is the wife of W's son. Check: wife of the son = daughter-in-law.",
+      "as": "Y, W ৰ সন্তান (Z ৰ জৰিয়তে); গতিকে Y ৰ পত্নী X, W ৰ বোৱাৰী। 'Daughter' উত্তৰ নহয়: জীয়েক জন্মগত, X বিয়াহৈ আহিছে। 'Sister' উত্তৰ নহয়: ভনী W ৰ একেই পিতৃ-মাতৃ। 'Mother' উত্তৰ নহয়: মাকো ওপৰত, কিন্তু X W ৰ পুত্ৰৰ পত্নী। পৰীক্ষা: পুত্ৰৰ পত্নী = বোৱাৰী।"
     }
   },
   {
@@ -848,25 +848,25 @@
     "options": [
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Grandson",
-        "as": "Grandson"
+        "as": "নাতি"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "B and C are D's children; A is B's son; so A is D's grandson.",
-      "as": "B আৰু C, D ৰ সন্তান; A, B ৰ পুত্ৰ; গতিকে A, D ৰ নাতি।"
+      "en": "B is the sister of C, so A is the son of C's sister, and C is the son of D, which makes A the grandson of D. 'Son' is not the answer: a son of D is C. 'Nephew' is not the answer: a nephew of D would be the son of D's brother or sister. 'Brother' is not the answer: a brother of C would share C's parents. Check: son of the son = grandson.",
+      "as": "B, C ৰ ভগ্নী; A B ৰ পুত্ৰ; C, D ৰ পুত্ৰ; গতিকে A, D ৰ নাতি। 'Son' উত্তৰ নহয়: D ৰ পুত্ৰ C। 'Nephew' উত্তৰ নহয়: ভতিজা D ৰ ভাই-ভনীৰ পুত্ৰ। 'Brother' উত্তৰ নহয়: ভাই C ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: পুত্ৰৰ পুত্ৰ = নাতি।"
     }
   },
   {
@@ -878,25 +878,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Father-in-law",
-        "as": "Father-in-law"
+        "as": "শাহু-দেউতা"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "F is G's wife, so F's father E is G's father-in-law.",
-      "as": "F, G ৰ পত্নী, গতিকে F ৰ পিতৃ E, G ৰ শহুৰ।"
+      "en": "F is the child of E and the wife of G, so E is the father of G's wife, that is his father-in-law. 'Father' is not the answer: a father of G would be named separately. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Brother' is not the answer: a brother of G would share G's parents. Check: father of the wife = father-in-law.",
+      "as": "F, E ৰ সন্তান আৰু G ৰ পত্নী; গতিকে E, G ৰ শাহু-দেউতা। 'Father' উত্তৰ নহয়: G ৰ পিতৃ সুকীয়া। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। 'Brother' উত্তৰ নহয়: ভাই G ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: পত্নীৰ পিতৃ = শাহু-দেউতা।"
     }
   },
   {
@@ -908,25 +908,25 @@
     "options": [
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "L and N are siblings (both children of M); K is L's daughter; so K is N's niece.",
-      "as": "L আৰু N সহোদৰ (দুয়ো M ৰ সন্তান); K, L ৰ জীয়েক; গতিকে K, N ৰ ভাগিনী।"
+      "en": "L is the son of M and M is the father of N, so L and N are brother and sister, which makes K, L's daughter, the niece of N. 'Daughter' is not the answer: a daughter of N would be born to N. 'Sister' is not the answer: a sister of N would share N's parents. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt of the same generation. Check: daughter of the brother = niece.",
+      "as": "L, M ৰ পুত্ৰ; M, N ৰ পিতৃ; গতিকে L আৰু N ভাই-ভনী, K (L ৰ জীয়েক) N ৰ ভতিজী। 'Daughter' উত্তৰ নহয়: জীয়েক N ৰেই হ'ব। 'Sister' উত্তৰ নহয়: ভনী N ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ একেই প্ৰজন্মৰ। পৰীক্ষা: ভাইৰ জীয়েক = ভতিজী।"
     }
   },
   {
@@ -938,55 +938,55 @@
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Brother-in-law",
-        "as": "Brother-in-law"
+        "as": "ভাই-জোঁৱাই"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "T is U's mother and U is V's son, so T and V are the parents of U; S is T's brother, so S is V's brother-in-law.",
-      "as": "T, U ৰ মাতৃ আৰু U, V ৰ পুত্ৰ, গতিকে T আৰু V, U ৰ পিতৃ-মাতৃ; S, T ৰ ভাই, গতিকে S, V ৰ সম্পৰ্কীয় ভাই (শালা/খুলশালা)।"
+      "en": "T is the mother of U and U is the son of V, so T and V are husband and wife, and S, T's brother, is the brother-in-law of V. 'Brother' is not the answer: a brother of V would share V's parents. 'Father' is not the answer: a father of V would be one step up. 'Uncle' is not the answer: an uncle is the brother of a parent. Check: brother of the wife = brother-in-law.",
+      "as": "T, U ৰ মাতৃ; U, V ৰ পুত্ৰ; গতিকে T আৰু V দম্পতী, T ৰ ভাই S, V ৰ ভাই-জোঁৱাই। 'Brother' উত্তৰ নহয়: ভাই V ৰ একেই পিতৃ-মাতৃ। 'Father' উত্তৰ নহয়: পিতৃ এখোপ ওপৰত। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। পৰীক্ষা: পত্নীৰ ভাই = ভাই-জোঁৱাই।"
     }
   },
   {
     "id": "blood-relations-033",
     "q": {
-      "en": "A is the father of B and C. D is the mother of B. How is D related to C?",
-      "as": "A, B আৰু C ৰ পিতৃ। D, B ৰ মাতৃ। D, C ৰ কি হয়?"
+      "en": "A is the father of B and C. D gave birth to B. How is D related to C?",
+      "as": "A, B আৰু C ৰ পিতৃ। D এ B ৰ জন্ম দিছে। D, C ৰ কি হয়?"
     },
     "options": [
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A and D are the parents of B; since A is also the father of C, and D is the mother, D is C's mother.",
-      "as": "A আৰু D, B ৰ পিতৃ-মাতৃ; A, C ৰো পিতৃ, আৰু D মাতৃ, গতিকে D, C ৰ মাতৃ।"
+      "en": "A is the father of both B and C, and D is the mother of B, so D is the mother of C too. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of C would share C's parents but D is a generation up. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: the mother of one child of A is the mother of the other.",
+      "as": "A, B আৰু C ৰ পিতৃ; D, B ৰ মাতৃ; গতিকে D, C ৰো মাতৃ। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Sister' উত্তৰ নহয়: ভনী একেই পিতৃ-মাতৃৰ, D এখোপ ওপৰত। 'Grandmother' উত্তৰ নহয়: আইতা দুখোপ ওপৰত। পৰীক্ষা: A ৰ এটা সন্তানৰ মাক আনটোৰো মাক।"
     }
   },
   {
@@ -998,25 +998,25 @@
     "options": [
       {
         "en": "Grand-uncle",
-        "as": "Grand-uncle"
+        "as": "মহাককা"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "R is Q's father and S is R's brother, so S is Q's uncle; P is Q's son, so S is P's great-uncle (grand-uncle).",
-      "as": "R, Q ৰ পিতৃ আৰু S, R ৰ ভাই, গতিকে S, Q ৰ খুৰা; P, Q ৰ পুত্ৰ, গতিকে S, P ৰ বৰ-খুৰা।"
+      "en": "R is the father of P's father Q, and S is the brother of R, so S is the grand-uncle of P. 'Uncle' is not the answer: an uncle is the brother of P's father, and S is a step higher. 'Father' is not the answer: a father of P is Q. 'Brother' is not the answer: a brother of P would share P's parents. Check: brother of the grandfather = grand-uncle.",
+      "as": "R, Q ৰ পিতৃ; S, R ৰ ভাই; গতিকে S, P ৰ ককাকৰ ভাই। 'Uncle' উত্তৰ নহয়: খুৰা পিতৃৰ ভাই, S এখোপ ওপৰত। 'Father' উত্তৰ নহয়: P ৰ পিতৃ Q। 'Brother' উত্তৰ নহয়: ভাই P ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: ককাকৰ ভাই = মহাককা।"
     }
   },
   {
@@ -1028,25 +1028,25 @@
     "options": [
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       },
       {
         "en": "Son or daughter",
-        "as": "Son or daughter"
+        "as": "পুত্ৰ বা জীয়েক"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "N is M's daughter and N is P's sister, so P is also M's child; the gender of P is not given, so P is M's son or daughter.",
-      "as": "N, M ৰ জীয়েক আৰু N, P ৰ ভগ্নী, গতিকে Pও M ৰ সন্তান; P ৰ লিংগ দিয়া নাই, গতিকে P, M ৰ পুত্ৰ বা জীয়েক।"
+      "en": "M is the mother of N and O, and N is the sister of P, so P is another child of M; the stem never says whether P is a son or a daughter. 'Son' is not the answer: the stem never says P is male. 'Daughter' is not the answer: the stem never says P is female. 'Nephew' is not the answer: a nephew of M would be the son of M's brother or sister. Check: N is a sister of P, so P is a child of N's mother.",
+      "as": "M, N আৰু O ৰ মাতৃ; N, P ৰ ভগ্নী; গতিকে P, M ৰ সন্তান, লিংগ উল্লেখ নাই। 'Son' উত্তৰ নহয়: stem ত P পুৰুষ বুলি নাই। 'Daughter' উত্তৰ নহয়: stem ত P মহিলা বুলি নাই। 'Nephew' উত্তৰ নহয়: ভতিজা M ৰ ভাই-ভনীৰ পুত্ৰ। পৰীক্ষা: N, P ৰ ভগ্নী, গতিকে P, N ৰ মাকৰ সন্তান।"
     }
   },
   {
@@ -1058,25 +1058,25 @@
     "options": [
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A's son is D's brother, so D is A's child; C and D are sisters, so C is also A's child; B is A's brother, so B is C's uncle.",
-      "as": "A ৰ পুত্ৰ D ৰ ভাই, গতিকে D, A ৰ সন্তান; C আৰু D ভগ্নী, গতিকে Cও A ৰ সন্তান; B, A ৰ ভাই, গতিকে B, C ৰ খুৰা।"
+      "en": "A's son is D's brother, so D is a daughter of A, and C, her sister, is also a daughter of A; B, A's brother, is the uncle of C. 'Father' is not the answer: C's father is A. 'Brother' is not the answer: a brother of C would share C's parents. 'Cousin' is not the answer: a cousin is the child of an uncle or aunt. Check: brother of the father = uncle.",
+      "as": "A ৰ পুত্ৰ D ৰ ভাই; গতিকে D আৰু C, A ৰ জীয়েক; A ৰ ভাই B, C ৰ খুৰা। 'Father' উত্তৰ নহয়: C ৰ পিতৃ A। 'Brother' উত্তৰ নহয়: ভাই C ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ খুৰা-পেহীৰ সন্তান। পৰীক্ষা: পিতৃৰ ভাই = খুৰা।"
     }
   },
   {
@@ -1088,25 +1088,25 @@
     "options": [
       {
         "en": "Parent",
-        "as": "Parent"
+        "as": "পিতৃ-মাতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Grandparent",
-        "as": "Grandparent"
+        "as": "ককা-আইতা"
       },
       {
         "en": "Sibling",
-        "as": "Sibling"
+        "as": "ভাই-ভনী"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "B's only daughter is A's mother, so B is A's grandparent.",
-      "as": "B ৰ একমাত্ৰ জীয়েক A ৰ মাক, গতিকে B, A ৰ আইতাক/ককাক।"
+      "en": "A's mother is a daughter of B, so B is a parent of A's mother, that is a grandparent of A. 'Parent' is not the answer: a parent of A is A's mother or father, and B is one step higher. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Sibling' is not the answer: a sibling shares A's parents. Check: parent of the mother = grandparent.",
+      "as": "A ৰ মাক B ৰ জীয়েক, গতিকে B, A ৰ ককাক বা আইতা। 'Parent' উত্তৰ নহয়: পিতৃ-মাতৃ এখোপ ওপৰত, B তাতোকৈ ওপৰত। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। 'Sibling' উত্তৰ নহয়: ভাই-ভনী একেই পিতৃ-মাতৃৰ। পৰীক্ষা: মাকৰ পিতৃ-মাতৃ = ককা-আইতা।"
     }
   },
   {
@@ -1118,25 +1118,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Husband",
-        "as": "Husband"
+        "as": "স্বামী"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The son of her mother's mother is her mother's brother.",
-      "as": "তাইৰ মাকৰ মাকৰ পুত্ৰ তাইৰ মাকৰ ভাই।"
+      "en": "The only son of the woman's grandmother is the woman's maternal uncle, so he is the brother of the woman's mother. 'Father' is not the answer: a father of the woman is her mother's husband. 'Son' is not the answer: the son of the woman's mother would be her brother, not her mother's brother. 'Husband' is not the answer: a husband of the woman's mother is her father. Check: the only son of the grandmother is the mother's brother.",
+      "as": "আইতাৰ একমাত্ৰ পুত্ৰ মহিলাগৰাকীৰ মোমাই, গতিকে তেওঁ তাইৰ মাকৰ ভাই। 'Father' উত্তৰ নহয়: দেউতা মাকৰ স্বামী। 'Son' উত্তৰ নহয়: মাকৰ পুত্ৰ তাইৰ ভাই। 'Husband' উত্তৰ নহয়: মাকৰ স্বামী দেউতা। পৰীক্ষা: আইতাৰ একমাত্ৰ পুত্ৰ = মাকৰ ভাই।"
     }
   },
   {
@@ -1148,25 +1148,25 @@
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "P's father and Q's mother are siblings, so P and Q are cousins.",
-      "as": "P ৰ পিতৃ আৰু Q ৰ মাক সহোদৰ, গতিকে P আৰু Q খুৰা-পুত্ৰ সম্পৰ্কীয় (cousin)।"
+      "en": "P's father and Q's mother are brother and sister, so P and Q are children of siblings, that is cousins. 'Brother' is not the answer: a brother of Q would share Q's parents. 'Uncle' is not the answer: an uncle of Q is one generation up, and P is of Q's generation. 'Nephew' is not the answer: a nephew of Q would be the child of Q's brother or sister. Check: children of siblings are cousins.",
+      "as": "P ৰ পিতৃ আৰু Q ৰ মাতৃ ভাই-ভনী, গতিকে P আৰু Q খুৰা-পুত্ৰ। 'Brother' উত্তৰ নহয়: ভাই Q ৰ একেই পিতৃ-মাতৃ। 'Uncle' উত্তৰ নহয়: খুৰা ওপৰৰ প্ৰজন্ম, P Q ৰেই প্ৰজন্ম। 'Nephew' উত্তৰ নহয়: ভতিজা Q ৰ ভাই-ভনীৰ সন্তান। পৰীক্ষা: ভাই-ভনীৰ সন্তান = খুৰা-পুত্ৰ।"
     }
   },
   {
@@ -1178,25 +1178,25 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A maternal uncle is the brother of B's mother, so A's sister is B's mother.",
-      "as": "মামা B ৰ মাকৰ ভাই, গতিকে A ৰ ভগ্নী B ৰ মাতৃ।"
+      "en": "A maternal uncle is the brother of B's mother, so his sister is B's mother. 'Aunt' is not the answer: an aunt is the sister of B's father, and here the uncle is maternal. 'Sister' is not the answer: a sister of B would share B's parents, and this woman is a generation up. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: the sister of the maternal uncle is the mother.",
+      "as": "মোমাই মাকৰ ভাই, গতিকে তেওঁৰ ভগ্নী B ৰ মাতৃ। 'Aunt' উত্তৰ নহয়: পেহী পিতৃৰ ভগ্নী, ইয়াত মোমাই। 'Sister' উত্তৰ নহয়: ভনী B ৰ একেই পিতৃ-মাতৃ, এইগৰাকী ওপৰৰ প্ৰজন্ম। 'Grandmother' উত্তৰ নহয়: আইতা দুখোপ ওপৰত। পৰীক্ষা: মোমাইৰ ভগ্নী = মাতৃ।"
     }
   },
   {
@@ -1208,25 +1208,25 @@
     "options": [
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Great-grandmother",
-        "as": "Great-grandmother"
+        "as": "আজীআইতা"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "T is R's grandmother and U is T's mother, so U is R's great-grandmother.",
-      "as": "T, R ৰ আইতাক আৰু U, T ৰ মাতৃ, গতিকে U, R ৰ বৰ-আইতাক।"
+      "en": "T is the mother of S and U is the mother of T, so U is two generations above R: his great-grandmother. 'Grandmother' is not the answer: a grandmother would be one generation up, and U is two. 'Mother' is not the answer: a mother of R is not named, and U is higher still. 'Aunt' is not the answer: an aunt is the sister of a parent. Check: mother of the grandmother = great-grandmother.",
+      "as": "T, S ৰ মাতৃ; U, T ৰ মাতৃ; গতিকে U, R ৰ আজীআইতা। 'Grandmother' উত্তৰ নহয়: আইতা এখোপ ওপৰত, U দুখোপ। 'Mother' উত্তৰ নহয়: R ৰ মাতৃ উল্লেখ নাই। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। পৰীক্ষা: আইতাৰ মাক = আজীআইতা।"
     }
   },
   {
@@ -1238,25 +1238,25 @@
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Father or uncle",
-        "as": "Father or uncle"
+        "as": "পিতৃ বা খুৰা"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The brother of her grandfather is her grand-uncle; his son is her father or her uncle.",
-      "as": "তাইৰ ককাকৰ ভাই তাইৰ বৰ-খুৰা; তেওঁৰ পুত্ৰ তাইৰ পিতৃ বা খুৰা।"
+      "en": "The brother of the woman's grandfather is a grand-uncle, and his son is either her father or her uncle, so the stem cannot decide between the two. 'Brother' is not the answer: a brother would share her parents. 'Cousin' is not the answer: a cousin would be the son of an aunt, and the stem names a grandfather's brother. 'Nephew' is not the answer: a nephew is the son of her brother or sister. Check: grand-uncle's son is a father or an uncle, never a brother.",
+      "as": "ককাকৰ ভাই মহাককা; তেওঁৰ পুত্ৰ তাইৰ দেউতা বা খুৰা, গতিকে দুয়ো সম্ভৱ। 'Brother' উত্তৰ নহয়: ভাই একেই পিতৃ-মাতৃৰ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহীৰ পুত্ৰ হয়। 'Nephew' উত্তৰ নহয়: ভতিজা ভাই-ভনীৰ পুত্ৰ। পৰীক্ষা: মহাককাৰ পুত্ৰ দেউতা বা খুৰা।"
     }
   },
   {
@@ -1268,25 +1268,25 @@
     "options": [
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Grandson",
-        "as": "Grandson"
+        "as": "নাতি"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The son of Q's son is Q's grandson; P is the brother of that grandson, so P is also Q's grandson.",
-      "as": "Q ৰ পুত্ৰৰ পুত্ৰ Q ৰ নাতি; P সেই নাতিৰ ভাই, গতিকে Pও Q ৰ নাতি।"
+      "en": "The son of Q's son is a grandson of Q, and P, his brother, is another grandson of Q. 'Son' is not the answer: a son of Q is one step up, and P is the son of that son. 'Brother' is not the answer: a brother of Q would share Q's parents. 'Nephew' is not the answer: a nephew of Q would be the son of Q's brother or sister. Check: brother of the grandson is also a grandson.",
+      "as": "Q ৰ পুত্ৰৰ পুত্ৰ Q ৰ নাতি, তাৰ ভাই Pও Q ৰ নাতি। 'Son' উত্তৰ নহয়: পুত্ৰ এখোপ ওপৰত, P তাৰ পুত্ৰ। 'Brother' উত্তৰ নহয়: ভাই Q ৰ একেই পিতৃ-মাতৃ। 'Nephew' উত্তৰ নহয়: ভতিজা Q ৰ ভাই-ভনীৰ পুত্ৰ। পৰীক্ষা: নাতিৰ ভাইও নাতি।"
     }
   },
   {
@@ -1298,25 +1298,25 @@
     "options": [
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "T and U are siblings; S is T's daughter and V is U's child; so S and V are cousins.",
-      "as": "T আৰু U সহোদৰ; S, T ৰ জীয়েক আৰু V, U ৰ সন্তান; গতিকে S আৰু V খুৰা-পুত্ৰ সম্পৰ্কীয়।"
+      "en": "T is the sister of U and U is the father of V, so S, the daughter of T, is the cousin of V. 'Sister' is not the answer: a sister of V would share V's parents. 'Niece' is not the answer: a niece of V would be the daughter of V's brother or sister. 'Aunt' is not the answer: an aunt of V is one generation up, and S is of V's generation. Check: children of siblings are cousins.",
+      "as": "T, U ৰ ভগ্নী; U, V ৰ পিতৃ; গতিকে T ৰ জীয়েক S, V ৰ খুৰা-পুত্ৰ। 'Sister' উত্তৰ নহয়: ভনী V ৰ একেই পিতৃ-মাতৃ। 'Niece' উত্তৰ নহয়: ভতিজী V ৰ ভাই-ভনীৰ জীয়েক। 'Aunt' উত্তৰ নহয়: পেহী ওপৰৰ প্ৰজন্ম, S V ৰেই প্ৰজন্ম। পৰীক্ষা: ভাই-ভনীৰ সন্তান = খুৰা-পুত্ৰ।"
     }
   },
   {
@@ -1328,25 +1328,25 @@
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "B's father's sister is B's aunt; her son is B's cousin.",
-      "as": "B ৰ পিতৃৰ ভগ্নী B ৰ খুৰী; তাইৰ পুত্ৰ B ৰ খুৰা-পুত্ৰ সম্পৰ্কীয়।"
+      "en": "The sister of B's father is B's aunt, and her son is the cousin of B. 'Brother' is not the answer: a brother of B would share B's parents. 'Uncle' is not the answer: an uncle is one generation up, and A is of B's generation. 'Nephew' is not the answer: a nephew of B would be the son of B's brother or sister. Check: son of the aunt = cousin.",
+      "as": "B ৰ পিতৃৰ ভগ্নী পেহী, তাইৰ পুত্ৰ B ৰ খুৰা-পুত্ৰ। 'Brother' উত্তৰ নহয়: ভাই B ৰ একেই পিতৃ-মাতৃ। 'Uncle' উত্তৰ নহয়: খুৰা ওপৰৰ প্ৰজন্ম, A B ৰেই প্ৰজন্ম। 'Nephew' উত্তৰ নহয়: ভতিজা B ৰ ভাই-ভনীৰ পুত্ৰ। পৰীক্ষা: পেহীৰ পুত্ৰ = খুৰা-পুত্ৰ।"
     }
   },
   {
@@ -1358,25 +1358,25 @@
     "options": [
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The only daughter of her mother is herself, so the man's mother is the woman; hence the man is her son.",
-      "as": "তাইৰ মাকৰ একমাত্ৰ জীয়েক তাই নিজেই, গতিকে মানুহজনৰ মাতৃ তাই; অৰ্থাৎ মানুহজন তাইৰ পুত্ৰ।"
+      "en": "The only daughter of the woman's mother is the woman herself, so the man's mother is the woman, and he is her son. 'Nephew' is not the answer: a nephew would be the son of her brother or sister. 'Brother' is not the answer: a brother would have the same mother, not her as mother. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: only daughter = herself, her son = son.",
+      "as": "মাকৰ একমাত্ৰ জীয়েক সেই মহিলাগৰাকী নিজেই, গতিকে মানুহজনাৰ মাক তাই, তেওঁ তাইৰ পুত্ৰ। 'Nephew' উত্তৰ নহয়: ভতিজা তাইৰ ভাই-ভনীৰ পুত্ৰ। 'Brother' উত্তৰ নহয়: ভাইৰ মাক একেই, তাই মাক নহয়। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহী-খুৰাৰ সন্তান। পৰীক্ষা: একমাত্ৰ জীয়েক = নিজেই।"
     }
   },
   {
@@ -1388,25 +1388,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Maternal uncle",
-        "as": "Maternal uncle"
+        "as": "মোমাই"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Q, R and S are siblings; S is T's mother; so Q is T's maternal uncle.",
-      "as": "Q, R আৰু S সহোদৰ; S, T ৰ মাতৃ; গতিকে Q, T ৰ মামা।"
+      "en": "Q is the brother of R and R is the sister of S, so Q is the brother of S, which makes him the maternal uncle of T. 'Father' is not the answer: T's father is not named. 'Brother' is not the answer: a brother of T would share T's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: brother of the mother = maternal uncle.",
+      "as": "Q, R ৰ ভাই; R, S ৰ ভগ্নী; গতিকে Q, S ৰ ভাই আৰু T ৰ মোমাই। 'Father' উত্তৰ নহয়: T ৰ পিতৃ উল্লেখ নাই। 'Brother' উত্তৰ নহয়: ভাই T ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহী-খুৰাৰ সন্তান। পৰীক্ষা: মাকৰ ভাই = মোমাই।"
     }
   },
   {
@@ -1418,25 +1418,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Grandfather",
-        "as": "Grandfather"
+        "as": "ককাক"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A is the father of B and C (siblings); C is D's mother; so A is D's grandfather.",
-      "as": "A, B আৰু C ৰ পিতৃ (সহোদৰ); C, D ৰ মাতৃ; গতিকে A, D ৰ ককাক।"
+      "en": "B is the sister of C, so A is the father of C as well, and C is the mother of D, which makes A the grandfather of D. 'Father' is not the answer: D's father is not named. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Brother' is not the answer: a brother of D would share D's parents. Check: father of the mother = grandfather.",
+      "as": "B, C ৰ ভগ্নী; গতিকে A, C ৰো পিতৃ; C, D ৰ মাতৃ; গতিকে A, D ৰ ককাক। 'Father' উত্তৰ নহয়: D ৰ পিতৃ উল্লেখ নাই। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। 'Brother' উত্তৰ নহয়: ভাই D ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: মাকৰ পিতৃ = ককাক।"
     }
   },
   {
@@ -1448,25 +1448,25 @@
     "options": [
       {
         "en": "Four",
-        "as": "Four"
+        "as": "চাৰি"
       },
       {
         "en": "Two",
-        "as": "Two"
+        "as": "দুই"
       },
       {
         "en": "Three",
-        "as": "Three"
+        "as": "তিনি"
       },
       {
         "en": "Five",
-        "as": "Five"
+        "as": "পাঁচ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A, B, C and D span four generations.",
-      "as": "A, B, C আৰু D চাৰি পুৰুষ বিস্তাৰ কৰে।"
+      "en": "Each link father-of moves down one generation: A to B, B to C, C to D, which is four people in four generations. 'Two' is not the answer: two generations would stop at B. 'Three' is not the answer: three generations would stop at C. 'Five' is not the answer: a fifth generation would need one more father. Check: A, B, C and D are four people in a straight line.",
+      "as": "প্ৰতিটো পিতৃ সম্পৰ্কে এটা প্ৰজন্ম তললৈ যায়: A, B, C, D — চাৰিটা প্ৰজন্ম। 'Two' উত্তৰ নহয়: দুই প্ৰজন্ম B ত ৰ'ব। 'Three' উত্তৰ নহয়: তিনি প্ৰজন্ম C ত ৰ'ব। 'Five' উত্তৰ নহয়: পাঁচৰ বাবে আৰু এজন পিতৃ লাগে। পৰীক্ষা: A, B, C, D চাৰিজন সোজা শাৰীত।"
     }
   },
   {
@@ -1478,25 +1478,25 @@
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Uncle or aunt",
-        "as": "Uncle or aunt"
+        "as": "খুৰা বা পেহী"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "B and D are both children of C, so D is B's sibling; A is B's son, so D is A's uncle or aunt.",
-      "as": "B আৰু D দুয়ো C ৰ সন্তান, গতিকে D, B ৰ সহোদৰ; A, B ৰ পুত্ৰ, গতিকে D, A ৰ খুৰা বা খুৰী।"
+      "en": "B is the daughter of C and the mother of A, and D is another child of C, so D is a brother or sister of B, that is an uncle or aunt of A. 'Brother' is not the answer: a brother of A would be a child of B, not of C. 'Father' is not the answer: a father of A would be B's husband. 'Cousin' is not the answer: a cousin would be the child of C's sibling, and D is the child of C. Check: C's children are B and D, so D is A's uncle or aunt.",
+      "as": "B, C ৰ জীয়েক আৰু A ৰ মাতৃ; D বাৰু C ৰ সন্তান; গতিকে D, A ৰ মোমাই বা পেহী। 'Brother' উত্তৰ নহয়: ভাই B ৰ সন্তান হ'ব। 'Father' উত্তৰ নহয়: পিতৃ B ৰ স্বামী। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ C ৰ ভাই-ভনীৰ সন্তান। পৰীক্ষা: C ৰ সন্তান B আৰু D।"
     }
   },
   {
@@ -1508,25 +1508,25 @@
     "options": [
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Son-in-law",
-        "as": "Son-in-law"
+        "as": "জোঁৱাই"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Q and R are S's children; P is Q's husband; so P is S's son-in-law.",
-      "as": "Q আৰু R, S ৰ সন্তান; P, Q ৰ স্বামী; গতিকে P, S ৰ জোঁৱাই।"
+      "en": "Q is the daughter of S through R, so P, the husband of Q, is the son-in-law of S. 'Son' is not the answer: a son of S is R, who is named. 'Brother' is not the answer: a brother of S would share S's parents. 'Father' is not the answer: a father of S would be one step up. Check: husband of the daughter = son-in-law.",
+      "as": "R, S ৰ সন্তান; Q, R ৰ ভগ্নী; গতিকে Q, S ৰ জীয়েক, তাৰ স্বামী P, S ৰ জোঁৱাই। 'Son' উত্তৰ নহয়: S ৰ পুত্ৰ R। 'Brother' উত্তৰ নহয়: ভাই S ৰ একেই পিতৃ-মাতৃ। 'Father' উত্তৰ নহয়: পিতৃ এখোপ ওপৰত। পৰীক্ষা: জীয়েকৰ স্বামী = জোঁৱাই।"
     }
   },
   {
@@ -1538,25 +1538,25 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "D is B's mother, and C is B's daughter, so D is C's grandmother.",
-      "as": "D, B ৰ মাতৃ, আৰু C, B ৰ জীয়েক, গতিকে D, C ৰ আইতাক।"
+      "en": "C is a daughter of B and D is the mother of B, so D is the grandmother of C. 'Mother' is not the answer: C's mother is not named, and D is a step higher. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of C would share C's parents. Check: mother of the father = grandmother.",
+      "as": "C, B ৰ জীয়েক; D, B ৰ মাতৃ; গতিকে D, C ৰ আইতা। 'Mother' উত্তৰ নহয়: C ৰ মাতৃ উল্লেখ নাই। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Sister' উত্তৰ নহয়: ভনী C ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: পিতৃৰ মাতৃ = আইতা।"
     }
   },
   {
@@ -1568,25 +1568,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Maternal uncle",
-        "as": "Maternal uncle"
+        "as": "মোমাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "N is P's mother (wife of O), and M is N's brother, so M is P's maternal uncle.",
-      "as": "N, P ৰ মাতৃ (O ৰ পত্নী), আৰু M, N ৰ ভাই, গতিকে M, P ৰ মামা।"
+      "en": "N is the wife of O and P is the son of O, so P is also the son of N, and M, N's brother, is the maternal uncle of P. 'Father' is not the answer: P's father is O. 'Brother' is not the answer: a brother of P would share P's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: brother of the mother = maternal uncle.",
+      "as": "N, O ৰ পত্নী; P, O ৰ পুত্ৰ; গতিকে P, N ৰো পুত্ৰ; N ৰ ভাই M, P ৰ মোমাই। 'Father' উত্তৰ নহয়: P ৰ পিতৃ O। 'Brother' উত্তৰ নহয়: ভাই P ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহী-খুৰাৰ সন্তান। পৰীক্ষা: মাকৰ ভাই = মোমাই।"
     }
   },
   {
@@ -1598,25 +1598,25 @@
     "options": [
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Wife",
-        "as": "Wife"
+        "as": "পত্নী"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Y and Z are siblings and Z is W's daughter, so Y is also W's child; X is Y's father, so X and W are the parents, making W X's wife.",
-      "as": "Y আৰু Z সহোদৰ আৰু Z, W ৰ জীয়েক, গতিকে Yও W ৰ সন্তান; X, Y ৰ পিতৃ, গতিকে X আৰু W পিতৃ-মাতৃ, অৰ্থাৎ W, X ৰ পত্নী।"
+      "en": "Y and Z are children of W, and X is the father of Y, so W is the mother of Y and therefore the wife of X. 'Sister' is not the answer: a sister of X would share X's parents. 'Mother' is not the answer: a mother of X would be one step up. 'Daughter' is not the answer: a daughter of someone would be one step down. Check: mother of his child = wife.",
+      "as": "Y আৰু Z, W ৰ সন্তান; X, Y ৰ পিতৃ; গতিকে W, X ৰ পত্নী। 'Sister' উত্তৰ নহয়: ভনী X ৰ একেই পিতৃ-মাতৃ। 'Mother' উত্তৰ নহয়: মাতৃ এখোপ ওপৰত। 'Daughter' উত্তৰ নহয়: জীয়েক এখোপ তলত। পৰীক্ষা: সন্তানৰ মাতৃ = পত্নী।"
     }
   },
   {
@@ -1628,25 +1628,25 @@
     "options": [
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "B and D are siblings (children of C); A is B's daughter; so A is D's niece.",
-      "as": "B আৰু D সহোদৰ (C ৰ সন্তান); A, B ৰ জীয়েক; গতিকে A, D ৰ ভাগিনী।"
+      "en": "B is the son of C and D is also a child of C, so B and D are siblings and A, B's daughter, is the niece of D. 'Daughter' is not the answer: a daughter of D would be born to D. 'Sister' is not the answer: a sister of D would share D's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle of the same generation. Check: daughter of the brother = niece.",
+      "as": "B, C ৰ পুত্ৰ; Dও C ৰ সন্তান; গতিকে B আৰু D ভাই-ভনী, B ৰ জীয়েক A, D ৰ ভতিজী। 'Daughter' উত্তৰ নহয়: জীয়েক D ৰেই। 'Sister' উত্তৰ নহয়: ভনী D ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ একেই প্ৰজন্মৰ। পৰীক্ষা: ভাইৰ জীয়েক = ভতিজী।"
     }
   },
   {
@@ -1658,25 +1658,25 @@
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "U and V are siblings; T is U's son and W is V's child; so T and W are cousins.",
-      "as": "U আৰু V সহোদৰ; T, U ৰ পুত্ৰ আৰু W, V ৰ সন্তান; গতিকে T আৰু W খুৰা-পুত্ৰ সম্পৰ্কীয়।"
+      "en": "U is the sister of V and T is the son of U, so T and W, the child of V, are cousins. 'Brother' is not the answer: a brother of W would share W's parents. 'Nephew' is not the answer: a nephew of W would be the son of W's brother or sister. 'Uncle' is not the answer: an uncle of W is one generation up. Check: children of siblings are cousins.",
+      "as": "U, V ৰ ভগ্নী; T, U ৰ পুত্ৰ; V ৰ সন্তান W; গতিকে T আৰু W খুৰা-পুত্ৰ। 'Brother' উত্তৰ নহয়: ভাই W ৰ একেই পিতৃ-মাতৃ। 'Nephew' উত্তৰ নহয়: ভতিজা W ৰ ভাই-ভনীৰ পুত্ৰ। 'Uncle' উত্তৰ নহয়: খুৰা ওপৰৰ প্ৰজন্ম। পৰীক্ষা: ভাই-ভনীৰ সন্তান = খুৰা-পুত্ৰ।"
     }
   },
   {
@@ -1688,25 +1688,25 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "B's mother's brother is B's maternal uncle; his wife is B's aunt.",
-      "as": "B ৰ মাকৰ ভাই B ৰ মামা; তেওঁৰ পত্নী B ৰ মামী।"
+      "en": "The brother of B's mother is B's maternal uncle, and his wife is the aunt of B. 'Mother' is not the answer: a mother of B is the sister of that uncle, not his wife. 'Sister' is not the answer: a sister of B would share B's parents. 'Grandmother' is not the answer: a grandmother would be two steps up. Check: wife of the maternal uncle = aunt.",
+      "as": "B ৰ মাকৰ ভাই মোমাই, তেওঁৰ পত্নী B ৰ পেহী। 'Mother' উত্তৰ নহয়: মাক সেই মোমাইৰ ভগ্নী। 'Sister' উত্তৰ নহয়: ভনী B ৰ একেই পিতৃ-মাতৃ। 'Grandmother' উত্তৰ নহয়: আইতা দুখোপ ওপৰত। পৰীক্ষা: মোমাইৰ পত্নী = পেহী।"
     }
   },
   {
@@ -1718,25 +1718,25 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "P and S are the parents of Q and R; T is R's son; so S is T's grandmother.",
-      "as": "P আৰু S, Q আৰু R ৰ পিতৃ-মাতৃ; T, R ৰ পুত্ৰ; গতিকে S, T ৰ আইতাক।"
+      "en": "P is the father of R and S is the mother of Q, who shares the father P with R, so S is a parent of R and the grandmother of T. 'Mother' is not the answer: a mother of T is R's wife, not S. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of T would share T's parents. Check: mother of the father = grandmother.",
+      "as": "P, Q আৰু R ৰ পিতৃ; S, Q ৰ মাতৃ; গতিকে S, R ৰো মাতৃ আৰু T ৰ আইতা। 'Mother' উত্তৰ নহয়: T ৰ মাতৃ R ৰ পত্নী। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Sister' উত্তৰ নহয়: ভনী T ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: পিতৃৰ মাতৃ = আইতা।"
     }
   },
   {
@@ -1748,85 +1748,85 @@
     "options": [
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The paternal grandparents of his son are the man's own parents, so the grandmother is his mother.",
-      "as": "তেওঁৰ পুত্ৰৰ পিতৃ-পক্ষীয় ককা-আইতাক তেওঁৰ নিজৰ পিতৃ-মাতৃ, গতিকে আইতাক তেওঁৰ মাতৃ।"
+      "en": "The paternal grandfather of the son is the father of the man, so the paternal grandmother of the son is the mother of the man. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of the man would share his parents. 'Grandmother' is not the answer: the grandmother of the son is the man's mother, and the question asks for her relation to the man. Check: the father's wife and mother of his child is his mother.",
+      "as": "পুত্ৰৰ পিতৃপক্ষীয় ককাক সেই মানুহজনৰ পিতৃ, গতিকে পিতৃপক্ষীয় আইতা তেওঁৰ মাতৃ। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Sister' উত্তৰ নহয়: ভনী তেওঁৰ একেই পিতৃ-মাতৃ। 'Grandmother' উত্তৰ নহয়: পুত্ৰৰ আইতা তেওঁৰ মাতৃ, প্ৰশ্ন মাকৰ সম্পৰ্ক। পৰীক্ষা: পিতৃৰ পত্নী = মাতৃ।"
     }
   },
   {
     "id": "blood-relations-060",
     "q": {
-      "en": "Pointing to a woman, a man said, 'She is the wife of my father's only son.' How is the woman related to the man?",
-      "as": "এগৰাকী মহিলালৈ আঙুলিয়াই এজনে ক'লে, 'তেওঁ মোৰ পিতৃৰ একমাত্ৰ পুত্ৰৰ পত্নী।' মহিলাগৰাকী তেওঁৰ কি হয়?"
+      "en": "Pointing to a woman, a man said, 'She is married to my father's only son.' How is the woman related to the man?",
+      "as": "এগৰাকী মহিলালৈ আঙুলিয়াই এজনে ক'লে, 'তেওঁ মোৰ পিতৃৰ একমাত্ৰ পুত্ৰৰ সৈতে বিবাহিত।' মহিলাগৰাকী তেওঁৰ কি হয়?"
     },
     "options": [
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Sister-in-law",
-        "as": "Sister-in-law"
+        "as": "ননদ"
       },
       {
         "en": "Wife",
-        "as": "Wife"
+        "as": "পত্নী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "His father's only son is himself, so the wife of that person is his own wife.",
-      "as": "তেওঁৰ পিতৃৰ একমাত্ৰ পুত্ৰ তেওঁ নিজেই, গতিকে সেই ব্যক্তিৰ পত্নী তেওঁৰ নিজৰ পত্নী।"
+      "en": "The only son of the man's father is the man himself, so the wife of that son is his own wife. 'Sister' is not the answer: a sister would be a daughter of his father. 'Sister-in-law' is not the answer: a sister-in-law would be the sister of his wife or the wife of his brother. 'Mother' is not the answer: a mother is a generation above him. Check: wife of the only son = his wife.",
+      "as": "দেউতাৰ একমাত্ৰ পুত্ৰ তেওঁ নিজেই, গতিকে তাৰ পত্নী তেওঁৰ পত্নী। 'Sister' উত্তৰ নহয়: ভনী দেউতাৰ জীয়েক। 'Sister-in-law' উত্তৰ নহয়: ননদ পত্নীৰ ভনী হয়। 'Mother' উত্তৰ নহয়: মাতৃ ওপৰৰ প্ৰজন্ম। পৰীক্ষা: একমাত্ৰ পুত্ৰৰ পত্নী = পত্নী।"
     }
   },
   {
     "id": "blood-relations-061",
     "q": {
-      "en": "If 'A + B' means A is the mother of B, and 'A × B' means A is the brother of B, then in 'P + Q × R', how is P related to R?",
-      "as": "যদি 'A + B' ৰ অৰ্থ A, B ৰ মাতৃ, আৰু 'A × B' ৰ অৰ্থ A, B ৰ ভাই, তেন্তে 'P + Q × R' ত P, R ৰ কি হয়?"
+      "en": "If 'A + B' means A is the father of B, and 'A × B' means A is the mother of B, then in 'P + Q × R', how is P related to R?",
+      "as": "যদি 'A + B' ৰ অৰ্থ A, B ৰ পিতৃ, আৰু 'A × B' ৰ অৰ্থ A, B ৰ মাতৃ, তেন্তে 'P + Q × R' ত P, R ৰ কি হয়?"
     },
     "options": [
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
-        "en": "Mother",
-        "as": "Mother"
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Q × R means Q is R's brother; P + Q means P is Q's mother; so P is R's mother.",
-      "as": "Q × R ৰ অৰ্থ Q, R ৰ ভাই; P + Q ৰ অৰ্থ P, Q ৰ মাতৃ; গতিকে P, R ৰ মাতৃ।"
+      "en": "P + Q makes P the father of Q, and Q × R makes Q the mother of R, so P is the grandfather of R. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of R would share R's parents. 'Grandmother' is not the answer: that would be the mother of R's mother, and P is a man. Check: father of the mother = grandfather.",
+      "as": "P, Q ৰ পিতৃ; Q, R ৰ মাতৃ; গতিকে P, R ৰ ককাক। 'Aunt' উত্তৰ নহয়: পেহী মাতৃ-পিতৃৰ ভগ্নী। 'Sister' উত্তৰ নহয়: ভনী R ৰ একেই পিতৃ-মাতৃ। 'Grandmother' উত্তৰ নহয়: সেয়া মাকৰ মাতৃ হয়, P পুৰুষ। পৰীক্ষা: মাতৃৰ পিতৃ = ককাক।"
     }
   },
   {
@@ -1838,25 +1838,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "C is the father of A and B; D is C's brother; so D is B's uncle.",
-      "as": "C, A আৰু B ৰ পিতৃ; D, C ৰ ভাই; গতিকে D, B ৰ খুৰা।"
+      "en": "C is the father of A and D is the brother of C, so D is the uncle of A and therefore of B, A's sister. 'Father' is not the answer: B's father is C. 'Brother' is not the answer: a brother of B would share B's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: brother of the father = uncle.",
+      "as": "C, A ৰ পিতৃ; D, C ৰ ভাই; গতিকে D, A ৰ খুৰা আৰু B ৰো। 'Father' উত্তৰ নহয়: B ৰ পিতৃ C। 'Brother' উত্তৰ নহয়: ভাই B ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহী-খুৰাৰ সন্তান। পৰীক্ষা: পিতৃৰ ভাই = খুৰা।"
     }
   },
   {
@@ -1868,25 +1868,25 @@
     "options": [
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "O and P are the parents of N; M is N's sister, so M is also their daughter.",
-      "as": "O আৰু P, N ৰ পিতৃ-মাতৃ; M, N ৰ ভগ্নী, গতিকে Mও তেওঁলোকৰ জীয়েক।"
+      "en": "N is the son of O and O is the wife of P, so N is the son of P too, and M, N's sister, is the daughter of P. 'Sister' is not the answer: a sister of P would share P's parents. 'Niece' is not the answer: a niece of P would be the daughter of P's brother or sister. 'Mother' is not the answer: a mother of P would be one step up. Check: the daughter of O and P is the daughter of P.",
+      "as": "N, O ৰ পুত্ৰ; O, P ৰ পত্নী; গতিকে N, P ৰো পুত্ৰ, N ৰ ভগ্নী M, P ৰ জীয়েক। 'Sister' উত্তৰ নহয়: ভনী P ৰ একেই পিতৃ-মাতৃ। 'Niece' উত্তৰ নহয়: ভতিজী P ৰ ভাই-ভনীৰ জীয়েক। 'Mother' উত্তৰ নহয়: মাতৃ এখোপ ওপৰত। পৰীক্ষা: O আৰু P ৰ জীয়েক P ৰ জীয়েক।"
     }
   },
   {
@@ -1898,25 +1898,25 @@
     "options": [
       {
         "en": "Grandmother",
-        "as": "Grandmother"
+        "as": "আইতা"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       },
       {
         "en": "Aunt",
-        "as": "Aunt"
+        "as": "পেহী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "R is the father of S and T; Q is R's mother; so Q is T's grandmother.",
-      "as": "R, S আৰু T ৰ পিতৃ; Q, R ৰ মাতৃ; গতিকে Q, T ৰ আইতাক।"
+      "en": "R is the father of S and S is the brother of T, so R is the father of T as well, and Q, R's mother, is the grandmother of T. 'Mother' is not the answer: a mother of T is not named, and Q is a step higher. 'Aunt' is not the answer: an aunt is the sister of a parent. 'Sister' is not the answer: a sister of T would share T's parents. Check: mother of the father = grandmother.",
+      "as": "R, S ৰ পিতৃ; S, T ৰ ভাই; গতিকে R, T ৰো পিতৃ; R ৰ মাতৃ Q, T ৰ আইতা। 'Mother' উত্তৰ নহয়: T ৰ মাতৃ উল্লেখ নাই। 'Aunt' উত্তৰ নহয়: পেহী মাক-দেউতাৰ ভগ্নী। 'Sister' উত্তৰ নহয়: ভনী T ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: পিতৃৰ মাতৃ = আইতা।"
     }
   },
   {
@@ -1928,25 +1928,25 @@
     "options": [
       {
         "en": "Nephew",
-        "as": "Nephew"
+        "as": "ভতিজা"
       },
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "B, C and D are siblings; A is B's son; so A is D's nephew.",
-      "as": "B, C আৰু D সহোদৰ; A, B ৰ পুত্ৰ; গতিকে A, D ৰ ভাগিন।"
+      "en": "B is the brother of C and C is the sister of D, so B and D are siblings, and A, B's son, is the nephew of D. 'Son' is not the answer: a son of D would be born to D. 'Brother' is not the answer: a brother of D would share D's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle of the same generation. Check: son of the brother = nephew.",
+      "as": "B, C ৰ ভাই; C, D ৰ ভগ্নী; গতিকে B আৰু D ভাই-ভনী, B ৰ পুত্ৰ A, D ৰ ভতিজা। 'Son' উত্তৰ নহয়: পুত্ৰ D ৰেই। 'Brother' উত্তৰ নহয়: ভাই D ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ একেই প্ৰজন্মৰ। পৰীক্ষা: ভাইৰ পুত্ৰ = ভতিজা।"
     }
   },
   {
@@ -1958,25 +1958,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "P's sister's father is P's father; his only son is P himself or P's brother; the standard reading makes Q P's brother.",
-      "as": "P ৰ ভগ্নীৰ পিতৃ P ৰ পিতৃ; তেওঁৰ একমাত্ৰ পুত্ৰ P নিজেই বা P ৰ ভাই; সাধাৰণ পাঠত Q, P ৰ ভাই।"
+      "en": "Her sister's father is her own father, whose only son is her brother, so Q is the brother of P. 'Father' is not the answer: a father of P is the very person whose son is Q. 'Uncle' is not the answer: an uncle would be a brother of P's father. 'Cousin' is not the answer: a cousin would be the son of an uncle or aunt. Check: the only son of the father = brother.",
+      "as": "ভনীৰ পিতৃ তাইৰ নিজৰ দেউতা, তেওঁৰ একমাত্ৰ পুত্ৰ তাইৰ ভাই। 'Father' উত্তৰ নহয়: P ৰ পিতৃৰ পুত্ৰ Q। 'Uncle' উত্তৰ নহয়: খুৰা পিতৃৰ ভাই। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহী-খুৰাৰ পুত্ৰ। পৰীক্ষা: দেউতাৰ একমাত্ৰ পুত্ৰ = ভাই।"
     }
   },
   {
@@ -1988,55 +1988,55 @@
     "options": [
       {
         "en": "Daughter-in-law",
-        "as": "Daughter-in-law"
+        "as": "বোৱাৰী"
       },
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       },
       {
         "en": "Mother",
-        "as": "Mother"
+        "as": "মাতৃ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "B is C's son and A is B's wife, so A is C's daughter-in-law.",
-      "as": "B, C ৰ পুত্ৰ আৰু A, B ৰ পত্নী, গতিকে A, C ৰ বোৱাৰী।"
+      "en": "A is the wife of B and B is the son of C, so A is the wife of C's son, that is the daughter-in-law of C. 'Daughter' is not the answer: a daughter of C would be born to C. 'Sister' is not the answer: a sister of C would share C's parents. 'Mother' is not the answer: a mother of C would be one step up. Check: wife of the son = daughter-in-law.",
+      "as": "A, B ৰ পত্নী; B, C ৰ পুত্ৰ; গতিকে A, C ৰ বোৱাৰী। 'Daughter' উত্তৰ নহয়: জীয়েক জন্মগত। 'Sister' উত্তৰ নহয়: ভনী C ৰ একেই পিতৃ-মাতৃ। 'Mother' উত্তৰ নহয়: মাতৃ এখোপ ওপৰত। পৰীক্ষা: পুত্ৰৰ পত্নী = বোৱাৰী।"
     }
   },
   {
     "id": "blood-relations-068",
     "q": {
-      "en": "R is the son of S. T is the daughter of S. U is the brother of R. How is U related to T?",
-      "as": "R, S ৰ পুত্ৰ। T, S ৰ জীয়েক। U, R ৰ ভাই। U, T ৰ কি হয়?"
+      "en": "R is the son of S. T is the daughter of S. U is the male sibling of R. How is U related to T?",
+      "as": "R, S ৰ পুত্ৰ। T, S ৰ জীয়েক। U, R ৰ পুৰুষ সহোদৰ। U, T ৰ কি হয়?"
     },
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "R, T and U are all children of S; U is T's brother.",
-      "as": "R, T আৰু U সকলে S ৰ সন্তান; U, T ৰ ভাই।"
+      "en": "R is the son of S and T is the daughter of S, so they are brother and sister, and U, the brother of R, is the brother of T. 'Father' is not the answer: a father of T is S. 'Uncle' is not the answer: an uncle of T would be a brother of S. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: all three are children of S.",
+      "as": "R আৰু T, S ৰ সন্তান, গতিকে ভাই-ভনী; R ৰ ভাই U, T ৰো ভাই। 'Father' উত্তৰ নহয়: T ৰ পিতৃ S। 'Uncle' উত্তৰ নহয়: খুৰা S ৰ ভাই। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহী-খুৰাৰ সন্তান। পৰীক্ষা: তিনিও S ৰ সন্তান।"
     }
   },
   {
@@ -2048,25 +2048,25 @@
     "options": [
       {
         "en": "Grandfather",
-        "as": "Grandfather"
+        "as": "ককাক"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "C is B's son and A is B's father, so A is C's grandfather.",
-      "as": "C, B ৰ পুত্ৰ আৰু A, B ৰ পিতৃ, গতিকে A, C ৰ ককাক।"
+      "en": "A is the father of B and C is the son of B, so A is the father of C's father, that is the grandfather of C. 'Father' is not the answer: C's father is B. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Brother' is not the answer: a brother of C would share C's parents. Check: father of the father = grandfather.",
+      "as": "A, B ৰ পিতৃ; C, B ৰ পুত্ৰ; গতিকে A, C ৰ ককাক। 'Father' উত্তৰ নহয়: C ৰ পিতৃ B। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। 'Brother' উত্তৰ নহয়: ভাই C ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: পিতৃৰ পিতৃ = ককাক।"
     }
   },
   {
@@ -2078,25 +2078,25 @@
     "options": [
       {
         "en": "Daughter",
-        "as": "Daughter"
+        "as": "জীয়েক"
       },
       {
         "en": "Niece",
-        "as": "Niece"
+        "as": "ভতিজী"
       },
       {
         "en": "Granddaughter",
-        "as": "Granddaughter"
+        "as": "নাতিনী"
       },
       {
         "en": "Sister",
-        "as": "Sister"
+        "as": "ভনী"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "O is P's son and N is O's wife, so M (their daughter) is P's granddaughter.",
-      "as": "O, P ৰ পুত্ৰ আৰু N, O ৰ পত্নী, গতিকে M (তেওঁলোকৰ জীয়েক), P ৰ নাতিনী।"
+      "en": "N is the wife of O and O is the son of P, so M, the daughter of N, is a grandchild of P: his granddaughter. 'Daughter' is not the answer: a daughter of P would be born to P. 'Niece' is not the answer: a niece of P would be the daughter of P's brother or sister. 'Sister' is not the answer: a sister of P would share P's parents. Check: daughter of the son = granddaughter.",
+      "as": "N, O ৰ পত্নী; O, P ৰ পুত্ৰ; N ৰ জীয়েক M, P ৰ নাতিনী। 'Daughter' উত্তৰ নহয়: জীয়েক P ৰেই। 'Niece' উত্তৰ নহয়: ভতিজী P ৰ ভাই-ভনীৰ জীয়েক। 'Sister' উত্তৰ নহয়: ভনী P ৰ একেই পিতৃ-মাতৃ। পৰীক্ষা: পুত্ৰৰ জীয়েক = নাতিনী।"
     }
   },
   {
@@ -2108,25 +2108,25 @@
     "options": [
       {
         "en": "Parent",
-        "as": "Parent"
+        "as": "পিতৃ-মাতৃ"
       },
       {
         "en": "Uncle",
-        "as": "Uncle"
+        "as": "খুৰা"
       },
       {
         "en": "Grandparent",
-        "as": "Grandparent"
+        "as": "ককা-আইতা"
       },
       {
         "en": "Sibling",
-        "as": "Sibling"
+        "as": "ভাই-ভনী"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A's brother's father is A's father; he is the son of B; so B is A's grandparent.",
-      "as": "A ৰ ভাইৰ পিতৃ A ৰ পিতৃ; তেওঁ B ৰ পুত্ৰ; গতিকে B, A ৰ আইতাক/ককাক।"
+      "en": "A's brother's father is A's own father, and he is the son of B, so B is a parent of A's father, that is a grandparent of A. 'Parent' is not the answer: a parent of A is the father just named, not his parent. 'Uncle' is not the answer: an uncle is the brother of a parent. 'Sibling' is not the answer: a sibling shares A's parents. Check: parent of the father = grandparent.",
+      "as": "A ৰ ভাইৰ পিতৃ A ৰ দেউতা, তেওঁ B ৰ পুত্ৰ, গতিকে B, A ৰ ককা-আইতা। 'Parent' উত্তৰ নহয়: পিতৃ-মাতৃ সেই দেউতাই, তেওঁৰ পিতৃ-মাতৃ নহয়। 'Uncle' উত্তৰ নহয়: খুৰা মাক-দেউতাৰ ভাই। 'Sibling' উত্তৰ নহয়: ভাই-ভনী একেই পিতৃ-মাতৃৰ। পৰীক্ষা: পিতৃৰ পিতৃ-মাতৃ = ককা-আইতা।"
     }
   },
   {
@@ -2138,25 +2138,25 @@
     "options": [
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
-        "as": "Cousin"
+        "as": "খুৰা-পুত্ৰ"
       },
       {
         "en": "Maternal uncle",
-        "as": "Maternal uncle"
+        "as": "মোমাই"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "B is the mother of C and D; A is B's brother; so A is D's maternal uncle.",
-      "as": "B, C আৰু D ৰ মাতৃ; A, B ৰ ভাই; গতিকে A, D ৰ মামা।"
+      "en": "A is the brother of B and B is the mother of C, so A is the maternal uncle of C and of D, C's sister. 'Father' is not the answer: a father of D is not named. 'Brother' is not the answer: a brother of D would share D's parents. 'Cousin' is not the answer: a cousin is the child of an aunt or uncle. Check: brother of the mother = maternal uncle.",
+      "as": "A, B ৰ ভাই; B, C ৰ মাতৃ; গতিকে A, C ৰ আৰু C ৰ ভগ্নী D ৰ মোমাই। 'Father' উত্তৰ নহয়: D ৰ পিতৃ উল্লেখ নাই। 'Brother' উত্তৰ নহয়: ভাই D ৰ একেই পিতৃ-মাতৃ। 'Cousin' উত্তৰ নহয়: খুৰা-পুত্ৰ পেহী-খুৰাৰ সন্তান। পৰীক্ষা: মাকৰ ভাই = মোমাই।"
     }
   }
 ]
