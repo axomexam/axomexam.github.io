@@ -1,0 +1,649 @@
+{
+ "batch": 1283,
+ "file": "data/exams/rrb-ntpc/mathematics/mensuration-2d/question-001.json",
+ "date": "2026-12-29",
+ "count": 80,
+ "mode": "RRB NTPC mensuration (2D): 80 rows on the rectangle, square, triangle (Heron and the equilateral form), parallelogram, rhombus, trapezium, circle, semicircle, quadrant, ring, sector and arc, the path round a plot, the cost and tile rows, the ratio rows, the square in a circle and the circle in a square. audit/check1283.py recomputes every key with exact fractions, π = 22/7 and roots kept as √ symbols, and reads each option text back as a number. All 80 keys stood: no key changed, no stem needed repair, no answer was printed in its own stem. Every explanation was rebuilt and all 320 options given an Assamese reading.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The area of a rectangle of length 15 cm and breadth 12 cm is:",
+   "answer": "180 cm²",
+   "rule": "Area = length × breadth = 15 × 12 = 180 cm²; the perimeter 2(l + b) would be a length, not an area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '54 cm²' is not the answer: the formula above gives 180 cm², and 54 cm² would come from a different formula or from one measurement used in place of another. '27 cm²' is not the answer: the formula above gives 180 cm², and 27 cm² would come from a different formula or from one measurement used in place of another. '360 cm²' is not the answer: the formula above gives 180 cm², and 360 cm² would come from a different formula or from one measurement used in place of another. Check: 180 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family rect_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 1,
+   "question": "The perimeter of a rectangle of length 20 cm and breadth 13 cm is:",
+   "answer": "66 cm",
+   "rule": "Perimeter = 2(l + b) = 2 × (20 + 13) = 66 cm; l × b would be the area inside. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '260 cm' is not the answer: the formula above gives 66 cm, and 260 cm would come from a different formula or from one measurement used in place of another. '33 cm' is not the answer: the formula above gives 66 cm, and 33 cm would come from a different formula or from one measurement used in place of another. '132 cm' is not the answer: the formula above gives 66 cm, and 132 cm would come from a different formula or from one measurement used in place of another. Check: 66 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family rect_perimeter; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 2,
+   "question": "The diagonal of a rectangle of sides 12 cm and 16 cm is:",
+   "answer": "20 cm",
+   "rule": "The diagonal is the hypotenuse of the right triangle on the two sides: √(12² + 16²) = √400 = 20 cm; adding the sides would not be a length along the rectangle. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '28 cm' is not the answer: the formula above gives 20 cm, and 28 cm would come from a different formula or from one measurement used in place of another. '24 cm' is not the answer: the formula above gives 20 cm, and 24 cm would come from a different formula or from one measurement used in place of another. '14 cm' is not the answer: the formula above gives 20 cm, and 14 cm would come from a different formula or from one measurement used in place of another. Check: 20 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family rect_diagonal; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 3,
+   "question": "The area of a square of side 17 cm is:",
+   "answer": "289 cm²",
+   "rule": "Area = side² = 17² = 289 cm²; 4 × side would be the perimeter. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '68 cm²' is not the answer: the formula above gives 289 cm², and 68 cm² would come from a different formula or from one measurement used in place of another. '34 cm²' is not the answer: the formula above gives 289 cm², and 34 cm² would come from a different formula or from one measurement used in place of another. '578 cm²' is not the answer: the formula above gives 289 cm², and 578 cm² would come from a different formula or from one measurement used in place of another. Check: 289 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 4,
+   "question": "The perimeter of a square of side 14 cm is:",
+   "answer": "56 cm",
+   "rule": "Perimeter = 4 × side = 4 × 14 = 56 cm; side² would be the area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '196 cm²' is not the answer: the formula above gives 56 cm, and 196 cm² would come from a different formula or from one measurement used in place of another. '28 cm' is not the answer: the formula above gives 56 cm, and 28 cm would come from a different formula or from one measurement used in place of another. '42 cm' is not the answer: the formula above gives 56 cm, and 42 cm would come from a different formula or from one measurement used in place of another. Check: 56 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_perimeter; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 5,
+   "question": "If the side of a square is 8 cm, the length of its diagonal is:",
+   "answer": "8√2 cm",
+   "rule": "The diagonal of a square is a√2 = 8√2, from √(a² + a²); twice the side would be too long. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '16 cm' is not the answer: the formula above gives 8√2 cm, and 16 cm would come from a different formula or from one measurement used in place of another. '4√2 cm' is not the answer: the formula above gives 8√2 cm, and 4√2 cm would come from a different formula or from one measurement used in place of another. '8 cm' is not the answer: the formula above gives 8√2 cm, and 8 cm would come from a different formula or from one measurement used in place of another. Check: 8√2 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_diagonal; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 6,
+   "question": "The area of a square whose diagonal is 10√2 cm is:",
+   "answer": "100 cm²",
+   "rule": "Area = diagonal² ÷ 2 = (10√2)² ÷ 2 = 200 ÷ 2 = 100 cm²; the diagonal squared is twice the area, not the area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '200 cm²' is not the answer: the formula above gives 100 cm², and 200 cm² would come from a different formula or from one measurement used in place of another. '50 cm²' is not the answer: the formula above gives 100 cm², and 50 cm² would come from a different formula or from one measurement used in place of another. '400 cm²' is not the answer: the formula above gives 100 cm², and 400 cm² would come from a different formula or from one measurement used in place of another. Check: 100 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_area_from_diagonal; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 7,
+   "question": "The area of an equilateral triangle of side 12 cm is:",
+   "answer": "36√3 cm²",
+   "rule": "Area = (√3/4)a² = (√3/4) × (12)² = 36√3 cm²; the √3/4 factor is what turns the square on the side into the triangle. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '72 cm²' is not the answer: the formula above gives 36√3 cm², and 72 cm² would come from a different formula or from one measurement used in place of another. '144√3 cm²' is not the answer: the formula above gives 36√3 cm², and 144√3 cm² would come from a different formula or from one measurement used in place of another. '12√3 cm²' is not the answer: the formula above gives 36√3 cm², and 12√3 cm² would come from a different formula or from one measurement used in place of another. Check: 36√3 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family equilateral_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 8,
+   "question": "The height of an equilateral triangle of side 10 cm is:",
+   "answer": "5√3 cm",
+   "rule": "The height splits the triangle into two right triangles with hypotenuse 10 and base 5, so h = √(10² − 5²) = 5√3 cm; the side itself would be longer than the height. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '10√3 cm' is not the answer: the formula above gives 5√3 cm, and 10√3 cm would come from a different formula or from one measurement used in place of another. '5 cm' is not the answer: the formula above gives 5√3 cm, and 5 cm would come from a different formula or from one measurement used in place of another. '10/√3 cm' is not the answer: the formula above gives 5√3 cm, and 10/√3 cm would come from a different formula or from one measurement used in place of another. Check: 5√3 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family equilateral_height; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 9,
+   "question": "The area of an equilateral triangle of side 6√3 cm is:",
+   "answer": "27√3 cm²",
+   "rule": "Area = (√3/4)a² = (√3/4) × (6√3)² = 27√3 cm²; the √3/4 factor is what turns the square on the side into the triangle. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '9√3 cm²' is not the answer: the formula above gives 27√3 cm², and 9√3 cm² would come from a different formula or from one measurement used in place of another. '54√3 cm²' is not the answer: the formula above gives 27√3 cm², and 54√3 cm² would come from a different formula or from one measurement used in place of another. '108 cm²' is not the answer: the formula above gives 27√3 cm², and 108 cm² would come from a different formula or from one measurement used in place of another. Check: 27√3 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family equilateral_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 10,
+   "question": "The area of an isosceles triangle with base 16 cm and equal sides 17 cm is:",
+   "answer": "120 cm²",
+   "rule": "The height drops on the middle of the base, so h = √(17² − 8²) = 15 cm and the area is ½ × 16 × 15 = 120 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '240 cm²' is not the answer: the formula above gives 120 cm², and 240 cm² would come from a different formula or from one measurement used in place of another. '136 cm²' is not the answer: the formula above gives 120 cm², and 136 cm² would come from a different formula or from one measurement used in place of another. '60 cm²' is not the answer: the formula above gives 120 cm², and 60 cm² would come from a different formula or from one measurement used in place of another. Check: 120 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family isosceles_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 11,
+   "question": "The area of a triangle whose sides are 13 cm, 14 cm and 15 cm is:",
+   "answer": "84 cm²",
+   "rule": "With s = (13 + 14 + 15) ÷ 2 = 21, Heron gives √(21 × 8 × 7 × 6) = 84 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '168 cm²' is not the answer: the formula above gives 84 cm², and 168 cm² would come from a different formula or from one measurement used in place of another. '210 cm²' is not the answer: the formula above gives 84 cm², and 210 cm² would come from a different formula or from one measurement used in place of another. '42 cm²' is not the answer: the formula above gives 84 cm², and 42 cm² would come from a different formula or from one measurement used in place of another. Check: 84 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 12,
+   "question": "The area of a triangle whose sides are 9 cm, 12 cm and 15 cm is:",
+   "answer": "54 cm²",
+   "rule": "With s = (9 + 12 + 15) ÷ 2 = 18, Heron gives √(18 × 9 × 6 × 3) = 54 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '108 cm²' is not the answer: the formula above gives 54 cm², and 108 cm² would come from a different formula or from one measurement used in place of another. '36 cm²' is not the answer: the formula above gives 54 cm², and 36 cm² would come from a different formula or from one measurement used in place of another. '27 cm²' is not the answer: the formula above gives 54 cm², and 27 cm² would come from a different formula or from one measurement used in place of another. Check: 54 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 13,
+   "question": "The area of a triangle whose sides are 5 cm, 12 cm and 13 cm is:",
+   "answer": "30 cm²",
+   "rule": "With s = (5 + 12 + 13) ÷ 2 = 15, Heron gives √(15 × 10 × 3 × 2) = 30 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '60 cm²' is not the answer: the formula above gives 30 cm², and 60 cm² would come from a different formula or from one measurement used in place of another. '65 cm²' is not the answer: the formula above gives 30 cm², and 65 cm² would come from a different formula or from one measurement used in place of another. '15 cm²' is not the answer: the formula above gives 30 cm², and 15 cm² would come from a different formula or from one measurement used in place of another. Check: 30 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 14,
+   "question": "The area of a triangle whose sides are 7 cm, 8 cm and 9 cm is:",
+   "answer": "12√5 cm²",
+   "rule": "With s = (7 + 8 + 9) ÷ 2 = 12, Heron gives √(12 × 5 × 4 × 3) = 12√5 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '24√5 cm²' is not the answer: the formula above gives 12√5 cm², and 24√5 cm² would come from a different formula or from one measurement used in place of another. '6√5 cm²' is not the answer: the formula above gives 12√5 cm², and 6√5 cm² would come from a different formula or from one measurement used in place of another. '42 cm²' is not the answer: the formula above gives 12√5 cm², and 42 cm² would come from a different formula or from one measurement used in place of another. Check: 12√5 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 15,
+   "question": "The area of a triangle whose sides are 10 cm, 10 cm and 12 cm is:",
+   "answer": "48 cm²",
+   "rule": "With s = (10 + 10 + 12) ÷ 2 = 16, Heron gives √(16 × 6 × 6 × 4) = 48 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '96 cm²' is not the answer: the formula above gives 48 cm², and 96 cm² would come from a different formula or from one measurement used in place of another. '60 cm²' is not the answer: the formula above gives 48 cm², and 60 cm² would come from a different formula or from one measurement used in place of another. '24 cm²' is not the answer: the formula above gives 48 cm², and 24 cm² would come from a different formula or from one measurement used in place of another. Check: 48 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 16,
+   "question": "The area of a triangle whose sides are 6 cm, 8 cm and 10 cm is:",
+   "answer": "24 cm²",
+   "rule": "With s = (6 + 8 + 10) ÷ 2 = 12, Heron gives √(12 × 6 × 4 × 2) = 24 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '48 cm²' is not the answer: the formula above gives 24 cm², and 48 cm² would come from a different formula or from one measurement used in place of another. '30 cm²' is not the answer: the formula above gives 24 cm², and 30 cm² would come from a different formula or from one measurement used in place of another. '12 cm²' is not the answer: the formula above gives 24 cm², and 12 cm² would come from a different formula or from one measurement used in place of another. Check: 24 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 17,
+   "question": "The area of a triangle whose sides are 17 cm, 25 cm and 26 cm is:",
+   "answer": "204 cm²",
+   "rule": "With s = (17 + 25 + 26) ÷ 2 = 34, Heron gives √(34 × 17 × 9 × 8) = 204 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '408 cm²' is not the answer: the formula above gives 204 cm², and 408 cm² would come from a different formula or from one measurement used in place of another. '221 cm²' is not the answer: the formula above gives 204 cm², and 221 cm² would come from a different formula or from one measurement used in place of another. '102 cm²' is not the answer: the formula above gives 204 cm², and 102 cm² would come from a different formula or from one measurement used in place of another. Check: 204 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 18,
+   "question": "The area of a parallelogram of base 16 cm and height 9 cm is:",
+   "answer": "144 cm²",
+   "rule": "Area = base × height = 16 × 9 = 144 cm²; the slanting side is longer than the height and is not used. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '72 cm²' is not the answer: the formula above gives 144 cm², and 72 cm² would come from a different formula or from one measurement used in place of another. '25 cm²' is not the answer: the formula above gives 144 cm², and 25 cm² would come from a different formula or from one measurement used in place of another. '288 cm²' is not the answer: the formula above gives 144 cm², and 288 cm² would come from a different formula or from one measurement used in place of another. Check: 144 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family parallelogram_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 19,
+   "question": "The area of a parallelogram of base 25 cm and height 14 cm is:",
+   "answer": "350 cm²",
+   "rule": "Area = base × height = 25 × 14 = 350 cm²; the slanting side is longer than the height and is not used. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '175 cm²' is not the answer: the formula above gives 350 cm², and 175 cm² would come from a different formula or from one measurement used in place of another. '39 cm²' is not the answer: the formula above gives 350 cm², and 39 cm² would come from a different formula or from one measurement used in place of another. '700 cm²' is not the answer: the formula above gives 350 cm², and 700 cm² would come from a different formula or from one measurement used in place of another. Check: 350 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family parallelogram_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 20,
+   "question": "The area of a rhombus whose diagonals are 24 cm and 10 cm is:",
+   "answer": "120 cm²",
+   "rule": "Area = ½ × d₁ × d₂ = ½ × 24 × 10 = 120 cm²; the product of the diagonals alone would be twice the area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '240 cm²' is not the answer: the formula above gives 120 cm², and 240 cm² would come from a different formula or from one measurement used in place of another. '34 cm²' is not the answer: the formula above gives 120 cm², and 34 cm² would come from a different formula or from one measurement used in place of another. '60 cm²' is not the answer: the formula above gives 120 cm², and 60 cm² would come from a different formula or from one measurement used in place of another. Check: 120 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family rhombus_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 21,
+   "question": "The area of a rhombus whose diagonals are 30 cm and 16 cm is:",
+   "answer": "240 cm²",
+   "rule": "Area = ½ × d₁ × d₂ = ½ × 30 × 16 = 240 cm²; the product of the diagonals alone would be twice the area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '480 cm²' is not the answer: the formula above gives 240 cm², and 480 cm² would come from a different formula or from one measurement used in place of another. '46 cm²' is not the answer: the formula above gives 240 cm², and 46 cm² would come from a different formula or from one measurement used in place of another. '120 cm²' is not the answer: the formula above gives 240 cm², and 120 cm² would come from a different formula or from one measurement used in place of another. Check: 240 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family rhombus_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 22,
+   "question": "The area of a rhombus of side 13 cm whose one diagonal is 10 cm is:",
+   "answer": "120 cm²",
+   "rule": "The diagonals cut at right angles, so the other half-diagonal is √(13² − 5²) = 12, the other diagonal is 24, and the area is ½ × 10 × 24 = 120 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '240 cm²' is not the answer: the formula above gives 120 cm², and 240 cm² would come from a different formula or from one measurement used in place of another. '60 cm²' is not the answer: the formula above gives 120 cm², and 60 cm² would come from a different formula or from one measurement used in place of another. '130 cm²' is not the answer: the formula above gives 120 cm², and 130 cm² would come from a different formula or from one measurement used in place of another. Check: 120 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family rhombus_area_from_side; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 23,
+   "question": "The perimeter of a rhombus of side 15 cm is:",
+   "answer": "60 cm",
+   "rule": "All four sides are equal, so the perimeter is 4 × 15 = 60 cm; side² would be the area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '30 cm' is not the answer: the formula above gives 60 cm, and 30 cm would come from a different formula or from one measurement used in place of another. '225 cm' is not the answer: the formula above gives 60 cm, and 225 cm would come from a different formula or from one measurement used in place of another. '45 cm' is not the answer: the formula above gives 60 cm, and 45 cm would come from a different formula or from one measurement used in place of another. Check: 60 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family rhombus_perimeter; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 24,
+   "question": "The area of a trapezium whose parallel sides are 20 cm and 12 cm and height 8 cm is:",
+   "answer": "128 cm²",
+   "rule": "Area = ½ × (sum of the parallel sides) × height = ½ × (20 + 12) × 8 = 128 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '256 cm²' is not the answer: the formula above gives 128 cm², and 256 cm² would come from a different formula or from one measurement used in place of another. '64 cm²' is not the answer: the formula above gives 128 cm², and 64 cm² would come from a different formula or from one measurement used in place of another. '160 cm²' is not the answer: the formula above gives 128 cm², and 160 cm² would come from a different formula or from one measurement used in place of another. Check: 128 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family trapezium_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 25,
+   "question": "The area of a trapezium whose parallel sides are 25 cm and 15 cm and height 12 cm is:",
+   "answer": "240 cm²",
+   "rule": "Area = ½ × (sum of the parallel sides) × height = ½ × (25 + 15) × 12 = 240 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '480 cm²' is not the answer: the formula above gives 240 cm², and 480 cm² would come from a different formula or from one measurement used in place of another. '120 cm²' is not the answer: the formula above gives 240 cm², and 120 cm² would come from a different formula or from one measurement used in place of another. '300 cm²' is not the answer: the formula above gives 240 cm², and 300 cm² would come from a different formula or from one measurement used in place of another. Check: 240 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family trapezium_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 26,
+   "question": "The area of a trapezium whose parallel sides are 16 cm and 10 cm and height 7 cm is:",
+   "answer": "91 cm²",
+   "rule": "Area = ½ × (sum of the parallel sides) × height = ½ × (16 + 10) × 7 = 91 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '182 cm²' is not the answer: the formula above gives 91 cm², and 182 cm² would come from a different formula or from one measurement used in place of another. '112 cm²' is not the answer: the formula above gives 91 cm², and 112 cm² would come from a different formula or from one measurement used in place of another. '45.5 cm²' is not the answer: the formula above gives 91 cm², and 45.5 cm² would come from a different formula or from one measurement used in place of another. Check: 91 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family trapezium_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 27,
+   "question": "The area of a circle of radius 21 cm is (π = 22/7):",
+   "answer": "1386 cm²",
+   "rule": "Area = πr² = 22/7 × 21² = 1386 cm²; 2πr would be the circumference, a length not an area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '132 cm²' is not the answer: the formula above gives 1386 cm², and 132 cm² would come from a different formula or from one measurement used in place of another. '2772 cm²' is not the answer: the formula above gives 1386 cm², and 2772 cm² would come from a different formula or from one measurement used in place of another. '693 cm²' is not the answer: the formula above gives 1386 cm², and 693 cm² would come from a different formula or from one measurement used in place of another. Check: 1386 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family circle_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 28,
+   "question": "The circumference of a circle of radius 21 cm is (π = 22/7):",
+   "answer": "132 cm",
+   "rule": "Circumference = 2πr = 2 × 22/7 × 21 = 132 cm; πr² would be the area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '1386 cm' is not the answer: the formula above gives 132 cm, and 1386 cm would come from a different formula or from one measurement used in place of another. '66 cm' is not the answer: the formula above gives 132 cm, and 66 cm would come from a different formula or from one measurement used in place of another. '264 cm' is not the answer: the formula above gives 132 cm, and 264 cm would come from a different formula or from one measurement used in place of another. Check: 132 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family circle_circumference; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 29,
+   "question": "The area of a circle of diameter 56 cm is (π = 22/7):",
+   "answer": "2464 cm²",
+   "rule": "Area = πr² = 22/7 × 28² = 2464 cm²; 2πr would be the circumference, a length not an area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '616 cm²' is not the answer: the formula above gives 2464 cm², and 616 cm² would come from a different formula or from one measurement used in place of another. '176 cm²' is not the answer: the formula above gives 2464 cm², and 176 cm² would come from a different formula or from one measurement used in place of another. '4928 cm²' is not the answer: the formula above gives 2464 cm², and 4928 cm² would come from a different formula or from one measurement used in place of another. Check: 2464 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family circle_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 30,
+   "question": "The circumference of a circle of diameter 56 cm is (π = 22/7):",
+   "answer": "176 cm",
+   "rule": "Circumference = 2πr = 2 × 22/7 × 28 = 176 cm; πr² would be the area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '88 cm' is not the answer: the formula above gives 176 cm, and 88 cm would come from a different formula or from one measurement used in place of another. '352 cm' is not the answer: the formula above gives 176 cm, and 352 cm would come from a different formula or from one measurement used in place of another. '2464 cm' is not the answer: the formula above gives 176 cm, and 2464 cm would come from a different formula or from one measurement used in place of another. Check: 176 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family circle_circumference; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 31,
+   "question": "The area of a semicircle of radius 14 cm is (π = 22/7):",
+   "answer": "308 cm²",
+   "rule": "A semicircle is half the circle, so the area is ½ × 22/7 × 14² = 308 cm²; the arc length πr is a length, not an area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '616 cm²' is not the answer: the formula above gives 308 cm², and 616 cm² would come from a different formula or from one measurement used in place of another. '154 cm²' is not the answer: the formula above gives 308 cm², and 154 cm² would come from a different formula or from one measurement used in place of another. '44 cm²' is not the answer: the formula above gives 308 cm², and 44 cm² would come from a different formula or from one measurement used in place of another. Check: 308 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family semicircle_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 32,
+   "question": "The area of a quadrant of a circle of radius 28 cm is (π = 22/7):",
+   "answer": "616 cm²",
+   "rule": "A quadrant is a quarter of the circle, so the area is ¼ × 22/7 × 28² = 616 cm²; half the circle would be twice this. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '2464 cm²' is not the answer: the formula above gives 616 cm², and 2464 cm² would come from a different formula or from one measurement used in place of another. '1232 cm²' is not the answer: the formula above gives 616 cm², and 1232 cm² would come from a different formula or from one measurement used in place of another. '308 cm²' is not the answer: the formula above gives 616 cm², and 308 cm² would come from a different formula or from one measurement used in place of another. Check: 616 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family quadrant_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 33,
+   "question": "The perimeter of a semicircle of radius 7 cm is (π = 22/7):",
+   "answer": "36 cm",
+   "rule": "The boundary is the arc plus the diameter: πr + 2r = 22 + 14 = 36 cm; the arc alone leaves out the straight edge. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '22 cm' is not the answer: the formula above gives 36 cm, and 22 cm would come from a different formula or from one measurement used in place of another. '44 cm' is not the answer: the formula above gives 36 cm, and 44 cm would come from a different formula or from one measurement used in place of another. '29 cm' is not the answer: the formula above gives 36 cm, and 29 cm would come from a different formula or from one measurement used in place of another. Check: 36 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family semicircle_perimeter; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 34,
+   "question": "The area of a ring whose outer and inner radii are 14 cm and 7 cm is (π = 22/7):",
+   "answer": "462 cm²",
+   "rule": "The ring is the difference of the two circles: 22/7 × (14² − 7²) = 462 cm²; adding the two areas instead of subtracting them would count the inner circle twice. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '924 cm²' is not the answer: the formula above gives 462 cm², and 924 cm² would come from a different formula or from one measurement used in place of another. '231 cm²' is not the answer: the formula above gives 462 cm², and 231 cm² would come from a different formula or from one measurement used in place of another. '616 cm²' is not the answer: the formula above gives 462 cm², and 616 cm² would come from a different formula or from one measurement used in place of another. Check: 462 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family ring_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 35,
+   "question": "The area of a circle whose circumference is 88 cm is (π = 22/7):",
+   "answer": "616 cm²",
+   "rule": "The circumference 88 gives r = 88 ÷ (2 × 22/7) = 14 cm, so the area is 22/7 × 14² = 616 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '154 cm²' is not the answer: the formula above gives 616 cm², and 154 cm² would come from a different formula or from one measurement used in place of another. '2464 cm²' is not the answer: the formula above gives 616 cm², and 2464 cm² would come from a different formula or from one measurement used in place of another. '308 cm²' is not the answer: the formula above gives 616 cm², and 308 cm² would come from a different formula or from one measurement used in place of another. Check: 616 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family circle_area_from_circumference; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 36,
+   "question": "The radius of a circle whose area is 154 cm² is (π = 22/7):",
+   "answer": "7 cm",
+   "rule": "πr² = 154 gives r² = 49 and r = 7 cm; the diameter would be twice this. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '14 cm' is not the answer: the formula above gives 7 cm, and 14 cm would come from a different formula or from one measurement used in place of another. '11 cm' is not the answer: the formula above gives 7 cm, and 11 cm would come from a different formula or from one measurement used in place of another. '3.5 cm' is not the answer: the formula above gives 7 cm, and 3.5 cm would come from a different formula or from one measurement used in place of another. Check: 7 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family radius_from_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 37,
+   "question": "The diameter of a circle whose area is 616 cm² is (π = 22/7):",
+   "answer": "28 cm",
+   "rule": "πr² = 616 gives r = 14 cm, so the diameter is 2r = 28 cm. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '14 cm' is not the answer: the formula above gives 28 cm, and 14 cm would come from a different formula or from one measurement used in place of another. '56 cm' is not the answer: the formula above gives 28 cm, and 56 cm would come from a different formula or from one measurement used in place of another. '7 cm' is not the answer: the formula above gives 28 cm, and 7 cm would come from a different formula or from one measurement used in place of another. Check: 28 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family diameter_from_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 38,
+   "question": "The area of a square whose perimeter is 48 cm is:",
+   "answer": "144 cm²",
+   "rule": "The side is 48 ÷ 4 = 12 cm, so the area is 12² = 144 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '576 cm²' is not the answer: the formula above gives 144 cm², and 576 cm² would come from a different formula or from one measurement used in place of another. '192 cm²' is not the answer: the formula above gives 144 cm², and 192 cm² would come from a different formula or from one measurement used in place of another. '48 cm²' is not the answer: the formula above gives 144 cm², and 48 cm² would come from a different formula or from one measurement used in place of another. Check: 144 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_area_from_perimeter; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 39,
+   "question": "The side of a square whose area is 441 cm² is:",
+   "answer": "21 cm",
+   "rule": "The side is √441 = 21 cm, since the square of the side is the area; halving the area would halve the side only if the area were a square of that half. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '22 cm' is not the answer: the formula above gives 21 cm, and 22 cm would come from a different formula or from one measurement used in place of another. '19 cm' is not the answer: the formula above gives 21 cm, and 19 cm would come from a different formula or from one measurement used in place of another. '24.5 cm' is not the answer: the formula above gives 21 cm, and 24.5 cm would come from a different formula or from one measurement used in place of another. Check: 21 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_side; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 40,
+   "question": "The perimeter of a square whose area is 225 cm² is:",
+   "answer": "60 cm",
+   "rule": "The side is √225 = 15 cm, so the perimeter is 4 × 15 = 60 cm. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '225 cm' is not the answer: the formula above gives 60 cm, and 225 cm would come from a different formula or from one measurement used in place of another. '30 cm' is not the answer: the formula above gives 60 cm, and 30 cm would come from a different formula or from one measurement used in place of another. '120 cm' is not the answer: the formula above gives 60 cm, and 120 cm would come from a different formula or from one measurement used in place of another. Check: 60 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_perimeter_from_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 41,
+   "question": "The length of a rectangle of area 300 cm² and breadth 12 cm is:",
+   "answer": "25 cm",
+   "rule": "Length = area ÷ breadth = 300 ÷ 12 = 25 cm; the perimeter cannot be read off the area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '24 cm' is not the answer: the formula above gives 25 cm, and 24 cm would come from a different formula or from one measurement used in place of another. '36 cm' is not the answer: the formula above gives 25 cm, and 36 cm would come from a different formula or from one measurement used in place of another. '20 cm' is not the answer: the formula above gives 25 cm, and 20 cm would come from a different formula or from one measurement used in place of another. Check: 25 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family rect_length; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 42,
+   "question": "The breadth of a rectangle of perimeter 74 cm and length 21 cm is:",
+   "answer": "16 cm",
+   "rule": "Half the perimeter is l + b = 74 ÷ 2 = 37, so b = 37 − 21 = 16 cm; dividing the whole perimeter by two is the step that matters. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '18 cm' is not the answer: the formula above gives 16 cm, and 18 cm would come from a different formula or from one measurement used in place of another. '14 cm' is not the answer: the formula above gives 16 cm, and 14 cm would come from a different formula or from one measurement used in place of another. '26 cm' is not the answer: the formula above gives 16 cm, and 26 cm would come from a different formula or from one measurement used in place of another. Check: 16 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family rect_breadth; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 43,
+   "question": "The area of a rectangle of perimeter 60 cm and length 18 cm is:",
+   "answer": "216 cm²",
+   "rule": "Half the perimeter gives l + b = 30, so b = 30 − 18 = 12 and the area is 18 × 12 = 216 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '1080 cm²' is not the answer: the formula above gives 216 cm², and 1080 cm² would come from a different formula or from one measurement used in place of another. '180 cm²' is not the answer: the formula above gives 216 cm², and 180 cm² would come from a different formula or from one measurement used in place of another. '240 cm²' is not the answer: the formula above gives 216 cm², and 240 cm² would come from a different formula or from one measurement used in place of another. Check: 216 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family rect_area_from_perimeter; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 44,
+   "question": "If the side of a square is doubled, its area becomes:",
+   "answer": "4 times",
+   "rule": "Area goes with the square of the side, so doubling the side multiplies the area by 4 and halving it leaves one-fourth; the perimeter would only double or halve. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '2 times' is not the answer: the formula above gives 4 times, and 2 times would come from a different formula or from one measurement used in place of another. '8 times' is not the answer: the formula above gives 4 times, and 8 times would come from a different formula or from one measurement used in place of another. 'unchanged' is not the answer: the formula above gives 4 times, and unchanged would come from a different formula or from one measurement used in place of another. Check: 4 times.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_scale; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 45,
+   "question": "If the side of a square is halved, its area becomes:",
+   "answer": "one-fourth",
+   "rule": "Area goes with the square of the side, so doubling the side multiplies the area by 4 and halving it leaves one-fourth; the perimeter would only double or halve. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. 'one-half' is not the answer: the formula above gives one-fourth, and one-half would come from a different formula or from one measurement used in place of another. 'double' is not the answer: the formula above gives one-fourth, and double would come from a different formula or from one measurement used in place of another. 'unchanged' is not the answer: the formula above gives one-fourth, and unchanged would come from a different formula or from one measurement used in place of another. Check: one-fourth.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_scale; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 46,
+   "question": "If the length of a rectangle is increased by 20% and the breadth by 10%, the area increases by:",
+   "answer": "32%",
+   "rule": "Area = l × b, so the new area is (1 1/5 × 1 1/10) = 1 8/25 of the old, an increase of 32%; adding the two percentages would miss the extra 2% they make together. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '30%' is not the answer: the formula above gives 32%, and 30% would come from a different formula or from one measurement used in place of another. '21%' is not the answer: the formula above gives 32%, and 21% would come from a different formula or from one measurement used in place of another. '200%' is not the answer: the formula above gives 32%, and 200% would come from a different formula or from one measurement used in place of another. Check: 32%.",
+   "verdict": "confirmed_by_rule",
+   "note": "family area_percent_two; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 47,
+   "question": "If each side of a square is increased by 10%, the area increases by:",
+   "answer": "21%",
+   "rule": "Each side becomes 1 1/10 times as long, so the area becomes 1 21/100 times, an increase of 21%; the side grows only 10%. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '20%' is not the answer: the formula above gives 21%, and 20% would come from a different formula or from one measurement used in place of another. '10%' is not the answer: the formula above gives 21%, and 10% would come from a different formula or from one measurement used in place of another. '100%' is not the answer: the formula above gives 21%, and 100% would come from a different formula or from one measurement used in place of another. Check: 21%.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_percent; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 48,
+   "question": "A rectangular garden 50 m by 30 m has a path 2 m wide inside along the boundary. The area of the path is:",
+   "answer": "304 m²",
+   "rule": "The inner rectangle is (50 − 4) by (30 − 4), so the path is 1500 − 1196 = 304 m²; subtracting the width once instead of twice on each side is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '300 m²' is not the answer: the formula above gives 304 m², and 300 m² would come from a different formula or from one measurement used in place of another. '320 m²' is not the answer: the formula above gives 304 m², and 320 m² would come from a different formula or from one measurement used in place of another. '1500 m²' is not the answer: the formula above gives 304 m², and 1500 m² would come from a different formula or from one measurement used in place of another. Check: 304 m².",
+   "verdict": "confirmed_by_rule",
+   "note": "family path_inside; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 49,
+   "question": "A square plot of side 20 m has a path 3 m wide outside all around it. The area of the path is:",
+   "answer": "276 m²",
+   "rule": "The outer square has side 20 + 2 × 3 = 26 m, so the path is 676 − 400 = 276 m². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '240 m²' is not the answer: the formula above gives 276 m², and 240 m² would come from a different formula or from one measurement used in place of another. '400 m²' is not the answer: the formula above gives 276 m², and 400 m² would come from a different formula or from one measurement used in place of another. '676 m²' is not the answer: the formula above gives 276 m², and 676 m² would come from a different formula or from one measurement used in place of another. Check: 276 m².",
+   "verdict": "confirmed_by_rule",
+   "note": "family path_outside; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 50,
+   "question": "The cost of flooring a room 12 m by 9 m at ₹15 per square metre is:",
+   "answer": "₹1620",
+   "rule": "The floor is 12 × 9 = 108 m², so the cost is 108 × ₹15 = ₹1620. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '₹1080' is not the answer: the formula above gives ₹1620, and ₹1080 would come from a different formula or from one measurement used in place of another. '₹1800' is not the answer: the formula above gives ₹1620, and ₹1800 would come from a different formula or from one measurement used in place of another. '₹3240' is not the answer: the formula above gives ₹1620, and ₹3240 would come from a different formula or from one measurement used in place of another. Check: ₹1620.",
+   "verdict": "confirmed_by_rule",
+   "note": "family cost_floor; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 51,
+   "question": "The cost of fencing a square field of side 25 m at ₹8 per metre is:",
+   "answer": "₹800",
+   "rule": "The perimeter is 4 × 25 = 100 m, so the cost is 100 × ₹8 = ₹800; the area is not fenced. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '₹200' is not the answer: the formula above gives ₹800, and ₹200 would come from a different formula or from one measurement used in place of another. '₹5000' is not the answer: the formula above gives ₹800, and ₹5000 would come from a different formula or from one measurement used in place of another. '₹1600' is not the answer: the formula above gives ₹800, and ₹1600 would come from a different formula or from one measurement used in place of another. Check: ₹800.",
+   "verdict": "confirmed_by_rule",
+   "note": "family cost_fence; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 52,
+   "question": "The number of tiles 25 cm by 20 cm needed to cover a floor 5 m by 4 m is:",
+   "answer": "400",
+   "rule": "The floor is 5 × 4 m² = 200000 cm² and each tile is 25 × 20 = 500 cm², so 200000 ÷ 500 = 400 tiles are needed. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '200' is not the answer: the formula above gives 400, and 200 would come from a different formula or from one measurement used in place of another. '100' is not the answer: the formula above gives 400, and 100 would come from a different formula or from one measurement used in place of another. '500' is not the answer: the formula above gives 400, and 500 would come from a different formula or from one measurement used in place of another. Check: 400.",
+   "verdict": "confirmed_by_rule",
+   "note": "family tile_count; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 53,
+   "question": "The area of a triangle of base 24 cm and height 15 cm is:",
+   "answer": "180 cm²",
+   "rule": "Area = ½ × base × height = ½ × 24 × 15 = 180 cm²; without the half it would be the rectangle round the triangle. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '360 cm²' is not the answer: the formula above gives 180 cm², and 360 cm² would come from a different formula or from one measurement used in place of another. '39 cm²' is not the answer: the formula above gives 180 cm², and 39 cm² would come from a different formula or from one measurement used in place of another. '90 cm²' is not the answer: the formula above gives 180 cm², and 90 cm² would come from a different formula or from one measurement used in place of another. Check: 180 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family triangle_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 54,
+   "question": "The height of a triangle of area 96 cm² and base 16 cm is:",
+   "answer": "12 cm",
+   "rule": "From area = ½ × base × height, height = 2 × 96 ÷ 16 = 12 cm. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '6 cm' is not the answer: the formula above gives 12 cm, and 6 cm would come from a different formula or from one measurement used in place of another. '24 cm' is not the answer: the formula above gives 12 cm, and 24 cm would come from a different formula or from one measurement used in place of another. '8 cm' is not the answer: the formula above gives 12 cm, and 8 cm would come from a different formula or from one measurement used in place of another. Check: 12 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family triangle_height; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 55,
+   "question": "The base of a triangle of area 150 cm² and height 15 cm is:",
+   "answer": "20 cm",
+   "rule": "Base = 2 × area ÷ height = 2 × 150 ÷ 15 = 20 cm. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '10 cm' is not the answer: the formula above gives 20 cm, and 10 cm would come from a different formula or from one measurement used in place of another. '25 cm' is not the answer: the formula above gives 20 cm, and 25 cm would come from a different formula or from one measurement used in place of another. '15 cm' is not the answer: the formula above gives 20 cm, and 15 cm would come from a different formula or from one measurement used in place of another. Check: 20 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family triangle_base; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 56,
+   "question": "The area of an equilateral triangle of side 4√3 cm is:",
+   "answer": "12√3 cm²",
+   "rule": "Area = (√3/4)a² = (√3/4) × (4√3)² = 12√3 cm²; the √3/4 factor is what turns the square on the side into the triangle. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '24√3 cm²' is not the answer: the formula above gives 12√3 cm², and 24√3 cm² would come from a different formula or from one measurement used in place of another. '6√3 cm²' is not the answer: the formula above gives 12√3 cm², and 6√3 cm² would come from a different formula or from one measurement used in place of another. '48 cm²' is not the answer: the formula above gives 12√3 cm², and 48 cm² would come from a different formula or from one measurement used in place of another. Check: 12√3 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family equilateral_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 57,
+   "question": "The ratio of the areas of two circles of radii 3 cm and 4 cm is:",
+   "answer": "9 : 16",
+   "rule": "Area goes with r², so the ratio is 3² : 4² = 9 : 16; the radii themselves give the ratio of the circumferences. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '3 : 4' is not the answer: the formula above gives 9 : 16, and 3 : 4 would come from a different formula or from one measurement used in place of another. '16 : 9' is not the answer: the formula above gives 9 : 16, and 16 : 9 would come from a different formula or from one measurement used in place of another. '6 : 8' is not the answer: the formula above gives 9 : 16, and 6 : 8 would come from a different formula or from one measurement used in place of another. Check: 9 : 16.",
+   "verdict": "confirmed_by_rule",
+   "note": "family ratio_areas_circles; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 58,
+   "question": "The ratio of the circumferences of two circles of radii 3 cm and 4 cm is:",
+   "answer": "3 : 4",
+   "rule": "The circumference goes with r, so the ratio is 3 : 4 = 3 : 4; the areas would be in the ratio of the squares. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '9 : 16' is not the answer: the formula above gives 3 : 4, and 9 : 16 would come from a different formula or from one measurement used in place of another. '6 : 8' is not the answer: the formula above gives 3 : 4, and 6 : 8 would come from a different formula or from one measurement used in place of another. '4 : 3' is not the answer: the formula above gives 3 : 4, and 4 : 3 would come from a different formula or from one measurement used in place of another. Check: 3 : 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "family ratio_circumferences; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 59,
+   "question": "The ratio of the areas of two squares of sides 5 cm and 7 cm is:",
+   "answer": "25 : 49",
+   "rule": "Area goes with the square of the side, so the ratio is 5² : 7² = 25 : 49; the sides themselves are in the ratio 5 : 7. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '5 : 7' is not the answer: the formula above gives 25 : 49, and 5 : 7 would come from a different formula or from one measurement used in place of another. '49 : 25' is not the answer: the formula above gives 25 : 49, and 49 : 25 would come from a different formula or from one measurement used in place of another. '10 : 14' is not the answer: the formula above gives 25 : 49, and 10 : 14 would come from a different formula or from one measurement used in place of another. Check: 25 : 49.",
+   "verdict": "confirmed_by_rule",
+   "note": "family ratio_areas_squares; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 60,
+   "question": "The area of a square inscribed in a circle of radius 10 cm is:",
+   "answer": "200 cm²",
+   "rule": "The diagonal of the inscribed square is the diameter 2r = 20 cm, so the area is diagonal² ÷ 2 = 400 ÷ 2 = 200 cm²; the circle's own area is larger. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '100 cm²' is not the answer: the formula above gives 200 cm², and 100 cm² would come from a different formula or from one measurement used in place of another. '400 cm²' is not the answer: the formula above gives 200 cm², and 400 cm² would come from a different formula or from one measurement used in place of another. '50 cm²' is not the answer: the formula above gives 200 cm², and 50 cm² would come from a different formula or from one measurement used in place of another. Check: 200 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_in_circle; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 61,
+   "question": "The area of a circle inscribed in a square of side 14 cm is (π = 22/7):",
+   "answer": "154 cm²",
+   "rule": "The circle touches all four sides, so its diameter is the side 14 cm and r = 7; the area is 22/7 × 7² = 154 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '616 cm²' is not the answer: the formula above gives 154 cm², and 616 cm² would come from a different formula or from one measurement used in place of another. '44 cm²' is not the answer: the formula above gives 154 cm², and 44 cm² would come from a different formula or from one measurement used in place of another. '308 cm²' is not the answer: the formula above gives 154 cm², and 308 cm² would come from a different formula or from one measurement used in place of another. Check: 154 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family circle_in_square; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 62,
+   "question": "The circumference of a circle inscribed in a square of side 28 cm is (π = 22/7):",
+   "answer": "88 cm",
+   "rule": "The inscribed circle has diameter 28 cm, so its circumference is 22/7 × 28 = 88 cm; the square's perimeter 4 × 28 is longer. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '176 cm' is not the answer: the formula above gives 88 cm, and 176 cm would come from a different formula or from one measurement used in place of another. '44 cm' is not the answer: the formula above gives 88 cm, and 44 cm would come from a different formula or from one measurement used in place of another. '616 cm' is not the answer: the formula above gives 88 cm, and 616 cm would come from a different formula or from one measurement used in place of another. Check: 88 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family circumference_in_square; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 63,
+   "question": "The area of a triangle whose sides are 9 cm, 40 cm and 41 cm is:",
+   "answer": "180 cm²",
+   "rule": "With s = (9 + 40 + 41) ÷ 2 = 45, Heron gives √(45 × 36 × 5 × 4) = 180 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '360 cm²' is not the answer: the formula above gives 180 cm², and 360 cm² would come from a different formula or from one measurement used in place of another. '90 cm²' is not the answer: the formula above gives 180 cm², and 90 cm² would come from a different formula or from one measurement used in place of another. '410 cm²' is not the answer: the formula above gives 180 cm², and 410 cm² would come from a different formula or from one measurement used in place of another. Check: 180 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 64,
+   "question": "The area of a rhombus of perimeter 40 cm whose one diagonal is 16 cm is:",
+   "answer": "96 cm²",
+   "rule": "The side is 40 ÷ 4 = 10 cm, so the other half-diagonal is √(10² − 8²) = 6 and the area is ½ × 16 × 12 = 96 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '192 cm²' is not the answer: the formula above gives 96 cm², and 192 cm² would come from a different formula or from one measurement used in place of another. '48 cm²' is not the answer: the formula above gives 96 cm², and 48 cm² would come from a different formula or from one measurement used in place of another. '80 cm²' is not the answer: the formula above gives 96 cm², and 80 cm² would come from a different formula or from one measurement used in place of another. Check: 96 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family rhombus_area_from_perimeter; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 65,
+   "question": "The diagonals of a rhombus are in the ratio 3 : 4 and its area is 54 cm². The longer diagonal is:",
+   "answer": "12 cm",
+   "rule": "With the diagonals 3x and 4x the area is ½ × 3x × 4x = 6x² = 54, so x = 3 and the longer diagonal is 4x = 12 cm; the shorter one is 3x. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '9 cm' is not the answer: the formula above gives 12 cm, and 9 cm would come from a different formula or from one measurement used in place of another. '18 cm' is not the answer: the formula above gives 12 cm, and 18 cm would come from a different formula or from one measurement used in place of another. '6 cm' is not the answer: the formula above gives 12 cm, and 6 cm would come from a different formula or from one measurement used in place of another. Check: 12 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family rhombus_diagonal_ratio; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 66,
+   "question": "The area of a trapezium whose parallel sides are 13 cm and 7 cm and each non-parallel side is 5 cm is:",
+   "answer": "40 cm²",
+   "rule": "The difference of the parallel sides is 6 cm, so each overhang is 3 cm and the height is √(5² − 3²) = 4; the area is then ½ × (13 + 7) × 4 = 40 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '80 cm²' is not the answer: the formula above gives 40 cm², and 80 cm² would come from a different formula or from one measurement used in place of another. '50 cm²' is not the answer: the formula above gives 40 cm², and 50 cm² would come from a different formula or from one measurement used in place of another. '20 cm²' is not the answer: the formula above gives 40 cm², and 20 cm² would come from a different formula or from one measurement used in place of another. Check: 40 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family trapezium_area_from_sides; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 67,
+   "question": "A square and a rectangle of dimensions 16 cm by 9 cm have equal areas. The side of the square is:",
+   "answer": "12 cm",
+   "rule": "The rectangle's area is 16 × 9 = 144 cm², so the square's side is √144 = 12 cm. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '24 cm' is not the answer: the formula above gives 12 cm, and 24 cm would come from a different formula or from one measurement used in place of another. '25 cm' is not the answer: the formula above gives 12 cm, and 25 cm would come from a different formula or from one measurement used in place of another. '15 cm' is not the answer: the formula above gives 12 cm, and 15 cm would come from a different formula or from one measurement used in place of another. Check: 12 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_side_from_rect; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 68,
+   "question": "A circle and a square have the same perimeter. Which has the larger area?",
+   "answer": "the circle",
+   "rule": "For the same perimeter the circle encloses more area, because the circle is the shape that holds the most area for a given boundary; a square of perimeter 44 has area 121 while a circle of the same perimeter has about 154. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. 'the square' is not the answer: the formula above gives the circle, and the square would come from a different formula or from one measurement used in place of another. 'both equal' is not the answer: the formula above gives the circle, and both equal would come from a different formula or from one measurement used in place of another. 'cannot be determined' is not the answer: the formula above gives the circle, and cannot be determined would come from a different formula or from one measurement used in place of another. Check: the circle.",
+   "verdict": "confirmed_by_rule",
+   "note": "family circle_vs_square; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 69,
+   "question": "The area of the largest triangle that can be inscribed in a semicircle of radius 7 cm is:",
+   "answer": "49 cm²",
+   "rule": "The largest triangle on the diameter has its apex at the top of the semicircle, so its base is 2r = 14 and its height is r = 7; the area is ½ × 14 × 7 = 49 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '98 cm²' is not the answer: the formula above gives 49 cm², and 98 cm² would come from a different formula or from one measurement used in place of another. '24.5 cm²' is not the answer: the formula above gives 49 cm², and 24.5 cm² would come from a different formula or from one measurement used in place of another. '77 cm²' is not the answer: the formula above gives 49 cm², and 77 cm² would come from a different formula or from one measurement used in place of another. Check: 49 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family triangle_in_semicircle; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 70,
+   "question": "The length of the arc of a circle of radius 21 cm that subtends 60° at the centre is (π = 22/7):",
+   "answer": "22 cm",
+   "rule": "The arc is the same fraction of the circumference as the angle is of 360°: (60/360) × 2 × 22/7 × 21 = 22 cm; the whole circumference would be six times this. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '44 cm' is not the answer: the formula above gives 22 cm, and 44 cm would come from a different formula or from one measurement used in place of another. '11 cm' is not the answer: the formula above gives 22 cm, and 11 cm would come from a different formula or from one measurement used in place of another. '132 cm' is not the answer: the formula above gives 22 cm, and 132 cm would come from a different formula or from one measurement used in place of another. Check: 22 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family arc_length; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 71,
+   "question": "The area of a sector of radius 21 cm with central angle 60° is (π = 22/7):",
+   "answer": "231 cm²",
+   "rule": "The sector is (60/360) of the circle: (60/360) × 22/7 × 21² = 231 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '462 cm²' is not the answer: the formula above gives 231 cm², and 462 cm² would come from a different formula or from one measurement used in place of another. '1386 cm²' is not the answer: the formula above gives 231 cm², and 1386 cm² would come from a different formula or from one measurement used in place of another. '115.5 cm²' is not the answer: the formula above gives 231 cm², and 115.5 cm² would come from a different formula or from one measurement used in place of another. Check: 231 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family sector_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 72,
+   "question": "The area of a sector of radius 7 cm with central angle 90° is (π = 22/7):",
+   "answer": "38.5 cm²",
+   "rule": "The sector is (90/360) of the circle: (90/360) × 22/7 × 7² = 38.5 cm². These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '77 cm²' is not the answer: the formula above gives 38.5 cm², and 77 cm² would come from a different formula or from one measurement used in place of another. '154 cm²' is not the answer: the formula above gives 38.5 cm², and 154 cm² would come from a different formula or from one measurement used in place of another. '19.25 cm²' is not the answer: the formula above gives 38.5 cm², and 19.25 cm² would come from a different formula or from one measurement used in place of another. Check: 38.5 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family sector_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 73,
+   "question": "The perimeter of a sector of radius 14 cm with central angle 90° is (π = 22/7):",
+   "answer": "50 cm",
+   "rule": "The boundary is the arc plus the two radii: (90/360) × 2 × 22/7 × 14 + 2 × 14 = 50 cm; the arc alone leaves out the two straight sides. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '44 cm' is not the answer: the formula above gives 50 cm, and 44 cm would come from a different formula or from one measurement used in place of another. '28 cm' is not the answer: the formula above gives 50 cm, and 28 cm would come from a different formula or from one measurement used in place of another. '22 cm' is not the answer: the formula above gives 50 cm, and 22 cm would come from a different formula or from one measurement used in place of another. Check: 50 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sector_perimeter; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 74,
+   "question": "The sides of a triangle are in the ratio 3 : 4 : 5 and its perimeter is 96 cm. Its area is:",
+   "answer": "384 cm²",
+   "rule": "The sides are 24 cm, 32 cm and 40 cm, a right triangle, so the area is ½ × 24 × 32 = 384 cm²; using the perimeter in Heron's formula would be wrong. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '768 cm²' is not the answer: the formula above gives 384 cm², and 768 cm² would come from a different formula or from one measurement used in place of another. '192 cm²' is not the answer: the formula above gives 384 cm², and 192 cm² would come from a different formula or from one measurement used in place of another. '480 cm²' is not the answer: the formula above gives 384 cm², and 480 cm² would come from a different formula or from one measurement used in place of another. Check: 384 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family triangle_ratio_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 75,
+   "question": "The area of a triangle whose sides are 20 cm, 21 cm and 29 cm is:",
+   "answer": "210 cm²",
+   "rule": "With s = (20 + 21 + 29) ÷ 2 = 35, Heron gives √(35 × 15 × 14 × 6) = 210 cm²; using the perimeter instead of the semi-perimeter is the usual slip. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '420 cm²' is not the answer: the formula above gives 210 cm², and 420 cm² would come from a different formula or from one measurement used in place of another. '105 cm²' is not the answer: the formula above gives 210 cm², and 105 cm² would come from a different formula or from one measurement used in place of another. '290 cm²' is not the answer: the formula above gives 210 cm², and 290 cm² would come from a different formula or from one measurement used in place of another. Check: 210 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family heron; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 76,
+   "question": "The base of a triangle is three times its height and its area is 216 cm². Its height is:",
+   "answer": "12 cm",
+   "rule": "With base = 3h the area is ½ × 3h × h = 1.5h² = 216, so h² = 144 and h = 12 cm; the base would be three times this. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '24 cm' is not the answer: the formula above gives 12 cm, and 24 cm would come from a different formula or from one measurement used in place of another. '36 cm' is not the answer: the formula above gives 12 cm, and 36 cm would come from a different formula or from one measurement used in place of another. '6 cm' is not the answer: the formula above gives 12 cm, and 6 cm would come from a different formula or from one measurement used in place of another. Check: 12 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family triangle_ratio; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 77,
+   "question": "The area of a square is 256 cm². Its perimeter is:",
+   "answer": "64 cm",
+   "rule": "The side is √256 = 16 cm, so the perimeter is 4 × 16 = 64 cm. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '128 cm' is not the answer: the formula above gives 64 cm, and 128 cm would come from a different formula or from one measurement used in place of another. '32 cm' is not the answer: the formula above gives 64 cm, and 32 cm would come from a different formula or from one measurement used in place of another. '256 cm' is not the answer: the formula above gives 64 cm, and 256 cm would come from a different formula or from one measurement used in place of another. Check: 64 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_perimeter_from_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 78,
+   "question": "The area of a rectangle is 96 cm² and its length is 16 cm. Its perimeter is:",
+   "answer": "44 cm",
+   "rule": "Breadth = area ÷ length = 96 ÷ 16 = 6, so the perimeter is 2(16 + 6) = 44 cm. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '88 cm' is not the answer: the formula above gives 44 cm, and 88 cm would come from a different formula or from one measurement used in place of another. '22 cm' is not the answer: the formula above gives 44 cm, and 22 cm would come from a different formula or from one measurement used in place of another. '32 cm' is not the answer: the formula above gives 44 cm, and 32 cm would come from a different formula or from one measurement used in place of another. Check: 44 cm.",
+   "verdict": "confirmed_by_rule",
+   "note": "family rect_perimeter_from_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  },
+  {
+   "q": 79,
+   "question": "The area of a semicircle whose diameter is 28 cm is (π = 22/7):",
+   "answer": "308 cm²",
+   "rule": "A semicircle is half the circle, so the area is ½ × 22/7 × 14² = 308 cm²; the arc length πr is a length, not an area. These rows use the plane mensuration formulas: rectangle l × b and 2(l + b), square a², 4a and a√2, triangle ½ × base × height and Heron √(s(s − a)(s − b)(s − c)) with s the semi-perimeter, the equilateral (√3/4)a² and a√3/2, parallelogram b × h, rhombus ½d₁d₂, trapezium ½(a + b)h, circle πr² and 2πr with π = 22/7, and the sector and arc as the same fraction of the whole as the angle is of 360°. '616 cm²' is not the answer: the formula above gives 308 cm², and 616 cm² would come from a different formula or from one measurement used in place of another. '154 cm²' is not the answer: the formula above gives 308 cm², and 154 cm² would come from a different formula or from one measurement used in place of another. '2464 cm²' is not the answer: the formula above gives 308 cm², and 2464 cm² would come from a different formula or from one measurement used in place of another. Check: 308 cm².",
+   "verdict": "confirmed_by_rule",
+   "note": "family semicircle_area; recomputed with exact fractions, π = 22/7 and the roots kept as √ symbols"
+  }
+ ]
+}
