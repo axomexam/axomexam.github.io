@@ -1,0 +1,59 @@
+{
+ "batch": 1291,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/polity/question-001.json",
+ "date": "2026-12-29",
+ "questions": 459,
+ "explanation_rewrites": 162,
+ "subject": "DHS/DME technical, general knowledge, polity: 459 questions on the Constitution, its institutions and Assam provisions.",
+ "key_check": "All 459 keys were read against their own option sets, stem by stem, before any explanation was written. One key was wrong: the Public Accounts Committee row held \"members of the Lok Sabha only\", although the committee has 22 members, 15 from the Lok Sabha and 7 from the Rajya Sabha. The other 458 keys stood. Three stems carried a fact the key did not match and were repaired rather than rekeyed.",
+ "wrong_keys": [
+  {
+   "q": 297,
+   "was": "members of the Lok Sabha only",
+   "now": "members of both Houses",
+   "why": "Public Accounts Committee has 22 seats: 15 Lok Sabha, 7 Rajya Sabha."
+  }
+ ],
+ "structural_fixes": [
+  {
+   "q": 238,
+   "field": "stem",
+   "why": "Article 39A is free legal aid; equal pay for equal work is Article 39(d)."
+  },
+  {
+   "q": 262,
+   "field": "stem",
+   "why": "The 104th Amendment ended the Anglo-Indian nomination, so the present tense was wrong."
+  },
+  {
+   "q": 275,
+   "field": "stem",
+   "why": "The same amendment ended the nomination to State assemblies."
+  }
+ ],
+ "facts_needing_care": [
+  "Rows 64 and 282 both ask for the Lok Sabha ceiling and both key 552, the Article 81 figure that includes the two nominated seats; the nominated seats ended in 2020 but the article was not amended.",
+  "Row 43 counts six Fundamental Rights and row 215 dates the removal of the property right to 1978; both are needed to keep the count consistent.",
+  "Rows 432, 433 and 434 give one month, two months and two months for the three emergencies; the one-month figure belongs to Article 352 alone.",
+  "Row 260 and row 280 give the fifteen per cent cap of the 91st Amendment for the Union and for a State; the base differs, the percentage does not.",
+  "Row 197 records that Ninth Schedule protection survives against Fundamental Rights challenge but not against the basic structure after I R Coelho.",
+  "Row 419 distinguishes the Supreme Court motto, Yato Dharmastato Jayah, from the national motto Satyameva Jayate."
+ ],
+ "gates": {
+  "audit_file": "PASS 459 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A109 B124 C119 D107",
+  "no_removal": "PASS 459 -> 459, 1836 -> 1836",
+  "verified_coverage": "PASS 459/459",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 459,
+  "page_confirmed": 4,
+  "rule_confirmed": 455,
+  "explanations_rebuilt": 162,
+  "removed": 0
+ }
+}
