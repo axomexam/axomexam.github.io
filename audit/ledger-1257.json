@@ -1,0 +1,59 @@
+{
+ "batch": 1257,
+ "file": "data/exams/rrb-ntpc/mathematics/average/question-001.json",
+ "date": "2026-12-29",
+ "questions": 75,
+ "explanation_rewrites": 75,
+ "subject": "RRB NTPC mathematics, average: 75 questions.",
+ "key_check": "All 75 keys were recomputed. Seventy-three stand and two were wrong. Row 11 asked for the teacher's age: the 30 students hold 30 x 15 = 450 and the 31 people 31 x 16 = 496, so the teacher is 46, but 56 was keyed; 46 was already an option, so the option texts were rotated and the key now sits on 46 with 56 kept as a distractor. Row 50 asked for the average of the factors of 28: 1 + 2 + 4 + 7 + 14 + 28 = 56 over six gives 9.33, and no option held it (7, 9, 10, 8 were offered, 8 keyed); the keyed slot now reads 9.33. Row 28 also needed a stem change: with speeds 20, 30 and 60 km/h the answer 30 km/h was printed in the stem, so the speeds became 10, 30 and 60 km/h and the answer 3/(9/60) = 20 km/h. Other spot checks: 385/10 = 38.5, 55 squared over ten = 302.5, 660 + 348 + 378 overlap gives 66, 8 x 2.5 = 20 over the replacement gives 85, 31 x 16 - 30 x 15 = 46, 8550/30 = 285, 56/6 = 9.33, 396/9 = 44, 152/2 = 76 and 60 - 56 = 4.",
+ "wrong_keys": [
+  {
+   "row": 11,
+   "was": "56 years",
+   "now": "46 years",
+   "why": "31 x 16 - 30 x 15 = 46; the keyed 56 is a slip of ten, and 46 was already among the options."
+  },
+  {
+   "row": 50,
+   "was": "8",
+   "now": "9.33",
+   "why": "the factors of 28 total 56 over six, so the mean is 9.33; no option held it."
+  }
+ ],
+ "structural_fixes": [
+  "All 75 explanations were bare one-line workings under 35 words; each now gives the rule, the working, the mistake behind each of the three wrong options and a check line, in English and Assamese.",
+  "Row 28 stem speeds changed from 20, 30, 60 km/h to 10, 30, 60 km/h so the answer is no longer printed in the stem (crosscheck A); options rebuilt as 25, 33.33, 20 and 30 km/h."
+ ],
+ "facts_needing_care": [
+  "Total = average x count is the one idea behind almost every row in this file.",
+  "When two overlapping groups are given, the shared term is counted twice, so it equals the sum of the two group totals minus the whole total.",
+  "Equal distances need the harmonic mean: 2uv/(u + v) for two legs, 3/(1/u + 1/v + 1/w) for three.",
+  "For consecutive numbers the average is the middle term, so the largest is the average plus half the count minus one step.",
+  "A correction row works on the total: subtract the wrong value and add the right one, then divide again."
+ ],
+ "gates": {
+  "audit_file": "PASS 75 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A19 B19 C19 D18",
+  "no_removal": "PASS 75->75 and 300->300",
+  "verified_coverage": "PASS 75/75",
+  "digits": "PASS",
+  "scan_quality": "PASS 75 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 75,
+  "factual_wrong": 2,
+  "structural_fixes": 2,
+  "explanation_rewrites": 75,
+  "already_correct": 73,
+  "removed": 0
+ },
+ "final_state": "75 rows, both languages complete, two keys repaired (rows 11 and 50) and one stem rebuilt (row 28).",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-average-question-001.json",
+  "generator": "audit/fix1257.py",
+  "reasoning": "audit/reasons_1257a.py, reasons_1257b.py, reasons_1257c.py",
+  "key_repair": "audit/patch1257.py"
+ }
+}
