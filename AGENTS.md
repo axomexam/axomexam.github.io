@@ -26,20 +26,20 @@ all count.
 
 At batch 1200, DHS/DME Technical physics is complete. Electricity and Magnetism (1199) and Acids, Bases and Salts (1200) are live. For batch 1201, check current coverage first. The remaining DHS/DME Technical chemistry files at this handoff are `general-chemistry` (40 questions) and `metals-nonmetals` (37 questions).
 
-Current position after batch 1212, measured by `python3 audit/coverage.py`:
+Current position after batch 1213, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,151 | 92,632 |
-| Pending | 227 | 27,833 |
+| Audited (distinct) | 1,152 | 92,673 |
+| Pending | 226 | 27,792 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 225 files / 27,583 questions and `trending-topics` 2 files / 250 questions.
-The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the eleven files
+Pending by folder: `exams` 224 files / 27,542 questions and `trending-topics` 2 files / 250 questions.
+The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the twelve files
 closed since (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205,
 nutrition and vitamins 1206, plant and botany 1207, metals and non-metals 1208, diseases and health 1209,
-the cell 1210, microbiology and biotechnology 1211, general chemistry 1212) are the only entries gone from
-it, which is how a miss is ruled out.
+the cell 1210, microbiology and biotechnology 1211, general chemistry 1212, genetics and evolution 1213) are
+the only entries gone from it, which is how a miss is ruled out.
 
 The 23 Assam Police SI time-speed-distance entries remain in the tracker’s pending count.
 Their former batch 1088 record is in commit `995f039`. The vocabulary batch reused that number.
@@ -7285,6 +7285,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
 | Last push (batches 1199-1200) | Published on main at `9c8dace`. Both live files matched the audited copies (74 questions, 15 factual corrections). Counter reset to 0/100. |
+| Batch 1213 (2026-12-29) — **DHS/DME biology, genetics and evolution, 41 q** | Nine rows failed the explanation gate and three facts were asked twice: 23=9 (X-linked recessive), 33=13 (dihybrid ratio) and 36=28 (Hardy-Weinberg). All three were rebuilt in place on the Barr body, the 1:2:1 genotypic ratio and the vermiform appendix, keys unmoved (R59). Row 21 had an untranslated option set (A, B, O, AB) and now carries the Assamese blood group names. Ten explanations rewritten, no key changed. | gate PASS 41 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A11 B10 C10 D10, no_removal 41->41 and 164->164, verified coverage 41/41 (41 page, 0 rule), quotes 41 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1213.md` scan_quality PASS 41 rows, ledger `audit/ledger-1213.json` |
 | Batch 1212 (2026-12-29) — **DHS/DME chemistry, general chemistry, 40 q** | The worst file of the run: 28 rows failed the explanation gate and the same fact was asked twice six times — 27=3 (bulk gas), 28=4 (hardest substance), 29=10 (aqua regia), 30=11 (O3), 31=7 (mole as base unit) and 33=14 (NH3). All six were rebuilt in place on limewater, silicon as a metalloid, pH 7, the two oxygens of CO2, the pascal and Na2CO3, keys unmoved (R59). Row 14 needed a second rebuild because no article prints the NH3 formula in plain text (subscript template), so it now asks for the symbol of nitrogen. Row 36's stem promised a formula but its options were names, so the stem was corrected. Rows 0, 12, 17, 18, 22 carried untranslated options (So, NaOH, CaO, CaO, Po). | gate PASS 40 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A10 B11 C9 D10, no_removal 40->40 and 160->160, verified coverage 40/40 (40 page, 0 rule), quotes 40 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1212.md` scan_quality PASS 40 rows, ledger `audit/ledger-1212.json` |
 | Batch 1211 (2026-12-29) — **DHS/DME biology, microbiology and biotechnology, 40 q** | Only two explanations failed the gate, but four rows repeated another row's fact and four carried off-topic or credits-wrong-option advisories. **No key was wrong.** Repeats: 14 repeated 2 (what a restriction enzyme does), 31 repeated 12 (why an autoclave beats boiling), 34 repeated 6 (why pasteurisation preserves quality) and 35 repeated 11 (the organism that makes ethanol). They were rebuilt in place on Agrobacterium tumefaciens as the plant vector, Aspergillus niger for citric acid, methanogenic archaea for biogas and recombinant bacteria for human insulin, keys unmoved (R59). The advisories on 11, 16, 18 and 29 cleared once each explanation used its keyed words (Saccharomyces cerevisiae, size, Escherichia coli, multiply rapidly) and stopped naming the rejected options. | gate PASS 40 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A10 B10 C10 D10, no_removal 40->40 and 160->160, verified coverage 40/40 (40 page, 0 rule), quotes 40 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1211.md` scan_quality PASS 40 rows, ledger `audit/ledger-1211.json` |
 | Batch 1210 (2026-12-29) — **DHS/DME biology, the cell, 39 q** | 19 explanations repeated the stem in both languages and were rebuilt with the rule that settles each row, the role of the rejected options (the heart only pumps blood, the kidney only makes erythropoietin; a tissue is a group of cells, an organ a group of tissues) and a Check line. **No key was wrong**, but **three rows repeated another row**: 30 repeated 12 (lysosome as the suicide bag), 32 repeated 29 (the catalase organelle) and 38 repeated 18 (chitin in the fungal wall). They were rebuilt in place on the Krebs cycle in the mitochondrial matrix, the centrosome that organises the spindle and the ribosome as the structure a prokaryote owns, keys unmoved (R59). The glycolysis row's off-topic and credits-wrong-option advisories cleared once cytoplasm replaced mitochondria in the explanation. | gate PASS 39 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A10 B10 C10 D9, no_removal 39->39 and 156->156, verified coverage 39/39 (39 page, 0 rule), quotes 39 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1210.md` scan_quality PASS 39 rows, ledger `audit/ledger-1210.json` |
