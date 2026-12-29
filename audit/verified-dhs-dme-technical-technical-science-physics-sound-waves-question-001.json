@@ -1,0 +1,399 @@
+{
+ "batch": 1195,
+ "file": "data/exams/dhs-dme-technical/technical-science/physics/sound-waves/question-001.json",
+ "date": "2026-12-29",
+ "count": 30,
+ "mode": "Article evidence with bilingual explanations and worked applications",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Which environment lacks the particles needed to transmit ordinary sound?",
+   "answer": "Vacuum",
+   "rule": "A vacuum has no particles to carry ordinary sound. A vibrating source must disturb neighbouring particles, which then pass the disturbance along.",
+   "source": {
+    "title": "Wikipedia: Sound",
+    "url": "https://en.wikipedia.org/wiki/Sound",
+    "quote": "sound cannot propagate through a vacuum"
+   },
+   "verdict": "article and application",
+   "note": "Air molecules, water molecules and atoms in iron can all vibrate, even though these materials have different physical states."
+  },
+  {
+   "q": 1,
+   "question": "Which unit measures the frequency of a sound wave?",
+   "answer": "Hertz",
+   "rule": "Hertz measures frequency by counting complete cycles each second. A microphone detects alternating increases and decreases in pressure, with one full repetition forming a cycle.",
+   "source": {
+    "title": "Wikipedia: Hertz",
+    "url": "https://en.wikipedia.org/wiki/Hertz",
+    "quote": "one event (or cycle) per second"
+   },
+   "verdict": "article and application",
+   "note": "The pascal measures pressure, the newton measures force and the decibel expresses a level relative to a reference."
+  },
+  {
+   "q": 2,
+   "question": "A tuning fork makes 600 complete vibrations in 3 seconds. What is its frequency?",
+   "answer": "200 Hz",
+   "rule": "The frequency is 200 Hz. Divide 600 complete vibrations by 3 seconds to find the count in each second. Multiplying gives 1800, which ignores the need for a rate.",
+   "source": {
+    "title": "Wikipedia: Hertz",
+    "url": "https://en.wikipedia.org/wiki/Hertz",
+    "quote": "cycle) per second"
+   },
+   "verdict": "article and application",
+   "note": "Neither the total vibration count nor the elapsed time alone gives frequency."
+  },
+  {
+   "q": 3,
+   "question": "Which of these visible colours has the longest wavelength in a vacuum?",
+   "answer": "Red",
+   "rule": "Red occupies the long wavelength end of the visible spectrum. In a vacuum all these colours travel equally fast, so a longer wavelength corresponds to fewer cycles each second.",
+   "source": {
+    "title": "Wikipedia: Red",
+    "url": "https://en.wikipedia.org/wiki/Red",
+    "quote": "long wavelength end of the visible spectrum"
+   },
+   "verdict": "article and application",
+   "note": "Green, blue and violet have progressively shorter wavelengths than red."
+  },
+  {
+   "q": 4,
+   "question": "Which of these visible colours has the highest frequency?",
+   "answer": "Violet",
+   "rule": "Violet has the highest frequency among these colours. Its short wavelength means that more wave cycles fit into the distance light travels in a second in vacuum.",
+   "source": {
+    "title": "Wikipedia: Violet (color)",
+    "url": "https://en.wikipedia.org/wiki/Violet_%28color%29",
+    "quote": "short wavelength end of the visible spectrum"
+   },
+   "verdict": "article and application",
+   "note": "Green, yellow and red have longer wavelengths and consequently lower frequencies."
+  },
+  {
+   "q": 5,
+   "question": "Which pair of material properties determines the speed of a small pressure wave in a fluid?",
+   "answer": "Bulk modulus and density",
+   "rule": "Bulk modulus and density determine the speed of a small pressure disturbance in a fluid. A higher bulk modulus gives a stronger restoring action, while greater density adds inertia.",
+   "source": {
+    "title": "Wikipedia: Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "isentropic bulk modulus ... density"
+   },
+   "verdict": "article and application",
+   "note": "Colour, total mass, container shape and surface area cannot replace these local properties."
+  },
+  {
+   "q": 6,
+   "question": "Which phenomenon brings a distinct echo back from a cliff?",
+   "answer": "Reflection of sound",
+   "rule": "Reflection returns the sound from the cliff after the direct sound has reached the ear. A sufficient delay makes a separate echo audible.",
+   "source": {
+    "title": "Wikipedia: Echo",
+    "url": "https://en.wikipedia.org/wiki/Echo",
+    "quote": "reflection of sound delayed after direct sound"
+   },
+   "verdict": "article and application",
+   "note": "Refraction changes direction across regions of different speed, diffraction spreads waves around edges and light interference involves electromagnetic waves."
+  },
+  {
+   "q": 7,
+   "question": "Which unit is commonly used for sound pressure level?",
+   "answer": "Decibel",
+   "rule": "The decibel expresses sound pressure level on a logarithmic scale relative to a reference pressure. Perceived loudness also depends on the listener and the frequency.",
+   "source": {
+    "title": "Wikipedia: Loudness",
+    "url": "https://en.wikipedia.org/wiki/Loudness",
+    "quote": "sound pressure level (in decibels)"
+   },
+   "verdict": "article and application",
+   "note": "A hertz counts cycles per second, a newton measures force and a watt measures power."
+  },
+  {
+   "q": 8,
+   "question": "Which frequency range defines ultrasound in the usual school classification?",
+   "answer": "More than 20,000 Hz",
+   "rule": "Ultrasound has frequencies above 20,000 Hz, equivalent to 20 kHz. This boundary approximates the upper end of young human hearing.",
+   "source": {
+    "title": "Wikipedia: Ultrasound",
+    "url": "https://en.wikipedia.org/wiki/Ultrasound",
+    "quote": "frequencies greater than 20 kilohertz"
+   },
+   "verdict": "article and application",
+   "note": "The range from 20 Hz to that boundary is conventionally audible, while lower frequencies belong to the infrasonic range."
+  },
+  {
+   "q": 9,
+   "question": "What is the conventional approximate hearing range of a healthy young person?",
+   "answer": "20 Hz to 20,000 Hz",
+   "rule": "The conventional range extends from about 20 Hz to 20,000 Hz. Actual limits depend on age and hearing sensitivity.",
+   "source": {
+    "title": "Wikipedia: Hearing range",
+    "url": "https://en.wikipedia.org/wiki/Hearing_range",
+    "quote": "commonly given as 20 to 20,000 hz"
+   },
+   "verdict": "article and application",
+   "note": "The lowest proposed band misses most speech sounds, while the bands starting at or above 20 kHz lie largely beyond ordinary hearing."
+  },
+  {
+   "q": 10,
+   "question": "What is the SI unit of wavelength?",
+   "answer": "Metre",
+   "rule": "Wavelength is measured in metres because it is a distance. On a snapshot of a sound wave, measure from one compression centre to the next.",
+   "source": {
+    "title": "Wikipedia: Wavelength",
+    "url": "https://en.wikipedia.org/wiki/Wavelength",
+    "quote": "distance over which a wave's shape repeats"
+   },
+   "verdict": "article and application",
+   "note": "Seconds measure time between arrivals, hertz measures frequency and newtons measure force rather than separation."
+  },
+  {
+   "q": 11,
+   "question": "How are wave speed v, frequency f and wavelength λ related?",
+   "answer": "v = f × λ",
+   "rule": "Wave speed equals frequency times wavelength. Each cycle advances the wave pattern by one wavelength, and frequency counts cycles per second. Multiplying therefore gives distance per second.",
+   "source": {
+    "title": "Wikipedia: Wavelength",
+    "url": "https://en.wikipedia.org/wiki/Wavelength",
+    "quote": "phase speed ... f is the wave's frequency"
+   },
+   "verdict": "article and application",
+   "note": "Neither division has the required units, and a frequency cannot be added to a length."
+  },
+  {
+   "q": 12,
+   "question": "What is the nominal frequency of household alternating current in India?",
+   "answer": "50 Hz",
+   "rule": "India’s nominal mains frequency is 50 Hz. Each complete cycle contains two changes of direction, giving 100 reversals per second.",
+   "source": {
+    "title": "Wikipedia: National Grid (India)",
+    "url": "https://en.wikipedia.org/wiki/National_Grid_%28India%29",
+    "quote": "synchronous grid nominally running at 50 hz"
+   },
+   "verdict": "article and application",
+   "note": "The figure 220 is associated with a voltage rating, while 60 Hz is a different grid standard used in some countries."
+  },
+  {
+   "q": 13,
+   "question": "How are ordinary travelling sound waves in air classified by particle motion?",
+   "answer": "longitudinal waves",
+   "rule": "Sound in air is longitudinal because air particles oscillate along the direction of travel. This creates alternating compressions and rarefactions. Transverse motion would be perpendicular.",
+   "source": {
+    "title": "Wikipedia: Longitudinal wave",
+    "url": "https://en.wikipedia.org/wiki/Longitudinal_wave",
+    "quote": "real-world examples include sound waves"
+   },
+   "verdict": "article and application",
+   "note": "Travelling waves need no stationary pattern, and mechanical pressure changes are distinct from electromagnetic oscillations."
+  },
+  {
+   "q": 14,
+   "question": "Which speed is closest to that of sound in dry air at 20 °C?",
+   "answer": "340 m per second",
+   "rule": "The closest speed is 340 metres per second. In dry air at 20 °C the value is about 343 metres per second.",
+   "source": {
+    "title": "Wikipedia: Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "speed of sound in air is about cvt 343"
+   },
+   "verdict": "article and application",
+   "note": "The value 34 is too small, 1500 is typical of water and 300,000,000 approximates light speed in vacuum."
+  },
+  {
+   "q": 15,
+   "question": "Which property primarily determines the pitch of a pure tone?",
+   "answer": "Frequency",
+   "rule": "Frequency primarily determines the pitch of a pure tone. A tuning fork vibrating more often each second produces a higher note.",
+   "source": {
+    "title": "Wikipedia: Pitch (music)",
+    "url": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+    "quote": "frequency-related scale"
+   },
+   "verdict": "article and application",
+   "note": "Amplitude mainly affects perceived loudness, timbre distinguishes tone colours and propagation speed describes how quickly the disturbance reaches the listener."
+  },
+  {
+   "q": 16,
+   "question": "At fixed frequency in the same air, increasing which quantity usually makes a pure tone sound louder?",
+   "answer": "Pressure amplitude",
+   "rule": "Increasing pressure amplitude usually makes the tone sound louder. Stronger pressure fluctuations increase the sound pressure level at the ear.",
+   "source": {
+    "title": "Wikipedia: Loudness",
+    "url": "https://en.wikipedia.org/wiki/Loudness",
+    "quote": "subjective perception of sound pressure"
+   },
+   "verdict": "article and application",
+   "note": "The frequency is fixed here, and with the same wave speed in unchanged air the wavelength also stays the same."
+  },
+  {
+   "q": 17,
+   "question": "How does active sonar detect an underwater object?",
+   "answer": "Sends sound pulses and receives echoes",
+   "rule": "Active sonar sends sound pulses and detects echoes from objects. The return time and known sound speed give the distance after allowing for the outward and return paths. Listening alone is passive sonar.",
+   "source": {
+    "title": "Wikipedia: Sonar",
+    "url": "https://en.wikipedia.org/wiki/Sonar",
+    "quote": "emitting pulses of sounds and listening for echoes"
+   },
+   "verdict": "article and application",
+   "note": "Light flashes and temperature readings cannot supply that acoustic echo."
+  },
+  {
+   "q": 18,
+   "question": "Sound travels at 340 m per second. A wall returns a pulse to its source after 0.1 second. How far away is the wall?",
+   "answer": "17 metres",
+   "rule": "The wall is 17 metres away. At 340 metres per second the pulse covers 34 metres in 0.1 second. Halving this round trip gives the outward distance.",
+   "source": {
+    "title": "Wikipedia: Echo",
+    "url": "https://en.wikipedia.org/wiki/Echo",
+    "quote": "distance of the reflecting surface"
+   },
+   "verdict": "article and application",
+   "note": "The values 170 and 1.7 result from shifting the decimal point in the correct distance."
+  },
+  {
+   "q": 19,
+   "question": "Which animal can respond to a suitable ultrasonic training whistle beyond ordinary human hearing?",
+   "answer": "A dog",
+   "rule": "A dog can hear certain ultrasonic whistles because its hearing extends beyond the usual human upper limit. Other animals, including cats, can also detect some ultrasound.",
+   "source": {
+    "title": "Wikipedia: Dog whistle",
+    "url": "https://en.wikipedia.org/wiki/Dog_whistle",
+    "quote": "including dogs and domestic cats"
+   },
+   "verdict": "article and application",
+   "note": "Typical adult hearing, reduced high-frequency sensitivity and complete loss of hearing cannot detect the specified signal."
+  },
+  {
+   "q": 20,
+   "question": "Which part of the hearing range commonly declines first with age?",
+   "answer": "Upper frequency limit",
+   "rule": "The upper frequency limit commonly falls with age. A listener may miss a high whistle while still hearing a lower note clearly.",
+   "source": {
+    "title": "Wikipedia: Hearing range",
+    "url": "https://en.wikipedia.org/wiki/Hearing_range",
+    "quote": "upper frequency limit being reduced"
+   },
+   "verdict": "article and application",
+   "note": "This pattern rules out a change confined to low frequencies, simultaneous loss of all sounds and completely unchanged limits."
+  },
+  {
+   "q": 21,
+   "question": "In which of these media do longitudinal sound waves travel fastest under ordinary conditions?",
+   "answer": "Iron",
+   "rule": "Iron transmits longitudinal sound fastest among these choices. Its high stiffness relative to its density lets a disturbance travel faster than in water or air. Particle spacing alone cannot predict the speed.",
+   "source": {
+    "title": "Wikipedia: Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "5,120 u m/s in iron"
+   },
+   "verdict": "article and application",
+   "note": "A vacuum has no matter to support these pressure vibrations."
+  },
+  {
+   "q": 22,
+   "question": "At constant wave speed, what happens to wavelength when frequency doubles?",
+   "answer": "Becomes half",
+   "rule": "The wavelength becomes half its original value. Twice as many cycles must now fit into the same distance travelled in each second.",
+   "source": {
+    "title": "Wikipedia: Wavelength",
+    "url": "https://en.wikipedia.org/wiki/Wavelength",
+    "quote": "wavelength is inversely proportional to the frequency"
+   },
+   "verdict": "article and application",
+   "note": "An unchanged, doubled or quadrupled wavelength would increase the product of frequency and wavelength, contradicting the fixed speed."
+  },
+  {
+   "q": 23,
+   "question": "A sound wave has frequency 100 Hz and wavelength 3.4 m. What is its speed?",
+   "answer": "340 metres per second",
+   "rule": "The speed is 340 metres per second. Each of the 100 cycles passing every second spans 3.4 metres. Multiplying gives the distance covered per second.",
+   "source": {
+    "title": "Wikipedia: Wavelength",
+    "url": "https://en.wikipedia.org/wiki/Wavelength",
+    "quote": "phase speed ... wave's frequency"
+   },
+   "verdict": "article and application",
+   "note": "Division produces about 29.4 with incorrect units, while 34 and 3400 reflect misplaced decimal points."
+  },
+  {
+   "q": 24,
+   "question": "What helps distinguish the timbre of two sustained notes of equal pitch and loudness?",
+   "answer": "Mixture of overtones",
+   "rule": "The mixture of overtones helps give each instrument its timbre. A flute and a violin can produce the same fundamental note at equal loudness yet distribute energy differently among higher components.",
+   "source": {
+    "title": "Wikipedia: Timbre",
+    "url": "https://en.wikipedia.org/wiki/Timbre",
+    "quote": "overtones of the fundamental frequency"
+   },
+   "verdict": "article and application",
+   "note": "The common air speed, pitch and loudness cannot explain the difference."
+  },
+  {
+   "q": 25,
+   "question": "What is the purpose of a simple speaking megaphone?",
+   "answer": "send sound in a particular direction with greater loudness",
+   "rule": "A megaphone directs more sound towards listeners in front. Its widening horn helps transfer acoustic energy from the speaker to the surrounding air.",
+   "source": {
+    "title": "Wikipedia: Megaphone",
+    "url": "https://en.wikipedia.org/wiki/Megaphone",
+    "quote": "acoustic impedance seen by the vocal cords ... direct it in a given direction"
+   },
+   "verdict": "article and application",
+   "note": "It does not turn sound into light, raise the voice frequency or slow the waves in the air."
+  },
+  {
+   "q": 26,
+   "question": "Why would two people in separate sealed suits on the Moon need a radio to talk across an open gap?",
+   "answer": "The lunar atmosphere is too thin to transmit ordinary speech",
+   "rule": "The Moon’s atmosphere is too thin to transmit ordinary speech across the gap. Radio waves can cross this near vacuum and a receiver can reproduce speech inside a suit.",
+   "source": {
+    "title": "Wikipedia: Atmosphere of the Moon",
+    "url": "https://en.wikipedia.org/wiki/Atmosphere_of_the_Moon",
+    "quote": "considered to be surrounded by vacuum"
+   },
+   "verdict": "article and application",
+   "note": "Ground temperature, weaker gravity and distance from Earth do not explain the missing sound path."
+  },
+  {
+   "q": 27,
+   "question": "A wave has a period of 0.02 second. What is its frequency?",
+   "answer": "50 Hz",
+   "rule": "The frequency is 50 Hz because one second contains 50 intervals of 0.02 second. Frequency is the reciprocal of the period.",
+   "source": {
+    "title": "Wikipedia: Frequency",
+    "url": "https://en.wikipedia.org/wiki/Frequency",
+    "quote": "reciprocal of the frequency"
+   },
+   "verdict": "article and application",
+   "note": "Keeping the period unchanged confuses seconds with cycles per second, while 20 and 200 cycles would require different periods."
+  },
+  {
+   "q": 28,
+   "question": "A sound ray meets a flat reflector at 30° to the normal. What is the angle of reflection?",
+   "answer": "30°",
+   "rule": "The reflected ray makes an angle of 30° with the normal. Both angles are measured from the perpendicular to the surface.",
+   "source": {
+    "title": "Wikipedia: Reflection (physics)",
+    "url": "https://en.wikipedia.org/wiki/Reflection_%28physics%29",
+    "quote": "equals the angle at which it is reflected"
+   },
+   "verdict": "article and application",
+   "note": "The angle with the surface is 60°, the normal meets it at 90° and halving the incidence angle to 15° has no basis."
+  },
+  {
+   "q": 29,
+   "question": "How is sound below 20 Hz conventionally classified?",
+   "answer": "Infrasonic",
+   "rule": "Sound below 20 Hz is conventionally called infrasonic. These vibrations are slower than the lower edge of the usual human hearing range.",
+   "source": {
+    "title": "Wikipedia: Infrasound",
+    "url": "https://en.wikipedia.org/wiki/Infrasound",
+    "quote": "frequencies lower than 20 hertz"
+   },
+   "verdict": "article and application",
+   "note": "Ultrasound lies above the upper edge, while supersonic describes an object travelling faster than sound and says nothing about frequency."
+  }
+ ]
+}

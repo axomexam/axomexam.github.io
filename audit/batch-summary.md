@@ -344,7 +344,8 @@ duplicate option, language and layout defects.
 | 1192 | modern-nuclear-physics | 30 | 8 | 0 | 30 | 19 |
 | 1193 | pressure-fluids | 30 | 2 | 0 | 30 | 21 |
 | 1194 | simple-machines | 30 | 5 | 0 | 30 | 43 |
-| **total** | **336 batches** | **41426** | **329** | **478** | **40204** | **39378** |
+| 1195 | sound-waves | 30 | 7 | 0 | 30 | 46 |
+| **total** | **337 batches** | **41456** | **336** | **478** | **40234** | **39424** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3506,4 +3507,34 @@ Source check: 30 of 30 confirmed on an article.
 | 17 | wording | 1 | Hold the load arm fixed. | The effort decreases when its arm becomes longer. The balancing moment must still equal the unchanged load moment. Doubling the arm therefore halves t |
 | 18 | wording | 1 | Identify the transmission clearly. | Two pulleys linked by a belt transfer rotation. The driving pulley moves the belt, which turns the pulley on the second shaft. |
 | 19 | wording | 1 | Ask about a possible loss. | Friction consumes some input work, leaving less for the load. The ratio of mechanical advantage to velocity ratio then falls below unity. An ideal mac |
+
+## Batch 1195 — sound-waves (30 q)
+Source check: 30 of 30 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 30 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | Solids cannot universally be ranked ahead of all liquids and gases. | Bulk modulus and density determine the speed of a small pressure disturbance in a fluid. A higher bulk modulus gives a stronger restoring action, whil |
+| 3 | factual_error | 1 | Loudness, intensity and sound pressure level were conflated. | The decibel expresses sound pressure level on a logarithmic scale relative to a reference pressure. Perceived loudness also depends on the listener an |
+| 4 | factual_error | 1 | Perceived loudness can depend on frequency too. | Increasing pressure amplitude usually makes the tone sound louder. Stronger pressure fluctuations increase the sound pressure level at the ear. |
+| 5 | factual_error | 1 | Ultrasonic hearing is not exclusive to bats and dolphins. | A dog can hear certain ultrasonic whistles because its hearing extends beyond the usual human upper limit. Other animals, including cats, can also det |
+| 6 | factual_error | 1 | Particle proximity alone cannot explain wave speed. | Iron transmits longitudinal sound fastest among these choices. Its high stiffness relative to its density lets a disturbance travel faster than in wat |
+| 7 | factual_error | 1 | The horn does not prevent all spreading. | A megaphone directs more sound towards listeners in front. Its widening horn helps transfer acoustic energy from the speaker to the surrounding air. |
+| 8 | factual_error | 1 | The Moon has a tenuous exosphere and solids there can transmit vibrations. | The Moon’s atmosphere is too thin to transmit ordinary speech across the gap. Radio waves can cross this near vacuum and a receiver can reproduce spee |
+| 9 | duplicate_fact | 1 | Apply the frequency unit instead of naming it again. | The frequency is 200 Hz. Divide 600 complete vibrations by 3 seconds to find the count in each second. Multiplying gives 1800, which ignores the need  |
+| 10 | duplicate_fact | 1 | Use an active sonar application instead of repeating echo formation. | Active sonar sends sound pulses and detects echoes from objects. The return time and known sound speed give the distance after allowing for the outwar |
+| 11 | duplicate_fact | 1 | Replace the repeated ultrasound cutoff. | A dog can hear certain ultrasonic whistles because its hearing extends beyond the usual human upper limit. Other animals, including cats, can also det |
+| 12 | duplicate_fact | 1 | Ask about ageing rather than repeat the full range. | The upper frequency limit commonly falls with age. A listener may miss a high whistle while still hearing a lower note clearly. |
+| 13 | duplicate_fact | 1 | Use the inverse relation at constant speed. | The wavelength becomes half its original value. Twice as many cycles must now fit into the same distance travelled in each second. |
+| 14 | wording | 1 | Use a direct question. | A vacuum has no particles to carry ordinary sound. A vibrating source must disturb neighbouring particles, which then pass the disturbance along. |
+| 15 | wording | 1 | Specify visible light in vacuum. | Red occupies the long wavelength end of the visible spectrum. In a vacuum all these colours travel equally fast, so a longer wavelength corresponds to |
+| 16 | wording | 1 | Specify a typical young listener. | The conventional range extends from about 20 Hz to 20,000 Hz. Actual limits depend on age and hearing sensitivity. |
+| 17 | wording | 1 | Add Assamese descriptions of formula choices. | Wave speed equals frequency times wavelength. Each cycle advances the wave pattern by one wavelength, and frequency counts cycles per second. Multiply |
+| 18 | wording | 1 | Distinguish nominal cycles from reversals. | India’s nominal mains frequency is 50 Hz. Each complete cycle contains two changes of direction, giving 100 reversals per second. |
+| 19 | wording | 1 | Set air temperature. | The closest speed is 340 metres per second. In dry air at 20 °C the value is about 343 metres per second. |
+| 20 | wording | 1 | Remove corrupt mixed script and a voice stereotype. | Frequency primarily determines the pitch of a pure tone. A tuning fork vibrating more often each second produces a higher note. |
+| 21 | wording | 1 | Give speed and return time instead of assuming a universal echo threshold. | The wall is 17 metres away. At 340 metres per second the pulse covers 34 metres in 0.1 second. Halving this round trip gives the outward distance. |
+| 22 | wording | 1 | Fix timbre spelling and state equal pitch and loudness. | The mixture of overtones helps give each instrument its timbre. A flute and a violin can produce the same fundamental note at equal loudness yet distr |
+| 23 | wording | 1 | Specify the normal and avoid ambiguous heat reflection. | The reflected ray makes an angle of 30° with the normal. Both angles are measured from the perpendicular to the surface. |
+| 24 | wording | 1 | Distinguish frequency from speed in Assamese. | Sound below 20 Hz is conventionally called infrasonic. These vibrations are slower than the lower edge of the usual human hearing range. |
 
