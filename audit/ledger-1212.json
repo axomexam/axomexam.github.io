@@ -1,0 +1,66 @@
+{
+ "batch": 1212,
+ "file": "data/exams/dhs-dme-technical/technical-science/chemistry/general-chemistry/question-001.json",
+ "date": "2026-12-29",
+ "questions": 40,
+ "subject": "DHS/DME technical science chemistry, general chemistry: 40 questions.",
+ "explanation_rewrites": 32,
+ "key_check": "No key was changed. Each key was read against its own option set: Na from natrium, hydrogen as the lightest element, carbon dioxide in extinguishers, nitrogen as the bulk of the air, diamond on the Mohs scale, allotropes for diamond and graphite, calcium hydroxide for whitewash, the mole for amount of substance, recycle as the third R, plastic as the non-biodegradable waste, aqua regia as nitric with hydrochloric acid, O3 for ozone, ammonia from the Haber process, sulphuric acid from the Contact process, NH3 for ammonia, carbon dioxide as a greenhouse gas, hydrogen from zinc and dilute acid, CaO for quicklime, calcium carbonate for limestone, starch for the iodine test, the kelvin for temperature, 273 K at zero Celsius, K from kalium, seven atoms in H2SO4, 44 for the relative mass of carbon dioxide, 6.022 times ten to the power 23 for Avogadro, three significant figures in 0.00450, nitrogen as the most abundant gas, diamond as the hardest substance, aqua regia again for gold, O3 again for ozone, the mole again as the base unit, water as the compound, NH3 again, argon in bulbs, organic chemistry for carbon compounds, potash alum as common alum, twelve hydrogen atoms in glucose, salt solution as the homogeneous mixture and Mendeleev for the first accepted periodic table.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "row 27 repeated row 3 (the most abundant gas); it now covers the gas that turns limewater milky, key still at option C",
+  "row 28 repeated row 4 (the hardest substance); it now covers silicon as a metalloid, key still at option A",
+  "row 29 repeated row 10 (aqua regia); it now covers pH 7 as neutral at 25 degrees, key still at option D",
+  "row 30 repeated row 11 (the O3 formula); it now covers the two oxygen atoms of one carbon dioxide molecule, key still at option A",
+  "row 31 repeated row 7 (the SI base unit for amount of substance); it now covers the pascal as the unit of pressure, key still at option D",
+  "row 33 repeated row 14 (the NH3 formula); it now covers Na2CO3 as washing soda, key still at option C",
+  "row 14 had to be rebuilt a second time because no Wikipedia article states the NH3 formula in plain text (the subscript is a template), so it now asks for the symbol of nitrogen, key still at option B",
+  "row 36's stem asked for the chemical formula of alum but its options were names, so the stem now asks for the double sulphate of potassium and aluminium; the key stayed at option D",
+  "rows 0, 12, 17, 18 and 22 carried untranslated Assamese options (So, NaOH, CaO, CaO, Po), so each now prints the Assamese name in brackets"
+ ],
+ "facts_needing_care": [
+  {
+   "row": 10,
+   "note": "aqua regia is three parts concentrated hydrochloric to one part concentrated nitric acid"
+  },
+  {
+   "row": 21,
+   "note": "absolute zero is -273.15 degrees Celsius, so 0 degrees Celsius is 273 K"
+  },
+  {
+   "row": 23,
+   "note": "H2SO4 holds 2 hydrogen, 1 sulphur and 4 oxygen atoms, seven in all"
+  },
+  {
+   "row": 26,
+   "note": "in 0.00450 the leading zeros do not count but the trailing zero does, giving three figures"
+  },
+  {
+   "row": 36,
+   "note": "common alum is potash alum, the hydrated double sulphate of potassium and aluminium"
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 40 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A10 B11 C9 D10",
+  "no_removal": "PASS 40->40 and 160->160",
+  "verified_coverage": "PASS 40/40",
+  "digits": "PASS",
+  "scan_quality": "PASS 40 rows",
+  "quotes": "PASS 40 OK, 0 PART, 0 MISS, 0 ERR"
+ },
+ "summary": {
+  "scanned": 40,
+  "factual_wrong": 0,
+  "structural_fixes": 7,
+  "explanation_rewrites": 32,
+  "already_correct": 7,
+  "removed": 0
+ },
+ "final_state": "40 rows, both languages complete, no wrong key; seven rows that repeated another row were rebuilt in place, one stem/option mismatch and five untranslated options fixed, and every row has a Wikipedia sentence.",
+ "repairs": {
+  "sources": "audit/verified-dhs-dme-technical-technical-science-chemistry-general-chemistry-question-001.json"
+ }
+}
