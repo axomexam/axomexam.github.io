@@ -1,0 +1,48 @@
+{
+ "batch": 1285,
+ "file": "data/exams/rrb-ntpc/mathematics/trigonometry/question-001.json",
+ "date": "2026-12-29",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "subject": "RRB NTPC mathematics, trigonometry: 80 questions.",
+ "key_check": "Every key was recomputed exactly in Q(√2, √3): the six standard values at 0°, 30°, 45°, 60° and 90°, the sums, differences, products and quotients of those values, sin² + cos² = 1, sec² − tan² = 1, cosec² − cot² = 1, tan θ × cot θ = 1, 1 ± sin²θ and 1 + tan²θ / 1 + cot²θ, the ratios of a right triangle from a given sine, cosine, tangent or cotangent, the acute angle from a given equation, sin(A + B) and cos(A + B) expanded, the two simultaneous-angle rows and the maximum and minimum values. The option text is parsed into the same exact field before the comparison.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "No stem needed a repair and no key moved: every row was complete and its key was right.",
+  "All 320 option rows were bare English or bare symbols (\"√3/2\", \"1/√2\", \"4/√3\", \"(1 + √3)/2\", \"sin²θ\", \"∞\") and now carry an Assamese reading where a word is involved (\"sin θ ৰ বৰ্গ\", \"অসীম\"); the numeric expressions are the same in both languages and are left as they are.",
+  "All 80 explanations were one-line restatements and were rewritten to show the value or identity, the substitution, each of the three wrong options and a Check line, in English and Assamese."
+ ],
+ "facts_needing_care": [
+  "sin 30° = 1/2 but sin 60° = √3/2, and the cosines are the other way round: cos 30° = √3/2 and cos 60° = 1/2.",
+  "sin 45° = cos 45° = 1/√2, which is why sin θ = cos θ holds at 45°.",
+  "tan 30° = 1/√3 and cot 30° = √3; sec 30° = 2/√3 while cosec 30° = 2.",
+  "The reciprocal pairs are sec/cos, cosec/sin and cot/tan, not sec/sin.",
+  "sin(A + B) expands with a plus sign and cos(A + B) with a minus sign.",
+  "The maximum of sin θ + cos θ is √2, not 2, because the two terms cannot both be 1 at the same angle."
+ ],
+ "gates": {
+  "audit_file": "PASS 80 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A20 B20 C20 D20",
+  "no_removal": "PASS 80->80 and 320->320",
+  "verified_coverage": "PASS 80/80 (0 page, 80 rule)",
+  "digits": "PASS",
+  "scan_quality": "PASS 80 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 80,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 80,
+  "already_correct": 80,
+  "removed": 0,
+  "confirmed_by_rule": 80
+ },
+ "final_state": "80 rows, both languages complete; every key recomputed exactly, every explanation rebuilt and every word option given an Assamese reading.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-mathematics-trigonometry-question-001.json",
+  "generator": "audit/fix1285.py",
+  "reasoning": "audit/check1285.py recomputes every row exactly"
+ }
+}
