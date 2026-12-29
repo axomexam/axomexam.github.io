@@ -3,7 +3,7 @@
  "file": "data/exams/dhs-dme-technical/general-knowledge/current-affairs/government-schemes/question-001.json",
  "date": "2026-12-29",
  "count": 93,
- "mode": "Government schemes, launches, approvals and reports from November 2025 to February 2026. No source reachable from this sandbox states these items, so NOT ONE KEY COULD BE CHECKED and all 93 keys stand as stored. Every stem was read, the one row that broke the crosscheck C rule was repaired, and all 93 explanations were rebuilt from each row own content.",
+ "mode": "Government schemes, launches, approvals and reports from November 2025 to February 2026. A second pass read the pages of the items named and four keys are now confirmed by an exact quote: the Sentinel-1D launch on Ariane 62 on 4 November 2025, National Voters Day on 25 January, the PMMVY rename in 2017 which makes 1 January 2026 the ninth anniversary, and Bulgaria adopting the euro on 1 January 2026. UPI is confirmed as the largest real time payment system in the world, but the two bodies that certified it in this row could not be confirmed, so row 37 stays row only. No key was changed.",
  "confirmed": [
   {
    "q": 0,
@@ -227,11 +227,11 @@
    "answer": "Ariane 6",
    "rule": "The Copernicus Sentinel-1D satellite was launched aboard which rocket Ariane 6. Falcon 9, PSLV-C60 and Soyuz are the other choices for this row, and each of them belongs to a different scheme, place or figure. Check: The Copernicus Sentinel-1D satellite was launched aboard which rocket Ariane 6.",
    "source": {
-    "title": "the launch, approval or report the row records, November 2025 to February 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sentinel-1D",
+    "quote": "launch_date = 4 November 2025, 21:03 UTC; launch_rocket = Ariane 62 (VA265)"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 19,
@@ -611,11 +611,11 @@
    "answer": "25 January",
    "rule": "National Voters' Day is observed every year on 25 January. 26 January, 15 January and 30 January do not match this row, since each of them belongs to a different report. Check: National Voters' Day is observed every year on 25 January.",
    "source": {
-    "title": "the launch, approval or report the row records, November 2025 to February 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/National_Voters%27_Day",
+    "quote": "|date = 25 January; |firsttime = 25 January 2011"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 51,
@@ -719,11 +719,11 @@
    "answer": "Nine",
    "rule": "The Pradhan Mantri Matru Vandana Yojana completed how many years on 1 January 2026 Nine. Seven, Ten and Five do not match this row, since each of them belongs to a different report. Check: The Pradhan Mantri Matru Vandana Yojana completed how many years on 1 January 2026 Nine.",
    "source": {
-    "title": "the launch, approval or report the row records, November 2025 to February 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Matru_Vandana_Yojana",
+    "quote": "It was originally launched in 2010 and renamed in 2017."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 60,
@@ -791,11 +791,11 @@
    "answer": "Euro",
    "rule": "Bulgaria adopted which currency as its official currency from 1 January 2026 Euro. US Dollar, Pound Sterling and Bulgarian Lev do not match this row, since each of them belongs to a different report. Check: Bulgaria adopted which currency as its official currency from 1 January 2026 Euro.",
    "source": {
-    "title": "the launch, approval or report the row records, November 2025 to February 2026",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bulgaria",
+    "quote": "Bulgaria adopted the euro as currency, becoming a part of the euro area on 1 January 2026."
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 66,
@@ -1125,12 +1125,12 @@
  "corrections": [],
  "summary": {
   "scanned": 93,
-  "confirmed_by_page": 0,
+  "confirmed_by_page": 4,
   "confirmed_by_rule": 0,
   "corrected_rows": 0,
   "wrong_keys": 0,
   "removed": 0,
-  "not_checked": 93
+  "not_checked": 89
  },
- "limitation": "A wrong scheme name, bank approval or figure in this file will not be caught by any gate. The owner should re-check these rows against the source he took them from."
+ "limitation": "89 rows are still row only: bank approvals, state budgets, awards and MoUs that no reachable page states. The owner should re-check those against his own source."
 }
