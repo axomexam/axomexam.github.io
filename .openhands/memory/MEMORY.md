@@ -290,3 +290,12 @@ non-zero when a hard test fires. Do not start a batch without running it.
   they contain the answer; identical bilingual options pass only without Latin letters.
 - Never `git checkout --` a whole diff list to drop builder churn — it reverted an
   uncommitted generator patch and the banks. Filter by explicit paths.
+
+## Gate-tool quirks (learned batch 1205, 2026-12-29)
+- `no_removal.py --base` is a **git revision** (`origin/main`), never a snapshot path — a path
+  prints "OK (new file)" and proves nothing.
+- `verify_quotes.py` needs a **top-level `quote`** and `source` as the **URL string**; a missing
+  top-level quote is silently skipped, so assert OK count == row count.
+- `mkscan.py` reads `verified['questions']`; `verified_coverage.py` reads `confirmed`. Write both.
+- `wp.article()` + `plain()` can drop whole sentences (templates/citations); numbers in Wikipedia
+  often come from `{{cvt}}`. Join literal halves with `...` inside a quote rather than inventing text.
