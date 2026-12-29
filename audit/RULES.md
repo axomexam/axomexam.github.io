@@ -717,6 +717,7 @@ Ledger entry shape:
 | 1221 | `dhs-dme-technical/technical-science/nursing-paramedical/first-aid-emergency/question-001.json` | 50 | 13 | 20 | 50 | 0 | PASS | OK 50/50 | `report-batch-1221.md` |
 | 1222 | `dhs-dme-technical/technical-science/nursing-paramedical/fundamentals-nursing/question-001.json` | 50 | 11 | 16 | 50 | 0 | PASS | OK 50/50 | `report-batch-1222.md` |
 | 1223 | `dhs-dme-technical/technical-science/nursing-paramedical/health-programmes-assam/question-001.json` | 50 | 10 | 17 | 50 | 0 | PASS | OK 50/50 | `report-batch-1223.md` |
+| 1224 | `dhs-dme-technical/technical-science/nursing-paramedical/hospital-infection-control/question-001.json` | 50 | 13 | 18 | 50 | 0 | PASS | OK 50/50 | `report-batch-1224.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.

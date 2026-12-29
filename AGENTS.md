@@ -26,21 +26,20 @@ all count.
 
 ## Latest audit handoff
 
-Completed through **batch 1223**. Nursing and paramedical files reviewed since 1219 include community-health-nursing, first-aid-emergency, fundamentals-nursing, health-programmes-assam. These bring the count closed from the 238-file baseline to 22. See audit/report-batch-1223.md and audit/ledger-1223.json.
+Completed through **batch 1224**. Nursing and paramedical files reviewed since 1219 include community-health-nursing, first-aid-emergency, fundamentals-nursing, health-programmes-assam, hospital-infection-control. These bring the count closed from the 238-file baseline to 23. See audit/report-batch-1224.md and audit/ledger-1224.json.
 
-Next is **batch 1224**. Check hospital-infection-control against current coverage before starting.
+Next is **batch 1225**. Check nursing-paramedical/lab-technology against current coverage before starting.
 
-Current position after batch 1223, measured by `python3 audit/coverage.py`:
+Current position after batch 1224, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,162 | 93,173 |
-| Pending | 216 | 27,292 |
+| Audited (distinct) | 1,163 | 93,223 |
+| Pending | 215 | 27,242 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 214 files / 27,042 questions and `trending-topics` 2 files / 250 questions.
-The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the eighteen files through batch 1219
-closed since (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205,
+Pending by folder: `exams` 213 files / 26,992 questions and `trending-topics` 2 files / 250 questions.
+The 238-file baseline is `audit/pending-baseline-238.json`. The previous eighteen files (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205,
 nutrition and vitamins 1206, plant and botany 1207, metals and non-metals 1208, diseases and health 1209,
 the cell 1210, microbiology and biotechnology 1211, general chemistry 1212, genetics and evolution 1213,
 computer fundamentals 1214, cyber security 1215, DBMS and number system 1216, hardware and software 1217,
@@ -7289,6 +7288,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
 | Last push (batches 1199-1200) | Published on main at `9c8dace`. Both live files matched the audited copies (74 questions, 15 factual corrections). Counter reset to 0/100. |
+| Batch 1224 (2026-12-29) — **DHS/DME Technical, hospital-infection-control, 50 q** | 13 factual corrections, 6 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1224.md`. |
 | Batch 1223 (2026-12-29) — **DHS/DME Technical, health-programmes-assam, 50 q** | 10 factual corrections, 9 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1223.md`. |
 | Batch 1222 (2026-12-29) — **DHS/DME Technical, fundamentals-nursing, 50 q** | 11 factual corrections, 1 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1222.md`. |
 | Batch 1221 (2026-12-29) — **DHS/DME Technical, first-aid-emergency, 50 q** | 13 factual corrections, 4 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1221.md`. |
@@ -17153,7 +17153,7 @@ sentence keeps `confirmed_by_rule` and is counted as such in the ledger. Never i
 Batch 982 was brought up to this standard after it closed: 60 of 60 rows carry a quote.
 
 ## Historical handoff after 1219 — remaining batches to GPT (owner instruction, 29 Dec 2026)
-The audit continues from **batch 1220** under GPT. Nothing about the method changes: `audit/RULES.md`
+At the earlier handoff, the next file was batch 1220. See the latest handoff for the current starting point. Nothing about the method changes: `audit/RULES.md`
 (R57, R58, R59, R55, R9), the per-batch order of work above, the gates below and the "one file, one batch"
 rule all stay in force. A batch is not done while any gate fails, and no key is changed without proof.
 
@@ -17182,3 +17182,27 @@ State at handoff, measured by `python3 audit/coverage.py --check`:
   `digits945.py`, `scan_quality.py audit/deep-scan-<batch>.md --file`, `report.py`.
 - Publishing needs the owner's PAT: the sandbox token can read only. Keep the remote URL token free
   afterwards, and the exposed PAT `ghp_PY7...` still has to be revoked by the owner.
+
+## Nursing and paramedical handoff after batch 1224
+
+Resume with **batch 1225**. At this checkpoint the next smallest file is
+`data/exams/dhs-dme-technical/technical-science/nursing-paramedical/lab-technology/question-001.json` (50 questions).
+Check the current branch and run `python audit/coverage.py --check` and `python audit/coverage.py` before starting.
+
+| Batch | Topic | Questions | Factual corrections including clinical context | Report |
+|---|---|---:|---:|---|
+| 1220 | Community health nursing | 50 | 8 | [Report](audit/report-batch-1220.md) |
+| 1221 | First aid and emergency | 50 | 13 | [Report](audit/report-batch-1221.md) |
+| 1222 | Fundamentals of nursing | 50 | 11 | [Report](audit/report-batch-1222.md) |
+| 1223 | Health programmes in Assam | 50 | 10 | [Report](audit/report-batch-1223.md) |
+| 1224 | Hospital infection control | 50 | 13 | [Report](audit/report-batch-1224.md) |
+
+All 250 explanations were revised in both languages. All 1,000 choices, question IDs and keyed positions
+were retained. Corrections include changes to answer text, clinical context and explanations. The 55 rows
+above do not represent 55 changed keys. All 250 shuffled answers matched. Evidence includes 86 checked
+article excerpts and 164 applications of guidance or rules with linked references. See each batch's
+ledger, verified JSON and deep scan in `audit/`.
+
+Coverage at this checkpoint is 1,163 audited files with 93,223 questions and 215 pending files with
+27,242 questions. Comparing the pending list with `audit/pending-baseline-238.json` confirmed exactly
+the 23 files covered in batches 1202–1224 have left that baseline. No unrelated entry was lost.

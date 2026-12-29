@@ -373,7 +373,8 @@ duplicate option, language and layout defects.
 | 1221 | first-aid-emergency | 50 | 13 | 0 | 50 | 70 |
 | 1222 | fundamentals-nursing | 50 | 11 | 0 | 50 | 66 |
 | 1223 | health-programmes-assam | 50 | 10 | 0 | 50 | 67 |
-| **total** | **365 batches** | **42593** | **406** | **478** | **40920** | **39950** |
+| 1224 | hospital-infection-control | 50 | 13 | 0 | 50 | 68 |
+| **total** | **366 batches** | **42643** | **419** | **478** | **40970** | **40018** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3953,4 +3954,42 @@ Source check: 15 of 50 confirmed on an article.
 | 26 | wording | 1 | Qualified treatment by indication. | The programme offers free testing and indicated treatment for hepatitis B and C through designated services. Testing identifies who needs further eval |
 | 27 | wording | 1 | Specified standard family entitlement. | The standard PM-JAY limit is five lakh rupees per eligible family each year for covered hospitalisation. |
 | 28 | wording | 1 | Distinguished the historical goal from measured spending. | India's National Health Policy 2017 set a government health expenditure target of 2.5 per cent of GDP by 2025. The denominator is the country's econom |
+
+## Batch 1224 — hospital-infection-control (50 q)
+Source check: 10 of 50 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 50 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | Hospital acquisition was assumed to prove an environmental source. | A nosocomial infection is acquired during hospital care and was neither present nor incubating at admission. Symptoms may first appear after discharge |
+| 3 | factual_error | 1 | Gloves were required for every patient interaction. | Standard precautions apply to all patients regardless of diagnosis. A person may carry an infection before anyone recognises symptoms, so the nurse as |
+| 4 | factual_error | 1 | A generic mask and ventilation did not specify airborne precautions. | An airborne infection isolation room is preferred for suspected infectious pulmonary tuberculosis. It is designed to limit the spread of airborne part |
+| 5 | factual_error | 1 | Isolation was described as the only defence. | Isolation reduces the risk of transmission to other patients by limiting opportunities for exposure during care. Drug resistance can make treatment mo |
+| 6 | factual_error | 1 | A universal prophylaxis answer ignored vaccination and exposure status. | Hepatitis B immunoglobulin and vaccination are indicated for this unvaccinated worker after exposure to an HBsAg-positive source. Immunoglobulin suppl |
+| 7 | factual_error | 1 | A single universal cycle was asserted without device qualification. | Manufacturer instructions establish whether an instrument tolerates heat and moisture. Materials that look alike may have different limits, and unsuit |
+| 8 | factual_error | 1 | The recommendation lacked a visible soil or outbreak condition. | Wash visibly dirty hands with soap and water after removing gloves. Washing physically removes soil that remains on the hands, including material pick |
+| 9 | factual_error | 1 | An indicator was assumed to verify the entire process. | Withhold the affected items and report the failed indicator for review. The expected evidence of exposure is missing, so the items cannot be released  |
+| 10 | factual_error | 1 | Signs alone were treated as diagnostic. | Report a possible surgical site infection promptly for assessment. New fever with increasing tenderness, warmth and redness raises concern beyond ordi |
+| 11 | factual_error | 1 | The answer ignored the possibility of compromised medicine integrity. | Withhold the leaking vial, report the defect and obtain an intact replacement. A damaged seal means the medicine's integrity can no longer be assured. |
+| 12 | factual_error | 1 | Contact precautions were applied unconditionally and the timeline conflicted. | Add contact precautions, arrange appropriate patient placement and alert infection control. The key finding is uncontrolled stool leakage, which incre |
+| 13 | factual_error | 1 | The answer suggested unnecessary cutting of tubing. | The metal needle belongs in a white translucent puncture-resistant sharps container and the separate plastic tubing in the red category. The needle ca |
+| 14 | factual_error | 1 | A cluster was assumed to prove a specific cause. | Notify infection control promptly and review hand hygiene and equipment cleaning with the team. A group of similar cases warrants investigation but do |
+| 15 | duplicate_fact | 1 | Distinguished surroundings from general hand hygiene. | This is the WHO moment after touching patient surroundings. Bed rails and bedding are part of the immediate patient environment, so hand hygiene matte |
+| 16 | duplicate_fact | 1 | Separated patient transport from inpatient placement. | A surgical mask worn by the patient during essential transport helps contain respiratory particles at their source. This is distinct from the respirat |
+| 17 | duplicate_fact | 1 | Replaced repeated spill procedure with splash protection. | Eye protection and a mask covering the nose and mouth protect exposed mucous membranes during a splash. Gloves and protective clothing cover other par |
+| 18 | duplicate_fact | 1 | Distinguished waste classification from when to change a dressing. | Blood-soaked gauze is yellow-category soiled waste under India's biomedical waste rules. Classify it by the material and its contamination when discar |
+| 19 | duplicate_fact | 1 | Replaced duplicate removal order with mask handling. | Hold only the ties or ear loops when removing the mask. The front may be contaminated, so handling it can transfer material to the fingers. |
+| 20 | duplicate_fact | 1 | Replaced repeated reprocessing with the single-use distinction. | Discard a single-use bedpan through the approved waste system after use. Its label means it was intended for one use and has no authorised routine reu |
+| 21 | wording | 1 | Removed an absolute ranking. | Hand hygiene interrupts the transfer of germs picked up during care. Even hands that look clean may carry material from a patient or nearby surface. |
+| 22 | wording | 1 | Anchored to a specific example. | The first CDC example removes gloves, goggles, gown and then the mask. Removing soiled gloves early reduces the chance of transferring contamination t |
+| 23 | wording | 1 | Identified occupational blood exposure. | A needlestick involving infected blood can transmit hepatitis B because the puncture breaches the protective skin barrier. This occupational exposure  |
+| 24 | wording | 1 | Named the jurisdiction. | Human anatomical waste belongs in the yellow category under Indian biomedical waste rules. This group includes discarded human tissue and organs. |
+| 25 | wording | 1 | Specified drainage that cannot be covered. | Report the draining wound and avoid direct patient care until occupational health reviews the risk. Fluid escaping a dressing can contaminate hands an |
+| 26 | wording | 1 | Qualified skin preparation. | When indicated, apply the appropriate skin antiseptic and allow the site to dry according to instructions. This reduces surface contamination while pr |
+| 27 | wording | 1 | Clarified ongoing catheter need. | Review catheter need daily and remove it as soon as the indication ends. The longer a catheter remains in place, the longer the patient is exposed to  |
+| 28 | wording | 1 | Separated immediate reporting from HBV-specific care. | Wash the puncture with soap and water and report the exposure immediately. Prompt assessment allows the occupational health team to consider the sourc |
+| 29 | wording | 1 | Specified the ordered precautions. | Use a dedicated blood pressure cuff where possible during contact precautions. Keeping equipment with one patient reduces opportunities for transfer t |
+| 30 | wording | 1 | Scoped the assignment decision. | Report respiratory symptoms and request reassignment pending assessment. A patient with severe neutropenia may be especially vulnerable to infection,  |
+| 31 | wording | 1 | Avoided absolute visitor protection. | A gown reduces transfer of organisms on clothing when visitors have close contact with the patient or surroundings. It forms a removable barrier over  |
+| 32 | wording | 1 | Removed an unrelated wound context. | Keep the urinary bag below bladder level and clear of the floor during transfer. Gravity supports drainage and keeping the bag off the floor reduces c |
 
