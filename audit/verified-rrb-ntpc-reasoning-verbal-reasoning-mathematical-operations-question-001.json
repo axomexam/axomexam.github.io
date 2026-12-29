@@ -1,0 +1,585 @@
+{
+ "batch": 1266,
+ "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/mathematical-operations/question-001.json",
+ "date": "2026-12-29",
+ "count": 72,
+ "mode": "RRB NTPC verbal reasoning, mathematical operations: 72 rows. Every row was recomputed: the swap rows were rewritten and evaluated with multiplication and division before addition and subtraction, the blank rows tried all four signs, the interchange rows tried every offered pair, the pattern rows accepted a rule only when it explained both worked pairs, and the statement rows judged both statements. Two rows were broken: row 52 gave 3 * 4 = 25 and 5 * 2 = 49, which no single rule explains, so the first pair is now 2 * 3 = 25 under the rule (a+b) squared and the key 64 stands; row 61 gave 6 @ 2 = 36 and 4 @ 3 = 64, which is a to the power b, so 5 @ 2 is 25 and 25 was missing from the options, so the key option now carries it.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "If '+' means '×', then 6 + 4 equals:",
+   "answer": "24",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 6 + 4 becomes 6 × 4, and with multiplication and division before addition and subtraction that is 24. '10' is not the answer: that is the value without any swap, which the question forbids. '2' is not the answer: that value does not come from 6 × 4, which is 24. '25' is not the answer: that value does not come from 6 × 4, which is 24. Check: 6 × 4 = 24.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 1,
+   "question": "If '×' means '+', then 7 × 5 equals:",
+   "answer": "12",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 7 × 5 becomes 7 + 5, and with multiplication and division before addition and subtraction that is 12. '35' is not the answer: that is the value without any swap, which the question forbids. '7/5' is not the answer: that value does not come from 7 + 5, which is 12. '13' is not the answer: that value does not come from 7 + 5, which is 12. Check: 7 + 5 = 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 2,
+   "question": "If '-' means '÷', then 12 - 4 equals:",
+   "answer": "3",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 12 - 4 becomes 12 ÷ 4, and with multiplication and division before addition and subtraction that is 3. '8' is not the answer: that is the value without any swap, which the question forbids. '4' is not the answer: that value does not come from 12 ÷ 4, which is 3. '2' is not the answer: that value does not come from 12 ÷ 4, which is 3. Check: 12 ÷ 4 = 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 3,
+   "question": "If '÷' means '-', then 20 ÷ 8 equals:",
+   "answer": "12",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 20 ÷ 8 becomes 20 - 8, and with multiplication and division before addition and subtraction that is 12. '5/2' is not the answer: that is the value without any swap, which the question forbids. '13' is not the answer: that value does not come from 20 - 8, which is 12. '11' is not the answer: that value does not come from 20 - 8, which is 12. Check: 20 - 8 = 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 4,
+   "question": "If '+' means '-', then 15 + 9 equals:",
+   "answer": "6",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 15 + 9 becomes 15 - 9, and with multiplication and division before addition and subtraction that is 6. '24' is not the answer: that is the value without any swap, which the question forbids. '135' is not the answer: that value does not come from 15 - 9, which is 6. '7' is not the answer: that value does not come from 15 - 9, which is 6. Check: 15 - 9 = 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 5,
+   "question": "If '×' means '÷', then 36 × 6 equals:",
+   "answer": "6",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 36 × 6 becomes 36 ÷ 6, and with multiplication and division before addition and subtraction that is 6. '216' is not the answer: that is the value without any swap, which the question forbids. '42' is not the answer: that value does not come from 36 ÷ 6, which is 6. '7' is not the answer: that value does not come from 36 ÷ 6, which is 6. Check: 36 ÷ 6 = 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 6,
+   "question": "If + means ×, × means +, - means ÷ and ÷ means -, then 8 + 4 - 2 × 3 = ?",
+   "answer": "19",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 8 + 4 - 2 × 3 becomes 8 × 4 ÷ 2 + 3, and with multiplication and division before addition and subtraction that is 19. '1' is not the answer: that value does not come from 8 × 4 ÷ 2 + 3, which is 19. '14/3' is not the answer: that value does not come from 8 × 4 ÷ 2 + 3, which is 19. '20' is not the answer: that value does not come from 8 × 4 ÷ 2 + 3, which is 19. Check: 8 × 4 ÷ 2 + 3 = 19.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 7,
+   "question": "If + means ×, × means +, - means ÷ and ÷ means -, then 12 ÷ 4 + 6 × 2 = ?",
+   "answer": "-10",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 12 ÷ 4 + 6 × 2 becomes 12 - 4 × 6 + 2, and with multiplication and division before addition and subtraction that is -10. '50' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '32/3' is not the answer: that value does not come from 12 - 4 × 6 + 2, which is -10. '45' is not the answer: that value does not come from 12 - 4 × 6 + 2, which is -10. Check: 12 - 4 × 6 + 2 = -10.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 8,
+   "question": "If + means ×, × means +, - means ÷ and ÷ means -, then 20 - 5 × 4 + 8 = ?",
+   "answer": "36",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 20 - 5 × 4 + 8 becomes 20 ÷ 5 + 4 × 8, and with multiplication and division before addition and subtraction that is 36. '64' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '199/2' is not the answer: that value does not come from 20 ÷ 5 + 4 × 8, which is 36. '53/4' is not the answer: that value does not come from 20 ÷ 5 + 4 × 8, which is 36. Check: 20 ÷ 5 + 4 × 8 = 36.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 9,
+   "question": "If + means ×, × means +, - means ÷ and ÷ means -, then 16 + 8 ÷ 4 - 2 = ?",
+   "answer": "126",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 16 + 8 ÷ 4 - 2 becomes 16 × 8 - 4 ÷ 2, and with multiplication and division before addition and subtraction that is 126. '62' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '10' is not the answer: that value does not come from 16 × 8 - 4 ÷ 2, which is 126. '-14' is not the answer: that value does not come from 16 × 8 - 4 ÷ 2, which is 126. Check: 16 × 8 - 4 ÷ 2 = 126.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 10,
+   "question": "If + means ×, × means +, - means ÷ and ÷ means -, then 7 × 6 + 3 ÷ 3 = ?",
+   "answer": "22",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 7 × 6 + 3 ÷ 3 becomes 7 + 6 × 3 - 3, and with multiplication and division before addition and subtraction that is 22. '36' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '8' is not the answer: that value does not come from 7 + 6 × 3 - 3, which is 22. '-47/6' is not the answer: that value does not come from 7 + 6 × 3 - 3, which is 22. Check: 7 + 6 × 3 - 3 = 22.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 11,
+   "question": "If + means ×, × means +, - means ÷ and ÷ means -, then 18 ÷ 3 × 2 + 5 = ?",
+   "answer": "25",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 18 ÷ 3 × 2 + 5 becomes 18 - 3 + 2 × 5, and with multiplication and division before addition and subtraction that is 25. '85' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '103/5' is not the answer: that value does not come from 18 - 3 + 2 × 5, which is 25. '22' is not the answer: that value does not come from 18 - 3 + 2 × 5, which is 25. Check: 18 - 3 + 2 × 5 = 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 12,
+   "question": "If + means ×, × means +, - means ÷ and ÷ means -, then 24 - 8 + 4 × 2 = ?",
+   "answer": "14",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 24 - 8 + 4 × 2 becomes 24 ÷ 8 × 4 + 2, and with multiplication and division before addition and subtraction that is 14. '46' is not the answer: that value does not come from 24 ÷ 8 × 4 + 2, which is 14. '30' is not the answer: that value does not come from 24 ÷ 8 × 4 + 2, which is 14. '15' is not the answer: that value does not come from 24 ÷ 8 × 4 + 2, which is 14. Check: 24 ÷ 8 × 4 + 2 = 14.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 13,
+   "question": "If + means ×, × means +, - means ÷ and ÷ means -, then 36 ÷ 6 + 7 × 2 = ?",
+   "answer": "-4",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 36 ÷ 6 + 7 × 2 becomes 36 - 6 × 7 + 2, and with multiplication and division before addition and subtraction that is -4. '212' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '244/7' is not the answer: that value does not come from 36 - 6 × 7 + 2, which is -4. '425/2' is not the answer: that value does not come from 36 - 6 × 7 + 2, which is -4. Check: 36 - 6 × 7 + 2 = -4.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 14,
+   "question": "If + means ÷, ÷ means +, × means - and - means ×, then 8 + 4 - 2 × 3 = ?",
+   "answer": "1",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 8 + 4 - 2 × 3 becomes 8 ÷ 4 × 2 - 3, and with multiplication and division before addition and subtraction that is 1. '19' is not the answer: that value does not come from 8 ÷ 4 × 2 - 3, which is 1. '14/3' is not the answer: that value does not come from 8 ÷ 4 × 2 - 3, which is 1. '2' is not the answer: that value does not come from 8 ÷ 4 × 2 - 3, which is 1. Check: 8 ÷ 4 × 2 - 3 = 1.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 15,
+   "question": "If + means ÷, ÷ means +, × means - and - means ×, then 9 × 3 - 6 ÷ 2 = ?",
+   "answer": "-7",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 9 × 3 - 6 ÷ 2 becomes 9 - 3 × 6 + 2, and with multiplication and division before addition and subtraction that is -7. '38' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '15/2' is not the answer: that value does not come from 9 - 3 × 6 + 2, which is -7. '15' is not the answer: that value does not come from 9 - 3 × 6 + 2, which is -7. Check: 9 - 3 × 6 + 2 = -7.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 16,
+   "question": "If + means ÷, ÷ means +, × means - and - means ×, then 16 + 8 ÷ 4 - 2 = ?",
+   "answer": "10",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 16 + 8 ÷ 4 - 2 becomes 16 ÷ 8 + 4 × 2, and with multiplication and division before addition and subtraction that is 10. '12' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '126' is not the answer: that value does not come from 16 ÷ 8 + 4 × 2, which is 10. '-14' is not the answer: that value does not come from 16 ÷ 8 + 4 × 2, which is 10. Check: 16 ÷ 8 + 4 × 2 = 10.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 17,
+   "question": "If + means ÷, ÷ means +, × means - and - means ×, then 7 × 6 + 3 ÷ 3 = ?",
+   "answer": "8",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 7 × 6 + 3 ÷ 3 becomes 7 - 6 ÷ 3 + 3, and with multiplication and division before addition and subtraction that is 8. '10/3' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '22' is not the answer: that value does not come from 7 - 6 ÷ 3 + 3, which is 8. '-47/6' is not the answer: that value does not come from 7 - 6 ÷ 3 + 3, which is 8. Check: 7 - 6 ÷ 3 + 3 = 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 18,
+   "question": "Which interchange of signs makes the equation correct: 2 + 3 × 3 = 9?",
+   "answer": "+ and ×",
+   "rule": "Swapping the two signs in 2 + 3 × 3 turns it into 2 × 3 + 3, which is 9. The other offered swaps do not: + and - gives -7; + and ÷ gives 2; - and × gives 2. '+ and -' is not the answer: it turns the statement into 2 - 3 × 3, which is -7, not 9. '+ and ÷' is not the answer: it turns the statement into 2 ÷ 3 × 3, which is 2, not 9. '- and ×' is not the answer: it turns the statement into 2 + 3 - 3, which is 2, not 9. Check: 2 × 3 + 3 = 9.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 19,
+   "question": "Which interchange of signs makes the equation correct: 9 - 9 + 6 = 7?",
+   "answer": "- and ÷",
+   "rule": "Swapping the two signs in 9 - 9 + 6 turns it into 9 ÷ 9 + 6, which is 7. The other offered swaps do not: + and - gives 12; + and × gives -45; + and ÷ gives 15/2. '+ and -' is not the answer: it turns the statement into 9 + 9 - 6, which is 12, not 7. '+ and ×' is not the answer: it turns the statement into 9 - 9 × 6, which is -45, not 7. '+ and ÷' is not the answer: it turns the statement into 9 - 9 ÷ 6, which is 15/2, not 7. Check: 9 ÷ 9 + 6 = 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 20,
+   "question": "Which interchange of signs makes the equation correct: 7 - 7 + 3 = 4?",
+   "answer": "- and ÷",
+   "rule": "Swapping the two signs in 7 - 7 + 3 turns it into 7 ÷ 7 + 3, which is 4. The other offered swaps do not: + and - gives 11; + and × gives -14; + and ÷ gives 14/3. '+ and -' is not the answer: it turns the statement into 7 + 7 - 3, which is 11, not 4. '+ and ×' is not the answer: it turns the statement into 7 - 7 × 3, which is -14, not 4. '+ and ÷' is not the answer: it turns the statement into 7 - 7 ÷ 3, which is 14/3, not 4. Check: 7 ÷ 7 + 3 = 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 21,
+   "question": "Which interchange of signs makes the equation correct: 8 - 2 + 4 = 8?",
+   "answer": "- and ÷",
+   "rule": "Swapping the two signs in 8 - 2 + 4 turns it into 8 ÷ 2 + 4, which is 8. The other offered swaps do not: + and - gives 6; + and × gives 0; + and ÷ gives 15/2. '+ and -' is not the answer: it turns the statement into 8 + 2 - 4, which is 6, not 8. '+ and ×' is not the answer: it turns the statement into 8 - 2 × 4, which is 0, not 8. '+ and ÷' is not the answer: it turns the statement into 8 - 2 ÷ 4, which is 15/2, not 8. Check: 8 ÷ 2 + 4 = 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 22,
+   "question": "Which interchange of signs makes the equation correct: 6 - 3 + 4 = 6?",
+   "answer": "- and ÷",
+   "rule": "Swapping the two signs in 6 - 3 + 4 turns it into 6 ÷ 3 + 4, which is 6. The other offered swaps do not: + and - gives 5; + and × gives -6; + and ÷ gives 21/4. '+ and -' is not the answer: it turns the statement into 6 + 3 - 4, which is 5, not 6. '+ and ×' is not the answer: it turns the statement into 6 - 3 × 4, which is -6, not 6. '+ and ÷' is not the answer: it turns the statement into 6 - 3 ÷ 4, which is 21/4, not 6. Check: 6 ÷ 3 + 4 = 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 23,
+   "question": "Which interchange of signs makes the equation correct: 3 + 4 × 4 = 16?",
+   "answer": "+ and ×",
+   "rule": "Swapping the two signs in 3 + 4 × 4 turns it into 3 × 4 + 4, which is 16. The other offered swaps do not: + and - gives -13; + and ÷ gives 3; - and × gives 3. '+ and -' is not the answer: it turns the statement into 3 - 4 × 4, which is -13, not 16. '+ and ÷' is not the answer: it turns the statement into 3 ÷ 4 × 4, which is 3, not 16. '- and ×' is not the answer: it turns the statement into 3 + 4 - 4, which is 3, not 16. Check: 3 × 4 + 4 = 16.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 24,
+   "question": "Which interchange of signs makes the equation correct: 7 - 6 ÷ 7 = 8?",
+   "answer": "+ and ÷",
+   "rule": "Swapping the two signs in 7 - 6 ÷ 7 turns it into 7 - 6 + 7, which is 8. The other offered swaps do not: + and - gives 55/7; + and × gives 43/7; - and × gives 6. '+ and -' is not the answer: it turns the statement into 7 + 6 ÷ 7, which is 55/7, not 8. '+ and ×' is not the answer: it turns the statement into 7 - 6 ÷ 7, which is 43/7, not 8. '- and ×' is not the answer: it turns the statement into 7 × 6 ÷ 7, which is 6, not 8. Check: 7 - 6 + 7 = 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 25,
+   "question": "Which interchange of signs makes the equation correct: 4 ÷ 3 × 4 = 3?",
+   "answer": "× and ÷",
+   "rule": "Swapping the two signs in 4 ÷ 3 × 4 turns it into 4 × 3 ÷ 4, which is 3. The other offered swaps do not: + and - gives 16/3; + and × gives 16/3; + and ÷ gives 16. '+ and -' is not the answer: it turns the statement into 4 ÷ 3 × 4, which is 16/3, not 3. '+ and ×' is not the answer: it turns the statement into 4 ÷ 3 + 4, which is 16/3, not 3. '+ and ÷' is not the answer: it turns the statement into 4 + 3 × 4, which is 16, not 3. Check: 4 × 3 ÷ 4 = 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 26,
+   "question": "Which sign replaces the blank to make the statement true: 6 _ 2 = 12?",
+   "answer": "×",
+   "rule": "Each sign is tried in the blank: × gives 12, while + gives 8; - gives 4; ÷ gives 3. Only × produces 12. '+' is not the answer: it gives 8, not 12. '-' is not the answer: it gives 4, not 12. '÷' is not the answer: it gives 3, not 12. Check: 6 × 2 = 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 27,
+   "question": "Which sign replaces the blank to make the statement true: 15 _ 5 = 3?",
+   "answer": "÷",
+   "rule": "Each sign is tried in the blank: ÷ gives 3, while + gives 20; - gives 10; × gives 75. Only ÷ produces 3. '+' is not the answer: it gives 20, not 3. '-' is not the answer: it gives 10, not 3. '×' is not the answer: it gives 75, not 3. Check: 15 ÷ 5 = 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 28,
+   "question": "Which sign replaces the blank to make the statement true: 9 _ 4 = 13?",
+   "answer": "+",
+   "rule": "Each sign is tried in the blank: + gives 13, while - gives 5; × gives 36; ÷ gives 9/4. Only + produces 13. '-' is not the answer: it gives 5, not 13. '×' is not the answer: it gives 36, not 13. '÷' is not the answer: it gives 9/4, not 13. Check: 9 + 4 = 13.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 29,
+   "question": "Which sign replaces the blank to make the statement true: 20 _ 8 = 12?",
+   "answer": "-",
+   "rule": "Each sign is tried in the blank: - gives 12, while + gives 28; × gives 160; ÷ gives 5/2. Only - produces 12. '+' is not the answer: it gives 28, not 12. '×' is not the answer: it gives 160, not 12. '÷' is not the answer: it gives 5/2, not 12. Check: 20 - 8 = 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 30,
+   "question": "Which sign replaces the blank to make the statement true: 7 _ 7 = 49?",
+   "answer": "×",
+   "rule": "Each sign is tried in the blank: × gives 49, while + gives 14; - gives 0; ÷ gives 1. Only × produces 49. '+' is not the answer: it gives 14, not 49. '-' is not the answer: it gives 0, not 49. '÷' is not the answer: it gives 1, not 49. Check: 7 × 7 = 49.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 31,
+   "question": "Which sign replaces the blank to make the statement true: 24 _ 6 = 4?",
+   "answer": "÷",
+   "rule": "Each sign is tried in the blank: ÷ gives 4, while + gives 30; - gives 18; × gives 144. Only ÷ produces 4. '+' is not the answer: it gives 30, not 4. '-' is not the answer: it gives 18, not 4. '×' is not the answer: it gives 144, not 4. Check: 24 ÷ 6 = 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 32,
+   "question": "Which sign replaces the blank to make the statement true: 11 _ 6 = 17?",
+   "answer": "+",
+   "rule": "Each sign is tried in the blank: + gives 17, while - gives 5; × gives 66; ÷ gives 11/6. Only + produces 17. '-' is not the answer: it gives 5, not 17. '×' is not the answer: it gives 66, not 17. '÷' is not the answer: it gives 11/6, not 17. Check: 11 + 6 = 17.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 33,
+   "question": "Which sign replaces the blank to make the statement true: 18 _ 9 = 9?",
+   "answer": "-",
+   "rule": "Each sign is tried in the blank: - gives 9, while + gives 27; × gives 162; ÷ gives 2. Only - produces 9. '+' is not the answer: it gives 27, not 9. '×' is not the answer: it gives 162, not 9. '÷' is not the answer: it gives 2, not 9. Check: 18 - 9 = 9.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 34,
+   "question": "If P means +, Q means -, R means × and S means ÷, then 12 P 4 R 3 = ?",
+   "answer": "24",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 12 P 4 R 3 becomes 12 + 4 × 3, and with multiplication and division before addition and subtraction that is 24. '25' is not the answer: that value does not come from 12 + 4 × 3, which is 24. '26' is not the answer: that value does not come from 12 + 4 × 3, which is 24. '27' is not the answer: that value does not come from 12 + 4 × 3, which is 24. Check: 12 + 4 × 3 = 24.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 35,
+   "question": "If P means +, Q means -, R means × and S means ÷, then 18 S 3 P 5 = ?",
+   "answer": "11",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 18 S 3 P 5 becomes 18 ÷ 3 + 5, and with multiplication and division before addition and subtraction that is 11. '12' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. '13' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. '14' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. Check: 18 ÷ 3 + 5 = 11.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 36,
+   "question": "If P means +, Q means -, R means × and S means ÷, then 9 R 2 Q 4 = ?",
+   "answer": "14",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 9 R 2 Q 4 becomes 9 × 2 - 4, and with multiplication and division before addition and subtraction that is 14. '15' is not the answer: that value does not come from 9 × 2 - 4, which is 14. '16' is not the answer: that value does not come from 9 × 2 - 4, which is 14. '17' is not the answer: that value does not come from 9 × 2 - 4, which is 14. Check: 9 × 2 - 4 = 14.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 37,
+   "question": "If P means +, Q means -, R means × and S means ÷, then 24 Q 6 R 2 = ?",
+   "answer": "12",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 24 Q 6 R 2 becomes 24 - 6 × 2, and with multiplication and division before addition and subtraction that is 12. '13' is not the answer: that value does not come from 24 - 6 × 2, which is 12. '14' is not the answer: that value does not come from 24 - 6 × 2, which is 12. '15' is not the answer: that value does not come from 24 - 6 × 2, which is 12. Check: 24 - 6 × 2 = 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 38,
+   "question": "If A means ×, B means ÷, C means + and D means -, then 12 C 4 A 3 = ?",
+   "answer": "24",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 12 C 4 A 3 becomes 12 + 4 × 3, and with multiplication and division before addition and subtraction that is 24. '25' is not the answer: that value does not come from 12 + 4 × 3, which is 24. '26' is not the answer: that value does not come from 12 + 4 × 3, which is 24. '27' is not the answer: that value does not come from 12 + 4 × 3, which is 24. Check: 12 + 4 × 3 = 24.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 39,
+   "question": "If A means ×, B means ÷, C means + and D means -, then 18 B 3 C 5 = ?",
+   "answer": "11",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 18 B 3 C 5 becomes 18 ÷ 3 + 5, and with multiplication and division before addition and subtraction that is 11. '12' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. '13' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. '14' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. Check: 18 ÷ 3 + 5 = 11.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 40,
+   "question": "If A means ×, B means ÷, C means + and D means -, then 9 A 2 D 4 = ?",
+   "answer": "14",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 9 A 2 D 4 becomes 9 × 2 - 4, and with multiplication and division before addition and subtraction that is 14. '15' is not the answer: that value does not come from 9 × 2 - 4, which is 14. '16' is not the answer: that value does not come from 9 × 2 - 4, which is 14. '17' is not the answer: that value does not come from 9 × 2 - 4, which is 14. Check: 9 × 2 - 4 = 14.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 41,
+   "question": "If A means ×, B means ÷, C means + and D means -, then 24 D 6 A 2 = ?",
+   "answer": "12",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 24 D 6 A 2 becomes 24 - 6 × 2, and with multiplication and division before addition and subtraction that is 12. '13' is not the answer: that value does not come from 24 - 6 × 2, which is 12. '14' is not the answer: that value does not come from 24 - 6 × 2, which is 12. '15' is not the answer: that value does not come from 24 - 6 × 2, which is 12. Check: 24 - 6 × 2 = 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 42,
+   "question": "If '×' means '-' and '-' means '×', then (9 × 3) - 4 = ?",
+   "answer": "24",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: (9 × 3) - 4 becomes (9 - 3) × 4, and with multiplication and division before addition and subtraction that is 24. '25' is not the answer: that value does not come from (9 - 3) × 4, which is 24. '23' is not the answer: that is the value without any swap, which the question forbids. '26' is not the answer: that value does not come from (9 - 3) × 4, which is 24. Check: (9 - 3) × 4 = 24.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 43,
+   "question": "If '+' means '÷' and '÷' means '+', then (16 + 4) ÷ 2 = ?",
+   "answer": "6",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: (16 + 4) ÷ 2 becomes (16 ÷ 4) + 2, and with multiplication and division before addition and subtraction that is 6. '7' is not the answer: that value does not come from (16 ÷ 4) + 2, which is 6. '5' is not the answer: that value does not come from (16 ÷ 4) + 2, which is 6. '8' is not the answer: that value does not come from (16 ÷ 4) + 2, which is 6. Check: (16 ÷ 4) + 2 = 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 44,
+   "question": "If '-' means '+' and '+' means '-', then (7 - 2) + 5 = ?",
+   "answer": "4",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: (7 - 2) + 5 becomes (7 + 2) - 5, and with multiplication and division before addition and subtraction that is 4. '5' is not the answer: that value does not come from (7 + 2) - 5, which is 4. '3' is not the answer: that value does not come from (7 + 2) - 5, which is 4. '6' is not the answer: that value does not come from (7 + 2) - 5, which is 4. Check: (7 + 2) - 5 = 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 45,
+   "question": "If '×' means '+' and '+' means '×', then (5 × 2) + 3 = ?",
+   "answer": "21",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: (5 × 2) + 3 becomes (5 + 2) × 3, and with multiplication and division before addition and subtraction that is 21. '22' is not the answer: that value does not come from (5 + 2) × 3, which is 21. '20' is not the answer: that value does not come from (5 + 2) × 3, which is 21. '23' is not the answer: that value does not come from (5 + 2) × 3, which is 21. Check: (5 + 2) × 3 = 21.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 46,
+   "question": "If '÷' means '×' and '×' means '÷', then (12 ÷ 3) × 2 = ?",
+   "answer": "18",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: (12 ÷ 3) × 2 becomes (12 × 3) ÷ 2, and with multiplication and division before addition and subtraction that is 18. '19' is not the answer: that value does not come from (12 × 3) ÷ 2, which is 18. '17' is not the answer: that value does not come from (12 × 3) ÷ 2, which is 18. '20' is not the answer: that value does not come from (12 × 3) ÷ 2, which is 18. Check: (12 × 3) ÷ 2 = 18.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 47,
+   "question": "If '-' means '÷' and '÷' means '-', then (20 - 5) ÷ 3 = ?",
+   "answer": "1",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: (20 - 5) ÷ 3 becomes (20 ÷ 5) - 3, and with multiplication and division before addition and subtraction that is 1. '2' is not the answer: that value does not come from (20 ÷ 5) - 3, which is 1. '0' is not the answer: that value does not come from (20 ÷ 5) - 3, which is 1. '3' is not the answer: that value does not come from (20 ÷ 5) - 3, which is 1. Check: (20 ÷ 5) - 3 = 1.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 48,
+   "question": "If 4 * 5 = 20 and 6 * 3 = 18, then 7 * 2 = ?",
+   "answer": "14",
+   "rule": "Both examples follow one rule: the sign multiplies the two numbers. 4 * 5 = 20 and 6 * 3 = 18 fits it, so 7 and 2 give 14. '15' is not the answer: the rule works out as 7 × 2 = 14, so 15 is not the value. '13' is not the answer: the rule works out as 7 × 2 = 14, so 13 is not the value. '16' is not the answer: the rule works out as 7 × 2 = 14, so 16 is not the value. Check: 7 and 2 give 14.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 49,
+   "question": "If 4 * 5 = 9 and 6 * 3 = 9, then 7 * 2 = ?",
+   "answer": "9",
+   "rule": "Both examples follow one rule: the sign adds the two numbers. 4 * 5 = 9 and 6 * 3 = 9 fits it, so 7 and 2 give 9. '10' is not the answer: the rule works out as 7 + 2 = 9, so 10 is not the value. '8' is not the answer: the rule works out as 7 + 2 = 9, so 8 is not the value. '11' is not the answer: the rule works out as 7 + 2 = 9, so 11 is not the value. Check: 7 and 2 give 9.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 50,
+   "question": "If 6 * 2 = 3 and 8 * 4 = 2, then 9 * 3 = ?",
+   "answer": "3",
+   "rule": "Both examples follow one rule: the sign divides the first number by the second. 6 * 2 = 3 and 8 * 4 = 2 fits it, so 9 and 3 give 3. '4' is not the answer: the rule works out as 9 ÷ 3 = 3.0, so 4 is not the value. '2' is not the answer: the rule works out as 9 ÷ 3 = 3.0, so 2 is not the value. '5' is not the answer: the rule works out as 9 ÷ 3 = 3.0, so 5 is not the value. Check: 9 and 3 give 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 51,
+   "question": "If 6 * 2 = 4 and 8 * 4 = 4, then 9 * 3 = ?",
+   "answer": "6",
+   "rule": "Both examples follow one rule: the sign subtracts the second number from the first. 6 * 2 = 4 and 8 * 4 = 4 fits it, so 9 and 3 give 6. '7' is not the answer: the rule works out as 9 - 3 = 6, so 7 is not the value. '5' is not the answer: the rule works out as 9 - 3 = 6, so 5 is not the value. '8' is not the answer: the rule works out as 9 - 3 = 6, so 8 is not the value. Check: 9 and 3 give 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 52,
+   "question": "If 2 * 3 = 25 and 5 * 2 = 49, then 2 * 6 = ?",
+   "answer": "64",
+   "rule": "Both examples follow one rule: the sign adds the two numbers and squares the total. 2 * 3 = 25 and 5 * 2 = 49 fits it, so 2 and 6 give 64. '65' is not the answer: the rule works out as (2 + 6) × (2 + 6) = 64, so 65 is not the value. '63' is not the answer: the rule works out as (2 + 6) × (2 + 6) = 64, so 63 is not the value. '66' is not the answer: the rule works out as (2 + 6) × (2 + 6) = 64, so 66 is not the value. Check: 2 and 6 give 64.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 53,
+   "question": "If 3 * 4 = 12 and 5 * 2 = 10, then 2 * 6 = ?",
+   "answer": "12",
+   "rule": "Both examples follow one rule: the sign multiplies the two numbers. 3 * 4 = 12 and 5 * 2 = 10 fits it, so 2 and 6 give 12. '13' is not the answer: the rule works out as 2 × 6 = 12, so 13 is not the value. '11' is not the answer: the rule works out as 2 × 6 = 12, so 11 is not the value. '14' is not the answer: the rule works out as 2 × 6 = 12, so 14 is not the value. Check: 2 and 6 give 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 54,
+   "question": "If 5 * 5 = 10 and 3 * 7 = 10, then 4 * 6 = ?",
+   "answer": "10",
+   "rule": "Both examples follow one rule: the sign adds the two numbers. 5 * 5 = 10 and 3 * 7 = 10 fits it, so 4 and 6 give 10. '11' is not the answer: the rule works out as 4 + 6 = 10, so 11 is not the value. '9' is not the answer: the rule works out as 4 + 6 = 10, so 9 is not the value. '12' is not the answer: the rule works out as 4 + 6 = 10, so 12 is not the value. Check: 4 and 6 give 10.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 55,
+   "question": "If 9 * 3 = 27 and 8 * 2 = 16, then 7 * 4 = ?",
+   "answer": "28",
+   "rule": "Both examples follow one rule: the sign multiplies the two numbers. 9 * 3 = 27 and 8 * 2 = 16 fits it, so 7 and 4 give 28. '29' is not the answer: the rule works out as 7 × 4 = 28, so 29 is not the value. '27' is not the answer: the rule works out as 7 × 4 = 28, so 27 is not the value. '30' is not the answer: the rule works out as 7 × 4 = 28, so 30 is not the value. Check: 7 and 4 give 28.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 56,
+   "question": "If 8 @ 4 = 2 and 9 @ 3 = 3, then 12 @ 4 = ?",
+   "answer": "3",
+   "rule": "Both examples follow one rule: the sign divides the first number by the second. 8 @ 4 = 2 and 9 @ 3 = 3 fits it, so 12 and 4 give 3. '4' is not the answer: the rule works out as 12 ÷ 4 = 3.0, so 4 is not the value. '2' is not the answer: the rule works out as 12 ÷ 4 = 3.0, so 2 is not the value. '5' is not the answer: the rule works out as 12 ÷ 4 = 3.0, so 5 is not the value. Check: 12 and 4 give 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 57,
+   "question": "If 8 @ 4 = 32 and 9 @ 3 = 27, then 12 @ 4 = ?",
+   "answer": "48",
+   "rule": "Both examples follow one rule: the sign multiplies the two numbers. 8 @ 4 = 32 and 9 @ 3 = 27 fits it, so 12 and 4 give 48. '49' is not the answer: the rule works out as 12 × 4 = 48, so 49 is not the value. '47' is not the answer: the rule works out as 12 × 4 = 48, so 47 is not the value. '50' is not the answer: the rule works out as 12 × 4 = 48, so 50 is not the value. Check: 12 and 4 give 48.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 58,
+   "question": "If 8 @ 4 = 4 and 9 @ 3 = 6, then 12 @ 4 = ?",
+   "answer": "8",
+   "rule": "Both examples follow one rule: the sign subtracts the second number from the first. 8 @ 4 = 4 and 9 @ 3 = 6 fits it, so 12 and 4 give 8. '9' is not the answer: the rule works out as 12 - 4 = 8, so 9 is not the value. '7' is not the answer: the rule works out as 12 - 4 = 8, so 7 is not the value. '10' is not the answer: the rule works out as 12 - 4 = 8, so 10 is not the value. Check: 12 and 4 give 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 59,
+   "question": "If 8 @ 4 = 12 and 9 @ 3 = 12, then 12 @ 4 = ?",
+   "answer": "16",
+   "rule": "Both examples follow one rule: the sign adds the two numbers. 8 @ 4 = 12 and 9 @ 3 = 12 fits it, so 12 and 4 give 16. '17' is not the answer: the rule works out as 12 + 4 = 16, so 17 is not the value. '15' is not the answer: the rule works out as 12 + 4 = 16, so 15 is not the value. '18' is not the answer: the rule works out as 12 + 4 = 16, so 18 is not the value. Check: 12 and 4 give 16.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 60,
+   "question": "If 2 @ 3 = 8 and 3 @ 2 = 9, then 4 @ 2 = ?",
+   "answer": "16",
+   "rule": "Both examples follow one rule: the sign raises the first number to the power of the second. 2 @ 3 = 8 and 3 @ 2 = 9 fits it, so 4 and 2 give 16. '17' is not the answer: the rule works out as 4 ^ 2 = 16, so 17 is not the value. '15' is not the answer: the rule works out as 4 ^ 2 = 16, so 15 is not the value. '18' is not the answer: the rule works out as 4 ^ 2 = 16, so 18 is not the value. Check: 4 and 2 give 16.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 61,
+   "question": "If 6 @ 2 = 36 and 4 @ 3 = 64, then 5 @ 2 = ?",
+   "answer": "25",
+   "rule": "Both examples follow one rule: the sign raises the first number to the power of the second. 6 @ 2 = 36 and 4 @ 3 = 64 fits it, so 5 and 2 give 25. '50' is not the answer: the rule works out as 5 ^ 2 = 25, so 50 is not the value. '48' is not the answer: the rule works out as 5 ^ 2 = 25, so 48 is not the value. '51' is not the answer: the rule works out as 5 ^ 2 = 25, so 51 is not the value. Check: 5 and 2 give 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 62,
+   "question": "If 10 @ 5 = 2 and 12 @ 3 = 4, then 15 @ 5 = ?",
+   "answer": "3",
+   "rule": "Both examples follow one rule: the sign divides the first number by the second. 10 @ 5 = 2 and 12 @ 3 = 4 fits it, so 15 and 5 give 3. '4' is not the answer: the rule works out as 15 ÷ 5 = 3.0, so 4 is not the value. '2' is not the answer: the rule works out as 15 ÷ 5 = 3.0, so 2 is not the value. '5' is not the answer: the rule works out as 15 ÷ 5 = 3.0, so 5 is not the value. Check: 15 and 5 give 3.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 63,
+   "question": "If 7 @ 3 = 10 and 5 @ 4 = 9, then 8 @ 6 = ?",
+   "answer": "14",
+   "rule": "Both examples follow one rule: the sign adds the two numbers. 7 @ 3 = 10 and 5 @ 4 = 9 fits it, so 8 and 6 give 14. '15' is not the answer: the rule works out as 8 + 6 = 14, so 15 is not the value. '13' is not the answer: the rule works out as 8 + 6 = 14, so 13 is not the value. '16' is not the answer: the rule works out as 8 + 6 = 14, so 16 is not the value. Check: 8 and 6 give 14.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 64,
+   "question": "If '+' means '×', '×' means '+', '-' means '÷' and '÷' means '-', then 12 + 3 - 6 × 2 = ?",
+   "answer": "8",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 12 + 3 - 6 × 2 becomes 12 × 3 ÷ 6 + 2, and with multiplication and division before addition and subtraction that is 8. '9' is not the answer: that value does not come from 12 × 3 ÷ 6 + 2, which is 8. '7' is not the answer: that value does not come from 12 × 3 ÷ 6 + 2, which is 8. '10' is not the answer: that value does not come from 12 × 3 ÷ 6 + 2, which is 8. Check: 12 × 3 ÷ 6 + 2 = 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 65,
+   "question": "If '+' means '÷', '÷' means '+', '×' means '-' and '-' means '×', then 18 + 3 × 4 - 2 = ?",
+   "answer": "-2",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 18 + 3 × 4 - 2 becomes 18 ÷ 3 - 4 × 2, and with multiplication and division before addition and subtraction that is -2. '-1' is not the answer: that value does not come from 18 ÷ 3 - 4 × 2, which is -2. '-3' is not the answer: that value does not come from 18 ÷ 3 - 4 × 2, which is -2. '0' is not the answer: that value does not come from 18 ÷ 3 - 4 × 2, which is -2. Check: 18 ÷ 3 - 4 × 2 = -2.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 66,
+   "question": "If '-' means '+', '+' means '-', '÷' means '×' and '×' means '÷', then 10 - 4 ÷ 2 + 6 = ?",
+   "answer": "12",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 10 - 4 ÷ 2 + 6 becomes 10 + 4 × 2 - 6, and with multiplication and division before addition and subtraction that is 12. '13' is not the answer: that value does not come from 10 + 4 × 2 - 6, which is 12. '11' is not the answer: that value does not come from 10 + 4 × 2 - 6, which is 12. '14' is not the answer: that is the value without any swap, which the question forbids. Check: 10 + 4 × 2 - 6 = 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 67,
+   "question": "If '+' means '-', '-' means '+', '×' means '÷' and '÷' means '×', then 24 × 6 + 5 - 3 = ?",
+   "answer": "2",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 24 × 6 + 5 - 3 becomes 24 ÷ 6 - 5 + 3, and with multiplication and division before addition and subtraction that is 2. '3' is not the answer: that value does not come from 24 ÷ 6 - 5 + 3, which is 2. '1' is not the answer: that value does not come from 24 ÷ 6 - 5 + 3, which is 2. '4' is not the answer: that value does not come from 24 ÷ 6 - 5 + 3, which is 2. Check: 24 ÷ 6 - 5 + 3 = 2.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 68,
+   "question": "If '×' means '-', '-' means '×', '+' means '÷' and '÷' means '+', then 20 ÷ 4 × 3 - 2 = ?",
+   "answer": "18",
+   "rule": "Every sign is replaced first and the arithmetic follows afterwards: 20 ÷ 4 × 3 - 2 becomes 20 + 4 - 3 × 2, and with multiplication and division before addition and subtraction that is 18. '19' is not the answer: that value does not come from 20 + 4 - 3 × 2, which is 18. '17' is not the answer: that value does not come from 20 + 4 - 3 × 2, which is 18. '20' is not the answer: that value does not come from 20 + 4 - 3 × 2, which is 18. Check: 20 + 4 - 3 × 2 = 18.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 69,
+   "question": "If + means ×, × means +, then which is correct: (i) 5 + 4 = 20 (ii) 3 × 3 = 9?",
+   "answer": "Only (i) is correct",
+   "rule": "Applying the swap to each statement: (i) 5 + 4 = 20 becomes 5 × 4 = 20, and that is true; (ii) 3 × 3 = 9 becomes 3 + 3 = 9, and that is false. 'Only (ii) is correct' is not the answer: Only (ii) is correct states the wrong verdict: statement (i) is true and statement (ii) is false. 'Both (i) and (ii) are correct' is not the answer: Both (i) and (ii) are correct states the wrong verdict: statement (i) is true and statement (ii) is false. 'Neither (i) nor (ii) is correct' is not the answer: Neither (i) nor (ii) is correct states the wrong verdict: statement (i) is true and statement (ii) is false. Check: 1 of the two statements holds under the swap.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 70,
+   "question": "If ÷ means ×, × means ÷, then which is correct: (i) 12 ÷ 4 = 3 (ii) 8 × 2 = 4?",
+   "answer": "Only (ii) is correct",
+   "rule": "Applying the swap to each statement: (i) 12 ÷ 4 = 3 becomes 12 × 4 = 3, and that is false; (ii) 8 × 2 = 4 becomes 8 ÷ 2 = 4, and that is true. 'Only (i) is correct' is not the answer: Only (i) is correct states the wrong verdict: statement (i) is false and statement (ii) is true. 'Both (i) and (ii) are correct' is not the answer: Both (i) and (ii) are correct states the wrong verdict: statement (i) is false and statement (ii) is true. 'Neither (i) nor (ii) is correct' is not the answer: Neither (i) nor (ii) is correct states the wrong verdict: statement (i) is false and statement (ii) is true. Check: 1 of the two statements holds under the swap.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  },
+  {
+   "q": 71,
+   "question": "If + means -, - means +, then which is correct: (i) 10 + 4 = 6 (ii) 5 - 8 = 13?",
+   "answer": "Both (i) and (ii) are correct",
+   "rule": "Applying the swap to each statement: (i) 10 + 4 = 6 becomes 10 - 4 = 6, and that is true; (ii) 5 - 8 = 13 becomes 5 + 8 = 13, and that is true. 'Only (i) is correct' is not the answer: Only (i) is correct states the wrong verdict: statement (i) is true and statement (ii) is true. 'Only (ii) is correct' is not the answer: Only (ii) is correct states the wrong verdict: statement (i) is true and statement (ii) is true. 'Neither (i) nor (ii) is correct' is not the answer: Neither (i) nor (ii) is correct states the wrong verdict: statement (i) is true and statement (ii) is true. Check: 2 of the two statements holds under the swap.",
+   "verdict": "confirmed_by_rule",
+   "note": "recomputed by rewriting the expression with the stated swap and evaluating with the usual precedence, or by trying every sign, or by fitting a rule to the given pairs"
+  }
+ ]
+}

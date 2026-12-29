@@ -25,8 +25,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Replacing '+' by '×', the expression 6 + 4 becomes 6 × 4 = 24.",
-      "as": "'+' ক '×' ৰে সলনি কৰিলে, 6 + 4 ৰাশিটো 6 × 4 = 24 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 6 + 4 becomes 6 × 4, and with multiplication and division before addition and subtraction that is 24. '10' is not the answer: that is the value without any swap, which the question forbids. '2' is not the answer: that value does not come from 6 × 4, which is 24. '25' is not the answer: that value does not come from 6 × 4, which is 24. Check: 6 × 4 = 24.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 6 + 4 ৰ পৰা 6 × 4 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 24 পোৱা যায়। '10' উত্তৰ নহয়: সেয়া সলনি নকৰাকৈ পোৱা মান, যি প্ৰশ্নত নিষিদ্ধ। '2' উত্তৰ নহয়: সেই মান 6 × 4 ৰ পৰা নাহে, যাৰ মান 24। '25' উত্তৰ নহয়: সেই মান 6 × 4 ৰ পৰা নাহে, যাৰ মান 24। পৰীক্ষা: 6 × 4 = 24।"
     }
   },
   {
@@ -55,15 +55,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Replacing '×' by '+', the expression 7 × 5 becomes 7 + 5 = 12.",
-      "as": "'×' ক '+' ৰে সলনি কৰিলে, 7 × 5 ৰাশিটো 7 + 5 = 12 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 7 × 5 becomes 7 + 5, and with multiplication and division before addition and subtraction that is 12. '35' is not the answer: that is the value without any swap, which the question forbids. '7/5' is not the answer: that value does not come from 7 + 5, which is 12. '13' is not the answer: that value does not come from 7 + 5, which is 12. Check: 7 + 5 = 12.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 7 × 5 ৰ পৰা 7 + 5 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 12 পোৱা যায়। '35' উত্তৰ নহয়: সেয়া সলনি নকৰাকৈ পোৱা মান, যি প্ৰশ্নত নিষিদ্ধ। '7/5' উত্তৰ নহয়: সেই মান 7 + 5 ৰ পৰা নাহে, যাৰ মান 12। '13' উত্তৰ নহয়: সেই মান 7 + 5 ৰ পৰা নাহে, যাৰ মান 12। পৰীক্ষা: 7 + 5 = 12।"
     }
   },
   {
     "id": "mathematical-operations-003",
     "q": {
-      "en": "If '−' means '÷', then 12 − 4 equals:",
-      "as": "যদি '−' মানে '÷', তেন্তে 12 − 4 equals:"
+      "en": "If '-' means '÷', then 12 - 4 equals:",
+      "as": "যদি '-' মানে '÷', তেন্তে 12 - 4 equals:"
     },
     "options": [
       {
@@ -85,15 +85,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Replacing '−' by '÷', the expression 12 − 4 becomes 12 ÷ 4 = 3.",
-      "as": "'−' ক '÷' ৰে সলনি কৰিলে, 12 − 4 ৰাশিটো 12 ÷ 4 = 3 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 12 - 4 becomes 12 ÷ 4, and with multiplication and division before addition and subtraction that is 3. '8' is not the answer: that is the value without any swap, which the question forbids. '4' is not the answer: that value does not come from 12 ÷ 4, which is 3. '2' is not the answer: that value does not come from 12 ÷ 4, which is 3. Check: 12 ÷ 4 = 3.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 12 - 4 ৰ পৰা 12 ÷ 4 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 3 পোৱা যায়। '8' উত্তৰ নহয়: সেয়া সলনি নকৰাকৈ পোৱা মান, যি প্ৰশ্নত নিষিদ্ধ। '4' উত্তৰ নহয়: সেই মান 12 ÷ 4 ৰ পৰা নাহে, যাৰ মান 3। '2' উত্তৰ নহয়: সেই মান 12 ÷ 4 ৰ পৰা নাহে, যাৰ মান 3। পৰীক্ষা: 12 ÷ 4 = 3।"
     }
   },
   {
     "id": "mathematical-operations-004",
     "q": {
-      "en": "If '÷' means '−', then 20 ÷ 8 equals:",
-      "as": "যদি '÷' মানে '−', তেন্তে 20 ÷ 8 equals:"
+      "en": "If '÷' means '-', then 20 ÷ 8 equals:",
+      "as": "যদি '÷' মানে '-', তেন্তে 20 ÷ 8 equals:"
     },
     "options": [
       {
@@ -115,15 +115,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Replacing '÷' by '−', the expression 20 ÷ 8 becomes 20 − 8 = 12.",
-      "as": "'÷' ক '−' ৰে সলনি কৰিলে, 20 ÷ 8 ৰাশিটো 20 − 8 = 12 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 20 ÷ 8 becomes 20 - 8, and with multiplication and division before addition and subtraction that is 12. '5/2' is not the answer: that is the value without any swap, which the question forbids. '13' is not the answer: that value does not come from 20 - 8, which is 12. '11' is not the answer: that value does not come from 20 - 8, which is 12. Check: 20 - 8 = 12.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 20 ÷ 8 ৰ পৰা 20 - 8 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 12 পোৱা যায়। '5/2' উত্তৰ নহয়: সেয়া সলনি নকৰাকৈ পোৱা মান, যি প্ৰশ্নত নিষিদ্ধ। '13' উত্তৰ নহয়: সেই মান 20 - 8 ৰ পৰা নাহে, যাৰ মান 12। '11' উত্তৰ নহয়: সেই মান 20 - 8 ৰ পৰা নাহে, যাৰ মান 12। পৰীক্ষা: 20 - 8 = 12।"
     }
   },
   {
     "id": "mathematical-operations-005",
     "q": {
-      "en": "If '+' means '−', then 15 + 9 equals:",
-      "as": "যদি '+' মানে '−', তেন্তে 15 + 9 equals:"
+      "en": "If '+' means '-', then 15 + 9 equals:",
+      "as": "যদি '+' মানে '-', তেন্তে 15 + 9 equals:"
     },
     "options": [
       {
@@ -145,8 +145,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Replacing '+' by '−', the expression 15 + 9 becomes 15 − 9 = 6.",
-      "as": "'+' ক '−' ৰে সলনি কৰিলে, 15 + 9 ৰাশিটো 15 − 9 = 6 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 15 + 9 becomes 15 - 9, and with multiplication and division before addition and subtraction that is 6. '24' is not the answer: that is the value without any swap, which the question forbids. '135' is not the answer: that value does not come from 15 - 9, which is 6. '7' is not the answer: that value does not come from 15 - 9, which is 6. Check: 15 - 9 = 6.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 15 + 9 ৰ পৰা 15 - 9 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 6 পোৱা যায়। '24' উত্তৰ নহয়: সেয়া সলনি নকৰাকৈ পোৱা মান, যি প্ৰশ্নত নিষিদ্ধ। '135' উত্তৰ নহয়: সেই মান 15 - 9 ৰ পৰা নাহে, যাৰ মান 6। '7' উত্তৰ নহয়: সেই মান 15 - 9 ৰ পৰা নাহে, যাৰ মান 6। পৰীক্ষা: 15 - 9 = 6।"
     }
   },
   {
@@ -175,15 +175,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Replacing '×' by '÷', the expression 36 × 6 becomes 36 ÷ 6 = 6.",
-      "as": "'×' ক '÷' ৰে সলনি কৰিলে, 36 × 6 ৰাশিটো 36 ÷ 6 = 6 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 36 × 6 becomes 36 ÷ 6, and with multiplication and division before addition and subtraction that is 6. '216' is not the answer: that is the value without any swap, which the question forbids. '42' is not the answer: that value does not come from 36 ÷ 6, which is 6. '7' is not the answer: that value does not come from 36 ÷ 6, which is 6. Check: 36 ÷ 6 = 6.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 36 × 6 ৰ পৰা 36 ÷ 6 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 6 পোৱা যায়। '216' উত্তৰ নহয়: সেয়া সলনি নকৰাকৈ পোৱা মান, যি প্ৰশ্নত নিষিদ্ধ। '42' উত্তৰ নহয়: সেই মান 36 ÷ 6 ৰ পৰা নাহে, যাৰ মান 6। '7' উত্তৰ নহয়: সেই মান 36 ÷ 6 ৰ পৰা নাহে, যাৰ মান 6। পৰীক্ষা: 36 ÷ 6 = 6।"
     }
   },
   {
     "id": "mathematical-operations-007",
     "q": {
-      "en": "If + means ×, × means +, − means ÷ and ÷ means −, then 8 + 4 − 2 × 3 = ?",
-      "as": "যদি + means ×, × means +, − means ÷ and ÷ means −, তেন্তে 8 + 4 − 2 × 3 = ?"
+      "en": "If + means ×, × means +, - means ÷ and ÷ means -, then 8 + 4 - 2 × 3 = ?",
+      "as": "যদি + means ×, × means +, - means ÷ and ÷ means -, তেন্তে 8 + 4 - 2 × 3 = ?"
     },
     "options": [
       {
@@ -205,15 +205,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Substituting the codes, 8 + 4 − 2 × 3 becomes 8 * 4 / 2 + 3 = 19 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 8 + 4 − 2 × 3, 8 * 4 / 2 + 3 = 19 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 8 + 4 - 2 × 3 becomes 8 × 4 ÷ 2 + 3, and with multiplication and division before addition and subtraction that is 19. '1' is not the answer: that value does not come from 8 × 4 ÷ 2 + 3, which is 19. '14/3' is not the answer: that value does not come from 8 × 4 ÷ 2 + 3, which is 19. '20' is not the answer: that value does not come from 8 × 4 ÷ 2 + 3, which is 19. Check: 8 × 4 ÷ 2 + 3 = 19.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 8 + 4 - 2 × 3 ৰ পৰা 8 × 4 ÷ 2 + 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 19 পোৱা যায়। '1' উত্তৰ নহয়: সেই মান 8 × 4 ÷ 2 + 3 ৰ পৰা নাহে, যাৰ মান 19। '14/3' উত্তৰ নহয়: সেই মান 8 × 4 ÷ 2 + 3 ৰ পৰা নাহে, যাৰ মান 19। '20' উত্তৰ নহয়: সেই মান 8 × 4 ÷ 2 + 3 ৰ পৰা নাহে, যাৰ মান 19। পৰীক্ষা: 8 × 4 ÷ 2 + 3 = 19।"
     }
   },
   {
     "id": "mathematical-operations-008",
     "q": {
-      "en": "If + means ×, × means +, − means ÷ and ÷ means −, then 12 ÷ 4 + 6 × 2 = ?",
-      "as": "যদি + means ×, × means +, − means ÷ and ÷ means −, তেন্তে 12 ÷ 4 + 6 × 2 = ?"
+      "en": "If + means ×, × means +, - means ÷ and ÷ means -, then 12 ÷ 4 + 6 × 2 = ?",
+      "as": "যদি + means ×, × means +, - means ÷ and ÷ means -, তেন্তে 12 ÷ 4 + 6 × 2 = ?"
     },
     "options": [
       {
@@ -235,15 +235,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Substituting the codes, 12 ÷ 4 + 6 × 2 becomes 12 - 4 * 6 + 2 = -10 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 12 ÷ 4 + 6 × 2, 12 - 4 * 6 + 2 = -10 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 12 ÷ 4 + 6 × 2 becomes 12 - 4 × 6 + 2, and with multiplication and division before addition and subtraction that is -10. '50' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '32/3' is not the answer: that value does not come from 12 - 4 × 6 + 2, which is -10. '45' is not the answer: that value does not come from 12 - 4 × 6 + 2, which is -10. Check: 12 - 4 × 6 + 2 = -10.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 12 ÷ 4 + 6 × 2 ৰ পৰা 12 - 4 × 6 + 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে -10 পোৱা যায়। '50' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '32/3' উত্তৰ নহয়: সেই মান 12 - 4 × 6 + 2 ৰ পৰা নাহে, যাৰ মান -10। '45' উত্তৰ নহয়: সেই মান 12 - 4 × 6 + 2 ৰ পৰা নাহে, যাৰ মান -10। পৰীক্ষা: 12 - 4 × 6 + 2 = -10।"
     }
   },
   {
     "id": "mathematical-operations-009",
     "q": {
-      "en": "If + means ×, × means +, − means ÷ and ÷ means −, then 20 − 5 × 4 + 8 = ?",
-      "as": "যদি + means ×, × means +, − means ÷ and ÷ means −, তেন্তে 20 − 5 × 4 + 8 = ?"
+      "en": "If + means ×, × means +, - means ÷ and ÷ means -, then 20 - 5 × 4 + 8 = ?",
+      "as": "যদি + means ×, × means +, - means ÷ and ÷ means -, তেন্তে 20 - 5 × 4 + 8 = ?"
     },
     "options": [
       {
@@ -265,15 +265,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Substituting the codes, 20 − 5 × 4 + 8 becomes 20 / 5 + 4 * 8 = 36 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 20 − 5 × 4 + 8, 20 / 5 + 4 * 8 = 36 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 20 - 5 × 4 + 8 becomes 20 ÷ 5 + 4 × 8, and with multiplication and division before addition and subtraction that is 36. '64' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '199/2' is not the answer: that value does not come from 20 ÷ 5 + 4 × 8, which is 36. '53/4' is not the answer: that value does not come from 20 ÷ 5 + 4 × 8, which is 36. Check: 20 ÷ 5 + 4 × 8 = 36.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 20 - 5 × 4 + 8 ৰ পৰা 20 ÷ 5 + 4 × 8 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 36 পোৱা যায়। '64' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '199/2' উত্তৰ নহয়: সেই মান 20 ÷ 5 + 4 × 8 ৰ পৰা নাহে, যাৰ মান 36। '53/4' উত্তৰ নহয়: সেই মান 20 ÷ 5 + 4 × 8 ৰ পৰা নাহে, যাৰ মান 36। পৰীক্ষা: 20 ÷ 5 + 4 × 8 = 36।"
     }
   },
   {
     "id": "mathematical-operations-010",
     "q": {
-      "en": "If + means ×, × means +, − means ÷ and ÷ means −, then 16 + 8 ÷ 4 − 2 = ?",
-      "as": "যদি + means ×, × means +, − means ÷ and ÷ means −, তেন্তে 16 + 8 ÷ 4 − 2 = ?"
+      "en": "If + means ×, × means +, - means ÷ and ÷ means -, then 16 + 8 ÷ 4 - 2 = ?",
+      "as": "যদি + means ×, × means +, - means ÷ and ÷ means -, তেন্তে 16 + 8 ÷ 4 - 2 = ?"
     },
     "options": [
       {
@@ -295,15 +295,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Substituting the codes, 16 + 8 ÷ 4 − 2 becomes 16 * 8 - 4 / 2 = 126 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 16 + 8 ÷ 4 − 2, 16 * 8 - 4 / 2 = 126 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 16 + 8 ÷ 4 - 2 becomes 16 × 8 - 4 ÷ 2, and with multiplication and division before addition and subtraction that is 126. '62' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '10' is not the answer: that value does not come from 16 × 8 - 4 ÷ 2, which is 126. '-14' is not the answer: that value does not come from 16 × 8 - 4 ÷ 2, which is 126. Check: 16 × 8 - 4 ÷ 2 = 126.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 16 + 8 ÷ 4 - 2 ৰ পৰা 16 × 8 - 4 ÷ 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 126 পোৱা যায়। '62' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '10' উত্তৰ নহয়: সেই মান 16 × 8 - 4 ÷ 2 ৰ পৰা নাহে, যাৰ মান 126। '-14' উত্তৰ নহয়: সেই মান 16 × 8 - 4 ÷ 2 ৰ পৰা নাহে, যাৰ মান 126। পৰীক্ষা: 16 × 8 - 4 ÷ 2 = 126।"
     }
   },
   {
     "id": "mathematical-operations-011",
     "q": {
-      "en": "If + means ×, × means +, − means ÷ and ÷ means −, then 7 × 6 + 3 ÷ 3 = ?",
-      "as": "যদি + means ×, × means +, − means ÷ and ÷ means −, তেন্তে 7 × 6 + 3 ÷ 3 = ?"
+      "en": "If + means ×, × means +, - means ÷ and ÷ means -, then 7 × 6 + 3 ÷ 3 = ?",
+      "as": "যদি + means ×, × means +, - means ÷ and ÷ means -, তেন্তে 7 × 6 + 3 ÷ 3 = ?"
     },
     "options": [
       {
@@ -325,15 +325,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Substituting the codes, 7 × 6 + 3 ÷ 3 becomes 7 + 6 * 3 - 3 = 22 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 7 × 6 + 3 ÷ 3, 7 + 6 * 3 - 3 = 22 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 7 × 6 + 3 ÷ 3 becomes 7 + 6 × 3 - 3, and with multiplication and division before addition and subtraction that is 22. '36' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '8' is not the answer: that value does not come from 7 + 6 × 3 - 3, which is 22. '-47/6' is not the answer: that value does not come from 7 + 6 × 3 - 3, which is 22. Check: 7 + 6 × 3 - 3 = 22.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 7 × 6 + 3 ÷ 3 ৰ পৰা 7 + 6 × 3 - 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 22 পোৱা যায়। '36' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '8' উত্তৰ নহয়: সেই মান 7 + 6 × 3 - 3 ৰ পৰা নাহে, যাৰ মান 22। '-47/6' উত্তৰ নহয়: সেই মান 7 + 6 × 3 - 3 ৰ পৰা নাহে, যাৰ মান 22। পৰীক্ষা: 7 + 6 × 3 - 3 = 22।"
     }
   },
   {
     "id": "mathematical-operations-012",
     "q": {
-      "en": "If + means ×, × means +, − means ÷ and ÷ means −, then 18 ÷ 3 × 2 + 5 = ?",
-      "as": "যদি + means ×, × means +, − means ÷ and ÷ means −, তেন্তে 18 ÷ 3 × 2 + 5 = ?"
+      "en": "If + means ×, × means +, - means ÷ and ÷ means -, then 18 ÷ 3 × 2 + 5 = ?",
+      "as": "যদি + means ×, × means +, - means ÷ and ÷ means -, তেন্তে 18 ÷ 3 × 2 + 5 = ?"
     },
     "options": [
       {
@@ -355,15 +355,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Substituting the codes, 18 ÷ 3 × 2 + 5 becomes 18 - 3 + 2 * 5 = 25 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 18 ÷ 3 × 2 + 5, 18 - 3 + 2 * 5 = 25 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 18 ÷ 3 × 2 + 5 becomes 18 - 3 + 2 × 5, and with multiplication and division before addition and subtraction that is 25. '85' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '103/5' is not the answer: that value does not come from 18 - 3 + 2 × 5, which is 25. '22' is not the answer: that value does not come from 18 - 3 + 2 × 5, which is 25. Check: 18 - 3 + 2 × 5 = 25.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 18 ÷ 3 × 2 + 5 ৰ পৰা 18 - 3 + 2 × 5 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 25 পোৱা যায়। '85' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '103/5' উত্তৰ নহয়: সেই মান 18 - 3 + 2 × 5 ৰ পৰা নাহে, যাৰ মান 25। '22' উত্তৰ নহয়: সেই মান 18 - 3 + 2 × 5 ৰ পৰা নাহে, যাৰ মান 25। পৰীক্ষা: 18 - 3 + 2 × 5 = 25।"
     }
   },
   {
     "id": "mathematical-operations-013",
     "q": {
-      "en": "If + means ×, × means +, − means ÷ and ÷ means −, then 24 − 8 + 4 × 2 = ?",
-      "as": "যদি + means ×, × means +, − means ÷ and ÷ means −, তেন্তে 24 − 8 + 4 × 2 = ?"
+      "en": "If + means ×, × means +, - means ÷ and ÷ means -, then 24 - 8 + 4 × 2 = ?",
+      "as": "যদি + means ×, × means +, - means ÷ and ÷ means -, তেন্তে 24 - 8 + 4 × 2 = ?"
     },
     "options": [
       {
@@ -385,15 +385,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Substituting the codes, 24 − 8 + 4 × 2 becomes 24 / 8 * 4 + 2 = 14 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 24 − 8 + 4 × 2, 24 / 8 * 4 + 2 = 14 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 24 - 8 + 4 × 2 becomes 24 ÷ 8 × 4 + 2, and with multiplication and division before addition and subtraction that is 14. '46' is not the answer: that value does not come from 24 ÷ 8 × 4 + 2, which is 14. '30' is not the answer: that value does not come from 24 ÷ 8 × 4 + 2, which is 14. '15' is not the answer: that value does not come from 24 ÷ 8 × 4 + 2, which is 14. Check: 24 ÷ 8 × 4 + 2 = 14.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 24 - 8 + 4 × 2 ৰ পৰা 24 ÷ 8 × 4 + 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 14 পোৱা যায়। '46' উত্তৰ নহয়: সেই মান 24 ÷ 8 × 4 + 2 ৰ পৰা নাহে, যাৰ মান 14। '30' উত্তৰ নহয়: সেই মান 24 ÷ 8 × 4 + 2 ৰ পৰা নাহে, যাৰ মান 14। '15' উত্তৰ নহয়: সেই মান 24 ÷ 8 × 4 + 2 ৰ পৰা নাহে, যাৰ মান 14। পৰীক্ষা: 24 ÷ 8 × 4 + 2 = 14।"
     }
   },
   {
     "id": "mathematical-operations-014",
     "q": {
-      "en": "If + means ×, × means +, − means ÷ and ÷ means −, then 36 ÷ 6 + 7 × 2 = ?",
-      "as": "যদি + means ×, × means +, − means ÷ and ÷ means −, তেন্তে 36 ÷ 6 + 7 × 2 = ?"
+      "en": "If + means ×, × means +, - means ÷ and ÷ means -, then 36 ÷ 6 + 7 × 2 = ?",
+      "as": "যদি + means ×, × means +, - means ÷ and ÷ means -, তেন্তে 36 ÷ 6 + 7 × 2 = ?"
     },
     "options": [
       {
@@ -415,15 +415,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Substituting the codes, 36 ÷ 6 + 7 × 2 becomes 36 - 6 * 7 + 2 = -4 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 36 ÷ 6 + 7 × 2, 36 - 6 * 7 + 2 = -4 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 36 ÷ 6 + 7 × 2 becomes 36 - 6 × 7 + 2, and with multiplication and division before addition and subtraction that is -4. '212' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '244/7' is not the answer: that value does not come from 36 - 6 × 7 + 2, which is -4. '425/2' is not the answer: that value does not come from 36 - 6 × 7 + 2, which is -4. Check: 36 - 6 × 7 + 2 = -4.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 36 ÷ 6 + 7 × 2 ৰ পৰা 36 - 6 × 7 + 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে -4 পোৱা যায়। '212' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '244/7' উত্তৰ নহয়: সেই মান 36 - 6 × 7 + 2 ৰ পৰা নাহে, যাৰ মান -4। '425/2' উত্তৰ নহয়: সেই মান 36 - 6 × 7 + 2 ৰ পৰা নাহে, যাৰ মান -4। পৰীক্ষা: 36 - 6 × 7 + 2 = -4।"
     }
   },
   {
     "id": "mathematical-operations-015",
     "q": {
-      "en": "If + means ÷, ÷ means +, × means − and − means ×, then 8 + 4 − 2 × 3 = ?",
-      "as": "যদি + means ÷, ÷ means +, × means − and − means ×, তেন্তে 8 + 4 − 2 × 3 = ?"
+      "en": "If + means ÷, ÷ means +, × means - and - means ×, then 8 + 4 - 2 × 3 = ?",
+      "as": "যদি + means ÷, ÷ means +, × means - and - means ×, তেন্তে 8 + 4 - 2 × 3 = ?"
     },
     "options": [
       {
@@ -445,15 +445,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Substituting the codes, 8 + 4 − 2 × 3 becomes 8 / 4 * 2 - 3 = 1 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 8 + 4 − 2 × 3, 8 / 4 * 2 - 3 = 1 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 8 + 4 - 2 × 3 becomes 8 ÷ 4 × 2 - 3, and with multiplication and division before addition and subtraction that is 1. '19' is not the answer: that value does not come from 8 ÷ 4 × 2 - 3, which is 1. '14/3' is not the answer: that value does not come from 8 ÷ 4 × 2 - 3, which is 1. '2' is not the answer: that value does not come from 8 ÷ 4 × 2 - 3, which is 1. Check: 8 ÷ 4 × 2 - 3 = 1.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 8 + 4 - 2 × 3 ৰ পৰা 8 ÷ 4 × 2 - 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 1 পোৱা যায়। '19' উত্তৰ নহয়: সেই মান 8 ÷ 4 × 2 - 3 ৰ পৰা নাহে, যাৰ মান 1। '14/3' উত্তৰ নহয়: সেই মান 8 ÷ 4 × 2 - 3 ৰ পৰা নাহে, যাৰ মান 1। '2' উত্তৰ নহয়: সেই মান 8 ÷ 4 × 2 - 3 ৰ পৰা নাহে, যাৰ মান 1। পৰীক্ষা: 8 ÷ 4 × 2 - 3 = 1।"
     }
   },
   {
     "id": "mathematical-operations-016",
     "q": {
-      "en": "If + means ÷, ÷ means +, × means − and − means ×, then 9 × 3 − 6 ÷ 2 = ?",
-      "as": "যদি + means ÷, ÷ means +, × means − and − means ×, তেন্তে 9 × 3 − 6 ÷ 2 = ?"
+      "en": "If + means ÷, ÷ means +, × means - and - means ×, then 9 × 3 - 6 ÷ 2 = ?",
+      "as": "যদি + means ÷, ÷ means +, × means - and - means ×, তেন্তে 9 × 3 - 6 ÷ 2 = ?"
     },
     "options": [
       {
@@ -475,15 +475,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Substituting the codes, 9 × 3 − 6 ÷ 2 becomes 9 - 3 * 6 + 2 = -7 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 9 × 3 − 6 ÷ 2, 9 - 3 * 6 + 2 = -7 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 9 × 3 - 6 ÷ 2 becomes 9 - 3 × 6 + 2, and with multiplication and division before addition and subtraction that is -7. '38' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '15/2' is not the answer: that value does not come from 9 - 3 × 6 + 2, which is -7. '15' is not the answer: that value does not come from 9 - 3 × 6 + 2, which is -7. Check: 9 - 3 × 6 + 2 = -7.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 9 × 3 - 6 ÷ 2 ৰ পৰা 9 - 3 × 6 + 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে -7 পোৱা যায়। '38' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '15/2' উত্তৰ নহয়: সেই মান 9 - 3 × 6 + 2 ৰ পৰা নাহে, যাৰ মান -7। '15' উত্তৰ নহয়: সেই মান 9 - 3 × 6 + 2 ৰ পৰা নাহে, যাৰ মান -7। পৰীক্ষা: 9 - 3 × 6 + 2 = -7।"
     }
   },
   {
     "id": "mathematical-operations-017",
     "q": {
-      "en": "If + means ÷, ÷ means +, × means − and − means ×, then 16 + 8 ÷ 4 − 2 = ?",
-      "as": "যদি + means ÷, ÷ means +, × means − and − means ×, তেন্তে 16 + 8 ÷ 4 − 2 = ?"
+      "en": "If + means ÷, ÷ means +, × means - and - means ×, then 16 + 8 ÷ 4 - 2 = ?",
+      "as": "যদি + means ÷, ÷ means +, × means - and - means ×, তেন্তে 16 + 8 ÷ 4 - 2 = ?"
     },
     "options": [
       {
@@ -505,15 +505,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Substituting the codes, 16 + 8 ÷ 4 − 2 becomes 16 / 8 + 4 * 2 = 10 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 16 + 8 ÷ 4 − 2, 16 / 8 + 4 * 2 = 10 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 16 + 8 ÷ 4 - 2 becomes 16 ÷ 8 + 4 × 2, and with multiplication and division before addition and subtraction that is 10. '12' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '126' is not the answer: that value does not come from 16 ÷ 8 + 4 × 2, which is 10. '-14' is not the answer: that value does not come from 16 ÷ 8 + 4 × 2, which is 10. Check: 16 ÷ 8 + 4 × 2 = 10.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 16 + 8 ÷ 4 - 2 ৰ পৰা 16 ÷ 8 + 4 × 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 10 পোৱা যায়। '12' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '126' উত্তৰ নহয়: সেই মান 16 ÷ 8 + 4 × 2 ৰ পৰা নাহে, যাৰ মান 10। '-14' উত্তৰ নহয়: সেই মান 16 ÷ 8 + 4 × 2 ৰ পৰা নাহে, যাৰ মান 10। পৰীক্ষা: 16 ÷ 8 + 4 × 2 = 10।"
     }
   },
   {
     "id": "mathematical-operations-018",
     "q": {
-      "en": "If + means ÷, ÷ means +, × means − and − means ×, then 7 × 6 + 3 ÷ 3 = ?",
-      "as": "যদি + means ÷, ÷ means +, × means − and − means ×, তেন্তে 7 × 6 + 3 ÷ 3 = ?"
+      "en": "If + means ÷, ÷ means +, × means - and - means ×, then 7 × 6 + 3 ÷ 3 = ?",
+      "as": "যদি + means ÷, ÷ means +, × means - and - means ×, তেন্তে 7 × 6 + 3 ÷ 3 = ?"
     },
     "options": [
       {
@@ -535,8 +535,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Substituting the codes, 7 × 6 + 3 ÷ 3 becomes 7 - 6 / 3 + 3 = 8 (BODMAS).",
-      "as": "সংকেতবোৰ প্ৰতিস্থাপন কৰিলে 7 × 6 + 3 ÷ 3, 7 - 6 / 3 + 3 = 8 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 7 × 6 + 3 ÷ 3 becomes 7 - 6 ÷ 3 + 3, and with multiplication and division before addition and subtraction that is 8. '10/3' is not the answer: that is what you get by working straight from left to right and ignoring that multiplication and division come first. '22' is not the answer: that value does not come from 7 - 6 ÷ 3 + 3, which is 8. '-47/6' is not the answer: that value does not come from 7 - 6 ÷ 3 + 3, which is 8. Check: 7 - 6 ÷ 3 + 3 = 8.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 7 × 6 + 3 ÷ 3 ৰ পৰা 7 - 6 ÷ 3 + 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 8 পোৱা যায়। '10/3' উত্তৰ নহয়: সেয়া বাওঁফালৰ পৰা পোনে পোনে হিচাপ কৰিলে পোৱা মান, পূৰণ-হৰণ আগত আহে বুলি নাভাবি। '22' উত্তৰ নহয়: সেই মান 7 - 6 ÷ 3 + 3 ৰ পৰা নাহে, যাৰ মান 8। '-47/6' উত্তৰ নহয়: সেই মান 7 - 6 ÷ 3 + 3 ৰ পৰা নাহে, যাৰ মান 8। পৰীক্ষা: 7 - 6 ÷ 3 + 3 = 8।"
     }
   },
   {
@@ -547,146 +547,146 @@
     },
     "options": [
       {
-        "en": "+ and −",
-        "as": "+ and −"
+        "en": "+ and -",
+        "as": "+ আৰু -"
       },
       {
         "en": "+ and ×",
-        "as": "+ and ×"
+        "as": "+ আৰু ×"
       },
       {
         "en": "+ and ÷",
-        "as": "+ and ÷"
+        "as": "+ আৰু ÷"
       },
       {
-        "en": "− and ×",
-        "as": "− and ×"
+        "en": "- and ×",
+        "as": "- আৰু ×"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Interchanging + and × gives 2 × 3 + 3, which is true.",
-      "as": "+ and × সলনি কৰিলে 2 × 3 + 3 পোৱা যায়, যি সত্য।"
+      "en": "Swapping the two signs in 2 + 3 × 3 turns it into 2 × 3 + 3, which is 9. The other offered swaps do not: + and - gives -7; + and ÷ gives 2; - and × gives 2. '+ and -' is not the answer: it turns the statement into 2 - 3 × 3, which is -7, not 9. '+ and ÷' is not the answer: it turns the statement into 2 ÷ 3 × 3, which is 2, not 9. '- and ×' is not the answer: it turns the statement into 2 + 3 - 3, which is 2, not 9. Check: 2 × 3 + 3 = 9.",
+      "as": "2 + 3 × 3 ত দুই চিহ্ন সলনি কৰিলে 2 × 3 + 3 হয়, যি 9। বাকী বিকল্পে নিদিয়ে: + and - ৰে -7 হয়; + and ÷ ৰে 2 হয়; - and × ৰে 2 হয়। '+ and -' উত্তৰ নহয়: ই বিবৃতিটো 2 - 3 × 3 কৰে, যাৰ মান -7, 9 নহয়। '+ and ÷' উত্তৰ নহয়: ই বিবৃতিটো 2 ÷ 3 × 3 কৰে, যাৰ মান 2, 9 নহয়। '- and ×' উত্তৰ নহয়: ই বিবৃতিটো 2 + 3 - 3 কৰে, যাৰ মান 2, 9 নহয়। পৰীক্ষা: 2 × 3 + 3 = 9।"
     }
   },
   {
     "id": "mathematical-operations-020",
     "q": {
-      "en": "Which interchange of signs makes the equation correct: 9 − 9 + 6 = 7?",
-      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 9 − 9 + 6 = 7?"
+      "en": "Which interchange of signs makes the equation correct: 9 - 9 + 6 = 7?",
+      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 9 - 9 + 6 = 7?"
     },
     "options": [
       {
-        "en": "+ and −",
-        "as": "+ and −"
+        "en": "+ and -",
+        "as": "+ আৰু -"
       },
       {
-        "en": "− and ÷",
-        "as": "− and ÷"
+        "en": "- and ÷",
+        "as": "- আৰু ÷"
       },
       {
         "en": "+ and ×",
-        "as": "+ and ×"
+        "as": "+ আৰু ×"
       },
       {
         "en": "+ and ÷",
-        "as": "+ and ÷"
+        "as": "+ আৰু ÷"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Interchanging − and ÷ gives 9 ÷ 9 + 6, which is true.",
-      "as": "− and ÷ সলনি কৰিলে 9 ÷ 9 + 6 পোৱা যায়, যি সত্য।"
+      "en": "Swapping the two signs in 9 - 9 + 6 turns it into 9 ÷ 9 + 6, which is 7. The other offered swaps do not: + and - gives 12; + and × gives -45; + and ÷ gives 15/2. '+ and -' is not the answer: it turns the statement into 9 + 9 - 6, which is 12, not 7. '+ and ×' is not the answer: it turns the statement into 9 - 9 × 6, which is -45, not 7. '+ and ÷' is not the answer: it turns the statement into 9 - 9 ÷ 6, which is 15/2, not 7. Check: 9 ÷ 9 + 6 = 7.",
+      "as": "9 - 9 + 6 ত দুই চিহ্ন সলনি কৰিলে 9 ÷ 9 + 6 হয়, যি 7। বাকী বিকল্পে নিদিয়ে: + and - ৰে 12 হয়; + and × ৰে -45 হয়; + and ÷ ৰে 15/2 হয়। '+ and -' উত্তৰ নহয়: ই বিবৃতিটো 9 + 9 - 6 কৰে, যাৰ মান 12, 7 নহয়। '+ and ×' উত্তৰ নহয়: ই বিবৃতিটো 9 - 9 × 6 কৰে, যাৰ মান -45, 7 নহয়। '+ and ÷' উত্তৰ নহয়: ই বিবৃতিটো 9 - 9 ÷ 6 কৰে, যাৰ মান 15/2, 7 নহয়। পৰীক্ষা: 9 ÷ 9 + 6 = 7।"
     }
   },
   {
     "id": "mathematical-operations-021",
     "q": {
-      "en": "Which interchange of signs makes the equation correct: 7 − 7 + 3 = 4?",
-      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 7 − 7 + 3 = 4?"
+      "en": "Which interchange of signs makes the equation correct: 7 - 7 + 3 = 4?",
+      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 7 - 7 + 3 = 4?"
     },
     "options": [
       {
-        "en": "+ and −",
-        "as": "+ and −"
+        "en": "+ and -",
+        "as": "+ আৰু -"
       },
       {
         "en": "+ and ×",
-        "as": "+ and ×"
+        "as": "+ আৰু ×"
       },
       {
-        "en": "− and ÷",
-        "as": "− and ÷"
+        "en": "- and ÷",
+        "as": "- আৰু ÷"
       },
       {
         "en": "+ and ÷",
-        "as": "+ and ÷"
+        "as": "+ আৰু ÷"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Interchanging − and ÷ gives 7 ÷ 7 + 3, which is true.",
-      "as": "− and ÷ সলনি কৰিলে 7 ÷ 7 + 3 পোৱা যায়, যি সত্য।"
+      "en": "Swapping the two signs in 7 - 7 + 3 turns it into 7 ÷ 7 + 3, which is 4. The other offered swaps do not: + and - gives 11; + and × gives -14; + and ÷ gives 14/3. '+ and -' is not the answer: it turns the statement into 7 + 7 - 3, which is 11, not 4. '+ and ×' is not the answer: it turns the statement into 7 - 7 × 3, which is -14, not 4. '+ and ÷' is not the answer: it turns the statement into 7 - 7 ÷ 3, which is 14/3, not 4. Check: 7 ÷ 7 + 3 = 4.",
+      "as": "7 - 7 + 3 ত দুই চিহ্ন সলনি কৰিলে 7 ÷ 7 + 3 হয়, যি 4। বাকী বিকল্পে নিদিয়ে: + and - ৰে 11 হয়; + and × ৰে -14 হয়; + and ÷ ৰে 14/3 হয়। '+ and -' উত্তৰ নহয়: ই বিবৃতিটো 7 + 7 - 3 কৰে, যাৰ মান 11, 4 নহয়। '+ and ×' উত্তৰ নহয়: ই বিবৃতিটো 7 - 7 × 3 কৰে, যাৰ মান -14, 4 নহয়। '+ and ÷' উত্তৰ নহয়: ই বিবৃতিটো 7 - 7 ÷ 3 কৰে, যাৰ মান 14/3, 4 নহয়। পৰীক্ষা: 7 ÷ 7 + 3 = 4।"
     }
   },
   {
     "id": "mathematical-operations-022",
     "q": {
-      "en": "Which interchange of signs makes the equation correct: 8 − 2 + 4 = 8?",
-      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 8 − 2 + 4 = 8?"
+      "en": "Which interchange of signs makes the equation correct: 8 - 2 + 4 = 8?",
+      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 8 - 2 + 4 = 8?"
     },
     "options": [
       {
-        "en": "+ and −",
-        "as": "+ and −"
+        "en": "+ and -",
+        "as": "+ আৰু -"
       },
       {
         "en": "+ and ×",
-        "as": "+ and ×"
+        "as": "+ আৰু ×"
       },
       {
         "en": "+ and ÷",
-        "as": "+ and ÷"
+        "as": "+ আৰু ÷"
       },
       {
-        "en": "− and ÷",
-        "as": "− and ÷"
+        "en": "- and ÷",
+        "as": "- আৰু ÷"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Interchanging − and ÷ gives 8 ÷ 2 + 4, which is true.",
-      "as": "− and ÷ সলনি কৰিলে 8 ÷ 2 + 4 পোৱা যায়, যি সত্য।"
+      "en": "Swapping the two signs in 8 - 2 + 4 turns it into 8 ÷ 2 + 4, which is 8. The other offered swaps do not: + and - gives 6; + and × gives 0; + and ÷ gives 15/2. '+ and -' is not the answer: it turns the statement into 8 + 2 - 4, which is 6, not 8. '+ and ×' is not the answer: it turns the statement into 8 - 2 × 4, which is 0, not 8. '+ and ÷' is not the answer: it turns the statement into 8 - 2 ÷ 4, which is 15/2, not 8. Check: 8 ÷ 2 + 4 = 8.",
+      "as": "8 - 2 + 4 ত দুই চিহ্ন সলনি কৰিলে 8 ÷ 2 + 4 হয়, যি 8। বাকী বিকল্পে নিদিয়ে: + and - ৰে 6 হয়; + and × ৰে 0 হয়; + and ÷ ৰে 15/2 হয়। '+ and -' উত্তৰ নহয়: ই বিবৃতিটো 8 + 2 - 4 কৰে, যাৰ মান 6, 8 নহয়। '+ and ×' উত্তৰ নহয়: ই বিবৃতিটো 8 - 2 × 4 কৰে, যাৰ মান 0, 8 নহয়। '+ and ÷' উত্তৰ নহয়: ই বিবৃতিটো 8 - 2 ÷ 4 কৰে, যাৰ মান 15/2, 8 নহয়। পৰীক্ষা: 8 ÷ 2 + 4 = 8।"
     }
   },
   {
     "id": "mathematical-operations-023",
     "q": {
-      "en": "Which interchange of signs makes the equation correct: 6 − 3 + 4 = 6?",
-      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 6 − 3 + 4 = 6?"
+      "en": "Which interchange of signs makes the equation correct: 6 - 3 + 4 = 6?",
+      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 6 - 3 + 4 = 6?"
     },
     "options": [
       {
-        "en": "− and ÷",
-        "as": "− and ÷"
+        "en": "- and ÷",
+        "as": "- আৰু ÷"
       },
       {
-        "en": "+ and −",
-        "as": "+ and −"
+        "en": "+ and -",
+        "as": "+ আৰু -"
       },
       {
         "en": "+ and ×",
-        "as": "+ and ×"
+        "as": "+ আৰু ×"
       },
       {
         "en": "+ and ÷",
-        "as": "+ and ÷"
+        "as": "+ আৰু ÷"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Interchanging − and ÷ gives 6 ÷ 3 + 4, which is true.",
-      "as": "− and ÷ সলনি কৰিলে 6 ÷ 3 + 4 পোৱা যায়, যি সত্য।"
+      "en": "Swapping the two signs in 6 - 3 + 4 turns it into 6 ÷ 3 + 4, which is 6. The other offered swaps do not: + and - gives 5; + and × gives -6; + and ÷ gives 21/4. '+ and -' is not the answer: it turns the statement into 6 + 3 - 4, which is 5, not 6. '+ and ×' is not the answer: it turns the statement into 6 - 3 × 4, which is -6, not 6. '+ and ÷' is not the answer: it turns the statement into 6 - 3 ÷ 4, which is 21/4, not 6. Check: 6 ÷ 3 + 4 = 6.",
+      "as": "6 - 3 + 4 ত দুই চিহ্ন সলনি কৰিলে 6 ÷ 3 + 4 হয়, যি 6। বাকী বিকল্পে নিদিয়ে: + and - ৰে 5 হয়; + and × ৰে -6 হয়; + and ÷ ৰে 21/4 হয়। '+ and -' উত্তৰ নহয়: ই বিবৃতিটো 6 + 3 - 4 কৰে, যাৰ মান 5, 6 নহয়। '+ and ×' উত্তৰ নহয়: ই বিবৃতিটো 6 - 3 × 4 কৰে, যাৰ মান -6, 6 নহয়। '+ and ÷' উত্তৰ নহয়: ই বিবৃতিটো 6 - 3 ÷ 4 কৰে, যাৰ মান 21/4, 6 নহয়। পৰীক্ষা: 6 ÷ 3 + 4 = 6।"
     }
   },
   {
@@ -697,56 +697,56 @@
     },
     "options": [
       {
-        "en": "+ and −",
-        "as": "+ and −"
+        "en": "+ and -",
+        "as": "+ আৰু -"
       },
       {
         "en": "+ and ×",
-        "as": "+ and ×"
+        "as": "+ আৰু ×"
       },
       {
         "en": "+ and ÷",
-        "as": "+ and ÷"
+        "as": "+ আৰু ÷"
       },
       {
-        "en": "− and ×",
-        "as": "− and ×"
+        "en": "- and ×",
+        "as": "- আৰু ×"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Interchanging + and × gives 3 × 4 + 4, which is true.",
-      "as": "+ and × সলনি কৰিলে 3 × 4 + 4 পোৱা যায়, যি সত্য।"
+      "en": "Swapping the two signs in 3 + 4 × 4 turns it into 3 × 4 + 4, which is 16. The other offered swaps do not: + and - gives -13; + and ÷ gives 3; - and × gives 3. '+ and -' is not the answer: it turns the statement into 3 - 4 × 4, which is -13, not 16. '+ and ÷' is not the answer: it turns the statement into 3 ÷ 4 × 4, which is 3, not 16. '- and ×' is not the answer: it turns the statement into 3 + 4 - 4, which is 3, not 16. Check: 3 × 4 + 4 = 16.",
+      "as": "3 + 4 × 4 ত দুই চিহ্ন সলনি কৰিলে 3 × 4 + 4 হয়, যি 16। বাকী বিকল্পে নিদিয়ে: + and - ৰে -13 হয়; + and ÷ ৰে 3 হয়; - and × ৰে 3 হয়। '+ and -' উত্তৰ নহয়: ই বিবৃতিটো 3 - 4 × 4 কৰে, যাৰ মান -13, 16 নহয়। '+ and ÷' উত্তৰ নহয়: ই বিবৃতিটো 3 ÷ 4 × 4 কৰে, যাৰ মান 3, 16 নহয়। '- and ×' উত্তৰ নহয়: ই বিবৃতিটো 3 + 4 - 4 কৰে, যাৰ মান 3, 16 নহয়। পৰীক্ষা: 3 × 4 + 4 = 16।"
     }
   },
   {
     "id": "mathematical-operations-025",
     "q": {
-      "en": "Which interchange of signs makes the equation correct: 7 − 6 ÷ 7 = 8?",
-      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 7 − 6 ÷ 7 = 8?"
+      "en": "Which interchange of signs makes the equation correct: 7 - 6 ÷ 7 = 8?",
+      "as": "কোন চিহ্ন সলনিয়ে সমীকৰণটো শুদ্ধ কৰে: 7 - 6 ÷ 7 = 8?"
     },
     "options": [
       {
-        "en": "+ and −",
-        "as": "+ and −"
+        "en": "+ and -",
+        "as": "+ আৰু -"
       },
       {
         "en": "+ and ÷",
-        "as": "+ and ÷"
+        "as": "+ আৰু ÷"
       },
       {
         "en": "+ and ×",
-        "as": "+ and ×"
+        "as": "+ আৰু ×"
       },
       {
-        "en": "− and ×",
-        "as": "− and ×"
+        "en": "- and ×",
+        "as": "- আৰু ×"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Interchanging + and ÷ gives 7 − 6 + 7, which is true.",
-      "as": "+ and ÷ সলনি কৰিলে 7 − 6 + 7 পোৱা যায়, যি সত্য।"
+      "en": "Swapping the two signs in 7 - 6 ÷ 7 turns it into 7 - 6 + 7, which is 8. The other offered swaps do not: + and - gives 55/7; + and × gives 43/7; - and × gives 6. '+ and -' is not the answer: it turns the statement into 7 + 6 ÷ 7, which is 55/7, not 8. '+ and ×' is not the answer: it turns the statement into 7 - 6 ÷ 7, which is 43/7, not 8. '- and ×' is not the answer: it turns the statement into 7 × 6 ÷ 7, which is 6, not 8. Check: 7 - 6 + 7 = 8.",
+      "as": "7 - 6 ÷ 7 ত দুই চিহ্ন সলনি কৰিলে 7 - 6 + 7 হয়, যি 8। বাকী বিকল্পে নিদিয়ে: + and - ৰে 55/7 হয়; + and × ৰে 43/7 হয়; - and × ৰে 6 হয়। '+ and -' উত্তৰ নহয়: ই বিবৃতিটো 7 + 6 ÷ 7 কৰে, যাৰ মান 55/7, 8 নহয়। '+ and ×' উত্তৰ নহয়: ই বিবৃতিটো 7 - 6 ÷ 7 কৰে, যাৰ মান 43/7, 8 নহয়। '- and ×' উত্তৰ নহয়: ই বিবৃতিটো 7 × 6 ÷ 7 কৰে, যাৰ মান 6, 8 নহয়। পৰীক্ষা: 7 - 6 + 7 = 8।"
     }
   },
   {
@@ -758,25 +758,25 @@
     "options": [
       {
         "en": "× and ÷",
-        "as": "× and ÷"
+        "as": "× আৰু ÷"
       },
       {
-        "en": "+ and −",
-        "as": "+ and −"
+        "en": "+ and -",
+        "as": "+ আৰু -"
       },
       {
         "en": "+ and ×",
-        "as": "+ and ×"
+        "as": "+ আৰু ×"
       },
       {
         "en": "+ and ÷",
-        "as": "+ and ÷"
+        "as": "+ আৰু ÷"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Interchanging × and ÷ gives 4 × 3 ÷ 4, which is true.",
-      "as": "× and ÷ সলনি কৰিলে 4 × 3 ÷ 4 পোৱা যায়, যি সত্য।"
+      "en": "Swapping the two signs in 4 ÷ 3 × 4 turns it into 4 × 3 ÷ 4, which is 3. The other offered swaps do not: + and - gives 16/3; + and × gives 16/3; + and ÷ gives 16. '+ and -' is not the answer: it turns the statement into 4 ÷ 3 × 4, which is 16/3, not 3. '+ and ×' is not the answer: it turns the statement into 4 ÷ 3 + 4, which is 16/3, not 3. '+ and ÷' is not the answer: it turns the statement into 4 + 3 × 4, which is 16, not 3. Check: 4 × 3 ÷ 4 = 3.",
+      "as": "4 ÷ 3 × 4 ত দুই চিহ্ন সলনি কৰিলে 4 × 3 ÷ 4 হয়, যি 3। বাকী বিকল্পে নিদিয়ে: + and - ৰে 16/3 হয়; + and × ৰে 16/3 হয়; + and ÷ ৰে 16 হয়। '+ and -' উত্তৰ নহয়: ই বিবৃতিটো 4 ÷ 3 × 4 কৰে, যাৰ মান 16/3, 3 নহয়। '+ and ×' উত্তৰ নহয়: ই বিবৃতিটো 4 ÷ 3 + 4 কৰে, যাৰ মান 16/3, 3 নহয়। '+ and ÷' উত্তৰ নহয়: ই বিবৃতিটো 4 + 3 × 4 কৰে, যাৰ মান 16, 3 নহয়। পৰীক্ষা: 4 × 3 ÷ 4 = 3।"
     }
   },
   {
@@ -791,8 +791,8 @@
         "as": "+"
       },
       {
-        "en": "−",
-        "as": "−"
+        "en": "-",
+        "as": "-"
       },
       {
         "en": "÷",
@@ -805,8 +805,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With × in the blank, 6 × 2 = 12 holds.",
-      "as": "খালী ঠাইত × দিলে 6 × 2 = 12 খাটে।"
+      "en": "Each sign is tried in the blank: × gives 12, while + gives 8; - gives 4; ÷ gives 3. Only × produces 12. '+' is not the answer: it gives 8, not 12. '-' is not the answer: it gives 4, not 12. '÷' is not the answer: it gives 3, not 12. Check: 6 × 2 = 12.",
+      "as": "ৰিক্ত ঠাইত প্ৰতিটো চিহ্ন ৰখি চোৱা হয়: × ৰে 12 পোৱা যায়, আনহাতে + gives 8; - gives 4; ÷ gives 3। কেৱল × এ 12 দিয়ে। '+' উত্তৰ নহয়: ই 8 দিয়ে, 12 নহয়। '-' উত্তৰ নহয়: ই 4 দিয়ে, 12 নহয়। '÷' উত্তৰ নহয়: ই 3 দিয়ে, 12 নহয়। পৰীক্ষা: 6 × 2 = 12।"
     }
   },
   {
@@ -825,8 +825,8 @@
         "as": "+"
       },
       {
-        "en": "−",
-        "as": "−"
+        "en": "-",
+        "as": "-"
       },
       {
         "en": "×",
@@ -835,8 +835,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With ÷ in the blank, 15 ÷ 5 = 3 holds.",
-      "as": "খালী ঠাইত ÷ দিলে 15 ÷ 5 = 3 খাটে।"
+      "en": "Each sign is tried in the blank: ÷ gives 3, while + gives 20; - gives 10; × gives 75. Only ÷ produces 3. '+' is not the answer: it gives 20, not 3. '-' is not the answer: it gives 10, not 3. '×' is not the answer: it gives 75, not 3. Check: 15 ÷ 5 = 3.",
+      "as": "ৰিক্ত ঠাইত প্ৰতিটো চিহ্ন ৰখি চোৱা হয়: ÷ ৰে 3 পোৱা যায়, আনহাতে + gives 20; - gives 10; × gives 75। কেৱল ÷ এ 3 দিয়ে। '+' উত্তৰ নহয়: ই 20 দিয়ে, 3 নহয়। '-' উত্তৰ নহয়: ই 10 দিয়ে, 3 নহয়। '×' উত্তৰ নহয়: ই 75 দিয়ে, 3 নহয়। পৰীক্ষা: 15 ÷ 5 = 3।"
     }
   },
   {
@@ -847,8 +847,8 @@
     },
     "options": [
       {
-        "en": "−",
-        "as": "−"
+        "en": "-",
+        "as": "-"
       },
       {
         "en": "+",
@@ -865,8 +865,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With + in the blank, 9 + 4 = 13 holds.",
-      "as": "খালী ঠাইত + দিলে 9 + 4 = 13 খাটে।"
+      "en": "Each sign is tried in the blank: + gives 13, while - gives 5; × gives 36; ÷ gives 9/4. Only + produces 13. '-' is not the answer: it gives 5, not 13. '×' is not the answer: it gives 36, not 13. '÷' is not the answer: it gives 9/4, not 13. Check: 9 + 4 = 13.",
+      "as": "ৰিক্ত ঠাইত প্ৰতিটো চিহ্ন ৰখি চোৱা হয়: + ৰে 13 পোৱা যায়, আনহাতে - gives 5; × gives 36; ÷ gives 9/4। কেৱল + এ 13 দিয়ে। '-' উত্তৰ নহয়: ই 5 দিয়ে, 13 নহয়। '×' উত্তৰ নহয়: ই 36 দিয়ে, 13 নহয়। '÷' উত্তৰ নহয়: ই 9/4 দিয়ে, 13 নহয়। পৰীক্ষা: 9 + 4 = 13।"
     }
   },
   {
@@ -881,8 +881,8 @@
         "as": "+"
       },
       {
-        "en": "−",
-        "as": "−"
+        "en": "-",
+        "as": "-"
       },
       {
         "en": "×",
@@ -895,8 +895,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With − in the blank, 20 − 8 = 12 holds.",
-      "as": "খালী ঠাইত − দিলে 20 − 8 = 12 খাটে।"
+      "en": "Each sign is tried in the blank: - gives 12, while + gives 28; × gives 160; ÷ gives 5/2. Only - produces 12. '+' is not the answer: it gives 28, not 12. '×' is not the answer: it gives 160, not 12. '÷' is not the answer: it gives 5/2, not 12. Check: 20 - 8 = 12.",
+      "as": "ৰিক্ত ঠাইত প্ৰতিটো চিহ্ন ৰখি চোৱা হয়: - ৰে 12 পোৱা যায়, আনহাতে + gives 28; × gives 160; ÷ gives 5/2। কেৱল - এ 12 দিয়ে। '+' উত্তৰ নহয়: ই 28 দিয়ে, 12 নহয়। '×' উত্তৰ নহয়: ই 160 দিয়ে, 12 নহয়। '÷' উত্তৰ নহয়: ই 5/2 দিয়ে, 12 নহয়। পৰীক্ষা: 20 - 8 = 12।"
     }
   },
   {
@@ -915,8 +915,8 @@
         "as": "×"
       },
       {
-        "en": "−",
-        "as": "−"
+        "en": "-",
+        "as": "-"
       },
       {
         "en": "÷",
@@ -925,8 +925,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With × in the blank, 7 × 7 = 49 holds.",
-      "as": "খালী ঠাইত × দিলে 7 × 7 = 49 খাটে।"
+      "en": "Each sign is tried in the blank: × gives 49, while + gives 14; - gives 0; ÷ gives 1. Only × produces 49. '+' is not the answer: it gives 14, not 49. '-' is not the answer: it gives 0, not 49. '÷' is not the answer: it gives 1, not 49. Check: 7 × 7 = 49.",
+      "as": "ৰিক্ত ঠাইত প্ৰতিটো চিহ্ন ৰখি চোৱা হয়: × ৰে 49 পোৱা যায়, আনহাতে + gives 14; - gives 0; ÷ gives 1। কেৱল × এ 49 দিয়ে। '+' উত্তৰ নহয়: ই 14 দিয়ে, 49 নহয়। '-' উত্তৰ নহয়: ই 0 দিয়ে, 49 নহয়। '÷' উত্তৰ নহয়: ই 1 দিয়ে, 49 নহয়। পৰীক্ষা: 7 × 7 = 49।"
     }
   },
   {
@@ -941,8 +941,8 @@
         "as": "+"
       },
       {
-        "en": "−",
-        "as": "−"
+        "en": "-",
+        "as": "-"
       },
       {
         "en": "×",
@@ -955,8 +955,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With ÷ in the blank, 24 ÷ 6 = 4 holds.",
-      "as": "খালী ঠাইত ÷ দিলে 24 ÷ 6 = 4 খাটে।"
+      "en": "Each sign is tried in the blank: ÷ gives 4, while + gives 30; - gives 18; × gives 144. Only ÷ produces 4. '+' is not the answer: it gives 30, not 4. '-' is not the answer: it gives 18, not 4. '×' is not the answer: it gives 144, not 4. Check: 24 ÷ 6 = 4.",
+      "as": "ৰিক্ত ঠাইত প্ৰতিটো চিহ্ন ৰখি চোৱা হয়: ÷ ৰে 4 পোৱা যায়, আনহাতে + gives 30; - gives 18; × gives 144। কেৱল ÷ এ 4 দিয়ে। '+' উত্তৰ নহয়: ই 30 দিয়ে, 4 নহয়। '-' উত্তৰ নহয়: ই 18 দিয়ে, 4 নহয়। '×' উত্তৰ নহয়: ই 144 দিয়ে, 4 নহয়। পৰীক্ষা: 24 ÷ 6 = 4।"
     }
   },
   {
@@ -967,8 +967,8 @@
     },
     "options": [
       {
-        "en": "−",
-        "as": "−"
+        "en": "-",
+        "as": "-"
       },
       {
         "en": "×",
@@ -985,8 +985,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With + in the blank, 11 + 6 = 17 holds.",
-      "as": "খালী ঠাইত + দিলে 11 + 6 = 17 খাটে।"
+      "en": "Each sign is tried in the blank: + gives 17, while - gives 5; × gives 66; ÷ gives 11/6. Only + produces 17. '-' is not the answer: it gives 5, not 17. '×' is not the answer: it gives 66, not 17. '÷' is not the answer: it gives 11/6, not 17. Check: 11 + 6 = 17.",
+      "as": "ৰিক্ত ঠাইত প্ৰতিটো চিহ্ন ৰখি চোৱা হয়: + ৰে 17 পোৱা যায়, আনহাতে - gives 5; × gives 66; ÷ gives 11/6। কেৱল + এ 17 দিয়ে। '-' উত্তৰ নহয়: ই 5 দিয়ে, 17 নহয়। '×' উত্তৰ নহয়: ই 66 দিয়ে, 17 নহয়। '÷' উত্তৰ নহয়: ই 11/6 দিয়ে, 17 নহয়। পৰীক্ষা: 11 + 6 = 17।"
     }
   },
   {
@@ -997,8 +997,8 @@
     },
     "options": [
       {
-        "en": "−",
-        "as": "−"
+        "en": "-",
+        "as": "-"
       },
       {
         "en": "+",
@@ -1015,15 +1015,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With − in the blank, 18 − 9 = 9 holds.",
-      "as": "খালী ঠাইত − দিলে 18 − 9 = 9 খাটে।"
+      "en": "Each sign is tried in the blank: - gives 9, while + gives 27; × gives 162; ÷ gives 2. Only - produces 9. '+' is not the answer: it gives 27, not 9. '×' is not the answer: it gives 162, not 9. '÷' is not the answer: it gives 2, not 9. Check: 18 - 9 = 9.",
+      "as": "ৰিক্ত ঠাইত প্ৰতিটো চিহ্ন ৰখি চোৱা হয়: - ৰে 9 পোৱা যায়, আনহাতে + gives 27; × gives 162; ÷ gives 2। কেৱল - এ 9 দিয়ে। '+' উত্তৰ নহয়: ই 27 দিয়ে, 9 নহয়। '×' উত্তৰ নহয়: ই 162 দিয়ে, 9 নহয়। '÷' উত্তৰ নহয়: ই 2 দিয়ে, 9 নহয়। পৰীক্ষা: 18 - 9 = 9।"
     }
   },
   {
     "id": "mathematical-operations-035",
     "q": {
-      "en": "If P means +, Q means −, R means × and S means ÷, then 12 P 4 R 3 = ?",
-      "as": "যদি P means +, Q means −, R means × and S means ÷, তেন্তে 12 P 4 R 3 = ?"
+      "en": "If P means +, Q means -, R means × and S means ÷, then 12 P 4 R 3 = ?",
+      "as": "যদি P means +, Q means -, R means × and S means ÷, তেন্তে 12 P 4 R 3 = ?"
     },
     "options": [
       {
@@ -1045,15 +1045,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Decoding, 12 P 4 R 3 becomes 12 + 4 * 3 = 24.",
-      "as": "অৱসংকেতন কৰিলে 12 P 4 R 3, 12 + 4 * 3 = 24 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 12 P 4 R 3 becomes 12 + 4 × 3, and with multiplication and division before addition and subtraction that is 24. '25' is not the answer: that value does not come from 12 + 4 × 3, which is 24. '26' is not the answer: that value does not come from 12 + 4 × 3, which is 24. '27' is not the answer: that value does not come from 12 + 4 × 3, which is 24. Check: 12 + 4 × 3 = 24.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 12 P 4 R 3 ৰ পৰা 12 + 4 × 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 24 পোৱা যায়। '25' উত্তৰ নহয়: সেই মান 12 + 4 × 3 ৰ পৰা নাহে, যাৰ মান 24। '26' উত্তৰ নহয়: সেই মান 12 + 4 × 3 ৰ পৰা নাহে, যাৰ মান 24। '27' উত্তৰ নহয়: সেই মান 12 + 4 × 3 ৰ পৰা নাহে, যাৰ মান 24। পৰীক্ষা: 12 + 4 × 3 = 24।"
     }
   },
   {
     "id": "mathematical-operations-036",
     "q": {
-      "en": "If P means +, Q means −, R means × and S means ÷, then 18 S 3 P 5 = ?",
-      "as": "যদি P means +, Q means −, R means × and S means ÷, তেন্তে 18 S 3 P 5 = ?"
+      "en": "If P means +, Q means -, R means × and S means ÷, then 18 S 3 P 5 = ?",
+      "as": "যদি P means +, Q means -, R means × and S means ÷, তেন্তে 18 S 3 P 5 = ?"
     },
     "options": [
       {
@@ -1075,15 +1075,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Decoding, 18 S 3 P 5 becomes 18 / 3 + 5 = 11.",
-      "as": "অৱসংকেতন কৰিলে 18 S 3 P 5, 18 / 3 + 5 = 11 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 18 S 3 P 5 becomes 18 ÷ 3 + 5, and with multiplication and division before addition and subtraction that is 11. '12' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. '13' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. '14' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. Check: 18 ÷ 3 + 5 = 11.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 18 S 3 P 5 ৰ পৰা 18 ÷ 3 + 5 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 11 পোৱা যায়। '12' উত্তৰ নহয়: সেই মান 18 ÷ 3 + 5 ৰ পৰা নাহে, যাৰ মান 11। '13' উত্তৰ নহয়: সেই মান 18 ÷ 3 + 5 ৰ পৰা নাহে, যাৰ মান 11। '14' উত্তৰ নহয়: সেই মান 18 ÷ 3 + 5 ৰ পৰা নাহে, যাৰ মান 11। পৰীক্ষা: 18 ÷ 3 + 5 = 11।"
     }
   },
   {
     "id": "mathematical-operations-037",
     "q": {
-      "en": "If P means +, Q means −, R means × and S means ÷, then 9 R 2 Q 4 = ?",
-      "as": "যদি P means +, Q means −, R means × and S means ÷, তেন্তে 9 R 2 Q 4 = ?"
+      "en": "If P means +, Q means -, R means × and S means ÷, then 9 R 2 Q 4 = ?",
+      "as": "যদি P means +, Q means -, R means × and S means ÷, তেন্তে 9 R 2 Q 4 = ?"
     },
     "options": [
       {
@@ -1105,15 +1105,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Decoding, 9 R 2 Q 4 becomes 9 * 2 - 4 = 14.",
-      "as": "অৱসংকেতন কৰিলে 9 R 2 Q 4, 9 * 2 - 4 = 14 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 9 R 2 Q 4 becomes 9 × 2 - 4, and with multiplication and division before addition and subtraction that is 14. '15' is not the answer: that value does not come from 9 × 2 - 4, which is 14. '16' is not the answer: that value does not come from 9 × 2 - 4, which is 14. '17' is not the answer: that value does not come from 9 × 2 - 4, which is 14. Check: 9 × 2 - 4 = 14.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 9 R 2 Q 4 ৰ পৰা 9 × 2 - 4 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 14 পোৱা যায়। '15' উত্তৰ নহয়: সেই মান 9 × 2 - 4 ৰ পৰা নাহে, যাৰ মান 14। '16' উত্তৰ নহয়: সেই মান 9 × 2 - 4 ৰ পৰা নাহে, যাৰ মান 14। '17' উত্তৰ নহয়: সেই মান 9 × 2 - 4 ৰ পৰা নাহে, যাৰ মান 14। পৰীক্ষা: 9 × 2 - 4 = 14।"
     }
   },
   {
     "id": "mathematical-operations-038",
     "q": {
-      "en": "If P means +, Q means −, R means × and S means ÷, then 24 Q 6 R 2 = ?",
-      "as": "যদি P means +, Q means −, R means × and S means ÷, তেন্তে 24 Q 6 R 2 = ?"
+      "en": "If P means +, Q means -, R means × and S means ÷, then 24 Q 6 R 2 = ?",
+      "as": "যদি P means +, Q means -, R means × and S means ÷, তেন্তে 24 Q 6 R 2 = ?"
     },
     "options": [
       {
@@ -1135,15 +1135,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Decoding, 24 Q 6 R 2 becomes 24 - 6 * 2 = 12.",
-      "as": "অৱসংকেতন কৰিলে 24 Q 6 R 2, 24 - 6 * 2 = 12 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 24 Q 6 R 2 becomes 24 - 6 × 2, and with multiplication and division before addition and subtraction that is 12. '13' is not the answer: that value does not come from 24 - 6 × 2, which is 12. '14' is not the answer: that value does not come from 24 - 6 × 2, which is 12. '15' is not the answer: that value does not come from 24 - 6 × 2, which is 12. Check: 24 - 6 × 2 = 12.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 24 Q 6 R 2 ৰ পৰা 24 - 6 × 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 12 পোৱা যায়। '13' উত্তৰ নহয়: সেই মান 24 - 6 × 2 ৰ পৰা নাহে, যাৰ মান 12। '14' উত্তৰ নহয়: সেই মান 24 - 6 × 2 ৰ পৰা নাহে, যাৰ মান 12। '15' উত্তৰ নহয়: সেই মান 24 - 6 × 2 ৰ পৰা নাহে, যাৰ মান 12। পৰীক্ষা: 24 - 6 × 2 = 12।"
     }
   },
   {
     "id": "mathematical-operations-039",
     "q": {
-      "en": "If A means ×, B means ÷, C means + and D means −, then 12 C 4 A 3 = ?",
-      "as": "যদি A means ×, B means ÷, C means + and D means −, তেন্তে 12 C 4 A 3 = ?"
+      "en": "If A means ×, B means ÷, C means + and D means -, then 12 C 4 A 3 = ?",
+      "as": "যদি A means ×, B means ÷, C means + and D means -, তেন্তে 12 C 4 A 3 = ?"
     },
     "options": [
       {
@@ -1165,15 +1165,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Decoding, 12 C 4 A 3 becomes 12 + 4 * 3 = 24.",
-      "as": "অৱসংকেতন কৰিলে 12 C 4 A 3, 12 + 4 * 3 = 24 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 12 C 4 A 3 becomes 12 + 4 × 3, and with multiplication and division before addition and subtraction that is 24. '25' is not the answer: that value does not come from 12 + 4 × 3, which is 24. '26' is not the answer: that value does not come from 12 + 4 × 3, which is 24. '27' is not the answer: that value does not come from 12 + 4 × 3, which is 24. Check: 12 + 4 × 3 = 24.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 12 C 4 A 3 ৰ পৰা 12 + 4 × 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 24 পোৱা যায়। '25' উত্তৰ নহয়: সেই মান 12 + 4 × 3 ৰ পৰা নাহে, যাৰ মান 24। '26' উত্তৰ নহয়: সেই মান 12 + 4 × 3 ৰ পৰা নাহে, যাৰ মান 24। '27' উত্তৰ নহয়: সেই মান 12 + 4 × 3 ৰ পৰা নাহে, যাৰ মান 24। পৰীক্ষা: 12 + 4 × 3 = 24।"
     }
   },
   {
     "id": "mathematical-operations-040",
     "q": {
-      "en": "If A means ×, B means ÷, C means + and D means −, then 18 B 3 C 5 = ?",
-      "as": "যদি A means ×, B means ÷, C means + and D means −, তেন্তে 18 B 3 C 5 = ?"
+      "en": "If A means ×, B means ÷, C means + and D means -, then 18 B 3 C 5 = ?",
+      "as": "যদি A means ×, B means ÷, C means + and D means -, তেন্তে 18 B 3 C 5 = ?"
     },
     "options": [
       {
@@ -1195,15 +1195,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Decoding, 18 B 3 C 5 becomes 18 / 3 + 5 = 11.",
-      "as": "অৱসংকেতন কৰিলে 18 B 3 C 5, 18 / 3 + 5 = 11 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 18 B 3 C 5 becomes 18 ÷ 3 + 5, and with multiplication and division before addition and subtraction that is 11. '12' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. '13' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. '14' is not the answer: that value does not come from 18 ÷ 3 + 5, which is 11. Check: 18 ÷ 3 + 5 = 11.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 18 B 3 C 5 ৰ পৰা 18 ÷ 3 + 5 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 11 পোৱা যায়। '12' উত্তৰ নহয়: সেই মান 18 ÷ 3 + 5 ৰ পৰা নাহে, যাৰ মান 11। '13' উত্তৰ নহয়: সেই মান 18 ÷ 3 + 5 ৰ পৰা নাহে, যাৰ মান 11। '14' উত্তৰ নহয়: সেই মান 18 ÷ 3 + 5 ৰ পৰা নাহে, যাৰ মান 11। পৰীক্ষা: 18 ÷ 3 + 5 = 11।"
     }
   },
   {
     "id": "mathematical-operations-041",
     "q": {
-      "en": "If A means ×, B means ÷, C means + and D means −, then 9 A 2 D 4 = ?",
-      "as": "যদি A means ×, B means ÷, C means + and D means −, তেন্তে 9 A 2 D 4 = ?"
+      "en": "If A means ×, B means ÷, C means + and D means -, then 9 A 2 D 4 = ?",
+      "as": "যদি A means ×, B means ÷, C means + and D means -, তেন্তে 9 A 2 D 4 = ?"
     },
     "options": [
       {
@@ -1225,15 +1225,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Decoding, 9 A 2 D 4 becomes 9 * 2 - 4 = 14.",
-      "as": "অৱসংকেতন কৰিলে 9 A 2 D 4, 9 * 2 - 4 = 14 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 9 A 2 D 4 becomes 9 × 2 - 4, and with multiplication and division before addition and subtraction that is 14. '15' is not the answer: that value does not come from 9 × 2 - 4, which is 14. '16' is not the answer: that value does not come from 9 × 2 - 4, which is 14. '17' is not the answer: that value does not come from 9 × 2 - 4, which is 14. Check: 9 × 2 - 4 = 14.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 9 A 2 D 4 ৰ পৰা 9 × 2 - 4 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 14 পোৱা যায়। '15' উত্তৰ নহয়: সেই মান 9 × 2 - 4 ৰ পৰা নাহে, যাৰ মান 14। '16' উত্তৰ নহয়: সেই মান 9 × 2 - 4 ৰ পৰা নাহে, যাৰ মান 14। '17' উত্তৰ নহয়: সেই মান 9 × 2 - 4 ৰ পৰা নাহে, যাৰ মান 14। পৰীক্ষা: 9 × 2 - 4 = 14।"
     }
   },
   {
     "id": "mathematical-operations-042",
     "q": {
-      "en": "If A means ×, B means ÷, C means + and D means −, then 24 D 6 A 2 = ?",
-      "as": "যদি A means ×, B means ÷, C means + and D means −, তেন্তে 24 D 6 A 2 = ?"
+      "en": "If A means ×, B means ÷, C means + and D means -, then 24 D 6 A 2 = ?",
+      "as": "যদি A means ×, B means ÷, C means + and D means -, তেন্তে 24 D 6 A 2 = ?"
     },
     "options": [
       {
@@ -1255,15 +1255,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Decoding, 24 D 6 A 2 becomes 24 - 6 * 2 = 12.",
-      "as": "অৱসংকেতন কৰিলে 24 D 6 A 2, 24 - 6 * 2 = 12 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 24 D 6 A 2 becomes 24 - 6 × 2, and with multiplication and division before addition and subtraction that is 12. '13' is not the answer: that value does not come from 24 - 6 × 2, which is 12. '14' is not the answer: that value does not come from 24 - 6 × 2, which is 12. '15' is not the answer: that value does not come from 24 - 6 × 2, which is 12. Check: 24 - 6 × 2 = 12.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 24 D 6 A 2 ৰ পৰা 24 - 6 × 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 12 পোৱা যায়। '13' উত্তৰ নহয়: সেই মান 24 - 6 × 2 ৰ পৰা নাহে, যাৰ মান 12। '14' উত্তৰ নহয়: সেই মান 24 - 6 × 2 ৰ পৰা নাহে, যাৰ মান 12। '15' উত্তৰ নহয়: সেই মান 24 - 6 × 2 ৰ পৰা নাহে, যাৰ মান 12। পৰীক্ষা: 24 - 6 × 2 = 12।"
     }
   },
   {
     "id": "mathematical-operations-043",
     "q": {
-      "en": "If '×' means '−' and '−' means '×', then (9 × 3) − 4 = ?",
-      "as": "যদি '×' মানে '−' and '−' মানে '×', তেন্তে (9 × 3) − 4 = ?"
+      "en": "If '×' means '-' and '-' means '×', then (9 × 3) - 4 = ?",
+      "as": "যদি '×' মানে '-' and '-' মানে '×', তেন্তে (9 × 3) - 4 = ?"
     },
     "options": [
       {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "After substitution the expression is (9 − 3) × 4 = 24.",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো (9 − 3) × 4 = 24 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: (9 × 3) - 4 becomes (9 - 3) × 4, and with multiplication and division before addition and subtraction that is 24. '25' is not the answer: that value does not come from (9 - 3) × 4, which is 24. '23' is not the answer: that is the value without any swap, which the question forbids. '26' is not the answer: that value does not come from (9 - 3) × 4, which is 24. Check: (9 - 3) × 4 = 24.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: (9 × 3) - 4 ৰ পৰা (9 - 3) × 4 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 24 পোৱা যায়। '25' উত্তৰ নহয়: সেই মান (9 - 3) × 4 ৰ পৰা নাহে, যাৰ মান 24। '23' উত্তৰ নহয়: সেয়া সলনি নকৰাকৈ পোৱা মান, যি প্ৰশ্নত নিষিদ্ধ। '26' উত্তৰ নহয়: সেই মান (9 - 3) × 4 ৰ পৰা নাহে, যাৰ মান 24। পৰীক্ষা: (9 - 3) × 4 = 24।"
     }
   },
   {
@@ -1315,15 +1315,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "After substitution the expression is (16 ÷ 4) + 2 = 6.",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো (16 ÷ 4) + 2 = 6 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: (16 + 4) ÷ 2 becomes (16 ÷ 4) + 2, and with multiplication and division before addition and subtraction that is 6. '7' is not the answer: that value does not come from (16 ÷ 4) + 2, which is 6. '5' is not the answer: that value does not come from (16 ÷ 4) + 2, which is 6. '8' is not the answer: that value does not come from (16 ÷ 4) + 2, which is 6. Check: (16 ÷ 4) + 2 = 6.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: (16 + 4) ÷ 2 ৰ পৰা (16 ÷ 4) + 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 6 পোৱা যায়। '7' উত্তৰ নহয়: সেই মান (16 ÷ 4) + 2 ৰ পৰা নাহে, যাৰ মান 6। '5' উত্তৰ নহয়: সেই মান (16 ÷ 4) + 2 ৰ পৰা নাহে, যাৰ মান 6। '8' উত্তৰ নহয়: সেই মান (16 ÷ 4) + 2 ৰ পৰা নাহে, যাৰ মান 6। পৰীক্ষা: (16 ÷ 4) + 2 = 6।"
     }
   },
   {
     "id": "mathematical-operations-045",
     "q": {
-      "en": "If '−' means '+' and '+' means '−', then (7 − 2) + 5 = ?",
-      "as": "যদি '−' মানে '+' and '+' মানে '−', তেন্তে (7 − 2) + 5 = ?"
+      "en": "If '-' means '+' and '+' means '-', then (7 - 2) + 5 = ?",
+      "as": "যদি '-' মানে '+' and '+' মানে '-', তেন্তে (7 - 2) + 5 = ?"
     },
     "options": [
       {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "After substitution the expression is (7 + 2) − 5 = 4.",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো (7 + 2) − 5 = 4 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: (7 - 2) + 5 becomes (7 + 2) - 5, and with multiplication and division before addition and subtraction that is 4. '5' is not the answer: that value does not come from (7 + 2) - 5, which is 4. '3' is not the answer: that value does not come from (7 + 2) - 5, which is 4. '6' is not the answer: that value does not come from (7 + 2) - 5, which is 4. Check: (7 + 2) - 5 = 4.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: (7 - 2) + 5 ৰ পৰা (7 + 2) - 5 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 4 পোৱা যায়। '5' উত্তৰ নহয়: সেই মান (7 + 2) - 5 ৰ পৰা নাহে, যাৰ মান 4। '3' উত্তৰ নহয়: সেই মান (7 + 2) - 5 ৰ পৰা নাহে, যাৰ মান 4। '6' উত্তৰ নহয়: সেই মান (7 + 2) - 5 ৰ পৰা নাহে, যাৰ মান 4। পৰীক্ষা: (7 + 2) - 5 = 4।"
     }
   },
   {
@@ -1375,8 +1375,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "After substitution the expression is (5 + 2) × 3 = 21.",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো (5 + 2) × 3 = 21 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: (5 × 2) + 3 becomes (5 + 2) × 3, and with multiplication and division before addition and subtraction that is 21. '22' is not the answer: that value does not come from (5 + 2) × 3, which is 21. '20' is not the answer: that value does not come from (5 + 2) × 3, which is 21. '23' is not the answer: that value does not come from (5 + 2) × 3, which is 21. Check: (5 + 2) × 3 = 21.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: (5 × 2) + 3 ৰ পৰা (5 + 2) × 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 21 পোৱা যায়। '22' উত্তৰ নহয়: সেই মান (5 + 2) × 3 ৰ পৰা নাহে, যাৰ মান 21। '20' উত্তৰ নহয়: সেই মান (5 + 2) × 3 ৰ পৰা নাহে, যাৰ মান 21। '23' উত্তৰ নহয়: সেই মান (5 + 2) × 3 ৰ পৰা নাহে, যাৰ মান 21। পৰীক্ষা: (5 + 2) × 3 = 21।"
     }
   },
   {
@@ -1405,15 +1405,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "After substitution the expression is (12 × 3) ÷ 2 = 18.",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো (12 × 3) ÷ 2 = 18 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: (12 ÷ 3) × 2 becomes (12 × 3) ÷ 2, and with multiplication and division before addition and subtraction that is 18. '19' is not the answer: that value does not come from (12 × 3) ÷ 2, which is 18. '17' is not the answer: that value does not come from (12 × 3) ÷ 2, which is 18. '20' is not the answer: that value does not come from (12 × 3) ÷ 2, which is 18. Check: (12 × 3) ÷ 2 = 18.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: (12 ÷ 3) × 2 ৰ পৰা (12 × 3) ÷ 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 18 পোৱা যায়। '19' উত্তৰ নহয়: সেই মান (12 × 3) ÷ 2 ৰ পৰা নাহে, যাৰ মান 18। '17' উত্তৰ নহয়: সেই মান (12 × 3) ÷ 2 ৰ পৰা নাহে, যাৰ মান 18। '20' উত্তৰ নহয়: সেই মান (12 × 3) ÷ 2 ৰ পৰা নাহে, যাৰ মান 18। পৰীক্ষা: (12 × 3) ÷ 2 = 18।"
     }
   },
   {
     "id": "mathematical-operations-048",
     "q": {
-      "en": "If '−' means '÷' and '÷' means '−', then (20 − 5) ÷ 3 = ?",
-      "as": "যদি '−' মানে '÷' and '÷' মানে '−', তেন্তে (20 − 5) ÷ 3 = ?"
+      "en": "If '-' means '÷' and '÷' means '-', then (20 - 5) ÷ 3 = ?",
+      "as": "যদি '-' মানে '÷' and '÷' মানে '-', তেন্তে (20 - 5) ÷ 3 = ?"
     },
     "options": [
       {
@@ -1435,8 +1435,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "After substitution the expression is (20 ÷ 5) − 3 = 1.",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো (20 ÷ 5) − 3 = 1 হয়।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: (20 - 5) ÷ 3 becomes (20 ÷ 5) - 3, and with multiplication and division before addition and subtraction that is 1. '2' is not the answer: that value does not come from (20 ÷ 5) - 3, which is 1. '0' is not the answer: that value does not come from (20 ÷ 5) - 3, which is 1. '3' is not the answer: that value does not come from (20 ÷ 5) - 3, which is 1. Check: (20 ÷ 5) - 3 = 1.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: (20 - 5) ÷ 3 ৰ পৰা (20 ÷ 5) - 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 1 পোৱা যায়। '2' উত্তৰ নহয়: সেই মান (20 ÷ 5) - 3 ৰ পৰা নাহে, যাৰ মান 1। '0' উত্তৰ নহয়: সেই মান (20 ÷ 5) - 3 ৰ পৰা নাহে, যাৰ মান 1। '3' উত্তৰ নহয়: সেই মান (20 ÷ 5) - 3 ৰ পৰা নাহে, যাৰ মান 1। পৰীক্ষা: (20 ÷ 5) - 3 = 1।"
     }
   },
   {
@@ -1465,8 +1465,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The rule is that a * b means a × b, so 7 * 2 = 14.",
-      "as": "নিয়মটো হ'ল a * b means a × b, গতিকে 7 * 2 = 14।"
+      "en": "Both examples follow one rule: the sign multiplies the two numbers. 4 * 5 = 20 and 6 * 3 = 18 fits it, so 7 and 2 give 14. '15' is not the answer: the rule works out as 7 × 2 = 14, so 15 is not the value. '13' is not the answer: the rule works out as 7 × 2 = 14, so 13 is not the value. '16' is not the answer: the rule works out as 7 × 2 = 14, so 16 is not the value. Check: 7 and 2 give 14.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো সংখ্যা পূৰণ কৰে। 4 * 5 = 20 and 6 * 3 = 18 ইয়াৰ লগত মিলে, গতিকে 7 আৰু 2 ৰ পৰা 14 হয়। '15' উত্তৰ নহয়: নিয়ম অনুসৰি 7 × 2 = 14, গতিকে 15 মান নহয়। '13' উত্তৰ নহয়: নিয়ম অনুসৰি 7 × 2 = 14, গতিকে 13 মান নহয়। '16' উত্তৰ নহয়: নিয়ম অনুসৰি 7 × 2 = 14, গতিকে 16 মান নহয়। পৰীক্ষা: 7 আৰু 2 ৰ পৰা 14।"
     }
   },
   {
@@ -1495,8 +1495,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The rule is that a * b means a + b, so 7 * 2 = 9.",
-      "as": "নিয়মটো হ'ল a * b means a + b, গতিকে 7 * 2 = 9।"
+      "en": "Both examples follow one rule: the sign adds the two numbers. 4 * 5 = 9 and 6 * 3 = 9 fits it, so 7 and 2 give 9. '10' is not the answer: the rule works out as 7 + 2 = 9, so 10 is not the value. '8' is not the answer: the rule works out as 7 + 2 = 9, so 8 is not the value. '11' is not the answer: the rule works out as 7 + 2 = 9, so 11 is not the value. Check: 7 and 2 give 9.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো সংখ্যা যোগ কৰে। 4 * 5 = 9 and 6 * 3 = 9 ইয়াৰ লগত মিলে, গতিকে 7 আৰু 2 ৰ পৰা 9 হয়। '10' উত্তৰ নহয়: নিয়ম অনুসৰি 7 + 2 = 9, গতিকে 10 মান নহয়। '8' উত্তৰ নহয়: নিয়ম অনুসৰি 7 + 2 = 9, গতিকে 8 মান নহয়। '11' উত্তৰ নহয়: নিয়ম অনুসৰি 7 + 2 = 9, গতিকে 11 মান নহয়। পৰীক্ষা: 7 আৰু 2 ৰ পৰা 9।"
     }
   },
   {
@@ -1525,8 +1525,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The rule is that a * b means a ÷ b, so 9 * 3 = 3.",
-      "as": "নিয়মটো হ'ল a * b means a ÷ b, গতিকে 9 * 3 = 3।"
+      "en": "Both examples follow one rule: the sign divides the first number by the second. 6 * 2 = 3 and 8 * 4 = 2 fits it, so 9 and 3 give 3. '4' is not the answer: the rule works out as 9 ÷ 3 = 3.0, so 4 is not the value. '2' is not the answer: the rule works out as 9 ÷ 3 = 3.0, so 2 is not the value. '5' is not the answer: the rule works out as 9 ÷ 3 = 3.0, so 5 is not the value. Check: 9 and 3 give 3.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই প্ৰথমটোক দ্বিতীয়টোৰে হৰণ কৰে। 6 * 2 = 3 and 8 * 4 = 2 ইয়াৰ লগত মিলে, গতিকে 9 আৰু 3 ৰ পৰা 3 হয়। '4' উত্তৰ নহয়: নিয়ম অনুসৰি 9 ÷ 3 = 3.0, গতিকে 4 মান নহয়। '2' উত্তৰ নহয়: নিয়ম অনুসৰি 9 ÷ 3 = 3.0, গতিকে 2 মান নহয়। '5' উত্তৰ নহয়: নিয়ম অনুসৰি 9 ÷ 3 = 3.0, গতিকে 5 মান নহয়। পৰীক্ষা: 9 আৰু 3 ৰ পৰা 3।"
     }
   },
   {
@@ -1555,15 +1555,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The rule is that a * b means a − b, so 9 * 3 = 6.",
-      "as": "নিয়মটো হ'ল a * b means a − b, গতিকে 9 * 3 = 6।"
+      "en": "Both examples follow one rule: the sign subtracts the second number from the first. 6 * 2 = 4 and 8 * 4 = 4 fits it, so 9 and 3 give 6. '7' is not the answer: the rule works out as 9 - 3 = 6, so 7 is not the value. '5' is not the answer: the rule works out as 9 - 3 = 6, so 5 is not the value. '8' is not the answer: the rule works out as 9 - 3 = 6, so 8 is not the value. Check: 9 and 3 give 6.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই প্ৰথমটোৰ পৰা দ্বিতীয়টো বিয়োগ কৰে। 6 * 2 = 4 and 8 * 4 = 4 ইয়াৰ লগত মিলে, গতিকে 9 আৰু 3 ৰ পৰা 6 হয়। '7' উত্তৰ নহয়: নিয়ম অনুসৰি 9 - 3 = 6, গতিকে 7 মান নহয়। '5' উত্তৰ নহয়: নিয়ম অনুসৰি 9 - 3 = 6, গতিকে 5 মান নহয়। '8' উত্তৰ নহয়: নিয়ম অনুসৰি 9 - 3 = 6, গতিকে 8 মান নহয়। পৰীক্ষা: 9 আৰু 3 ৰ পৰা 6।"
     }
   },
   {
     "id": "mathematical-operations-053",
     "q": {
-      "en": "If 3 * 4 = 25 and 5 * 2 = 49, then 2 * 6 = ?",
-      "as": "যদি 3 * 4 = 25 and 5 * 2 = 49, তেন্তে 2 * 6 = ?"
+      "en": "If 2 * 3 = 25 and 5 * 2 = 49, then 2 * 6 = ?",
+      "as": "যদি 2 * 3 = 25 and 5 * 2 = 49, তেন্তে 2 * 6 = ?"
     },
     "options": [
       {
@@ -1585,8 +1585,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The rule is that a * b means (a + b)², so 2 * 6 = 64.",
-      "as": "নিয়মটো হ'ল a * b means (a + b)², গতিকে 2 * 6 = 64।"
+      "en": "Both examples follow one rule: the sign adds the two numbers and squares the total. 2 * 3 = 25 and 5 * 2 = 49 fits it, so 2 and 6 give 64. '65' is not the answer: the rule works out as (2 + 6) × (2 + 6) = 64, so 65 is not the value. '63' is not the answer: the rule works out as (2 + 6) × (2 + 6) = 64, so 63 is not the value. '66' is not the answer: the rule works out as (2 + 6) × (2 + 6) = 64, so 66 is not the value. Check: 2 and 6 give 64.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো যোগ কৰি যোগফলৰ বৰ্গ কৰে। 2 * 3 = 25 and 5 * 2 = 49 ইয়াৰ লগত মিলে, গতিকে 2 আৰু 6 ৰ পৰা 64 হয়। '65' উত্তৰ নহয়: নিয়ম অনুসৰি (2 + 6) × (2 + 6) = 64, গতিকে 65 মান নহয়। '63' উত্তৰ নহয়: নিয়ম অনুসৰি (2 + 6) × (2 + 6) = 64, গতিকে 63 মান নহয়। '66' উত্তৰ নহয়: নিয়ম অনুসৰি (2 + 6) × (2 + 6) = 64, গতিকে 66 মান নহয়। পৰীক্ষা: 2 আৰু 6 ৰ পৰা 64।"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The rule is that a * b means a × b, so 2 * 6 = 12.",
-      "as": "নিয়মটো হ'ল a * b means a × b, গতিকে 2 * 6 = 12।"
+      "en": "Both examples follow one rule: the sign multiplies the two numbers. 3 * 4 = 12 and 5 * 2 = 10 fits it, so 2 and 6 give 12. '13' is not the answer: the rule works out as 2 × 6 = 12, so 13 is not the value. '11' is not the answer: the rule works out as 2 × 6 = 12, so 11 is not the value. '14' is not the answer: the rule works out as 2 × 6 = 12, so 14 is not the value. Check: 2 and 6 give 12.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো সংখ্যা পূৰণ কৰে। 3 * 4 = 12 and 5 * 2 = 10 ইয়াৰ লগত মিলে, গতিকে 2 আৰু 6 ৰ পৰা 12 হয়। '13' উত্তৰ নহয়: নিয়ম অনুসৰি 2 × 6 = 12, গতিকে 13 মান নহয়। '11' উত্তৰ নহয়: নিয়ম অনুসৰি 2 × 6 = 12, গতিকে 11 মান নহয়। '14' উত্তৰ নহয়: নিয়ম অনুসৰি 2 × 6 = 12, গতিকে 14 মান নহয়। পৰীক্ষা: 2 আৰু 6 ৰ পৰা 12।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The rule is that a * b means a + b, so 4 * 6 = 10.",
-      "as": "নিয়মটো হ'ল a * b means a + b, গতিকে 4 * 6 = 10।"
+      "en": "Both examples follow one rule: the sign adds the two numbers. 5 * 5 = 10 and 3 * 7 = 10 fits it, so 4 and 6 give 10. '11' is not the answer: the rule works out as 4 + 6 = 10, so 11 is not the value. '9' is not the answer: the rule works out as 4 + 6 = 10, so 9 is not the value. '12' is not the answer: the rule works out as 4 + 6 = 10, so 12 is not the value. Check: 4 and 6 give 10.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো সংখ্যা যোগ কৰে। 5 * 5 = 10 and 3 * 7 = 10 ইয়াৰ লগত মিলে, গতিকে 4 আৰু 6 ৰ পৰা 10 হয়। '11' উত্তৰ নহয়: নিয়ম অনুসৰি 4 + 6 = 10, গতিকে 11 মান নহয়। '9' উত্তৰ নহয়: নিয়ম অনুসৰি 4 + 6 = 10, গতিকে 9 মান নহয়। '12' উত্তৰ নহয়: নিয়ম অনুসৰি 4 + 6 = 10, গতিকে 12 মান নহয়। পৰীক্ষা: 4 আৰু 6 ৰ পৰা 10।"
     }
   },
   {
@@ -1675,8 +1675,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The rule is that a * b means a × b, so 7 * 4 = 28.",
-      "as": "নিয়মটো হ'ল a * b means a × b, গতিকে 7 * 4 = 28।"
+      "en": "Both examples follow one rule: the sign multiplies the two numbers. 9 * 3 = 27 and 8 * 2 = 16 fits it, so 7 and 4 give 28. '29' is not the answer: the rule works out as 7 × 4 = 28, so 29 is not the value. '27' is not the answer: the rule works out as 7 × 4 = 28, so 27 is not the value. '30' is not the answer: the rule works out as 7 × 4 = 28, so 30 is not the value. Check: 7 and 4 give 28.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো সংখ্যা পূৰণ কৰে। 9 * 3 = 27 and 8 * 2 = 16 ইয়াৰ লগত মিলে, গতিকে 7 আৰু 4 ৰ পৰা 28 হয়। '29' উত্তৰ নহয়: নিয়ম অনুসৰি 7 × 4 = 28, গতিকে 29 মান নহয়। '27' উত্তৰ নহয়: নিয়ম অনুসৰি 7 × 4 = 28, গতিকে 27 মান নহয়। '30' উত্তৰ নহয়: নিয়ম অনুসৰি 7 × 4 = 28, গতিকে 30 মান নহয়। পৰীক্ষা: 7 আৰু 4 ৰ পৰা 28।"
     }
   },
   {
@@ -1705,8 +1705,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The rule is that a @ b means a ÷ b, so 12 @ 4 = 3.",
-      "as": "নিয়মটো হ'ল a @ b means a ÷ b, গতিকে 12 @ 4 = 3।"
+      "en": "Both examples follow one rule: the sign divides the first number by the second. 8 @ 4 = 2 and 9 @ 3 = 3 fits it, so 12 and 4 give 3. '4' is not the answer: the rule works out as 12 ÷ 4 = 3.0, so 4 is not the value. '2' is not the answer: the rule works out as 12 ÷ 4 = 3.0, so 2 is not the value. '5' is not the answer: the rule works out as 12 ÷ 4 = 3.0, so 5 is not the value. Check: 12 and 4 give 3.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই প্ৰথমটোক দ্বিতীয়টোৰে হৰণ কৰে। 8 @ 4 = 2 and 9 @ 3 = 3 ইয়াৰ লগত মিলে, গতিকে 12 আৰু 4 ৰ পৰা 3 হয়। '4' উত্তৰ নহয়: নিয়ম অনুসৰি 12 ÷ 4 = 3.0, গতিকে 4 মান নহয়। '2' উত্তৰ নহয়: নিয়ম অনুসৰি 12 ÷ 4 = 3.0, গতিকে 2 মান নহয়। '5' উত্তৰ নহয়: নিয়ম অনুসৰি 12 ÷ 4 = 3.0, গতিকে 5 মান নহয়। পৰীক্ষা: 12 আৰু 4 ৰ পৰা 3।"
     }
   },
   {
@@ -1735,8 +1735,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The rule is that a @ b means a × b, so 12 @ 4 = 48.",
-      "as": "নিয়মটো হ'ল a @ b means a × b, গতিকে 12 @ 4 = 48।"
+      "en": "Both examples follow one rule: the sign multiplies the two numbers. 8 @ 4 = 32 and 9 @ 3 = 27 fits it, so 12 and 4 give 48. '49' is not the answer: the rule works out as 12 × 4 = 48, so 49 is not the value. '47' is not the answer: the rule works out as 12 × 4 = 48, so 47 is not the value. '50' is not the answer: the rule works out as 12 × 4 = 48, so 50 is not the value. Check: 12 and 4 give 48.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো সংখ্যা পূৰণ কৰে। 8 @ 4 = 32 and 9 @ 3 = 27 ইয়াৰ লগত মিলে, গতিকে 12 আৰু 4 ৰ পৰা 48 হয়। '49' উত্তৰ নহয়: নিয়ম অনুসৰি 12 × 4 = 48, গতিকে 49 মান নহয়। '47' উত্তৰ নহয়: নিয়ম অনুসৰি 12 × 4 = 48, গতিকে 47 মান নহয়। '50' উত্তৰ নহয়: নিয়ম অনুসৰি 12 × 4 = 48, গতিকে 50 মান নহয়। পৰীক্ষা: 12 আৰু 4 ৰ পৰা 48।"
     }
   },
   {
@@ -1765,8 +1765,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The rule is that a @ b means a − b, so 12 @ 4 = 8.",
-      "as": "নিয়মটো হ'ল a @ b means a − b, গতিকে 12 @ 4 = 8।"
+      "en": "Both examples follow one rule: the sign subtracts the second number from the first. 8 @ 4 = 4 and 9 @ 3 = 6 fits it, so 12 and 4 give 8. '9' is not the answer: the rule works out as 12 - 4 = 8, so 9 is not the value. '7' is not the answer: the rule works out as 12 - 4 = 8, so 7 is not the value. '10' is not the answer: the rule works out as 12 - 4 = 8, so 10 is not the value. Check: 12 and 4 give 8.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই প্ৰথমটোৰ পৰা দ্বিতীয়টো বিয়োগ কৰে। 8 @ 4 = 4 and 9 @ 3 = 6 ইয়াৰ লগত মিলে, গতিকে 12 আৰু 4 ৰ পৰা 8 হয়। '9' উত্তৰ নহয়: নিয়ম অনুসৰি 12 - 4 = 8, গতিকে 9 মান নহয়। '7' উত্তৰ নহয়: নিয়ম অনুসৰি 12 - 4 = 8, গতিকে 7 মান নহয়। '10' উত্তৰ নহয়: নিয়ম অনুসৰি 12 - 4 = 8, গতিকে 10 মান নহয়। পৰীক্ষা: 12 আৰু 4 ৰ পৰা 8।"
     }
   },
   {
@@ -1795,8 +1795,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The rule is that a @ b means a + b, so 12 @ 4 = 16.",
-      "as": "নিয়মটো হ'ল a @ b means a + b, গতিকে 12 @ 4 = 16।"
+      "en": "Both examples follow one rule: the sign adds the two numbers. 8 @ 4 = 12 and 9 @ 3 = 12 fits it, so 12 and 4 give 16. '17' is not the answer: the rule works out as 12 + 4 = 16, so 17 is not the value. '15' is not the answer: the rule works out as 12 + 4 = 16, so 15 is not the value. '18' is not the answer: the rule works out as 12 + 4 = 16, so 18 is not the value. Check: 12 and 4 give 16.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো সংখ্যা যোগ কৰে। 8 @ 4 = 12 and 9 @ 3 = 12 ইয়াৰ লগত মিলে, গতিকে 12 আৰু 4 ৰ পৰা 16 হয়। '17' উত্তৰ নহয়: নিয়ম অনুসৰি 12 + 4 = 16, গতিকে 17 মান নহয়। '15' উত্তৰ নহয়: নিয়ম অনুসৰি 12 + 4 = 16, গতিকে 15 মান নহয়। '18' উত্তৰ নহয়: নিয়ম অনুসৰি 12 + 4 = 16, গতিকে 18 মান নহয়। পৰীক্ষা: 12 আৰু 4 ৰ পৰা 16।"
     }
   },
   {
@@ -1825,8 +1825,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The rule is that a @ b means a raised to b, so 4 @ 2 = 16.",
-      "as": "নিয়মটো হ'ল a @ b means a raised to b, গতিকে 4 @ 2 = 16।"
+      "en": "Both examples follow one rule: the sign raises the first number to the power of the second. 2 @ 3 = 8 and 3 @ 2 = 9 fits it, so 4 and 2 give 16. '17' is not the answer: the rule works out as 4 ^ 2 = 16, so 17 is not the value. '15' is not the answer: the rule works out as 4 ^ 2 = 16, so 15 is not the value. '18' is not the answer: the rule works out as 4 ^ 2 = 16, so 18 is not the value. Check: 4 and 2 give 16.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই প্ৰথমটোক দ্বিতীয়টোৰ ঘাতত তুলে। 2 @ 3 = 8 and 3 @ 2 = 9 ইয়াৰ লগত মিলে, গতিকে 4 আৰু 2 ৰ পৰা 16 হয়। '17' উত্তৰ নহয়: নিয়ম অনুসৰি 4 ^ 2 = 16, গতিকে 17 মান নহয়। '15' উত্তৰ নহয়: নিয়ম অনুসৰি 4 ^ 2 = 16, গতিকে 15 মান নহয়। '18' উত্তৰ নহয়: নিয়ম অনুসৰি 4 ^ 2 = 16, গতিকে 18 মান নহয়। পৰীক্ষা: 4 আৰু 2 ৰ পৰা 16।"
     }
   },
   {
@@ -1845,8 +1845,8 @@
         "as": "48"
       },
       {
-        "en": "49",
-        "as": "49"
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "51",
@@ -1855,8 +1855,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The rule is that a @ b means (a + b)², so 5 @ 2 = 49.",
-      "as": "নিয়মটো হ'ল a @ b means (a + b)², গতিকে 5 @ 2 = 49।"
+      "en": "Both examples follow one rule: the sign raises the first number to the power of the second. 6 @ 2 = 36 and 4 @ 3 = 64 fits it, so 5 and 2 give 25. '50' is not the answer: the rule works out as 5 ^ 2 = 25, so 50 is not the value. '48' is not the answer: the rule works out as 5 ^ 2 = 25, so 48 is not the value. '51' is not the answer: the rule works out as 5 ^ 2 = 25, so 51 is not the value. Check: 5 and 2 give 25.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই প্ৰথমটোক দ্বিতীয়টোৰ ঘাতত তুলে। 6 @ 2 = 36 and 4 @ 3 = 64 ইয়াৰ লগত মিলে, গতিকে 5 আৰু 2 ৰ পৰা 25 হয়। '50' উত্তৰ নহয়: নিয়ম অনুসৰি 5 ^ 2 = 25, গতিকে 50 মান নহয়। '48' উত্তৰ নহয়: নিয়ম অনুসৰি 5 ^ 2 = 25, গতিকে 48 মান নহয়। '51' উত্তৰ নহয়: নিয়ম অনুসৰি 5 ^ 2 = 25, গতিকে 51 মান নহয়। পৰীক্ষা: 5 আৰু 2 ৰ পৰা 25।"
     }
   },
   {
@@ -1885,8 +1885,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The rule is that a @ b means a ÷ b, so 15 @ 5 = 3.",
-      "as": "নিয়মটো হ'ল a @ b means a ÷ b, গতিকে 15 @ 5 = 3।"
+      "en": "Both examples follow one rule: the sign divides the first number by the second. 10 @ 5 = 2 and 12 @ 3 = 4 fits it, so 15 and 5 give 3. '4' is not the answer: the rule works out as 15 ÷ 5 = 3.0, so 4 is not the value. '2' is not the answer: the rule works out as 15 ÷ 5 = 3.0, so 2 is not the value. '5' is not the answer: the rule works out as 15 ÷ 5 = 3.0, so 5 is not the value. Check: 15 and 5 give 3.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই প্ৰথমটোক দ্বিতীয়টোৰে হৰণ কৰে। 10 @ 5 = 2 and 12 @ 3 = 4 ইয়াৰ লগত মিলে, গতিকে 15 আৰু 5 ৰ পৰা 3 হয়। '4' উত্তৰ নহয়: নিয়ম অনুসৰি 15 ÷ 5 = 3.0, গতিকে 4 মান নহয়। '2' উত্তৰ নহয়: নিয়ম অনুসৰি 15 ÷ 5 = 3.0, গতিকে 2 মান নহয়। '5' উত্তৰ নহয়: নিয়ম অনুসৰি 15 ÷ 5 = 3.0, গতিকে 5 মান নহয়। পৰীক্ষা: 15 আৰু 5 ৰ পৰা 3।"
     }
   },
   {
@@ -1915,15 +1915,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The rule is that a @ b means a + b, so 8 @ 6 = 14.",
-      "as": "নিয়মটো হ'ল a @ b means a + b, গতিকে 8 @ 6 = 14।"
+      "en": "Both examples follow one rule: the sign adds the two numbers. 7 @ 3 = 10 and 5 @ 4 = 9 fits it, so 8 and 6 give 14. '15' is not the answer: the rule works out as 8 + 6 = 14, so 15 is not the value. '13' is not the answer: the rule works out as 8 + 6 = 14, so 13 is not the value. '16' is not the answer: the rule works out as 8 + 6 = 14, so 16 is not the value. Check: 8 and 6 give 14.",
+      "as": "দুয়ো উদাহৰণে একেই নিয়ম মানে: চিহ্নই দুয়ো সংখ্যা যোগ কৰে। 7 @ 3 = 10 and 5 @ 4 = 9 ইয়াৰ লগত মিলে, গতিকে 8 আৰু 6 ৰ পৰা 14 হয়। '15' উত্তৰ নহয়: নিয়ম অনুসৰি 8 + 6 = 14, গতিকে 15 মান নহয়। '13' উত্তৰ নহয়: নিয়ম অনুসৰি 8 + 6 = 14, গতিকে 13 মান নহয়। '16' উত্তৰ নহয়: নিয়ম অনুসৰি 8 + 6 = 14, গতিকে 16 মান নহয়। পৰীক্ষা: 8 আৰু 6 ৰ পৰা 14।"
     }
   },
   {
     "id": "mathematical-operations-065",
     "q": {
-      "en": "If '+' means '×', '×' means '+', '−' means '÷' and '÷' means '−', then 12 + 3 − 6 × 2 = ?",
-      "as": "যদি '+' মানে '×', '×' মানে '+', '−' মানে '÷' and '÷' মানে '−', তেন্তে 12 + 3 − 6 × 2 = ?"
+      "en": "If '+' means '×', '×' means '+', '-' means '÷' and '÷' means '-', then 12 + 3 - 6 × 2 = ?",
+      "as": "যদি '+' মানে '×', '×' মানে '+', '-' মানে '÷' and '÷' মানে '-', তেন্তে 12 + 3 - 6 × 2 = ?"
     },
     "options": [
       {
@@ -1945,15 +1945,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "After substitution the expression is 12 × 3 ÷ 6 + 2 = 8 (BODMAS).",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো 12 × 3 ÷ 6 + 2 = 8 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 12 + 3 - 6 × 2 becomes 12 × 3 ÷ 6 + 2, and with multiplication and division before addition and subtraction that is 8. '9' is not the answer: that value does not come from 12 × 3 ÷ 6 + 2, which is 8. '7' is not the answer: that value does not come from 12 × 3 ÷ 6 + 2, which is 8. '10' is not the answer: that value does not come from 12 × 3 ÷ 6 + 2, which is 8. Check: 12 × 3 ÷ 6 + 2 = 8.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 12 + 3 - 6 × 2 ৰ পৰা 12 × 3 ÷ 6 + 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 8 পোৱা যায়। '9' উত্তৰ নহয়: সেই মান 12 × 3 ÷ 6 + 2 ৰ পৰা নাহে, যাৰ মান 8। '7' উত্তৰ নহয়: সেই মান 12 × 3 ÷ 6 + 2 ৰ পৰা নাহে, যাৰ মান 8। '10' উত্তৰ নহয়: সেই মান 12 × 3 ÷ 6 + 2 ৰ পৰা নাহে, যাৰ মান 8। পৰীক্ষা: 12 × 3 ÷ 6 + 2 = 8।"
     }
   },
   {
     "id": "mathematical-operations-066",
     "q": {
-      "en": "If '+' means '÷', '÷' means '+', '×' means '−' and '−' means '×', then 18 + 3 × 4 − 2 = ?",
-      "as": "যদি '+' মানে '÷', '÷' মানে '+', '×' মানে '−' and '−' মানে '×', তেন্তে 18 + 3 × 4 − 2 = ?"
+      "en": "If '+' means '÷', '÷' means '+', '×' means '-' and '-' means '×', then 18 + 3 × 4 - 2 = ?",
+      "as": "যদি '+' মানে '÷', '÷' মানে '+', '×' মানে '-' and '-' মানে '×', তেন্তে 18 + 3 × 4 - 2 = ?"
     },
     "options": [
       {
@@ -1975,15 +1975,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "After substitution the expression is 18 ÷ 3 − 4 × 2 = -2 (BODMAS).",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো 18 ÷ 3 − 4 × 2 = -2 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 18 + 3 × 4 - 2 becomes 18 ÷ 3 - 4 × 2, and with multiplication and division before addition and subtraction that is -2. '-1' is not the answer: that value does not come from 18 ÷ 3 - 4 × 2, which is -2. '-3' is not the answer: that value does not come from 18 ÷ 3 - 4 × 2, which is -2. '0' is not the answer: that value does not come from 18 ÷ 3 - 4 × 2, which is -2. Check: 18 ÷ 3 - 4 × 2 = -2.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 18 + 3 × 4 - 2 ৰ পৰা 18 ÷ 3 - 4 × 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে -2 পোৱা যায়। '-1' উত্তৰ নহয়: সেই মান 18 ÷ 3 - 4 × 2 ৰ পৰা নাহে, যাৰ মান -2। '-3' উত্তৰ নহয়: সেই মান 18 ÷ 3 - 4 × 2 ৰ পৰা নাহে, যাৰ মান -2। '0' উত্তৰ নহয়: সেই মান 18 ÷ 3 - 4 × 2 ৰ পৰা নাহে, যাৰ মান -2। পৰীক্ষা: 18 ÷ 3 - 4 × 2 = -2।"
     }
   },
   {
     "id": "mathematical-operations-067",
     "q": {
-      "en": "If '−' means '+', '+' means '−', '÷' means '×' and '×' means '÷', then 10 − 4 ÷ 2 + 6 = ?",
-      "as": "যদি '−' মানে '+', '+' মানে '−', '÷' মানে '×' and '×' মানে '÷', তেন্তে 10 − 4 ÷ 2 + 6 = ?"
+      "en": "If '-' means '+', '+' means '-', '÷' means '×' and '×' means '÷', then 10 - 4 ÷ 2 + 6 = ?",
+      "as": "যদি '-' মানে '+', '+' মানে '-', '÷' মানে '×' and '×' মানে '÷', তেন্তে 10 - 4 ÷ 2 + 6 = ?"
     },
     "options": [
       {
@@ -2005,15 +2005,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "After substitution the expression is 10 + 4 × 2 − 6 = 12 (BODMAS).",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো 10 + 4 × 2 − 6 = 12 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 10 - 4 ÷ 2 + 6 becomes 10 + 4 × 2 - 6, and with multiplication and division before addition and subtraction that is 12. '13' is not the answer: that value does not come from 10 + 4 × 2 - 6, which is 12. '11' is not the answer: that value does not come from 10 + 4 × 2 - 6, which is 12. '14' is not the answer: that is the value without any swap, which the question forbids. Check: 10 + 4 × 2 - 6 = 12.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 10 - 4 ÷ 2 + 6 ৰ পৰা 10 + 4 × 2 - 6 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 12 পোৱা যায়। '13' উত্তৰ নহয়: সেই মান 10 + 4 × 2 - 6 ৰ পৰা নাহে, যাৰ মান 12। '11' উত্তৰ নহয়: সেই মান 10 + 4 × 2 - 6 ৰ পৰা নাহে, যাৰ মান 12। '14' উত্তৰ নহয়: সেয়া সলনি নকৰাকৈ পোৱা মান, যি প্ৰশ্নত নিষিদ্ধ। পৰীক্ষা: 10 + 4 × 2 - 6 = 12।"
     }
   },
   {
     "id": "mathematical-operations-068",
     "q": {
-      "en": "If '+' means '−', '−' means '+', '×' means '÷' and '÷' means '×', then 24 × 6 + 5 − 3 = ?",
-      "as": "যদি '+' মানে '−', '−' মানে '+', '×' মানে '÷' and '÷' মানে '×', তেন্তে 24 × 6 + 5 − 3 = ?"
+      "en": "If '+' means '-', '-' means '+', '×' means '÷' and '÷' means '×', then 24 × 6 + 5 - 3 = ?",
+      "as": "যদি '+' মানে '-', '-' মানে '+', '×' মানে '÷' and '÷' মানে '×', তেন্তে 24 × 6 + 5 - 3 = ?"
     },
     "options": [
       {
@@ -2035,15 +2035,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "After substitution the expression is 24 ÷ 6 − 5 + 3 = 2 (BODMAS).",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো 24 ÷ 6 − 5 + 3 = 2 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 24 × 6 + 5 - 3 becomes 24 ÷ 6 - 5 + 3, and with multiplication and division before addition and subtraction that is 2. '3' is not the answer: that value does not come from 24 ÷ 6 - 5 + 3, which is 2. '1' is not the answer: that value does not come from 24 ÷ 6 - 5 + 3, which is 2. '4' is not the answer: that value does not come from 24 ÷ 6 - 5 + 3, which is 2. Check: 24 ÷ 6 - 5 + 3 = 2.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 24 × 6 + 5 - 3 ৰ পৰা 24 ÷ 6 - 5 + 3 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 2 পোৱা যায়। '3' উত্তৰ নহয়: সেই মান 24 ÷ 6 - 5 + 3 ৰ পৰা নাহে, যাৰ মান 2। '1' উত্তৰ নহয়: সেই মান 24 ÷ 6 - 5 + 3 ৰ পৰা নাহে, যাৰ মান 2। '4' উত্তৰ নহয়: সেই মান 24 ÷ 6 - 5 + 3 ৰ পৰা নাহে, যাৰ মান 2। পৰীক্ষা: 24 ÷ 6 - 5 + 3 = 2।"
     }
   },
   {
     "id": "mathematical-operations-069",
     "q": {
-      "en": "If '×' means '−', '−' means '×', '+' means '÷' and '÷' means '+', then 20 ÷ 4 × 3 − 2 = ?",
-      "as": "যদি '×' মানে '−', '−' মানে '×', '+' মানে '÷' and '÷' মানে '+', তেন্তে 20 ÷ 4 × 3 − 2 = ?"
+      "en": "If '×' means '-', '-' means '×', '+' means '÷' and '÷' means '+', then 20 ÷ 4 × 3 - 2 = ?",
+      "as": "যদি '×' মানে '-', '-' মানে '×', '+' মানে '÷' and '÷' মানে '+', তেন্তে 20 ÷ 4 × 3 - 2 = ?"
     },
     "options": [
       {
@@ -2065,8 +2065,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "After substitution the expression is 20 + 4 − 3 × 2 = 18 (BODMAS).",
-      "as": "প্ৰতিস্থাপনৰ পিছত ৰাশিটো 20 + 4 − 3 × 2 = 18 হয় (BODMAS)।"
+      "en": "Every sign is replaced first and the arithmetic follows afterwards: 20 ÷ 4 × 3 - 2 becomes 20 + 4 - 3 × 2, and with multiplication and division before addition and subtraction that is 18. '19' is not the answer: that value does not come from 20 + 4 - 3 × 2, which is 18. '17' is not the answer: that value does not come from 20 + 4 - 3 × 2, which is 18. '20' is not the answer: that value does not come from 20 + 4 - 3 × 2, which is 18. Check: 20 + 4 - 3 × 2 = 18.",
+      "as": "প্ৰথমে প্ৰতিটো চিহ্ন সলনি হয়, তাৰ পিছতহে হিচাপ হয়: 20 ÷ 4 × 3 - 2 ৰ পৰা 20 + 4 - 3 × 2 হয়, আৰু পূৰণ হৰণ আগত কৰিলে 18 পোৱা যায়। '19' উত্তৰ নহয়: সেই মান 20 + 4 - 3 × 2 ৰ পৰা নাহে, যাৰ মান 18। '17' উত্তৰ নহয়: সেই মান 20 + 4 - 3 × 2 ৰ পৰা নাহে, যাৰ মান 18। '20' উত্তৰ নহয়: সেই মান 20 + 4 - 3 × 2 ৰ পৰা নাহে, যাৰ মান 18। পৰীক্ষা: 20 + 4 - 3 × 2 = 18।"
     }
   },
   {
@@ -2078,25 +2078,25 @@
     "options": [
       {
         "en": "Only (ii) is correct",
-        "as": "Only (ii) is correct"
+        "as": "কেৱল (ii) শুদ্ধ"
       },
       {
         "en": "Both (i) and (ii) are correct",
-        "as": "Both (i) and (ii) are correct"
+        "as": "(i) আৰু (ii) দুয়োটা শুদ্ধ"
       },
       {
         "en": "Only (i) is correct",
-        "as": "Only (i) is correct"
+        "as": "কেৱল (i) শুদ্ধ"
       },
       {
         "en": "Neither (i) nor (ii) is correct",
-        "as": "Neither (i) nor (ii) is correct"
+        "as": "(i) বা (ii) এটাও শুদ্ধ নহয়"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Checking each: (i) is true and (ii) is false after substituting the codes.",
-      "as": "প্ৰতিটো পৰীক্ষা কৰি: সংকেত প্ৰতিস্থাপন কৰাৰ পিছত (i) সত্য আৰু (ii) অসত্য।"
+      "en": "Applying the swap to each statement: (i) 5 + 4 = 20 becomes 5 × 4 = 20, and that is true; (ii) 3 × 3 = 9 becomes 3 + 3 = 9, and that is false. 'Only (ii) is correct' is not the answer: Only (ii) is correct states the wrong verdict: statement (i) is true and statement (ii) is false. 'Both (i) and (ii) are correct' is not the answer: Both (i) and (ii) are correct states the wrong verdict: statement (i) is true and statement (ii) is false. 'Neither (i) nor (ii) is correct' is not the answer: Neither (i) nor (ii) is correct states the wrong verdict: statement (i) is true and statement (ii) is false. Check: 1 of the two statements holds under the swap.",
+      "as": "প্ৰতিটো বিবৃতিত সলনি প্ৰয়োগ কৰিলে: (i) 5 + 4 = 20 ৰ পৰা 5 × 4 = 20 হয়, যি সত্য; (ii) 3 × 3 = 9 ৰ পৰা 3 + 3 = 9 হয়, যি অসত্য। 'Only (ii) is correct' উত্তৰ নহয়: Only (ii) is correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি সত্য আৰু (ii) নম্বৰ বিবৃতি অসত্য। 'Both (i) and (ii) are correct' উত্তৰ নহয়: Both (i) and (ii) are correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি সত্য আৰু (ii) নম্বৰ বিবৃতি অসত্য। 'Neither (i) nor (ii) is correct' উত্তৰ নহয়: Neither (i) nor (ii) is correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি সত্য আৰু (ii) নম্বৰ বিবৃতি অসত্য। পৰীক্ষা: সলনিৰ পিছত দুয়োটাৰ 1 টা সত্য।"
     }
   },
   {
@@ -2108,55 +2108,55 @@
     "options": [
       {
         "en": "Only (i) is correct",
-        "as": "Only (i) is correct"
+        "as": "কেৱল (i) শুদ্ধ"
       },
       {
         "en": "Both (i) and (ii) are correct",
-        "as": "Both (i) and (ii) are correct"
+        "as": "(i) আৰু (ii) দুয়োটা শুদ্ধ"
       },
       {
         "en": "Only (ii) is correct",
-        "as": "Only (ii) is correct"
+        "as": "কেৱল (ii) শুদ্ধ"
       },
       {
         "en": "Neither (i) nor (ii) is correct",
-        "as": "Neither (i) nor (ii) is correct"
+        "as": "(i) বা (ii) এটাও শুদ্ধ নহয়"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Checking each: (i) is false and (ii) is true after substituting the codes.",
-      "as": "প্ৰতিটো পৰীক্ষা কৰি: সংকেত প্ৰতিস্থাপন কৰাৰ পিছত (i) অসত্য আৰু (ii) সত্য।"
+      "en": "Applying the swap to each statement: (i) 12 ÷ 4 = 3 becomes 12 × 4 = 3, and that is false; (ii) 8 × 2 = 4 becomes 8 ÷ 2 = 4, and that is true. 'Only (i) is correct' is not the answer: Only (i) is correct states the wrong verdict: statement (i) is false and statement (ii) is true. 'Both (i) and (ii) are correct' is not the answer: Both (i) and (ii) are correct states the wrong verdict: statement (i) is false and statement (ii) is true. 'Neither (i) nor (ii) is correct' is not the answer: Neither (i) nor (ii) is correct states the wrong verdict: statement (i) is false and statement (ii) is true. Check: 1 of the two statements holds under the swap.",
+      "as": "প্ৰতিটো বিবৃতিত সলনি প্ৰয়োগ কৰিলে: (i) 12 ÷ 4 = 3 ৰ পৰা 12 × 4 = 3 হয়, যি অসত্য; (ii) 8 × 2 = 4 ৰ পৰা 8 ÷ 2 = 4 হয়, যি সত্য। 'Only (i) is correct' উত্তৰ নহয়: Only (i) is correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি অসত্য আৰু (ii) নম্বৰ বিবৃতি সত্য। 'Both (i) and (ii) are correct' উত্তৰ নহয়: Both (i) and (ii) are correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি অসত্য আৰু (ii) নম্বৰ বিবৃতি সত্য। 'Neither (i) nor (ii) is correct' উত্তৰ নহয়: Neither (i) nor (ii) is correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি অসত্য আৰু (ii) নম্বৰ বিবৃতি সত্য। পৰীক্ষা: সলনিৰ পিছত দুয়োটাৰ 1 টা সত্য।"
     }
   },
   {
     "id": "mathematical-operations-072",
     "q": {
-      "en": "If + means −, − means +, then which is correct: (i) 10 + 4 = 6 (ii) 5 − 8 = 13?",
-      "as": "যদি + মানে −, − মানে +, তেন্তে কোনটো শুদ্ধ: (i) 10 + 4 = 6 (ii) 5 − 8 = 13?"
+      "en": "If + means -, - means +, then which is correct: (i) 10 + 4 = 6 (ii) 5 - 8 = 13?",
+      "as": "যদি + মানে -, - মানে +, তেন্তে কোনটো শুদ্ধ: (i) 10 + 4 = 6 (ii) 5 - 8 = 13?"
     },
     "options": [
       {
         "en": "Only (i) is correct",
-        "as": "Only (i) is correct"
+        "as": "কেৱল (i) শুদ্ধ"
       },
       {
         "en": "Only (ii) is correct",
-        "as": "Only (ii) is correct"
+        "as": "কেৱল (ii) শুদ্ধ"
       },
       {
         "en": "Neither (i) nor (ii) is correct",
-        "as": "Neither (i) nor (ii) is correct"
+        "as": "(i) বা (ii) এটাও শুদ্ধ নহয়"
       },
       {
         "en": "Both (i) and (ii) are correct",
-        "as": "Both (i) and (ii) are correct"
+        "as": "(i) আৰু (ii) দুয়োটা শুদ্ধ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Checking each: (i) is true and (ii) is true after substituting the codes.",
-      "as": "প্ৰতিটো পৰীক্ষা কৰি: সংকেত প্ৰতিস্থাপন কৰাৰ পিছত (i) সত্য আৰু (ii) সত্য।"
+      "en": "Applying the swap to each statement: (i) 10 + 4 = 6 becomes 10 - 4 = 6, and that is true; (ii) 5 - 8 = 13 becomes 5 + 8 = 13, and that is true. 'Only (i) is correct' is not the answer: Only (i) is correct states the wrong verdict: statement (i) is true and statement (ii) is true. 'Only (ii) is correct' is not the answer: Only (ii) is correct states the wrong verdict: statement (i) is true and statement (ii) is true. 'Neither (i) nor (ii) is correct' is not the answer: Neither (i) nor (ii) is correct states the wrong verdict: statement (i) is true and statement (ii) is true. Check: 2 of the two statements holds under the swap.",
+      "as": "প্ৰতিটো বিবৃতিত সলনি প্ৰয়োগ কৰিলে: (i) 10 + 4 = 6 ৰ পৰা 10 - 4 = 6 হয়, যি সত্য; (ii) 5 - 8 = 13 ৰ পৰা 5 + 8 = 13 হয়, যি সত্য। 'Only (i) is correct' উত্তৰ নহয়: Only (i) is correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি সত্য আৰু (ii) নম্বৰ বিবৃতি সত্য। 'Only (ii) is correct' উত্তৰ নহয়: Only (ii) is correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি সত্য আৰু (ii) নম্বৰ বিবৃতি সত্য। 'Neither (i) nor (ii) is correct' উত্তৰ নহয়: Neither (i) nor (ii) is correct ভুল ফল দিয়ে: (i) নম্বৰ বিবৃতি সত্য আৰু (ii) নম্বৰ বিবৃতি সত্য। পৰীক্ষা: সলনিৰ পিছত দুয়োটাৰ 2 টা সত্য।"
     }
   }
 ]
