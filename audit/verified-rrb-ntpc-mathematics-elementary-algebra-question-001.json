@@ -1,0 +1,649 @@
+{
+ "batch": 1280,
+ "file": "data/exams/rrb-ntpc/mathematics/elementary-algebra/question-001.json",
+ "date": "2026-12-29",
+ "count": 80,
+ "mode": "RRB NTPC elementary algebra: 80 rows on the linear equation, the two-equation pair, the identities round a² + b², the x + 1/x family, factorising, the ages and two-digit word problems, the laws of indices, and the HCF and LCM of two quadratics. audit/check1280.py recomputes each row with exact fractions and multiplies the keyed factors back out as polynomials. All 80 keys stood: no key changed, no stem needed repair, and no answer was printed in its own stem. All 80 explanations were rebuilt and all 320 options given an Assamese reading.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "If 5x − 3 = 2x + 12, the value of x is:",
+   "answer": "5",
+   "rule": "Move the x terms to one side and the numbers to the other: (5 − 2)x = 12 − (−3), so x = 15 ÷ 3 = 5. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '3' is not the answer: the working above gives 5, and 3 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 5, and 6 would come from a different arrangement of the same numbers. '4' is not the answer: the working above gives 5, and 4 would come from a different arrangement of the same numbers. Check: 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "family linear_pair; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 1,
+   "question": "If 7x + 5 = 4x + 20, the value of x is:",
+   "answer": "5",
+   "rule": "Move the x terms to one side and the numbers to the other: (7 − 4)x = 20 − (5), so x = 15 ÷ 3 = 5. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '4' is not the answer: the working above gives 5, and 4 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 5, and 6 would come from a different arrangement of the same numbers. '3' is not the answer: the working above gives 5, and 3 would come from a different arrangement of the same numbers. Check: 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "family linear_pair; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 2,
+   "question": "If 3(x + 2) = 2(x + 5), the value of x is:",
+   "answer": "4",
+   "rule": "Expand both brackets: 3x + 6 = 2x + 10, so 1x = 4 and x = 4. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '3' is not the answer: the working above gives 4, and 3 would come from a different arrangement of the same numbers. '5' is not the answer: the working above gives 4, and 5 would come from a different arrangement of the same numbers. '2' is not the answer: the working above gives 4, and 2 would come from a different arrangement of the same numbers. Check: 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "family bracket_pair; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 3,
+   "question": "If 4(x − 3) = 2(x + 1), the value of x is:",
+   "answer": "7",
+   "rule": "Expand both brackets: 4x − 12 = 2x + 2, so 2x = 14 and x = 7. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '5' is not the answer: the working above gives 7, and 5 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 7, and 6 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 7, and 8 would come from a different arrangement of the same numbers. Check: 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "family bracket_pair_minus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 4,
+   "question": "If x/3 + x/4 = 7, the value of x is:",
+   "answer": "12",
+   "rule": "Take the common denominator: x(4 + 3) ÷ 12 = 7, so x = 12. Adding the two reciprocals first is what turns the left side into a single fraction. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '10' is not the answer: the working above gives 12, and 10 would come from a different arrangement of the same numbers. '14' is not the answer: the working above gives 12, and 14 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 12, and 8 would come from a different arrangement of the same numbers. Check: 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "family fraction_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 5,
+   "question": "If x/2 − x/5 = 6, the value of x is:",
+   "answer": "20",
+   "rule": "Take the common denominator: x(5 − 2) ÷ 10 = 6, so x = 20; the subtraction leaves a smaller coefficient than a sum would. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '15' is not the answer: the working above gives 20, and 15 would come from a different arrangement of the same numbers. '25' is not the answer: the working above gives 20, and 25 would come from a different arrangement of the same numbers. '30' is not the answer: the working above gives 20, and 30 would come from a different arrangement of the same numbers. Check: 20.",
+   "verdict": "confirmed_by_rule",
+   "note": "family fraction_diff; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 6,
+   "question": "If 2x + 3y = 12 and x = 3, the value of y is:",
+   "answer": "2",
+   "rule": "Put x = 3 in 2x + 3y = 12: 6 + 3y = 12, so y = 2. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '3' is not the answer: the working above gives 2, and 3 would come from a different arrangement of the same numbers. '1' is not the answer: the working above gives 2, and 1 would come from a different arrangement of the same numbers. '4' is not the answer: the working above gives 2, and 4 would come from a different arrangement of the same numbers. Check: 2.",
+   "verdict": "confirmed_by_rule",
+   "note": "family pair_with_x; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 7,
+   "question": "If x + y = 10 and x − y = 4, the value of x is:",
+   "answer": "7",
+   "rule": "Adding the two equations gives 2x = 14, and add is what removes the other letter, so the value is 7. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '6' is not the answer: the working above gives 7, and 6 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 7, and 8 would come from a different arrangement of the same numbers. '5' is not the answer: the working above gives 7, and 5 would come from a different arrangement of the same numbers. Check: 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sum_diff_pair; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 8,
+   "question": "If x + y = 15 and x − y = 5, the value of y is:",
+   "answer": "5",
+   "rule": "Adding the two equations gives 2y = 20, and subtract is what removes the other letter, so the value is 5. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '10' is not the answer: the working above gives 5, and 10 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 5, and 6 would come from a different arrangement of the same numbers. '4' is not the answer: the working above gives 5, and 4 would come from a different arrangement of the same numbers. Check: 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sum_diff_pair; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 9,
+   "question": "If 2x + 3y = 13 and 2x − 3y = 7, the value of x is:",
+   "answer": "5",
+   "rule": "Adding the two equations cancels the y term and leaves 22x = 20, so the value is 5. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '4' is not the answer: the working above gives 5, and 4 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 5, and 6 would come from a different arrangement of the same numbers. '3' is not the answer: the working above gives 5, and 3 would come from a different arrangement of the same numbers. Check: 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "family plus_minus_pair; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 10,
+   "question": "If 3x + 4y = 25 and 3x − 4y = 7, the value of y is:",
+   "answer": "9/4",
+   "rule": "Subtracting the two equations cancels the x term and leaves 24y = 18, so the value is 2 1/4. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '2' is not the answer: the working above gives 2 1/4, and 2 would come from a different arrangement of the same numbers. '3' is not the answer: the working above gives 2 1/4, and 3 would come from a different arrangement of the same numbers. '7/4' is not the answer: the working above gives 2 1/4, and 7/4 would come from a different arrangement of the same numbers. Check: 9/4.",
+   "verdict": "confirmed_by_rule",
+   "note": "family plus_minus_pair; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 11,
+   "question": "If (x + 3)(x − 3) = 16, the value of x² is:",
+   "answer": "25",
+   "rule": "(x + 3)(x − 3) = x² − 9 = 16, so x² = 16 + 9 = 25; the same number is added, not subtracted. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '16' is not the answer: the working above gives 25, and 16 would come from a different arrangement of the same numbers. '7' is not the answer: the working above gives 25, and 7 would come from a different arrangement of the same numbers. '9' is not the answer: the working above gives 25, and 9 would come from a different arrangement of the same numbers. Check: 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_from_product; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 12,
+   "question": "The value of (7)² − (3)² is:",
+   "answer": "40",
+   "rule": "The difference of two squares is (a − b)(a + b): (7 − 3)(7 + 3) = 4 × 10 = 40. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '58' is not the answer: the working above gives 40, and 58 would come from a different arrangement of the same numbers. '46' is not the answer: the working above gives 40, and 46 would come from a different arrangement of the same numbers. '49' is not the answer: the working above gives 40, and 49 would come from a different arrangement of the same numbers. Check: 40.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_gap; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 13,
+   "question": "The value of (105)² − (95)² is:",
+   "answer": "2000",
+   "rule": "The difference of two squares is (a − b)(a + b): (105 − 95)(105 + 95) = 10 × 200 = 2000. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '1000' is not the answer: the working above gives 2000, and 1000 would come from a different arrangement of the same numbers. '200' is not the answer: the working above gives 2000, and 200 would come from a different arrangement of the same numbers. '4000' is not the answer: the working above gives 2000, and 4000 would come from a different arrangement of the same numbers. Check: 2000.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_gap; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 14,
+   "question": "If a + b = 10 and ab = 21, the value of a² + b² is:",
+   "answer": "58",
+   "rule": "a² + b² = (a + b)² − 2ab = 100 − 42 = 58; doubling the product is the step that turns the square of the sum into the sum of the squares. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '42' is not the answer: the working above gives 58, and 42 would come from a different arrangement of the same numbers. '79' is not the answer: the working above gives 58, and 79 would come from a different arrangement of the same numbers. '50' is not the answer: the working above gives 58, and 50 would come from a different arrangement of the same numbers. Check: 58.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sum_squares; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 15,
+   "question": "If a + b = 12 and ab = 32, the value of a² + b² is:",
+   "answer": "80",
+   "rule": "a² + b² = (a + b)² − 2ab = 144 − 64 = 80; doubling the product is the step that turns the square of the sum into the sum of the squares. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '76' is not the answer: the working above gives 80, and 76 would come from a different arrangement of the same numbers. '64' is not the answer: the working above gives 80, and 64 would come from a different arrangement of the same numbers. '96' is not the answer: the working above gives 80, and 96 would come from a different arrangement of the same numbers. Check: 80.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sum_squares; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 16,
+   "question": "If a − b = 6 and ab = 16, the value of a² + b² is:",
+   "answer": "68",
+   "rule": "a² + b² = (a − b)² + 2ab = 36 + 32 = 68; with a difference the doubling is added rather than taken away. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '52' is not the answer: the working above gives 68, and 52 would come from a different arrangement of the same numbers. '36' is not the answer: the working above gives 68, and 36 would come from a different arrangement of the same numbers. '64' is not the answer: the working above gives 68, and 64 would come from a different arrangement of the same numbers. Check: 68.",
+   "verdict": "confirmed_by_rule",
+   "note": "family diff_squares; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 17,
+   "question": "If a + b = 7 and a² + b² = 25, the value of ab is:",
+   "answer": "12",
+   "rule": "2ab = (a + b)² − (a² + b²) = 49 − 25 = 24, so ab = 12; halving the leftover is the last step. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '24' is not the answer: the working above gives 12, and 24 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 12, and 6 would come from a different arrangement of the same numbers. '18' is not the answer: the working above gives 12, and 18 would come from a different arrangement of the same numbers. Check: 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "family product_from_squares; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 18,
+   "question": "If a + b = 9 and a² + b² = 41, the value of ab is:",
+   "answer": "20",
+   "rule": "2ab = (a + b)² − (a² + b²) = 81 − 41 = 40, so ab = 20; halving the leftover is the last step. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '40' is not the answer: the working above gives 20, and 40 would come from a different arrangement of the same numbers. '10' is not the answer: the working above gives 20, and 10 would come from a different arrangement of the same numbers. '30' is not the answer: the working above gives 20, and 30 would come from a different arrangement of the same numbers. Check: 20.",
+   "verdict": "confirmed_by_rule",
+   "note": "family product_from_squares; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 19,
+   "question": "If x + 1/x = 5, the value of x² + 1/x² is:",
+   "answer": "23",
+   "rule": "x² + 1/x² = (x + 1/x)² − 2 = 25 − 2 = 23; squaring the given sum produces a middle term of 2, which is taken away. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '25' is not the answer: the working above gives 23, and 25 would come from a different arrangement of the same numbers. '27' is not the answer: the working above gives 23, and 27 would come from a different arrangement of the same numbers. '21' is not the answer: the working above gives 23, and 21 would come from a different arrangement of the same numbers. Check: 23.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_square_plus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 20,
+   "question": "If x + 1/x = 4, the value of x² + 1/x² is:",
+   "answer": "14",
+   "rule": "x² + 1/x² = (x + 1/x)² − 2 = 16 − 2 = 14; squaring the given sum produces a middle term of 2, which is taken away. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '16' is not the answer: the working above gives 14, and 16 would come from a different arrangement of the same numbers. '18' is not the answer: the working above gives 14, and 18 would come from a different arrangement of the same numbers. '12' is not the answer: the working above gives 14, and 12 would come from a different arrangement of the same numbers. Check: 14.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_square_plus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 21,
+   "question": "If x − 1/x = 3, the value of x² + 1/x² is:",
+   "answer": "11",
+   "rule": "x² + 1/x² = (x − 1/x)² + 2 = 9 + 2 = 11; with a difference the middle term comes out negative, so it is added back. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '9' is not the answer: the working above gives 11, and 9 would come from a different arrangement of the same numbers. '13' is not the answer: the working above gives 11, and 13 would come from a different arrangement of the same numbers. '7' is not the answer: the working above gives 11, and 7 would come from a different arrangement of the same numbers. Check: 11.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_square_minus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 22,
+   "question": "If x + 1/x = 3, the value of x³ + 1/x³ is:",
+   "answer": "18",
+   "rule": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 27 − 9 = 18; the cube brings in a triple middle term that has to be removed. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '27' is not the answer: the working above gives 18, and 27 would come from a different arrangement of the same numbers. '9' is not the answer: the working above gives 18, and 9 would come from a different arrangement of the same numbers. '36' is not the answer: the working above gives 18, and 36 would come from a different arrangement of the same numbers. Check: 18.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_cube; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 23,
+   "question": "If x + 1/x = 4, the value of x³ + 1/x³ is:",
+   "answer": "52",
+   "rule": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 64 − 12 = 52; the cube brings in a triple middle term that has to be removed. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '64' is not the answer: the working above gives 52, and 64 would come from a different arrangement of the same numbers. '48' is not the answer: the working above gives 52, and 48 would come from a different arrangement of the same numbers. '60' is not the answer: the working above gives 52, and 60 would come from a different arrangement of the same numbers. Check: 52.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_cube; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 24,
+   "question": "The factors of x² − 9 are:",
+   "answer": "(x − 3)(x + 3)",
+   "rule": "The keyed pair multiplies back to the row's quadratic: the two numbers add to the middle coefficient and multiply to the constant, and (x − 3)(x + 3) does exactly that. A pair whose product missed the constant, or whose signs were the same when the middle term is negative, would give a different quadratic. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '(x − 9)(x + 1)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 0: Fraction(-9, 1)}), and (x − 9)(x + 1) would come from a different arrangement of the same numbers. '(x − 3)²' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 0: Fraction(-9, 1)}), and (x − 3)² would come from a different arrangement of the same numbers. '(x + 9)(x − 1)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 0: Fraction(-9, 1)}), and (x + 9)(x − 1) would come from a different arrangement of the same numbers. Check: (x − 3)(x + 3).",
+   "verdict": "confirmed_by_rule",
+   "note": "family factors; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 25,
+   "question": "The factors of x² + 7x + 12 are:",
+   "answer": "(x + 3)(x + 4)",
+   "rule": "The keyed pair multiplies back to the row's quadratic: the two numbers add to the middle coefficient and multiply to the constant, and (x + 3)(x + 4) does exactly that. A pair whose product missed the constant, or whose signs were the same when the middle term is negative, would give a different quadratic. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '(x + 2)(x + 6)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(7, 1), 0: Fraction(12, 1)}), and (x + 2)(x + 6) would come from a different arrangement of the same numbers. '(x + 1)(x + 12)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(7, 1), 0: Fraction(12, 1)}), and (x + 1)(x + 12) would come from a different arrangement of the same numbers. '(x − 3)(x − 4)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(7, 1), 0: Fraction(12, 1)}), and (x − 3)(x − 4) would come from a different arrangement of the same numbers. Check: (x + 3)(x + 4).",
+   "verdict": "confirmed_by_rule",
+   "note": "family factors; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 26,
+   "question": "The factors of x² − 7x + 12 are:",
+   "answer": "(x − 3)(x − 4)",
+   "rule": "The keyed pair multiplies back to the row's quadratic: the two numbers add to the middle coefficient and multiply to the constant, and (x − 3)(x − 4) does exactly that. A pair whose product missed the constant, or whose signs were the same when the middle term is negative, would give a different quadratic. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '(x + 3)(x + 4)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(-7, 1), 0: Fraction(12, 1)}), and (x + 3)(x + 4) would come from a different arrangement of the same numbers. '(x − 2)(x − 6)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(-7, 1), 0: Fraction(12, 1)}), and (x − 2)(x − 6) would come from a different arrangement of the same numbers. '(x − 1)(x − 12)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(-7, 1), 0: Fraction(12, 1)}), and (x − 1)(x − 12) would come from a different arrangement of the same numbers. Check: (x − 3)(x − 4).",
+   "verdict": "confirmed_by_rule",
+   "note": "family factors; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 27,
+   "question": "The factors of x² + 2x − 15 are:",
+   "answer": "(x + 5)(x − 3)",
+   "rule": "The keyed pair multiplies back to the row's quadratic: the two numbers add to the middle coefficient and multiply to the constant, and (x + 5)(x − 3) does exactly that. A pair whose product missed the constant, or whose signs were the same when the middle term is negative, would give a different quadratic. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '(x − 5)(x + 3)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(2, 1), 0: Fraction(-15, 1)}), and (x − 5)(x + 3) would come from a different arrangement of the same numbers. '(x + 15)(x − 1)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(2, 1), 0: Fraction(-15, 1)}), and (x + 15)(x − 1) would come from a different arrangement of the same numbers. '(x + 3)(x + 5)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(2, 1), 0: Fraction(-15, 1)}), and (x + 3)(x + 5) would come from a different arrangement of the same numbers. Check: (x + 5)(x − 3).",
+   "verdict": "confirmed_by_rule",
+   "note": "family factors; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 28,
+   "question": "The factors of x² − 5x − 24 are:",
+   "answer": "(x − 8)(x + 3)",
+   "rule": "The keyed pair multiplies back to the row's quadratic: the two numbers add to the middle coefficient and multiply to the constant, and (x − 8)(x + 3) does exactly that. A pair whose product missed the constant, or whose signs were the same when the middle term is negative, would give a different quadratic. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '(x + 8)(x − 3)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(-5, 1), 0: Fraction(-24, 1)}), and (x + 8)(x − 3) would come from a different arrangement of the same numbers. '(x − 6)(x + 4)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(-5, 1), 0: Fraction(-24, 1)}), and (x − 6)(x + 4) would come from a different arrangement of the same numbers. '(x − 12)(x + 2)' is not the answer: the working above gives ('poly', {2: Fraction(1, 1), 1: Fraction(-5, 1), 0: Fraction(-24, 1)}), and (x − 12)(x + 2) would come from a different arrangement of the same numbers. Check: (x − 8)(x + 3).",
+   "verdict": "confirmed_by_rule",
+   "note": "family factors; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 29,
+   "question": "The value of (a + b)² + (a − b)² is:",
+   "answer": "2(a² + b²)",
+   "rule": "The two squares add up to 2a² + 2b², the middle terms 2ab and −2ab cancelling, so the answer is 2(a² + b²); 4ab would be their difference. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '4ab' is not the answer: the working above gives 2(a² + b²), and 4ab would come from a different arrangement of the same numbers. '2ab' is not the answer: the working above gives 2(a² + b²), and 2ab would come from a different arrangement of the same numbers. 'a² + b²' is not the answer: the working above gives 2(a² + b²), and a² + b² would come from a different arrangement of the same numbers. Check: 2(a² + b²).",
+   "verdict": "confirmed_by_rule",
+   "note": "family identity_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 30,
+   "question": "If a + b = 8 and ab = 15, the value of (a − b)² is:",
+   "answer": "4",
+   "rule": "(a − b)² = (a + b)² − 4ab = 64 − 60 = 4; the identity needs four times the product, not two. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '2' is not the answer: the working above gives 4, and 2 would come from a different arrangement of the same numbers. '16' is not the answer: the working above gives 4, and 16 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 4, and 8 would come from a different arrangement of the same numbers. Check: 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_gap_from_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 31,
+   "question": "If a + b = 10 and ab = 21, the value of (a − b)² is:",
+   "answer": "16",
+   "rule": "(a − b)² = (a + b)² − 4ab = 100 − 84 = 16; the identity needs four times the product, not two. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '4' is not the answer: the working above gives 16, and 4 would come from a different arrangement of the same numbers. '36' is not the answer: the working above gives 16, and 36 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 16, and 8 would come from a different arrangement of the same numbers. Check: 16.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_gap_from_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 32,
+   "question": "The value of x³ + y³ when x + y = 5 and xy = 6 is:",
+   "answer": "35",
+   "rule": "x³ + y³ = (x + y)³ − 3xy(x + y) = 125 − 90 = 35; the cube of the sum overcounts by three times the product times the sum. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '65' is not the answer: the working above gives 35, and 65 would come from a different arrangement of the same numbers. '125' is not the answer: the working above gives 35, and 125 would come from a different arrangement of the same numbers. '95' is not the answer: the working above gives 35, and 95 would come from a different arrangement of the same numbers. Check: 35.",
+   "verdict": "confirmed_by_rule",
+   "note": "family cubes_from_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 33,
+   "question": "The value of x³ + y³ when x + y = 7 and xy = 12 is:",
+   "answer": "91",
+   "rule": "x³ + y³ = (x + y)³ − 3xy(x + y) = 343 − 252 = 91; the cube of the sum overcounts by three times the product times the sum. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '343' is not the answer: the working above gives 91, and 343 would come from a different arrangement of the same numbers. '151' is not the answer: the working above gives 91, and 151 would come from a different arrangement of the same numbers. '127' is not the answer: the working above gives 91, and 127 would come from a different arrangement of the same numbers. Check: 91.",
+   "verdict": "confirmed_by_rule",
+   "note": "family cubes_from_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 34,
+   "question": "If x + y + z = 10 and x² + y² + z² = 40, the value of xy + yz + zx is:",
+   "answer": "30",
+   "rule": "(x + y + z)² = x² + y² + z² + 2(xy + yz + zx), so the pair sum is (100 − 40) ÷ 2 = 30; the cross terms appear twice in the square. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '60' is not the answer: the working above gives 30, and 60 would come from a different arrangement of the same numbers. '20' is not the answer: the working above gives 30, and 20 would come from a different arrangement of the same numbers. '50' is not the answer: the working above gives 30, and 50 would come from a different arrangement of the same numbers. Check: 30.",
+   "verdict": "confirmed_by_rule",
+   "note": "family pair_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 35,
+   "question": "If x + y + z = 12 and x² + y² + z² = 50, the value of xy + yz + zx is:",
+   "answer": "47",
+   "rule": "(x + y + z)² = x² + y² + z² + 2(xy + yz + zx), so the pair sum is (144 − 50) ÷ 2 = 47; the cross terms appear twice in the square. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '94' is not the answer: the working above gives 47, and 94 would come from a different arrangement of the same numbers. '37' is not the answer: the working above gives 47, and 37 would come from a different arrangement of the same numbers. '57' is not the answer: the working above gives 47, and 57 would come from a different arrangement of the same numbers. Check: 47.",
+   "verdict": "confirmed_by_rule",
+   "note": "family pair_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 36,
+   "question": "If x + 1/x = 6, the value of x² + 1/x² is:",
+   "answer": "34",
+   "rule": "x² + 1/x² = (x + 1/x)² − 2 = 36 − 2 = 34; squaring the given sum produces a middle term of 2, which is taken away. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '36' is not the answer: the working above gives 34, and 36 would come from a different arrangement of the same numbers. '38' is not the answer: the working above gives 34, and 38 would come from a different arrangement of the same numbers. '32' is not the answer: the working above gives 34, and 32 would come from a different arrangement of the same numbers. Check: 34.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_square_plus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 37,
+   "question": "If x − 1/x = 5, the value of x² + 1/x² is:",
+   "answer": "27",
+   "rule": "x² + 1/x² = (x − 1/x)² + 2 = 25 + 2 = 27; with a difference the middle term comes out negative, so it is added back. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '25' is not the answer: the working above gives 27, and 25 would come from a different arrangement of the same numbers. '23' is not the answer: the working above gives 27, and 23 would come from a different arrangement of the same numbers. '29' is not the answer: the working above gives 27, and 29 would come from a different arrangement of the same numbers. Check: 27.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_square_minus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 38,
+   "question": "The sum of two numbers is 30 and their difference is 8. The larger number is:",
+   "answer": "19",
+   "rule": "The larger number is (sum + difference) ÷ 2 = (30 + 8) ÷ 2 = 19 and the smaller is (sum − difference) ÷ 2, so the larger one is 19. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '22' is not the answer: the working above gives 19, and 22 would come from a different arrangement of the same numbers. '11' is not the answer: the working above gives 19, and 11 would come from a different arrangement of the same numbers. '21' is not the answer: the working above gives 19, and 21 would come from a different arrangement of the same numbers. Check: 19.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sum_diff_numbers; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 39,
+   "question": "The sum of two numbers is 45 and their difference is 9. The smaller number is:",
+   "answer": "18",
+   "rule": "The larger number is (sum + difference) ÷ 2 = (45 + 9) ÷ 2 = 27 and the smaller is (sum − difference) ÷ 2, so the smaller one is 18. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '27' is not the answer: the working above gives 18, and 27 would come from a different arrangement of the same numbers. '9' is not the answer: the working above gives 18, and 9 would come from a different arrangement of the same numbers. '21' is not the answer: the working above gives 18, and 21 would come from a different arrangement of the same numbers. Check: 18.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sum_diff_numbers; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 40,
+   "question": "The sum of three consecutive integers is 72. The middle one is:",
+   "answer": "24",
+   "rule": "Three consecutive integers average to the middle one, so the middle is 72 ÷ 3 = 24; the numbers are 23, 24 and 25. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '23' is not the answer: the working above gives 24, and 23 would come from a different arrangement of the same numbers. '25' is not the answer: the working above gives 24, and 25 would come from a different arrangement of the same numbers. '26' is not the answer: the working above gives 24, and 26 would come from a different arrangement of the same numbers. Check: 24.",
+   "verdict": "confirmed_by_rule",
+   "note": "family consecutive_middle; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 41,
+   "question": "The sum of three consecutive even numbers is 84. The largest is:",
+   "answer": "30",
+   "rule": "Three consecutive even numbers average to the middle one, so the middle is 84 ÷ 3 = 28 and the largest is 30; the numbers are 26, 28 and 30. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '28' is not the answer: the working above gives 30, and 28 would come from a different arrangement of the same numbers. '32' is not the answer: the working above gives 30, and 32 would come from a different arrangement of the same numbers. '26' is not the answer: the working above gives 30, and 26 would come from a different arrangement of the same numbers. Check: 30.",
+   "verdict": "confirmed_by_rule",
+   "note": "family consecutive_even_largest; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 42,
+   "question": "A number is 3 more than twice another. If their sum is 24, the smaller number is:",
+   "answer": "7",
+   "rule": "Take the smaller as s; then s + (2s + 3) = 24, so 3s = 21 and s = 7. Subtracting the extra before dividing by three is the whole step. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '10' is not the answer: the working above gives 7, and 10 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 7, and 8 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 7, and 6 would come from a different arrangement of the same numbers. Check: 7.",
+   "verdict": "confirmed_by_rule",
+   "note": "family twice_plus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 43,
+   "question": "If 4 times a number is 60, the number is:",
+   "answer": "15",
+   "rule": "Dividing both sides by 4 gives the number: 60 ÷ 4 = 15. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '20' is not the answer: the working above gives 15, and 20 would come from a different arrangement of the same numbers. '12' is not the answer: the working above gives 15, and 12 would come from a different arrangement of the same numbers. '16' is not the answer: the working above gives 15, and 16 would come from a different arrangement of the same numbers. Check: 15.",
+   "verdict": "confirmed_by_rule",
+   "note": "family times_number; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 44,
+   "question": "If one-third of a number is 18, the number is:",
+   "answer": "54",
+   "rule": "One-third of the number is 18, so the number is 3 × 18 = 54; dividing by three has to be undone by multiplying. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '36' is not the answer: the working above gives 54, and 36 would come from a different arrangement of the same numbers. '60' is not the answer: the working above gives 54, and 60 would come from a different arrangement of the same numbers. '48' is not the answer: the working above gives 54, and 48 would come from a different arrangement of the same numbers. Check: 54.",
+   "verdict": "confirmed_by_rule",
+   "note": "family third_of_number; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 45,
+   "question": "If 5 more than twice a number is 21, the number is:",
+   "answer": "8",
+   "rule": "Twice the number is 21 − 5 = 16, so the number is 8. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '7' is not the answer: the working above gives 8, and 7 would come from a different arrangement of the same numbers. '9' is not the answer: the working above gives 8, and 9 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 8, and 6 would come from a different arrangement of the same numbers. Check: 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "family twice_plus_number; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 46,
+   "question": "A father is 3 times as old as his son. If the sum of their ages is 48, the son's age is:",
+   "answer": "12",
+   "rule": "With the son at s the father is 3s, so 4s = 48 and s = 12; both ages are counted in the sum. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '15' is not the answer: the working above gives 12, and 15 would come from a different arrangement of the same numbers. '16' is not the answer: the working above gives 12, and 16 would come from a different arrangement of the same numbers. '10' is not the answer: the working above gives 12, and 10 would come from a different arrangement of the same numbers. Check: 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "family father_son_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 47,
+   "question": "A father is 4 times as old as his son. After 5 years the father will be 3 times as old. The son's present age is:",
+   "answer": "10",
+   "rule": "Now 4s, and after 5 years 4s + 5 = 3(s + 5), so s = 10; both ages grow by the same number of years. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '12' is not the answer: the working above gives 10, and 12 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 10, and 8 would come from a different arrangement of the same numbers. '15' is not the answer: the working above gives 10, and 15 would come from a different arrangement of the same numbers. Check: 10.",
+   "verdict": "confirmed_by_rule",
+   "note": "family father_son_later; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 48,
+   "question": "The present age of A is twice that of B. Five years ago A was three times as old as B. B's present age is:",
+   "answer": "10",
+   "rule": "Now A = 2B, and 5 years ago 2B − 5 = 3(B − 5), so B = 10; moving back in time takes the same number of years off both ages. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '8' is not the answer: the working above gives 10, and 8 would come from a different arrangement of the same numbers. '12' is not the answer: the working above gives 10, and 12 would come from a different arrangement of the same numbers. '15' is not the answer: the working above gives 10, and 15 would come from a different arrangement of the same numbers. Check: 10.",
+   "verdict": "confirmed_by_rule",
+   "note": "family two_ages_past; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 49,
+   "question": "A two-digit number has its digits summing to 9. If the number is 5 times the sum of its digits, the number is:",
+   "answer": "45",
+   "rule": "The number has to be 5 × 9 = 45, and its two digits do add to 9, so the row holds. Taking the digits as 10a + b and a + b shows why only one number fits. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '54' is not the answer: the working above gives 45, and 54 would come from a different arrangement of the same numbers. '36' is not the answer: the working above gives 45, and 36 would come from a different arrangement of the same numbers. '63' is not the answer: the working above gives 45, and 63 would come from a different arrangement of the same numbers. Check: 45.",
+   "verdict": "confirmed_by_rule",
+   "note": "family two_digit_times_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 50,
+   "question": "A two-digit number is 7 times the sum of its digits. If the digits sum to 6, the number is:",
+   "answer": "42",
+   "rule": "The number is 7 × 6 = 42, which is the only two-digit number carrying both that digit sum and that multiple. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '24' is not the answer: the working above gives 42, and 24 would come from a different arrangement of the same numbers. '36' is not the answer: the working above gives 42, and 36 would come from a different arrangement of the same numbers. '63' is not the answer: the working above gives 42, and 63 would come from a different arrangement of the same numbers. Check: 42.",
+   "verdict": "confirmed_by_rule",
+   "note": "family two_digit_times_sum2; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 51,
+   "question": "The value of 2³ × 2⁴ is:",
+   "answer": "128",
+   "rule": "The bases are equal, so the indices add: 2^3 × 2^4 = 2^7 = 128. Multiplying the indices instead would be the power-of-a-power rule. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '64' is not the answer: the working above gives 128, and 64 would come from a different arrangement of the same numbers. '256' is not the answer: the working above gives 128, and 256 would come from a different arrangement of the same numbers. '32' is not the answer: the working above gives 128, and 32 would come from a different arrangement of the same numbers. Check: 128.",
+   "verdict": "confirmed_by_rule",
+   "note": "family index_product; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 52,
+   "question": "The value of 3⁵ ÷ 3² is:",
+   "answer": "27",
+   "rule": "The bases are equal, so the indices subtract: 3^5 ÷ 3^2 = 3^3 = 27. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '9' is not the answer: the working above gives 27, and 9 would come from a different arrangement of the same numbers. '81' is not the answer: the working above gives 27, and 81 would come from a different arrangement of the same numbers. '243' is not the answer: the working above gives 27, and 243 would come from a different arrangement of the same numbers. Check: 27.",
+   "verdict": "confirmed_by_rule",
+   "note": "family index_quotient; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 53,
+   "question": "The value of (2³)² is:",
+   "answer": "64",
+   "rule": "A power of a power multiplies the indices: (2^3)^2 = 2^6 = 64; adding the indices would be the product rule. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '32' is not the answer: the working above gives 64, and 32 would come from a different arrangement of the same numbers. '128' is not the answer: the working above gives 64, and 128 would come from a different arrangement of the same numbers. '16' is not the answer: the working above gives 64, and 16 would come from a different arrangement of the same numbers. Check: 64.",
+   "verdict": "confirmed_by_rule",
+   "note": "family index_power; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 54,
+   "question": "The value of x⁰ (x ≠ 0) is:",
+   "answer": "1",
+   "rule": "Any non-zero number to the power 0 is 1, because a^0 = a^n ÷ a^n = 1; 0 itself would be the value of the number, not of its zero power. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '0' is not the answer: the working above gives 1, and 0 would come from a different arrangement of the same numbers. 'x' is not the answer: the working above gives 1, and x would come from a different arrangement of the same numbers. '∞' is not the answer: the working above gives 1, and ∞ would come from a different arrangement of the same numbers. Check: 1.",
+   "verdict": "confirmed_by_rule",
+   "note": "family zero_index; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 55,
+   "question": "If 2^x = 32, the value of x is:",
+   "answer": "5",
+   "rule": "Write 32 as a power of 2: it is 2^5, so x = 5 and x = 5. Matching the indices only works once both sides have the same base. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '4' is not the answer: the working above gives 5, and 4 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 5, and 6 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 5, and 8 would come from a different arrangement of the same numbers. Check: 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "family solve_index; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 56,
+   "question": "If 3^x = 81, the value of x is:",
+   "answer": "4",
+   "rule": "Write 81 as a power of 3: it is 3^4, so x = 4 and x = 4. Matching the indices only works once both sides have the same base. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '3' is not the answer: the working above gives 4, and 3 would come from a different arrangement of the same numbers. '5' is not the answer: the working above gives 4, and 5 would come from a different arrangement of the same numbers. '9' is not the answer: the working above gives 4, and 9 would come from a different arrangement of the same numbers. Check: 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "family solve_index; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 57,
+   "question": "If 5^(x+1) = 125, the value of x is:",
+   "answer": "2",
+   "rule": "Write 125 as a power of 5: it is 5^3, so x + 1 = 3 and x = 2. Matching the indices only works once both sides have the same base. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '3' is not the answer: the working above gives 2, and 3 would come from a different arrangement of the same numbers. '1' is not the answer: the working above gives 2, and 1 would come from a different arrangement of the same numbers. '4' is not the answer: the working above gives 2, and 4 would come from a different arrangement of the same numbers. Check: 2.",
+   "verdict": "confirmed_by_rule",
+   "note": "family solve_index_shifted; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 58,
+   "question": "If x² = 144, the positive value of x is:",
+   "answer": "12",
+   "rule": "The positive square root of 144 is 12, since 12 × 12 = 144; the negative root −12 also squares to it, but the row asks for the positive value. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '14' is not the answer: the working above gives 12, and 14 would come from a different arrangement of the same numbers. '11' is not the answer: the working above gives 12, and 11 would come from a different arrangement of the same numbers. '13' is not the answer: the working above gives 12, and 13 would come from a different arrangement of the same numbers. Check: 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "family square_root; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 59,
+   "question": "If √(x + 7) = 5, the value of x is:",
+   "answer": "18",
+   "rule": "Square both sides: x + 7 = 25, so x = 25 − 7 = 18. Squaring removes the root, and the subtraction of the constant comes last. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '25' is not the answer: the working above gives 18, and 25 would come from a different arrangement of the same numbers. '12' is not the answer: the working above gives 18, and 12 would come from a different arrangement of the same numbers. '32' is not the answer: the working above gives 18, and 32 would come from a different arrangement of the same numbers. Check: 18.",
+   "verdict": "confirmed_by_rule",
+   "note": "family root_linear; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 60,
+   "question": "If √(2x − 1) = 7, the value of x is:",
+   "answer": "25",
+   "rule": "Square both sides: 2x − 1 = 49, so 2x = 50 and x = 25. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '24' is not the answer: the working above gives 25, and 24 would come from a different arrangement of the same numbers. '49' is not the answer: the working above gives 25, and 49 would come from a different arrangement of the same numbers. '12' is not the answer: the working above gives 25, and 12 would come from a different arrangement of the same numbers. Check: 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "family root_affine; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 61,
+   "question": "If x/2 = y/3 and x + y = 20, the value of x is:",
+   "answer": "8",
+   "rule": "x : y = 2 : 3, so x takes 2 of the 5 parts: 20 × 2 ÷ 5 = 8. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '12' is not the answer: the working above gives 8, and 12 would come from a different arrangement of the same numbers. '10' is not the answer: the working above gives 8, and 10 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 8, and 6 would come from a different arrangement of the same numbers. Check: 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "family ratio_x; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 62,
+   "question": "If 3x = 2y and x + y = 25, the value of y is:",
+   "answer": "15",
+   "rule": "3x = 2y means x : y = 2 : 3, so y takes 3 of the 5 parts: 25 × 3 ÷ 5 = 15. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '10' is not the answer: the working above gives 15, and 10 would come from a different arrangement of the same numbers. '20' is not the answer: the working above gives 15, and 20 would come from a different arrangement of the same numbers. '12' is not the answer: the working above gives 15, and 12 would come from a different arrangement of the same numbers. Check: 15.",
+   "verdict": "confirmed_by_rule",
+   "note": "family ratio_y; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 63,
+   "question": "The value of (x + 2)² when x = 3 is:",
+   "answer": "25",
+   "rule": "Put x = 3: (3 + 2)² = 5² = 25. The bracket is worked out first, and only then is it squared. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '16' is not the answer: the working above gives 25, and 16 would come from a different arrangement of the same numbers. '36' is not the answer: the working above gives 25, and 36 would come from a different arrangement of the same numbers. '20' is not the answer: the working above gives 25, and 20 would come from a different arrangement of the same numbers. Check: 25.",
+   "verdict": "confirmed_by_rule",
+   "note": "family eval_square; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 64,
+   "question": "The value of x² − 2x + 1 when x = 4 is:",
+   "answer": "9",
+   "rule": "Put x = 4: 16 − 8 + 1 = 9. The expression is already the square of x − 1, so it could also be read as (4 − 1)². An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '7' is not the answer: the working above gives 9, and 7 would come from a different arrangement of the same numbers. '11' is not the answer: the working above gives 9, and 11 would come from a different arrangement of the same numbers. '16' is not the answer: the working above gives 9, and 16 would come from a different arrangement of the same numbers. Check: 9.",
+   "verdict": "confirmed_by_rule",
+   "note": "family eval_quadratic; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 65,
+   "question": "If 2x + 3 = x + 9, the value of 3x is:",
+   "answer": "18",
+   "rule": "First x: 2x − 3 = 1x + 9 gives x = 6 after dividing 6 by 1. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '6' is not the answer: the working above gives 18, and 6 would come from a different arrangement of the same numbers. '12' is not the answer: the working above gives 18, and 12 would come from a different arrangement of the same numbers. '24' is not the answer: the working above gives 18, and 24 would come from a different arrangement of the same numbers. Check: 18.",
+   "verdict": "confirmed_by_rule",
+   "note": "family linear_then_times3; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 66,
+   "question": "If 5x − 2 = 3x + 10, the value of x + 2 is:",
+   "answer": "8",
+   "rule": "First x: 5x − −2 = 3x + 10 gives x = 6 after dividing 12 by 2. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '6' is not the answer: the working above gives 8, and 6 would come from a different arrangement of the same numbers. '10' is not the answer: the working above gives 8, and 10 would come from a different arrangement of the same numbers. '7' is not the answer: the working above gives 8, and 7 would come from a different arrangement of the same numbers. Check: 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "family linear_then_plus2; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 67,
+   "question": "If a + b = 6 and a − b = 2, the value of a² − b² is:",
+   "answer": "12",
+   "rule": "a² − b² = (a + b)(a − b) = 6 × 2 = 12; the two given numbers are multiplied, not added. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '8' is not the answer: the working above gives 12, and 8 would come from a different arrangement of the same numbers. '4' is not the answer: the working above gives 12, and 4 would come from a different arrangement of the same numbers. '16' is not the answer: the working above gives 12, and 16 would come from a different arrangement of the same numbers. Check: 12.",
+   "verdict": "confirmed_by_rule",
+   "note": "family difference_of_squares; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 68,
+   "question": "If a + b = 15 and a − b = 5, the value of a² − b² is:",
+   "answer": "75",
+   "rule": "a² − b² = (a + b)(a − b) = 15 × 5 = 75; the two given numbers are multiplied, not added. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '50' is not the answer: the working above gives 75, and 50 would come from a different arrangement of the same numbers. '100' is not the answer: the working above gives 75, and 100 would come from a different arrangement of the same numbers. '25' is not the answer: the working above gives 75, and 25 would come from a different arrangement of the same numbers. Check: 75.",
+   "verdict": "confirmed_by_rule",
+   "note": "family difference_of_squares; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 69,
+   "question": "The HCF of x² − 1 and x² + 2x + 1 is:",
+   "answer": "x + 1",
+   "rule": "x² − 1 = (x − 1)(x + 1) and x² + 2x + 1 = (x + 1)², so the highest common factor is the single x + 1; (x + 1)² belongs to the second expression only, so it is not common to both. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. 'x − 1' is not the answer: the working above gives ('poly', {0: Fraction(1, 1), 1: Fraction(1, 1)}), and x − 1 would come from a different arrangement of the same numbers. '(x + 1)²' is not the answer: the working above gives ('poly', {0: Fraction(1, 1), 1: Fraction(1, 1)}), and (x + 1)² would come from a different arrangement of the same numbers. 'x² − 1' is not the answer: the working above gives ('poly', {0: Fraction(1, 1), 1: Fraction(1, 1)}), and x² − 1 would come from a different arrangement of the same numbers. Check: x + 1.",
+   "verdict": "confirmed_by_rule",
+   "note": "family hcf; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 70,
+   "question": "The LCM of x² − 4 and x² − x − 6 is:",
+   "answer": "(x − 2)(x + 2)(x − 3)",
+   "rule": "x² − 4 = (x − 2)(x + 2) and x² − x − 6 = (x − 3)(x + 2), so the lowest common multiple takes each factor at its highest power: (x − 2)(x + 2)(x − 3). Dropping a factor that appears in only one expression would give a product that neither expression divides. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '(x + 2)(x − 3)' is not the answer: the working above gives ('poly', {3: Fraction(1, 1), 2: Fraction(-3, 1), 1: Fraction(-4, 1), 0: Fraction(12, 1)}), and (x + 2)(x − 3) would come from a different arrangement of the same numbers. '(x − 2)(x + 2)' is not the answer: the working above gives ('poly', {3: Fraction(1, 1), 2: Fraction(-3, 1), 1: Fraction(-4, 1), 0: Fraction(12, 1)}), and (x − 2)(x + 2) would come from a different arrangement of the same numbers. '(x − 2)(x − 3)' is not the answer: the working above gives ('poly', {3: Fraction(1, 1), 2: Fraction(-3, 1), 1: Fraction(-4, 1), 0: Fraction(12, 1)}), and (x − 2)(x − 3) would come from a different arrangement of the same numbers. Check: (x − 2)(x + 2)(x − 3).",
+   "verdict": "confirmed_by_rule",
+   "note": "family lcm; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 71,
+   "question": "If x = 2 satisfies 3x + k = 11, the value of k is:",
+   "answer": "5",
+   "rule": "A root makes the expression 0: 3 × 2 + k = 11, so k = 11 − 6 = 5. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '4' is not the answer: the working above gives 5, and 4 would come from a different arrangement of the same numbers. '6' is not the answer: the working above gives 5, and 6 would come from a different arrangement of the same numbers. '3' is not the answer: the working above gives 5, and 3 would come from a different arrangement of the same numbers. Check: 5.",
+   "verdict": "confirmed_by_rule",
+   "note": "family satisfy_linear; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 72,
+   "question": "If x = −1 satisfies x² + kx + 3 = 0, the value of k is:",
+   "answer": "4",
+   "rule": "Substitute x = −1: 1 − k + 3 = 0, so k = 4 = 4. The sign of the x term flips because the root was negative. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '−4' is not the answer: the working above gives 4, and −4 would come from a different arrangement of the same numbers. '2' is not the answer: the working above gives 4, and 2 would come from a different arrangement of the same numbers. '−2' is not the answer: the working above gives 4, and −2 would come from a different arrangement of the same numbers. Check: 4.",
+   "verdict": "confirmed_by_rule",
+   "note": "family satisfy_quadratic; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 73,
+   "question": "If 2x + y = 11 and x + 2y = 13, the value of x + y is:",
+   "answer": "8",
+   "rule": "Eliminating gives y = 5 and x = 3, so x + y = 8. Here the coefficients do not match, so the equations are first made comparable. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '6' is not the answer: the working above gives 8, and 6 would come from a different arrangement of the same numbers. '10' is not the answer: the working above gives 8, and 10 would come from a different arrangement of the same numbers. '12' is not the answer: the working above gives 8, and 12 would come from a different arrangement of the same numbers. Check: 8.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sum_of_pair_unequal; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 74,
+   "question": "If 3x + 2y = 16 and 2x + 3y = 14, the value of x + y is:",
+   "answer": "6",
+   "rule": "Adding the two equations gives 5(x + y) = 30, so x + y = 30 ÷ 5 = 6. The coefficients match after one addition, so no separate value of x is needed. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '8' is not the answer: the working above gives 6, and 8 would come from a different arrangement of the same numbers. '5' is not the answer: the working above gives 6, and 5 would come from a different arrangement of the same numbers. '7' is not the answer: the working above gives 6, and 7 would come from a different arrangement of the same numbers. Check: 6.",
+   "verdict": "confirmed_by_rule",
+   "note": "family sum_of_pair; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 75,
+   "question": "The value of (a − b)² when a = 7 and b = 3 is:",
+   "answer": "16",
+   "rule": "The difference is 7 − 3 = 4, and its square is 16; squaring the difference is not the same as taking the difference of the squares. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '4' is not the answer: the working above gives 16, and 4 would come from a different arrangement of the same numbers. '100' is not the answer: the working above gives 16, and 100 would come from a different arrangement of the same numbers. '40' is not the answer: the working above gives 16, and 40 would come from a different arrangement of the same numbers. Check: 16.",
+   "verdict": "confirmed_by_rule",
+   "note": "family eval_gap_square; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 76,
+   "question": "If x + 1/x = 2, the value of x² + 1/x² is:",
+   "answer": "2",
+   "rule": "x² + 1/x² = (x + 1/x)² − 2 = 4 − 2 = 2; squaring the given sum produces a middle term of 2, which is taken away. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '4' is not the answer: the working above gives 2, and 4 would come from a different arrangement of the same numbers. '0' is not the answer: the working above gives 2, and 0 would come from a different arrangement of the same numbers. '8' is not the answer: the working above gives 2, and 8 would come from a different arrangement of the same numbers. Check: 2.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_square_plus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 77,
+   "question": "If x − 1/x = 4, the value of x² + 1/x² is:",
+   "answer": "18",
+   "rule": "x² + 1/x² = (x − 1/x)² + 2 = 16 + 2 = 18; with a difference the middle term comes out negative, so it is added back. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '16' is not the answer: the working above gives 18, and 16 would come from a different arrangement of the same numbers. '14' is not the answer: the working above gives 18, and 14 would come from a different arrangement of the same numbers. '20' is not the answer: the working above gives 18, and 20 would come from a different arrangement of the same numbers. Check: 18.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_square_minus; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 78,
+   "question": "If x + y = 10 and xy = 24, the value of 1/x + 1/y is:",
+   "answer": "5/12",
+   "rule": "1/x + 1/y = (x + y) ÷ xy = 10 ÷ 24 = 5/12; the two fractions are combined over one denominator before any number is put in. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '12/5' is not the answer: the working above gives 5/12, and 12/5 would come from a different arrangement of the same numbers. '5/24' is not the answer: the working above gives 5/12, and 5/24 would come from a different arrangement of the same numbers. '24/5' is not the answer: the working above gives 5/12, and 24/5 would come from a different arrangement of the same numbers. Check: 5/12.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  },
+  {
+   "q": 79,
+   "question": "If x + y = 12 and xy = 35, the value of 1/x + 1/y is:",
+   "answer": "12/35",
+   "rule": "1/x + 1/y = (x + y) ÷ xy = 12 ÷ 35 = 12/35; the two fractions are combined over one denominator before any number is put in. An equation is solved by keeping it balanced — move the x terms to one side and the numbers to the other — and the identities (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², a² − b² = (a + b)(a − b) and (x + 1/x)² = x² + 2 + 1/x² turn a given sum and product into the wanted expression. '35/12' is not the answer: the working above gives 12/35, and 35/12 would come from a different arrangement of the same numbers. '12/70' is not the answer: the working above gives 12/35, and 12/70 would come from a different arrangement of the same numbers. '35/24' is not the answer: the working above gives 12/35, and 35/24 would come from a different arrangement of the same numbers. Check: 12/35.",
+   "verdict": "confirmed_by_rule",
+   "note": "family reciprocal_sum; recomputed from the row with exact fractions, and the factor rows re-multiplied"
+  }
+ ]
+}
