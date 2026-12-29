@@ -299,3 +299,4 @@ non-zero when a hard test fires. Do not start a batch without running it.
 - `mkscan.py` reads `verified['questions']`; `verified_coverage.py` reads `confirmed`. Write both.
 - `wp.article()` + `plain()` can drop whole sentences (templates/citations); numbers in Wikipedia
   often come from `{{cvt}}`. Join literal halves with `...` inside a quote rather than inventing text.
+- Batch 1250 (2026-12-29): rrb-ntpc mathematics/decimals-fractions closed; 1 wrong key fixed (row 13).
