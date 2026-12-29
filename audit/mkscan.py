@@ -33,6 +33,10 @@ def main():
     lines = ['# Deep scan - %s, %d questions' % (a.title or a.data.split('/')[-2].replace('-', ' '), len(qs)), '',
              '| # | stem | key | fact the answer rests on | rejected options | verdict |',
              '|---|---|---|---|---|---|']
+    def cell(text):
+        """A markdown cell cannot hold a line break: multi-line stems are joined with ' / '."""
+        return ' '.join(text.split()).replace('|', '/')
+
     def label(o, j):
         # figure-only options carry no text, so name them by letter and by what the drawing is
         return o['en'] if 'en' in o else 'the figure in option %s' % 'ABCD'[j]
@@ -41,8 +45,8 @@ def main():
         key = label(q['options'][q['correct']], q['correct'])
         wrong = ', '.join(label(o, j) for j, o in enumerate(q['options']) if j != q['correct'])
         lines.append('| %d | %s | %s | %s | %s | %s |' % (
-            i, q['q']['en'].replace('|', '/'), key, fact_of(q['explanation']['en']).replace('|', '/'),
-            wrong.replace('|', '/'), v[i]['verdict']))
+            i, cell(q['q']['en']), cell(key), cell(fact_of(q['explanation']['en'])),
+            cell(wrong), v[i]['verdict']))
     open(a.scan, 'w', encoding='utf8').write('\n'.join(lines) + '\n')
     print('rows', len(qs), dict(collections.Counter('ABCD'[q['correct']] for q in qs)))
 

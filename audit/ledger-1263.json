@@ -1,0 +1,46 @@
+{
+ "batch": 1263,
+ "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/inequality/question-001.json",
+ "date": "2026-12-29",
+ "questions": 72,
+ "explanation_rewrites": 72,
+ "subject": "RRB NTPC verbal reasoning, inequality: 72 questions.",
+ "key_check": "Each statement was turned into constraints and every assignment of ranks that keeps them was enumerated, so a conclusion was decided rather than judged. Rows 0-14, 18-29, 60-71 ask two conclusions and the answer phrase follows from the pair of verdicts; rows 15 and 16 are the either-or case where neither conclusion is fixed but one must hold; rows 30-41 ask which option is forced; rows 42-49 fill a symbol; rows 50-59 ask whether a single conclusion follows. All 72 keys stand.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "Rows 43 and 49 were ambiguous: 'Q <= R' is made true by '<', '=' and '<=' alike, so the conclusion now asks for 'Q = R' (row 43) and 'S = T' (row 49), where only '=' works, and the keys moved to that slot.",
+  "Twenty-two rows carried bare English options: the four conclusion phrases, the yes/no phrases, and the letter relations such as B < C. Each now carries its Assamese form (B, C তকৈ সৰু and so on).",
+  "All 72 explanations were one-line statements and were rewritten as the chain that decides the row, a witness assignment for every conclusion that fails, the error behind each wrong option and a check line, in English and Assamese.",
+  "audit/mkscan.py now flattens a multi-line stem into one table cell; the inequality stems carry line breaks and were being cut into 8 rows instead of 72."
+ ],
+ "facts_needing_care": [
+  "A conclusion follows only when it holds in every order the statements allow; one counter-example is enough to reject it.",
+  "A chain of strict links gives a strict relation; a single non-strict link (>= or <=) makes the result non-strict.",
+  "The either-or answer needs both halves: neither conclusion fixed, and no order in which both fail.",
+  "In the symbol rows the table is read first: @ is >, # is <, $ is =, % is >= and * is <=."
+ ],
+ "gates": {
+  "audit_file": "PASS 72 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A18 B18 C18 D18",
+  "no_removal": "PASS 72->72 and 288->288",
+  "verified_coverage": "PASS 72/72",
+  "digits": "PASS",
+  "scan_quality": "PASS 72 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 72,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "explanation_rewrites": 72,
+  "already_correct": 72,
+  "removed": 0
+ },
+ "final_state": "72 rows, both languages complete, two ambiguous rows repaired, every explanation derived from the model.",
+ "repairs": {
+  "sources": "audit/verified-rrb-ntpc-reasoning-verbal-reasoning-inequality-question-001.json",
+  "generator": "audit/fix1263.py",
+  "reasoning": "audit/fix1263.py enumerates models per row"
+ }
+}

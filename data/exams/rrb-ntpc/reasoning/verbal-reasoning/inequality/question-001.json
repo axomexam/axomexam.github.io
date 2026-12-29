@@ -25,8 +25,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "From P > Q > R: conclusion I (P > R) follows and conclusion II (Q > P) does not follow.",
-      "as": "P > Q > R ৰ পৰা: সিদ্ধান্ত I (P > R) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (Q > P) অনুসৰণ নকৰে।"
+      "en": "The statements fix P > Q > R. Conclusion I, P > R: P > Q > R chains P to R, so P > R follows. Conclusion II, Q > P: P=2, Q=1, R=0 also fits the statements, and there Q > P is false. 'Only conclusion II follows' is not the answer: it says conclusion I (P > R) fails, and P > Q > R chains P to R, so P > R follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (Q > P) follows, and P=2, Q=1, R=0 also fits the statements, and there Q > P is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (P > R) fails, and P > Q > R chains P to R, so P > R follows. Check: P > Q > R gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে P তকৈ ডাঙৰ Q তকৈ ডাঙৰ R নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, P > R: P তকৈ ডাঙৰ Q তকৈ ডাঙৰ R এ P ৰ পৰা R লৈ সংযোগ কৰে, গতিকে P R তকৈ ডাঙৰ। সিদ্ধান্ত II, Q > P: P=2, Q=1, R=0 মানো বিবৃতিৰ সৈতে মিলে, তাত Q > P অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (P > R) সম্পৰ্কে ভুল: P তকৈ ডাঙৰ Q তকৈ ডাঙৰ R এ P ৰ পৰা R লৈ সংযোগ কৰে, গতিকে P R তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (Q > P) সম্পৰ্কে ভুল: P=2, Q=1, R=0 মানো বিবৃতিৰ সৈতে মিলে, তাত Q > P অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (P > R) সম্পৰ্কে ভুল: P তকৈ ডাঙৰ Q তকৈ ডাঙৰ R এ P ৰ পৰা R লৈ সংযোগ কৰে, গতিকে P R তকৈ ডাঙৰ। পৰীক্ষা: P তকৈ ডাঙৰ Q তকৈ ডাঙৰ R ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "From A ≥ B > C = D: conclusion I (A > B) does not follow and conclusion II (A > C) follows.",
-      "as": "A ≥ B > C = D ৰ পৰা: সিদ্ধান্ত I (A > B) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (A > C) অনুসৰণ কৰে।"
+      "en": "The statements fix A ≥ B > C = D. Conclusion I, A > B: A=1, B=1, C=0, D=0 also fits the statements, and there A > B is false. Conclusion II, A > C: A ≥ B > C chains A to C, so A > C follows. 'Only conclusion I follows' is not the answer: it says conclusion I (A > B) follows, and A=1, B=1, C=0, D=0 also fits the statements, and there A > B is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (A > B) follows, and A=1, B=1, C=0, D=0 also fits the statements, and there A > B is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion II (A > C) fails, and A ≥ B > C chains A to C, so A > C follows. Check: A ≥ B > C = D gives Only conclusion II follows.",
+      "as": "বিবৃতিয়ে A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C সমান D নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, A > B: A=1, B=1, C=0, D=0 মানো বিবৃতিৰ সৈতে মিলে, তাত A > B অসত্য। সিদ্ধান্ত II, A > C: A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C এ A ৰ পৰা C লৈ সংযোগ কৰে, গতিকে A C তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (A > B) সম্পৰ্কে ভুল: A=1, B=1, C=0, D=0 মানো বিবৃতিৰ সৈতে মিলে, তাত A > B অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (A > B) সম্পৰ্কে ভুল: A=1, B=1, C=0, D=0 মানো বিবৃতিৰ সৈতে মিলে, তাত A > B অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত II (A > C) সম্পৰ্কে ভুল: A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C এ A ৰ পৰা C লৈ সংযোগ কৰে, গতিকে A C তকৈ ডাঙৰ। পৰীক্ষা: A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C সমান D ৰ পৰা কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "From M > N = O < P: conclusion I (M > O) follows and conclusion II (P > O) follows.",
-      "as": "M > N = O < P ৰ পৰা: সিদ্ধান্ত I (M > O) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (P > O) অনুসৰণ কৰে।"
+      "en": "The statements fix M > N = O < P. Conclusion I, M > O: M > N = O chains M to O, so M > O follows. Conclusion II, P > O: P > O chains P to O, so P > O follows. 'Only conclusion I follows' is not the answer: it says conclusion II (P > O) fails, and P > O chains P to O, so P > O follows. 'Only conclusion II follows' is not the answer: it says conclusion I (M > O) fails, and M > N = O chains M to O, so M > O follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (M > O) fails, and M > N = O chains M to O, so M > O follows. Check: M > N = O < P gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে M তকৈ ডাঙৰ N সমান O তকৈ সৰু P নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, M > O: M তকৈ ডাঙৰ N সমান O এ M ৰ পৰা O লৈ সংযোগ কৰে, গতিকে M O তকৈ ডাঙৰ। সিদ্ধান্ত II, P > O: P তকৈ ডাঙৰ O এ P ৰ পৰা O লৈ সংযোগ কৰে, গতিকে P O তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (P > O) সম্পৰ্কে ভুল: P তকৈ ডাঙৰ O এ P ৰ পৰা O লৈ সংযোগ কৰে, গতিকে P O তকৈ ডাঙৰ। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (M > O) সম্পৰ্কে ভুল: M তকৈ ডাঙৰ N সমান O এ M ৰ পৰা O লৈ সংযোগ কৰে, গতিকে M O তকৈ ডাঙৰ। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (M > O) সম্পৰ্কে ভুল: M তকৈ ডাঙৰ N সমান O এ M ৰ পৰা O লৈ সংযোগ কৰে, গতিকে M O তকৈ ডাঙৰ। পৰীক্ষা: M তকৈ ডাঙৰ N সমান O তকৈ সৰু P ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From X < Y < Z: conclusion I (Y > Z) does not follow and conclusion II (X > Z) does not follow.",
-      "as": "X < Y < Z ৰ পৰা: সিদ্ধান্ত I (Y > Z) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (X > Z) অনুসৰণ নকৰে।"
+      "en": "The statements fix X < Y < Z. Conclusion I, Y > Z: X=0, Y=1, Z=2 also fits the statements, and there Y > Z is false. Conclusion II, X > Z: X=0, Y=1, Z=2 also fits the statements, and there X > Z is false. 'Only conclusion I follows' is not the answer: it says conclusion I (Y > Z) follows, and X=0, Y=1, Z=2 also fits the statements, and there Y > Z is false. 'Only conclusion II follows' is not the answer: it says conclusion II (X > Z) follows, and X=0, Y=1, Z=2 also fits the statements, and there X > Z is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (Y > Z) follows, and X=0, Y=1, Z=2 also fits the statements, and there Y > Z is false. Check: X < Y < Z gives Neither conclusion I nor II follows.",
+      "as": "বিবৃতিয়ে X তকৈ সৰু Y তকৈ সৰু Z নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, Y > Z: X=0, Y=1, Z=2 মানো বিবৃতিৰ সৈতে মিলে, তাত Y > Z অসত্য। সিদ্ধান্ত II, X > Z: X=0, Y=1, Z=2 মানো বিবৃতিৰ সৈতে মিলে, তাত X > Z অসত্য। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (Y > Z) সম্পৰ্কে ভুল: X=0, Y=1, Z=2 মানো বিবৃতিৰ সৈতে মিলে, তাত Y > Z অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত II (X > Z) সম্পৰ্কে ভুল: X=0, Y=1, Z=2 মানো বিবৃতিৰ সৈতে মিলে, তাত X > Z অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (Y > Z) সম্পৰ্কে ভুল: X=0, Y=1, Z=2 মানো বিবৃতিৰ সৈতে মিলে, তাত Y > Z অসত্য। পৰীক্ষা: X তকৈ সৰু Y তকৈ সৰু Z ৰ পৰা সিদ্ধান্ত I বা II কোনোৱেই অনুসৰণ নকৰে।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From K > L ≥ M > N: conclusion I (M > N) follows and conclusion II (L > M) does not follow.",
-      "as": "K > L ≥ M > N ৰ পৰা: সিদ্ধান্ত I (M > N) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (L > M) অনুসৰণ নকৰে।"
+      "en": "The statements fix K > L ≥ M > N. Conclusion I, M > N: M > N chains M to N, so M > N follows. Conclusion II, L > M: K=2, L=1, M=1, N=0 also fits the statements, and there L > M is false. 'Only conclusion II follows' is not the answer: it says conclusion I (M > N) fails, and M > N chains M to N, so M > N follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (L > M) follows, and K=2, L=1, M=1, N=0 also fits the statements, and there L > M is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (M > N) fails, and M > N chains M to N, so M > N follows. Check: K > L ≥ M > N gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ N নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, M > N: M তকৈ ডাঙৰ N এ M ৰ পৰা N লৈ সংযোগ কৰে, গতিকে M N তকৈ ডাঙৰ। সিদ্ধান্ত II, L > M: K=2, L=1, M=1, N=0 মানো বিবৃতিৰ সৈতে মিলে, তাত L > M অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (M > N) সম্পৰ্কে ভুল: M তকৈ ডাঙৰ N এ M ৰ পৰা N লৈ সংযোগ কৰে, গতিকে M N তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (L > M) সম্পৰ্কে ভুল: K=2, L=1, M=1, N=0 মানো বিবৃতিৰ সৈতে মিলে, তাত L > M অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (M > N) সম্পৰ্কে ভুল: M তকৈ ডাঙৰ N এ M ৰ পৰা N লৈ সংযোগ কৰে, গতিকে M N তকৈ ডাঙৰ। পৰীক্ষা: K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ N ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "From T ≤ U = V > W: conclusion I (W > V) does not follow and conclusion II (U > W) follows.",
-      "as": "T ≤ U = V > W ৰ পৰা: সিদ্ধান্ত I (W > V) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (U > W) অনুসৰণ কৰে।"
+      "en": "The statements fix T ≤ U = V > W. Conclusion I, W > V: T=0, U=1, V=1, W=0 also fits the statements, and there W > V is false. Conclusion II, U > W: U = V > W chains U to W, so U > W follows. 'Only conclusion I follows' is not the answer: it says conclusion I (W > V) follows, and T=0, U=1, V=1, W=0 also fits the statements, and there W > V is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (W > V) follows, and T=0, U=1, V=1, W=0 also fits the statements, and there W > V is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion II (U > W) fails, and U = V > W chains U to W, so U > W follows. Check: T ≤ U = V > W gives Only conclusion II follows.",
+      "as": "বিবৃতিয়ে T তকৈ সৰু বা সমান U সমান V তকৈ ডাঙৰ W নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, W > V: T=0, U=1, V=1, W=0 মানো বিবৃতিৰ সৈতে মিলে, তাত W > V অসত্য। সিদ্ধান্ত II, U > W: U সমান V তকৈ ডাঙৰ W এ U ৰ পৰা W লৈ সংযোগ কৰে, গতিকে U W তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (W > V) সম্পৰ্কে ভুল: T=0, U=1, V=1, W=0 মানো বিবৃতিৰ সৈতে মিলে, তাত W > V অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (W > V) সম্পৰ্কে ভুল: T=0, U=1, V=1, W=0 মানো বিবৃতিৰ সৈতে মিলে, তাত W > V অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত II (U > W) সম্পৰ্কে ভুল: U সমান V তকৈ ডাঙৰ W এ U ৰ পৰা W লৈ সংযোগ কৰে, গতিকে U W তকৈ ডাঙৰ। পৰীক্ষা: T তকৈ সৰু বা সমান U সমান V তকৈ ডাঙৰ W ৰ পৰা কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "From E ≥ F ≥ G: conclusion I (E ≥ G) follows and conclusion II (E ≥ F) follows.",
-      "as": "E ≥ F ≥ G ৰ পৰা: সিদ্ধান্ত I (E ≥ G) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (E ≥ F) অনুসৰণ কৰে।"
+      "en": "The statements fix E ≥ F ≥ G. Conclusion I, E ≥ G: E ≥ F ≥ G chains E to G, so E ≥ G follows. Conclusion II, E ≥ F: E ≥ F chains E to F, so E ≥ F follows. 'Only conclusion I follows' is not the answer: it says conclusion II (E ≥ F) fails, and E ≥ F chains E to F, so E ≥ F follows. 'Only conclusion II follows' is not the answer: it says conclusion I (E ≥ G) fails, and E ≥ F ≥ G chains E to G, so E ≥ G follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (E ≥ G) fails, and E ≥ F ≥ G chains E to G, so E ≥ G follows. Check: E ≥ F ≥ G gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে E তকৈ ডাঙৰ বা সমান F তকৈ ডাঙৰ বা সমান G নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, E ≥ G: E তকৈ ডাঙৰ বা সমান F তকৈ ডাঙৰ বা সমান G এ E ৰ পৰা G লৈ সংযোগ কৰে, গতিকে E G তকৈ ডাঙৰ বা সমান। সিদ্ধান্ত II, E ≥ F: E তকৈ ডাঙৰ বা সমান F এ E ৰ পৰা F লৈ সংযোগ কৰে, গতিকে E F তকৈ ডাঙৰ বা সমান। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (E ≥ F) সম্পৰ্কে ভুল: E তকৈ ডাঙৰ বা সমান F এ E ৰ পৰা F লৈ সংযোগ কৰে, গতিকে E F তকৈ ডাঙৰ বা সমান। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (E ≥ G) সম্পৰ্কে ভুল: E তকৈ ডাঙৰ বা সমান F তকৈ ডাঙৰ বা সমান G এ E ৰ পৰা G লৈ সংযোগ কৰে, গতিকে E G তকৈ ডাঙৰ বা সমান। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (E ≥ G) সম্পৰ্কে ভুল: E তকৈ ডাঙৰ বা সমান F তকৈ ডাঙৰ বা সমান G এ E ৰ পৰা G লৈ সংযোগ কৰে, গতিকে E G তকৈ ডাঙৰ বা সমান। পৰীক্ষা: E তকৈ ডাঙৰ বা সমান F তকৈ ডাঙৰ বা সমান G ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From R > S < T > U: conclusion I (T > S) follows and conclusion II (T > R) does not follow.",
-      "as": "R > S < T > U ৰ পৰা: সিদ্ধান্ত I (T > S) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (T > R) অনুসৰণ নকৰে।"
+      "en": "The statements fix R > S < T > U. Conclusion I, T > S: T > S chains T to S, so T > S follows. Conclusion II, T > R: R=1, S=0, T=1, U=0 also fits the statements, and there T > R is false. 'Only conclusion II follows' is not the answer: it says conclusion I (T > S) fails, and T > S chains T to S, so T > S follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (T > R) follows, and R=1, S=0, T=1, U=0 also fits the statements, and there T > R is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (T > S) fails, and T > S chains T to S, so T > S follows. Check: R > S < T > U gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে R তকৈ ডাঙৰ S তকৈ সৰু T তকৈ ডাঙৰ U নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, T > S: T তকৈ ডাঙৰ S এ T ৰ পৰা S লৈ সংযোগ কৰে, গতিকে T S তকৈ ডাঙৰ। সিদ্ধান্ত II, T > R: R=1, S=0, T=1, U=0 মানো বিবৃতিৰ সৈতে মিলে, তাত T > R অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (T > S) সম্পৰ্কে ভুল: T তকৈ ডাঙৰ S এ T ৰ পৰা S লৈ সংযোগ কৰে, গতিকে T S তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (T > R) সম্পৰ্কে ভুল: R=1, S=0, T=1, U=0 মানো বিবৃতিৰ সৈতে মিলে, তাত T > R অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (T > S) সম্পৰ্কে ভুল: T তকৈ ডাঙৰ S এ T ৰ পৰা S লৈ সংযোগ কৰে, গতিকে T S তকৈ ডাঙৰ। পৰীক্ষা: R তকৈ ডাঙৰ S তকৈ সৰু T তকৈ ডাঙৰ U ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "From C < D > E > F: conclusion I (F > E) does not follow and conclusion II (E > F) follows.",
-      "as": "C < D > E > F ৰ পৰা: সিদ্ধান্ত I (F > E) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (E > F) অনুসৰণ কৰে।"
+      "en": "The statements fix C < D > E > F. Conclusion I, F > E: C=0, D=2, E=1, F=0 also fits the statements, and there F > E is false. Conclusion II, E > F: E > F chains E to F, so E > F follows. 'Only conclusion I follows' is not the answer: it says conclusion I (F > E) follows, and C=0, D=2, E=1, F=0 also fits the statements, and there F > E is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (F > E) follows, and C=0, D=2, E=1, F=0 also fits the statements, and there F > E is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion II (E > F) fails, and E > F chains E to F, so E > F follows. Check: C < D > E > F gives Only conclusion II follows.",
+      "as": "বিবৃতিয়ে C তকৈ সৰু D তকৈ ডাঙৰ E তকৈ ডাঙৰ F নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, F > E: C=0, D=2, E=1, F=0 মানো বিবৃতিৰ সৈতে মিলে, তাত F > E অসত্য। সিদ্ধান্ত II, E > F: E তকৈ ডাঙৰ F এ E ৰ পৰা F লৈ সংযোগ কৰে, গতিকে E F তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (F > E) সম্পৰ্কে ভুল: C=0, D=2, E=1, F=0 মানো বিবৃতিৰ সৈতে মিলে, তাত F > E অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (F > E) সম্পৰ্কে ভুল: C=0, D=2, E=1, F=0 মানো বিবৃতিৰ সৈতে মিলে, তাত F > E অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত II (E > F) সম্পৰ্কে ভুল: E তকৈ ডাঙৰ F এ E ৰ পৰা F লৈ সংযোগ কৰে, গতিকে E F তকৈ ডাঙৰ। পৰীক্ষা: C তকৈ সৰু D তকৈ ডাঙৰ E তকৈ ডাঙৰ F ৰ পৰা কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "From G > H < I: conclusion I (G > H) follows and conclusion II (I > H) follows.",
-      "as": "G > H < I ৰ পৰা: সিদ্ধান্ত I (G > H) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (I > H) অনুসৰণ কৰে।"
+      "en": "The statements fix G > H < I. Conclusion I, G > H: G > H chains G to H, so G > H follows. Conclusion II, I > H: I > H chains I to H, so I > H follows. 'Only conclusion I follows' is not the answer: it says conclusion II (I > H) fails, and I > H chains I to H, so I > H follows. 'Only conclusion II follows' is not the answer: it says conclusion I (G > H) fails, and G > H chains G to H, so G > H follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (G > H) fails, and G > H chains G to H, so G > H follows. Check: G > H < I gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে G তকৈ ডাঙৰ H তকৈ সৰু I নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, G > H: G তকৈ ডাঙৰ H এ G ৰ পৰা H লৈ সংযোগ কৰে, গতিকে G H তকৈ ডাঙৰ। সিদ্ধান্ত II, I > H: I তকৈ ডাঙৰ H এ I ৰ পৰা H লৈ সংযোগ কৰে, গতিকে I H তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (I > H) সম্পৰ্কে ভুল: I তকৈ ডাঙৰ H এ I ৰ পৰা H লৈ সংযোগ কৰে, গতিকে I H তকৈ ডাঙৰ। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (G > H) সম্পৰ্কে ভুল: G তকৈ ডাঙৰ H এ G ৰ পৰা H লৈ সংযোগ কৰে, গতিকে G H তকৈ ডাঙৰ। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (G > H) সম্পৰ্কে ভুল: G তকৈ ডাঙৰ H এ G ৰ পৰা H লৈ সংযোগ কৰে, গতিকে G H তকৈ ডাঙৰ। পৰীক্ষা: G তকৈ ডাঙৰ H তকৈ সৰু I ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "From J ≥ K ≥ L ≥ M: conclusion I (L > J) does not follow and conclusion II (L > K) does not follow.",
-      "as": "J ≥ K ≥ L ≥ M ৰ পৰা: সিদ্ধান্ত I (L > J) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (L > K) অনুসৰণ নকৰে।"
+      "en": "The statements fix J ≥ K ≥ L ≥ M. Conclusion I, L > J: J=0, K=0, L=0, M=0 also fits the statements, and there L > J is false. Conclusion II, L > K: J=0, K=0, L=0, M=0 also fits the statements, and there L > K is false. 'Only conclusion I follows' is not the answer: it says conclusion I (L > J) follows, and J=0, K=0, L=0, M=0 also fits the statements, and there L > J is false. 'Only conclusion II follows' is not the answer: it says conclusion II (L > K) follows, and J=0, K=0, L=0, M=0 also fits the statements, and there L > K is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (L > J) follows, and J=0, K=0, L=0, M=0 also fits the statements, and there L > J is false. Check: J ≥ K ≥ L ≥ M gives Neither conclusion I nor II follows.",
+      "as": "বিবৃতিয়ে J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, L > J: J=0, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত L > J অসত্য। সিদ্ধান্ত II, L > K: J=0, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত L > K অসত্য। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (L > J) সম্পৰ্কে ভুল: J=0, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত L > J অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত II (L > K) সম্পৰ্কে ভুল: J=0, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত L > K অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (L > J) সম্পৰ্কে ভুল: J=0, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত L > J অসত্য। পৰীক্ষা: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M ৰ পৰা সিদ্ধান্ত I বা II কোনোৱেই অনুসৰণ নকৰে।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "From N = O > P < Q: conclusion I (N > P) follows and conclusion II (N > O) does not follow.",
-      "as": "N = O > P < Q ৰ পৰা: সিদ্ধান্ত I (N > P) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (N > O) অনুসৰণ নকৰে।"
+      "en": "The statements fix N = O > P < Q. Conclusion I, N > P: N = O > P chains N to P, so N > P follows. Conclusion II, N > O: N=1, O=1, P=0, Q=1 also fits the statements, and there N > O is false. 'Only conclusion II follows' is not the answer: it says conclusion I (N > P) fails, and N = O > P chains N to P, so N > P follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (N > O) follows, and N=1, O=1, P=0, Q=1 also fits the statements, and there N > O is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (N > P) fails, and N = O > P chains N to P, so N > P follows. Check: N = O > P < Q gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে N সমান O তকৈ ডাঙৰ P তকৈ সৰু Q নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, N > P: N সমান O তকৈ ডাঙৰ P এ N ৰ পৰা P লৈ সংযোগ কৰে, গতিকে N P তকৈ ডাঙৰ। সিদ্ধান্ত II, N > O: N=1, O=1, P=0, Q=1 মানো বিবৃতিৰ সৈতে মিলে, তাত N > O অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (N > P) সম্পৰ্কে ভুল: N সমান O তকৈ ডাঙৰ P এ N ৰ পৰা P লৈ সংযোগ কৰে, গতিকে N P তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (N > O) সম্পৰ্কে ভুল: N=1, O=1, P=0, Q=1 মানো বিবৃতিৰ সৈতে মিলে, তাত N > O অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (N > P) সম্পৰ্কে ভুল: N সমান O তকৈ ডাঙৰ P এ N ৰ পৰা P লৈ সংযোগ কৰে, গতিকে N P তকৈ ডাঙৰ। পৰীক্ষা: N সমান O তকৈ ডাঙৰ P তকৈ সৰু Q ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "From S < T = U > V: conclusion I (V > S) does not follow and conclusion II (T > S) follows.",
-      "as": "S < T = U > V ৰ পৰা: সিদ্ধান্ত I (V > S) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (T > S) অনুসৰণ কৰে।"
+      "en": "The statements fix S < T = U > V. Conclusion I, V > S: S=0, T=1, U=1, V=0 also fits the statements, and there V > S is false. Conclusion II, T > S: T > S chains T to S, so T > S follows. 'Only conclusion I follows' is not the answer: it says conclusion I (V > S) follows, and S=0, T=1, U=1, V=0 also fits the statements, and there V > S is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (V > S) follows, and S=0, T=1, U=1, V=0 also fits the statements, and there V > S is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion II (T > S) fails, and T > S chains T to S, so T > S follows. Check: S < T = U > V gives Only conclusion II follows.",
+      "as": "বিবৃতিয়ে S তকৈ সৰু T সমান U তকৈ ডাঙৰ V নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, V > S: S=0, T=1, U=1, V=0 মানো বিবৃতিৰ সৈতে মিলে, তাত V > S অসত্য। সিদ্ধান্ত II, T > S: T তকৈ ডাঙৰ S এ T ৰ পৰা S লৈ সংযোগ কৰে, গতিকে T S তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (V > S) সম্পৰ্কে ভুল: S=0, T=1, U=1, V=0 মানো বিবৃতিৰ সৈতে মিলে, তাত V > S অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (V > S) সম্পৰ্কে ভুল: S=0, T=1, U=1, V=0 মানো বিবৃতিৰ সৈতে মিলে, তাত V > S অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত II (T > S) সম্পৰ্কে ভুল: T তকৈ ডাঙৰ S এ T ৰ পৰা S লৈ সংযোগ কৰে, গতিকে T S তকৈ ডাঙৰ। পৰীক্ষা: S তকৈ সৰু T সমান U তকৈ ডাঙৰ V ৰ পৰা কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From W > X > Y > Z: conclusion I (Y > Z) follows and conclusion II (X > Z) follows.",
-      "as": "W > X > Y > Z ৰ পৰা: সিদ্ধান্ত I (Y > Z) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (X > Z) অনুসৰণ কৰে।"
+      "en": "The statements fix W > X > Y > Z. Conclusion I, Y > Z: Y > Z chains Y to Z, so Y > Z follows. Conclusion II, X > Z: X > Y > Z chains X to Z, so X > Z follows. 'Only conclusion I follows' is not the answer: it says conclusion II (X > Z) fails, and X > Y > Z chains X to Z, so X > Z follows. 'Only conclusion II follows' is not the answer: it says conclusion I (Y > Z) fails, and Y > Z chains Y to Z, so Y > Z follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (Y > Z) fails, and Y > Z chains Y to Z, so Y > Z follows. Check: W > X > Y > Z gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে W তকৈ ডাঙৰ X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, Y > Z: Y তকৈ ডাঙৰ Z এ Y ৰ পৰা Z লৈ সংযোগ কৰে, গতিকে Y Z তকৈ ডাঙৰ। সিদ্ধান্ত II, X > Z: X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z এ X ৰ পৰা Z লৈ সংযোগ কৰে, গতিকে X Z তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (X > Z) সম্পৰ্কে ভুল: X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z এ X ৰ পৰা Z লৈ সংযোগ কৰে, গতিকে X Z তকৈ ডাঙৰ। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (Y > Z) সম্পৰ্কে ভুল: Y তকৈ ডাঙৰ Z এ Y ৰ পৰা Z লৈ সংযোগ কৰে, গতিকে Y Z তকৈ ডাঙৰ। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (Y > Z) সম্পৰ্কে ভুল: Y তকৈ ডাঙৰ Z এ Y ৰ পৰা Z লৈ সংযোগ কৰে, গতিকে Y Z তকৈ ডাঙৰ। পৰীক্ষা: W তকৈ ডাঙৰ X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "From A > B < C < D: conclusion I (C > B) follows and conclusion II (C > A) does not follow.",
-      "as": "A > B < C < D ৰ পৰা: সিদ্ধান্ত I (C > B) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (C > A) অনুসৰণ নকৰে।"
+      "en": "The statements fix A > B < C < D. Conclusion I, C > B: C > B chains C to B, so C > B follows. Conclusion II, C > A: A=1, B=0, C=1, D=2 also fits the statements, and there C > A is false. 'Only conclusion II follows' is not the answer: it says conclusion I (C > B) fails, and C > B chains C to B, so C > B follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (C > A) follows, and A=1, B=0, C=1, D=2 also fits the statements, and there C > A is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (C > B) fails, and C > B chains C to B, so C > B follows. Check: A > B < C < D gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে A তকৈ ডাঙৰ B তকৈ সৰু C তকৈ সৰু D নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, C > B: C তকৈ ডাঙৰ B এ C ৰ পৰা B লৈ সংযোগ কৰে, গতিকে C B তকৈ ডাঙৰ। সিদ্ধান্ত II, C > A: A=1, B=0, C=1, D=2 মানো বিবৃতিৰ সৈতে মিলে, তাত C > A অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (C > B) সম্পৰ্কে ভুল: C তকৈ ডাঙৰ B এ C ৰ পৰা B লৈ সংযোগ কৰে, গতিকে C B তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (C > A) সম্পৰ্কে ভুল: A=1, B=0, C=1, D=2 মানো বিবৃতিৰ সৈতে মিলে, তাত C > A অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (C > B) সম্পৰ্কে ভুল: C তকৈ ডাঙৰ B এ C ৰ পৰা B লৈ সংযোগ কৰে, গতিকে C B তকৈ ডাঙৰ। পৰীক্ষা: A তকৈ ডাঙৰ B তকৈ সৰু C তকৈ সৰু D ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -470,13 +470,13 @@
       },
       {
         "en": "Either conclusion I or II follows",
-        "as": "সিদ্ধান্ত I বা II এটা অনুসৰণ কৰে"
+        "as": "সিদ্ধান্ত I বা II ৰ ভিতৰত এটা অনুসৰণ কৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "From A ≥ B, one of A = B and A > B must hold, so either I or II follows (the two are complementary).",
-      "as": "A ≥ B ৰ পৰা A = B আৰু A > B ৰ এটা নিশ্চিতভাৱে খাটে, গতিকে I বা II এটা অনুসৰণ কৰে (দুয়ো পৰিপূৰক)।"
+      "en": "The statements fix A ≥ B. Conclusion I, A = B: A=1, B=0 also fits the statements, and there A = B is false. Conclusion II, A > B: A=0, B=0 also fits the statements, and there A > B is false. 'Only conclusion I follows' is not the answer: it says conclusion I (A = B) follows, and A=1, B=0 also fits the statements, and there A = B is false. 'Only conclusion II follows' is not the answer: it says conclusion II (A > B) follows, and A=0, B=0 also fits the statements, and there A > B is false. 'Neither conclusion I nor II follows' is not the answer: the two conclusions cannot fail together: A ≥ B leaves only A = B or A > B, so one of them always holds. Check: A ≥ B gives Either conclusion I or II follows.",
+      "as": "বিবৃতিয়ে A তকৈ ডাঙৰ বা সমান B নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, A = B: A=1, B=0 মানো বিবৃতিৰ সৈতে মিলে, তাত A = B অসত্য। সিদ্ধান্ত II, A > B: A=0, B=0 মানো বিবৃতিৰ সৈতে মিলে, তাত A > B অসত্য। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (A = B) সম্পৰ্কে ভুল: A=1, B=0 মানো বিবৃতিৰ সৈতে মিলে, তাত A = B অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত II (A > B) সম্পৰ্কে ভুল: A=0, B=0 মানো বিবৃতিৰ সৈতে মিলে, তাত A > B অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: দুয়ো সিদ্ধান্ত একেলগে অসত্য হ'ব নোৱাৰি: A তকৈ ডাঙৰ বা সমান B এ কেৱল A = B বা A > B ৰেহে ৰাখে। পৰীক্ষা: A তকৈ ডাঙৰ বা সমান B ৰ পৰা সিদ্ধান্ত I বা II ৰ ভিতৰত এটা অনুসৰণ কৰে।"
     }
   },
   {
@@ -500,13 +500,13 @@
       },
       {
         "en": "Either conclusion I or II follows",
-        "as": "সিদ্ধান্ত I বা II এটা অনুসৰণ কৰে"
+        "as": "সিদ্ধান্ত I বা II ৰ ভিতৰত এটা অনুসৰণ কৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "From P ≤ Q, one of P = Q and P < Q must hold, so either I or II follows (the two are complementary).",
-      "as": "P ≤ Q ৰ পৰা P = Q আৰু P < Q ৰ এটা নিশ্চিতভাৱে খাটে, গতিকে I বা II এটা অনুসৰণ কৰে (দুয়ো পৰিপূৰক)।"
+      "en": "The statements fix P ≤ Q. Conclusion I, P = Q: P=0, Q=1 also fits the statements, and there P = Q is false. Conclusion II, P < Q: P=0, Q=0 also fits the statements, and there P < Q is false. 'Only conclusion I follows' is not the answer: it says conclusion I (P = Q) follows, and P=0, Q=1 also fits the statements, and there P = Q is false. 'Only conclusion II follows' is not the answer: it says conclusion II (P < Q) follows, and P=0, Q=0 also fits the statements, and there P < Q is false. 'Neither conclusion I nor II follows' is not the answer: the two conclusions cannot fail together: P ≤ Q leaves only P = Q or P < Q, so one of them always holds. Check: P ≤ Q gives Either conclusion I or II follows.",
+      "as": "বিবৃতিয়ে P তকৈ সৰু বা সমান Q নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, P = Q: P=0, Q=1 মানো বিবৃতিৰ সৈতে মিলে, তাত P = Q অসত্য। সিদ্ধান্ত II, P < Q: P=0, Q=0 মানো বিবৃতিৰ সৈতে মিলে, তাত P < Q অসত্য। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (P = Q) সম্পৰ্কে ভুল: P=0, Q=1 মানো বিবৃতিৰ সৈতে মিলে, তাত P = Q অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত II (P < Q) সম্পৰ্কে ভুল: P=0, Q=0 মানো বিবৃতিৰ সৈতে মিলে, তাত P < Q অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: দুয়ো সিদ্ধান্ত একেলগে অসত্য হ'ব নোৱাৰি: P তকৈ সৰু বা সমান Q এ কেৱল P = Q বা P < Q ৰেহে ৰাখে। পৰীক্ষা: P তকৈ সৰু বা সমান Q ৰ পৰা সিদ্ধান্ত I বা II ৰ ভিতৰত এটা অনুসৰণ কৰে।"
     }
   },
   {
@@ -530,13 +530,13 @@
       },
       {
         "en": "Either conclusion I or II follows",
-        "as": "সিদ্ধান্ত I বা II এটা অনুসৰণ কৰে"
+        "as": "সিদ্ধান্ত I বা II ৰ ভিতৰত এটা অনুসৰণ কৰে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "From M ≥ N: conclusion I (M < N) does not follow and conclusion II (M > N) does not follow.",
-      "as": "M ≥ N ৰ পৰা: সিদ্ধান্ত I (M < N) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (M > N) অনুসৰণ নকৰে।"
+      "en": "The statements fix M ≥ N. Conclusion I, M < N: M=0, N=0 also fits the statements, and there M < N is false. Conclusion II, M > N: M=0, N=0 also fits the statements, and there M > N is false. 'Only conclusion I follows' is not the answer: it says conclusion I (M < N) follows, and M=0, N=0 also fits the statements, and there M < N is false. 'Only conclusion II follows' is not the answer: it says conclusion II (M > N) follows, and M=0, N=0 also fits the statements, and there M > N is false. 'Either conclusion I or II follows' is not the answer: the two conclusions are not exhaustive: M=0, N=0 makes both of them false. Check: M ≥ N gives Neither conclusion I nor II follows.",
+      "as": "বিবৃতিয়ে M তকৈ ডাঙৰ বা সমান N নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, M < N: M=0, N=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M < N অসত্য। সিদ্ধান্ত II, M > N: M=0, N=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M > N অসত্য। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (M < N) সম্পৰ্কে ভুল: M=0, N=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M < N অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত II (M > N) সম্পৰ্কে ভুল: M=0, N=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M > N অসত্য। 'Either conclusion I or II follows' উত্তৰ নহয়: দুয়ো সিদ্ধান্ত একেলগে অসত্য হ'ব পৰা মান আছে: M=0, N=0। পৰীক্ষা: M তকৈ ডাঙৰ বা সমান N ৰ পৰা সিদ্ধান্ত I বা II কোনোৱেই অনুসৰণ নকৰে।"
     }
   },
   {
@@ -565,8 +565,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Decoding the symbols gives A ≥ B > C = D. Conclusion I (follows); conclusion II (follows).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে A ≥ B > C = D পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ কৰে)।"
+      "en": "The statements fix A ≥ B > C = D. Conclusion I, A > C: A ≥ B > C chains A to C, so A > C follows. Conclusion II, D < A: D = C < B ≤ A chains D to A, so D < A follows. 'Only conclusion I follows' is not the answer: it says conclusion II (D < A) fails, and D = C < B ≤ A chains D to A, so D < A follows. 'Only conclusion II follows' is not the answer: it says conclusion I (A > C) fails, and A ≥ B > C chains A to C, so A > C follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (A > C) fails, and A ≥ B > C chains A to C, so A > C follows. Check: A ≥ B > C = D gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C সমান D নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, A > C: A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C এ A ৰ পৰা C লৈ সংযোগ কৰে, গতিকে A C তকৈ ডাঙৰ। সিদ্ধান্ত II, D < A: D সমান C তকৈ সৰু B তকৈ সৰু বা সমান A এ D ৰ পৰা A লৈ সংযোগ কৰে, গতিকে D A তকৈ সৰু। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (D < A) সম্পৰ্কে ভুল: D সমান C তকৈ সৰু B তকৈ সৰু বা সমান A এ D ৰ পৰা A লৈ সংযোগ কৰে, গতিকে D A তকৈ সৰু। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (A > C) সম্পৰ্কে ভুল: A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C এ A ৰ পৰা C লৈ সংযোগ কৰে, গতিকে A C তকৈ ডাঙৰ। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (A > C) সম্পৰ্কে ভুল: A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C এ A ৰ পৰা C লৈ সংযোগ কৰে, গতিকে A C তকৈ ডাঙৰ। পৰীক্ষা: A তকৈ ডাঙৰ বা সমান B তকৈ ডাঙৰ C সমান D ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Decoding the symbols gives P > Q = R < S. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে P > Q = R < S পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix P > Q = R < S. Conclusion I, P > R: P > Q = R chains P to R, so P > R follows. Conclusion II, P < S: P=1, Q=0, R=0, S=1 also fits the statements, and there P < S is false. 'Only conclusion II follows' is not the answer: it says conclusion I (P > R) fails, and P > Q = R chains P to R, so P > R follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (P < S) follows, and P=1, Q=0, R=0, S=1 also fits the statements, and there P < S is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (P > R) fails, and P > Q = R chains P to R, so P > R follows. Check: P > Q = R < S gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে P তকৈ ডাঙৰ Q সমান R তকৈ সৰু S নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, P > R: P তকৈ ডাঙৰ Q সমান R এ P ৰ পৰা R লৈ সংযোগ কৰে, গতিকে P R তকৈ ডাঙৰ। সিদ্ধান্ত II, P < S: P=1, Q=0, R=0, S=1 মানো বিবৃতিৰ সৈতে মিলে, তাত P < S অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (P > R) সম্পৰ্কে ভুল: P তকৈ ডাঙৰ Q সমান R এ P ৰ পৰা R লৈ সংযোগ কৰে, গতিকে P R তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (P < S) সম্পৰ্কে ভুল: P=1, Q=0, R=0, S=1 মানো বিবৃতিৰ সৈতে মিলে, তাত P < S অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (P > R) সম্পৰ্কে ভুল: P তকৈ ডাঙৰ Q সমান R এ P ৰ পৰা R লৈ সংযোগ কৰে, গতিকে P R তকৈ ডাঙৰ। পৰীক্ষা: P তকৈ ডাঙৰ Q সমান R তকৈ সৰু S ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Decoding the symbols gives M ≥ N ≥ O. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে M ≥ N ≥ O পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix M ≥ N ≥ O. Conclusion I, M ≥ O: M ≥ N ≥ O chains M to O, so M ≥ O follows. Conclusion II, M ≤ O: M=1, N=0, O=0 also fits the statements, and there M ≤ O is false. 'Only conclusion II follows' is not the answer: it says conclusion I (M ≥ O) fails, and M ≥ N ≥ O chains M to O, so M ≥ O follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (M ≤ O) follows, and M=1, N=0, O=0 also fits the statements, and there M ≤ O is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (M ≥ O) fails, and M ≥ N ≥ O chains M to O, so M ≥ O follows. Check: M ≥ N ≥ O gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ বা সমান O নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, M ≥ O: M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ বা সমান O এ M ৰ পৰা O লৈ সংযোগ কৰে, গতিকে M O তকৈ ডাঙৰ বা সমান। সিদ্ধান্ত II, M ≤ O: M=1, N=0, O=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M ≤ O অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (M ≥ O) সম্পৰ্কে ভুল: M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ বা সমান O এ M ৰ পৰা O লৈ সংযোগ কৰে, গতিকে M O তকৈ ডাঙৰ বা সমান। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (M ≤ O) সম্পৰ্কে ভুল: M=1, N=0, O=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M ≤ O অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (M ≥ O) সম্পৰ্কে ভুল: M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ বা সমান O এ M ৰ পৰা O লৈ সংযোগ কৰে, গতিকে M O তকৈ ডাঙৰ বা সমান। পৰীক্ষা: M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ বা সমান O ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -655,8 +655,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Decoding the symbols gives K > L ≥ M > N. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে K > L ≥ M > N পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix K > L ≥ M > N. Conclusion I, K > M: K > L ≥ M chains K to M, so K > M follows. Conclusion II, N > K: K=2, L=1, M=1, N=0 also fits the statements, and there N > K is false. 'Only conclusion II follows' is not the answer: it says conclusion I (K > M) fails, and K > L ≥ M chains K to M, so K > M follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (N > K) follows, and K=2, L=1, M=1, N=0 also fits the statements, and there N > K is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (K > M) fails, and K > L ≥ M chains K to M, so K > M follows. Check: K > L ≥ M > N gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ N নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, K > M: K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M এ K ৰ পৰা M লৈ সংযোগ কৰে, গতিকে K M তকৈ ডাঙৰ। সিদ্ধান্ত II, N > K: K=2, L=1, M=1, N=0 মানো বিবৃতিৰ সৈতে মিলে, তাত N > K অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (K > M) সম্পৰ্কে ভুল: K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M এ K ৰ পৰা M লৈ সংযোগ কৰে, গতিকে K M তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (N > K) সম্পৰ্কে ভুল: K=2, L=1, M=1, N=0 মানো বিবৃতিৰ সৈতে মিলে, তাত N > K অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (K > M) সম্পৰ্কে ভুল: K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M এ K ৰ পৰা M লৈ সংযোগ কৰে, গতিকে K M তকৈ ডাঙৰ। পৰীক্ষা: K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ N ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Decoding the symbols gives X ≤ Y = Z > W. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে X ≤ Y = Z > W পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix X ≤ Y = Z > W. Conclusion I, Y > W: Y = Z > W chains Y to W, so Y > W follows. Conclusion II, X < Z: W=0, X=1, Y=1, Z=1 also fits the statements, and there X < Z is false. 'Only conclusion II follows' is not the answer: it says conclusion I (Y > W) fails, and Y = Z > W chains Y to W, so Y > W follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (X < Z) follows, and W=0, X=1, Y=1, Z=1 also fits the statements, and there X < Z is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (Y > W) fails, and Y = Z > W chains Y to W, so Y > W follows. Check: X ≤ Y = Z > W gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে X তকৈ সৰু বা সমান Y সমান Z তকৈ ডাঙৰ W নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, Y > W: Y সমান Z তকৈ ডাঙৰ W এ Y ৰ পৰা W লৈ সংযোগ কৰে, গতিকে Y W তকৈ ডাঙৰ। সিদ্ধান্ত II, X < Z: W=0, X=1, Y=1, Z=1 মানো বিবৃতিৰ সৈতে মিলে, তাত X < Z অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (Y > W) সম্পৰ্কে ভুল: Y সমান Z তকৈ ডাঙৰ W এ Y ৰ পৰা W লৈ সংযোগ কৰে, গতিকে Y W তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (X < Z) সম্পৰ্কে ভুল: W=0, X=1, Y=1, Z=1 মানো বিবৃতিৰ সৈতে মিলে, তাত X < Z অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (Y > W) সম্পৰ্কে ভুল: Y সমান Z তকৈ ডাঙৰ W এ Y ৰ পৰা W লৈ সংযোগ কৰে, গতিকে Y W তকৈ ডাঙৰ। পৰীক্ষা: X তকৈ সৰু বা সমান Y সমান Z তকৈ ডাঙৰ W ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Decoding the symbols gives E > F < G. Conclusion I (does not follow); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে E > F < G পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ নকৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix E > F < G. Conclusion I, E > G: E=1, F=0, G=1 also fits the statements, and there E > G is false. Conclusion II, E < G: E=1, F=0, G=1 also fits the statements, and there E < G is false. 'Only conclusion I follows' is not the answer: it says conclusion I (E > G) follows, and E=1, F=0, G=1 also fits the statements, and there E > G is false. 'Only conclusion II follows' is not the answer: it says conclusion II (E < G) follows, and E=1, F=0, G=1 also fits the statements, and there E < G is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (E > G) follows, and E=1, F=0, G=1 also fits the statements, and there E > G is false. Check: E > F < G gives Neither conclusion I nor II follows.",
+      "as": "বিবৃতিয়ে E তকৈ ডাঙৰ F তকৈ সৰু G নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, E > G: E=1, F=0, G=1 মানো বিবৃতিৰ সৈতে মিলে, তাত E > G অসত্য। সিদ্ধান্ত II, E < G: E=1, F=0, G=1 মানো বিবৃতিৰ সৈতে মিলে, তাত E < G অসত্য। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (E > G) সম্পৰ্কে ভুল: E=1, F=0, G=1 মানো বিবৃতিৰ সৈতে মিলে, তাত E > G অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত II (E < G) সম্পৰ্কে ভুল: E=1, F=0, G=1 মানো বিবৃতিৰ সৈতে মিলে, তাত E < G অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (E > G) সম্পৰ্কে ভুল: E=1, F=0, G=1 মানো বিবৃতিৰ সৈতে মিলে, তাত E > G অসত্য। পৰীক্ষা: E তকৈ ডাঙৰ F তকৈ সৰু G ৰ পৰা সিদ্ধান্ত I বা II কোনোৱেই অনুসৰণ নকৰে।"
     }
   },
   {
@@ -745,8 +745,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Decoding the symbols gives R ≥ S ≥ T. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে R ≥ S ≥ T পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix R ≥ S ≥ T. Conclusion I, R ≥ T: R ≥ S ≥ T chains R to T, so R ≥ T follows. Conclusion II, R ≤ T: R=1, S=0, T=0 also fits the statements, and there R ≤ T is false. 'Only conclusion II follows' is not the answer: it says conclusion I (R ≥ T) fails, and R ≥ S ≥ T chains R to T, so R ≥ T follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (R ≤ T) follows, and R=1, S=0, T=0 also fits the statements, and there R ≤ T is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (R ≥ T) fails, and R ≥ S ≥ T chains R to T, so R ≥ T follows. Check: R ≥ S ≥ T gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে R তকৈ ডাঙৰ বা সমান S তকৈ ডাঙৰ বা সমান T নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, R ≥ T: R তকৈ ডাঙৰ বা সমান S তকৈ ডাঙৰ বা সমান T এ R ৰ পৰা T লৈ সংযোগ কৰে, গতিকে R T তকৈ ডাঙৰ বা সমান। সিদ্ধান্ত II, R ≤ T: R=1, S=0, T=0 মানো বিবৃতিৰ সৈতে মিলে, তাত R ≤ T অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (R ≥ T) সম্পৰ্কে ভুল: R তকৈ ডাঙৰ বা সমান S তকৈ ডাঙৰ বা সমান T এ R ৰ পৰা T লৈ সংযোগ কৰে, গতিকে R T তকৈ ডাঙৰ বা সমান। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (R ≤ T) সম্পৰ্কে ভুল: R=1, S=0, T=0 মানো বিবৃতিৰ সৈতে মিলে, তাত R ≤ T অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (R ≥ T) সম্পৰ্কে ভুল: R তকৈ ডাঙৰ বা সমান S তকৈ ডাঙৰ বা সমান T এ R ৰ পৰা T লৈ সংযোগ কৰে, গতিকে R T তকৈ ডাঙৰ বা সমান। পৰীক্ষা: R তকৈ ডাঙৰ বা সমান S তকৈ ডাঙৰ বা সমান T ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Decoding the symbols gives C < D > E > F. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে C < D > E > F পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix C < D > E > F. Conclusion I, D > F: D > E > F chains D to F, so D > F follows. Conclusion II, C < E: C=1, D=2, E=1, F=0 also fits the statements, and there C < E is false. 'Only conclusion II follows' is not the answer: it says conclusion I (D > F) fails, and D > E > F chains D to F, so D > F follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (C < E) follows, and C=1, D=2, E=1, F=0 also fits the statements, and there C < E is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (D > F) fails, and D > E > F chains D to F, so D > F follows. Check: C < D > E > F gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে C তকৈ সৰু D তকৈ ডাঙৰ E তকৈ ডাঙৰ F নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, D > F: D তকৈ ডাঙৰ E তকৈ ডাঙৰ F এ D ৰ পৰা F লৈ সংযোগ কৰে, গতিকে D F তকৈ ডাঙৰ। সিদ্ধান্ত II, C < E: C=1, D=2, E=1, F=0 মানো বিবৃতিৰ সৈতে মিলে, তাত C < E অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (D > F) সম্পৰ্কে ভুল: D তকৈ ডাঙৰ E তকৈ ডাঙৰ F এ D ৰ পৰা F লৈ সংযোগ কৰে, গতিকে D F তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (C < E) সম্পৰ্কে ভুল: C=1, D=2, E=1, F=0 মানো বিবৃতিৰ সৈতে মিলে, তাত C < E অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (D > F) সম্পৰ্কে ভুল: D তকৈ ডাঙৰ E তকৈ ডাঙৰ F এ D ৰ পৰা F লৈ সংযোগ কৰে, গতিকে D F তকৈ ডাঙৰ। পৰীক্ষা: C তকৈ সৰু D তকৈ ডাঙৰ E তকৈ ডাঙৰ F ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -805,8 +805,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Decoding the symbols gives T ≤ U = V > W. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে T ≤ U = V > W পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix T ≤ U = V > W. Conclusion I, U > W: U = V > W chains U to W, so U > W follows. Conclusion II, T < V: T=1, U=1, V=1, W=0 also fits the statements, and there T < V is false. 'Only conclusion II follows' is not the answer: it says conclusion I (U > W) fails, and U = V > W chains U to W, so U > W follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (T < V) follows, and T=1, U=1, V=1, W=0 also fits the statements, and there T < V is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (U > W) fails, and U = V > W chains U to W, so U > W follows. Check: T ≤ U = V > W gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে T তকৈ সৰু বা সমান U সমান V তকৈ ডাঙৰ W নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, U > W: U সমান V তকৈ ডাঙৰ W এ U ৰ পৰা W লৈ সংযোগ কৰে, গতিকে U W তকৈ ডাঙৰ। সিদ্ধান্ত II, T < V: T=1, U=1, V=1, W=0 মানো বিবৃতিৰ সৈতে মিলে, তাত T < V অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (U > W) সম্পৰ্কে ভুল: U সমান V তকৈ ডাঙৰ W এ U ৰ পৰা W লৈ সংযোগ কৰে, গতিকে U W তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (T < V) সম্পৰ্কে ভুল: T=1, U=1, V=1, W=0 মানো বিবৃতিৰ সৈতে মিলে, তাত T < V অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (U > W) সম্পৰ্কে ভুল: U সমান V তকৈ ডাঙৰ W এ U ৰ পৰা W লৈ সংযোগ কৰে, গতিকে U W তকৈ ডাঙৰ। পৰীক্ষা: T তকৈ সৰু বা সমান U সমান V তকৈ ডাঙৰ W ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -835,8 +835,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Decoding the symbols gives N = O > P < Q. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে N = O > P < Q পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix N = O > P < Q. Conclusion I, N > P: N = O > P chains N to P, so N > P follows. Conclusion II, N < Q: N=1, O=1, P=0, Q=1 also fits the statements, and there N < Q is false. 'Only conclusion II follows' is not the answer: it says conclusion I (N > P) fails, and N = O > P chains N to P, so N > P follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (N < Q) follows, and N=1, O=1, P=0, Q=1 also fits the statements, and there N < Q is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (N > P) fails, and N = O > P chains N to P, so N > P follows. Check: N = O > P < Q gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে N সমান O তকৈ ডাঙৰ P তকৈ সৰু Q নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, N > P: N সমান O তকৈ ডাঙৰ P এ N ৰ পৰা P লৈ সংযোগ কৰে, গতিকে N P তকৈ ডাঙৰ। সিদ্ধান্ত II, N < Q: N=1, O=1, P=0, Q=1 মানো বিবৃতিৰ সৈতে মিলে, তাত N < Q অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (N > P) সম্পৰ্কে ভুল: N সমান O তকৈ ডাঙৰ P এ N ৰ পৰা P লৈ সংযোগ কৰে, গতিকে N P তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (N < Q) সম্পৰ্কে ভুল: N=1, O=1, P=0, Q=1 মানো বিবৃতিৰ সৈতে মিলে, তাত N < Q অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (N > P) সম্পৰ্কে ভুল: N সমান O তকৈ ডাঙৰ P এ N ৰ পৰা P লৈ সংযোগ কৰে, গতিকে N P তকৈ ডাঙৰ। পৰীক্ষা: N সমান O তকৈ ডাঙৰ P তকৈ সৰু Q ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -865,8 +865,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Decoding the symbols gives J ≥ K ≥ L ≥ M. Conclusion I (follows); conclusion II (does not follow).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে J ≥ K ≥ L ≥ M পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ নকৰে)।"
+      "en": "The statements fix J ≥ K ≥ L ≥ M. Conclusion I, J ≥ M: J ≥ K ≥ L ≥ M chains J to M, so J ≥ M follows. Conclusion II, J ≤ M: J=1, K=0, L=0, M=0 also fits the statements, and there J ≤ M is false. 'Only conclusion II follows' is not the answer: it says conclusion I (J ≥ M) fails, and J ≥ K ≥ L ≥ M chains J to M, so J ≥ M follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (J ≤ M) follows, and J=1, K=0, L=0, M=0 also fits the statements, and there J ≤ M is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (J ≥ M) fails, and J ≥ K ≥ L ≥ M chains J to M, so J ≥ M follows. Check: J ≥ K ≥ L ≥ M gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, J ≥ M: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M এ J ৰ পৰা M লৈ সংযোগ কৰে, গতিকে J M তকৈ ডাঙৰ বা সমান। সিদ্ধান্ত II, J ≤ M: J=1, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত J ≤ M অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (J ≥ M) সম্পৰ্কে ভুল: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M এ J ৰ পৰা M লৈ সংযোগ কৰে, গতিকে J M তকৈ ডাঙৰ বা সমান। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (J ≤ M) সম্পৰ্কে ভুল: J=1, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত J ≤ M অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (J ≥ M) সম্পৰ্কে ভুল: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M এ J ৰ পৰা M লৈ সংযোগ কৰে, গতিকে J M তকৈ ডাঙৰ বা সমান। পৰীক্ষা: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -895,8 +895,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Decoding the symbols gives S < T = U > V. Conclusion I (follows); conclusion II (follows).",
-      "as": "চিহ্নবোৰ অৱসংকেতীকৰণ কৰিলে S < T = U > V পোৱা যায়। সিদ্ধান্ত I (অনুসৰণ কৰে); সিদ্ধান্ত II (অনুসৰণ কৰে)।"
+      "en": "The statements fix S < T = U > V. Conclusion I, T > V: T = U > V chains T to V, so T > V follows. Conclusion II, S < U: S < T = U chains S to U, so S < U follows. 'Only conclusion I follows' is not the answer: it says conclusion II (S < U) fails, and S < T = U chains S to U, so S < U follows. 'Only conclusion II follows' is not the answer: it says conclusion I (T > V) fails, and T = U > V chains T to V, so T > V follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (T > V) fails, and T = U > V chains T to V, so T > V follows. Check: S < T = U > V gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে S তকৈ সৰু T সমান U তকৈ ডাঙৰ V নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, T > V: T সমান U তকৈ ডাঙৰ V এ T ৰ পৰা V লৈ সংযোগ কৰে, গতিকে T V তকৈ ডাঙৰ। সিদ্ধান্ত II, S < U: S তকৈ সৰু T সমান U এ S ৰ পৰা U লৈ সংযোগ কৰে, গতিকে S U তকৈ সৰু। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (S < U) সম্পৰ্কে ভুল: S তকৈ সৰু T সমান U এ S ৰ পৰা U লৈ সংযোগ কৰে, গতিকে S U তকৈ সৰু। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (T > V) সম্পৰ্কে ভুল: T সমান U তকৈ ডাঙৰ V এ T ৰ পৰা V লৈ সংযোগ কৰে, গতিকে T V তকৈ ডাঙৰ। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (T > V) সম্পৰ্কে ভুল: T সমান U তকৈ ডাঙৰ V এ T ৰ পৰা V লৈ সংযোগ কৰে, গতিকে T V তকৈ ডাঙৰ। পৰীক্ষা: S তকৈ সৰু T সমান U তকৈ ডাঙৰ V ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -908,25 +908,25 @@
     "options": [
       {
         "en": "B < C",
-        "as": "B < C"
+        "as": "B, C তকৈ সৰু"
       },
       {
         "en": "D = C",
-        "as": "D = C"
+        "as": "D = C (সমান)"
       },
       {
         "en": "B ≥ A",
-        "as": "B ≥ A"
+        "as": "B, A তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "B < D",
-        "as": "B < D"
+        "as": "B, D তকৈ সৰু"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "From A > B ≥ C = D we get D = C; the other options do not necessarily hold.",
-      "as": "A > B ≥ C = D ৰ পৰা D = C পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix A > B ≥ C = D, and D = C is one of those links, so D = C holds whatever the values. 'B < C' is not the answer: the statements also allow A=1, B=0, C=0, D=0, where B < C is false. 'B ≥ A' is not the answer: the statements also allow A=1, B=0, C=0, D=0, where B ≥ A is false. 'B < D' is not the answer: the statements also allow A=1, B=0, C=0, D=0, where B < D is false. Check: D = C holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে A তকৈ ডাঙৰ B তকৈ ডাঙৰ বা সমান C সমান D নিৰ্ধাৰণ কৰে, আৰু D সমান C তাৰে এটা সংযোগ, গতিকে D = C সদায় সত্য। 'B < C' উত্তৰ নহয়: A=1, B=0, C=0, D=0 মানো মিলে, তাত B < C অসত্য। 'B ≥ A' উত্তৰ নহয়: A=1, B=0, C=0, D=0 মানো মিলে, তাত B ≥ A অসত্য। 'B < D' উত্তৰ নহয়: A=1, B=0, C=0, D=0 মানো মিলে, তাত B < D অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে D = C সত্য।"
     }
   },
   {
@@ -938,25 +938,25 @@
     "options": [
       {
         "en": "P = Q",
-        "as": "P = Q"
+        "as": "P = Q (সমান)"
       },
       {
         "en": "P = R",
-        "as": "P = R"
+        "as": "P = R (সমান)"
       },
       {
         "en": "P ≤ Q",
-        "as": "P ≤ Q"
+        "as": "P, Q তকৈ সৰু বা সমান"
       },
       {
         "en": "P > R",
-        "as": "P > R"
+        "as": "P, R তকৈ ডাঙৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "From P > Q > R we get P > R; the other options do not necessarily hold.",
-      "as": "P > Q > R ৰ পৰা P > R পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix P > Q > R. Only P > R must hold: P > Q > R chains P to R. 'P = Q' is not the answer: the statements also allow P=2, Q=1, R=0, where P = Q is false. 'P = R' is not the answer: the statements also allow P=2, Q=1, R=0, where P = R is false. 'P ≤ Q' is not the answer: the statements also allow P=2, Q=1, R=0, where P ≤ Q is false. Check: P > R holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে P তকৈ ডাঙৰ Q তকৈ ডাঙৰ R নিৰ্ধাৰণ কৰে। কেৱল P > R নিশ্চিতভাৱে সত্য: P তকৈ ডাঙৰ Q তকৈ ডাঙৰ R এ সংযোগ কৰে। 'P = Q' উত্তৰ নহয়: P=2, Q=1, R=0 মানো মিলে, তাত P = Q অসত্য। 'P = R' উত্তৰ নহয়: P=2, Q=1, R=0 মানো মিলে, তাত P = R অসত্য। 'P ≤ Q' উত্তৰ নহয়: P=2, Q=1, R=0 মানো মিলে, তাত P ≤ Q অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে P > R সত্য।"
     }
   },
   {
@@ -968,25 +968,25 @@
     "options": [
       {
         "en": "N > M",
-        "as": "N > M"
+        "as": "N, M তকৈ ডাঙৰ"
       },
       {
         "en": "N = M",
-        "as": "N = M"
+        "as": "N = M (সমান)"
       },
       {
         "en": "N > O",
-        "as": "N > O"
+        "as": "N, O তকৈ ডাঙৰ"
       },
       {
         "en": "N ≤ P",
-        "as": "N ≤ P"
+        "as": "N, P তকৈ সৰু বা সমান"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "From M ≥ N > O < P we get N > O; the other options do not necessarily hold.",
-      "as": "M ≥ N > O < P ৰ পৰা N > O পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix M ≥ N > O < P, and N > O is one of those links, so N > O holds whatever the values. 'N > M' is not the answer: the statements also allow M=1, N=1, O=0, P=1, where N > M is false. 'N = M' is not the answer: the statements also allow M=2, N=1, O=0, P=1, where N = M is false. 'N ≤ P' is not the answer: the statements also allow M=2, N=2, O=0, P=1, where N ≤ P is false. Check: N > O holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ O তকৈ সৰু P নিৰ্ধাৰণ কৰে, আৰু N তকৈ ডাঙৰ O তাৰে এটা সংযোগ, গতিকে N > O সদায় সত্য। 'N > M' উত্তৰ নহয়: M=1, N=1, O=0, P=1 মানো মিলে, তাত N > M অসত্য। 'N = M' উত্তৰ নহয়: M=2, N=1, O=0, P=1 মানো মিলে, তাত N = M অসত্য। 'N ≤ P' উত্তৰ নহয়: M=2, N=2, O=0, P=1 মানো মিলে, তাত N ≤ P অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে N > O সত্য।"
     }
   },
   {
@@ -998,25 +998,25 @@
     "options": [
       {
         "en": "Y > X",
-        "as": "Y > X"
+        "as": "Y, X তকৈ ডাঙৰ"
       },
       {
         "en": "Y < X",
-        "as": "Y < X"
+        "as": "Y, X তকৈ সৰু"
       },
       {
         "en": "X > Z",
-        "as": "X > Z"
+        "as": "X, Z তকৈ ডাঙৰ"
       },
       {
         "en": "Z ≤ X",
-        "as": "Z ≤ X"
+        "as": "Z, X তকৈ সৰু বা সমান"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "From X < Y ≤ Z we get Y > X; the other options do not necessarily hold.",
-      "as": "X < Y ≤ Z ৰ পৰা Y > X পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix X < Y ≤ Z, and Y > X is one of those links, so Y > X holds whatever the values. 'Y < X' is not the answer: the statements also allow X=0, Y=1, Z=1, where Y < X is false. 'X > Z' is not the answer: the statements also allow X=0, Y=1, Z=1, where X > Z is false. 'Z ≤ X' is not the answer: the statements also allow X=0, Y=1, Z=1, where Z ≤ X is false. Check: Y > X holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে X তকৈ সৰু Y তকৈ সৰু বা সমান Z নিৰ্ধাৰণ কৰে, আৰু Y তকৈ ডাঙৰ X তাৰে এটা সংযোগ, গতিকে Y > X সদায় সত্য। 'Y < X' উত্তৰ নহয়: X=0, Y=1, Z=1 মানো মিলে, তাত Y < X অসত্য। 'X > Z' উত্তৰ নহয়: X=0, Y=1, Z=1 মানো মিলে, তাত X > Z অসত্য। 'Z ≤ X' উত্তৰ নহয়: X=0, Y=1, Z=1 মানো মিলে, তাত Z ≤ X অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে Y > X সত্য।"
     }
   },
   {
@@ -1028,25 +1028,25 @@
     "options": [
       {
         "en": "N ≥ L",
-        "as": "N ≥ L"
+        "as": "N, L তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "K ≤ M",
-        "as": "K ≤ M"
+        "as": "K, M তকৈ সৰু বা সমান"
       },
       {
         "en": "N ≥ M",
-        "as": "N ≥ M"
+        "as": "N, M তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "K > M",
-        "as": "K > M"
+        "as": "K, M তকৈ ডাঙৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "From K > L ≥ M > N we get K > M; the other options do not necessarily hold.",
-      "as": "K > L ≥ M > N ৰ পৰা K > M পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix K > L ≥ M > N. Only K > M must hold: K > L ≥ M chains K to M. 'N ≥ L' is not the answer: the statements also allow K=2, L=1, M=1, N=0, where N ≥ L is false. 'K ≤ M' is not the answer: the statements also allow K=2, L=1, M=1, N=0, where K ≤ M is false. 'N ≥ M' is not the answer: the statements also allow K=2, L=1, M=1, N=0, where N ≥ M is false. Check: K > M holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ N নিৰ্ধাৰণ কৰে। কেৱল K > M নিশ্চিতভাৱে সত্য: K তকৈ ডাঙৰ L তকৈ ডাঙৰ বা সমান M এ সংযোগ কৰে। 'N ≥ L' উত্তৰ নহয়: K=2, L=1, M=1, N=0 মানো মিলে, তাত N ≥ L অসত্য। 'K ≤ M' উত্তৰ নহয়: K=2, L=1, M=1, N=0 মানো মিলে, তাত K ≤ M অসত্য। 'N ≥ M' উত্তৰ নহয়: K=2, L=1, M=1, N=0 মানো মিলে, তাত N ≥ M অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে K > M সত্য।"
     }
   },
   {
@@ -1058,25 +1058,25 @@
     "options": [
       {
         "en": "W ≤ U",
-        "as": "W ≤ U"
+        "as": "W, U তকৈ সৰু বা সমান"
       },
       {
         "en": "T ≥ V",
-        "as": "T ≥ V"
+        "as": "T, V তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "U = T",
-        "as": "U = T"
+        "as": "U = T (সমান)"
       },
       {
         "en": "U < T",
-        "as": "U < T"
+        "as": "U, T তকৈ সৰু"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "From T ≤ U = V > W we get W ≤ U; the other options do not necessarily hold.",
-      "as": "T ≤ U = V > W ৰ পৰা W ≤ U পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix T ≤ U = V > W. Only W ≤ U must hold: W < V = U chains W to U. 'T ≥ V' is not the answer: the statements also allow T=0, U=1, V=1, W=0, where T ≥ V is false. 'U = T' is not the answer: the statements also allow T=0, U=1, V=1, W=0, where U = T is false. 'U < T' is not the answer: the statements also allow T=0, U=1, V=1, W=0, where U < T is false. Check: W ≤ U holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে T তকৈ সৰু বা সমান U সমান V তকৈ ডাঙৰ W নিৰ্ধাৰণ কৰে। কেৱল W ≤ U নিশ্চিতভাৱে সত্য: W তকৈ সৰু V সমান U এ সংযোগ কৰে। 'T ≥ V' উত্তৰ নহয়: T=0, U=1, V=1, W=0 মানো মিলে, তাত T ≥ V অসত্য। 'U = T' উত্তৰ নহয়: T=0, U=1, V=1, W=0 মানো মিলে, তাত U = T অসত্য। 'U < T' উত্তৰ নহয়: T=0, U=1, V=1, W=0 মানো মিলে, তাত U < T অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে W ≤ U সত্য।"
     }
   },
   {
@@ -1088,25 +1088,25 @@
     "options": [
       {
         "en": "F ≥ E",
-        "as": "F ≥ E"
+        "as": "F, E তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "F = E",
-        "as": "F = E"
+        "as": "F = E (সমান)"
       },
       {
         "en": "E > F",
-        "as": "E > F"
+        "as": "E, F তকৈ ডাঙৰ"
       },
       {
         "en": "F > E",
-        "as": "F > E"
+        "as": "F, E তকৈ ডাঙৰ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "From E > F < G we get E > F; the other options do not necessarily hold.",
-      "as": "E > F < G ৰ পৰা E > F পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix E > F < G, and E > F is one of those links, so E > F holds whatever the values. 'F ≥ E' is not the answer: the statements also allow E=1, F=0, G=1, where F ≥ E is false. 'F = E' is not the answer: the statements also allow E=1, F=0, G=1, where F = E is false. 'F > E' is not the answer: the statements also allow E=1, F=0, G=1, where F > E is false. Check: E > F holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে E তকৈ ডাঙৰ F তকৈ সৰু G নিৰ্ধাৰণ কৰে, আৰু E তকৈ ডাঙৰ F তাৰে এটা সংযোগ, গতিকে E > F সদায় সত্য। 'F ≥ E' উত্তৰ নহয়: E=1, F=0, G=1 মানো মিলে, তাত F ≥ E অসত্য। 'F = E' উত্তৰ নহয়: E=1, F=0, G=1 মানো মিলে, তাত F = E অসত্য। 'F > E' উত্তৰ নহয়: E=1, F=0, G=1 মানো মিলে, তাত F > E অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে E > F সত্য।"
     }
   },
   {
@@ -1118,25 +1118,25 @@
     "options": [
       {
         "en": "S ≤ U",
-        "as": "S ≤ U"
+        "as": "S, U তকৈ সৰু বা সমান"
       },
       {
         "en": "U ≥ S",
-        "as": "U ≥ S"
+        "as": "U, S তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "R > S",
-        "as": "R > S"
+        "as": "R, S তকৈ ডাঙৰ"
       },
       {
         "en": "R ≤ U",
-        "as": "R ≤ U"
+        "as": "R, U তকৈ সৰু বা সমান"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "From R > S < T > U we get R > S; the other options do not necessarily hold.",
-      "as": "R > S < T > U ৰ পৰা R > S পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix R > S < T > U, and R > S is one of those links, so R > S holds whatever the values. 'S ≤ U' is not the answer: the statements also allow R=2, S=1, T=2, U=0, where S ≤ U is false. 'U ≥ S' is not the answer: the statements also allow R=2, S=1, T=2, U=0, where U ≥ S is false. 'R ≤ U' is not the answer: the statements also allow R=1, S=0, T=1, U=0, where R ≤ U is false. Check: R > S holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে R তকৈ ডাঙৰ S তকৈ সৰু T তকৈ ডাঙৰ U নিৰ্ধাৰণ কৰে, আৰু R তকৈ ডাঙৰ S তাৰে এটা সংযোগ, গতিকে R > S সদায় সত্য। 'S ≤ U' উত্তৰ নহয়: R=2, S=1, T=2, U=0 মানো মিলে, তাত S ≤ U অসত্য। 'U ≥ S' উত্তৰ নহয়: R=2, S=1, T=2, U=0 মানো মিলে, তাত U ≥ S অসত্য। 'R ≤ U' উত্তৰ নহয়: R=1, S=0, T=1, U=0 মানো মিলে, তাত R ≤ U অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে R > S সত্য।"
     }
   },
   {
@@ -1148,25 +1148,25 @@
     "options": [
       {
         "en": "C > E",
-        "as": "C > E"
+        "as": "C, E তকৈ ডাঙৰ"
       },
       {
         "en": "E > D",
-        "as": "E > D"
+        "as": "E, D তকৈ ডাঙৰ"
       },
       {
         "en": "F ≥ C",
-        "as": "F ≥ C"
+        "as": "F, C তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "E > F",
-        "as": "E > F"
+        "as": "E, F তকৈ ডাঙৰ"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "From C < D > E > F we get E > F; the other options do not necessarily hold.",
-      "as": "C < D > E > F ৰ পৰা E > F পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix C < D > E > F, and E > F is one of those links, so E > F holds whatever the values. 'C > E' is not the answer: the statements also allow C=0, D=2, E=1, F=0, where C > E is false. 'E > D' is not the answer: the statements also allow C=0, D=2, E=1, F=0, where E > D is false. 'F ≥ C' is not the answer: the statements also allow C=1, D=2, E=1, F=0, where F ≥ C is false. Check: E > F holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে C তকৈ সৰু D তকৈ ডাঙৰ E তকৈ ডাঙৰ F নিৰ্ধাৰণ কৰে, আৰু E তকৈ ডাঙৰ F তাৰে এটা সংযোগ, গতিকে E > F সদায় সত্য। 'C > E' উত্তৰ নহয়: C=0, D=2, E=1, F=0 মানো মিলে, তাত C > E অসত্য। 'E > D' উত্তৰ নহয়: C=0, D=2, E=1, F=0 মানো মিলে, তাত E > D অসত্য। 'F ≥ C' উত্তৰ নহয়: C=1, D=2, E=1, F=0 মানো মিলে, তাত F ≥ C অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে E > F সত্য।"
     }
   },
   {
@@ -1178,25 +1178,25 @@
     "options": [
       {
         "en": "J ≥ L",
-        "as": "J ≥ L"
+        "as": "J, L তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "J < M",
-        "as": "J < M"
+        "as": "J, M তকৈ সৰু"
       },
       {
         "en": "M = L",
-        "as": "M = L"
+        "as": "M = L (সমান)"
       },
       {
         "en": "L < J",
-        "as": "L < J"
+        "as": "L, J তকৈ সৰু"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "From J ≥ K ≥ L ≥ M we get J ≥ L; the other options do not necessarily hold.",
-      "as": "J ≥ K ≥ L ≥ M ৰ পৰা J ≥ L পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix J ≥ K ≥ L ≥ M. Only J ≥ L must hold: J ≥ K ≥ L chains J to L. 'J < M' is not the answer: the statements also allow J=0, K=0, L=0, M=0, where J < M is false. 'M = L' is not the answer: the statements also allow J=1, K=1, L=1, M=0, where M = L is false. 'L < J' is not the answer: the statements also allow J=0, K=0, L=0, M=0, where L < J is false. Check: J ≥ L holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M নিৰ্ধাৰণ কৰে। কেৱল J ≥ L নিশ্চিতভাৱে সত্য: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L এ সংযোগ কৰে। 'J < M' উত্তৰ নহয়: J=0, K=0, L=0, M=0 মানো মিলে, তাত J < M অসত্য। 'M = L' উত্তৰ নহয়: J=1, K=1, L=1, M=0 মানো মিলে, তাত M = L অসত্য। 'L < J' উত্তৰ নহয়: J=0, K=0, L=0, M=0 মানো মিলে, তাত L < J অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে J ≥ L সত্য।"
     }
   },
   {
@@ -1208,25 +1208,25 @@
     "options": [
       {
         "en": "N ≤ Q",
-        "as": "N ≤ Q"
+        "as": "N, Q তকৈ সৰু বা সমান"
       },
       {
         "en": "N > P",
-        "as": "N > P"
+        "as": "N, P তকৈ ডাঙৰ"
       },
       {
         "en": "N < Q",
-        "as": "N < Q"
+        "as": "N, Q তকৈ সৰু"
       },
       {
         "en": "N < P",
-        "as": "N < P"
+        "as": "N, P তকৈ সৰু"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "From N = O > P < Q we get N > P; the other options do not necessarily hold.",
-      "as": "N = O > P < Q ৰ পৰা N > P পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix N = O > P < Q. Only N > P must hold: N = O > P chains N to P. 'N ≤ Q' is not the answer: the statements also allow N=2, O=2, P=0, Q=1, where N ≤ Q is false. 'N < Q' is not the answer: the statements also allow N=1, O=1, P=0, Q=1, where N < Q is false. 'N < P' is not the answer: the statements also allow N=1, O=1, P=0, Q=1, where N < P is false. Check: N > P holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে N সমান O তকৈ ডাঙৰ P তকৈ সৰু Q নিৰ্ধাৰণ কৰে। কেৱল N > P নিশ্চিতভাৱে সত্য: N সমান O তকৈ ডাঙৰ P এ সংযোগ কৰে। 'N ≤ Q' উত্তৰ নহয়: N=2, O=2, P=0, Q=1 মানো মিলে, তাত N ≤ Q অসত্য। 'N < Q' উত্তৰ নহয়: N=1, O=1, P=0, Q=1 মানো মিলে, তাত N < Q অসত্য। 'N < P' উত্তৰ নহয়: N=1, O=1, P=0, Q=1 মানো মিলে, তাত N < P অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে N > P সত্য।"
     }
   },
   {
@@ -1238,25 +1238,25 @@
     "options": [
       {
         "en": "S > V",
-        "as": "S > V"
+        "as": "S, V তকৈ ডাঙৰ"
       },
       {
         "en": "V ≥ T",
-        "as": "V ≥ T"
+        "as": "V, T তকৈ ডাঙৰ বা সমান"
       },
       {
         "en": "V ≤ U",
-        "as": "V ≤ U"
+        "as": "V, U তকৈ সৰু বা সমান"
       },
       {
         "en": "V = U",
-        "as": "V = U"
+        "as": "V = U (সমান)"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "From S < T = U > V we get V ≤ U; the other options do not necessarily hold.",
-      "as": "S < T = U > V ৰ পৰা V ≤ U পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+      "en": "The statements fix S < T = U > V, and V < U is one of those links, so V ≤ U holds whatever the values. 'S > V' is not the answer: the statements also allow S=0, T=1, U=1, V=0, where S > V is false. 'V ≥ T' is not the answer: the statements also allow S=0, T=1, U=1, V=0, where V ≥ T is false. 'V = U' is not the answer: the statements also allow S=0, T=1, U=1, V=0, where V = U is false. Check: V ≤ U holds in every order the statements allow.",
+      "as": "বিবৃতিয়ে S তকৈ সৰু T সমান U তকৈ ডাঙৰ V নিৰ্ধাৰণ কৰে, আৰু V তকৈ সৰু U তাৰে এটা সংযোগ, গতিকে V ≤ U সদায় সত্য। 'S > V' উত্তৰ নহয়: S=0, T=1, U=1, V=0 মানো মিলে, তাত S > V অসত্য। 'V ≥ T' উত্তৰ নহয়: S=0, T=1, U=1, V=0 মানো মিলে, তাত V ≥ T অসত্য। 'V = U' উত্তৰ নহয়: S=0, T=1, U=1, V=0 মানো মিলে, তাত V = U অসত্য। পৰীক্ষা: বিবৃতিয়ে অনুমোদন কৰা প্ৰতিটো ক্ৰমতে V ≤ U সত্য।"
     }
   },
   {
@@ -1285,15 +1285,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Filling '?' with '<' makes the chain consistent with B < C.",
-      "as": "'?' ৰ ঠাইত '<' দিলে শৃংখলাটো B < C ৰ সৈতে সংগত হয়।"
+      "en": "Put each symbol in place of '?' and test 'B < C': with '<' the chain reads A > B < C, which carries B to C and decides it. '>' is not the answer: with '>' the chain reads A > B > C, which also allows A=2, B=1, C=0, where B < C is false. '=' is not the answer: with '=' the chain reads A > B = C, which also allows A=1, B=0, C=0, where B < C is false. '≥' is not the answer: with '≥' the chain reads A > B ≥ C, which also allows A=1, B=0, C=0, where B < C is false. Check: A > B < C decides B < C.",
+      "as": "'?' ৰ ঠাইত প্ৰতিটো চিহ্ন দি 'B < C' পৰীক্ষা কৰা হয়: '<' দিলে শৃংখলা A > B < C হয়, যি B ৰ পৰা C লৈ সংযোগ কৰি সিদ্ধান্ত দিয়ে। '>' উত্তৰ নহয়: '>' দিলে শৃংখলা A > B > C, তাত A=2, B=1, C=0 মানো মিলে, কিন্তু B < C অসত্য। '=' উত্তৰ নহয়: '=' দিলে শৃংখলা A > B = C, তাত A=1, B=0, C=0 মানো মিলে, কিন্তু B < C অসত্য। '≥' উত্তৰ নহয়: '≥' দিলে শৃংখলা A > B ≥ C, তাত A=1, B=0, C=0 মানো মিলে, কিন্তু B < C অসত্য। পৰীক্ষা: A > B < C এ B < C নিৰ্ণয় কৰে।"
     }
   },
   {
     "id": "inequality-044",
     "q": {
-      "en": "In the relation chain 'P ≥ Q ? R', which symbol in place of '?' makes 'Q ≤ R' true?",
-      "as": "সম্পৰ্ক শৃংখলা 'P ≥ Q ? R' ত, '?' ৰ ঠাইত কোন চিহ্ন দিলে 'Q ≤ R' সত্য হয়?"
+      "en": "In the relation chain 'P ≥ Q ? R', which symbol in place of '?' makes 'Q = R' true?",
+      "as": "সম্পৰ্ক শৃঙ্খলা 'P ≥ Q ? R' ত, '?' ৰ ঠাইত কোন চিহ্ন দিলে 'Q = R' সত্য হয়?"
     },
     "options": [
       {
@@ -1313,10 +1313,10 @@
         "as": "≤"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Filling '?' with '≤' makes the chain consistent with Q ≤ R.",
-      "as": "'?' ৰ ঠাইত '≤' দিলে শৃংখলাটো Q ≤ R ৰ সৈতে সংগত হয়।"
+      "en": "Put each symbol in place of '?' and test 'Q = R': with '=' the chain reads P ≥ Q = R, which carries Q to R and decides it. '>' is not the answer: with '>' the chain reads P ≥ Q > R, which also allows P=1, Q=1, R=0, where Q = R is false. '<' is not the answer: with '<' the chain reads P ≥ Q < R, which also allows P=0, Q=0, R=1, where Q = R is false. '≤' is not the answer: with '≤' the chain reads P ≥ Q ≤ R, which also allows P=0, Q=0, R=1, where Q = R is false. Check: P ≥ Q = R decides Q = R.",
+      "as": "'?' ৰ ঠাইত প্ৰতিটো চিহ্ন দি 'Q = R' পৰীক্ষা কৰা হয়: '=' দিলে শৃংখলা P ≥ Q = R হয়, যি Q ৰ পৰা R লৈ সংযোগ কৰি সিদ্ধান্ত দিয়ে। '>' উত্তৰ নহয়: '>' দিলে শৃংখলা P ≥ Q > R, তাত P=1, Q=1, R=0 মানো মিলে, কিন্তু Q = R অসত্য। '<' উত্তৰ নহয়: '<' দিলে শৃংখলা P ≥ Q < R, তাত P=0, Q=0, R=1 মানো মিলে, কিন্তু Q = R অসত্য। '≤' উত্তৰ নহয়: '≤' দিলে শৃংখলা P ≥ Q ≤ R, তাত P=0, Q=0, R=1 মানো মিলে, কিন্তু Q = R অসত্য। পৰীক্ষা: P ≥ Q = R এ Q = R নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Filling '?' with '>' makes the chain consistent with N > O.",
-      "as": "'?' ৰ ঠাইত '>' দিলে শৃংখলাটো N > O ৰ সৈতে সংগত হয়।"
+      "en": "Put each symbol in place of '?' and test 'N > O': with '>' the chain reads M < N > O, which carries N to O and decides it. '<' is not the answer: with '<' the chain reads M < N < O, which also allows M=0, N=1, O=2, where N > O is false. '=' is not the answer: with '=' the chain reads M < N = O, which also allows M=0, N=1, O=1, where N > O is false. '≥' is not the answer: with '≥' the chain reads M < N ≥ O, which also allows M=0, N=1, O=1, where N > O is false. Check: M < N > O decides N > O.",
+      "as": "'?' ৰ ঠাইত প্ৰতিটো চিহ্ন দি 'N > O' পৰীক্ষা কৰা হয়: '>' দিলে শৃংখলা M < N > O হয়, যি N ৰ পৰা O লৈ সংযোগ কৰি সিদ্ধান্ত দিয়ে। '<' উত্তৰ নহয়: '<' দিলে শৃংখলা M < N < O, তাত M=0, N=1, O=2 মানো মিলে, কিন্তু N > O অসত্য। '=' উত্তৰ নহয়: '=' দিলে শৃংখলা M < N = O, তাত M=0, N=1, O=1 মানো মিলে, কিন্তু N > O অসত্য। '≥' উত্তৰ নহয়: '≥' দিলে শৃংখলা M < N ≥ O, তাত M=0, N=1, O=1 মানো মিলে, কিন্তু N > O অসত্য। পৰীক্ষা: M < N > O এ N > O নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1375,8 +1375,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Filling '?' with '>' makes the chain consistent with Y > Z.",
-      "as": "'?' ৰ ঠাইত '>' দিলে শৃংখলাটো Y > Z ৰ সৈতে সংগত হয়।"
+      "en": "Put each symbol in place of '?' and test 'Y > Z': with '>' the chain reads X = Y > Z, which carries Y to Z and decides it. '<' is not the answer: with '<' the chain reads X = Y < Z, which also allows X=0, Y=0, Z=1, where Y > Z is false. '=' is not the answer: with '=' the chain reads X = Y = Z, which also allows X=0, Y=0, Z=0, where Y > Z is false. '≥' is not the answer: with '≥' the chain reads X = Y ≥ Z, which also allows X=0, Y=0, Z=0, where Y > Z is false. Check: X = Y > Z decides Y > Z.",
+      "as": "'?' ৰ ঠাইত প্ৰতিটো চিহ্ন দি 'Y > Z' পৰীক্ষা কৰা হয়: '>' দিলে শৃংখলা X = Y > Z হয়, যি Y ৰ পৰা Z লৈ সংযোগ কৰি সিদ্ধান্ত দিয়ে। '<' উত্তৰ নহয়: '<' দিলে শৃংখলা X = Y < Z, তাত X=0, Y=0, Z=1 মানো মিলে, কিন্তু Y > Z অসত্য। '=' উত্তৰ নহয়: '=' দিলে শৃংখলা X = Y = Z, তাত X=0, Y=0, Z=0 মানো মিলে, কিন্তু Y > Z অসত্য। '≥' উত্তৰ নহয়: '≥' দিলে শৃংখলা X = Y ≥ Z, তাত X=0, Y=0, Z=0 মানো মিলে, কিন্তু Y > Z অসত্য। পৰীক্ষা: X = Y > Z এ Y > Z নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Filling '?' with '<' makes the chain consistent with L < M.",
-      "as": "'?' ৰ ঠাইত '<' দিলে শৃংখলাটো L < M ৰ সৈতে সংগত হয়।"
+      "en": "Put each symbol in place of '?' and test 'L < M': with '<' the chain reads K > L < M, which carries L to M and decides it. '>' is not the answer: with '>' the chain reads K > L > M, which also allows K=2, L=1, M=0, where L < M is false. '=' is not the answer: with '=' the chain reads K > L = M, which also allows K=1, L=0, M=0, where L < M is false. '≥' is not the answer: with '≥' the chain reads K > L ≥ M, which also allows K=1, L=0, M=0, where L < M is false. Check: K > L < M decides L < M.",
+      "as": "'?' ৰ ঠাইত প্ৰতিটো চিহ্ন দি 'L < M' পৰীক্ষা কৰা হয়: '<' দিলে শৃংখলা K > L < M হয়, যি L ৰ পৰা M লৈ সংযোগ কৰি সিদ্ধান্ত দিয়ে। '>' উত্তৰ নহয়: '>' দিলে শৃংখলা K > L > M, তাত K=2, L=1, M=0 মানো মিলে, কিন্তু L < M অসত্য। '=' উত্তৰ নহয়: '=' দিলে শৃংখলা K > L = M, তাত K=1, L=0, M=0 মানো মিলে, কিন্তু L < M অসত্য। '≥' উত্তৰ নহয়: '≥' দিলে শৃংখলা K > L ≥ M, তাত K=1, L=0, M=0 মানো মিলে, কিন্তু L < M অসত্য। পৰীক্ষা: K > L < M এ L < M নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1435,8 +1435,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Filling '?' with '>' makes the chain consistent with U > V.",
-      "as": "'?' ৰ ঠাইত '>' দিলে শৃংখলাটো U > V ৰ সৈতে সংগত হয়।"
+      "en": "Put each symbol in place of '?' and test 'U > V': with '>' the chain reads T ≤ U > V, which carries U to V and decides it. '<' is not the answer: with '<' the chain reads T ≤ U < V, which also allows T=0, U=0, V=1, where U > V is false. '=' is not the answer: with '=' the chain reads T ≤ U = V, which also allows T=0, U=0, V=0, where U > V is false. '≥' is not the answer: with '≥' the chain reads T ≤ U ≥ V, which also allows T=0, U=0, V=0, where U > V is false. Check: T ≤ U > V decides U > V.",
+      "as": "'?' ৰ ঠাইত প্ৰতিটো চিহ্ন দি 'U > V' পৰীক্ষা কৰা হয়: '>' দিলে শৃংখলা T ≤ U > V হয়, যি U ৰ পৰা V লৈ সংযোগ কৰি সিদ্ধান্ত দিয়ে। '<' উত্তৰ নহয়: '<' দিলে শৃংখলা T ≤ U < V, তাত T=0, U=0, V=1 মানো মিলে, কিন্তু U > V অসত্য। '=' উত্তৰ নহয়: '=' দিলে শৃংখলা T ≤ U = V, তাত T=0, U=0, V=0 মানো মিলে, কিন্তু U > V অসত্য। '≥' উত্তৰ নহয়: '≥' দিলে শৃংখলা T ≤ U ≥ V, তাত T=0, U=0, V=0 মানো মিলে, কিন্তু U > V অসত্য। পৰীক্ষা: T ≤ U > V এ U > V নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1465,15 +1465,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Filling '?' with '=' makes the chain consistent with F = G.",
-      "as": "'?' ৰ ঠাইত '=' দিলে শৃংখলাটো F = G ৰ সৈতে সংগত হয়।"
+      "en": "Put each symbol in place of '?' and test 'F = G': with '=' the chain reads E > F = G, which carries F to G and decides it. '>' is not the answer: with '>' the chain reads E > F > G, which also allows E=2, F=1, G=0, where F = G is false. '<' is not the answer: with '<' the chain reads E > F < G, which also allows E=1, F=0, G=1, where F = G is false. '≥' is not the answer: with '≥' the chain reads E > F ≥ G, which also allows E=2, F=1, G=0, where F = G is false. Check: E > F = G decides F = G.",
+      "as": "'?' ৰ ঠাইত প্ৰতিটো চিহ্ন দি 'F = G' পৰীক্ষা কৰা হয়: '=' দিলে শৃংখলা E > F = G হয়, যি F ৰ পৰা G লৈ সংযোগ কৰি সিদ্ধান্ত দিয়ে। '>' উত্তৰ নহয়: '>' দিলে শৃংখলা E > F > G, তাত E=2, F=1, G=0 মানো মিলে, কিন্তু F = G অসত্য। '<' উত্তৰ নহয়: '<' দিলে শৃংখলা E > F < G, তাত E=1, F=0, G=1 মানো মিলে, কিন্তু F = G অসত্য। '≥' উত্তৰ নহয়: '≥' দিলে শৃংখলা E > F ≥ G, তাত E=2, F=1, G=0 মানো মিলে, কিন্তু F = G অসত্য। পৰীক্ষা: E > F = G এ F = G নিৰ্ণয় কৰে।"
     }
   },
   {
     "id": "inequality-050",
     "q": {
-      "en": "In the relation chain 'R > S ? T', which symbol in place of '?' makes 'S ≤ T' true?",
-      "as": "সম্পৰ্ক শৃংখলা 'R > S ? T' ত, '?' ৰ ঠাইত কোন চিহ্ন দিলে 'S ≤ T' সত্য হয়?"
+      "en": "In the relation chain 'R > S ? T', which symbol in place of '?' makes 'S = T' true?",
+      "as": "সম্পৰ্ক শৃঙ্খলা 'R > S ? T' ত, '?' ৰ ঠাইত কোন চিহ্ন দিলে 'S = T' সত্য হয়?"
     },
     "options": [
       {
@@ -1493,10 +1493,10 @@
         "as": "="
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Filling '?' with '≤' makes the chain consistent with S ≤ T.",
-      "as": "'?' ৰ ঠাইত '≤' দিলে শৃংখলাটো S ≤ T ৰ সৈতে সংগত হয়।"
+      "en": "Put each symbol in place of '?' and test 'S = T': with '=' the chain reads R > S = T, which carries S to T and decides it. '>' is not the answer: with '>' the chain reads R > S > T, which also allows R=2, S=1, T=0, where S = T is false. '<' is not the answer: with '<' the chain reads R > S < T, which also allows R=1, S=0, T=1, where S = T is false. '≤' is not the answer: with '≤' the chain reads R > S ≤ T, which also allows R=1, S=0, T=1, where S = T is false. Check: R > S = T decides S = T.",
+      "as": "'?' ৰ ঠাইত প্ৰতিটো চিহ্ন দি 'S = T' পৰীক্ষা কৰা হয়: '=' দিলে শৃংখলা R > S = T হয়, যি S ৰ পৰা T লৈ সংযোগ কৰি সিদ্ধান্ত দিয়ে। '>' উত্তৰ নহয়: '>' দিলে শৃংখলা R > S > T, তাত R=2, S=1, T=0 মানো মিলে, কিন্তু S = T অসত্য। '<' উত্তৰ নহয়: '<' দিলে শৃংখলা R > S < T, তাত R=1, S=0, T=1 মানো মিলে, কিন্তু S = T অসত্য। '≤' উত্তৰ নহয়: '≤' দিলে শৃংখলা R > S ≤ T, তাত R=1, S=0, T=1 মানো মিলে, কিন্তু S = T অসত্য। পৰীক্ষা: R > S = T এ S = T নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1508,25 +1508,25 @@
     "options": [
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Every assignment consistent with A > B > C > D > E makes E < A true.",
-      "as": "A > B > C > D > E ৰ সৈতে সংগত প্ৰতিটো মান E < A সত্য কৰে।"
+      "en": "The statements fix A > B > C > D > E. The conclusion E < A: E < D < C < B < A chains E to A, so E < A follows. 'No, it does not follow' is not the answer: E < D < C < B < A chains E to A, so E < A follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: A > B > C > D > E decides E < A.",
+      "as": "বিবৃতিয়ে A তকৈ ডাঙৰ B তকৈ ডাঙৰ C তকৈ ডাঙৰ D তকৈ ডাঙৰ E নিৰ্ধাৰণ কৰে। সিদ্ধান্ত E < A: E তকৈ সৰু D তকৈ সৰু C তকৈ সৰু B তকৈ সৰু A এ E ৰ পৰা A লৈ সংযোগ কৰে, গতিকে E A তকৈ সৰু। 'No, it does not follow' উত্তৰ নহয়: E তকৈ সৰু D তকৈ সৰু C তকৈ সৰু B তকৈ সৰু A এ E ৰ পৰা A লৈ সংযোগ কৰে, গতিকে E A তকৈ সৰু। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: A তকৈ ডাঙৰ B তকৈ ডাঙৰ C তকৈ ডাঙৰ D তকৈ ডাঙৰ E এ E < A নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1538,25 +1538,25 @@
     "options": [
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Every assignment consistent with P < Q < R < S < T makes T > P true.",
-      "as": "P < Q < R < S < T ৰ সৈতে সংগত প্ৰতিটো মান T > P সত্য কৰে।"
+      "en": "The statements fix P < Q < R < S < T. The conclusion T > P: T > S > R > Q > P chains T to P, so T > P follows. 'No, it does not follow' is not the answer: T > S > R > Q > P chains T to P, so T > P follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: P < Q < R < S < T decides T > P.",
+      "as": "বিবৃতিয়ে P তকৈ সৰু Q তকৈ সৰু R তকৈ সৰু S তকৈ সৰু T নিৰ্ধাৰণ কৰে। সিদ্ধান্ত T > P: T তকৈ ডাঙৰ S তকৈ ডাঙৰ R তকৈ ডাঙৰ Q তকৈ ডাঙৰ P এ T ৰ পৰা P লৈ সংযোগ কৰে, গতিকে T P তকৈ ডাঙৰ। 'No, it does not follow' উত্তৰ নহয়: T তকৈ ডাঙৰ S তকৈ ডাঙৰ R তকৈ ডাঙৰ Q তকৈ ডাঙৰ P এ T ৰ পৰা P লৈ সংযোগ কৰে, গতিকে T P তকৈ ডাঙৰ। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: P তকৈ সৰু Q তকৈ সৰু R তকৈ সৰু S তকৈ সৰু T এ T > P নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1568,25 +1568,25 @@
     "options": [
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Every assignment consistent with M ≥ N > O = P < Q makes M > P true.",
-      "as": "M ≥ N > O = P < Q ৰ সৈতে সংগত প্ৰতিটো মান M > P সত্য কৰে।"
+      "en": "The statements fix M ≥ N > O = P < Q. The conclusion M > P: M ≥ N > O = P chains M to P, so M > P follows. 'No, it does not follow' is not the answer: M ≥ N > O = P chains M to P, so M > P follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: M ≥ N > O = P < Q decides M > P.",
+      "as": "বিবৃতিয়ে M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ O সমান P তকৈ সৰু Q নিৰ্ধাৰণ কৰে। সিদ্ধান্ত M > P: M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ O সমান P এ M ৰ পৰা P লৈ সংযোগ কৰে, গতিকে M P তকৈ ডাঙৰ। 'No, it does not follow' উত্তৰ নহয়: M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ O সমান P এ M ৰ পৰা P লৈ সংযোগ কৰে, গতিকে M P তকৈ ডাঙৰ। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: M তকৈ ডাঙৰ বা সমান N তকৈ ডাঙৰ O সমান P তকৈ সৰু Q এ M > P নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1598,25 +1598,25 @@
     "options": [
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       },
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Every assignment consistent with K < L = M > N > O makes L > O true.",
-      "as": "K < L = M > N > O ৰ সৈতে সংগত প্ৰতিটো মান L > O সত্য কৰে।"
+      "en": "The statements fix K < L = M > N > O. The conclusion L > O: L = M > N > O chains L to O, so L > O follows. 'No, it does not follow' is not the answer: L = M > N > O chains L to O, so L > O follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: K < L = M > N > O decides L > O.",
+      "as": "বিবৃতিয়ে K তকৈ সৰু L সমান M তকৈ ডাঙৰ N তকৈ ডাঙৰ O নিৰ্ধাৰণ কৰে। সিদ্ধান্ত L > O: L সমান M তকৈ ডাঙৰ N তকৈ ডাঙৰ O এ L ৰ পৰা O লৈ সংযোগ কৰে, গতিকে L O তকৈ ডাঙৰ। 'No, it does not follow' উত্তৰ নহয়: L সমান M তকৈ ডাঙৰ N তকৈ ডাঙৰ O এ L ৰ পৰা O লৈ সংযোগ কৰে, গতিকে L O তকৈ ডাঙৰ। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: K তকৈ সৰু L সমান M তকৈ ডাঙৰ N তকৈ ডাঙৰ O এ L > O নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1628,25 +1628,25 @@
     "options": [
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       },
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Every assignment consistent with X ≤ Y = Z > W > V makes Y > V true.",
-      "as": "X ≤ Y = Z > W > V ৰ সৈতে সংগত প্ৰতিটো মান Y > V সত্য কৰে।"
+      "en": "The statements fix X ≤ Y = Z > W > V. The conclusion Y > V: Y = Z > W > V chains Y to V, so Y > V follows. 'No, it does not follow' is not the answer: Y = Z > W > V chains Y to V, so Y > V follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: X ≤ Y = Z > W > V decides Y > V.",
+      "as": "বিবৃতিয়ে X তকৈ সৰু বা সমান Y সমান Z তকৈ ডাঙৰ W তকৈ ডাঙৰ V নিৰ্ধাৰণ কৰে। সিদ্ধান্ত Y > V: Y সমান Z তকৈ ডাঙৰ W তকৈ ডাঙৰ V এ Y ৰ পৰা V লৈ সংযোগ কৰে, গতিকে Y V তকৈ ডাঙৰ। 'No, it does not follow' উত্তৰ নহয়: Y সমান Z তকৈ ডাঙৰ W তকৈ ডাঙৰ V এ Y ৰ পৰা V লৈ সংযোগ কৰে, গতিকে Y V তকৈ ডাঙৰ। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: X তকৈ সৰু বা সমান Y সমান Z তকৈ ডাঙৰ W তকৈ ডাঙৰ V এ Y > V নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1658,25 +1658,25 @@
     "options": [
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       },
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Every assignment consistent with E > F > G > H < I makes E > H true.",
-      "as": "E > F > G > H < I ৰ সৈতে সংগত প্ৰতিটো মান E > H সত্য কৰে।"
+      "en": "The statements fix E > F > G > H < I. The conclusion E > H: E > F > G > H chains E to H, so E > H follows. 'No, it does not follow' is not the answer: E > F > G > H chains E to H, so E > H follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: E > F > G > H < I decides E > H.",
+      "as": "বিবৃতিয়ে E তকৈ ডাঙৰ F তকৈ ডাঙৰ G তকৈ ডাঙৰ H তকৈ সৰু I নিৰ্ধাৰণ কৰে। সিদ্ধান্ত E > H: E তকৈ ডাঙৰ F তকৈ ডাঙৰ G তকৈ ডাঙৰ H এ E ৰ পৰা H লৈ সংযোগ কৰে, গতিকে E H তকৈ ডাঙৰ। 'No, it does not follow' উত্তৰ নহয়: E তকৈ ডাঙৰ F তকৈ ডাঙৰ G তকৈ ডাঙৰ H এ E ৰ পৰা H লৈ সংযোগ কৰে, গতিকে E H তকৈ ডাঙৰ। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: E তকৈ ডাঙৰ F তকৈ ডাঙৰ G তকৈ ডাঙৰ H তকৈ সৰু I এ E > H নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1688,25 +1688,25 @@
     "options": [
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       },
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Every assignment consistent with R < S < T > U > V makes T > V true.",
-      "as": "R < S < T > U > V ৰ সৈতে সংগত প্ৰতিটো মান T > V সত্য কৰে।"
+      "en": "The statements fix R < S < T > U > V. The conclusion T > V: T > U > V chains T to V, so T > V follows. 'No, it does not follow' is not the answer: T > U > V chains T to V, so T > V follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: R < S < T > U > V decides T > V.",
+      "as": "বিবৃতিয়ে R তকৈ সৰু S তকৈ সৰু T তকৈ ডাঙৰ U তকৈ ডাঙৰ V নিৰ্ধাৰণ কৰে। সিদ্ধান্ত T > V: T তকৈ ডাঙৰ U তকৈ ডাঙৰ V এ T ৰ পৰা V লৈ সংযোগ কৰে, গতিকে T V তকৈ ডাঙৰ। 'No, it does not follow' উত্তৰ নহয়: T তকৈ ডাঙৰ U তকৈ ডাঙৰ V এ T ৰ পৰা V লৈ সংযোগ কৰে, গতিকে T V তকৈ ডাঙৰ। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: R তকৈ সৰু S তকৈ সৰু T তকৈ ডাঙৰ U তকৈ ডাঙৰ V এ T > V নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1718,25 +1718,25 @@
     "options": [
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Every assignment consistent with C = D > E > F < G makes C > F true.",
-      "as": "C = D > E > F < G ৰ সৈতে সংগত প্ৰতিটো মান C > F সত্য কৰে।"
+      "en": "The statements fix C = D > E > F < G. The conclusion C > F: C = D > E > F chains C to F, so C > F follows. 'No, it does not follow' is not the answer: C = D > E > F chains C to F, so C > F follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: C = D > E > F < G decides C > F.",
+      "as": "বিবৃতিয়ে C সমান D তকৈ ডাঙৰ E তকৈ ডাঙৰ F তকৈ সৰু G নিৰ্ধাৰণ কৰে। সিদ্ধান্ত C > F: C সমান D তকৈ ডাঙৰ E তকৈ ডাঙৰ F এ C ৰ পৰা F লৈ সংযোগ কৰে, গতিকে C F তকৈ ডাঙৰ। 'No, it does not follow' উত্তৰ নহয়: C সমান D তকৈ ডাঙৰ E তকৈ ডাঙৰ F এ C ৰ পৰা F লৈ সংযোগ কৰে, গতিকে C F তকৈ ডাঙৰ। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: C সমান D তকৈ ডাঙৰ E তকৈ ডাঙৰ F তকৈ সৰু G এ C > F নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1748,25 +1748,25 @@
     "options": [
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       },
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "Only if the letters are equal",
-        "as": "Only if the letters are equal"
+        "as": "কেৱল আখৰবোৰ সমান হ'লে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Every assignment consistent with J ≥ K ≥ L ≥ M ≥ N makes J ≥ N true.",
-      "as": "J ≥ K ≥ L ≥ M ≥ N ৰ সৈতে সংগত প্ৰতিটো মান J ≥ N সত্য কৰে।"
+      "en": "The statements fix J ≥ K ≥ L ≥ M ≥ N. The conclusion J ≥ N: J ≥ K ≥ L ≥ M ≥ N chains J to N, so J ≥ N follows. 'No, it does not follow' is not the answer: J ≥ K ≥ L ≥ M ≥ N chains J to N, so J ≥ N follows. 'Cannot be determined' is not the answer: the chain settles the question, so nothing is left undetermined. 'Only if the letters are equal' is not the answer: no equality is needed; the links alone give the relation. Check: J ≥ K ≥ L ≥ M ≥ N decides J ≥ N.",
+      "as": "বিবৃতিয়ে J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ বা সমান N নিৰ্ধাৰণ কৰে। সিদ্ধান্ত J ≥ N: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ বা সমান N এ J ৰ পৰা N লৈ সংযোগ কৰে, গতিকে J N তকৈ ডাঙৰ বা সমান। 'No, it does not follow' উত্তৰ নহয়: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ বা সমান N এ J ৰ পৰা N লৈ সংযোগ কৰে, গতিকে J N তকৈ ডাঙৰ বা সমান। 'Cannot be determined' উত্তৰ নহয়: শৃংখলাই প্ৰশ্নটো নিৰ্ণয় কৰে, অনিৰ্ণীত নাথাকে। 'Only if the letters are equal' উত্তৰ নহয়: সমানতাৰ প্ৰয়োজন নাই, সংযোগেই সম্পৰ্ক দিয়ে। পৰীক্ষা: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M তকৈ ডাঙৰ বা সমান N এ J ≥ N নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1778,25 +1778,25 @@
     "options": [
       {
         "en": "Yes, it follows",
-        "as": "Yes, it follows"
+        "as": "হয়, ই অনুসৰণ কৰে"
       },
       {
         "en": "Cannot be determined",
-        "as": "Cannot be determined"
+        "as": "নিৰ্ধাৰণ কৰিব নোৱাৰি"
       },
       {
         "en": "No, it does not follow",
-        "as": "No, it does not follow"
+        "as": "নহয়, ই অনুসৰণ নকৰে"
       },
       {
         "en": "It follows only for equal values",
-        "as": "It follows only for equal values"
+        "as": "কেৱল সমান মানৰ ক্ষেত্ৰতহে অনুসৰণ কৰে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "There is a consistent assignment of N > O < P < Q < R in which N > P is false.",
-      "as": "N > O < P < Q < R ৰ এটা সংগত মানত N > P অসত্য।"
+      "en": "The statements fix N > O < P < Q < R. The conclusion N > P: N=1, O=0, P=1, Q=2, R=3 also fits the statements, and there N > P is false. 'Yes, it follows' is not the answer: N=1, O=0, P=1, Q=2, R=3 also fits the statements, and there N > P is false. 'Cannot be determined' is not the answer: the statements do settle it against the conclusion: N=1, O=0, P=1, Q=2, R=3 also fits the statements, and there N > P is false. 'It follows only for equal values' is not the answer: N=1, O=0, P=1, Q=2, R=3 also fits the statements, and there N > P is false. Check: N > O < P < Q < R decides N > P.",
+      "as": "বিবৃতিয়ে N তকৈ ডাঙৰ O তকৈ সৰু P তকৈ সৰু Q তকৈ সৰু R নিৰ্ধাৰণ কৰে। সিদ্ধান্ত N > P: N=1, O=0, P=1, Q=2, R=3 মানো বিবৃতিৰ সৈতে মিলে, তাত N > P অসত্য। 'Yes, it follows' উত্তৰ নহয়: N=1, O=0, P=1, Q=2, R=3 মানো বিবৃতিৰ সৈতে মিলে, তাত N > P অসত্য। 'Cannot be determined' উত্তৰ নহয়: বিবৃতিয়ে সিদ্ধান্তৰ বিপক্ষে নিৰ্ণয় কৰে: N=1, O=0, P=1, Q=2, R=3 মানো বিবৃতিৰ সৈতে মিলে, তাত N > P অসত্য। 'It follows only for equal values' উত্তৰ নহয়: N=1, O=0, P=1, Q=2, R=3 মানো বিবৃতিৰ সৈতে মিলে, তাত N > P অসত্য। পৰীক্ষা: N তকৈ ডাঙৰ O তকৈ সৰু P তকৈ সৰু Q তকৈ সৰু R এ N > P নিৰ্ণয় কৰে।"
     }
   },
   {
@@ -1825,8 +1825,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "From A > B > C > D: conclusion I (D > C) does not follow and conclusion II (D > A) does not follow.",
-      "as": "A > B > C > D ৰ পৰা: সিদ্ধান্ত I (D > C) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (D > A) অনুসৰণ নকৰে।"
+      "en": "The statements fix A > B > C > D. Conclusion I, D > C: A=3, B=2, C=1, D=0 also fits the statements, and there D > C is false. Conclusion II, D > A: A=3, B=2, C=1, D=0 also fits the statements, and there D > A is false. 'Only conclusion I follows' is not the answer: it says conclusion I (D > C) follows, and A=3, B=2, C=1, D=0 also fits the statements, and there D > C is false. 'Only conclusion II follows' is not the answer: it says conclusion II (D > A) follows, and A=3, B=2, C=1, D=0 also fits the statements, and there D > A is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (D > C) follows, and A=3, B=2, C=1, D=0 also fits the statements, and there D > C is false. Check: A > B > C > D gives Neither conclusion I nor II follows.",
+      "as": "বিবৃতিয়ে A তকৈ ডাঙৰ B তকৈ ডাঙৰ C তকৈ ডাঙৰ D নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, D > C: A=3, B=2, C=1, D=0 মানো বিবৃতিৰ সৈতে মিলে, তাত D > C অসত্য। সিদ্ধান্ত II, D > A: A=3, B=2, C=1, D=0 মানো বিবৃতিৰ সৈতে মিলে, তাত D > A অসত্য। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (D > C) সম্পৰ্কে ভুল: A=3, B=2, C=1, D=0 মানো বিবৃতিৰ সৈতে মিলে, তাত D > C অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত II (D > A) সম্পৰ্কে ভুল: A=3, B=2, C=1, D=0 মানো বিবৃতিৰ সৈতে মিলে, তাত D > A অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (D > C) সম্পৰ্কে ভুল: A=3, B=2, C=1, D=0 মানো বিবৃতিৰ সৈতে মিলে, তাত D > C অসত্য। পৰীক্ষা: A তকৈ ডাঙৰ B তকৈ ডাঙৰ C তকৈ ডাঙৰ D ৰ পৰা সিদ্ধান্ত I বা II কোনোৱেই অনুসৰণ নকৰে।"
     }
   },
   {
@@ -1855,8 +1855,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "From P < Q < R < S: conclusion I (S > P) follows and conclusion II (P > S) does not follow.",
-      "as": "P < Q < R < S ৰ পৰা: সিদ্ধান্ত I (S > P) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (P > S) অনুসৰণ নকৰে।"
+      "en": "The statements fix P < Q < R < S. Conclusion I, S > P: S > R > Q > P chains S to P, so S > P follows. Conclusion II, P > S: P=0, Q=1, R=2, S=3 also fits the statements, and there P > S is false. 'Only conclusion II follows' is not the answer: it says conclusion I (S > P) fails, and S > R > Q > P chains S to P, so S > P follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (P > S) follows, and P=0, Q=1, R=2, S=3 also fits the statements, and there P > S is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (S > P) fails, and S > R > Q > P chains S to P, so S > P follows. Check: P < Q < R < S gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে P তকৈ সৰু Q তকৈ সৰু R তকৈ সৰু S নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, S > P: S তকৈ ডাঙৰ R তকৈ ডাঙৰ Q তকৈ ডাঙৰ P এ S ৰ পৰা P লৈ সংযোগ কৰে, গতিকে S P তকৈ ডাঙৰ। সিদ্ধান্ত II, P > S: P=0, Q=1, R=2, S=3 মানো বিবৃতিৰ সৈতে মিলে, তাত P > S অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (S > P) সম্পৰ্কে ভুল: S তকৈ ডাঙৰ R তকৈ ডাঙৰ Q তকৈ ডাঙৰ P এ S ৰ পৰা P লৈ সংযোগ কৰে, গতিকে S P তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (P > S) সম্পৰ্কে ভুল: P=0, Q=1, R=2, S=3 মানো বিবৃতিৰ সৈতে মিলে, তাত P > S অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (S > P) সম্পৰ্কে ভুল: S তকৈ ডাঙৰ R তকৈ ডাঙৰ Q তকৈ ডাঙৰ P এ S ৰ পৰা P লৈ সংযোগ কৰে, গতিকে S P তকৈ ডাঙৰ। পৰীক্ষা: P তকৈ সৰু Q তকৈ সৰু R তকৈ সৰু S ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -1885,8 +1885,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From M ≥ N = O ≥ P: conclusion I (M > P) does not follow and conclusion II (N ≥ P) follows.",
-      "as": "M ≥ N = O ≥ P ৰ পৰা: সিদ্ধান্ত I (M > P) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (N ≥ P) অনুসৰণ কৰে।"
+      "en": "The statements fix M ≥ N = O ≥ P. Conclusion I, M > P: M=0, N=0, O=0, P=0 also fits the statements, and there M > P is false. Conclusion II, N ≥ P: N = O ≥ P chains N to P, so N ≥ P follows. 'Only conclusion I follows' is not the answer: it says conclusion I (M > P) follows, and M=0, N=0, O=0, P=0 also fits the statements, and there M > P is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (M > P) follows, and M=0, N=0, O=0, P=0 also fits the statements, and there M > P is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion II (N ≥ P) fails, and N = O ≥ P chains N to P, so N ≥ P follows. Check: M ≥ N = O ≥ P gives Only conclusion II follows.",
+      "as": "বিবৃতিয়ে M তকৈ ডাঙৰ বা সমান N সমান O তকৈ ডাঙৰ বা সমান P নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, M > P: M=0, N=0, O=0, P=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M > P অসত্য। সিদ্ধান্ত II, N ≥ P: N সমান O তকৈ ডাঙৰ বা সমান P এ N ৰ পৰা P লৈ সংযোগ কৰে, গতিকে N P তকৈ ডাঙৰ বা সমান। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (M > P) সম্পৰ্কে ভুল: M=0, N=0, O=0, P=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M > P অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (M > P) সম্পৰ্কে ভুল: M=0, N=0, O=0, P=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M > P অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত II (N ≥ P) সম্পৰ্কে ভুল: N সমান O তকৈ ডাঙৰ বা সমান P এ N ৰ পৰা P লৈ সংযোগ কৰে, গতিকে N P তকৈ ডাঙৰ বা সমান। পৰীক্ষা: M তকৈ ডাঙৰ বা সমান N সমান O তকৈ ডাঙৰ বা সমান P ৰ পৰা কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From K > L < M = N: conclusion I (K > L) follows and conclusion II (N > L) follows.",
-      "as": "K > L < M = N ৰ পৰা: সিদ্ধান্ত I (K > L) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (N > L) অনুসৰণ কৰে।"
+      "en": "The statements fix K > L < M = N. Conclusion I, K > L: K > L chains K to L, so K > L follows. Conclusion II, N > L: N = M > L chains N to L, so N > L follows. 'Only conclusion I follows' is not the answer: it says conclusion II (N > L) fails, and N = M > L chains N to L, so N > L follows. 'Only conclusion II follows' is not the answer: it says conclusion I (K > L) fails, and K > L chains K to L, so K > L follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (K > L) fails, and K > L chains K to L, so K > L follows. Check: K > L < M = N gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে K তকৈ ডাঙৰ L তকৈ সৰু M সমান N নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, K > L: K তকৈ ডাঙৰ L এ K ৰ পৰা L লৈ সংযোগ কৰে, গতিকে K L তকৈ ডাঙৰ। সিদ্ধান্ত II, N > L: N সমান M তকৈ ডাঙৰ L এ N ৰ পৰা L লৈ সংযোগ কৰে, গতিকে N L তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (N > L) সম্পৰ্কে ভুল: N সমান M তকৈ ডাঙৰ L এ N ৰ পৰা L লৈ সংযোগ কৰে, গতিকে N L তকৈ ডাঙৰ। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (K > L) সম্পৰ্কে ভুল: K তকৈ ডাঙৰ L এ K ৰ পৰা L লৈ সংযোগ কৰে, গতিকে K L তকৈ ডাঙৰ। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (K > L) সম্পৰ্কে ভুল: K তকৈ ডাঙৰ L এ K ৰ পৰা L লৈ সংযোগ কৰে, গতিকে K L তকৈ ডাঙৰ। পৰীক্ষা: K তকৈ ডাঙৰ L তকৈ সৰু M সমান N ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -1945,8 +1945,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From X ≤ Y = Z > W: conclusion I (Y > W) follows and conclusion II (X > Z) does not follow.",
-      "as": "X ≤ Y = Z > W ৰ পৰা: সিদ্ধান্ত I (Y > W) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (X > Z) অনুসৰণ নকৰে।"
+      "en": "The statements fix X ≤ Y = Z > W. Conclusion I, Y > W: Y = Z > W chains Y to W, so Y > W follows. Conclusion II, X > Z: W=0, X=0, Y=1, Z=1 also fits the statements, and there X > Z is false. 'Only conclusion II follows' is not the answer: it says conclusion I (Y > W) fails, and Y = Z > W chains Y to W, so Y > W follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (X > Z) follows, and W=0, X=0, Y=1, Z=1 also fits the statements, and there X > Z is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (Y > W) fails, and Y = Z > W chains Y to W, so Y > W follows. Check: X ≤ Y = Z > W gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে X তকৈ সৰু বা সমান Y সমান Z তকৈ ডাঙৰ W নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, Y > W: Y সমান Z তকৈ ডাঙৰ W এ Y ৰ পৰা W লৈ সংযোগ কৰে, গতিকে Y W তকৈ ডাঙৰ। সিদ্ধান্ত II, X > Z: W=0, X=0, Y=1, Z=1 মানো বিবৃতিৰ সৈতে মিলে, তাত X > Z অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (Y > W) সম্পৰ্কে ভুল: Y সমান Z তকৈ ডাঙৰ W এ Y ৰ পৰা W লৈ সংযোগ কৰে, গতিকে Y W তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (X > Z) সম্পৰ্কে ভুল: W=0, X=0, Y=1, Z=1 মানো বিবৃতিৰ সৈতে মিলে, তাত X > Z অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (Y > W) সম্পৰ্কে ভুল: Y সমান Z তকৈ ডাঙৰ W এ Y ৰ পৰা W লৈ সংযোগ কৰে, গতিকে Y W তকৈ ডাঙৰ। পৰীক্ষা: X তকৈ সৰু বা সমান Y সমান Z তকৈ ডাঙৰ W ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -1975,8 +1975,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "From E > F > G < H: conclusion I (F > E) does not follow and conclusion II (E > G) follows.",
-      "as": "E > F > G < H ৰ পৰা: সিদ্ধান্ত I (F > E) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (E > G) অনুসৰণ কৰে।"
+      "en": "The statements fix E > F > G < H. Conclusion I, F > E: E=2, F=1, G=0, H=1 also fits the statements, and there F > E is false. Conclusion II, E > G: E > F > G chains E to G, so E > G follows. 'Only conclusion I follows' is not the answer: it says conclusion I (F > E) follows, and E=2, F=1, G=0, H=1 also fits the statements, and there F > E is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (F > E) follows, and E=2, F=1, G=0, H=1 also fits the statements, and there F > E is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion II (E > G) fails, and E > F > G chains E to G, so E > G follows. Check: E > F > G < H gives Only conclusion II follows.",
+      "as": "বিবৃতিয়ে E তকৈ ডাঙৰ F তকৈ ডাঙৰ G তকৈ সৰু H নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, F > E: E=2, F=1, G=0, H=1 মানো বিবৃতিৰ সৈতে মিলে, তাত F > E অসত্য। সিদ্ধান্ত II, E > G: E তকৈ ডাঙৰ F তকৈ ডাঙৰ G এ E ৰ পৰা G লৈ সংযোগ কৰে, গতিকে E G তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (F > E) সম্পৰ্কে ভুল: E=2, F=1, G=0, H=1 মানো বিবৃতিৰ সৈতে মিলে, তাত F > E অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (F > E) সম্পৰ্কে ভুল: E=2, F=1, G=0, H=1 মানো বিবৃতিৰ সৈতে মিলে, তাত F > E অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত II (E > G) সম্পৰ্কে ভুল: E তকৈ ডাঙৰ F তকৈ ডাঙৰ G এ E ৰ পৰা G লৈ সংযোগ কৰে, গতিকে E G তকৈ ডাঙৰ। পৰীক্ষা: E তকৈ ডাঙৰ F তকৈ ডাঙৰ G তকৈ সৰু H ৰ পৰা কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
     }
   },
   {
@@ -2005,8 +2005,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From R < S = T > U: conclusion I (T > R) follows and conclusion II (T > U) follows.",
-      "as": "R < S = T > U ৰ পৰা: সিদ্ধান্ত I (T > R) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (T > U) অনুসৰণ কৰে।"
+      "en": "The statements fix R < S = T > U. Conclusion I, T > R: T = S > R chains T to R, so T > R follows. Conclusion II, T > U: T > U chains T to U, so T > U follows. 'Only conclusion I follows' is not the answer: it says conclusion II (T > U) fails, and T > U chains T to U, so T > U follows. 'Only conclusion II follows' is not the answer: it says conclusion I (T > R) fails, and T = S > R chains T to R, so T > R follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (T > R) fails, and T = S > R chains T to R, so T > R follows. Check: R < S = T > U gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে R তকৈ সৰু S সমান T তকৈ ডাঙৰ U নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, T > R: T সমান S তকৈ ডাঙৰ R এ T ৰ পৰা R লৈ সংযোগ কৰে, গতিকে T R তকৈ ডাঙৰ। সিদ্ধান্ত II, T > U: T তকৈ ডাঙৰ U এ T ৰ পৰা U লৈ সংযোগ কৰে, গতিকে T U তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (T > U) সম্পৰ্কে ভুল: T তকৈ ডাঙৰ U এ T ৰ পৰা U লৈ সংযোগ কৰে, গতিকে T U তকৈ ডাঙৰ। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (T > R) সম্পৰ্কে ভুল: T সমান S তকৈ ডাঙৰ R এ T ৰ পৰা R লৈ সংযোগ কৰে, গতিকে T R তকৈ ডাঙৰ। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (T > R) সম্পৰ্কে ভুল: T সমান S তকৈ ডাঙৰ R এ T ৰ পৰা R লৈ সংযোগ কৰে, গতিকে T R তকৈ ডাঙৰ। পৰীক্ষা: R তকৈ সৰু S সমান T তকৈ ডাঙৰ U ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -2035,8 +2035,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From C = D > E < F: conclusion I (E > D) does not follow and conclusion II (D > F) does not follow.",
-      "as": "C = D > E < F ৰ পৰা: সিদ্ধান্ত I (E > D) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (D > F) অনুসৰণ নকৰে।"
+      "en": "The statements fix C = D > E < F. Conclusion I, E > D: C=1, D=1, E=0, F=1 also fits the statements, and there E > D is false. Conclusion II, D > F: C=1, D=1, E=0, F=1 also fits the statements, and there D > F is false. 'Only conclusion I follows' is not the answer: it says conclusion I (E > D) follows, and C=1, D=1, E=0, F=1 also fits the statements, and there E > D is false. 'Only conclusion II follows' is not the answer: it says conclusion II (D > F) follows, and C=1, D=1, E=0, F=1 also fits the statements, and there D > F is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (E > D) follows, and C=1, D=1, E=0, F=1 also fits the statements, and there E > D is false. Check: C = D > E < F gives Neither conclusion I nor II follows.",
+      "as": "বিবৃতিয়ে C সমান D তকৈ ডাঙৰ E তকৈ সৰু F নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, E > D: C=1, D=1, E=0, F=1 মানো বিবৃতিৰ সৈতে মিলে, তাত E > D অসত্য। সিদ্ধান্ত II, D > F: C=1, D=1, E=0, F=1 মানো বিবৃতিৰ সৈতে মিলে, তাত D > F অসত্য। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (E > D) সম্পৰ্কে ভুল: C=1, D=1, E=0, F=1 মানো বিবৃতিৰ সৈতে মিলে, তাত E > D অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত II (D > F) সম্পৰ্কে ভুল: C=1, D=1, E=0, F=1 মানো বিবৃতিৰ সৈতে মিলে, তাত D > F অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (E > D) সম্পৰ্কে ভুল: C=1, D=1, E=0, F=1 মানো বিবৃতিৰ সৈতে মিলে, তাত E > D অসত্য। পৰীক্ষা: C সমান D তকৈ ডাঙৰ E তকৈ সৰু F ৰ পৰা সিদ্ধান্ত I বা II কোনোৱেই অনুসৰণ নকৰে।"
     }
   },
   {
@@ -2065,8 +2065,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From J ≥ K ≥ L ≥ M: conclusion I (J ≥ M) follows and conclusion II (M > K) does not follow.",
-      "as": "J ≥ K ≥ L ≥ M ৰ পৰা: সিদ্ধান্ত I (J ≥ M) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (M > K) অনুসৰণ নকৰে।"
+      "en": "The statements fix J ≥ K ≥ L ≥ M. Conclusion I, J ≥ M: J ≥ K ≥ L ≥ M chains J to M, so J ≥ M follows. Conclusion II, M > K: J=0, K=0, L=0, M=0 also fits the statements, and there M > K is false. 'Only conclusion II follows' is not the answer: it says conclusion I (J ≥ M) fails, and J ≥ K ≥ L ≥ M chains J to M, so J ≥ M follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (M > K) follows, and J=0, K=0, L=0, M=0 also fits the statements, and there M > K is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (J ≥ M) fails, and J ≥ K ≥ L ≥ M chains J to M, so J ≥ M follows. Check: J ≥ K ≥ L ≥ M gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, J ≥ M: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M এ J ৰ পৰা M লৈ সংযোগ কৰে, গতিকে J M তকৈ ডাঙৰ বা সমান। সিদ্ধান্ত II, M > K: J=0, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M > K অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (J ≥ M) সম্পৰ্কে ভুল: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M এ J ৰ পৰা M লৈ সংযোগ কৰে, গতিকে J M তকৈ ডাঙৰ বা সমান। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (M > K) সম্পৰ্কে ভুল: J=0, K=0, L=0, M=0 মানো বিবৃতিৰ সৈতে মিলে, তাত M > K অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (J ≥ M) সম্পৰ্কে ভুল: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M এ J ৰ পৰা M লৈ সংযোগ কৰে, গতিকে J M তকৈ ডাঙৰ বা সমান। পৰীক্ষা: J তকৈ ডাঙৰ বা সমান K তকৈ ডাঙৰ বা সমান L তকৈ ডাঙৰ বা সমান M ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   },
   {
@@ -2095,8 +2095,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "From N > O < P < Q: conclusion I (N > Q) does not follow and conclusion II (N > O) follows.",
-      "as": "N > O < P < Q ৰ পৰা: সিদ্ধান্ত I (N > Q) অনুসৰণ নকৰে আৰু সিদ্ধান্ত II (N > O) অনুসৰণ কৰে।"
+      "en": "The statements fix N > O < P < Q. Conclusion I, N > Q: N=1, O=0, P=1, Q=2 also fits the statements, and there N > Q is false. Conclusion II, N > O: N > O chains N to O, so N > O follows. 'Only conclusion I follows' is not the answer: it says conclusion I (N > Q) follows, and N=1, O=0, P=1, Q=2 also fits the statements, and there N > Q is false. 'Both conclusions I and II follow' is not the answer: it says conclusion I (N > Q) follows, and N=1, O=0, P=1, Q=2 also fits the statements, and there N > Q is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion II (N > O) fails, and N > O chains N to O, so N > O follows. Check: N > O < P < Q gives Only conclusion II follows.",
+      "as": "বিবৃতিয়ে N তকৈ ডাঙৰ O তকৈ সৰু P তকৈ সৰু Q নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, N > Q: N=1, O=0, P=1, Q=2 মানো বিবৃতিৰ সৈতে মিলে, তাত N > Q অসত্য। সিদ্ধান্ত II, N > O: N তকৈ ডাঙৰ O এ N ৰ পৰা O লৈ সংযোগ কৰে, গতিকে N O তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত I (N > Q) সম্পৰ্কে ভুল: N=1, O=0, P=1, Q=2 মানো বিবৃতিৰ সৈতে মিলে, তাত N > Q অসত্য। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত I (N > Q) সম্পৰ্কে ভুল: N=1, O=0, P=1, Q=2 মানো বিবৃতিৰ সৈতে মিলে, তাত N > Q অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত II (N > O) সম্পৰ্কে ভুল: N তকৈ ডাঙৰ O এ N ৰ পৰা O লৈ সংযোগ কৰে, গতিকে N O তকৈ ডাঙৰ। পৰীক্ষা: N তকৈ ডাঙৰ O তকৈ সৰু P তকৈ সৰু Q ৰ পৰা কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
     }
   },
   {
@@ -2125,8 +2125,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "From S < T < U > V: conclusion I (U > S) follows and conclusion II (U > T) follows.",
-      "as": "S < T < U > V ৰ পৰা: সিদ্ধান্ত I (U > S) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (U > T) অনুসৰণ কৰে।"
+      "en": "The statements fix S < T < U > V. Conclusion I, U > S: U > T > S chains U to S, so U > S follows. Conclusion II, U > T: U > T chains U to T, so U > T follows. 'Only conclusion I follows' is not the answer: it says conclusion II (U > T) fails, and U > T chains U to T, so U > T follows. 'Only conclusion II follows' is not the answer: it says conclusion I (U > S) fails, and U > T > S chains U to S, so U > S follows. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (U > S) fails, and U > T > S chains U to S, so U > S follows. Check: S < T < U > V gives Both conclusions I and II follow.",
+      "as": "বিবৃতিয়ে S তকৈ সৰু T তকৈ সৰু U তকৈ ডাঙৰ V নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, U > S: U তকৈ ডাঙৰ T তকৈ ডাঙৰ S এ U ৰ পৰা S লৈ সংযোগ কৰে, গতিকে U S তকৈ ডাঙৰ। সিদ্ধান্ত II, U > T: U তকৈ ডাঙৰ T এ U ৰ পৰা T লৈ সংযোগ কৰে, গতিকে U T তকৈ ডাঙৰ। 'Only conclusion I follows' উত্তৰ নহয়: সিদ্ধান্ত II (U > T) সম্পৰ্কে ভুল: U তকৈ ডাঙৰ T এ U ৰ পৰা T লৈ সংযোগ কৰে, গতিকে U T তকৈ ডাঙৰ। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (U > S) সম্পৰ্কে ভুল: U তকৈ ডাঙৰ T তকৈ ডাঙৰ S এ U ৰ পৰা S লৈ সংযোগ কৰে, গতিকে U S তকৈ ডাঙৰ। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (U > S) সম্পৰ্কে ভুল: U তকৈ ডাঙৰ T তকৈ ডাঙৰ S এ U ৰ পৰা S লৈ সংযোগ কৰে, গতিকে U S তকৈ ডাঙৰ। পৰীক্ষা: S তকৈ সৰু T তকৈ সৰু U তকৈ ডাঙৰ V ৰ পৰা সিদ্ধান্ত I আৰু II দুয়ো অনুসৰণ কৰে।"
     }
   },
   {
@@ -2155,8 +2155,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "From W > X > Y > Z: conclusion I (X > Z) follows and conclusion II (Y > W) does not follow.",
-      "as": "W > X > Y > Z ৰ পৰা: সিদ্ধান্ত I (X > Z) অনুসৰণ কৰে আৰু সিদ্ধান্ত II (Y > W) অনুসৰণ নকৰে।"
+      "en": "The statements fix W > X > Y > Z. Conclusion I, X > Z: X > Y > Z chains X to Z, so X > Z follows. Conclusion II, Y > W: W=3, X=2, Y=1, Z=0 also fits the statements, and there Y > W is false. 'Only conclusion II follows' is not the answer: it says conclusion I (X > Z) fails, and X > Y > Z chains X to Z, so X > Z follows. 'Both conclusions I and II follow' is not the answer: it says conclusion II (Y > W) follows, and W=3, X=2, Y=1, Z=0 also fits the statements, and there Y > W is false. 'Neither conclusion I nor II follows' is not the answer: it says conclusion I (X > Z) fails, and X > Y > Z chains X to Z, so X > Z follows. Check: W > X > Y > Z gives Only conclusion I follows.",
+      "as": "বিবৃতিয়ে W তকৈ ডাঙৰ X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z নিৰ্ধাৰণ কৰে। সিদ্ধান্ত I, X > Z: X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z এ X ৰ পৰা Z লৈ সংযোগ কৰে, গতিকে X Z তকৈ ডাঙৰ। সিদ্ধান্ত II, Y > W: W=3, X=2, Y=1, Z=0 মানো বিবৃতিৰ সৈতে মিলে, তাত Y > W অসত্য। 'Only conclusion II follows' উত্তৰ নহয়: সিদ্ধান্ত I (X > Z) সম্পৰ্কে ভুল: X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z এ X ৰ পৰা Z লৈ সংযোগ কৰে, গতিকে X Z তকৈ ডাঙৰ। 'Both conclusions I and II follow' উত্তৰ নহয়: সিদ্ধান্ত II (Y > W) সম্পৰ্কে ভুল: W=3, X=2, Y=1, Z=0 মানো বিবৃতিৰ সৈতে মিলে, তাত Y > W অসত্য। 'Neither conclusion I nor II follows' উত্তৰ নহয়: সিদ্ধান্ত I (X > Z) সম্পৰ্কে ভুল: X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z এ X ৰ পৰা Z লৈ সংযোগ কৰে, গতিকে X Z তকৈ ডাঙৰ। পৰীক্ষা: W তকৈ ডাঙৰ X তকৈ ডাঙৰ Y তকৈ ডাঙৰ Z ৰ পৰা কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
     }
   }
 ]
