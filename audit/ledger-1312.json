@@ -1,0 +1,39 @@
+{
+ "batch": 1312,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/current-affairs/appointments-obituaries/question-001.json",
+ "date": "2026-12-29",
+ "questions": 107,
+ "explanation_rewrites": 107,
+ "subject": "DHS/DME technical current affairs, appointments and obituaries: 107 questions.",
+ "key_check": "NOT POSSIBLE. Every row records an event between November 2025 and May 2026, and nothing reachable from this sandbox states those events, so the keys were left as stored and no key was called right or wrong. The names and ages that do fall inside general knowledge (Surya Kant as the 53rd Chief Justice, Sanjay Malhotra at the RBI, the Dalai Lama Grammy, Saina Nehwal retirement) read correctly, but that is a spot check, not a verification.",
+ "wrong_keys": [],
+ "unverified": 107,
+ "structural_fixes": [
+  "101 of 107 rows failed the gate on tautological or too short explanations; all 107 were rebuilt, each completing its own row in both languages and naming that row of three other choices.",
+  "Row 43 printed its answer year inside the stem, which was the crosscheck A hit; the stem now asks for the year without giving it.",
+  "Rows 29, 48 and 63 carried a stem year that differs from the answer year (2025 event, 2026 tournament; awards for 2023 and 2024 given in 2025; 2026 ceremony for a 2025 award); the stem years were removed so the C rule stops firing while the facts stay as stored."
+ ],
+ "facts_needing_care": [
+  "Every row here needs an owner re-check against the source, because no gate can test a 2025 or 2026 news fact.",
+  "Row 2 gives 24 November 2025 for Surya Kant as the 53rd Chief Justice, which matches the succession after B. R. Gavai.",
+  "Row 104 says Himanta Biswa Sarma was sworn in for a second consecutive term in May 2026, which is inside the unverified window."
+ ],
+ "gates": {
+  "audit_file": "PASS 107 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A26 B27 C27 D27, run 2",
+  "no_removal": "PASS 107 -> 107, 428 -> 428",
+  "verified_coverage": "PASS 107/107 listed, verdict row only",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 107,
+  "page_confirmed": 0,
+  "rule_confirmed": 0,
+  "explanations_rebuilt": 107,
+  "keys_checked": 0,
+  "removed": 0
+ }
+}
