@@ -26,19 +26,19 @@ all count.
 
 ## Latest audit handoff
 
-Completed through **batch 1225**. Nursing and paramedical files reviewed since 1219 include community-health-nursing, first-aid-emergency, fundamentals-nursing, health-programmes-assam, hospital-infection-control and lab-technology. These bring the count closed from the 238-file baseline to 24. See audit/report-batch-1225.md and audit/ledger-1225.json.
+Completed through **batch 1226**. Nursing and paramedical files reviewed since 1219 include community-health-nursing, first-aid-emergency, fundamentals-nursing, health-programmes-assam, hospital-infection-control lab-technology and medical-surgical-nursing. These bring the count closed from the 238-file baseline to 25. See audit/report-batch-1225.md and audit/ledger-1225.json.
 
-Next is **batch 1226**. The nursing-paramedical folder still holds `medical-surgical-nursing`, `midwifery-obstetrics`, `paediatric-nursing`, `pharmacology` and `community-health-nursing-ii`; check coverage before starting.
+Next is **batch 1227**. The nursing-paramedical folder still holds `maternal-child-health`, `medical-terminology`, `pharmacology`, `physiotherapy-rehabilitation` and `radiography-imaging` (50 each); check coverage before starting.
 
-Current position after batch 1225, measured by `python3 audit/coverage.py`:
+Current position after batch 1226, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,164 | 93,273 |
-| Pending | 214 | 27,192 |
+| Audited (distinct) | 1,165 | 93,323 |
+| Pending | 213 | 27,142 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 212 files / 26,942 questions and `trending-topics` 2 files / 250 questions.
+Pending by folder: `exams` 211 files / 26,892 questions and `trending-topics` 2 files / 250 questions.
 The 238-file baseline is `audit/pending-baseline-238.json`. The previous eighteen files (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205,
 nutrition and vitamins 1206, plant and botany 1207, metals and non-metals 1208, diseases and health 1209,
 the cell 1210, microbiology and biotechnology 1211, general chemistry 1212, genetics and evolution 1213,
@@ -7292,6 +7292,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Batch 1223 (2026-12-29) — **DHS/DME Technical, health-programmes-assam, 50 q** | 10 factual corrections, 9 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1223.md`. |
 | Batch 1222 (2026-12-29) — **DHS/DME Technical, fundamentals-nursing, 50 q** | 11 factual corrections, 1 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1222.md`. |
 | Batch 1221 (2026-12-29) — **DHS/DME Technical, first-aid-emergency, 50 q** | 13 factual corrections, 4 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1221.md`. |
+| Batch 1226 (2026-12-29) — **DHS/DME Technical, medical-surgical-nursing, 50 q** | Three rows failed the gate and nine more carried advice codes, but the bigger gap was shape: 38 of the 50 explanations ran under the owner's 35 words and skipped the rejected-choice sentence, so all 38 were rewritten together with row 35, thirty-nine in all. No key was wrong and nothing was removed; the duplicate scan found no repeated stem, question-with-answer or key text, which is why this batch has no rebuild. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A12 B12 C13 D13, no_removal 50->50 and 200->200, verified coverage 50/50 (17 page, 33 rule), quotes 17 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1226.md` scan_quality PASS 50 rows, ledger `audit/ledger-1226.json` |
 | Batch 1225 (2026-12-29) — **DHS/DME Technical, lab-technology, 50 q** | Five rows failed the gate and three more carried advice codes, so eleven explanations were rewritten. Three facts were asked twice: 46=10 (needle disposal), 39=15 (early morning sputum) and 8=41 (blood culture before antibiotics). All three were rebuilt in place on the autoclave cycle, the arterial pH and the citrate tube, keys unmoved (R59). Three rows spelled figures out in English while the Assamese used digits (0, 13, 23) and two more lost a numeral in translation (23 option A, 36), which broke numeral parity; both languages now carry the same figures. Rows 1, 3 and 9 had untranslated acronym options (EDTA, ESR). | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A13 B13 C12 D12, no_removal 50->50 and 200->200, verified coverage 50/50 (30 page, 20 rule), quotes 30 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1225.md` scan_quality PASS 50 rows, ledger `audit/ledger-1225.json` |
 | Batch 1220 (2026-12-29) — **DHS/DME Technical, community-health-nursing, 50 q** | 8 factual corrections, 1 overlapping targets replaced. 50 rewrites per language. 50/50 shuffled answers matched. 200 choices retained. See `audit/report-batch-1220.md`. |
 | Batch 1219 (2026-12-29) — **DHS/DME computer awareness, networking and internet, 50 q** | Twenty-one rows failed the gate and three more carried advice codes, so twenty-three explanations were rewritten. Three facts were asked twice: 17=27 (data rate), 33=46 (VPN) and 42=22 (firewall). All three were rebuilt in place on latency, the reserved private range and the load balancer, keys unmoved (R59). Ten rows had untranslated option sets (the URL, WWW and DNS expansions, protocol names, address examples, subnet masks). Row 31's mask question needed the /27 arithmetic written out: 32 addresses, 30 usable. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A13 B13 C12 D12, no_removal 50->50 and 200->200, verified coverage 50/50 (45 page, 5 rule), quotes 45 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1219.md` scan_quality PASS 50 rows, ledger `audit/ledger-1219.json` |
