@@ -1,0 +1,41 @@
+{
+ "batch": 1248,
+ "file": "data/exams/dhs-dme-technical/general-english/vocabulary/spelling/question-001.json",
+ "date": "2026-12-29",
+ "questions": 349,
+ "subject": "DHS/DME general English, spelling: 349 meanings, each with four rival spellings of one word.",
+ "explanation_rewrites": 349,
+ "option_glosses": 1396,
+ "key_check": "No key was wrong. Every key was checked against a 160k-word English frequency list and a 370k-word list; the nine keys the American list does not carry are the British forms jewellery, neighbour, recognise, woollen, civilisation, emphasise, endeavour, favourite and honourable, and all nine are correct. Ten rows offered a second option that is also a correct spelling - an American form beside the British one (110 neighbour, 216 woollen, 248 counsellor, 266 endeavour, 285 favourite, 303 honourable) or a valid variant (253 descendant, 297 guerrilla, 331 installment, 344 kidnapper) - and one option in each was replaced in place, so every key stands alone.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "349 of 349 rows showed the bare spelling in the Assamese option field (LANG.option_0_untranslated). A spelling choice cannot be translated, so each option now carries the Assamese meaning of the word being spelt, the way the closed spelling-correction file does",
+  "ten rows offered a second correct spelling and one option in each was replaced in place ('neighbor' -> 'neighboor', 'woolen' -> 'woolenn', 'counselor' -> 'counselloor', 'descendent' -> 'descendend', 'endeavor' -> 'endeavorr', 'favorite' -> 'favourit', 'guerilla' -> 'guerila', 'honorable' -> 'honorabble', 'instalment' -> 'installement', 'kidnaper' -> 'kidnappor')",
+  "two stems printed the answer word in the meaning phrase (74 'number forty', 346 'laborious'); the meaning now reads 'the number after thirty-nine' and 'needing much hard work', so crosscheck A is 0",
+  "all 349 explanations rewritten: the word, then what each of the three wrong options does to the letters (drops one 'c', writes 'o' where the word has 'u', keeps the letters in the wrong order), then a Check line"
+ ],
+ "gates": {
+  "audit_file": "PASS 349 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A87 B88 C87 D87",
+  "no_removal": "PASS 349->349 and 1396->1396",
+  "verified_coverage": "PASS 349/349 (0 page, 349 rule)",
+  "digits": "PASS 349 questions and 349 explanations",
+  "scan_quality": "PASS 349 rows",
+  "dictionary_audit": "PASS every key is a word; no row keeps two correct spellings"
+ },
+ "summary": {
+  "scanned": 349,
+  "factual_wrong": 0,
+  "structural_fixes": 349,
+  "explanation_rewrites": 349,
+  "already_correct": 349,
+  "removed": 0
+ },
+ "final_state": "349 rows, both languages complete, nothing removed, no key changed. The work was the Assamese meaning on 1,396 option slots, ten rows with a second correct spelling, two stems that printed the answer, and 349 explanations that say what each wrong option does to the letters.",
+ "repairs": {
+  "sources": "audit/verified-general-english-vocabulary-spelling-question-001.json",
+  "tool": "audit/fix1248.py (meaning table, letter-difference describer, ambiguity repairs)"
+ }
+}
