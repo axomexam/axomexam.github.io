@@ -1,0 +1,46 @@
+{
+ "batch": 1249,
+ "file": "data/exams/dhs-dme-technical/general-english/vocabulary/synonyms/question-001.json",
+ "date": "2026-12-29",
+ "questions": 215,
+ "explanation_rewrites": 215,
+ "subject": "DHS/DME general English, synonyms: 215 headwords with four choices each.",
+ "key_check": "No key was changed. Each headword was read against its own four options: the key is the one word that carries the same sense, and the three others belong to unrelated fields. Checked pairs include abolish/do away with, reluctant/unwilling, serene/calm, vigilant/watchful, zealous/enthusiastic, adjacent/neighbouring, commence/begin, fatal/deadly, anonymous/nameless, obsolete/outdated, magnify/enlarge, tame/domestic, transient/temporary, singular/unique and prudent/wise. The distractor pool is drawn from the same word list, so a distractor in one row is the key of another; each was read in its own row only.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "200 rows (15-214) had the bare English word in the Assamese option field, which LANG.option_0_untranslated reports; all 860 options now carry the Assamese meaning of the word.",
+  "215 explanations were rewritten to the R60 shape: what the headword means, why the key shares that sense, and what each of the three wrong options means instead.",
+  "Row 0 read 'Do away with is a synonym of abolish', a stem repeat under 35 words; it now follows the same shape as the rest.",
+  "Row 37 'cruel' offered 'severe' as a distractor, and 'severe' is itself a defensible synonym of cruel; the option was replaced in place with 'gentle', which cannot be read that way. Count stays at four options."
+ ],
+ "facts_needing_care": [
+  "'hard' carries two senses in this file: difficult (row 43) and firm enough not to break (rows 81 and 210). The gloss table therefore has a per-row override, so no row explains 'tough' as 'not easy to do'.",
+  "'light' is a noun at row 109 and 'bright' is its synonym; the gloss names brightness, not weight.",
+  "'mean' at row 119 is the adjective (unkind), not the verb; the gloss says so.",
+  "'present' at row 146 is the adjective (current); 'pretty' at row 147 is the adjective, not the adverb."
+ ],
+ "gates": {
+  "audit_file": "PASS 215 clean, 0 failing",
+  "audit_advice": "PASS no codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A52 B58 C54 D51, longest run 2",
+  "no_removal": "PASS 215->215 and 860->860",
+  "verified_coverage": "PASS 215/215",
+  "digits": "PASS",
+  "scan_quality": "PASS 215 rows, 0 duplicate reasoning cells"
+ },
+ "summary": {
+  "scanned": 215,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "explanation_rewrites": 215,
+  "already_correct": 14,
+  "removed": 0
+ },
+ "final_state": "215 rows, both languages complete, keys unchanged, one distractor replaced.",
+ "repairs": {
+  "sources": "audit/verified-general-english-vocabulary-synonyms-question-001.json",
+  "generator": "audit/fix1249.py",
+  "gloss_table": "audit/synonyms_pool_1249.py"
+ }
+}
