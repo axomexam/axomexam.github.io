@@ -1,0 +1,41 @@
+name: Sync question pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-question-pages-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          sparse-checkout: |
+            data
+            tools
+            as
+            topic
+            exams
+            current-affairs
+            mock-test
+            exam-wise-mock-test
+      - name: Validate, render and sync both languages
+        id: sync
+        run: bash tools/run-question-sync.sh
+      - name: Request a Pages build for the generated commit
+        if: steps.sync.outputs.published == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
