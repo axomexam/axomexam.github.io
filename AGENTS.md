@@ -26,20 +26,21 @@ all count.
 
 At batch 1200, DHS/DME Technical physics is complete. Electricity and Magnetism (1199) and Acids, Bases and Salts (1200) are live. For batch 1201, check current coverage first. The remaining DHS/DME Technical chemistry files at this handoff are `general-chemistry` (40 questions) and `metals-nonmetals` (37 questions).
 
-Current position after batch 1214, measured by `python3 audit/coverage.py`:
+Current position after batch 1215, measured by `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 1,153 | 92,723 |
-| Pending | 225 | 27,742 |
+| Audited (distinct) | 1,154 | 92,773 |
+| Pending | 224 | 27,692 |
 | **Total** | **1,378** | **1,20,465** |
 
-Pending by folder: `exams` 223 files / 27,492 questions and `trending-topics` 2 files / 250 questions.
-The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the thirteen files
+Pending by folder: `exams` 222 files / 27,442 questions and `trending-topics` 2 files / 250 questions.
+The 238-file pending baseline saved after batch 1201 is `audit/pending-baseline-238.json`; the fourteen files
 closed since (animal zoology 1202, general biology 1203, ecology and environment 1204, human anatomy 1205,
 nutrition and vitamins 1206, plant and botany 1207, metals and non-metals 1208, diseases and health 1209,
 the cell 1210, microbiology and biotechnology 1211, general chemistry 1212, genetics and evolution 1213,
-computer fundamentals 1214) are the only entries gone from it, which is how a miss is ruled out.
+computer fundamentals 1214, cyber security 1215) are the only entries gone from it, which is how a miss is
+ruled out.
 
 The 23 Assam Police SI time-speed-distance entries remain in the tracker’s pending count.
 Their former batch 1088 record is in commit `995f039`. The vocabulary batch reused that number.
@@ -7285,6 +7286,7 @@ For current coverage see the owner scope at the top. The totals below for earlie
 | Last push (batches 1188-1193) | Published on main at `d0efd1f`. Pages run 52468538829 succeeded. All six live physics files matched the audited copies (180 questions, 20 factual corrections). The counter also included 12 earlier corrections already on main from batches 1156-1187. Reset to 0/100. |
 | Last push (batches 1194-1198) | Published on main at `49cc4de`. All five live DHS/DME Technical physics files matched the audited copies (152 questions, 25 factual corrections). Counter reset to 0/100. |
 | Last push (batches 1199-1200) | Published on main at `9c8dace`. Both live files matched the audited copies (74 questions, 15 factual corrections). Counter reset to 0/100. |
+| Batch 1215 (2026-12-29) — **DHS/DME computer awareness, cyber security, 50 q** | Nine rows failed the gate and eleven more carried advice codes (off-topic or crediting a wrong option), so sixteen explanations were rewritten. Six facts were asked twice: 14=0 (phishing), 26=3 (second factor), 32=28 (ransomware response), 35=27 (disk encryption), 39=3/26 (second factor) and 41=11 (spotting a fake site). All six were rebuilt in place on the vulnerability, the password manager, the zero day, disk disposal, salted hashing and the sandbox, keys unmoved (R59). Row 1's option `axomexam` was untranslated and now carries Assamese glosses. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A12 B12 C13 D13, no_removal 50->50 and 200->200, verified coverage 50/50 (50 page, 0 rule), quotes 50 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1215.md` scan_quality PASS 50 rows, ledger `audit/ledger-1215.json` |
 | Batch 1214 (2026-12-29) — **DHS/DME computer awareness, computer fundamentals, 50 q** | Fifteen rows failed the gate, and eight of those were Assamese explanations that only repeated the keyed option, so both languages were rewritten. Row 45 repeated row 2 (1 KB = 1024 bytes, asked again through the kibibyte) and now covers the four bits of a nibble, key unmoved (R59). Nine option sets carried untranslated Assamese (ALU, CPU, IBM 360, RAM, the four ROM and four GUI expansions, DRAM, ROM, the four size units) and each now prints the Assamese name in brackets. Five rows (2, 18, 24, 31, 45) rest on `confirmed_by_rule` because no article prints those numbers in prose. | gate PASS 50 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A12 B12 C13 D13, no_removal 50->50 and 200->200, verified coverage 50/50 (45 page, 5 rule), quotes 45 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1214.md` scan_quality PASS 50 rows, ledger `audit/ledger-1214.json` |
 | Batch 1213 (2026-12-29) — **DHS/DME biology, genetics and evolution, 41 q** | Nine rows failed the explanation gate and three facts were asked twice: 23=9 (X-linked recessive), 33=13 (dihybrid ratio) and 36=28 (Hardy-Weinberg). All three were rebuilt in place on the Barr body, the 1:2:1 genotypic ratio and the vermiform appendix, keys unmoved (R59). Row 21 had an untranslated option set (A, B, O, AB) and now carries the Assamese blood group names. Ten explanations rewritten, no key changed. | gate PASS 41 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A11 B10 C10 D10, no_removal 41->41 and 164->164, verified coverage 41/41 (41 page, 0 rule), quotes 41 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1213.md` scan_quality PASS 41 rows, ledger `audit/ledger-1213.json` |
 | Batch 1212 (2026-12-29) — **DHS/DME chemistry, general chemistry, 40 q** | The worst file of the run: 28 rows failed the explanation gate and the same fact was asked twice six times — 27=3 (bulk gas), 28=4 (hardest substance), 29=10 (aqua regia), 30=11 (O3), 31=7 (mole as base unit) and 33=14 (NH3). All six were rebuilt in place on limewater, silicon as a metalloid, pH 7, the two oxygens of CO2, the pascal and Na2CO3, keys unmoved (R59). Row 14 needed a second rebuild because no article prints the NH3 formula in plain text (subscript template), so it now asks for the symbol of nitrogen. Row 36's stem promised a formula but its options were names, so the stem was corrected. Rows 0, 12, 17, 18, 22 carried untranslated options (So, NaOH, CaO, CaO, Po). | gate PASS 40 clean 0 failing, advice PASS 0 codes, crosscheck A0 C0 E0 F0 G0, positions PASS A10 B11 C9 D10, no_removal 40->40 and 160->160, verified coverage 40/40 (40 page, 0 rule), quotes 40 OK 0 PART 0 MISS, digits PASS, deep scan `audit/deep-scan-1212.md` scan_quality PASS 40 rows, ledger `audit/ledger-1212.json` |
