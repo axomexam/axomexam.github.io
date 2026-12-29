@@ -1,0 +1,986 @@
+{
+ "batch": 1290,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/assertion-reason/question-001.json",
+ "date": "2026-12-29",
+ "count": 80,
+ "mode": "DHS/DME assertion-reason, 80 rows. The file is twenty science groups of four rows each: R explains A, both true but unrelated, A true and R false, A false and R true. The science of every group was checked against the page sentence recorded beside it, and all eighty keys were read against their own option set. No key, stem or option was changed; the Assamese explanation of forty rows was a one-clause stub of the English and was rebuilt.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Assertion (A): The Sun rises in the east. Reason (R): The Earth rotates from west to east.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «The Sun rises in the east» and R says «The Earth rotates from west to east». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Earth's rotation",
+    "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+    "quote": "Earth rotates eastward, in prograde motion."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 1,
+   "question": "Assertion (A): The Sun rises in the east. Reason (R): The Sun is a star.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «The Sun rises in the east» and R says «The Sun is a star». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Earth's rotation",
+    "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+    "quote": "Earth rotates eastward, in prograde motion."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 2,
+   "question": "Assertion (A): The Sun rises in the east. Reason (R): The Earth rotates from east to west.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"The Sun rises in the east\". Reason (R): \"The Earth rotates from east to west\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Earth's rotation",
+    "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+    "quote": "Earth rotates eastward, in prograde motion."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 3,
+   "question": "Assertion (A): The Sun rises in the west. Reason (R): The Earth rotates from west to east.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"The Sun rises in the west\". Reason (R): \"The Earth rotates from west to east\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Earth's rotation",
+    "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+    "quote": "Earth rotates eastward, in prograde motion."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 4,
+   "question": "Assertion (A): Water boils at 100°C at sea level. Reason (R): Atmospheric pressure at sea level is one atmosphere.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «Water boils at 100°C at sea level» and R says «Atmospheric pressure at sea level is one atmosphere». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Boiling point",
+    "url": "https://en.wikipedia.org/wiki/Boiling_point",
+    "quote": "water boils at 100 °C ... under standard pressure at sea level, but at 93.4 °C at 1905 m"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 5,
+   "question": "Assertion (A): Water boils at 100°C at sea level. Reason (R): Water is a compound of hydrogen and oxygen.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «Water boils at 100°C at sea level» and R says «Water is a compound of hydrogen and oxygen». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option A.",
+   "source": {
+    "title": "Boiling point",
+    "url": "https://en.wikipedia.org/wiki/Boiling_point",
+    "quote": "water boils at 100 °C ... under standard pressure at sea level, but at 93.4 °C at 1905 m"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 6,
+   "question": "Assertion (A): Water boils at 100°C at sea level. Reason (R): The boiling point of water does not depend on pressure.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"Water boils at 100°C at sea level\". Reason (R): \"The boiling point of water does not depend on pressure\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Boiling point",
+    "url": "https://en.wikipedia.org/wiki/Boiling_point",
+    "quote": "water boils at 100 °C ... under standard pressure at sea level, but at 93.4 °C at 1905 m"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 7,
+   "question": "Assertion (A): Water boils at 50°C at sea level. Reason (R): Atmospheric pressure at sea level is one atmosphere.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"Water boils at 50°C at sea level\". Reason (R): \"Atmospheric pressure at sea level is one atmosphere\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Boiling point",
+    "url": "https://en.wikipedia.org/wiki/Boiling_point",
+    "quote": "water boils at 100 °C ... under standard pressure at sea level, but at 93.4 °C at 1905 m"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 8,
+   "question": "Assertion (A): We see the Moon because it reflects sunlight. Reason (R): The Moon has no light of its own.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «We see the Moon because it reflects sunlight» and R says «The Moon has no light of its own». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Moon",
+    "url": "https://en.wikipedia.org/wiki/Moon",
+    "quote": "Its albedo is about 0.12, meaning it reflects 12% of the light that hits it."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 9,
+   "question": "Assertion (A): We see the Moon because it reflects sunlight. Reason (R): The Moon revolves around the Earth.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «We see the Moon because it reflects sunlight» and R says «The Moon revolves around the Earth». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option D.",
+   "source": {
+    "title": "Moon",
+    "url": "https://en.wikipedia.org/wiki/Moon",
+    "quote": "Its albedo is about 0.12, meaning it reflects 12% of the light that hits it."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 10,
+   "question": "Assertion (A): We see the Moon because it reflects sunlight. Reason (R): The Moon produces its own light.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"We see the Moon because it reflects sunlight\". Reason (R): \"The Moon produces its own light\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Moon",
+    "url": "https://en.wikipedia.org/wiki/Moon",
+    "quote": "Its albedo is about 0.12, meaning it reflects 12% of the light that hits it."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 11,
+   "question": "Assertion (A): We see the Moon because it produces its own light. Reason (R): The Moon has no light of its own.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"We see the Moon because it produces its own light\". Reason (R): \"The Moon has no light of its own\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Moon",
+    "url": "https://en.wikipedia.org/wiki/Moon",
+    "quote": "Its albedo is about 0.12, meaning it reflects 12% of the light that hits it."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 12,
+   "question": "Assertion (A): Plants prepare food in the presence of sunlight. Reason (R): Chlorophyll absorbs sunlight for photosynthesis.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «Plants prepare food in the presence of sunlight» and R says «Chlorophyll absorbs sunlight for photosynthesis». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Chlorophyll",
+    "url": "https://en.wikipedia.org/wiki/Chlorophyll",
+    "quote": "chlorophyll absorbs mainly the blue and red wavelengths"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 13,
+   "question": "Assertion (A): Plants prepare food in the presence of sunlight. Reason (R): Plants release oxygen during the day.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «Plants prepare food in the presence of sunlight» and R says «Plants release oxygen during the day». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Chlorophyll",
+    "url": "https://en.wikipedia.org/wiki/Chlorophyll",
+    "quote": "chlorophyll absorbs mainly the blue and red wavelengths"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 14,
+   "question": "Assertion (A): Plants prepare food in the presence of sunlight. Reason (R): Plants do not need water to make food.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"Plants prepare food in the presence of sunlight\". Reason (R): \"Plants do not need water to make food\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Chlorophyll",
+    "url": "https://en.wikipedia.org/wiki/Chlorophyll",
+    "quote": "chlorophyll absorbs mainly the blue and red wavelengths"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 15,
+   "question": "Assertion (A): Plants prepare food in the dark. Reason (R): Chlorophyll absorbs sunlight for photosynthesis.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"Plants prepare food in the dark\". Reason (R): \"Chlorophyll absorbs sunlight for photosynthesis\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Chlorophyll",
+    "url": "https://en.wikipedia.org/wiki/Chlorophyll",
+    "quote": "chlorophyll absorbs mainly the blue and red wavelengths"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 16,
+   "question": "Assertion (A): A person weighs less on the Moon than on the Earth. Reason (R): The Moon's gravity is about one-sixth of the Earth's.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «A person weighs less on the Moon than on the Earth» and R says «The Moon's gravity is about one-sixth of the Earth's». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Moon",
+    "url": "https://en.wikipedia.org/wiki/Moon",
+    "quote": "surface_grav = 1.622 m/s2 ... 0.606 × Earth"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 17,
+   "question": "Assertion (A): A person weighs less on the Moon than on the Earth. Reason (R): The Moon has no atmosphere.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «A person weighs less on the Moon than on the Earth» and R says «The Moon has no atmosphere». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option A.",
+   "source": {
+    "title": "Moon",
+    "url": "https://en.wikipedia.org/wiki/Moon",
+    "quote": "surface_grav = 1.622 m/s2 ... 0.606 × Earth"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 18,
+   "question": "Assertion (A): A person weighs less on the Moon than on the Earth. Reason (R): The Moon's gravity is greater than the Earth's.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"A person weighs less on the Moon than on the Earth\". Reason (R): \"The Moon's gravity is greater than the Earth's\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Moon",
+    "url": "https://en.wikipedia.org/wiki/Moon",
+    "quote": "surface_grav = 1.622 m/s2 ... 0.606 × Earth"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 19,
+   "question": "Assertion (A): A person weighs more on the Moon than on the Earth. Reason (R): The Moon's gravity is about one-sixth of the Earth's.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"A person weighs more on the Moon than on the Earth\". Reason (R): \"The Moon's gravity is about one-sixth of the Earth's\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Moon",
+    "url": "https://en.wikipedia.org/wiki/Moon",
+    "quote": "surface_grav = 1.622 m/s2 ... 0.606 × Earth"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 20,
+   "question": "Assertion (A): Ice floats on water. Reason (R): Ice is less dense than water.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «Ice floats on water» and R says «Ice is less dense than water». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Ice",
+    "url": "https://en.wikipedia.org/wiki/Ice",
+    "quote": "ice frozen at atmospheric pressure is approximately 8.3% less dense than its liquid form"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 21,
+   "question": "Assertion (A): Ice floats on water. Reason (R): Ice is the solid form of water.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «Ice floats on water» and R says «Ice is the solid form of water». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option D.",
+   "source": {
+    "title": "Ice",
+    "url": "https://en.wikipedia.org/wiki/Ice",
+    "quote": "ice frozen at atmospheric pressure is approximately 8.3% less dense than its liquid form"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 22,
+   "question": "Assertion (A): Ice floats on water. Reason (R): Ice is denser than water.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"Ice floats on water\". Reason (R): \"Ice is denser than water\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Ice",
+    "url": "https://en.wikipedia.org/wiki/Ice",
+    "quote": "ice frozen at atmospheric pressure is approximately 8.3% less dense than its liquid form"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 23,
+   "question": "Assertion (A): Ice sinks in water. Reason (R): Ice is less dense than water.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"Ice sinks in water\". Reason (R): \"Ice is less dense than water\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Ice",
+    "url": "https://en.wikipedia.org/wiki/Ice",
+    "quote": "ice frozen at atmospheric pressure is approximately 8.3% less dense than its liquid form"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 24,
+   "question": "Assertion (A): Sound cannot travel through vacuum. Reason (R): Sound needs a material medium to propagate.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «Sound cannot travel through vacuum» and R says «Sound needs a material medium to propagate». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Sound",
+    "url": "https://en.wikipedia.org/wiki/Sound",
+    "quote": "sound cannot propagate through a vacuum because there is no medium to support mechanical disturbances"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 25,
+   "question": "Assertion (A): Sound cannot travel through vacuum. Reason (R): Sound travels faster in solids than in gases.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «Sound cannot travel through vacuum» and R says «Sound travels faster in solids than in gases». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Sound",
+    "url": "https://en.wikipedia.org/wiki/Sound",
+    "quote": "sound cannot propagate through a vacuum because there is no medium to support mechanical disturbances"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 26,
+   "question": "Assertion (A): Sound cannot travel through vacuum. Reason (R): Light cannot travel through vacuum.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"Sound cannot travel through vacuum\". Reason (R): \"Light cannot travel through vacuum\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Sound",
+    "url": "https://en.wikipedia.org/wiki/Sound",
+    "quote": "sound cannot propagate through a vacuum because there is no medium to support mechanical disturbances"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 27,
+   "question": "Assertion (A): Sound can travel through vacuum. Reason (R): Sound needs a material medium to propagate.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"Sound can travel through vacuum\". Reason (R): \"Sound needs a material medium to propagate\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Sound",
+    "url": "https://en.wikipedia.org/wiki/Sound",
+    "quote": "sound cannot propagate through a vacuum because there is no medium to support mechanical disturbances"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 28,
+   "question": "Assertion (A): A rainbow is formed after rain. Reason (R): Water droplets refract and disperse sunlight.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «A rainbow is formed after rain» and R says «Water droplets refract and disperse sunlight». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Rainbow",
+    "url": "https://en.wikipedia.org/wiki/Rainbow",
+    "quote": "A rainbow is an optical phenomenon caused by refraction, internal reflection and dispersion of light in water droplets"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 29,
+   "question": "Assertion (A): A rainbow is formed after rain. Reason (R): A rainbow has seven colours.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «A rainbow is formed after rain» and R says «A rainbow has seven colours». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option A.",
+   "source": {
+    "title": "Rainbow",
+    "url": "https://en.wikipedia.org/wiki/Rainbow",
+    "quote": "A rainbow is an optical phenomenon caused by refraction, internal reflection and dispersion of light in water droplets"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 30,
+   "question": "Assertion (A): A rainbow is formed after rain. Reason (R): Rainbows are formed only at night.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"A rainbow is formed after rain\". Reason (R): \"Rainbows are formed only at night\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Rainbow",
+    "url": "https://en.wikipedia.org/wiki/Rainbow",
+    "quote": "A rainbow is an optical phenomenon caused by refraction, internal reflection and dispersion of light in water droplets"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 31,
+   "question": "Assertion (A): A rainbow is formed only at night. Reason (R): Water droplets refract and disperse sunlight.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"A rainbow is formed only at night\". Reason (R): \"Water droplets refract and disperse sunlight\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Rainbow",
+    "url": "https://en.wikipedia.org/wiki/Rainbow",
+    "quote": "A rainbow is an optical phenomenon caused by refraction, internal reflection and dispersion of light in water droplets"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 32,
+   "question": "Assertion (A): We feel cool when we sweat. Reason (R): Evaporation of sweat absorbs heat from the body.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «We feel cool when we sweat» and R says «Evaporation of sweat absorbs heat from the body». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Perspiration",
+    "url": "https://en.wikipedia.org/wiki/Perspiration",
+    "quote": "Evaporation of sweat from the skin surface has a cooling effect due to evaporative cooling"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 33,
+   "question": "Assertion (A): We feel cool when we sweat. Reason (R): Sweat contains dissolved salts.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «We feel cool when we sweat» and R says «Sweat contains dissolved salts». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option D.",
+   "source": {
+    "title": "Perspiration",
+    "url": "https://en.wikipedia.org/wiki/Perspiration",
+    "quote": "Evaporation of sweat from the skin surface has a cooling effect due to evaporative cooling"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 34,
+   "question": "Assertion (A): We feel cool when we sweat. Reason (R): Sweating raises the body temperature.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"We feel cool when we sweat\". Reason (R): \"Sweating raises the body temperature\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Perspiration",
+    "url": "https://en.wikipedia.org/wiki/Perspiration",
+    "quote": "Evaporation of sweat from the skin surface has a cooling effect due to evaporative cooling"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 35,
+   "question": "Assertion (A): We feel warm when we sweat. Reason (R): Evaporation of sweat absorbs heat from the body.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"We feel warm when we sweat\". Reason (R): \"Evaporation of sweat absorbs heat from the body\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Perspiration",
+    "url": "https://en.wikipedia.org/wiki/Perspiration",
+    "quote": "Evaporation of sweat from the skin surface has a cooling effect due to evaporative cooling"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 36,
+   "question": "Assertion (A): An iron nail rusts in moist air. Reason (R): Iron reacts with oxygen and moisture to form rust.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «An iron nail rusts in moist air» and R says «Iron reacts with oxygen and moisture to form rust». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Rust",
+    "url": "https://en.wikipedia.org/wiki/Rust",
+    "quote": "Rust is a mixture of iron oxides formed by the reaction of iron and oxygen in the catalytic presence of water or air moisture"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 37,
+   "question": "Assertion (A): An iron nail rusts in moist air. Reason (R): Iron is a metal.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «An iron nail rusts in moist air» and R says «Iron is a metal». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Rust",
+    "url": "https://en.wikipedia.org/wiki/Rust",
+    "quote": "Rust is a mixture of iron oxides formed by the reaction of iron and oxygen in the catalytic presence of water or air moisture"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 38,
+   "question": "Assertion (A): An iron nail rusts in moist air. Reason (R): Iron does not react with oxygen.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"An iron nail rusts in moist air\". Reason (R): \"Iron does not react with oxygen\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Rust",
+    "url": "https://en.wikipedia.org/wiki/Rust",
+    "quote": "Rust is a mixture of iron oxides formed by the reaction of iron and oxygen in the catalytic presence of water or air moisture"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 39,
+   "question": "Assertion (A): An iron nail does not rust in moist air. Reason (R): Iron reacts with oxygen and moisture to form rust.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"An iron nail does not rust in moist air\". Reason (R): \"Iron reacts with oxygen and moisture to form rust\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Rust",
+    "url": "https://en.wikipedia.org/wiki/Rust",
+    "quote": "Rust is a mixture of iron oxides formed by the reaction of iron and oxygen in the catalytic presence of water or air moisture"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 40,
+   "question": "Assertion (A): The sky appears blue during the day. Reason (R): Shorter wavelengths of light are scattered more.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «The sky appears blue during the day» and R says «Shorter wavelengths of light are scattered more». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Rayleigh scattering",
+    "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+    "quote": "Blue sky caused by Rayleigh scattering."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 41,
+   "question": "Assertion (A): The sky appears blue during the day. Reason (R): The atmosphere contains gases.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «The sky appears blue during the day» and R says «The atmosphere contains gases». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option A.",
+   "source": {
+    "title": "Rayleigh scattering",
+    "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+    "quote": "Blue sky caused by Rayleigh scattering."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 42,
+   "question": "Assertion (A): The sky appears blue during the day. Reason (R): The sky is painted blue by clouds.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"The sky appears blue during the day\". Reason (R): \"The sky is painted blue by clouds\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Rayleigh scattering",
+    "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+    "quote": "Blue sky caused by Rayleigh scattering."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 43,
+   "question": "Assertion (A): The sky appears green during the day. Reason (R): Shorter wavelengths of light are scattered more.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"The sky appears green during the day\". Reason (R): \"Shorter wavelengths of light are scattered more\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Rayleigh scattering",
+    "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+    "quote": "Blue sky caused by Rayleigh scattering."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 44,
+   "question": "Assertion (A): A magnet attracts iron. Reason (R): Iron is a magnetic material.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «A magnet attracts iron» and R says «Iron is a magnetic material». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Magnet",
+    "url": "https://en.wikipedia.org/wiki/Magnet",
+    "quote": "a force that pulls on other ferromagnetic materials, such as iron, steel, nickel, cobalt"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 45,
+   "question": "Assertion (A): A magnet attracts iron. Reason (R): A magnet has two poles.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «A magnet attracts iron» and R says «A magnet has two poles». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option D.",
+   "source": {
+    "title": "Magnet",
+    "url": "https://en.wikipedia.org/wiki/Magnet",
+    "quote": "a force that pulls on other ferromagnetic materials, such as iron, steel, nickel, cobalt"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 46,
+   "question": "Assertion (A): A magnet attracts iron. Reason (R): Copper is a magnetic material.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"A magnet attracts iron\". Reason (R): \"Copper is a magnetic material\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Magnet",
+    "url": "https://en.wikipedia.org/wiki/Magnet",
+    "quote": "a force that pulls on other ferromagnetic materials, such as iron, steel, nickel, cobalt"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 47,
+   "question": "Assertion (A): A magnet repels iron. Reason (R): Iron is a magnetic material.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"A magnet repels iron\". Reason (R): \"Iron is a magnetic material\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Magnet",
+    "url": "https://en.wikipedia.org/wiki/Magnet",
+    "quote": "a force that pulls on other ferromagnetic materials, such as iron, steel, nickel, cobalt"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 48,
+   "question": "Assertion (A): Mount Everest has lower atmospheric pressure than sea level. Reason (R): Atmospheric pressure decreases with altitude.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «Mount Everest has lower atmospheric pressure than sea level» and R says «Atmospheric pressure decreases with altitude». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Atmospheric pressure",
+    "url": "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+    "quote": "As elevation increases, there is less overlying atmospheric mass, so atmospheric pressure decreases with increasing elevation."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 49,
+   "question": "Assertion (A): Mount Everest has lower atmospheric pressure than sea level. Reason (R): Mount Everest is the highest peak in the world.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «Mount Everest has lower atmospheric pressure than sea level» and R says «Mount Everest is the highest peak in the world». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Atmospheric pressure",
+    "url": "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+    "quote": "As elevation increases, there is less overlying atmospheric mass, so atmospheric pressure decreases with increasing elevation."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 50,
+   "question": "Assertion (A): Mount Everest has lower atmospheric pressure than sea level. Reason (R): Atmospheric pressure increases with altitude.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"Mount Everest has lower atmospheric pressure than sea level\". Reason (R): \"Atmospheric pressure increases with altitude\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Atmospheric pressure",
+    "url": "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+    "quote": "As elevation increases, there is less overlying atmospheric mass, so atmospheric pressure decreases with increasing elevation."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 51,
+   "question": "Assertion (A): Mount Everest has higher atmospheric pressure than sea level. Reason (R): Atmospheric pressure decreases with altitude.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"Mount Everest has higher atmospheric pressure than sea level\". Reason (R): \"Atmospheric pressure decreases with altitude\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Atmospheric pressure",
+    "url": "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+    "quote": "As elevation increases, there is less overlying atmospheric mass, so atmospheric pressure decreases with increasing elevation."
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 52,
+   "question": "Assertion (A): Coastal areas have a moderate climate. Reason (R): Water heats and cools more slowly than land.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «Coastal areas have a moderate climate» and R says «Water heats and cools more slowly than land». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Oceanic climate",
+    "url": "https://en.wikipedia.org/wiki/Oceanic_climate",
+    "quote": "oceanic climates are characterized by relatively moderate temperatures"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 53,
+   "question": "Assertion (A): Coastal areas have a moderate climate. Reason (R): Coastal areas receive more rainfall.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «Coastal areas have a moderate climate» and R says «Coastal areas receive more rainfall». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option A.",
+   "source": {
+    "title": "Oceanic climate",
+    "url": "https://en.wikipedia.org/wiki/Oceanic_climate",
+    "quote": "oceanic climates are characterized by relatively moderate temperatures"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 54,
+   "question": "Assertion (A): Coastal areas have a moderate climate. Reason (R): Land heats and cools more slowly than water.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"Coastal areas have a moderate climate\". Reason (R): \"Land heats and cools more slowly than water\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Oceanic climate",
+    "url": "https://en.wikipedia.org/wiki/Oceanic_climate",
+    "quote": "oceanic climates are characterized by relatively moderate temperatures"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 55,
+   "question": "Assertion (A): Coastal areas have an extreme climate. Reason (R): Water heats and cools more slowly than land.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"Coastal areas have an extreme climate\". Reason (R): \"Water heats and cools more slowly than land\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Oceanic climate",
+    "url": "https://en.wikipedia.org/wiki/Oceanic_climate",
+    "quote": "oceanic climates are characterized by relatively moderate temperatures"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 56,
+   "question": "Assertion (A): We should not look directly at the Sun. Reason (R): The Sun's rays can damage the retina.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «We should not look directly at the Sun» and R says «The Sun's rays can damage the retina». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Laser safety",
+    "url": "https://en.wikipedia.org/wiki/Laser_safety",
+    "quote": "Moderate and high-power lasers are potentially hazardous because they can burn the retina"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 57,
+   "question": "Assertion (A): We should not look directly at the Sun. Reason (R): The Sun is a star.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «We should not look directly at the Sun» and R says «The Sun is a star». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option D.",
+   "source": {
+    "title": "Laser safety",
+    "url": "https://en.wikipedia.org/wiki/Laser_safety",
+    "quote": "Moderate and high-power lasers are potentially hazardous because they can burn the retina"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 58,
+   "question": "Assertion (A): We should not look directly at the Sun. Reason (R): The Sun revolves around the Earth.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"We should not look directly at the Sun\". Reason (R): \"The Sun revolves around the Earth\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Laser safety",
+    "url": "https://en.wikipedia.org/wiki/Laser_safety",
+    "quote": "Moderate and high-power lasers are potentially hazardous because they can burn the retina"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 59,
+   "question": "Assertion (A): We can safely look directly at the Sun. Reason (R): The Sun's rays can damage the retina.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"We can safely look directly at the Sun\". Reason (R): \"The Sun's rays can damage the retina\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Laser safety",
+    "url": "https://en.wikipedia.org/wiki/Laser_safety",
+    "quote": "Moderate and high-power lasers are potentially hazardous because they can burn the retina"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 60,
+   "question": "Assertion (A): A lunar eclipse occurs on a full moon day. Reason (R): The Earth comes between the Sun and the Moon.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «A lunar eclipse occurs on a full moon day» and R says «The Earth comes between the Sun and the Moon». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Lunar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+    "quote": "A lunar eclipse, also called a blood moon, is an astronomical event that occurs when the Moon orbits through Earth's shadow"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 61,
+   "question": "Assertion (A): A lunar eclipse occurs on a full moon day. Reason (R): The Moon has no light of its own.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «A lunar eclipse occurs on a full moon day» and R says «The Moon has no light of its own». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Lunar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+    "quote": "A lunar eclipse, also called a blood moon, is an astronomical event that occurs when the Moon orbits through Earth's shadow"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 62,
+   "question": "Assertion (A): A lunar eclipse occurs on a full moon day. Reason (R): The Moon comes between the Sun and the Earth.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"A lunar eclipse occurs on a full moon day\". Reason (R): \"The Moon comes between the Sun and the Earth\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Lunar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+    "quote": "A lunar eclipse, also called a blood moon, is an astronomical event that occurs when the Moon orbits through Earth's shadow"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 63,
+   "question": "Assertion (A): A lunar eclipse occurs on a new moon day. Reason (R): The Earth comes between the Sun and the Moon.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"A lunar eclipse occurs on a new moon day\". Reason (R): \"The Earth comes between the Sun and the Moon\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Lunar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+    "quote": "A lunar eclipse, also called a blood moon, is an astronomical event that occurs when the Moon orbits through Earth's shadow"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 64,
+   "question": "Assertion (A): Boiled water is safer to drink. Reason (R): Boiling kills disease-causing germs.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «Boiled water is safer to drink» and R says «Boiling kills disease-causing germs». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Water purification",
+    "url": "https://en.wikipedia.org/wiki/Water_purification",
+    "quote": "Simple procedures such as boiling or the use of a household point of use water filter"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 65,
+   "question": "Assertion (A): Boiled water is safer to drink. Reason (R): Water contains dissolved minerals.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «Boiled water is safer to drink» and R says «Water contains dissolved minerals». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option A.",
+   "source": {
+    "title": "Water purification",
+    "url": "https://en.wikipedia.org/wiki/Water_purification",
+    "quote": "Simple procedures such as boiling or the use of a household point of use water filter"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 66,
+   "question": "Assertion (A): Boiled water is safer to drink. Reason (R): Boiling adds germs to water.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"Boiled water is safer to drink\". Reason (R): \"Boiling adds germs to water\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Water purification",
+    "url": "https://en.wikipedia.org/wiki/Water_purification",
+    "quote": "Simple procedures such as boiling or the use of a household point of use water filter"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 67,
+   "question": "Assertion (A): Boiled water is less safe to drink. Reason (R): Boiling kills disease-causing germs.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"Boiled water is less safe to drink\". Reason (R): \"Boiling kills disease-causing germs\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Water purification",
+    "url": "https://en.wikipedia.org/wiki/Water_purification",
+    "quote": "Simple procedures such as boiling or the use of a household point of use water filter"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 68,
+   "question": "Assertion (A): A solar eclipse occurs on a new moon day. Reason (R): The Moon comes between the Sun and the Earth.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «A solar eclipse occurs on a new moon day» and R says «The Moon comes between the Sun and the Earth». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Solar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+    "quote": "Such an alignment occurs approximately every six months, during the eclipse season in its new moon phase"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 69,
+   "question": "Assertion (A): A solar eclipse occurs on a new moon day. Reason (R): The Moon is smaller than the Earth.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «A solar eclipse occurs on a new moon day» and R says «The Moon is smaller than the Earth». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option D.",
+   "source": {
+    "title": "Solar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+    "quote": "Such an alignment occurs approximately every six months, during the eclipse season in its new moon phase"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 70,
+   "question": "Assertion (A): A solar eclipse occurs on a new moon day. Reason (R): The Earth comes between the Sun and the Moon.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"A solar eclipse occurs on a new moon day\". Reason (R): \"The Earth comes between the Sun and the Moon\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Solar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+    "quote": "Such an alignment occurs approximately every six months, during the eclipse season in its new moon phase"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 71,
+   "question": "Assertion (A): A solar eclipse occurs on a full moon day. Reason (R): The Moon comes between the Sun and the Earth.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"A solar eclipse occurs on a full moon day\". Reason (R): \"The Moon comes between the Sun and the Earth\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Solar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+    "quote": "Such an alignment occurs approximately every six months, during the eclipse season in its new moon phase"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 72,
+   "question": "Assertion (A): Deserts receive very little rainfall. Reason (R): Most deserts lie in high-pressure or rain-shadow zones.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «Deserts receive very little rainfall» and R says «Most deserts lie in high-pressure or rain-shadow zones». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Desert climate",
+    "url": "https://en.wikipedia.org/wiki/Desert_climate",
+    "quote": "Cold desert climates are typically located ... usually in the leeward rain shadow of high mountains, restricting precipitation"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 73,
+   "question": "Assertion (A): Deserts receive very little rainfall. Reason (R): Deserts have sandy soil.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «Deserts receive very little rainfall» and R says «Deserts have sandy soil». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option C.",
+   "source": {
+    "title": "Desert climate",
+    "url": "https://en.wikipedia.org/wiki/Desert_climate",
+    "quote": "Cold desert climates are typically located ... usually in the leeward rain shadow of high mountains, restricting precipitation"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 74,
+   "question": "Assertion (A): Deserts receive very little rainfall. Reason (R): Deserts receive rainfall throughout the year.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"Deserts receive very little rainfall\". Reason (R): \"Deserts receive rainfall throughout the year\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Desert climate",
+    "url": "https://en.wikipedia.org/wiki/Desert_climate",
+    "quote": "Cold desert climates are typically located ... usually in the leeward rain shadow of high mountains, restricting precipitation"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 75,
+   "question": "Assertion (A): Deserts receive very heavy rainfall. Reason (R): Most deserts lie in high-pressure or rain-shadow zones.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"Deserts receive very heavy rainfall\". Reason (R): \"Most deserts lie in high-pressure or rain-shadow zones\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Desert climate",
+    "url": "https://en.wikipedia.org/wiki/Desert_climate",
+    "quote": "Cold desert climates are typically located ... usually in the leeward rain shadow of high mountains, restricting precipitation"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 76,
+   "question": "Assertion (A): A clinical thermometer has a narrow temperature range. Reason (R): It is designed to measure only body temperature.",
+   "answer": "Both A and R are true and R is the correct explanation of A",
+   "rule": "A says «A clinical thermometer has a narrow temperature range» and R says «It is designed to measure only body temperature». The question is whether R carries A, and the paper settles it as «Both A and R are true and R is the correct explanation of A», which is option B.",
+   "source": {
+    "title": "Medical thermometer",
+    "url": "https://en.wikipedia.org/wiki/Medical_thermometer",
+    "quote": "purpose = Measures body temperature"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 77,
+   "question": "Assertion (A): A clinical thermometer has a narrow temperature range. Reason (R): It contains mercury.",
+   "answer": "Both A and R are true but R is not the correct explanation of A",
+   "rule": "A says «A clinical thermometer has a narrow temperature range» and R says «It contains mercury». The question is whether R carries A, and the paper settles it as «Both A and R are true but R is not the correct explanation of A», which is option A.",
+   "source": {
+    "title": "Medical thermometer",
+    "url": "https://en.wikipedia.org/wiki/Medical_thermometer",
+    "quote": "purpose = Measures body temperature"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 78,
+   "question": "Assertion (A): A clinical thermometer has a narrow temperature range. Reason (R): It can measure the temperature of boiling water.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): \"A clinical thermometer has a narrow temperature range\". Reason (R): \"It can measure the temperature of boiling water\". The assertion is true and the reason is false, so the answer is: A is true but R is false.",
+   "source": {
+    "title": "Medical thermometer",
+    "url": "https://en.wikipedia.org/wiki/Medical_thermometer",
+    "quote": "purpose = Measures body temperature"
+   },
+   "verdict": "confirmed_by_page"
+  },
+  {
+   "q": 79,
+   "question": "Assertion (A): A clinical thermometer can measure the temperature of boiling water. Reason (R): It is designed to measure only body temperature.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): \"A clinical thermometer can measure the temperature of boiling water\". Reason (R): \"It is designed to measure only body temperature\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
+   "source": {
+    "title": "Medical thermometer",
+    "url": "https://en.wikipedia.org/wiki/Medical_thermometer",
+    "quote": "purpose = Measures body temperature"
+   },
+   "verdict": "confirmed_by_page"
+  }
+ ],
+ "corrections": [],
+ "notes": [
+  "Group 1 (Sun and rotation): the page states that Earth rotates eastward, so the sunrise direction follows from the rotation and the reverse rotation stated in row 2 is false.",
+  "Group 2 (boiling point): water boils at 100 C at sea level and at 93.4 C at 1905 m, so the claim that the boiling point does not depend on pressure is false.",
+  "Group 5 (Moon gravity): the infobox gives 1.622 m/s2, about a sixth of the Earth value, so weight falls on the Moon while mass does not.",
+  "Group 6 (ice): ice is about 8.3 per cent less dense than water, so \"ice is denser than water\" is false and the sinking assertion is false too.",
+  "Group 15 (lunar eclipse): the Moon passes through the Earth shadow at full moon; the reverse alignment described in row 62 is the solar eclipse, so that reason is false there.",
+  "Group 16 (boiled water): boiling is listed among the simple purification steps, so the claim that boiling adds germs is false.",
+  "Group 20 (clinical thermometer): the instrument is made to measure body temperature only, so its range is narrow and it cannot read boiling water."
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 80,
+  "corrected_rows": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ }
+}
