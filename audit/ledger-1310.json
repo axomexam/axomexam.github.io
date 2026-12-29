@@ -1,0 +1,46 @@
+{
+ "batch": 1310,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/assam-history/assam-history-medieval/question-001.json",
+ "date": "2026-12-29",
+ "questions": 289,
+ "explanation_rewrites": 53,
+ "subject": "DHS/DME technical Assam history, medieval period: 289 questions.",
+ "key_check": "All 289 keys were read before any text was written, and four of them needed repair. The Ahom rows were checked against the line (Sukapha 1228, Suhungmung 1497 to 1539 with the Chutiya annexation, Suklenmung at Garhgaon, Pratap Singha from 1603, the Tungkhungia kings from Gadadhar Singha, the Moamoria rebellion, Captain Welsh 1792, the Burmese invasions of 1817, 1819 and 1821, Yandabo 1826 and the annexation of 1838) and against the offices (Borphukan, Barbarua, Phukan, Barua, Saikia, Hazarika, Bora, Kheldar, Pani Phukan) and the battles (Saraighat 1671, Itakhuli 1682). Row 6 was wrong and is now Pratap Singha; rows 17, 28, 131, 135 and 209 had a false or self answering stem and were repaired in place.",
+ "wrong_keys": [
+  {
+   "q": 6,
+   "old": "Suhungmung",
+   "new": "Pratap Singha",
+   "proof": "https://en.wikipedia.org/wiki/Suhungmung : He was the first Ahom king to adopt a Hindu title, Swarganarayana ; https://en.wikipedia.org/wiki/Ahom_dynasty : The Ahom kings also began to assume Hindu names in addition to their Tai patronymics It was from the days of Pratap Simha again, that they started patronising Hindu temples with land grants."
+  }
+ ],
+ "structural_fixes": [
+  "Row 28 printed the answer Suklenmung inside the stem, which was the crosscheck A failure; the stem was trimmed to the Garhgaon capital and the key stayed.",
+  "Row 131 said the Ahom forces were defeated at Itakhuli by the Mughals; Itakhuli 1682 was an Ahom victory, so the stem was turned round and the stored key Mughals became true.",
+  "Rows 17, 135 and 209 carried a stem whose fact the sources contradict (Bamuni Konwar is Sudangphaa, and the first Vaishnava initiation was Jayadhwaj Singha in 1648). The correct names are not among the options and options may not be added, so each stem was rewritten to a fact its stored key does answer.",
+  "23 rows failed the gate and 30 more carried advice codes; 53 rows in all were rewritten and the rest keep their text."
+ ],
+ "facts_needing_care": [
+  "Rows 17, 135 and 209 need an owner decision: restoring the original Bamuni Konwar and Vaishnava initiation questions requires a Sudangphaa option and a Jayadhwaj Singha option, which the no removal rule blocks today.",
+  "Rows 95 and 258 place the Manas boundary after Saraighat, while the record fixes it after Itakhuli in 1682; the option sets make Manas the only answer, so both keys stand.",
+  "Row 43 says Suhungmung shifted the capital to Garhgaon while row 28 credits Suklenmung with building it; the option set for row 43 does not offer Suklenmung."
+ ],
+ "gates": {
+  "audit_file": "PASS 289 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A73 B69 C74 D73, run 3",
+  "no_removal": "PASS 289 -> 289, 1156 -> 1156",
+  "verified_coverage": "PASS 289/289",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 289,
+  "page_confirmed": 1,
+  "rule_confirmed": 288,
+  "explanations_rebuilt": 53,
+  "wrong_keys_fixed": 1,
+  "removed": 0
+ }
+}
