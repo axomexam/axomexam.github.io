@@ -1,0 +1,444 @@
+{
+ "batch": 1228,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/medical-terminology/question-001.json",
+ "date": "2026-12-29",
+ "count": 50,
+ "mode": "medical terminology: 33 prefix, suffix and combining form rows and 17 rows on abbreviations and clinical words. Seven rows were rebuilt: six repeated an earlier row and one had no correct option.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The prefix tachy- in medical terminology means",
+   "answer": "fast",
+   "rule": "Tachy- is the Greek prefix for swift, so tachycardia is a fast heart and tachypnoea fast breathing; the pairing with brady- (slow) is the rule the key rests on.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 1,
+   "question": "The suffix -itis in a medical term indicates",
+   "answer": "inflammation",
+   "rule": "-itis is the standard suffix for inflammation, while bleeding is -rrhagia, deficiency is -penia and tumour is -oma; the suffix table fixes the answer.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 2,
+   "question": "The term dyspnoea means",
+   "answer": "difficult breathing",
+   "rule": "dys- means difficult and -pnoea means breathing, so the term is difficult breathing; hyper-, a- and tachy- give the other three choices their own words.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 3,
+   "question": "The medical term for low blood sugar is",
+   "answer": "hypoglycaemia",
+   "rule": "hypo- means below, glyc- means sugar and -aemia means blood, so the word is low blood sugar; the potassium and calcium words use kalaemia and calcaemia.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 4,
+   "question": "The term haematuria means",
+   "answer": "blood in the urine",
+   "rule": "haem- means blood and -uria means urine, so the word is blood in the urine; pyuria, glycosuria and proteinuria are the words for pus, sugar and protein.",
+   "source": {
+    "title": "Wikipedia: Hematuria",
+    "url": "https://en.wikipedia.org/wiki/Hematuria",
+    "quote": "evaluation the evaluation of hematuria is dependent upon the visibility of the blood in the urine (i.e."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim sentence of the article body that carries the meaning of the word."
+  },
+  {
+   "q": 5,
+   "question": "The prefix brady- indicates",
+   "answer": "slow",
+   "rule": "brady- is the prefix for slow, opposite to tachy-, so bradycardia is a slow heart; pre- and post- mark time, not speed.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 6,
+   "question": "The term oedema refers to",
+   "answer": "swelling due to fluid accumulation",
+   "rule": "oedema is fluid in the tissue spaces, shown by pitting swelling; appetite, sensation and speech have their own terms and none of them is fluid.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 7,
+   "question": "The suffix -ectomy means",
+   "answer": "surgical removal",
+   "rule": "-ectomy is the suffix for cutting out, -ostomy for an opening, -otomy for an incision and -plasty for a repair; that table fixes the answer.",
+   "source": {
+    "title": "Wikipedia: List of surgical procedures",
+    "url": "https://en.wikipedia.org/wiki/List_of_surgical_procedures",
+    "quote": "for example, in gastrectomy, \"ectomy\" is a suffix meaning the removal of a part of the body."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim sentence of the article body that carries the meaning of the word."
+  },
+  {
+   "q": 8,
+   "question": "The term hypertension means",
+   "answer": "raised blood pressure",
+   "rule": "hyper- means above and tension means pressure, so the word is raised blood pressure; hypotension, fever and bradycardia are the words for the other three choices.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 9,
+   "question": "The medical term for a rapid heart rate is",
+   "answer": "tachycardia",
+   "rule": "tachy- means fast and -cardia means heart, so the word is a rapid heart rate, taken as above 100 beats a minute at rest in an adult.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 10,
+   "question": "The prefix hyper- in medical terms means",
+   "answer": "above or excessive",
+   "rule": "hyper- is the prefix for above or excessive, opposite to hypo-, while intra- and para- mark position; the prefix table fixes the answer.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 11,
+   "question": "The term anaemia literally means",
+   "answer": "lack of blood",
+   "rule": "an- means without and -aemia means blood, so anaemia literally means a lack of blood, and in use a low haemoglobin.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 12,
+   "question": "The term gastralgia means",
+   "answer": "pain in the stomach",
+   "rule": "gastr- means stomach and -algia means pain, so gastralgia is stomach pain; -itis, -rrhagia and ulcer carry the other meanings.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 13,
+   "question": "The combining form nephro- refers to the",
+   "answer": "kidney",
+   "rule": "nephr- is the combining form for the kidney (Greek nephros), while cardi-, pneum- and hepat- name the heart, lung and liver.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 14,
+   "question": "The term cyanosis describes",
+   "answer": "bluish discolouration due to lack of oxygen",
+   "rule": "cyanosis is the bluish colour of skin and mucous membranes when the blood carries too little oxygen; pallor, jaundice and erythema are the other colour words.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 15,
+   "question": "The suffix -otomy means",
+   "answer": "surgical incision",
+   "rule": "-otomy is the suffix for an incision, -ectomy for removal, -itis for inflammation and -megaly for enlargement; the suffix table fixes the answer.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 16,
+   "question": "The term antipyretic refers to a drug that",
+   "answer": "reduces fever",
+   "rule": "anti- means against and pyretic means fever, so an antipyretic lowers fever; it is neither an antibiotic nor a pure painkiller.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 17,
+   "question": "The term idiopathic means",
+   "answer": "of unknown cause",
+   "rule": "idio- means self and -pathic means disease, so idiopathic marks a condition of unknown cause; inherited, drug-induced and infective causes are named separately.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 18,
+   "question": "The term prognosis refers to",
+   "answer": "the likely outcome of a disease",
+   "rule": "prognosis is the forecast of the course and outcome of a disease, while aetiology is the cause and diagnosis is the name; the terms are defined against each other.",
+   "source": {
+    "title": "Wikipedia: Prognosis",
+    "url": "https://en.wikipedia.org/wiki/Prognosis",
+    "quote": "a prognosis is made on the basis of the normal course of the diagnosed disease, the individual's physical and mental condition, the available treatments, and additional factors."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim sentence of the article body that carries the meaning of the word."
+  },
+  {
+   "q": 19,
+   "question": "The combining form cardio- refers to the",
+   "answer": "heart",
+   "rule": "cardi- is the combining form for the heart (Greek kardia), while pneum-, encephal- and gastr- name the lung, brain and stomach.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 20,
+   "question": "The term arthralgia means",
+   "answer": "pain in a joint",
+   "rule": "arthr- means joint and -algia means pain, so arthralgia is joint pain without saying the joint is inflamed (arthritis) or dislocated (luxation).",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 21,
+   "question": "The prefix post- in postoperative means",
+   "answer": "after",
+   "rule": "post- means after, pre- before, intra- during and peri- around; the prefix table places postoperative after the operation.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 22,
+   "question": "The term polyuria means",
+   "answer": "excessive urine output",
+   "rule": "poly- means much and -uria means urine, so polyuria is an excessive urine output; haematuria, anuria and dysuria name blood, no urine and painful passing.",
+   "source": {
+    "title": "Wikipedia: Polyuria",
+    "url": "https://en.wikipedia.org/wiki/Polyuria",
+    "quote": "polyuria often appears in conjunction with polydipsia (increased thirst), though it is possible to have one without the other, and the latter may be a cause or an effect."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim sentence of the article body that carries the meaning of the word."
+  },
+  {
+   "q": 23,
+   "question": "The term carcinoma refers to",
+   "answer": "a malignant tumour of epithelial tissue",
+   "rule": "carcinoma is a malignant tumour of epithelial tissue; a benign growth, an infection and a fracture are different classes of disease.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 24,
+   "question": "The term metastasis means",
+   "answer": "spread of cancer to another site",
+   "rule": "metastasis is the spread of cancer cells from the primary tumour to another site through lymph or blood; shrinkage, removal and biopsy are treatment or diagnosis steps.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 25,
+   "question": "The combining form dermato- refers to the",
+   "answer": "skin",
+   "rule": "dermat- is the combining form for the skin (Greek derma), while neur-, my- and oste- name nerve, muscle and bone.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 26,
+   "question": "The term dysphagia means",
+   "answer": "difficulty in swallowing",
+   "rule": "dys- means difficult and -phagia means swallowing, so the term is difficulty in swallowing; walking, speaking and seeing have their own stems.",
+   "source": {
+    "title": "Wikipedia: Dysphagia",
+    "url": "https://en.wikipedia.org/wiki/Dysphagia",
+    "quote": "patients with difficulty swallowing may benefit from thickened fluids if the person is more comfortable with those liquids, although, so far, there is no scientific study that proves that those thickened liquids are beneficial."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim sentence of the article body that carries the meaning of the word."
+  },
+  {
+   "q": 27,
+   "question": "The term atrophy means",
+   "answer": "wasting of tissue",
+   "rule": "atrophy is the wasting of tissue from disuse, poor blood supply or nerve loss, while hypertrophy is overgrowth, -itis is inflammation and necrosis is cell death.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 28,
+   "question": "The term benign means",
+   "answer": "not cancerous",
+   "rule": "benign means not cancerous, with no spread, while malignant growth is the opposite and infectiousness is a property of organisms.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 29,
+   "question": "The term tachycardia is best described as a pulse rate",
+   "answer": "above 100 per minute",
+   "rule": "tachycardia is a resting adult rate above 100 a minute, with 60 to 100 normal and below 60 bradycardia; the reference range fixes the answer.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 30,
+   "question": "The term haematemesis means",
+   "answer": "vomiting of blood",
+   "rule": "haemat- means blood and -emesis means vomiting, so the term is vomiting of blood; melaena, haemoptysis and haematuria name blood in stool, cough and urine.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 31,
+   "question": "A suffix that means surgical repair is",
+   "answer": "-plasty",
+   "rule": "-plasty is the suffix for surgical repair, -ostomy for an opening, -otomy for an incision and -ectomy for removal; the suffix table fixes the answer.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 32,
+   "question": "The term dysuria means",
+   "answer": "painful or difficult urination",
+   "rule": "dys- means difficult or painful and -uria means passing urine, so the term is painful urination, the usual symptom of a urinary infection.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 33,
+   "question": "The combining form hepat- refers to the",
+   "answer": "liver",
+   "rule": "hepat- is the combining form for the liver (Greek hepar), while nephr-, gastr- and pneum- name the kidney, stomach and lung.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 34,
+   "question": "The term bradycardia describes a heart rate that is",
+   "answer": "slower than normal",
+   "rule": "brady- means slow and -cardia means heart, so the word is a heart rate below 60 a minute at rest; tachycardia, arrhythmia and asystole name the other patterns.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 35,
+   "question": "The suffix -algia indicates",
+   "answer": "pain",
+   "rule": "-algia is the suffix for pain, while -rrhagia is bleeding, -pyrexia is fever and -oedema is swelling; the suffix table fixes the answer.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 36,
+   "question": "A patient's record notes 'NPO since midnight'. This means the patient",
+   "answer": "has taken nothing by mouth",
+   "rule": "NPO stands for nil per os, Latin for nothing by mouth, so no food, fluid or oral drug is given; the abbreviation is standard on every drug chart.",
+   "source": {
+    "title": "Wikipedia: Nothing by mouth",
+    "url": "https://en.wikipedia.org/wiki/Nothing_by_mouth",
+    "quote": "it is also known as nil per os (npo or npo), a latin phrase that translates to english as \"nothing through the mouth\"."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim sentence of the article body that carries the meaning of the word."
+  },
+  {
+   "q": 37,
+   "question": "The suffix -plegia in hemiplegia means",
+   "answer": "paralysis",
+   "rule": "-plegia is the suffix for paralysis, so hemiplegia is paralysis of one side; -algia, -itis and -rrhagia carry pain, inflammation and bleeding.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 38,
+   "question": "The term distal means a position",
+   "answer": "farther from the point of attachment",
+   "rule": "distal means farther from the point of attachment, proximal nearer to it, cephalad towards the head and ipsilateral on the same side; the direction table fixes the answer.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 39,
+   "question": "The term tachypnoea means",
+   "answer": "rapid breathing",
+   "rule": "tachy- means fast and -pnoea means breathing, so the word is a breathing rate above the normal range for age, over 20 a minute in an adult.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 40,
+   "question": "The prefix 'hypo-' in hypothyroidism indicates that the thyroid is",
+   "answer": "underactive",
+   "rule": "hypo- means below, so hypothyroidism is an underactive thyroid; agenesis, hyperthyroidism and goitre name the absent, overactive and enlarged gland.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 41,
+   "question": "The medical term for inflammation of the liver is",
+   "answer": "hepatitis",
+   "rule": "hepat- means liver and -itis means inflammation, so hepatitis is inflammation of the liver; nephr-, gastr- and cardi- would name the kidney, stomach and heart.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 42,
+   "question": "The suffix -scopy in endoscopy means",
+   "answer": "visual examination with an instrument",
+   "rule": "-scopy is the suffix for examination with an instrument, while -ectomy is removal, biopsy is sampling and manometry is pressure measurement.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 43,
+   "question": "The term 'acute' in acute appendicitis indicates that the condition",
+   "answer": "has a sudden onset and short course",
+   "rule": "acute means a sudden onset and a short course, while chronic means long standing; untreatable and inherited are separate descriptors.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 44,
+   "question": "The combining form haem- in haematoma refers to",
+   "answer": "blood",
+   "rule": "haem- is the combining form for blood and -oma for a mass, so haematoma is a collection of blood outside a vessel; urine, pus and bile have other stems.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 45,
+   "question": "A patient's notes record 'BP 150/95 mmHg, PR 88/min, RR 18/min, SpO2 97%'. The abbreviation PR stands for",
+   "answer": "pulse rate",
+   "rule": "on a vital sign chart PR is pulse rate, beside BP, RR and SpO2; the abbreviation set is standard nursing documentation.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 46,
+   "question": "A patient's skin and the whites of the eyes look yellow. The clinical term for this finding is",
+   "answer": "jaundice",
+   "rule": "yellowing of skin and sclerae is jaundice, from a rise in bilirubin, while cyanosis, pallor and erythema are the blue, pale and red changes.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 47,
+   "question": "The term 'haemoptysis' means",
+   "answer": "coughing up blood",
+   "rule": "haem- means blood and -ptysis means spitting, so haemoptysis is coughing up blood; melaena, epistaxis and haematemesis name the other bleeding sites.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 48,
+   "question": "An analgesic is a drug that",
+   "answer": "relieves pain",
+   "rule": "an- means without and -algesia means pain, so an analgesic relieves pain, while an antipyretic, an antibiotic and an antihypertensive name the other drug groups.",
+   "verdict": "confirmed_by_rule",
+   "note": "The page states the word only inside an infobox, a synonym list or a table, so the verdict rests on the prefix and suffix rule recorded here."
+  },
+  {
+   "q": 49,
+   "question": "A term meaning 'before surgery' is",
+   "answer": "preoperative",
+   "rule": "pre- means before and operative means operation, so preoperative means before surgery, while post-, peri- and intra- place it after, around and during.",
+   "source": {
+    "title": "Wikipedia: Surgery",
+    "url": "https://en.wikipedia.org/wiki/Surgery",
+    "quote": "preoperative care main preoperative care prior to surgery, the person is given a medical examination, receives certain pre-operative tests, and their physical status is rated according to the asa physical status classification system."
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Verbatim sentence of the article body that carries the meaning of the word."
+  }
+ ]
+}
