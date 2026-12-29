@@ -728,6 +728,7 @@ Ledger entry shape:
 | 1232 | `dhs-dme-technical/technical-science/biology/human-physiology/question-001.json` | 58 | 51 | 2 | 58 | 0 | PASS | OK 58/58 | `report-batch-1232.md` |
 | 1233 | `rrb-ntpc/reasoning/verbal-reasoning/alphabet-series/question-001.json` | 65 | 65 | 0 | 65 | 0 | PASS | OK 65/65 | `report-batch-1233.md` |
 | 1234 | `rrb-ntpc/reasoning/verbal-reasoning/analogy/question-001.json` | 65 | 62 | 0 | 65 | 0 | PASS | OK 65/65 | `report-batch-1234.md` |
+| 1235 | `rrb-ntpc/reasoning/verbal-reasoning/classification-odd-one-out/question-001.json` | 65 | 65 | 2 | 65 | 0 | PASS | OK 65/65 | `report-batch-1235.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
