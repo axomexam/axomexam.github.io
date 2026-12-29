@@ -300,3 +300,7 @@ non-zero when a hard test fires. Do not start a batch without running it.
 - `wp.article()` + `plain()` can drop whole sentences (templates/citations); numbers in Wikipedia
   often come from `{{cvt}}`. Join literal halves with `...` inside a quote rather than inventing text.
 - Batch 1250 (2026-12-29): rrb-ntpc mathematics/decimals-fractions closed; 1 wrong key fixed (row 13).
+- Batch 1288 (2026-12-29): dhs-dme-technical general-knowledge/assam-history closed; 1 wrong key (Bamuni Konwar = Sudangpha, not Rajeswar Singha), 4 rows reworded for lack of a source.
+- GK batches: keep per-row (fact, contrast, check, url, quote) in `audit/factsNNNN.py`; the verified file, ledger and explanations all build from it.
+- Gate quirks found: the answer word must match the option spelling exactly (Ratnapala vs Ratna Pala → EXPL.en_off_topic); a year-answer row must not name other years in the AS explanation (EXPL.as_year_conflict).
+- `data/exams/dhs-dme-technical/general-knowledge/{assam-history,geography}/` are hub folders that also hold an unlisted question-001.json; the sync now skips such a bank with a warning. Publishing them is an owner decision.
