@@ -1,0 +1,709 @@
+{
+ "batch": 1222,
+ "file": "data/exams/dhs-dme-technical/technical-science/nursing-paramedical/fundamentals-nursing/question-001.json",
+ "date": "2026-12-29",
+ "count": 50,
+ "mode": "Bilingual review with cited evidence and case reasoning",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The normal adult resting pulse rate per minute is",
+   "answer": "60 to 100",
+   "rule": "Most resting adults have a pulse of 60 to 100 beats per minute. Measure after quiet rest and interpret the result alongside symptoms and usual activity.",
+   "source": {
+    "title": "Heart rate",
+    "url": "https://en.wikipedia.org/wiki/Heart_rate",
+    "quote": "the normal resting adult human heart rate is 60-100 bpm"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A trained athlete may have a lower pulse, so a single borderline count needs context.",
+   "guidance": {
+    "title": "Appendix A – Hand Hygiene and Vital Signs Checklists",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK593195/?report=classic"
+   }
+  },
+  {
+   "q": 1,
+   "question": "Which position raises the head of the bed to help an alert breathless patient expand the chest?",
+   "answer": "Fowler's position",
+   "rule": "Fowler's position elevates the upper body so the chest can expand more easily. It may reduce the effort of breathing in an alert patient.",
+   "source": {
+    "title": "Fowler's position",
+    "url": "https://en.wikipedia.org/wiki/Fowler%27s_position",
+    "quote": "used to promote oxygenation via maximum chest expansion"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Supine positioning leaves the patient flat, whereas Trendelenburg places the head lower than the feet.",
+   "guidance": {
+    "title": "MOBILITY",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK610826/"
+   }
+  },
+  {
+   "q": 2,
+   "question": "Before administering any medicine, the nurse must verify",
+   "answer": "the five rights of medication",
+   "rule": "The five rights match the patient, medicine, dose, route and time against the prescription. These checks help catch errors such as giving the correct medicine by the wrong route.",
+   "source": {
+    "title": "Chapter 2 Administer IV Push Medications",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK594489/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A home address or visitor list cannot establish that the dose is correct."
+  },
+  {
+   "q": 3,
+   "question": "The normal oral body temperature of a healthy adult is about",
+   "answer": "37 degrees Celsius",
+   "rule": "An oral temperature around 37 degrees Celsius is a familiar average for healthy adults. The reading varies with time of day, recent drinks and measurement site.",
+   "source": {
+    "title": "Human body temperature",
+    "url": "https://en.wikipedia.org/wiki/Human_body_temperature",
+    "quote": "human body temperature varies"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A value near 40 degrees Celsius is far above the usual resting oral average.",
+   "guidance": {
+    "title": "Appendix A – Hand Hygiene and Vital Signs Checklists",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK593195/?report=classic"
+   }
+  },
+  {
+   "q": 4,
+   "question": "Asepsis means",
+   "answer": "absence of pathogenic micro-organisms",
+   "rule": "Asepsis is the state of being free from pathogens. Soap and water clean but do not by themselves make a field aseptic.",
+   "source": {
+    "title": "Asepsis",
+    "url": "https://en.wikipedia.org/wiki/Asepsis",
+    "quote": "free from disease-causing micro-organisms"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "For instance, touching a prepared dressing with contaminated hands can introduce organisms again even if the work surface was cleaned earlier.",
+   "guidance": {
+    "title": "CDC's Core Infection Prevention and Control Practices for Safe Healthcare Delivery in All Settings - Infection Control - CDC",
+    "url": "https://www.cdc.gov/infection-control/hcp/core-practices/"
+   }
+  },
+  {
+   "q": 5,
+   "question": "Which route delivers medication directly into the bloodstream without an absorption step?",
+   "answer": "intravenous",
+   "rule": "Intravenous administration delivers a medicine directly into a vein. It bypasses absorption across the digestive tract or tissues beneath the skin, although the clinical response still depends on the medicine.",
+   "source": {
+    "title": "Chapter 2 Administer IV Push Medications",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK594489/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "An oral dose must first be absorbed from the gut."
+  },
+  {
+   "q": 6,
+   "question": "Which site is particularly vulnerable to pressure injury when an immobile patient lies on the back?",
+   "answer": "the sacrum",
+   "rule": "The sacrum is a bony prominence near the base of the spine that bears weight in a supine patient. Sustained pressure there can injure underlying tissue.",
+   "source": {
+    "title": "Pressure ulcer",
+    "url": "https://en.wikipedia.org/wiki/Pressure_ulcer",
+    "quote": "the most common sites are the skin overlying the sacrum"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The palm and forehead usually carry little body weight when someone lies on the back.",
+   "guidance": {
+    "title": "Recommendations - Pressure ulcers: prevention and management - Guidance - NICE",
+    "url": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations"
+   }
+  },
+  {
+   "q": 7,
+   "question": "After explaining vital signs and obtaining consent, how can a nurse observe spontaneous breathing at rest?",
+   "answer": "observe quietly while appearing to finish the pulse check",
+   "rule": "Observe quietly while finishing the pulse check after obtaining consent. Each rise and fall of the chest represents one breath.",
+   "source": {
+    "title": "Appendix A – Hand Hygiene and Vital Signs Checklists",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK593195/?report=classic"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Drawing attention to the exact counting period may change breathing voluntarily, and exercise would give an active rather than resting rate."
+  },
+  {
+   "q": 8,
+   "question": "Why might a urinary catheter be prescribed for acute urinary retention?",
+   "answer": "drain urine when normal voiding is not possible",
+   "rule": "A urinary catheter drains retained urine when the patient cannot empty the bladder. The tube provides an exit for urine already produced by the kidneys.",
+   "source": {
+    "title": "Urinary catheterization",
+    "url": "https://en.wikipedia.org/wiki/Urinary_catheterization",
+    "quote": "urinary catheterization include acute or chronic urinary retention"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "It cannot increase kidney production or sterilise the bladder, and unnecessary use increases infection risk.",
+   "guidance": {
+    "title": "Prevention of Catheter-Associated Urinary Tract Infections: Summary of Recommendations - Infection Control - CDC",
+    "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html"
+   }
+  },
+  {
+   "q": 9,
+   "question": "Hand hygiene is performed mainly to",
+   "answer": "break the chain of infection",
+   "rule": "Hand hygiene breaks the chain of infection by reducing organisms carried between patients, equipment and surfaces. Cleaning hands before touching the next patient interrupts that route of transmission.",
+   "source": {
+    "title": "Hand washing",
+    "url": "https://en.wikipedia.org/wiki/Hand_washing",
+    "quote": "reduce fecal-oral transmission of disease"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Skin softness may influence product choice but cannot measure infection prevention.",
+   "guidance": {
+    "title": "CDC's Core Infection Prevention and Control Practices for Safe Healthcare Delivery in All Settings - Infection Control - CDC",
+    "url": "https://www.cdc.gov/infection-control/hcp/core-practices/"
+   }
+  },
+  {
+   "q": 10,
+   "question": "What is the usual resting respiratory rate per minute for an awake adult?",
+   "answer": "12 to 20",
+   "rule": "An awake adult at rest usually takes 12 to 20 breaths per minute. Observe chest movement and count a full inhalation and exhalation together.",
+   "source": {
+    "title": "Chapter 10 Respiratory Assessment",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK596716/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Counting each half separately would double the apparent rate and could falsely suggest rapid breathing."
+  },
+  {
+   "q": 11,
+   "question": "How should repositioning frequency be chosen for a patient at risk of pressure injury?",
+   "answer": "individualise according to risk, skin checks and support surface",
+   "rule": "Individualise repositioning according to mobility, skin findings, pressure risk and the support surface. Document the plan and review how the skin responds between turns.",
+   "source": {
+    "title": "Recommendations - Pressure ulcers: prevention and management - Guidance - NICE",
+    "url": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A fixed interval for everyone ignores changes in condition and may leave vulnerable tissue under pressure too long."
+  },
+  {
+   "q": 12,
+   "question": "The term pyrexia means",
+   "answer": "fever",
+   "rule": "Pyrexia means fever, a rise in temperature when the body's temperature control centre adopts a higher target. Chills may occur as the body warms towards that target.",
+   "source": {
+    "title": "Fever",
+    "url": "https://en.wikipedia.org/wiki/Fever",
+    "quote": "fever synonyms pyrexia, febrile response"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Hypotension is low pressure and dyspnoea is difficult breathing.",
+   "guidance": {
+    "title": "High temperature (fever) in adults - NHS",
+    "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+   }
+  },
+  {
+   "q": 13,
+   "question": "Which consent check is required before transfer for planned surgery requiring written consent?",
+   "answer": "valid informed consent is documented and signed",
+   "rule": "Verify that valid informed consent is documented and signed for the planned procedure. Check the patient's identity and the operation named on the form, escalating any discrepancy before transfer.",
+   "source": {
+    "title": "SCOPE OF PRACTICE",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK610819/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Folded linen or an empty visiting area cannot establish permission to operate."
+  },
+  {
+   "q": 14,
+   "question": "Which sodium chloride solution is commonly used as an isotonic crystalloid?",
+   "answer": "0.9 per cent sodium chloride",
+   "rule": "Sodium chloride at 0.9 per cent is approximately isotonic with plasma. It causes little immediate change in red cell volume under ordinary conditions.",
+   "source": {
+    "title": "Saline (medicine)",
+    "url": "https://en.wikipedia.org/wiki/Saline_%28medicine%29",
+    "quote": "approximately isotonic to blood serum"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A 3 per cent solution is hypertonic and draws water out of cells, whereas distilled water is hypotonic.",
+   "guidance": {
+    "title": "FLUIDS AND ELECTROLYTES",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK610839/"
+   }
+  },
+  {
+   "q": 15,
+   "question": "Which neck artery can a trained clinician use for a rapid central pulse check in an unresponsive adult?",
+   "answer": "carotid artery",
+   "rule": "The carotid artery provides a central pulse site in the neck. A trained clinician checks breathing and pulse promptly and begins CPR if breathing is abnormal and no definite pulse is felt within ten seconds.",
+   "source": {
+    "title": "Part 7: Adult Basic Life Support - American Heart Association CPR & First Aid",
+    "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The radial artery lies at the wrist."
+  },
+  {
+   "q": 16,
+   "question": "A nasogastric tube is inserted mainly to",
+   "answer": "feed or decompress the stomach",
+   "rule": "The tube reaches the stomach through the nose, so it can deliver feed or drain gas and fluid. Verify placement according to protocol before feeding because a misplaced tube can direct feed into the airway.",
+   "source": {
+    "title": "Gastric intubation",
+    "url": "https://en.wikipedia.org/wiki/Gastric_intubation",
+    "quote": "feeding tube going into the stomach through the nose and throat"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A urinary catheter serves the bladder, while oxygen requires respiratory equipment.",
+   "guidance": {
+    "title": "Chapter 5 Insert Nasogastric and Feeding Tubes",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK594494/"
+   }
+  },
+  {
+   "q": 17,
+   "question": "The correct technique for a bed bath includes",
+   "answer": "washing from clean to dirty areas and drying well",
+   "rule": "Wash from cleaner to dirtier areas and dry the skin well, especially in folds. This sequence limits transfer of organisms to cleaner sites and gentle drying reduces prolonged moisture exposure.",
+   "source": {
+    "title": "Assisting Patients With Personal Hygiene",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK563155/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Leaving skin wet encourages softening and makes it vulnerable to friction."
+  },
+  {
+   "q": 18,
+   "question": "Which reading has a systolic pressure of one hundred and twenty and a diastolic pressure of eighty millimetres of mercury?",
+   "answer": "120/80 mm Hg",
+   "rule": "Write the pressure as 120/80 mm Hg. The first number is the systolic pressure during contraction and the second is the diastolic pressure between beats.",
+   "source": {
+    "title": "Blood pressure",
+    "url": "https://en.wikipedia.org/wiki/Blood_pressure",
+    "quote": "systolic pressure (maximum pressure during one heartbeat)"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Reading the numbers in reverse would assign each measurement to the wrong phase of the heartbeat.",
+   "guidance": {
+    "title": "Understanding Blood Pressure Readings - American Heart Association",
+    "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+   }
+  },
+  {
+   "q": 19,
+   "question": "A nurse records intake and output mainly to assess",
+   "answer": "fluid balance over a defined interval",
+   "rule": "A fluid balance chart compares measured intake with measured losses over the same period. Include drinks and intravenous fluids as input and urine as output.",
+   "source": {
+    "title": "Fluid balance",
+    "url": "https://en.wikipedia.org/wiki/Fluid_balance",
+    "quote": "input (via eating and drinking, or by parenteral intake)"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A difference suggests a trend, but electrolyte concentrations need separate assessment and cannot be read from fluid volumes.",
+   "guidance": {
+    "title": "Chapter 15 Fluids and Electrolytes",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK591820/"
+   }
+  },
+  {
+   "q": 20,
+   "question": "Sterilisation differs from disinfection because sterilisation",
+   "answer": "eliminates all forms of microbial life including bacterial spores",
+   "rule": "Sterilisation eliminates all microbial life, including bacterial spores. Spores can survive conditions that destroy many ordinary bacterial cells, which explains the distinction from routine disinfection.",
+   "source": {
+    "title": "Sterilization (microbiology)",
+    "url": "https://en.wikipedia.org/wiki/Sterilization_%28microbiology%29",
+    "quote": "microorganisms such as fungi, bacteria, spores"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Removing visible dirt with soap alone cannot establish that an instrument is sterile.",
+   "guidance": {
+    "title": "Recommendations for Disinfection and Sterilization in Healthcare Facilities - Infection Control - CDC",
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html"
+   }
+  },
+  {
+   "q": 21,
+   "question": "The first step in the nursing process is",
+   "answer": "assessment",
+   "rule": "Assessment gathers the data on which every later step depends. A nurse asks about symptoms, observes the patient and records measurements to identify care needs.",
+   "source": {
+    "title": "Nursing Process",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499937/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Planning selects actions from these findings, while evaluation later checks whether those actions achieved the intended result."
+  },
+  {
+   "q": 22,
+   "question": "Which of the following is a sign of dehydration?",
+   "answer": "dry mucous membranes and reduced urine output",
+   "rule": "Dry mucous membranes and reduced urine output together suggest dehydration. The kidneys conserve water as available fluid falls, and the mouth may feel dry.",
+   "source": {
+    "title": "Dehydration",
+    "url": "https://en.wikipedia.org/wiki/Dehydration",
+    "quote": "increased thirst, tiredness, decreased urine"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Increased urine output can cause fluid loss but is not the usual conserving response to it.",
+   "guidance": {
+    "title": "Dehydration - NHS",
+    "url": "https://www.nhs.uk/conditions/dehydration/"
+   }
+  },
+  {
+   "q": 23,
+   "question": "What is the purpose of a steam autoclave in a hospital?",
+   "answer": "sterilise heat-stable items by moist heat",
+   "rule": "A steam autoclave uses moist heat to sterilise compatible heat-stable items. Steam transfers heat efficiently to the load under controlled conditions.",
+   "source": {
+    "title": "Steam Sterilization - Infection Control - CDC",
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Drying linen or distilling water serves a different purpose, and heat-sensitive supplies require an approved alternative method."
+  },
+  {
+   "q": 24,
+   "question": "Which comfort measure suits an alert adult with uncomplicated fever who can drink and has no fluid restriction?",
+   "answer": "offer regular fluids and light clothing",
+   "rule": "Offer regular fluids and light clothing to help the person stay comfortable. Sweating increases fluid loss and light clothes allow excess heat to escape.",
+   "source": {
+    "title": "High temperature (fever) in adults - NHS",
+    "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Heavy blankets can trap heat, while routine cold immersion may cause shivering and additional discomfort."
+  },
+  {
+   "q": 25,
+   "question": "Which of the following best describes informed consent?",
+   "answer": "the patient freely agrees after understanding benefits, risks and alternatives",
+   "rule": "Consent must be voluntary, informed and given before the procedure. The patient needs an understandable explanation of benefits, material risks and alternatives, with an opportunity to ask questions.",
+   "source": {
+    "title": "Informed consent",
+    "url": "https://en.wikipedia.org/wiki/Informed_consent",
+    "quote": "a person must have sufficient information and understanding"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "A relative's signature cannot replace the voluntary decision of an adult who can decide independently.",
+   "guidance": {
+    "title": "SCOPE OF PRACTICE",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK610819/"
+   }
+  },
+  {
+   "q": 26,
+   "question": "The term 'nil by mouth' before surgery means the patient must",
+   "answer": "take nothing orally for the advised period",
+   "rule": "Nil by mouth means taking nothing orally during the specified period except what the clinical team explicitly permits. Fasting reduces the risk of stomach contents entering the lungs during anaesthesia.",
+   "source": {
+    "title": "Nothing by mouth",
+    "url": "https://en.wikipedia.org/wiki/Nothing_by_mouth",
+    "quote": "reason for npo instructions is the prevention of aspiration pneumonia"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Neither water nor regular tablets should be assumed permissible without checking instructions.",
+   "guidance": {
+    "title": "Having an operation (surgery) - Before surgery - NHS",
+    "url": "https://www.nhs.uk/tests-and-treatments/having-surgery/preparation/"
+   }
+  },
+  {
+   "q": 27,
+   "question": "Which observation is most important immediately after a blood transfusion begins?",
+   "answer": "vital signs and symptoms of a transfusion reaction",
+   "rule": "Monitor vital signs and ask about symptoms as the transfusion begins. Chills, breathing difficulty or a change from the baseline pulse and pressure may signal a reaction even after little blood has entered.",
+   "source": {
+    "title": "Monitoring and observation - Australian Red Cross Lifeblood",
+    "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/monitoring-observation"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Room temperature and linen counts cannot detect such changes."
+  },
+  {
+   "q": 28,
+   "question": "A dependent patient cannot bear weight. Which measure makes the planned transfer safer?",
+   "answer": "use a suitable mechanical lift with trained assistance",
+   "rule": "Use a suitable mechanical lift with trained assistance when the patient cannot bear weight. The equipment supports the load and reduces the chance of falling during transfer.",
+   "source": {
+    "title": "Worker Safety in Hospitals - Safe Patient Handling Equipment - Occupational Safety and Health Administration",
+    "url": "https://www.osha.gov/hospitals/patient-handling-equipment"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Twisting at the waist or lifting with extended arms increases strain on the nurse."
+  },
+  {
+   "q": 29,
+   "question": "Why provide frequent gentle mouth care near the end of life?",
+   "answer": "to relieve discomfort from a dry mouth",
+   "rule": "Gentle mouth care relieves discomfort from dryness near the end of life. Reduced drinking and breathing through the mouth can leave the lips and lining sore.",
+   "source": {
+    "title": "Care of dying adults in the",
+    "url": "https://www.nice.org.uk/guidance/ng31/resources/care-of-dying-adults-in-the-last-few-days-of-life-pdf-1837387324357#page=12"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Moistening them according to the person's wishes can improve comfort even when appetite does not return."
+  },
+  {
+   "q": 30,
+   "question": "An adult with severe diarrhoea and vomiting is hypotensive with a weak pulse and urine output of 15 ml per hour. What takes priority?",
+   "answer": "seek emergency help and restore circulating volume with IV fluid per protocol",
+   "rule": "Seek emergency help and restore circulating volume with intravenous fluids under protocol. Low pressure, a weak pulse and only 15 ml of urine per hour suggest inadequate organ perfusion.",
+   "source": {
+    "title": "Diarrhoeal disease",
+    "url": "https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-disease"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A detailed dietary history can wait because it cannot correct failing circulation."
+  },
+  {
+   "q": 31,
+   "question": "A blood pressure cuff is wrapped over a thick woollen sleeve. How should the nurse handle the reading?",
+   "answer": "repeat with the correct cuff on a bare arm",
+   "rule": "Repeat the measurement on a bare supported arm using the correct cuff size. Thick clothing can interfere with cuff fit and make the result unreliable.",
+   "source": {
+    "title": "Home Blood Pressure Monitoring - American Heart Association",
+    "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "The size and direction of any error are uncertain, so adding a fixed correction is unjustified."
+  },
+  {
+   "q": 32,
+   "question": "A ward estimates loose ice chips at half their measured volume. How much intake should be recorded for 200 ml of these chips?",
+   "answer": "100 ml",
+   "rule": "Record 100 ml of fluid intake. The ward's estimate allows for gaps between loose ice chips, so divide the measured 200 ml by two.",
+   "source": {
+    "title": "Chapter 5 Math Calculations",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK596732/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Counting the whole cup overstates intake under this convention, while recording zero ignores the water consumed."
+  },
+  {
+   "q": 33,
+   "question": "A patient is to receive 500 ml of fluid over four hours through a set that delivers 20 drops per millilitre. The drip rate per minute is about",
+   "answer": "42",
+   "rule": "The drip rate is about 42 drops per minute. Multiplying 500 ml by 20 drops per ml gives 10,000 drops. Four hours equal 240 minutes.",
+   "source": {
+    "title": "Chapter 5 Math Calculations",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK596732/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Divide the total drops by the minutes and round to a whole drop, since using hours directly gives the wrong unit."
+  },
+  {
+   "q": 34,
+   "question": "An unresponsive adult without trauma is breathing normally but saliva is pooling in the mouth. Help has been called. What should a trained nurse do?",
+   "answer": "position on the side, clear secretions as needed and monitor breathing",
+   "rule": "Position the patient on the side, clear secretions as required and monitor breathing continuously. Side positioning encourages saliva to drain while the patient cannot protect the airway reliably.",
+   "source": {
+    "title": "Chapter 22 Tracheostomy Care & Suctioning",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593189/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Giving oral fluids adds to aspiration risk, and waiting leaves pooled secretions in place."
+  },
+  {
+   "q": 35,
+   "question": "An adult has a temperature of 39.4 degrees Celsius and new confusion. What should the nurse do first?",
+   "answer": "assess vital signs and arrange urgent clinical review",
+   "rule": "Assess vital signs and arrange urgent clinical review because new confusion with fever may indicate serious illness. Check breathing, circulation and alertness while help arrives.",
+   "source": {
+    "title": "Dehydration - NHS",
+    "url": "https://www.nhs.uk/conditions/dehydration/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Waiting two hours or merely changing blankets risks missing deterioration that requires prompt treatment."
+  },
+  {
+   "q": 36,
+   "question": "A patient refuses a prescribed injection and says he does not understand why it is needed. The correct nursing action is to",
+   "answer": "respect the refusal, explain the purpose, document and notify the prescriber",
+   "rule": "Respect the refusal and explain why the injection was offered. Invite questions, document the patient's decision and notify the prescriber so alternatives can be discussed.",
+   "source": {
+    "title": "SCOPE OF PRACTICE",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK610819/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Giving the injection despite refusal disregards consent, while documentation alone leaves the concern unresolved."
+  },
+  {
+   "q": 37,
+   "question": "The nurse notices that a patient's recorded urine output has fallen from 60 ml to 20 ml per hour over six hours. The most useful immediate action is to",
+   "answer": "assess hydration, blood pressure and catheter drainage and report the fall",
+   "rule": "Assess hydration, blood pressure and catheter drainage and report the decline promptly. A kinked tube can mimic low urine production, while poor circulation can reduce kidney output.",
+   "source": {
+    "title": "Oliguria",
+    "url": "https://en.wikipedia.org/wiki/Oliguria",
+    "quote": "medical condition of low urine output"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Giving a diuretic or restricting fluid before assessment could worsen an underlying problem.",
+   "guidance": {
+    "title": "Recommendations - Acute kidney injury: prevention, detection and management - Guidance - NICE",
+    "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+   }
+  },
+  {
+   "q": 38,
+   "question": "Which measure may reduce venous stasis during bed rest if ankle movement is allowed and stockings are prescribed after assessment?",
+   "answer": "encourage ankle exercises and use correctly fitted compression stockings",
+   "rule": "Encourage permitted ankle exercises and use the prescribed stockings in the correct size. Calf muscle contractions help return blood towards the heart and graduated compression supports venous flow.",
+   "source": {
+    "title": "Recommendations - Venous thromboembolic diseases: diagnosis, management and thrombophilia testing - Guidance - NICE",
+    "url": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Firm massage cannot replace assessed prevention and may be unsafe if thrombosis is suspected."
+  },
+  {
+   "q": 39,
+   "question": "A nurse is asked only to witness an adult patient's signature on a consent form. What does that role involve?",
+   "answer": "verify identity and observe the patient sign voluntarily",
+   "rule": "Verify the patient's identity and witness the voluntary signature. If concerns about understanding arise, pause and refer questions to the clinician responsible for consent.",
+   "source": {
+    "title": "SCOPE OF PRACTICE",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK610819/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Witnessing does not transfer responsibility for judging surgical suitability or authorise signing on the patient's behalf."
+  },
+  {
+   "q": 40,
+   "question": "A patient has been in the same position for three hours. The heel is red but blanches under light pressure. What should the nurse do?",
+   "answer": "reposition and offload the heel, then document the finding",
+   "rule": "Reposition the patient, offload the heel and document the finding for reassessment. Blanchable redness fades with light pressure, whereas stage one pressure injury requires persistent non-blanchable redness of intact skin.",
+   "source": {
+    "title": "Pressure ulcer",
+    "url": "https://en.wikipedia.org/wiki/Pressure_ulcer",
+    "quote": "intact skin with non-blanchable redness of a localized area"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Massage or heat can damage vulnerable skin further.",
+   "guidance": {
+    "title": "Recommendations - Pressure ulcers: prevention and management - Guidance - NICE",
+    "url": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations"
+   }
+  },
+  {
+   "q": 41,
+   "question": "The nurse is preparing a sterile trolley and notices that a pack of gauze has a torn wrapper. The correct action is to",
+   "answer": "discard the pack and use another sterile one",
+   "rule": "Discard the compromised gauze pack and select another intact sterile pack. A torn wrapper breaks the protective barrier, so sterility can no longer be assured.",
+   "source": {
+    "title": "Sterilizing Practices - Infection Control - CDC",
+    "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Clean appearance cannot reveal contamination, and taping the tear cannot restore the original protection."
+  },
+  {
+   "q": 42,
+   "question": "A patient who has been vomiting repeatedly is ordered to have serum electrolytes checked. The nurse expects the report to show",
+   "answer": "low potassium and low chloride",
+   "rule": "Low potassium and low chloride are common after prolonged vomiting. Gastric fluid carries chloride out of the body, and volume depletion can increase potassium loss through the kidneys.",
+   "source": {
+    "title": "Hypokalemia",
+    "url": "https://en.wikipedia.org/wiki/Hypokalemia",
+    "quote": "vomiting, so potassium is also lost via aldosterone-mediated mechanisms"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "The exact concentrations require blood testing because compensation does not reliably prevent deficits.",
+   "guidance": {
+    "title": "Hypokalemia - Nephrology - MSD Manual Professional Edition",
+    "url": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia?autoredirectid=37387&ruleredirectid=741"
+   }
+  },
+  {
+   "q": 43,
+   "question": "An elderly patient is admitted with confusion that began over two days. The nurse's most important initial action is to",
+   "answer": "screen for infection, dehydration and a new medicine",
+   "rule": "Screen for infection, dehydration and recent medication changes during urgent assessment. Confusion developing over days suggests possible delirium and may have a treatable trigger.",
+   "source": {
+    "title": "Delirium: prevention, diagnosis and management in hospital and long-term care",
+    "url": "https://www.nice.org.uk/guidance/cg103/resources/delirium-prevention-diagnosis-and-management-35109327290821#page=6"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Assuming longstanding dementia or routinely sedating the patient can obscure deterioration and delay treatment."
+  },
+  {
+   "q": 44,
+   "question": "An adult with very little muscle mass needs an intramuscular injection. What guides safe selection of the site and needle?",
+   "answer": "assess muscle size, overlying tissue and the medicine's requirements",
+   "rule": "Assess muscle size, the tissue covering it and the requirements of the prescribed medicine. These guide selection of a suitable injection site and needle length.",
+   "source": {
+    "title": "Chapter 6: Vaccine Administration - Pink Book - CDC",
+    "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-6-vaccine-administration.html"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Automatically choosing the longest needle may reach bone, while a short needle may leave medicine outside the muscle."
+  },
+  {
+   "q": 45,
+   "question": "A patient due for surgery has been nil by mouth since midnight but is found eating biscuits at six in the morning. The nurse should",
+   "answer": "notify the anaesthesia and surgical teams promptly for reassessment",
+   "rule": "Notify the anaesthesia and surgical teams promptly, including what was eaten and when. Solid food changes the aspiration risk during anaesthesia, so the team must reassess timing.",
+   "source": {
+    "title": "Having an operation (surgery) - Before surgery - NHS",
+    "url": "https://www.nhs.uk/tests-and-treatments/having-surgery/preparation/"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A nurse cannot assume a one-hour delay makes proceeding safe or conceal the intake."
+  },
+  {
+   "q": 46,
+   "question": "The nurse finds a patient's intravenous cannula site swollen, cool and painful with fluid leaking around it. The correct action is to",
+   "answer": "stop the infusion, avoid flushing and follow the local leakage protocol",
+   "rule": "Stop the infusion and avoid flushing because swelling and leakage suggest fluid has entered surrounding tissue. Identify the infused substance and obtain prompt help under the local protocol.",
+   "source": {
+    "title": "4.3 **Management of Extravasation injury**",
+    "url": "https://www.royaldevon.nhs.uk/media/dgnlpvgi/foi-rdf1852-23-extravasation-injuries.pdf#page=39"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Immediate removal may prevent aspiration through the cannula, and flushing can spread the fluid."
+  },
+  {
+   "q": 47,
+   "question": "A dying patient's family asks the nurse whether they should tell him the diagnosis. The nurse's best response is to",
+   "answer": "ask what the patient himself has said he wants to know",
+   "rule": "Ask what the patient has said about wanting information and explore those preferences sensitively with the patient. Some people want full detail while others prefer limited information or family support.",
+   "source": {
+    "title": "Care of dying adults in the",
+    "url": "https://www.nice.org.uk/guidance/ng31/resources/care-of-dying-adults-in-the-last-few-days-of-life-pdf-1837387324357#page=12"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "A blanket rule either way takes the decision away from the person it concerns."
+  },
+  {
+   "q": 48,
+   "question": "After opioid analgesia a postoperative patient is unusually drowsy with pinpoint pupils and eight breaths per minute. What should the nurse suspect?",
+   "answer": "opioid-induced respiratory depression",
+   "rule": "Suspect opioid-induced respiratory depression because slowed breathing follows opioid exposure and occurs with marked drowsiness and small pupils. Call for emergency help and support breathing according to protocol.",
+   "source": {
+    "title": "Opioid overdose",
+    "url": "https://en.wikipedia.org/wiki/Opioid_overdose",
+    "quote": "respiratory depression, small pupils, unconsciousness"
+   },
+   "verdict": "confirmed_by_article",
+   "note": "Treating these findings as ordinary sleep could allow breathing to stop.",
+   "guidance": {
+    "title": "Save a Life from Prescription Opioid Overdose - Rx Awareness - CDC",
+    "url": "https://www.cdc.gov/rx-awareness/prevent/"
+   }
+  },
+  {
+   "q": 49,
+   "question": "During an assisted transfer using a slide sheet, which posture helps reduce back strain?",
+   "answer": "stay close, bend the knees and maintain a neutral spine",
+   "rule": "Stay close to the patient, bend the knees and maintain a neutral spine during the assisted slide. Keeping the load near reduces leverage on the lower back.",
+   "source": {
+    "title": "Worker Safety in Hospitals - Safe Patient Handling Equipment - Occupational Safety and Health Administration",
+    "url": "https://www.osha.gov/hospitals/patient-handling-equipment"
+   },
+   "verdict": "confirmed_by_rule",
+   "note": "Reaching across the bed or twisting under load increases strain even with a slide sheet."
+  }
+ ]
+}

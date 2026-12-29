@@ -715,6 +715,7 @@ Ledger entry shape:
 | 1200 | `dhs-dme-technical/technical-science/chemistry/acids-bases-salts/question-001.json` | 31 | 9 | 19 | 31 | 0 | PASS | OK 31/31 | `report-batch-1200.md` |
 | 1220 | `dhs-dme-technical/technical-science/nursing-paramedical/community-health-nursing/question-001.json` | 50 | 8 | 14 | 50 | 0 | PASS | OK 50/50 | `report-batch-1220.md` |
 | 1221 | `dhs-dme-technical/technical-science/nursing-paramedical/first-aid-emergency/question-001.json` | 50 | 13 | 20 | 50 | 0 | PASS | OK 50/50 | `report-batch-1221.md` |
+| 1222 | `dhs-dme-technical/technical-science/nursing-paramedical/fundamentals-nursing/question-001.json` | 50 | 11 | 16 | 50 | 0 | PASS | OK 50/50 | `report-batch-1222.md` |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.

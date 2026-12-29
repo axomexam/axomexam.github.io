@@ -371,7 +371,8 @@ duplicate option, language and layout defects.
 | 1219 | networking-internet | 50 | 0 | 0 | 23 | 0 |
 | 1220 | community-health-nursing | 50 | 8 | 0 | 50 | 64 |
 | 1221 | first-aid-emergency | 50 | 13 | 0 | 50 | 70 |
-| **total** | **363 batches** | **42493** | **385** | **478** | **40820** | **39817** |
+| 1222 | fundamentals-nursing | 50 | 11 | 0 | 50 | 66 |
+| **total** | **364 batches** | **42543** | **396** | **478** | **40870** | **39883** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -3883,4 +3884,38 @@ Source check: 13 of 50 confirmed on an article.
 | 32 | wording | 1 | Replaced an ambiguous confused patient scenario with safe swallowing. | Give fast-acting oral glucose and recheck after fifteen minutes. This alert adult can swallow safely, so oral treatment can correct the low reading qu |
 | 33 | wording | 1 | Distinguished dry removal from substance-specific rinsing. | Gently brush away loose dry powder before rinsing as directed for this product. Removing bulk material reduces the amount that can dissolve and spread |
 | 34 | wording | 1 | Protected responders and prioritised respiration. | Support breathing, remove contamination safely and prepare atropine under emergency protocol. Excess secretions can obstruct breathing, while contamin |
+
+## Batch 1222 — fundamentals-nursing (50 q)
+Source check: 20 of 50 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_revision | 50 | Short or incomplete teaching detail | Expanded reasoning in both languages |
+| 2 | factual_error | 1 | Upright positioning was treated as universal bronchial drainage. | Fowler's position elevates the upper body so the chest can expand more easily. It may reduce the effort of breathing in an alert patient. |
+| 3 | factual_error | 1 | Rapid delivery was conflated with onset for every drug. | Intravenous administration delivers a medicine directly into a vein. It bypasses absorption across the digestive tract or tissues beneath the skin, al |
+| 4 | factual_error | 1 | A universal two-hour schedule replaced risk assessment. | Individualise repositioning according to mobility, skin findings, pressure risk and the support surface. Document the plan and review how the skin res |
+| 5 | factual_error | 1 | A single reading was called a normal range. | Write the pressure as 120/80 mm Hg. The first number is the systolic pressure during contraction and the second is the diastolic pressure between beat |
+| 6 | factual_error | 1 | A fluid chart alone cannot establish electrolyte balance. | A fluid balance chart compares measured intake with measured losses over the same period. Include drinks and intravenous fluids as input and urine as  |
+| 7 | factual_error | 1 | The direction of clothing-related measurement error was assumed. | Repeat the measurement on a bare supported arm using the correct cuff size. Thick clothing can interfere with cuff fit and make the result unreliable. |
+| 8 | factual_error | 1 | Fever was mislabelled hyperpyrexia and routine sponging took priority. | Assess vital signs and arrange urgent clinical review because new confusion with fever may indicate serious illness. Check breathing, circulation and  |
+| 9 | factual_error | 1 | Blanchable redness was called stage one. | Reposition the patient, offload the heel and document the finding for reassessment. Blanchable redness fades with light pressure, whereas stage one pr |
+| 10 | factual_error | 1 | The explanation overstated gastric potassium content and ignored renal losses. | Low potassium and low chloride are common after prolonged vomiting. Gastric fluid carries chloride out of the body, and volume depletion can increase  |
+| 11 | factual_error | 1 | Bunching muscle and using a standard needle was treated as universally safe. | Assess muscle size, the tissue covering it and the requirements of the prescribed medicine. These guide selection of a suitable injection site and nee |
+| 12 | factual_error | 1 | Mandatory immediate removal could preclude management through the existing cannula. | Stop the infusion and avoid flushing because swelling and leakage suggest fluid has entered surrounding tissue. Identify the infused substance and obt |
+| 13 | duplicate_fact | 1 | Repeated lifting posture at 49 and ignored equipment. | Use a suitable mechanical lift with trained assistance when the patient cannot bear weight. The equipment supports the load and reduces the chance of  |
+| 14 | wording | 1 | Specified the supine position. | The sacrum is a bony prominence near the base of the spine that bears weight in a supine patient. Sustained pressure there can injure underlying tissu |
+| 15 | wording | 1 | Preserved consent while avoiding altered breathing. | Observe quietly while finishing the pulse check after obtaining consent. Each rise and fall of the chest represents one breath. |
+| 16 | wording | 1 | Limited signature question to written elective consent. | Verify that valid informed consent is documented and signed for the planned procedure. Check the patient's identity and the operation named on the for |
+| 17 | wording | 1 | Restricted options to sodium chloride to avoid glucose ambiguity. | Sodium chloride at 0.9 per cent is approximately isotonic with plasma. It causes little immediate change in red cell volume under ordinary conditions. |
+| 18 | wording | 1 | Qualified trained pulse check. | The carotid artery provides a central pulse site in the neck. A trained clinician checks breathing and pulse promptly and begins CPR if breathing is a |
+| 19 | wording | 1 | Distinguished assessment from evaluation in Assamese. | Assessment gathers the data on which every later step depends. A nurse asks about symptoms, observes the patient and records measurements to identify  |
+| 20 | wording | 1 | Specified unrestricted intake. | Offer regular fluids and light clothing to help the person stay comfortable. Sweating increases fluid loss and light clothes allow excess heat to esca |
+| 21 | wording | 1 | Included clinical symptoms. | Monitor vital signs and ask about symptoms as the transfusion begins. Chills, breathing difficulty or a change from the baseline pulse and pressure ma |
+| 22 | wording | 1 | Clarified unstable circulation. | Seek emergency help and restore circulating volume with intravenous fluids under protocol. Low pressure, a weak pulse and only 15 ml of urine per hour |
+| 23 | wording | 1 | Made the half-volume estimate an explicit chart convention. | Record 100 ml of fluid intake. The ward's estimate allows for gaps between loose ice chips, so divide the measured 200 ml by two. |
+| 24 | wording | 1 | Specified spontaneous normal breathing and no trauma. | Position the patient on the side, clear secretions as required and monitor breathing continuously. Side positioning encourages saliva to drain while t |
+| 25 | wording | 1 | Limited prophylaxis to assessed patients. | Encourage permitted ankle exercises and use the prescribed stockings in the correct size. Calf muscle contractions help return blood towards the heart |
+| 26 | wording | 1 | Scoped the signature witness role. | Verify the patient's identity and witness the voluntary signature. If concerns about understanding arise, pause and refer questions to the clinician r |
+| 27 | wording | 1 | Left timing to anaesthesia team. | Notify the anaesthesia and surgical teams promptly, including what was eaten and when. Solid food changes the aspiration risk during anaesthesia, so t |
+| 28 | wording | 1 | Specified exposure and avoided inferring a dosing error. | Suspect opioid-induced respiratory depression because slowed breathing follows opioid exposure and occurs with marked drowsiness and small pupils. Cal |
 
