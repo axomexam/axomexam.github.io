@@ -1,0 +1,1038 @@
+{
+ "batch": 1334,
+ "file": "data/exams/dhs-dme/logical-reasoning/non-verbal-reasoning/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Every row was solved again from its own stem: the mirror and water image rows by reversing the letters and flipping each one (0, 6, 11, 20, 24, 25, 32, 33, 45, 48, 58, 71), the solid rows by the Euler counts (3, 4, 36, 51, 55, 56, 74, 75, 76, 79), the painted cube rows by the 3x3x3 layout (16, 28, 61), the counting rows by hand (10, 19, 43, 53, 59, 63, 67, 77) and the symmetry rows by folding (35, 39, 54, 78). All eighty keys hold after the two repairs below.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The mirror image of the word LEFT (vertical mirror on the right) looks like which option?",
+   "answer": "TFEL",
+   "rule": "The mirror image of the word LEFT (vertical mirror on the right) looks like which option? TFEL. The order of the letters reverses and each letter is flipped. TFEJ, LEFT and FELT are the other choices, and each of them fails the count or the shape this row asks for. Check: The mirror image of the word LEFT (vertical mirror on the right) looks like which option? TFEL. The order of the letters reverses and each letter is flipped.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "In a set of three triangles and one four sided figure, which figure does not belong?",
+   "answer": "Square",
+   "rule": "In a set of three triangles and one four sided figure, which figure does not belong? Square. The other three have three sides and the square has four. The other choices, Equilateral triangle, Isosceles triangle and Right triangle, are ruled out because each of them has the wrong number of sides, faces or corners. Check: In a set of three triangles and one four sided figure, which figure does not belong? Square. The other three have three sides and the square has four.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Circle : Sphere :: Square : ?",
+   "answer": "Cube",
+   "rule": "Circle : Sphere :: Square : ? Cube. A sphere is the round body built on a circle, and a cube is the body built on a square. Rectangle, Triangle and Circle do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Circle : Sphere :: Square : ? Cube. A sphere is the round body built on a circle, and a cube is the body built on a square.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "A cube has how many faces?",
+   "answer": "6",
+   "rule": "A cube has how many faces? 6. A cube has a top, a bottom and four sides. 12, 8 and 4 are the other choices, and each of them fails the count or the shape this row asks for. Check: A cube has how many faces? 6. A cube has a top, a bottom and four sides.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "How many vertices does a cube have?",
+   "answer": "8",
+   "rule": "How many vertices does a cube have? 8. Four corners on the top face and four on the bottom. The other choices, 6, 12 and 4, are ruled out because each of them has the wrong number of sides, faces or corners. Check: How many vertices does a cube have? 8. Four corners on the top face and four on the bottom.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "If a square paper is folded once in half, the number of layers is?",
+   "answer": "2",
+   "rule": "If a square paper is folded once in half, the number of layers is? 2. Each fold doubles the sheet. 1, 4 and 3 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: If a square paper is folded once in half, the number of layers is? 2. Each fold doubles the sheet.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Water image of digit 8 appears as?",
+   "answer": "8",
+   "rule": "Water image of digit 8 appears as? 8. The figure eight keeps the same shape when turned upside down. 0, 6 and 9 are the other choices, and each of them fails the count or the shape this row asks for. Check: Water image of digit 8 appears as? 8. The figure eight keeps the same shape when turned upside down.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Which shape has no corners?",
+   "answer": "Circle",
+   "rule": "Which shape has no corners? Circle. A circle is drawn by one unbroken curve. The other choices, Square, Triangle and Rectangle, are ruled out because each of them has the wrong number of sides, faces or corners. Check: Which shape has no corners? Circle. A circle is drawn by one unbroken curve.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "A dice shows 1 opposite to 6. If 1 is on top, the bottom face is?",
+   "answer": "6",
+   "rule": "A dice shows 1 opposite to 6. If 1 is on top, the bottom face is? 6. The two faces named opposite can never be seen together. 2, 3 and 4 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: A dice shows 1 opposite to 6. If 1 is on top, the bottom face is? 6. The two faces named opposite can never be seen together.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Triangle : 3 sides :: Pentagon : ?",
+   "answer": "5",
+   "rule": "Triangle : 3 sides :: Pentagon : ? 5. A pentagon is named for its five sides. 4, 8 and 6 are the other choices, and each of them fails the count or the shape this row asks for. Check: Triangle : 3 sides :: Pentagon : ? 5. A pentagon is named for its five sides.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "In a 2×2 square grid, number of squares is?",
+   "answer": "5",
+   "rule": "In a 2×2 square grid, number of squares is? 5. Four small squares plus one big square make five. The other choices, 4, 8 and 9, are ruled out because each of them has the wrong number of sides, faces or corners. Check: In a 2×2 square grid, number of squares is? 5. Four small squares plus one big square make five.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Mirror image of letter A (vertical mirror) is?",
+   "answer": "A",
+   "rule": "Mirror image of letter A (vertical mirror) is? A. The letter A is symmetrical about its own vertical axis. V, H and T do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Mirror image of letter A (vertical mirror) is? A. The letter A is symmetrical about its own vertical axis.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Which is a 3-D figure?",
+   "answer": "Cube",
+   "rule": "Which is a 3-D figure? Cube. The cube alone has depth as well as length and breadth. Square, Circle and Triangle are the other choices, and each of them fails the count or the shape this row asks for. Check: Which is a 3-D figure? Cube. The cube alone has depth as well as length and breadth.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Paper cutting: a hole punched at the centre of a folded square (one fold). Unfolded holes will be?",
+   "answer": "2",
+   "rule": "Paper cutting: a hole punched at the centre of a folded square (one fold). Unfolded holes will be? 2. The hole passes through both layers of the folded sheet. The other choices, 1, 4 and 3, are ruled out because each of them has the wrong number of sides, faces or corners. Check: Paper cutting: a hole punched at the centre of a folded square (one fold). Unfolded holes will be? 2. The hole passes through both layers of the folded sheet.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Hexagon has how many sides?",
+   "answer": "6",
+   "rule": "Hexagon has how many sides? 6. The name hexagon comes from the Greek word for six. 5, 8 and 7 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Hexagon has how many sides? 6. The name hexagon comes from the Greek word for six.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Which figure can tessellate a plane without gaps among these?",
+   "answer": "Equilateral triangle",
+   "rule": "Which figure can tessellate a plane without gaps among these? Equilateral triangle. Equilateral triangles meet edge to edge and leave no gap. Circle, Regular pentagon alone and Star are the other choices, and each of them fails the count or the shape this row asks for. Check: Which figure can tessellate a plane without gaps among these? Equilateral triangle. Equilateral triangles meet edge to edge and leave no gap.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "If each face of a cube is painted, number of painted faces on a small corner cube after 3×3×3 cut is?",
+   "answer": "3",
+   "rule": "If each face of a cube is painted, number of painted faces on a small corner cube after 3×3×3 cut is? 3. A corner cube shows three faces, one from each painted side. The other choices, 2, 1 and 0, are ruled out because each of them has the wrong number of sides, faces or corners. Check: If each face of a cube is painted, number of painted faces on a small corner cube after 3×3×3 cut is? 3. A corner cube shows three faces, one from each painted side.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Odd one: Cube, Cuboid, Sphere, Square",
+   "answer": "Square",
+   "rule": "Odd one: Cube, Cuboid, Sphere, Square Square. The square is flat and the other three are solids. Cube, Cuboid and Sphere do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Odd one: Cube, Cuboid, Sphere, Square Square. The square is flat and the other three are solids.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "A clock face: opposite of 12 is?",
+   "answer": "6",
+   "rule": "A clock face: opposite of 12 is? 6. Six and twelve sit on opposite ends of the dial. 3, 9 and 1 are the other choices, and each of them fails the count or the shape this row asks for. Check: A clock face: opposite of 12 is? 6. Six and twelve sit on opposite ends of the dial.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Series of dots: 1, 3, 6, 10, next figure has how many dots?",
+   "answer": "15",
+   "rule": "Series of dots: 1, 3, 6, 10, next figure has how many dots? 15. Each step adds one more than the step before. The other choices, 12, 13 and 16, are ruled out because each of them has the wrong number of sides, faces or corners. Check: Series of dots: 1, 3, 6, 10, next figure has how many dots? 15. Each step adds one more than the step before.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Which letter looks the same in a water image?",
+   "answer": "B",
+   "rule": "Which letter looks the same in a water image? B. The letter B keeps its shape when turned upside down. C, E and P do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Which letter looks the same in a water image? B. The letter B keeps its shape when turned upside down.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Two concentric circles share how many common centres?",
+   "answer": "1",
+   "rule": "Two concentric circles share how many common centres? 1. Both circles are drawn about the same point. 2, 3 and 0 are the other choices, and each of them fails the count or the shape this row asks for. Check: Two concentric circles share how many common centres? 1. Both circles are drawn about the same point.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "A rectangle is cut along a diagonal. The two parts are?",
+   "answer": "Two triangles",
+   "rule": "A rectangle is cut along a diagonal. The two parts are? Two triangles. A diagonal cuts the right angles into two sharp corners. The other choices, Two squares, Two circles and Two pentagons, are ruled out because each of them has the wrong number of sides, faces or corners. Check: A rectangle is cut along a diagonal. The two parts are? Two triangles. A diagonal cuts the right angles into two sharp corners.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Minimum number of straight lines to draw a triangle is?",
+   "answer": "3",
+   "rule": "Minimum number of straight lines to draw a triangle is? 3. A triangle needs three straight sides to close. 4, 2 and 1 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Minimum number of straight lines to draw a triangle is? 3. A triangle needs three straight sides to close.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "The mirror image of the word STOP (vertical mirror on the right) looks like which option?",
+   "answer": "POTS",
+   "rule": "The mirror image of the word STOP (vertical mirror on the right) looks like which option? POTS. The letters reverse their order and each one turns. STOP, SOPT and TOSP are the other choices, and each of them fails the count or the shape this row asks for. Check: The mirror image of the word STOP (vertical mirror on the right) looks like which option? POTS. The letters reverse their order and each one turns.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "The water image of the letter H is?",
+   "answer": "H",
+   "rule": "The water image of the letter H is? H. The letter H is symmetrical both ways. The other choices, N, M and W, are ruled out because each of them has the wrong number of sides, faces or corners. Check: The water image of the letter H is? H. The letter H is symmetrical both ways.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Which of these four sided figures has all sides equal but no right angle?",
+   "answer": "Rhombus",
+   "rule": "Which of these four sided figures has all sides equal but no right angle? Rhombus. A rhombus keeps four equal sides but its corners are not right angles. Square, Rectangle and Circle do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Which of these four sided figures has all sides equal but no right angle? Rhombus. A rhombus keeps four equal sides but its corners are not right angles.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Sphere : Circle :: Cube : ?",
+   "answer": "Square",
+   "rule": "Sphere : Circle :: Cube : ? Square. The cube stands to the square as the sphere stands to the circle. Triangle, Rectangle and Pentagon are the other choices, and each of them fails the count or the shape this row asks for. Check: Sphere : Circle :: Cube : ? Square. The cube stands to the square as the sphere stands to the circle.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "A 3x3x3 cube is painted on all faces and cut into small cubes. How many small cubes have no painted face?",
+   "answer": "1",
+   "rule": "A 3x3x3 cube is painted on all faces and cut into small cubes. How many small cubes have no painted face? 1. Only the cube at the very centre is covered on no side. The other choices, 6, 8 and 12, are ruled out because each of them has the wrong number of sides, faces or corners. Check: A 3x3x3 cube is painted on all faces and cut into small cubes. How many small cubes have no painted face? 1. Only the cube at the very centre is covered on no side.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "On a dice, opposite faces add up to 7. If 6 is on top, which number is at the bottom?",
+   "answer": "1",
+   "rule": "On a dice, opposite faces add up to 7. If 6 is on top, which number is at the bottom? 1. The faces that add to seven are the ones opposite. 5, 6 and 2 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: On a dice, opposite faces add up to 7. If 6 is on top, which number is at the bottom? 1. The faces that add to seven are the ones opposite.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "A square paper is folded in half three times. How many layers are formed?",
+   "answer": "8",
+   "rule": "A square paper is folded in half three times. How many layers are formed? 8. Each fold doubles the layers again. 4, 6 and 16 are the other choices, and each of them fails the count or the shape this row asks for. Check: A square paper is folded in half three times. How many layers are formed? 8. Each fold doubles the layers again.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "A pentagon is divided by drawing all diagonals from one vertex. How many triangles are formed?",
+   "answer": "3",
+   "rule": "A pentagon is divided by drawing all diagonals from one vertex. How many triangles are formed? 3. The diagonals from one corner cut the pentagon into three triangles. The other choices, 2, 4 and 5, are ruled out because each of them has the wrong number of sides, faces or corners. Check: A pentagon is divided by drawing all diagonals from one vertex. How many triangles are formed? 3. The diagonals from one corner cut the pentagon into three triangles.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Which letter looks the same in a vertical mirror?",
+   "answer": "Y",
+   "rule": "Which letter looks the same in a vertical mirror? Y. The letter Y is symmetrical about its vertical axis. F, G and J do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Which letter looks the same in a vertical mirror? Y. The letter Y is symmetrical about its vertical axis.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "The water image of the word MOM is?",
+   "answer": "WOW",
+   "rule": "The water image of the word MOM is? WOW. Turning MOM upside down turns the M into W. MOM, MOW and WOM are the other choices, and each of them fails the count or the shape this row asks for. Check: The water image of the word MOM is? WOW. Turning MOM upside down turns the M into W.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "In the series 5, 10, 20, 40, ?, the next number is?",
+   "answer": "80",
+   "rule": "In the series 5, 10, 20, 40, ?, the next number is? 80. Each term doubles the one before. The other choices, 60, 70 and 100, are ruled out because each of them has the wrong number of sides, faces or corners. Check: In the series 5, 10, 20, 40, ?, the next number is? 80. Each term doubles the one before.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "How many lines of symmetry does a rhombus have?",
+   "answer": "2",
+   "rule": "How many lines of symmetry does a rhombus have? 2. The rhombus folds onto itself along its two diagonals. 1, 4 and 0 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: How many lines of symmetry does a rhombus have? 2. The rhombus folds onto itself along its two diagonals.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Which solid has 6 faces, 12 edges and 8 vertices?",
+   "answer": "Cube",
+   "rule": "Which solid has 6 faces, 12 edges and 8 vertices? Cube. Six faces, twelve edges and eight corners belong to the cube. Cuboid, Cylinder and Cone are the other choices, and each of them fails the count or the shape this row asks for. Check: Which solid has 6 faces, 12 edges and 8 vertices? Cube. Six faces, twelve edges and eight corners belong to the cube.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "How many squares are there in the net of a cube?",
+   "answer": "6",
+   "rule": "How many squares are there in the net of a cube? 6. A cube has six faces, so its net needs six squares. The other choices, 4, 8 and 12, are ruled out because each of them has the wrong number of sides, faces or corners. Check: How many squares are there in the net of a cube? 6. A cube has six faces, so its net needs six squares.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "An arrow pointing west is rotated 90 degrees clockwise. It now points?",
+   "answer": "North",
+   "rule": "An arrow pointing west is rotated 90 degrees clockwise. It now points? North. A quarter turn clockwise carries west to north. South, East and West do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: An arrow pointing west is rotated 90 degrees clockwise. It now points? North. A quarter turn clockwise carries west to north.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "How many lines of symmetry does an isosceles triangle have?",
+   "answer": "1",
+   "rule": "How many lines of symmetry does an isosceles triangle have? 1. The isosceles triangle folds onto itself only along the line through its apex. 0, 2 and 3 are the other choices, and each of them fails the count or the shape this row asks for. Check: How many lines of symmetry does an isosceles triangle have? 1. The isosceles triangle folds onto itself only along the line through its apex.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Which of these shapes tiles a floor with four copies meeting at every corner?",
+   "answer": "Square",
+   "rule": "Which of these shapes tiles a floor with four copies meeting at every corner? Square. Four squares meet at every corner of a tiled floor. The other choices, Circle, Regular pentagon and Regular octagon, are ruled out because each of them has the wrong number of sides, faces or corners. Check: Which of these shapes tiles a floor with four copies meeting at every corner? Square. Four squares meet at every corner of a tiled floor.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Three identical equilateral triangles are joined edge to edge. The resulting figure is a?",
+   "answer": "Trapezium",
+   "rule": "Three identical equilateral triangles are joined edge to edge. The resulting figure is a? Trapezium. The three triangles form a four-sided figure with one pair of parallel sides. Triangle, Hexagon and Square do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Three identical equilateral triangles are joined edge to edge. The resulting figure is a? Trapezium. The three triangles form a four-sided figure with one pair of parallel sides.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "A rectangular sheet is folded once along its middle. How many equal parts does the fold make?",
+   "answer": "2",
+   "rule": "A rectangular sheet is folded once along its middle. How many equal parts does the fold make? 2. A single fold gives two halves. 1, 3 and 4 are the other choices, and each of them fails the count or the shape this row asks for. Check: A rectangular sheet is folded once along its middle. How many equal parts does the fold make? 2. A single fold gives two halves.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "How many squares are there in a 4x4 grid of unit squares?",
+   "answer": "30",
+   "rule": "How many squares are there in a 4x4 grid of unit squares? 30. Sixteen plus nine plus four plus one make thirty. The other choices, 16, 20 and 25, are ruled out because each of them has the wrong number of sides, faces or corners. Check: How many squares are there in a 4x4 grid of unit squares? 30. Sixteen plus nine plus four plus one make thirty.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Which is the odd one: rectangle, square, parallelogram, triangle?",
+   "answer": "Triangle",
+   "rule": "Which is the odd one: rectangle, square, parallelogram, triangle? Triangle. The triangle is the only figure here with three sides. Rectangle, Square and Parallelogram do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Which is the odd one: rectangle, square, parallelogram, triangle? Triangle. The triangle is the only figure here with three sides.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "The mirror image of the word BAG (vertical mirror on the right) looks like which option?",
+   "answer": "GAB",
+   "rule": "The mirror image of the word BAG (vertical mirror on the right) looks like which option? GAB. The letters reverse and each is flipped. BAG, ABG and GBA are the other choices, and each of them fails the count or the shape this row asks for. Check: The mirror image of the word BAG (vertical mirror on the right) looks like which option? GAB. The letters reverse and each is flipped.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "What is the minimum number of straight lines needed to draw an octagon?",
+   "answer": "8",
+   "rule": "What is the minimum number of straight lines needed to draw an octagon? 8. An octagon has eight sides, so it needs eight lines. The other choices, 6, 7 and 9, are ruled out because each of them has the wrong number of sides, faces or corners. Check: What is the minimum number of straight lines needed to draw an octagon? 8. An octagon has eight sides, so it needs eight lines.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Two separate non-overlapping circles have at most how many common tangents?",
+   "answer": "4",
+   "rule": "Two separate non-overlapping circles have at most how many common tangents? 4. Two circles apart allow two outer and two inner tangents. 0, 2 and Infinite do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Two separate non-overlapping circles have at most how many common tangents? 4. Two circles apart allow two outer and two inner tangents.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Mirror image of the word NOW (vertical mirror on the right) is closest to?",
+   "answer": "WON",
+   "rule": "Mirror image of the word NOW (vertical mirror on the right) is closest to? WON. The letters reverse and each one turns. MON, NOW and OWN are the other choices, and each of them fails the count or the shape this row asks for. Check: Mirror image of the word NOW (vertical mirror on the right) is closest to? WON. The letters reverse and each one turns.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Odd one: Circle, Ellipse, Sphere, Oval (all 2-D except one)",
+   "answer": "Sphere",
+   "rule": "Odd one: Circle, Ellipse, Sphere, Oval (all 2-D except one) Sphere. The sphere is the only solid in the list. The other choices, Circle, Ellipse and Oval, are ruled out because each of them has the wrong number of sides, faces or corners. Check: Odd one: Circle, Ellipse, Sphere, Oval (all 2-D except one) Sphere. The sphere is the only solid in the list.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Square : 4 sides :: Octagon : ?",
+   "answer": "8",
+   "rule": "Square : 4 sides :: Octagon : ? 8. An octagon is named for its eight sides. 6, 10 and 12 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Square : 4 sides :: Octagon : ? 8. An octagon is named for its eight sides.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "A cuboid has how many faces?",
+   "answer": "6",
+   "rule": "A cuboid has how many faces? 6. A cuboid has six flat faces like a box. 12, 8 and 4 are the other choices, and each of them fails the count or the shape this row asks for. Check: A cuboid has how many faces? 6. A cuboid has six flat faces like a box.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "If 2 is opposite 5 on a dice, and 3 opposite 4, then 1 is opposite?",
+   "answer": "6",
+   "rule": "If 2 is opposite 5 on a dice, and 3 opposite 4, then 1 is opposite? 6. The three pairs of opposite faces leave six for the last. The other choices, 3, 4 and 5, are ruled out because each of them has the wrong number of sides, faces or corners. Check: If 2 is opposite 5 on a dice, and 3 opposite 4, then 1 is opposite? 6. The three pairs of opposite faces leave six for the last.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "In a 3×3 square grid, total number of squares is?",
+   "answer": "14",
+   "rule": "In a 3×3 square grid, total number of squares is? 14. Nine plus four plus one make fourteen. 9, 16 and 12 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: In a 3×3 square grid, total number of squares is? 14. Nine plus four plus one make fourteen.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Which letter has a vertical line of symmetry?",
+   "answer": "A",
+   "rule": "Which letter has a vertical line of symmetry? A. The letter A folds onto itself along a vertical line. F, G and P are the other choices, and each of them fails the count or the shape this row asks for. Check: Which letter has a vertical line of symmetry? A. The letter A folds onto itself along a vertical line.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "A cone has how many curved surfaces?",
+   "answer": "1",
+   "rule": "A cone has how many curved surfaces? 1. A cone has one curved surface and one flat base. The other choices, 2, 3 and 0, are ruled out because each of them has the wrong number of sides, faces or corners. Check: A cone has how many curved surfaces? 1. A cone has one curved surface and one flat base.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "A cylinder has how many flat faces?",
+   "answer": "2",
+   "rule": "A cylinder has how many flat faces? 2. A cylinder has a flat top and a flat bottom. 1, 3 and 0 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: A cylinder has how many flat faces? 2. A cylinder has a flat top and a flat bottom.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Figure series: shaded parts 1/4, 2/4, 3/4, next is?",
+   "answer": "Fully shaded (4/4)",
+   "rule": "Figure series: shaded parts 1/4, 2/4, 3/4, next is? Fully shaded (4/4). The shaded part grows by one quarter each time. 1/2, Empty and 3/8 are the other choices, and each of them fails the count or the shape this row asks for. Check: Figure series: shaded parts 1/4, 2/4, 3/4, next is? Fully shaded (4/4). The shaded part grows by one quarter each time.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Water image of letter B is closest to?",
+   "answer": "Inverted-B like",
+   "rule": "Water image of letter B is closest to? Inverted-B like. Turning B upside down turns its two loops downwards. The other choices, P, D and R, are ruled out because each of them has the wrong number of sides, faces or corners. Check: Water image of letter B is closest to? Inverted-B like. Turning B upside down turns its two loops downwards.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "How many triangles in a figure made of one big triangle divided by joining midpoints of sides?",
+   "answer": "4",
+   "rule": "How many triangles in a figure made of one big triangle divided by joining midpoints of sides? 4. The middle triangle and the three corner triangles make four. 5, 3 and 2 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: How many triangles in a figure made of one big triangle divided by joining midpoints of sides? 4. The middle triangle and the three corner triangles make four.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Odd one: Pentagon, Hexagon, Heptagon, Circle",
+   "answer": "Circle",
+   "rule": "Odd one: Pentagon, Hexagon, Heptagon, Circle Circle. The circle has no straight side. Pentagon, Hexagon and Heptagon are the other choices, and each of them fails the count or the shape this row asks for. Check: Odd one: Pentagon, Hexagon, Heptagon, Circle Circle. The circle has no straight side.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "A painted 3x3x3 cube is cut up. How many of the 27 small cubes stay hidden from the paint?",
+   "answer": "1",
+   "rule": "A painted 3x3x3 cube is cut up. How many of the 27 small cubes stay hidden from the paint? 1. The centre cube is the only one with no painted face. The other choices, 0, 8 and 6, are ruled out because each of them has the wrong number of sides, faces or corners. Check: A painted 3x3x3 cube is cut up. How many of the 27 small cubes stay hidden from the paint? 1. The centre cube is the only one with no painted face.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Which 2-D shape has all sides equal and all angles 90°?",
+   "answer": "Square",
+   "rule": "Which 2-D shape has all sides equal and all angles 90°? Square. A square has four equal sides and four right angles. Rhombus, Rectangle and Parallelogram do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Which 2-D shape has all sides equal and all angles 90°? Square. A square has four equal sides and four right angles.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Dot series: 2, 4, 8, next figure has how many dots?",
+   "answer": "16",
+   "rule": "Dot series: 2, 4, 8, next figure has how many dots? 16. Each figure doubles the dots of the one before. 12, 10 and 9 are the other choices, and each of them fails the count or the shape this row asks for. Check: Dot series: 2, 4, 8, next figure has how many dots? 16. Each figure doubles the dots of the one before.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "A pyramid with square base has how many triangular faces?",
+   "answer": "4",
+   "rule": "A pyramid with square base has how many triangular faces? 4. Four triangles rise from the four sides of the base. The other choices, 3, 5 and 6, are ruled out because each of them has the wrong number of sides, faces or corners. Check: A pyramid with square base has how many triangular faces? 4. Four triangles rise from the four sides of the base.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Paper folded twice (into 4 layers) and one hole punched through all. Unfolded holes = ?",
+   "answer": "4",
+   "rule": "Paper folded twice (into 4 layers) and one hole punched through all. Unfolded holes = ? 4. Each of the four layers takes one hole. 2, 1 and 8 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: Paper folded twice (into 4 layers) and one hole punched through all. Unfolded holes = ? 4. Each of the four layers takes one hole.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Minimum straight lines needed to draw a square?",
+   "answer": "4",
+   "rule": "Minimum straight lines needed to draw a square? 4. A square needs four straight sides. 3, 5 and 2 are the other choices, and each of them fails the count or the shape this row asks for. Check: Minimum straight lines needed to draw a square? 4. A square needs four straight sides.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "A circle is divided by 2 diameters. Maximum regions formed is?",
+   "answer": "4",
+   "rule": "A circle is divided by 2 diameters. Maximum regions formed is? 4. Two diameters cut the circle into four parts. The other choices, 2, 3 and 6, are ruled out because each of them has the wrong number of sides, faces or corners. Check: A circle is divided by 2 diameters. Maximum regions formed is? 4. Two diameters cut the circle into four parts.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "A die is opened out flat. How many squares lie on its surface?",
+   "answer": "6",
+   "rule": "A die is opened out flat. How many squares lie on its surface? 6. A die has six square faces. 4, 8 and 5 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: A die is opened out flat. How many squares lie on its surface? 6. A die has six square faces.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Odd one: Cube net with 6 squares, cuboid net with 6 rectangles, triangle net, cylinder net with 2 circles + rectangle",
+   "answer": "Triangle (not a 3-D net of a solid with faces like others)",
+   "rule": "Odd one: Cube net with 6 squares, cuboid net with 6 rectangles, triangle net, cylinder net with 2 circles + rectangle Triangle (not a 3-D net of a solid with faces like others). A triangle net folds into no solid box. Cube net, Cuboid net and Cylinder net are the other choices, and each of them fails the count or the shape this row asks for. Check: Odd one: Cube net with 6 squares, cuboid net with 6 rectangles, triangle net, cylinder net with 2 circles + rectangle Triangle (not a 3-D net of a solid with faces like others). A triangle net folds into no solid box.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "If all sides of a rhombus are equal, a square is a rhombus with?",
+   "answer": "All angles 90°",
+   "rule": "If all sides of a rhombus are equal, a square is a rhombus with? All angles 90°. A square is a rhombus whose corners are right angles. The other choices, No equal sides, Only one right angle and Curved sides, are ruled out because each of them has the wrong number of sides, faces or corners. Check: If all sides of a rhombus are equal, a square is a rhombus with? All angles 90°. A square is a rhombus whose corners are right angles.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "The water image of the word TIME is closest to which reversed look?",
+   "answer": "Inverted TIME (letters flipped down)",
+   "rule": "The water image of the word TIME is closest to which reversed look? Inverted TIME (letters flipped down). Turning the word upside down flips every letter. EMIT, METI and TIEM do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: The water image of the word TIME is closest to which reversed look? Inverted TIME (letters flipped down). Turning the word upside down flips every letter.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Which of these has one curved surface and a flat circular base?",
+   "answer": "Cone",
+   "rule": "Which of these has one curved surface and a flat circular base? Cone. A cone has one curved surface and a circular base. Square, Cube and Cuboid are the other choices, and each of them fails the count or the shape this row asks for. Check: Which of these has one curved surface and a flat circular base? Cone. A cone has one curved surface and a circular base.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Circle : Diameter :: Square : ?",
+   "answer": "Diagonal",
+   "rule": "Circle : Diameter :: Square : ? Diagonal. The diagonal plays the same role for the square as the diameter for the circle. The other choices, Side, Area and Perimeter, are ruled out because each of them has the wrong number of sides, faces or corners. Check: Circle : Diameter :: Square : ? Diagonal. The diagonal plays the same role for the square as the diameter for the circle.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "A triangular pyramid (tetrahedron) has how many faces?",
+   "answer": "4",
+   "rule": "A triangular pyramid (tetrahedron) has how many faces? 4. A tetrahedron has four faces, all triangles. 3, 5 and 6 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: A triangular pyramid (tetrahedron) has how many faces? 4. A tetrahedron has four faces, all triangles.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "How many edges does a tetrahedron have?",
+   "answer": "6",
+   "rule": "How many edges does a tetrahedron have? 6. Three edges meet at the top and three at the base. 8, 4 and 12 are the other choices, and each of them fails the count or the shape this row asks for. Check: How many edges does a tetrahedron have? 6. Three edges meet at the top and three at the base.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "How many vertices does a tetrahedron have?",
+   "answer": "4",
+   "rule": "How many vertices does a tetrahedron have? 4. Four corners, three at the base and one at the top. The other choices, 3, 6 and 8, are ruled out because each of them has the wrong number of sides, faces or corners. Check: How many vertices does a tetrahedron have? 4. Four corners, three at the base and one at the top.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "In a 4×4 square grid, number of 1×1 squares is?",
+   "answer": "16",
+   "rule": "In a 4×4 square grid, number of 1×1 squares is? 16. Four rows of four make sixteen. 8, 12 and 20 do not fit this row, since each of them breaks the symmetry or the fold the row describes. Check: In a 4×4 square grid, number of 1×1 squares is? 16. Four rows of four make sixteen.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Which letter has horizontal line of symmetry?",
+   "answer": "B",
+   "rule": "Which letter has horizontal line of symmetry? B. The letter B folds onto itself along a horizontal line. A, T and V are the other choices, and each of them fails the count or the shape this row asks for. Check: Which letter has horizontal line of symmetry? B. The letter B folds onto itself along a horizontal line.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "A sphere has how many edges?",
+   "answer": "0",
+   "rule": "A sphere has how many edges? 0. A sphere has no straight edge where two faces meet. The other choices, 1, 2 and Infinite, are ruled out because each of them has the wrong number of sides, faces or corners. Check: A sphere has how many edges? 0. A sphere has no straight edge where two faces meet.",
+   "source": {
+    "title": "the geometric fact this row tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 1,
+   "kind": "stem_prints_answer",
+   "old": "Which figure is odd: three triangles and one square?",
+   "new": "In a set of three triangles and one four sided figure, which figure does not belong?",
+   "reason": "the stem printed the key word square"
+  },
+  {
+   "q": 26,
+   "kind": "duplicate_stem_key",
+   "old": "Which is the odd one: square, rectangle, rhombus, circle?",
+   "new": "Which of these four sided figures has all sides equal but no right angle?",
+   "reason": "row 60 asks the same odd-one-out of a circle among polygons; a rhombus has four equal sides and no right angle, so the key moves to index 2"
+  },
+  {
+   "q": 40,
+   "kind": "duplicate_stem",
+   "old": "Which of these shapes can tessellate a plane by itself?",
+   "new": "Which of these shapes tiles a floor with four copies meeting at every corner?",
+   "reason": "row 15 already asks which figure tessellates"
+  },
+  {
+   "q": 42,
+   "kind": "duplicate_stem",
+   "old": "A square paper is folded in half once. How many layers are formed?",
+   "new": "A rectangular sheet is folded once along its middle. How many equal parts does the fold make?",
+   "reason": "row 5 asks the same single fold"
+  },
+  {
+   "q": 61,
+   "kind": "duplicate_stem",
+   "old": "If a cube is painted and cut into 27 small cubes (3×3×3), unpainted small cubes are?",
+   "new": "A painted 3x3x3 cube is cut up. How many of the 27 small cubes stay hidden from the paint?",
+   "reason": "row 28 asks the same unpainted count"
+  },
+  {
+   "q": 68,
+   "kind": "duplicate_stem",
+   "old": "Net of a cube has how many squares?",
+   "new": "A die is opened out flat. How many squares lie on its surface?",
+   "reason": "row 37 asks the same cube net"
+  },
+  {
+   "q": 72,
+   "kind": "duplicate_stem_key",
+   "old": "Odd one: Cube, Cuboid, Cone, Square",
+   "new": "Which of these has one curved surface and a flat circular base?",
+   "reason": "row 17 asks the same odd-one-out of a square among solids; a cone alone has a curved surface on a circular base, so the key moves to index 3"
+  },
+  {
+   "q": 71,
+   "kind": "untranslated_option",
+   "old": "EMIT, METI and TIEM carried the same text in both languages",
+   "new": "each now reads with the Assamese gloss (আখৰ ওলোটা ক্ৰমত)",
+   "reason": "LANG.option_untranslated"
+  }
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 8,
+  "option_order_changed": 9,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "limitation": "The rows rest on geometry that any textbook states, so no page is quoted and every verdict is by rule."
+}

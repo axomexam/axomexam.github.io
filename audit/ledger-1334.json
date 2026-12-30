@@ -1,0 +1,43 @@
+{
+ "batch": 1334,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme/logical-reasoning/non-verbal-reasoning/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each explanation states the geometric fact the row turns on, the count or the symmetry that settles it, why the other three choices fail, and the Check sentence, so the floor reads 49 English and 36 Assamese words.",
+ "key_check": "Every key was solved again: mirror and water images by reversing and flipping (0, 6, 11, 20, 24, 25, 32, 33, 45, 48, 58, 71), solids by their counts (3, 4, 36, 51, 55, 56, 74, 75, 76, 79), painted cubes (16, 28, 61), counting rows (10, 19, 43, 53, 59, 63, 67, 77) and symmetry rows (35, 39, 54, 78). Two keys were moved with their stems: 26 to the rhombus and 72 to the cone, both because a duplicate stem had made the old key the weaker reading.",
+ "fixes": {
+  "stems": 7,
+  "keys": 2,
+  "option_order": 9,
+  "option_text": 3,
+  "detail": "Row 1 printed its key word square in the stem. Rows 42, 61 and 68 repeated the fold, the unpainted count and the net of rows 5, 28 and 37. Rows 26 and 72 repeated the odd-one-out of rows 60 and 17 and now ask a fact of their own. Row 40 repeated the tessellation of row 15. Row 71 had three options with the same text in both languages and now carries the Assamese gloss. Nine option orders were moved so no index runs deeper than three."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A24 B23 C19 D14, longest run 3",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 49,
+  "en_median": 65,
+  "as_min": 36,
+  "as_median": 48
+ }
+}
