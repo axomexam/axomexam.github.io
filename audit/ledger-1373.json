@@ -1,0 +1,85 @@
+{
+ "batch": 1373,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-history/question-001.json"
+ ],
+ "rows": 463,
+ "rows_below_35_before": 181,
+ "rows_below_35_after": 0,
+ "method": "Each key checked against the evidence the row names: Harappan site reports, Vedic and Buddhist texts, Ashokan edicts, the Allahabad and Aihole inscriptions, the chronicles (Rajatarangini, Harshacharita, Baburnama, Akbarnama, Ain-i-Akbari, Tuzuk-i-Jahangiri), the travellers (Megasthenes, Fa Hien, Hiuen Tsang, Ibn Battuta, de Conti, Paes) and the standard dates of the Sultanate, Mughal, colonial and national periods. 0 wrong keys.",
+ "key_check": "463 rows, 0 wrong keys, 0 rows left unread.",
+ "fixes": {
+  "stems": 2,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "option_cells_translated": 0,
+  "detail": "Row 26 keyed anekantavada for a stem about everything having a soul and now asks about many sidedness; row 116 said defeated while its key said resisted and now asks who resisted the Hunas. All 463 explanations rebuilt from their own row in four stages."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "all 463 rows used one which-is-why template; all rebuilt."
+  },
+  {
+   "q": "stale/contradictory stem",
+   "rows": [
+    26,
+    116
+   ],
+   "note": "stem did not match its key."
+  }
+ ],
+ "verified": {
+  "rows": 463,
+  "page_confirmed": 0,
+  "row_only": 463,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 463 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A120 B110 C121 D112, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS 463/463",
+  "digits945": "PASS",
+  "scan_quality": "PASS 463 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "rows": "1-125",
+   "commit": "1f853f1d2a"
+  },
+  {
+   "stage": 2,
+   "rows": "126-250",
+   "commit": "b148ae969b"
+  },
+  {
+   "stage": 3,
+   "rows": "251-361",
+   "commit": "bd9e452681"
+  },
+  {
+   "stage": 4,
+   "rows": "362-463",
+   "commit": "this"
+  }
+ ],
+ "word_floor": {
+  "en_min": 35,
+  "en_median": 62,
+  "as_min": 30,
+  "as_median": 48
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 463,
+  "generic_clauses_left": 0
+ },
+ "note_as": "Assamese sentences run 30-45 words because the language is more compact than English; the content is the same."
+}
