@@ -1,0 +1,43 @@
+{
+ "batch": 1336,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/assertion-reason/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each explanation judges the assertion and the reason separately, says which of the two is false or why a true reason fails to explain the assertion, names the wrong verdicts of the other three choices, and closes with the Check sentence.",
+ "key_check": "Every pair was judged twice: once for the truth of each statement and once for the link. The keys hold for all eighty, among them the false reason rows (0, 3, 5, 11, 22, 25, 32, 34, 36, 38, 39, 63, 67, 68, 70, 72, 74, 75), the one-sided rows (6, 21, 31, 33, 35, 37, 41, 47, 50, 51, 53, 56, 78), the true-but-unrelated reason rows (1, 4, 7, 13, 14, 15, 18, 19, 24, 26, 43, 61, 65, 66, 79) and the two-false rows (10, 16, 20, 30, 49, 60). No key was wrong.",
+ "fixes": {
+  "stems": 6,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Six pairs repeated another row: 17 the new moon eclipse of 11, 31 the thermometer range of 42, 33 the lunar eclipse of 32, 69 the blue sky of 64, 76 the lightning of 2 and 77 the Moon weight of 54. Each now asks its own fact and keeps the same verdict, so no key moved."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 3",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 112,
+  "en_median": 154,
+  "as_min": 78,
+  "as_median": 119
+ }
+}

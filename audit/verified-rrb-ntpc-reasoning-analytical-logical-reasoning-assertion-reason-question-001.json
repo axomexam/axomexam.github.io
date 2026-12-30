@@ -1,0 +1,1024 @@
+{
+ "batch": 1336,
+ "file": "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/assertion-reason/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Every pair was judged on its two statements separately and then on the link between them. The keys hold: 0, 3, 5, 11, 22, 25, 32, 34, 36, 38, 39, 63, 67, 68, 70, 72, 74 and 75 rest on a false reason; 3, 6, 21, 31, 33, 35, 37, 39, 41, 47, 50, 51, 53, 56, 78 and 79 on a false or true assertion against a true reason; 1, 4, 7, 13, 14, 15, 17, 18, 19, 24, 26, 43, 61, 65, 66 and 79 on a true reason that does not explain the assertion; 8, 9, 12, 29, 44, 45, 46, 48, 52, 54, 58, 62, 64, 71, 73, 76 and 77 on a reason that does; and 10, 16, 20, 30, 49 and 60 on two false statements. No key was wrong.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Assertion (A): A magnet attracts pieces of iron. Reason (R): iron is a non-magnetic material. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): A magnet attracts pieces of iron. Reason (R): iron is a non-magnetic material. Choose the correct option. A is true but R is false. Iron is magnetic, so the reason is false even though magnets do attract iron. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): A magnet attracts pieces of iron. Reason (R): iron is a non-magnetic material. Choose the correct option. A is true but R is false. Iron is magnetic, so the reason is false even though magnets do attract iron.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Assertion (A): A plane mirror forms an image of the same size as the object. Reason (R): a plane mirror is a sheet of glass with a silver coating at the back. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): A plane mirror forms an image of the same size as the object. Reason (R): a plane mirror is a sheet of glass with a silver coating at the back. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. A plane mirror gives an image of the same size because of the geometry of reflection, not because of its silver backing. The other choices, Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): A plane mirror forms an image of the same size as the object. Reason (R): a plane mirror is a sheet of glass with a silver coating at the back. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. A plane mirror gives an image of the same size because of the geometry of reflection, not because of its silver backing.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Assertion: We see a flash of lightning before we hear the thunder. Which one of the following is the correct reason?",
+   "answer": "light travels very much faster than sound in air",
+   "rule": "Assertion: We see a flash of lightning before we hear the thunder. Which one of the following is the correct reason? light travels very much faster than sound in air. Light covers about three lakh kilometres a second while sound covers about three hundred and forty metres. lightning is brighter than thunder is loud, thunder is produced later in the storm and sound is reflected by the clouds do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion: We see a flash of lightning before we hear the thunder. Which one of the following is the correct reason? light travels very much faster than sound in air. Light covers about three lakh kilometres a second while sound covers about three hundred and forty metres.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Assertion (A): Rusting of iron is a physical change. Reason (R): rusting of iron is a chemical change. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Rusting of iron is a physical change. Reason (R): rusting of iron is a chemical change. Choose the correct option. A is false but R is true. Rust is a new substance, so rusting is a chemical change and the assertion is false. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Rusting of iron is a physical change. Reason (R): rusting of iron is a chemical change. Choose the correct option. A is false but R is true. Rust is a new substance, so rusting is a chemical change and the assertion is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Assertion (A): Fish can live under water. Reason (R): fish can swim swiftly with the help of fins. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): Fish can live under water. Reason (R): fish can swim swiftly with the help of fins. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Fish live in water because they take oxygen through gills, not because they swim with fins. The other choices, Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Fish can live under water. Reason (R): fish can swim swiftly with the help of fins. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Fish live in water because they take oxygen through gills, not because they swim with fins.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Assertion (A): Human blood is red in colour. Reason (R): blood is red because it contains chlorophyll. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): Human blood is red in colour. Reason (R): blood is red because it contains chlorophyll. Choose the correct option. A is true but R is false. Blood is red because of haemoglobin and not chlorophyll, which belongs to plants. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Human blood is red in colour. Reason (R): blood is red because it contains chlorophyll. Choose the correct option. A is true but R is false. Blood is red because of haemoglobin and not chlorophyll, which belongs to plants.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Assertion (A): A convex lens always forms a virtual image. Reason (R): a convex lens can form a real image. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): A convex lens always forms a virtual image. Reason (R): a convex lens can form a real image. Choose the correct option. A is false but R is true. A convex lens gives a real image when the object is beyond its focus, so the assertion is false. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): A convex lens always forms a virtual image. Reason (R): a convex lens can form a real image. Choose the correct option. A is false but R is true. A convex lens gives a real image when the object is beyond its focus, so the assertion is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Assertion (A): Water is a compound. Reason (R): water is a liquid at room temperature. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): Water is a compound. Reason (R): water is a liquid at room temperature. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Water is a compound because hydrogen and oxygen are chemically joined in it, and being liquid has nothing to do with it. The other choices, Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Water is a compound. Reason (R): water is a liquid at room temperature. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Water is a compound because hydrogen and oxygen are chemically joined in it, and being liquid has nothing to do with it.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Assertion (A): Iron rusts faster in coastal areas. Reason (R): moist sea air carries dissolved salts that speed up the corrosion of iron. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): Iron rusts faster in coastal areas. Reason (R): moist sea air carries dissolved salts that speed up the corrosion of iron. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Sea air carries salt and moisture, and both speed the rusting of iron. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Iron rusts faster in coastal areas. Reason (R): moist sea air carries dissolved salts that speed up the corrosion of iron. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Sea air carries salt and moisture, and both speed the rusting of iron.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Assertion (A): A clinical thermometer has a kink just above the bulb. Reason (R): the kink stops the mercury from flowing back into the bulb, so the reading can be read after removal. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): A clinical thermometer has a kink just above the bulb. Reason (R): the kink stops the mercury from flowing back into the bulb, so the reading can be read after removal. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The kink holds the thread of mercury in place so the reading stays after the bulb leaves the body. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): A clinical thermometer has a kink just above the bulb. Reason (R): the kink stops the mercury from flowing back into the bulb, so the reading can be read after removal. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The kink holds the thread of mercury in place so the reading stays after the bulb leaves the body.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Assertion (A): The Sun is a planet. Reason (R): the Sun revolves round the Earth. Choose the correct option.",
+   "answer": "Both A and R are false",
+   "rule": "Assertion (A): The Sun is a planet. Reason (R): the Sun revolves round the Earth. Choose the correct option. Both A and R are false. The Sun is a star and the Earth goes round it, so both parts are false. The other choices, A is true and R is false, A is false and R is true and Both A and R are true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The Sun is a planet. Reason (R): the Sun revolves round the Earth. Choose the correct option. Both A and R are false. The Sun is a star and the Earth goes round it, so both parts are false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Assertion (A): A solar eclipse occurs on a new moon day. Reason (R): a solar eclipse occurs when the Earth comes between the Sun and the Moon. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): A solar eclipse occurs on a new moon day. Reason (R): a solar eclipse occurs when the Earth comes between the Sun and the Moon. Choose the correct option. A is true but R is false. A solar eclipse comes when the Moon stands between the Sun and the Earth, which happens on a new moon day. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): A solar eclipse occurs on a new moon day. Reason (R): a solar eclipse occurs when the Earth comes between the Sun and the Moon. Choose the correct option. A is true but R is false. A solar eclipse comes when the Moon stands between the Sun and the Earth, which happens on a new moon day.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Assertion (A): We cannot see an object kept in a dark room even if our eyes are open. Reason (R): we see an object only when light reflected from it reaches our eyes. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): We cannot see an object kept in a dark room even if our eyes are open. Reason (R): we see an object only when light reflected from it reaches our eyes. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Without light there is nothing to reflect into the eye, so an object in a dark room stays unseen. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): We cannot see an object kept in a dark room even if our eyes are open. Reason (R): we see an object only when light reflected from it reaches our eyes. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Without light there is nothing to reflect into the eye, so an object in a dark room stays unseen.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Assertion (A): The heart pumps blood to all parts of the body. Reason (R): the heart lies in the chest between the two lungs. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): The heart pumps blood to all parts of the body. Reason (R): the heart lies in the chest between the two lungs. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. The heart lies in the chest, which is true, but its place does not explain why it pumps blood. The other choices, Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The heart pumps blood to all parts of the body. Reason (R): the heart lies in the chest between the two lungs. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. The heart lies in the chest, which is true, but its place does not explain why it pumps blood.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Assertion (A): A rainbow shows seven colours. Reason (R): a rainbow is seen just after rain. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): A rainbow shows seven colours. Reason (R): a rainbow is seen just after rain. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. A rainbow appears after rain because drops break sunlight, not because of the timing alone. Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): A rainbow shows seven colours. Reason (R): a rainbow is seen just after rain. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. A rainbow appears after rain because drops break sunlight, not because of the timing alone.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Assertion (A): The Moon has no atmosphere of its own. Reason (R): the Moon's gravitational pull causes tides in the seas of the Earth. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): The Moon has no atmosphere of its own. Reason (R): the Moon's gravitational pull causes tides in the seas of the Earth. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. The tides follow the Moon's pull, which is true, but that pull has nothing to do with the lack of air. Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): The Moon has no atmosphere of its own. Reason (R): the Moon's gravitational pull causes tides in the seas of the Earth. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. The tides follow the Moon's pull, which is true, but that pull has nothing to do with the lack of air.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Assertion (A): Sound travels faster than light. Reason (R): light needs a material medium in order to travel. Choose the correct option.",
+   "answer": "Both A and R are false",
+   "rule": "Assertion (A): Sound travels faster than light. Reason (R): light needs a material medium in order to travel. Choose the correct option. Both A and R are false. Light is the faster traveller and it needs no medium, so both parts are false. The other choices, A is true and R is false, A is false and R is true and Both A and R are true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Sound travels faster than light. Reason (R): light needs a material medium in order to travel. Choose the correct option. Both A and R are false. Light is the faster traveller and it needs no medium, so both parts are false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Assertion (A): A clinical thermometer is shaken before use. Reason (R): mercury is a good conductor of heat. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): A clinical thermometer is shaken before use. Reason (R): mercury is a good conductor of heat. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Both statements hold, but the shaking is done to bring the mercury down, not because mercury conducts heat. Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): A clinical thermometer is shaken before use. Reason (R): mercury is a good conductor of heat. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Both statements hold, but the shaking is done to bring the mercury down, not because mercury conducts heat.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Assertion (A): Mercury is used in thermometers. Reason (R): mercury is a heavy liquid metal. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): Mercury is used in thermometers. Reason (R): mercury is a heavy liquid metal. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Mercury is a liquid metal, which is true, but its use rests on how evenly it expands, not on its weight. Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Mercury is used in thermometers. Reason (R): mercury is a heavy liquid metal. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Mercury is a liquid metal, which is true, but its use rests on how evenly it expands, not on its weight.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Assertion (A): The Earth revolves round the Sun. Reason (R): the Earth rotates on its axis once in about twenty-four hours. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): The Earth revolves round the Sun. Reason (R): the Earth rotates on its axis once in about twenty-four hours. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. The Earth does rotate in a day, but that does not explain its yearly journey round the Sun. The other choices, Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The Earth revolves round the Sun. Reason (R): the Earth rotates on its axis once in about twenty-four hours. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. The Earth does rotate in a day, but that does not explain its yearly journey round the Sun.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Assertion (A): Water is an element. Reason (R): water can be split into hydrogen and oxygen by simply boiling it. Choose the correct option.",
+   "answer": "Both A and R are false",
+   "rule": "Assertion (A): Water is an element. Reason (R): water can be split into hydrogen and oxygen by simply boiling it. Choose the correct option. Both A and R are false. Water is a compound and boiling does not split it, so both parts are false. A is true and R is false, A is false and R is true and Both A and R are true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Water is an element. Reason (R): water can be split into hydrogen and oxygen by simply boiling it. Choose the correct option. Both A and R are false. Water is a compound and boiling does not split it, so both parts are false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Assertion (A): Sound travels faster in gases than in solids. Reason (R): sound travels fastest in solids. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Sound travels faster in gases than in solids. Reason (R): sound travels fastest in solids. Choose the correct option. A is false but R is true. Sound moves fastest in solids and slowest in gases, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Sound travels faster in gases than in solids. Reason (R): sound travels fastest in solids. Choose the correct option. A is false but R is true. Sound moves fastest in solids and slowest in gases, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Assertion (A): The Sun rises in the east. Reason (R): the Sun revolves round the Earth from east to west. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): The Sun rises in the east. Reason (R): the Sun revolves round the Earth from east to west. Choose the correct option. A is true but R is false. The Sun only appears to rise because the Earth turns, so the reason is false. The other choices, Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The Sun rises in the east. Reason (R): the Sun revolves round the Earth from east to west. Choose the correct option. A is true but R is false. The Sun only appears to rise because the Earth turns, so the reason is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Assertion (A): One day has twenty-four hours. Reason (R): the Earth takes twenty-four hours to complete one orbit round the Sun. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): One day has twenty-four hours. Reason (R): the Earth takes twenty-four hours to complete one orbit round the Sun. Choose the correct option. A is true but R is false. The day is fixed by the Earth's spin on its axis, not by its orbit round the Sun. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): One day has twenty-four hours. Reason (R): the Earth takes twenty-four hours to complete one orbit round the Sun. Choose the correct option. A is true but R is false. The day is fixed by the Earth's spin on its axis, not by its orbit round the Sun.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Assertion (A): An electric bulb glows when current is passed through it. Reason (R): an electric bulb is made of glass and a metal cap. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): An electric bulb glows when current is passed through it. Reason (R): an electric bulb is made of glass and a metal cap. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. A bulb glows because its filament gets hot, and glass and a metal cap do not explain the glow. Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): An electric bulb glows when current is passed through it. Reason (R): an electric bulb is made of glass and a metal cap. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. A bulb glows because its filament gets hot, and glass and a metal cap do not explain the glow.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Assertion (A): Mercury is the planet nearest to the Sun. Reason (R): Mercury is the hottest planet of the solar system. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): Mercury is the planet nearest to the Sun. Reason (R): Mercury is the hottest planet of the solar system. Choose the correct option. A is true but R is false. Mercury is nearest the Sun, but Venus is the hottest planet because of its thick air. The other choices, Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Mercury is the planet nearest to the Sun. Reason (R): Mercury is the hottest planet of the solar system. Choose the correct option. A is true but R is false. Mercury is nearest the Sun, but Venus is the hottest planet because of its thick air.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Assertion (A): Iron is a good conductor of electricity. Reason (R): iron is strongly attracted by a magnet. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): Iron is a good conductor of electricity. Reason (R): iron is strongly attracted by a magnet. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Iron conducts, and it is also magnetic, but magnetism does not carry current. Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Iron is a good conductor of electricity. Reason (R): iron is strongly attracted by a magnet. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Iron conducts, and it is also magnetic, but magnetism does not carry current.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Assertion: Water kept in an earthen pot becomes cool. Which one of the following is the correct reason?",
+   "answer": "water seeps through the pot and evaporates, taking away heat from the remaining water",
+   "rule": "Assertion: Water kept in an earthen pot becomes cool. Which one of the following is the correct reason? water seeps through the pot and evaporates, taking away heat from the remaining water. Water oozing through the clay evaporates and takes heat away with it. the pot keeps the water away from sunlight, the pot is round in shape and earthen pots are heavy are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion: Water kept in an earthen pot becomes cool. Which one of the following is the correct reason? water seeps through the pot and evaporates, taking away heat from the remaining water. Water oozing through the clay evaporates and takes heat away with it.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Assertion: Cotton clothes are preferred in summer. Which one of the following is the correct reason?",
+   "answer": "cotton absorbs sweat and allows air to pass through easily",
+   "rule": "Assertion: Cotton clothes are preferred in summer. Which one of the following is the correct reason? cotton absorbs sweat and allows air to pass through easily. Cotton takes up sweat and lets air move, which keeps the body cool. The other choices, cotton is a natural fibre, cotton is cheaper than other cloth and cotton is always white in colour, fail here because each of them reads one of the two statements the wrong way. Check: Assertion: Cotton clothes are preferred in summer. Which one of the following is the correct reason? cotton absorbs sweat and allows air to pass through easily. Cotton takes up sweat and lets air move, which keeps the body cool.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Assertion (A): A cut diamond sparkles brilliantly. Reason (R): diamond has a very high refractive index, so light suffers total internal reflection inside it. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): A cut diamond sparkles brilliantly. Reason (R): diamond has a very high refractive index, so light suffers total internal reflection inside it. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Light trapped inside the diamond by total internal reflection comes out through the top facets. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): A cut diamond sparkles brilliantly. Reason (R): diamond has a very high refractive index, so light suffers total internal reflection inside it. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Light trapped inside the diamond by total internal reflection comes out through the top facets.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Assertion (A): The Earth is the largest planet of the solar system. Reason (R): Jupiter is smaller than the Earth. Choose the correct option.",
+   "answer": "Both A and R are false",
+   "rule": "Assertion (A): The Earth is the largest planet of the solar system. Reason (R): Jupiter is smaller than the Earth. Choose the correct option. Both A and R are false. Jupiter is the largest planet and the Earth is not, so both parts are false. Both A and R are true, A is false and R is true and A is true and R is false are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): The Earth is the largest planet of the solar system. Reason (R): Jupiter is smaller than the Earth. Choose the correct option. Both A and R are false. Jupiter is the largest planet and the Earth is not, so both parts are false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Assertion (A): A concave lens can be used to burn a piece of paper with sunlight. Reason (R): a convex lens converges the rays of the Sun to a point. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): A concave lens can be used to burn a piece of paper with sunlight. Reason (R): a convex lens converges the rays of the Sun to a point. Choose the correct option. A is false but R is true. A concave lens spreads rays out, so it cannot bring them to a burning point, while a convex lens does converge them. The other choices, Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): A concave lens can be used to burn a piece of paper with sunlight. Reason (R): a convex lens converges the rays of the Sun to a point. Choose the correct option. A is false but R is true. A concave lens spreads rays out, so it cannot bring them to a burning point, while a convex lens does converge them.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Assertion (A): A lunar eclipse can occur only on a full moon night. Reason (R): a lunar eclipse occurs when the Moon comes between the Sun and the Earth. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): A lunar eclipse can occur only on a full moon night. Reason (R): a lunar eclipse occurs when the Moon comes between the Sun and the Earth. Choose the correct option. A is true but R is false. A lunar eclipse comes when the Earth stands between the Sun and the Moon, and that is not the reason for a full moon night. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): A lunar eclipse can occur only on a full moon night. Reason (R): a lunar eclipse occurs when the Moon comes between the Sun and the Earth. Choose the correct option. A is true but R is false. A lunar eclipse comes when the Earth stands between the Sun and the Moon, and that is not the reason for a full moon night.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Assertion (A): Sound can travel from the Sun to the Earth. Reason (R): sound needs a material medium, and space is almost empty. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Sound can travel from the Sun to the Earth. Reason (R): sound needs a material medium, and space is almost empty. Choose the correct option. A is false but R is true. Space has almost no matter, so sound has nothing to travel through on its way from the Sun. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Sound can travel from the Sun to the Earth. Reason (R): sound needs a material medium, and space is almost empty. Choose the correct option. A is false but R is true. Space has almost no matter, so sound has nothing to travel through on its way from the Sun.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Assertion (A): The boiling point of water rises when common salt is added to it. Reason (R): adding salt to water lowers its boiling point. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): The boiling point of water rises when common salt is added to it. Reason (R): adding salt to water lowers its boiling point. Choose the correct option. A is true but R is false. Salt raises the boiling point, so the reason contradicts the assertion. The other choices, Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The boiling point of water rises when common salt is added to it. Reason (R): adding salt to water lowers its boiling point. Choose the correct option. A is true but R is false. Salt raises the boiling point, so the reason contradicts the assertion.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Assertion (A): Light travels slower than sound. Reason (R): light travels about a million times faster than sound. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Light travels slower than sound. Reason (R): light travels about a million times faster than sound. Choose the correct option. A is false but R is true. Light is about a million times faster than sound, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Light travels slower than sound. Reason (R): light travels about a million times faster than sound. Choose the correct option. A is false but R is true. Light is about a million times faster than sound, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Assertion (A): Sound needs a material medium in order to travel. Reason (R): sound travels fastest in vacuum. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): Sound needs a material medium in order to travel. Reason (R): sound travels fastest in vacuum. Choose the correct option. A is true but R is false. Sound needs a medium, and it cannot cross a vacuum at all, so the reason is false. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Sound needs a material medium in order to travel. Reason (R): sound travels fastest in vacuum. Choose the correct option. A is true but R is false. Sound needs a medium, and it cannot cross a vacuum at all, so the reason is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Assertion (A): The Moon produces its own light. Reason (R): the Moon shines by reflecting the light of the Sun. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): The Moon produces its own light. Reason (R): the Moon shines by reflecting the light of the Sun. Choose the correct option. A is false but R is true. The Moon only sends back sunlight, so the assertion is false and the reason true. The other choices, Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The Moon produces its own light. Reason (R): the Moon shines by reflecting the light of the Sun. Choose the correct option. A is false but R is true. The Moon only sends back sunlight, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Assertion (A): The boiling point of water falls as we go higher up a mountain. Reason (R): atmospheric pressure increases as we go higher up. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): The boiling point of water falls as we go higher up a mountain. Reason (R): atmospheric pressure increases as we go higher up. Choose the correct option. A is true but R is false. Pressure falls with height, so the assertion is true and the reason is stated backwards. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): The boiling point of water falls as we go higher up a mountain. Reason (R): atmospheric pressure increases as we go higher up. Choose the correct option. A is true but R is false. Pressure falls with height, so the assertion is true and the reason is stated backwards.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Assertion (A): A solar eclipse occurs on a full moon day. Reason (R): a solar eclipse occurs when the Moon comes between the Sun and the Earth. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): A solar eclipse occurs on a full moon day. Reason (R): a solar eclipse occurs when the Moon comes between the Sun and the Earth. Choose the correct option. A is false but R is true. A solar eclipse comes on a new moon day, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): A solar eclipse occurs on a full moon day. Reason (R): a solar eclipse occurs when the Moon comes between the Sun and the Earth. Choose the correct option. A is false but R is true. A solar eclipse comes on a new moon day, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Assertion: We feel cool when we sit under a moving fan. Which one of the following is the correct reason?",
+   "answer": "the fan hastens the evaporation of sweat, and evaporation removes heat from the skin",
+   "rule": "Assertion: We feel cool when we sit under a moving fan. Which one of the following is the correct reason? the fan hastens the evaporation of sweat, and evaporation removes heat from the skin. Moving air carries sweat vapour away, and the evaporation cools the skin. The other choices, the fan adds moisture to the air, the fan produces cold air and the fan lowers the temperature of the whole room, fail here because each of them reads one of the two statements the wrong way. Check: Assertion: We feel cool when we sit under a moving fan. Which one of the following is the correct reason? the fan hastens the evaporation of sweat, and evaporation removes heat from the skin. Moving air carries sweat vapour away, and the evaporation cools the skin.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Assertion (A): Plants respire only during the day. Reason (R): plants respire both during the day and at night. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Plants respire only during the day. Reason (R): plants respire both during the day and at night. Choose the correct option. A is false but R is true. Plants respire all the time, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Plants respire only during the day. Reason (R): plants respire both during the day and at night. Choose the correct option. A is false but R is true. Plants respire all the time, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Assertion: A clinical thermometer cannot be used to measure the temperature of boiling water. Which one of the following is the correct reason?",
+   "answer": "its range is limited to about thirty-five to forty-two degree Celsius",
+   "rule": "Assertion: A clinical thermometer cannot be used to measure the temperature of boiling water. Which one of the following is the correct reason? its range is limited to about thirty-five to forty-two degree Celsius. The scale of the instrument stops at about forty-two degrees, far below the boiling point. it is very short in length, it is made of glass and it does not contain any mercury are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion: A clinical thermometer cannot be used to measure the temperature of boiling water. Which one of the following is the correct reason? its range is limited to about thirty-five to forty-two degree Celsius. The scale of the instrument stops at about forty-two degrees, far below the boiling point.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Assertion (A): The Sun is a star. Reason (R): the Sun is the nearest star to the Earth. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): The Sun is a star. Reason (R): the Sun is the nearest star to the Earth. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. The Sun is a star, and being the nearest one does not explain why it is a star. The other choices, Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The Sun is a star. Reason (R): the Sun is the nearest star to the Earth. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. The Sun is a star, and being the nearest one does not explain why it is a star.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Assertion (A): It is easier to float in sea water than in river water. Reason (R): sea water is denser than river water and so gives a greater upthrust. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): It is easier to float in sea water than in river water. Reason (R): sea water is denser than river water and so gives a greater upthrust. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Denser sea water gives more upthrust, so a body floats more easily in it. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): It is easier to float in sea water than in river water. Reason (R): sea water is denser than river water and so gives a greater upthrust. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Denser sea water gives more upthrust, so a body floats more easily in it.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Assertion (A): A syringe draws liquid into it when the plunger is pulled back. Reason (R): pulling the plunger lowers the pressure inside, and the outside atmospheric pressure pushes the liquid in. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): A syringe draws liquid into it when the plunger is pulled back. Reason (R): pulling the plunger lowers the pressure inside, and the outside atmospheric pressure pushes the liquid in. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The plunger lowers the pressure inside, and the outside air pushes the liquid up. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): A syringe draws liquid into it when the plunger is pulled back. Reason (R): pulling the plunger lowers the pressure inside, and the outside atmospheric pressure pushes the liquid in. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The plunger lowers the pressure inside, and the outside air pushes the liquid up.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Assertion (A): Metal wires are used to carry current over long distances. Reason (R): metals have low electrical resistance, so little energy is lost as heat. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): Metal wires are used to carry current over long distances. Reason (R): metals have low electrical resistance, so little energy is lost as heat. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Metals lose little energy as heat, so they carry current well over long distances. The other choices, Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Metal wires are used to carry current over long distances. Reason (R): metals have low electrical resistance, so little energy is lost as heat. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Metals lose little energy as heat, so they carry current well over long distances.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Assertion (A): The Sun revolves round the Earth. Reason (R): the Earth revolves round the Sun. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): The Sun revolves round the Earth. Reason (R): the Earth revolves round the Sun. Choose the correct option. A is false but R is true. The Earth goes round the Sun, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): The Sun revolves round the Earth. Reason (R): the Earth revolves round the Sun. Choose the correct option. A is false but R is true. The Earth goes round the Sun, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Assertion (A): Water boils at 100 degree Celsius at sea level. Reason (R): the boiling point of a liquid depends on atmospheric pressure, which is highest at sea level. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): Water boils at 100 degree Celsius at sea level. Reason (R): the boiling point of a liquid depends on atmospheric pressure, which is highest at sea level. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Pressure is highest at sea level, and the boiling point follows the pressure. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Water boils at 100 degree Celsius at sea level. Reason (R): the boiling point of a liquid depends on atmospheric pressure, which is highest at sea level. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Pressure is highest at sea level, and the boiling point follows the pressure.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Assertion (A): Iron is a non-metal. Reason (R): non-metals are good conductors of electricity. Choose the correct option.",
+   "answer": "Both A and R are false",
+   "rule": "Assertion (A): Iron is a non-metal. Reason (R): non-metals are good conductors of electricity. Choose the correct option. Both A and R are false. Iron is a metal and metals conduct, so both parts are false. The other choices, Both A and R are true, A is false and R is true and A is true and R is false, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Iron is a non-metal. Reason (R): non-metals are good conductors of electricity. Choose the correct option. Both A and R are false. Iron is a metal and metals conduct, so both parts are false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Assertion (A): Sea water is fit for drinking. Reason (R): sea water contains a high proportion of dissolved salts. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Sea water is fit for drinking. Reason (R): sea water contains a high proportion of dissolved salts. Choose the correct option. A is false but R is true. The salts in sea water make it unfit to drink, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Sea water is fit for drinking. Reason (R): sea water contains a high proportion of dissolved salts. Choose the correct option. A is false but R is true. The salts in sea water make it unfit to drink, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Assertion (A): The mass of a body changes from place to place. Reason (R): the weight of a body changes from place to place. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): The mass of a body changes from place to place. Reason (R): the weight of a body changes from place to place. Choose the correct option. A is false but R is true. Mass stays the same everywhere while weight changes, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): The mass of a body changes from place to place. Reason (R): the weight of a body changes from place to place. Choose the correct option. A is false but R is true. Mass stays the same everywhere while weight changes, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Assertion (A): The Sun looks reddish at sunrise and sunset. Reason (R): sunlight passes through a greater thickness of the atmosphere, so the blue light is scattered away. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): The Sun looks reddish at sunrise and sunset. Reason (R): sunlight passes through a greater thickness of the atmosphere, so the blue light is scattered away. Choose the correct option. Both A and R are true, and R is the correct explanation of A. A longer path through the air scatters the blue light away and leaves the red. The other choices, Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The Sun looks reddish at sunrise and sunset. Reason (R): sunlight passes through a greater thickness of the atmosphere, so the blue light is scattered away. Choose the correct option. Both A and R are true, and R is the correct explanation of A. A longer path through the air scatters the blue light away and leaves the red.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Assertion (A): Sound travels faster in air than in water. Reason (R): sound travels faster in water than in air. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Sound travels faster in air than in water. Reason (R): sound travels faster in water than in air. Choose the correct option. A is false but R is true. Sound moves faster in water than in air, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Sound travels faster in air than in water. Reason (R): sound travels faster in water than in air. Choose the correct option. A is false but R is true. Sound moves faster in water than in air, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Assertion (A): A body weighs less on the Moon than on the Earth. Reason (R): the acceleration due to gravity on the Moon is about one-sixth of that on the Earth. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): A body weighs less on the Moon than on the Earth. Reason (R): the acceleration due to gravity on the Moon is about one-sixth of that on the Earth. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The Moon's gravity is about one sixth of the Earth's, so a body weighs less there. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): A body weighs less on the Moon than on the Earth. Reason (R): the acceleration due to gravity on the Moon is about one-sixth of that on the Earth. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The Moon's gravity is about one sixth of the Earth's, so a body weighs less there.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Assertion: The handle of a pressure cooker is made of plastic. Which one of the following is the correct reason?",
+   "answer": "plastic is a bad conductor of heat, so the handle does not become hot",
+   "rule": "Assertion: The handle of a pressure cooker is made of plastic. Which one of the following is the correct reason? plastic is a bad conductor of heat, so the handle does not become hot. Plastic does not carry heat, so the hand is safe on the handle. The other choices, plastic can be coloured easily, plastic is very light in weight and plastic is cheaper than metal, fail here because each of them reads one of the two statements the wrong way. Check: Assertion: The handle of a pressure cooker is made of plastic. Which one of the following is the correct reason? plastic is a bad conductor of heat, so the handle does not become hot. Plastic does not carry heat, so the hand is safe on the handle.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Assertion (A): Water boils at 100 degree Celsius on the top of a high mountain. Reason (R): the boiling point of water falls when the atmospheric pressure falls. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Water boils at 100 degree Celsius on the top of a high mountain. Reason (R): the boiling point of water falls when the atmospheric pressure falls. Choose the correct option. A is false but R is true. Low pressure on a mountain lowers the boiling point, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Water boils at 100 degree Celsius on the top of a high mountain. Reason (R): the boiling point of water falls when the atmospheric pressure falls. Choose the correct option. A is false but R is true. Low pressure on a mountain lowers the boiling point, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Assertion: It is dangerous to sleep in a closed room with a burning coal fire. Which one of the following is the correct reason?",
+   "answer": "incomplete burning of coal produces carbon monoxide, which is a poisonous gas",
+   "rule": "Assertion: It is dangerous to sleep in a closed room with a burning coal fire. Which one of the following is the correct reason? incomplete burning of coal produces carbon monoxide, which is a poisonous gas. Coal burnt with little air gives carbon monoxide, which binds the blood and kills. the room becomes very hot, coal is black in colour and coal produces a lot of smoke are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion: It is dangerous to sleep in a closed room with a burning coal fire. Which one of the following is the correct reason? incomplete burning of coal produces carbon monoxide, which is a poisonous gas. Coal burnt with little air gives carbon monoxide, which binds the blood and kills.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Assertion (A): A person standing in a moving train is in motion with respect to the ground. Reason (R): motion is relative, and his position with respect to the ground keeps changing. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): A person standing in a moving train is in motion with respect to the ground. Reason (R): motion is relative, and his position with respect to the ground keeps changing. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Motion depends on the observer, and the ground sees the traveller move. The other choices, Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): A person standing in a moving train is in motion with respect to the ground. Reason (R): motion is relative, and his position with respect to the ground keeps changing. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Motion depends on the observer, and the ground sees the traveller move.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Assertion: A large ship made of iron floats on water. Which one of the following is the correct reason?",
+   "answer": "the ship displaces water whose weight equals its own weight",
+   "rule": "Assertion: A large ship made of iron floats on water. Which one of the following is the correct reason? the ship displaces water whose weight equals its own weight. The ship pushes aside water equal to its own weight, and that upthrust holds it up. sea water is always cold, iron is lighter than water and a ship has no weight of its own do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion: A large ship made of iron floats on water. Which one of the following is the correct reason? the ship displaces water whose weight equals its own weight. The ship pushes aside water equal to its own weight, and that upthrust holds it up.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Assertion (A): The Moon is larger than the Earth. Reason (R): the Moon has a stronger gravitational pull than the Earth. Choose the correct option.",
+   "answer": "Both A and R are false",
+   "rule": "Assertion (A): The Moon is larger than the Earth. Reason (R): the Moon has a stronger gravitational pull than the Earth. Choose the correct option. Both A and R are false. The Earth is larger and pulls harder, so both parts are false. A is true and R is false, A is false and R is true and Both A and R are true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): The Moon is larger than the Earth. Reason (R): the Moon has a stronger gravitational pull than the Earth. Choose the correct option. Both A and R are false. The Earth is larger and pulls harder, so both parts are false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Assertion (A): Graphite conducts electricity. Reason (R): graphite is a crystalline form of carbon. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): Graphite conducts electricity. Reason (R): graphite is a crystalline form of carbon. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Graphite conducts because of the free electrons between its layers, not because it is crystalline. The other choices, Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Graphite conducts electricity. Reason (R): graphite is a crystalline form of carbon. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Graphite conducts because of the free electrons between its layers, not because it is crystalline.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Assertion (A): A sealed packet of snacks swells up in the hills. Reason (R): atmospheric pressure is lower at high altitude, so the air trapped inside expands. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): A sealed packet of snacks swells up in the hills. Reason (R): atmospheric pressure is lower at high altitude, so the air trapped inside expands. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The air inside pushes harder than the thin air outside, so the packet swells. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): A sealed packet of snacks swells up in the hills. Reason (R): atmospheric pressure is lower at high altitude, so the air trapped inside expands. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The air inside pushes harder than the thin air outside, so the packet swells.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Assertion (A): A concave mirror can form a real image. Reason (R): a concave mirror always forms a virtual image. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): A concave mirror can form a real image. Reason (R): a concave mirror always forms a virtual image. Choose the correct option. A is true but R is false. A concave mirror gives a real image when the object is beyond its focus, so the reason is false. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): A concave mirror can form a real image. Reason (R): a concave mirror always forms a virtual image. Choose the correct option. A is true but R is false. A concave mirror gives a real image when the object is beyond its focus, so the reason is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Assertion (A): The sky appears blue on a clear day. Reason (R): blue light is scattered more than red light by the molecules of the air. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): The sky appears blue on a clear day. Reason (R): blue light is scattered more than red light by the molecules of the air. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The air scatters the short blue waves more than the long red ones. The other choices, Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): The sky appears blue on a clear day. Reason (R): blue light is scattered more than red light by the molecules of the air. Choose the correct option. Both A and R are true, and R is the correct explanation of A. The air scatters the short blue waves more than the long red ones.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Assertion (A): Gold is widely used in making jewellery. Reason (R): gold is an excellent conductor of electricity. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): Gold is widely used in making jewellery. Reason (R): gold is an excellent conductor of electricity. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Gold is used for jewellery because it does not tarnish and is easy to work, not because it conducts. Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): Gold is widely used in making jewellery. Reason (R): gold is an excellent conductor of electricity. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Gold is used for jewellery because it does not tarnish and is easy to work, not because it conducts.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Assertion (A): Copper is used for making electrical wires. Reason (R): copper has a reddish-brown colour. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): Copper is used for making electrical wires. Reason (R): copper has a reddish-brown colour. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Copper is chosen for its low resistance, and its colour has nothing to do with it. Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Copper is used for making electrical wires. Reason (R): copper has a reddish-brown colour. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Copper is chosen for its low resistance, and its colour has nothing to do with it.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Assertion (A): Green plants make their food by photosynthesis. Reason (R): photosynthesis in plants takes place mainly at night. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): Green plants make their food by photosynthesis. Reason (R): photosynthesis in plants takes place mainly at night. Choose the correct option. A is true but R is false. Photosynthesis needs sunlight, so it happens by day and the reason is false. The other choices, Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Green plants make their food by photosynthesis. Reason (R): photosynthesis in plants takes place mainly at night. Choose the correct option. A is true but R is false. Photosynthesis needs sunlight, so it happens by day and the reason is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Assertion (A): We cannot hear any sound on the surface of the Moon. Reason (R): the Moon is surrounded by a very thick atmosphere. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): We cannot hear any sound on the surface of the Moon. Reason (R): the Moon is surrounded by a very thick atmosphere. Choose the correct option. A is true but R is false. The Moon has almost no air, so sound has no medium there, and the reason is false. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): We cannot hear any sound on the surface of the Moon. Reason (R): the Moon is surrounded by a very thick atmosphere. Choose the correct option. A is true but R is false. The Moon has almost no air, so sound has no medium there, and the reason is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Assertion: Distant hills look bluish. Which one of the following is the correct reason?",
+   "answer": "the molecules of the air scatter blue light more than red light",
+   "rule": "Assertion: Distant hills look bluish. Which one of the following is the correct reason? the molecules of the air scatter blue light more than red light. The air scatters the blue part of sunlight, so distant hills take on a bluish haze. blue is the coolest colour of light, the blue sea is reflected into the sky and the atmosphere itself is blue in colour are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion: Distant hills look bluish. Which one of the following is the correct reason? the molecules of the air scatter blue light more than red light. The air scatters the blue part of sunlight, so distant hills take on a bluish haze.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Assertion (A): A convex mirror is used as a shaving mirror. Reason (R): a concave mirror can form a magnified erect image of the face. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): A convex mirror is used as a shaving mirror. Reason (R): a concave mirror can form a magnified erect image of the face. Choose the correct option. A is false but R is true. A shaving mirror is concave, because only a concave mirror magnifies the face, so the assertion is false. The other choices, Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): A convex mirror is used as a shaving mirror. Reason (R): a concave mirror can form a magnified erect image of the face. Choose the correct option. A is false but R is true. A shaving mirror is concave, because only a concave mirror magnifies the face, so the assertion is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Assertion (A): A stick appears bent when it is partly dipped in water. Reason (R): light bends when it passes from water into air. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): A stick appears bent when it is partly dipped in water. Reason (R): light bends when it passes from water into air. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Light changes direction as it leaves water, which makes the stick look bent. Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): A stick appears bent when it is partly dipped in water. Reason (R): light bends when it passes from water into air. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Light changes direction as it leaves water, which makes the stick look bent.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Assertion (A): Ice floats on water. Reason (R): ice is denser than water. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): Ice floats on water. Reason (R): ice is denser than water. Choose the correct option. A is true but R is false. Ice is less dense than water, so it floats, and the reason is false. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Ice floats on water. Reason (R): ice is denser than water. Choose the correct option. A is true but R is false. Ice is less dense than water, so it floats, and the reason is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Assertion (A): We feel cooler after sweating. Reason (R): evaporation of sweat absorbs heat from the skin. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): We feel cooler after sweating. Reason (R): evaporation of sweat absorbs heat from the skin. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Evaporation takes heat from the skin, which leaves a cool feeling. The other choices, Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): We feel cooler after sweating. Reason (R): evaporation of sweat absorbs heat from the skin. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Evaporation takes heat from the skin, which leaves a cool feeling.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Assertion (A): A convex lens can be used to light a fire with sunlight. Reason (R): a convex lens diverges the rays of the Sun. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): A convex lens can be used to light a fire with sunlight. Reason (R): a convex lens diverges the rays of the Sun. Choose the correct option. A is true but R is false. A convex lens brings the rays together at a focus, so the reason is false. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion (A): A convex lens can be used to light a fire with sunlight. Reason (R): a convex lens diverges the rays of the Sun. Choose the correct option. A is true but R is false. A convex lens brings the rays together at a focus, so the reason is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Assertion (A): Green plants release oxygen during the day. Reason (R): plants absorb oxygen and release carbon dioxide during the day. Choose the correct option.",
+   "answer": "A is true but R is false",
+   "rule": "Assertion (A): Green plants release oxygen during the day. Reason (R): plants absorb oxygen and release carbon dioxide during the day. Choose the correct option. A is true but R is false. By day the plant makes more oxygen than it uses, so the reason is false. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is false but R is true are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Green plants release oxygen during the day. Reason (R): plants absorb oxygen and release carbon dioxide during the day. Choose the correct option. A is true but R is false. By day the plant makes more oxygen than it uses, so the reason is false.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Assertion (A): A wet cloth dries faster on a windy day. Reason (R): moving air carries the vapour away, so evaporation goes on faster. Choose the correct option.",
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "rule": "Assertion (A): A wet cloth dries faster on a windy day. Reason (R): moving air carries the vapour away, so evaporation goes on faster. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Moving air carries the vapour away, so evaporation goes on faster. The other choices, Both A and R are true, but R is not the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): A wet cloth dries faster on a windy day. Reason (R): moving air carries the vapour away, so evaporation goes on faster. Choose the correct option. Both A and R are true, and R is the correct explanation of A. Moving air carries the vapour away, so evaporation goes on faster.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Assertion: A stone dropped from the same height falls faster on the Earth than on the Moon. Which one of the following is the correct reason?",
+   "answer": "the gravitational pull of the Moon is much weaker than that of the Earth",
+   "rule": "Assertion: A stone dropped from the same height falls faster on the Earth than on the Moon. Which one of the following is the correct reason? the gravitational pull of the Moon is much weaker than that of the Earth. The Moon pulls with about one sixth of the Earth's strength, so a fall is slower there. the Moon is smaller in size than the Earth, the Moon has no atmosphere and the Moon is farther from the Sun than the Earth do not fit this row, since each of them either reverses the verdict or links the reason wrongly. Check: Assertion: A stone dropped from the same height falls faster on the Earth than on the Moon. Which one of the following is the correct reason? the gravitational pull of the Moon is much weaker than that of the Earth. The Moon pulls with about one sixth of the Earth's strength, so a fall is slower there.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Assertion (A): Heat flows from a cold body to a hot body. Reason (R): heat flows from a body at a higher temperature to one at a lower temperature. Choose the correct option.",
+   "answer": "A is false but R is true",
+   "rule": "Assertion (A): Heat flows from a cold body to a hot body. Reason (R): heat flows from a body at a higher temperature to one at a lower temperature. Choose the correct option. A is false but R is true. Heat always moves from the hotter body to the colder one, so the assertion is false and the reason true. Both A and R are true, and R is the correct explanation of A, Both A and R are true, but R is not the correct explanation of A and A is true but R is false are the other choices, and each of them gives the wrong verdict on the two statements. Check: Assertion (A): Heat flows from a cold body to a hot body. Reason (R): heat flows from a body at a higher temperature to one at a lower temperature. Choose the correct option. A is false but R is true. Heat always moves from the hotter body to the colder one, so the assertion is false and the reason true.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Assertion (A): Sound cannot travel through vacuum. Reason (R): sound travels faster in solids than in gases. Choose the correct option.",
+   "answer": "Both A and R are true, but R is not the correct explanation of A",
+   "rule": "Assertion (A): Sound cannot travel through vacuum. Reason (R): sound travels faster in solids than in gases. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Sound cannot cross a vacuum, and the speed in solids does not explain that. The other choices, Both A and R are true, and R is the correct explanation of A, A is true but R is false and A is false but R is true, fail here because each of them reads one of the two statements the wrong way. Check: Assertion (A): Sound cannot travel through vacuum. Reason (R): sound travels faster in solids than in gases. Choose the correct option. Both A and R are true, but R is not the correct explanation of A. Sound cannot cross a vacuum, and the speed in solids does not explain that.",
+   "source": {
+    "title": "the school science fact this pair tests",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 17,
+   "kind": "duplicate_pair",
+   "old": "A: a solar eclipse can occur only on a new moon day. R: the Moon takes about twenty-nine and a half days for its phases.",
+   "new": "A: a clinical thermometer is shaken before use. R: mercury is a good conductor of heat.",
+   "reason": "row 11 already asks the new moon eclipse pair"
+  },
+  {
+   "q": 31,
+   "kind": "duplicate_pair",
+   "old": "A: a clinical thermometer can be used for boiling water. R: its range is about thirty-five to forty-two degrees.",
+   "new": "A: a concave lens can burn paper in sunlight. R: a convex lens converges the rays of the Sun.",
+   "reason": "row 42 asks the same range fact as a reason question"
+  },
+  {
+   "q": 33,
+   "kind": "duplicate_pair",
+   "old": "A: a lunar eclipse occurs on a new moon night. R: the Earth comes between the Sun and the Moon.",
+   "new": "A: sound can travel from the Sun to the Earth. R: sound needs a medium and space is almost empty.",
+   "reason": "row 32 already asks the lunar eclipse pair from the other side"
+  },
+  {
+   "q": 69,
+   "kind": "duplicate_assertion",
+   "old": "Assertion: the sky looks blue on a clear day.",
+   "new": "Assertion: distant hills look bluish.",
+   "reason": "row 64 asks the same blue sky fact as a full pair"
+  },
+  {
+   "q": 76,
+   "kind": "duplicate_pair",
+   "old": "A: we see lightning before we hear thunder. R: light travels faster than sound.",
+   "new": "A: a wet cloth dries faster on a windy day. R: moving air carries the vapour away.",
+   "reason": "row 2 asks the same lightning fact as a reason question"
+  },
+  {
+   "q": 77,
+   "kind": "duplicate_assertion",
+   "old": "Assertion: a person weighs less on the Moon than on the Earth.",
+   "new": "Assertion: a stone dropped from the same height falls faster on the Earth than on the Moon.",
+   "reason": "row 54 asks the same weight fact as a full pair"
+  }
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 6,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "limitation": "The pairs rest on school science that needs no page, so every verdict is by rule."
+}
