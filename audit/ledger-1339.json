@@ -7,14 +7,14 @@
  "rows": 80,
  "rows_below_35_before": 80,
  "rows_below_35_after": 0,
- "method": "Each argument is tested on three counts: does it bear on the statement, is it a reason of substance, and does it cut for or against the proposal. The explanation says which count the strong argument passes and which count the weak one fails.",
+ "method": "Each argument is explained by the three counts: does it bear on the statement, is it a reason of substance, does it cut for or against. The wrong-choice sentence names that row own three rejected labels and why each fails; all eighty are written separately.",
  "key_check": "All eighty keys hold. Trivia (a colour, wheels on a bus, keyboards on a computer, chairs in an office) and sentiment (smokers will dislike the ban, farmers work hard, canteen owners earn well) are weak; cost, health, safety, budget and equity are strong. The nine statement groups repeat across rows on purpose, because the same proposal is asked with a different pair of arguments each time.",
  "fixes": {
   "stems": 3,
   "keys": 0,
   "option_order": 0,
   "option_text": 0,
-  "detail": "Row 34 repeated the two weak arguments of row 18 in the other order and now uses a second device for its second weak argument. Row 61 repeated the experience argument that row 74 gives for the same statement and now uses the pension bill. Row 70 repeated the cost argument that row 13 asks on its own and now offers a better use for the money."
+  "detail": "Row 34 repeated the two weak arguments of row 18 in the other order and now uses a second device for its second weak argument. Row 61 repeated the experience argument that row 74 gives for the same statement and now uses the pension bill. Row 70 repeated the cost argument that row 13 asks on its own and now offers a better use for the money. The wrong-choice sentence was rebuilt row by row in this pass: the earlier version used three rotating generic sentences, which was too thin, so every row now carries its own."
  },
  "verified": {
   "rows": 80,
@@ -35,9 +35,13 @@
   "coverage": "PASS"
  },
  "word_floor": {
-  "en_min": 122,
-  "en_median": 147,
-  "as_min": 85,
-  "as_median": 115
+  "en_min": 103,
+  "en_median": 126,
+  "as_min": 71,
+  "as_median": 100
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
  }
 }
