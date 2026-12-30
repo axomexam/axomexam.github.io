@@ -45,3 +45,25 @@ def option_content(svg):
     root = ET.fromstring(svg)
     g = root.find(NS + 'g')
     return content(g)
+
+
+def svgs(html):
+    """Every <svg> element inside a figure block, in order."""
+    return [ET.fromstring(m) for m in re.findall(r'<svg.*?</svg>', html, re.S)]
+
+
+def rotation(el):
+    """The rotate() angle of a figure, or None."""
+    g = el.find(NS + 'g')
+    for ch in g.iter():
+        m = re.match(r'rotate\((-?[\d.]+)', ch.get('transform') or '')
+        if m:
+            return int(float(m.group(1)))
+    return None
+
+
+def with_rotation(el, angle):
+    """Canonical content of a figure with its rotate() angle replaced."""
+    g = el.find(NS + 'g')
+    s = content(g)
+    return re.sub(r'transform=rotate\(-?[\d.]+', f'transform=rotate({angle}', s)

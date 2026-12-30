@@ -1,0 +1,69 @@
+{
+ "batch": 1365,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/figure-analogy-classification/question-001.json"
+ ],
+ "rows": 93,
+ "rows_below_35_before": 90,
+ "rows_below_35_after": 0,
+ "method": "48 analogy rows: the change between the first two figures was read off the SVGs — turn (16), mirror (16), shading (8) or an added dot (8) — and applied to the third; exactly one option matched, the stored key, in 48/48. 37 odd-one-out rows: the property shared by three options was computed (shape 21, shading 16) and the odd one compared with the key, 37/37. 8 text rows checked against their own relation. 0 wrong keys.",
+ "key_check": "93 rows, 0 wrong keys, 0 rows left unread.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "option_figures": 9,
+  "detail": "Rows 72-79 and 84 had three defensible answers: shading singled out one option and the turn singled out another, so the \"shared property\" was not unique. All four options in those rows were levelled to an outline and the three copies of the majority shape were given different turns (0, 90, 180). No shape, option or key was removed or replaced. Every explanation was rebuilt from the figures it sits on, including what each wrong option actually shows."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "3 rows were clean; 90 failed the audit (word floor, stem repeats). All 93 rebuilt."
+  },
+  {
+   "q": "odd-one-out ambiguity",
+   "rows": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    84
+   ],
+   "note": "three answers were defensible; repaired by levelling the distractors as described above."
+  }
+ ],
+ "verified": {
+  "rows": 93,
+  "page_confirmed": 0,
+  "row_only": 93,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 93 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A24 B23 C25 D21, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 93 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 71,
+  "en_median": 119,
+  "as_min": 39,
+  "as_median": 94
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 93,
+  "generic_clauses_left": 0
+ }
+}
