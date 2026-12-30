@@ -4,19 +4,19 @@ T = {}
 S = {}
 
 S[55] = (
- "The capital city of Kenya is",
- "কেনিয়াৰ ৰাজধানী চহৰ",
- [("Mombasa", "মোম্বাছা"), ("Nairobi", "নাইৰোবি"),
-  ("Kisumu", "কিছুমু"), ("Nakuru", "নাকুৰু")],
+ "The capital city of Ghana is",
+ "ঘানাৰ ৰাজধানী চহৰ",
+ [("Kumasi", "কুমাছি"), ("Accra", "আক্ৰা"),
+  ("Tamale", "টামালে"), ("Cape Coast", "কেপ ক'ষ্ট")],
  1)
 
 R[55] = (
- "Nairobi became the capital of Kenya at independence in 1963 and also hosts the United Nations Environment "
- "Programme and UN-Habitat. Mombasa is the main port on the coast, Kisumu stands on Lake Victoria and Nakuru in the "
- "Rift Valley, so Nairobi is the answer. Check: the capital city of Kenya is Nairobi.",
- "নাইৰোবি 1963 চনত স্বাধীনতাৰ সময়ত কেনিয়াৰ ৰাজধানী হয় আৰু ৰাষ্ট্ৰসংঘৰ পৰিৱেশ কাৰ্যসূচী আৰু UN-Habitat ৰো "
- "আয়োজক। মোম্বাছা উপকূলৰ মূল বন্দৰ, কিছুমু ভিক্টোৰিয়া হ্ৰদৰ পাৰত আৰু নাকুৰু খাদ উপত্যকাত, গতিকে নাইৰোবিয়েই "
- "উত্তৰ। পৰীক্ষা: কেনিয়াৰ ৰাজধানী চহৰ নাইৰোবি।")
+ "Accra stands on the Gulf of Guinea coast and has been the capital of Ghana since 1877, when the British moved the "
+ "seat from Cape Coast. Kumasi is the Ashanti capital and second city, Tamale the northern city and Cape Coast the "
+ "old colonial capital, so Accra is the answer. Check: the capital city of Ghana is Accra.",
+ "আক্ৰা গিনি উপসাগৰৰ উপকূলত আৰু 1877 চনৰ পৰা ঘানাৰ ৰাজধানী, যেতিয়া ব্ৰিটিছে আসন কেপ ক'ষ্টৰ পৰা গুচাই আনিছিল। "
+ "কুমাছি অশন্তিৰ ৰাজধানী আৰু দ্বিতীয় চহৰ, টামালে উত্তৰৰ চহৰ আৰু কেপ ক'ষ্ট পুৰণি ঔপনিৱেশিক ৰাজধানী, গতিকে "
+ "আক্ৰাই উত্তৰ। পৰীক্ষা: ঘানাৰ ৰাজধানী চহৰ আক্ৰা।")
 
 R[40] = (
  "The Dead Sea fills the lowest part of the Jordan rift, with Israel and the West Bank on one side and Jordan on the "
