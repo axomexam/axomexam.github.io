@@ -40,5 +40,31 @@
     "digits": "PASS",
     "scan_quality": "PASS 312 rows"
   },
-  "notes": "Seven keys were wrong: the Fifth Schedule question was keyed to the Fourth, Article 139A was reused for special leave, Article 63 was keyed to a question about the President, Article 53 answered a question already answered by Article 52, Article 128/124(7) was misstated for a retired judge practising in the Supreme Court, Article 168 was keyed as the ordinance Article, and Article 152 was keyed as the office of Governor. Five stems printed their own answer. This bank tests the same Article from several angles (Article 74 in rows 76, 78, 181 and 196; Article 153 in 54, 259 and 272; Article 155 in 80 and 170; the Speaker's resignation in 301 and 303; the money bill certificate in 227 and 228); those overlaps remain because the option sets leave no other correct answer, and they are recorded here rather than deleted under R59."
+  "notes": "Seven keys were wrong: the Fifth Schedule question was keyed to the Fourth, Article 139A was reused for special leave, Article 63 was keyed to a question about the President, Article 53 answered a question already answered by Article 52, Article 128/124(7) was misstated for a retired judge practising in the Supreme Court, Article 168 was keyed as the ordinance Article, and Article 152 was keyed as the office of Governor. Five stems printed their own answer. This bank tests the same Article from several angles (Article 74 in rows 76, 78, 181 and 196; Article 153 in 54, 259 and 272; Article 155 in 80 and 170; the Speaker's resignation in 301 and 303; the money bill certificate in 227 and 228); those overlaps remain because the option sets leave no other correct answer, and they are recorded here rather than deleted under R59.",
+  "html_sync_followup": {
+    "base": "a46e90f68d26f3acab210ca60cbc5c3283e5dd08",
+    "reason": "English and Assamese cards diverged after prior edits. Reconcile the selected choices with the existing verification sheet before automatic rendering.",
+    "key_check": {
+      "compared_to_sheet": 312,
+      "source_checked_rows_1_based": [
+        142,
+        146,
+        193,
+        200,
+        271,
+        274
+      ],
+      "wrong_keys_1_based": [
+        142,
+        146,
+        193,
+        200,
+        271
+      ]
+    },
+    "untouched": 306,
+    "questions_removed": 0,
+    "options_removed": 0,
+    "verified_file": "audit/verified-assam-police-combo-general-awareness-gk-current-affairs-indian-history-polity-parliament-president-supreme-court-question-001.json"
+  }
 }

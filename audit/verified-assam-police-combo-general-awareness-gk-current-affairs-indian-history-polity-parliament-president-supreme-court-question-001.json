@@ -941,7 +941,26 @@
    "q": 311
   }
  ],
- "confirmed_by_page": [],
+ "confirmed_by_page": [
+  {
+   "q": 141
+  },
+  {
+   "q": 145
+  },
+  {
+   "q": 192
+  },
+  {
+   "q": 199
+  },
+  {
+   "q": 270
+  },
+  {
+   "q": 273
+  }
+ ],
  "confirmed_by_rule": [
   {
    "q": 0
@@ -1367,9 +1386,6 @@
    "q": 140
   },
   {
-   "q": 141
-  },
-  {
    "q": 142
   },
   {
@@ -1377,9 +1393,6 @@
   },
   {
    "q": 144
-  },
-  {
-   "q": 145
   },
   {
    "q": 146
@@ -1520,9 +1533,6 @@
    "q": 191
   },
   {
-   "q": 192
-  },
-  {
    "q": 193
   },
   {
@@ -1539,9 +1549,6 @@
   },
   {
    "q": 198
-  },
-  {
-   "q": 199
   },
   {
    "q": 200
@@ -1754,16 +1761,10 @@
    "q": 269
   },
   {
-   "q": 270
-  },
-  {
    "q": 271
   },
   {
    "q": 272
-  },
-  {
-   "q": 273
   },
   {
    "q": 274
@@ -1882,8 +1883,8 @@
  ],
  "summary": {
   "count": 312,
-  "by_page": 0,
-  "by_rule": 312
+  "by_page": 6,
+  "by_rule": 306
  },
  "rows": [
   {
@@ -3438,15 +3439,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which Schedule deals with the administration of Scheduled Areas and Scheduled Tribes?",
+   "q": "Under Article 244(1), which Schedule governs the administration of Scheduled Areas and Scheduled Tribes in states other than Assam, Meghalaya, Tripura and Mizoram?",
    "answer": "Fifth Schedule",
-   "rule": "The Fifth Schedule deals with the administration and control of Scheduled Areas and Scheduled Tribes in States other than Assam, Meghalaya, Tripura and Mizoram, where the Sixth Schedule applies. The Fourth Schedule concerns Rajya Sabha seats. Check: \"the Fifth Schedule covers Scheduled Areas and Scheduled Tribes\".",
+   "rule": "The Fifth Schedule applies under Article 244(1) to Scheduled Areas and Scheduled Tribes in the states covered by that clause. Article 244(2) applies the Sixth Schedule to tribal areas in Assam, Meghalaya, Tripura and Mizoram. The Fourth Schedule deals with a separate subject, the allocation of seats in the Rajya Sabha.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Constitution of India, Article 244(1)",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=173",
+    "quote": "Fifth Schedule shall apply"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "The Speaker of the Lok Sabha does not vote in the first instance but exercises only a?",
@@ -3482,15 +3483,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Under which Article may the Supreme Court grant special leave to appeal against any judgment of any court or tribunal?",
+   "q": "Which Article gives the Supreme Court of India discretion to grant special leave to appeal against a decision of a court or tribunal?",
    "answer": "Article 136",
-   "rule": "Article 136 gives the Supreme Court special leave to appeal against any judgment or order of any court or tribunal in India, except a court martial, and the Court exercises this power sparingly. Article 139A deals with transfer of cases and Article 143 with advisory opinions. Check: \"special leave to appeal is granted under Article 136\".",
+   "rule": "Article 136 allows the Supreme Court to grant special leave to appeal. A request for leave asks the Court to accept an appeal at its discretion. Clause (2) excludes decisions of courts and tribunals established under laws concerning the armed forces. Article 139A concerns the transfer of cases between courts.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Constitution of India, Article 136",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=93",
+    "quote": "grant special leave to appeal"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "The Supreme Court of India consists of the Chief Justice of India and not more than?",
@@ -3999,15 +4000,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which Article provides for the office of the Vice-President of India?",
+   "q": "Which Article of the Constitution establishes the office of the Vice-President of India?",
    "answer": "Article 63",
-   "rule": "Article 63 provides that there shall be a Vice President of India, and Article 64 makes him ex officio Chairman of the Rajya Sabha. Article 52 creates the office of the President and Article 72 gives the pardoning power. Check: \"Article 63 provides for the office of the Vice President\".",
+   "rule": "Article 63 establishes the office of the Vice-President of India. The next provision, Article 64, assigns the Vice-President the role of ex officio Chairman of the Rajya Sabha. Article 52 establishes the office of the President. Article 72 deals with the President’s power to grant pardons.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Constitution of India, Article 63",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=59",
+    "quote": "Vice-President of India"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Which Article deals with the qualifications for election as President?",
@@ -4076,15 +4077,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which Article vests the executive power of the Union in the President?",
+   "q": "Which Article of the Constitution vests the executive power of the Union in the President of India?",
    "answer": "Article 53",
-   "rule": "Article 53 vests the executive power of the Union in the President, to be exercised by him directly or through officers subordinate to him in accordance with the Constitution. Article 52 creates the office and Article 54 provides for election. Check: \"Article 53 vests the Union's executive power in the President\".",
+   "rule": "Article 53 vests the executive power of the Union in the President. Under clause (1), the President exercises that power in accordance with the Constitution, directly or through subordinate officers. Article 52 establishes the office of President, while Article 54 identifies the electoral college that elects the President.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Constitution of India, Article 53(1)",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=56",
+    "quote": "vested in the President"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Which Article provides the pardoning power of the Governor?",
@@ -4857,15 +4858,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which Article provides that every State shall have a Legislature consisting of the Governor and one or two Houses?",
+   "q": "Which Article provides for a legislature in each state consisting of the Governor and either one or two Houses?",
    "answer": "Article 168",
-   "rule": "Article 168 provides that for every State there shall be a Legislature consisting of the Governor and one or two Houses, according to whether the State has a Legislative Council. Article 213 is the ordinance power and Article 161 the pardoning power. Check: \"the State Legislature is provided for in Article 168\".",
+   "rule": "Article 168 sets out the composition of a state legislature. Every state has a Governor and a Legislative Assembly. In states with a Legislative Council, the Council is the second House. The Governor is part of the legislature but does not count as a House. Article 213 deals with the Governor’s ordinance power.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Constitution of India, Article 168(1)",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=105",
+    "quote": "Constitution of Legislatures in States"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Which Article gives the Governor the power to promulgate Ordinances?",
@@ -4890,15 +4891,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which Article defines the State for the purposes of Part VI of the Constitution?",
+   "q": "Which Article defines the expression ‘State’ for the purposes of Part VI of the Constitution of India?",
    "answer": "Article 152",
-   "rule": "Article 152 defines the State for the purposes of Part VI, providing that unless the context otherwise requires the expression State does not include Jammu and Kashmir, which had its own constitution. Article 153 then creates the office of Governor. Check: \"Article 152 defines the State for Part VI\".",
+   "rule": "Article 152 defines the expression ‘State’ at the beginning of Part VI. The definition applies within that Part unless the context requires a different reading. The next three articles concern the Governor. Article 153 provides for the office, Article 154 vests executive power and Article 155 deals with appointment.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Constitution of India, Article 152",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=100",
+    "quote": "152. Definition"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Which Article provides for the term of office of the Governor?",
@@ -5319,5 +5320,205 @@
    "verdict": "confirmed_by_rule"
   }
  ],
- "note": "Every answer in this bank is a standard fact about medieval India. No page quote is published: each key was read against its own stem and the rule is printed in the explanation, so all 312 rows carry verdict confirmed_by_rule with that note (R55)."
+ "note": "Every answer in this bank is a standard fact about medieval India. No page quote is published: each key was read against its own stem and the rule is printed in the explanation, so all 312 rows carry verdict confirmed_by_rule with that note (R55).",
+ "corrections": [
+  {
+   "q": 141,
+   "row": 142,
+   "id": "parliament-president-supreme-court-142",
+   "was": {
+    "q": {
+     "en": "Which Schedule deals with the administration of Scheduled Areas and Scheduled Tribes?",
+     "as": "কোন অনুসূচীয়ে ৰাজ্যসভাৰ আসন বিতৰণৰ বিষয়ে কয়?"
+    },
+    "key": 0,
+    "answer": {
+     "en": "Third Schedule",
+     "as": "তৃতীয় অনুসূচী"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Under Article 244(1), which Schedule governs the administration of Scheduled Areas and Scheduled Tribes in states other than Assam, Meghalaya, Tripura and Mizoram?",
+     "as": "সংবিধানৰ 244(1) অনুচ্ছেদ অনুসৰি অসম, মেঘালয়, ত্ৰিপুৰা আৰু মিজোৰামৰ বাহিৰে আন ৰাজ্যসমূহৰ অনুসূচিত অঞ্চল আৰু অনুসূচিত জনজাতিৰ প্ৰশাসনৰ ক্ষেত্ৰত কোনখন অনুসূচী প্ৰযোজ্য?"
+    },
+    "key": 1,
+    "answer": {
+     "en": "Fifth Schedule",
+     "as": "পঞ্চম অনুসূচী"
+    }
+   },
+   "evidence": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=173",
+   "background": "https://en.wikipedia.org/wiki/Fifth_Schedule_to_the_Constitution_of_India",
+   "reason": "Bilingual alignment and correction of a key that differed from the verified answer."
+  },
+  {
+   "q": 145,
+   "row": 146,
+   "id": "parliament-president-supreme-court-146",
+   "was": {
+    "q": {
+     "en": "Under which Article may the Supreme Court grant special leave to appeal against any judgment of any court or tribunal?",
+     "as": "সৰ্বোচ্চ ন্যায়ালয়ে ক'ত উচ্চ ন্যায়ালয়ৰ পৰা গোচৰ আঁতৰাই নিজে নিষ্পত্তি কৰিব পাৰে?"
+    },
+    "key": 0,
+    "answer": {
+     "en": "Article 139A",
+     "as": "অনুচ্ছেদ 139ক"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which Article gives the Supreme Court of India discretion to grant special leave to appeal against a decision of a court or tribunal?",
+     "as": "আদালত বা ন্যায়াধিকৰণৰ সিদ্ধান্তৰ বিৰুদ্ধে আপীল কৰিবলৈ ভাৰতৰ উচ্চতম ন্যায়ালয়ে নিজৰ বিবেচনা অনুসৰি বিশেষ অনুমতি দিব পাৰে। এই ক্ষমতা কোনটো অনুচ্ছেদে দিছে?"
+    },
+    "key": 1,
+    "answer": {
+     "en": "Article 136",
+     "as": "অনুচ্ছেদ 136"
+    }
+   },
+   "evidence": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=93",
+   "background": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "reason": "Bilingual alignment and correction of a key that differed from the verified answer."
+  },
+  {
+   "q": 192,
+   "row": 193,
+   "id": "parliament-president-supreme-court-193",
+   "was": {
+    "q": {
+     "en": "Which Article provides for the office of the Vice-President of India?",
+     "as": "ভাৰতৰ ৰাষ্ট্ৰপতিৰ বিষয়ে কোন অনুচ্ছেদে আলোচনা কৰে?"
+    },
+    "key": 3,
+    "answer": {
+     "en": "Article 52",
+     "as": "অনুচ্ছেদ 52"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which Article of the Constitution establishes the office of the Vice-President of India?",
+     "as": "ভাৰতৰ সংবিধানৰ কোনটো অনুচ্ছেদত উপ-ৰাষ্ট্ৰপতিৰ পদৰ ব্যৱস্থা আছে?"
+    },
+    "key": 0,
+    "answer": {
+     "en": "Article 63",
+     "as": "অনুচ্ছেদ 63"
+    }
+   },
+   "evidence": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=59",
+   "background": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "reason": "Bilingual alignment and correction of a key that differed from the verified answer."
+  },
+  {
+   "q": 199,
+   "row": 200,
+   "id": "parliament-president-supreme-court-200",
+   "was": {
+    "q": {
+     "en": "Which Article vests the executive power of the Union in the President?",
+     "as": "কোন অনুচ্ছেদে কয় যে ভাৰতৰ এজন ৰাষ্ট্ৰপতি থাকিব?"
+    },
+    "key": 2,
+    "answer": {
+     "en": "Article 54",
+     "as": "অনুচ্ছেদ 54"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which Article of the Constitution vests the executive power of the Union in the President of India?",
+     "as": "সংবিধানৰ কোনটো অনুচ্ছেদে কেন্দ্ৰৰ কাৰ্যবাহী ক্ষমতা ভাৰতৰ ৰাষ্ট্ৰপতিৰ হাতত ন্যস্ত কৰিছে?"
+    },
+    "key": 1,
+    "answer": {
+     "en": "Article 53",
+     "as": "অনুচ্ছেদ 53"
+    }
+   },
+   "evidence": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=56",
+   "background": "https://en.wikipedia.org/wiki/President_of_India",
+   "reason": "Bilingual alignment and correction of a key that differed from the verified answer."
+  },
+  {
+   "q": 270,
+   "row": 271,
+   "id": "parliament-president-supreme-court-271",
+   "was": {
+    "q": {
+     "en": "Which Article provides that every State shall have a Legislature consisting of the Governor and one or two Houses?",
+     "as": "কোনটো অনুচ্ছেদে ৰাজ্যপালক অধ্যাদেশ জাৰি কৰাৰ ক্ষমতা দিয়ে?"
+    },
+    "key": 1,
+    "answer": {
+     "en": "Article 161",
+     "as": "অনুচ্ছেদ 161"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which Article provides for a legislature in each state consisting of the Governor and either one or two Houses?",
+     "as": "প্ৰতিখন ৰাজ্যতে ৰাজ্যপাল আৰু এখন বা দুখন সদনক লৈ এখন বিধানমণ্ডল গঠনৰ ব্যৱস্থা কোনটো অনুচ্ছেদত আছে?"
+    },
+    "key": 2,
+    "answer": {
+     "en": "Article 168",
+     "as": "অনুচ্ছেদ 168"
+    }
+   },
+   "evidence": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=105",
+   "background": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "reason": "Bilingual alignment and correction of a key that differed from the verified answer."
+  },
+  {
+   "q": 273,
+   "row": 274,
+   "id": "parliament-president-supreme-court-274",
+   "was": {
+    "q": {
+     "en": "Which Article defines the State for the purposes of Part VI of the Constitution?",
+     "as": "কোনটো অনুচ্ছেদত ৰাজ্যসমূহত ৰাজ্যপালৰ পদৰ ব্যৱস্থা আছে?"
+    },
+    "key": 0,
+    "answer": {
+     "en": "Article 152",
+     "as": "অনুচ্ছেদ 152"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which Article defines the expression ‘State’ for the purposes of Part VI of the Constitution of India?",
+     "as": "ভাৰতৰ সংবিধানৰ ষষ্ঠ ভাগত ব্যৱহাৰ কৰা ‘ৰাজ্য’ শব্দটোৰ সংজ্ঞা কোনটো অনুচ্ছেদত দিয়া হৈছে?"
+    },
+    "key": 0,
+    "answer": {
+     "en": "Article 152",
+     "as": "অনুচ্ছেদ 152"
+    }
+   },
+   "evidence": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=100",
+   "background": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "reason": "Bilingual wording and a sourced explanation for the existing selection."
+  }
+ ],
+ "sync_key_check": {
+  "compared_to_sheet": 312,
+  "source_checked_rows_1_based": [
+   142,
+   146,
+   193,
+   200,
+   271,
+   274
+  ],
+  "wrong_keys_1_based": [
+   142,
+   146,
+   193,
+   200,
+   271
+  ]
+ }
 }
