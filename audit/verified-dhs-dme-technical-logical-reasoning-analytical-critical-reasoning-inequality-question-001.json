@@ -1,0 +1,1021 @@
+{
+ "batch": 1350,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/inequality/question-001.json",
+ "date": "2026-12-30",
+ "count": 83,
+ "mode": "Every row was solved twice: once by hand on the chain and once by a solver that merges the equalities, closes the strict and weak relations and then reads each conclusion. The two agreed on all eighty-three rows, so no key needed changing. The explanation states the relation the chain gives for each conclusion and why each of the three other labels fails.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Statements: W ≤ U = Q = X. Conclusions: I. X ≤ Q II. Q > W",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain W ≤ U = Q = X gives X = Q for conclusion I and only W ≤ Q, which does not give Q > W for conclusion II, so only conclusion I follows. With conclusion I reading X <= Q and conclusion II reading Q > W, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W ≤ U = Q = X gives X = Q for conclusion I and only W ≤ Q, which does not give Q > W for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Statements: T = V ≤ U ≤ Y. Conclusions: I. T > V II. V > U",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain T = V ≤ U ≤ Y gives only V = T, which does not give T > V for conclusion I and no link between U and V, so V > U does not follow for conclusion II, so neither conclusion follows. With conclusion I reading T > V and conclusion II reading V > U, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain T = V ≤ U ≤ Y gives only V = T, which does not give T > V for conclusion I and no link between U and V, so V > U does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Statements: W < V = X ≥ U > S. Conclusions: I. W < V II. U ≥ S",
+   "answer": "Both conclusions follow",
+   "rule": "The chain W < V = X ≥ U > S gives W < V for conclusion I and S < U for conclusion II, so both conclusions follow. With conclusion I reading W < V and conclusion II reading U >= S, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W < V = X ≥ U > S gives W < V for conclusion I and S < U for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Statements: P ≥ Z ≥ Q < W > Y. Conclusions: I. Y = P II. P > Y",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain P ≥ Z ≥ Q < W > Y gives no link between Y and P, so Y = P does not follow for conclusion I and no link between Y and P, so P > Y does not follow for conclusion II, so neither conclusion follows. With conclusion I reading Y = P and conclusion II reading P > Y, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain P ≥ Z ≥ Q < W > Y gives no link between Y and P, so Y = P does not follow for conclusion I and no link between Y and P, so P > Y does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Statements: Q = R ≥ V ≤ Y < W. Conclusions: I. Y < R II. Q ≥ V",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain Q = R ≥ V ≤ Y < W gives no link between Y and R, so Y < R does not follow for conclusion I and V ≤ Q for conclusion II, so only conclusion II follows. With conclusion I reading Y < R and conclusion II reading Q >= V, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain Q = R ≥ V ≤ Y < W gives no link between Y and R, so Y < R does not follow for conclusion I and V ≤ Q for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Statements: P < V = Y < R = T. Conclusions: I. V < T II. P ≤ Y",
+   "answer": "Both conclusions follow",
+   "rule": "The chain P < V = Y < R = T gives V < T for conclusion I and P < Y for conclusion II, so both conclusions follow. With conclusion I reading V < T and conclusion II reading P <= Y, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain P < V = Y < R = T gives V < T for conclusion I and P < Y for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Statements: S ≥ W < X < Q. Conclusions: I. S ≥ Q II. Q < W",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain S ≥ W < X < Q gives no link between Q and S, so S >= Q does not follow for conclusion I and no link between Q and W, so Q < W does not follow for conclusion II, so neither conclusion follows. With conclusion I reading S >= Q and conclusion II reading Q < W, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain S ≥ W < X < Q gives no link between Q and S, so S >= Q does not follow for conclusion I and no link between Q and W, so Q < W does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Statements: X > S > T ≤ W. Conclusions: I. T = X II. T > X",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain X > S > T ≤ W gives only T < X, which does not give T = X for conclusion I and no link between X and T, so T > X does not follow for conclusion II, so neither conclusion follows. With conclusion I reading T = X and conclusion II reading T > X, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain X > S > T ≤ W gives only T < X, which does not give T = X for conclusion I and no link between X and T, so T > X does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Statements: Z ≥ P ≥ Q > S = T. Conclusions: I. Z < S II. P > T",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain Z ≥ P ≥ Q > S = T gives no link between Z and S, so Z < S does not follow for conclusion I and T < P for conclusion II, so only conclusion II follows. With conclusion I reading Z < S and conclusion II reading P > T, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain Z ≥ P ≥ Q > S = T gives no link between Z and S, so Z < S does not follow for conclusion I and T < P for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Statements: X ≤ R > T = P. Conclusions: I. P ≥ T II. P ≥ R",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain X ≤ R > T = P gives T = P for conclusion I and no link between R and P, so P >= R does not follow for conclusion II, so only conclusion I follows. With conclusion I reading P >= T and conclusion II reading P >= R, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X ≤ R > T = P gives T = P for conclusion I and no link between R and P, so P >= R does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Statements: T > V ≥ Q > Z < S. Conclusions: I. T ≤ Z II. T > Z",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain T > V ≥ Q > Z < S gives no link between T and Z, so T <= Z does not follow for conclusion I and Z < T for conclusion II, so only conclusion II follows. With conclusion I reading T <= Z and conclusion II reading T > Z, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T > V ≥ Q > Z < S gives no link between T and Z, so T <= Z does not follow for conclusion I and Z < T for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Statements: V < Z ≥ Y ≥ Q > T. Conclusions: I. Z ≤ T II. T < Z",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain V < Z ≥ Y ≥ Q > T gives no link between Z and T, so Z <= T does not follow for conclusion I and T < Z for conclusion II, so only conclusion II follows. With conclusion I reading Z <= T and conclusion II reading T < Z, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V < Z ≥ Y ≥ Q > T gives no link between Z and T, so Z <= T does not follow for conclusion I and T < Z for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Statements: X = W ≤ Y = S < Q. Conclusions: I. X > Q II. X < W",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain X = W ≤ Y = S < Q gives no link between Q and X, so X > Q does not follow for conclusion I and only X = W, which does not give X < W for conclusion II, so neither conclusion follows. With conclusion I reading X > Q and conclusion II reading X < W, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain X = W ≤ Y = S < Q gives no link between Q and X, so X > Q does not follow for conclusion I and only X = W, which does not give X < W for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Statements: V < Z ≥ Y ≥ Q > T. Conclusions: I. Y > T II. Q < V",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain V < Z ≥ Y ≥ Q > T gives T < Y for conclusion I and no link between Q and V, so Q < V does not follow for conclusion II, so only conclusion I follows. With conclusion I reading Y > T and conclusion II reading Q < V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V < Z ≥ Y ≥ Q > T gives T < Y for conclusion I and no link between Q and V, so Q < V does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Statements: V < Z ≥ Y ≥ Q > T. Conclusions: I. Q > T II. Q < T",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain V < Z ≥ Y ≥ Q > T gives T < Q for conclusion I and no link between Q and T, so Q < T does not follow for conclusion II, so only conclusion I follows. With conclusion I reading Q > T and conclusion II reading Q < T, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V < Z ≥ Y ≥ Q > T gives T < Q for conclusion I and no link between Q and T, so Q < T does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Statements: T > V ≥ Q > Z < S. Conclusions: I. Z < S II. Q ≤ T",
+   "answer": "Both conclusions follow",
+   "rule": "The chain T > V ≥ Q > Z < S gives Z < S for conclusion I and Q < T for conclusion II, so both conclusions follow. With conclusion I reading Z < S and conclusion II reading Q <= T, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T > V ≥ Q > Z < S gives Z < S for conclusion I and Q < T for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Statements: Y < R ≥ V < Z = U. Conclusions: I. U ≥ Z II. U > R",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain Y < R ≥ V < Z = U gives Z = U for conclusion I and no link between R and U, so U > R does not follow for conclusion II, so only conclusion I follows. With conclusion I reading U >= Z and conclusion II reading U > R, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain Y < R ≥ V < Z = U gives Z = U for conclusion I and no link between R and U, so U > R does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Statements: X = W ≤ Y = S < Q. Conclusions: I. X ≤ S II. Q = W",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain X = W ≤ Y = S < Q gives X ≤ S for conclusion I and no link between Q and W, so Q = W does not follow for conclusion II, so only conclusion I follows. With conclusion I reading X <= S and conclusion II reading Q = W, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X = W ≤ Y = S < Q gives X ≤ S for conclusion I and no link between Q and W, so Q = W does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Statements: V < Q < U < Z ≤ T. Conclusions: I. U ≥ Q II. U > Z",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain V < Q < U < Z ≤ T gives Q < U for conclusion I and no link between Z and U, so U > Z does not follow for conclusion II, so only conclusion I follows. With conclusion I reading U >= Q and conclusion II reading U > Z, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V < Q < U < Z ≤ T gives Q < U for conclusion I and no link between Z and U, so U > Z does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Statements: T ≤ P ≥ U = Q ≤ Y. Conclusions: I. P ≤ Q II. Y < T",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain T ≤ P ≥ U = Q ≤ Y gives no link between P and Q, so P <= Q does not follow for conclusion I and no link between Y and T, so Y < T does not follow for conclusion II, so neither conclusion follows. With conclusion I reading P <= Q and conclusion II reading Y < T, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain T ≤ P ≥ U = Q ≤ Y gives no link between P and Q, so P <= Q does not follow for conclusion I and no link between Y and T, so Y < T does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Statements: T < Y < Z ≤ P. Conclusions: I. T < P II. Y ≥ P",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain T < Y < Z ≤ P gives T < P for conclusion I and no link between P and Y, so Y >= P does not follow for conclusion II, so only conclusion I follows. With conclusion I reading T < P and conclusion II reading Y >= P, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T < Y < Z ≤ P gives T < P for conclusion I and no link between P and Y, so Y >= P does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Statements: W ≤ R ≤ Z ≥ P = S. Conclusions: I. P ≥ Z II. S ≤ Z",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain W ≤ R ≤ Z ≥ P = S gives no link between Z and P, so P >= Z does not follow for conclusion I and S ≤ Z for conclusion II, so only conclusion II follows. With conclusion I reading P >= Z and conclusion II reading S <= Z, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W ≤ R ≤ Z ≥ P = S gives no link between Z and P, so P >= Z does not follow for conclusion I and S ≤ Z for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Statements: Y < R ≥ V < Z = U. Conclusions: I. R < U II. U ≤ R",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain Y < R ≥ V < Z = U gives no link between R and U, so R < U does not follow for conclusion I and no link between U and R, so U <= R does not follow for conclusion II, so neither conclusion follows. With conclusion I reading R < U and conclusion II reading U <= R, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain Y < R ≥ V < Z = U gives no link between R and U, so R < U does not follow for conclusion I and no link between U and R, so U <= R does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Statements: P ≥ Z ≥ Q < W > Y. Conclusions: I. P = W II. Q < P",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain P ≥ Z ≥ Q < W > Y gives no link between P and W, so P = W does not follow for conclusion I and only Q ≤ P, which does not give Q < P for conclusion II, so neither conclusion follows. With conclusion I reading P = W and conclusion II reading Q < P, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain P ≥ Z ≥ Q < W > Y gives no link between P and W, so P = W does not follow for conclusion I and only Q ≤ P, which does not give Q < P for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Statements: Z ≤ W ≥ Y < S ≤ R. Conclusions: I. W ≤ R II. W < Y",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and R, so W <= R does not follow for conclusion I and no link between W and Y, so W < Y does not follow for conclusion II, so neither conclusion follows. With conclusion I reading W <= R and conclusion II reading W < Y, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and R, so W <= R does not follow for conclusion I and no link between W and Y, so W < Y does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Statements: S ≥ W < X < Q. Conclusions: I. S < Q II. X = W",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain S ≥ W < X < Q gives no link between S and Q, so S < Q does not follow for conclusion I and no link between X and W, so X = W does not follow for conclusion II, so neither conclusion follows. With conclusion I reading S < Q and conclusion II reading X = W, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain S ≥ W < X < Q gives no link between S and Q, so S < Q does not follow for conclusion I and no link between X and W, so X = W does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Statements: S ≥ W < X < Q. Conclusions: I. W ≥ S II. W ≥ Q",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain S ≥ W < X < Q gives no link between S and W, so W >= S does not follow for conclusion I and no link between Q and W, so W >= Q does not follow for conclusion II, so neither conclusion follows. With conclusion I reading W >= S and conclusion II reading W >= Q, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain S ≥ W < X < Q gives no link between S and W, so W >= S does not follow for conclusion I and no link between Q and W, so W >= Q does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Statements: X ≥ P = R = S = Z. Conclusions: I. S ≤ P II. S > P",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain X ≥ P = R = S = Z gives S = P for conclusion I and only P = S, which does not give S > P for conclusion II, so only conclusion I follows. With conclusion I reading S <= P and conclusion II reading S > P, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X ≥ P = R = S = Z gives S = P for conclusion I and only P = S, which does not give S > P for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Statements: T = V ≤ U ≤ Y. Conclusions: I. U = T II. V < U",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain T = V ≤ U ≤ Y gives no link between U and T, so U = T does not follow for conclusion I and only V ≤ U, which does not give V < U for conclusion II, so neither conclusion follows. With conclusion I reading U = T and conclusion II reading V < U, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain T = V ≤ U ≤ Y gives no link between U and T, so U = T does not follow for conclusion I and only V ≤ U, which does not give V < U for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Statements: W ≤ R = U ≥ V > Z. Conclusions: I. U ≥ Z II. R > V",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain W ≤ R = U ≥ V > Z gives Z < U for conclusion I and only V ≤ R, which does not give R > V for conclusion II, so only conclusion I follows. With conclusion I reading U >= Z and conclusion II reading R > V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W ≤ R = U ≥ V > Z gives Z < U for conclusion I and only V ≤ R, which does not give R > V for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Statements: P < V = Y < R = T. Conclusions: I. V < T II. Y ≥ V",
+   "answer": "Both conclusions follow",
+   "rule": "The chain P < V = Y < R = T gives V < T for conclusion I and V = Y for conclusion II, so both conclusions follow. With conclusion I reading V < T and conclusion II reading Y >= V, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain P < V = Y < R = T gives V < T for conclusion I and V = Y for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Statements: U = Q > P ≥ T = V. Conclusions: I. P = V II. U ≤ Q",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain U = Q > P ≥ T = V gives no link between P and V, so P = V does not follow for conclusion I and U = Q for conclusion II, so only conclusion II follows. With conclusion I reading P = V and conclusion II reading U <= Q, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain U = Q > P ≥ T = V gives no link between P and V, so P = V does not follow for conclusion I and U = Q for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Statements: U > R = W > X ≤ T. Conclusions: I. W ≤ U II. U = X",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain U > R = W > X ≤ T gives W < U for conclusion I and no link between U and X, so U = X does not follow for conclusion II, so only conclusion I follows. With conclusion I reading W <= U and conclusion II reading U = X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain U > R = W > X ≤ T gives W < U for conclusion I and no link between U and X, so U = X does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Statements: T = W > V ≤ U < Y. Conclusions: I. Y > V II. W ≤ T",
+   "answer": "Both conclusions follow",
+   "rule": "The chain T = W > V ≤ U < Y gives V < Y for conclusion I and W = T for conclusion II, so both conclusions follow. With conclusion I reading Y > V and conclusion II reading W <= T, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T = W > V ≤ U < Y gives V < Y for conclusion I and W = T for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Statements: U > R = W > X ≤ T. Conclusions: I. U > W II. U ≤ X",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain U > R = W > X ≤ T gives W < U for conclusion I and no link between U and X, so U <= X does not follow for conclusion II, so only conclusion I follows. With conclusion I reading U > W and conclusion II reading U <= X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain U > R = W > X ≤ T gives W < U for conclusion I and no link between U and X, so U <= X does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Statements: P ≥ Z ≥ Q < W > Y. Conclusions: I. P = W II. P ≤ W",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain P ≥ Z ≥ Q < W > Y gives no link between P and W, so P = W does not follow for conclusion I and no link between P and W, so P <= W does not follow for conclusion II, so neither conclusion follows. With conclusion I reading P = W and conclusion II reading P <= W, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain P ≥ Z ≥ Q < W > Y gives no link between P and W, so P = W does not follow for conclusion I and no link between P and W, so P <= W does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Statements: X > S > T ≤ W. Conclusions: I. X > T II. S > X",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain X > S > T ≤ W gives T < X for conclusion I and no link between X and S, so S > X does not follow for conclusion II, so only conclusion I follows. With conclusion I reading X > T and conclusion II reading S > X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X > S > T ≤ W gives T < X for conclusion I and no link between X and S, so S > X does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Statements: T ≤ P ≥ U = Q ≤ Y. Conclusions: I. U > Q II. P ≤ T",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain T ≤ P ≥ U = Q ≤ Y gives only Q = U, which does not give U > Q for conclusion I and no link between P and T, so P <= T does not follow for conclusion II, so neither conclusion follows. With conclusion I reading U > Q and conclusion II reading P <= T, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain T ≤ P ≥ U = Q ≤ Y gives only Q = U, which does not give U > Q for conclusion I and no link between P and T, so P <= T does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Statements: T < Y < Z ≤ P. Conclusions: I. Z = Y II. P = T",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain T < Y < Z ≤ P gives no link between Z and Y, so Z = Y does not follow for conclusion I and no link between P and T, so P = T does not follow for conclusion II, so neither conclusion follows. With conclusion I reading Z = Y and conclusion II reading P = T, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain T < Y < Z ≤ P gives no link between Z and Y, so Z = Y does not follow for conclusion I and no link between P and T, so P = T does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Statements: P ≥ Z ≥ Q < W > Y. Conclusions: I. Q > Y II. W ≤ P",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain P ≥ Z ≥ Q < W > Y gives no link between Y and Q, so Q > Y does not follow for conclusion I and no link between W and P, so W <= P does not follow for conclusion II, so neither conclusion follows. With conclusion I reading Q > Y and conclusion II reading W <= P, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain P ≥ Z ≥ Q < W > Y gives no link between Y and Q, so Q > Y does not follow for conclusion I and no link between W and P, so W <= P does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Statements: V = Y > P < Q. Conclusions: I. P ≤ Y II. V ≤ Q",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain V = Y > P < Q gives P < Y for conclusion I and no link between V and Q, so V <= Q does not follow for conclusion II, so only conclusion I follows. With conclusion I reading P <= Y and conclusion II reading V <= Q, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V = Y > P < Q gives P < Y for conclusion I and no link between V and Q, so V <= Q does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Statements: T = V ≤ U ≤ Y. Conclusions: I. Y > U II. T = V",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain T = V ≤ U ≤ Y gives only U ≤ Y, which does not give Y > U for conclusion I and T = V for conclusion II, so only conclusion II follows. With conclusion I reading Y > U and conclusion II reading T = V, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T = V ≤ U ≤ Y gives only U ≤ Y, which does not give Y > U for conclusion I and T = V for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Statements: S ≥ V ≥ Q = U. Conclusions: I. U ≥ Q II. U > V",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain S ≥ V ≥ Q = U gives Q = U for conclusion I and no link between V and U, so U > V does not follow for conclusion II, so only conclusion I follows. With conclusion I reading U >= Q and conclusion II reading U > V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain S ≥ V ≥ Q = U gives Q = U for conclusion I and no link between V and U, so U > V does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Statements: W ≤ U = Q = X. Conclusions: I. Q ≥ X II. Q ≥ W",
+   "answer": "Both conclusions follow",
+   "rule": "The chain W ≤ U = Q = X gives X = Q for conclusion I and W ≤ Q for conclusion II, so both conclusions follow. With conclusion I reading Q >= X and conclusion II reading Q >= W, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W ≤ U = Q = X gives X = Q for conclusion I and W ≤ Q for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Statements: P < V = Y < R = T. Conclusions: I. P ≤ R II. T < V",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain P < V = Y < R = T gives P < R for conclusion I and no link between T and V, so T < V does not follow for conclusion II, so only conclusion I follows. With conclusion I reading P <= R and conclusion II reading T < V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain P < V = Y < R = T gives P < R for conclusion I and no link between T and V, so T < V does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Statements: W ≤ R = U ≥ V > Z. Conclusions: I. W < Z II. R > Z",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain W ≤ R = U ≥ V > Z gives no link between W and Z, so W < Z does not follow for conclusion I and Z < R for conclusion II, so only conclusion II follows. With conclusion I reading W < Z and conclusion II reading R > Z, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W ≤ R = U ≥ V > Z gives no link between W and Z, so W < Z does not follow for conclusion I and Z < R for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Statements: T < Y < Z ≤ P. Conclusions: I. T ≥ Z II. Z > Y",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain T < Y < Z ≤ P gives no link between Z and T, so T >= Z does not follow for conclusion I and Y < Z for conclusion II, so only conclusion II follows. With conclusion I reading T >= Z and conclusion II reading Z > Y, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T < Y < Z ≤ P gives no link between Z and T, so T >= Z does not follow for conclusion I and Y < Z for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Statements: Y < R ≥ V < Z = U. Conclusions: I. Y < V II. Z ≤ V",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain Y < R ≥ V < Z = U gives no link between Y and V, so Y < V does not follow for conclusion I and no link between Z and V, so Z <= V does not follow for conclusion II, so neither conclusion follows. With conclusion I reading Y < V and conclusion II reading Z <= V, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain Y < R ≥ V < Z = U gives no link between Y and V, so Y < V does not follow for conclusion I and no link between Z and V, so Z <= V does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Statements: X ≤ S ≥ U < W. Conclusions: I. U ≤ S II. S > X",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain X ≤ S ≥ U < W gives U ≤ S for conclusion I and only X ≤ S, which does not give S > X for conclusion II, so only conclusion I follows. With conclusion I reading U <= S and conclusion II reading S > X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X ≤ S ≥ U < W gives U ≤ S for conclusion I and only X ≤ S, which does not give S > X for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Statements: X < Z > P < R < T. Conclusions: I. Z ≥ X II. P ≤ X",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain X < Z > P < R < T gives X < Z for conclusion I and no link between P and X, so P <= X does not follow for conclusion II, so only conclusion I follows. With conclusion I reading Z >= X and conclusion II reading P <= X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X < Z > P < R < T gives X < Z for conclusion I and no link between P and X, so P <= X does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Statements: T = V ≤ U ≤ Y. Conclusions: I. Y ≤ U II. U ≥ T",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain T = V ≤ U ≤ Y gives no link between Y and U, so Y <= U does not follow for conclusion I and T ≤ U for conclusion II, so only conclusion II follows. With conclusion I reading Y <= U and conclusion II reading U >= T, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T = V ≤ U ≤ Y gives no link between Y and U, so Y <= U does not follow for conclusion I and T ≤ U for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Statements: T > R = S ≥ W. Conclusions: I. S ≥ R II. R ≥ S",
+   "answer": "Both conclusions follow",
+   "rule": "The chain T > R = S ≥ W gives R = S for conclusion I and S = R for conclusion II, so both conclusions follow. With conclusion I reading S >= R and conclusion II reading R >= S, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T > R = S ≥ W gives R = S for conclusion I and S = R for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Statements: W < T < Q > Y. Conclusions: I. T ≤ Q II. T < Y",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain W < T < Q > Y gives T < Q for conclusion I and no link between T and Y, so T < Y does not follow for conclusion II, so only conclusion I follows. With conclusion I reading T <= Q and conclusion II reading T < Y, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W < T < Q > Y gives T < Q for conclusion I and no link between T and Y, so T < Y does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Statements: Z ≤ W ≥ Y < S ≤ R. Conclusions: I. W ≤ R II. Y > Z",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and R, so W <= R does not follow for conclusion I and no link between Z and Y, so Y > Z does not follow for conclusion II, so neither conclusion follows. With conclusion I reading W <= R and conclusion II reading Y > Z, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and R, so W <= R does not follow for conclusion I and no link between Z and Y, so Y > Z does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Statements: U = Q > P ≥ T = V. Conclusions: I. T > Q II. P < Q",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain U = Q > P ≥ T = V gives no link between Q and T, so T > Q does not follow for conclusion I and P < Q for conclusion II, so only conclusion II follows. With conclusion I reading T > Q and conclusion II reading P < Q, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain U = Q > P ≥ T = V gives no link between Q and T, so T > Q does not follow for conclusion I and P < Q for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Statements: Q = R ≥ V ≤ Y < W. Conclusions: I. R ≤ Q II. W < Y",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain Q = R ≥ V ≤ Y < W gives R = Q for conclusion I and no link between W and Y, so W < Y does not follow for conclusion II, so only conclusion I follows. With conclusion I reading R <= Q and conclusion II reading W < Y, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain Q = R ≥ V ≤ Y < W gives R = Q for conclusion I and no link between W and Y, so W < Y does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Statements: X < Z > P < R < T. Conclusions: I. R = X II. T > P",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain X < Z > P < R < T gives no link between R and X, so R = X does not follow for conclusion I and P < T for conclusion II, so only conclusion II follows. With conclusion I reading R = X and conclusion II reading T > P, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X < Z > P < R < T gives no link between R and X, so R = X does not follow for conclusion I and P < T for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Statements: X = W ≤ Y = S < Q. Conclusions: I. Q ≤ X II. Y = S",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain X = W ≤ Y = S < Q gives no link between Q and X, so Q <= X does not follow for conclusion I and Y = S for conclusion II, so only conclusion II follows. With conclusion I reading Q <= X and conclusion II reading Y = S, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X = W ≤ Y = S < Q gives no link between Q and X, so Q <= X does not follow for conclusion I and Y = S for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Statements: T > R = S ≥ W. Conclusions: I. R < T II. R > S",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain T > R = S ≥ W gives R < T for conclusion I and only S = R, which does not give R > S for conclusion II, so only conclusion I follows. With conclusion I reading R < T and conclusion II reading R > S, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T > R = S ≥ W gives R < T for conclusion I and only S = R, which does not give R > S for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Statements: S ≥ V ≥ Q = U. Conclusions: I. V ≤ S II. S = V",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain S ≥ V ≥ Q = U gives V ≤ S for conclusion I and no link between S and V, so S = V does not follow for conclusion II, so only conclusion I follows. With conclusion I reading V <= S and conclusion II reading S = V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain S ≥ V ≥ Q = U gives V ≤ S for conclusion I and no link between S and V, so S = V does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Statements: X = W ≤ Y = S < Q. Conclusions: I. X ≥ S II. W = X",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain X = W ≤ Y = S < Q gives no link between S and X, so X >= S does not follow for conclusion I and W = X for conclusion II, so only conclusion II follows. With conclusion I reading X >= S and conclusion II reading W = X, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X = W ≤ Y = S < Q gives no link between S and X, so X >= S does not follow for conclusion I and W = X for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Statements: W ≤ R ≤ Z ≥ P = S. Conclusions: I. Z ≥ S II. W < S",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain W ≤ R ≤ Z ≥ P = S gives S ≤ Z for conclusion I and no link between W and S, so W < S does not follow for conclusion II, so only conclusion I follows. With conclusion I reading Z >= S and conclusion II reading W < S, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W ≤ R ≤ Z ≥ P = S gives S ≤ Z for conclusion I and no link between W and S, so W < S does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Statements: S ≥ W < X < Q. Conclusions: I. W > X II. S ≥ W",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain S ≥ W < X < Q gives no link between X and W, so W > X does not follow for conclusion I and W ≤ S for conclusion II, so only conclusion II follows. With conclusion I reading W > X and conclusion II reading S >= W, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain S ≥ W < X < Q gives no link between X and W, so W > X does not follow for conclusion I and W ≤ S for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Statements: V > W = T > S. Conclusions: I. S < V II. V = S",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain V > W = T > S gives S < V for conclusion I and no link between V and S, so V = S does not follow for conclusion II, so only conclusion I follows. With conclusion I reading S < V and conclusion II reading V = S, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V > W = T > S gives S < V for conclusion I and no link between V and S, so V = S does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Statements: U = Q > P ≥ T = V. Conclusions: I. Q ≤ V II. P > Q",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain U = Q > P ≥ T = V gives no link between Q and V, so Q <= V does not follow for conclusion I and no link between Q and P, so P > Q does not follow for conclusion II, so neither conclusion follows. With conclusion I reading Q <= V and conclusion II reading P > Q, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain U = Q > P ≥ T = V gives no link between Q and V, so Q <= V does not follow for conclusion I and no link between Q and P, so P > Q does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Statements: Z ≤ W ≥ Y < S ≤ R. Conclusions: I. Y > W II. S ≥ R",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and Y, so Y > W does not follow for conclusion I and no link between R and S, so S >= R does not follow for conclusion II, so neither conclusion follows. With conclusion I reading Y > W and conclusion II reading S >= R, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and Y, so Y > W does not follow for conclusion I and no link between R and S, so S >= R does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Statements: V > W = T > S. Conclusions: I. W ≥ V II. S ≤ V",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain V > W = T > S gives no link between V and W, so W >= V does not follow for conclusion I and S < V for conclusion II, so only conclusion II follows. With conclusion I reading W >= V and conclusion II reading S <= V, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V > W = T > S gives no link between V and W, so W >= V does not follow for conclusion I and S < V for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Statements: V < Q < U < Z ≤ T. Conclusions: I. T < U II. T ≥ V",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain V < Q < U < Z ≤ T gives no link between T and U, so T < U does not follow for conclusion I and V < T for conclusion II, so only conclusion II follows. With conclusion I reading T < U and conclusion II reading T >= V, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V < Q < U < Z ≤ T gives no link between T and U, so T < U does not follow for conclusion I and V < T for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Statements: U = Q > P ≥ T = V. Conclusions: I. U ≤ V II. U > P",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain U = Q > P ≥ T = V gives no link between U and V, so U <= V does not follow for conclusion I and P < U for conclusion II, so only conclusion II follows. With conclusion I reading U <= V and conclusion II reading U > P, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain U = Q > P ≥ T = V gives no link between U and V, so U <= V does not follow for conclusion I and P < U for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Statements: X > S > T ≤ W. Conclusions: I. T = S II. X ≥ T",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain X > S > T ≤ W gives only T < S, which does not give T = S for conclusion I and T < X for conclusion II, so only conclusion II follows. With conclusion I reading T = S and conclusion II reading X >= T, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X > S > T ≤ W gives only T < S, which does not give T = S for conclusion I and T < X for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Statements: T ≤ P ≥ U = Q ≤ Y. Conclusions: I. Q = U II. P ≥ U",
+   "answer": "Both conclusions follow",
+   "rule": "The chain T ≤ P ≥ U = Q ≤ Y gives Q = U for conclusion I and U ≤ P for conclusion II, so both conclusions follow. With conclusion I reading Q = U and conclusion II reading P >= U, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T ≤ P ≥ U = Q ≤ Y gives Q = U for conclusion I and U ≤ P for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Statements: Z ≤ W ≥ Y < S ≤ R. Conclusions: I. W ≤ S II. R ≥ S",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and S, so W <= S does not follow for conclusion I and S ≤ R for conclusion II, so only conclusion II follows. With conclusion I reading W <= S and conclusion II reading R >= S, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and S, so W <= S does not follow for conclusion I and S ≤ R for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Statements: X > S > T ≤ W. Conclusions: I. X > S II. T > S",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain X > S > T ≤ W gives S < X for conclusion I and no link between S and T, so T > S does not follow for conclusion II, so only conclusion I follows. With conclusion I reading X > S and conclusion II reading T > S, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X > S > T ≤ W gives S < X for conclusion I and no link between S and T, so T > S does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Statements: T > R = S ≥ W. Conclusions: I. T ≥ W II. S > R",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain T > R = S ≥ W gives W < T for conclusion I and only R = S, which does not give S > R for conclusion II, so only conclusion I follows. With conclusion I reading T >= W and conclusion II reading S > R, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T > R = S ≥ W gives W < T for conclusion I and only R = S, which does not give S > R for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Statements: V < Z ≥ Y ≥ Q > T. Conclusions: I. Z > V II. V ≤ Q",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain V < Z ≥ Y ≥ Q > T gives V < Z for conclusion I and no link between V and Q, so V <= Q does not follow for conclusion II, so only conclusion I follows. With conclusion I reading Z > V and conclusion II reading V <= Q, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain V < Z ≥ Y ≥ Q > T gives V < Z for conclusion I and no link between V and Q, so V <= Q does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Statements: X ≥ P = R = S = Z. Conclusions: I. Z ≤ P II. P ≤ X",
+   "answer": "Both conclusions follow",
+   "rule": "The chain X ≥ P = R = S = Z gives Z = P for conclusion I and P ≤ X for conclusion II, so both conclusions follow. With conclusion I reading Z <= P and conclusion II reading P <= X, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X ≥ P = R = S = Z gives Z = P for conclusion I and P ≤ X for conclusion II, so both conclusions follow.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Statements: W ≤ R = U ≥ V > Z. Conclusions: I. V = W II. Z < U",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain W ≤ R = U ≥ V > Z gives no link between V and W, so V = W does not follow for conclusion I and Z < U for conclusion II, so only conclusion II follows. With conclusion I reading V = W and conclusion II reading Z < U, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain W ≤ R = U ≥ V > Z gives no link between V and W, so V = W does not follow for conclusion I and Z < U for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Statements: T ≤ P ≥ U = Q ≤ Y. Conclusions: I. T = P II. U ≤ P",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain T ≤ P ≥ U = Q ≤ Y gives only T ≤ P, which does not give T = P for conclusion I and U ≤ P for conclusion II, so only conclusion II follows. With conclusion I reading T = P and conclusion II reading U <= P, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T ≤ P ≥ U = Q ≤ Y gives only T ≤ P, which does not give T = P for conclusion I and U ≤ P for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Statements: Z ≥ P ≥ Q > S = T. Conclusions: I. Z ≤ P II. Z ≥ T",
+   "answer": "Only conclusion II follows",
+   "rule": "The chain Z ≥ P ≥ Q > S = T gives no link between Z and P, so Z <= P does not follow for conclusion I and T < Z for conclusion II, so only conclusion II follows. With conclusion I reading Z <= P and conclusion II reading Z >= T, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain Z ≥ P ≥ Q > S = T gives no link between Z and P, so Z <= P does not follow for conclusion I and T < Z for conclusion II, so only conclusion II follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Statements: X ≥ P = R = S = Z. Conclusions: I. S ≤ R II. R > P",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain X ≥ P = R = S = Z gives S = R for conclusion I and only P = R, which does not give R > P for conclusion II, so only conclusion I follows. With conclusion I reading S <= R and conclusion II reading R > P, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain X ≥ P = R = S = Z gives S = R for conclusion I and only P = R, which does not give R > P for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "Statements: X ≥ P = R = S = Z. Conclusions: I. X < P II. S ≥ X",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain X ≥ P = R = S = Z gives no link between X and P, so X < P does not follow for conclusion I and no link between X and S, so S >= X does not follow for conclusion II, so neither conclusion follows. With conclusion I reading X < P and conclusion II reading S >= X, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain X ≥ P = R = S = Z gives no link between X and P, so X < P does not follow for conclusion I and no link between X and S, so S >= X does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "Statements: T < Y < Z ≤ P. Conclusions: I. T < P II. Y = T",
+   "answer": "Only conclusion I follows",
+   "rule": "The chain T < Y < Z ≤ P gives T < P for conclusion I and no link between Y and T, so Y = T does not follow for conclusion II, so only conclusion I follows. With conclusion I reading T < P and conclusion II reading Y = T, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows. Check: The chain T < Y < Z ≤ P gives T < P for conclusion I and no link between Y and T, so Y = T does not follow for conclusion II, so only conclusion I follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "Statements: Y < R ≥ V < Z = U. Conclusions: I. Z ≤ Y II. Y > U",
+   "answer": "Neither conclusion follows",
+   "rule": "The chain Y < R ≥ V < Z = U gives no link between Z and Y, so Z <= Y does not follow for conclusion I and no link between U and Y, so Y > U does not follow for conclusion II, so neither conclusion follows. With conclusion I reading Z <= Y and conclusion II reading Y > U, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow. Check: The chain Y < R ≥ V < Z = U gives no link between Z and Y, so Z <= Y does not follow for conclusion I and no link between U and Y, so Y > U does not follow for conclusion II, so neither conclusion follows.",
+   "source": {
+    "title": "the chain of inequalities this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "summary": {
+  "scanned": 83,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 83,
+  "unverified_owner": 0,
+  "corrected_rows": 0,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 83,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Inequality rows, so every verdict is by rule and none needs a page."
+}

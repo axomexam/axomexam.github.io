@@ -1,0 +1,51 @@
+{
+ "batch": 1350,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/inequality/question-001.json"
+ ],
+ "rows": 83,
+ "rows_below_35_before": 47,
+ "rows_below_35_after": 0,
+ "method": "Each chain was solved twice: by hand and by a solver that merges the equalities, closes the strict and weak relations, then reads each conclusion. The explanation names the relation the chain gives for each conclusion and says why each of the three other labels fails.",
+ "key_check": "Solver and hand work agreed on all 83 rows, so no key was wrong and none was changed. The rows only carried explanation defects: 41 Assamese explanations repeated the stem and 6 English ones did too.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "All 83 explanations rebuilt from their own chain, 83 distinct wrong-choice clauses. Nothing removed.",
+  "none_structural": true
+ },
+ "verified": {
+  "rows": 83,
+  "page_confirmed": 0,
+  "row_only": 83,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 83 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B21 C20 D21, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 83 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 117,
+  "en_median": 146,
+  "as_min": 122,
+  "as_median": 149
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 83,
+  "generic_clauses_left": 0
+ },
+ "notes": [
+  "audit/verified-inequality-question-001.json is a legacy 53-row record of another inequality bank, so this batch writes the five-level name that verified_coverage.py tries first."
+ ]
+}

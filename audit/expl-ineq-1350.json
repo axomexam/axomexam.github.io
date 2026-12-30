@@ -1,0 +1,500 @@
+{
+"0": [
+"The chain W ≤ U = Q = X gives X = Q for conclusion I and only W ≤ Q, which does not give Q > W for conclusion II, so only conclusion I follows.",
+"With conclusion I reading X <= Q and conclusion II reading Q > W, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W ≤ U = Q = X ৰ পৰা I ৰ বাবে X = Q আৰু II ৰ বাবে কেৱল W ≤ Q, যিয়ে Q > W নিদিয়ে পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I X <= Q আৰু সিদ্ধান্ত II Q > W হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"1": [
+"The chain T = V ≤ U ≤ Y gives only V = T, which does not give T > V for conclusion I and no link between U and V, so V > U does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading T > V and conclusion II reading V > U, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা T = V ≤ U ≤ Y ৰ পৰা I ৰ বাবে কেৱল V = T, যিয়ে T > V নিদিয়ে আৰু II ৰ বাবে U আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে V > U নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I T > V আৰু সিদ্ধান্ত II V > U হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"2": [
+"The chain W < V = X ≥ U > S gives W < V for conclusion I and S < U for conclusion II, so both conclusions follow.",
+"With conclusion I reading W < V and conclusion II reading U >= S, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W < V = X ≥ U > S ৰ পৰা I ৰ বাবে W < V আৰু II ৰ বাবে S < U পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I W < V আৰু সিদ্ধান্ত II U >= S হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"3": [
+"The chain P ≥ Z ≥ Q < W > Y gives no link between Y and P, so Y = P does not follow for conclusion I and no link between Y and P, so P > Y does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading Y = P and conclusion II reading P > Y, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা P ≥ Z ≥ Q < W > Y ৰ পৰা I ৰ বাবে Y আৰু P ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y = P নহয় আৰু II ৰ বাবে Y আৰু P ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P > Y নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I Y = P আৰু সিদ্ধান্ত II P > Y হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"4": [
+"The chain Q = R ≥ V ≤ Y < W gives no link between Y and R, so Y < R does not follow for conclusion I and V ≤ Q for conclusion II, so only conclusion II follows.",
+"With conclusion I reading Y < R and conclusion II reading Q >= V, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা Q = R ≥ V ≤ Y < W ৰ পৰা I ৰ বাবে Y আৰু R ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y < R নহয় আৰু II ৰ বাবে V ≤ Q পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Y < R আৰু সিদ্ধান্ত II Q >= V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"5": [
+"The chain P < V = Y < R = T gives V < T for conclusion I and P < Y for conclusion II, so both conclusions follow.",
+"With conclusion I reading V < T and conclusion II reading P <= Y, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা P < V = Y < R = T ৰ পৰা I ৰ বাবে V < T আৰু II ৰ বাবে P < Y পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I V < T আৰু সিদ্ধান্ত II P <= Y হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"6": [
+"The chain S ≥ W < X < Q gives no link between Q and S, so S >= Q does not follow for conclusion I and no link between Q and W, so Q < W does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading S >= Q and conclusion II reading Q < W, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা S ≥ W < X < Q ৰ পৰা I ৰ বাবে Q আৰু S ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে S >= Q নহয় আৰু II ৰ বাবে Q আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Q < W নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I S >= Q আৰু সিদ্ধান্ত II Q < W হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"7": [
+"The chain X > S > T ≤ W gives only T < X, which does not give T = X for conclusion I and no link between X and T, so T > X does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading T = X and conclusion II reading T > X, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা X > S > T ≤ W ৰ পৰা I ৰ বাবে কেৱল T < X, যিয়ে T = X নিদিয়ে আৰু II ৰ বাবে X আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে T > X নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I T = X আৰু সিদ্ধান্ত II T > X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"8": [
+"The chain Z ≥ P ≥ Q > S = T gives no link between Z and S, so Z < S does not follow for conclusion I and T < P for conclusion II, so only conclusion II follows.",
+"With conclusion I reading Z < S and conclusion II reading P > T, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা Z ≥ P ≥ Q > S = T ৰ পৰা I ৰ বাবে Z আৰু S ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Z < S নহয় আৰু II ৰ বাবে T < P পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Z < S আৰু সিদ্ধান্ত II P > T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"9": [
+"The chain X ≤ R > T = P gives T = P for conclusion I and no link between R and P, so P >= R does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading P >= T and conclusion II reading P >= R, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X ≤ R > T = P ৰ পৰা I ৰ বাবে T = P আৰু II ৰ বাবে R আৰু P ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P >= R নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I P >= T আৰু সিদ্ধান্ত II P >= R হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"10": [
+"The chain T > V ≥ Q > Z < S gives no link between T and Z, so T <= Z does not follow for conclusion I and Z < T for conclusion II, so only conclusion II follows.",
+"With conclusion I reading T <= Z and conclusion II reading T > Z, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T > V ≥ Q > Z < S ৰ পৰা I ৰ বাবে T আৰু Z ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে T <= Z নহয় আৰু II ৰ বাবে Z < T পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T <= Z আৰু সিদ্ধান্ত II T > Z হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"11": [
+"The chain V < Z ≥ Y ≥ Q > T gives no link between Z and T, so Z <= T does not follow for conclusion I and T < Z for conclusion II, so only conclusion II follows.",
+"With conclusion I reading Z <= T and conclusion II reading T < Z, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V < Z ≥ Y ≥ Q > T ৰ পৰা I ৰ বাবে Z আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Z <= T নহয় আৰু II ৰ বাবে T < Z পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Z <= T আৰু সিদ্ধান্ত II T < Z হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"12": [
+"The chain X = W ≤ Y = S < Q gives no link between Q and X, so X > Q does not follow for conclusion I and only X = W, which does not give X < W for conclusion II, so neither conclusion follows.",
+"With conclusion I reading X > Q and conclusion II reading X < W, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা X = W ≤ Y = S < Q ৰ পৰা I ৰ বাবে Q আৰু X ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে X > Q নহয় আৰু II ৰ বাবে কেৱল X = W, যিয়ে X < W নিদিয়ে পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I X > Q আৰু সিদ্ধান্ত II X < W হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"13": [
+"The chain V < Z ≥ Y ≥ Q > T gives T < Y for conclusion I and no link between Q and V, so Q < V does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading Y > T and conclusion II reading Q < V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V < Z ≥ Y ≥ Q > T ৰ পৰা I ৰ বাবে T < Y আৰু II ৰ বাবে Q আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Q < V নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Y > T আৰু সিদ্ধান্ত II Q < V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"14": [
+"The chain V < Z ≥ Y ≥ Q > T gives T < Q for conclusion I and no link between Q and T, so Q < T does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading Q > T and conclusion II reading Q < T, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V < Z ≥ Y ≥ Q > T ৰ পৰা I ৰ বাবে T < Q আৰু II ৰ বাবে Q আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Q < T নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Q > T আৰু সিদ্ধান্ত II Q < T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"15": [
+"The chain T > V ≥ Q > Z < S gives Z < S for conclusion I and Q < T for conclusion II, so both conclusions follow.",
+"With conclusion I reading Z < S and conclusion II reading Q <= T, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T > V ≥ Q > Z < S ৰ পৰা I ৰ বাবে Z < S আৰু II ৰ বাবে Q < T পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Z < S আৰু সিদ্ধান্ত II Q <= T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"16": [
+"The chain Y < R ≥ V < Z = U gives Z = U for conclusion I and no link between R and U, so U > R does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading U >= Z and conclusion II reading U > R, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা Y < R ≥ V < Z = U ৰ পৰা I ৰ বাবে Z = U আৰু II ৰ বাবে R আৰু U ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে U > R নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I U >= Z আৰু সিদ্ধান্ত II U > R হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"17": [
+"The chain X = W ≤ Y = S < Q gives X ≤ S for conclusion I and no link between Q and W, so Q = W does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading X <= S and conclusion II reading Q = W, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X = W ≤ Y = S < Q ৰ পৰা I ৰ বাবে X ≤ S আৰু II ৰ বাবে Q আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Q = W নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I X <= S আৰু সিদ্ধান্ত II Q = W হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"18": [
+"The chain V < Q < U < Z ≤ T gives Q < U for conclusion I and no link between Z and U, so U > Z does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading U >= Q and conclusion II reading U > Z, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V < Q < U < Z ≤ T ৰ পৰা I ৰ বাবে Q < U আৰু II ৰ বাবে Z আৰু U ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে U > Z নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I U >= Q আৰু সিদ্ধান্ত II U > Z হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"19": [
+"The chain T ≤ P ≥ U = Q ≤ Y gives no link between P and Q, so P <= Q does not follow for conclusion I and no link between Y and T, so Y < T does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading P <= Q and conclusion II reading Y < T, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা T ≤ P ≥ U = Q ≤ Y ৰ পৰা I ৰ বাবে P আৰু Q ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P <= Q নহয় আৰু II ৰ বাবে Y আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y < T নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I P <= Q আৰু সিদ্ধান্ত II Y < T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"20": [
+"The chain T < Y < Z ≤ P gives T < P for conclusion I and no link between P and Y, so Y >= P does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading T < P and conclusion II reading Y >= P, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T < Y < Z ≤ P ৰ পৰা I ৰ বাবে T < P আৰু II ৰ বাবে P আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y >= P নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T < P আৰু সিদ্ধান্ত II Y >= P হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"21": [
+"The chain W ≤ R ≤ Z ≥ P = S gives no link between Z and P, so P >= Z does not follow for conclusion I and S ≤ Z for conclusion II, so only conclusion II follows.",
+"With conclusion I reading P >= Z and conclusion II reading S <= Z, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W ≤ R ≤ Z ≥ P = S ৰ পৰা I ৰ বাবে Z আৰু P ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P >= Z নহয় আৰু II ৰ বাবে S ≤ Z পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I P >= Z আৰু সিদ্ধান্ত II S <= Z হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"22": [
+"The chain Y < R ≥ V < Z = U gives no link between R and U, so R < U does not follow for conclusion I and no link between U and R, so U <= R does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading R < U and conclusion II reading U <= R, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা Y < R ≥ V < Z = U ৰ পৰা I ৰ বাবে R আৰু U ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে R < U নহয় আৰু II ৰ বাবে U আৰু R ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে U <= R নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I R < U আৰু সিদ্ধান্ত II U <= R হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"23": [
+"The chain P ≥ Z ≥ Q < W > Y gives no link between P and W, so P = W does not follow for conclusion I and only Q ≤ P, which does not give Q < P for conclusion II, so neither conclusion follows.",
+"With conclusion I reading P = W and conclusion II reading Q < P, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা P ≥ Z ≥ Q < W > Y ৰ পৰা I ৰ বাবে P আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P = W নহয় আৰু II ৰ বাবে কেৱল Q ≤ P, যিয়ে Q < P নিদিয়ে পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I P = W আৰু সিদ্ধান্ত II Q < P হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"24": [
+"The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and R, so W <= R does not follow for conclusion I and no link between W and Y, so W < Y does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading W <= R and conclusion II reading W < Y, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা Z ≤ W ≥ Y < S ≤ R ৰ পৰা I ৰ বাবে W আৰু R ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W <= R নহয় আৰু II ৰ বাবে W আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W < Y নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I W <= R আৰু সিদ্ধান্ত II W < Y হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"25": [
+"The chain S ≥ W < X < Q gives no link between S and Q, so S < Q does not follow for conclusion I and no link between X and W, so X = W does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading S < Q and conclusion II reading X = W, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা S ≥ W < X < Q ৰ পৰা I ৰ বাবে S আৰু Q ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে S < Q নহয় আৰু II ৰ বাবে X আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে X = W নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I S < Q আৰু সিদ্ধান্ত II X = W হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"26": [
+"The chain S ≥ W < X < Q gives no link between S and W, so W >= S does not follow for conclusion I and no link between Q and W, so W >= Q does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading W >= S and conclusion II reading W >= Q, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা S ≥ W < X < Q ৰ পৰা I ৰ বাবে S আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W >= S নহয় আৰু II ৰ বাবে Q আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W >= Q নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I W >= S আৰু সিদ্ধান্ত II W >= Q হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"27": [
+"The chain X ≥ P = R = S = Z gives S = P for conclusion I and only P = S, which does not give S > P for conclusion II, so only conclusion I follows.",
+"With conclusion I reading S <= P and conclusion II reading S > P, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X ≥ P = R = S = Z ৰ পৰা I ৰ বাবে S = P আৰু II ৰ বাবে কেৱল P = S, যিয়ে S > P নিদিয়ে পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I S <= P আৰু সিদ্ধান্ত II S > P হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"28": [
+"The chain T = V ≤ U ≤ Y gives no link between U and T, so U = T does not follow for conclusion I and only V ≤ U, which does not give V < U for conclusion II, so neither conclusion follows.",
+"With conclusion I reading U = T and conclusion II reading V < U, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা T = V ≤ U ≤ Y ৰ পৰা I ৰ বাবে U আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে U = T নহয় আৰু II ৰ বাবে কেৱল V ≤ U, যিয়ে V < U নিদিয়ে পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I U = T আৰু সিদ্ধান্ত II V < U হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"29": [
+"The chain W ≤ R = U ≥ V > Z gives Z < U for conclusion I and only V ≤ R, which does not give R > V for conclusion II, so only conclusion I follows.",
+"With conclusion I reading U >= Z and conclusion II reading R > V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W ≤ R = U ≥ V > Z ৰ পৰা I ৰ বাবে Z < U আৰু II ৰ বাবে কেৱল V ≤ R, যিয়ে R > V নিদিয়ে পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I U >= Z আৰু সিদ্ধান্ত II R > V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"30": [
+"The chain P < V = Y < R = T gives V < T for conclusion I and V = Y for conclusion II, so both conclusions follow.",
+"With conclusion I reading V < T and conclusion II reading Y >= V, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা P < V = Y < R = T ৰ পৰা I ৰ বাবে V < T আৰু II ৰ বাবে V = Y পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I V < T আৰু সিদ্ধান্ত II Y >= V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"31": [
+"The chain U = Q > P ≥ T = V gives no link between P and V, so P = V does not follow for conclusion I and U = Q for conclusion II, so only conclusion II follows.",
+"With conclusion I reading P = V and conclusion II reading U <= Q, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা U = Q > P ≥ T = V ৰ পৰা I ৰ বাবে P আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P = V নহয় আৰু II ৰ বাবে U = Q পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I P = V আৰু সিদ্ধান্ত II U <= Q হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"32": [
+"The chain U > R = W > X ≤ T gives W < U for conclusion I and no link between U and X, so U = X does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading W <= U and conclusion II reading U = X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা U > R = W > X ≤ T ৰ পৰা I ৰ বাবে W < U আৰু II ৰ বাবে U আৰু X ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে U = X নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I W <= U আৰু সিদ্ধান্ত II U = X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"33": [
+"The chain T = W > V ≤ U < Y gives V < Y for conclusion I and W = T for conclusion II, so both conclusions follow.",
+"With conclusion I reading Y > V and conclusion II reading W <= T, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T = W > V ≤ U < Y ৰ পৰা I ৰ বাবে V < Y আৰু II ৰ বাবে W = T পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Y > V আৰু সিদ্ধান্ত II W <= T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"34": [
+"The chain U > R = W > X ≤ T gives W < U for conclusion I and no link between U and X, so U <= X does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading U > W and conclusion II reading U <= X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা U > R = W > X ≤ T ৰ পৰা I ৰ বাবে W < U আৰু II ৰ বাবে U আৰু X ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে U <= X নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I U > W আৰু সিদ্ধান্ত II U <= X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"35": [
+"The chain P ≥ Z ≥ Q < W > Y gives no link between P and W, so P = W does not follow for conclusion I and no link between P and W, so P <= W does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading P = W and conclusion II reading P <= W, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা P ≥ Z ≥ Q < W > Y ৰ পৰা I ৰ বাবে P আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P = W নহয় আৰু II ৰ বাবে P আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P <= W নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I P = W আৰু সিদ্ধান্ত II P <= W হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"36": [
+"The chain X > S > T ≤ W gives T < X for conclusion I and no link between X and S, so S > X does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading X > T and conclusion II reading S > X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X > S > T ≤ W ৰ পৰা I ৰ বাবে T < X আৰু II ৰ বাবে X আৰু S ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে S > X নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I X > T আৰু সিদ্ধান্ত II S > X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"37": [
+"The chain T ≤ P ≥ U = Q ≤ Y gives only Q = U, which does not give U > Q for conclusion I and no link between P and T, so P <= T does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading U > Q and conclusion II reading P <= T, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা T ≤ P ≥ U = Q ≤ Y ৰ পৰা I ৰ বাবে কেৱল Q = U, যিয়ে U > Q নিদিয়ে আৰু II ৰ বাবে P আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P <= T নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I U > Q আৰু সিদ্ধান্ত II P <= T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"38": [
+"The chain T < Y < Z ≤ P gives no link between Z and Y, so Z = Y does not follow for conclusion I and no link between P and T, so P = T does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading Z = Y and conclusion II reading P = T, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা T < Y < Z ≤ P ৰ পৰা I ৰ বাবে Z আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Z = Y নহয় আৰু II ৰ বাবে P আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P = T নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I Z = Y আৰু সিদ্ধান্ত II P = T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"39": [
+"The chain P ≥ Z ≥ Q < W > Y gives no link between Y and Q, so Q > Y does not follow for conclusion I and no link between W and P, so W <= P does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading Q > Y and conclusion II reading W <= P, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা P ≥ Z ≥ Q < W > Y ৰ পৰা I ৰ বাবে Y আৰু Q ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Q > Y নহয় আৰু II ৰ বাবে W আৰু P ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W <= P নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I Q > Y আৰু সিদ্ধান্ত II W <= P হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"40": [
+"The chain V = Y > P < Q gives P < Y for conclusion I and no link between V and Q, so V <= Q does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading P <= Y and conclusion II reading V <= Q, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V = Y > P < Q ৰ পৰা I ৰ বাবে P < Y আৰু II ৰ বাবে V আৰু Q ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে V <= Q নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I P <= Y আৰু সিদ্ধান্ত II V <= Q হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"41": [
+"The chain T = V ≤ U ≤ Y gives only U ≤ Y, which does not give Y > U for conclusion I and T = V for conclusion II, so only conclusion II follows.",
+"With conclusion I reading Y > U and conclusion II reading T = V, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T = V ≤ U ≤ Y ৰ পৰা I ৰ বাবে কেৱল U ≤ Y, যিয়ে Y > U নিদিয়ে আৰু II ৰ বাবে T = V পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Y > U আৰু সিদ্ধান্ত II T = V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"42": [
+"The chain S ≥ V ≥ Q = U gives Q = U for conclusion I and no link between V and U, so U > V does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading U >= Q and conclusion II reading U > V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা S ≥ V ≥ Q = U ৰ পৰা I ৰ বাবে Q = U আৰু II ৰ বাবে V আৰু U ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে U > V নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I U >= Q আৰু সিদ্ধান্ত II U > V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"43": [
+"The chain W ≤ U = Q = X gives X = Q for conclusion I and W ≤ Q for conclusion II, so both conclusions follow.",
+"With conclusion I reading Q >= X and conclusion II reading Q >= W, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W ≤ U = Q = X ৰ পৰা I ৰ বাবে X = Q আৰু II ৰ বাবে W ≤ Q পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Q >= X আৰু সিদ্ধান্ত II Q >= W হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"44": [
+"The chain P < V = Y < R = T gives P < R for conclusion I and no link between T and V, so T < V does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading P <= R and conclusion II reading T < V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা P < V = Y < R = T ৰ পৰা I ৰ বাবে P < R আৰু II ৰ বাবে T আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে T < V নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I P <= R আৰু সিদ্ধান্ত II T < V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"45": [
+"The chain W ≤ R = U ≥ V > Z gives no link between W and Z, so W < Z does not follow for conclusion I and Z < R for conclusion II, so only conclusion II follows.",
+"With conclusion I reading W < Z and conclusion II reading R > Z, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W ≤ R = U ≥ V > Z ৰ পৰা I ৰ বাবে W আৰু Z ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W < Z নহয় আৰু II ৰ বাবে Z < R পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I W < Z আৰু সিদ্ধান্ত II R > Z হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"46": [
+"The chain T < Y < Z ≤ P gives no link between Z and T, so T >= Z does not follow for conclusion I and Y < Z for conclusion II, so only conclusion II follows.",
+"With conclusion I reading T >= Z and conclusion II reading Z > Y, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T < Y < Z ≤ P ৰ পৰা I ৰ বাবে Z আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে T >= Z নহয় আৰু II ৰ বাবে Y < Z পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T >= Z আৰু সিদ্ধান্ত II Z > Y হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"47": [
+"The chain Y < R ≥ V < Z = U gives no link between Y and V, so Y < V does not follow for conclusion I and no link between Z and V, so Z <= V does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading Y < V and conclusion II reading Z <= V, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা Y < R ≥ V < Z = U ৰ পৰা I ৰ বাবে Y আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y < V নহয় আৰু II ৰ বাবে Z আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Z <= V নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I Y < V আৰু সিদ্ধান্ত II Z <= V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"48": [
+"The chain X ≤ S ≥ U < W gives U ≤ S for conclusion I and only X ≤ S, which does not give S > X for conclusion II, so only conclusion I follows.",
+"With conclusion I reading U <= S and conclusion II reading S > X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X ≤ S ≥ U < W ৰ পৰা I ৰ বাবে U ≤ S আৰু II ৰ বাবে কেৱল X ≤ S, যিয়ে S > X নিদিয়ে পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I U <= S আৰু সিদ্ধান্ত II S > X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"49": [
+"The chain X < Z > P < R < T gives X < Z for conclusion I and no link between P and X, so P <= X does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading Z >= X and conclusion II reading P <= X, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X < Z > P < R < T ৰ পৰা I ৰ বাবে X < Z আৰু II ৰ বাবে P আৰু X ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P <= X নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Z >= X আৰু সিদ্ধান্ত II P <= X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"50": [
+"The chain T = V ≤ U ≤ Y gives no link between Y and U, so Y <= U does not follow for conclusion I and T ≤ U for conclusion II, so only conclusion II follows.",
+"With conclusion I reading Y <= U and conclusion II reading U >= T, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T = V ≤ U ≤ Y ৰ পৰা I ৰ বাবে Y আৰু U ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y <= U নহয় আৰু II ৰ বাবে T ≤ U পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Y <= U আৰু সিদ্ধান্ত II U >= T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"51": [
+"The chain T > R = S ≥ W gives R = S for conclusion I and S = R for conclusion II, so both conclusions follow.",
+"With conclusion I reading S >= R and conclusion II reading R >= S, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T > R = S ≥ W ৰ পৰা I ৰ বাবে R = S আৰু II ৰ বাবে S = R পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I S >= R আৰু সিদ্ধান্ত II R >= S হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"52": [
+"The chain W < T < Q > Y gives T < Q for conclusion I and no link between T and Y, so T < Y does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading T <= Q and conclusion II reading T < Y, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W < T < Q > Y ৰ পৰা I ৰ বাবে T < Q আৰু II ৰ বাবে T আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে T < Y নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T <= Q আৰু সিদ্ধান্ত II T < Y হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"53": [
+"The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and R, so W <= R does not follow for conclusion I and no link between Z and Y, so Y > Z does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading W <= R and conclusion II reading Y > Z, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা Z ≤ W ≥ Y < S ≤ R ৰ পৰা I ৰ বাবে W আৰু R ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W <= R নহয় আৰু II ৰ বাবে Z আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y > Z নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I W <= R আৰু সিদ্ধান্ত II Y > Z হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"54": [
+"The chain U = Q > P ≥ T = V gives no link between Q and T, so T > Q does not follow for conclusion I and P < Q for conclusion II, so only conclusion II follows.",
+"With conclusion I reading T > Q and conclusion II reading P < Q, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা U = Q > P ≥ T = V ৰ পৰা I ৰ বাবে Q আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে T > Q নহয় আৰু II ৰ বাবে P < Q পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T > Q আৰু সিদ্ধান্ত II P < Q হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"55": [
+"The chain Q = R ≥ V ≤ Y < W gives R = Q for conclusion I and no link between W and Y, so W < Y does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading R <= Q and conclusion II reading W < Y, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা Q = R ≥ V ≤ Y < W ৰ পৰা I ৰ বাবে R = Q আৰু II ৰ বাবে W আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W < Y নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I R <= Q আৰু সিদ্ধান্ত II W < Y হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"56": [
+"The chain X < Z > P < R < T gives no link between R and X, so R = X does not follow for conclusion I and P < T for conclusion II, so only conclusion II follows.",
+"With conclusion I reading R = X and conclusion II reading T > P, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X < Z > P < R < T ৰ পৰা I ৰ বাবে R আৰু X ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে R = X নহয় আৰু II ৰ বাবে P < T পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I R = X আৰু সিদ্ধান্ত II T > P হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"57": [
+"The chain X = W ≤ Y = S < Q gives no link between Q and X, so Q <= X does not follow for conclusion I and Y = S for conclusion II, so only conclusion II follows.",
+"With conclusion I reading Q <= X and conclusion II reading Y = S, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X = W ≤ Y = S < Q ৰ পৰা I ৰ বাবে Q আৰু X ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Q <= X নহয় আৰু II ৰ বাবে Y = S পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Q <= X আৰু সিদ্ধান্ত II Y = S হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"58": [
+"The chain T > R = S ≥ W gives R < T for conclusion I and only S = R, which does not give R > S for conclusion II, so only conclusion I follows.",
+"With conclusion I reading R < T and conclusion II reading R > S, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T > R = S ≥ W ৰ পৰা I ৰ বাবে R < T আৰু II ৰ বাবে কেৱল S = R, যিয়ে R > S নিদিয়ে পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I R < T আৰু সিদ্ধান্ত II R > S হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"59": [
+"The chain S ≥ V ≥ Q = U gives V ≤ S for conclusion I and no link between S and V, so S = V does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading V <= S and conclusion II reading S = V, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা S ≥ V ≥ Q = U ৰ পৰা I ৰ বাবে V ≤ S আৰু II ৰ বাবে S আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে S = V নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I V <= S আৰু সিদ্ধান্ত II S = V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"60": [
+"The chain X = W ≤ Y = S < Q gives no link between S and X, so X >= S does not follow for conclusion I and W = X for conclusion II, so only conclusion II follows.",
+"With conclusion I reading X >= S and conclusion II reading W = X, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X = W ≤ Y = S < Q ৰ পৰা I ৰ বাবে S আৰু X ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে X >= S নহয় আৰু II ৰ বাবে W = X পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I X >= S আৰু সিদ্ধান্ত II W = X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"61": [
+"The chain W ≤ R ≤ Z ≥ P = S gives S ≤ Z for conclusion I and no link between W and S, so W < S does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading Z >= S and conclusion II reading W < S, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W ≤ R ≤ Z ≥ P = S ৰ পৰা I ৰ বাবে S ≤ Z আৰু II ৰ বাবে W আৰু S ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W < S নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Z >= S আৰু সিদ্ধান্ত II W < S হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"62": [
+"The chain S ≥ W < X < Q gives no link between X and W, so W > X does not follow for conclusion I and W ≤ S for conclusion II, so only conclusion II follows.",
+"With conclusion I reading W > X and conclusion II reading S >= W, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা S ≥ W < X < Q ৰ পৰা I ৰ বাবে X আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W > X নহয় আৰু II ৰ বাবে W ≤ S পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I W > X আৰু সিদ্ধান্ত II S >= W হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"63": [
+"The chain V > W = T > S gives S < V for conclusion I and no link between V and S, so V = S does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading S < V and conclusion II reading V = S, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V > W = T > S ৰ পৰা I ৰ বাবে S < V আৰু II ৰ বাবে V আৰু S ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে V = S নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I S < V আৰু সিদ্ধান্ত II V = S হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"64": [
+"The chain U = Q > P ≥ T = V gives no link between Q and V, so Q <= V does not follow for conclusion I and no link between Q and P, so P > Q does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading Q <= V and conclusion II reading P > Q, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা U = Q > P ≥ T = V ৰ পৰা I ৰ বাবে Q আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Q <= V নহয় আৰু II ৰ বাবে Q আৰু P ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে P > Q নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I Q <= V আৰু সিদ্ধান্ত II P > Q হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"65": [
+"The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and Y, so Y > W does not follow for conclusion I and no link between R and S, so S >= R does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading Y > W and conclusion II reading S >= R, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা Z ≤ W ≥ Y < S ≤ R ৰ পৰা I ৰ বাবে W আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y > W নহয় আৰু II ৰ বাবে R আৰু S ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে S >= R নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I Y > W আৰু সিদ্ধান্ত II S >= R হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"66": [
+"The chain V > W = T > S gives no link between V and W, so W >= V does not follow for conclusion I and S < V for conclusion II, so only conclusion II follows.",
+"With conclusion I reading W >= V and conclusion II reading S <= V, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V > W = T > S ৰ পৰা I ৰ বাবে V আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W >= V নহয় আৰু II ৰ বাবে S < V পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I W >= V আৰু সিদ্ধান্ত II S <= V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"67": [
+"The chain V < Q < U < Z ≤ T gives no link between T and U, so T < U does not follow for conclusion I and V < T for conclusion II, so only conclusion II follows.",
+"With conclusion I reading T < U and conclusion II reading T >= V, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V < Q < U < Z ≤ T ৰ পৰা I ৰ বাবে T আৰু U ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে T < U নহয় আৰু II ৰ বাবে V < T পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T < U আৰু সিদ্ধান্ত II T >= V হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"68": [
+"The chain U = Q > P ≥ T = V gives no link between U and V, so U <= V does not follow for conclusion I and P < U for conclusion II, so only conclusion II follows.",
+"With conclusion I reading U <= V and conclusion II reading U > P, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা U = Q > P ≥ T = V ৰ পৰা I ৰ বাবে U আৰু V ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে U <= V নহয় আৰু II ৰ বাবে P < U পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I U <= V আৰু সিদ্ধান্ত II U > P হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"69": [
+"The chain X > S > T ≤ W gives only T < S, which does not give T = S for conclusion I and T < X for conclusion II, so only conclusion II follows.",
+"With conclusion I reading T = S and conclusion II reading X >= T, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X > S > T ≤ W ৰ পৰা I ৰ বাবে কেৱল T < S, যিয়ে T = S নিদিয়ে আৰু II ৰ বাবে T < X পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T = S আৰু সিদ্ধান্ত II X >= T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"70": [
+"The chain T ≤ P ≥ U = Q ≤ Y gives Q = U for conclusion I and U ≤ P for conclusion II, so both conclusions follow.",
+"With conclusion I reading Q = U and conclusion II reading P >= U, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T ≤ P ≥ U = Q ≤ Y ৰ পৰা I ৰ বাবে Q = U আৰু II ৰ বাবে U ≤ P পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Q = U আৰু সিদ্ধান্ত II P >= U হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"71": [
+"The chain Z ≤ W ≥ Y < S ≤ R gives no link between W and S, so W <= S does not follow for conclusion I and S ≤ R for conclusion II, so only conclusion II follows.",
+"With conclusion I reading W <= S and conclusion II reading R >= S, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা Z ≤ W ≥ Y < S ≤ R ৰ পৰা I ৰ বাবে W আৰু S ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে W <= S নহয় আৰু II ৰ বাবে S ≤ R পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I W <= S আৰু সিদ্ধান্ত II R >= S হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"72": [
+"The chain X > S > T ≤ W gives S < X for conclusion I and no link between S and T, so T > S does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading X > S and conclusion II reading T > S, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X > S > T ≤ W ৰ পৰা I ৰ বাবে S < X আৰু II ৰ বাবে S আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে T > S নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I X > S আৰু সিদ্ধান্ত II T > S হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"73": [
+"The chain T > R = S ≥ W gives W < T for conclusion I and only R = S, which does not give S > R for conclusion II, so only conclusion I follows.",
+"With conclusion I reading T >= W and conclusion II reading S > R, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T > R = S ≥ W ৰ পৰা I ৰ বাবে W < T আৰু II ৰ বাবে কেৱল R = S, যিয়ে S > R নিদিয়ে পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T >= W আৰু সিদ্ধান্ত II S > R হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"74": [
+"The chain V < Z ≥ Y ≥ Q > T gives V < Z for conclusion I and no link between V and Q, so V <= Q does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading Z > V and conclusion II reading V <= Q, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা V < Z ≥ Y ≥ Q > T ৰ পৰা I ৰ বাবে V < Z আৰু II ৰ বাবে V আৰু Q ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে V <= Q নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Z > V আৰু সিদ্ধান্ত II V <= Q হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"75": [
+"The chain X ≥ P = R = S = Z gives Z = P for conclusion I and P ≤ X for conclusion II, so both conclusions follow.",
+"With conclusion I reading Z <= P and conclusion II reading P <= X, Only conclusion I follows would need I to hold while II fails, but II does follow; Only conclusion II follows would need II to hold while I fails, but I does follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X ≥ P = R = S = Z ৰ পৰা I ৰ বাবে Z = P আৰু II ৰ বাবে P ≤ X পোৱা যায়, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Z <= P আৰু সিদ্ধান্ত II P <= X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু II অনুসৰণ কৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু I অনুসৰণ কৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"76": [
+"The chain W ≤ R = U ≥ V > Z gives no link between V and W, so V = W does not follow for conclusion I and Z < U for conclusion II, so only conclusion II follows.",
+"With conclusion I reading V = W and conclusion II reading Z < U, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা W ≤ R = U ≥ V > Z ৰ পৰা I ৰ বাবে V আৰু W ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে V = W নহয় আৰু II ৰ বাবে Z < U পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I V = W আৰু সিদ্ধান্ত II Z < U হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"77": [
+"The chain T ≤ P ≥ U = Q ≤ Y gives only T ≤ P, which does not give T = P for conclusion I and U ≤ P for conclusion II, so only conclusion II follows.",
+"With conclusion I reading T = P and conclusion II reading U <= P, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T ≤ P ≥ U = Q ≤ Y ৰ পৰা I ৰ বাবে কেৱল T ≤ P, যিয়ে T = P নিদিয়ে আৰু II ৰ বাবে U ≤ P পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T = P আৰু সিদ্ধান্ত II U <= P হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"78": [
+"The chain Z ≥ P ≥ Q > S = T gives no link between Z and P, so Z <= P does not follow for conclusion I and T < Z for conclusion II, so only conclusion II follows.",
+"With conclusion I reading Z <= P and conclusion II reading Z >= T, Only conclusion I follows would need I to hold while II fails, but I does not follow and II does follow; Both conclusions follow would need both conclusions to hold, but I does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা Z ≥ P ≥ Q > S = T ৰ পৰা I ৰ বাবে Z আৰু P ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Z <= P নহয় আৰু II ৰ বাবে T < Z পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।",
+"সিদ্ধান্ত I Z <= P আৰু সিদ্ধান্ত II Z >= T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"79": [
+"The chain X ≥ P = R = S = Z gives S = R for conclusion I and only P = R, which does not give R > P for conclusion II, so only conclusion I follows.",
+"With conclusion I reading S <= R and conclusion II reading R > P, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা X ≥ P = R = S = Z ৰ পৰা I ৰ বাবে S = R আৰু II ৰ বাবে কেৱল P = R, যিয়ে R > P নিদিয়ে পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I S <= R আৰু সিদ্ধান্ত II R > P হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"80": [
+"The chain X ≥ P = R = S = Z gives no link between X and P, so X < P does not follow for conclusion I and no link between X and S, so S >= X does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading X < P and conclusion II reading S >= X, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা X ≥ P = R = S = Z ৰ পৰা I ৰ বাবে X আৰু P ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে X < P নহয় আৰু II ৰ বাবে X আৰু S ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে S >= X নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I X < P আৰু সিদ্ধান্ত II S >= X হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+],
+"81": [
+"The chain T < Y < Z ≤ P gives T < P for conclusion I and no link between Y and T, so Y = T does not follow for conclusion II, so only conclusion I follows.",
+"With conclusion I reading T < P and conclusion II reading Y = T, Only conclusion II follows would need II to hold while I fails, but II does not follow and I does follow; Both conclusions follow would need both conclusions to hold, but II does not follow; Neither conclusion follows would need both conclusions to fail, but at least one of them follows.",
+"শৃংখলা T < Y < Z ≤ P ৰ পৰা I ৰ বাবে T < P আৰু II ৰ বাবে Y আৰু T ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y = T নহয় পোৱা যায়, গতিকে কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।",
+"সিদ্ধান্ত I T < P আৰু সিদ্ধান্ত II Y = T হোৱাৰ বাবে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে আৰু I অনুসৰণ কৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু II অনুসৰণ নকৰে, কোনো সিদ্ধান্তই অনুসৰণ নকৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ নকৰা লাগে, কিন্তু এটাতো অনুসৰণ কৰে।"
+],
+"82": [
+"The chain Y < R ≥ V < Z = U gives no link between Z and Y, so Z <= Y does not follow for conclusion I and no link between U and Y, so Y > U does not follow for conclusion II, so neither conclusion follows.",
+"With conclusion I reading Z <= Y and conclusion II reading Y > U, Only conclusion I follows would need I to hold while II fails, but I does not follow; Only conclusion II follows would need II to hold while I fails, but II does not follow; Both conclusions follow would need both conclusions to hold, but I does not follow and II does not follow.",
+"শৃংখলা Y < R ≥ V < Z = U ৰ পৰা I ৰ বাবে Z আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Z <= Y নহয় আৰু II ৰ বাবে U আৰু Y ৰ মাজত কোনো সম্পৰ্ক নাই, গতিকে Y > U নহয় পোৱা যায়, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে।",
+"সিদ্ধান্ত I Z <= Y আৰু সিদ্ধান্ত II Y > U হোৱাৰ বাবে, কেৱল সিদ্ধান্ত I অনুসৰণ কৰে বুলি ক'বলৈ I অনুসৰণ কৰি II নকৰা লাগে, কিন্তু I অনুসৰণ নকৰে, কেৱল সিদ্ধান্ত II অনুসৰণ কৰে বুলি ক'বলৈ II অনুসৰণ কৰি I নকৰা লাগে, কিন্তু II অনুসৰণ নকৰে, দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে বুলি ক'বলৈ দুয়োটাই অনুসৰণ কৰা লাগে, কিন্তু I অনুসৰণ নকৰে আৰু II অনুসৰণ নকৰে।"
+]
+}
