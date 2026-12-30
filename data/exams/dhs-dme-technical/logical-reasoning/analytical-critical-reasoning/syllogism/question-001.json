@@ -25,8 +25,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "All pens are books and some books are tables, but the books that are tables need not be pens. Since the middle term 'books' is not distributed, the conclusion 'some pens are tables' does not follow.",
-      "as": "সকলো কলম কিতাপ আৰু কিছুমান কিতাপ টেবুল, কিন্তু যিবোৰ কিতাপ টেবুল সেইবোৰ কলম নহ'বও পাৰে। মধ্যপদ 'কিতাপ' বিতৰণ নোহোৱা বাবে 'কিছুমান কলম টেবুল' সিদ্ধান্ত অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. So the conclusion does not follow. Check: the words of the two statements settle the case, and the verdict above is what they force.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে সিদ্ধান্তটো নিমানে নাই। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে সিদ্ধান্তটো নিমানে নাই।"
     }
   },
   {
@@ -55,15 +55,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "No cat is a dog, so cats and dogs are completely separate; that some dogs are pets gives no definite link between cats and pets. Hence it cannot be concluded.",
-      "as": "কোনো মেকুৰী কুকুৰ নহয়, গতিকে মেকুৰী আৰু কুকুৰ সম্পূৰ্ণ সুকীয়া; কিছুমান কুকুৰ পোহনীয়া বুলি জানিলেও মেকুৰী আৰু পোহনীয়াৰ মাজত নিশ্চিত সম্পৰ্ক নাই। সেয়ে সিদ্ধান্ত কৰিব নোৱাৰি।"
+      "en": "The two statements read together say that no A is B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. So the conclusion cannot be concluded. Check: the words of the two statements settle the case, and the verdict above is what they force.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে সিদ্ধান্তটো নিৰ্ণয় কৰিব নোৱাৰি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে সিদ্ধান্তটো নিৰ্ণয় কৰিব নোৱাৰি।"
     }
   },
   {
     "id": "verbal-reasoning-058",
     "q": {
-      "en": "All mangoes are fruits. All fruits grow on trees. Therefore all mangoes?",
-      "as": "সকলো আম ফল। সকলো ফল গছত হয়। সেয়ে সকলো আম?"
+      "en": "All mangoes are fruits. Every fruit grows on a tree. Therefore all mangoes?",
+      "as": "সকলো আম ফল। প্ৰতিটো ফল এজোপা গছত ধৰে। সেয়ে সকলো আম?"
     },
     "options": [
       {
@@ -85,8 +85,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "All mangoes are fruits and all fruits grow on trees, so by syllogism all mangoes grow on trees.",
-      "as": "সকলো আম ফল আৰু সকলো ফল গছত হয়; সেয়ে যুক্তি অনুসৰি সকলো আম গছত হয়।"
+      "en": "All mangoes are fruits, so every mango belongs to the fruits. The second statement says every fruit grows on a tree, so a mango, being a fruit, grows on trees. Chaining the two settles the row: all mangoes grow on trees. \"Are vegetables\" swaps the class, \"grow on ground\" contradicts the second statement, and \"are not fruits\" contradicts the first. Check: mango, then fruit, then tree, with no step broken.",
+      "as": "সকলো আম ফল, গতিকে প্ৰতিটো আম ফলৰ ভিতৰত পৰে। দ্বিতীয় বাক্যই কয় যে প্ৰতিটো ফল গছত ধৰে, গতিকে আমো ফল হোৱাৰ বাবে গছত ধৰে। দুয়োটাকে শৃংখলাবদ্ধ কৰিলে প্ৰতিটো আম গছত ধৰে। \"শাক-পাচলি\" শ্ৰেণীটো সলনি কৰে, \"মাটিত ধৰে\" দ্বিতীয় বাক্যৰ বিপৰীত, আৰু \"ফল নহয়\" প্ৰথম বাক্যৰ বিপৰীত। পৰীক্ষা: আম → ফল → গছ, মাজত কোনো ভাঙোন নাই।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Some books are red means some red things are books, so only II follows. Some pens being red is not guaranteed.",
-      "as": "'কিছুমান কিতাপ ৰঙা' মানে কিছুমান ৰঙা বস্তু কিতাপ; সেয়ে কেৱল II সত্য। কলম ৰঙা হোৱাটো নিশ্চিত নহয়।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. Conclusion II, \"Some C are B\", follows: the two statements force at least one object into both C and B. So only the second conclusion, some red things are books, follows. Check: the words of the two statements settle the case, and the verdict above is what they force.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় B\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু B দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল দ্বিতীয় সিদ্ধান্ত, কিছুমান ৰঙীন বস্তু কিতাপ, মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল দ্বিতীয় সিদ্ধান্ত, কিছুমান ৰঙীন বস্তু কিতাপ, মানি।"
     }
   },
   {
@@ -146,8 +146,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", follows: the two statements leave no room for an A that is not a C. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", মানি: দুয়োটা বাক্যই C নোহোৱা A ৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -177,8 +177,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"All A are C\", follows: the two statements leave no room for an A that is not a C. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"সকলো A হয় C\", মানি: দুয়োটা বাক্যই C নোহোৱা A ৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -208,8 +208,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (No A is C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -239,8 +239,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -270,8 +270,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (All C are A.) does not follow and conclusion II (Some C are A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are A\", does not follow: an arrangement that keeps both statements but breaks it is only C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -301,8 +301,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (Some A are not C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -332,8 +332,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (All A are C.) follows and conclusion II (No A is C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", follows: the two statements leave no room for an A that is not a C. Conclusion II, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", মানি: দুয়োটা বাক্যই C নোহোৱা A ৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -363,8 +363,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (No A is C.) does not follow and conclusion II (Some C are A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -394,8 +394,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (Some A are C.) follows and conclusion II (No C is A.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"No C is A\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কোনো C A নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -425,8 +425,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (All C are B.) does not follow and conclusion II (Some C are B.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are B\", does not follow: an arrangement that keeps both statements but breaks it is only C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are B\", follows: the two statements force at least one object into both C and B. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় B\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু B দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -456,8 +456,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (No C is B.) does not follow and conclusion II (Some B are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some B are C\", follows: the two statements force at least one object into both B and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু B হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক B আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -487,8 +487,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (Some A are not C.) does not follow and conclusion II (All A are B.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"All A are B\", follows: the two statements leave no room for an A that is not a B. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"সকলো A হয় B\", মানি: দুয়োটা বাক্যই B নোহোৱা A ৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -518,8 +518,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (All C are B.) does not follow and conclusion II (Some C are B.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are B\", does not follow: an arrangement that keeps both statements but breaks it is only C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are B\", follows: the two statements force at least one object into both C and B. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় B\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু B দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -549,8 +549,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (No C is B.) does not follow and conclusion II (Some B are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some B are C\", follows: the two statements force at least one object into both B and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু B হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক B আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -580,8 +580,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (Some A are not C.) does not follow and conclusion II (All A are B.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"All A are B\", follows: the two statements leave no room for an A that is not a B. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"সকলো A হয় B\", মানি: দুয়োটা বাক্যই B নোহোৱা A ৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -611,8 +611,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (No A is C.) follows and conclusion II (Some A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", follows: the two statements leave no room for an object that is both A and C. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", মানি: দুয়োটা বাক্যই A আৰু C দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -642,8 +642,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is A\", follows: the two statements leave no room for an object that is both C and A. Conclusion II, \"No A is C\", follows: the two statements leave no room for an object that is both A and C. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C A নহয়\", মানি: দুয়োটা বাক্যই C আৰু A দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কোনো A C নহয়\", মানি: দুয়োটা বাক্যই A আৰু C দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -673,8 +673,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (Some A are not C.) follows and conclusion II (Some A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", follows: the two statements force at least one A outside C. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা A ক C ৰ বাহিৰত ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -704,8 +704,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (All A are C.) does not follow and conclusion II (No A is C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. Conclusion II, \"No A is C\", follows: the two statements leave no room for an object that is both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো A C নহয়\", মানি: দুয়োটা বাক্যই A আৰু C দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -735,8 +735,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (No A is C.) follows and conclusion II (Some C are A.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", follows: the two statements leave no room for an object that is both A and C. Conclusion II, \"Some C are A\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", মানি: দুয়োটা বাক্যই A আৰু C দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -766,8 +766,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (Some A are C.) does not follow and conclusion II (No C is A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. Conclusion II, \"No C is A\", follows: the two statements leave no room for an object that is both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো C A নহয়\", মানি: দুয়োটা বাক্যই C আৰু A দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -797,8 +797,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (No C is B.) follows and conclusion II (Some B are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", follows: the two statements leave no room for an object that is both C and B. Conclusion II, \"Some B are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", মানি: দুয়োটা বাক্যই C আৰু B দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু B হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -828,8 +828,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", follows: the two statements force at least one A outside C. Conclusion II, \"All A are B\", follows: the two statements leave no room for an A that is not a B. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা A ক C ৰ বাহিৰত ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"সকলো A হয় B\", মানি: দুয়োটা বাক্যই B নোহোৱা A ৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -859,8 +859,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (All A are C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is only A, A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ A, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -890,8 +890,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (Some A are C.) follows and conclusion II (All A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is only A, A, B and C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ A, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -921,8 +921,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (No A is C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -952,8 +952,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -983,8 +983,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (All C are A.) does not follow and conclusion II (Some C are A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are A\", does not follow: an arrangement that keeps both statements but breaks it is only C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1014,8 +1014,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (Some A are not C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1045,8 +1045,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (No A is C.) does not follow and conclusion II (Some C are A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1076,8 +1076,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (Some A are C.) follows and conclusion II (No C is A.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"No C is A\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কোনো C A নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1107,8 +1107,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (All C are B.) does not follow and conclusion II (Some C are B.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are B\", does not follow: an arrangement that keeps both statements but breaks it is only C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are B\", follows: the two statements force at least one object into both C and B. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় B\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু B দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1138,8 +1138,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (No C is B.) does not follow and conclusion II (Some B are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some B are C\", follows: the two statements force at least one object into both B and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু B হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক B আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1169,8 +1169,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"No A is B; All C are B\", conclusion I (No A is C.) follows and conclusion II (Some A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", follows: the two statements leave no room for an object that is both A and C. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", মানি: দুয়োটা বাক্যই A আৰু C দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1200,8 +1200,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is A\", follows: the two statements leave no room for an object that is both C and A. Conclusion II, \"No A is C\", follows: the two statements leave no room for an object that is both A and C. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C A নহয়\", মানি: দুয়োটা বাক্যই C আৰু A দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কোনো A C নহয়\", মানি: দুয়োটা বাক্যই A আৰু C দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -1231,8 +1231,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"No A is B; All C are B\", conclusion I (Some A are not C.) follows and conclusion II (Some A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", follows: the two statements force at least one A outside C. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা A ক C ৰ বাহিৰত ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1262,8 +1262,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"No A is B; All C are B\", conclusion I (All A are C.) does not follow and conclusion II (No A is C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. Conclusion II, \"No A is C\", follows: the two statements leave no room for an object that is both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো A C নহয়\", মানি: দুয়োটা বাক্যই A আৰু C দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1293,8 +1293,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"No A is B; All C are B\", conclusion I (No A is C.) follows and conclusion II (Some C are A.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", follows: the two statements leave no room for an object that is both A and C. Conclusion II, \"Some C are A\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", মানি: দুয়োটা বাক্যই A আৰু C দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1324,8 +1324,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"No A is B; All C are B\", conclusion I (Some A are C.) does not follow and conclusion II (No C is A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. Conclusion II, \"No C is A\", follows: the two statements leave no room for an object that is both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো C A নহয়\", মানি: দুয়োটা বাক্যই C আৰু A দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1355,8 +1355,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are B\", follows: the two statements leave no room for a C that is not a B. Conclusion II, \"Some C are B\", follows: the two statements force at least one object into both C and B. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় B\", মানি: দুয়োটা বাক্যই B নোহোৱা C ৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু C হয় B\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু B দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -1386,8 +1386,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"No A is B; All C are B\", conclusion I (No C is B.) does not follow and conclusion II (Some B are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. Conclusion II, \"Some B are C\", follows: the two statements force at least one object into both B and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু B হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক B আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1417,8 +1417,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"No A is B; All C are B\", conclusion I (Some A are not C.) follows and conclusion II (All A are B.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", follows: the two statements force at least one A outside C. Conclusion II, \"All A are B\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা A ক C ৰ বাহিৰত ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"সকলো A হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1448,8 +1448,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All B are A; All C are B\", conclusion I (All A are C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is only A, A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ A, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1479,8 +1479,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All B are A; All C are B\", conclusion I (Some A are C.) follows and conclusion II (All A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is only A, A, B and C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ A, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1510,8 +1510,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All B are A; All C are B\", conclusion I (No A is C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1541,8 +1541,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -1572,8 +1572,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are A\", follows: the two statements leave no room for a C that is not an A. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় A\", মানি: দুয়োটা বাক্যই A নোহোৱা C ৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -1603,8 +1603,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All B are A; All C are B\", conclusion I (Some A are not C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1634,8 +1634,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All B are A; All C are B\", conclusion I (No A is C.) does not follow and conclusion II (Some C are A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1665,8 +1665,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All B are A; All C are B\", conclusion I (Some A are C.) follows and conclusion II (No C is A.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"No C is A\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কোনো C A নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1696,8 +1696,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are B\", follows: the two statements leave no room for a C that is not a B. Conclusion II, \"Some C are B\", follows: the two statements force at least one object into both C and B. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় B\", মানি: দুয়োটা বাক্যই B নোহোৱা C ৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু C হয় B\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু B দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -1727,8 +1727,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All B are A; All C are B\", conclusion I (No C is B.) does not follow and conclusion II (Some B are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some B are C\", follows: the two statements force at least one object into both B and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু B হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক B আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1758,8 +1758,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"Some A are B; No B is C\", conclusion I (Some A are not C.) follows and conclusion II (Some A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", follows: the two statements force at least one A outside C. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা A ক C ৰ বাহিৰত ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1789,8 +1789,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"Some A are B; No B is C\", conclusion I (No C is B.) follows and conclusion II (Some B are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", follows: the two statements leave no room for an object that is both C and B. Conclusion II, \"Some B are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", মানি: দুয়োটা বাক্যই C আৰু B দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু B হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1820,8 +1820,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"Some A are B; No B is C\", conclusion I (Some A are not C.) follows and conclusion II (All A are B.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that some A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", follows: the two statements force at least one A outside C. Conclusion II, \"All A are B\", does not follow: an arrangement that keeps both statements but breaks it is A and C but not B, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা A ক C ৰ বাহিৰত ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"সকলো A হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A আৰু C, কিন্তু B নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -1851,8 +1851,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; Some C are B\", conclusion I (All C are B.) does not follow and conclusion II (Some C are B.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are B\", does not follow: an arrangement that keeps both statements but breaks it is only C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are B\", follows: the two statements force at least one object into both C and B. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় B\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু B দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1882,8 +1882,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; Some C are B\", conclusion I (No C is B.) does not follow and conclusion II (Some B are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some B are C\", follows: the two statements force at least one object into both B and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু B হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক B আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1913,8 +1913,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; Some C are B\", conclusion I (Some A are not C.) does not follow and conclusion II (All A are B.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"All A are B\", follows: the two statements leave no room for an A that is not a B. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"সকলো A হয় B\", মানি: দুয়োটা বাক্যই B নোহোৱা A ৰ বাবে ঠাই এৰি নিদিয়ে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1944,8 +1944,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"No A is B; Some C are B\", conclusion I (All C are B.) does not follow and conclusion II (Some C are B.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and some C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are B\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and C but not B, so the conclusion is not forced. Conclusion II, \"Some C are B\", follows: the two statements force at least one object into both C and B. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু কিছু C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু C, কিন্তু B নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় B\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু B দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -1975,8 +1975,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"No A is B; Some C are B\", conclusion I (No C is B.) does not follow and conclusion II (Some B are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that no A is B and some C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. Conclusion II, \"Some B are C\", follows: the two statements force at least one object into both B and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু কিছু C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু B হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক B আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -2006,8 +2006,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All B are A; No C is B\", conclusion I (Some A are not C.) follows and conclusion II (Some A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and no C is B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", follows: the two statements force at least one A outside C. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু কোনো C B নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা A ক C ৰ বাহিৰত ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -2037,8 +2037,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All B are A; No C is B\", conclusion I (No C is B.) follows and conclusion II (Some B are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and no C is B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is B\", follows: the two statements leave no room for an object that is both C and B. Conclusion II, \"Some B are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু কোনো C B নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C B নহয়\", মানি: দুয়োটা বাক্যই C আৰু B দুয়োটা হোৱা বস্তুৰ বাবে ঠাই এৰি নিদিয়ে। সিদ্ধান্ত II, \"কিছু B হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -2068,8 +2068,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All B are A; No C is B\", conclusion I (Some A are not C.) follows and conclusion II (All A are B.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all B are A and no C is B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", follows: the two statements force at least one A outside C. Conclusion II, \"All A are B\", does not follow: an arrangement that keeps both statements but breaks it is A and C but not B, A and B but not C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো B হয় A আৰু কোনো C B নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা A ক C ৰ বাহিৰত ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"সকলো A হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A আৰু C, কিন্তু B নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -2099,8 +2099,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; Some A are C\", conclusion I (All A are C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some A are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is A and B but not C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু A হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A আৰু B, কিন্তু C নহয়, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -2130,8 +2130,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; Some A are C\", conclusion I (Some A are C.) follows and conclusion II (All A are C.) does not follow; hence the answer is: Only conclusion I follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কেৱল সিদ্ধান্ত I অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some A are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is A and B but not C, A, B and C, so the conclusion is not forced. So only conclusion I follows. Check: in every arrangement the two statements allow, only conclusion I holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু A হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A আৰু B, কিন্তু C নহয়, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কেৱল সিদ্ধান্ত I মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত I মানি।"
     }
   },
   {
@@ -2161,8 +2161,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; Some A are C\", conclusion I (No A is C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some A are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু A হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -2192,8 +2192,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Conclusion I follows; conclusion II follows. Hence: Both conclusions follow.",
-      "as": "সিদ্ধান্ত I অনুসৰণ কৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some A are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", follows: the two statements force at least one object into both A and C. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So both conclusions follow. Check: in every arrangement the two statements allow, both conclusions hold, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু A হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে দুয়োটা সিদ্ধান্তই মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে দুয়োটা সিদ্ধান্তই মানি।"
     }
   },
   {
@@ -2223,8 +2223,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; Some A are C\", conclusion I (All C are A.) does not follow and conclusion II (Some C are A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some A are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are A\", does not follow: an arrangement that keeps both statements but breaks it is only C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু A হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -2254,8 +2254,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; Some A are C\", conclusion I (Some A are not C.) does not follow and conclusion II (Some A are C.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some A are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", follows: the two statements force at least one object into both A and C. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু A হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক A আৰু C দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -2285,8 +2285,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; Some A are C\", conclusion I (No A is C.) does not follow and conclusion II (Some C are A.) follows; hence the answer is: Only conclusion II follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ কৰে। সেয়ে: কেৱল সিদ্ধান্ত II অনুসৰণ কৰে।"
+      "en": "The two statements read together say that all A are B and some A are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", follows: the two statements force at least one object into both C and A. So only conclusion II follows. Check: in every arrangement the two statements allow, only conclusion II holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু A হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", মানি: দুয়োটা বাক্যই অন্ততঃ এটা বস্তুক C আৰু A দুয়োটাতে ৰাখিবলৈ বাধ্য কৰে। গতিকে কেৱল সিদ্ধান্ত II মানি। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কেৱল সিদ্ধান্ত II মানি।"
     }
   },
   {
@@ -2316,8 +2316,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; All B are C\", conclusion I (No C is A.) does not follow and conclusion II (No A is C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is A\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C A নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2347,8 +2347,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (All A are C.) does not follow and conclusion II (Some A are C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2378,8 +2378,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (Some A are C.) does not follow and conclusion II (All A are C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. Conclusion II, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2409,8 +2409,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (No A is C.) does not follow and conclusion II (Some A are C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2440,8 +2440,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (Some A are C.) does not follow and conclusion II (Some C are A.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. Conclusion II, \"Some C are A\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2471,8 +2471,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (All C are A.) does not follow and conclusion II (Some C are A.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are A\", does not follow: an arrangement that keeps both statements but breaks it is only C, A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2502,8 +2502,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (No C is A.) does not follow and conclusion II (No A is C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is A\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C A নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2533,8 +2533,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (Some A are not C.) does not follow and conclusion II (Some A are C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2564,8 +2564,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (All A are C.) does not follow and conclusion II (No A is C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. Conclusion II, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2595,8 +2595,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (No A is C.) does not follow and conclusion II (Some C are A.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"Some C are A\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2626,8 +2626,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; Some B are C\", conclusion I (Some A are C.) does not follow and conclusion II (No C is A.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and some B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, A and B but not C, so the conclusion is not forced. Conclusion II, \"No C is A\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কিছু B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো C A নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2657,8 +2657,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (All A are C.) does not follow and conclusion II (Some A are C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2688,8 +2688,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (Some A are C.) does not follow and conclusion II (All A are C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. Conclusion II, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2719,8 +2719,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (Some A are C.) does not follow and conclusion II (Some C are A.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. Conclusion II, \"Some C are A\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2750,8 +2750,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (All C are A.) does not follow and conclusion II (Some C are A.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are A\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. Conclusion II, \"Some C are A\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় A\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2781,8 +2781,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"All A are B; No B is C\", conclusion I (All C are B.) does not follow and conclusion II (Some C are B.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that all A are B and no B is C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All C are B\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. Conclusion II, \"Some C are B\", does not follow: an arrangement that keeps both statements but breaks it is only C, A and B but not C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে সকলো A হয় B আৰু কোনো B C নহয়, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো C হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু C হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ C, A আৰু B, কিন্তু C নহয়, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2812,8 +2812,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (No C is A.) does not follow and conclusion II (No A is C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"No C is A\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কোনো C A নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2843,8 +2843,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (All A are C.) does not follow and conclusion II (No A is C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is only A, A, B and C, so the conclusion is not forced. Conclusion II, \"No A is C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ A, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কোনো A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2874,8 +2874,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "With the statements \"Some A are B; All B are C\", conclusion I (Some A are not C.) does not follow and conclusion II (All A are B.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that some A are B and all B are C, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"Some A are not C\", does not follow: an arrangement that keeps both statements but breaks it is A, B and C, so the conclusion is not forced. Conclusion II, \"All A are B\", does not follow: an arrangement that keeps both statements but breaks it is only A, A, B and C, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কিছু A হয় B আৰু সকলো B হয় C, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"কিছু A C নহয়\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"সকলো A হয় B\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল মাত্ৰ A, A, B আৰু C, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   },
   {
@@ -2905,8 +2905,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the statements \"No A is B; All C are B\", conclusion I (All A are C.) does not follow and conclusion II (Some A are C.) does not follow; hence the answer is: Neither conclusion follows.",
-      "as": "সিদ্ধান্ত I অনুসৰণ নকৰে; সিদ্ধান্ত II অনুসৰণ নকৰে। সেয়ে: কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+      "en": "The two statements read together say that no A is B and all C are B, and under the usual convention each class named is taken to have at least one object. Conclusion I, \"All A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. Conclusion II, \"Some A are C\", does not follow: an arrangement that keeps both statements but breaks it is B and C but not A, only A, so the conclusion is not forced. So neither conclusion follows. Check: in every arrangement the two statements allow, neither conclusion holds, which is exactly what the chosen option says.",
+      "as": "দুয়োটা বাক্য একেলগে কয় যে কোনো A B নহয় আৰু সকলো C হয় B, আৰু সাধাৰণ নিয়ম অনুসৰি উল্লিখিত প্ৰতিটো শ্ৰেণীত অন্ততঃ এটা বস্তু থাকে। সিদ্ধান্ত I, \"সকলো A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। সিদ্ধান্ত II, \"কিছু A হয় C\", নামানে: দুয়োটা বাক্য ৰাখি ইয়াক ভাঙা এটা বিন্যাস হ'ল B আৰু C, কিন্তু A নহয়, মাত্ৰ A, গতিকে সিদ্ধান্তটো বাধ্যতামূলক নহয়। গতিকে কোনো এটাও সিদ্ধান্ত নিমানে। পৰীক্ষা: দুয়োটা বাক্য পুনৰ পঢ়িলে কোনো এটাও সিদ্ধান্ত নিমানে।"
     }
   }
 ]

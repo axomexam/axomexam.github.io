@@ -1,0 +1,1177 @@
+{
+ "batch": 1369,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/syllogism/question-001.json",
+ "date": "2026-12-30",
+ "count": 94,
+ "mode": "Each row was decided by enumerating every non-empty set of the seven Venn regions and keeping the ones that satisfy both statements; a conclusion follows only when it holds in all of them. The bank reads the statements the traditional way, so a class named in a statement is taken to have at least one member: under that reading all 94 stored keys match, while the modern reading (no existence assumed) disagrees on 28 rows, so the convention is not an accident. 0 wrong keys.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Statements: All pens are books. Some books are tables. Conclusion: Some pens are tables. The conclusion is?",
+   "answer": "Does not follow",
+   "rule": "20 region models keep both statements; conclusions hold: (False,)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "If no cat is dog and some dogs are pets, then 'some cats are pets' ?",
+   "answer": "Cannot be concluded",
+   "rule": "12 region models keep both statements; conclusions hold: (False,)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "All mangoes are fruits. Every fruit grows on a tree. Therefore all mangoes?",
+   "answer": "Grow on trees",
+   "rule": "all mangoes are fruits and every fruit grows on a tree, so the chain gives all mangoes grow on trees",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "All pens are books. Some books are red. Which conclusion follows?",
+   "answer": "Only II: Some red things are books",
+   "rule": "20 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. All A are C. II. Some A are C.",
+   "answer": "Both conclusions follow",
+   "rule": "4 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. Some A are C. II. All A are C.",
+   "answer": "Both conclusions follow",
+   "rule": "4 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. No A is C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. Some A are C. II. Some C are A.",
+   "answer": "Both conclusions follow",
+   "rule": "4 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. All C are A. II. Some C are A.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. All A are C. II. No A is C.",
+   "answer": "Only conclusion I follows",
+   "rule": "4 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. No A is C. II. Some C are A.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. Some A are C. II. No C is A.",
+   "answer": "Only conclusion I follows",
+   "rule": "4 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. All C are B. II. Some C are B.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. Some A are not C. II. All A are B.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. All C are B. II. Some C are B.",
+   "answer": "Only conclusion II follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. Some A are not C. II. All A are B.",
+   "answer": "Only conclusion II follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. No A is C. II. Some A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "2 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. No C is A. II. No A is C.",
+   "answer": "Both conclusions follow",
+   "rule": "2 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "2 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. All A are C. II. No A is C.",
+   "answer": "Only conclusion II follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. No A is C. II. Some C are A.",
+   "answer": "Only conclusion I follows",
+   "rule": "2 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. Some A are C. II. No C is A.",
+   "answer": "Only conclusion II follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "2 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. Some A are not C. II. All A are B.",
+   "answer": "Both conclusions follow",
+   "rule": "2 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. All A are C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. Some A are C. II. All A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "16 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. No A is C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. Some A are C. II. Some C are A.",
+   "answer": "Both conclusions follow",
+   "rule": "16 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. All C are A. II. Some C are A.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. No A is C. II. Some C are A.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. Some A are C. II. No C is A.",
+   "answer": "Only conclusion I follows",
+   "rule": "16 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. All C are B. II. Some C are B.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. No A is C. II. Some A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "2 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. No C is A. II. No A is C.",
+   "answer": "Both conclusions follow",
+   "rule": "2 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "2 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. All A are C. II. No A is C.",
+   "answer": "Only conclusion II follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. No A is C. II. Some C are A.",
+   "answer": "Only conclusion I follows",
+   "rule": "2 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. Some A are C. II. No C is A.",
+   "answer": "Only conclusion II follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. All C are B. II. Some C are B.",
+   "answer": "Both conclusions follow",
+   "rule": "2 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. Some A are not C. II. All A are B.",
+   "answer": "Only conclusion I follows",
+   "rule": "2 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. All A are C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. Some A are C. II. All A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "4 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. No A is C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. Some A are C. II. Some C are A.",
+   "answer": "Both conclusions follow",
+   "rule": "4 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. All C are A. II. Some C are A.",
+   "answer": "Both conclusions follow",
+   "rule": "4 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. No A is C. II. Some C are A.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. Some A are C. II. No C is A.",
+   "answer": "Only conclusion I follows",
+   "rule": "4 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. All C are B. II. Some C are B.",
+   "answer": "Both conclusions follow",
+   "rule": "4 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Statements: All B are A; All C are B. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Statements: Some A are B; No B is C. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "12 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Statements: Some A are B; No B is C. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "12 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Statements: Some A are B; No B is C. Conclusions: I. Some A are not C. II. All A are B.",
+   "answer": "Only conclusion I follows",
+   "rule": "12 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Statements: All A are B; Some C are B. Conclusions: I. All C are B. II. Some C are B.",
+   "answer": "Only conclusion II follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Statements: All A are B; Some C are B. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Statements: All A are B; Some C are B. Conclusions: I. Some A are not C. II. All A are B.",
+   "answer": "Only conclusion II follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Statements: No A is B; Some C are B. Conclusions: I. All C are B. II. Some C are B.",
+   "answer": "Only conclusion II follows",
+   "rule": "12 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Statements: No A is B; Some C are B. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "12 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Statements: All B are A; No C is B. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "6 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Statements: All B are A; No C is B. Conclusions: I. No C is B. II. Some B are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "6 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Statements: All B are A; No C is B. Conclusions: I. Some A are not C. II. All A are B.",
+   "answer": "Only conclusion I follows",
+   "rule": "6 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Statements: All A are B; Some A are C. Conclusions: I. All A are C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Statements: All A are B; Some A are C. Conclusions: I. Some A are C. II. All A are C.",
+   "answer": "Only conclusion I follows",
+   "rule": "16 region models keep both statements; conclusions hold: (True, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Statements: All A are B; Some A are C. Conclusions: I. No A is C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Statements: All A are B; Some A are C. Conclusions: I. Some A are C. II. Some C are A.",
+   "answer": "Both conclusions follow",
+   "rule": "16 region models keep both statements; conclusions hold: (True, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Statements: All A are B; Some A are C. Conclusions: I. All C are A. II. Some C are A.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Statements: All A are B; Some A are C. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Statements: All A are B; Some A are C. Conclusions: I. No A is C. II. Some C are A.",
+   "answer": "Only conclusion II follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, True)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Statements: All A are B; All B are C. Conclusions: I. No C is A. II. No A is C.",
+   "answer": "Neither conclusion follows",
+   "rule": "4 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. All A are C. II. Some A are C.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. Some A are C. II. All A are C.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. No A is C. II. Some A are C.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. Some A are C. II. Some C are A.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. All C are A. II. Some C are A.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. No C is A. II. No A is C.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. Some A are not C. II. Some A are C.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. All A are C. II. No A is C.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. No A is C. II. Some C are A.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "Statements: All A are B; Some B are C. Conclusions: I. Some A are C. II. No C is A.",
+   "answer": "Neither conclusion follows",
+   "rule": "20 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. All A are C. II. Some A are C.",
+   "answer": "Neither conclusion follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 86,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. Some A are C. II. All A are C.",
+   "answer": "Neither conclusion follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 87,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. Some A are C. II. Some C are A.",
+   "answer": "Neither conclusion follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 88,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. All C are A. II. Some C are A.",
+   "answer": "Neither conclusion follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 89,
+   "question": "Statements: All A are B; No B is C. Conclusions: I. All C are B. II. Some C are B.",
+   "answer": "Neither conclusion follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 90,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. No C is A. II. No A is C.",
+   "answer": "Neither conclusion follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 91,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. All A are C. II. No A is C.",
+   "answer": "Neither conclusion follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 92,
+   "question": "Statements: Some A are B; All B are C. Conclusions: I. Some A are not C. II. All A are B.",
+   "answer": "Neither conclusion follows",
+   "rule": "16 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 93,
+   "question": "Statements: No A is B; All C are B. Conclusions: I. All A are C. II. Some A are C.",
+   "answer": "Neither conclusion follows",
+   "rule": "2 region models keep both statements; conclusions hold: (False, False)",
+   "source": {
+    "title": "enumerated over the seven Venn regions",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 2,
+   "was": "All fruits grow on trees. (the answer Grow on trees was printed in the stem)",
+   "now": "Every fruit grows on a tree.",
+   "why": "crosscheck rule A: the answer was printed word for word in the stem"
+  }
+ ],
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "91/94 rows failed: the explanation restated the answer and 78 Assamese cells were the English text. All 94 rebuilt, each conclusion decided on its own with a concrete arrangement when it fails."
+  },
+  {
+   "q": "answer leak",
+   "rows": [
+    2
+   ],
+   "note": "the answer was printed in the stem; the second statement was reworded, no option touched."
+  },
+  {
+   "q": "convention",
+   "note": "28 rows would change answer under the modern reading, so the traditional reading is stated in the sheet rather than left implicit."
+  }
+ ],
+ "summary": {
+  "scanned": 94,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 94,
+  "unverified_owner": 0,
+  "corrected_rows": 1,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 94,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Decided by enumeration over the seven regions under the traditional reading; no outside page is quoted."
+}
