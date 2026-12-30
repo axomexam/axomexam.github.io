@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/geo1-1377.py', 'audit/geo2-1377.py', 'audit/geo3-1377.py', 'audit/geo4-1377.py', 'audit/geo5-1377.py', 'audit/geo6-1377.py', 'audit/geo7-1377.py')
+FILES = ('audit/geo1-1377.py', 'audit/geo2-1377.py', 'audit/geo3-1377.py', 'audit/geo4-1377.py', 'audit/geo5-1377.py', 'audit/geo6-1377.py', 'audit/geo7-1377.py', 'audit/geo8-1377.py')
 P = 'data/exams/dhs-dme-technical/general-knowledge/world-gk/world-geography/question-001.json'
 
 

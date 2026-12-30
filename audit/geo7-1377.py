@@ -288,11 +288,12 @@ R[274] = (
  "ছুইজাৰলেণ্ডৰ আন হ্ৰদ আছে, গতিকে কেনিয়াই উত্তৰ। পৰীক্ষা: টুৰ্কানা হ্ৰদ কেনিয়াত পোৱা যায়।")
 
 R[275] = (
- "Lake Chad lies where Chad, Niger, Nigeria and Cameroon meet, and the largest share of the shrinking lake is in "
- "Chad. Australia, Canada and Russia have other lakes, so Chad is the answer. "
- "Check: Lake Chad is found in Chad.",
- "চাদ হ্ৰদ চাদ, নাইজাৰ, নাইজেৰিয়া আৰু কেমেৰুনৰ মিলনত, আৰু সৰু হৈ অহা হ্ৰদখনৰ আটাইতকৈ ডাঙৰ অংশ চাদত। অষ্ট্ৰেলিয়া, "
- "কানাডা আৰু ৰাছিয়াৰ আন হ্ৰদ আছে, গতিকে চাদেই উত্তৰ। পৰীক্ষা: চাদ হ্ৰদ চাদত পোৱা যায়।")
+ "Lake Chad is the largest lake of the Sahel and lies where Chad, Niger, Nigeria and Cameroon meet, shrinking greatly "
+ "since the 1960s. Volta, Tana and Turkana are smaller or lie elsewhere, so Lake Chad is the answer. "
+ "Check: the largest lake of the Sahel is Lake Chad.",
+ "চাদ হ্ৰদ চাহেলৰ আটাইতকৈ ডাঙৰ হ্ৰদ আৰু চাদ, নাইজাৰ, নাইজেৰিয়া আৰু কেমেৰুনৰ মিলনত, 1960 চনৰ দশকৰ পৰা বহু সৰু "
+ "হৈ গৈছে। ভল্টা, তানা আৰু টুৰ্কানা সৰু বা আন ঠাইত, গতিকে চাদ হ্ৰদেই উত্তৰ। পৰীক্ষা: চাহেলৰ আটাইতকৈ ডাঙৰ হ্ৰদ "
+ "চাদ হ্ৰদ।")
 
 R[276] = (
  "The Strait of Gibraltar carries the flow between the Atlantic and the Mediterranean, with Spain to the north and "
