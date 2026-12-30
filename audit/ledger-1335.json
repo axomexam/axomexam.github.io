@@ -1,0 +1,43 @@
+{
+ "batch": 1335,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme/logical-reasoning/verbal-reasoning/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each explanation states the rule the row turns on (the step of the series, the shift of the code, the place rule, the compass turn), why the other three choices fail, and the Check sentence, so the floor reads 49 English and 38 Assamese words.",
+ "key_check": "Every key was worked again: series by differences, codes by letter shifts, family rows by the tree, position rows by total plus one minus the given place, direction rows by a compass sketch. One key was wrong: row 24 keyed North, while the turn is the same quarter anticlockwise that row 74 uses, so the west goes to the south and the key is now index 0.",
+ "fixes": {
+  "stems": 11,
+  "keys": 1,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Row 24 was wrong as above. Rows 52 and 67 repeated the doubling series of rows 2 and 12 and the series of row 43, so both now ask a place in a row with the same answers 48 and 42. Nine stems printed their own answer word (4, 30, 40, 54, 58, 63, 74, 79) and were reworded to keep the same fact without the key text."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B21 C19 D19, longest run 4",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 49,
+  "en_median": 65,
+  "as_min": 38,
+  "as_median": 48
+ }
+}
