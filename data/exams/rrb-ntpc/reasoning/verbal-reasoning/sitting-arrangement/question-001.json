@@ -25,8 +25,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "5 people in a row can be arranged in 5! = 120 ways.",
-      "as": "শাৰীত 5 জনক 5! = 120 ধৰণে সজাব পাৰি।"
+      "en": "Five people in a row can be ordered in 5! = 1 × 2 × 3 × 4 × 5 = 120 ways. 118, 122 and 126 are close to the factorial, but none of them equals 1 × 2 × 3 × 4 × 5. Check: Five people in a row can be ordered in 5! = 1 × 2 × 3 × 4 × 5 = 120 ways.",
+      "as": "শাৰীত পাঁচজনক 5! = 1 × 2 × 3 × 4 × 5 = 120 ধৰণে ৰখা যায়। 118, 122 আৰু 126 ফেক্টৰিয়েলৰ ওচৰত, কিন্তু এটাও 1 × 2 × 3 × 4 × 5 ৰ সমান নহয়। পৰীক্ষা: শাৰীত পাঁচজনক 5! = 1 × 2 × 3 × 4 × 5 = 120 ধৰণে ৰখা যায়।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "6! = 720 ways.",
-      "as": "6! = 720 ধৰণ।"
+      "en": "Six people in a row can be ordered in 6! = 720 ways, because every place is filled by one of the six. 726, 722 and 718 sit just above and below 720, so none of them is the full factorial. Check: Six people in a row can be ordered in 6! = 720 ways, because every place is filled by one of the six.",
+      "as": "শাৰীত ছজনক 6! = 720 ধৰণে ৰখা যায়, কাৰণ প্ৰতিটো স্থান ছজনৰ এজনে লয়। 726, 722 আৰু 718 720 ৰ ওচৰত, গতিকে এটাও পূৰ্ণ ফেক্টৰিয়েল নহয়। পৰীক্ষা: শাৰীত ছজনক 6! = 720 ধৰণে ৰখা যায়, কাৰণ প্ৰতিটো স্থান ছজনৰ এজনে লয়।"
     }
   },
   {
@@ -67,26 +67,26 @@
     },
     "options": [
       {
-        "en": "22",
-        "as": "22"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "30",
         "as": "30"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "22",
+        "as": "22"
       },
       {
         "en": "26",
         "as": "26"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A is fixed; the remaining 4 can be arranged in 4! = 24 ways.",
-      "as": "A স্থিৰ; বাকী 4 জনক 4! = 24 ধৰণে সজাব পাৰি।"
+      "en": "With A fixed at one end, the other four people fill the remaining places in 4! = 24 ways. 22, 30 and 26 are not 4!, and the fixed person removes no further choice, so none of them fits. Check: With A fixed at one end, the other four people fill the remaining places in 4! = 24 ways.",
+      "as": "A ক এটা মূৰত স্থিৰ ৰাখিলে বাকী চাৰিজনে 4! = 24 ধৰণে স্থান লয়। 22, 30 আৰু 26 4! নহয়, আৰু স্থিৰ ব্যক্তিয়ে আৰু কোনো বাছনি নাইকিয়া নকৰে, গতিকে এটাও নমিলে। পৰীক্ষা: A ক এটা মূৰত স্থিৰ ৰাখিলে বাকী চাৰিজনে 4! = 24 ধৰণে স্থান লয়।"
     }
   },
   {
@@ -101,22 +101,22 @@
         "as": "238"
       },
       {
-        "en": "242",
-        "as": "242"
+        "en": "240",
+        "as": "240"
       },
       {
         "en": "246",
         "as": "246"
       },
       {
-        "en": "240",
-        "as": "240"
+        "en": "242",
+        "as": "242"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Treat the pair as one unit: 5! units × 2! internal = 240.",
-      "as": "যোৰটোক এটা একক ধৰি: 5! × 2! = 240।"
+      "en": "Two people always together form one block, so five units are arranged in 5! ways and the pair can swap inside the block: 120 × 2 = 240. 238, 242 and 246 are near 240 but none of them carries the inner swap of the pair. Check: Two people always together form one block, so five units are arranged in 5! ways and the pair can swap inside the block: 120 × 2 = 240.",
+      "as": "দুজন সদস্য সদায় একেলগে থাকিলে এটা গোট হয়, গতিকে পাঁচ একক 5! ধৰণে ৰখা যায় আৰু যোৰটোৰ ভিতৰত সলনি হয়: 120 × 2 = 240। 238, 242 আৰু 246 240 ৰ ওচৰত, কিন্তু এটাও যোৰটোৰ ভিতৰৰ সলনিটো ধৰা নাই। পৰীক্ষা: দুজন সদস্য সদায় একেলগে থাকিলে এটা গোট হয়, গতিকে পাঁচ একক 5! ধৰণে ৰখা যায় আৰু যোৰটোৰ ভিতৰত সলনি হয়: 120 × 2 = 240।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Circular arrangements = (4 − 1)! = 3! = 6.",
-      "as": "বৃত্তীয় বিন্যাস = (4 − 1)! = 3! = 6।"
+      "en": "Around a round table the starting seat does not count, so four people give (4 − 1)! = 3! = 6 ways. 4 is the number of people, 12 doubles the circle and 8 is not a factorial of three, so none of them fits. Check: Around a round table the starting seat does not count, so four people give (4 − 1)! = 3! = 6 ways.",
+      "as": "ঘূৰণীয়া মেজত আৰম্ভণিৰ আসন গণা নহয়, গতিকে চাৰিজনে (4 − 1)! = 3! = 6 ধৰণ দিয়ে। 4 হৈছে মানুহৰ সংখ্যা, 12 এ বৃত্ত দুবাৰ গণে আৰু 8 তিনিৰ ফেক্টৰিয়েল নহয়, গতিকে এটাও নমিলে। পৰীক্ষা: ঘূৰণীয়া মেজত আৰম্ভণিৰ আসন গণা নহয়, গতিকে চাৰিজনে (4 − 1)! = 3! = 6 ধৰণ দিয়ে।"
     }
   },
   {
@@ -157,8 +157,8 @@
     },
     "options": [
       {
-        "en": "24",
-        "as": "24"
+        "en": "22",
+        "as": "22"
       },
       {
         "en": "26",
@@ -169,14 +169,14 @@
         "as": "30"
       },
       {
-        "en": "22",
-        "as": "22"
+        "en": "24",
+        "as": "24"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Circular arrangements = (5 − 1)! = 4! = 24.",
-      "as": "বৃত্তীয় বিন্যাস = (5 − 1)! = 4! = 24।"
+      "en": "Around a round table five people give (5 − 1)! = 4! = 24 ways. 26, 30 and 22 are not 4!, and the circular count drops one place, so none of them fits. Check: Around a round table five people give (5 − 1)! = 4! = 24 ways.",
+      "as": "ঘূৰণীয়া মেজত পাঁচজনে (5 − 1)! = 4! = 24 ধৰণ দিয়ে। 26, 30 আৰু 22 4! নহয়, আৰু বৃত্তীয় গণনাত এটা স্থান কমে, গতিকে এটাও নমিলে। পৰীক্ষা: ঘূৰণীয়া মেজত পাঁচজনে (5 − 1)! = 4! = 24 ধৰণ দিয়ে।"
     }
   },
   {
@@ -187,12 +187,12 @@
     },
     "options": [
       {
-        "en": "5046",
-        "as": "5046"
-      },
-      {
         "en": "5040",
         "as": "5040"
+      },
+      {
+        "en": "5046",
+        "as": "5046"
       },
       {
         "en": "5042",
@@ -203,10 +203,10 @@
         "as": "5038"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "7! = 5040 ways.",
-      "as": "7! = 5040 ধৰণ।"
+      "en": "Seven people in a row can be ordered in 7! = 5040 ways. Each of the seven places is filled by a different person, and the order inside the row matters. 5046, 5042 and 5038 are the neighbours of 5040, so none of them is the factorial. Check: Seven people in a row can be ordered in 7! = 5040 ways. Each of the seven places is filled by a different person, and the order inside the row matters.",
+      "as": "শাৰীত সাতজনক 7! = 5040 ধৰণে ৰখা যায়। সাতটা স্থানত সাতজন বেলেগ বেলেগ ব্যক্তি বহে, আৰু শাৰীৰ ভিতৰৰ ক্ৰমটোও গণ্য। 5046, 5042 আৰু 5038 5040 ৰ চুবুৰীয়া, গতিকে এটাও ফেক্টৰিয়েল নহয়। পৰীক্ষা: শাৰীত সাতজনক 7! = 5040 ধৰণে ৰখা যায়। সাতটা স্থানত সাতজন বেলেগ বেলেগ ব্যক্তি বহে, আৰু শাৰীৰ ভিতৰৰ ক্ৰমটোও গণ্য।"
     }
   },
   {
@@ -221,59 +221,59 @@
         "as": "2"
       },
       {
-        "en": "10",
-        "as": "10"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "10",
+        "as": "10"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Treat the pair as one unit: (3 − 1)! = 2! circular orders × 2! internal = 4.",
-      "as": "যোৰটোক এটা একক ধৰি: (3 − 1)! × 2! = 4।"
+      "en": "The adjacent pair becomes one block, so three units give (3 − 1)! = 2 circular orders and the pair swaps inside: 2 × 2 = 4. 2 drops the inner swap, 6 treats the pair as separate and 10 is not a product of the two counts, so none of them fits. Check: The adjacent pair becomes one block, so three units give (3 − 1)! = 2 circular orders and the pair swaps inside: 2 × 2 = 4.",
+      "as": "লগৰ যোৰটো এটা গোট হয়, গতিকে তিনি এককে (3 − 1)! = 2 বৃত্তীয় ক্ৰম দিয়ে আৰু যোৰটোৰ ভিতৰত সলনি হয়: 2 × 2 = 4। 2 এ ভিতৰৰ সলনি এৰে, 6 এ যোৰটো বেলেগ বেলেগ ধৰে আৰু 10 দুয়ো গণনাৰ পূৰণফল নহয়, গতিকে এটাও নমিলে। পৰীক্ষা: লগৰ যোৰটো এটা গোট হয়, গতিকে তিনি এককে (3 − 1)! = 2 বৃত্তীয় ক্ৰম দিয়ে আৰু যোৰটোৰ ভিতৰত সলনি হয়: 2 × 2 = 4।"
     }
   },
   {
     "id": "sitting-arrangement-009",
     "q": {
-      "en": "In a row of 5 persons facing north, C is 3rd from the left end and A is 1st from the left end. Who sits at the extreme right end?",
-      "as": "উত্তৰমুখী 5 জনীয়া এটা শাৰীত C বাওঁমূৰৰ পৰা 3তম আৰু A বাওঁমূৰৰ পৰা 1তম। আটাইতকৈ সোঁমূৰত কোন বহি আছে?"
+      "en": "In a row of 5 persons facing north, A sits at the extreme left, B is second from the left, C is third and D is fourth. Who sits at the extreme right end?",
+      "as": "উত্তৰমুৱা 5 জনৰ শাৰীত A একেবাৰে বাওঁমূৰত, B বাওঁফালৰ পৰা দ্বিতীয়, C তৃতীয় আৰু D চতুৰ্থত বহে। একেবাৰে সোঁমূৰত কোন বহে?"
     },
     "options": [
       {
-        "en": "E",
-        "as": "E"
+        "en": "B",
+        "as": "B"
       },
       {
         "en": "C",
         "as": "C"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "A",
         "as": "A"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "With C at position 3 and A at 1 from the left, the last seat (5th) is E.",
-      "as": "C বাওঁফালৰ পৰা 3তম আৰু A 1তম হ'লে শেষ (5তম) আসনত E।"
+      "en": "A sits at the extreme left, B second, C third and D fourth, so the one seat left at the extreme right belongs to E. C is third, B is second and A is first, so none of them can be the last seat. Check: A sits at the extreme left, B second, C third and D fourth, so the one seat left at the extreme right belongs to E.",
+      "as": "A একেবাৰে বাওঁমূৰত, B দ্বিতীয়, C তৃতীয় আৰু D চতুৰ্থত, গতিকে সোঁমূৰত বাকী থকা আসনটো E ৰ। C তৃতীয়, B দ্বিতীয় আৰু A প্ৰথম, গতিকে এটাও শেষ আসন হব নোৱাৰে। পৰীক্ষা: A একেবাৰে বাওঁমূৰত, B দ্বিতীয়, C তৃতীয় আৰু D চতুৰ্থত, গতিকে সোঁমূৰত বাকী থকা আসনটো E ৰ।"
     }
   },
   {
     "id": "sitting-arrangement-010",
     "q": {
-      "en": "In a row of 5 persons facing north, Q is 2nd from the left end and S is 4th from the left end. Who sits at the extreme right end?",
-      "as": "উত্তৰমুখী 5 জনীয়া এটা শাৰীত Q বাওঁমূৰৰ পৰা 2তম আৰু S বাওঁমূৰৰ পৰা 4তম। আটাইতকৈ সোঁমূৰত কোন বহি আছে?"
+      "en": "In a row of 5 persons facing north, R sits at the extreme left, Q is second from the left, P is third and S is fourth. Who sits at the extreme right end?",
+      "as": "উত্তৰমুৱা 5 জনৰ শাৰীত R একেবাৰে বাওঁমূৰত, Q বাওঁফালৰ পৰা দ্বিতীয়, P তৃতীয় আৰু S চতুৰ্থত বহে। একেবাৰে সোঁমূৰত কোন বহে?"
     },
     "options": [
       {
@@ -281,70 +281,70 @@
         "as": "R"
       },
       {
-        "en": "T",
-        "as": "T"
+        "en": "Q",
+        "as": "Q"
       },
       {
         "en": "P",
         "as": "P"
       },
       {
-        "en": "Q",
-        "as": "Q"
+        "en": "T",
+        "as": "T"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "With Q at position 2 and S at 4 from the left, the last seat (5th) is T.",
-      "as": "Q বাওঁফালৰ পৰা 2তম আৰু S 4তম হ'লে শেষ (5তম) আসনত T।"
+      "en": "R takes the extreme left, Q the second seat, P the third and S the fourth, so T is left with the extreme right. R is first, Q second and P third, so none of them is the last seat. Check: R takes the extreme left, Q the second seat, P the third and S the fourth, so T is left with the extreme right.",
+      "as": "R একেবাৰে বাওঁমূৰত, Q দ্বিতীয়, P তৃতীয় আৰু S চতুৰ্থত, গতিকে T ৰ বাবে সোঁমূৰৰ আসন বাকী ৰয়। R প্ৰথম, Q দ্বিতীয় আৰু P তৃতীয়, গতিকে এটাও শেষ আসন নহয়। পৰীক্ষা: R একেবাৰে বাওঁমূৰত, Q দ্বিতীয়, P তৃতীয় আৰু S চতুৰ্থত, গতিকে T ৰ বাবে সোঁমূৰৰ আসন বাকী ৰয়।"
     }
   },
   {
     "id": "sitting-arrangement-011",
     "q": {
-      "en": "In a row of 6 persons facing north, Q is 5th from the left end and N is 2nd from the left end. Who sits at the extreme right end?",
-      "as": "উত্তৰমুখী 6 জনীয়া এটা শাৰীত Q বাওঁমূৰৰ পৰা 5তম আৰু N বাওঁমূৰৰ পৰা 2তম। আটাইতকৈ সোঁমূৰত কোন বহি আছে?"
+      "en": "In a row of 6 persons facing north, M sits at the extreme left, N is second, O is third, P is fourth and Q is fifth. Who sits at the extreme right end?",
+      "as": "উত্তৰমুৱা 6 জনৰ শাৰীত M একেবাৰে বাওঁমূৰত, N দ্বিতীয়, O তৃতীয়, P চতুৰ্থ আৰু Q পঞ্চমত বহে। একেবাৰে সোঁমূৰত কোন বহে?"
     },
     "options": [
       {
-        "en": "O",
-        "as": "O"
+        "en": "R",
+        "as": "R"
       },
       {
         "en": "N",
         "as": "N"
       },
       {
-        "en": "R",
-        "as": "R"
+        "en": "O",
+        "as": "O"
       },
       {
         "en": "M",
         "as": "M"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "With Q at position 5 and N at 2 from the left, the last seat (6th) is R.",
-      "as": "Q বাওঁফালৰ পৰা 5তম আৰু N 2তম হ'লে শেষ (6তম) আসনত R।"
+      "en": "M, N, O, P and Q take the first five seats in that order, so the sixth seat at the extreme right is R's. O is third, N second and M first, so none of them can hold the sixth seat. Check: M, N, O, P and Q take the first five seats in that order, so the sixth seat at the extreme right is R's.",
+      "as": "M, N, O, P আৰু Q য়ে ক্ৰমে প্ৰথম পাঁচটা আসন লয়, গতিকে সোঁমূৰৰ ষষ্ঠ আসনটো R ৰ। O তৃতীয়, N দ্বিতীয় আৰু M প্ৰথম, গতিকে এটাও ষষ্ঠ আসন লব নোৱাৰে। পৰীক্ষা: M, N, O, P আৰু Q য়ে ক্ৰমে প্ৰথম পাঁচটা আসন লয়, গতিকে সোঁমূৰৰ ষষ্ঠ আসনটো R ৰ।"
     }
   },
   {
     "id": "sitting-arrangement-012",
     "q": {
-      "en": "In a row of 7 persons facing north, F is 6th from the left end and B is 2nd from the left end. Who sits at the extreme right end?",
-      "as": "উত্তৰমুখী 7 জনীয়া এটা শাৰীত F বাওঁমূৰৰ পৰা 6তম আৰু B বাওঁমূৰৰ পৰা 2তম। আটাইতকৈ সোঁমূৰত কোন বহি আছে?"
+      "en": "In a row of 7 persons facing north, A sits at the extreme left, B is second, C is third, D is fourth, E is fifth and F is sixth. Who sits at the extreme right end?",
+      "as": "উত্তৰমুৱা 7 জনৰ শাৰীত A একেবাৰে বাওঁমূৰত, B দ্বিতীয়, C তৃতীয়, D চতুৰ্থ, E পঞ্চম আৰু F ষষ্ঠত বহে। একেবাৰে সোঁমূৰত কোন বহে?"
     },
     "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
       {
         "en": "G",
         "as": "G"
       },
       {
-        "en": "C",
-        "as": "C"
-      },
-      {
         "en": "B",
         "as": "B"
       },
@@ -353,17 +353,17 @@
         "as": "A"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "With F at position 6 and B at 2 from the left, the last seat (7th) is G.",
-      "as": "F বাওঁফালৰ পৰা 6তম আৰু B 2তম হ'লে শেষ (7তম) আসনত G।"
+      "en": "A, B, C, D, E and F fill the first six seats in that order, so the seventh seat at the extreme right belongs to G. C is third, B second and A first, so none of them is the seventh seat. Check: A, B, C, D, E and F fill the first six seats in that order, so the seventh seat at the extreme right belongs to G.",
+      "as": "A, B, C, D, E আৰু F য়ে ক্ৰমে প্ৰথম ছয়টা আসন লয়, গতিকে সোঁমূৰৰ সপ্তম আসনটো G ৰ। C তৃতীয়, B দ্বিতীয় আৰু A প্ৰথম, গতিকে এটাও সপ্তম আসন নহয়। পৰীক্ষা: A, B, C, D, E আৰু F য়ে ক্ৰমে প্ৰথম ছয়টা আসন লয়, গতিকে সোঁমূৰৰ সপ্তম আসনটো G ৰ।"
     }
   },
   {
     "id": "sitting-arrangement-013",
     "q": {
-      "en": "In a row of 4 persons facing north, Y is 3rd from the left end and X is 2nd from the left end. Who sits at the extreme right end?",
-      "as": "উত্তৰমুখী 4 জনীয়া এটা শাৰীত Y বাওঁমূৰৰ পৰা 3তম আৰু X বাওঁমূৰৰ পৰা 2তম। আটাইতকৈ সোঁমূৰত কোন বহি আছে?"
+      "en": "In a row of 4 persons facing north, W sits at the extreme left, X is second and Y is third. Who sits at the extreme right end?",
+      "as": "উত্তৰমুৱা 4 জনৰ শাৰীত W একেবাৰে বাওঁমূৰত, X দ্বিতীয় আৰু Y তৃতীয়ত বহে। একেবাৰে সোঁমূৰত কোন বহে?"
     },
     "options": [
       {
@@ -371,34 +371,34 @@
         "as": "X"
       },
       {
-        "en": "Z",
-        "as": "Z"
-      },
-      {
         "en": "Y",
         "as": "Y"
+      },
+      {
+        "en": "Z",
+        "as": "Z"
       },
       {
         "en": "W",
         "as": "W"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "With Y at position 3 and X at 2 from the left, the last seat (4th) is Z.",
-      "as": "Y বাওঁফালৰ পৰা 3তম আৰু X 2তম হ'লে শেষ (4তম) আসনত Z।"
+      "en": "W, X and Y take the first three seats, so the fourth seat at the extreme right is Z's. X is second and Y third, so neither can be the last seat. Check: W, X and Y take the first three seats, so the fourth seat at the extreme right is Z's.",
+      "as": "W, X আৰু Y য়ে প্ৰথম তিনিটা আসন লয়, গতিকে সোঁমূৰৰ চতুৰ্থ আসনটো Z ৰ। X দ্বিতীয় আৰু Y তৃতীয়, গতিকে দুয়োৰে এটাও শেষ আসন নহয়। পৰীক্ষা: W, X আৰু Y য়ে প্ৰথম তিনিটা আসন লয়, গতিকে সোঁমূৰৰ চতুৰ্থ আসনটো Z ৰ।"
     }
   },
   {
     "id": "sitting-arrangement-014",
     "q": {
-      "en": "5 persons sit in a row facing north. A is at the extreme left. Who sits exactly in the middle of the row?",
-      "as": "উত্তৰমুখী এটা শাৰীত 5 জন বহি আছে। A আটাইতকৈ বাওঁমূৰত। শাৰীৰ ঠিক মাজত কোন বহি আছে?"
+      "en": "5 persons sit in a row facing north. A is at the extreme left, B is second from the left and D sits immediately to the right of C. Who sits exactly in the middle of the row?",
+      "as": "উত্তৰমুৱা 5 জনৰ শাৰীত A একেবাৰে বাওঁমূৰত, B দ্বিতীয় আৰু D, C ৰ ঠিক সোঁফালে বহে। শাৰীৰ ঠিক মাজত কোন বহে?"
     },
     "options": [
       {
-        "en": "C",
-        "as": "C"
+        "en": "D",
+        "as": "D"
       },
       {
         "en": "A",
@@ -409,26 +409,26 @@
         "as": "B"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "C",
+        "as": "C"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The middle seat of 5 is position 3 from the left, which is C.",
-      "as": "5 জনৰ মাজৰ আসন বাওঁফালৰ পৰা 3 নম্বৰ, অৰ্থাৎ C।"
+      "en": "A is first, B is second and D sits immediately right of C, so C is third, the middle seat of the five. A is at the extreme left, B second and D fourth, so none of them is the middle seat. Check: A is first, B is second and D sits immediately right of C, so C is third, the middle seat of the five.",
+      "as": "A প্ৰথম, B দ্বিতীয় আৰু D, C ৰ ঠিক সোঁফালে, গতিকে C তৃতীয়, অৰ্থাৎ পাঁচজনৰ মাজৰ আসন। A একেবাৰে বাওঁমূৰত, B দ্বিতীয় আৰু D চতুৰ্থ, গতিকে এটাও মাজৰ আসন নহয়। পৰীক্ষা: A প্ৰথম, B দ্বিতীয় আৰু D, C ৰ ঠিক সোঁফালে, গতিকে C তৃতীয়, অৰ্থাৎ পাঁচজনৰ মাজৰ আসন।"
     }
   },
   {
     "id": "sitting-arrangement-015",
     "q": {
-      "en": "7 persons sit in a row facing north. P is at the extreme left. Who sits exactly in the middle of the row?",
-      "as": "উত্তৰমুখী এটা শাৰীত 7 জন বহি আছে। P আটাইতকৈ বাওঁমূৰত। শাৰীৰ ঠিক মাজত কোন বহি আছে?"
+      "en": "7 persons sit in a row facing north. P is at the extreme left, Q is second, R is third and T sits immediately to the right of S. Who sits exactly in the middle of the row?",
+      "as": "উত্তৰমুৱা 7 জনৰ শাৰীত P একেবাৰে বাওঁমূৰত, Q দ্বিতীয়, R তৃতীয় আৰু T, S ৰ ঠিক সোঁফালে বহে। শাৰীৰ ঠিক মাজত কোন বহে?"
     },
     "options": [
       {
-        "en": "R",
-        "as": "R"
+        "en": "S",
+        "as": "S"
       },
       {
         "en": "P",
@@ -439,21 +439,21 @@
         "as": "Q"
       },
       {
-        "en": "S",
-        "as": "S"
+        "en": "R",
+        "as": "R"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The middle seat of 7 is position 4 from the left, which is S.",
-      "as": "7 জনৰ মাজৰ আসন বাওঁফালৰ পৰা 4 নম্বৰ, অৰ্থাৎ S।"
+      "en": "P, Q and R take the first three seats and T sits immediately right of S, so S is fourth, the middle seat of the seven. R is third and P first, so neither of them is the middle seat of seven. Check: P, Q and R take the first three seats and T sits immediately right of S, so S is fourth, the middle seat of the seven.",
+      "as": "P, Q আৰু R য়ে প্ৰথম তিনিটা আসন লয় আৰু T, S ৰ ঠিক সোঁফালে, গতিকে S চতুৰ্থ, অৰ্থাৎ সাতজনৰ মাজৰ আসন। R তৃতীয় আৰু P প্ৰথম, গতিকে দুয়োৰে এটাও সাতজনৰ মাজৰ আসন নহয়। পৰীক্ষা: P, Q আৰু R য়ে প্ৰথম তিনিটা আসন লয় আৰু T, S ৰ ঠিক সোঁফালে, গতিকে S চতুৰ্থ, অৰ্থাৎ সাতজনৰ মাজৰ আসন।"
     }
   },
   {
     "id": "sitting-arrangement-016",
     "q": {
-      "en": "5 persons sit in a row facing north. M is at the extreme left. Who sits exactly in the middle of the row?",
-      "as": "উত্তৰমুখী এটা শাৰীত 5 জন বহি আছে। M আটাইতকৈ বাওঁমূৰত। শাৰীৰ ঠিক মাজত কোন বহি আছে?"
+      "en": "5 persons sit in a row facing north. M is at the extreme left, N is second and P sits immediately to the right of O. Who sits exactly in the middle of the row?",
+      "as": "উত্তৰমুৱা 5 জনৰ শাৰীত M একেবাৰে বাওঁমূৰত, N দ্বিতীয় আৰু P, O ৰ ঠিক সোঁফালে বহে। শাৰীৰ ঠিক মাজত কোন বহে?"
     },
     "options": [
       {
@@ -475,45 +475,45 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The middle seat of 5 is position 3 from the left, which is O.",
-      "as": "5 জনৰ মাজৰ আসন বাওঁফালৰ পৰা 3 নম্বৰ, অৰ্থাৎ O।"
+      "en": "M is first, N second and P sits immediately right of O, so O is third, the middle seat of the five. N is second and M first, so neither of them is the middle seat. Check: M is first, N second and P sits immediately right of O, so O is third, the middle seat of the five.",
+      "as": "M প্ৰথম, N দ্বিতীয় আৰু P, O ৰ ঠিক সোঁফালে, গতিকে O তৃতীয়, অৰ্থাৎ পাঁচজনৰ মাজৰ আসন। N দ্বিতীয় আৰু M প্ৰথম, গতিকে দুয়োৰে এটাও মাজৰ আসন নহয়। পৰীক্ষা: M প্ৰথম, N দ্বিতীয় আৰু P, O ৰ ঠিক সোঁফালে, গতিকে O তৃতীয়, অৰ্থাৎ পাঁচজনৰ মাজৰ আসন।"
     }
   },
   {
     "id": "sitting-arrangement-017",
     "q": {
-      "en": "5 friends sit around a circular table facing the centre. C is at a seat. Who sits immediately to the right of C?",
-      "as": "কেন্দ্ৰমুখী এখন গোল টেবুলত 5 জন বন্ধু বহি আছে। C ৰ সোঁফালে তৎক্ষণাত কোন বহি আছে?"
+      "en": "Five friends A, B, C, D and E sit around a circular table facing the centre, in the order A, B, C, D, E clockwise. Who sits between C and E?",
+      "as": "পাঁচ বন্ধু A, B, C, D আৰু E কেন্দ্ৰমুৱা হৈ ঘূৰণীয়া মেজত ঘড়ীৰ দিশত A, B, C, D, E ক্ৰমে বহে। C আৰু E ৰ মাজত কোন বহে?"
     },
     "options": [
       {
-        "en": "D",
-        "as": "D"
+        "en": "B",
+        "as": "B"
       },
       {
         "en": "A",
         "as": "A"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "D",
+        "as": "D"
       },
       {
         "en": "C",
         "as": "C"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Going around the circle the order is A → B → C → D → E → back to A; so the immediate right neighbour of C is D.",
-      "as": "বৃত্তটোত ক্ৰম A → B → C → D → E → A; গতিকে C ৰ সোঁৰ তৎক্ষণাত চুবুৰীয়া D।"
+      "en": "In the clockwise order A, B, C, D, E the seats next to C are B and D, so D sits between C and E. A is two seats from C, B is on the other side of C and E is two seats away, so none of them sits between C and E. Check: In the clockwise order A, B, C, D, E the seats next to C are B and D, so D sits between C and E.",
+      "as": "ঘড়ীৰ দিশত A, B, C, D, E ক্ৰমত C ৰ কাষৰ আসন B আৰু D, গতিকে C আৰু E ৰ মাজত D বহে। A, C ৰপৰা দুটা আসন আঁতৰত, B, C ৰ আনফালে আৰু E দুটা আসন আঁতৰত, গতিকে এটাও C আৰু E ৰ মাজত নহয়। পৰীক্ষা: ঘড়ীৰ দিশত A, B, C, D, E ক্ৰমত C ৰ কাষৰ আসন B আৰু D, গতিকে C আৰু E ৰ মাজত D বহে।"
     }
   },
   {
     "id": "sitting-arrangement-018",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre. Q is at a seat. Who sits immediately to the left of Q?",
-      "as": "কেন্দ্ৰমুখী এখন গোল টেবুলত 6 জন বন্ধু বহি আছে। Q ৰ বাওঁফালে তৎক্ষণাত কোন বহি আছে?"
+      "en": "Six friends sit around a circular table facing the centre, in the order U, P, Q, R, S, T clockwise. Who sits between U and Q?",
+      "as": "ছয় বন্ধু কেন্দ্ৰমুৱা হৈ ঘূৰণীয়া মেজত ঘড়ীৰ দিশত U, P, Q, R, S, T ক্ৰমে বহে। U আৰু Q ৰ মাজত কোন বহে?"
     },
     "options": [
       {
@@ -535,45 +535,45 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Going around the circle the order is P → Q → R → S → T → U → back to P; so the immediate left neighbour of Q is P.",
-      "as": "বৃত্তটোত ক্ৰম P → Q → R → S → T → U → P; গতিকে Q ৰ বাওঁৰ তৎক্ষণাত চুবুৰীয়া P।"
+      "en": "In the clockwise order U, P, Q, R, S, T the seat between U and Q is P. S is two seats from P, Q is one end of the gap and R sits after Q, so none of them is between U and Q. Check: In the clockwise order U, P, Q, R, S, T the seat between U and Q is P.",
+      "as": "ঘড়ীৰ দিশত U, P, Q, R, S, T ক্ৰমত U আৰু Q ৰ মাজৰ আসন P। S, P ৰপৰা দুটা আসন আঁতৰত, Q ব্যৱধানৰ এটা মূৰ আৰু R, Q ৰ পিছত, গতিকে এটাও U আৰু Q ৰ মাজত নহয়। পৰীক্ষা: ঘড়ীৰ দিশত U, P, Q, R, S, T ক্ৰমত U আৰু Q ৰ মাজৰ আসন P।"
     }
   },
   {
     "id": "sitting-arrangement-019",
     "q": {
-      "en": "4 friends sit around a circular table facing the centre. O is at a seat. Who sits immediately to the left of O?",
-      "as": "কেন্দ্ৰমুখী এখন গোল টেবুলত 4 জন বন্ধু বহি আছে। O ৰ বাওঁফালে তৎক্ষণাত কোন বহি আছে?"
+      "en": "Four friends sit around a circular table facing the centre, in the order M, N, O, P clockwise. Who sits between M and O?",
+      "as": "চাৰি বন্ধু কেন্দ্ৰমুৱা হৈ ঘূৰণীয়া মেজত ঘড়ীৰ দিশত M, N, O, P ক্ৰমে বহে। M আৰু O ৰ মাজত কোন বহে?"
     },
     "options": [
       {
-        "en": "M",
-        "as": "M"
+        "en": "N",
+        "as": "N"
       },
       {
         "en": "P",
         "as": "P"
       },
       {
-        "en": "N",
-        "as": "N"
+        "en": "M",
+        "as": "M"
       },
       {
         "en": "O",
         "as": "O"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Going around the circle the order is M → N → O → P → back to M; so the immediate left neighbour of O is N.",
-      "as": "বৃত্তটোত ক্ৰম M → N → O → P → M; গতিকে O ৰ বাওঁৰ তৎক্ষণাত চুবুৰীয়া N।"
+      "en": "In the clockwise order M, N, O, P the seat between M and O is N. P sits after O and M is one end of the gap, so neither of them is between M and O. Check: In the clockwise order M, N, O, P the seat between M and O is N.",
+      "as": "ঘড়ীৰ দিশত M, N, O, P ক্ৰমত M আৰু O ৰ মাজৰ আসন N। P, O ৰ পিছত আৰু M ব্যৱধানৰ এটা মূৰ, গতিকে দুয়োৰে এটাও M আৰু O ৰ মাজত নহয়। পৰীক্ষা: ঘড়ীৰ দিশত M, N, O, P ক্ৰমত M আৰু O ৰ মাজৰ আসন N।"
     }
   },
   {
     "id": "sitting-arrangement-020",
     "q": {
-      "en": "7 friends sit around a circular table facing the centre. Y is at a seat. Who sits immediately to the left of Y?",
-      "as": "কেন্দ্ৰমুখী এখন গোল টেবুলত 7 জন বন্ধু বহি আছে। Y ৰ বাওঁফালে তৎক্ষণাত কোন বহি আছে?"
+      "en": "Seven friends sit around a circular table facing the centre, in the order W, X, Y, Z, T, U, V clockwise. Who sits between W and Y?",
+      "as": "সাত বন্ধু কেন্দ্ৰমুৱা হৈ ঘূৰণীয়া মেজত ঘড়ীৰ দিশত W, X, Y, Z, T, U, V ক্ৰমে বহে। W আৰু Y ৰ মাজত কোন বহে?"
     },
     "options": [
       {
@@ -581,29 +581,29 @@
         "as": "Z"
       },
       {
-        "en": "W",
-        "as": "W"
-      },
-      {
         "en": "X",
         "as": "X"
+      },
+      {
+        "en": "W",
+        "as": "W"
       },
       {
         "en": "Y",
         "as": "Y"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Going around the circle the order is W → X → Y → Z → U → V → T → back to W; so the immediate left neighbour of Y is X.",
-      "as": "বৃত্তটোত ক্ৰম W → X → Y → Z → U → V → T → W; গতিকে Y ৰ বাওঁৰ তৎক্ষণাত চুবুৰীয়া X।"
+      "en": "In the clockwise order W, X, Y, Z, T, U, V the seat between W and Y is X. Z comes after Y, W is one end of the gap and Y the other, so none of them is between W and Y. Check: In the clockwise order W, X, Y, Z, T, U, V the seat between W and Y is X.",
+      "as": "ঘড়ীৰ দিশত W, X, Y, Z, T, U, V ক্ৰমত W আৰু Y ৰ মাজৰ আসন X। Z, Y ৰ পিছত, W ব্যৱধানৰ এটা মূৰ আৰু Y আনটো, গতিকে এটাও W আৰু Y ৰ মাজত নহয়। পৰীক্ষা: ঘড়ীৰ দিশত W, X, Y, Z, T, U, V ক্ৰমত W আৰু Y ৰ মাজৰ আসন X।"
     }
   },
   {
     "id": "sitting-arrangement-021",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre. Who sits opposite A?",
-      "as": "কেন্দ্ৰমুখী এখন গোল টেবুলত 6 জন বন্ধু বহি আছে। A ৰ বিপৰীতে কোন বহি আছে?"
+      "en": "Six friends sit around a circular table facing the centre, in the order A, B, C, D, E, F clockwise. Who sits opposite A?",
+      "as": "ছয় বন্ধু কেন্দ্ৰমুৱা হৈ ঘূৰণীয়া মেজত ঘড়ীৰ দিশত A, B, C, D, E, F ক্ৰমে বহে। A ৰ বিপৰীতে কোন বহে?"
     },
     "options": [
       {
@@ -625,15 +625,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In a circle of 6, the opposite seat is 3 places away, so A faces D.",
-      "as": "6 জনীয়া বৃত্তত বিপৰীত আসন 3 স্থান দূৰত, গতিকে A ৰ বিপৰীতে D।"
+      "en": "With six seats the opposite seat is three places away, and in the order A, B, C, D, E, F that seat for A is D. C is two seats from A, B is next to A and A is the person asked about, so none of them is opposite. Check: With six seats the opposite seat is three places away, and in the order A, B, C, D, E, F that seat for A is D.",
+      "as": "ছটা আসনত বিপৰীত আসন তিনিটা স্থান আঁতৰত, আৰু A, B, C, D, E, F ক্ৰমত A ৰ সেই আসন D। C, A ৰপৰা দুটা আসন আঁতৰত, B, A ৰ কাষত আৰু A নিজেই সোধা ব্যক্তি, গতিকে এটাও বিপৰীত নহয়। পৰীক্ষা: ছটা আসনত বিপৰীত আসন তিনিটা স্থান আঁতৰত, আৰু A, B, C, D, E, F ক্ৰমত A ৰ সেই আসন D।"
     }
   },
   {
     "id": "sitting-arrangement-022",
     "q": {
-      "en": "6 friends sit around a circular table facing the centre. Who sits opposite R?",
-      "as": "কেন্দ্ৰমুখী এখন গোল টেবুলত 6 জন বন্ধু বহি আছে। R ৰ বিপৰীতে কোন বহি আছে?"
+      "en": "Six friends sit around a circular table facing the centre, in the order R, S, T, U, V, W clockwise. Who sits opposite R?",
+      "as": "ছয় বন্ধু কেন্দ্ৰমুৱা হৈ ঘূৰণীয়া মেজত ঘড়ীৰ দিশত R, S, T, U, V, W ক্ৰমে বহে। R ৰ বিপৰীতে কোন বহে?"
     },
     "options": [
       {
@@ -641,34 +641,34 @@
         "as": "Q"
       },
       {
-        "en": "U",
-        "as": "U"
+        "en": "P",
+        "as": "P"
       },
       {
         "en": "R",
         "as": "R"
       },
       {
-        "en": "P",
-        "as": "P"
+        "en": "U",
+        "as": "U"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "In a circle of 6, the opposite seat is 3 places away, so R faces U.",
-      "as": "6 জনীয়া বৃত্তত বিপৰীত আসন 3 স্থান দূৰত, গতিকে R ৰ বিপৰীতে U।"
+      "en": "With six seats the opposite seat is three places away, and in the order R, S, T, U, V, W that seat for R is U. T is two seats from R, S is next to R and R is the person asked about, so none of them is opposite. Check: With six seats the opposite seat is three places away, and in the order R, S, T, U, V, W that seat for R is U.",
+      "as": "ছটা আসনত বিপৰীত আসন তিনিটা স্থান আঁতৰত, আৰু R, S, T, U, V, W ক্ৰমত R ৰ সেই আসন U। T, R ৰপৰা দুটা আসন আঁতৰত, S, R ৰ কাষত আৰু R নিজেই সোধা ব্যক্তি, গতিকে এটাও বিপৰীত নহয়। পৰীক্ষা: ছটা আসনত বিপৰীত আসন তিনিটা স্থান আঁতৰত, আৰু R, S, T, U, V, W ক্ৰমত R ৰ সেই আসন U।"
     }
   },
   {
     "id": "sitting-arrangement-023",
     "q": {
-      "en": "4 friends sit around a circular table facing the centre. Who sits opposite M?",
-      "as": "কেন্দ্ৰমুখী এখন গোল টেবুলত 4 জন বন্ধু বহি আছে। M ৰ বিপৰীতে কোন বহি আছে?"
+      "en": "Four friends sit around a circular table facing the centre, in the order M, N, O, P clockwise. Who sits opposite M?",
+      "as": "চাৰি বন্ধু কেন্দ্ৰমুৱা হৈ ঘূৰণীয়া মেজত ঘড়ীৰ দিশত M, N, O, P ক্ৰমে বহে। M ৰ বিপৰীতে কোন বহে?"
     },
     "options": [
       {
-        "en": "M",
-        "as": "M"
+        "en": "O",
+        "as": "O"
       },
       {
         "en": "P",
@@ -679,30 +679,30 @@
         "as": "N"
       },
       {
-        "en": "O",
-        "as": "O"
+        "en": "M",
+        "as": "M"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "In a circle of 4, the opposite seat is 2 places away, so M faces O.",
-      "as": "4 জনীয়া বৃত্তত বিপৰীত আসন 2 স্থান দূৰত, গতিকে M ৰ বিপৰীতে O।"
+      "en": "With four seats the opposite seat is two places away, and in the order M, N, O, P that seat for M is O. P is next to M on the other side, N is next to M and M is the person asked about, so none of them is opposite. Check: With four seats the opposite seat is two places away, and in the order M, N, O, P that seat for M is O.",
+      "as": "চাৰিটা আসনত বিপৰীত আসন দুটা স্থান আঁতৰত, আৰু M, N, O, P ক্ৰমত M ৰ সেই আসন O। P, M ৰ আনফালৰ কাষত, N, M ৰ কাষত আৰু M নিজেই সোধা ব্যক্তি, গতিকে এটাও বিপৰীত নহয়। পৰীক্ষা: চাৰিটা আসনত বিপৰীত আসন দুটা স্থান আঁতৰত, আৰু M, N, O, P ক্ৰমত M ৰ সেই আসন O।"
     }
   },
   {
     "id": "sitting-arrangement-024",
     "q": {
-      "en": "8 people sit around a square table, four on each side, facing the centre. Who sits diagonally opposite A?",
-      "as": "বৰ্গাকৃতি টেবুলৰ চাৰিওফালে 8 জন বহি আছে, প্ৰতিটো কাষত চাৰিজন, কেন্দ্ৰমুখী। A ৰ কৰ্ণত বিপৰীতে কোন বহি আছে?"
+      "en": "Eight people sit around a square table, two on each side, facing the centre, in the order A, B, C, D, E, F, G, H clockwise. Who sits diagonally opposite A?",
+      "as": "আঠ জনে কেন্দ্ৰমুৱা হৈ বৰ্গাকাৰ মেজৰ চাৰিওফালে প্ৰতিপাশে দুজনকৈ, ঘড়ীৰ দিশত A, B, C, D, E, F, G, H ক্ৰমে বহে। A ৰ কৰ্ণৰ বিপৰীতে কোন বহে?"
     },
     "options": [
       {
-        "en": "E",
-        "as": "E"
-      },
-      {
         "en": "A",
         "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
       },
       {
         "en": "C",
@@ -713,52 +713,52 @@
         "as": "B"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Diagonally opposite means 4 seats away in a circle of 8, so A faces E.",
-      "as": "বৰ্গত কৰ্ণত বিপৰীত অৰ্থাৎ 8 জনীয়া বৃত্তত 4 আসন দূৰত, গতিকে A ৰ বিপৰীতে E।"
+      "en": "On a square table the diagonal seat is four places away, and in the order A, B, C, D, E, F, G, H that seat for A is E. C is two seats from A, B is next to A and A is the person asked about, so none of them is diagonally opposite. Check: On a square table the diagonal seat is four places away, and in the order A, B, C, D, E, F, G, H that seat for A is E.",
+      "as": "বৰ্গাকাৰ মেজত কৰ্ণৰ আসন চাৰিটা স্থান আঁতৰত, আৰু A, B, C, D, E, F, G, H ক্ৰমত A ৰ সেই আসন E। C, A ৰপৰা দুটা আসন আঁতৰত, B, A ৰ কাষত আৰু A নিজেই সোধা ব্যক্তি, গতিকে এটাও কৰ্ণৰ বিপৰীত নহয়। পৰীক্ষা: বৰ্গাকাৰ মেজত কৰ্ণৰ আসন চাৰিটা স্থান আঁতৰত, আৰু A, B, C, D, E, F, G, H ক্ৰমত A ৰ সেই আসন E।"
     }
   },
   {
     "id": "sitting-arrangement-025",
     "q": {
-      "en": "8 people sit around a square table, four on each side, facing the centre. Who sits diagonally opposite R?",
-      "as": "বৰ্গাকৃতি টেবুলৰ চাৰিওফালে 8 জন বহি আছে, প্ৰতিটো কাষত চাৰিজন, কেন্দ্ৰমুখী। R ৰ কৰ্ণত বিপৰীতে কোন বহি আছে?"
+      "en": "Eight people sit around a square table, two on each side, facing the centre, in the order R, S, T, U, V, W, X, Y clockwise. Who sits diagonally opposite R?",
+      "as": "আঠ জনে কেন্দ্ৰমুৱা হৈ বৰ্গাকাৰ মেজৰ চাৰিওফালে প্ৰতিপাশে দুজনকৈ, ঘড়ীৰ দিশত R, S, T, U, V, W, X, Y ক্ৰমে বহে। R ৰ কৰ্ণৰ বিপৰীতে কোন বহে?"
     },
     "options": [
       {
-        "en": "V",
-        "as": "V"
+        "en": "P",
+        "as": "P"
       },
       {
         "en": "Q",
         "as": "Q"
       },
       {
-        "en": "P",
-        "as": "P"
+        "en": "V",
+        "as": "V"
       },
       {
         "en": "R",
         "as": "R"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Diagonally opposite means 4 seats away in a circle of 8, so R faces V.",
-      "as": "বৰ্গত কৰ্ণত বিপৰীত অৰ্থাৎ 8 জনীয়া বৃত্তত 4 আসন দূৰত, গতিকে R ৰ বিপৰীতে V।"
+      "en": "On a square table the diagonal seat is four places away, and in the order R, S, T, U, V, W, X, Y that seat for R is V. T is two seats from R, S is next to R and R is the person asked about, so none of them is diagonally opposite. Check: On a square table the diagonal seat is four places away, and in the order R, S, T, U, V, W, X, Y that seat for R is V.",
+      "as": "বৰ্গাকাৰ মেজত কৰ্ণৰ আসন চাৰিটা স্থান আঁতৰত, আৰু R, S, T, U, V, W, X, Y ক্ৰমত R ৰ সেই আসন V। T, R ৰপৰা দুটা আসন আঁতৰত, S, R ৰ কাষত আৰু R নিজেই সোধা ব্যক্তি, গতিকে এটাও কৰ্ণৰ বিপৰীত নহয়। পৰীক্ষা: বৰ্গাকাৰ মেজত কৰ্ণৰ আসন চাৰিটা স্থান আঁতৰত, আৰু R, S, T, U, V, W, X, Y ক্ৰমত R ৰ সেই আসন V।"
     }
   },
   {
     "id": "sitting-arrangement-026",
     "q": {
-      "en": "4 people sit in a row facing south and 4 people sit in a parallel row facing north, so that each person faces exactly one person of the other row. A is 1st from the left of the south-facing row. Who faces A?",
-      "as": "4 জন দক্ষিণমুখী শাৰীত আৰু 4 জন উত্তৰমুখী সমান্তৰাল শাৰীত বহি আছে, প্ৰত্যেকে আনখন শাৰীৰ এজনৰ সন্মুখীন। দক্ষিণমুখী শাৰীখনৰ বাওঁফালৰ পৰা A 1তম। A ৰ সন্মুখত কোন আছে?"
+      "en": "Four people sit in a south-facing row reading A, B, C, D from the left and four in a north-facing row reading S, R, Q, P from the left, each facing one person of the other row. Who faces A?",
+      "as": "চাৰিজন দক্ষিণমুৱা শাৰীত বাওঁফালৰ পৰা A, B, C, D আৰু চাৰিজন উত্তৰমুৱা শাৰীত বাওঁফালৰ পৰা S, R, Q, P বহে, প্ৰতিজনে বিপৰীত শাৰীৰ এজনলৈ মুখ কৰি। A লৈ কোনে মুখ কৰি আছে?"
     },
     "options": [
       {
-        "en": "P",
-        "as": "P"
+        "en": "Q",
+        "as": "Q"
       },
       {
         "en": "R",
@@ -769,21 +769,21 @@
         "as": "S"
       },
       {
-        "en": "Q",
-        "as": "Q"
+        "en": "P",
+        "as": "P"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "When two rows face each other, the 1th from the left of one row faces the 1th from the left of the other, so A faces P.",
-      "as": "দুই শাৰী মুখামুখি হ'লে এশাৰীৰ বাওঁফালৰ 1তমে আনশাৰীৰ বাওঁফালৰ 1তমৰ সন্মুখীন, গতিকে A ৰ সন্মুখত P।"
+      "en": "The two rows face each other, so the west end of the south row looks at the west end of the north row, and that is the fourth from the left, P. R is second from the left of the north row, Q third and S first, so none of them stands at the west end facing A. Check: The two rows face each other, so the west end of the south row looks at the west end of the north row, and that is the fourth from the left, P.",
+      "as": "দুয়ো শাৰীয়ে ইটোৱে সিটোলৈ মুখ কৰি, গতিকে দক্ষিণমুৱা শাৰীৰ পশ্চিম মূৰে উত্তৰমুৱা শাৰীৰ পশ্চিম মূৰলৈ চায়, অৰ্থাৎ বাওঁফালৰ পৰা চতুৰ্থ P। R উত্তৰমুৱা শাৰীৰ বাওঁফালৰ পৰা দ্বিতীয়, Q তৃতীয় আৰু S প্ৰথম, গতিকে এটাও A লৈ মুখ কৰি থকা পশ্চিম মূৰত নাই। পৰীক্ষা: দুয়ো শাৰীয়ে ইটোৱে সিটোলৈ মুখ কৰি, গতিকে দক্ষিণমুৱা শাৰীৰ পশ্চিম মূৰে উত্তৰমুৱা শাৰীৰ পশ্চিম মূৰলৈ চায়, অৰ্থাৎ বাওঁফালৰ পৰা চতুৰ্থ P।"
     }
   },
   {
     "id": "sitting-arrangement-027",
     "q": {
-      "en": "4 people sit in a row facing south and 4 people sit in a parallel row facing north, so that each person faces exactly one person of the other row. Y is 3rd from the left of the south-facing row. Who faces Y?",
-      "as": "4 জন দক্ষিণমুখী শাৰীত আৰু 4 জন উত্তৰমুখী সমান্তৰাল শাৰীত বহি আছে, প্ৰত্যেকে আনখন শাৰীৰ এজনৰ সন্মুখীন। দক্ষিণমুখী শাৰীখনৰ বাওঁফালৰ পৰা Y 3তম। Y ৰ সন্মুখত কোন আছে?"
+      "en": "Four people sit in a south-facing row reading W, X, Y, Z from the left and four in a north-facing row reading P, O, N, M from the left, each facing one person of the other row. Who faces Y?",
+      "as": "চাৰিজন দক্ষিণমুৱা শাৰীত বাওঁফালৰ পৰা W, X, Y, Z আৰু চাৰিজন উত্তৰমুৱা শাৰীত বাওঁফালৰ পৰা P, O, N, M বহে, প্ৰতিজনে বিপৰীত শাৰীৰ এজনলৈ মুখ কৰি। Y লৈ কোনে মুখ কৰি আছে?"
     },
     "options": [
       {
@@ -805,24 +805,24 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "When two rows face each other, the 3th from the left of one row faces the 3th from the left of the other, so Y faces O.",
-      "as": "দুই শাৰী মুখামুখি হ'লে এশাৰীৰ বাওঁফালৰ 3তমে আনশাৰীৰ বাওঁফালৰ 3তমৰ সন্মুখীন, গতিকে Y ৰ সন্মুখত O।"
+      "en": "Y is third from the west end of the south row, so it faces the third from the west end of the north row, which is the second from the left, O. N is third from the left of the north row, M fourth and P first, so none of them faces Y. Check: Y is third from the west end of the south row, so it faces the third from the west end of the north row, which is the second from the left, O.",
+      "as": "Y দক্ষিণমুৱা শাৰীৰ পশ্চিমৰ পৰা তৃতীয়, গতিকে উত্তৰমুৱা শাৰীৰ পশ্চিমৰ পৰা তৃতীয়জনলৈ চায়, অৰ্থাৎ বাওঁফালৰ পৰা দ্বিতীয় O। N উত্তৰমুৱা শাৰীৰ বাওঁফালৰ পৰা তৃতীয়, M চতুৰ্থ আৰু P প্ৰথম, গতিকে এটাও Y লৈ মুখ কৰি নাই। পৰীক্ষা: Y দক্ষিণমুৱা শাৰীৰ পশ্চিমৰ পৰা তৃতীয়, গতিকে উত্তৰমুৱা শাৰীৰ পশ্চিমৰ পৰা তৃতীয়জনলৈ চায়, অৰ্থাৎ বাওঁফালৰ পৰা দ্বিতীয় O।"
     }
   },
   {
     "id": "sitting-arrangement-028",
     "q": {
-      "en": "In a building of 6 floors (ground = 1), Ravi lives on the 2th floor from the bottom. How many floors are above Ravi's floor?",
+      "en": "In a building of 6 floors (ground = 1), Ravi lives on the 2nd floor from the bottom. How many floors are above Ravi's floor?",
       "as": "6 মহলীয়া এটা ঘৰত (ভূ-তল = 1) ৰবি তলৰ পৰা 2তম মহলত থাকে। ৰবিৰ মহলৰ ওপৰত কিমান মহল আছে?"
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "6",
         "as": "6"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "3",
@@ -833,10 +833,10 @@
         "as": "5"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Floors above = 6 − 2 = 4.",
-      "as": "ওপৰৰ মহল = 6 − 2 = 4।"
+      "en": "Six floors and Ravi on the second from the bottom leave 6 − 2 = 4 floors above him. 6 is the whole building, 3 counts Ravi's own floor and 5 counts all but the ground, so none of them is the number above. Check: Six floors and Ravi on the second from the bottom leave 6 − 2 = 4 floors above him.",
+      "as": "ছখন মহলা আৰু ৰবি তলৰ পৰা দ্বিতীয়ত, গতিকে তেওঁৰ ওপৰত 6 − 2 = 4 খন মহলা থাকে। 6 গোটেই ভৱন, 3 এ ৰবিৰ মহলাও ধৰে আৰু 5 এ মাটিতলৰ বাহিৰে সবো ধৰে, গতিকে এটাও ওপৰৰ সংখ্যা নহয়। পৰীক্ষা: ছখন মহলা আৰু ৰবি তলৰ পৰা দ্বিতীয়ত, গতিকে তেওঁৰ ওপৰত 6 − 2 = 4 খন মহলা থাকে।"
     }
   },
   {
@@ -855,24 +855,24 @@
         "as": "5"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Floors below = 8 − 5 = 3.",
-      "as": "তলৰ মহল = 8 − 5 = 3।"
+      "en": "Eight floors with Meena on the fifth from the top leave 8 − 5 = 3 floors below her. 2 drops one floor, 5 counts her own floor and 4 counts one too many, so none of them is the number below. Check: Eight floors with Meena on the fifth from the top leave 8 − 5 = 3 floors below her.",
+      "as": "আঠখন মহলাত মীনা ওপৰৰ পৰা পঞ্চমত, গতিকে তেওঁৰ তলত 8 − 5 = 3 খন মহলা থাকে। 2 এ এটা মহলা এৰে, 5 এ তেওঁৰ মহলাও ধৰে আৰু 4 এ এটা বেছি ধৰে, গতিকে এটাও তলৰ সংখ্যা নহয়। পৰীক্ষা: আঠখন মহলাত মীনা ওপৰৰ পৰা পঞ্চমত, গতিকে তেওঁৰ তলত 8 − 5 = 3 খন মহলা থাকে।"
     }
   },
   {
     "id": "sitting-arrangement-030",
     "q": {
-      "en": "In a building of 5 floors (ground = 1), Ravi lives on the 3th floor from the bottom. How many floors are above Ravi's floor?",
+      "en": "In a building of 5 floors (ground = 1), Ravi lives on the 3rd floor from the bottom. How many floors are above Ravi's floor?",
       "as": "5 মহলীয়া এটা ঘৰত (ভূ-তল = 1) ৰবি তলৰ পৰা 3তম মহলত থাকে। ৰবিৰ মহলৰ ওপৰত কিমান মহল আছে?"
     },
     "options": [
@@ -881,22 +881,22 @@
         "as": "3"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Floors above = 5 − 3 = 2.",
-      "as": "ওপৰৰ মহল = 5 − 3 = 2।"
+      "en": "Five floors and Ravi on the third from the bottom leave 5 − 3 = 2 floors above him. 3 counts Ravi's own floor, 1 drops one floor and 4 counts all but the ground, so none of them is the number above. Check: Five floors and Ravi on the third from the bottom leave 5 − 3 = 2 floors above him.",
+      "as": "পাঁচখন মহলা আৰু ৰবি তলৰ পৰা তৃতীয়ত, গতিকে তেওঁৰ ওপৰত 5 − 3 = 2 খন মহলা থাকে। 3 এ ৰবিৰ মহলাও ধৰে, 1 এ এটা মহলা এৰে আৰু 4 এ মাটিতলৰ বাহিৰে সবো ধৰে, গতিকে এটাও ওপৰৰ সংখ্যা নহয়। পৰীক্ষা: পাঁচখন মহলা আৰু ৰবি তলৰ পৰা তৃতীয়ত, গতিকে তেওঁৰ ওপৰত 5 − 3 = 2 খন মহলা থাকে।"
     }
   },
   {
@@ -907,12 +907,12 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "2",
@@ -923,10 +923,10 @@
         "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Floors below = 7 − 4 = 3.",
-      "as": "তলৰ মহল = 7 − 4 = 3।"
+      "en": "Seven floors with Meena on the fourth from the top leave 7 − 4 = 3 floors below her. 5 counts the floors above her, 2 drops one and 4 counts her own floor, so none of them is the number below. Check: Seven floors with Meena on the fourth from the top leave 7 − 4 = 3 floors below her.",
+      "as": "সাতখন মহলাত মীনা ওপৰৰ পৰা চতুৰ্থত, গতিকে তেওঁৰ তলত 7 − 4 = 3 খন মহলা থাকে। 5 এ তেওঁৰ ওপৰৰ মহলা গণে, 2 এ এটা এৰে আৰু 4 এ তেওঁৰ মহলাও ধৰে, গতিকে এটাও তলৰ সংখ্যা নহয়। পৰীক্ষা: সাতখন মহলাত মীনা ওপৰৰ পৰা চতুৰ্থত, গতিকে তেওঁৰ তলত 7 − 4 = 3 খন মহলা থাকে।"
     }
   },
   {
@@ -955,8 +955,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Between them = 5 − 2 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 2 − 1 = 2।"
+      "en": "Divya is 2 from the left and Esha is 5 from the left, so the seats between them are 3 − 1 = 2. 1 would need Divya and Esha to be 3 seats apart, 4 would need Divya and Esha to be 6 seats apart, 3 would need Divya and Esha to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Divya is 2 from the left and Esha is 5 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Divya বাওঁফালৰ পৰা 2 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 1 হলে Divya আৰু Esha 3 টা আসন আঁতৰত হব লাগে, 4 হলে Divya আৰু Esha 6 টা আসন আঁতৰত হব লাগে, 3 হলে Divya আৰু Esha 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Divya বাওঁফালৰ পৰা 2 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -971,22 +971,22 @@
         "as": "1"
       },
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 2 − 1 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 2 − 1 − 1 = 0।"
+      "en": "Gita is 1 from the left and Chetan is 2 from the left, so the seats between them are 1 − 1 = 0. 1 would need Gita and Chetan to be 3 seats apart, 2 would need Gita and Chetan to be 4 seats apart, 3 would need Gita and Chetan to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Gita is 1 from the left and Chetan is 2 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Gita বাওঁফালৰ পৰা 1 আৰু Chetan বাওঁফালৰ পৰা 2, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 1 হলে Gita আৰু Chetan 3 টা আসন আঁতৰত হব লাগে, 2 হলে Gita আৰু Chetan 4 টা আসন আঁতৰত হব লাগে, 3 হলে Gita আৰু Chetan 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Gita বাওঁফালৰ পৰা 1 আৰু Chetan বাওঁফালৰ পৰা 2, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1015,8 +1015,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Between them = 5 − 2 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 2 − 1 = 2।"
+      "en": "Farid is 2 from the left and Chetan is 5 from the left, so the seats between them are 3 − 1 = 2. 1 would need Farid and Chetan to be 3 seats apart, 3 would need Farid and Chetan to be 5 seats apart, 4 would need Farid and Chetan to be 6 seats apart, and they are 3 apart, so none of them is the gap. Check: Farid is 2 from the left and Chetan is 5 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Farid বাওঁফালৰ পৰা 2 আৰু Chetan বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 1 হলে Farid আৰু Chetan 3 টা আসন আঁতৰত হব লাগে, 3 হলে Farid আৰু Chetan 5 টা আসন আঁতৰত হব লাগে, 4 হলে Farid আৰু Chetan 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Farid বাওঁফালৰ পৰা 2 আৰু Chetan বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -1027,8 +1027,8 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "1",
@@ -1039,14 +1039,14 @@
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 5 − 2 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 2 − 1 = 2।"
+      "en": "Chetan is 2 from the left and Farid is 5 from the left, so the seats between them are 3 − 1 = 2. 3 would need Chetan and Farid to be 5 seats apart, 1 would need Chetan and Farid to be 3 seats apart, 4 would need Chetan and Farid to be 6 seats apart, and they are 3 apart, so none of them is the gap. Check: Chetan is 2 from the left and Farid is 5 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Chetan বাওঁফালৰ পৰা 2 আৰু Farid বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 3 হলে Chetan আৰু Farid 5 টা আসন আঁতৰত হব লাগে, 1 হলে Chetan আৰু Farid 3 টা আসন আঁতৰত হব লাগে, 4 হলে Chetan আৰু Farid 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 2 আৰু Farid বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -1061,22 +1061,22 @@
         "as": "4"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Between them = 4 − 2 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 2 − 1 = 1।"
+      "en": "Divya is 2 from the left and Esha is 4 from the left, so the seats between them are 2 − 1 = 1. 4 would need Divya and Esha to be 6 seats apart, 3 would need Divya and Esha to be 5 seats apart, 2 would need Divya and Esha to be 4 seats apart, and they are 2 apart, so none of them is the gap. Check: Divya is 2 from the left and Esha is 4 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Divya বাওঁফালৰ পৰা 2 আৰু Esha বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 4 হলে Divya আৰু Esha 6 টা আসন আঁতৰত হব লাগে, 3 হলে Divya আৰু Esha 5 টা আসন আঁতৰত হব লাগে, 2 হলে Divya আৰু Esha 4 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Divya বাওঁফালৰ পৰা 2 আৰু Esha বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1091,22 +1091,22 @@
         "as": "3"
       },
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "4",
         "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 3 − 1 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 1 − 1 = 1।"
+      "en": "Chetan is 1 from the left and Divya is 3 from the left, so the seats between them are 2 − 1 = 1. 3 would need Chetan and Divya to be 5 seats apart, 2 would need Chetan and Divya to be 4 seats apart, 4 would need Chetan and Divya to be 6 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 1 from the left and Divya is 3 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Chetan বাওঁফালৰ পৰা 1 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 3 হলে Chetan আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 2 হলে Chetan আৰু Divya 4 টা আসন আঁতৰত হব লাগে, 4 হলে Chetan আৰু Divya 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 1 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1135,8 +1135,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Between them = 4 − 2 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 2 − 1 = 1।"
+      "en": "Chetan is 2 from the left and Hari is 4 from the left, so the seats between them are 2 − 1 = 1. 2 would need Chetan and Hari to be 4 seats apart, 4 would need Chetan and Hari to be 6 seats apart, 3 would need Chetan and Hari to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 2 from the left and Hari is 4 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Chetan বাওঁফালৰ পৰা 2 আৰু Hari বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 2 হলে Chetan আৰু Hari 4 টা আসন আঁতৰত হব লাগে, 4 হলে Chetan আৰু Hari 6 টা আসন আঁতৰত হব লাগে, 3 হলে Chetan আৰু Hari 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 2 আৰু Hari বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1147,12 +1147,12 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
@@ -1163,10 +1163,10 @@
         "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 3 − 1 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 1 − 1 = 1।"
+      "en": "Chetan is 1 from the left and Bina is 3 from the left, so the seats between them are 2 − 1 = 1. 2 would need Chetan and Bina to be 4 seats apart, 3 would need Chetan and Bina to be 5 seats apart, 4 would need Chetan and Bina to be 6 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 1 from the left and Bina is 3 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Chetan বাওঁফালৰ পৰা 1 আৰু Bina বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 2 হলে Chetan আৰু Bina 4 টা আসন আঁতৰত হব লাগে, 3 হলে Chetan আৰু Bina 5 টা আসন আঁতৰত হব লাগে, 4 হলে Chetan আৰু Bina 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 1 আৰু Bina বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1177,12 +1177,12 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
@@ -1193,10 +1193,10 @@
         "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Between them = 4 − 1 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 1 − 1 = 2।"
+      "en": "Esha is 1 from the left and Amit is 4 from the left, so the seats between them are 3 − 1 = 2. 4 would need Esha and Amit to be 6 seats apart, 3 would need Esha and Amit to be 5 seats apart, 1 would need Esha and Amit to be 3 seats apart, and they are 3 apart, so none of them is the gap. Check: Esha is 1 from the left and Amit is 4 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Esha বাওঁফালৰ পৰা 1 আৰু Amit বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 4 হলে Esha আৰু Amit 6 টা আসন আঁতৰত হব লাগে, 3 হলে Esha আৰু Amit 5 টা আসন আঁতৰত হব লাগে, 1 হলে Esha আৰু Amit 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Esha বাওঁফালৰ পৰা 1 আৰু Amit বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -1215,18 +1215,18 @@
         "as": "1"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 4 − 1 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 1 − 1 = 2।"
+      "en": "Divya is 1 from the left and Amit is 4 from the left, so the seats between them are 3 − 1 = 2. 4 would need Divya and Amit to be 6 seats apart, 1 would need Divya and Amit to be 3 seats apart, 3 would need Divya and Amit to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Divya is 1 from the left and Amit is 4 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Divya বাওঁফালৰ পৰা 1 আৰু Amit বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 4 হলে Divya আৰু Amit 6 টা আসন আঁতৰত হব লাগে, 1 হলে Divya আৰু Amit 3 টা আসন আঁতৰত হব লাগে, 3 হলে Divya আৰু Amit 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Divya বাওঁফালৰ পৰা 1 আৰু Amit বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -1241,22 +1241,22 @@
         "as": "3"
       },
       {
-        "en": "0",
-        "as": "0"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "2",
         "as": "2"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "0",
+        "as": "0"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Between them = 3 − 2 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+      "en": "Farid is 2 from the left and Chetan is 3 from the left, so the seats between them are 1 − 1 = 0. 3 would need Farid and Chetan to be 5 seats apart, 2 would need Farid and Chetan to be 4 seats apart, 1 would need Farid and Chetan to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Farid is 2 from the left and Chetan is 3 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Farid বাওঁফালৰ পৰা 2 আৰু Chetan বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 3 হলে Farid আৰু Chetan 5 টা আসন আঁতৰত হব লাগে, 2 হলে Farid আৰু Chetan 4 টা আসন আঁতৰত হব লাগে, 1 হলে Farid আৰু Chetan 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Farid বাওঁফালৰ পৰা 2 আৰু Chetan বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Between them = 3 − 2 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+      "en": "Divya is 2 from the left and Gita is 3 from the left, so the seats between them are 1 − 1 = 0. 2 would need Divya and Gita to be 4 seats apart, 3 would need Divya and Gita to be 5 seats apart, 1 would need Divya and Gita to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Divya is 2 from the left and Gita is 3 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Divya বাওঁফালৰ পৰা 2 আৰু Gita বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Divya আৰু Gita 4 টা আসন আঁতৰত হব লাগে, 3 হলে Divya আৰু Gita 5 টা আসন আঁতৰত হব লাগে, 1 হলে Divya আৰু Gita 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Divya বাওঁফালৰ পৰা 2 আৰু Gita বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1301,22 +1301,22 @@
         "as": "4"
       },
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Between them = 5 − 2 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 2 − 1 = 2।"
+      "en": "Chetan is 2 from the left and Bina is 5 from the left, so the seats between them are 3 − 1 = 2. 4 would need Chetan and Bina to be 6 seats apart, 1 would need Chetan and Bina to be 3 seats apart, 3 would need Chetan and Bina to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Chetan is 2 from the left and Bina is 5 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Chetan বাওঁফালৰ পৰা 2 আৰু Bina বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 4 হলে Chetan আৰু Bina 6 টা আসন আঁতৰত হব লাগে, 1 হলে Chetan আৰু Bina 3 টা আসন আঁতৰত হব লাগে, 3 হলে Chetan আৰু Bina 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 2 আৰু Bina বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -1335,18 +1335,18 @@
         "as": "2"
       },
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "0",
         "as": "0"
+      },
+      {
+        "en": "1",
+        "as": "1"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 4 − 3 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 3 − 1 = 0।"
+      "en": "Bina is 3 from the left and Chetan is 4 from the left, so the seats between them are 1 − 1 = 0. 3 would need Bina and Chetan to be 5 seats apart, 2 would need Bina and Chetan to be 4 seats apart, 1 would need Bina and Chetan to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 3 from the left and Chetan is 4 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Bina বাওঁফালৰ পৰা 3 আৰু Chetan বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 3 হলে Bina আৰু Chetan 5 টা আসন আঁতৰত হব লাগে, 2 হলে Bina আৰু Chetan 4 টা আসন আঁতৰত হব লাগে, 1 হলে Bina আৰু Chetan 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Bina বাওঁফালৰ পৰা 3 আৰু Chetan বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1365,18 +1365,18 @@
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Between them = 4 − 1 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 1 − 1 = 2।"
+      "en": "Farid is 1 from the left and Divya is 4 from the left, so the seats between them are 3 − 1 = 2. 3 would need Farid and Divya to be 5 seats apart, 1 would need Farid and Divya to be 3 seats apart, 4 would need Farid and Divya to be 6 seats apart, and they are 3 apart, so none of them is the gap. Check: Farid is 1 from the left and Divya is 4 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Farid বাওঁফালৰ পৰা 1 আৰু Divya বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 3 হলে Farid আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 1 হলে Farid আৰু Divya 3 টা আসন আঁতৰত হব লাগে, 4 হলে Farid আৰু Divya 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Farid বাওঁফালৰ পৰা 1 আৰু Divya বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Between them = 3 − 1 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 1 − 1 = 1।"
+      "en": "Farid is 1 from the left and Hari is 3 from the left, so the seats between them are 2 − 1 = 1. 4 would need Farid and Hari to be 6 seats apart, 2 would need Farid and Hari to be 4 seats apart, 3 would need Farid and Hari to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Farid is 1 from the left and Hari is 3 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Farid বাওঁফালৰ পৰা 1 আৰু Hari বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 4 হলে Farid আৰু Hari 6 টা আসন আঁতৰত হব লাগে, 2 হলে Farid আৰু Hari 4 টা আসন আঁতৰত হব লাগে, 3 হলে Farid আৰু Hari 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Farid বাওঁফালৰ পৰা 1 আৰু Hari বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1421,22 +1421,22 @@
         "as": "2"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "0",
-        "as": "0"
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Between them = 3 − 2 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+      "en": "Chetan is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0. 2 would need Chetan and Divya to be 4 seats apart, 3 would need Chetan and Divya to be 5 seats apart, 1 would need Chetan and Divya to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Chetan is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Chetan বাওঁফালৰ পৰা 2 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Chetan আৰু Divya 4 টা আসন আঁতৰত হব লাগে, 3 হলে Chetan আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 1 হলে Chetan আৰু Divya 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 2 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1451,22 +1451,22 @@
         "as": "3"
       },
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 5 − 4 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 4 − 1 = 0।"
+      "en": "Hari is 4 from the left and Divya is 5 from the left, so the seats between them are 1 − 1 = 0. 3 would need Hari and Divya to be 5 seats apart, 1 would need Hari and Divya to be 3 seats apart, 2 would need Hari and Divya to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Hari is 4 from the left and Divya is 5 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Hari বাওঁফালৰ পৰা 4 আৰু Divya বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 3 হলে Hari আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 1 হলে Hari আৰু Divya 3 টা আসন আঁতৰত হব লাগে, 2 হলে Hari আৰু Divya 4 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Hari বাওঁফালৰ পৰা 4 আৰু Divya বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1474,66 +1474,6 @@
     "q": {
       "en": "Five friends sit in a row facing north. Bina is 3rd from the left end and Divya is 4th from the left end. How many persons sit between Bina and Divya?",
       "as": "উত্তৰমুখী এটা শাৰীত পাঁচজন বন্ধু বহি আছে। Bina বাওঁমূৰৰ পৰা 3তম আৰু Divya বাওঁমূৰৰ পৰা 4তম। Bina আৰু Divya ৰ মাজত কিমানজন বহি আছে?"
-    },
-    "options": [
-      {
-        "en": "0",
-        "as": "0"
-      },
-      {
-        "en": "3",
-        "as": "3"
-      },
-      {
-        "en": "1",
-        "as": "1"
-      },
-      {
-        "en": "2",
-        "as": "2"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Between them = 4 − 3 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 3 − 1 = 0।"
-    }
-  },
-  {
-    "id": "sitting-arrangement-051",
-    "q": {
-      "en": "Five friends sit in a row facing north. Divya is 1st from the left end and Farid is 4th from the left end. How many persons sit between Divya and Farid?",
-      "as": "উত্তৰমুখী এটা শাৰীত পাঁচজন বন্ধু বহি আছে। Divya বাওঁমূৰৰ পৰা 1তম আৰু Farid বাওঁমূৰৰ পৰা 4তম। Divya আৰু Farid ৰ মাজত কিমানজন বহি আছে?"
-    },
-    "options": [
-      {
-        "en": "1",
-        "as": "1"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      },
-      {
-        "en": "2",
-        "as": "2"
-      },
-      {
-        "en": "3",
-        "as": "3"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Between them = 4 − 1 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 1 − 1 = 2।"
-    }
-  },
-  {
-    "id": "sitting-arrangement-052",
-    "q": {
-      "en": "Five friends sit in a row facing north. Bina is 2nd from the left end and Divya is 3rd from the left end. How many persons sit between Bina and Divya?",
-      "as": "উত্তৰমুখী এটা শাৰীত পাঁচজন বন্ধু বহি আছে। Bina বাওঁমূৰৰ পৰা 2তম আৰু Divya বাওঁমূৰৰ পৰা 3তম। Bina আৰু Divya ৰ মাজত কিমানজন বহি আছে?"
     },
     "options": [
       {
@@ -1555,8 +1495,68 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Between them = 3 − 2 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+      "en": "Bina is 3 from the left and Divya is 4 from the left, so the seats between them are 1 − 1 = 0. 3 would need Bina and Divya to be 5 seats apart, 1 would need Bina and Divya to be 3 seats apart, 2 would need Bina and Divya to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 3 from the left and Divya is 4 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Bina বাওঁফালৰ পৰা 3 আৰু Divya বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 3 হলে Bina আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 1 হলে Bina আৰু Divya 3 টা আসন আঁতৰত হব লাগে, 2 হলে Bina আৰু Divya 4 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Bina বাওঁফালৰ পৰা 3 আৰু Divya বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
+    }
+  },
+  {
+    "id": "sitting-arrangement-051",
+    "q": {
+      "en": "Five friends sit in a row facing north. Divya is 1st from the left end and Farid is 4th from the left end. How many persons sit between Divya and Farid?",
+      "as": "উত্তৰমুখী এটা শাৰীত পাঁচজন বন্ধু বহি আছে। Divya বাওঁমূৰৰ পৰা 1তম আৰু Farid বাওঁমূৰৰ পৰা 4তম। Divya আৰু Farid ৰ মাজত কিমানজন বহি আছে?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Divya is 1 from the left and Farid is 4 from the left, so the seats between them are 3 − 1 = 2. 1 would need Divya and Farid to be 3 seats apart, 4 would need Divya and Farid to be 6 seats apart, 3 would need Divya and Farid to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Divya is 1 from the left and Farid is 4 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Divya বাওঁফালৰ পৰা 1 আৰু Farid বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 1 হলে Divya আৰু Farid 3 টা আসন আঁতৰত হব লাগে, 4 হলে Divya আৰু Farid 6 টা আসন আঁতৰত হব লাগে, 3 হলে Divya আৰু Farid 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Divya বাওঁফালৰ পৰা 1 আৰু Farid বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
+    }
+  },
+  {
+    "id": "sitting-arrangement-052",
+    "q": {
+      "en": "Five friends sit in a row facing north. Bina is 2nd from the left end and Divya is 3rd from the left end. How many persons sit between Bina and Divya?",
+      "as": "উত্তৰমুখী এটা শাৰীত পাঁচজন বন্ধু বহি আছে। Bina বাওঁমূৰৰ পৰা 2তম আৰু Divya বাওঁমূৰৰ পৰা 3তম। Bina আৰু Divya ৰ মাজত কিমানজন বহি আছে?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "0",
+        "as": "0"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Bina is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0. 2 would need Bina and Divya to be 4 seats apart, 3 would need Bina and Divya to be 5 seats apart, 1 would need Bina and Divya to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Bina বাওঁফালৰ পৰা 2 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Bina আৰু Divya 4 টা আসন আঁতৰত হব লাগে, 3 হলে Bina আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 1 হলে Bina আৰু Divya 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Bina বাওঁফালৰ পৰা 2 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1585,8 +1585,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Between them = 5 − 3 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 3 − 1 = 1।"
+      "en": "Farid is 3 from the left and Esha is 5 from the left, so the seats between them are 2 − 1 = 1. 3 would need Farid and Esha to be 5 seats apart, 4 would need Farid and Esha to be 6 seats apart, 2 would need Farid and Esha to be 4 seats apart, and they are 2 apart, so none of them is the gap. Check: Farid is 3 from the left and Esha is 5 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Farid বাওঁফালৰ পৰা 3 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 3 হলে Farid আৰু Esha 5 টা আসন আঁতৰত হব লাগে, 4 হলে Farid আৰু Esha 6 টা আসন আঁতৰত হব লাগে, 2 হলে Farid আৰু Esha 4 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Farid বাওঁফালৰ পৰা 3 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Between them = 4 − 2 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 2 − 1 = 1।"
+      "en": "Amit is 2 from the left and Farid is 4 from the left, so the seats between them are 2 − 1 = 1. 3 would need Amit and Farid to be 5 seats apart, 2 would need Amit and Farid to be 4 seats apart, 4 would need Amit and Farid to be 6 seats apart, and they are 2 apart, so none of them is the gap. Check: Amit is 2 from the left and Farid is 4 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Amit বাওঁফালৰ পৰা 2 আৰু Farid বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 3 হলে Amit আৰু Farid 5 টা আসন আঁতৰত হব লাগে, 2 হলে Amit আৰু Farid 4 টা আসন আঁতৰত হব লাগে, 4 হলে Amit আৰু Farid 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Amit বাওঁফালৰ পৰা 2 আৰু Farid বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1627,8 +1627,8 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "2",
@@ -1639,14 +1639,14 @@
         "as": "3"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 4 − 2 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 2 − 1 = 1।"
+      "en": "Esha is 2 from the left and Hari is 4 from the left, so the seats between them are 2 − 1 = 1. 4 would need Esha and Hari to be 6 seats apart, 2 would need Esha and Hari to be 4 seats apart, 3 would need Esha and Hari to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Esha is 2 from the left and Hari is 4 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Esha বাওঁফালৰ পৰা 2 আৰু Hari বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 4 হলে Esha আৰু Hari 6 টা আসন আঁতৰত হব লাগে, 2 হলে Esha আৰু Hari 4 টা আসন আঁতৰত হব লাগে, 3 হলে Esha আৰু Hari 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Esha বাওঁফালৰ পৰা 2 আৰু Hari বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1675,8 +1675,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Between them = 5 − 4 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 4 − 1 = 0।"
+      "en": "Farid is 4 from the left and Bina is 5 from the left, so the seats between them are 1 − 1 = 0. 3 would need Farid and Bina to be 5 seats apart, 2 would need Farid and Bina to be 4 seats apart, 1 would need Farid and Bina to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Farid is 4 from the left and Bina is 5 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Farid বাওঁফালৰ পৰা 4 আৰু Bina বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 3 হলে Farid আৰু Bina 5 টা আসন আঁতৰত হব লাগে, 2 হলে Farid আৰু Bina 4 টা আসন আঁতৰত হব লাগে, 1 হলে Farid আৰু Bina 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Farid বাওঁফালৰ পৰা 4 আৰু Bina বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1705,8 +1705,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Between them = 3 − 2 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+      "en": "Esha is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0. 1 would need Esha and Divya to be 3 seats apart, 3 would need Esha and Divya to be 5 seats apart, 2 would need Esha and Divya to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Esha is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Esha বাওঁফালৰ পৰা 2 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 1 হলে Esha আৰু Divya 3 টা আসন আঁতৰত হব লাগে, 3 হলে Esha আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 2 হলে Esha আৰু Divya 4 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Esha বাওঁফালৰ পৰা 2 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1725,18 +1725,18 @@
         "as": "2"
       },
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "0",
+        "as": "0"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Between them = 3 − 2 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+      "en": "Amit is 2 from the left and Hari is 3 from the left, so the seats between them are 1 − 1 = 0. 3 would need Amit and Hari to be 5 seats apart, 2 would need Amit and Hari to be 4 seats apart, 1 would need Amit and Hari to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Amit is 2 from the left and Hari is 3 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Amit বাওঁফালৰ পৰা 2 আৰু Hari বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 3 হলে Amit আৰু Hari 5 টা আসন আঁতৰত হব লাগে, 2 হলে Amit আৰু Hari 4 টা আসন আঁতৰত হব লাগে, 1 হলে Amit আৰু Hari 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Amit বাওঁফালৰ পৰা 2 আৰু Hari বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1747,26 +1747,26 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "0",
-        "as": "0"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 4 − 3 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 3 − 1 = 0।"
+      "en": "Amit is 3 from the left and Esha is 4 from the left, so the seats between them are 1 − 1 = 0. 2 would need Amit and Esha to be 4 seats apart, 1 would need Amit and Esha to be 3 seats apart, 3 would need Amit and Esha to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Amit is 3 from the left and Esha is 4 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Amit বাওঁফালৰ পৰা 3 আৰু Esha বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Amit আৰু Esha 4 টা আসন আঁতৰত হব লাগে, 1 হলে Amit আৰু Esha 3 টা আসন আঁতৰত হব লাগে, 3 হলে Amit আৰু Esha 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Amit বাওঁফালৰ পৰা 3 আৰু Esha বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1781,22 +1781,22 @@
         "as": "3"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Between them = 3 − 1 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 1 − 1 = 1।"
+      "en": "Hari is 1 from the left and Divya is 3 from the left, so the seats between them are 2 − 1 = 1. 3 would need Hari and Divya to be 5 seats apart, 4 would need Hari and Divya to be 6 seats apart, 2 would need Hari and Divya to be 4 seats apart, and they are 2 apart, so none of them is the gap. Check: Hari is 1 from the left and Divya is 3 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Hari বাওঁফালৰ পৰা 1 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 3 হলে Hari আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 4 হলে Hari আৰু Divya 6 টা আসন আঁতৰত হব লাগে, 2 হলে Hari আৰু Divya 4 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Hari বাওঁফালৰ পৰা 1 আৰু Divya বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1807,26 +1807,26 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 6 − 2 − 1 = 3.",
-      "as": "তেওঁলোকৰ মাজত = 6 − 2 − 1 = 3।"
+      "en": "Anil is 2 from the left and Deepak is 6 from the left, so the seats between them are 4 − 1 = 3. 4 would need Anil and Deepak to be 6 seats apart, 2 would need Anil and Deepak to be 4 seats apart, 1 would need Anil and Deepak to be 3 seats apart, and they are 4 apart, so none of them is the gap. Check: Anil is 2 from the left and Deepak is 6 from the left, so the seats between them are 4 − 1 = 3.",
+      "as": "Anil বাওঁফালৰ পৰা 2 আৰু Deepak বাওঁফালৰ পৰা 6, গতিকে তেওঁলোকৰ মাজত 4 − 1 = 3 টা আসন। 4 হলে Anil আৰু Deepak 6 টা আসন আঁতৰত হব লাগে, 2 হলে Anil আৰু Deepak 4 টা আসন আঁতৰত হব লাগে, 1 হলে Anil আৰু Deepak 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 4 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Anil বাওঁফালৰ পৰা 2 আৰু Deepak বাওঁফালৰ পৰা 6, গতিকে তেওঁলোকৰ মাজত 4 − 1 = 3 টা আসন।"
     }
   },
   {
@@ -1855,8 +1855,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Between them = 5 − 1 − 1 = 3.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 1 − 1 = 3।"
+      "en": "Bina is 1 from the left and Esha is 5 from the left, so the seats between them are 4 − 1 = 3. 5 would need Bina and Esha to be 7 seats apart, 2 would need Bina and Esha to be 4 seats apart, 4 would need Bina and Esha to be 6 seats apart, and they are 4 apart, so none of them is the gap. Check: Bina is 1 from the left and Esha is 5 from the left, so the seats between them are 4 − 1 = 3.",
+      "as": "Bina বাওঁফালৰ পৰা 1 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 4 − 1 = 3 টা আসন। 5 হলে Bina আৰু Esha 7 টা আসন আঁতৰত হব লাগে, 2 হলে Bina আৰু Esha 4 টা আসন আঁতৰত হব লাগে, 4 হলে Bina আৰু Esha 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 4 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Bina বাওঁফালৰ পৰা 1 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 4 − 1 = 3 টা আসন।"
     }
   },
   {
@@ -1867,12 +1867,12 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "0",
         "as": "0"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "3",
@@ -1883,10 +1883,10 @@
         "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 3 − 2 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+      "en": "Bina is 2 from the left and Hari is 3 from the left, so the seats between them are 1 − 1 = 0. 1 would need Bina and Hari to be 3 seats apart, 3 would need Bina and Hari to be 5 seats apart, 2 would need Bina and Hari to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 2 from the left and Hari is 3 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Bina বাওঁফালৰ পৰা 2 আৰু Hari বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 1 হলে Bina আৰু Hari 3 টা আসন আঁতৰত হব লাগে, 3 হলে Bina আৰু Hari 5 টা আসন আঁতৰত হব লাগে, 2 হলে Bina আৰু Hari 4 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Bina বাওঁফালৰ পৰা 2 আৰু Hari বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Between them = 3 − 2 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+      "en": "Gita is 2 from the left and Farid is 3 from the left, so the seats between them are 1 − 1 = 0. 3 would need Gita and Farid to be 5 seats apart, 2 would need Gita and Farid to be 4 seats apart, 1 would need Gita and Farid to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Gita is 2 from the left and Farid is 3 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Gita বাওঁফালৰ পৰা 2 আৰু Farid বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 3 হলে Gita আৰু Farid 5 টা আসন আঁতৰত হব লাগে, 2 হলে Gita আৰু Farid 4 টা আসন আঁতৰত হব লাগে, 1 হলে Gita আৰু Farid 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Gita বাওঁফালৰ পৰা 2 আৰু Farid বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -1927,26 +1927,26 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 5 − 2 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 2 − 1 = 2।"
+      "en": "Hari is 2 from the left and Chetan is 5 from the left, so the seats between them are 3 − 1 = 2. 4 would need Hari and Chetan to be 6 seats apart, 3 would need Hari and Chetan to be 5 seats apart, 1 would need Hari and Chetan to be 3 seats apart, and they are 3 apart, so none of them is the gap. Check: Hari is 2 from the left and Chetan is 5 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Hari বাওঁফালৰ পৰা 2 আৰু Chetan বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 4 হলে Hari আৰু Chetan 6 টা আসন আঁতৰত হব লাগে, 3 হলে Hari আৰু Chetan 5 টা আসন আঁতৰত হব লাগে, 1 হলে Hari আৰু Chetan 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Hari বাওঁফালৰ পৰা 2 আৰু Chetan বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -1975,8 +1975,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Between them = 5 − 3 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 3 − 1 = 1।"
+      "en": "Chetan is 3 from the left and Esha is 5 from the left, so the seats between them are 2 − 1 = 1. 4 would need Chetan and Esha to be 6 seats apart, 2 would need Chetan and Esha to be 4 seats apart, 3 would need Chetan and Esha to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 3 from the left and Esha is 5 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Chetan বাওঁফালৰ পৰা 3 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 4 হলে Chetan আৰু Esha 6 টা আসন আঁতৰত হব লাগে, 2 হলে Chetan আৰু Esha 4 টা আসন আঁতৰত হব লাগে, 3 হলে Chetan আৰু Esha 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 3 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -1987,26 +1987,26 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "0",
-        "as": "0"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 5 − 4 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 4 − 1 = 0।"
+      "en": "Divya is 4 from the left and Esha is 5 from the left, so the seats between them are 1 − 1 = 0. 2 would need Divya and Esha to be 4 seats apart, 1 would need Divya and Esha to be 3 seats apart, 3 would need Divya and Esha to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Divya is 4 from the left and Esha is 5 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Divya বাওঁফালৰ পৰা 4 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Divya আৰু Esha 4 টা আসন আঁতৰত হব লাগে, 1 হলে Divya আৰু Esha 3 টা আসন আঁতৰত হব লাগে, 3 হলে Divya আৰু Esha 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Divya বাওঁফালৰ পৰা 4 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -2017,12 +2017,12 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "4",
@@ -2033,10 +2033,10 @@
         "as": "5"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Between them = 5 − 1 − 1 = 3.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 1 − 1 = 3।"
+      "en": "Bina is 1 from the left and Farid is 5 from the left, so the seats between them are 4 − 1 = 3. 2 would need Bina and Farid to be 4 seats apart, 4 would need Bina and Farid to be 6 seats apart, 5 would need Bina and Farid to be 7 seats apart, and they are 4 apart, so none of them is the gap. Check: Bina is 1 from the left and Farid is 5 from the left, so the seats between them are 4 − 1 = 3.",
+      "as": "Bina বাওঁফালৰ পৰা 1 আৰু Farid বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 4 − 1 = 3 টা আসন। 2 হলে Bina আৰু Farid 4 টা আসন আঁতৰত হব লাগে, 4 হলে Bina আৰু Farid 6 টা আসন আঁতৰত হব লাগে, 5 হলে Bina আৰু Farid 7 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 4 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Bina বাওঁফালৰ পৰা 1 আৰু Farid বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 4 − 1 = 3 টা আসন।"
     }
   },
   {
@@ -2047,26 +2047,26 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 2 − 1 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 2 − 1 − 1 = 0।"
+      "en": "Chetan is 1 from the left and Divya is 2 from the left, so the seats between them are 1 − 1 = 0. 1 would need Chetan and Divya to be 3 seats apart, 3 would need Chetan and Divya to be 5 seats apart, 2 would need Chetan and Divya to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Chetan is 1 from the left and Divya is 2 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Chetan বাওঁফালৰ পৰা 1 আৰু Divya বাওঁফালৰ পৰা 2, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 1 হলে Chetan আৰু Divya 3 টা আসন আঁতৰত হব লাগে, 3 হলে Chetan আৰু Divya 5 টা আসন আঁতৰত হব লাগে, 2 হলে Chetan আৰু Divya 4 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 1 আৰু Divya বাওঁফালৰ পৰা 2, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -2095,8 +2095,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Between them = 5 − 4 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 4 − 1 = 0।"
+      "en": "Hari is 4 from the left and Esha is 5 from the left, so the seats between them are 1 − 1 = 0. 2 would need Hari and Esha to be 4 seats apart, 3 would need Hari and Esha to be 5 seats apart, 1 would need Hari and Esha to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Hari is 4 from the left and Esha is 5 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Hari বাওঁফালৰ পৰা 4 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Hari আৰু Esha 4 টা আসন আঁতৰত হব লাগে, 3 হলে Hari আৰু Esha 5 টা আসন আঁতৰত হব লাগে, 1 হলে Hari আৰু Esha 3 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Hari বাওঁফালৰ পৰা 4 আৰু Esha বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -2107,8 +2107,8 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "1",
@@ -2119,14 +2119,14 @@
         "as": "3"
       },
       {
-        "en": "0",
-        "as": "0"
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 2 − 1 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 2 − 1 − 1 = 0।"
+      "en": "Gita is 1 from the left and Bina is 2 from the left, so the seats between them are 1 − 1 = 0. 2 would need Gita and Bina to be 4 seats apart, 1 would need Gita and Bina to be 3 seats apart, 3 would need Gita and Bina to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Gita is 1 from the left and Bina is 2 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Gita বাওঁফালৰ পৰা 1 আৰু Bina বাওঁফালৰ পৰা 2, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Gita আৰু Bina 4 টা আসন আঁতৰত হব লাগে, 1 হলে Gita আৰু Bina 3 টা আসন আঁতৰত হব লাগে, 3 হলে Gita আৰু Bina 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Gita বাওঁফালৰ পৰা 1 আৰু Bina বাওঁফালৰ পৰা 2, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -2137,12 +2137,12 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "2",
@@ -2153,10 +2153,10 @@
         "as": "4"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Between them = 3 − 1 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 3 − 1 − 1 = 1।"
+      "en": "Chetan is 1 from the left and Hari is 3 from the left, so the seats between them are 2 − 1 = 1. 3 would need Chetan and Hari to be 5 seats apart, 2 would need Chetan and Hari to be 4 seats apart, 4 would need Chetan and Hari to be 6 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 1 from the left and Hari is 3 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Chetan বাওঁফালৰ পৰা 1 আৰু Hari বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 3 হলে Chetan আৰু Hari 5 টা আসন আঁতৰত হব লাগে, 2 হলে Chetan আৰু Hari 4 টা আসন আঁতৰত হব লাগে, 4 হলে Chetan আৰু Hari 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 1 আৰু Hari বাওঁফালৰ পৰা 3, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -2175,18 +2175,18 @@
         "as": "3"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 5 − 2 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 2 − 1 = 2।"
+      "en": "Chetan is 2 from the left and Amit is 5 from the left, so the seats between them are 3 − 1 = 2. 1 would need Chetan and Amit to be 3 seats apart, 3 would need Chetan and Amit to be 5 seats apart, 4 would need Chetan and Amit to be 6 seats apart, and they are 3 apart, so none of them is the gap. Check: Chetan is 2 from the left and Amit is 5 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Chetan বাওঁফালৰ পৰা 2 আৰু Amit বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 1 হলে Chetan আৰু Amit 3 টা আসন আঁতৰত হব লাগে, 3 হলে Chetan আৰু Amit 5 টা আসন আঁতৰত হব লাগে, 4 হলে Chetan আৰু Amit 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 2 আৰু Amit বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -2205,18 +2205,18 @@
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Between them = 6 − 3 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 6 − 3 − 1 = 2।"
+      "en": "Meera is 3 from the left and Sanjay is 6 from the left, so the seats between them are 3 − 1 = 2. 1 would need Meera and Sanjay to be 3 seats apart, 4 would need Meera and Sanjay to be 6 seats apart, 3 would need Meera and Sanjay to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Meera is 3 from the left and Sanjay is 6 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Meera বাওঁফালৰ পৰা 3 আৰু Sanjay বাওঁফালৰ পৰা 6, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 1 হলে Meera আৰু Sanjay 3 টা আসন আঁতৰত হব লাগে, 4 হলে Meera আৰু Sanjay 6 টা আসন আঁতৰত হব লাগে, 3 হলে Meera আৰু Sanjay 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Meera বাওঁফালৰ পৰা 3 আৰু Sanjay বাওঁফালৰ পৰা 6, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -2227,12 +2227,12 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "5",
@@ -2243,10 +2243,10 @@
         "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 5 − 1 − 1 = 3.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 1 − 1 = 3।"
+      "en": "Divya is 1 from the left and Bina is 5 from the left, so the seats between them are 4 − 1 = 3. 2 would need Divya and Bina to be 4 seats apart, 5 would need Divya and Bina to be 7 seats apart, 4 would need Divya and Bina to be 6 seats apart, and they are 4 apart, so none of them is the gap. Check: Divya is 1 from the left and Bina is 5 from the left, so the seats between them are 4 − 1 = 3.",
+      "as": "Divya বাওঁফালৰ পৰা 1 আৰু Bina বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 4 − 1 = 3 টা আসন। 2 হলে Divya আৰু Bina 4 টা আসন আঁতৰত হব লাগে, 5 হলে Divya আৰু Bina 7 টা আসন আঁতৰত হব লাগে, 4 হলে Divya আৰু Bina 6 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 4 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Divya বাওঁফালৰ পৰা 1 আৰু Bina বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 4 − 1 = 3 টা আসন।"
     }
   },
   {
@@ -2275,8 +2275,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Between them = 5 − 4 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 4 − 1 = 0।"
+      "en": "Riya is 4 from the left and Karan is 5 from the left, so the seats between them are 1 − 1 = 0. 2 would need Riya and Karan to be 4 seats apart, 1 would need Riya and Karan to be 3 seats apart, 3 would need Riya and Karan to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Riya is 4 from the left and Karan is 5 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Riya বাওঁফালৰ পৰা 4 আৰু Karan বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Riya আৰু Karan 4 টা আসন আঁতৰত হব লাগে, 1 হলে Riya আৰু Karan 3 টা আসন আঁতৰত হব লাগে, 3 হলে Riya আৰু Karan 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Riya বাওঁফালৰ পৰা 4 আৰু Karan বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -2287,26 +2287,26 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Between them = 4 − 1 − 1 = 2.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 1 − 1 = 2।"
+      "en": "Hari is 1 from the left and Gita is 4 from the left, so the seats between them are 3 − 1 = 2. 1 would need Hari and Gita to be 3 seats apart, 4 would need Hari and Gita to be 6 seats apart, 3 would need Hari and Gita to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Hari is 1 from the left and Gita is 4 from the left, so the seats between them are 3 − 1 = 2.",
+      "as": "Hari বাওঁফালৰ পৰা 1 আৰু Gita বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন। 1 হলে Hari আৰু Gita 3 টা আসন আঁতৰত হব লাগে, 4 হলে Hari আৰু Gita 6 টা আসন আঁতৰত হব লাগে, 3 হলে Hari আৰু Gita 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 3 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Hari বাওঁফালৰ পৰা 1 আৰু Gita বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 3 − 1 = 2 টা আসন।"
     }
   },
   {
@@ -2321,22 +2321,22 @@
         "as": "4"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "2",
         "as": "2"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "1",
+        "as": "1"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Between them = 5 − 3 − 1 = 1.",
-      "as": "তেওঁলোকৰ মাজত = 5 − 3 − 1 = 1।"
+      "en": "Chetan is 3 from the left and Bina is 5 from the left, so the seats between them are 2 − 1 = 1. 4 would need Chetan and Bina to be 6 seats apart, 2 would need Chetan and Bina to be 4 seats apart, 3 would need Chetan and Bina to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 3 from the left and Bina is 5 from the left, so the seats between them are 2 − 1 = 1.",
+      "as": "Chetan বাওঁফালৰ পৰা 3 আৰু Bina বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন। 4 হলে Chetan আৰু Bina 6 টা আসন আঁতৰত হব লাগে, 2 হলে Chetan আৰু Bina 4 টা আসন আঁতৰত হব লাগে, 3 হলে Chetan আৰু Bina 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 2 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Chetan বাওঁফালৰ পৰা 3 আৰু Bina বাওঁফালৰ পৰা 5, গতিকে তেওঁলোকৰ মাজত 2 − 1 = 1 টা আসন।"
     }
   },
   {
@@ -2347,26 +2347,26 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "2",
         "as": "2"
       },
       {
-        "en": "0",
-        "as": "0"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Between them = 4 − 3 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 4 − 3 − 1 = 0।"
+      "en": "Hari is 3 from the left and Esha is 4 from the left, so the seats between them are 1 − 1 = 0. 1 would need Hari and Esha to be 3 seats apart, 2 would need Hari and Esha to be 4 seats apart, 3 would need Hari and Esha to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Hari is 3 from the left and Esha is 4 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Hari বাওঁফালৰ পৰা 3 আৰু Esha বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 1 হলে Hari আৰু Esha 3 টা আসন আঁতৰত হব লাগে, 2 হলে Hari আৰু Esha 4 টা আসন আঁতৰত হব লাগে, 3 হলে Hari আৰু Esha 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Hari বাওঁফালৰ পৰা 3 আৰু Esha বাওঁফালৰ পৰা 4, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   },
   {
@@ -2395,8 +2395,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Between them = 2 − 1 − 1 = 0.",
-      "as": "তেওঁলোকৰ মাজত = 2 − 1 − 1 = 0।"
+      "en": "Bina is 1 from the left and Chetan is 2 from the left, so the seats between them are 1 − 1 = 0. 2 would need Bina and Chetan to be 4 seats apart, 1 would need Bina and Chetan to be 3 seats apart, 3 would need Bina and Chetan to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 1 from the left and Chetan is 2 from the left, so the seats between them are 1 − 1 = 0.",
+      "as": "Bina বাওঁফালৰ পৰা 1 আৰু Chetan বাওঁফালৰ পৰা 2, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন। 2 হলে Bina আৰু Chetan 4 টা আসন আঁতৰত হব লাগে, 1 হলে Bina আৰু Chetan 3 টা আসন আঁতৰত হব লাগে, 3 হলে Bina আৰু Chetan 5 টা আসন আঁতৰত হব লাগে, কিন্তু তেওঁলোক 1 টা আসন আঁতৰত, গতিকে এটাও ব্যৱধান নহয়। পৰীক্ষা: Bina বাওঁফালৰ পৰা 1 আৰু Chetan বাওঁফালৰ পৰা 2, গতিকে তেওঁলোকৰ মাজত 1 − 1 = 0 টা আসন।"
     }
   }
 ]

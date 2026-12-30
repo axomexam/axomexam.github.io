@@ -11,22 +11,22 @@
         "as": "মাক"
       },
       {
-        "en": "Grandmother",
-        "as": "আইতা"
+        "en": "Maternal aunt",
+        "as": "মামী / পেহী"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Maternal aunt",
-        "as": "মামী / পেহী"
+        "en": "Grandmother",
+        "as": "আইতা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X is the sister of Y and Y is the mother of Z, so X is the sister of Z's mother, that is, Z's maternal aunt. Hence Maternal aunt.",
-      "as": "X, Yৰ ভনী আৰু Y, Zৰ মাক; গতিকে X হৈছে Zৰ মাকৰ ভনী, অৰ্থাৎ Zৰ মাহী/পেহী (maternal aunt)। সেয়ে মামী/পেহী।"
+      "en": "X is Y's sister and Y is Z's mother, so X is the sister of Z's mother, and a mother's sister is the maternal aunt. Z's mother is Y, and X is Y's sister, so X stands to Z as the sister of Z's mother, which is the maternal aunt. Check: X is Y's sister and Y is Z's mother, so X is the sister of Z's mother, and a mother's sister is the maternal aunt.",
+      "as": "X হৈছে Yৰ ভনী আৰু Y হৈছে Zৰ মাক, গতিকে X হৈছে Zৰ মাকৰ ভনী। মাকৰ ভনীক মাহী বোলে, গতিকে X হৈছে Zৰ মাহী। মাক, আইতা, ভনী হবলৈ হলে শৃংখলাৰ এটা কড়ি ভাঙিব লাগিলহেঁতেন, যিটো দিয়া কথাৰ পৰা নিমিলে। পৰীক্ষা: X হৈছে Yৰ ভনী আৰু Y হৈছে Zৰ মাক, গতিকে X হৈছে Zৰ মাকৰ ভনী।"
     }
   },
   {
@@ -37,26 +37,26 @@
     },
     "options": [
       {
-        "en": "Cousin",
-        "as": "খেৰুৱা ভাই"
+        "en": "Father",
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Cousin",
+        "as": "খেৰুৱা ভাই"
       },
       {
         "en": "Uncle",
         "as": "খুৰা"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The brother of her mother is her maternal uncle, so his son is her cousin.",
-      "as": "তাইৰ মাকৰ ভাই তাইৰ মামা; তেওঁৰ পুত্ৰই তাইৰ খেৰুৱা ভাই (cousin) হয়।"
+      "en": "The brother of her mother is her maternal uncle, and the son of her maternal uncle is her cousin. the son of her mother's brother is her cousin, not her brother, father or uncle. Check: The brother of her mother is her maternal uncle, and the son of her maternal uncle is her cousin.",
+      "as": "তাইৰ মাকৰ ভাই হৈছে তাইৰ মামা, আৰু মামাৰ পুত্ৰ হৈছে তাইৰ সম্পৰ্কীয় ভাই। মাকৰ ভাইৰ পুত্ৰক সম্পৰ্কীয় ভাই বোলে, ভাই বা পিতৃ নহয়। ভাই, পিতৃ, খুৰা হবলৈ হলে শৃংখলাৰ এটা কড়ি ভাঙিব লাগিলহেঁতেন, যিটো দিয়া কথাৰ পৰা নিমিলে। পৰীক্ষা: তাইৰ মাকৰ ভাই হৈছে তাইৰ মামা, আৰু মামাৰ পুত্ৰ হৈছে তাইৰ সম্পৰ্কীয় ভাই।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A + B means A is the father of B, so P + Q means P is the father of Q.",
-      "as": "A + B ৰ অৰ্থ A হৈছে Bৰ পিতৃ, সেয়ে P + Q ৰ অৰ্থ P হৈছে Qৰ পিতৃ।"
+      "en": "The code is read straight from the definition: the letter before the sign is the father and the letter after it is the child. P + Q follows the stated meaning word for word, so P is the father of Q. Check: The code is read straight from the definition: the letter before the sign is the father and the letter after it is the child.",
+      "as": "সংজ্ঞা মতে চিহ্নৰ আগৰ আখৰটো পিতৃ আৰু পিছৰ আখৰটো সন্তান। P + Q ত চিহ্নৰ আগত P আছে, গতিকে P হৈছে Q ৰ পিতৃ। Q হৈছে Pৰ পিতৃ, P হৈছে Qৰ মাক, P হৈছে Qৰ ভাই হবলৈ হলে শৃংখলাৰ এটা কড়ি ভাঙিব লাগিলহেঁতেন, যিটো দিয়া কথাৰ পৰা নিমিলে। পৰীক্ষা: সংজ্ঞা মতে চিহ্নৰ আগৰ আখৰটো পিতৃ আৰু পিছৰ আখৰটো সন্তান।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A and B are siblings and C is B's brother, so C is A's brother. D is C's child, hence D is A's nephew or niece.",
-      "as": "A আৰু B সহোদৰ আৰু C হৈছে Bৰ ভাই, সেয়ে C হৈছে Aৰ ভাই। D হৈছে Cৰ সন্তান, গতিকে D হৈছে Aৰ ভতিজা বা ভতিজী।"
+      "en": "A and B are siblings of C, so A is C's brother, and C is D's father, so D is the child of A's sibling. a brother's child is a nephew or a niece, and the statements never fix D's sex. Check: A and B are siblings of C, so A is C's brother, and C is D's father, so D is the child of A's sibling.",
+      "as": "A হৈছে Cৰ ভাই আৰু C হৈছে Dৰ পিতৃ, গতিকে D হৈছে Aৰ ভাইৰ সন্তান। ভাইৰ সন্তানক ভতিজা বা ভতিজী বোলে, আৰু D ৰ লিংগ কোৱা নাই। ভাই, পিতৃ, খুৰা হবলৈ হলে শৃংখলাৰ এটা কড়ি ভাঙিব লাগিলহেঁতেন, যিটো দিয়া কথাৰ পৰা নিমিলে। পৰীক্ষা: A হৈছে Cৰ ভাই আৰু C হৈছে Dৰ পিতৃ, গতিকে D হৈছে Aৰ ভাইৰ সন্তান।"
     }
   },
   {
@@ -131,22 +131,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Uncle",
         "as": "খুৰা"
       },
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
+        "en": "Brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The speaker has no brother, so 'my father's son' is the speaker himself. Thus the photographed man's father is the speaker, meaning the man is his son.",
-      "as": "বক্তাজনৰ ভাই নাই, সেয়ে 'মোৰ পিতৃৰ পুত্ৰ' মানে তেওঁ নিজেই। গতিকে ফটোৰ মানুহজনৰ পিতৃ তেৱেঁই, অৰ্থাৎ ফটোৰ মানুহজন তেওঁৰ পুত্ৰ।"
+      "en": "He has no brother, so his father's son is himself, which means the man in the photograph is his own son. the father of the man in the photograph is the speaker himself, so the man is his son. Check: He has no brother, so his father's son is himself, which means the man in the photograph is his own son.",
+      "as": "তাৰ ভাই নাই, গতিকে পিতৃৰ পুত্ৰ মানে নিজেই; ফটোৰ মানুহজনৰ পিতৃ তেওঁ নিজেই। ফটোৰ মানুহজনৰ পিতৃ নিজেই, গতিকে মানুহজন তেওঁৰ পুত্ৰ। পিতৃ, ভাই, খুৰা হবলৈ হলে শৃংখলাৰ এটা কড়ি ভাঙিব লাগিলহেঁতেন, যিটো দিয়া কথাৰ পৰা নিমিলে। পৰীক্ষা: তাৰ ভাই নাই, গতিকে পিতৃৰ পুত্ৰ মানে নিজেই; ফটোৰ মানুহজনৰ পিতৃ তেওঁ নিজেই।"
     }
   },
   {
@@ -161,30 +161,30 @@
         "as": "মাহী"
       },
       {
-        "en": "Grandmother",
-        "as": "আইতাক"
-      },
-      {
         "en": "Mother",
         "as": "মাতৃ"
+      },
+      {
+        "en": "Grandmother",
+        "as": "আইতাক"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A is the mother of B and B is the father of C, so A is the grandmother of C.",
-      "as": "A হৈছে Bৰ মাতৃ আৰু B হৈছে Cৰ পিতৃ; সেয়ে A, Cৰ আইতাক।"
+      "en": "A is the mother of B; B is the father of C. Read from A to C, that chain puts A as C's grandmother. would need Aunt to stand as C's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's mother; would also have to break the chain that makes A C's grandmother. Check: A is the mother of B; B is the father of C. Read from A to C, that chain puts A as C's grandmother.",
+      "as": "A হৈছে Bৰ মাতৃ। B হৈছে Cৰ পিতৃ। এই শৃংখলাই A ক C ৰ আইতাক কৰে। মাহী হবলৈ হলে A ক C ৰ মাহী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মাতৃ য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ মাতৃ কৰা একো নাই, ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ আইতাক কৰে। পৰীক্ষা: A হৈছে Bৰ মাতৃ। B হৈছে Cৰ পিতৃ। এই শৃংখলাই A ক C ৰ আইতাক কৰে।"
     }
   },
   {
     "id": "vr-blood-relations-001",
     "leaf": "blood-relations",
     "q": {
-      "en": "P is the father of Q. Q is the sister of R. How is P related to R?",
-      "as": "P Q ৰ পিতৃ। Q R ৰ ভনী। P, R ৰ কেনে হয়?"
+      "en": "P is a man, and Q is his daughter. Q is the sister of R. How is P related to R?",
+      "as": "P এজন পুৰুষ আৰু Q তেওঁৰ কন্যা। Q হৈছে Rৰ ভনী। P, R ৰ কেনে হয়?"
     },
     "options": [
       {
@@ -192,74 +192,12 @@
         "as": "মামা"
       },
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Brother",
         "as": "ভাই"
-      },
-      {
-        "en": "Grandfather",
-        "as": "ককাক"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "P is the father of both Q and R, so P is R's father.",
-      "as": "P Q আৰু R ৰ পিতৃ, সেয়ে P R ৰ পিতৃ।"
-    }
-  },
-  {
-    "id": "vr-blood-relations-002",
-    "leaf": "blood-relations",
-    "q": {
-      "en": "A is the father of B. B is the sister of C. How is A related to C?",
-      "as": "A B ৰ পিতৃ। B C ৰ ভনী। A, C ৰ কেনে হয়?"
-    },
-    "options": [
-      {
-        "en": "Uncle",
-        "as": "মামা"
-      },
-      {
-        "en": "Brother",
-        "as": "ভাই"
-      },
-      {
-        "en": "Father",
-        "as": "পিতৃ"
-      },
-      {
-        "en": "Grandfather",
-        "as": "ককাক"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "A is the father of both B and C, so A is C's father.",
-      "as": "A B আৰু C ৰ পিতৃ, সেয়ে A C ৰ পিতৃ।"
-    }
-  },
-  {
-    "id": "vr-blood-relations-003",
-    "leaf": "blood-relations",
-    "q": {
-      "en": "X is the father of Y. Y is the sister of Z. How is X related to Z?",
-      "as": "X Y ৰ পিতৃ। Y Z ৰ ভনী। X, Z ৰ কেনে হয়?"
-    },
-    "options": [
-      {
-        "en": "Uncle",
-        "as": "মামা"
-      },
-      {
-        "en": "Brother",
-        "as": "ভাই"
-      },
-      {
-        "en": "Grandfather",
-        "as": "ককাক"
       },
       {
         "en": "Father",
@@ -268,16 +206,78 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "X is the father of both Y and Z, so X is Z's father.",
-      "as": "X Y আৰু Z ৰ পিতৃ, সেয়ে X Z ৰ পিতৃ।"
+      "en": "P is a man, and Q is his daughter; Q is the sister of R. Read from P to R, that chain puts P as R's father. would need Uncle to stand as R's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's brother; would also have to break the chain that makes P R's father. Check: P is a man, and Q is his daughter; Q is the sister of R. Read from P to R, that chain puts P as R's father.",
+      "as": "P এজন পুৰুষ আৰু Q তেওঁৰ কন্যা। Q হৈছে Rৰ ভনী। এই শৃংখলাই P ক R ৰ পিতৃ কৰে। মামা হবলৈ হলে P ক R ৰ মামা হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভাই কৰা একো নাই, ককাক য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ পিতৃ কৰে। পৰীক্ষা: P এজন পুৰুষ আৰু Q তেওঁৰ কন্যা। Q হৈছে Rৰ ভনী। এই শৃংখলাই P ক R ৰ পিতৃ কৰে।"
+    }
+  },
+  {
+    "id": "vr-blood-relations-002",
+    "leaf": "blood-relations",
+    "q": {
+      "en": "A is a man, and B is his daughter. B is the sister of C. How is A related to C?",
+      "as": "A এজন পুৰুষ আৰু B তেওঁৰ কন্যা। B হৈছে Cৰ ভনী। A, C ৰ কেনে হয়?"
+    },
+    "options": [
+      {
+        "en": "Father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "Brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "Uncle",
+        "as": "মামা"
+      },
+      {
+        "en": "Grandfather",
+        "as": "ককাক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A is a man, and B is his daughter; B is the sister of C. Read from A to C, that chain puts A as C's father. would need Uncle to stand as C's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's brother; would also have to break the chain that makes A C's father. Check: A is a man, and B is his daughter; B is the sister of C. Read from A to C, that chain puts A as C's father.",
+      "as": "A এজন পুৰুষ আৰু B তেওঁৰ কন্যা। B হৈছে Cৰ ভনী। এই শৃংখলাই A ক C ৰ পিতৃ কৰে। মামা হবলৈ হলে A ক C ৰ মামা হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভাই কৰা একো নাই, ককাক য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ পিতৃ কৰে। পৰীক্ষা: A এজন পুৰুষ আৰু B তেওঁৰ কন্যা। B হৈছে Cৰ ভনী। এই শৃংখলাই A ক C ৰ পিতৃ কৰে।"
+    }
+  },
+  {
+    "id": "vr-blood-relations-003",
+    "leaf": "blood-relations",
+    "q": {
+      "en": "X is a man, and Y is his daughter. Y is the sister of Z. How is X related to Z?",
+      "as": "X এজন পুৰুষ আৰু Y তেওঁৰ কন্যা। Y হৈছে Zৰ ভনী। X, Z ৰ কেনে হয়?"
+    },
+    "options": [
+      {
+        "en": "Uncle",
+        "as": "মামা"
+      },
+      {
+        "en": "Father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "Grandfather",
+        "as": "ককাক"
+      },
+      {
+        "en": "Brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "X is a man, and Y is his daughter; Y is the sister of Z. Read from X to Z, that chain puts X as Z's father. would need Uncle to stand as Z's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's brother; would also have to break the chain that makes X Z's father. Check: X is a man, and Y is his daughter; Y is the sister of Z. Read from X to Z, that chain puts X as Z's father.",
+      "as": "X এজন পুৰুষ আৰু Y তেওঁৰ কন্যা। Y হৈছে Zৰ ভনী। এই শৃংখলাই X ক Z ৰ পিতৃ কৰে। মামা হবলৈ হলে X ক Z ৰ মামা হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভাই কৰা একো নাই, ককাক য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ পিতৃ কৰে। পৰীক্ষা: X এজন পুৰুষ আৰু Y তেওঁৰ কন্যা। Y হৈছে Zৰ ভনী। এই শৃংখলাই X ক Z ৰ পিতৃ কৰে।"
     }
   },
   {
     "id": "vr-blood-relations-004",
     "leaf": "blood-relations",
     "q": {
-      "en": "M is the father of N. N is the sister of O. How is M related to O?",
-      "as": "M N ৰ পিতৃ। N O ৰ ভনী। M, O ৰ কেনে হয়?"
+      "en": "M is a man, and N is his daughter. N is the sister of O. How is M related to O?",
+      "as": "M এজন পুৰুষ আৰু N তেওঁৰ কন্যা। N হৈছে Oৰ ভনী। M, O ৰ কেনে হয়?"
     },
     "options": [
       {
@@ -299,8 +299,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "M is the father of both N and O, so M is O's father.",
-      "as": "M N আৰু O ৰ পিতৃ, সেয়ে M O ৰ পিতৃ।"
+      "en": "M is a man, and N is his daughter; N is the sister of O. Read from M to O, that chain puts M as O's father. would need Uncle to stand as O's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's brother; would also have to break the chain that makes M O's father. Check: M is a man, and N is his daughter; N is the sister of O. Read from M to O, that chain puts M as O's father.",
+      "as": "M এজন পুৰুষ আৰু N তেওঁৰ কন্যা। N হৈছে Oৰ ভনী। এই শৃংখলাই M ক O ৰ পিতৃ কৰে। মামা হবলৈ হলে M ক O ৰ মামা হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভাই কৰা একো নাই, ককাক য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ পিতৃ কৰে। পৰীক্ষা: M এজন পুৰুষ আৰু N তেওঁৰ কন্যা। N হৈছে Oৰ ভনী। এই শৃংখলাই M ক O ৰ পিতৃ কৰে।"
     }
   },
   {
@@ -316,22 +316,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Husband",
-        "as": "স্বামী"
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Father",
         "as": "পিতৃ"
       },
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
+        "en": "Husband",
+        "as": "স্বামী"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Q is the son of both P and R, so R is P's husband.",
-      "as": "Q P আৰু R ৰ পুত্ৰ, সেয়ে R P ৰ স্বামী।"
+      "en": "P is the mother of Q; Q is the son of R. Read from R to P, that chain puts R as P's husband. would need Brother to stand as P's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's father; would also have to break the chain that makes R P's husband. Check: P is the mother of Q; Q is the son of R. Read from R to P, that chain puts R as P's husband.",
+      "as": "P Q ৰ মাতৃ। Q R ৰ পুত্ৰ। এই শৃংখলাই R ক P ৰ স্বামী কৰে। ভাই হবলৈ হলে R ক P ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পিতৃ য়ো নমিলে, কাৰণ শৃংখলাত R ক P ৰ পিতৃ কৰা একো নাই, পুত্ৰ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি R ক P ৰ স্বামী কৰে। পৰীক্ষা: P Q ৰ মাতৃ। Q R ৰ পুত্ৰ। এই শৃংখলাই R ক P ৰ স্বামী কৰে।"
     }
   },
   {
@@ -361,8 +361,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "B is the son of both A and C, so C is A's husband.",
-      "as": "B A আৰু C ৰ পুত্ৰ, সেয়ে C A ৰ স্বামী।"
+      "en": "A is the mother of B; B is the son of C. Read from C to A, that chain puts C as A's husband. would need Brother to stand as A's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's father; would also have to break the chain that makes C A's husband. Check: A is the mother of B; B is the son of C. Read from C to A, that chain puts C as A's husband.",
+      "as": "A B ৰ মাতৃ। B C ৰ পুত্ৰ। এই শৃংখলাই C ক A ৰ স্বামী কৰে। ভাই হবলৈ হলে C ক A ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পিতৃ য়ো নমিলে, কাৰণ শৃংখলাত C ক A ৰ পিতৃ কৰা একো নাই, পুত্ৰ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি C ক A ৰ স্বামী কৰে। পৰীক্ষা: A B ৰ মাতৃ। B C ৰ পুত্ৰ। এই শৃংখলাই C ক A ৰ স্বামী কৰে।"
     }
   },
   {
@@ -378,22 +378,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Husband",
+        "as": "স্বামী"
       },
       {
         "en": "Son",
         "as": "পুত্ৰ"
       },
       {
-        "en": "Husband",
-        "as": "স্বামী"
+        "en": "Father",
+        "as": "পিতৃ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Y is the son of both X and Z, so Z is X's husband.",
-      "as": "Y X আৰু Z ৰ পুত্ৰ, সেয়ে Z X ৰ স্বামী।"
+      "en": "X is the mother of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's husband. would need Brother to stand as X's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's father; would also have to break the chain that makes Z X's husband. Check: X is the mother of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's husband.",
+      "as": "X Y ৰ মাতৃ। Y Z ৰ পুত্ৰ। এই শৃংখলাই Z ক X ৰ স্বামী কৰে। ভাই হবলৈ হলে Z ক X ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পিতৃ য়ো নমিলে, কাৰণ শৃংখলাত Z ক X ৰ পিতৃ কৰা একো নাই, পুত্ৰ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি Z ক X ৰ স্বামী কৰে। পৰীক্ষা: X Y ৰ মাতৃ। Y Z ৰ পুত্ৰ। এই শৃংখলাই Z ক X ৰ স্বামী কৰে।"
     }
   },
   {
@@ -409,22 +409,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Husband",
-        "as": "স্বামী"
-      },
-      {
         "en": "Father",
         "as": "পিতৃ"
+      },
+      {
+        "en": "Husband",
+        "as": "স্বামী"
       },
       {
         "en": "Son",
         "as": "পুত্ৰ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "N is the son of both M and O, so O is M's husband.",
-      "as": "N M আৰু O ৰ পুত্ৰ, সেয়ে O M ৰ স্বামী।"
+      "en": "M is the mother of N; N is the son of O. Read from O to M, that chain puts O as M's husband. would need Brother to stand as M's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's father; would also have to break the chain that makes O M's husband. Check: M is the mother of N; N is the son of O. Read from O to M, that chain puts O as M's husband.",
+      "as": "M N ৰ মাতৃ। N O ৰ পুত্ৰ। এই শৃংখলাই O ক M ৰ স্বামী কৰে। ভাই হবলৈ হলে O ক M ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পিতৃ য়ো নমিলে, কাৰণ শৃংখলাত O ক M ৰ পিতৃ কৰা একো নাই, পুত্ৰ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি O ক M ৰ স্বামী কৰে। পৰীক্ষা: M N ৰ মাতৃ। N O ৰ পুত্ৰ। এই শৃংখলাই O ক M ৰ স্বামী কৰে।"
     }
   },
   {
@@ -444,18 +444,18 @@
         "as": "ভতিজা"
       },
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
-      },
-      {
         "en": "Father",
         "as": "পিতৃ"
+      },
+      {
+        "en": "Son",
+        "as": "পুত্ৰ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "P is a child of R and is male, so P is R's son.",
-      "as": "P R ৰ সন্তান আৰু পুৰুষ, সেয়ে P R ৰ পুত্ৰ।"
+      "en": "P is the brother of Q; Q is the daughter of R. Read from P to R, that chain puts P as R's son. would need Brother to stand as R's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's nephew; would also have to break the chain that makes P R's son. Check: P is the brother of Q; Q is the daughter of R. Read from P to R, that chain puts P as R's son.",
+      "as": "P Q ৰ ভাই। Q R ৰ কন্যা। এই শৃংখলাই P ক R ৰ পুত্ৰ কৰে। ভাই হবলৈ হলে P ক R ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভতিজা য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভতিজা কৰা একো নাই, পিতৃ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ পুত্ৰ কৰে। পৰীক্ষা: P Q ৰ ভাই। Q R ৰ কন্যা। এই শৃংখলাই P ক R ৰ পুত্ৰ কৰে।"
     }
   },
   {
@@ -467,8 +467,8 @@
     },
     "options": [
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Nephew",
@@ -479,14 +479,14 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
+        "en": "Brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A is a child of C and is male, so A is C's son.",
-      "as": "A C ৰ সন্তান আৰু পুৰুষ, সেয়ে A C ৰ পুত্ৰ।"
+      "en": "A is the brother of B; B is the daughter of C. Read from A to C, that chain puts A as C's son. would need Brother to stand as C's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's nephew; would also have to break the chain that makes A C's son. Check: A is the brother of B; B is the daughter of C. Read from A to C, that chain puts A as C's son.",
+      "as": "A B ৰ ভাই। B C ৰ কন্যা। এই শৃংখলাই A ক C ৰ পুত্ৰ কৰে। ভাই হবলৈ হলে A ক C ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভতিজা য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভতিজা কৰা একো নাই, পিতৃ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ পুত্ৰ কৰে। পৰীক্ষা: A B ৰ ভাই। B C ৰ কন্যা। এই শৃংখলাই A ক C ৰ পুত্ৰ কৰে।"
     }
   },
   {
@@ -498,12 +498,12 @@
     },
     "options": [
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
-      },
-      {
         "en": "Brother",
         "as": "ভাই"
+      },
+      {
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Nephew",
@@ -514,10 +514,10 @@
         "as": "পিতৃ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "X is a child of Z and is male, so X is Z's son.",
-      "as": "X Z ৰ সন্তান আৰু পুৰুষ, সেয়ে X Z ৰ পুত্ৰ।"
+      "en": "X is the brother of Y; Y is the daughter of Z. Read from X to Z, that chain puts X as Z's son. would need Brother to stand as Z's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's nephew; would also have to break the chain that makes X Z's son. Check: X is the brother of Y; Y is the daughter of Z. Read from X to Z, that chain puts X as Z's son.",
+      "as": "X Y ৰ ভাই। Y Z ৰ কন্যা। এই শৃংখলাই X ক Z ৰ পুত্ৰ কৰে। ভাই হবলৈ হলে X ক Z ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভতিজা য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভতিজা কৰা একো নাই, পিতৃ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ পুত্ৰ কৰে। পৰীক্ষা: X Y ৰ ভাই। Y Z ৰ কন্যা। এই শৃংখলাই X ক Z ৰ পুত্ৰ কৰে।"
     }
   },
   {
@@ -529,26 +529,26 @@
     },
     "options": [
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
+        "en": "Nephew",
+        "as": "ভতিজা"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Nephew",
-        "as": "ভতিজা"
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Father",
         "as": "পিতৃ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "M is a child of O and is male, so M is O's son.",
-      "as": "M O ৰ সন্তান আৰু পুৰুষ, সেয়ে M O ৰ পুত্ৰ।"
+      "en": "M is the brother of N; N is the daughter of O. Read from M to O, that chain puts M as O's son. would need Brother to stand as O's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's nephew; would also have to break the chain that makes M O's son. Check: M is the brother of N; N is the daughter of O. Read from M to O, that chain puts M as O's son.",
+      "as": "M N ৰ ভাই। N O ৰ কন্যা। এই শৃংখলাই M ক O ৰ পুত্ৰ কৰে। ভাই হবলৈ হলে M ক O ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভতিজা য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভতিজা কৰা একো নাই, পিতৃ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ পুত্ৰ কৰে। পৰীক্ষা: M N ৰ ভাই। N O ৰ কন্যা। এই শৃংখলাই M ক O ৰ পুত্ৰ কৰে।"
     }
   },
   {
@@ -564,22 +564,22 @@
         "as": "ভনী"
       },
       {
-        "en": "Daughter",
-        "as": "কন্যা"
+        "en": "Mother",
+        "as": "মাতৃ"
       },
       {
         "en": "Niece",
         "as": "ভতিজী"
       },
       {
-        "en": "Mother",
-        "as": "মাতৃ"
+        "en": "Daughter",
+        "as": "কন্যা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "P is a child of R and is female, so P is R's daughter.",
-      "as": "P R ৰ সন্তান আৰু মহিলা, সেয়ে P R ৰ কন্যা।"
+      "en": "P is the sister of Q; Q is the son of R. Read from P to R, that chain puts P as R's daughter. would need Sister to stand as R's sister, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's niece; would also have to break the chain that makes P R's daughter. Check: P is the sister of Q; Q is the son of R. Read from P to R, that chain puts P as R's daughter.",
+      "as": "P Q ৰ ভনী। Q R ৰ পুত্ৰ। এই শৃংখলাই P ক R ৰ কন্যা কৰে। ভনী হবলৈ হলে P ক R ৰ ভনী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভতিজী য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভতিজী কৰা একো নাই, মাতৃ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ কন্যা কৰে। পৰীক্ষা: P Q ৰ ভনী। Q R ৰ পুত্ৰ। এই শৃংখলাই P ক R ৰ কন্যা কৰে।"
     }
   },
   {
@@ -591,26 +591,26 @@
     },
     "options": [
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Daughter",
+        "as": "কন্যা"
       },
       {
         "en": "Niece",
         "as": "ভতিজী"
       },
       {
-        "en": "Daughter",
-        "as": "কন্যা"
+        "en": "Sister",
+        "as": "ভনী"
       },
       {
         "en": "Mother",
         "as": "মাতৃ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A is a child of C and is female, so A is C's daughter.",
-      "as": "A C ৰ সন্তান আৰু মহিলা, সেয়ে A C ৰ কন্যা।"
+      "en": "A is the sister of B; B is the son of C. Read from A to C, that chain puts A as C's daughter. would need Sister to stand as C's sister, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's niece; would also have to break the chain that makes A C's daughter. Check: A is the sister of B; B is the son of C. Read from A to C, that chain puts A as C's daughter.",
+      "as": "A B ৰ ভনী। B C ৰ পুত্ৰ। এই শৃংখলাই A ক C ৰ কন্যা কৰে। ভনী হবলৈ হলে A ক C ৰ ভনী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভতিজী য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভতিজী কৰা একো নাই, মাতৃ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ কন্যা কৰে। পৰীক্ষা: A B ৰ ভনী। B C ৰ পুত্ৰ। এই শৃংখলাই A ক C ৰ কন্যা কৰে।"
     }
   },
   {
@@ -626,22 +626,22 @@
         "as": "ভনী"
       },
       {
-        "en": "Niece",
-        "as": "ভতিজী"
+        "en": "Daughter",
+        "as": "কন্যা"
       },
       {
         "en": "Mother",
         "as": "মাতৃ"
       },
       {
-        "en": "Daughter",
-        "as": "কন্যা"
+        "en": "Niece",
+        "as": "ভতিজী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X is a child of Z and is female, so X is Z's daughter.",
-      "as": "X Z ৰ সন্তান আৰু মহিলা, সেয়ে X Z ৰ কন্যা।"
+      "en": "X is the sister of Y; Y is the son of Z. Read from X to Z, that chain puts X as Z's daughter. would need Sister to stand as Z's sister, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's niece; would also have to break the chain that makes X Z's daughter. Check: X is the sister of Y; Y is the son of Z. Read from X to Z, that chain puts X as Z's daughter.",
+      "as": "X Y ৰ ভনী। Y Z ৰ পুত্ৰ। এই শৃংখলাই X ক Z ৰ কন্যা কৰে। ভনী হবলৈ হলে X ক Z ৰ ভনী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভতিজী য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভতিজী কৰা একো নাই, মাতৃ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ কন্যা কৰে। পৰীক্ষা: X Y ৰ ভনী। Y Z ৰ পুত্ৰ। এই শৃংখলাই X ক Z ৰ কন্যা কৰে।"
     }
   },
   {
@@ -671,8 +671,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "M is a child of O and is female, so M is O's daughter.",
-      "as": "M O ৰ সন্তান আৰু মহিলা, সেয়ে M O ৰ কন্যা।"
+      "en": "M is the sister of N; N is the son of O. Read from M to O, that chain puts M as O's daughter. would need Sister to stand as O's sister, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's niece; would also have to break the chain that makes M O's daughter. Check: M is the sister of N; N is the son of O. Read from M to O, that chain puts M as O's daughter.",
+      "as": "M N ৰ ভনী। N O ৰ পুত্ৰ। এই শৃংখলাই M ক O ৰ কন্যা কৰে। ভনী হবলৈ হলে M ক O ৰ ভনী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভতিজী য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভতিজী কৰা একো নাই, মাতৃ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ কন্যা কৰে। পৰীক্ষা: M N ৰ ভনী। N O ৰ পুত্ৰ। এই শৃংখলাই M ক O ৰ কন্যা কৰে।"
     }
   },
   {
@@ -688,22 +688,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
+        "en": "Brother",
+        "as": "ভাই"
       },
       {
         "en": "Uncle",
         "as": "মামা"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Grandfather",
+        "as": "ককাক"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "P is the father of Q, and Q is the father of R; so P is R's grandfather.",
-      "as": "P Q ৰ পিতৃ আৰু Q R ৰ পিতৃ; সেয়ে P R ৰ ককাক।"
+      "en": "P is the father of Q; Q is the father of R. Read from P to R, that chain puts P as R's grandfather. would need Father to stand as R's father, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's uncle; would also have to break the chain that makes P R's grandfather. Check: P is the father of Q; Q is the father of R. Read from P to R, that chain puts P as R's grandfather.",
+      "as": "P Q ৰ পিতৃ। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ ককাক কৰে। পিতৃ হবলৈ হলে P ক R ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ ককাক কৰে। পৰীক্ষা: P Q ৰ পিতৃ। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ ককাক কৰে।"
     }
   },
   {
@@ -733,8 +733,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A is the father of B, and B is the father of C; so A is C's grandfather.",
-      "as": "A B ৰ পিতৃ আৰু B C ৰ পিতৃ; সেয়ে A C ৰ ককাক।"
+      "en": "A is the father of B; B is the father of C. Read from A to C, that chain puts A as C's grandfather. would need Father to stand as C's father, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's uncle; would also have to break the chain that makes A C's grandfather. Check: A is the father of B; B is the father of C. Read from A to C, that chain puts A as C's grandfather.",
+      "as": "A B ৰ পিতৃ। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ ককাক কৰে। পিতৃ হবলৈ হলে A ক C ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ ককাক কৰে। পৰীক্ষা: A B ৰ পিতৃ। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ ককাক কৰে।"
     }
   },
   {
@@ -750,22 +750,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
+        "en": "Uncle",
+        "as": "মামা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X is the father of Y, and Y is the father of Z; so X is Z's grandfather.",
-      "as": "X Y ৰ পিতৃ আৰু Y Z ৰ পিতৃ; সেয়ে X Z ৰ ককাক।"
+      "en": "X is the father of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's grandfather. would need Father to stand as Z's father, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's uncle; would also have to break the chain that makes X Z's grandfather. Check: X is the father of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's grandfather.",
+      "as": "X Y ৰ পিতৃ। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ ককাক কৰে। পিতৃ হবলৈ হলে X ক Z ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ ককাক কৰে। পৰীক্ষা: X Y ৰ পিতৃ। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ ককাক কৰে।"
     }
   },
   {
@@ -781,22 +781,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
-      },
-      {
         "en": "Uncle",
         "as": "মামা"
+      },
+      {
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "M is the father of N, and N is the father of O; so M is O's grandfather.",
-      "as": "M N ৰ পিতৃ আৰু N O ৰ পিতৃ; সেয়ে M O ৰ ককাক।"
+      "en": "M is the father of N; N is the father of O. Read from M to O, that chain puts M as O's grandfather. would need Father to stand as O's father, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's uncle; would also have to break the chain that makes M O's grandfather. Check: M is the father of N; N is the father of O. Read from M to O, that chain puts M as O's grandfather.",
+      "as": "M N ৰ পিতৃ। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ ককাক কৰে। পিতৃ হবলৈ হলে M ক O ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ ককাক কৰে। পৰীক্ষা: M N ৰ পিতৃ। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ ককাক কৰে।"
     }
   },
   {
@@ -816,18 +816,18 @@
         "as": "পেহী"
       },
       {
-        "en": "Grandmother",
-        "as": "আইতা"
-      },
-      {
         "en": "Sister",
         "as": "ভনী"
+      },
+      {
+        "en": "Grandmother",
+        "as": "আইতা"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "P is the mother of Q, and Q is the mother of R; so P is R's grandmother.",
-      "as": "P Q ৰ মাতৃ আৰু Q R ৰ মাতৃ; সেয়ে P R ৰ আইতা।"
+      "en": "P is the mother of Q; Q is the mother of R. Read from P to R, that chain puts P as R's grandmother. would need Mother to stand as R's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's aunt; would also have to break the chain that makes P R's grandmother. Check: P is the mother of Q; Q is the mother of R. Read from P to R, that chain puts P as R's grandmother.",
+      "as": "P Q ৰ মাতৃ। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ আইতা কৰে। মাতৃ হবলৈ হলে P ক R ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পেহী য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ পেহী কৰা একো নাই, ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ আইতা কৰে। পৰীক্ষা: P Q ৰ মাতৃ। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ আইতা কৰে।"
     }
   },
   {
@@ -839,8 +839,8 @@
     },
     "options": [
       {
-        "en": "Mother",
-        "as": "মাতৃ"
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
         "en": "Aunt",
@@ -851,14 +851,14 @@
         "as": "ভনী"
       },
       {
-        "en": "Grandmother",
-        "as": "আইতা"
+        "en": "Mother",
+        "as": "মাতৃ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A is the mother of B, and B is the mother of C; so A is C's grandmother.",
-      "as": "A B ৰ মাতৃ আৰু B C ৰ মাতৃ; সেয়ে A C ৰ আইতা।"
+      "en": "A is the mother of B; B is the mother of C. Read from A to C, that chain puts A as C's grandmother. would need Mother to stand as C's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's aunt; would also have to break the chain that makes A C's grandmother. Check: A is the mother of B; B is the mother of C. Read from A to C, that chain puts A as C's grandmother.",
+      "as": "A B ৰ মাতৃ। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ আইতা কৰে। মাতৃ হবলৈ হলে A ক C ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পেহী য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ পেহী কৰা একো নাই, ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ আইতা কৰে। পৰীক্ষা: A B ৰ মাতৃ। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ আইতা কৰে।"
     }
   },
   {
@@ -870,12 +870,12 @@
     },
     "options": [
       {
-        "en": "Grandmother",
-        "as": "আইতা"
-      },
-      {
         "en": "Mother",
         "as": "মাতৃ"
+      },
+      {
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
         "en": "Aunt",
@@ -886,10 +886,10 @@
         "as": "ভনী"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "X is the mother of Y, and Y is the mother of Z; so X is Z's grandmother.",
-      "as": "X Y ৰ মাতৃ আৰু Y Z ৰ মাতৃ; সেয়ে X Z ৰ আইতা।"
+      "en": "X is the mother of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's grandmother. would need Mother to stand as Z's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's aunt; would also have to break the chain that makes X Z's grandmother. Check: X is the mother of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's grandmother.",
+      "as": "X Y ৰ মাতৃ। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ আইতা কৰে। মাতৃ হবলৈ হলে X ক Z ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পেহী য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ পেহী কৰা একো নাই, ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ আইতা কৰে। পৰীক্ষা: X Y ৰ মাতৃ। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ আইতা কৰে।"
     }
   },
   {
@@ -901,26 +901,26 @@
     },
     "options": [
       {
-        "en": "Grandmother",
-        "as": "আইতা"
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
         "en": "Mother",
         "as": "মাতৃ"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "M is the mother of N, and N is the mother of O; so M is O's grandmother.",
-      "as": "M N ৰ মাতৃ আৰু N O ৰ মাতৃ; সেয়ে M O ৰ আইতা।"
+      "en": "M is the mother of N; N is the mother of O. Read from M to O, that chain puts M as O's grandmother. would need Mother to stand as O's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's aunt; would also have to break the chain that makes M O's grandmother. Check: M is the mother of N; N is the mother of O. Read from M to O, that chain puts M as O's grandmother.",
+      "as": "M N ৰ মাতৃ। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ আইতা কৰে। মাতৃ হবলৈ হলে M ক O ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পেহী য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ পেহী কৰা একো নাই, ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ আইতা কৰে। পৰীক্ষা: M N ৰ মাতৃ। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ আইতা কৰে।"
     }
   },
   {
@@ -936,22 +936,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Cousin",
+        "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
         "en": "Uncle",
         "as": "মামা"
       },
       {
-        "en": "Cousin",
-        "as": "সম্পৰ্কীয় ভাই-ভনী"
+        "en": "Brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "P and R are both children of Q, so P is R's brother.",
-      "as": "P আৰু R দুয়ো Q ৰ সন্তান, সেয়ে P R ৰ ভাই।"
+      "en": "P is the son of Q; Q is the father of R. Read from P to R, that chain puts P as R's brother. would need Father to stand as R's father, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's uncle; would also have to break the chain that makes P R's brother. Check: P is the son of Q; Q is the father of R. Read from P to R, that chain puts P as R's brother.",
+      "as": "P Q ৰ পুত্ৰ। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ ভাই কৰে। পিতৃ হবলৈ হলে P ক R ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ মামা কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ ভাই কৰে। পৰীক্ষা: P Q ৰ পুত্ৰ। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ ভাই কৰে।"
     }
   },
   {
@@ -963,26 +963,26 @@
     },
     "options": [
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Brother",
+        "as": "ভাই"
       },
       {
         "en": "Uncle",
         "as": "মামা"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Father",
+        "as": "পিতৃ"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A and C are both children of B, so A is C's brother.",
-      "as": "A আৰু C দুয়ো B ৰ সন্তান, সেয়ে A C ৰ ভাই।"
+      "en": "A is the son of B; B is the father of C. Read from A to C, that chain puts A as C's brother. would need Father to stand as C's father, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's uncle; would also have to break the chain that makes A C's brother. Check: A is the son of B; B is the father of C. Read from A to C, that chain puts A as C's brother.",
+      "as": "A B ৰ পুত্ৰ। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ ভাই কৰে। পিতৃ হবলৈ হলে A ক C ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ মামা কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ ভাই কৰে। পৰীক্ষা: A B ৰ পুত্ৰ। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ ভাই কৰে।"
     }
   },
   {
@@ -998,22 +998,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Brother",
+        "as": "ভাই"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Uncle",
+        "as": "মামা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X and Z are both children of Y, so X is Z's brother.",
-      "as": "X আৰু Z দুয়ো Y ৰ সন্তান, সেয়ে X Z ৰ ভাই।"
+      "en": "X is the son of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's brother. would need Father to stand as Z's father, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's uncle; would also have to break the chain that makes X Z's brother. Check: X is the son of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's brother.",
+      "as": "X Y ৰ পুত্ৰ। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ ভাই কৰে। পিতৃ হবলৈ হলে X ক Z ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ মামা কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ ভাই কৰে। পৰীক্ষা: X Y ৰ পুত্ৰ। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ ভাই কৰে।"
     }
   },
   {
@@ -1043,8 +1043,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "M and O are both children of N, so M is O's brother.",
-      "as": "M আৰু O দুয়ো N ৰ সন্তান, সেয়ে M O ৰ ভাই।"
+      "en": "M is the son of N; N is the father of O. Read from M to O, that chain puts M as O's brother. would need Father to stand as O's father, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's uncle; would also have to break the chain that makes M O's brother. Check: M is the son of N; N is the father of O. Read from M to O, that chain puts M as O's brother.",
+      "as": "M N ৰ পুত্ৰ। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ ভাই কৰে। পিতৃ হবলৈ হলে M ক O ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ মামা কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ ভাই কৰে। পৰীক্ষা: M N ৰ পুত্ৰ। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ ভাই কৰে।"
     }
   },
   {
@@ -1060,22 +1060,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Cousin",
+        "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
         "en": "Aunt",
         "as": "পেহী"
       },
       {
-        "en": "Cousin",
-        "as": "সম্পৰ্কীয় ভাই-ভনী"
+        "en": "Sister",
+        "as": "ভনী"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "P and R are both children of Q, so P is R's sister.",
-      "as": "P আৰু R দুয়ো Q ৰ সন্তান, সেয়ে P R ৰ ভনী।"
+      "en": "P is the daughter of Q; Q is the mother of R. Read from P to R, that chain puts P as R's sister. would need Mother to stand as R's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's aunt; would also have to break the chain that makes P R's sister. Check: P is the daughter of Q; Q is the mother of R. Read from P to R, that chain puts P as R's sister.",
+      "as": "P Q ৰ কন্যা। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ ভনী কৰে। মাতৃ হবলৈ হলে P ক R ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পেহী য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ পেহী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ ভনী কৰে। পৰীক্ষা: P Q ৰ কন্যা। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ ভনী কৰে।"
     }
   },
   {
@@ -1105,8 +1105,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A and C are both children of B, so A is C's sister.",
-      "as": "A আৰু C দুয়ো B ৰ সন্তান, সেয়ে A C ৰ ভনী।"
+      "en": "A is the daughter of B; B is the mother of C. Read from A to C, that chain puts A as C's sister. would need Mother to stand as C's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's aunt; would also have to break the chain that makes A C's sister. Check: A is the daughter of B; B is the mother of C. Read from A to C, that chain puts A as C's sister.",
+      "as": "A B ৰ কন্যা। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ ভনী কৰে। মাতৃ হবলৈ হলে A ক C ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পেহী য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ পেহী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ ভনী কৰে। পৰীক্ষা: A B ৰ কন্যা। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ ভনী কৰে।"
     }
   },
   {
@@ -1122,22 +1122,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Sister",
+        "as": "ভনী"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Aunt",
+        "as": "পেহী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X and Z are both children of Y, so X is Z's sister.",
-      "as": "X আৰু Z দুয়ো Y ৰ সন্তান, সেয়ে X Z ৰ ভনী।"
+      "en": "X is the daughter of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's sister. would need Mother to stand as Z's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's aunt; would also have to break the chain that makes X Z's sister. Check: X is the daughter of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's sister.",
+      "as": "X Y ৰ কন্যা। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ ভনী কৰে। মাতৃ হবলৈ হলে X ক Z ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পেহী য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ পেহী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ ভনী কৰে। পৰীক্ষা: X Y ৰ কন্যা। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ ভনী কৰে।"
     }
   },
   {
@@ -1153,22 +1153,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
-      },
-      {
         "en": "Aunt",
         "as": "পেহী"
+      },
+      {
+        "en": "Sister",
+        "as": "ভনী"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "M and O are both children of N, so M is O's sister.",
-      "as": "M আৰু O দুয়ো N ৰ সন্তান, সেয়ে M O ৰ ভনী।"
+      "en": "M is the daughter of N; N is the mother of O. Read from M to O, that chain puts M as O's sister. would need Mother to stand as O's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's aunt; would also have to break the chain that makes M O's sister. Check: M is the daughter of N; N is the mother of O. Read from M to O, that chain puts M as O's sister.",
+      "as": "M N ৰ কন্যা। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ ভনী কৰে। মাতৃ হবলৈ হলে M ক O ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পেহী য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ পেহী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ ভনী কৰে। পৰীক্ষা: M N ৰ কন্যা। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ ভনী কৰে।"
     }
   },
   {
@@ -1188,18 +1188,18 @@
         "as": "ভাই"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
-      },
-      {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
+      },
+      {
+        "en": "Uncle",
+        "as": "মামা"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "P is the brother of R's mother Q, so P is R's uncle.",
-      "as": "P R ৰ মাতৃ Q ৰ ভাই, সেয়ে P R ৰ মামা।"
+      "en": "P is the brother of Q; Q is the mother of R. Read from P to R, that chain puts P as R's uncle. would need Father to stand as R's father, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's brother; would also have to break the chain that makes P R's uncle. Check: P is the brother of Q; Q is the mother of R. Read from P to R, that chain puts P as R's uncle.",
+      "as": "P Q ৰ ভাই। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ মামা কৰে। পিতৃ হবলৈ হলে P ক R ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ মামা কৰে। পৰীক্ষা: P Q ৰ ভাই। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ মামা কৰে।"
     }
   },
   {
@@ -1211,8 +1211,8 @@
     },
     "options": [
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Uncle",
+        "as": "মামা"
       },
       {
         "en": "Brother",
@@ -1223,14 +1223,14 @@
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Father",
+        "as": "পিতৃ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A is the brother of C's mother B, so A is C's uncle.",
-      "as": "A C ৰ মাতৃ B ৰ ভাই, সেয়ে A C ৰ মামা।"
+      "en": "A is the brother of B; B is the mother of C. Read from A to C, that chain puts A as C's uncle. would need Father to stand as C's father, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's brother; would also have to break the chain that makes A C's uncle. Check: A is the brother of B; B is the mother of C. Read from A to C, that chain puts A as C's uncle.",
+      "as": "A B ৰ ভাই। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ মামা কৰে। পিতৃ হবলৈ হলে A ক C ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ মামা কৰে। পৰীক্ষা: A B ৰ ভাই। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ মামা কৰে।"
     }
   },
   {
@@ -1242,12 +1242,12 @@
     },
     "options": [
       {
-        "en": "Uncle",
-        "as": "মামা"
-      },
-      {
         "en": "Father",
         "as": "পিতৃ"
+      },
+      {
+        "en": "Uncle",
+        "as": "মামা"
       },
       {
         "en": "Brother",
@@ -1258,10 +1258,10 @@
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "X is the brother of Z's mother Y, so X is Z's uncle.",
-      "as": "X Z ৰ মাতৃ Y ৰ ভাই, সেয়ে X Z ৰ মামা।"
+      "en": "X is the brother of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's uncle. would need Father to stand as Z's father, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's brother; would also have to break the chain that makes X Z's uncle. Check: X is the brother of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's uncle.",
+      "as": "X Y ৰ ভাই। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ মামা কৰে। পিতৃ হবলৈ হলে X ক Z ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ মামা কৰে। পৰীক্ষা: X Y ৰ ভাই। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ মামা কৰে।"
     }
   },
   {
@@ -1273,26 +1273,26 @@
     },
     "options": [
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Brother",
+        "as": "ভাই"
       },
       {
         "en": "Father",
         "as": "পিতৃ"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Uncle",
+        "as": "মামা"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "M is the brother of O's mother N, so M is O's uncle.",
-      "as": "M O ৰ মাতৃ N ৰ ভাই, সেয়ে M O ৰ মামা।"
+      "en": "M is the brother of N; N is the mother of O. Read from M to O, that chain puts M as O's uncle. would need Father to stand as O's father, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's brother; would also have to break the chain that makes M O's uncle. Check: M is the brother of N; N is the mother of O. Read from M to O, that chain puts M as O's uncle.",
+      "as": "M N ৰ ভাই। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ মামা কৰে। পিতৃ হবলৈ হলে M ক O ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ মামা কৰে। পৰীক্ষা: M N ৰ ভাই। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ মামা কৰে।"
     }
   },
   {
@@ -1308,22 +1308,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Cousin",
+        "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Cousin",
-        "as": "সম্পৰ্কীয় ভাই-ভনী"
+        "en": "Aunt",
+        "as": "পেহী"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "P is the sister of R's father Q, so P is R's aunt.",
-      "as": "P R ৰ পিতৃ Q ৰ ভনী, সেয়ে P R ৰ পেহী।"
+      "en": "P is the sister of Q; Q is the father of R. Read from P to R, that chain puts P as R's aunt. would need Mother to stand as R's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's sister; would also have to break the chain that makes P R's aunt. Check: P is the sister of Q; Q is the father of R. Read from P to R, that chain puts P as R's aunt.",
+      "as": "P Q ৰ ভনী। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ পেহী কৰে। মাতৃ হবলৈ হলে P ক R ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ পেহী কৰে। পৰীক্ষা: P Q ৰ ভনী। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ পেহী কৰে।"
     }
   },
   {
@@ -1335,26 +1335,26 @@
     },
     "options": [
       {
-        "en": "Mother",
-        "as": "মাতৃ"
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Mother",
+        "as": "মাতৃ"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A is the sister of C's father B, so A is C's aunt.",
-      "as": "A C ৰ পিতৃ B ৰ ভনী, সেয়ে A C ৰ পেহী।"
+      "en": "A is the sister of B; B is the father of C. Read from A to C, that chain puts A as C's aunt. would need Mother to stand as C's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's sister; would also have to break the chain that makes A C's aunt. Check: A is the sister of B; B is the father of C. Read from A to C, that chain puts A as C's aunt.",
+      "as": "A B ৰ ভনী। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ পেহী কৰে। মাতৃ হবলৈ হলে A ক C ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ পেহী কৰে। পৰীক্ষা: A B ৰ ভনী। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ পেহী কৰে।"
     }
   },
   {
@@ -1370,22 +1370,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Sister",
+        "as": "ভনী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X is the sister of Z's father Y, so X is Z's aunt.",
-      "as": "X Z ৰ পিতৃ Y ৰ ভনী, সেয়ে X Z ৰ পেহী।"
+      "en": "X is the sister of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's aunt. would need Mother to stand as Z's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's sister; would also have to break the chain that makes X Z's aunt. Check: X is the sister of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's aunt.",
+      "as": "X Y ৰ ভনী। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ পেহী কৰে। মাতৃ হবলৈ হলে X ক Z ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ পেহী কৰে। পৰীক্ষা: X Y ৰ ভনী। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ পেহী কৰে।"
     }
   },
   {
@@ -1415,8 +1415,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "M is the sister of O's father N, so M is O's aunt.",
-      "as": "M O ৰ পিতৃ N ৰ ভনী, সেয়ে M O ৰ পেহী।"
+      "en": "M is the sister of N; N is the father of O. Read from M to O, that chain puts M as O's aunt. would need Mother to stand as O's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's sister; would also have to break the chain that makes M O's aunt. Check: M is the sister of N; N is the father of O. Read from M to O, that chain puts M as O's aunt.",
+      "as": "M N ৰ ভনী। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ পেহী কৰে। মাতৃ হবলৈ হলে M ক O ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ পেহী কৰে। পৰীক্ষা: M N ৰ ভনী। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ পেহী কৰে।"
     }
   },
   {
@@ -1432,22 +1432,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Cousin",
+        "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Cousin",
-        "as": "সম্পৰ্কীয় ভাই-ভনী"
+        "en": "Uncle",
+        "as": "মামা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "R is the brother of P's parent Q, so R is P's uncle.",
-      "as": "R P ৰ পিতৃ Q ৰ ভাই, সেয়ে R P ৰ মামা।"
+      "en": "P is the son of Q; Q is the brother of R. Read from R to P, that chain puts R as P's uncle. would need Father to stand as P's father, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's brother; would also have to break the chain that makes R P's uncle. Check: P is the son of Q; Q is the brother of R. Read from R to P, that chain puts R as P's uncle.",
+      "as": "P Q ৰ পুত্ৰ। Q R ৰ ভাই। এই শৃংখলাই R ক P ৰ মামা কৰে। পিতৃ হবলৈ হলে R ক P ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত R ক P ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি R ক P ৰ মামা কৰে। পৰীক্ষা: P Q ৰ পুত্ৰ। Q R ৰ ভাই। এই শৃংখলাই R ক P ৰ মামা কৰে।"
     }
   },
   {
@@ -1477,8 +1477,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "C is the brother of A's parent B, so C is A's uncle.",
-      "as": "C A ৰ পিতৃ B ৰ ভাই, সেয়ে C A ৰ মামা।"
+      "en": "A is the son of B; B is the brother of C. Read from C to A, that chain puts C as A's uncle. would need Father to stand as A's father, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's brother; would also have to break the chain that makes C A's uncle. Check: A is the son of B; B is the brother of C. Read from C to A, that chain puts C as A's uncle.",
+      "as": "A B ৰ পুত্ৰ। B C ৰ ভাই। এই শৃংখলাই C ক A ৰ মামা কৰে। পিতৃ হবলৈ হলে C ক A ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত C ক A ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি C ক A ৰ মামা কৰে। পৰীক্ষা: A B ৰ পুত্ৰ। B C ৰ ভাই। এই শৃংখলাই C ক A ৰ মামা কৰে।"
     }
   },
   {
@@ -1494,22 +1494,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Uncle",
+        "as": "মামা"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Z is the brother of X's parent Y, so Z is X's uncle.",
-      "as": "Z X ৰ পিতৃ Y ৰ ভাই, সেয়ে Z X ৰ মামা।"
+      "en": "X is the son of Y; Y is the brother of Z. Read from Z to X, that chain puts Z as X's uncle. would need Father to stand as X's father, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's brother; would also have to break the chain that makes Z X's uncle. Check: X is the son of Y; Y is the brother of Z. Read from Z to X, that chain puts Z as X's uncle.",
+      "as": "X Y ৰ পুত্ৰ। Y Z ৰ ভাই। এই শৃংখলাই Z ক X ৰ মামা কৰে। পিতৃ হবলৈ হলে Z ক X ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত Z ক X ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি Z ক X ৰ মামা কৰে। পৰীক্ষা: X Y ৰ পুত্ৰ। Y Z ৰ ভাই। এই শৃংখলাই Z ক X ৰ মামা কৰে।"
     }
   },
   {
@@ -1525,22 +1525,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
-      },
-      {
         "en": "Brother",
         "as": "ভাই"
+      },
+      {
+        "en": "Uncle",
+        "as": "মামা"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "O is the brother of M's parent N, so O is M's uncle.",
-      "as": "O M ৰ পিতৃ N ৰ ভাই, সেয়ে O M ৰ মামা।"
+      "en": "M is the son of N; N is the brother of O. Read from O to M, that chain puts O as M's uncle. would need Father to stand as M's father, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's brother; would also have to break the chain that makes O M's uncle. Check: M is the son of N; N is the brother of O. Read from O to M, that chain puts O as M's uncle.",
+      "as": "M N ৰ পুত্ৰ। N O ৰ ভাই। এই শৃংখলাই O ক M ৰ মামা কৰে। পিতৃ হবলৈ হলে O ক M ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত O ক M ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি O ক M ৰ মামা কৰে। পৰীক্ষা: M N ৰ পুত্ৰ। N O ৰ ভাই। এই শৃংখলাই O ক M ৰ মামা কৰে।"
     }
   },
   {
@@ -1560,18 +1560,18 @@
         "as": "ভনী"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
-      },
-      {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
+      },
+      {
+        "en": "Aunt",
+        "as": "পেহী"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "R is the sister of P's parent Q, so R is P's aunt.",
-      "as": "R P ৰ মাতৃ Q ৰ ভনী, সেয়ে R P ৰ পেহী।"
+      "en": "P is the daughter of Q; Q is the sister of R. Read from R to P, that chain puts R as P's aunt. would need Mother to stand as P's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's sister; would also have to break the chain that makes R P's aunt. Check: P is the daughter of Q; Q is the sister of R. Read from R to P, that chain puts R as P's aunt.",
+      "as": "P Q ৰ কন্যা। Q R ৰ ভনী। এই শৃংখলাই R ক P ৰ পেহী কৰে। মাতৃ হবলৈ হলে R ক P ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত R ক P ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি R ক P ৰ পেহী কৰে। পৰীক্ষা: P Q ৰ কন্যা। Q R ৰ ভনী। এই শৃংখলাই R ক P ৰ পেহী কৰে।"
     }
   },
   {
@@ -1583,8 +1583,8 @@
     },
     "options": [
       {
-        "en": "Mother",
-        "as": "মাতৃ"
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
         "en": "Sister",
@@ -1595,14 +1595,14 @@
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Mother",
+        "as": "মাতৃ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "C is the sister of A's parent B, so C is A's aunt.",
-      "as": "C A ৰ মাতৃ B ৰ ভনী, সেয়ে C A ৰ পেহী।"
+      "en": "A is the daughter of B; B is the sister of C. Read from C to A, that chain puts C as A's aunt. would need Mother to stand as A's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's sister; would also have to break the chain that makes C A's aunt. Check: A is the daughter of B; B is the sister of C. Read from C to A, that chain puts C as A's aunt.",
+      "as": "A B ৰ কন্যা। B C ৰ ভনী। এই শৃংখলাই C ক A ৰ পেহী কৰে। মাতৃ হবলৈ হলে C ক A ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত C ক A ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি C ক A ৰ পেহী কৰে। পৰীক্ষা: A B ৰ কন্যা। B C ৰ ভনী। এই শৃংখলাই C ক A ৰ পেহী কৰে।"
     }
   },
   {
@@ -1614,12 +1614,12 @@
     },
     "options": [
       {
-        "en": "Aunt",
-        "as": "পেহী"
-      },
-      {
         "en": "Mother",
         "as": "মাতৃ"
+      },
+      {
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
         "en": "Sister",
@@ -1630,10 +1630,10 @@
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Z is the sister of X's parent Y, so Z is X's aunt.",
-      "as": "Z X ৰ মাতৃ Y ৰ ভনী, সেয়ে Z X ৰ পেহী।"
+      "en": "X is the daughter of Y; Y is the sister of Z. Read from Z to X, that chain puts Z as X's aunt. would need Mother to stand as X's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's sister; would also have to break the chain that makes Z X's aunt. Check: X is the daughter of Y; Y is the sister of Z. Read from Z to X, that chain puts Z as X's aunt.",
+      "as": "X Y ৰ কন্যা। Y Z ৰ ভনী। এই শৃংখলাই Z ক X ৰ পেহী কৰে। মাতৃ হবলৈ হলে Z ক X ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত Z ক X ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি Z ক X ৰ পেহী কৰে। পৰীক্ষা: X Y ৰ কন্যা। Y Z ৰ ভনী। এই শৃংখলাই Z ক X ৰ পেহী কৰে।"
     }
   },
   {
@@ -1645,26 +1645,26 @@
     },
     "options": [
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Sister",
+        "as": "ভনী"
       },
       {
         "en": "Mother",
         "as": "মাতৃ"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "O is the sister of M's parent N, so O is M's aunt.",
-      "as": "O M ৰ মাতৃ N ৰ ভনী, সেয়ে O M ৰ পেহী।"
+      "en": "M is the daughter of N; N is the sister of O. Read from O to M, that chain puts O as M's aunt. would need Mother to stand as M's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's sister; would also have to break the chain that makes O M's aunt. Check: M is the daughter of N; N is the sister of O. Read from O to M, that chain puts O as M's aunt.",
+      "as": "M N ৰ কন্যা। N O ৰ ভনী। এই শৃংখলাই O ক M ৰ পেহী কৰে। মাতৃ হবলৈ হলে O ক M ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত O ক M ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি O ক M ৰ পেহী কৰে। পৰীক্ষা: M N ৰ কন্যা। N O ৰ ভনী। এই শৃংখলাই O ক M ৰ পেহী কৰে।"
     }
   },
   {
@@ -1680,22 +1680,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Wife",
-        "as": "পত্নী"
+        "en": "Daughter",
+        "as": "কন্যা"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Daughter",
-        "as": "কন্যা"
+        "en": "Wife",
+        "as": "পত্নী"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Q is the son of both P and R, so R is P's wife.",
-      "as": "Q P আৰু R ৰ পুত্ৰ, সেয়ে R P ৰ পত্নী।"
+      "en": "P is the father of Q; Q is the son of R. Read from R to P, that chain puts R as P's wife. would need Mother to stand as P's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's sister; would also have to break the chain that makes R P's wife. Check: P is the father of Q; Q is the son of R. Read from R to P, that chain puts R as P's wife.",
+      "as": "P Q ৰ পিতৃ। Q R ৰ পুত্ৰ। এই শৃংখলাই R ক P ৰ পত্নী কৰে। মাতৃ হবলৈ হলে R ক P ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত R ক P ৰ ভনী কৰা একো নাই, কন্যা য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি R ক P ৰ পত্নী কৰে। পৰীক্ষা: P Q ৰ পিতৃ। Q R ৰ পুত্ৰ। এই শৃংখলাই R ক P ৰ পত্নী কৰে।"
     }
   },
   {
@@ -1707,26 +1707,26 @@
     },
     "options": [
       {
-        "en": "Mother",
-        "as": "মাতৃ"
+        "en": "Wife",
+        "as": "পত্নী"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Wife",
-        "as": "পত্নী"
+        "en": "Mother",
+        "as": "মাতৃ"
       },
       {
         "en": "Daughter",
         "as": "কন্যা"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "B is the son of both A and C, so C is A's wife.",
-      "as": "B A আৰু C ৰ পুত্ৰ, সেয়ে C A ৰ পত্নী।"
+      "en": "A is the father of B; B is the son of C. Read from C to A, that chain puts C as A's wife. would need Mother to stand as A's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's sister; would also have to break the chain that makes C A's wife. Check: A is the father of B; B is the son of C. Read from C to A, that chain puts C as A's wife.",
+      "as": "A B ৰ পিতৃ। B C ৰ পুত্ৰ। এই শৃংখলাই C ক A ৰ পত্নী কৰে। মাতৃ হবলৈ হলে C ক A ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত C ক A ৰ ভনী কৰা একো নাই, কন্যা য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি C ক A ৰ পত্নী কৰে। পৰীক্ষা: A B ৰ পিতৃ। B C ৰ পুত্ৰ। এই শৃংখলাই C ক A ৰ পত্নী কৰে।"
     }
   },
   {
@@ -1742,22 +1742,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Wife",
+        "as": "পত্নী"
       },
       {
         "en": "Daughter",
         "as": "কন্যা"
       },
       {
-        "en": "Wife",
-        "as": "পত্নী"
+        "en": "Sister",
+        "as": "ভনী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Y is the son of both X and Z, so Z is X's wife.",
-      "as": "Y X আৰু Z ৰ পুত্ৰ, সেয়ে Z X ৰ পত্নী।"
+      "en": "X is the father of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's wife. would need Mother to stand as X's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's sister; would also have to break the chain that makes Z X's wife. Check: X is the father of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's wife.",
+      "as": "X Y ৰ পিতৃ। Y Z ৰ পুত্ৰ। এই শৃংখলাই Z ক X ৰ পত্নী কৰে। মাতৃ হবলৈ হলে Z ক X ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত Z ক X ৰ ভনী কৰা একো নাই, কন্যা য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি Z ক X ৰ পত্নী কৰে। পৰীক্ষা: X Y ৰ পিতৃ। Y Z ৰ পুত্ৰ। এই শৃংখলাই Z ক X ৰ পত্নী কৰে।"
     }
   },
   {
@@ -1787,8 +1787,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "N is the son of both M and O, so O is M's wife.",
-      "as": "N M আৰু O ৰ পুত্ৰ, সেয়ে O M ৰ পত্নী।"
+      "en": "M is the father of N; N is the son of O. Read from O to M, that chain puts O as M's wife. would need Mother to stand as M's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's sister; would also have to break the chain that makes O M's wife. Check: M is the father of N; N is the son of O. Read from O to M, that chain puts O as M's wife.",
+      "as": "M N ৰ পিতৃ। N O ৰ পুত্ৰ। এই শৃংখলাই O ক M ৰ পত্নী কৰে। মাতৃ হবলৈ হলে O ক M ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত O ক M ৰ ভনী কৰা একো নাই, কন্যা য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি O ক M ৰ পত্নী কৰে। পৰীক্ষা: M N ৰ পিতৃ। N O ৰ পুত্ৰ। এই শৃংখলাই O ক M ৰ পত্নী কৰে।"
     }
   },
   {
@@ -1804,22 +1804,22 @@
         "as": "পেহী"
       },
       {
-        "en": "Mother",
-        "as": "মাতৃ"
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Grandmother",
-        "as": "আইতা"
+        "en": "Mother",
+        "as": "মাতৃ"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "P is the wife of R's father Q, so P is R's mother.",
-      "as": "P R ৰ পিতৃ Q ৰ পত্নী, সেয়ে P R ৰ মাতৃ।"
+      "en": "P is the wife of Q; Q is the father of R. Read from P to R, that chain puts P as R's mother. would need Aunt to stand as R's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's sister; would also have to break the chain that makes P R's mother. Check: P is the wife of Q; Q is the father of R. Read from P to R, that chain puts P as R's mother.",
+      "as": "P Q ৰ পত্নী। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ মাতৃ কৰে। পেহী হবলৈ হলে P ক R ৰ পেহী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভনী কৰা একো নাই, আইতা য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ মাতৃ কৰে। পৰীক্ষা: P Q ৰ পত্নী। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ মাতৃ কৰে।"
     }
   },
   {
@@ -1849,8 +1849,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A is the wife of C's father B, so A is C's mother.",
-      "as": "A C ৰ পিতৃ B ৰ পত্নী, সেয়ে A C ৰ মাতৃ।"
+      "en": "A is the wife of B; B is the father of C. Read from A to C, that chain puts A as C's mother. would need Aunt to stand as C's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's sister; would also have to break the chain that makes A C's mother. Check: A is the wife of B; B is the father of C. Read from A to C, that chain puts A as C's mother.",
+      "as": "A B ৰ পত্নী। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ মাতৃ কৰে। পেহী হবলৈ হলে A ক C ৰ পেহী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভনী কৰা একো নাই, আইতা য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ মাতৃ কৰে। পৰীক্ষা: A B ৰ পত্নী। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ মাতৃ কৰে।"
     }
   },
   {
@@ -1866,22 +1866,22 @@
         "as": "পেহী"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Mother",
+        "as": "মাতৃ"
       },
       {
         "en": "Grandmother",
         "as": "আইতা"
       },
       {
-        "en": "Mother",
-        "as": "মাতৃ"
+        "en": "Sister",
+        "as": "ভনী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X is the wife of Z's father Y, so X is Z's mother.",
-      "as": "X Z ৰ পিতৃ Y ৰ পত্নী, সেয়ে X Z ৰ মাতৃ।"
+      "en": "X is the wife of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's mother. would need Aunt to stand as Z's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's sister; would also have to break the chain that makes X Z's mother. Check: X is the wife of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's mother.",
+      "as": "X Y ৰ পত্নী। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ মাতৃ কৰে। পেহী হবলৈ হলে X ক Z ৰ পেহী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভনী কৰা একো নাই, আইতা য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ মাতৃ কৰে। পৰীক্ষা: X Y ৰ পত্নী। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ মাতৃ কৰে।"
     }
   },
   {
@@ -1897,22 +1897,22 @@
         "as": "পেহী"
       },
       {
-        "en": "Mother",
-        "as": "মাতৃ"
-      },
-      {
         "en": "Sister",
         "as": "ভনী"
+      },
+      {
+        "en": "Mother",
+        "as": "মাতৃ"
       },
       {
         "en": "Grandmother",
         "as": "আইতা"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "M is the wife of O's father N, so M is O's mother.",
-      "as": "M O ৰ পিতৃ N ৰ পত্নী, সেয়ে M O ৰ মাতৃ।"
+      "en": "M is the wife of N; N is the father of O. Read from M to O, that chain puts M as O's mother. would need Aunt to stand as O's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's sister; would also have to break the chain that makes M O's mother. Check: M is the wife of N; N is the father of O. Read from M to O, that chain puts M as O's mother.",
+      "as": "M N ৰ পত্নী। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ মাতৃ কৰে। পেহী হবলৈ হলে M ক O ৰ পেহী হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভনী কৰা একো নাই, আইতা য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ মাতৃ কৰে। পৰীক্ষা: M N ৰ পত্নী। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ মাতৃ কৰে।"
     }
   },
   {
@@ -1932,18 +1932,18 @@
         "as": "ভাই"
       },
       {
-        "en": "Father",
-        "as": "পিতৃ"
-      },
-      {
         "en": "Grandfather",
         "as": "ককাক"
+      },
+      {
+        "en": "Father",
+        "as": "পিতৃ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "P is the husband of R's mother Q, so P is R's father.",
-      "as": "P R ৰ মাতৃ Q ৰ স্বামী, সেয়ে P R ৰ পিতৃ।"
+      "en": "P is the husband of Q; Q is the mother of R. Read from P to R, that chain puts P as R's father. would need Uncle to stand as R's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's brother; would also have to break the chain that makes P R's father. Check: P is the husband of Q; Q is the mother of R. Read from P to R, that chain puts P as R's father.",
+      "as": "P Q ৰ স্বামী। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ পিতৃ কৰে। মামা হবলৈ হলে P ক R ৰ মামা হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভাই কৰা একো নাই, ককাক য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ পিতৃ কৰে। পৰীক্ষা: P Q ৰ স্বামী। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ পিতৃ কৰে।"
     }
   },
   {
@@ -1955,8 +1955,8 @@
     },
     "options": [
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Father",
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
@@ -1967,14 +1967,14 @@
         "as": "ককাক"
       },
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Uncle",
+        "as": "মামা"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A is the husband of C's mother B, so A is C's father.",
-      "as": "A C ৰ মাতৃ B ৰ স্বামী, সেয়ে A C ৰ পিতৃ।"
+      "en": "A is the husband of B; B is the mother of C. Read from A to C, that chain puts A as C's father. would need Uncle to stand as C's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's brother; would also have to break the chain that makes A C's father. Check: A is the husband of B; B is the mother of C. Read from A to C, that chain puts A as C's father.",
+      "as": "A B ৰ স্বামী। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ পিতৃ কৰে। মামা হবলৈ হলে A ক C ৰ মামা হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভাই কৰা একো নাই, ককাক য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ পিতৃ কৰে। পৰীক্ষা: A B ৰ স্বামী। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ পিতৃ কৰে।"
     }
   },
   {
@@ -1986,12 +1986,12 @@
     },
     "options": [
       {
-        "en": "Father",
-        "as": "পিতৃ"
-      },
-      {
         "en": "Uncle",
         "as": "মামা"
+      },
+      {
+        "en": "Father",
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
@@ -2002,10 +2002,10 @@
         "as": "ককাক"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "X is the husband of Z's mother Y, so X is Z's father.",
-      "as": "X Z ৰ মাতৃ Y ৰ স্বামী, সেয়ে X Z ৰ পিতৃ।"
+      "en": "X is the husband of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's father. would need Uncle to stand as Z's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's brother; would also have to break the chain that makes X Z's father. Check: X is the husband of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's father.",
+      "as": "X Y ৰ স্বামী। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ পিতৃ কৰে। মামা হবলৈ হলে X ক Z ৰ মামা হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভাই কৰা একো নাই, ককাক য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ পিতৃ কৰে। পৰীক্ষা: X Y ৰ স্বামী। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ পিতৃ কৰে।"
     }
   },
   {
@@ -2017,26 +2017,26 @@
     },
     "options": [
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Brother",
+        "as": "ভাই"
       },
       {
         "en": "Uncle",
         "as": "মামা"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Father",
+        "as": "পিতৃ"
       },
       {
         "en": "Grandfather",
         "as": "ককাক"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "M is the husband of O's mother N, so M is O's father.",
-      "as": "M O ৰ মাতৃ N ৰ স্বামী, সেয়ে M O ৰ পিতৃ।"
+      "en": "M is the husband of N; N is the mother of O. Read from M to O, that chain puts M as O's father. would need Uncle to stand as O's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's brother; would also have to break the chain that makes M O's father. Check: M is the husband of N; N is the mother of O. Read from M to O, that chain puts M as O's father.",
+      "as": "M N ৰ স্বামী। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ পিতৃ কৰে। মামা হবলৈ হলে M ক O ৰ মামা হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভাই কৰা একো নাই, ককাক য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ পিতৃ কৰে। পৰীক্ষা: M N ৰ স্বামী। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ পিতৃ কৰে।"
     }
   },
   {
@@ -2052,22 +2052,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Cousin",
+        "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Cousin",
-        "as": "সম্পৰ্কীয় ভাই-ভনী"
+        "en": "Uncle",
+        "as": "মামা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "P is the brother of R's father Q, so P is R's uncle.",
-      "as": "P R ৰ পিতৃ Q ৰ ভাই, সেয়ে P R ৰ মামা।"
+      "en": "P is the brother of Q; Q is the father of R. Read from P to R, that chain puts P as R's uncle. would need Father to stand as R's father, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's brother; would also have to break the chain that makes P R's uncle. Check: P is the brother of Q; Q is the father of R. Read from P to R, that chain puts P as R's uncle.",
+      "as": "P Q ৰ ভাই। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ মামা কৰে। পিতৃ হবলৈ হলে P ক R ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ মামা কৰে। পৰীক্ষা: P Q ৰ ভাই। Q R ৰ পিতৃ। এই শৃংখলাই P ক R ৰ মামা কৰে।"
     }
   },
   {
@@ -2079,26 +2079,26 @@
     },
     "options": [
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Uncle",
+        "as": "মামা"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Father",
+        "as": "পিতৃ"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A is the brother of C's father B, so A is C's uncle.",
-      "as": "A C ৰ পিতৃ B ৰ ভাই, সেয়ে A C ৰ মামা।"
+      "en": "A is the brother of B; B is the father of C. Read from A to C, that chain puts A as C's uncle. would need Father to stand as C's father, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's brother; would also have to break the chain that makes A C's uncle. Check: A is the brother of B; B is the father of C. Read from A to C, that chain puts A as C's uncle.",
+      "as": "A B ৰ ভাই। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ মামা কৰে। পিতৃ হবলৈ হলে A ক C ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ মামা কৰে। পৰীক্ষা: A B ৰ ভাই। B C ৰ পিতৃ। এই শৃংখলাই A ক C ৰ মামা কৰে।"
     }
   },
   {
@@ -2114,22 +2114,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Uncle",
+        "as": "মামা"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X is the brother of Z's father Y, so X is Z's uncle.",
-      "as": "X Z ৰ পিতৃ Y ৰ ভাই, সেয়ে X Z ৰ মামা।"
+      "en": "X is the brother of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's uncle. would need Father to stand as Z's father, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's brother; would also have to break the chain that makes X Z's uncle. Check: X is the brother of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's uncle.",
+      "as": "X Y ৰ ভাই। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ মামা কৰে। পিতৃ হবলৈ হলে X ক Z ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ মামা কৰে। পৰীক্ষা: X Y ৰ ভাই। Y Z ৰ পিতৃ। এই শৃংখলাই X ক Z ৰ মামা কৰে।"
     }
   },
   {
@@ -2159,8 +2159,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "M is the brother of O's father N, so M is O's uncle.",
-      "as": "M O ৰ পিতৃ N ৰ ভাই, সেয়ে M O ৰ মামা।"
+      "en": "M is the brother of N; N is the father of O. Read from M to O, that chain puts M as O's uncle. would need Father to stand as O's father, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's brother; would also have to break the chain that makes M O's uncle. Check: M is the brother of N; N is the father of O. Read from M to O, that chain puts M as O's uncle.",
+      "as": "M N ৰ ভাই। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ মামা কৰে। পিতৃ হবলৈ হলে M ক O ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভাই য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভাই কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ মামা কৰে। পৰীক্ষা: M N ৰ ভাই। N O ৰ পিতৃ। এই শৃংখলাই M ক O ৰ মামা কৰে।"
     }
   },
   {
@@ -2176,22 +2176,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Cousin",
+        "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Cousin",
-        "as": "সম্পৰ্কীয় ভাই-ভনী"
+        "en": "Aunt",
+        "as": "পেহী"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "P is the sister of R's mother Q, so P is R's aunt.",
-      "as": "P R ৰ মাতৃ Q ৰ ভনী, সেয়ে P R ৰ পেহী।"
+      "en": "P is the sister of Q; Q is the mother of R. Read from P to R, that chain puts P as R's aunt. would need Mother to stand as R's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's sister; would also have to break the chain that makes P R's aunt. Check: P is the sister of Q; Q is the mother of R. Read from P to R, that chain puts P as R's aunt.",
+      "as": "P Q ৰ ভনী। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ পেহী কৰে। মাতৃ হবলৈ হলে P ক R ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত P ক R ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি P ক R ৰ পেহী কৰে। পৰীক্ষা: P Q ৰ ভনী। Q R ৰ মাতৃ। এই শৃংখলাই P ক R ৰ পেহী কৰে।"
     }
   },
   {
@@ -2221,8 +2221,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A is the sister of C's mother B, so A is C's aunt.",
-      "as": "A C ৰ মাতৃ B ৰ ভনী, সেয়ে A C ৰ পেহী।"
+      "en": "A is the sister of B; B is the mother of C. Read from A to C, that chain puts A as C's aunt. would need Mother to stand as C's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's sister; would also have to break the chain that makes A C's aunt. Check: A is the sister of B; B is the mother of C. Read from A to C, that chain puts A as C's aunt.",
+      "as": "A B ৰ ভনী। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ পেহী কৰে। মাতৃ হবলৈ হলে A ক C ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত A ক C ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি A ক C ৰ পেহী কৰে। পৰীক্ষা: A B ৰ ভনী। B C ৰ মাতৃ। এই শৃংখলাই A ক C ৰ পেহী কৰে।"
     }
   },
   {
@@ -2238,22 +2238,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
+        "en": "Sister",
+        "as": "ভনী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "X is the sister of Z's mother Y, so X is Z's aunt.",
-      "as": "X Z ৰ মাতৃ Y ৰ ভনী, সেয়ে X Z ৰ পেহী।"
+      "en": "X is the sister of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's aunt. would need Mother to stand as Z's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's sister; would also have to break the chain that makes X Z's aunt. Check: X is the sister of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's aunt.",
+      "as": "X Y ৰ ভনী। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ পেহী কৰে। মাতৃ হবলৈ হলে X ক Z ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত X ক Z ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি X ক Z ৰ পেহী কৰে। পৰীক্ষা: X Y ৰ ভনী। Y Z ৰ মাতৃ। এই শৃংখলাই X ক Z ৰ পেহী কৰে।"
     }
   },
   {
@@ -2269,22 +2269,22 @@
         "as": "মাতৃ"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী"
-      },
-      {
         "en": "Sister",
         "as": "ভনী"
+      },
+      {
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
         "en": "Cousin",
         "as": "সম্পৰ্কীয় ভাই-ভনী"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "M is the sister of O's mother N, so M is O's aunt.",
-      "as": "M O ৰ মাতৃ N ৰ ভনী, সেয়ে M O ৰ পেহী।"
+      "en": "M is the sister of N; N is the mother of O. Read from M to O, that chain puts M as O's aunt. would need Mother to stand as O's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's sister; would also have to break the chain that makes M O's aunt. Check: M is the sister of N; N is the mother of O. Read from M to O, that chain puts M as O's aunt.",
+      "as": "M N ৰ ভনী। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ পেহী কৰে। মাতৃ হবলৈ হলে M ক O ৰ মাতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, ভনী য়ো নমিলে, কাৰণ শৃংখলাত M ক O ৰ ভনী কৰা একো নাই, সম্পৰ্কীয় ভাই-ভনী য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি M ক O ৰ পেহী কৰে। পৰীক্ষা: M N ৰ ভনী। N O ৰ মাতৃ। এই শৃংখলাই M ক O ৰ পেহী কৰে।"
     }
   },
   {
@@ -2304,18 +2304,18 @@
         "as": "মামা"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
-      },
-      {
         "en": "Brother",
         "as": "ভাই"
+      },
+      {
+        "en": "Grandfather",
+        "as": "ককাক"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "R is the father of P's mother Q, so R is P's grandfather.",
-      "as": "R P ৰ মাতৃ Q ৰ পিতৃ, সেয়ে R P ৰ ককাক।"
+      "en": "P is the son of Q; Q is the daughter of R; R is the father of Q. Read from R to P, that chain puts R as P's grandfather. would need Father to stand as P's father, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's uncle; would also have to break the chain that makes R P's grandfather. Check: P is the son of Q; Q is the daughter of R; R is the father of Q. Read from R to P, that chain puts R as P's grandfather.",
+      "as": "P Q ৰ পুত্ৰ। Q R ৰ কন্যা। R Q ৰ পিতৃ। এই শৃংখলাই R ক P ৰ ককাক কৰে। পিতৃ হবলৈ হলে R ক P ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত R ক P ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি R ক P ৰ ককাক কৰে। পৰীক্ষা: P Q ৰ পুত্ৰ। Q R ৰ কন্যা। R Q ৰ পিতৃ। এই শৃংখলাই R ক P ৰ ককাক কৰে।"
     }
   },
   {
@@ -2327,8 +2327,8 @@
     },
     "options": [
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Uncle",
@@ -2339,14 +2339,14 @@
         "as": "ভাই"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
+        "en": "Father",
+        "as": "পিতৃ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "C is the father of A's mother B, so C is A's grandfather.",
-      "as": "C A ৰ মাতৃ B ৰ পিতৃ, সেয়ে C A ৰ ককাক।"
+      "en": "A is the son of B; B is the daughter of C; C is the father of B. Read from C to A, that chain puts C as A's grandfather. would need Father to stand as A's father, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's uncle; would also have to break the chain that makes C A's grandfather. Check: A is the son of B; B is the daughter of C; C is the father of B. Read from C to A, that chain puts C as A's grandfather.",
+      "as": "A B ৰ পুত্ৰ। B C ৰ কন্যা। C B ৰ পিতৃ। এই শৃংখলাই C ক A ৰ ককাক কৰে। পিতৃ হবলৈ হলে C ক A ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত C ক A ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি C ক A ৰ ককাক কৰে। পৰীক্ষা: A B ৰ পুত্ৰ। B C ৰ কন্যা। C B ৰ পিতৃ। এই শৃংখলাই C ক A ৰ ককাক কৰে।"
     }
   },
   {
@@ -2355,68 +2355,6 @@
     "q": {
       "en": "X is the son of Y. Y is the daughter of Z. Z is the father of Y. How is Z related to X?",
       "as": "X Y ৰ পুত্ৰ। Y Z ৰ কন্যা। Z Y ৰ পিতৃ। Z, X ৰ কেনে হয়?"
-    },
-    "options": [
-      {
-        "en": "Grandfather",
-        "as": "ককাক"
-      },
-      {
-        "en": "Father",
-        "as": "পিতৃ"
-      },
-      {
-        "en": "Uncle",
-        "as": "মামা"
-      },
-      {
-        "en": "Brother",
-        "as": "ভাই"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Z is the father of X's mother Y, so Z is X's grandfather.",
-      "as": "Z X ৰ মাতৃ Y ৰ পিতৃ, সেয়ে Z X ৰ ককাক।"
-    }
-  },
-  {
-    "id": "vr-blood-relations-072",
-    "leaf": "blood-relations",
-    "q": {
-      "en": "M is the son of N. N is the daughter of O. O is the father of N. How is O related to M?",
-      "as": "M N ৰ পুত্ৰ। N O ৰ কন্যা। O N ৰ পিতৃ। O, M ৰ কেনে হয়?"
-    },
-    "options": [
-      {
-        "en": "Grandfather",
-        "as": "ককাক"
-      },
-      {
-        "en": "Father",
-        "as": "পিতৃ"
-      },
-      {
-        "en": "Uncle",
-        "as": "মামা"
-      },
-      {
-        "en": "Brother",
-        "as": "ভাই"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "O is the father of M's mother N, so O is M's grandfather.",
-      "as": "O M ৰ মাতৃ N ৰ পিতৃ, সেয়ে O M ৰ ককাক।"
-    }
-  },
-  {
-    "id": "vr-blood-relations-073",
-    "leaf": "blood-relations",
-    "q": {
-      "en": "P is the daughter of Q. Q is the son of R. How is R related to P?",
-      "as": "P Q ৰ কন্যা। Q R ৰ পুত্ৰ। R, P ৰ কেনে হয়?"
     },
     "options": [
       {
@@ -2438,25 +2376,25 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "R is the father of P's father Q, so R is P's grandfather.",
-      "as": "R P ৰ পিতৃ Q ৰ পিতৃ, সেয়ে R P ৰ ককাক।"
+      "en": "X is the son of Y; Y is the daughter of Z; Z is the father of Y. Read from Z to X, that chain puts Z as X's grandfather. would need Father to stand as X's father, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's uncle; would also have to break the chain that makes Z X's grandfather. Check: X is the son of Y; Y is the daughter of Z; Z is the father of Y. Read from Z to X, that chain puts Z as X's grandfather.",
+      "as": "X Y ৰ পুত্ৰ। Y Z ৰ কন্যা। Z Y ৰ পিতৃ। এই শৃংখলাই Z ক X ৰ ককাক কৰে। পিতৃ হবলৈ হলে Z ক X ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত Z ক X ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি Z ক X ৰ ককাক কৰে। পৰীক্ষা: X Y ৰ পুত্ৰ। Y Z ৰ কন্যা। Z Y ৰ পিতৃ। এই শৃংখলাই Z ক X ৰ ককাক কৰে।"
     }
   },
   {
-    "id": "vr-blood-relations-074",
+    "id": "vr-blood-relations-072",
     "leaf": "blood-relations",
     "q": {
-      "en": "A is the daughter of B. B is the son of C. How is C related to A?",
-      "as": "A B ৰ কন্যা। B C ৰ পুত্ৰ। C, A ৰ কেনে হয়?"
+      "en": "M is the son of N. N is the daughter of O. O is the father of N. How is O related to M?",
+      "as": "M N ৰ পুত্ৰ। N O ৰ কন্যা। O N ৰ পিতৃ। O, M ৰ কেনে হয়?"
     },
     "options": [
       {
-        "en": "Father",
-        "as": "পিতৃ"
-      },
-      {
         "en": "Uncle",
         "as": "মামা"
+      },
+      {
+        "en": "Father",
+        "as": "পিতৃ"
       },
       {
         "en": "Grandfather",
@@ -2469,8 +2407,70 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "C is the father of A's father B, so C is A's grandfather.",
-      "as": "C A ৰ পিতৃ B ৰ পিতৃ, সেয়ে C A ৰ ককাক।"
+      "en": "M is the son of N; N is the daughter of O; O is the father of N. Read from O to M, that chain puts O as M's grandfather. would need Father to stand as M's father, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's uncle; would also have to break the chain that makes O M's grandfather. Check: M is the son of N; N is the daughter of O; O is the father of N. Read from O to M, that chain puts O as M's grandfather.",
+      "as": "M N ৰ পুত্ৰ। N O ৰ কন্যা। O N ৰ পিতৃ। এই শৃংখলাই O ক M ৰ ককাক কৰে। পিতৃ হবলৈ হলে O ক M ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত O ক M ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি O ক M ৰ ককাক কৰে। পৰীক্ষা: M N ৰ পুত্ৰ। N O ৰ কন্যা। O N ৰ পিতৃ। এই শৃংখলাই O ক M ৰ ককাক কৰে।"
+    }
+  },
+  {
+    "id": "vr-blood-relations-073",
+    "leaf": "blood-relations",
+    "q": {
+      "en": "P is the daughter of Q. Q is the son of R. How is R related to P?",
+      "as": "P Q ৰ কন্যা। Q R ৰ পুত্ৰ। R, P ৰ কেনে হয়?"
+    },
+    "options": [
+      {
+        "en": "Father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "Brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "Uncle",
+        "as": "মামা"
+      },
+      {
+        "en": "Grandfather",
+        "as": "ককাক"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "P is the daughter of Q; Q is the son of R. Read from R to P, that chain puts R as P's grandfather. would need Father to stand as P's father, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's uncle; would also have to break the chain that makes R P's grandfather. Check: P is the daughter of Q; Q is the son of R. Read from R to P, that chain puts R as P's grandfather.",
+      "as": "P Q ৰ কন্যা। Q R ৰ পুত্ৰ। এই শৃংখলাই R ক P ৰ ককাক কৰে। পিতৃ হবলৈ হলে R ক P ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত R ক P ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি R ক P ৰ ককাক কৰে। পৰীক্ষা: P Q ৰ কন্যা। Q R ৰ পুত্ৰ। এই শৃংখলাই R ক P ৰ ককাক কৰে।"
+    }
+  },
+  {
+    "id": "vr-blood-relations-074",
+    "leaf": "blood-relations",
+    "q": {
+      "en": "A is the daughter of B. B is the son of C. How is C related to A?",
+      "as": "A B ৰ কন্যা। B C ৰ পুত্ৰ। C, A ৰ কেনে হয়?"
+    },
+    "options": [
+      {
+        "en": "Grandfather",
+        "as": "ককাক"
+      },
+      {
+        "en": "Uncle",
+        "as": "মামা"
+      },
+      {
+        "en": "Father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "Brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A is the daughter of B; B is the son of C. Read from C to A, that chain puts C as A's grandfather. would need Father to stand as A's father, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's uncle; would also have to break the chain that makes C A's grandfather. Check: A is the daughter of B; B is the son of C. Read from C to A, that chain puts C as A's grandfather.",
+      "as": "A B ৰ কন্যা। B C ৰ পুত্ৰ। এই শৃংখলাই C ক A ৰ ককাক কৰে। পিতৃ হবলৈ হলে C ক A ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত C ক A ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি C ক A ৰ ককাক কৰে। পৰীক্ষা: A B ৰ কন্যা। B C ৰ পুত্ৰ। এই শৃংখলাই C ক A ৰ ককাক কৰে।"
     }
   },
   {
@@ -2486,22 +2486,22 @@
         "as": "পিতৃ"
       },
       {
-        "en": "Uncle",
-        "as": "মামা"
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
+        "en": "Uncle",
+        "as": "মামা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Z is the father of X's father Y, so Z is X's grandfather.",
-      "as": "Z X ৰ পিতৃ Y ৰ পিতৃ, সেয়ে Z X ৰ ককাক।"
+      "en": "X is the daughter of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's grandfather. would need Father to stand as X's father, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's uncle; would also have to break the chain that makes Z X's grandfather. Check: X is the daughter of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's grandfather.",
+      "as": "X Y ৰ কন্যা। Y Z ৰ পুত্ৰ। এই শৃংখলাই Z ক X ৰ ককাক কৰে। পিতৃ হবলৈ হলে Z ক X ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত Z ক X ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি Z ক X ৰ ককাক কৰে। পৰীক্ষা: X Y ৰ কন্যা। Y Z ৰ পুত্ৰ। এই শৃংখলাই Z ক X ৰ ককাক কৰে।"
     }
   },
   {
@@ -2531,8 +2531,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "O is the father of M's father N, so O is M's grandfather.",
-      "as": "O M ৰ পিতৃ N ৰ পিতৃ, সেয়ে O M ৰ ককাক।"
+      "en": "M is the daughter of N; N is the son of O. Read from O to M, that chain puts O as M's grandfather. would need Father to stand as M's father, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's uncle; would also have to break the chain that makes O M's grandfather. Check: M is the daughter of N; N is the son of O. Read from O to M, that chain puts O as M's grandfather.",
+      "as": "M N ৰ কন্যা। N O ৰ পুত্ৰ। এই শৃংখলাই O ক M ৰ ককাক কৰে। পিতৃ হবলৈ হলে O ক M ৰ পিতৃ হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, মামা য়ো নমিলে, কাৰণ শৃংখলাত O ক M ৰ মামা কৰা একো নাই, ভাই য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি O ক M ৰ ককাক কৰে। পৰীক্ষা: M N ৰ কন্যা। N O ৰ পুত্ৰ। এই শৃংখলাই O ক M ৰ ককাক কৰে।"
     }
   },
   {
@@ -2548,22 +2548,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Husband",
-        "as": "স্বামী"
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Father",
         "as": "পিতৃ"
       },
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
+        "en": "Husband",
+        "as": "স্বামী"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "R and P are the parents of Q, so R is P's husband.",
-      "as": "R আৰু P Q ৰ পিতৃ-মাতৃ, সেয়ে R P ৰ স্বামী।"
+      "en": "P is the mother of Q; Q is the son of R; R is the father of Q. Read from R to P, that chain puts R as P's husband. would need Brother to stand as P's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's father; would also have to break the chain that makes R P's husband. Check: P is the mother of Q; Q is the son of R; R is the father of Q. Read from R to P, that chain puts R as P's husband.",
+      "as": "P Q ৰ মাতৃ। Q R ৰ পুত্ৰ। R Q ৰ পিতৃ। এই শৃংখলাই R ক P ৰ স্বামী কৰে। ভাই হবলৈ হলে R ক P ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পিতৃ য়ো নমিলে, কাৰণ শৃংখলাত R ক P ৰ পিতৃ কৰা একো নাই, পুত্ৰ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি R ক P ৰ স্বামী কৰে। পৰীক্ষা: P Q ৰ মাতৃ। Q R ৰ পুত্ৰ। R Q ৰ পিতৃ। এই শৃংখলাই R ক P ৰ স্বামী কৰে।"
     }
   },
   {
@@ -2593,8 +2593,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "C and A are the parents of B, so C is A's husband.",
-      "as": "C আৰু A B ৰ পিতৃ-মাতৃ, সেয়ে C A ৰ স্বামী।"
+      "en": "A is the mother of B; B is the son of C; C is the father of B. Read from C to A, that chain puts C as A's husband. would need Brother to stand as A's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's father; would also have to break the chain that makes C A's husband. Check: A is the mother of B; B is the son of C; C is the father of B. Read from C to A, that chain puts C as A's husband.",
+      "as": "A B ৰ মাতৃ। B C ৰ পুত্ৰ। C B ৰ পিতৃ। এই শৃংখলাই C ক A ৰ স্বামী কৰে। ভাই হবলৈ হলে C ক A ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পিতৃ য়ো নমিলে, কাৰণ শৃংখলাত C ক A ৰ পিতৃ কৰা একো নাই, পুত্ৰ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি C ক A ৰ স্বামী কৰে। পৰীক্ষা: A B ৰ মাতৃ। B C ৰ পুত্ৰ। C B ৰ পিতৃ। এই শৃংখলাই C ক A ৰ স্বামী কৰে।"
     }
   },
   {
@@ -2610,22 +2610,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Husband",
+        "as": "স্বামী"
       },
       {
         "en": "Son",
         "as": "পুত্ৰ"
       },
       {
-        "en": "Husband",
-        "as": "স্বামী"
+        "en": "Father",
+        "as": "পিতৃ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Z and X are the parents of Y, so Z is X's husband.",
-      "as": "Z আৰু X Y ৰ পিতৃ-মাতৃ, সেয়ে Z X ৰ স্বামী।"
+      "en": "X is the mother of Y; Y is the son of Z; Z is the father of Y. Read from Z to X, that chain puts Z as X's husband. would need Brother to stand as X's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's father; would also have to break the chain that makes Z X's husband. Check: X is the mother of Y; Y is the son of Z; Z is the father of Y. Read from Z to X, that chain puts Z as X's husband.",
+      "as": "X Y ৰ মাতৃ। Y Z ৰ পুত্ৰ। Z Y ৰ পিতৃ। এই শৃংখলাই Z ক X ৰ স্বামী কৰে। ভাই হবলৈ হলে Z ক X ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পিতৃ য়ো নমিলে, কাৰণ শৃংখলাত Z ক X ৰ পিতৃ কৰা একো নাই, পুত্ৰ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি Z ক X ৰ স্বামী কৰে। পৰীক্ষা: X Y ৰ মাতৃ। Y Z ৰ পুত্ৰ। Z Y ৰ পিতৃ। এই শৃংখলাই Z ক X ৰ স্বামী কৰে।"
     }
   },
   {
@@ -2641,22 +2641,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Husband",
-        "as": "স্বামী"
-      },
-      {
         "en": "Father",
         "as": "পিতৃ"
+      },
+      {
+        "en": "Husband",
+        "as": "স্বামী"
       },
       {
         "en": "Son",
         "as": "পুত্ৰ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "O and M are the parents of N, so O is M's husband.",
-      "as": "O আৰু M N ৰ পিতৃ-মাতৃ, সেয়ে O M ৰ স্বামী।"
+      "en": "M is the mother of N; N is the son of O; O is the father of N. Read from O to M, that chain puts O as M's husband. would need Brother to stand as M's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's father; would also have to break the chain that makes O M's husband. Check: M is the mother of N; N is the son of O; O is the father of N. Read from O to M, that chain puts O as M's husband.",
+      "as": "M N ৰ মাতৃ। N O ৰ পুত্ৰ। O N ৰ পিতৃ। এই শৃংখলাই O ক M ৰ স্বামী কৰে। ভাই হবলৈ হলে O ক M ৰ ভাই হব লাগিলহেঁতেন, যিটো শৃংখলাই নিদিয়ে, পিতৃ য়ো নমিলে, কাৰণ শৃংখলাত O ক M ৰ পিতৃ কৰা একো নাই, পুত্ৰ য়ে শৃংখলাটো ভাঙিব লাগিলহেঁতেন, যি O ক M ৰ স্বামী কৰে। পৰীক্ষা: M N ৰ মাতৃ। N O ৰ পুত্ৰ। O N ৰ পিতৃ। এই শৃংখলাই O ক M ৰ স্বামী কৰে।"
     }
   }
 ]
