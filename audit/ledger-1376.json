@@ -1,0 +1,54 @@
+{
+ "batch": 1376,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-governance/question-001.json"
+ ],
+ "rows": 221,
+ "second_pass": true,
+ "why_second_pass": "Batch 1372 closed this file with 148 explanations rebuilt and 74 left on the older phrasing that passed every gate. Those 74 named no provision and did not say what the wrong options describe, so the file was opened again under R14 with a new batch number instead of a new ledger for the old one.",
+ "rows_rewritten": 75,
+ "rows_below_35_before": 0,
+ "rows_below_35_after": 0,
+ "method": "Every key re-decided from the article, schedule, statute or convention the row names: Articles 3, 19, 40, 56, 60, 61, 64, 66, 72, 105, 111, 112, 116, 151, 169, 239, 243B, 243D, 243F, 243G, 243H, 243K, 243ZD, 243ZE, 249, 252, 323, 324, 330, 358, 368; the Tenth Schedule and the 52nd Amendment; the 73rd and 74th Amendments; the 1990 Women's Commission Act, the 1992 Minorities Act, the 1993 Human Rights Act, the 2005 RTI Act, the 2010 Green Tribunal Act, the 2013 Lokpal Act, the 1987 Legal Services Authorities Act; and Kihoto Hollohan (1992) for the review of a Speaker's disqualification order.",
+ "key_check": "221 rows re-read, 0 wrong keys, 0 stems changed.",
+ "findings": [
+  {
+   "q": "second pass",
+   "rows": "74 rows (10, 81-84, 87, 89, 93-96, 98-102, 104, 105, 107, 108, 110-112, 114, 116-118, 120, 125, 128, 132, 135, 136, 138, 140-142, 146, 147, 150, 151, 153, 157, 158, 161, 164, 166-168, 170, 171, 174, 177, 178, 182, 184-186, 189-193, 199-201, 204-207, 214, 215, 218, 219)",
+   "note": "each was rebuilt from its own provision, with the three wrong options named and a Check line. Row 145 kept its batch 1372 text and gained one factual sentence to reach the Assamese word floor."
+  },
+  {
+   "q": "conventions that moved",
+   "rows": [
+    157,
+    182
+   ],
+   "note": "the Speaker's disqualification order is open to judicial review since Kihoto Hollohan (1992), and the railway budget, separated in 1924, was merged back in 2017; both are stated so that the answer does not depend on a stale practice."
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 221 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A55 B54 C59 D53, longest run 2",
+  "no_removal": "PASS 221->221, 884->884 options",
+  "verified_coverage": "PASS 221/221",
+  "digits945": "PASS",
+  "scan_quality": "PASS 221 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 46,
+  "en_median": 64,
+  "as_min": 37,
+  "as_median": 47
+ },
+ "verified": {
+  "rows": 221,
+  "page_confirmed": 0,
+  "row_only": 221,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ }
+}

@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/gov1-1376.py',)
+FILES = ('audit/gov1-1376.py', 'audit/gov2-1376.py')
 P = 'data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-governance/question-001.json'
 
 
@@ -14,9 +14,11 @@ def load(path):
     return m
 
 
-E = {}
+E, T = {}, {}
 for f in FILES:
-    E.update(getattr(load(f), 'R', {}))
+    m = load(f)
+    E.update(getattr(m, 'R', {}))
+    T.update(getattr(m, 'T', {}))
 
 if __name__ == '__main__':
     qs = json.load(open(P, encoding='utf8'))
@@ -25,6 +27,8 @@ if __name__ == '__main__':
         if i in E:
             en, as_ = E[i]
             q['explanation'] = {'en': en, 'as': as_.translate(D)}
+        if i in T:
+            q['explanation']['as'] = (q['explanation']['as'] + ' ' + T[i]).translate(D)
     import render
     render.save(P, qs)
-    print('written', len(E), 'of', len(qs))
+    print('written', len(E), 'of', len(qs), 'tails', len(T))

@@ -64,5 +64,7 @@
  "clause_audit": {
   "distinct_wrong_choice_clauses": 221,
   "generic_clauses_left": 0
- }
+ },
+ "superseded_by": "audit/ledger-1376.json",
+ "superseded_reason": "batch 1376 re-opened the same file under R14 for the 74 rows left on the older phrasing; one ledger per file, so this one records the first pass only."
 }
