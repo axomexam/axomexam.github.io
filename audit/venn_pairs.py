@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Pair data for the venn pair rows: relation of each pair and its Assamese name."""
+INSIDE = [
+    ('Roses', 'Flowers', 'গোলাপ', 'ফুল'),
+    ('Sparrows', 'Birds', 'চৰাই-জাতি', 'চৰাই'),
+    ('Copper', 'Metals', 'তাম', 'ধাতু'),
+    ('Whales', 'Mammals', 'তিমি', 'স্তন্যপায়ী'),
+    ('Mangoes', 'Fruits', 'আম', 'ফল'),
+    ('Novels', 'Books', 'উপন্যাস', 'কিতাপ'),
+    ('Squares', 'Rectangles', 'বৰ্গ', 'আয়ত'),
+    ('Carpenters', 'Workers', 'বাঢ়ৈ', 'কৰ্মী'),
+    ('Apples', 'Fruits', 'আপেল', 'ফল'),
+    ('Cats', 'Animals', 'মেকুৰী', 'প্ৰাণী'),
+    ('Lotus', 'Flowers', 'পদুম', 'ফুল'),
+]
+OVERLAP = [
+    ('Teachers', 'Women', 'শিক্ষক', 'মহিলা'),
+    ('Doctors', 'Men', 'চিকিৎসক', 'পুৰুষ'),
+    ('Singers', 'Actors', 'গায়ক', 'অভিনেতা'),
+    ('Artists', 'Musicians', 'শিল্পী', 'সংগীতজ্ঞ'),
+    ('Engineers', 'Fathers', 'অভিযন্তা', 'পিতৃ'),
+    ('Players', 'Students', 'খেলুৱৈ', 'ছাত্ৰ'),
+    ('Poets', 'Politicians', 'কবি', 'ৰাজনীতিবিদ'),
+    ('Writers', 'Men', 'লেখক', 'পুৰুষ'),
+    ('Farmers', 'Landowners', 'কৃষক', 'ভূমি-মালিক'),
+    ('Nurses', 'Mothers', 'নাৰ্ছ', 'মাতৃ'),
+    ('Soldiers', 'Sportsmen', 'সৈনিক', 'ক্ৰীড়াবিদ'),
+    ('Scientists', 'Authors', 'বিজ্ঞানী', 'লেখক'),
+    ('Graduates', 'Cricketers', 'স্নাতক', 'ক্ৰিকেটাৰ'),
+]
+SEPARATE = [
+    ('Day', 'Night', 'দিন', 'ৰাতি'),
+    ('Odd numbers', 'Even numbers', 'অযুগ্ম সংখ্যা', 'যুগ্ম সংখ্যা'),
+    ('Silver', 'Gold', 'ৰূপ', 'সোণ'),
+    ('Trains', 'Aeroplanes', 'ৰে‌ল', 'বিমান'),
+    ('Tables', 'Chairs', 'মেজ', 'চকী'),
+    ('Rivers', 'Mountains', 'নদী', 'পৰ্বত'),
+    ('Cats', 'Dogs', 'মেকুৰী', 'কুকুৰ'),
+    ('Men', 'Women', 'পুৰুষ', 'মহিলা'),
+    ('Trees', 'Rocks', 'গছ', 'শিল'),
+    ('Buses', 'Ships', 'বাছ', 'জাহাজ'),
+    ('Fruits', 'Vegetables', 'ফল', 'পাচলি'),
+    ('Living', 'Non-living', 'জীৱ', 'নিৰ্জীৱ'),
+    ('Land animals', 'Water animals', 'স্থলচৰ প্ৰাণী', 'জলচৰ প্ৰাণী'),
+    ('Winter', 'Summer', 'শীত', 'গ্ৰীষ্ম'),
+    ('Cats', 'Horses', 'মেকুৰী', 'ঘোঁৰা'),
+]

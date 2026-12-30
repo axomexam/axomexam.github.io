@@ -1,0 +1,1256 @@
+{
+ "batch": 1346,
+ "file": "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/venn-diagrams/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Thirty-eight pair rows were broken: the pair to be classified was printed in the stem and all four options belonged to the same relation, so the stem now asks only for the relation and the three wrong options are pairs that need a different arrangement. The other forty-two rows are arrangement rows and each is explained from the class diagram of its own classes.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Two classes are named, Roses and Flowers. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "One circle completely inside the other",
+   "rule": "Every rose is a flower and flowers exist beyond roses, so the circle of roses lies completely inside the circle of flowers. Touching circles would share one member only, separate circles would deny that every rose is a flower, and overlapping circles would allow a rose outside flowers. Check: Every rose is a flower and flowers exist beyond roses, so the circle of roses lies completely inside the circle of flowers.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Day and Night",
+   "rule": "No member of Day is a member of Night, so the two classes need separate circles that do not touch. In the same set the Carpenters and Workers pair needs one circle inside the other; the Roses and Flowers pair needs one circle inside the other; the Engineers and Fathers pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Day is a member of Night, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Whales and Mammals",
+   "rule": "Every member of Whales is a member of Mammals, so the circle of Whales lies completely inside the circle of Mammals. In the same set the Doctors and Men pair needs partly overlapping circles; the Poets and Politicians pair needs partly overlapping circles; the Buses and Ships pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Whales is a member of Mammals, so the circle of Whales lies completely inside the circle of Mammals.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Two classes are named, Teachers and Women. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two circles that partly overlap",
+   "rule": "Some teachers are women and some are not, and some women are not teachers, so the two circles cross without either containing the other. Full containment would make every teacher a woman, touching circles would allow one shared member only, and separate circles would deny that any teacher is a woman. Check: Some teachers are women and some are not, and some women are not teachers, so the two circles cross without either containing the other.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Odd numbers and Even numbers",
+   "rule": "No member of Odd numbers is a member of Even numbers, so the two classes need separate circles that do not touch. In the same set the Novels and Books pair needs one circle inside the other; the Lotus and Flowers pair needs one circle inside the other; the Teachers and Women pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Odd numbers is a member of Even numbers, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Silver and Gold",
+   "rule": "No member of Silver is a member of Gold, so the two classes need separate circles that do not touch. In the same set the Roses and Flowers pair needs one circle inside the other; the Novels and Books pair needs one circle inside the other; the Writers and Men pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Silver is a member of Gold, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Teachers and Women",
+   "rule": "Some members of Teachers are members of Women and some are not, so the two circles partly overlap. In the same set the Apples and Fruits pair needs one circle inside the other; the Sparrows and Birds pair needs one circle inside the other; the Buses and Ships pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Teachers are members of Women and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Copper and Metals",
+   "rule": "Every member of Copper is a member of Metals, so the circle of Copper lies completely inside the circle of Metals. In the same set the Graduates and Cricketers pair needs partly overlapping circles; the Engineers and Fathers pair needs partly overlapping circles; the Odd numbers and Even numbers pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Copper is a member of Metals, so the circle of Copper lies completely inside the circle of Metals.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Trains and Aeroplanes",
+   "rule": "No member of Trains is a member of Aeroplanes, so the two classes need separate circles that do not touch. In the same set the Lotus and Flowers pair needs one circle inside the other; the Whales and Mammals pair needs one circle inside the other; the Artists and Musicians pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Trains is a member of Aeroplanes, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Two classes are named, Sparrows and Birds. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "One circle completely inside the other",
+   "rule": "Every sparrow is a bird while birds include many other kinds, so the sparrow circle sits inside the bird circle. Touching circles allow only one shared member, separate circles put sparrows outside birds, and overlapping circles allow a sparrow that is not a bird. Check: Every sparrow is a bird while birds include many other kinds, so the sparrow circle sits inside the bird circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Sparrow and Living things",
+   "rule": "Every member of Sparrow is a member of Living things, so the circle of Sparrow lies completely inside the circle of Living things. In the same set the Farmers and Landowners pair needs partly overlapping circles; the Teachers and Women pair needs partly overlapping circles; the Trees and Rocks pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Sparrow is a member of Living things, so the circle of Sparrow lies completely inside the circle of Living things.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Two classes are named, Doctors and Men. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two circles that partly overlap",
+   "rule": "Some doctors are men and some are women, and many men are not doctors, so the two circles cross. Containment would make every doctor a man, touching circles allow one shared member, and separate circles deny that any doctor is a man. Check: Some doctors are men and some are women, and many men are not doctors, so the two circles cross.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Three classes are given: Metals, Iron and Gold. Which arrangement of circles represents them?",
+   "answer": "Two disjoint circles inside a third circle",
+   "rule": "Iron and gold are both metals and no iron is gold, so the two inner circles are disjoint inside the metal circle. Three separate circles would leave metals out, three overlapping circles would allow iron to be gold, and nesting would put metals inside iron. Check: Iron and gold are both metals and no iron is gold, so the two inner circles are disjoint inside the metal circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Three classes are given: Animals, Dogs and Pet animals. Which arrangement of circles represents them?",
+   "answer": "A circle for dogs inside animals, and a circle for pet animals overlapping both",
+   "rule": "Every dog is an animal while pet animals include cats and birds as well, so the pet circle crosses the animal circle and both meet the dog circle. Three separate circles would cut dogs off from animals, three overlapping circles would put every pet inside animals, and full nesting would make every pet a dog. Check: Every dog is an animal while pet animals include cats and birds as well, so the pet circle crosses the animal circle and both meet the dog circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Three classes are given: Flowers, Red flowers and Lotus. Which arrangement of circles represents them?",
+   "answer": "A circle inside a circle inside a third circle",
+   "rule": "Every lotus is a red flower and every red flower is a flower, so the three circles sit one inside the next. Separate circles would deny both inclusions, three overlapping circles would allow a lotus that is not red, and a lotus circle inside flowers with red flowers apart breaks the middle link. Check: Every lotus is a red flower and every red flower is a flower, so the three circles sit one inside the next.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Doctors and Men",
+   "rule": "Some members of Doctors are members of Men and some are not, so the two circles partly overlap. In the same set the Copper and Metals pair needs one circle inside the other; the Carpenters and Workers pair needs one circle inside the other; the Day and Night pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Doctors are members of Men and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Three classes are given: Numbers, Primes and Odds. Which arrangement of circles represents them?",
+   "answer": "Two overlapping circles inside a third circle",
+   "rule": "Every prime and every odd number is a number, some primes are odd and some odds are not prime, so two overlapping circles sit inside the number circle. Separate circles would cut primes and odds off from numbers, three overlapping circles would allow a number outside them, and nesting would put numbers inside primes. Check: Every prime and every odd number is a number, some primes are odd and some odds are not prime, so two overlapping circles sit inside the number circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Writers and Men",
+   "rule": "Some members of Writers are members of Men and some are not, so the two circles partly overlap. In the same set the Mangoes and Fruits pair needs one circle inside the other; the Cats and Animals pair needs one circle inside the other; the Cats and Horses pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Writers are members of Men and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Two classes are named, Trains and Aeroplanes. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two separate circles that do not touch",
+   "rule": "No train is an aeroplane, so the two classes share no member and their circles must stay apart. Overlapping circles would claim a common member, containment would make every train an aeroplane, and touching circles would allow one shared member. Check: No train is an aeroplane, so the two classes share no member and their circles must stay apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Singers and Actors",
+   "rule": "Some members of Singers are members of Actors and some are not, so the two circles partly overlap. In the same set the Carpenters and Workers pair needs one circle inside the other; the Roses and Flowers pair needs one circle inside the other; the Cats and Horses pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Singers are members of Actors and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Soldiers and Sportsmen",
+   "rule": "Some members of Soldiers are members of Sportsmen and some are not, so the two circles partly overlap. In the same set the Copper and Metals pair needs one circle inside the other; the Carpenters and Workers pair needs one circle inside the other; the Cats and Dogs pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Soldiers are members of Sportsmen and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Farmers and Landowners",
+   "rule": "Some members of Farmers are members of Landowners and some are not, so the two circles partly overlap. In the same set the Lotus and Flowers pair needs one circle inside the other; the Whales and Mammals pair needs one circle inside the other; the Cats and Horses pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Farmers are members of Landowners and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Lotus and Flowers",
+   "rule": "Every member of Lotus is a member of Flowers, so the circle of Lotus lies completely inside the circle of Flowers. In the same set the Players and Students pair needs partly overlapping circles; the Soldiers and Sportsmen pair needs partly overlapping circles; the Cats and Dogs pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Lotus is a member of Flowers, so the circle of Lotus lies completely inside the circle of Flowers.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Trees and Rocks",
+   "rule": "No member of Trees is a member of Rocks, so the two classes need separate circles that do not touch. In the same set the Roses and Flowers pair needs one circle inside the other; the Novels and Books pair needs one circle inside the other; the Nurses and Mothers pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Trees is a member of Rocks, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Tables and Chairs",
+   "rule": "No member of Tables is a member of Chairs, so the two classes need separate circles that do not touch. In the same set the Apples and Fruits pair needs one circle inside the other; the Sparrows and Birds pair needs one circle inside the other; the Engineers and Fathers pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Tables is a member of Chairs, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Squares and Rectangles",
+   "rule": "Every member of Squares is a member of Rectangles, so the circle of Squares lies completely inside the circle of Rectangles. In the same set the Doctors and Men pair needs partly overlapping circles; the Poets and Politicians pair needs partly overlapping circles; the Winter and Summer pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Squares is a member of Rectangles, so the circle of Squares lies completely inside the circle of Rectangles.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Two classes are named, Squares and Rectangles. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "One circle completely inside the other",
+   "rule": "Every square is a rectangle while rectangles include non-squares, so the square circle lies inside the rectangle circle. Overlap would allow a square outside rectangles, touching circles allow one shared member, and separate circles deny that every square is a rectangle. Check: Every square is a rectangle while rectangles include non-squares, so the square circle lies inside the rectangle circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Three classes are given: Doctors, Engineers and Singers. Which arrangement of circles represents them?",
+   "answer": "Three circles that partly overlap one another",
+   "rule": "A doctor may be an engineer and a singer, and an engineer may be a singer, yet none of the three classes contains another, so the three circles overlap one another. Full nesting would put one class inside another, three separate circles would deny every overlap, and two separate circles with a third inside one of them denies the overlap of the third with the other. Check: A doctor may be an engineer and a singer, and an engineer may be a singer, yet none of the three classes contains another, so the three circles overlap one another.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Living and Non-living",
+   "rule": "No member of Living is a member of Non-living, so the two classes need separate circles that do not touch. In the same set the Sparrows and Birds pair needs one circle inside the other; the Squares and Rectangles pair needs one circle inside the other; the Writers and Men pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Living is a member of Non-living, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Three classes are given: Teachers, Males and Females. Which arrangement of circles represents them?",
+   "answer": "One circle overlapping both of two disjoint circles",
+   "rule": "Teachers include both males and females while no male is a female, so the teacher circle crosses two circles that stand apart. Nesting would put one sex inside the other, three separate circles would cut teachers off from both, and three overlapping circles would allow a male who is a female. Check: Teachers include both males and females while no male is a female, so the teacher circle crosses two circles that stand apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Buses and Ships",
+   "rule": "No member of Buses is a member of Ships, so the two classes need separate circles that do not touch. In the same set the Mangoes and Fruits pair needs one circle inside the other; the Cats and Animals pair needs one circle inside the other; the Nurses and Mothers pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Buses is a member of Ships, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Two classes are named, Artists and Musicians. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two circles that partly overlap",
+   "rule": "Some artists are musicians and many musicians are not artists, so the two circles cross. Separate circles would deny the artists who play music, containment would make every artist a musician, and touching circles allow only one shared member. Check: Some artists are musicians and many musicians are not artists, so the two circles cross.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Two classes are named, Men and Women. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two separate circles that do not touch",
+   "rule": "No man is a woman, so the two classes share no member and their circles stay apart. Touching circles would allow one shared member, overlapping circles would allow a common member, and containment would put every man among women. Check: No man is a woman, so the two classes share no member and their circles stay apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Two classes are named, Carpenters and Workers. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "One circle completely inside the other",
+   "rule": "Every carpenter is a worker while workers include many other trades, so the carpenter circle lies inside the worker circle. Overlap would allow a carpenter outside workers, touching circles allow one shared member, and separate circles deny that every carpenter is a worker. Check: Every carpenter is a worker while workers include many other trades, so the carpenter circle lies inside the worker circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Two classes are named, Engineers and Fathers. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two circles that partly overlap",
+   "rule": "Some engineers are fathers and many fathers are not engineers, so the two circles cross. Separate circles deny the engineer who is a father, containment would make every engineer a father, and touching circles allow one shared member. Check: Some engineers are fathers and many fathers are not engineers, so the two circles cross.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Land animals and Water animals",
+   "rule": "No member of Land animals is a member of Water animals, so the two classes need separate circles that do not touch. In the same set the Mangoes and Fruits pair needs one circle inside the other; the Cats and Animals pair needs one circle inside the other; the Poets and Politicians pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Land animals is a member of Water animals, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Two classes are named, Tables and Chairs. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two separate circles that do not touch",
+   "rule": "No table is a chair, so the two classes share no member and the circles stay apart. Touching circles would allow one shared member, overlapping circles would allow a common member, and containment would put every table among chairs. Check: No table is a chair, so the two classes share no member and the circles stay apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Engineers and Fathers",
+   "rule": "Some members of Engineers are members of Fathers and some are not, so the two circles partly overlap. In the same set the Carpenters and Workers pair needs one circle inside the other; the Roses and Flowers pair needs one circle inside the other; the Living and Non-living pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Engineers are members of Fathers and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Mangoes and Fruits",
+   "rule": "Every member of Mangoes is a member of Fruits, so the circle of Mangoes lies completely inside the circle of Fruits. In the same set the Players and Students pair needs partly overlapping circles; the Soldiers and Sportsmen pair needs partly overlapping circles; the Trains and Aeroplanes pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Mangoes is a member of Fruits, so the circle of Mangoes lies completely inside the circle of Fruits.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Statement: All squares are rectangles and all rectangles are polygons. Which diagram represents it?",
+   "answer": "A circle for squares inside rectangles, and rectangles inside polygons",
+   "rule": "All squares are rectangles and all rectangles are polygons, so squares sit inside rectangles inside polygons. Polygons inside squares reverses the chain, three separate circles break it, and overlapping squares and polygons denies the inclusion. Check: All squares are rectangles and all rectangles are polygons, so squares sit inside rectangles inside polygons.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Three classes are given: Birds, Parrots and Trees. Which arrangement of circles represents them?",
+   "answer": "One circle inside a second, the third separate",
+   "rule": "Every parrot is a bird, and trees are neither birds nor parrots, so the parrot circle sits inside the bird circle and the tree circle stays apart. Three overlapping circles would join trees to birds, full nesting would put trees inside parrots, and three separate circles would cut parrots off from birds. Check: Every parrot is a bird, and trees are neither birds nor parrots, so the parrot circle sits inside the bird circle and the tree circle stays apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Nurses and Mothers",
+   "rule": "Some members of Nurses are members of Mothers and some are not, so the two circles partly overlap. In the same set the Roses and Flowers pair needs one circle inside the other; the Novels and Books pair needs one circle inside the other; the Fruits and Vegetables pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Nurses are members of Mothers and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Two classes are named, Odd numbers and Even numbers. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two separate circles that do not touch",
+   "rule": "No odd number is even, so the two classes share no member and the circles stay apart. Containment would put every odd number among even numbers, touching circles would allow one shared member, and overlapping circles would allow a common member. Check: No odd number is even, so the two classes share no member and the circles stay apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Three classes are given: Workers, Doctors and Teachers. Which arrangement of circles represents them?",
+   "answer": "Two overlapping circles placed inside a third circle",
+   "rule": "Every doctor and every teacher is a worker, and a worker may be both, so the two inner circles overlap inside the worker circle. Three overlapping circles would allow a doctor outside workers, full nesting would make workers part of doctors, and three separate circles deny that doctors and teachers are workers. Check: Every doctor and every teacher is a worker, and a worker may be both, so the two inner circles overlap inside the worker circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Three classes are given: Living things, Plants and Animals. Which arrangement of circles represents them?",
+   "answer": "Two disjoint circles inside a third circle",
+   "rule": "Plants and animals are both living things and no plant is an animal, so the two inner circles are disjoint inside the living circle. Three overlapping circles would allow a plant that is an animal, nesting would put living things inside plants, and three separate circles would cut both off from living things. Check: Plants and animals are both living things and no plant is an animal, so the two inner circles are disjoint inside the living circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Statement: No teacher is a doctor, and all doctors are graduates. Which diagram represents it?",
+   "answer": "Doctors lie inside graduates, and teachers are a separate circle",
+   "rule": "No teacher is a doctor while every doctor is a graduate, so doctors sit inside graduates and teachers stand apart. Three overlapping circles would join teachers to doctors, one circle for teachers and graduates denies the exclusion, and teachers inside doctors reverses the statement. Check: No teacher is a doctor while every doctor is a graduate, so doctors sit inside graduates and teachers stand apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Carpenters and Workers",
+   "rule": "Every member of Carpenters is a member of Workers, so the circle of Carpenters lies completely inside the circle of Workers. In the same set the Graduates and Cricketers pair needs partly overlapping circles; the Engineers and Fathers pair needs partly overlapping circles; the Silver and Gold pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Carpenters is a member of Workers, so the circle of Carpenters lies completely inside the circle of Workers.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Two classes are named, Novels and Books. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "One circle completely inside the other",
+   "rule": "Every novel is a book while books include non-fiction, so the novel circle lies inside the book circle. Separate circles would deny that a novel is a book, overlapping circles would allow a novel outside books, and touching circles allow one shared member. Check: Every novel is a book while books include non-fiction, so the novel circle lies inside the book circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Three classes are given: Mammals, Whales and Fish. Which arrangement of circles represents them?",
+   "answer": "One circle inside a second, the third separate",
+   "rule": "Every whale is a mammal and fish are neither whales nor mammals, so the whale circle sits inside the mammal circle and the fish circle stays apart. Three overlapping circles would join fish to whales, full nesting would put fish inside whales, and three separate circles would cut whales off from mammals. Check: Every whale is a mammal and fish are neither whales nor mammals, so the whale circle sits inside the mammal circle and the fish circle stays apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Players and Students",
+   "rule": "Some members of Players are members of Students and some are not, so the two circles partly overlap. In the same set the Sparrow and Living things pair needs one circle inside the other; the Mangoes and Fruits pair needs one circle inside the other; the Buses and Ships pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Players are members of Students and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Two classes are named, Rivers and Mountains. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two separate circles that do not touch",
+   "rule": "No river is a mountain, so the two classes share no member and the circles stay apart. Containment would put every river among mountains, touching circles would allow one shared member, and overlapping circles would allow a common member. Check: No river is a mountain, so the two classes share no member and the circles stay apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Novels and Books",
+   "rule": "Every member of Novels is a member of Books, so the circle of Novels lies completely inside the circle of Books. In the same set the Soldiers and Sportsmen pair needs partly overlapping circles; the Singers and Actors pair needs partly overlapping circles; the Buses and Ships pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Novels is a member of Books, so the circle of Novels lies completely inside the circle of Books.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Three classes are given: Doctors, Engineers and Lawyers. Which arrangement of circles represents them?",
+   "answer": "Three separate circles that do not touch",
+   "rule": "A doctor is neither an engineer nor a lawyer and the three trades share no member, so three separate circles are needed. Nesting would put one trade inside another, two disjoint circles inside a third would make the third contain both, and three overlapping circles would claim a shared member. Check: A doctor is neither an engineer nor a lawyer and the three trades share no member, so three separate circles are needed.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Two classes are named, Fruits and Vegetables. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two separate circles that do not touch",
+   "rule": "No fruit is a vegetable, so the two classes share no member and the circles stay apart. Containment would put every fruit among vegetables, touching circles would allow one shared member, and overlapping circles would allow a common member. Check: No fruit is a vegetable, so the two classes share no member and the circles stay apart.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Two classes are named, Poets and Politicians. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two circles that partly overlap",
+   "rule": "Some poets are politicians and many politicians are not poets, so the two circles cross. Touching circles allow one shared member, separate circles deny the poet who is a politician, and containment would make every poet a politician. Check: Some poets are politicians and many politicians are not poets, so the two circles cross.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Cats and Horses",
+   "rule": "No member of Cats is a member of Horses, so the two classes need separate circles that do not touch. In the same set the Carpenters and Workers pair needs one circle inside the other; the Roses and Flowers pair needs one circle inside the other; the Soldiers and Sportsmen pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Cats is a member of Horses, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Three classes are given: Fruits, Mangoes and Bananas. Which arrangement of circles represents them?",
+   "answer": "Two separate circles inside a third circle",
+   "rule": "Every mango and every banana is a fruit and no mango is a banana, so two disjoint circles sit inside the fruit circle. Three overlapping circles would allow a mango that is a banana, nesting would put fruits inside mangoes, and three separate circles would cut both off from fruits. Check: Every mango and every banana is a fruit and no mango is a banana, so two disjoint circles sit inside the fruit circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Three classes are given: Persons, Children and Adults. Which arrangement of circles represents them?",
+   "answer": "Two disjoint circles inside a third circle",
+   "rule": "Every child and every adult is a person and no child is an adult, so the two inner circles are disjoint inside the person circle. Three overlapping circles would allow a child who is an adult, nesting would put persons inside children, and three separate circles would cut both off from persons. Check: Every child and every adult is a person and no child is an adult, so the two inner circles are disjoint inside the person circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Men and Women",
+   "rule": "No member of Men is a member of Women, so the two classes need separate circles that do not touch. In the same set the Novels and Books pair needs one circle inside the other; the Lotus and Flowers pair needs one circle inside the other; the Poets and Politicians pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Men is a member of Women, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Three classes are given: Persons, Tall persons and Players. Which arrangement of circles represents them?",
+   "answer": "Two overlapping circles inside a third circle",
+   "rule": "Tall persons and players are both persons, and a person may be both tall and a player, so the two inner circles overlap inside the person circle. Three overlapping circles would allow a tall person outside persons, full nesting would make persons part of tall persons, and three separate circles deny that tall persons and players are persons. Check: Tall persons and players are both persons, and a person may be both tall and a player, so the two inner circles overlap inside the person circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Statement: Some men are teachers and all teachers are graduates. Which diagram represents it?",
+   "answer": "Teachers lie inside graduates, and men overlap teachers",
+   "rule": "All teachers are graduates and some men are teachers, so teachers sit inside graduates while the men circle crosses them. Men wholly inside graduates ignores the men who are neither, disjoint teachers and men denies the men who teach, and three separate circles break the inclusion of teachers in graduates. Check: All teachers are graduates and some men are teachers, so teachers sit inside graduates while the men circle crosses them.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Roses and Flowers",
+   "rule": "Every member of Roses is a member of Flowers, so the circle of Roses lies completely inside the circle of Flowers. In the same set the Players and Students pair needs partly overlapping circles; the Soldiers and Sportsmen pair needs partly overlapping circles; the Men and Women pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Roses is a member of Flowers, so the circle of Roses lies completely inside the circle of Flowers.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Sparrows and Birds",
+   "rule": "Every member of Sparrows is a member of Birds, so the circle of Sparrows lies completely inside the circle of Birds. In the same set the Graduates and Cricketers pair needs partly overlapping circles; the Engineers and Fathers pair needs partly overlapping circles; the Cats and Horses pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Sparrows is a member of Birds, so the circle of Sparrows lies completely inside the circle of Birds.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Two classes are named, Apples and Fruits. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "One circle completely inside the other",
+   "rule": "Every apple is a fruit while fruits include others, so the apple circle lies inside the fruit circle. Touching circles allow one shared member, separate circles deny that an apple is a fruit, and overlapping circles allow an apple outside fruits. Check: Every apple is a fruit while fruits include others, so the apple circle lies inside the fruit circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Artists and Musicians",
+   "rule": "Some members of Artists are members of Musicians and some are not, so the two circles partly overlap. In the same set the Sparrows and Birds pair needs one circle inside the other; the Squares and Rectangles pair needs one circle inside the other; the Cats and Horses pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Artists are members of Musicians and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Graduates and Cricketers",
+   "rule": "Some members of Graduates are members of Cricketers and some are not, so the two circles partly overlap. In the same set the Apples and Fruits pair needs one circle inside the other; the Sparrows and Birds pair needs one circle inside the other; the Cats and Dogs pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Graduates are members of Cricketers and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Statement: All engineers are graduates and some graduates are women. Which diagram represents it?",
+   "answer": "Graduates contain engineers, and women overlap graduates",
+   "rule": "Every engineer is a graduate and some graduates are women, so engineers sit inside graduates while the women circle crosses graduates. Three separate circles break the inclusion, women wholly inside engineers is stronger than some, and disjoint engineers and graduates contradicts the first statement. Check: Every engineer is a graduate and some graduates are women, so engineers sit inside graduates while the women circle crosses graduates.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Statement: No fish is a mammal and some mammals live in water. Which diagram represents it?",
+   "answer": "Fish and mammals are separate circles, and water animals overlap mammals",
+   "rule": "No fish is a mammal while some mammals live in water, so fish stand apart and the water circle crosses mammals. Fish inside mammals contradicts the exclusion, three coinciding circles make fish mammals, and mammals inside fish reverses the statement. Check: No fish is a mammal while some mammals live in water, so fish stand apart and the water circle crosses mammals.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Three classes are given: Students, Athletes and Singers. Which arrangement of circles represents them?",
+   "answer": "Three circles that partly overlap one another",
+   "rule": "A student may be an athlete or a singer and an athlete may be a singer, with no class inside another, so the three circles overlap one another. Three separate circles deny every overlap, full nesting puts one class inside another, and two separate circles with a third inside one of them denies the overlap of the third with the other. Check: A student may be an athlete or a singer and an athlete may be a singer, with no class inside another, so the three circles overlap one another.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Two classes are named, Singers and Actors. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two circles that partly overlap",
+   "rule": "Some singers are actors and some actors are not singers, so the two circles cross. Containment would make every singer an actor, touching circles allow one shared member, and separate circles deny the singer who acts. Check: Some singers are actors and some actors are not singers, so the two circles cross.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Fruits and Vegetables",
+   "rule": "No member of Fruits is a member of Vegetables, so the two classes need separate circles that do not touch. In the same set the Cats and Animals pair needs one circle inside the other; the Copper and Metals pair needs one circle inside the other; the Artists and Musicians pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Fruits is a member of Vegetables, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Scientists and Authors",
+   "rule": "Some members of Scientists are members of Authors and some are not, so the two circles partly overlap. In the same set the Mangoes and Fruits pair needs one circle inside the other; the Cats and Animals pair needs one circle inside the other; the Rivers and Mountains pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Scientists are members of Authors and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Statement: Some birds can fly and some can not. Which diagram represents it?",
+   "answer": "Two overlapping circles, one for birds and one for flying creatures",
+   "rule": "Some birds fly and some do not, so the bird circle crosses the circle of flying creatures. Separate circles deny the birds that fly, containment would make every bird a flying creature or every flying creature a bird, and one circle for both denies the birds that cannot fly. Check: Some birds fly and some do not, so the bird circle crosses the circle of flying creatures.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Cats and Animals",
+   "rule": "Every member of Cats is a member of Animals, so the circle of Cats lies completely inside the circle of Animals. In the same set the Singers and Actors pair needs partly overlapping circles; the Writers and Men pair needs partly overlapping circles; the Rivers and Mountains pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Cats is a member of Animals, so the circle of Cats lies completely inside the circle of Animals.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Three classes are given: Vehicles, Cars and Trains. Which arrangement of circles represents them?",
+   "answer": "Two disjoint circles inside a third circle",
+   "rule": "Every car and every train is a vehicle and no car is a train, so two disjoint circles sit inside the vehicle circle. Three separate circles would leave vehicles out, three overlapping circles would allow a car that is a train, and nesting would put vehicles inside cars. Check: Every car and every train is a vehicle and no car is a train, so two disjoint circles sit inside the vehicle circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Two classes are named, Cats and Animals. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "One circle completely inside the other",
+   "rule": "Every cat is an animal while animals include many other kinds, so the cat circle lies inside the animal circle. Touching circles allow one shared member, separate circles deny that a cat is an animal, and overlapping circles allow a cat outside animals. Check: Every cat is an animal while animals include many other kinds, so the cat circle lies inside the animal circle.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Two classes are named, Players and Students. Which circle arrangement correctly represents how the first class relates to the second?",
+   "answer": "Two circles that partly overlap",
+   "rule": "Some players are students and some students are not players, so the two circles cross. Containment would make every player a student, touching circles allow one shared member, and separate circles deny the player who studies. Check: Some players are students and some students are not players, so the two circles cross.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Which of the following pairs is best shown by two separate circles?",
+   "answer": "Rivers and Mountains",
+   "rule": "No member of Rivers is a member of Mountains, so the two classes need separate circles that do not touch. In the same set the Roses and Flowers pair needs one circle inside the other; the Novels and Books pair needs one circle inside the other; the Singers and Actors pair needs partly overlapping circles, so only the keyed pair fits two separate circles. Check: No member of Rivers is a member of Mountains, so the two classes need separate circles that do not touch.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Which of the following pairs is best shown by one circle inside another?",
+   "answer": "Apples and Fruits",
+   "rule": "Every member of Apples is a member of Fruits, so the circle of Apples lies completely inside the circle of Fruits. In the same set the Teachers and Women pair needs partly overlapping circles; the Players and Students pair needs partly overlapping circles; the Land animals and Water animals pair needs two circles that do not touch, so only the keyed pair fits one circle inside another. Check: Every member of Apples is a member of Fruits, so the circle of Apples lies completely inside the circle of Fruits.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Which of the following pairs is best shown by two partly overlapping circles?",
+   "answer": "Poets and Politicians",
+   "rule": "Some members of Poets are members of Politicians and some are not, so the two circles partly overlap. In the same set the Whales and Mammals pair needs one circle inside the other; the Apples and Fruits pair needs one circle inside the other; the Tables and Chairs pair needs two circles that do not touch, so only the keyed pair fits two partly overlapping circles. Check: Some members of Poets are members of Politicians and some are not, so the two circles partly overlap.",
+   "source": {
+    "title": "the class diagram drawn from the named classes",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 1,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 2,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 4,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 5,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 6,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 7,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 8,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 10,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 15,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 17,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 19,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 20,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 21,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 22,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 23,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 24,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 25,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 28,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 30,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 35,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 37,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 38,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 41,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 46,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 49,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 51,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 55,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 58,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 61,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 62,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 64,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 65,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 70,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 71,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 73,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 77,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 78,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 79,
+   "before": "the pair was named in the stem and every option fitted the relation",
+   "after": "relation only in the stem, three options from other relations",
+   "why": "rule A plus four correct options"
+  },
+  {
+   "q": 27,
+   "before": "the classes did not fit the keyed arrangement",
+   "after": "classes that fit it exactly",
+   "why": "key was only the least wrong option"
+  },
+  {
+   "q": 43,
+   "before": "the classes did not fit the keyed arrangement",
+   "after": "classes that fit it exactly",
+   "why": "key was only the least wrong option"
+  },
+  {
+   "q": 59,
+   "before": "the classes did not fit the keyed arrangement",
+   "after": "classes that fit it exactly",
+   "why": "key was only the least wrong option"
+  },
+  {
+   "q": 14,
+   "before": "an option with the same meaning as the key",
+   "after": "a distinct wrong arrangement",
+   "why": "two options cannot mean the same thing"
+  },
+  {
+   "q": 27,
+   "before": "an option with the same meaning as the key",
+   "after": "a distinct wrong arrangement",
+   "why": "two options cannot mean the same thing"
+  },
+  {
+   "q": 68,
+   "before": "an option with the same meaning as the key",
+   "after": "a distinct wrong arrangement",
+   "why": "two options cannot mean the same thing"
+  },
+  {
+   "q": 55,
+   "before": "Cats and Dogs",
+   "after": "Cats and Horses",
+   "why": "key had no distinctive word for the explanation test"
+  }
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 45,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Diagram rows, so every verdict is by rule and none needs a page."
+}

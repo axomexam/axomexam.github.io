@@ -1,0 +1,47 @@
+{
+ "batch": 1346,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/venn-diagrams/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each row is decided from the class diagram of its own classes: universal statements put one circle inside another, particular statements make two circles cross, and exclusions keep circles apart. Pair rows now ask only for the relation and the wrong options are pairs that need a different arrangement, so the answer is not printed and is not one of four equally good options.",
+ "key_check": "Thirty-eight pair rows were unusable as they stood: the pair to be classified was printed in the stem and all four options fitted the relation. Their stems now name only the relation and their three wrong options come from the other two relations. Rows 27, 43 and 59 had classes that did not fit the keyed arrangement and were given classes that do; rows 14, 27 and 68 had an option with the same meaning as the key and were given a distinct wrong arrangement; row 55 key had no distinctive word and was changed from Cats and Dogs to Cats and Horses.",
+ "fixes": {
+  "stems": 41,
+  "keys": 1,
+  "option_order": 0,
+  "option_text": 44,
+  "detail": "38 pair stems stripped of the pair and their options rebuilt (4 each); stems of 27, 43 and 59 given fitting classes; option text replaced in 14, 27 and 68; key pair changed in 55. Nothing removed, four options per row throughout."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 52,
+  "en_median": 85,
+  "as_min": 45,
+  "as_median": 66
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
+}
