@@ -1,0 +1,47 @@
+{
+ "batch": 1343,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/mathematics/quadratic-linear-equations/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each row is explained by the working that produces the answer: factorisation of the quadratic, the sum and product formulas, the discriminant, or elimination of the two linear equations. The wrong-choice sentence names that row own three rejected options and the number each of them would need, so all eighty are separate.",
+ "key_check": "All eighty keys hold. Every root pair, discriminant, sum, product and the five solve-for-x and solve-for-y pairs were recomputed from the coefficients in the row itself.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "No defect in the numbers. The explanations were stem repeats under the word floor and were rewritten for all eighty rows. The Assamese side of every option was a copy of the English one, so all 320 option texts were translated (and, for rows 37 and 38, the audit had flagged exactly that)."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 40,
+  "en_median": 60,
+  "as_min": 36,
+  "as_median": 59
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
+}

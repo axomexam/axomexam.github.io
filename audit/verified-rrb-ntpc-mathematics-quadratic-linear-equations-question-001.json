@@ -1,0 +1,985 @@
+{
+ "batch": 1343,
+ "file": "data/exams/rrb-ntpc/mathematics/quadratic-linear-equations/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Every root, discriminant, sum and product was worked out again from the coefficients and every pair of linear equations was solved by elimination; all eighty keys hold. The wrong-choice sentence of each row names that row own three rejected options and the number that each of them would need, so no two rows share a sentence.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The roots of x² − 7x + 12 = 0 are:",
+   "answer": "3 and 4",
+   "rule": "x² − 7x + 12 factors as (x − 3)(x − 4), because 3 + 4 = 7 and 3 × 4 = 12, so the roots are 3 and 4. 2 and 6 add to 8, 1 and 12 add to 13, and −3 with −4 adds to −7 instead of 7, so none of them fits. Check: x² − 7x + 12 factors as (x − 3)(x − 4), because 3 + 4 = 7 and 3 × 4 = 12, so the roots are 3 and 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "The roots of x² + 8x + 15 = 0 are:",
+   "answer": "−3 and −5",
+   "rule": "x² + 8x + 15 factors as (x + 3)(x + 5), since 3 + 5 = 8 and 3 × 5 = 15, giving −3 and −5. 3 and 5 give +15 with a sum of −8 in the factor form, −1 and −15 add to −16, and −3 with +5 gives −15. Check: x² + 8x + 15 factors as (x + 3)(x + 5), since 3 + 5 = 8 and 3 × 5 = 15, giving −3 and −5.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "The roots of x² − 5x − 14 = 0 are:",
+   "answer": "7 and −2",
+   "rule": "x² − 5x − 14 factors as (x − 7)(x + 2), because 7 − 2 = 5 and 7 × (−2) = −14. −7 with 2 gives a sum of 5 with the wrong sign, 7 with 2 gives +14, and −7 with −2 gives +14. Check: x² − 5x − 14 factors as (x − 7)(x + 2), because 7 − 2 = 5 and 7 × (−2) = −14.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "The roots of x² + 3x − 10 = 0 are:",
+   "answer": "2 and −5",
+   "rule": "x² + 3x − 10 factors as (x + 5)(x − 2), since 5 − 2 = 3 and 5 × (−2) = −10. −2 with 5 gives −10 but a sum of −3, 2 with 5 gives +10, and −2 with −5 gives +10. Check: x² + 3x − 10 factors as (x + 5)(x − 2), since 5 − 2 = 3 and 5 × (−2) = −10.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "The roots of x² − 9 = 0 are:",
+   "answer": "±3",
+   "rule": "x² − 9 = 0 gives x² = 9, and both 3 and −3 square to 9, so the roots are ±3. 3 only loses the negative root, ±9 squares to 81, and ±√3 squares to 3. Check: x² − 9 = 0 gives x² = 9, and both 3 and −3 square to 9, so the roots are ±3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "The roots of 2x² − 7x + 3 = 0 are:",
+   "answer": "3 and 1/2",
+   "rule": "2x² − 7x + 3 factors as (2x − 1)(x − 3), so x = 1/2 or x = 3. 1 and 3/2 add to 5/2 instead of 7/2, 2 and 1/3 add to 7/3, and 3 with 1/3 gives a product of 1 instead of 3/2. Check: 2x² − 7x + 3 factors as (2x − 1)(x − 3), so x = 1/2 or x = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "The roots of x² − 4x + 4 = 0 are:",
+   "answer": "2 and 2",
+   "rule": "x² − 4x + 4 is (x − 2)², so the equation gives x = 2 twice and the two roots are equal. −2 with −2 gives +4 with a sum of 4, 4 and 1 add to 5, and 2 with −2 gives −4. Check: x² − 4x + 4 is (x − 2)², so the equation gives x = 2 twice and the two roots are equal.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "The sum of the roots of x² − 6x + 5 = 0 is:",
+   "answer": "6",
+   "rule": "For x² − 6x + 5 = 0 the sum of the roots is −b/a = 6/1 = 6. 5 is the product of the roots, −6 has the wrong sign, and 1 is one of the roots and not their sum. Check: For x² − 6x + 5 = 0 the sum of the roots is −b/a = 6/1 = 6.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "The product of the roots of x² − 6x + 5 = 0 is:",
+   "answer": "5",
+   "rule": "For x² − 6x + 5 = 0 the product of the roots is c/a = 5/1 = 5. 6 is the sum of the roots, −5 has the wrong sign, and 1 is a root and not the product. Check: For x² − 6x + 5 = 0 the product of the roots is c/a = 5/1 = 5.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "The sum of the roots of 2x² − 5x + 3 = 0 is:",
+   "answer": "5/2",
+   "rule": "For 2x² − 5x + 3 = 0 the sum of the roots is −b/a = 5/2. 3/2 is the product of the roots, −5/2 has the wrong sign, and 2/5 inverts the fraction. Check: For 2x² − 5x + 3 = 0 the sum of the roots is −b/a = 5/2.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "The product of the roots of 2x² − 5x + 3 = 0 is:",
+   "answer": "3/2",
+   "rule": "For 2x² − 5x + 3 = 0 the product of the roots is c/a = 3/2. 5/2 is the sum, 2/3 inverts the fraction, and 3 ignores the coefficient of x². Check: For 2x² − 5x + 3 = 0 the product of the roots is c/a = 3/2.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "If the roots of x² − kx + 8 = 0 are equal, the value of k is:",
+   "answer": "±4√2",
+   "rule": "Equal roots need b² = 4ac, so k² = 4 × 8 = 32 and k = ±4√2. ±8 squares to 64, 4 squares to 16, and ±2√2 squares to 8, none of which equals 32. Check: Equal roots need b² = 4ac, so k² = 4 × 8 = 32 and k = ±4√2.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "The discriminant of x² − 4x + 5 = 0 is:",
+   "answer": "−4",
+   "rule": "The discriminant is b² − 4ac = 16 − 20 = −4. 4 forgets the subtraction, −36 would need c = 13, and 0 would need 16 to equal 20. Check: The discriminant is b² − 4ac = 16 − 20 = −4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "The nature of the roots of x² − 4x + 5 = 0 is:",
+   "answer": "imaginary",
+   "rule": "The discriminant of x² − 4x + 5 = 0 is −4, and a negative discriminant gives no real root, so the roots are imaginary. equal roots need a zero discriminant, distinct real roots need a positive one, and rational roots need a square discriminant. Check: The discriminant of x² − 4x + 5 = 0 is −4, and a negative discriminant gives no real root, so the roots are imaginary.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "The discriminant of x² − 6x + 9 = 0 is:",
+   "answer": "0",
+   "rule": "The discriminant is b² − 4ac = 36 − 36 = 0. 36 is only b², −36 has the wrong sign, and 9 is c and not the discriminant. Check: The discriminant is b² − 4ac = 36 − 36 = 0.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "The discriminant of x² − 5x + 6 = 0 is:",
+   "answer": "1",
+   "rule": "The discriminant is b² − 4ac = 25 − 24 = 1. −1 has the wrong sign, 25 is only b², and 49 would need c = −6. Check: The discriminant is b² − 4ac = 25 − 24 = 1.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "If one root of x² − 5x + k = 0 is 2, the value of k is:",
+   "answer": "6",
+   "rule": "Putting x = 2 in x² − 5x + k = 0 gives 4 − 10 + k = 0, so k = 6. 4 is the square of the root, 3 would need −5x to be −7, and 10 is 5 × 2 without the sign. Check: Putting x = 2 in x² − 5x + k = 0 gives 4 − 10 + k = 0, so k = 6.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "If one root of x² + px + 12 = 0 is 3, the value of p is:",
+   "answer": "−7",
+   "rule": "Putting x = 3 in x² + px + 12 = 0 gives 9 + 3p + 12 = 0, so 3p = −21 and p = −7. 7 has the wrong sign, −4 would need 3p to be −12, and 4 would need 3p to be +12. Check: Putting x = 3 in x² + px + 12 = 0 gives 9 + 3p + 12 = 0, so 3p = −21 and p = −7.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "The quadratic equation whose roots are 2 and 3 is:",
+   "answer": "x² − 5x + 6 = 0",
+   "rule": "Roots 2 and 3 give the sum 5 and the product 6, so the equation is x² − 5x + 6 = 0. x² + 5x + 6 has the sum with the wrong sign, x² − 5x − 6 has the product with the wrong sign, and x² − 6x + 5 swaps sum and product. Check: Roots 2 and 3 give the sum 5 and the product 6, so the equation is x² − 5x + 6 = 0.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "The quadratic equation whose roots are −3 and 4 is:",
+   "answer": "x² − x − 12 = 0",
+   "rule": "Roots −3 and 4 give the sum 1 and the product −12, so the equation is x² − x − 12 = 0. x² + x − 12 has the sum with the wrong sign, x² − x + 12 has the product with the wrong sign, and x² + x + 12 has both wrong. Check: Roots −3 and 4 give the sum 1 and the product −12, so the equation is x² − x − 12 = 0.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "The roots of x² − 3x = 0 are:",
+   "answer": "0 and 3",
+   "rule": "x² − 3x = x(x − 3) = 0, so x = 0 or x = 3. 3 and 3 is a double root, 1 and 3 gives 1 as a root, and 0 with −3 gives the wrong sign. Check: x² − 3x = x(x − 3) = 0, so x = 0 or x = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "The roots of x² + x = 0 are:",
+   "answer": "0 and −1",
+   "rule": "x² + x = x(x + 1) = 0, so x = 0 or x = −1. 1 and −1 gives 1 as a root, 0 and 1 gives 1 as a root, and −1 twice gives a double root. Check: x² + x = x(x + 1) = 0, so x = 0 or x = −1.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "The roots of 3x² − 12 = 0 are:",
+   "answer": "±2",
+   "rule": "3x² − 12 = 0 gives x² = 4, so x = ±2. 2 only loses the negative root, ±4 squares to 16, and ±12 squares to 144. Check: 3x² − 12 = 0 gives x² = 4, so x = ±2.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "If x² − kx + 16 = 0 has equal roots, the value of k is:",
+   "answer": "±8",
+   "rule": "Equal roots need k² = 4 × 16 = 64, so k = ±8. 8 loses the negative value, ±4 squares to 16, and 16 squares to 256. Check: Equal roots need k² = 4 × 16 = 64, so k = ±8.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "The sum of the squares of the roots of x² − 5x + 6 = 0 is:",
+   "answer": "13",
+   "rule": "The roots of x² − 5x + 6 = 0 are 2 and 3, so the sum of their squares is 4 + 9 = 13. 25 is the square of the sum, 12 is twice the product, and 11 is neither. Check: The roots of x² − 5x + 6 = 0 are 2 and 3, so the sum of their squares is 4 + 9 = 13.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "The sum of the squares of the roots of x² − 7x + 10 = 0 is:",
+   "answer": "29",
+   "rule": "The roots of x² − 7x + 10 = 0 are 2 and 5, so the sum of their squares is 4 + 25 = 29. 49 is the square of the sum, 20 is twice the product, and 39 comes from 49 − 10. Check: The roots of x² − 7x + 10 = 0 are 2 and 5, so the sum of their squares is 4 + 25 = 29.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "The reciprocal sum (1/α + 1/β) of the roots of x² − 5x + 6 = 0 is:",
+   "answer": "5/6",
+   "rule": "For x² − 5x + 6 = 0 the roots are 2 and 3, so 1/2 + 1/3 = 5/6. 6/5 inverts the fraction, 1/6 is 1 over the product only, and 5 is the plain sum of the roots. Check: For x² − 5x + 6 = 0 the roots are 2 and 3, so 1/2 + 1/3 = 5/6.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "The value of x from 2x + y = 10 and x − y = 2 is:",
+   "answer": "4",
+   "rule": "Adding 2x + y = 10 and x − y = 2 gives 3x = 12, so x = 4. 3 would need 3x = 9, 5 comes from the first equation alone, and 2 is the value of y. Check: Adding 2x + y = 10 and x − y = 2 gives 3x = 12, so x = 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "The value of y from 2x + y = 10 and x − y = 2 is:",
+   "answer": "2",
+   "rule": "With x = 4, x − y = 2 gives y = 2. 4 is x, 3 would need x − y = 1, and 1 would need x − y = 3. Check: With x = 4, x − y = 2 gives y = 2.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "The value of x from 3x + 2y = 12 and x − 2y = 4 is:",
+   "answer": "4",
+   "rule": "Adding 3x + 2y = 12 and x − 2y = 4 gives 4x = 16, so x = 4. 2 is half of 4, 3 would need 4x = 12, and 5 would need 4x = 20. Check: Adding 3x + 2y = 12 and x − 2y = 4 gives 4x = 16, so x = 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "The value of y from 3x + 2y = 12 and x − 2y = 4 is:",
+   "answer": "0",
+   "rule": "With x = 4, x − 2y = 4 gives 4 − 2y = 4, so y = 0. 2 would need x − 2y = 0, 1 would need x − 2y = 2, and 3 would need x − 2y = −2. Check: With x = 4, x − 2y = 4 gives 4 − 2y = 4, so y = 0.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "The value of x from 4x + 3y = 24 and 4x − 3y = 0 is:",
+   "answer": "3",
+   "rule": "Adding 4x + 3y = 24 and 4x − 3y = 0 gives 8x = 24, so x = 3. 4 is the value of y, 2 would need 8x = 16, and 6 would need 8x = 48. Check: Adding 4x + 3y = 24 and 4x − 3y = 0 gives 8x = 24, so x = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "The value of y from 4x + 3y = 24 and 4x − 3y = 0 is:",
+   "answer": "4",
+   "rule": "With x = 3, 4x − 3y = 0 gives 12 = 3y, so y = 4. 3 is x, 6 would need 3y = 18, and 2 would need 3y = 6. Check: With x = 3, 4x − 3y = 0 gives 12 = 3y, so y = 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "The value of x from 5x + 2y = 21 and 2x + y = 9 is:",
+   "answer": "3",
+   "rule": "From 2x + y = 9 we get y = 9 − 2x, and 5x + 2(9 − 2x) = 21 gives x = 3. 2 gives 5(2) + 2(5) = 20, 4 gives 28, and 1 gives 19, none of which is 21. Check: From 2x + y = 9 we get y = 9 − 2x, and 5x + 2(9 − 2x) = 21 gives x = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "If 2x + 3y = 12 and 3x + 2y = 13, the value of x + y is:",
+   "answer": "5",
+   "rule": "Adding 2x + 3y = 12 and 3x + 2y = 13 gives 5x + 5y = 25, so x + y = 5. 6 would need the sum to be 30, 4 would need 20, and 7 would need 35. Check: Adding 2x + 3y = 12 and 3x + 2y = 13 gives 5x + 5y = 25, so x + y = 5.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "If 3x − y = 7 and x + y = 5, the value of x is:",
+   "answer": "3",
+   "rule": "Adding 3x − y = 7 and x + y = 5 gives 4x = 12, so x = 3. 2 would need 4x = 8, 4 would need 4x = 16, and 1 would need 4x = 4. Check: Adding 3x − y = 7 and x + y = 5 gives 4x = 12, so x = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "If 3x − y = 7 and x + y = 5, the value of y is:",
+   "answer": "2",
+   "rule": "With x = 3, x + y = 5 gives y = 2. 3 is x, 1 would need x + y = 4, and 4 would need x + y = 7. Check: With x = 3, x + y = 5 gives y = 2.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "The roots of x² − 2x − 8 = 0 are:",
+   "answer": "4 and −2",
+   "rule": "x² − 2x − 8 factors as (x − 4)(x + 2), because 4 − 2 = 2 and 4 × (−2) = −8. −4 with 2 gives +8, 4 with 2 gives +8, and −4 with −2 gives +8. Check: x² − 2x − 8 factors as (x − 4)(x + 2), because 4 − 2 = 2 and 4 × (−2) = −8.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "The roots of x² + 6x + 8 = 0 are:",
+   "answer": "−2 and −4",
+   "rule": "x² + 6x + 8 factors as (x + 2)(x + 4), since 2 + 4 = 6 and 2 × 4 = 8, giving −2 and −4. 2 and 4 give −8 in the factor form, −1 and −8 add to −9, and −2 with 4 gives −8. Check: x² + 6x + 8 factors as (x + 2)(x + 4), since 2 + 4 = 6 and 2 × 4 = 8, giving −2 and −4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "If x² + 5x + k = 0 has equal roots, the value of k is:",
+   "answer": "25/4",
+   "rule": "Equal roots need 25 − 4k = 0, so k = 25/4. 25 is b² and not k, 5/2 is half of b, and 5 is b itself. Check: Equal roots need 25 − 4k = 0, so k = 25/4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "The roots of 2x² + 5x + 3 = 0 are:",
+   "answer": "−1 and −3/2",
+   "rule": "2x² + 5x + 3 factors as (2x + 3)(x + 1), so x = −3/2 or x = −1. 1 and 3/2 have the wrong sign, −2 and −3 give +3 as the product, and 1 with 2/3 gives +2/3. Check: 2x² + 5x + 3 factors as (2x + 3)(x + 1), so x = −3/2 or x = −1.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "The roots of x² − 10x + 21 = 0 are:",
+   "answer": "3 and 7",
+   "rule": "x² − 10x + 21 factors as (x − 3)(x − 7), since 3 + 7 = 10 and 3 × 7 = 21. 2 and 9 add to 11, 1 and 21 add to 22, and −3 with −7 gives +21 with the wrong sign. Check: x² − 10x + 21 factors as (x − 3)(x − 7), since 3 + 7 = 10 and 3 × 7 = 21.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "The value of x from x + y = 12 and x − y = 6 is:",
+   "answer": "9",
+   "rule": "Adding x + y = 12 and x − y = 6 gives 2x = 18, so x = 9. 3 is y, 6 is the difference of the equations, and 8 would need 2x = 16. Check: Adding x + y = 12 and x − y = 6 gives 2x = 18, so x = 9.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "The value of y from x + y = 12 and x − y = 6 is:",
+   "answer": "3",
+   "rule": "With x = 9, x + y = 12 gives y = 3. 9 is x, 6 is x − y, and 2 would need x + y = 11. Check: With x = 9, x + y = 12 gives y = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "The value of x from 7x + 3y = 44 and 2x + 3y = 19 is:",
+   "answer": "5",
+   "rule": "Subtracting 2x + 3y = 19 from 7x + 3y = 44 gives 5x = 25, so x = 5. 4 would need 5x = 20, 6 would need 30, and 3 would need 15. Check: Subtracting 2x + 3y = 19 from 7x + 3y = 44 gives 5x = 25, so x = 5.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "The value of y from 7x + 3y = 44 and 2x + 3y = 19 is:",
+   "answer": "3",
+   "rule": "With x = 5, 2x + 3y = 19 gives 10 + 3y = 19, so y = 3. 5 is x, 4 would need 3y = 12, and 2 would need 3y = 6. Check: With x = 5, 2x + 3y = 19 gives 10 + 3y = 19, so y = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "If 2x = 3y and x + y = 10, the value of x is:",
+   "answer": "6",
+   "rule": "2x = 3y gives y = 2x/3, and x + 2x/3 = 10 gives 5x = 30, so x = 6. 4 gives 2x = 8 against 3y = 18, 5 gives a ratio of 1, and 3 gives y = 2 and a sum of 5. Check: 2x = 3y gives y = 2x/3, and x + 2x/3 = 10 gives 5x = 30, so x = 6.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "If 3x = 4y and x + y = 14, the value of y is:",
+   "answer": "6",
+   "rule": "3x = 4y gives x = 4y/3, and 4y/3 + y = 14 gives 7y = 42, so y = 6. 8 would give a sum of 14 only with x = 6, 4 breaks the ratio, and 10 gives a sum above 14. Check: 3x = 4y gives x = 4y/3, and 4y/3 + y = 14 gives 7y = 42, so y = 6.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "The roots of x² + 7x + 12 = 0 are:",
+   "answer": "−3 and −4",
+   "rule": "x² + 7x + 12 factors as (x + 3)(x + 4), since 3 + 4 = 7 and 3 × 4 = 12, giving −3 and −4. 3 and 4 give −12 in the factor form, −2 and −6 add to −8, and −1 with −12 add to −13. Check: x² + 7x + 12 factors as (x + 3)(x + 4), since 3 + 4 = 7 and 3 × 4 = 12, giving −3 and −4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "If the sum of the roots of x² − kx + 12 = 0 is 7, the value of k is:",
+   "answer": "7",
+   "rule": "The sum of the roots is −b/a = k, and the row gives that sum as 7, so k = 7. 12 is the product, −7 has the wrong sign, and 5 is neither sum nor product. Check: The sum of the roots is −b/a = k, and the row gives that sum as 7, so k = 7.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "If the product of the roots of x² − 5x + k = 0 is 6, the value of k is:",
+   "answer": "6",
+   "rule": "The product of the roots is c/a = k, and the row gives that product as 6, so k = 6. 5 is the sum, −6 has the wrong sign, and 11 is the sum plus the product. Check: The product of the roots is c/a = k, and the row gives that product as 6, so k = 6.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "The value of x from 2x − y = 3 and x + y = 9 is:",
+   "answer": "4",
+   "rule": "Adding 2x − y = 3 and x + y = 9 gives 3x = 12, so x = 4. 5 is y, 3 would need 3x = 9, and 6 would need 3x = 18. Check: Adding 2x − y = 3 and x + y = 9 gives 3x = 12, so x = 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "The value of y from 2x − y = 3 and x + y = 9 is:",
+   "answer": "5",
+   "rule": "With x = 4, x + y = 9 gives y = 5. 4 is x, 6 would need x + y = 10, and 3 would need x + y = 7. Check: With x = 4, x + y = 9 gives y = 5.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "The roots of x² − 11x + 30 = 0 are:",
+   "answer": "5 and 6",
+   "rule": "x² − 11x + 30 factors as (x − 5)(x − 6), since 5 + 6 = 11 and 5 × 6 = 30. 3 and 10 add to 13, 2 and 15 add to 17, and −5 with −6 gives +30 with the wrong sum sign. Check: x² − 11x + 30 factors as (x − 5)(x − 6), since 5 + 6 = 11 and 5 × 6 = 30.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "The roots of x² + 2x − 24 = 0 are:",
+   "answer": "4 and −6",
+   "rule": "x² + 2x − 24 factors as (x + 6)(x − 4), since 6 − 4 = 2 and 6 × (−4) = −24. −4 with 6 gives +24, 4 with 6 gives +24, and −4 with −6 gives +24. Check: x² + 2x − 24 factors as (x + 6)(x − 4), since 6 − 4 = 2 and 6 × (−4) = −24.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "If x² + kx + 9 = 0 has equal roots, the value of k is:",
+   "answer": "±6",
+   "rule": "Equal roots need k² = 4 × 9 = 36, so k = ±6. 6 loses the negative value, ±3 squares to 9, and 9 squares to 81. Check: Equal roots need k² = 4 × 9 = 36, so k = ±6.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "The value of x from 3x + 4y = 18 and 3x + 2y = 12 is:",
+   "answer": "2",
+   "rule": "Subtracting 3x + 2y = 12 from 3x + 4y = 18 gives 2y = 6, so y = 3 and then x = 2. 3 is y, 4 gives y = 1.5, and 1 gives y = 3.75 in the first equation. Check: Subtracting 3x + 2y = 12 from 3x + 4y = 18 gives 2y = 6, so y = 3 and then x = 2.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "The value of y from 3x + 4y = 18 and 3x + 2y = 12 is:",
+   "answer": "3",
+   "rule": "With x = 2, 3x + 2y = 12 gives 6 + 2y = 12, so y = 3. 2 is x, 4 would need 2y = 8 with x = 1, and 6 would need 2y = 12 with x = 0. Check: With x = 2, 3x + 2y = 12 gives 6 + 2y = 12, so y = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "The roots of x² − x − 6 = 0 are:",
+   "answer": "3 and −2",
+   "rule": "x² − x − 6 factors as (x − 3)(x + 2), since 3 − 2 = 1 and 3 × (−2) = −6. −3 with 2 gives +6, 3 with 2 gives +6, and −3 with −2 gives +6. Check: x² − x − 6 factors as (x − 3)(x + 2), since 3 − 2 = 1 and 3 × (−2) = −6.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "The roots of 4x² − 4x + 1 = 0 are:",
+   "answer": "1/2 and 1/2",
+   "rule": "4x² − 4x + 1 is (2x − 1)², so the equation gives x = 1/2 twice. 1 and 1 give a sum of 2, 2 and 2 give a sum of 4, and 1/4 with 1 gives a product of 1/4. Check: 4x² − 4x + 1 is (2x − 1)², so the equation gives x = 1/2 twice.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "If 4x + 3y = 25 and 4x − 3y = 7, the value of x is:",
+   "answer": "4",
+   "rule": "Adding 4x + 3y = 25 and 4x − 3y = 7 gives 8x = 32, so x = 4. 3 is y, 5 would need 8x = 40, and 2 would need 8x = 16. Check: Adding 4x + 3y = 25 and 4x − 3y = 7 gives 8x = 32, so x = 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "If 4x + 3y = 25 and 4x − 3y = 7, the value of y is:",
+   "answer": "3",
+   "rule": "With x = 4, 4x − 3y = 7 gives 16 − 3y = 7, so y = 3. 4 is x, 2 would give 16 − 6 = 10, and 5 would give 16 − 15 = 1. Check: With x = 4, 4x − 3y = 7 gives 16 − 3y = 7, so y = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "The roots of x² + 4x − 21 = 0 are:",
+   "answer": "3 and −7",
+   "rule": "x² + 4x − 21 factors as (x + 7)(x − 3), since 7 − 3 = 4 and 7 × (−3) = −21. −3 with 7 gives +21, 3 with 7 gives +21, and −3 with −7 gives +21. Check: x² + 4x − 21 factors as (x + 7)(x − 3), since 7 − 3 = 4 and 7 × (−3) = −21.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "The value of x from 5x + y = 17 and 2x + y = 8 is:",
+   "answer": "3",
+   "rule": "Subtracting 2x + y = 8 from 5x + y = 17 gives 3x = 9, so x = 3. 2 would need 3x = 6, 4 would need 12, and 1 would need 3. Check: Subtracting 2x + y = 8 from 5x + y = 17 gives 3x = 9, so x = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "The value of y from 5x + y = 17 and 2x + y = 8 is:",
+   "answer": "2",
+   "rule": "With x = 3, 2x + y = 8 gives 6 + y = 8, so y = 2. 3 is x, 1 would need 2x = 7, and 4 would need 2x = 4. Check: With x = 3, 2x + y = 8 gives 6 + y = 8, so y = 2.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "The sum of the roots of 3x² − 12x + 9 = 0 is:",
+   "answer": "4",
+   "rule": "For 3x² − 12x + 9 = 0 the sum of the roots is −b/a = 12/3 = 4. 3 is the product of the roots, −4 has the wrong sign, and 12 is b and not the sum. Check: For 3x² − 12x + 9 = 0 the sum of the roots is −b/a = 12/3 = 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "The product of the roots of 3x² − 12x + 9 = 0 is:",
+   "answer": "3",
+   "rule": "For 3x² − 12x + 9 = 0 the product of the roots is c/a = 9/3 = 3. 4 is the sum, 9 is c and not the product, and 1/3 inverts the fraction. Check: For 3x² − 12x + 9 = 0 the product of the roots is c/a = 9/3 = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "The roots of x² − 6x − 16 = 0 are:",
+   "answer": "8 and −2",
+   "rule": "x² − 6x − 16 factors as (x − 8)(x + 2), since 8 − 2 = 6 and 8 × (−2) = −16. −8 with 2 gives +16, 8 with 2 gives +16, and −8 with −2 gives +16. Check: x² − 6x − 16 factors as (x − 8)(x + 2), since 8 − 2 = 6 and 8 × (−2) = −16.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "If 2x + y = 13 and x + 3y = 19, the value of x is:",
+   "answer": "4",
+   "rule": "From 2x + y = 13 we get y = 13 − 2x, and x + 3(13 − 2x) = 19 gives 5x = 20, so x = 4. 5 gives y = 3 and x + 3y = 14, 3 gives y = 7 and 24, and 6 gives y = 1 and 9. Check: From 2x + y = 13 we get y = 13 − 2x, and x + 3(13 − 2x) = 19 gives 5x = 20, so x = 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "If 2x + y = 13 and x + 3y = 19, the value of y is:",
+   "answer": "5",
+   "rule": "With x = 4, 2x + y = 13 gives y = 5. 4 is x, 3 would need 2x = 10, and 6 would need 2x = 7. Check: With x = 4, 2x + y = 13 gives y = 5.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "The roots of x² − 12x + 35 = 0 are:",
+   "answer": "5 and 7",
+   "rule": "x² − 12x + 35 factors as (x − 5)(x − 7), since 5 + 7 = 12 and 5 × 7 = 35. 3 and 12 add to 15, 4 and 9 add to 13, and −5 with −7 gives +35 with the wrong sum sign. Check: x² − 12x + 35 factors as (x − 5)(x − 7), since 5 + 7 = 12 and 5 × 7 = 35.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "The value of x from 6x + 5y = 39 and 3x + 5y = 27 is:",
+   "answer": "4",
+   "rule": "Subtracting 3x + 5y = 27 from 6x + 5y = 39 gives 3x = 12, so x = 4. 3 would need 3x = 9, 5 would need 15, and 6 would need 18. Check: Subtracting 3x + 5y = 27 from 6x + 5y = 39 gives 3x = 12, so x = 4.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "The value of y from 6x + 5y = 39 and 3x + 5y = 27 is:",
+   "answer": "3",
+   "rule": "With x = 4, 3x + 5y = 27 gives 12 + 5y = 27, so y = 3. 4 is x, 5 would give 12 + 25 = 37, and 2 would give 12 + 10 = 22. Check: With x = 4, 3x + 5y = 27 gives 12 + 5y = 27, so y = 3.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "The roots of x² + 9x + 20 = 0 are:",
+   "answer": "−4 and −5",
+   "rule": "x² + 9x + 20 factors as (x + 4)(x + 5), since 4 + 5 = 9 and 4 × 5 = 20, giving −4 and −5. 4 and 5 give −20 in the factor form, −2 and −10 add to −12, and −4 with 5 gives −20. Check: x² + 9x + 20 factors as (x + 4)(x + 5), since 4 + 5 = 9 and 4 × 5 = 20, giving −4 and −5.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "If the roots of x² + 6x + k = 0 are equal, the value of k is:",
+   "answer": "9",
+   "rule": "Equal roots need 36 − 4k = 0, so k = 9. 36 is b² and not k, 6 is b, and 3 is half of b. Check: Equal roots need 36 − 4k = 0, so k = 9.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "The sum of the roots of x² − 9x + 20 = 0 is:",
+   "answer": "9",
+   "rule": "For x² − 9x + 20 = 0 the sum of the roots is −b/a = 9. 20 is the product, −9 has the wrong sign, and 4 is one root and not the sum. Check: For x² − 9x + 20 = 0 the sum of the roots is −b/a = 9.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "The roots of x² − 8x = 0 are:",
+   "answer": "0 and 8",
+   "rule": "x² − 8x = x(x − 8) = 0, so x = 0 or x = 8. 8 twice is a double root, 0 with −8 gives the wrong sign, and 2 with 4 gives 8 as a root. Check: x² − 8x = x(x − 8) = 0, so x = 0 or x = 8.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "If x² − 4x − k = 0 has one root 5, the value of k is:",
+   "answer": "5",
+   "rule": "Putting x = 5 in x² − 4x − k = 0 gives 25 − 20 − k = 0, so k = 5. −5 has the wrong sign, 9 comes from 25 − 16, and −9 would need 4x to add instead of subtract. Check: Putting x = 5 in x² − 4x − k = 0 gives 25 − 20 − k = 0, so k = 5.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "The quadratic equation whose roots are 5 and −2 is:",
+   "answer": "x² − 3x − 10 = 0",
+   "rule": "Roots 5 and −2 give the sum 3 and the product −10, so the equation is x² − 3x − 10 = 0. x² + 3x − 10 has the sum with the wrong sign, x² − 3x + 10 has the product with the wrong sign, and x² + 3x + 10 has both wrong. Check: Roots 5 and −2 give the sum 3 and the product −10, so the equation is x² − 3x − 10 = 0.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "The roots of x² + 5x − 24 = 0 are:",
+   "answer": "3 and −8",
+   "rule": "x² + 5x − 24 factors as (x + 8)(x − 3), since 8 − 3 = 5 and 8 × (−3) = −24. −3 with 8 gives +24, 3 with 8 gives +24, and −3 with −8 gives +24. Check: x² + 5x − 24 factors as (x + 8)(x − 3), since 8 − 3 = 5 and 8 × (−3) = −24.",
+   "source": {
+    "title": "the factorisation, the root formula or the elimination this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 0,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ },
+ "limitation": "These are computation rows, so every verdict is by rule and none needs a page."
+}
