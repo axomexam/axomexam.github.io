@@ -1,0 +1,33 @@
+{
+ "batch": 1317,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-art-culture/question-001.json",
+ "date": "2026-12-29",
+ "questions": 257,
+ "explanation_rewrites": 257,
+ "subject": "DHS/DME technical India GK, Indian art and culture: 257 questions.",
+ "key_check": "Every stem was read against its own option set. Six keys are confirmed by an exact Wikipedia quote: Sattriya recognised as a classical dance on 15 November 2000, the Khel Ratna renamed after Major Dhyan Chand, Konark attributed to Narasingha Deva I about 1250, Konark as a 13th-century chariot temple, and Rani ki Vav as a UNESCO site at Patan. The dance, music, craft, temple and memorial rows stand as the standard reference states them. No key was changed.",
+ "wrong_keys": [],
+ "unverified": 251,
+ "structural_fixes": [
+  "249 of 257 rows failed the gate or the advice pass; all 257 explanations were rebuilt from their own row in both languages, naming that row of three other choices.",
+  "Row 88 was malformed: the stem asked which honour tops the civilian list while the options were definitions. The stem now reads \"The Bharat Ratna is\" and the stored key is the right answer. No option or question removed."
+ ],
+ "facts_needing_care": [],
+ "gates": {
+  "audit_file": "PASS 257 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A65 B63 C66 D63, run 3",
+  "no_removal": "PASS 257 -> 257, 1028 -> 1028",
+  "verified_coverage": "PASS 257/257 listed, 6 by page, 251 row only",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 257,
+  "page_confirmed": 6,
+  "rule_confirmed": 0,
+  "explanations_rebuilt": 257,
+  "removed": 0
+ }
+}
