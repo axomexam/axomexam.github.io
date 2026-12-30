@@ -304,3 +304,9 @@ non-zero when a hard test fires. Do not start a batch without running it.
 - GK batches: keep per-row (fact, contrast, check, url, quote) in `audit/factsNNNN.py`; the verified file, ledger and explanations all build from it.
 - Gate quirks found: the answer word must match the option spelling exactly (Ratnapala vs Ratna Pala → EXPL.en_off_topic); a year-answer row must not name other years in the AS explanation (EXPL.as_year_conflict).
 - `data/exams/dhs-dme-technical/general-knowledge/{assam-history,geography}/` are hub folders that also hold an unlisted question-001.json; the sync now skips such a bank with a warning. Publishing them is an owner decision.
+- 2026-12-29/30: batches 1330-1335 closed locally (economics, geography, indian-history,
+  analytical/non-verbal/verbal reasoning) — dhs-dme complete, 104 pending. Push held by owner.
+- crosscheck A on relation/direction rows: reword the stem (male parent, top of the map,
+  sunrise/pole-star), never move the key. answer_positions MAX_RUN=5, so a 6-block
+  A,B,C,D rotation must be broken with one swap per block.
+- Assamese words with apostrophes break single-quoted heredocs; emit data modules with %r.
