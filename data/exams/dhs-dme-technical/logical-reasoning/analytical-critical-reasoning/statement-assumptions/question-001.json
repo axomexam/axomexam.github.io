@@ -26,8 +26,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Please use the lift instead of the stairs\", assumption I (\"A lift is available in the building\") is taken for granted and assumption II (\"Some people find the stairs difficult\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The request asks someone to pick the lift over the stairs, so it only works if a lift exists and the stairs are the harder choice for that person. \"A lift is available in the building.\" is taken for granted here, because a lift must be there, otherwise the request cannot be carried out at all. \"Some people find the stairs difficult.\" is taken for granted here, because the stairs must be harder for someone, otherwise there is no reason to prefer the lift. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে লিফ্টক চিৰিৰ সলনি বাছনি কৰিবলৈ কয়, গতিকে লিফ্ট থকা আৰু চিৰি সেই ব্যক্তিৰ বাবে কঠিন হোৱা ধৰি লোৱা হৈছে। \"ভৱনত লিফ্ট আছে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ লিফ্ট থাকিবই লাগে, নহলে অনুৰোধ পালন কৰাই নোৱাৰি। \"কিছু লোকে চিৰি উঠাত কষ্ট পায়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ কাৰোবাৰ বাবে চিৰি কঠিন হব লাগে, নহলে লিফ্টক অগ্ৰাধিকাৰ দিয়াৰ কাৰণ নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -57,8 +57,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Please use the lift instead of the stairs\", assumption I (\"A lift is available in the building\") is taken for granted and assumption II (\"Everyone prefers to use a lift\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The request asks someone to pick the lift over the stairs, so it only works if a lift exists and the stairs are the harder choice for that person. \"A lift is available in the building.\" is taken for granted here, because a lift must be there, otherwise the request cannot be carried out at all. \"Everyone prefers to use a lift.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Everyone prefers to use a lift.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে লিফ্টক চিৰিৰ সলনি বাছনি কৰিবলৈ কয়, গতিকে লিফ্ট থকা আৰু চিৰি সেই ব্যক্তিৰ বাবে কঠিন হোৱা ধৰি লোৱা হৈছে। \"ভৱনত লিফ্ট আছে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ লিফ্ট থাকিবই লাগে, নহলে অনুৰোধ পালন কৰাই নোৱাৰি। \"সকলোৱে লিফ্ট ব্যৱহাৰ কৰিব বিচাৰে\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"সকলোৱে লিফ্ট ব্যৱহাৰ কৰিব বিচাৰে\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -88,8 +88,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Please use the lift instead of the stairs\", assumption I (\"Everyone prefers to use a lift\") is taken for granted and assumption II (\"Some people find the stairs difficult\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The request asks someone to pick the lift over the stairs, so it only works if a lift exists and the stairs are the harder choice for that person. \"Everyone prefers to use a lift.\" is not needed, because the advice stands whether or not it is true. \"Some people find the stairs difficult.\" is taken for granted here, because the stairs must be harder for someone, otherwise there is no reason to prefer the lift. Only assumption II is right; Both wrongly accepts I (\"Everyone prefers to use a lift.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে লিফ্টক চিৰিৰ সলনি বাছনি কৰিবলৈ কয়, গতিকে লিফ্ট থকা আৰু চিৰি সেই ব্যক্তিৰ বাবে কঠিন হোৱা ধৰি লোৱা হৈছে। \"সকলোৱে লিফ্ট ব্যৱহাৰ কৰিব বিচাৰে\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কিছু লোকে চিৰি উঠাত কষ্ট পায়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ কাৰোবাৰ বাবে চিৰি কঠিন হব লাগে, নহলে লিফ্টক অগ্ৰাধিকাৰ দিয়াৰ কাৰণ নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"সকলোৱে লিফ্ট ব্যৱহাৰ কৰিব বিচাৰে\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -119,8 +119,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Please use the lift instead of the stairs\", assumption I (\"Everyone prefers to use a lift\") is not needed and assumption II (\"The stairs are broken\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The request asks someone to pick the lift over the stairs, so it only works if a lift exists and the stairs are the harder choice for that person. \"Everyone prefers to use a lift.\" is not needed, because the advice stands whether or not it is true. \"The stairs are broken.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Everyone prefers to use a lift.\" or \"The stairs are broken.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে লিফ্টক চিৰিৰ সলনি বাছনি কৰিবলৈ কয়, গতিকে লিফ্ট থকা আৰু চিৰি সেই ব্যক্তিৰ বাবে কঠিন হোৱা ধৰি লোৱা হৈছে। \"সকলোৱে লিফ্ট ব্যৱহাৰ কৰিব বিচাৰে\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"চিৰিখন ভঙা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"সকলোৱে লিফ্ট ব্যৱহাৰ কৰিব বিচাৰে\" বা \"চিৰিখন ভঙা\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -150,8 +150,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Join our coaching class to crack the exam\", assumption I (\"The coaching class can help in cracking the exam\") is taken for granted and assumption II (\"The exam is hard to crack without guidance\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advertisement promises that joining the class leads to success, so it assumes the class really helps and that the exam is not easy to crack without guidance. \"The coaching class can help in cracking the exam.\" is taken for granted here, because the class must actually help, otherwise the promise is empty. \"The exam is hard to crack without guidance.\" is taken for granted here, because the exam must be hard enough to need guidance, otherwise there is nothing to sell. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "বিজ্ঞাপনটোৱে ক্লাছত যোগ দিলে পৰীক্ষা ফাটিব বুলি প্ৰতিশ্ৰুতি দিয়ে, গতিকে ক্লাছে সঁচাকৈ সহায় কৰে আৰু পৰীক্ষা সহজে নফটা ধৰি লোৱা হৈছে। \"কোচিং শ্ৰেণীয়ে পৰীক্ষাত সহায় কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ক্লাছে সঁচাকৈ সহায় কৰিব লাগে, নহলে প্ৰতিশ্ৰুতি অৰ্থহীন। \"পথনিৰ্দেশ অবিহনে পৰীক্ষাত উত্তীৰ্ণ হোৱা কঠিন\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ পৰীক্ষা ইমান কঠিন হব লাগে যে সহায়ৰ প্ৰয়োজন হয়, নহলে বেচিবলৈ একো নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -181,8 +181,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Join our coaching class to crack the exam\", assumption I (\"The coaching class can help in cracking the exam\") is taken for granted and assumption II (\"Everyone will join the class\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advertisement promises that joining the class leads to success, so it assumes the class really helps and that the exam is not easy to crack without guidance. \"The coaching class can help in cracking the exam.\" is taken for granted here, because the class must actually help, otherwise the promise is empty. \"Everyone will join the class.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Everyone will join the class.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "বিজ্ঞাপনটোৱে ক্লাছত যোগ দিলে পৰীক্ষা ফাটিব বুলি প্ৰতিশ্ৰুতি দিয়ে, গতিকে ক্লাছে সঁচাকৈ সহায় কৰে আৰু পৰীক্ষা সহজে নফটা ধৰি লোৱা হৈছে। \"কোচিং শ্ৰেণীয়ে পৰীক্ষাত সহায় কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ক্লাছে সঁচাকৈ সহায় কৰিব লাগে, নহলে প্ৰতিশ্ৰুতি অৰ্থহীন। \"সকলোৱে শ্ৰেণীত যোগ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"সকলোৱে শ্ৰেণীত যোগ দিব\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -212,8 +212,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Join our coaching class to crack the exam\", assumption I (\"Everyone will join the class\") is taken for granted and assumption II (\"The exam is hard to crack without guidance\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advertisement promises that joining the class leads to success, so it assumes the class really helps and that the exam is not easy to crack without guidance. \"Everyone will join the class.\" is not needed, because the advice stands whether or not it is true. \"The exam is hard to crack without guidance.\" is taken for granted here, because the exam must be hard enough to need guidance, otherwise there is nothing to sell. Only assumption II is right; Both wrongly accepts I (\"Everyone will join the class.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "বিজ্ঞাপনটোৱে ক্লাছত যোগ দিলে পৰীক্ষা ফাটিব বুলি প্ৰতিশ্ৰুতি দিয়ে, গতিকে ক্লাছে সঁচাকৈ সহায় কৰে আৰু পৰীক্ষা সহজে নফটা ধৰি লোৱা হৈছে। \"সকলোৱে শ্ৰেণীত যোগ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"পথনিৰ্দেশ অবিহনে পৰীক্ষাত উত্তীৰ্ণ হোৱা কঠিন\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ পৰীক্ষা ইমান কঠিন হব লাগে যে সহায়ৰ প্ৰয়োজন হয়, নহলে বেচিবলৈ একো নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"সকলোৱে শ্ৰেণীত যোগ দিব\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -243,8 +243,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Join our coaching class to crack the exam\", assumption I (\"Everyone will join the class\") is not needed and assumption II (\"The exam has been cancelled\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advertisement promises that joining the class leads to success, so it assumes the class really helps and that the exam is not easy to crack without guidance. \"Everyone will join the class.\" is not needed, because the advice stands whether or not it is true. \"The exam has been cancelled.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Everyone will join the class.\" or \"The exam has been cancelled.\"). Check: neither assumption is needed, so neither is implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "বিজ্ঞাপনটোৱে ক্লাছত যোগ দিলে পৰীক্ষা ফাটিব বুলি প্ৰতিশ্ৰুতি দিয়ে, গতিকে ক্লাছে সঁচাকৈ সহায় কৰে আৰু পৰীক্ষা সহজে নফটা ধৰি লোৱা হৈছে। \"সকলোৱে শ্ৰেণীত যোগ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"পৰীক্ষা বাতিল হৈছে\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"সকলোৱে শ্ৰেণীত যোগ দিব\" বা \"পৰীক্ষা বাতিল হৈছে\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -274,8 +274,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Beware of the dog\", assumption I (\"The dog may bite\") is taken for granted and assumption II (\"The dog is dangerous\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The warning tells the reader to stay alert, so it only makes sense if the dog can hurt someone and is therefore a real danger. \"The dog may bite.\" is taken for granted here, because the warning has no purpose unless the dog can actually hurt someone. \"The dog is dangerous.\" is taken for granted here, because the dog must be a danger, otherwise there is nothing to beware of. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "সতৰ্কবাণীটোৱে সাৱধান হবলৈ কয়, গতিকে কুকুৰটোৱে ক্ষতি কৰিব পাৰে আৰু সেয়ে সঁচা বিপদ বুলি ধৰি লোৱা হৈছে। \"কুকুৰে কামুৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ কুকুৰে সঁচাকৈ ক্ষতি কৰিব পাৰিলেহে সতৰ্কবাণীৰ অৰ্থ হয়। \"কুকুৰটো বিপজ্জনক\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ কুকুৰটো বিপদজনক হব লাগে, নহলে সাৱধান হবলৈ একো নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -305,8 +305,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Beware of the dog\", assumption I (\"The dog may bite\") is taken for granted and assumption II (\"The dog is friendly\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The warning tells the reader to stay alert, so it only makes sense if the dog can hurt someone and is therefore a real danger. \"The dog may bite.\" is taken for granted here, because the warning has no purpose unless the dog can actually hurt someone. \"The dog is friendly.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"The dog is friendly.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "সতৰ্কবাণীটোৱে সাৱধান হবলৈ কয়, গতিকে কুকুৰটোৱে ক্ষতি কৰিব পাৰে আৰু সেয়ে সঁচা বিপদ বুলি ধৰি লোৱা হৈছে। \"কুকুৰে কামুৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ কুকুৰে সঁচাকৈ ক্ষতি কৰিব পাৰিলেহে সতৰ্কবাণীৰ অৰ্থ হয়। \"কুকুৰটো বন্ধুসুলভ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"কুকুৰটো বন্ধুসুলভ\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -336,8 +336,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Beware of the dog\", assumption I (\"The dog is friendly\") is taken for granted and assumption II (\"The dog is dangerous\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The warning tells the reader to stay alert, so it only makes sense if the dog can hurt someone and is therefore a real danger. \"The dog is friendly.\" is not needed, because the advice stands whether or not it is true. \"The dog is dangerous.\" is taken for granted here, because the dog must be a danger, otherwise there is nothing to beware of. Only assumption II is right; Both wrongly accepts I (\"The dog is friendly.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "সতৰ্কবাণীটোৱে সাৱধান হবলৈ কয়, গতিকে কুকুৰটোৱে ক্ষতি কৰিব পাৰে আৰু সেয়ে সঁচা বিপদ বুলি ধৰি লোৱা হৈছে। \"কুকুৰটো বন্ধুসুলভ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কুকুৰটো বিপজ্জনক\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ কুকুৰটো বিপদজনক হব লাগে, নহলে সাৱধান হবলৈ একো নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"কুকুৰটো বন্ধুসুলভ\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -367,8 +367,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Beware of the dog\", assumption I (\"The dog is friendly\") is not needed and assumption II (\"The dog belongs to the neighbour\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The warning tells the reader to stay alert, so it only makes sense if the dog can hurt someone and is therefore a real danger. \"The dog is friendly.\" is not needed, because the advice stands whether or not it is true. \"The dog belongs to the neighbour.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"The dog is friendly.\" or \"The dog belongs to the neighbour.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "সতৰ্কবাণীটোৱে সাৱধান হবলৈ কয়, গতিকে কুকুৰটোৱে ক্ষতি কৰিব পাৰে আৰু সেয়ে সঁচা বিপদ বুলি ধৰি লোৱা হৈছে। \"কুকুৰটো বন্ধুসুলভ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কুকুৰটো চুবুৰীয়াৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"কুকুৰটো বন্ধুসুলভ\" বা \"কুকুৰটো চুবুৰীয়াৰ\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -398,8 +398,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Please switch off the lights before leaving\", assumption I (\"Lights consume electricity\") is taken for granted and assumption II (\"Someone will leave the room\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The request is about saving power when the room empties, so it assumes the lights cost something to run and that someone is about to leave. \"Lights consume electricity.\" is taken for granted here, because the lights must cost something to run, otherwise switching them off saves nothing. \"Someone will leave the room.\" is taken for granted here, because somebody must be about to leave, otherwise there is no one to switch them off. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে ৰুম এৰাৰ আগে বিদ্যুৎ সাঁচিবলৈ কয়, গতিকে লাইট চলিলে খৰচ হয় আৰু কাৰোবাই এৰি যাব বুলি ধৰি লোৱা হৈছে। \"লাইটে বিদ্যুৎ খৰচ কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ লাইট চলিলে কিবা খৰচ হব লাগে, নহলে নুমুৱালে সাঁচ হয় একো নহয়। \"কোনোবাই কোঠাটো এৰি যাব\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ কাৰোবাই এৰি যাব লাগে, নহলে নুমুৱাবলৈ কোনো নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -429,8 +429,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Please switch off the lights before leaving\", assumption I (\"Lights consume electricity\") is taken for granted and assumption II (\"The room has no windows\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The request is about saving power when the room empties, so it assumes the lights cost something to run and that someone is about to leave. \"Lights consume electricity.\" is taken for granted here, because the lights must cost something to run, otherwise switching them off saves nothing. \"The room has no windows.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"The room has no windows.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে ৰুম এৰাৰ আগে বিদ্যুৎ সাঁচিবলৈ কয়, গতিকে লাইট চলিলে খৰচ হয় আৰু কাৰোবাই এৰি যাব বুলি ধৰি লোৱা হৈছে। \"লাইটে বিদ্যুৎ খৰচ কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ লাইট চলিলে কিবা খৰচ হব লাগে, নহলে নুমুৱালে সাঁচ হয় একো নহয়। \"কোঠাটোত খিৰিকী নাই\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"কোঠাটোত খিৰিকী নাই\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -460,8 +460,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Please switch off the lights before leaving\", assumption I (\"The room has no windows\") is taken for granted and assumption II (\"Someone will leave the room\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The request is about saving power when the room empties, so it assumes the lights cost something to run and that someone is about to leave. \"The room has no windows.\" is not needed, because the advice stands whether or not it is true. \"Someone will leave the room.\" is taken for granted here, because somebody must be about to leave, otherwise there is no one to switch them off. Only assumption II is right; Both wrongly accepts I (\"The room has no windows.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে ৰুম এৰাৰ আগে বিদ্যুৎ সাঁচিবলৈ কয়, গতিকে লাইট চলিলে খৰচ হয় আৰু কাৰোবাই এৰি যাব বুলি ধৰি লোৱা হৈছে। \"কোঠাটোত খিৰিকী নাই\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনোবাই কোঠাটো এৰি যাব\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ কাৰোবাই এৰি যাব লাগে, নহলে নুমুৱাবলৈ কোনো নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"কোঠাটোত খিৰিকী নাই\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -491,8 +491,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Please switch off the lights before leaving\", assumption I (\"The room has no windows\") is not needed and assumption II (\"Electricity is free of cost\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The request is about saving power when the room empties, so it assumes the lights cost something to run and that someone is about to leave. \"The room has no windows.\" is not needed, because the advice stands whether or not it is true. \"Electricity is free of cost.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"The room has no windows.\" or \"Electricity is free of cost.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে ৰুম এৰাৰ আগে বিদ্যুৎ সাঁচিবলৈ কয়, গতিকে লাইট চলিলে খৰচ হয় আৰু কাৰোবাই এৰি যাব বুলি ধৰি লোৱা হৈছে। \"কোঠাটোত খিৰিকী নাই\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"বিদ্যুৎ বিনামূলীয়া\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"কোঠাটোত খিৰিকী নাই\" বা \"বিদ্যুৎ বিনামূলীয়া\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -522,8 +522,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Use only boiled water for drinking\", assumption I (\"Boiling makes water safe\") is taken for granted and assumption II (\"Unboiled water may cause illness\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice tells the reader to treat the water before drinking it, so it assumes boiling makes water safe and that unboiled water carries a risk. \"Boiling makes water safe.\" is taken for granted here, because boiling must actually clean the water, otherwise the advice does nothing. \"Unboiled water may cause illness.\" is taken for granted here, because unboiled water must carry a risk, otherwise there is no reason to boil it. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে পানী খোৱাৰ আগে উতলাবলৈ কয়, গতিকে উতলালে পানী নিৰাপদ হয় আৰু নুতলোৱা পানীত বিপদ আছে বুলি ধৰি লোৱা হৈছে। \"উতলালে পানী নিৰাপদ হয়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ উতলালে সঁচাকৈ পানী নিৰাপদ হব লাগে, নহলে উপদেশে একো নকৰে। \"নুউতলোৱা পানীয়ে ৰোগ কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ নুতলোৱা পানীত ৰোগৰ ভয় থাকিব লাগে, নহলে উতলোৱাৰ কাৰণ নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -553,8 +553,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Use only boiled water for drinking\", assumption I (\"Boiling makes water safe\") is taken for granted and assumption II (\"All water is already boiled\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice tells the reader to treat the water before drinking it, so it assumes boiling makes water safe and that unboiled water carries a risk. \"Boiling makes water safe.\" is taken for granted here, because boiling must actually clean the water, otherwise the advice does nothing. \"All water is already boiled.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"All water is already boiled.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে পানী খোৱাৰ আগে উতলাবলৈ কয়, গতিকে উতলালে পানী নিৰাপদ হয় আৰু নুতলোৱা পানীত বিপদ আছে বুলি ধৰি লোৱা হৈছে। \"উতলালে পানী নিৰাপদ হয়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ উতলালে সঁচাকৈ পানী নিৰাপদ হব লাগে, নহলে উপদেশে একো নকৰে। \"সকলো পানী ইতিমধ্যে উতলোৱা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"সকলো পানী ইতিমধ্যে উতলোৱা\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -584,8 +584,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Use only boiled water for drinking\", assumption I (\"All water is already boiled\") is taken for granted and assumption II (\"Unboiled water may cause illness\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice tells the reader to treat the water before drinking it, so it assumes boiling makes water safe and that unboiled water carries a risk. \"All water is already boiled.\" is not needed, because the advice stands whether or not it is true. \"Unboiled water may cause illness.\" is taken for granted here, because unboiled water must carry a risk, otherwise there is no reason to boil it. Only assumption II is right; Both wrongly accepts I (\"All water is already boiled.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে পানী খোৱাৰ আগে উতলাবলৈ কয়, গতিকে উতলালে পানী নিৰাপদ হয় আৰু নুতলোৱা পানীত বিপদ আছে বুলি ধৰি লোৱা হৈছে। \"সকলো পানী ইতিমধ্যে উতলোৱা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"নুউতলোৱা পানীয়ে ৰোগ কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ নুতলোৱা পানীত ৰোগৰ ভয় থাকিব লাগে, নহলে উতলোৱাৰ কাৰণ নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"সকলো পানী ইতিমধ্যে উতলোৱা\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -615,8 +615,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Use only boiled water for drinking\", assumption I (\"All water is already boiled\") is not needed and assumption II (\"Water is very expensive\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice tells the reader to treat the water before drinking it, so it assumes boiling makes water safe and that unboiled water carries a risk. \"All water is already boiled.\" is not needed, because the advice stands whether or not it is true. \"Water is very expensive.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"All water is already boiled.\" or \"Water is very expensive.\"). Check: neither assumption is needed, so neither is implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে পানী খোৱাৰ আগে উতলাবলৈ কয়, গতিকে উতলালে পানী নিৰাপদ হয় আৰু নুতলোৱা পানীত বিপদ আছে বুলি ধৰি লোৱা হৈছে। \"সকলো পানী ইতিমধ্যে উতলোৱা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"পানী অতি দামী\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"সকলো পানী ইতিমধ্যে উতলোৱা\" বা \"পানী অতি দামী\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -646,8 +646,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Apply sunscreen before going out in the sun\", assumption I (\"Sunlight can harm the skin\") is taken for granted and assumption II (\"Sunscreen protects the skin\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice is about protecting the skin outdoors, so it assumes sunlight can harm the skin and that the cream actually protects it. \"Sunlight can harm the skin.\" is taken for granted here, because the sun must be able to hurt the skin, otherwise no cream is needed. \"Sunscreen protects the skin.\" is taken for granted here, because the cream must actually shield the skin, otherwise applying it is useless. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটো বাহিৰত ছাল সুৰক্ষিত ৰখাৰ বিষয়ে, গতিকে ৰদে ছালৰ ক্ষতি কৰিব পাৰে আৰু ক্ৰীমে সঁচাকৈ সুৰক্ষা দিয়ে বুলি ধৰি লোৱা হৈছে। \"ৰদে ছালৰ ক্ষতি কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ৰদে ছালৰ ক্ষতি কৰিব পাৰিব লাগে, নহলে ক্ৰীমৰ প্ৰয়োজন নাই। \"ছানস্ক্ৰিনে ছাল ৰক্ষা কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ক্ৰীমে সঁচাকৈ ছাল ৰক্ষা কৰিব লাগে, নহলে সানিলে একো লাভ নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -677,8 +677,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Apply sunscreen before going out in the sun\", assumption I (\"Sunlight can harm the skin\") is taken for granted and assumption II (\"It will rain today\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice is about protecting the skin outdoors, so it assumes sunlight can harm the skin and that the cream actually protects it. \"Sunlight can harm the skin.\" is taken for granted here, because the sun must be able to hurt the skin, otherwise no cream is needed. \"It will rain today.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"It will rain today.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটো বাহিৰত ছাল সুৰক্ষিত ৰখাৰ বিষয়ে, গতিকে ৰদে ছালৰ ক্ষতি কৰিব পাৰে আৰু ক্ৰীমে সঁচাকৈ সুৰক্ষা দিয়ে বুলি ধৰি লোৱা হৈছে। \"ৰদে ছালৰ ক্ষতি কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ৰদে ছালৰ ক্ষতি কৰিব পাৰিব লাগে, নহলে ক্ৰীমৰ প্ৰয়োজন নাই। \"আজি বৰষুণ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"আজি বৰষুণ দিব\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -708,8 +708,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Apply sunscreen before going out in the sun\", assumption I (\"It will rain today\") is taken for granted and assumption II (\"Sunscreen protects the skin\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice is about protecting the skin outdoors, so it assumes sunlight can harm the skin and that the cream actually protects it. \"It will rain today.\" is not needed, because the advice stands whether or not it is true. \"Sunscreen protects the skin.\" is taken for granted here, because the cream must actually shield the skin, otherwise applying it is useless. Only assumption II is right; Both wrongly accepts I (\"It will rain today.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো বাহিৰত ছাল সুৰক্ষিত ৰখাৰ বিষয়ে, গতিকে ৰদে ছালৰ ক্ষতি কৰিব পাৰে আৰু ক্ৰীমে সঁচাকৈ সুৰক্ষা দিয়ে বুলি ধৰি লোৱা হৈছে। \"আজি বৰষুণ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"ছানস্ক্ৰিনে ছাল ৰক্ষা কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ক্ৰীমে সঁচাকৈ ছাল ৰক্ষা কৰিব লাগে, নহলে সানিলে একো লাভ নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"আজি বৰষুণ দিব\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -739,8 +739,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Apply sunscreen before going out in the sun\", assumption I (\"It will rain today\") is not needed and assumption II (\"Everyone is allergic to sunlight\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice is about protecting the skin outdoors, so it assumes sunlight can harm the skin and that the cream actually protects it. \"It will rain today.\" is not needed, because the advice stands whether or not it is true. \"Everyone is allergic to sunlight.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"It will rain today.\" or \"Everyone is allergic to sunlight.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো বাহিৰত ছাল সুৰক্ষিত ৰখাৰ বিষয়ে, গতিকে ৰদে ছালৰ ক্ষতি কৰিব পাৰে আৰু ক্ৰীমে সঁচাকৈ সুৰক্ষা দিয়ে বুলি ধৰি লোৱা হৈছে। \"আজি বৰষুণ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"সকলোৰে ৰদত এলাৰ্জী\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"আজি বৰষুণ দিব\" বা \"সকলোৰে ৰদত এলাৰ্জী\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -770,8 +770,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Read the instructions before using the machine\", assumption I (\"The machine needs careful handling\") is taken for granted and assumption II (\"Wrong use may cause harm\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice asks the user to prepare before operating the machine, so it assumes the machine needs care and that wrong use can hurt. \"The machine needs careful handling.\" is taken for granted here, because the machine must be one that needs care, otherwise instructions do not matter. \"Wrong use may cause harm.\" is taken for granted here, because wrong use must carry a risk, otherwise nobody needs to read anything first. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে যন্ত্ৰ চলোৱাৰ আগে নিৰ্দেশনা পঢ়িবলৈ কয়, গতিকে যন্ত্ৰখন সাৱধানতা বিচাৰে আৰু ভুল ব্যৱহাৰে ক্ষতি কৰে বুলি ধৰি লোৱা হৈছে। \"যন্ত্ৰটো সাৱধানে চলাব লাগে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ যন্ত্ৰখন সাৱধানতা বিচৰা বিধৰ হব লাগে, নহলে নিৰ্দেশনাৰ অৰ্থ নাই। \"ভুল ব্যৱহাৰে ক্ষতি কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ভুল ব্যৱহাৰে ক্ষতি কৰিব পাৰিব লাগে, নহলে আগতে কিয় পঢ়িব। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -801,8 +801,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Read the instructions before using the machine\", assumption I (\"The machine needs careful handling\") is taken for granted and assumption II (\"The machine is useless\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice asks the user to prepare before operating the machine, so it assumes the machine needs care and that wrong use can hurt. \"The machine needs careful handling.\" is taken for granted here, because the machine must be one that needs care, otherwise instructions do not matter. \"The machine is useless.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"The machine is useless.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে যন্ত্ৰ চলোৱাৰ আগে নিৰ্দেশনা পঢ়িবলৈ কয়, গতিকে যন্ত্ৰখন সাৱধানতা বিচাৰে আৰু ভুল ব্যৱহাৰে ক্ষতি কৰে বুলি ধৰি লোৱা হৈছে। \"যন্ত্ৰটো সাৱধানে চলাব লাগে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ যন্ত্ৰখন সাৱধানতা বিচৰা বিধৰ হব লাগে, নহলে নিৰ্দেশনাৰ অৰ্থ নাই। \"যন্ত্ৰটো অকামিলা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"যন্ত্ৰটো অকামিলা\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -832,8 +832,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Read the instructions before using the machine\", assumption I (\"The machine is useless\") is taken for granted and assumption II (\"Wrong use may cause harm\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice asks the user to prepare before operating the machine, so it assumes the machine needs care and that wrong use can hurt. \"The machine is useless.\" is not needed, because the advice stands whether or not it is true. \"Wrong use may cause harm.\" is taken for granted here, because wrong use must carry a risk, otherwise nobody needs to read anything first. Only assumption II is right; Both wrongly accepts I (\"The machine is useless.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে যন্ত্ৰ চলোৱাৰ আগে নিৰ্দেশনা পঢ়িবলৈ কয়, গতিকে যন্ত্ৰখন সাৱধানতা বিচাৰে আৰু ভুল ব্যৱহাৰে ক্ষতি কৰে বুলি ধৰি লোৱা হৈছে। \"যন্ত্ৰটো অকামিলা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"ভুল ব্যৱহাৰে ক্ষতি কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ভুল ব্যৱহাৰে ক্ষতি কৰিব পাৰিব লাগে, নহলে আগতে কিয় পঢ়িব। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"যন্ত্ৰটো অকামিলা\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -863,8 +863,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Read the instructions before using the machine\", assumption I (\"The machine is useless\") is not needed and assumption II (\"The instructions are wrong\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice asks the user to prepare before operating the machine, so it assumes the machine needs care and that wrong use can hurt. \"The machine is useless.\" is not needed, because the advice stands whether or not it is true. \"The instructions are wrong.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"The machine is useless.\" or \"The instructions are wrong.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে যন্ত্ৰ চলোৱাৰ আগে নিৰ্দেশনা পঢ়িবলৈ কয়, গতিকে যন্ত্ৰখন সাৱধানতা বিচাৰে আৰু ভুল ব্যৱহাৰে ক্ষতি কৰে বুলি ধৰি লোৱা হৈছে। \"যন্ত্ৰটো অকামিলা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"নিৰ্দেশনাবোৰ ভুল\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"যন্ত্ৰটো অকামিলা\" বা \"নিৰ্দেশনাবোৰ ভুল\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -894,8 +894,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Please keep the surroundings clean\", assumption I (\"The surroundings can get dirty\") is taken for granted and assumption II (\"People can help in cleaning\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The request asks the people present to look after the place, so it assumes the place can get dirty and that those people can do something about it. \"The surroundings can get dirty.\" is taken for granted here, because the place must be able to get dirty, otherwise cleaning is meaningless. \"People can help in cleaning.\" is taken for granted here, because the people addressed must be able to act, otherwise the request cannot be met. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে উপস্থিত মানুহক ঠাইখন চোৱাচিতা কৰিবলৈ কয়, গতিকে ঠাই লেতেৰা হব পাৰে আৰু সেই মানুহে কিবা কৰিব পাৰে বুলি ধৰি লোৱা হৈছে। \"চাৰিওফাল লেতেৰা হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ঠাই লেতেৰা হব পাৰিব লাগে, নহলে পৰিষ্কাৰ কৰাৰ অৰ্থ নাই। \"লোকে পৰিষ্কাৰ কৰাত সহায় কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ সম্বোধন কৰা মানুহে কাম কৰিব পাৰিব লাগে, নহলে অনুৰোধ পালন নহয়। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -925,8 +925,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Please keep the surroundings clean\", assumption I (\"The surroundings can get dirty\") is taken for granted and assumption II (\"The surroundings are already clean for ever\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The request asks the people present to look after the place, so it assumes the place can get dirty and that those people can do something about it. \"The surroundings can get dirty.\" is taken for granted here, because the place must be able to get dirty, otherwise cleaning is meaningless. \"The surroundings are already clean for ever.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"The surroundings are already clean for ever.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে উপস্থিত মানুহক ঠাইখন চোৱাচিতা কৰিবলৈ কয়, গতিকে ঠাই লেতেৰা হব পাৰে আৰু সেই মানুহে কিবা কৰিব পাৰে বুলি ধৰি লোৱা হৈছে। \"চাৰিওফাল লেতেৰা হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ঠাই লেতেৰা হব পাৰিব লাগে, নহলে পৰিষ্কাৰ কৰাৰ অৰ্থ নাই। \"চাৰিওফাল চিৰকাল পৰিষ্কাৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"চাৰিওফাল চিৰকাল পৰিষ্কাৰ\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -956,8 +956,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Please keep the surroundings clean\", assumption I (\"The surroundings are already clean for ever\") is taken for granted and assumption II (\"People can help in cleaning\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The request asks the people present to look after the place, so it assumes the place can get dirty and that those people can do something about it. \"The surroundings are already clean for ever.\" is not needed, because the advice stands whether or not it is true. \"People can help in cleaning.\" is taken for granted here, because the people addressed must be able to act, otherwise the request cannot be met. Only assumption II is right; Both wrongly accepts I (\"The surroundings are already clean for ever.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে উপস্থিত মানুহক ঠাইখন চোৱাচিতা কৰিবলৈ কয়, গতিকে ঠাই লেতেৰা হব পাৰে আৰু সেই মানুহে কিবা কৰিব পাৰে বুলি ধৰি লোৱা হৈছে। \"চাৰিওফাল চিৰকাল পৰিষ্কাৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"লোকে পৰিষ্কাৰ কৰাত সহায় কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ সম্বোধন কৰা মানুহে কাম কৰিব পাৰিব লাগে, নহলে অনুৰোধ পালন নহয়। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"চাৰিওফাল চিৰকাল পৰিষ্কাৰ\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -987,8 +987,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Please keep the surroundings clean\", assumption I (\"The surroundings are already clean for ever\") is not needed and assumption II (\"Cleaning is only the government's duty\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The request asks the people present to look after the place, so it assumes the place can get dirty and that those people can do something about it. \"The surroundings are already clean for ever.\" is not needed, because the advice stands whether or not it is true. \"Cleaning is only the government's duty.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"The surroundings are already clean for ever.\" or \"Cleaning is only the government's duty.\"). Check: neither assumption is needed, so neither is implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে উপস্থিত মানুহক ঠাইখন চোৱাচিতা কৰিবলৈ কয়, গতিকে ঠাই লেতেৰা হব পাৰে আৰু সেই মানুহে কিবা কৰিব পাৰে বুলি ধৰি লোৱা হৈছে। \"চাৰিওফাল চিৰকাল পৰিষ্কাৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"পৰিষ্কাৰ কৰা কেৱল চৰকাৰৰ দায়িত্ব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"চাৰিওফাল চিৰকাল পৰিষ্কাৰ\" বা \"পৰিষ্কাৰ কৰা কেৱল চৰকাৰৰ দায়িত্ব\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1018,8 +1018,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Take this medicine after meals\", assumption I (\"The medicine works better after food\") is taken for granted and assumption II (\"Taking it on an empty stomach may be harmful\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice fixes the timing of a dose, so it assumes the timing matters for the medicine to work and that an empty stomach is risky. \"The medicine works better after food.\" is taken for granted here, because the timing must change how the medicine acts, otherwise the advice is idle. \"Taking it on an empty stomach may be harmful.\" is taken for granted here, because a dose without food must carry a risk, otherwise any time would do. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে ঔষধ খোৱাৰ সময় নিৰ্ধাৰণ কৰে, গতিকে সময়ে ঔষধৰ কামত প্ৰভাৱ পেলায় আৰু ৰিক্ত পেট বিপদজনক বুলি ধৰি লোৱা হৈছে। \"খোৱাৰ পিছত ঔষধে ভাল কাম কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ সময়ে ঔষধৰ কাম সলনি কৰিব লাগে, নহলে উপদেশ বিফল। \"খালী পেটত খালে ক্ষতি হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ভাত নোখোৱাকৈ খালে বিপদ থাকিব লাগে, নহলে যিকোনো সময়েই হব। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1049,8 +1049,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Take this medicine after meals\", assumption I (\"The medicine works better after food\") is taken for granted and assumption II (\"The medicine is sweet\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice fixes the timing of a dose, so it assumes the timing matters for the medicine to work and that an empty stomach is risky. \"The medicine works better after food.\" is taken for granted here, because the timing must change how the medicine acts, otherwise the advice is idle. \"The medicine is sweet.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"The medicine is sweet.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে ঔষধ খোৱাৰ সময় নিৰ্ধাৰণ কৰে, গতিকে সময়ে ঔষধৰ কামত প্ৰভাৱ পেলায় আৰু ৰিক্ত পেট বিপদজনক বুলি ধৰি লোৱা হৈছে। \"খোৱাৰ পিছত ঔষধে ভাল কাম কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ সময়ে ঔষধৰ কাম সলনি কৰিব লাগে, নহলে উপদেশ বিফল। \"ঔষধটো মিঠা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"ঔষধটো মিঠা\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1080,8 +1080,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Take this medicine after meals\", assumption I (\"The medicine is sweet\") is taken for granted and assumption II (\"Taking it on an empty stomach may be harmful\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice fixes the timing of a dose, so it assumes the timing matters for the medicine to work and that an empty stomach is risky. \"The medicine is sweet.\" is not needed, because the advice stands whether or not it is true. \"Taking it on an empty stomach may be harmful.\" is taken for granted here, because a dose without food must carry a risk, otherwise any time would do. Only assumption II is right; Both wrongly accepts I (\"The medicine is sweet.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে ঔষধ খোৱাৰ সময় নিৰ্ধাৰণ কৰে, গতিকে সময়ে ঔষধৰ কামত প্ৰভাৱ পেলায় আৰু ৰিক্ত পেট বিপদজনক বুলি ধৰি লোৱা হৈছে। \"ঔষধটো মিঠা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"খালী পেটত খালে ক্ষতি হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ভাত নোখোৱাকৈ খালে বিপদ থাকিব লাগে, নহলে যিকোনো সময়েই হব। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"ঔষধটো মিঠা\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1111,8 +1111,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Take this medicine after meals\", assumption I (\"The medicine is sweet\") is not needed and assumption II (\"The patient takes no meals\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice fixes the timing of a dose, so it assumes the timing matters for the medicine to work and that an empty stomach is risky. \"The medicine is sweet.\" is not needed, because the advice stands whether or not it is true. \"The patient takes no meals.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"The medicine is sweet.\" or \"The patient takes no meals.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে ঔষধ খোৱাৰ সময় নিৰ্ধাৰণ কৰে, গতিকে সময়ে ঔষধৰ কামত প্ৰভাৱ পেলায় আৰু ৰিক্ত পেট বিপদজনক বুলি ধৰি লোৱা হৈছে। \"ঔষধটো মিঠা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"ৰোগীয়ে খোৱা নাখায়\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"ঔষধটো মিঠা\" বা \"ৰোগীয়ে খোৱা নাখায়\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1142,8 +1142,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Do not park your vehicle here\", assumption I (\"Parking here causes problems\") is taken for granted and assumption II (\"This area is meant for another purpose\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The notice forbids parking in one place, so it assumes parking there causes trouble and that the space is wanted for something else. \"Parking here causes problems.\" is taken for granted here, because parking there must cause some trouble, otherwise the ban has no reason. \"This area is meant for another purpose.\" is taken for granted here, because the space must be needed for something else, otherwise it could be left for parking. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "নোটিছখন এঠাইত গাড়ী ৰখা নিষেধ কৰে, গতিকে তাত ৰখালে সমস্যা হয় আৰু সেই ঠাই আন কামৰ বাবে লাগে বুলি ধৰি লোৱা হৈছে। \"ইয়াত ৰাখিলে সমস্যা হয়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ তাত ৰখালে কিবা সমস্যা হব লাগে, নহলে নিষেধৰ কাৰণ নাই। \"এই ঠাই আন কামৰ বাবে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ঠাইখন আন কামৰ বাবে লাগিব লাগে, নহলে ৰখাৰ বাবেও এৰি দিব পাৰি। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1173,8 +1173,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Do not park your vehicle here\", assumption I (\"Parking here causes problems\") is taken for granted and assumption II (\"The vehicle is brand new\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The notice forbids parking in one place, so it assumes parking there causes trouble and that the space is wanted for something else. \"Parking here causes problems.\" is taken for granted here, because parking there must cause some trouble, otherwise the ban has no reason. \"The vehicle is brand new.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"The vehicle is brand new.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "নোটিছখন এঠাইত গাড়ী ৰখা নিষেধ কৰে, গতিকে তাত ৰখালে সমস্যা হয় আৰু সেই ঠাই আন কামৰ বাবে লাগে বুলি ধৰি লোৱা হৈছে। \"ইয়াত ৰাখিলে সমস্যা হয়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ তাত ৰখালে কিবা সমস্যা হব লাগে, নহলে নিষেধৰ কাৰণ নাই। \"বাহনখন নতুন\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"বাহনখন নতুন\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1204,8 +1204,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Do not park your vehicle here\", assumption I (\"The vehicle is brand new\") is taken for granted and assumption II (\"This area is meant for another purpose\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The notice forbids parking in one place, so it assumes parking there causes trouble and that the space is wanted for something else. \"The vehicle is brand new.\" is not needed, because the advice stands whether or not it is true. \"This area is meant for another purpose.\" is taken for granted here, because the space must be needed for something else, otherwise it could be left for parking. Only assumption II is right; Both wrongly accepts I (\"The vehicle is brand new.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "নোটিছখন এঠাইত গাড়ী ৰখা নিষেধ কৰে, গতিকে তাত ৰখালে সমস্যা হয় আৰু সেই ঠাই আন কামৰ বাবে লাগে বুলি ধৰি লোৱা হৈছে। \"বাহনখন নতুন\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"এই ঠাই আন কামৰ বাবে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ঠাইখন আন কামৰ বাবে লাগিব লাগে, নহলে ৰখাৰ বাবেও এৰি দিব পাৰি। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"বাহনখন নতুন\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1235,8 +1235,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Do not park your vehicle here\", assumption I (\"The vehicle is brand new\") is not needed and assumption II (\"Nobody owns a vehicle\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The notice forbids parking in one place, so it assumes parking there causes trouble and that the space is wanted for something else. \"The vehicle is brand new.\" is not needed, because the advice stands whether or not it is true. \"Nobody owns a vehicle.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"The vehicle is brand new.\" or \"Nobody owns a vehicle.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "নোটিছখন এঠাইত গাড়ী ৰখা নিষেধ কৰে, গতিকে তাত ৰখালে সমস্যা হয় আৰু সেই ঠাই আন কামৰ বাবে লাগে বুলি ধৰি লোৱা হৈছে। \"বাহনখন নতুন\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কাৰো বাহন নাই\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"বাহনখন নতুন\" বা \"কাৰো বাহন নাই\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1266,8 +1266,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Save money for a rainy day\", assumption I (\"Hard times may come\") is taken for granted and assumption II (\"Savings help in emergencies\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The proverb asks the reader to keep money aside, so it assumes hard times can come and that savings really help then. \"Hard times may come.\" is taken for granted here, because bad times must be possible, otherwise there is nothing to prepare for. \"Savings help in emergencies.\" is taken for granted here, because saved money must actually help in a crisis, otherwise saving is pointless. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উক্তিটোৱে ধন সাঁচি ৰাখিবলৈ কয়, গতিকে বেয়া সময় আহিব পাৰে আৰু সাঁচে তেতিয়া সঁচাকৈ সহায় কৰে বুলি ধৰি লোৱা হৈছে। \"কঠিন সময় আহিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ বেয়া সময় আহিব পাৰিব লাগে, নহলে সাজু হবলৈ একো নাই। \"সাঁচতীয়া ধনে বিপদত সহায় কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ সাঁচতীয়া ধনে সঁচাকৈ সংকটত সহায় কৰিব লাগে, নহলে সাঁচ কৰাৰ অৰ্থ নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1297,8 +1297,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Save money for a rainy day\", assumption I (\"Hard times may come\") is taken for granted and assumption II (\"It will rain tomorrow\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The proverb asks the reader to keep money aside, so it assumes hard times can come and that savings really help then. \"Hard times may come.\" is taken for granted here, because bad times must be possible, otherwise there is nothing to prepare for. \"It will rain tomorrow.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"It will rain tomorrow.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উক্তিটোৱে ধন সাঁচি ৰাখিবলৈ কয়, গতিকে বেয়া সময় আহিব পাৰে আৰু সাঁচে তেতিয়া সঁচাকৈ সহায় কৰে বুলি ধৰি লোৱা হৈছে। \"কঠিন সময় আহিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ বেয়া সময় আহিব পাৰিব লাগে, নহলে সাজু হবলৈ একো নাই। \"কাইলৈ বৰষুণ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"কাইলৈ বৰষুণ দিব\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1328,8 +1328,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Save money for a rainy day\", assumption I (\"It will rain tomorrow\") is taken for granted and assumption II (\"Savings help in emergencies\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The proverb asks the reader to keep money aside, so it assumes hard times can come and that savings really help then. \"It will rain tomorrow.\" is not needed, because the advice stands whether or not it is true. \"Savings help in emergencies.\" is taken for granted here, because saved money must actually help in a crisis, otherwise saving is pointless. Only assumption II is right; Both wrongly accepts I (\"It will rain tomorrow.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উক্তিটোৱে ধন সাঁচি ৰাখিবলৈ কয়, গতিকে বেয়া সময় আহিব পাৰে আৰু সাঁচে তেতিয়া সঁচাকৈ সহায় কৰে বুলি ধৰি লোৱা হৈছে। \"কাইলৈ বৰষুণ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"সাঁচতীয়া ধনে বিপদত সহায় কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ সাঁচতীয়া ধনে সঁচাকৈ সংকটত সহায় কৰিব লাগে, নহলে সাঁচ কৰাৰ অৰ্থ নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"কাইলৈ বৰষুণ দিব\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1359,8 +1359,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Save money for a rainy day\", assumption I (\"It will rain tomorrow\") is not needed and assumption II (\"Banks will close for ever\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The proverb asks the reader to keep money aside, so it assumes hard times can come and that savings really help then. \"It will rain tomorrow.\" is not needed, because the advice stands whether or not it is true. \"Banks will close for ever.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"It will rain tomorrow.\" or \"Banks will close for ever.\"). Check: neither assumption is needed, so neither is implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উক্তিটোৱে ধন সাঁচি ৰাখিবলৈ কয়, গতিকে বেয়া সময় আহিব পাৰে আৰু সাঁচে তেতিয়া সঁচাকৈ সহায় কৰে বুলি ধৰি লোৱা হৈছে। \"কাইলৈ বৰষুণ দিব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"বেংক চিৰকাল বন্ধ হ'ব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"কাইলৈ বৰষুণ দিব\" বা \"বেংক চিৰকাল বন্ধ হ'ব\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1390,8 +1390,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Wear a helmet while riding a two-wheeler\", assumption I (\"Accidents can happen\") is taken for granted and assumption II (\"A helmet reduces head injury\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice is about safety on the road, so it assumes accidents can happen and that a helmet reduces injury to the head. \"Accidents can happen.\" is taken for granted here, because accidents must be possible, otherwise no protection is needed. \"A helmet reduces head injury.\" is taken for granted here, because the helmet must actually shield the head, otherwise wearing it changes nothing. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটো পথৰ সুৰক্ষাৰ বিষয়ে, গতিকে দুৰ্ঘটনা ঘটিব পাৰে আৰু হেলমেটে মূৰৰ আঘাত কমায় বুলি ধৰি লোৱা হৈছে। \"দুৰ্ঘটনা হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ দুৰ্ঘটনা ঘটিব পাৰিব লাগে, নহলে সুৰক্ষাৰ প্ৰয়োজন নাই। \"হেলমেটে মূৰৰ আঘাত কমায়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ হেলমেটে সঁচাকৈ মূৰ ৰক্ষা কৰিব লাগে, নহলে পিন্ধি একো নসলনি হয়। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1421,8 +1421,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Wear a helmet while riding a two-wheeler\", assumption I (\"Accidents can happen\") is taken for granted and assumption II (\"Everyone owns a two-wheeler\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice is about safety on the road, so it assumes accidents can happen and that a helmet reduces injury to the head. \"Accidents can happen.\" is taken for granted here, because accidents must be possible, otherwise no protection is needed. \"Everyone owns a two-wheeler.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Everyone owns a two-wheeler.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটো পথৰ সুৰক্ষাৰ বিষয়ে, গতিকে দুৰ্ঘটনা ঘটিব পাৰে আৰু হেলমেটে মূৰৰ আঘাত কমায় বুলি ধৰি লোৱা হৈছে। \"দুৰ্ঘটনা হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ দুৰ্ঘটনা ঘটিব পাৰিব লাগে, নহলে সুৰক্ষাৰ প্ৰয়োজন নাই। \"সকলোৰে দুচকীয়া আছে\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"সকলোৰে দুচকীয়া আছে\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1452,8 +1452,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Wear a helmet while riding a two-wheeler\", assumption I (\"Everyone owns a two-wheeler\") is taken for granted and assumption II (\"A helmet reduces head injury\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice is about safety on the road, so it assumes accidents can happen and that a helmet reduces injury to the head. \"Everyone owns a two-wheeler.\" is not needed, because the advice stands whether or not it is true. \"A helmet reduces head injury.\" is taken for granted here, because the helmet must actually shield the head, otherwise wearing it changes nothing. Only assumption II is right; Both wrongly accepts I (\"Everyone owns a two-wheeler.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো পথৰ সুৰক্ষাৰ বিষয়ে, গতিকে দুৰ্ঘটনা ঘটিব পাৰে আৰু হেলমেটে মূৰৰ আঘাত কমায় বুলি ধৰি লোৱা হৈছে। \"সকলোৰে দুচকীয়া আছে\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"হেলমেটে মূৰৰ আঘাত কমায়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ হেলমেটে সঁচাকৈ মূৰ ৰক্ষা কৰিব লাগে, নহলে পিন্ধি একো নসলনি হয়। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"সকলোৰে দুচকীয়া আছে\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1483,8 +1483,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Wear a helmet while riding a two-wheeler\", assumption I (\"Everyone owns a two-wheeler\") is not needed and assumption II (\"Helmets are fashionable\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice is about safety on the road, so it assumes accidents can happen and that a helmet reduces injury to the head. \"Everyone owns a two-wheeler.\" is not needed, because the advice stands whether or not it is true. \"Helmets are fashionable.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Everyone owns a two-wheeler.\" or \"Helmets are fashionable.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো পথৰ সুৰক্ষাৰ বিষয়ে, গতিকে দুৰ্ঘটনা ঘটিব পাৰে আৰু হেলমেটে মূৰৰ আঘাত কমায় বুলি ধৰি লোৱা হৈছে। \"সকলোৰে দুচকীয়া আছে\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"হেলমেট ফেশ্বনেবল\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"সকলোৰে দুচকীয়া আছে\" বা \"হেলমেট ফেশ্বনেবল\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1514,8 +1514,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Please submit the form before Friday\", assumption I (\"There is a deadline for submission\") is taken for granted and assumption II (\"Late submission may be rejected\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The request sets a cut-off for handing in the form, so it assumes a deadline exists and that lateness has a cost. \"There is a deadline for submission.\" is taken for granted here, because a cut-off must exist, otherwise any day would do. \"Late submission may be rejected.\" is taken for granted here, because lateness must carry a cost, otherwise the date means nothing. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে ফৰ্ম দাখিলৰ এটা শেষ সময় নিৰ্ধাৰণ কৰে, গতিকে শেষ তাৰিখ আছে আৰু পলম হলে ক্ষতি হয় বুলি ধৰি লোৱা হৈছে। \"জমা দিয়াৰ সময়সীমা আছে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ শেষ সময় থাকিব লাগে, নহলে যিকোনো দিনেই হব। \"পলমকৈ দিলে নাকচ হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ পলম হলে ক্ষতি হব লাগে, নহলে তাৰিখৰ অৰ্থ নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1545,8 +1545,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Please submit the form before Friday\", assumption I (\"There is a deadline for submission\") is taken for granted and assumption II (\"Friday is a holiday\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The request sets a cut-off for handing in the form, so it assumes a deadline exists and that lateness has a cost. \"There is a deadline for submission.\" is taken for granted here, because a cut-off must exist, otherwise any day would do. \"Friday is a holiday.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Friday is a holiday.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে ফৰ্ম দাখিলৰ এটা শেষ সময় নিৰ্ধাৰণ কৰে, গতিকে শেষ তাৰিখ আছে আৰু পলম হলে ক্ষতি হয় বুলি ধৰি লোৱা হৈছে। \"জমা দিয়াৰ সময়সীমা আছে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ শেষ সময় থাকিব লাগে, নহলে যিকোনো দিনেই হব। \"শুক্ৰবাৰ বন্ধৰ দিন\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"শুক্ৰবাৰ বন্ধৰ দিন\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1576,8 +1576,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Please submit the form before Friday\", assumption I (\"Friday is a holiday\") is taken for granted and assumption II (\"Late submission may be rejected\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The request sets a cut-off for handing in the form, so it assumes a deadline exists and that lateness has a cost. \"Friday is a holiday.\" is not needed, because the advice stands whether or not it is true. \"Late submission may be rejected.\" is taken for granted here, because lateness must carry a cost, otherwise the date means nothing. Only assumption II is right; Both wrongly accepts I (\"Friday is a holiday.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে ফৰ্ম দাখিলৰ এটা শেষ সময় নিৰ্ধাৰণ কৰে, গতিকে শেষ তাৰিখ আছে আৰু পলম হলে ক্ষতি হয় বুলি ধৰি লোৱা হৈছে। \"শুক্ৰবাৰ বন্ধৰ দিন\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"পলমকৈ দিলে নাকচ হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ পলম হলে ক্ষতি হব লাগে, নহলে তাৰিখৰ অৰ্থ নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"শুক্ৰবাৰ বন্ধৰ দিন\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1607,8 +1607,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Please submit the form before Friday\", assumption I (\"Friday is a holiday\") is not needed and assumption II (\"The form is unnecessary\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The request sets a cut-off for handing in the form, so it assumes a deadline exists and that lateness has a cost. \"Friday is a holiday.\" is not needed, because the advice stands whether or not it is true. \"The form is unnecessary.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Friday is a holiday.\" or \"The form is unnecessary.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "অনুৰোধটোৱে ফৰ্ম দাখিলৰ এটা শেষ সময় নিৰ্ধাৰণ কৰে, গতিকে শেষ তাৰিখ আছে আৰু পলম হলে ক্ষতি হয় বুলি ধৰি লোৱা হৈছে। \"শুক্ৰবাৰ বন্ধৰ দিন\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"ফৰ্মটো প্ৰয়োজনীয় নহয়\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"শুক্ৰবাৰ বন্ধৰ দিন\" বা \"ফৰ্মটো প্ৰয়োজনীয় নহয়\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1638,8 +1638,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Avoid eating junk food\", assumption I (\"Junk food is harmful to health\") is taken for granted and assumption II (\"Healthier food choices are available\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice asks the reader to drop one kind of food, so it assumes that food is harmful and that something better is available. \"Junk food is harmful to health.\" is taken for granted here, because the food must be bad for health, otherwise there is no reason to avoid it. \"Healthier food choices are available.\" is taken for granted here, because there must be something else to eat, otherwise the advice cannot be followed. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে এবিধ খাদ্য এৰিবলৈ কয়, গতিকে সেই খাদ্য ক্ষতিকাৰক আৰু তাৰ সলনি ভাল খাদ্য উপলব্ধ বুলি ধৰি লোৱা হৈছে। \"জাংক ফুড স্বাস্থ্যৰ বাবে ক্ষতিকৰ\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ খাদ্যটো স্বাস্থ্যৰ বাবে ক্ষতিকাৰক হব লাগে, নহলে এৰাৰ কাৰণ নাই। \"অধিক স্বাস্থ্যকৰ খাদ্য উপলব্ধ\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ খাবলৈ আন কিবা থাকিব লাগে, নহলে উপদেশ মানি চলা নাযায়। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1669,8 +1669,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Avoid eating junk food\", assumption I (\"Junk food is harmful to health\") is taken for granted and assumption II (\"Junk food is cheap\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice asks the reader to drop one kind of food, so it assumes that food is harmful and that something better is available. \"Junk food is harmful to health.\" is taken for granted here, because the food must be bad for health, otherwise there is no reason to avoid it. \"Junk food is cheap.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Junk food is cheap.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে এবিধ খাদ্য এৰিবলৈ কয়, গতিকে সেই খাদ্য ক্ষতিকাৰক আৰু তাৰ সলনি ভাল খাদ্য উপলব্ধ বুলি ধৰি লোৱা হৈছে। \"জাংক ফুড স্বাস্থ্যৰ বাবে ক্ষতিকৰ\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ খাদ্যটো স্বাস্থ্যৰ বাবে ক্ষতিকাৰক হব লাগে, নহলে এৰাৰ কাৰণ নাই। \"জাংক ফুড সস্তা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"জাংক ফুড সস্তা\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1700,8 +1700,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Avoid eating junk food\", assumption I (\"Junk food is cheap\") is taken for granted and assumption II (\"Healthier food choices are available\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice asks the reader to drop one kind of food, so it assumes that food is harmful and that something better is available. \"Junk food is cheap.\" is not needed, because the advice stands whether or not it is true. \"Healthier food choices are available.\" is taken for granted here, because there must be something else to eat, otherwise the advice cannot be followed. Only assumption II is right; Both wrongly accepts I (\"Junk food is cheap.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে এবিধ খাদ্য এৰিবলৈ কয়, গতিকে সেই খাদ্য ক্ষতিকাৰক আৰু তাৰ সলনি ভাল খাদ্য উপলব্ধ বুলি ধৰি লোৱা হৈছে। \"জাংক ফুড সস্তা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"অধিক স্বাস্থ্যকৰ খাদ্য উপলব্ধ\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ খাবলৈ আন কিবা থাকিব লাগে, নহলে উপদেশ মানি চলা নাযায়। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"জাংক ফুড সস্তা\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1731,8 +1731,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Avoid eating junk food\", assumption I (\"Junk food is cheap\") is not needed and assumption II (\"Everyone eats junk food\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice asks the reader to drop one kind of food, so it assumes that food is harmful and that something better is available. \"Junk food is cheap.\" is not needed, because the advice stands whether or not it is true. \"Everyone eats junk food.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Junk food is cheap.\" or \"Everyone eats junk food.\"). Check: neither assumption is needed, so neither is implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে এবিধ খাদ্য এৰিবলৈ কয়, গতিকে সেই খাদ্য ক্ষতিকাৰক আৰু তাৰ সলনি ভাল খাদ্য উপলব্ধ বুলি ধৰি লোৱা হৈছে। \"জাংক ফুড সস্তা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"সকলোৱে জাংক ফুড খায়\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"জাংক ফুড সস্তা\" বা \"সকলোৱে জাংক ফুড খায়\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1762,8 +1762,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Book your ticket in advance\", assumption I (\"Tickets may not be available later\") is taken for granted and assumption II (\"Advance booking is possible\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice is about timing a purchase, so it assumes tickets can run out and that booking early is actually possible. \"Tickets may not be available later.\" is taken for granted here, because tickets must be able to run out, otherwise there is no hurry. \"Advance booking is possible.\" is taken for granted here, because early booking must be an option, otherwise the advice cannot be carried out. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটো টিকট কিনাৰ সময়ৰ বিষয়ে, গতিকে টিকট শেষ হব পাৰে আৰু আগতীয়াকৈ বুকিং কৰাৰ সুবিধা আছে বুলি ধৰি লোৱা হৈছে। \"পিছত টিকট নাপাব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ টিকট শেষ হব পাৰিব লাগে, নহলে খৰধৰ কৰাৰ কাৰণ নাই। \"আগতীয়াকৈ বুকিং সম্ভৱ\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ আগতীয়াকৈ বুকিং কৰাৰ সুবিধা থাকিব লাগে, নহলে উপদেশ পালন নহয়। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1793,8 +1793,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Book your ticket in advance\", assumption I (\"Tickets may not be available later\") is taken for granted and assumption II (\"The train will be cancelled\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice is about timing a purchase, so it assumes tickets can run out and that booking early is actually possible. \"Tickets may not be available later.\" is taken for granted here, because tickets must be able to run out, otherwise there is no hurry. \"The train will be cancelled.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"The train will be cancelled.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটো টিকট কিনাৰ সময়ৰ বিষয়ে, গতিকে টিকট শেষ হব পাৰে আৰু আগতীয়াকৈ বুকিং কৰাৰ সুবিধা আছে বুলি ধৰি লোৱা হৈছে। \"পিছত টিকট নাপাব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ টিকট শেষ হব পাৰিব লাগে, নহলে খৰধৰ কৰাৰ কাৰণ নাই। \"ৰে'ল বাতিল হ'ব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"ৰে'ল বাতিল হ'ব\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1824,8 +1824,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Book your ticket in advance\", assumption I (\"The train will be cancelled\") is taken for granted and assumption II (\"Advance booking is possible\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice is about timing a purchase, so it assumes tickets can run out and that booking early is actually possible. \"The train will be cancelled.\" is not needed, because the advice stands whether or not it is true. \"Advance booking is possible.\" is taken for granted here, because early booking must be an option, otherwise the advice cannot be carried out. Only assumption II is right; Both wrongly accepts I (\"The train will be cancelled.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো টিকট কিনাৰ সময়ৰ বিষয়ে, গতিকে টিকট শেষ হব পাৰে আৰু আগতীয়াকৈ বুকিং কৰাৰ সুবিধা আছে বুলি ধৰি লোৱা হৈছে। \"ৰে'ল বাতিল হ'ব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"আগতীয়াকৈ বুকিং সম্ভৱ\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ আগতীয়াকৈ বুকিং কৰাৰ সুবিধা থাকিব লাগে, নহলে উপদেশ পালন নহয়। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"ৰে'ল বাতিল হ'ব\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1855,8 +1855,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Book your ticket in advance\", assumption I (\"The train will be cancelled\") is not needed and assumption II (\"Tickets are free\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice is about timing a purchase, so it assumes tickets can run out and that booking early is actually possible. \"The train will be cancelled.\" is not needed, because the advice stands whether or not it is true. \"Tickets are free.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"The train will be cancelled.\" or \"Tickets are free.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো টিকট কিনাৰ সময়ৰ বিষয়ে, গতিকে টিকট শেষ হব পাৰে আৰু আগতীয়াকৈ বুকিং কৰাৰ সুবিধা আছে বুলি ধৰি লোৱা হৈছে। \"ৰে'ল বাতিল হ'ব\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"টিকট বিনামূলীয়া\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"ৰে'ল বাতিল হ'ব\" বা \"টিকট বিনামূলীয়া\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1886,8 +1886,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Please speak softly in the library\", assumption I (\"Loud noise disturbs readers\") is taken for granted and assumption II (\"People read in the library\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The request is about keeping quiet in a reading room, so it assumes noise disturbs the readers and that readers are there. \"Loud noise disturbs readers.\" is taken for granted here, because noise must disturb the people there, otherwise silence would not matter. \"People read in the library.\" is taken for granted here, because readers must actually be present, otherwise there is no one to disturb. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "অনুৰোধটো পঢ়াৰ ঠাইত লাহে লাহে কবলৈ কয়, গতিকে চিঞৰে পঢ়ুৱৈক আমনি কৰে আৰু তাত পঢ়ুৱৈ থাকে বুলি ধৰি লোৱা হৈছে। \"উচচ্চ শব্দই পঢ়ুৱৈক আমনি কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ চিঞৰে তাত থকা মানুহক আমনি কৰিব লাগে, নহলে মনে মনে থকাৰ প্ৰয়োজন নাই। \"লোকে পুথিভঁৰালত পঢ়ে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ পঢ়ুৱৈ সঁচাকৈ থাকিব লাগে, নহলে আমনি কৰিবলৈ কোনো নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1917,8 +1917,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Please speak softly in the library\", assumption I (\"Loud noise disturbs readers\") is taken for granted and assumption II (\"The library is closed\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The request is about keeping quiet in a reading room, so it assumes noise disturbs the readers and that readers are there. \"Loud noise disturbs readers.\" is taken for granted here, because noise must disturb the people there, otherwise silence would not matter. \"The library is closed.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"The library is closed.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "অনুৰোধটো পঢ়াৰ ঠাইত লাহে লাহে কবলৈ কয়, গতিকে চিঞৰে পঢ়ুৱৈক আমনি কৰে আৰু তাত পঢ়ুৱৈ থাকে বুলি ধৰি লোৱা হৈছে। \"উচচ্চ শব্দই পঢ়ুৱৈক আমনি কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ চিঞৰে তাত থকা মানুহক আমনি কৰিব লাগে, নহলে মনে মনে থকাৰ প্ৰয়োজন নাই। \"পুথিভঁৰাল বন্ধ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"পুথিভঁৰাল বন্ধ\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1948,8 +1948,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Please speak softly in the library\", assumption I (\"The library is closed\") is taken for granted and assumption II (\"People read in the library\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The request is about keeping quiet in a reading room, so it assumes noise disturbs the readers and that readers are there. \"The library is closed.\" is not needed, because the advice stands whether or not it is true. \"People read in the library.\" is taken for granted here, because readers must actually be present, otherwise there is no one to disturb. Only assumption II is right; Both wrongly accepts I (\"The library is closed.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "অনুৰোধটো পঢ়াৰ ঠাইত লাহে লাহে কবলৈ কয়, গতিকে চিঞৰে পঢ়ুৱৈক আমনি কৰে আৰু তাত পঢ়ুৱৈ থাকে বুলি ধৰি লোৱা হৈছে। \"পুথিভঁৰাল বন্ধ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"লোকে পুথিভঁৰালত পঢ়ে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ পঢ়ুৱৈ সঁচাকৈ থাকিব লাগে, নহলে আমনি কৰিবলৈ কোনো নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"পুথিভঁৰাল বন্ধ\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -1979,8 +1979,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Please speak softly in the library\", assumption I (\"The library is closed\") is not needed and assumption II (\"Everyone there is deaf\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The request is about keeping quiet in a reading room, so it assumes noise disturbs the readers and that readers are there. \"The library is closed.\" is not needed, because the advice stands whether or not it is true. \"Everyone there is deaf.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"The library is closed.\" or \"Everyone there is deaf.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "অনুৰোধটো পঢ়াৰ ঠাইত লাহে লাহে কবলৈ কয়, গতিকে চিঞৰে পঢ়ুৱৈক আমনি কৰে আৰু তাত পঢ়ুৱৈ থাকে বুলি ধৰি লোৱা হৈছে। \"পুথিভঁৰাল বন্ধ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"তাত সকলোৱে বধিৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"পুথিভঁৰাল বন্ধ\" বা \"তাত সকলোৱে বধিৰ\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2010,8 +2010,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Use a mosquito net while sleeping\", assumption I (\"Mosquitoes spread disease\") is taken for granted and assumption II (\"A net keeps mosquitoes away\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice is about protection at night, so it assumes mosquitoes carry disease and that a net keeps them off. \"Mosquitoes spread disease.\" is taken for granted here, because mosquitoes must be a danger, otherwise a net is not needed. \"A net keeps mosquitoes away.\" is taken for granted here, because the net must actually keep them off, otherwise sleeping under it changes nothing. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটো ৰাতি সুৰক্ষাৰ বিষয়ে, গতিকে মখে ৰোগ বিয়পায় আৰু জালে মহ আঁতৰাই ৰাখে বুলি ধৰি লোৱা হৈছে। \"মশাই ৰোগ বিয়পায়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ মখে বিপদ হব লাগে, নহলে জালৰ প্ৰয়োজন নাই। \"মশাৰীয়ে মশা আঁতৰত ৰাখে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ জালে সঁচাকৈ মহ আঁতৰাই ৰাখিব লাগে, নহলে তলত শুই একো নসলনি হয়। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2041,8 +2041,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Use a mosquito net while sleeping\", assumption I (\"Mosquitoes spread disease\") is taken for granted and assumption II (\"There are no mosquitoes here\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice is about protection at night, so it assumes mosquitoes carry disease and that a net keeps them off. \"Mosquitoes spread disease.\" is taken for granted here, because mosquitoes must be a danger, otherwise a net is not needed. \"There are no mosquitoes here.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"There are no mosquitoes here.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো ৰাতি সুৰক্ষাৰ বিষয়ে, গতিকে মখে ৰোগ বিয়পায় আৰু জালে মহ আঁতৰাই ৰাখে বুলি ধৰি লোৱা হৈছে। \"মশাই ৰোগ বিয়পায়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ মখে বিপদ হব লাগে, নহলে জালৰ প্ৰয়োজন নাই। \"ইয়াত মশা নাই\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"ইয়াত মশা নাই\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2072,8 +2072,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Use a mosquito net while sleeping\", assumption I (\"There are no mosquitoes here\") is taken for granted and assumption II (\"A net keeps mosquitoes away\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice is about protection at night, so it assumes mosquitoes carry disease and that a net keeps them off. \"There are no mosquitoes here.\" is not needed, because the advice stands whether or not it is true. \"A net keeps mosquitoes away.\" is taken for granted here, because the net must actually keep them off, otherwise sleeping under it changes nothing. Only assumption II is right; Both wrongly accepts I (\"There are no mosquitoes here.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটো ৰাতি সুৰক্ষাৰ বিষয়ে, গতিকে মখে ৰোগ বিয়পায় আৰু জালে মহ আঁতৰাই ৰাখে বুলি ধৰি লোৱা হৈছে। \"ইয়াত মশা নাই\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"মশাৰীয়ে মশা আঁতৰত ৰাখে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ জালে সঁচাকৈ মহ আঁতৰাই ৰাখিব লাগে, নহলে তলত শুই একো নসলনি হয়। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"ইয়াত মশা নাই\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2103,8 +2103,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Use a mosquito net while sleeping\", assumption I (\"There are no mosquitoes here\") is not needed and assumption II (\"Mosquito nets are uncomfortable\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice is about protection at night, so it assumes mosquitoes carry disease and that a net keeps them off. \"There are no mosquitoes here.\" is not needed, because the advice stands whether or not it is true. \"Mosquito nets are uncomfortable.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"There are no mosquitoes here.\" or \"Mosquito nets are uncomfortable.\"). Check: neither assumption is needed, so neither is implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটো ৰাতি সুৰক্ষাৰ বিষয়ে, গতিকে মখে ৰোগ বিয়পায় আৰু জালে মহ আঁতৰাই ৰাখে বুলি ধৰি লোৱা হৈছে। \"ইয়াত মশা নাই\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"মশাৰী অস্বস্তিকৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"ইয়াত মশা নাই\" বা \"মশাৰী অস্বস্তিকৰ\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2134,8 +2134,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Plant more trees\", assumption I (\"Trees help the environment\") is taken for granted and assumption II (\"There is space to plant trees\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The appeal asks for more trees, so it assumes trees do some good and that there is room to plant them. \"Trees help the environment.\" is taken for granted here, because trees must do some good, otherwise planting them is wasted work. \"There is space to plant trees.\" is taken for granted here, because there must be room to plant, otherwise the appeal cannot be followed. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "আহ্বানটোৱে অধিক গছ ৰুবলৈ কয়, গতিকে গছে উপকাৰ কৰে আৰু ৰুবলৈ ঠাই আছে বুলি ধৰি লোৱা হৈছে। \"গছে পৰিৱেশত সহায় কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ গছে কিবা উপকাৰ কৰিব লাগে, নহলে ৰোৱা কাম বিফল। \"গছ ৰোপণৰ ঠাই আছে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ৰুবলৈ ঠাই থাকিব লাগে, নহলে আহ্বান মানি চলা নাযায়। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2165,8 +2165,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Plant more trees\", assumption I (\"Trees help the environment\") is taken for granted and assumption II (\"Trees are useless\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The appeal asks for more trees, so it assumes trees do some good and that there is room to plant them. \"Trees help the environment.\" is taken for granted here, because trees must do some good, otherwise planting them is wasted work. \"Trees are useless.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Trees are useless.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "আহ্বানটোৱে অধিক গছ ৰুবলৈ কয়, গতিকে গছে উপকাৰ কৰে আৰু ৰুবলৈ ঠাই আছে বুলি ধৰি লোৱা হৈছে। \"গছে পৰিৱেশত সহায় কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ গছে কিবা উপকাৰ কৰিব লাগে, নহলে ৰোৱা কাম বিফল। \"গছ অকামিলা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"গছ অকামিলা\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2196,8 +2196,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Plant more trees\", assumption I (\"Trees are useless\") is taken for granted and assumption II (\"There is space to plant trees\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The appeal asks for more trees, so it assumes trees do some good and that there is room to plant them. \"Trees are useless.\" is not needed, because the advice stands whether or not it is true. \"There is space to plant trees.\" is taken for granted here, because there must be room to plant, otherwise the appeal cannot be followed. Only assumption II is right; Both wrongly accepts I (\"Trees are useless.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "আহ্বানটোৱে অধিক গছ ৰুবলৈ কয়, গতিকে গছে উপকাৰ কৰে আৰু ৰুবলৈ ঠাই আছে বুলি ধৰি লোৱা হৈছে। \"গছ অকামিলা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"গছ ৰোপণৰ ঠাই আছে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ৰুবলৈ ঠাই থাকিব লাগে, নহলে আহ্বান মানি চলা নাযায়। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"গছ অকামিলা\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2227,8 +2227,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Plant more trees\", assumption I (\"Trees are useless\") is not needed and assumption II (\"All land is covered with concrete\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The appeal asks for more trees, so it assumes trees do some good and that there is room to plant them. \"Trees are useless.\" is not needed, because the advice stands whether or not it is true. \"All land is covered with concrete.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Trees are useless.\" or \"All land is covered with concrete.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "আহ্বানটোৱে অধিক গছ ৰুবলৈ কয়, গতিকে গছে উপকাৰ কৰে আৰু ৰুবলৈ ঠাই আছে বুলি ধৰি লোৱা হৈছে। \"গছ অকামিলা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"সকলো মাটি কংক্ৰিটেৰে ঢকা\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"গছ অকামিলা\" বা \"সকলো মাটি কংক্ৰিটেৰে ঢকা\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2258,8 +2258,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Keep your password secret\", assumption I (\"Sharing a password is risky\") is taken for granted and assumption II (\"Others may misuse it\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice is about guarding a password, so it assumes sharing it is risky and that someone else could misuse it. \"Sharing a password is risky.\" is taken for granted here, because sharing must be dangerous, otherwise secrecy would not matter. \"Others may misuse it.\" is taken for granted here, because someone else must be able to misuse it, otherwise no harm can follow. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটো পাছৱৰ্ড সুৰক্ষিত ৰখাৰ বিষয়ে, গতিকে share কৰা বিপদজনক আৰু আনৰ দ্বাৰা অপব্যৱহাৰ হব পাৰে বুলি ধৰি লোৱা হৈছে। \"পাছৱৰ্ড ভাগ কৰা বিপদজনক\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ share কৰা বিপদজনক হব লাগে, নহলে গোপন ৰখাৰ প্ৰয়োজন নাই। \"আন লোকে অপব্যৱহাৰ কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ আনে অপব্যৱহাৰ কৰিব পাৰিব লাগে, নহলে ক্ষতিৰ ভয় নাই। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2289,8 +2289,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Keep your password secret\", assumption I (\"Sharing a password is risky\") is taken for granted and assumption II (\"Passwords are easy to guess\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice is about guarding a password, so it assumes sharing it is risky and that someone else could misuse it. \"Sharing a password is risky.\" is taken for granted here, because sharing must be dangerous, otherwise secrecy would not matter. \"Passwords are easy to guess.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Passwords are easy to guess.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটো পাছৱৰ্ড সুৰক্ষিত ৰখাৰ বিষয়ে, গতিকে share কৰা বিপদজনক আৰু আনৰ দ্বাৰা অপব্যৱহাৰ হব পাৰে বুলি ধৰি লোৱা হৈছে। \"পাছৱৰ্ড ভাগ কৰা বিপদজনক\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ share কৰা বিপদজনক হব লাগে, নহলে গোপন ৰখাৰ প্ৰয়োজন নাই। \"পাছৱৰ্ড সহজে অনুমান কৰিব পাৰি\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"পাছৱৰ্ড সহজে অনুমান কৰিব পাৰি\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2320,8 +2320,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Keep your password secret\", assumption I (\"Passwords are easy to guess\") is taken for granted and assumption II (\"Others may misuse it\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice is about guarding a password, so it assumes sharing it is risky and that someone else could misuse it. \"Passwords are easy to guess.\" is not needed, because the advice stands whether or not it is true. \"Others may misuse it.\" is taken for granted here, because someone else must be able to misuse it, otherwise no harm can follow. Only assumption II is right; Both wrongly accepts I (\"Passwords are easy to guess.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটো পাছৱৰ্ড সুৰক্ষিত ৰখাৰ বিষয়ে, গতিকে share কৰা বিপদজনক আৰু আনৰ দ্বাৰা অপব্যৱহাৰ হব পাৰে বুলি ধৰি লোৱা হৈছে। \"পাছৱৰ্ড সহজে অনুমান কৰিব পাৰি\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"আন লোকে অপব্যৱহাৰ কৰিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ আনে অপব্যৱহাৰ কৰিব পাৰিব লাগে, নহলে ক্ষতিৰ ভয় নাই। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"পাছৱৰ্ড সহজে অনুমান কৰিব পাৰি\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2351,8 +2351,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Keep your password secret\", assumption I (\"Passwords are easy to guess\") is not needed and assumption II (\"Nobody uses the account\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice is about guarding a password, so it assumes sharing it is risky and that someone else could misuse it. \"Passwords are easy to guess.\" is not needed, because the advice stands whether or not it is true. \"Nobody uses the account.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Passwords are easy to guess.\" or \"Nobody uses the account.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটো পাছৱৰ্ড সুৰক্ষিত ৰখাৰ বিষয়ে, গতিকে share কৰা বিপদজনক আৰু আনৰ দ্বাৰা অপব্যৱহাৰ হব পাৰে বুলি ধৰি লোৱা হৈছে। \"পাছৱৰ্ড সহজে অনুমান কৰিব পাৰি\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনেও একাউণ্ট ব্যৱহাৰ নকৰে\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"পাছৱৰ্ড সহজে অনুমান কৰিব পাৰি\" বা \"কোনেও একাউণ্ট ব্যৱহাৰ নকৰে\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2382,8 +2382,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Exercise daily for good health\", assumption I (\"Exercise improves health\") is taken for granted and assumption II (\"A daily routine matters\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice links a habit to health, so it assumes exercise helps and that doing it daily matters. \"Exercise improves health.\" is taken for granted here, because exercise must actually help, otherwise the advice has no point. \"A daily routine matters.\" is taken for granted here, because regularity must matter, otherwise \"daily\" would be an idle word. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে অভ্যাসক স্বাস্থ্যৰ সৈতে জোৰে, গতিকে ব্যায়ামে উপকাৰ কৰে আৰু নিয়মীয়াকৈ কৰাটো গুৰুত্বপূৰ্ণ বুলি ধৰি লোৱা হৈছে। \"ব্যায়ামে স্বাস্থ্য উন্নত কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ব্যায়ামে সঁচাকৈ সহায় কৰিব লাগে, নহলে উপদেশৰ অৰ্থ নাই। \"দৈনন্দিন অভ্যাসৰ গুৰুত্ব আছে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ নিয়মীয়া হোৱাটো গুৰুত্বপূৰ্ণ হব লাগে, নহলে \"দৈনিক\" শব্দই অৰ্থহীন। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2413,8 +2413,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Exercise daily for good health\", assumption I (\"Exercise improves health\") is taken for granted and assumption II (\"Exercise is harmful\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice links a habit to health, so it assumes exercise helps and that doing it daily matters. \"Exercise improves health.\" is taken for granted here, because exercise must actually help, otherwise the advice has no point. \"Exercise is harmful.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Exercise is harmful.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে অভ্যাসক স্বাস্থ্যৰ সৈতে জোৰে, গতিকে ব্যায়ামে উপকাৰ কৰে আৰু নিয়মীয়াকৈ কৰাটো গুৰুত্বপূৰ্ণ বুলি ধৰি লোৱা হৈছে। \"ব্যায়ামে স্বাস্থ্য উন্নত কৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ব্যায়ামে সঁচাকৈ সহায় কৰিব লাগে, নহলে উপদেশৰ অৰ্থ নাই। \"ব্যায়াম ক্ষতিকৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"ব্যায়াম ক্ষতিকৰ\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2444,8 +2444,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Exercise daily for good health\", assumption I (\"Exercise is harmful\") is taken for granted and assumption II (\"A daily routine matters\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice links a habit to health, so it assumes exercise helps and that doing it daily matters. \"Exercise is harmful.\" is not needed, because the advice stands whether or not it is true. \"A daily routine matters.\" is taken for granted here, because regularity must matter, otherwise \"daily\" would be an idle word. Only assumption II is right; Both wrongly accepts I (\"Exercise is harmful.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে অভ্যাসক স্বাস্থ্যৰ সৈতে জোৰে, গতিকে ব্যায়ামে উপকাৰ কৰে আৰু নিয়মীয়াকৈ কৰাটো গুৰুত্বপূৰ্ণ বুলি ধৰি লোৱা হৈছে। \"ব্যায়াম ক্ষতিকৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"দৈনন্দিন অভ্যাসৰ গুৰুত্ব আছে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ নিয়মীয়া হোৱাটো গুৰুত্বপূৰ্ণ হব লাগে, নহলে \"দৈনিক\" শব্দই অৰ্থহীন। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"ব্যায়াম ক্ষতিকৰ\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2475,8 +2475,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Exercise daily for good health\", assumption I (\"Exercise is harmful\") is not needed and assumption II (\"Everyone is already healthy\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice links a habit to health, so it assumes exercise helps and that doing it daily matters. \"Exercise is harmful.\" is not needed, because the advice stands whether or not it is true. \"Everyone is already healthy.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Exercise is harmful.\" or \"Everyone is already healthy.\"). Check: neither assumption is needed, so neither is implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "উপদেশটোৱে অভ্যাসক স্বাস্থ্যৰ সৈতে জোৰে, গতিকে ব্যায়ামে উপকাৰ কৰে আৰু নিয়মীয়াকৈ কৰাটো গুৰুত্বপূৰ্ণ বুলি ধৰি লোৱা হৈছে। \"ব্যায়াম ক্ষতিকৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"সকলোৱেই ইতিমধ্যে সুস্থ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"ব্যায়াম ক্ষতিকৰ\" বা \"সকলোৱেই ইতিমধ্যে সুস্থ\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2506,8 +2506,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Wash your hands before eating\", assumption I (\"Hands may carry germs\") is taken for granted and assumption II (\"Washing removes germs\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The advice is about hygiene before a meal, so it assumes hands can carry germs and that washing removes them. \"Hands may carry germs.\" is taken for granted here, because hands must be able to carry germs, otherwise washing them is pointless. \"Washing removes germs.\" is taken for granted here, because washing must actually remove them, otherwise the habit does not help. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "উপদেশটো ভোজনৰ আগে পৰিষ্কাৰতাৰ বিষয়ে, গতিকে হাতত জীৱাণু থাকিব পাৰে আৰু ধোৱে সেইবোৰ আঁতৰায় বুলি ধৰি লোৱা হৈছে। \"হাতত জীৱাণু থাকিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ হাতত জীৱাণু থাকিব পাৰিব লাগে, নহলে ধোৱাৰ অৰ্থ নাই। \"ধুৱে জীৱাণু আঁতৰায়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ধোৱে সঁচাকৈ জীৱাণু আঁতৰাব লাগে, নহলে অভ্যাসে সহায় নকৰে। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2537,8 +2537,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Wash your hands before eating\", assumption I (\"Hands may carry germs\") is taken for granted and assumption II (\"Hands are always clean\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The advice is about hygiene before a meal, so it assumes hands can carry germs and that washing removes them. \"Hands may carry germs.\" is taken for granted here, because hands must be able to carry germs, otherwise washing them is pointless. \"Hands are always clean.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Hands are always clean.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "উপদেশটো ভোজনৰ আগে পৰিষ্কাৰতাৰ বিষয়ে, গতিকে হাতত জীৱাণু থাকিব পাৰে আৰু ধোৱে সেইবোৰ আঁতৰায় বুলি ধৰি লোৱা হৈছে। \"হাতত জীৱাণু থাকিব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ হাতত জীৱাণু থাকিব পাৰিব লাগে, নহলে ধোৱাৰ অৰ্থ নাই। \"হাত সদায় পৰিষ্কাৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"হাত সদায় পৰিষ্কাৰ\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2568,8 +2568,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Wash your hands before eating\", assumption I (\"Hands are always clean\") is taken for granted and assumption II (\"Washing removes germs\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The advice is about hygiene before a meal, so it assumes hands can carry germs and that washing removes them. \"Hands are always clean.\" is not needed, because the advice stands whether or not it is true. \"Washing removes germs.\" is taken for granted here, because washing must actually remove them, otherwise the habit does not help. Only assumption II is right; Both wrongly accepts I (\"Hands are always clean.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো ভোজনৰ আগে পৰিষ্কাৰতাৰ বিষয়ে, গতিকে হাতত জীৱাণু থাকিব পাৰে আৰু ধোৱে সেইবোৰ আঁতৰায় বুলি ধৰি লোৱা হৈছে। \"হাত সদায় পৰিষ্কাৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"ধুৱে জীৱাণু আঁতৰায়\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ধোৱে সঁচাকৈ জীৱাণু আঁতৰাব লাগে, নহলে অভ্যাসে সহায় নকৰে। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"হাত সদায় পৰিষ্কাৰ\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2599,8 +2599,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For the statement \"Wash your hands before eating\", assumption I (\"Hands are always clean\") is not needed and assumption II (\"Soap is costly\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The advice is about hygiene before a meal, so it assumes hands can carry germs and that washing removes them. \"Hands are always clean.\" is not needed, because the advice stands whether or not it is true. \"Soap is costly.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Hands are always clean.\" or \"Soap is costly.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption I is implicit\" is the one to mark.",
+      "as": "উপদেশটো ভোজনৰ আগে পৰিষ্কাৰতাৰ বিষয়ে, গতিকে হাতত জীৱাণু থাকিব পাৰে আৰু ধোৱে সেইবোৰ আঁতৰায় বুলি ধৰি লোৱা হৈছে। \"হাত সদায় পৰিষ্কাৰ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"চাবোন দামী\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"হাত সদায় পৰিষ্কাৰ\" বা \"চাবোন দামী\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা I নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2630,8 +2630,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the statement \"Do not use a mobile phone while driving\", assumption I (\"Using a phone distracts the driver\") is taken for granted and assumption II (\"Distraction can cause accidents\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত। সেয়ে: দুয়োটা ধাৰণাই নিহিত।"
+      "en": "The warning forbids a habit at the wheel, so it assumes the phone takes the driver attention and that this can cause accidents. \"Using a phone distracts the driver.\" is taken for granted here, because the phone must take the driver attention, otherwise the ban has no reason. \"Distraction can cause accidents.\" is taken for granted here, because that loss of attention must be dangerous, otherwise nothing bad follows. Both is the only label that keeps the two needs; Only assumption I would drop the second, Only assumption II would drop the first, and Neither would deny both. Check: both assumptions are needed, so both are implicit, so option \"Both assumptions are implicit\" is the one to mark.",
+      "as": "সতৰ্কবাণীটোৱে চলাই থকাৰ সময়ত এটা অভ্যাস নিষেধ কৰে, গতিকে ফোনে চালকৰ মনোযোগ হৰণ কৰে আৰু ই দুৰ্ঘটনা ঘটাব পাৰে বুলি ধৰি লোৱা হৈছে। \"ফোন ব্যৱহাৰে চালকৰ মনোযোগ ভাঙে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ফোনে চালকৰ মনোযোগ হৰণ কৰিব লাগে, নহলে নিষেধৰ কাৰণ নাই। \"মনোযোগ ভাঙিলে দুৰ্ঘটনা হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ মনোযোগ হেৰোৱাটো বিপদজনক হব লাগে, নহলে একো বেয়া নঘটে। দুয়োটা ধৰণা ৰাখে কেৱল \"দুয়োটা\" উত্তৰে; কেৱল I এ দ্বিতীয়টো এৰি দিয়ে, কেৱল II এ প্ৰথমটো এৰি দিয়ে, আৰু \"কোনো নহয়\" এ দুয়োটাকে অস্বীকাৰ কৰে। পৰীক্ষা: দুয়োটা ধৰণাৰে প্ৰয়োজন আছে, গতিকে দুয়োটা নিহিত, গতিকে \"দুয়োটা ধৰণাই নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2661,8 +2661,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Do not use a mobile phone while driving\", assumption I (\"Using a phone distracts the driver\") is taken for granted and assumption II (\"Mobile phones are banned\") is not needed; hence the answer is: Only assumption I is implicit.",
-      "as": "ধাৰণা I নিহিত, ধাৰণা II নিহিত নহয়। সেয়ে: কেৱল ধাৰণা I নিহিত।"
+      "en": "The warning forbids a habit at the wheel, so it assumes the phone takes the driver attention and that this can cause accidents. \"Using a phone distracts the driver.\" is taken for granted here, because the phone must take the driver attention, otherwise the ban has no reason. \"Mobile phones are banned.\" is not needed, because the advice stands whether or not it is true. Only assumption I is right; Both wrongly accepts II (\"Mobile phones are banned.\"), Only assumption II throws away I, and Neither denies the need the advice rests on. Check: only the first assumption is needed, so only assumption I is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "সতৰ্কবাণীটোৱে চলাই থকাৰ সময়ত এটা অভ্যাস নিষেধ কৰে, গতিকে ফোনে চালকৰ মনোযোগ হৰণ কৰে আৰু ই দুৰ্ঘটনা ঘটাব পাৰে বুলি ধৰি লোৱা হৈছে। \"ফোন ব্যৱহাৰে চালকৰ মনোযোগ ভাঙে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ ফোনে চালকৰ মনোযোগ হৰণ কৰিব লাগে, নহলে নিষেধৰ কাৰণ নাই। \"ম'বাইল ফোন নিষিদ্ধ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। কেৱল I শুদ্ধ; \"দুয়োটা\" এ II (\"ম'বাইল ফোন নিষিদ্ধ\") ক ভুলকৈ মানি লয়, \"কেৱল II\" এ I ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল প্ৰথম ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা I নিহিত, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2692,8 +2692,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the statement \"Do not use a mobile phone while driving\", assumption I (\"Mobile phones are banned\") is taken for granted and assumption II (\"Distraction can cause accidents\") is not needed; hence the answer is: Only assumption II is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত। সেয়ে: কেৱল ধাৰণা II নিহিত।"
+      "en": "The warning forbids a habit at the wheel, so it assumes the phone takes the driver attention and that this can cause accidents. \"Mobile phones are banned.\" is not needed, because the advice stands whether or not it is true. \"Distraction can cause accidents.\" is taken for granted here, because that loss of attention must be dangerous, otherwise nothing bad follows. Only assumption II is right; Both wrongly accepts I (\"Mobile phones are banned.\"), Only assumption I throws away II, and Neither denies the need the advice rests on. Check: only the second assumption is needed, so only assumption II is implicit, so option \"Neither assumption is implicit\" is the one to mark.",
+      "as": "সতৰ্কবাণীটোৱে চলাই থকাৰ সময়ত এটা অভ্যাস নিষেধ কৰে, গতিকে ফোনে চালকৰ মনোযোগ হৰণ কৰে আৰু ই দুৰ্ঘটনা ঘটাব পাৰে বুলি ধৰি লোৱা হৈছে। \"ম'বাইল ফোন নিষিদ্ধ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"মনোযোগ ভাঙিলে দুৰ্ঘটনা হ'ব পাৰে\" ইয়াত ধৰি লোৱা হৈছে, কাৰণ মনোযোগ হেৰোৱাটো বিপদজনক হব লাগে, নহলে একো বেয়া নঘটে। কেৱল II শুদ্ধ; \"দুয়োটা\" এ I (\"ম'বাইল ফোন নিষিদ্ধ\") ক ভুলকৈ মানি লয়, \"কেৱল I\" এ II ক এৰি দিয়ে, আৰু \"কোনো নহয়\" এ উপদেশৰ প্ৰয়োজন অস্বীকাৰ কৰে। পৰীক্ষা: কেৱল দ্বিতীয় ধৰণাৰ প্ৰয়োজন, গতিকে কেৱল ধৰণা II নিহিত, গতিকে \"কোনো ধৰণাই নিহিত নহয়\" উত্তৰটো বাছনি কৰিব।"
     }
   },
   {
@@ -2723,8 +2723,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the statement \"Do not use a mobile phone while driving\", assumption I (\"Mobile phones are banned\") is not needed and assumption II (\"Driving is illegal\") is not needed; hence the answer is: Neither assumption is implicit.",
-      "as": "ধাৰণা I নিহিত নহয়, ধাৰণা II নিহিত নহয়। সেয়ে: কোনো ধাৰণাই নিহিত নহয়।"
+      "en": "The warning forbids a habit at the wheel, so it assumes the phone takes the driver attention and that this can cause accidents. \"Mobile phones are banned.\" is not needed, because the advice stands whether or not it is true. \"Driving is illegal.\" is not needed, because the advice stands whether or not it is true. Neither is right; Both, Only assumption I and Only assumption II each accept at least one claim the advice never needs (\"Mobile phones are banned.\" or \"Driving is illegal.\"). Check: neither assumption is needed, so neither is implicit, so option \"Only assumption II is implicit\" is the one to mark.",
+      "as": "সতৰ্কবাণীটোৱে চলাই থকাৰ সময়ত এটা অভ্যাস নিষেধ কৰে, গতিকে ফোনে চালকৰ মনোযোগ হৰণ কৰে আৰু ই দুৰ্ঘটনা ঘটাব পাৰে বুলি ধৰি লোৱা হৈছে। \"ম'বাইল ফোন নিষিদ্ধ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"গাড়ী চলোৱা অবৈধ\" ৰ প্ৰয়োজন নাই, কাৰণ সেয়া সঁচা হওক বা নহওক, উপদেশ একেই থাকে। \"কোনো নহয়\" শুদ্ধ; \"দুয়োটা\", \"কেৱল I\" আৰু \"কেৱল II\" ৰ প্ৰতিটোৱে উপদেশৰ প্ৰয়োজন নোহোৱা কিমানবা এটা দাবী মানি লয় (\"ম'বাইল ফোন নিষিদ্ধ\" বা \"গাড়ী চলোৱা অবৈধ\")। পৰীক্ষা: কোনো ধৰণাৰেই প্ৰয়োজন নাই, গতিকে এটাও নিহিত নহয়, গতিকে \"কেৱল ধৰণা II নিহিত\" উত্তৰটো বাছনি কৰিব।"
     }
   }
 ]

@@ -1,0 +1,48 @@
+{
+ "batch": 1357,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/statement-assumptions/question-001.json"
+ ],
+ "rows": 88,
+ "rows_below_35_before": 66,
+ "rows_below_35_after": 0,
+ "method": "Each row prints a statement of advice and two assumptions. Every assumption was put to the necessity test: remove it and ask whether the advice still makes sense. Two needed gives \"both\", one needed gives \"only I\" or \"only II\", none gives \"neither\". The file is 22 statements with four label variants each, and the variants only swap one assumption for a neutral claim, so all four labels of a group were checked against one another; every group came out both, only I, only II, neither, with no contradiction.",
+ "key_check": "88 rows, 22 statement groups, 0 mismatch. Supporting assumptions such as \"a lift is available\", \"boiling makes water safe\", \"a helmet reduces head injury\" are needed by their advice; neutral claims such as \"everyone prefers to use a lift\", \"the stairs are broken\", \"electricity is free of cost\", \"the train will be cancelled\" are not, because the advice stands either way.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "No question, option or key needed a change. The English explanations were a formulaic shell (\"assumption I is taken for granted and assumption II is also taken for granted\") that never said why, and every Assamese explanation was a stub of the English one; all 88 explanations in both languages were rewritten around the necessity test, each quoting its own statement and its own two assumptions."
+ },
+ "findings": [],
+ "verified": {
+  "rows": 88,
+  "page_confirmed": 0,
+  "row_only": 88,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 88 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B22 C23 D22, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 88 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 89,
+  "en_median": 104,
+  "as_min": 78,
+  "as_median": 90
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ }
+}
