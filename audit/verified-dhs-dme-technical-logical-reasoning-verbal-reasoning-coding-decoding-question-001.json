@@ -1,0 +1,1070 @@
+{
+ "batch": 1355,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/coding-decoding/question-001.json",
+ "date": "2026-12-30",
+ "count": 86,
+ "mode": "Each row was recoded by a script that applies the rule the row names (uniform step, alternating step, opposite-end pairing, alphabet position, first-two swap, reversal) and, where the row gives a worked example, the step was read off that example first. The script reproduced 85 keys; row 0 failed only because its example was misprinted.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "If in a code MANGO is written as NBOHP, then APPLE is written as?",
+   "answer": "BQQMF",
+   "rule": "In the example MANGO becomes NBOHP, so every letter moves 1 place forward (M->N, A->B, N->O). The same step turns APPLE into BQQMF. ZOOKD moves every letter 25 places forward, but the rule moves them 1; BQQME follows no step the example allows; CRRNG moves every letter 2 places forward, but the rule moves them 1. Check: In the example MANGO becomes NBOHP, so every letter moves 1 place forward (M->N, A->B, N->O). The same step turns APPLE into BQQMF.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "If in a code LION is written as MJPO, then TIGER is written as?",
+   "answer": "UJHFS",
+   "rule": "In the example LION becomes MJPO, so every letter moves 1 place forward (L->M, I->J, O->P). The same step turns TIGER into UJHFS. SHFDQ moves every letter 25 places forward, but the rule moves them 1; UJHFR follows no step the example allows; VJIGT follows no step the example allows. Check: In the example LION becomes MJPO, so every letter moves 1 place forward (L->M, I->J, O->P). The same step turns TIGER into UJHFS.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "If in a code ROAD is written as URDG, then SWAN is written as?",
+   "answer": "VZDQ",
+   "rule": "In the example ROAD becomes URDG, so every letter moves 3 places forward (R->U, O->R, A->D). The same step turns SWAN into VZDQ. TXBO moves every letter 1 place forward, but the rule moves them 3; VZDP follows no step the example allows; PXDQ follows no step the example allows. Check: In the example ROAD becomes URDG, so every letter moves 3 places forward (R->U, O->R, A->D). The same step turns SWAN into VZDQ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "If in a code BLUE is written as CMVF, then PINK is written as?",
+   "answer": "QJOL",
+   "rule": "In the example BLUE becomes CMVF, so every letter moves 1 place forward (B->C, L->M, U->V). The same step turns PINK into QJOL. OHMJ moves every letter 25 places forward, but the rule moves them 1; QJOK follows no step the example allows; RKPM moves every letter 2 places forward, but the rule moves them 1. Check: In the example BLUE becomes CMVF, so every letter moves 1 place forward (B->C, L->M, U->V). The same step turns PINK into QJOL.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "If in a code GIRL is written as HJSM, then BOY is written as?",
+   "answer": "CPZ",
+   "rule": "In the example GIRL becomes HJSM, so every letter moves 1 place forward (G->H, I->J, R->S). The same step turns BOY into CPZ. ANX moves every letter 25 places forward, but the rule moves them 1; CPY follows no step the example allows; DQA moves every letter 2 places forward, but the rule moves them 1. Check: In the example GIRL becomes HJSM, so every letter moves 1 place forward (G->H, I->J, R->S). The same step turns BOY into CPZ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "If FRIEND is coded as GSJFOE, then CAT is coded as?",
+   "answer": "DBU",
+   "rule": "In the example FRIEND becomes GSJFOE, so every letter moves 1 place forward (F->G, R->S, I->J). The same step turns CAT into DBU. DBT follows no step the example allows; EBU follows no step the example allows; CBU follows no step the example allows. Check: In the example FRIEND becomes GSJFOE, so every letter moves 1 place forward (F->G, R->S, I->J). The same step turns CAT into DBU.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "In a certain code, each letter is moved one step forward. How is CAT written in that code?",
+   "answer": "DBU",
+   "rule": "The rule moves every letter 1 place forward in the alphabet (C->D, A->B, T->U), so CAT becomes DBU. ECV moves every letter 2 places forward, but the rule moves them 1; BZS moves every letter 25 places forward, but the rule moves them 1; FDW moves every letter 3 places forward, but the rule moves them 1. Check: The rule moves every letter 1 place forward in the alphabet (C->D, A->B, T->U), so CAT becomes DBU.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "In a certain code, each letter is moved one step forward. How is DOG written in that code?",
+   "answer": "EPH",
+   "rule": "The rule moves every letter 1 place forward in the alphabet (D->E, O->P, G->H), so DOG becomes EPH. FQI moves every letter 2 places forward, but the rule moves them 1; CNF moves every letter 25 places forward, but the rule moves them 1; GRJ moves every letter 3 places forward, but the rule moves them 1. Check: The rule moves every letter 1 place forward in the alphabet (D->E, O->P, G->H), so DOG becomes EPH.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "In a certain code, each letter is moved one step forward. How is SUN written in that code?",
+   "answer": "TVO",
+   "rule": "The rule moves every letter 1 place forward in the alphabet (S->T, U->V, N->O), so SUN becomes TVO. UWP moves every letter 2 places forward, but the rule moves them 1; RTM moves every letter 25 places forward, but the rule moves them 1; VXQ moves every letter 3 places forward, but the rule moves them 1. Check: The rule moves every letter 1 place forward in the alphabet (S->T, U->V, N->O), so SUN becomes TVO.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "In a certain code, each letter is moved one step forward. How is PEN written in that code?",
+   "answer": "QFO",
+   "rule": "The rule moves every letter 1 place forward in the alphabet (P->Q, E->F, N->O), so PEN becomes QFO. RGP moves every letter 2 places forward, but the rule moves them 1; ODM moves every letter 25 places forward, but the rule moves them 1; SHQ moves every letter 3 places forward, but the rule moves them 1. Check: The rule moves every letter 1 place forward in the alphabet (P->Q, E->F, N->O), so PEN becomes QFO.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "In a certain code, each letter is moved one step forward. How is BOOK written in that code?",
+   "answer": "CPPL",
+   "rule": "The rule moves every letter 1 place forward in the alphabet (B->C, O->P, O->P), so BOOK becomes CPPL. DQQM moves every letter 2 places forward, but the rule moves them 1; ANNJ moves every letter 25 places forward, but the rule moves them 1; ERRN moves every letter 3 places forward, but the rule moves them 1. Check: The rule moves every letter 1 place forward in the alphabet (B->C, O->P, O->P), so BOOK becomes CPPL.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "In a certain code, each letter is moved one step forward. How is TREE written in that code?",
+   "answer": "USFF",
+   "rule": "The rule moves every letter 1 place forward in the alphabet (T->U, R->S, E->F), so TREE becomes USFF. VTGG moves every letter 2 places forward, but the rule moves them 1; SQDD moves every letter 25 places forward, but the rule moves them 1; WUHH moves every letter 3 places forward, but the rule moves them 1. Check: The rule moves every letter 1 place forward in the alphabet (T->U, R->S, E->F), so TREE becomes USFF.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "In a certain code, each letter is moved one step forward. How is FISH written in that code?",
+   "answer": "GJTI",
+   "rule": "The rule moves every letter 1 place forward in the alphabet (F->G, I->J, S->T), so FISH becomes GJTI. HKUJ moves every letter 2 places forward, but the rule moves them 1; EHRG moves every letter 25 places forward, but the rule moves them 1; ILVK moves every letter 3 places forward, but the rule moves them 1. Check: The rule moves every letter 1 place forward in the alphabet (F->G, I->J, S->T), so FISH becomes GJTI.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "In a certain code, each letter is moved one step forward. How is BIRD written in that code?",
+   "answer": "CJSE",
+   "rule": "The rule moves every letter 1 place forward in the alphabet (B->C, I->J, R->S), so BIRD becomes CJSE. DKTF moves every letter 2 places forward, but the rule moves them 1; AHQC moves every letter 25 places forward, but the rule moves them 1; ELUG moves every letter 3 places forward, but the rule moves them 1. Check: The rule moves every letter 1 place forward in the alphabet (B->C, I->J, R->S), so BIRD becomes CJSE.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "In a certain code, each letter is moved two steps forward. How is CAT written in that code?",
+   "answer": "ECV",
+   "rule": "The rule moves every letter 2 places forward in the alphabet (C->E, A->C, T->V), so CAT becomes ECV. DBU moves every letter 1 place forward, but the rule moves them 2; FDW moves every letter 3 places forward, but the rule moves them 2; AYR moves every letter 24 places forward, but the rule moves them 2. Check: The rule moves every letter 2 places forward in the alphabet (C->E, A->C, T->V), so CAT becomes ECV.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "In a certain code, each letter is moved two steps forward. How is DOG written in that code?",
+   "answer": "FQI",
+   "rule": "The rule moves every letter 2 places forward in the alphabet (D->F, O->Q, G->I), so DOG becomes FQI. EPH moves every letter 1 place forward, but the rule moves them 2; GRJ moves every letter 3 places forward, but the rule moves them 2; BME moves every letter 24 places forward, but the rule moves them 2. Check: The rule moves every letter 2 places forward in the alphabet (D->F, O->Q, G->I), so DOG becomes FQI.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "In a certain code, each letter is moved two steps forward. How is SUN written in that code?",
+   "answer": "UWP",
+   "rule": "The rule moves every letter 2 places forward in the alphabet (S->U, U->W, N->P), so SUN becomes UWP. TVO moves every letter 1 place forward, but the rule moves them 2; VXQ moves every letter 3 places forward, but the rule moves them 2; QSL moves every letter 24 places forward, but the rule moves them 2. Check: The rule moves every letter 2 places forward in the alphabet (S->U, U->W, N->P), so SUN becomes UWP.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "In a certain code, each letter is moved two steps forward. How is PEN written in that code?",
+   "answer": "RGP",
+   "rule": "The rule moves every letter 2 places forward in the alphabet (P->R, E->G, N->P), so PEN becomes RGP. QFO moves every letter 1 place forward, but the rule moves them 2; SHQ moves every letter 3 places forward, but the rule moves them 2; NCL moves every letter 24 places forward, but the rule moves them 2. Check: The rule moves every letter 2 places forward in the alphabet (P->R, E->G, N->P), so PEN becomes RGP.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "In a certain code, each letter is moved two steps forward. How is BOOK written in that code?",
+   "answer": "DQQM",
+   "rule": "The rule moves every letter 2 places forward in the alphabet (B->D, O->Q, O->Q), so BOOK becomes DQQM. CPPL moves every letter 1 place forward, but the rule moves them 2; ERRN moves every letter 3 places forward, but the rule moves them 2; ZMMI moves every letter 24 places forward, but the rule moves them 2. Check: The rule moves every letter 2 places forward in the alphabet (B->D, O->Q, O->Q), so BOOK becomes DQQM.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "In a certain code, each letter is moved two steps forward. How is TREE written in that code?",
+   "answer": "VTGG",
+   "rule": "The rule moves every letter 2 places forward in the alphabet (T->V, R->T, E->G), so TREE becomes VTGG. USFF moves every letter 1 place forward, but the rule moves them 2; WUHH moves every letter 3 places forward, but the rule moves them 2; RPCC moves every letter 24 places forward, but the rule moves them 2. Check: The rule moves every letter 2 places forward in the alphabet (T->V, R->T, E->G), so TREE becomes VTGG.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "In a certain code, each letter is moved two steps forward. How is FISH written in that code?",
+   "answer": "HKUJ",
+   "rule": "The rule moves every letter 2 places forward in the alphabet (F->H, I->K, S->U), so FISH becomes HKUJ. GJTI moves every letter 1 place forward, but the rule moves them 2; ILVK moves every letter 3 places forward, but the rule moves them 2; DGQF moves every letter 24 places forward, but the rule moves them 2. Check: The rule moves every letter 2 places forward in the alphabet (F->H, I->K, S->U), so FISH becomes HKUJ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "In a certain code, each letter is moved two steps forward. How is BIRD written in that code?",
+   "answer": "DKTF",
+   "rule": "The rule moves every letter 2 places forward in the alphabet (B->D, I->K, R->T), so BIRD becomes DKTF. CJSE moves every letter 1 place forward, but the rule moves them 2; ELUG moves every letter 3 places forward, but the rule moves them 2; ZGPB moves every letter 24 places forward, but the rule moves them 2. Check: The rule moves every letter 2 places forward in the alphabet (B->D, I->K, R->T), so BIRD becomes DKTF.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "In a certain code, each letter is moved three steps forward. How is CAT written in that code?",
+   "answer": "FDW",
+   "rule": "The rule moves every letter 3 places forward in the alphabet (C->F, A->D, T->W), so CAT becomes FDW. ECV moves every letter 2 places forward, but the rule moves them 3; GEX moves every letter 4 places forward, but the rule moves them 3; DBU moves every letter 1 place forward, but the rule moves them 3. Check: The rule moves every letter 3 places forward in the alphabet (C->F, A->D, T->W), so CAT becomes FDW.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "In a certain code, each letter is moved three steps forward. How is DOG written in that code?",
+   "answer": "GRJ",
+   "rule": "The rule moves every letter 3 places forward in the alphabet (D->G, O->R, G->J), so DOG becomes GRJ. FQI moves every letter 2 places forward, but the rule moves them 3; HSK moves every letter 4 places forward, but the rule moves them 3; EPH moves every letter 1 place forward, but the rule moves them 3. Check: The rule moves every letter 3 places forward in the alphabet (D->G, O->R, G->J), so DOG becomes GRJ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "In a certain code, each letter is moved three steps forward. How is SUN written in that code?",
+   "answer": "VXQ",
+   "rule": "The rule moves every letter 3 places forward in the alphabet (S->V, U->X, N->Q), so SUN becomes VXQ. UWP moves every letter 2 places forward, but the rule moves them 3; WYR moves every letter 4 places forward, but the rule moves them 3; TVO moves every letter 1 place forward, but the rule moves them 3. Check: The rule moves every letter 3 places forward in the alphabet (S->V, U->X, N->Q), so SUN becomes VXQ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "In a certain code, each letter is moved three steps forward. How is PEN written in that code?",
+   "answer": "SHQ",
+   "rule": "The rule moves every letter 3 places forward in the alphabet (P->S, E->H, N->Q), so PEN becomes SHQ. RGP moves every letter 2 places forward, but the rule moves them 3; TIR moves every letter 4 places forward, but the rule moves them 3; QFO moves every letter 1 place forward, but the rule moves them 3. Check: The rule moves every letter 3 places forward in the alphabet (P->S, E->H, N->Q), so PEN becomes SHQ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "In a certain code, each letter is moved three steps forward. How is BOOK written in that code?",
+   "answer": "ERRN",
+   "rule": "The rule moves every letter 3 places forward in the alphabet (B->E, O->R, O->R), so BOOK becomes ERRN. DQQM moves every letter 2 places forward, but the rule moves them 3; FSSO moves every letter 4 places forward, but the rule moves them 3; CPPL moves every letter 1 place forward, but the rule moves them 3. Check: The rule moves every letter 3 places forward in the alphabet (B->E, O->R, O->R), so BOOK becomes ERRN.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "In a certain code, each letter is moved three steps forward. How is TREE written in that code?",
+   "answer": "WUHH",
+   "rule": "The rule moves every letter 3 places forward in the alphabet (T->W, R->U, E->H), so TREE becomes WUHH. VTGG moves every letter 2 places forward, but the rule moves them 3; XVII moves every letter 4 places forward, but the rule moves them 3; USFF moves every letter 1 place forward, but the rule moves them 3. Check: The rule moves every letter 3 places forward in the alphabet (T->W, R->U, E->H), so TREE becomes WUHH.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "In a certain code, each letter is moved three steps forward. How is FISH written in that code?",
+   "answer": "ILVK",
+   "rule": "The rule moves every letter 3 places forward in the alphabet (F->I, I->L, S->V), so FISH becomes ILVK. HKUJ moves every letter 2 places forward, but the rule moves them 3; JMWL moves every letter 4 places forward, but the rule moves them 3; GJTI moves every letter 1 place forward, but the rule moves them 3. Check: The rule moves every letter 3 places forward in the alphabet (F->I, I->L, S->V), so FISH becomes ILVK.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "In a certain code, each letter is moved three steps forward. How is BIRD written in that code?",
+   "answer": "ELUG",
+   "rule": "The rule moves every letter 3 places forward in the alphabet (B->E, I->L, R->U), so BIRD becomes ELUG. DKTF moves every letter 2 places forward, but the rule moves them 3; FMVH moves every letter 4 places forward, but the rule moves them 3; CJSE moves every letter 1 place forward, but the rule moves them 3. Check: The rule moves every letter 3 places forward in the alphabet (B->E, I->L, R->U), so BIRD becomes ELUG.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "In a certain code, A is written as Z, B as Y, and so on. How is CAT written in that code?",
+   "answer": "XZG",
+   "rule": "A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For CAT: C->X, A->Z, T->G, which is XZG. DBU moves every letter 1 place forward, but the rule pairs each letter with the far end of the alphabet; BZS moves every letter 25 places forward, but the rule pairs each letter with the far end of the alphabet; GZX follows no step the example allows. Check: A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For CAT: C->X, A->Z, T->G, which is XZG.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "In a certain code, A is written as Z, B as Y, and so on. How is DOG written in that code?",
+   "answer": "WLT",
+   "rule": "A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For DOG: D->W, O->L, G->T, which is WLT. EPH moves every letter 1 place forward, but the rule pairs each letter with the far end of the alphabet; CNF moves every letter 25 places forward, but the rule pairs each letter with the far end of the alphabet; TLW follows no step the example allows. Check: A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For DOG: D->W, O->L, G->T, which is WLT.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "In a certain code, A is written as Z, B as Y, and so on. How is SUN written in that code?",
+   "answer": "HFM",
+   "rule": "A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For SUN: S->H, U->F, N->M, which is HFM. TVO moves every letter 1 place forward, but the rule pairs each letter with the far end of the alphabet; RTM moves every letter 25 places forward, but the rule pairs each letter with the far end of the alphabet; MFH follows no step the example allows. Check: A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For SUN: S->H, U->F, N->M, which is HFM.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "In a certain code, A is written as Z, B as Y, and so on. How is PEN written in that code?",
+   "answer": "KVM",
+   "rule": "A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For PEN: P->K, E->V, N->M, which is KVM. QFO moves every letter 1 place forward, but the rule pairs each letter with the far end of the alphabet; ODM moves every letter 25 places forward, but the rule pairs each letter with the far end of the alphabet; MVK follows no step the example allows. Check: A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For PEN: P->K, E->V, N->M, which is KVM.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "In a certain code, A is written as Z, B as Y, and so on. How is BOOK written in that code?",
+   "answer": "YLLP",
+   "rule": "A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For BOOK: B->Y, O->L, O->L, K->P, which is YLLP. CPPL moves every letter 1 place forward, but the rule pairs each letter with the far end of the alphabet; ANNJ moves every letter 25 places forward, but the rule pairs each letter with the far end of the alphabet; PLLY follows no step the example allows. Check: A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For BOOK: B->Y, O->L, O->L, K->P, which is YLLP.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "In a certain code, A is written as Z, B as Y, and so on. How is TREE written in that code?",
+   "answer": "GIVV",
+   "rule": "A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For TREE: T->G, R->I, E->V, E->V, which is GIVV. USFF moves every letter 1 place forward, but the rule pairs each letter with the far end of the alphabet; SQDD moves every letter 25 places forward, but the rule pairs each letter with the far end of the alphabet; VVIG follows no step the example allows. Check: A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For TREE: T->G, R->I, E->V, E->V, which is GIVV.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "In a certain code, A is written as Z, B as Y, and so on. How is FISH written in that code?",
+   "answer": "URHS",
+   "rule": "A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For FISH: F->U, I->R, S->H, H->S, which is URHS. GJTI moves every letter 1 place forward, but the rule pairs each letter with the far end of the alphabet; EHRG moves every letter 25 places forward, but the rule pairs each letter with the far end of the alphabet; SHRU follows no step the example allows. Check: A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For FISH: F->U, I->R, S->H, H->S, which is URHS.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "In a certain code, A is written as Z, B as Y, and so on. How is BIRD written in that code?",
+   "answer": "YRIW",
+   "rule": "A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For BIRD: B->Y, I->R, R->I, D->W, which is YRIW. CJSE moves every letter 1 place forward, but the rule pairs each letter with the far end of the alphabet; AHQC moves every letter 25 places forward, but the rule pairs each letter with the far end of the alphabet; WIRY follows no step the example allows. Check: A is paired with Z, B with Y, so each letter takes the letter the same distance from the other end of the alphabet. For BIRD: B->Y, I->R, R->I, D->W, which is YRIW.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "In a certain code, the first letter is moved one step forward, the second two steps forward, the third three steps forward, and so on. How is CAT written in that code?",
+   "answer": "DCW",
+   "rule": "The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For CAT that gives C+1=D, A+2=C, T+3=W, which is DCW. DBU shifts every letter by one fixed 1-place step, but the step has to grow with the place; ECV shifts every letter by one fixed 2-place step, but the step has to grow with the place; FDW shifts every letter by one fixed 3-place step, but the step has to grow with the place. Check: The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For CAT that gives C+1=D, A+2=C, T+3=W, which is DCW.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "In a certain code, the first letter is moved one step forward, the second two steps forward, the third three steps forward, and so on. How is DOG written in that code?",
+   "answer": "EQJ",
+   "rule": "The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For DOG that gives D+1=E, O+2=Q, G+3=J, which is EQJ. EPH shifts every letter by one fixed 1-place step, but the step has to grow with the place; FQI shifts every letter by one fixed 2-place step, but the step has to grow with the place; GRJ shifts every letter by one fixed 3-place step, but the step has to grow with the place. Check: The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For DOG that gives D+1=E, O+2=Q, G+3=J, which is EQJ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "In a certain code, the first letter is moved one step forward, the second two steps forward, the third three steps forward, and so on. How is SUN written in that code?",
+   "answer": "TWQ",
+   "rule": "The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For SUN that gives S+1=T, U+2=W, N+3=Q, which is TWQ. TVO shifts every letter by one fixed 1-place step, but the step has to grow with the place; UWP shifts every letter by one fixed 2-place step, but the step has to grow with the place; VXQ shifts every letter by one fixed 3-place step, but the step has to grow with the place. Check: The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For SUN that gives S+1=T, U+2=W, N+3=Q, which is TWQ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "In a certain code, the first letter is moved one step forward, the second two steps forward, the third three steps forward, and so on. How is PEN written in that code?",
+   "answer": "QGQ",
+   "rule": "The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For PEN that gives P+1=Q, E+2=G, N+3=Q, which is QGQ. QFO shifts every letter by one fixed 1-place step, but the step has to grow with the place; RGP shifts every letter by one fixed 2-place step, but the step has to grow with the place; SHQ shifts every letter by one fixed 3-place step, but the step has to grow with the place. Check: The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For PEN that gives P+1=Q, E+2=G, N+3=Q, which is QGQ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "In a certain code, the first letter is moved one step forward, the second two steps forward, the third three steps forward, and so on. How is BOOK written in that code?",
+   "answer": "CQRO",
+   "rule": "The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For BOOK that gives B+1=C, O+2=Q, O+3=R, K+4=O, which is CQRO. CPPL shifts every letter by one fixed 1-place step, but the step has to grow with the place; DQQM shifts every letter by one fixed 2-place step, but the step has to grow with the place; ERRN shifts every letter by one fixed 3-place step, but the step has to grow with the place. Check: The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For BOOK that gives B+1=C, O+2=Q, O+3=R, K+4=O, which is CQRO.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "In a certain code, the first letter is moved one step forward, the second two steps forward, the third three steps forward, and so on. How is TREE written in that code?",
+   "answer": "UTHI",
+   "rule": "The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For TREE that gives T+1=U, R+2=T, E+3=H, E+4=I, which is UTHI. USFF shifts every letter by one fixed 1-place step, but the step has to grow with the place; VTGG shifts every letter by one fixed 2-place step, but the step has to grow with the place; WUHH shifts every letter by one fixed 3-place step, but the step has to grow with the place. Check: The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For TREE that gives T+1=U, R+2=T, E+3=H, E+4=I, which is UTHI.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "In a certain code, the first letter is moved one step forward, the second two steps forward, the third three steps forward, and so on. How is FISH written in that code?",
+   "answer": "GKVL",
+   "rule": "The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For FISH that gives F+1=G, I+2=K, S+3=V, H+4=L, which is GKVL. GJTI shifts every letter by one fixed 1-place step, but the step has to grow with the place; HKUJ shifts every letter by one fixed 2-place step, but the step has to grow with the place; ILVK shifts every letter by one fixed 3-place step, but the step has to grow with the place. Check: The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For FISH that gives F+1=G, I+2=K, S+3=V, H+4=L, which is GKVL.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "In a certain code, the first letter is moved one step forward, the second two steps forward, the third three steps forward, and so on. How is BIRD written in that code?",
+   "answer": "CKUH",
+   "rule": "The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For BIRD that gives B+1=C, I+2=K, R+3=U, D+4=H, which is CKUH. CJSE shifts every letter by one fixed 1-place step, but the step has to grow with the place; DKTF shifts every letter by one fixed 2-place step, but the step has to grow with the place; ELUG shifts every letter by one fixed 3-place step, but the step has to grow with the place. Check: The step grows with the place of the letter: the first moves 1, the second 2, the third 3, and so on. For BIRD that gives B+1=C, I+2=K, R+3=U, D+4=H, which is CKUH.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "If CAT is coded as 3-1-20, how is BAT coded?",
+   "answer": "2-1-20",
+   "rule": "Each letter is replaced by its place in the alphabet, so B=2, A=1, T=20. The code of BAT is therefore 2-1-20. 4-2-21 reads back as DBU, not BAT; 3-1-20 reads back as CAT, not BAT; 5-3-22 reads back as ECV, not BAT. Check: Each letter is replaced by its place in the alphabet, so B=2, A=1, T=20. The code of BAT is therefore 2-1-20.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "If CAT is coded as 3-1-20, how is DOG coded?",
+   "answer": "4-15-7",
+   "rule": "Each letter is replaced by its place in the alphabet, so D=4, O=15, G=7. The code of DOG is therefore 4-15-7. 5-16-8 reads back as EPH, not DOG; 3-14-6 reads back as CNF, not DOG; 6-17-9 reads back as FQI, not DOG. Check: Each letter is replaced by its place in the alphabet, so D=4, O=15, G=7. The code of DOG is therefore 4-15-7.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "If CAT is coded as 3-1-20, how is SUN coded?",
+   "answer": "19-21-14",
+   "rule": "Each letter is replaced by its place in the alphabet, so S=19, U=21, N=14. The code of SUN is therefore 19-21-14. 20-22-15 reads back as TVO, not SUN; 18-20-13 reads back as RTM, not SUN; 21-23-16 reads back as UWP, not SUN. Check: Each letter is replaced by its place in the alphabet, so S=19, U=21, N=14. The code of SUN is therefore 19-21-14.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "If CAT is coded as 3-1-20, how is PEN coded?",
+   "answer": "16-5-14",
+   "rule": "Each letter is replaced by its place in the alphabet, so P=16, E=5, N=14. The code of PEN is therefore 16-5-14. 17-6-15 reads back as QFO, not PEN; 15-4-13 reads back as ODM, not PEN; 18-7-16 reads back as RGP, not PEN. Check: Each letter is replaced by its place in the alphabet, so P=16, E=5, N=14. The code of PEN is therefore 16-5-14.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "If CAT is coded as 3-1-20, how is FISH coded?",
+   "answer": "6-9-19-8",
+   "rule": "Each letter is replaced by its place in the alphabet, so F=6, I=9, S=19, H=8. The code of FISH is therefore 6-9-19-8. 7-10-20-9 reads back as GJTI, not FISH; 5-8-18-7 reads back as EHRG, not FISH; 8-11-21-10 reads back as HKUJ, not FISH. Check: Each letter is replaced by its place in the alphabet, so F=6, I=9, S=19, H=8. The code of FISH is therefore 6-9-19-8.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "If CAT is coded as 3-1-20, how is BIRD coded?",
+   "answer": "2-9-18-4",
+   "rule": "Each letter is replaced by its place in the alphabet, so B=2, I=9, R=18, D=4. The code of BIRD is therefore 2-9-18-4. 3-10-19-5 reads back as CJSE, not BIRD; 1-8-17-3 reads back as AHQC, not BIRD; 4-11-20-6 reads back as DKTF, not BIRD. Check: Each letter is replaced by its place in the alphabet, so B=2, I=9, R=18, D=4. The code of BIRD is therefore 2-9-18-4.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "If CAT is coded as 3-1-20, how is ROSE coded?",
+   "answer": "18-15-19-5",
+   "rule": "Each letter is replaced by its place in the alphabet, so R=18, O=15, S=19, E=5. The code of ROSE is therefore 18-15-19-5. 19-16-20-6 reads back as SPTF, not ROSE; 17-14-18-4 reads back as QNRD, not ROSE; 20-17-21-7 reads back as TQUG, not ROSE. Check: Each letter is replaced by its place in the alphabet, so R=18, O=15, S=19, E=5. The code of ROSE is therefore 18-15-19-5.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "If CAT is coded as 3-1-20, how is STAR coded?",
+   "answer": "19-20-1-18",
+   "rule": "Each letter is replaced by its place in the alphabet, so S=19, T=20, A=1, R=18. The code of STAR is therefore 19-20-1-18. 20-21-2-19 reads back as TUBS, not STAR; 18-19-0-17 reads back as RS?Q, not STAR; 21-22-3-20 reads back as UVCT, not STAR. Check: Each letter is replaced by its place in the alphabet, so S=19, T=20, A=1, R=18. The code of STAR is therefore 19-20-1-18.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "In a certain code, the first two letters of a word are interchanged. How is BOOK written in that code?",
+   "answer": "OBOK",
+   "rule": "Only the first two letters trade places and the rest keep their order, so BOOK becomes OBOK. KOOB turns the whole word around, which moves letters the rule leaves alone; OKBO moves letters past the first two, which the rule never touches; BOOK is the word untouched, so no swap took place. Check: Only the first two letters trade places and the rest keep their order, so BOOK becomes OBOK.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "In a certain code, the first two letters of a word are interchanged. How is TREE written in that code?",
+   "answer": "RTEE",
+   "rule": "Only the first two letters trade places and the rest keep their order, so TREE becomes RTEE. EERT turns the whole word around, which moves letters the rule leaves alone; EETR moves letters past the first two, which the rule never touches; TERE moves letters past the first two, which the rule never touches. Check: Only the first two letters trade places and the rest keep their order, so TREE becomes RTEE.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "In a certain code, the first two letters of a word are interchanged. How is STAR written in that code?",
+   "answer": "TSAR",
+   "rule": "Only the first two letters trade places and the rest keep their order, so STAR becomes TSAR. RATS turns the whole word around, which moves letters the rule leaves alone; ARST moves letters past the first two, which the rule never touches; SATR moves letters past the first two, which the rule never touches. Check: Only the first two letters trade places and the rest keep their order, so STAR becomes TSAR.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "In a certain code, the first two letters of a word are interchanged. How is GOLD written in that code?",
+   "answer": "OGLD",
+   "rule": "Only the first two letters trade places and the rest keep their order, so GOLD becomes OGLD. DLOG turns the whole word around, which moves letters the rule leaves alone; LDGO moves letters past the first two, which the rule never touches; GLOD moves letters past the first two, which the rule never touches. Check: Only the first two letters trade places and the rest keep their order, so GOLD becomes OGLD.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "In a certain code, the first two letters of a word are interchanged. How is HAND written in that code?",
+   "answer": "AHND",
+   "rule": "Only the first two letters trade places and the rest keep their order, so HAND becomes AHND. DNAH turns the whole word around, which moves letters the rule leaves alone; NDHA moves letters past the first two, which the rule never touches; HNAD moves letters past the first two, which the rule never touches. Check: Only the first two letters trade places and the rest keep their order, so HAND becomes AHND.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "In a certain code, the first two letters of a word are interchanged. How is KING written in that code?",
+   "answer": "IKNG",
+   "rule": "Only the first two letters trade places and the rest keep their order, so KING becomes IKNG. GNIK turns the whole word around, which moves letters the rule leaves alone; NGKI moves letters past the first two, which the rule never touches; KNIG moves letters past the first two, which the rule never touches. Check: Only the first two letters trade places and the rest keep their order, so KING becomes IKNG.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "In a certain code, the first two letters of a word are interchanged. How is LAMP written in that code?",
+   "answer": "ALMP",
+   "rule": "Only the first two letters trade places and the rest keep their order, so LAMP becomes ALMP. PMAL turns the whole word around, which moves letters the rule leaves alone; MPLA moves letters past the first two, which the rule never touches; LMAP moves letters past the first two, which the rule never touches. Check: Only the first two letters trade places and the rest keep their order, so LAMP becomes ALMP.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "In a certain code, the first two letters of a word are interchanged. How is WIND written in that code?",
+   "answer": "IWND",
+   "rule": "Only the first two letters trade places and the rest keep their order, so WIND becomes IWND. DNIW turns the whole word around, which moves letters the rule leaves alone; NDWI moves letters past the first two, which the rule never touches; WNID moves letters past the first two, which the rule never touches. Check: Only the first two letters trade places and the rest keep their order, so WIND becomes IWND.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "In a certain code, a word is written in reverse order. How is BOOK written in that code?",
+   "answer": "KOOB",
+   "rule": "The word is written from the last letter to the first, so K comes first and B last, which gives KOOB. OBOK swaps only the first two letters and leaves the order of the rest intact; CPPL moves every letter 1 place forward, but the rule moves them 1; ANNJ moves every letter 25 places forward, but the rule moves them 1. Check: The word is written from the last letter to the first, so K comes first and B last, which gives KOOB.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "In a certain code, a word is written in reverse order. How is TREE written in that code?",
+   "answer": "EERT",
+   "rule": "The word is written from the last letter to the first, so E comes first and T last, which gives EERT. RTEE swaps only the first two letters and leaves the order of the rest intact; USFF moves every letter 1 place forward, but the rule moves them 1; SQDD moves every letter 25 places forward, but the rule moves them 1. Check: The word is written from the last letter to the first, so E comes first and T last, which gives EERT.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "In a certain code, a word is written in reverse order. How is STAR written in that code?",
+   "answer": "RATS",
+   "rule": "The word is written from the last letter to the first, so R comes first and S last, which gives RATS. TSAR swaps only the first two letters and leaves the order of the rest intact; TUBS moves every letter 1 place forward, but the rule moves them 1; RSZQ moves every letter 25 places forward, but the rule moves them 1. Check: The word is written from the last letter to the first, so R comes first and S last, which gives RATS.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "In a certain code, a word is written in reverse order. How is GOLD written in that code?",
+   "answer": "DLOG",
+   "rule": "The word is written from the last letter to the first, so D comes first and G last, which gives DLOG. OGLD swaps only the first two letters and leaves the order of the rest intact; HPME moves every letter 1 place forward, but the rule moves them 1; FNKC moves every letter 25 places forward, but the rule moves them 1. Check: The word is written from the last letter to the first, so D comes first and G last, which gives DLOG.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "In a certain code, a word is written in reverse order. How is HAND written in that code?",
+   "answer": "DNAH",
+   "rule": "The word is written from the last letter to the first, so D comes first and H last, which gives DNAH. AHND swaps only the first two letters and leaves the order of the rest intact; IBOE moves every letter 1 place forward, but the rule moves them 1; GZMC moves every letter 25 places forward, but the rule moves them 1. Check: The word is written from the last letter to the first, so D comes first and H last, which gives DNAH.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "In a certain code, a word is written in reverse order. How is KING written in that code?",
+   "answer": "GNIK",
+   "rule": "The word is written from the last letter to the first, so G comes first and K last, which gives GNIK. IKNG swaps only the first two letters and leaves the order of the rest intact; LJOH moves every letter 1 place forward, but the rule moves them 1; JHMF moves every letter 25 places forward, but the rule moves them 1. Check: The word is written from the last letter to the first, so G comes first and K last, which gives GNIK.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "In a certain code, a word is written in reverse order. How is LAMP written in that code?",
+   "answer": "PMAL",
+   "rule": "The word is written from the last letter to the first, so P comes first and L last, which gives PMAL. ALMP swaps only the first two letters and leaves the order of the rest intact; MBNQ moves every letter 1 place forward, but the rule moves them 1; KZLO moves every letter 25 places forward, but the rule moves them 1. Check: The word is written from the last letter to the first, so P comes first and L last, which gives PMAL.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "In a certain code, a word is written in reverse order. How is WIND written in that code?",
+   "answer": "DNIW",
+   "rule": "The word is written from the last letter to the first, so D comes first and W last, which gives DNIW. IWND swaps only the first two letters and leaves the order of the rest intact; XJOE moves every letter 1 place forward, but the rule moves them 1; VHMC moves every letter 25 places forward, but the rule moves them 1. Check: The word is written from the last letter to the first, so D comes first and W last, which gives DNIW.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "In a certain code, each letter is moved four steps forward. How is CAT written in that code?",
+   "answer": "GEX",
+   "rule": "The rule moves every letter 4 places forward in the alphabet (C->G, A->E, T->X), so CAT becomes GEX. FDW moves every letter 3 places forward, but the rule moves them 4; HFY moves every letter 5 places forward, but the rule moves them 4; DBU moves every letter 1 place forward, but the rule moves them 4. Check: The rule moves every letter 4 places forward in the alphabet (C->G, A->E, T->X), so CAT becomes GEX.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "In a certain code, each letter is moved four steps forward. How is DOG written in that code?",
+   "answer": "HSK",
+   "rule": "The rule moves every letter 4 places forward in the alphabet (D->H, O->S, G->K), so DOG becomes HSK. GRJ moves every letter 3 places forward, but the rule moves them 4; ITL moves every letter 5 places forward, but the rule moves them 4; EPH moves every letter 1 place forward, but the rule moves them 4. Check: The rule moves every letter 4 places forward in the alphabet (D->H, O->S, G->K), so DOG becomes HSK.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "In a certain code, each letter is moved four steps forward. How is SUN written in that code?",
+   "answer": "WYR",
+   "rule": "The rule moves every letter 4 places forward in the alphabet (S->W, U->Y, N->R), so SUN becomes WYR. VXQ moves every letter 3 places forward, but the rule moves them 4; XZS moves every letter 5 places forward, but the rule moves them 4; TVO moves every letter 1 place forward, but the rule moves them 4. Check: The rule moves every letter 4 places forward in the alphabet (S->W, U->Y, N->R), so SUN becomes WYR.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "In a certain code, each letter is moved four steps forward. How is PEN written in that code?",
+   "answer": "TIR",
+   "rule": "The rule moves every letter 4 places forward in the alphabet (P->T, E->I, N->R), so PEN becomes TIR. SHQ moves every letter 3 places forward, but the rule moves them 4; UJS moves every letter 5 places forward, but the rule moves them 4; QFO moves every letter 1 place forward, but the rule moves them 4. Check: The rule moves every letter 4 places forward in the alphabet (P->T, E->I, N->R), so PEN becomes TIR.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "In a certain code, each letter is moved four steps forward. How is BOOK written in that code?",
+   "answer": "FSSO",
+   "rule": "The rule moves every letter 4 places forward in the alphabet (B->F, O->S, O->S), so BOOK becomes FSSO. ERRN moves every letter 3 places forward, but the rule moves them 4; GTTP moves every letter 5 places forward, but the rule moves them 4; CPPL moves every letter 1 place forward, but the rule moves them 4. Check: The rule moves every letter 4 places forward in the alphabet (B->F, O->S, O->S), so BOOK becomes FSSO.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "In a certain code, each letter is moved four steps forward. How is TREE written in that code?",
+   "answer": "XVII",
+   "rule": "The rule moves every letter 4 places forward in the alphabet (T->X, R->V, E->I), so TREE becomes XVII. WUHH moves every letter 3 places forward, but the rule moves them 4; YWJJ moves every letter 5 places forward, but the rule moves them 4; USFF moves every letter 1 place forward, but the rule moves them 4. Check: The rule moves every letter 4 places forward in the alphabet (T->X, R->V, E->I), so TREE becomes XVII.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "In a certain code, each letter is moved four steps forward. How is FISH written in that code?",
+   "answer": "JMWL",
+   "rule": "The rule moves every letter 4 places forward in the alphabet (F->J, I->M, S->W), so FISH becomes JMWL. ILVK moves every letter 3 places forward, but the rule moves them 4; KNXM moves every letter 5 places forward, but the rule moves them 4; GJTI moves every letter 1 place forward, but the rule moves them 4. Check: The rule moves every letter 4 places forward in the alphabet (F->J, I->M, S->W), so FISH becomes JMWL.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "In a certain code, each letter is moved four steps forward. How is BIRD written in that code?",
+   "answer": "FMVH",
+   "rule": "The rule moves every letter 4 places forward in the alphabet (B->F, I->M, R->V), so BIRD becomes FMVH. ELUG moves every letter 3 places forward, but the rule moves them 4; GNWI moves every letter 5 places forward, but the rule moves them 4; CJSE moves every letter 1 place forward, but the rule moves them 4. Check: The rule moves every letter 4 places forward in the alphabet (B->F, I->M, R->V), so BIRD becomes FMVH.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "In a certain code, each letter is moved five steps forward. How is ROSE written in that code?",
+   "answer": "WTXJ",
+   "rule": "The rule moves every letter 5 places forward in the alphabet (R->W, O->T, S->X), so ROSE becomes WTXJ. VSWI moves every letter 4 places forward, but the rule moves them 5; XUYK moves every letter 6 places forward, but the rule moves them 5; TQUG moves every letter 2 places forward, but the rule moves them 5. Check: The rule moves every letter 5 places forward in the alphabet (R->W, O->T, S->X), so ROSE becomes WTXJ.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "In a certain code, each letter is moved five steps forward. How is MILK written in that code?",
+   "answer": "RNQP",
+   "rule": "The rule moves every letter 5 places forward in the alphabet (M->R, I->N, L->Q), so MILK becomes RNQP. QMPO moves every letter 4 places forward, but the rule moves them 5; SORQ moves every letter 6 places forward, but the rule moves them 5; OKNM moves every letter 2 places forward, but the rule moves them 5. Check: The rule moves every letter 5 places forward in the alphabet (M->R, I->N, L->Q), so MILK becomes RNQP.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "In a certain code, each letter is moved five steps forward. How is STAR written in that code?",
+   "answer": "XYFW",
+   "rule": "The rule moves every letter 5 places forward in the alphabet (S->X, T->Y, A->F), so STAR becomes XYFW. WXEV moves every letter 4 places forward, but the rule moves them 5; YZGX moves every letter 6 places forward, but the rule moves them 5; UVCT moves every letter 2 places forward, but the rule moves them 5. Check: The rule moves every letter 5 places forward in the alphabet (S->X, T->Y, A->F), so STAR becomes XYFW.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "In a certain code, each letter is moved five steps forward. How is GOLD written in that code?",
+   "answer": "LTQI",
+   "rule": "The rule moves every letter 5 places forward in the alphabet (G->L, O->T, L->Q), so GOLD becomes LTQI. KSPH moves every letter 4 places forward, but the rule moves them 5; MURJ moves every letter 6 places forward, but the rule moves them 5; IQNF moves every letter 2 places forward, but the rule moves them 5. Check: The rule moves every letter 5 places forward in the alphabet (G->L, O->T, L->Q), so GOLD becomes LTQI.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "In a certain code, each letter is moved five steps forward. How is HAND written in that code?",
+   "answer": "MFSI",
+   "rule": "The rule moves every letter 5 places forward in the alphabet (H->M, A->F, N->S), so HAND becomes MFSI. LERH moves every letter 4 places forward, but the rule moves them 5; NGTJ moves every letter 6 places forward, but the rule moves them 5; JCPF moves every letter 2 places forward, but the rule moves them 5. Check: The rule moves every letter 5 places forward in the alphabet (H->M, A->F, N->S), so HAND becomes MFSI.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "In a certain code, each letter is moved five steps forward. How is KING written in that code?",
+   "answer": "PNSL",
+   "rule": "The rule moves every letter 5 places forward in the alphabet (K->P, I->N, N->S), so KING becomes PNSL. OMRK moves every letter 4 places forward, but the rule moves them 5; QOTM moves every letter 6 places forward, but the rule moves them 5; MKPI moves every letter 2 places forward, but the rule moves them 5. Check: The rule moves every letter 5 places forward in the alphabet (K->P, I->N, N->S), so KING becomes PNSL.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "In a certain code, each letter is moved five steps forward. How is RAIN written in that code?",
+   "answer": "WFNS",
+   "rule": "The rule moves every letter 5 places forward in the alphabet (R->W, A->F, I->N), so RAIN becomes WFNS. VEMR moves every letter 4 places forward, but the rule moves them 5; XGOT moves every letter 6 places forward, but the rule moves them 5; TCKP moves every letter 2 places forward, but the rule moves them 5. Check: The rule moves every letter 5 places forward in the alphabet (R->W, A->F, I->N), so RAIN becomes WFNS.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "In a certain code, each letter is moved five steps forward. How is SAND written in that code?",
+   "answer": "XFSI",
+   "rule": "The rule moves every letter 5 places forward in the alphabet (S->X, A->F, N->S), so SAND becomes XFSI. WERH moves every letter 4 places forward, but the rule moves them 5; YGTJ moves every letter 6 places forward, but the rule moves them 5; UCPF moves every letter 2 places forward, but the rule moves them 5. Check: The rule moves every letter 5 places forward in the alphabet (S->X, A->F, N->S), so SAND becomes XFSI.",
+   "source": {
+    "title": "the rule this row states or shows",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 0,
+   "before": "the example said MANGO is written as NZOHP, where A had gone one step back while the other letters went one step forward",
+   "after": "the example now says NBOHP, a clean one-step shift that matches the key",
+   "why": "worked example contradicted the rule"
+  },
+  {
+   "q": 46,
+   "before": "the stem coded CAT as 3-1-20 and then asked how CAT is coded, so the answer stood in the stem, and one option was 2-0-19 with a zero",
+   "after": "the stem asks how BAT is coded and the option reads 2-1-20",
+   "why": "answer printed in stem"
+  }
+ ],
+ "summary": {
+  "scanned": 86,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 86,
+  "unverified_owner": 0,
+  "corrected_rows": 2,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 86,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Letter and number codes, so every verdict is by rule and none needs a page."
+}

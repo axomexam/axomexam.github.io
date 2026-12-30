@@ -1,0 +1,47 @@
+{
+ "batch": 1355,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/coding-decoding/question-001.json"
+ ],
+ "rows": 86,
+ "rows_below_35_before": 84,
+ "rows_below_35_after": 0,
+ "method": "Each row recoded by a script applying the rule it names: uniform step, growing step, opposite-end pairing, alphabet position, first-two swap, reversal. Where a row carries a worked example the step was read off that example first. Every wrong option is named by the step or move it wrongly makes.",
+ "key_check": "The script reproduced 85 keys exactly. Row 0 failed only because its example was misprinted: MANGO to NZOHP moved A one step back while the other letters moved forward, so the example now reads NBOHP and matches its key BQQMF. Row 46 printed its answer, because the stem coded CAT and then asked for CAT; it now asks for BAT, key 2-1-20, and the invalid option 2-0-19 is gone.",
+ "fixes": {
+  "stems": 2,
+  "keys": 1,
+  "option_order": 0,
+  "option_text": 1,
+  "detail": "Row 0 example corrected in both languages, row 46 stem and one option corrected, all 86 explanations rebuilt with 86 distinct wrong-choice clauses. Nothing removed."
+ },
+ "verified": {
+  "rows": 86,
+  "page_confirmed": 0,
+  "row_only": 86,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 86 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A22 B21 C21 D22, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 86 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 64,
+  "en_median": 76,
+  "as_min": 58,
+  "as_median": 67
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 86,
+  "generic_clauses_left": 0
+ }
+}
