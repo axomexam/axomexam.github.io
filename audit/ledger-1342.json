@@ -7,14 +7,14 @@
  "rows": 80,
  "rows_below_35_before": 80,
  "rows_below_35_after": 0,
- "method": "Each explanation gives the remedy that meets the cause and the reason the other three fail: too small for the problem, beyond the authority, or a punishment of the victim.",
- "key_check": "All eighty keys hold. The closing, banning, demolishing and killing remedies are keyed not suitable (7, 23, 53, 75), the remedies that add supply but need a second step are keyed suitable but not sufficient (5, 47), and every other row is a remedy that meets its cause. No stem, key or option needed a repair; option orders were rebalanced from a run of 20 to a run of 1.",
+ "method": "Each explanation gives the remedy that meets the cause, then names that row own three rejected options and the reason each of them fails. All eighty wrong-choice sentences are written separately, so no two rows share one.",
+ "key_check": "All eighty keys hold. The closing, banning, demolishing and killing remedies are keyed not suitable (7, 23, 53, 75), the ones that add supply but need a second step are keyed suitable but not sufficient (5, 47), and every other row is a remedy that meets its cause.",
  "fixes": {
   "stems": 0,
   "keys": 0,
   "option_order": 0,
   "option_text": 0,
-  "detail": "No defect found in the data; the only change beyond explanations was the option rebalance."
+  "detail": "No defect in the data. The first pass had used three rotating generic sentences for the wrong choices, which was too thin for the rule; the whole file was rewritten row by row, 80 distinct clauses, and the option order was rebalanced twice (run of 20, then of 1 after the rebuild)."
  },
  "verified": {
   "rows": 80,
@@ -35,9 +35,13 @@
   "coverage": "PASS"
  },
  "word_floor": {
-  "en_min": 112,
-  "en_median": 173,
-  "as_min": 88,
-  "as_median": 128
+  "en_min": 105,
+  "en_median": 153,
+  "as_min": 77,
+  "as_median": 116
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
  }
 }
