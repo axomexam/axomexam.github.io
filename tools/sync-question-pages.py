@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -209,6 +210,7 @@ def questions(sources):
                 require(len(row['en']['options']) == len(row['as']['options']), 'Different option counts')
                 require(not q.get('table'), 'Table needs a renderer')
                 row['figure'] = figure(q.get('fig'))
+                row['source'] = q.get('source')
                 rows.append(row)
             except (ValueError, AttributeError, TypeError, ET.ParseError) as err:
                 raise ValueError(f'{f} row {n}: {err}') from err
@@ -219,23 +221,39 @@ def esc(s):
     return html.escape(s, quote=True).replace('&#x27;', '&#39;')
 
 
-def card(row, lang, i):
+def citation(value, lang):
+    """Keep the per-question reference, including non-Wikipedia primary sources."""
+    if not isinstance(value, str) or not re.match(r'^https?://', value, re.I):
+        return ''
+    require(not re.search(r'[\s\\\x00-\x1f]', value), 'Invalid source URL')
+    parts = urlsplit(value)
+    require(parts.hostname and parts.username is None, 'Invalid source host')
+    wiki = parts.hostname == 'wikipedia.org' or parts.hostname.endswith('.wikipedia.org')
+    label = ('ৱিকিপিডিয়া উৎস' if wiki else 'উৎস') if lang == 'as' else (
+        'Wikipedia source' if wiki else 'Source')
+    return ('<div style="font-size:0.78rem; color:#94a3b8; margin-top:2px;">'
+            f'<a href="{esc(value)}" rel="noopener" target="_blank">{label}</a></div>')
+
+
+def card(row, lang, i, local_labels=False):
     primary, secondary = (lang, 'as' if lang == 'en' else 'en')
     q, alt = row[primary], row[secondary]
     as_page = lang == 'as'
     parts = ['<div class="qa-item qs4">']
-    parts.append(f'<div class="qs5" lang="{lang}">{"Q" if not as_page else ""}{i}. {esc(q["stem"])}</div>')
-    if not as_page and alt['stem'] != q['stem']:
-        parts.append(f'<div class="qs10" lang="as">{esc(alt["stem"])}</div>')
+    alphabet = 'কখগঘঙ' if local_labels else 'ABCDE'
+    prefix = 'প্ৰশ্ন ' if local_labels else ('' if as_page else 'Q')
+    parts.append(f'<div class="qs5" lang="{lang}">{prefix}{i}. {esc(q["stem"])}</div>')
+    if (local_labels or not as_page) and alt['stem'] != q['stem']:
+        parts.append(f'<div class="qs10" lang="{secondary}">{esc(alt["stem"])}</div>')
     if row['figure']:
         parts.append('<div class="nv-media">' + row['figure'] + '</div>')
     if q['options']:
         grid = any(svg for text, svg in q['options'])
         parts.append('<div class="nv-fig-grid nv-fig-grid-compact">' if grid else '<div class="qs8">')
         for j, (text, svg) in enumerate(q['options']):
-            letter, other = chr(65+j), alt['options'][j][0]
+            letter, other = alphabet[j], alt['options'][j][0]
             body = esc(text)
-            if other and other != text:
+            if not local_labels and other and other != text:
                 body += (f' <span class="qs3" lang="en">({esc(other)})</span>' if as_page
                          else f' <span class="qs2" lang="as">{esc(other)}</span>')
             if grid:
@@ -245,7 +263,7 @@ def card(row, lang, i):
             else:
                 parts.append(f'<div class="qs1" lang="{lang}">({letter}) {body}</div>')
         parts.append('</div>')
-    label = q['label'] + ') ' if q['label'] else ''
+    label = alphabet[ord(q['label'])-65] + ') ' if q['label'] else ''
     ans = 'উত্তৰ' if as_page else 'Answer'
     why = 'ব্যাখ্যা' if as_page else 'Explanation'
     parts.append(f'<div class="qs6" lang="{lang}"><strong>{ans}:</strong> '
@@ -255,7 +273,7 @@ def card(row, lang, i):
     parts.append(f'<div class="qs7" lang="{lang}"><strong>{why}:</strong> {esc(q["explanation"])}</div>')
     if not as_page and alt['explanation'] != q['explanation']:
         parts.append(f'<div class="qs9" lang="as">{esc(alt["explanation"])}</div>')
-    return ''.join(parts) + '</div>'
+    return ''.join(parts) + citation(row.get('source'), lang) + '</div>'
 
 CARD = re.compile(r'<div\b[^>]*\bclass="[^"]*\bqa-item\b[^"]*"[^>]*>', re.I)
 DIV = re.compile(r'</?div(?=[\s>])[^>]*>', re.I)
@@ -298,7 +316,9 @@ def render(h, rows, lang, path):
         prefix = prefix[:heading.start(2)] + str(len(rows)) + prefix[heading.end(2):]
     elif old_count != len(rows) and 'exam-wise-mock-test/' not in path:
         raise ValueError('Question count heading not recognized')
-    body = ''.join(card(row, lang, i) for i, row in enumerate(rows, 1))
+    # Some Assamese editions use local option letters and show the English stem.
+    local_labels = lang == 'as' and bool(re.search(r'<div\b[^>]*>\s*\(ক\)\s', h[start:end]))
+    body = ''.join(card(row, lang, i, local_labels) for i, row in enumerate(rows, 1))
     seen = 0
 
     def schema(m):

@@ -85,6 +85,26 @@ class SyncTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 sync.normalize(dict(ROW, correct=key), 'en')
 
+    def test_assamese_labels_and_source_links(self):
+        original = HTML.replace('old answer', '(ক) old answer')
+        row = {lang: sync.normalize(ROW, lang) for lang in ('en', 'as')}
+        row['figure'] = ''
+        row['source'] = 'https://example.org/book?a=1&b=2'
+        out = sync.render(original, [row], 'as', 'as/exams/bank/index.html')
+        self.assertIn('প্ৰশ্ন 1. কোনটো?', out)
+        self.assertIn('lang="en">Which?', out)
+        self.assertIn('(গ) গ', out)
+        self.assertIn('<span>গ) গ</span>', out)
+        self.assertIn('href="https://example.org/book?a=1&amp;b=2"', out)
+        self.assertIn('>উৎস</a>', out)
+        self.assertEqual(sync.render(out, [row], 'as', 'as/exams/bank/index.html'), out)
+        self.assertIn('>Wikipedia source</a>', sync.citation('https://en.wikipedia.org/wiki/X', 'en'))
+        self.assertEqual(sync.citation('javascript:alert(1)', 'as'), '')
+        with self.assertRaises(ValueError):
+            sync.citation('https://wikipedia.org@other.test/b', 'en')
+        with self.assertRaises(ValueError):
+            sync.citation('https://example.org/xx" onload="x', 'en')
+
     def test_safe_output_and_layout_guards(self):
         tricky = dict(ROW, q={'en': '</script><b>&', 'as': 'প্ৰশ্ন'})
         row = {k: sync.normalize(tricky, k) for k in ('en', 'as')}
