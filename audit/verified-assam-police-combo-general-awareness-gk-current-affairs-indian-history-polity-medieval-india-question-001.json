@@ -941,7 +941,11 @@
    "q": 311
   }
  ],
- "confirmed_by_page": [],
+ "confirmed_by_page": [
+  {
+   "q": 130
+  }
+ ],
  "confirmed_by_rule": [
   {
    "q": 0
@@ -1332,9 +1336,6 @@
   },
   {
    "q": 129
-  },
-  {
-   "q": 130
   },
   {
    "q": 131
@@ -1882,8 +1883,8 @@
  ],
  "summary": {
   "count": 312,
-  "by_page": 0,
-  "by_rule": 312
+  "by_page": 1,
+  "by_rule": 311
  },
  "rows": [
   {
@@ -3317,15 +3318,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which two artists of Akbar's court are celebrated for the illustrations of the 'Akbarnama'?",
+   "q": "Which pair of painters does India's Ministry of Culture name alongside Manohar as illustrators of the Tarikh-e-Khandan-e-Timuriyah commissioned by Akbar?",
    "answer": "Basawan and Daswanth",
-   "rule": "Basawan and Daswanth are the two artists of Akbar's court celebrated for the illustrations of the Akbarnama, since they led the workshop that produced its illustrated pages and are praised for their lively portraits. Check: \"Basawan and Daswanth illustrated the Akbarnama\".",
+   "rule": "Basawan and Daswanth are the two painters named alongside Manohar. The Ministry of Culture lists the three in its account of the illustrated history of Timur and his Mughal descendants. The manuscript contains 133 miniature paintings. The ministry spells Daswanth’s name as Daswant.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Ministry of Culture, Memory of the World, The Tarikh-e-Khandan-e-Timuriyah",
+    "url": "https://culture.gov.in/memory-world",
+    "quote": "court artists like Daswant, Basawan, and Manohar"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "The whispering gallery for which the Gol Gumbaz is celebrated is found in which city?",
@@ -5319,5 +5320,44 @@
    "verdict": "confirmed_by_rule"
   }
  ],
- "note": "Every answer in this bank is a standard fact about medieval India. No page quote is published: each key was read against its own stem and the rule is printed in the explanation, so all 312 rows carry verdict confirmed_by_rule with that note (R55)."
+ "note": "Every answer in this bank is a standard fact about medieval India. No page quote is published: each key was read against its own stem and the rule is printed in the explanation, so all 312 rows carry verdict confirmed_by_rule with that note (R55).",
+ "corrections": [
+  {
+   "q": 130,
+   "row": 131,
+   "id": "medieval-india-131",
+   "was": {
+    "q": {
+     "en": "Which two artists of Akbar's court are celebrated for the illustrations of the 'Akbarnama'?",
+     "as": "কোন দুজন পাৰ্চী শিল্পী আকবৰৰ ৰাজদৰবাৰত যোগ দিছিল আৰু মোগল চিত্ৰকলাক প্ৰভাৱিত কৰিছিল?"
+    },
+    "key": 3,
+    "answer": {
+     "en": "Basawan and Daswanth",
+     "as": "বসৱান আৰু দসৱন্ত"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which pair of painters does India's Ministry of Culture name alongside Manohar as illustrators of the Tarikh-e-Khandan-e-Timuriyah commissioned by Akbar?",
+     "as": "আকবৰৰ নিৰ্দেশত প্ৰস্তুত কৰা ‘তাৰিখ-ই-খানদান-ই-তৈমুৰিয়া’ৰ চিত্ৰশিল্পী হিচাপে ভাৰতৰ সংস্কৃতি মন্ত্ৰালয়ে মনোহৰৰ লগতে আন কোন দুজনৰ নাম উল্লেখ কৰিছে?"
+    },
+    "key": 3,
+    "answer": {
+     "en": "Basawan and Daswanth",
+     "as": "বসৱান আৰু দসৱন্ত"
+    }
+   },
+   "evidence": "https://culture.gov.in/memory-world",
+   "background": "https://en.wikipedia.org/wiki/Daswanth",
+   "reason": "Bilingual wording and a sourced explanation for the existing selection."
+  }
+ ],
+ "sync_key_check": {
+  "compared_to_sheet": 312,
+  "source_checked_rows_1_based": [
+   131
+  ],
+  "wrong_keys_1_based": []
+ }
 }

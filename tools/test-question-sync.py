@@ -57,6 +57,18 @@ class SyncTests(unittest.TestCase):
         self.put(f, {'questions': [dict(ROW, correct=1), dict(ROW, correct=0)]})
         self.assertTrue(all('B) ' in h and '<span>C) ' not in h for h in sync.plan(tasks).values()))
 
+    def test_assamese_figure_keys_survive_a_second_sync(self):
+        row = dict(ROW, options=[
+            {'en': str(i), 'as': str(i), 'fig': f'<svg><circle cx="8" cy="8" r="{i}"/></svg>'}
+            for i in range(1, 5)])
+        self.put('set.json', [row])
+        rows = sync.questions(['set.json'])
+        page = HTML.replace('old answer', '(ক) old answer')
+        new = sync.render(page, rows, 'as', 'as/exams/demo/index.html')
+        self.assertIn('class="nv-fig-key">(ক)</div>', new)
+        self.assertIn('গ) 3</span>', new)
+        self.assertEqual(new, sync.render(new, rows, 'as', 'as/exams/demo/index.html'))
+
     def test_nested_mapping_and_split_bank(self):
         self.put('data/categories.json', {'categories': [{'id': 'gk', 'contentLayout': 'flat',
             'subcategories': [{'id': 'history', 'sections': [{'id': 'era', 'topics': [{'id': 'king'}]}]}]}]})
@@ -84,6 +96,26 @@ class SyncTests(unittest.TestCase):
         for key in (-1, 4, 'z', None):
             with self.assertRaises(ValueError):
                 sync.normalize(dict(ROW, correct=key), 'en')
+
+    def test_assamese_labels_and_source_links(self):
+        original = HTML.replace('old answer', '(ক) old answer')
+        row = {lang: sync.normalize(ROW, lang) for lang in ('en', 'as')}
+        row['figure'] = ''
+        row['source'] = 'https://example.org/book?a=1&b=2'
+        out = sync.render(original, [row], 'as', 'as/exams/bank/index.html')
+        self.assertIn('প্ৰশ্ন 1. কোনটো?', out)
+        self.assertIn('lang="en">Which?', out)
+        self.assertIn('(গ) গ', out)
+        self.assertIn('<span>গ) গ</span>', out)
+        self.assertIn('href="https://example.org/book?a=1&amp;b=2"', out)
+        self.assertIn('>উৎস</a>', out)
+        self.assertEqual(sync.render(out, [row], 'as', 'as/exams/bank/index.html'), out)
+        self.assertIn('>Wikipedia source</a>', sync.citation('https://en.wikipedia.org/wiki/X', 'en'))
+        self.assertEqual(sync.citation('javascript:alert(1)', 'as'), '')
+        with self.assertRaises(ValueError):
+            sync.citation('https://wikipedia.org@other.test/b', 'en')
+        with self.assertRaises(ValueError):
+            sync.citation('https://example.org/xx" onload="x', 'en')
 
     def test_safe_output_and_layout_guards(self):
         tricky = dict(ROW, q={'en': '</script><b>&', 'as': 'প্ৰশ্ন'})

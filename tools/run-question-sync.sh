@@ -9,9 +9,11 @@ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
 for attempt in 1 2 3; do
   base=$(cat tools/question-sync-base.txt)
+  python3 -B tools/backfill-question-pages.py
   python3 -B tools/sync-question-pages.py --pending
   if git diff --quiet; then
     echo "No pending question updates."
+    python3 -B tools/publish-site.py
     exit 0
   fi
   python3 -B tools/sync-question-pages.py --since "$base" --check
@@ -31,7 +33,7 @@ for attempt in 1 2 3; do
   bash tools/safe-push.sh origin main || echo "Checking remote status"
   git fetch --quiet origin main
   if git merge-base --is-ancestor HEAD origin/main; then
-    echo "published=true" >> "$GITHUB_OUTPUT"
+    python3 -B tools/publish-site.py
     exit 0
   fi
   if git merge-base --is-ancestor origin/main HEAD; then

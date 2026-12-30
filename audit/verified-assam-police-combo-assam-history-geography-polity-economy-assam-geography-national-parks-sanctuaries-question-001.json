@@ -605,7 +605,11 @@
    "q": 199
   }
  ],
- "confirmed_by_page": [],
+ "confirmed_by_page": [
+  {
+   "q": 195
+  }
+ ],
  "confirmed_by_rule": [
   {
    "q": 0
@@ -1193,9 +1197,6 @@
    "q": 194
   },
   {
-   "q": 195
-  },
-  {
    "q": 196
   },
   {
@@ -1210,8 +1211,8 @@
  ],
  "summary": {
   "count": 200,
-  "by_page": 0,
-  "by_rule": 200
+  "by_page": 1,
+  "by_rule": 199
  },
  "rows": [
   {
@@ -3360,15 +3361,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "How many National Parks are there in Assam at present?",
+   "q": "How many national parks did Assam have after the addition of Sikhna Jwhwlao in March 2025, according to the state's Economic Survey 2025–26?",
    "answer": "Eight",
-   "rule": "The row asks how many national parks are there in assam at present. the row describes a process, so the answer must name the mechanism that produces the effect, and that is why Eight is the answer. The other choices — Five; Six; Seven — each name a different substance, place or figure, so none of them carries the link the row depends on. Check: \"the reference article states the same fact\"",
+   "rule": "Assam had eight national parks after Sikhna Jwhwlao joined the list. The state’s Economic Survey 2025–26 records the addition in March 2025. Seven was the count before that change. The question uses a specific date because the total can change when the state adds another park.",
    "source": {
-    "title": "rule, no page sentence",
-    "url": "",
-    "quote": ""
+    "title": "Government of Assam, Economic Survey 2025–26, National Parks",
+    "url": "https://transdev.assam.gov.in/sites/default/files/swf1/dms11_economic_survey_assam_2025-26_0_2_0.pdf#page=161",
+    "quote": "8th National Park of the state declared by Govt of Assam in the month of March, 2025"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Is Manas National Park a national park of Assam?",
@@ -3415,5 +3416,44 @@
    "verdict": "confirmed_by_rule"
   }
  ],
- "note": "Every row was traced to an English Wikipedia sentence that states the fact the answer rests on; the quote is copied verbatim from the page, never written from memory. One row, 54, has no such sentence on any of the three arsenic articles read, so it is marked confirmed_by_rule with that note."
+ "note": "Every row was traced to an English Wikipedia sentence that states the fact the answer rests on; the quote is copied verbatim from the page, never written from memory. One row, 54, has no such sentence on any of the three arsenic articles read, so it is marked confirmed_by_rule with that note.",
+ "corrections": [
+  {
+   "q": 195,
+   "row": 196,
+   "id": "national-parks-sanctuaries-196",
+   "was": {
+    "q": {
+     "en": "How many National Parks are there in Assam at present?",
+     "as": "বৰ্তমান অসমত কিমানটা ৰাষ্ট্ৰীয় উদ্যান আছে?"
+    },
+    "key": 1,
+    "answer": {
+     "en": "Eight",
+     "as": "আঠটা"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "How many national parks did Assam have after the addition of Sikhna Jwhwlao in March 2025, according to the state's Economic Survey 2025–26?",
+     "as": "অসমৰ 2025–26 বৰ্ষৰ অৰ্থনৈতিক সমীক্ষা অনুসৰি, 2025 চনৰ মাৰ্চত ছিখনা জৌহৌলাওক অন্তৰ্ভুক্ত কৰাৰ পাছত ৰাজ্যখনত মুঠ কিমানখন ৰাষ্ট্ৰীয় উদ্যান হৈছিল?"
+    },
+    "key": 1,
+    "answer": {
+     "en": "Eight",
+     "as": "আঠটা"
+    }
+   },
+   "evidence": "https://transdev.assam.gov.in/sites/default/files/swf1/dms11_economic_survey_assam_2025-26_0_2_0.pdf#page=161",
+   "background": "https://en.wikipedia.org/wiki/List_of_national_parks_of_India",
+   "reason": "Bilingual wording and a sourced explanation for the existing selection."
+  }
+ ],
+ "sync_key_check": {
+  "compared_to_sheet": 200,
+  "source_checked_rows_1_based": [
+   196
+  ],
+  "wrong_keys_1_based": []
+ }
 }

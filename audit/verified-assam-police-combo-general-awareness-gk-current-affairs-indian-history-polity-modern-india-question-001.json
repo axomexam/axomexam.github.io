@@ -941,7 +941,20 @@
    "q": 311
   }
  ],
- "confirmed_by_page": [],
+ "confirmed_by_page": [
+  {
+   "q": 126
+  },
+  {
+   "q": 183
+  },
+  {
+   "q": 246
+  },
+  {
+   "q": 299
+  }
+ ],
  "confirmed_by_rule": [
   {
    "q": 0
@@ -1322,9 +1335,6 @@
    "q": 125
   },
   {
-   "q": 126
-  },
-  {
    "q": 127
   },
   {
@@ -1491,9 +1501,6 @@
   },
   {
    "q": 182
-  },
-  {
-   "q": 183
   },
   {
    "q": 184
@@ -1682,9 +1689,6 @@
    "q": 245
   },
   {
-   "q": 246
-  },
-  {
    "q": 247
   },
   {
@@ -1841,9 +1845,6 @@
    "q": 298
   },
   {
-   "q": 299
-  },
-  {
    "q": 300
   },
   {
@@ -1882,8 +1883,8 @@
  ],
  "summary": {
   "count": 312,
-  "by_page": 0,
-  "by_rule": 312
+  "by_page": 4,
+  "by_rule": 308
  },
  "rows": [
   {
@@ -3273,15 +3274,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which state was annexed by Lord Dalhousie in 1848 when its ruler died without a natural heir?",
+   "q": "Which of these states does NCERT list as annexed in 1848 under Lord Dalhousie’s Doctrine of Lapse?",
    "answer": "Satara",
-   "rule": "Satara was the state annexed by Lord Dalhousie in 1848 when its ruler died without a natural heir, since the Doctrine of Lapse denied the adopted son's claim and the state was taken over. Check: \"Satara was annexed in 1848 under the Doctrine of Lapse\".",
+   "rule": "Satara is the state that NCERT lists for 1848. Under the Doctrine of Lapse, the East India Company claimed a kingdom when it refused to recognise a successor to the ruler. The same list places Nagpur in 1853 and Jhansi in 1854. The Company annexed Awadh in 1856 on grounds of misgovernment.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "NCERT, From Trade to Territory, The Doctrine of Lapse",
+    "url": "https://www.ncert.nic.in/textbook/pdf/hess202.pdf#page=11",
+    "quote": "Satara (1848), Sambalpur (1850), Udaipur (1852), Nagpur (1853) and Jhansi (1854)"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Who announced the Communal Award in August 1932?",
@@ -3900,15 +3901,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which veteran Congress leader is called the Grand Old Man of India?",
+   "q": "Which author of Poverty and Un-British Rule in India was known as the Grand Old Man of India?",
    "answer": "Dadabhai Naoroji",
-   "rule": "Dadabhai Naoroji is called the Grand Old Man of India, since the veteran leader of the Congress guided Gokhale's generation and put the drain theory before the British public. Check: \"Dadabhai Naoroji was the Grand Old Man of India\".",
+   "rule": "Dadabhai Naoroji wrote Poverty and Un-British Rule in India and was known as the Grand Old Man of India. In the book, he explained how wealth flowed from India to Britain under colonial rule. This argument became known as the drain theory. The title of the book helps identify the leader.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Government of Kerala, Social Science, The Grand Old Man of India",
+    "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/8/15/Social%20Science%20English_1750269107738_290267374.pdf#page=28",
+    "quote": "Dadabhai Naoroji who is known as the ‘Grand Old Man of India’"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Which leader is known as 'Maulana' and was the first Education Minister of India?",
@@ -4593,15 +4594,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which governor general's resolution of 1835 made English the medium of higher education in India?",
+   "q": "Which Governor-General issued the resolution of 7 March 1835 that directed public funds towards English education in India?",
    "answer": "Lord William Bentinck",
-   "rule": "Lord William Bentinck's resolution of 1835 made English the medium of higher education in India, since the governor general accepted Macaulay's minute and diverted state funds to English education. Check: \"Bentinck's 1835 resolution made English the medium of higher education\".",
+   "rule": "Lord William Bentinck issued the resolution of 7 March 1835 as Governor-General in Council. It directed the use of education funds to teach European literature and science through English. Thomas Babington Macaulay wrote the earlier minute recommending the policy. Bentinck had the authority to adopt the recommendation.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Selections from Educational Records, Lord Bentinck’s Resolution, 7 March 1835",
+    "url": "https://ignca.gov.in/Asi_data/39650.pdf#page=151",
+    "quote": "On the 7th of March 1835 the following Resolution"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Which British Prime Minister announced the Communal Award in 1932?",
@@ -5176,15 +5177,15 @@
    "verdict": "confirmed_by_rule"
   },
   {
-   "q": "Which woman was the first Indian woman to preside over the Indian National Congress?",
+   "q": "Who became the first Indian woman to preside over the Indian National Congress at its Kanpur session in 1925?",
    "answer": "Sarojini Naidu",
-   "rule": "Sarojini Naidu was the first Indian woman to preside over the Indian National Congress, since she chaired the Kanpur session of 1925 and later became governor of the United Provinces. Check: \"Sarojini Naidu was the first Indian woman president of the Congress\".",
+   "rule": "Sarojini Naidu became the first Indian woman to preside over the Congress when she chaired the Kanpur session in 1925. Annie Besant had chaired the Calcutta session in 1917, becoming the first woman president overall. The word ‘Indian’ is essential to distinguishing the two milestones.",
    "source": {
-    "title": "worked step on the printed numbers",
-    "url": "",
-    "quote": ""
+    "title": "Indian National Congress, 1915–1925 timeline",
+    "url": "https://inc.in/brief-history-of-congress/1915-1925",
+    "quote": "Sarojini Naidu became the second woman to preside over the Congress after Annie Besant"
    },
-   "verdict": "confirmed_by_rule"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": "Who founded the Theosophical Society in 1875 along with Henry Steel Olcott?",
@@ -5319,5 +5320,137 @@
    "verdict": "confirmed_by_rule"
   }
  ],
- "note": "Every answer in this bank is a standard fact about medieval India. No page quote is published: each key was read against its own stem and the rule is printed in the explanation, so all 312 rows carry verdict confirmed_by_rule with that note (R55)."
+ "note": "Every answer in this bank is a standard fact about medieval India. No page quote is published: each key was read against its own stem and the rule is printed in the explanation, so all 312 rows carry verdict confirmed_by_rule with that note (R55).",
+ "corrections": [
+  {
+   "q": 126,
+   "row": 127,
+   "id": "modern-india-127",
+   "was": {
+    "q": {
+     "en": "Which state was annexed by Lord Dalhousie in 1848 when its ruler died without a natural heir?",
+     "as": "কোন ৰাজ্য লৰ্ড ডালহাউছিয়ে 1856 চনত কুশাসনৰ ভিত্তিত অধিগ্ৰহণ কৰিছিল?"
+    },
+    "key": 2,
+    "answer": {
+     "en": "Satara",
+     "as": "চতাৰা"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which of these states does NCERT list as annexed in 1848 under Lord Dalhousie’s Doctrine of Lapse?",
+     "as": "এন চি ই আৰ টিৰ পাঠ্যপুথি অনুসৰি, লৰ্ড ডালহাউছিৰ স্বত্ববিলোপ নীতি প্ৰয়োগ কৰি 1848 চনত তলৰ কোনখন ৰাজ্য ব্ৰিটিছ সাম্ৰাজ্যৰ অন্তৰ্ভুক্ত কৰা হৈছিল?"
+    },
+    "key": 2,
+    "answer": {
+     "en": "Satara",
+     "as": "চতাৰা"
+    }
+   },
+   "evidence": "https://www.ncert.nic.in/textbook/pdf/hess202.pdf#page=11",
+   "background": "https://en.wikipedia.org/wiki/Doctrine_of_lapse",
+   "reason": "Bilingual wording and a sourced explanation for the existing selection."
+  },
+  {
+   "q": 183,
+   "row": 184,
+   "id": "modern-india-184",
+   "was": {
+    "q": {
+     "en": "Which veteran Congress leader is called the Grand Old Man of India?",
+     "as": "কোন নেতা 'ছাৰ্ভেণ্টছ অৱ ইণ্ডিয়া ছ'চাইটি' আৰু জাতীয় কৰ্মীৰ নৈতিক প্ৰশিক্ষণৰ সৈতে জড়িত?"
+    },
+    "key": 3,
+    "answer": {
+     "en": "Dadabhai Naoroji",
+     "as": "দাদাভাই নৌৰজী"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which author of Poverty and Un-British Rule in India was known as the Grand Old Man of India?",
+     "as": "‘Poverty and Un-British Rule in India’ গ্ৰন্থৰ কোনজন লেখকক ‘ভাৰতৰ পিতামহ’ (Grand Old Man of India) বুলি জনা যায়?"
+    },
+    "key": 3,
+    "answer": {
+     "en": "Dadabhai Naoroji",
+     "as": "দাদাভাই নৌৰজী"
+    }
+   },
+   "evidence": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/8/15/Social%20Science%20English_1750269107738_290267374.pdf#page=28",
+   "background": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+   "reason": "Bilingual wording and a sourced explanation for the existing selection."
+  },
+  {
+   "q": 246,
+   "row": 247,
+   "id": "modern-india-247",
+   "was": {
+    "q": {
+     "en": "Which governor general's resolution of 1835 made English the medium of higher education in India?",
+     "as": "ভাৰতত ইংৰাজী শিক্ষা প্ৰৱৰ্তনৰ লগত কোন ব্ৰিটিছ বিষয়া জড়িত?"
+    },
+    "key": 2,
+    "answer": {
+     "en": "Lord William Bentinck",
+     "as": "লৰ্ড উইলিয়াম বেণ্টিংক"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Which Governor-General issued the resolution of 7 March 1835 that directed public funds towards English education in India?",
+     "as": "ভাৰতত ইংৰাজী শিক্ষাৰ বাবে চৰকাৰী ধন ব্যয় কৰাৰ নিৰ্দেশ দিয়া 1835 চনৰ 7 মাৰ্চৰ প্ৰস্তাৱটো কোনজন গৱৰ্ণৰ জেনেৰেলে জাৰি কৰিছিল?"
+    },
+    "key": 2,
+    "answer": {
+     "en": "Lord William Bentinck",
+     "as": "লৰ্ড উইলিয়াম বেণ্টিংক"
+    }
+   },
+   "evidence": "https://ignca.gov.in/Asi_data/39650.pdf#page=151",
+   "background": "https://en.wikipedia.org/wiki/English_Education_Act%2C_1835",
+   "reason": "Bilingual wording and a sourced explanation for the existing selection."
+  },
+  {
+   "q": 299,
+   "row": 300,
+   "id": "modern-india-300",
+   "was": {
+    "q": {
+     "en": "Which woman was the first Indian woman to preside over the Indian National Congress?",
+     "as": "ভাৰতীয় জাতীয় কংগ্ৰেছৰ প্ৰথম মহিলা সভাপতি কোন আছিল?"
+    },
+    "key": 3,
+    "answer": {
+     "en": "Sarojini Naidu",
+     "as": "সৰোজিনী নাইডু"
+    }
+   },
+   "now": {
+    "q": {
+     "en": "Who became the first Indian woman to preside over the Indian National Congress at its Kanpur session in 1925?",
+     "as": "1925 চনত কানপুৰ অধিৱেশনত সভাপতিত্ব কৰি ভাৰতীয় জাতীয় কংগ্ৰেছৰ সভাপতি হোৱা প্ৰথমগৰাকী ভাৰতীয় মহিলা কোন আছিল?"
+    },
+    "key": 3,
+    "answer": {
+     "en": "Sarojini Naidu",
+     "as": "সৰোজিনী নাইডু"
+    }
+   },
+   "evidence": "https://inc.in/brief-history-of-congress/1915-1925",
+   "background": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+   "reason": "Bilingual wording and a sourced explanation for the existing selection."
+  }
+ ],
+ "sync_key_check": {
+  "compared_to_sheet": 312,
+  "source_checked_rows_1_based": [
+   127,
+   184,
+   247,
+   300
+  ],
+  "wrong_keys_1_based": []
+ }
 }

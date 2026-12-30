@@ -34,5 +34,20 @@
     "digits": "PASS",
     "scan_quality": "PASS 312 rows"
   },
-  "notes": "Rows 12, 138, 145 and 156 carried keys that answered a different question or contradicted another row, so their stems or options were corrected in place with no option removed. Row 72 carried the wrong year for Haldighati, rows 85, 97 and 110 carried titles or centuries that did not fit the key, and row 166 printed its own answer in the stem."
+  "notes": "Rows 12, 138, 145 and 156 carried keys that answered a different question or contradicted another row, so their stems or options were corrected in place with no option removed. Row 72 carried the wrong year for Haldighati, rows 85, 97 and 110 carried titles or centuries that did not fit the key, and row 166 printed its own answer in the stem.",
+  "html_sync_followup": {
+    "base": "a46e90f68d26f3acab210ca60cbc5c3283e5dd08",
+    "reason": "English and Assamese cards diverged after prior edits. Reconcile the selected choices with the existing verification sheet before automatic rendering.",
+    "key_check": {
+      "compared_to_sheet": 312,
+      "source_checked_rows_1_based": [
+        131
+      ],
+      "wrong_keys_1_based": []
+    },
+    "untouched": 311,
+    "questions_removed": 0,
+    "options_removed": 0,
+    "verified_file": "audit/verified-assam-police-combo-general-awareness-gk-current-affairs-indian-history-polity-medieval-india-question-001.json"
+  }
 }

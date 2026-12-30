@@ -70,5 +70,23 @@
     "digits": "PASS",
     "scan_quality": "PASS 312 rows"
   },
-  "notes": "Seven keys were factually wrong: the Hindustan Republican Association was dated 1928 (the HSRA year), separate electorates were answered with central dyarchy, Awadh was keyed to a natural-heir question that fits Satara, the Grand Old Man title was given to Gokhale instead of Naoroji, the 1835 English-education resolution was credited to Macaulay instead of Bentinck, the first Indian woman Congress president was given as Besant instead of Naidu, and Besant was made co-founder of the Theosophical Society with Olcott instead of Blavatsky. Five rows had answer-type faults, four printed their key in the stem, and twenty rows were duplicate facts that now ask distinct questions."
+  "notes": "Seven keys were factually wrong: the Hindustan Republican Association was dated 1928 (the HSRA year), separate electorates were answered with central dyarchy, Awadh was keyed to a natural-heir question that fits Satara, the Grand Old Man title was given to Gokhale instead of Naoroji, the 1835 English-education resolution was credited to Macaulay instead of Bentinck, the first Indian woman Congress president was given as Besant instead of Naidu, and Besant was made co-founder of the Theosophical Society with Olcott instead of Blavatsky. Five rows had answer-type faults, four printed their key in the stem, and twenty rows were duplicate facts that now ask distinct questions.",
+  "html_sync_followup": {
+    "base": "a46e90f68d26f3acab210ca60cbc5c3283e5dd08",
+    "reason": "English and Assamese cards diverged after prior edits. Reconcile the selected choices with the existing verification sheet before automatic rendering.",
+    "key_check": {
+      "compared_to_sheet": 312,
+      "source_checked_rows_1_based": [
+        127,
+        184,
+        247,
+        300
+      ],
+      "wrong_keys_1_based": []
+    },
+    "untouched": 308,
+    "questions_removed": 0,
+    "options_removed": 0,
+    "verified_file": "audit/verified-assam-police-combo-general-awareness-gk-current-affairs-indian-history-polity-modern-india-question-001.json"
+  }
 }
