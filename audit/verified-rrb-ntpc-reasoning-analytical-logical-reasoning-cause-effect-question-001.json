@@ -1,0 +1,996 @@
+{
+ "batch": 1337,
+ "file": "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/cause-effect/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Each pair was read for the mechanism that links the two events: a price that moves a buyer (2, 21, 26, 57, 59, 62, 67), a road or line that moves people (35, 37, 44, 51, 63, 76), a rule that changes behaviour (25, 27, 34, 38, 42, 79), a storm that hits both events (0, 3, 12, 20, 24, 46, 73, 74), a harvest that moves a price (52, 64, 72) and the rows where no link exists (5, 13, 14, 18, 23, 36, 39, 40, 53, 56, 58, 68, 75, 78). Two keys were wrong and are repaired below. The reversed pairs (2/21, 10/29, 17/60, 19/54, 26/57, 32/77, 33/70, 34/79, 37/76, 44/51, 49/65, 52/64, 55/69, 73/74) are kept on purpose: each asks the opposite order and the key is read separately.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Event I: the rivers rose above the danger mark. Event II: low-lying roads were flooded. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: the rivers rose above the danger mark. Event II: low-lying roads were flooded. What is the relationship between the two events? I is the cause and II is its effect. A river in spate lifts the water table under the roads and pushes water into the drains, so the flooding follows the rise. Both are independent and have no causal link, Both are effects of a common cause and II is the cause and I is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: the rivers rose above the danger mark. Event II: low-lying roads were flooded. What is the relationship between the two events? I is the cause and II is its effect. A river in spate lifts the water table under the roads and pushes water into the drains, so the flooding follows the rise.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Event I: most shops stayed shut. Event II: public buses stopped running. What is the relationship between the two events?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: most shops stayed shut. Event II: public buses stopped running. What is the relationship between the two events? Both are effects of a common cause. A strike or a curfew stops the buses and keeps the shutters down, so the two go together without either causing the other. The other choices, I is the cause and II is its effect, II is the cause and I is its effect and Both are independent and have no causal link, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: most shops stayed shut. Event II: public buses stopped running. What is the relationship between the two events? Both are effects of a common cause. A strike or a curfew stops the buses and keeps the shutters down, so the two go together without either causing the other.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Event I: Passenger numbers doubled. Event II: The airline cut fares by half. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Passenger numbers doubled. Event II: The airline cut fares by half. What is the relationship between the two events? II is the cause and I is its effect. A cut in the fare pulls travellers to the airline, so the doubling of passengers follows the fare cut. Both are independent and have no causal link, I is the cause and II is its effect and Both are effects of a common cause do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: Passenger numbers doubled. Event II: The airline cut fares by half. What is the relationship between the two events? II is the cause and I is its effect. A cut in the fare pulls travellers to the airline, so the doubling of passengers follows the fare cut.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Event I: The town's streets were waterlogged. Event II: Local trains stopped running. How are the two events related?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: The town's streets were waterlogged. Event II: Local trains stopped running. How are the two events related? Both are effects of a common cause. Heavy rain waterlogs the streets and stops the trains, so both come from the same weather. I is the cause and II is its effect, Both are independent and have no causal link and II is the cause and I is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The town's streets were waterlogged. Event II: Local trains stopped running. How are the two events related? Both are effects of a common cause. Heavy rain waterlogs the streets and stops the trains, so both come from the same weather.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Effect: Crops in the district withered within a fortnight. Which of the following is the most likely cause?",
+   "answer": "A long dry spell with no rainfall",
+   "rule": "Effect: Crops in the district withered within a fortnight. Which of the following is the most likely cause? A long dry spell with no rainfall. Crops need water, and a fortnight without rain withers them. The other choices, A new irrigation subsidy, An increase in the number of farmers and A rise in fertiliser prices, fail here because each of them either invents a link or breaks the one the two events show. Check: Effect: Crops in the district withered within a fortnight. Which of the following is the most likely cause? A long dry spell with no rainfall. Crops need water, and a fortnight without rain withers them.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Event I: The morning train was running late. Event II: A new novel was published last week. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: The morning train was running late. Event II: A new novel was published last week. What is the relationship between the two events? Both are independent and have no causal link. A late train and a new novel share no link at all. Both are effects of a common cause, II is the cause and I is its effect and I is the cause and II is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: The morning train was running late. Event II: A new novel was published last week. What is the relationship between the two events? Both are independent and have no causal link. A late train and a new novel share no link at all.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Effect: Students in the class performed poorly in mathematics. Which of the following is the most likely cause?",
+   "answer": "The subject teacher was absent for most of the term",
+   "rule": "Effect: Students in the class performed poorly in mathematics. Which of the following is the most likely cause? The subject teacher was absent for most of the term. A class without its teacher for most of the term falls behind in the subject. The school bought new benches, The examination was easy and The classroom was newly painted are the other choices, and each of them reads the order of the two events the wrong way round. Check: Effect: Students in the class performed poorly in mathematics. Which of the following is the most likely cause? The subject teacher was absent for most of the term. A class without its teacher for most of the term falls behind in the subject.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Effect: Fish died in large numbers in the village pond. Which of the following is the most likely cause?",
+   "answer": "Sewage from the village drained into the pond",
+   "rule": "Effect: Fish died in large numbers in the village pond. Which of the following is the most likely cause? Sewage from the village drained into the pond. Sewage robs the pond of oxygen and the fish die. The other choices, A rise in the pond's water level, The arrival of the monsoon and The planting of trees on the bank, fail here because each of them either invents a link or breaks the one the two events show. Check: Effect: Fish died in large numbers in the village pond. Which of the following is the most likely cause? Sewage from the village drained into the pond. Sewage robs the pond of oxygen and the fish die.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Effect: The number of road accidents rose sharply at a junction. Which of the following is the most likely cause?",
+   "answer": "The traffic signal there had stopped working",
+   "rule": "Effect: The number of road accidents rose sharply at a junction. Which of the following is the most likely cause? The traffic signal there had stopped working. A dead signal leaves the junction to the drivers, and crashes follow. A new hospital opened nearby, The road was widened and A speed limit was lowered do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Effect: The number of road accidents rose sharply at a junction. Which of the following is the most likely cause? The traffic signal there had stopped working. A dead signal leaves the junction to the drivers, and crashes follow.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Event I: A fire broke out in the godown at night. Event II: Goods worth lakhs were destroyed. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: A fire broke out in the godown at night. Event II: Goods worth lakhs were destroyed. What is the relationship between the two events? I is the cause and II is its effect. Fire destroys what is stored, so the loss follows the blaze. II is the cause and I is its effect, Both are effects of a common cause and Both are independent and have no causal link are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: A fire broke out in the godown at night. Event II: Goods worth lakhs were destroyed. What is the relationship between the two events? I is the cause and II is its effect. Fire destroys what is stored, so the loss follows the blaze.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Event I: The company announced a twenty per cent salary hike. Event II: Employee morale improved sharply. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The company announced a twenty per cent salary hike. Event II: Employee morale improved sharply. What is the relationship between the two events? I is the cause and II is its effect. A salary hike answers the staff grievance, so morale lifts. The other choices, Both are independent and have no causal link, Both are effects of a common cause and II is the cause and I is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: The company announced a twenty per cent salary hike. Event II: Employee morale improved sharply. What is the relationship between the two events? I is the cause and II is its effect. A salary hike answers the staff grievance, so morale lifts.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Effect: Many shops in the market closed down within a year. Which of the following is the most likely cause?",
+   "answer": "A sharp rise in shop rents and falling footfall",
+   "rule": "Effect: Many shops in the market closed down within a year. Which of the following is the most likely cause? A sharp rise in shop rents and falling footfall. Rising rent and falling trade squeeze the margin until the shutters come down. A new bus stand far away, An increase in the number of customers and A festival held in the town do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Effect: Many shops in the market closed down within a year. Which of the following is the most likely cause? A sharp rise in shop rents and falling footfall. Rising rent and falling trade squeeze the margin until the shutters come down.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Cause: A severe cyclone is expected to hit the coast tonight. Which of the following is the most likely effect?",
+   "answer": "Fishing and coastal travel will be suspended",
+   "rule": "Cause: A severe cyclone is expected to hit the coast tonight. Which of the following is the most likely effect? Fishing and coastal travel will be suspended. A cyclone warning clears the sea and the beaches, so fishing and travel stop. The number of tourists will rise, The price of gold will fall and A new school will open are the other choices, and each of them reads the order of the two events the wrong way round. Check: Cause: A severe cyclone is expected to hit the coast tonight. Which of the following is the most likely effect? Fishing and coastal travel will be suspended. A cyclone warning clears the sea and the beaches, so fishing and travel stop.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Event I: A new minister took charge of the department. Event II: The town library added five hundred new books. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: A new minister took charge of the department. Event II: The town library added five hundred new books. What is the relationship between the two events? Both are independent and have no causal link. A minister posting and a library five hundred new books have nothing to do with each other. The other choices, Both are effects of a common cause, I is the cause and II is its effect and II is the cause and I is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: A new minister took charge of the department. Event II: The town library added five hundred new books. What is the relationship between the two events? Both are independent and have no causal link. A minister posting and a library five hundred new books have nothing to do with each other.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Event I: The metro was unusually crowded this morning. Event II: A new bakery opened in the next town. How are the two events related?",
+   "answer": "The two events are unrelated",
+   "rule": "Event I: The metro was unusually crowded this morning. Event II: A new bakery opened in the next town. How are the two events related? The two events are unrelated. A crowded metro and a bakery two towns away share no cause. I is the cause and II is its effect, Both are effects of a common cause and II is the cause and I is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: The metro was unusually crowded this morning. Event II: A new bakery opened in the next town. How are the two events related? The two events are unrelated. A crowded metro and a bakery two towns away share no cause.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Event I: Attendance in the schools fell sharply. Event II: Several offices reported a shortage of staff. How are the two events related?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: Attendance in the schools fell sharply. Event II: Several offices reported a shortage of staff. How are the two events related? Both are effects of a common cause. An epidemic keeps children home and keeps staff away from offices, so both numbers move together. Both are independent and have no causal link, I is the cause and II is its effect and II is the cause and I is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: Attendance in the schools fell sharply. Event II: Several offices reported a shortage of staff. How are the two events related? Both are effects of a common cause. An epidemic keeps children home and keeps staff away from offices, so both numbers move together.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Cause: A prolonged heatwave is sweeping across the region. Which of the following is the most likely effect?",
+   "answer": "Demand for electricity will rise sharply",
+   "rule": "Cause: A prolonged heatwave is sweeping across the region. Which of the following is the most likely effect? Demand for electricity will rise sharply. A heatwave sends the fans and the coolers on, so the demand for power climbs. The other choices, Rainfall will increase, Schools will close for the winter and Prices of warm clothes will fall, fail here because each of them either invents a link or breaks the one the two events show. Check: Cause: A prolonged heatwave is sweeping across the region. Which of the following is the most likely effect? Demand for electricity will rise sharply. A heatwave sends the fans and the coolers on, so the demand for power climbs.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Event I: The team posted a huge total. Event II: The opening batsman was dropped twice. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: The team posted a huge total. Event II: The opening batsman was dropped twice. What is the relationship between the two events? II is the cause and I is its effect. A batsman dropped twice gets the extra lives that build a big total. Both are effects of a common cause, Both are independent and have no causal link and I is the cause and II is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: The team posted a huge total. Event II: The opening batsman was dropped twice. What is the relationship between the two events? II is the cause and I is its effect. A batsman dropped twice gets the extra lives that build a big total.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Event I: The school held its annual day function. Event II: The price of petrol changed at midnight. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: The school held its annual day function. Event II: The price of petrol changed at midnight. What is the relationship between the two events? Both are independent and have no causal link. A school function and a midnight petrol price have no link. II is the cause and I is its effect, I is the cause and II is its effect and Both are effects of a common cause are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The school held its annual day function. Event II: The price of petrol changed at midnight. What is the relationship between the two events? Both are independent and have no causal link. A school function and a midnight petrol price have no link.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Event I: Vaccination was completed across the village. Event II: Cases of the disease fell sharply. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: Vaccination was completed across the village. Event II: Cases of the disease fell sharply. What is the relationship between the two events? I is the cause and II is its effect. The vaccine builds the resistance that keeps the disease away. The other choices, II is the cause and I is its effect, Both are effects of a common cause and Both are independent and have no causal link, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: Vaccination was completed across the village. Event II: Cases of the disease fell sharply. What is the relationship between the two events? I is the cause and II is its effect. The vaccine builds the resistance that keeps the disease away.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Event I: fishing boats stayed ashore. Event II: coastal schools were shut. What is the relationship between the two events?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: fishing boats stayed ashore. Event II: coastal schools were shut. What is the relationship between the two events? Both are effects of a common cause. A cyclone keeps the boats ashore and shuts the schools, so both follow the same storm. Both are independent and have no causal link, II is the cause and I is its effect and I is the cause and II is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: fishing boats stayed ashore. Event II: coastal schools were shut. What is the relationship between the two events? Both are effects of a common cause. A cyclone keeps the boats ashore and shuts the schools, so both follow the same storm.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Event I: The airline cut fares by half. Event II: Passenger numbers doubled. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The airline cut fares by half. Event II: Passenger numbers doubled. What is the relationship between the two events? I is the cause and II is its effect. The cut in the fare brings the passengers in, so the fall in price comes first. Both are independent and have no causal link, Both are effects of a common cause and II is the cause and I is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The airline cut fares by half. Event II: Passenger numbers doubled. What is the relationship between the two events? I is the cause and II is its effect. The cut in the fare brings the passengers in, so the fall in price comes first.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Event I: roads near the stadium were jammed. Event II: hotels in the city were fully booked. What is the relationship between the two events?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: roads near the stadium were jammed. Event II: hotels in the city were fully booked. What is the relationship between the two events? Both are effects of a common cause. A big match fills the roads and the hotels, so both follow the fixture. The other choices, I is the cause and II is its effect, Both are independent and have no causal link and II is the cause and I is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: roads near the stadium were jammed. Event II: hotels in the city were fully booked. What is the relationship between the two events? Both are effects of a common cause. A big match fills the roads and the hotels, so both follow the fixture.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Event I: It rained heavily in the coastal town. Event II: A student from the town won a national debate prize. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: It rained heavily in the coastal town. Event II: A student from the town won a national debate prize. What is the relationship between the two events? Both are independent and have no causal link. Rain in one town and a debate prize in another share no cause. II is the cause and I is its effect, I is the cause and II is its effect and Both are effects of a common cause do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: It rained heavily in the coastal town. Event II: A student from the town won a national debate prize. What is the relationship between the two events? Both are independent and have no causal link. Rain in one town and a debate prize in another share no cause.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Event I: schools were closed for a week. Event II: attendance at offices fell. What is the relationship between the two events?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: schools were closed for a week. Event II: attendance at offices fell. What is the relationship between the two events? Both are effects of a common cause. Flood water closes the schools and keeps the staff at home, so both follow the flood. I is the cause and II is its effect, II is the cause and I is its effect and Both are independent and have no causal link are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: schools were closed for a week. Event II: attendance at offices fell. What is the relationship between the two events? Both are effects of a common cause. Flood water closes the schools and keeps the staff at home, so both follow the flood.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Cause: A university has made attendance compulsory for exams. Which of the following is the most likely effect?",
+   "answer": "Class attendance will rise in the coming term",
+   "rule": "Cause: A university has made attendance compulsory for exams. Which of the following is the most likely effect? Class attendance will rise in the coming term. A rule that ties the exam to attendance pulls the students into class. The other choices, Exams will be cancelled, Fees will be refunded and Attendance will fall, fail here because each of them either invents a link or breaks the one the two events show. Check: Cause: A university has made attendance compulsory for exams. Which of the following is the most likely effect? Class attendance will rise in the coming term. A rule that ties the exam to attendance pulls the students into class.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Event I: The price of onions doubled within a week. Event II: Households reduced their onion purchases. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The price of onions doubled within a week. Event II: Households reduced their onion purchases. What is the relationship between the two events? I is the cause and II is its effect. A doubled price makes the buyer take less, so the fall in buying follows the price. Both are independent and have no causal link, II is the cause and I is its effect and Both are effects of a common cause do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: The price of onions doubled within a week. Event II: Households reduced their onion purchases. What is the relationship between the two events? I is the cause and II is its effect. A doubled price makes the buyer take less, so the fall in buying follows the price.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Cause: A city has introduced a congestion tax on private cars. Which of the following is the most likely effect?",
+   "answer": "Fewer private cars will enter the taxed zone",
+   "rule": "Cause: A city has introduced a congestion tax on private cars. Which of the following is the most likely effect? Fewer private cars will enter the taxed zone. A charge on entering the city turns the private car away. All cars will be banned, The tax will be refunded and Traffic will increase sharply are the other choices, and each of them reads the order of the two events the wrong way round. Check: Cause: A city has introduced a congestion tax on private cars. Which of the following is the most likely effect? Fewer private cars will enter the taxed zone. A charge on entering the city turns the private car away.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Event I: The college raised its admission cut-off. Event II: Fewer students qualified for admission. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The college raised its admission cut-off. Event II: Fewer students qualified for admission. What is the relationship between the two events? I is the cause and II is its effect. A higher cut-off keeps more applicants out, so the fall in admissions follows the rise in the bar. The other choices, Both are effects of a common cause, Both are independent and have no causal link and II is the cause and I is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: The college raised its admission cut-off. Event II: Fewer students qualified for admission. What is the relationship between the two events? I is the cause and II is its effect. A higher cut-off keeps more applicants out, so the fall in admissions follows the rise in the bar.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Event I: Employee morale improved sharply. Event II: The company announced a twenty per cent salary hike. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Employee morale improved sharply. Event II: The company announced a twenty per cent salary hike. What is the relationship between the two events? II is the cause and I is its effect. Good morale does not raise a salary, and the salary is what raises the morale. Both are effects of a common cause, Both are independent and have no causal link and I is the cause and II is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: Employee morale improved sharply. Event II: The company announced a twenty per cent salary hike. What is the relationship between the two events? II is the cause and I is its effect. Good morale does not raise a salary, and the salary is what raises the morale.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Event I: factories cut their output. Event II: unemployment rose across the state. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: factories cut their output. Event II: unemployment rose across the state. What is the relationship between the two events? I is the cause and II is its effect. A factory that cuts output needs fewer hands, so the loss of jobs follows the cut. II is the cause and I is its effect, Both are independent and have no causal link and Both are effects of a common cause are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: factories cut their output. Event II: unemployment rose across the state. What is the relationship between the two events? I is the cause and II is its effect. A factory that cuts output needs fewer hands, so the loss of jobs follows the cut.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Event I: The mobile network was upgraded to the new generation. Event II: Download speeds improved noticeably. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The mobile network was upgraded to the new generation. Event II: Download speeds improved noticeably. What is the relationship between the two events? I is the cause and II is its effect. The new network carries data faster, so the speed improves after the upgrade. The other choices, Both are independent and have no causal link, II is the cause and I is its effect and Both are effects of a common cause, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: The mobile network was upgraded to the new generation. Event II: Download speeds improved noticeably. What is the relationship between the two events? I is the cause and II is its effect. The new network carries data faster, so the speed improves after the upgrade.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Event I: The teacher explained the concept with diagrams. Event II: Students answered the test better. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The teacher explained the concept with diagrams. Event II: Students answered the test better. What is the relationship between the two events? I is the cause and II is its effect. A diagram makes an abstract idea visible, so the answers improve after the lesson. Both are independent and have no causal link, II is the cause and I is its effect and Both are effects of a common cause do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: The teacher explained the concept with diagrams. Event II: Students answered the test better. What is the relationship between the two events? I is the cause and II is its effect. A diagram makes an abstract idea visible, so the answers improve after the lesson.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Event I: The team lost its captain to injury. Event II: Its performance in the league declined. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The team lost its captain to injury. Event II: Its performance in the league declined. What is the relationship between the two events? I is the cause and II is its effect. A team without its captain loses its plan, so the decline follows the injury. Both are independent and have no causal link, II is the cause and I is its effect and Both are effects of a common cause are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The team lost its captain to injury. Event II: Its performance in the league declined. What is the relationship between the two events? I is the cause and II is its effect. A team without its captain loses its plan, so the decline follows the injury.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Event I: The government banned single-use plastic bags. Event II: Shops switched to cloth bags. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The government banned single-use plastic bags. Event II: Shops switched to cloth bags. What is the relationship between the two events? I is the cause and II is its effect. The ban leaves the shopkeeper with cloth, so the switch follows the order. The other choices, Both are independent and have no causal link, II is the cause and I is its effect and Both are effects of a common cause, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: The government banned single-use plastic bags. Event II: Shops switched to cloth bags. What is the relationship between the two events? I is the cause and II is its effect. The ban leaves the shopkeeper with cloth, so the switch follows the order.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Cause: A new expressway has cut travel time between two cities by half. Which of the following is the most likely effect?",
+   "answer": "Trade and daily commuting between them will increase",
+   "rule": "Cause: A new expressway has cut travel time between two cities by half. Which of the following is the most likely effect? Trade and daily commuting between them will increase. A shorter journey brings the traders and the commuters, so trade grows after the road. Goods will become costlier, Both cities will lose population and Travel between them will stop do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Cause: A new expressway has cut travel time between two cities by half. Which of the following is the most likely effect? Trade and daily commuting between them will increase. A shorter journey brings the traders and the commuters, so trade grows after the road.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Event I: The factory hired two hundred more workers. Event II: A rare flower bloomed in the botanical garden. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: The factory hired two hundred more workers. Event II: A rare flower bloomed in the botanical garden. What is the relationship between the two events? Both are independent and have no causal link. A factory hiring workers and a flower opening in a garden have no link. II is the cause and I is its effect, Both are effects of a common cause and I is the cause and II is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The factory hired two hundred more workers. Event II: A rare flower bloomed in the botanical garden. What is the relationship between the two events? Both are independent and have no causal link. A factory hiring workers and a flower opening in a garden have no link.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Event I: The metro line was extended to the suburb. Event II: Property prices there rose. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The metro line was extended to the suburb. Event II: Property prices there rose. What is the relationship between the two events? I is the cause and II is its effect. A metro station makes a suburb easy to reach, so the land there is worth more. The other choices, Both are effects of a common cause, Both are independent and have no causal link and II is the cause and I is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: The metro line was extended to the suburb. Event II: Property prices there rose. What is the relationship between the two events? I is the cause and II is its effect. A metro station makes a suburb easy to reach, so the land there is worth more.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Cause: A state has banned the sale of loose cigarettes. Which of the following is the most likely effect?",
+   "answer": "Smoking may decline as packs become the only option",
+   "rule": "Cause: A state has banned the sale of loose cigarettes. Which of the following is the most likely effect? Smoking may decline as packs become the only option. A smoker who can no longer buy a single stick buys fewer, so smoking falls after the ban. Smoking will rise sharply, Tobacco farming will stop and Cigarettes will become free do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Cause: A state has banned the sale of loose cigarettes. Which of the following is the most likely effect? Smoking may decline as packs become the only option. A smoker who can no longer buy a single stick buys fewer, so smoking falls after the ban.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Event I: The price of gold rose in the market. Event II: A new cricket stadium was inaugurated in the city. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: The price of gold rose in the market. Event II: A new cricket stadium was inaugurated in the city. What is the relationship between the two events? Both are independent and have no causal link. The price of gold and a new stadium have nothing in common. II is the cause and I is its effect, Both are effects of a common cause and I is the cause and II is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The price of gold rose in the market. Event II: A new cricket stadium was inaugurated in the city. What is the relationship between the two events? Both are independent and have no causal link. The price of gold and a new stadium have nothing in common.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Event I: Electricity bills rose sharply this summer. Event II: A local team won the district football final. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: Electricity bills rose sharply this summer. Event II: A local team won the district football final. What is the relationship between the two events? Both are independent and have no causal link. A summer bill and a football win share no cause. The other choices, I is the cause and II is its effect, Both are effects of a common cause and II is the cause and I is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: Electricity bills rose sharply this summer. Event II: A local team won the district football final. What is the relationship between the two events? Both are independent and have no causal link. A summer bill and a football win share no cause.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Effect: Several passengers on the bus fell ill on the same day. Which of the following is the most likely cause?",
+   "answer": "Food served at a common halt was stale",
+   "rule": "Effect: Several passengers on the bus fell ill on the same day. Which of the following is the most likely cause? Food served at a common halt was stale. One meal served at one halt is the common thread, so the illness follows the food. The driver was experienced, The route was newly tarred and The bus tyres were new do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Effect: Several passengers on the bus fell ill on the same day. Which of the following is the most likely cause? Food served at a common halt was stale. One meal served at one halt is the common thread, so the illness follows the food.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Cause: A vaccine has been made free for all children. Which of the following is the most likely effect?",
+   "answer": "Childhood diseases will decline over time",
+   "rule": "Cause: A vaccine has been made free for all children. Which of the following is the most likely effect? Childhood diseases will decline over time. A free vaccine reaches every child, so the diseases fall over the years. Diseases will increase, Vaccination will stop and Hospitals will close are the other choices, and each of them reads the order of the two events the wrong way round. Check: Cause: A vaccine has been made free for all children. Which of the following is the most likely effect? Childhood diseases will decline over time. A free vaccine reaches every child, so the diseases fall over the years.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Event I: markets became crowded. Event II: prices of most goods rose. What is the relationship between the two events?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: markets became crowded. Event II: prices of most goods rose. What is the relationship between the two events? Both are effects of a common cause. A festival fills the market and lifts the prices, so both follow the season. The other choices, I is the cause and II is its effect, II is the cause and I is its effect and Both are independent and have no causal link, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: markets became crowded. Event II: prices of most goods rose. What is the relationship between the two events? Both are effects of a common cause. A festival fills the market and lifts the prices, so both follow the season.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Event I: A new flyover opened on the highway. Event II: Traffic congestion in the area eased. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: A new flyover opened on the highway. Event II: Traffic congestion in the area eased. What is the relationship between the two events? I is the cause and II is its effect. The flyover takes the through traffic off the road, so the jam eases after it opens. II is the cause and I is its effect, Both are independent and have no causal link and Both are effects of a common cause do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: A new flyover opened on the highway. Event II: Traffic congestion in the area eased. What is the relationship between the two events? I is the cause and II is its effect. The flyover takes the through traffic off the road, so the jam eases after it opens.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Event I: imported goods became costlier. Event II: exports became more competitive. What is the relationship between the two events?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: imported goods became costlier. Event II: exports became more competitive. What is the relationship between the two events? Both are effects of a common cause. A weaker rupee makes imports dear and exports cheap, so both follow the exchange rate. I is the cause and II is its effect, Both are independent and have no causal link and II is the cause and I is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: imported goods became costlier. Event II: exports became more competitive. What is the relationship between the two events? Both are effects of a common cause. A weaker rupee makes imports dear and exports cheap, so both follow the exchange rate.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Event I: demand for electricity rose sharply. Event II: people stayed indoors during the day. What is the relationship between the two events?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: demand for electricity rose sharply. Event II: people stayed indoors during the day. What is the relationship between the two events? Both are effects of a common cause. A heatwave keeps people indoors and puts the coolers on, so both follow the weather. The other choices, I is the cause and II is its effect, Both are independent and have no causal link and II is the cause and I is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: demand for electricity rose sharply. Event II: people stayed indoors during the day. What is the relationship between the two events? Both are effects of a common cause. A heatwave keeps people indoors and puts the coolers on, so both follow the weather.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Effect: The village school recorded very low attendance in winter. Which of the following is the most likely cause?",
+   "answer": "A dense fog that made morning travel unsafe",
+   "rule": "Effect: The village school recorded very low attendance in winter. Which of the following is the most likely cause? A dense fog that made morning travel unsafe. Dense fog hides the road in the morning, so the children stay away from school. A rise in the price of textbooks, A new playground built nearby and An extra holiday declared do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Effect: The village school recorded very low attendance in winter. Which of the following is the most likely cause? A dense fog that made morning travel unsafe. Dense fog hides the road in the morning, so the children stay away from school.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Effect: The river near the town turned dark and foul-smelling. Which of the following is the most likely cause?",
+   "answer": "Untreated effluents discharged by nearby factories",
+   "rule": "Effect: The river near the town turned dark and foul-smelling. Which of the following is the most likely cause? Untreated effluents discharged by nearby factories. Untreated waste from the factories darkens the water and kills its air. Heavy rainfall upstream, A rise in the fish population and A new bridge over the river are the other choices, and each of them reads the order of the two events the wrong way round. Check: Effect: The river near the town turned dark and foul-smelling. Which of the following is the most likely cause? Untreated effluents discharged by nearby factories. Untreated waste from the factories darkens the water and kills its air.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Event I: The village stayed cut off for a week. Event II: The bridge collapsed in the flood. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: The village stayed cut off for a week. Event II: The bridge collapsed in the flood. What is the relationship between the two events? II is the cause and I is its effect. The bridge was the only road, so the collapse cut the village off. The other choices, Both are independent and have no causal link, Both are effects of a common cause and I is the cause and II is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: The village stayed cut off for a week. Event II: The bridge collapsed in the flood. What is the relationship between the two events? II is the cause and I is its effect. The bridge was the only road, so the collapse cut the village off.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Effect: A bridge in the district developed a long crack within a year of being opened. Which of the following is the most likely cause?",
+   "answer": "Substandard construction material",
+   "rule": "Effect: A bridge in the district developed a long crack within a year of being opened. Which of the following is the most likely cause? Substandard construction material. Weak concrete cracks under the load, so the fault lies in the material. A rise in the toll charges, An increase in the number of vehicles bought and A change of the district collector do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Effect: A bridge in the district developed a long crack within a year of being opened. Which of the following is the most likely cause? Substandard construction material. Weak concrete cracks under the load, so the fault lies in the material.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Event I: Traffic congestion in the area eased. Event II: A new flyover opened on the highway. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Traffic congestion in the area eased. Event II: A new flyover opened on the highway. What is the relationship between the two events? II is the cause and I is its effect. The easing of the jam follows the opening of the flyover. Both are independent and have no causal link, Both are effects of a common cause and I is the cause and II is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: Traffic congestion in the area eased. Event II: A new flyover opened on the highway. What is the relationship between the two events? II is the cause and I is its effect. The easing of the jam follows the opening of the flyover.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Event I: Rice prices rose in the market. Event II: A drought reduced the paddy harvest. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Rice prices rose in the market. Event II: A drought reduced the paddy harvest. What is the relationship between the two events? II is the cause and I is its effect. A poor harvest leaves less rice, so the price climbs after the drought. The other choices, Both are effects of a common cause, Both are independent and have no causal link and I is the cause and II is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: Rice prices rose in the market. Event II: A drought reduced the paddy harvest. What is the relationship between the two events? II is the cause and I is its effect. A poor harvest leaves less rice, so the price climbs after the drought.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Event I: A new flyover was opened to traffic. Event II: The price of mangoes rose in the market. How are the two events related?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: A new flyover was opened to traffic. Event II: The price of mangoes rose in the market. How are the two events related? Both are independent and have no causal link. A flyover and the price of mangoes share no cause. II is the cause and I is its effect, Both are effects of a common cause and I is the cause and II is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: A new flyover was opened to traffic. Event II: The price of mangoes rose in the market. How are the two events related? Both are independent and have no causal link. A flyover and the price of mangoes share no cause.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Event I: Cases of the disease fell sharply. Event II: Vaccination was completed across the village. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Cases of the disease fell sharply. Event II: Vaccination was completed across the village. What is the relationship between the two events? II is the cause and I is its effect. The fall in cases follows the vaccination that was completed. Both are independent and have no causal link, I is the cause and II is its effect and Both are effects of a common cause are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: Cases of the disease fell sharply. Event II: Vaccination was completed across the village. What is the relationship between the two events? II is the cause and I is its effect. The fall in cases follows the vaccination that was completed.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Event I: Production at the factory stopped. Event II: The power supply failed for six hours. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Production at the factory stopped. Event II: The power supply failed for six hours. What is the relationship between the two events? II is the cause and I is its effect. No power means no machines, so the stoppage follows the failure. The other choices, I is the cause and II is its effect, Both are effects of a common cause and Both are independent and have no causal link, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: Production at the factory stopped. Event II: The power supply failed for six hours. What is the relationship between the two events? II is the cause and I is its effect. No power means no machines, so the stoppage follows the failure.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Event I: A famous singer gave a concert in the city. Event II: The local bus fare was increased. How are the two events related?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: A famous singer gave a concert in the city. Event II: The local bus fare was increased. How are the two events related? Both are independent and have no causal link. A concert and a bus fare have no link. II is the cause and I is its effect, Both are effects of a common cause and I is the cause and II is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: A famous singer gave a concert in the city. Event II: The local bus fare was increased. How are the two events related? Both are independent and have no causal link. A concert and a bus fare have no link.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Event I: Households reduced their onion purchases. Event II: The price of onions doubled within a week. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Households reduced their onion purchases. Event II: The price of onions doubled within a week. What is the relationship between the two events? II is the cause and I is its effect. The fall in buying follows the doubled price. Both are independent and have no causal link, Both are effects of a common cause and I is the cause and II is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: Households reduced their onion purchases. Event II: The price of onions doubled within a week. What is the relationship between the two events? II is the cause and I is its effect. The fall in buying follows the doubled price.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Event I: A popular mobile application was updated. Event II: A nearby pond dried up in the heat. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: A popular mobile application was updated. Event II: A nearby pond dried up in the heat. What is the relationship between the two events? Both are independent and have no causal link. An app update and a dried pond share no cause. The other choices, Both are effects of a common cause, I is the cause and II is its effect and II is the cause and I is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: A popular mobile application was updated. Event II: A nearby pond dried up in the heat. What is the relationship between the two events? Both are independent and have no causal link. An app update and a dried pond share no cause.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Cause: The government has doubled the import duty on a good. Which of the following is the most likely effect?",
+   "answer": "That imported good will become costlier",
+   "rule": "Cause: The government has doubled the import duty on a good. Which of the following is the most likely effect? That imported good will become costlier. A duty is a tax on the import, so the price of the good rises with it. The good will become free of cost, Its quality will improve and Its production will stop entirely do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Cause: The government has doubled the import duty on a good. Which of the following is the most likely effect? That imported good will become costlier. A duty is a tax on the import, so the price of the good rises with it.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Event I: The opening batsman was dropped twice. Event II: The team posted a huge total. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The opening batsman was dropped twice. Event II: The team posted a huge total. What is the relationship between the two events? I is the cause and II is its effect. The extra lives from two dropped catches build the total. II is the cause and I is its effect, Both are effects of a common cause and Both are independent and have no causal link are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The opening batsman was dropped twice. Event II: The team posted a huge total. What is the relationship between the two events? I is the cause and II is its effect. The extra lives from two dropped catches build the total.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Effect: The cricket team lost five matches in a row. Which of the following is the most likely cause?",
+   "answer": "Its three main players were injured and out of form",
+   "rule": "Effect: The cricket team lost five matches in a row. Which of the following is the most likely cause? Its three main players were injured and out of form. A side missing three main players loses its rhythm, so the defeats follow. The other choices, The pitch was well prepared, The weather was pleasant and The spectators were supportive, fail here because each of them either invents a link or breaks the one the two events show. Check: Effect: The cricket team lost five matches in a row. Which of the following is the most likely cause? Its three main players were injured and out of form. A side missing three main players loses its rhythm, so the defeats follow.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Event I: The bank cut its home-loan interest rate. Event II: Home-loan applications increased. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The bank cut its home-loan interest rate. Event II: Home-loan applications increased. What is the relationship between the two events? I is the cause and II is its effect. A cheaper loan brings the buyers, so the applications rise after the rate. Both are independent and have no causal link, II is the cause and I is its effect and Both are effects of a common cause do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: The bank cut its home-loan interest rate. Event II: Home-loan applications increased. What is the relationship between the two events? I is the cause and II is its effect. A cheaper loan brings the buyers, so the applications rise after the rate.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Event I: road traffic in the corridor fell. Event II: shops near the stations gained customers. What is the relationship between the two events?",
+   "answer": "Both are effects of a common cause",
+   "rule": "Event I: road traffic in the corridor fell. Event II: shops near the stations gained customers. What is the relationship between the two events? Both are effects of a common cause. A metro line takes the cars off the corridor and brings the walkers to the shops, so both follow the line. Both are independent and have no causal link, I is the cause and II is its effect and II is the cause and I is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: road traffic in the corridor fell. Event II: shops near the stations gained customers. What is the relationship between the two events? Both are effects of a common cause. A metro line takes the cars off the corridor and brings the walkers to the shops, so both follow the line.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Event I: A drought reduced the paddy harvest. Event II: Rice prices rose in the market. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: A drought reduced the paddy harvest. Event II: Rice prices rose in the market. What is the relationship between the two events? I is the cause and II is its effect. A short harvest lifts the price of rice. The other choices, II is the cause and I is its effect, Both are effects of a common cause and Both are independent and have no causal link, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: A drought reduced the paddy harvest. Event II: Rice prices rose in the market. What is the relationship between the two events? I is the cause and II is its effect. A short harvest lifts the price of rice.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Event I: The bridge collapsed in the flood. Event II: The village stayed cut off for a week. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The bridge collapsed in the flood. Event II: The village stayed cut off for a week. What is the relationship between the two events? I is the cause and II is its effect. The collapse cut the only road, so the village stayed cut off. II is the cause and I is its effect, Both are effects of a common cause and Both are independent and have no causal link do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: The bridge collapsed in the flood. Event II: The village stayed cut off for a week. What is the relationship between the two events? I is the cause and II is its effect. The collapse cut the only road, so the village stayed cut off.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Effect: The small shop's sales doubled within three months. Which of the following is the most likely cause?",
+   "answer": "The shop began home delivery and online orders",
+   "rule": "Effect: The small shop's sales doubled within three months. Which of the following is the most likely cause? The shop began home delivery and online orders. Home delivery reaches buyers who never came to the shop, so the sales double. The closure of a nearby school, A rise in the shop's rent and A fall in the town's population are the other choices, and each of them reads the order of the two events the wrong way round. Check: Effect: The small shop's sales doubled within three months. Which of the following is the most likely cause? The shop began home delivery and online orders. Home delivery reaches buyers who never came to the shop, so the sales double.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Cause: A bank has sharply reduced its interest rate on savings. Which of the following is the most likely effect?",
+   "answer": "People may shift savings to higher-return options",
+   "rule": "Cause: A bank has sharply reduced its interest rate on savings. Which of the following is the most likely effect? People may shift savings to higher-return options. A saver moves money to where it earns more, so the shift follows the cut. The other choices, Savings will double at once, The bank will close and Everyone will stop saving, fail here because each of them either invents a link or breaks the one the two events show. Check: Cause: A bank has sharply reduced its interest rate on savings. Which of the following is the most likely effect? People may shift savings to higher-return options. A saver moves money to where it earns more, so the shift follows the cut.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Event I: The market was unusually crowded on Sunday. Event II: A much-awaited film released on Friday. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: The market was unusually crowded on Sunday. Event II: A much-awaited film released on Friday. What is the relationship between the two events? Both are independent and have no causal link. A film released on Friday and a crowded Sunday market share no cause. II is the cause and I is its effect, Both are effects of a common cause and I is the cause and II is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: The market was unusually crowded on Sunday. Event II: A much-awaited film released on Friday. What is the relationship between the two events? Both are independent and have no causal link. A film released on Friday and a crowded Sunday market share no cause.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Event I: The power supply failed for six hours. Event II: Production at the factory stopped. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: The power supply failed for six hours. Event II: Production at the factory stopped. What is the relationship between the two events? I is the cause and II is its effect. The failure of the supply stopped the machines, so the stoppage follows it. Both are effects of a common cause, Both are independent and have no causal link and II is the cause and I is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The power supply failed for six hours. Event II: Production at the factory stopped. What is the relationship between the two events? I is the cause and II is its effect. The failure of the supply stopped the machines, so the stoppage follows it.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Event I: Its performance in the league declined. Event II: The team lost its captain to injury. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Its performance in the league declined. Event II: The team lost its captain to injury. What is the relationship between the two events? II is the cause and I is its effect. The loss of the captain came first, so the decline follows it. The other choices, Both are effects of a common cause, I is the cause and II is its effect and Both are independent and have no causal link, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: Its performance in the league declined. Event II: The team lost its captain to injury. What is the relationship between the two events? II is the cause and I is its effect. The loss of the captain came first, so the decline follows it.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Cause: A reputed company has recalled one of its products. Which of the following is the most likely effect?",
+   "answer": "Its short-term sales will fall and trust may be hurt",
+   "rule": "Cause: A reputed company has recalled one of its products. Which of the following is the most likely effect? Its short-term sales will fall and trust may be hurt. A recall tells the buyer the product may be faulty, so the sales fall. Customers will ignore the recall, Its sales will double overnight and The company will close down do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Cause: A reputed company has recalled one of its products. Which of the following is the most likely effect? Its short-term sales will fall and trust may be hurt. A recall tells the buyer the product may be faulty, so the sales fall.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Cause: A long spell of drought has hit the farming district. Which of the following is the most likely effect?",
+   "answer": "Crop output will fall and food prices will rise",
+   "rule": "Cause: A long spell of drought has hit the farming district. Which of the following is the most likely effect? Crop output will fall and food prices will rise. A drought cuts the harvest, and a short harvest lifts the price of food. Farm incomes will rise sharply, Rainfall will increase at once and Food prices will fall are the other choices, and each of them reads the order of the two events the wrong way round. Check: Cause: A long spell of drought has hit the farming district. Which of the following is the most likely effect? Crop output will fall and food prices will rise. A drought cuts the harvest, and a short harvest lifts the price of food.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Event I: The river overflowed its banks. Event II: Heavy rain fell continuously for three days. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: The river overflowed its banks. Event II: Heavy rain fell continuously for three days. What is the relationship between the two events? II is the cause and I is its effect. Three days of rain filled the river, so the flood follows the rain. The other choices, I is the cause and II is its effect, Both are independent and have no causal link and Both are effects of a common cause, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: The river overflowed its banks. Event II: Heavy rain fell continuously for three days. What is the relationship between the two events? II is the cause and I is its effect. Three days of rain filled the river, so the flood follows the rain.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Event I: Heavy rain fell continuously for three days. Event II: The river overflowed its banks. What is the relationship between the two events?",
+   "answer": "I is the cause and II is its effect",
+   "rule": "Event I: Heavy rain fell continuously for three days. Event II: The river overflowed its banks. What is the relationship between the two events? I is the cause and II is its effect. The rain came first and the river rose after it. Both are effects of a common cause, Both are independent and have no causal link and II is the cause and I is its effect do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: Heavy rain fell continuously for three days. Event II: The river overflowed its banks. What is the relationship between the two events? I is the cause and II is its effect. The rain came first and the river rose after it.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Event I: A district won a national award for cleanliness. Event II: A new cricket coach was appointed for the state team. How are the two events related?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: A district won a national award for cleanliness. Event II: A new cricket coach was appointed for the state team. How are the two events related? Both are independent and have no causal link. A cleanliness award and a new coach share no cause. I is the cause and II is its effect, Both are effects of a common cause and II is the cause and I is its effect are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: A district won a national award for cleanliness. Event II: A new cricket coach was appointed for the state team. How are the two events related? Both are independent and have no causal link. A cleanliness award and a new coach share no cause.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Event I: Property prices there rose. Event II: The metro line was extended to the suburb. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Property prices there rose. Event II: The metro line was extended to the suburb. What is the relationship between the two events? II is the cause and I is its effect. The metro came first and the prices rose after it. The other choices, Both are independent and have no causal link, Both are effects of a common cause and I is the cause and II is its effect, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: Property prices there rose. Event II: The metro line was extended to the suburb. What is the relationship between the two events? II is the cause and I is its effect. The metro came first and the prices rose after it.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Event I: Students answered the test better. Event II: The teacher explained the concept with diagrams. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Students answered the test better. Event II: The teacher explained the concept with diagrams. What is the relationship between the two events? II is the cause and I is its effect. The lesson came first and the better answers followed. I is the cause and II is its effect, Both are independent and have no causal link and Both are effects of a common cause do not fit this row, since each of them puts the cause on the wrong side or denies the link outright. Check: Event I: Students answered the test better. Event II: The teacher explained the concept with diagrams. What is the relationship between the two events? II is the cause and I is its effect. The lesson came first and the better answers followed.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Event I: The main road was repaired and widened. Event II: A new song became popular among the youth. What is the relationship between the two events?",
+   "answer": "Both are independent and have no causal link",
+   "rule": "Event I: The main road was repaired and widened. Event II: A new song became popular among the youth. What is the relationship between the two events? Both are independent and have no causal link. A repaired road and a popular song have no link. II is the cause and I is its effect, I is the cause and II is its effect and Both are effects of a common cause are the other choices, and each of them reads the order of the two events the wrong way round. Check: Event I: The main road was repaired and widened. Event II: A new song became popular among the youth. What is the relationship between the two events? Both are independent and have no causal link. A repaired road and a popular song have no link.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Event I: Shops switched to cloth bags. Event II: The government banned single-use plastic bags. What is the relationship between the two events?",
+   "answer": "II is the cause and I is its effect",
+   "rule": "Event I: Shops switched to cloth bags. Event II: The government banned single-use plastic bags. What is the relationship between the two events? II is the cause and I is its effect. The ban came first and the switch to cloth followed. The other choices, Both are independent and have no causal link, I is the cause and II is its effect and Both are effects of a common cause, fail here because each of them either invents a link or breaks the one the two events show. Check: Event I: Shops switched to cloth bags. Event II: The government banned single-use plastic bags. What is the relationship between the two events? II is the cause and I is its effect. The ban came first and the switch to cloth followed.",
+   "source": {
+    "title": "the everyday mechanism this pair turns on",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 0,
+   "kind": "wrong_key",
+   "old": "rivers rose above the danger mark / low-lying roads were flooded, keyed both effects of a common cause",
+   "new": "keyed I is the cause and II is its effect",
+   "reason": "the spate is the immediate cause of the flooding; a common cause would be the rain behind both"
+  },
+  {
+   "q": 30,
+   "kind": "wrong_key",
+   "old": "factories cut their output / unemployment rose, keyed both effects of a common cause",
+   "new": "keyed I is the cause and II is its effect",
+   "reason": "a factory that cuts output needs fewer hands, so the job loss follows the cut"
+  }
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 2,
+  "option_order_changed": 0,
+  "wrong_keys": 2,
+  "removed": 0
+ },
+ "limitation": "The pairs rest on everyday mechanisms that need no page, so every verdict is by rule."
+}
