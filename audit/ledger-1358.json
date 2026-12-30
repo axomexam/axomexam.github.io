@@ -1,0 +1,53 @@
+{
+ "batch": 1358,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/statement-conclusions/question-001.json"
+ ],
+ "rows": 88,
+ "rows_below_35_before": 71,
+ "rows_below_35_after": 0,
+ "method": "Every row gives a total and a count, so each conclusion was recomputed from the arithmetic: share = count / total. \"Most\" needs a share above half, \"all\" needs count equal to total, \"more than half are not\" needs the rest to exceed half, \"at least some\" needs a count of one or more, \"none\" needs a count of zero, \"exactly p per cent\" needs the share to equal p, and the vague \"only a few\" is never forced. All 88 keys matched the recomputation with no mismatch.",
+ "key_check": "88 rows recomputed from the numbers, 0 mismatch.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "No question, option or key changed. The English explanations only listed the labels without the arithmetic, and all 71 Assamese explanations were stubs of the English; all 88 were rewritten with the share, the reason each conclusion is or is not forced, and the wrong labels named."
+ },
+ "findings": [
+  {
+   "q": "stems",
+   "note": "grammar slips in the printed stems: \"In a institute\", \"In a office\", \"In a academy\", and \"None of them is teachers\" instead of \"none of them is a teacher\". Not touched — no key depends on the wording and the owner has not asked for rewording."
+  }
+ ],
+ "verified": {
+  "rows": 88,
+  "page_confirmed": 0,
+  "row_only": 88,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 88 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B22 C23 D22, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 88 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 73,
+  "en_median": 87,
+  "as_min": 62,
+  "as_median": 68
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ }
+}

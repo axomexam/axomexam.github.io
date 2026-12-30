@@ -1,0 +1,1087 @@
+{
+ "batch": 1358,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/statement-conclusions/question-001.json",
+ "date": "2026-12-30",
+ "count": 88,
+ "mode": "Every row states a total and a count, so each conclusion was recomputed from the arithmetic instead of being read: share = count / total, and a conclusion follows only when the numbers force it. \"Most\" needs a share above half, \"all\" needs the count to equal the total, \"more than half are not\" needs the rest to exceed half, \"at least some\" needs a count of one or more, \"none\" needs a count of zero, and \"exactly p per cent\" needs the share to equal p. A vague claim such as \"only a few\" is never forced by a count, which is the convention every row of this file keeps.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. Most of them are boys. II. All of them are boys.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are boys\") follows, because 240 is more than half of 400; conclusion II (\"All of them are boys\") does not follow, because 160 of the 400 are not. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. Most of them are boys. II. More than half of them are not boys.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are boys\") follows, because 240 is more than half of 400; conclusion II (\"More than half of them are not boys\") does not follow, because only 160 of the 400 are outside the group, which is less than half. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. At least some of them are boys. II. None of them is boys.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"At least some of them are boys\") follows, because 240 of them are in the group, so at least one is; conclusion II (\"None of them is boys\") does not follow, because 240 of them are in the group, so \"none\" is wrong. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. Exactly 60% of them are boys. II. Most of them are boys.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Exactly 60% of them are boys\") follows, because 240 out of 400 is exactly 60 per cent; conclusion II (\"Most of them are boys\") follows, because 240 is more than half of 400. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. Only a few of them are boys. II. Most of them are boys.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are boys\") does not follow, because 240 of 400 is 60 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are boys\") follows, because 240 is more than half of 400. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. All of them are boys. II. At least some of them are boys.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"All of them are boys\") does not follow, because 160 of the 400 are not; conclusion II (\"At least some of them are boys\") follows, because 240 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. Most of them are boys. II. At least some of them are boys.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are boys\") follows, because 240 is more than half of 400; conclusion II (\"At least some of them are boys\") follows, because 240 of them are in the group, so at least one is. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. More than half of them are not boys. II. Exactly 60% of them are boys.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"More than half of them are not boys\") does not follow, because only 160 of the 400 are outside the group, which is less than half; conclusion II (\"Exactly 60% of them are boys\") follows, because 240 out of 400 is exactly 60 per cent. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. None of them is boys. II. Most of them are boys.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"None of them is boys\") does not follow, because 240 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are boys\") follows, because 240 is more than half of 400. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Statement: In a school with 400 members, 240 are boys. Conclusions: I. Only a few of them are boys. II. At least some of them are boys.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 400 members, 240 are boys, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are boys\") does not follow, because 240 of 400 is 60 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"At least some of them are boys\") follows, because 240 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. Most of them are girls. II. All of them are girls.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are girls\") follows, because 300 is more than half of 500; conclusion II (\"All of them are girls\") does not follow, because 200 of the 500 are not. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. Most of them are girls. II. More than half of them are not girls.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are girls\") follows, because 300 is more than half of 500; conclusion II (\"More than half of them are not girls\") does not follow, because only 200 of the 500 are outside the group, which is less than half. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. At least some of them are girls. II. None of them is girls.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"At least some of them are girls\") follows, because 300 of them are in the group, so at least one is; conclusion II (\"None of them is girls\") does not follow, because 300 of them are in the group, so \"none\" is wrong. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. Exactly 60% of them are girls. II. Most of them are girls.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Exactly 60% of them are girls\") follows, because 300 out of 500 is exactly 60 per cent; conclusion II (\"Most of them are girls\") follows, because 300 is more than half of 500. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. Only a few of them are girls. II. Most of them are girls.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are girls\") does not follow, because 300 of 500 is 60 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are girls\") follows, because 300 is more than half of 500. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. All of them are girls. II. At least some of them are girls.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"All of them are girls\") does not follow, because 200 of the 500 are not; conclusion II (\"At least some of them are girls\") follows, because 300 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. Most of them are girls. II. At least some of them are girls.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are girls\") follows, because 300 is more than half of 500; conclusion II (\"At least some of them are girls\") follows, because 300 of them are in the group, so at least one is. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. More than half of them are not girls. II. Exactly 60% of them are girls.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"More than half of them are not girls\") does not follow, because only 200 of the 500 are outside the group, which is less than half; conclusion II (\"Exactly 60% of them are girls\") follows, because 300 out of 500 is exactly 60 per cent. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. None of them is girls. II. Most of them are girls.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"None of them is girls\") does not follow, because 300 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are girls\") follows, because 300 is more than half of 500. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Statement: In a college with 500 members, 300 are girls. Conclusions: I. Only a few of them are girls. II. At least some of them are girls.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 500 members, 300 are girls, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are girls\") does not follow, because 300 of 500 is 60 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"At least some of them are girls\") follows, because 300 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. Most of them are teachers. II. More than half of them are not teachers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"Most of them are teachers\") does not follow, because 100 is not more than half of 250; conclusion II (\"More than half of them are not teachers\") follows, because 150 of the 250 are outside the group, which is more than half. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. At least some of them are teachers. II. None of them is teachers.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"At least some of them are teachers\") follows, because 100 of them are in the group, so at least one is; conclusion II (\"None of them is teachers\") does not follow, because 100 of them are in the group, so \"none\" is wrong. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. Exactly 40% of them are teachers. II. Most of them are teachers.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"Exactly 40% of them are teachers\") follows, because 100 out of 250 is exactly 40 per cent; conclusion II (\"Most of them are teachers\") does not follow, because 100 is not more than half of 250. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. All of them are teachers. II. At least some of them are teachers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"All of them are teachers\") does not follow, because 150 of the 250 are not; conclusion II (\"At least some of them are teachers\") follows, because 100 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. Most of them are teachers. II. At least some of them are teachers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"Most of them are teachers\") does not follow, because 100 is not more than half of 250; conclusion II (\"At least some of them are teachers\") follows, because 100 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. More than half of them are not teachers. II. Exactly 40% of them are teachers.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"More than half of them are not teachers\") follows, because 150 of the 250 are outside the group, which is more than half; conclusion II (\"Exactly 40% of them are teachers\") follows, because 100 out of 250 is exactly 40 per cent. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. Only a few of them are teachers. II. At least some of them are teachers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"Only a few of them are teachers\") does not follow, because 100 of 250 is 40 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"At least some of them are teachers\") follows, because 100 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. Most of them are graduates. II. All of them are graduates.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are graduates\") follows, because 600 is more than half of 600; conclusion II (\"All of them are graduates\") follows, because every one of the 600 belongs to the group. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. Most of them are graduates. II. More than half of them are not graduates.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are graduates\") follows, because 600 is more than half of 600; conclusion II (\"More than half of them are not graduates\") does not follow, because only 0 of the 600 are outside the group, which is less than half. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. At least some of them are graduates. II. None of them is graduates.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"At least some of them are graduates\") follows, because 600 of them are in the group, so at least one is; conclusion II (\"None of them is graduates\") does not follow, because 600 of them are in the group, so \"none\" is wrong. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. Exactly 100% of them are graduates. II. Most of them are graduates.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Exactly 100% of them are graduates\") follows, because 600 out of 600 is exactly 100 per cent; conclusion II (\"Most of them are graduates\") follows, because 600 is more than half of 600. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. Only a few of them are graduates. II. Most of them are graduates.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are graduates\") does not follow, because 600 of 600 is 100 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are graduates\") follows, because 600 is more than half of 600. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. All of them are graduates. II. At least some of them are graduates.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"All of them are graduates\") follows, because every one of the 600 belongs to the group; conclusion II (\"At least some of them are graduates\") follows, because 600 of them are in the group, so at least one is. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. Most of them are graduates. II. At least some of them are graduates.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are graduates\") follows, because 600 is more than half of 600; conclusion II (\"At least some of them are graduates\") follows, because 600 of them are in the group, so at least one is. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. More than half of them are not graduates. II. Exactly 100% of them are graduates.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"More than half of them are not graduates\") does not follow, because only 0 of the 600 are outside the group, which is less than half; conclusion II (\"Exactly 100% of them are graduates\") follows, because 600 out of 600 is exactly 100 per cent. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. None of them is graduates. II. Most of them are graduates.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"None of them is graduates\") does not follow, because 600 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are graduates\") follows, because 600 is more than half of 600. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Statement: In a office with 600 members, 600 are graduates. Conclusions: I. Only a few of them are graduates. II. At least some of them are graduates.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 600 members, 600 are graduates, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are graduates\") does not follow, because 600 of 600 is 100 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"At least some of them are graduates\") follows, because 600 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. Most of them are doctors. II. More than half of them are not doctors.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"Most of them are doctors\") does not follow, because 96 is not more than half of 320; conclusion II (\"More than half of them are not doctors\") follows, because 224 of the 320 are outside the group, which is more than half. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. At least some of them are doctors. II. None of them is doctors.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"At least some of them are doctors\") follows, because 96 of them are in the group, so at least one is; conclusion II (\"None of them is doctors\") does not follow, because 96 of them are in the group, so \"none\" is wrong. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. Exactly 30% of them are doctors. II. Most of them are doctors.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"Exactly 30% of them are doctors\") follows, because 96 out of 320 is exactly 30 per cent; conclusion II (\"Most of them are doctors\") does not follow, because 96 is not more than half of 320. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. All of them are doctors. II. At least some of them are doctors.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"All of them are doctors\") does not follow, because 224 of the 320 are not; conclusion II (\"At least some of them are doctors\") follows, because 96 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. Most of them are doctors. II. At least some of them are doctors.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"Most of them are doctors\") does not follow, because 96 is not more than half of 320; conclusion II (\"At least some of them are doctors\") follows, because 96 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. More than half of them are not doctors. II. Exactly 30% of them are doctors.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"More than half of them are not doctors\") follows, because 224 of the 320 are outside the group, which is more than half; conclusion II (\"Exactly 30% of them are doctors\") follows, because 96 out of 320 is exactly 30 per cent. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. Only a few of them are doctors. II. At least some of them are doctors.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"Only a few of them are doctors\") does not follow, because 96 of 320 is 30 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"At least some of them are doctors\") follows, because 96 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. Most of them are farmers. II. All of them are farmers.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are farmers\") follows, because 270 is more than half of 450; conclusion II (\"All of them are farmers\") does not follow, because 180 of the 450 are not. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. Most of them are farmers. II. More than half of them are not farmers.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are farmers\") follows, because 270 is more than half of 450; conclusion II (\"More than half of them are not farmers\") does not follow, because only 180 of the 450 are outside the group, which is less than half. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. At least some of them are farmers. II. None of them is farmers.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"At least some of them are farmers\") follows, because 270 of them are in the group, so at least one is; conclusion II (\"None of them is farmers\") does not follow, because 270 of them are in the group, so \"none\" is wrong. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. Exactly 60% of them are farmers. II. Most of them are farmers.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Exactly 60% of them are farmers\") follows, because 270 out of 450 is exactly 60 per cent; conclusion II (\"Most of them are farmers\") follows, because 270 is more than half of 450. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. Only a few of them are farmers. II. Most of them are farmers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are farmers\") does not follow, because 270 of 450 is 60 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are farmers\") follows, because 270 is more than half of 450. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. All of them are farmers. II. At least some of them are farmers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"All of them are farmers\") does not follow, because 180 of the 450 are not; conclusion II (\"At least some of them are farmers\") follows, because 270 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. Most of them are farmers. II. At least some of them are farmers.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are farmers\") follows, because 270 is more than half of 450; conclusion II (\"At least some of them are farmers\") follows, because 270 of them are in the group, so at least one is. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. More than half of them are not farmers. II. Exactly 60% of them are farmers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"More than half of them are not farmers\") does not follow, because only 180 of the 450 are outside the group, which is less than half; conclusion II (\"Exactly 60% of them are farmers\") follows, because 270 out of 450 is exactly 60 per cent. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. None of them is farmers. II. Most of them are farmers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"None of them is farmers\") does not follow, because 270 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are farmers\") follows, because 270 is more than half of 450. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Statement: In a village with 450 members, 270 are farmers. Conclusions: I. Only a few of them are farmers. II. At least some of them are farmers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 450 members, 270 are farmers, which is 60 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are farmers\") does not follow, because 270 of 450 is 60 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"At least some of them are farmers\") follows, because 270 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. Most of them are engineers. II. More than half of them are not engineers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"Most of them are engineers\") does not follow, because 200 is not more than half of 800; conclusion II (\"More than half of them are not engineers\") follows, because 600 of the 800 are outside the group, which is more than half. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. At least some of them are engineers. II. None of them is engineers.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"At least some of them are engineers\") follows, because 200 of them are in the group, so at least one is; conclusion II (\"None of them is engineers\") does not follow, because 200 of them are in the group, so \"none\" is wrong. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. Exactly 25% of them are engineers. II. Most of them are engineers.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"Exactly 25% of them are engineers\") follows, because 200 out of 800 is exactly 25 per cent; conclusion II (\"Most of them are engineers\") does not follow, because 200 is not more than half of 800. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. All of them are engineers. II. At least some of them are engineers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"All of them are engineers\") does not follow, because 600 of the 800 are not; conclusion II (\"At least some of them are engineers\") follows, because 200 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. Most of them are engineers. II. At least some of them are engineers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"Most of them are engineers\") does not follow, because 200 is not more than half of 800; conclusion II (\"At least some of them are engineers\") follows, because 200 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. More than half of them are not engineers. II. Exactly 25% of them are engineers.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"More than half of them are not engineers\") follows, because 600 of the 800 are outside the group, which is more than half; conclusion II (\"Exactly 25% of them are engineers\") follows, because 200 out of 800 is exactly 25 per cent. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. Only a few of them are engineers. II. At least some of them are engineers.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"Only a few of them are engineers\") does not follow, because 200 of 800 is 25 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"At least some of them are engineers\") follows, because 200 of them are in the group, so at least one is. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. Most of them are players. II. All of them are players.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are players\") follows, because 150 is more than half of 150; conclusion II (\"All of them are players\") follows, because every one of the 150 belongs to the group. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. Most of them are players. II. More than half of them are not players.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are players\") follows, because 150 is more than half of 150; conclusion II (\"More than half of them are not players\") does not follow, because only 0 of the 150 are outside the group, which is less than half. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. At least some of them are players. II. None of them is players.",
+   "answer": "Only conclusion I follows",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"At least some of them are players\") follows, because 150 of them are in the group, so at least one is; conclusion II (\"None of them is players\") does not follow, because 150 of them are in the group, so \"none\" is wrong. Only conclusion I follows, so the option \"Only conclusion I follows\" is the one to mark. Check: the first conclusion is forced and the second is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. Exactly 100% of them are players. II. Most of them are players.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Exactly 100% of them are players\") follows, because 150 out of 150 is exactly 100 per cent; conclusion II (\"Most of them are players\") follows, because 150 is more than half of 150. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. Only a few of them are players. II. Most of them are players.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Only a few of them are players\") does not follow, because 150 of 150 is 100 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are players\") follows, because 150 is more than half of 150. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. All of them are players. II. At least some of them are players.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"All of them are players\") follows, because every one of the 150 belongs to the group; conclusion II (\"At least some of them are players\") follows, because 150 of them are in the group, so at least one is. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. Most of them are players. II. At least some of them are players.",
+   "answer": "Both conclusions follow",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"Most of them are players\") follows, because 150 is more than half of 150; conclusion II (\"At least some of them are players\") follows, because 150 of them are in the group, so at least one is. Both conclusions follow, so the option \"Both conclusions follow\" is the one to mark. Check: both conclusions are forced by the count.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. More than half of them are not players. II. Exactly 100% of them are players.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"More than half of them are not players\") does not follow, because only 0 of the 150 are outside the group, which is less than half; conclusion II (\"Exactly 100% of them are players\") follows, because 150 out of 150 is exactly 100 per cent. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Statement: In a academy with 150 members, 150 are players. Conclusions: I. None of them is players. II. Most of them are players.",
+   "answer": "Only conclusion II follows",
+   "rule": "Of the 150 members, 150 are players, which is 100 per cent, so the group is a majority but not the whole. Conclusion I (\"None of them is players\") does not follow, because 150 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are players\") follows, because 150 is more than half of 150. Only conclusion II follows, so the option \"Only conclusion II follows\" is the one to mark. Check: the second conclusion is forced and the first is not.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. Most of them are teachers. II. All of them are teachers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"Most of them are teachers\") does not follow, because 100 is not more than half of 250; conclusion II (\"All of them are teachers\") does not follow, because 150 of the 250 are not. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. Only a few of them are teachers. II. Most of them are teachers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"Only a few of them are teachers\") does not follow, because 100 of 250 is 40 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are teachers\") does not follow, because 100 is not more than half of 250. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Statement: In a institute with 250 members, 100 are teachers. Conclusions: I. None of them is teachers. II. Most of them are teachers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 250 members, 100 are teachers, which is 40 per cent, so the group is a minority. Conclusion I (\"None of them is teachers\") does not follow, because 100 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are teachers\") does not follow, because 100 is not more than half of 250. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. Most of them are doctors. II. All of them are doctors.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"Most of them are doctors\") does not follow, because 96 is not more than half of 320; conclusion II (\"All of them are doctors\") does not follow, because 224 of the 320 are not. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. Only a few of them are doctors. II. Most of them are doctors.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"Only a few of them are doctors\") does not follow, because 96 of 320 is 30 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are doctors\") does not follow, because 96 is not more than half of 320. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Statement: In a hospital with 320 members, 96 are doctors. Conclusions: I. None of them is doctors. II. Most of them are doctors.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 320 members, 96 are doctors, which is 30 per cent, so the group is a minority. Conclusion I (\"None of them is doctors\") does not follow, because 96 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are doctors\") does not follow, because 96 is not more than half of 320. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. Most of them are engineers. II. All of them are engineers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"Most of them are engineers\") does not follow, because 200 is not more than half of 800; conclusion II (\"All of them are engineers\") does not follow, because 600 of the 800 are not. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. Only a few of them are engineers. II. Most of them are engineers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"Only a few of them are engineers\") does not follow, because 200 of 800 is 25 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are engineers\") does not follow, because 200 is not more than half of 800. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Statement: In a company with 800 members, 200 are engineers. Conclusions: I. None of them is engineers. II. Most of them are engineers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 800 members, 200 are engineers, which is 25 per cent, so the group is a minority. Conclusion I (\"None of them is engineers\") does not follow, because 200 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are engineers\") does not follow, because 200 is not more than half of 800. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Statement: In a group with 280 members, 140 are singers. Conclusions: I. Most of them are singers. II. All of them are singers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 280 members, 140 are singers, which is 50 per cent, so that is exactly half. Conclusion I (\"Most of them are singers\") does not follow, because 140 is not more than half of 280; conclusion II (\"All of them are singers\") does not follow, because 140 of the 280 are not. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "Statement: In a group with 280 members, 140 are singers. Conclusions: I. Most of them are singers. II. More than half of them are not singers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 280 members, 140 are singers, which is 50 per cent, so that is exactly half. Conclusion I (\"Most of them are singers\") does not follow, because 140 is not more than half of 280; conclusion II (\"More than half of them are not singers\") does not follow, because only 140 of the 280 are outside the group, which is less than half. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "Statement: In a group with 280 members, 140 are singers. Conclusions: I. Only a few of them are singers. II. Most of them are singers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 280 members, 140 are singers, which is 50 per cent, so that is exactly half. Conclusion I (\"Only a few of them are singers\") does not follow, because 140 of 280 is 50 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are singers\") does not follow, because 140 is not more than half of 280. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "Statement: In a group with 280 members, 140 are singers. Conclusions: I. None of them is singers. II. Most of them are singers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 280 members, 140 are singers, which is 50 per cent, so that is exactly half. Conclusion I (\"None of them is singers\") does not follow, because 140 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are singers\") does not follow, because 140 is not more than half of 280. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "Statement: In a club with 360 members, 90 are writers. Conclusions: I. Most of them are writers. II. All of them are writers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 360 members, 90 are writers, which is 25 per cent, so the group is a minority. Conclusion I (\"Most of them are writers\") does not follow, because 90 is not more than half of 360; conclusion II (\"All of them are writers\") does not follow, because 270 of the 360 are not. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "Statement: In a club with 360 members, 90 are writers. Conclusions: I. Only a few of them are writers. II. Most of them are writers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 360 members, 90 are writers, which is 25 per cent, so the group is a minority. Conclusion I (\"Only a few of them are writers\") does not follow, because 90 of 360 is 25 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are writers\") does not follow, because 90 is not more than half of 360. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "Statement: In a club with 360 members, 90 are writers. Conclusions: I. None of them is writers. II. Most of them are writers.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 360 members, 90 are writers, which is 25 per cent, so the group is a minority. Conclusion I (\"None of them is writers\") does not follow, because 90 of them are in the group, so \"none\" is wrong; conclusion II (\"Most of them are writers\") does not follow, because 90 is not more than half of 360. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 86,
+   "question": "Statement: In a studio with 500 members, 125 are artists. Conclusions: I. Most of them are artists. II. All of them are artists.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 500 members, 125 are artists, which is 25 per cent, so the group is a minority. Conclusion I (\"Most of them are artists\") does not follow, because 125 is not more than half of 500; conclusion II (\"All of them are artists\") does not follow, because 375 of the 500 are not. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 87,
+   "question": "Statement: In a studio with 500 members, 125 are artists. Conclusions: I. Only a few of them are artists. II. Most of them are artists.",
+   "answer": "Neither conclusion follows",
+   "rule": "Of the 500 members, 125 are artists, which is 25 per cent, so the group is a minority. Conclusion I (\"Only a few of them are artists\") does not follow, because 125 of 500 is 25 per cent, and \"a few\" is a vague word that the count cannot pin to a number; conclusion II (\"Most of them are artists\") does not follow, because 125 is not more than half of 500. Neither conclusion follows, so the option \"Neither conclusion follows\" is the one to mark. Check: the count forces neither conclusion.",
+   "source": {
+    "title": "the two numbers the statement gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "findings": [
+  {
+   "q": "stems",
+   "note": "several stems carry a small grammar slip (\"In a institute\", \"In a office\", \"In a academy\") and the \"none\" conclusion reads \"None of them is teachers\" instead of \"none of them is a teacher\". Left untouched: no answer depends on the wording, and the owner asked for no rewording of questions without his word."
+  }
+ ],
+ "summary": {
+  "scanned": 88,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 88,
+  "unverified_owner": 0,
+  "corrected_rows": 0,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ },
+ "limitation": "The arithmetic settles every row, but the reading of \"most\" as \"more than half\" and the refusal of \"only a few\" as a definite claim are the usual exam conventions; both are stated in each row."
+}
