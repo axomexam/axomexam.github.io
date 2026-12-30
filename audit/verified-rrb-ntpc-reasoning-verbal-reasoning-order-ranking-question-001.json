@@ -1,0 +1,1124 @@
+{
+ "batch": 1347,
+ "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/order-ranking/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Each row is worked from its own numbers with the formula it needs: total minus rank plus one, the two ranks minus one, the gap between two left positions minus one, the middle of an odd row, the interchange rule, and the order built from the chain of comparisons. The wrong-choice sentence says what class size, position or gap each rejected number would require.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Ravi stands 10th from the top in a class of 30 students. Find his rank counted from the bottom.",
+   "answer": "21st",
+   "rule": "From the bottom the rank is 30 − 10 + 1 = 21, because 9 students stand above him in a class of 30. A rank of 22nd would need a class of 31, 20th would need a class of 29, 23rd would need a class of 32, and none of those is 30. Check: From the bottom the rank is 30 − 10 + 1 = 21, because 9 students stand above him in a class of 30.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Ravi stands 12th from the top in a class of 40 students. Find his rank counted from the bottom.",
+   "answer": "29th",
+   "rule": "From the bottom the rank is 40 − 12 + 1 = 29, because 11 students stand above him in a class of 40. A rank of 30th would need a class of 41, 28th would need a class of 39, 31st would need a class of 42, and none of those is 40. Check: From the bottom the rank is 40 − 12 + 1 = 29, because 11 students stand above him in a class of 40.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Ravi stands 9th from the top in a class of 25 students. Find his rank counted from the bottom.",
+   "answer": "17th",
+   "rule": "From the bottom the rank is 25 − 9 + 1 = 17, because 8 students stand above him in a class of 25. A rank of 18th would need a class of 26, 16th would need a class of 24, 19th would need a class of 27, and none of those is 25. Check: From the bottom the rank is 25 − 9 + 1 = 17, because 8 students stand above him in a class of 25.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Ravi stands 18th from the top in a class of 50 students. Find his rank counted from the bottom.",
+   "answer": "33rd",
+   "rule": "From the bottom the rank is 50 − 18 + 1 = 33, because 17 students stand above him in a class of 50. A rank of 34th would need a class of 51, 32nd would need a class of 49, 35th would need a class of 52, and none of those is 50. Check: From the bottom the rank is 50 − 18 + 1 = 33, because 17 students stand above him in a class of 50.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Ravi stands 14th from the top in a class of 36 students. Find his rank counted from the bottom.",
+   "answer": "23rd",
+   "rule": "From the bottom the rank is 36 − 14 + 1 = 23, because 13 students stand above him in a class of 36. A rank of 24th would need a class of 37, 22nd would need a class of 35, 25th would need a class of 38, and none of those is 36. Check: From the bottom the rank is 36 − 14 + 1 = 23, because 13 students stand above him in a class of 36.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Ravi stands 20th from the top in a class of 45 students. Find his rank counted from the bottom.",
+   "answer": "26th",
+   "rule": "From the bottom the rank is 45 − 20 + 1 = 26, because 19 students stand above him in a class of 45. A rank of 27th would need a class of 46, 25th would need a class of 44, 28th would need a class of 47, and none of those is 45. Check: From the bottom the rank is 45 − 20 + 1 = 26, because 19 students stand above him in a class of 45.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Ravi stands 11th from the top in a class of 28 students. Find his rank counted from the bottom.",
+   "answer": "18th",
+   "rule": "From the bottom the rank is 28 − 11 + 1 = 18, because 10 students stand above him in a class of 28. A rank of 19th would need a class of 29, 17th would need a class of 27, 20th would need a class of 30, and none of those is 28. Check: From the bottom the rank is 28 − 11 + 1 = 18, because 10 students stand above him in a class of 28.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Ravi stands 25th from the top in a class of 60 students. Find his rank counted from the bottom.",
+   "answer": "36th",
+   "rule": "From the bottom the rank is 60 − 25 + 1 = 36, because 24 students stand above him in a class of 60. A rank of 37th would need a class of 61, 35th would need a class of 59, 38th would need a class of 62, and none of those is 60. Check: From the bottom the rank is 60 − 25 + 1 = 36, because 24 students stand above him in a class of 60.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Ravi stands 16th from the top in a class of 33 students. Find his rank counted from the bottom.",
+   "answer": "18th",
+   "rule": "From the bottom the rank is 33 − 16 + 1 = 18, because 15 students stand above him in a class of 33. A rank of 19th would need a class of 34, 17th would need a class of 32, 20th would need a class of 35, and none of those is 33. Check: From the bottom the rank is 33 − 16 + 1 = 18, because 15 students stand above him in a class of 33.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Ravi stands 19th from the top in a class of 42 students. Find his rank counted from the bottom.",
+   "answer": "24th",
+   "rule": "From the bottom the rank is 42 − 19 + 1 = 24, because 18 students stand above him in a class of 42. A rank of 25th would need a class of 43, 23rd would need a class of 41, 26th would need a class of 44, and none of those is 42. Check: From the bottom the rank is 42 − 19 + 1 = 24, because 18 students stand above him in a class of 42.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Meena is 12th from the bottom in a line of 35 students. What is her position from the top?",
+   "answer": "24th",
+   "rule": "From the top the position is 35 − 12 + 1 = 24, since 11 students stand below her in a line of 35. 25th from the top would leave 11 from the bottom, 23rd from the top would leave 13 from the bottom, 26th from the top would leave 10 from the bottom, and none of those is 12. Check: From the top the position is 35 − 12 + 1 = 24, since 11 students stand below her in a line of 35.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Meena is 17th from the bottom in a line of 48 students. What is her position from the top?",
+   "answer": "32nd",
+   "rule": "From the top the position is 48 − 17 + 1 = 32, since 16 students stand below her in a line of 48. 33rd from the top would leave 16 from the bottom, 31st from the top would leave 18 from the bottom, 34th from the top would leave 15 from the bottom, and none of those is 17. Check: From the top the position is 48 − 17 + 1 = 32, since 16 students stand below her in a line of 48.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Meena is 8th from the bottom in a line of 22 students. What is her position from the top?",
+   "answer": "15th",
+   "rule": "From the top the position is 22 − 8 + 1 = 15, since 7 students stand below her in a line of 22. 16th from the top would leave 7 from the bottom, 14th from the top would leave 9 from the bottom, 17th from the top would leave 6 from the bottom, and none of those is 8. Check: From the top the position is 22 − 8 + 1 = 15, since 7 students stand below her in a line of 22.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Meena is 30th from the bottom in a line of 55 students. What is her position from the top?",
+   "answer": "26th",
+   "rule": "From the top the position is 55 − 30 + 1 = 26, since 29 students stand below her in a line of 55. 27th from the top would leave 29 from the bottom, 25th from the top would leave 31 from the bottom, 28th from the top would leave 28 from the bottom, and none of those is 30. Check: From the top the position is 55 − 30 + 1 = 26, since 29 students stand below her in a line of 55.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Meena is 21st from the bottom in a line of 39 students. What is her position from the top?",
+   "answer": "19th",
+   "rule": "From the top the position is 39 − 21 + 1 = 19, since 20 students stand below her in a line of 39. 20th from the top would leave 20 from the bottom, 18th from the top would leave 22 from the bottom, 21st from the top would leave 19 from the bottom, and none of those is 21. Check: From the top the position is 39 − 21 + 1 = 19, since 20 students stand below her in a line of 39.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Rekha stands 9th from the top and 15th from the bottom of a class. Find how many students the class has in all.",
+   "answer": "23",
+   "rule": "The class holds 9 + 15 − 1 = 23 students, because she is counted once in each rank and the person herself is counted twice. a class of 24 would make the two ranks add to 25, a class of 22 would make the two ranks add to 23, a class of 25 would make the two ranks add to 26, not 24, where the two ranks are 9 and 15. Check: The class holds 9 + 15 − 1 = 23 students, because she is counted once in each rank and the person herself is counted twice.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Rekha stands 12th from the top and 18th from the bottom of a class. Find how many students the class has in all.",
+   "answer": "29",
+   "rule": "The class holds 12 + 18 − 1 = 29 students, because she is counted once in each rank and the person herself is counted twice. a class of 30 would make the two ranks add to 31, a class of 28 would make the two ranks add to 29, a class of 31 would make the two ranks add to 32, not 30, where the two ranks are 12 and 18. Check: The class holds 12 + 18 − 1 = 29 students, because she is counted once in each rank and the person herself is counted twice.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Rekha stands 7th from the top and 20th from the bottom of a class. Find how many students the class has in all.",
+   "answer": "26",
+   "rule": "The class holds 7 + 20 − 1 = 26 students, because she is counted once in each rank and the person herself is counted twice. a class of 27 would make the two ranks add to 28, a class of 25 would make the two ranks add to 26, a class of 28 would make the two ranks add to 29, not 27, where the two ranks are 7 and 20. Check: The class holds 7 + 20 − 1 = 26 students, because she is counted once in each rank and the person herself is counted twice.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Rekha stands 16th from the top and 11th from the bottom of a class. Find how many students the class has in all.",
+   "answer": "26",
+   "rule": "The class holds 16 + 11 − 1 = 26 students, because she is counted once in each rank and the person herself is counted twice. a class of 27 would make the two ranks add to 28, a class of 25 would make the two ranks add to 26, a class of 28 would make the two ranks add to 29, not 27, where the two ranks are 16 and 11. Check: The class holds 16 + 11 − 1 = 26 students, because she is counted once in each rank and the person herself is counted twice.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Rekha stands 10th from the top and 25th from the bottom of a class. Find how many students the class has in all.",
+   "answer": "34",
+   "rule": "The class holds 10 + 25 − 1 = 34 students, because she is counted once in each rank and the person herself is counted twice. a class of 35 would make the two ranks add to 36, a class of 33 would make the two ranks add to 34, a class of 36 would make the two ranks add to 37, not 35, where the two ranks are 10 and 25. Check: The class holds 10 + 25 − 1 = 34 students, because she is counted once in each rank and the person herself is counted twice.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Rekha stands 14th from the top and 17th from the bottom of a class. Find how many students the class has in all.",
+   "answer": "30",
+   "rule": "The class holds 14 + 17 − 1 = 30 students, because she is counted once in each rank and the person herself is counted twice. a class of 31 would make the two ranks add to 32, a class of 29 would make the two ranks add to 30, a class of 32 would make the two ranks add to 33, not 31, where the two ranks are 14 and 17. Check: The class holds 14 + 17 − 1 = 30 students, because she is counted once in each rank and the person herself is counted twice.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Rekha stands 8th from the top and 23rd from the bottom of a class. Find how many students the class has in all.",
+   "answer": "30",
+   "rule": "The class holds 8 + 23 − 1 = 30 students, because she is counted once in each rank and the person herself is counted twice. a class of 31 would make the two ranks add to 32, a class of 29 would make the two ranks add to 30, a class of 32 would make the two ranks add to 33, not 31, where the two ranks are 8 and 23. Check: The class holds 8 + 23 − 1 = 30 students, because she is counted once in each rank and the person herself is counted twice.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Rekha stands 13th from the top and 19th from the bottom of a class. Find how many students the class has in all.",
+   "answer": "31",
+   "rule": "The class holds 13 + 19 − 1 = 31 students, because she is counted once in each rank and the person herself is counted twice. a class of 32 would make the two ranks add to 33, a class of 30 would make the two ranks add to 31, a class of 33 would make the two ranks add to 34, not 32, where the two ranks are 13 and 19. Check: The class holds 13 + 19 − 1 = 31 students, because she is counted once in each rank and the person herself is counted twice.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "A and B are standing in a row. A is 3rd from the left and B is 12th from the left. How many persons stand between them?",
+   "answer": "8",
+   "rule": "The persons between them are 12 − 3 − 1 = 8, because the gap leaves out both A and B. a gap of 9 would put B at 13 from the left, a gap of 7 would put B at 11 from the left, a gap of 10 would put B at 14 from the left, not 12. Check: The persons between them are 12 − 3 − 1 = 8, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "A and B are standing in a row. A is 5th from the left and B is 18th from the left. How many persons stand between them?",
+   "answer": "12",
+   "rule": "The persons between them are 18 − 5 − 1 = 12, because the gap leaves out both A and B. a gap of 13 would put B at 19 from the left, a gap of 11 would put B at 17 from the left, a gap of 14 would put B at 20 from the left, not 18. Check: The persons between them are 18 − 5 − 1 = 12, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "A and B are standing in a row. A is 2nd from the left and B is 9th from the left. How many persons stand between them?",
+   "answer": "6",
+   "rule": "The persons between them are 9 − 2 − 1 = 6, because the gap leaves out both A and B. a gap of 7 would put B at 10 from the left, a gap of 5 would put B at 8 from the left, a gap of 8 would put B at 11 from the left, not 9. Check: The persons between them are 9 − 2 − 1 = 6, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "A and B are standing in a row. A is 7th from the left and B is 22nd from the left. How many persons stand between them?",
+   "answer": "14",
+   "rule": "The persons between them are 22 − 7 − 1 = 14, because the gap leaves out both A and B. a gap of 15 would put B at 23 from the left, a gap of 13 would put B at 21 from the left, a gap of 16 would put B at 24 from the left, not 22. Check: The persons between them are 22 − 7 − 1 = 14, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "A and B are standing in a row. A is 4th from the left and B is 15th from the left. How many persons stand between them?",
+   "answer": "10",
+   "rule": "The persons between them are 15 − 4 − 1 = 10, because the gap leaves out both A and B. a gap of 11 would put B at 16 from the left, a gap of 9 would put B at 14 from the left, a gap of 12 would put B at 17 from the left, not 15. Check: The persons between them are 15 − 4 − 1 = 10, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "A and B are standing in a row. A is 6th from the left and B is 20th from the left. How many persons stand between them?",
+   "answer": "13",
+   "rule": "The persons between them are 20 − 6 − 1 = 13, because the gap leaves out both A and B. a gap of 14 would put B at 21 from the left, a gap of 12 would put B at 19 from the left, a gap of 15 would put B at 22 from the left, not 20. Check: The persons between them are 20 − 6 − 1 = 13, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "A and B are standing in a row. A is 1st from the left and B is 11th from the left. How many persons stand between them?",
+   "answer": "9",
+   "rule": "The persons between them are 11 − 1 − 1 = 9, because the gap leaves out both A and B. a gap of 10 would put B at 12 from the left, a gap of 8 would put B at 10 from the left, a gap of 11 would put B at 13 from the left, not 11. Check: The persons between them are 11 − 1 − 1 = 9, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "A and B are standing in a row. A is 8th from the left and B is 25th from the left. How many persons stand between them?",
+   "answer": "16",
+   "rule": "The persons between them are 25 − 8 − 1 = 16, because the gap leaves out both A and B. a gap of 17 would put B at 26 from the left, a gap of 15 would put B at 24 from the left, a gap of 18 would put B at 27 from the left, not 25. Check: The persons between them are 25 − 8 − 1 = 16, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "A and B are standing in a row. A is 9th from the left and B is 17th from the left. How many persons stand between them?",
+   "answer": "7",
+   "rule": "The persons between them are 17 − 9 − 1 = 7, because the gap leaves out both A and B. a gap of 8 would put B at 18 from the left, a gap of 6 would put B at 16 from the left, a gap of 9 would put B at 19 from the left, not 17. Check: The persons between them are 17 − 9 − 1 = 7, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "A and B are standing in a row. A is 3rd from the left and B is 21st from the left. How many persons stand between them?",
+   "answer": "17",
+   "rule": "The persons between them are 21 − 3 − 1 = 17, because the gap leaves out both A and B. a gap of 18 would put B at 22 from the left, a gap of 16 would put B at 20 from the left, a gap of 19 would put B at 23 from the left, not 21. Check: The persons between them are 21 − 3 − 1 = 17, because the gap leaves out both A and B.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "A queue has 40 persons. A is 12th from the left end and B is 9th from the right end. How many persons stand between them?",
+   "answer": "19",
+   "rule": "B is 40 − 9 + 1 = 32 from the left, so the persons between A and B are 32 − 12 − 1 = 19. a gap of 20 would put B at 33 from the left, a gap of 18 would put B at 31 from the left, a gap of 21 would put B at 34 from the left, not 32. Check: B is 40 − 9 + 1 = 32 from the left, so the persons between A and B are 32 − 12 − 1 = 19.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "A queue has 50 persons. A is 20th from the left end and B is 15th from the right end. How many persons stand between them?",
+   "answer": "15",
+   "rule": "B is 50 − 15 + 1 = 36 from the left, so the persons between A and B are 36 − 20 − 1 = 15. a gap of 16 would put B at 37 from the left, a gap of 14 would put B at 35 from the left, a gap of 17 would put B at 38 from the left, not 36. Check: B is 50 − 15 + 1 = 36 from the left, so the persons between A and B are 36 − 20 − 1 = 15.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "A queue has 36 persons. A is 8th from the left end and B is 10th from the right end. How many persons stand between them?",
+   "answer": "18",
+   "rule": "B is 36 − 10 + 1 = 27 from the left, so the persons between A and B are 27 − 8 − 1 = 18. a gap of 19 would put B at 28 from the left, a gap of 17 would put B at 26 from the left, a gap of 20 would put B at 29 from the left, not 27. Check: B is 36 − 10 + 1 = 27 from the left, so the persons between A and B are 27 − 8 − 1 = 18.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "A queue has 45 persons. A is 25th from the left end and B is 8th from the right end. How many persons stand between them?",
+   "answer": "12",
+   "rule": "B is 45 − 8 + 1 = 38 from the left, so the persons between A and B are 38 − 25 − 1 = 12. a gap of 13 would put B at 39 from the left, a gap of 11 would put B at 37 from the left, a gap of 14 would put B at 40 from the left, not 38. Check: B is 45 − 8 + 1 = 38 from the left, so the persons between A and B are 38 − 25 − 1 = 12.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "A queue has 60 persons. A is 30th from the left end and B is 12th from the right end. How many persons stand between them?",
+   "answer": "18",
+   "rule": "B is 60 − 12 + 1 = 49 from the left, so the persons between A and B are 49 − 30 − 1 = 18. a gap of 19 would put B at 50 from the left, a gap of 17 would put B at 48 from the left, a gap of 20 would put B at 51 from the left, not 49. Check: B is 60 − 12 + 1 = 49 from the left, so the persons between A and B are 49 − 30 − 1 = 18.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "A queue has 55 persons. A is 18th from the left end and B is 20th from the right end. How many persons stand between them?",
+   "answer": "17",
+   "rule": "B is 55 − 20 + 1 = 36 from the left, so the persons between A and B are 36 − 18 − 1 = 17. a gap of 18 would put B at 37 from the left, a gap of 16 would put B at 35 from the left, a gap of 19 would put B at 38 from the left, not 36. Check: B is 55 − 20 + 1 = 36 from the left, so the persons between A and B are 36 − 18 − 1 = 17.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "In a row of 21 students, what is the position of the middle student from the left?",
+   "answer": "11th",
+   "rule": "The middle of a row of 21 is (21 + 1)/2 = 11, and 21 is odd so one student holds it. 12th would be the middle of a row of 23, 10th would be the middle of a row of 19, 13th would be the middle of a row of 25, not 21. Check: The middle of a row of 21 is (21 + 1)/2 = 11, and 21 is odd so one student holds it.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "In a row of 33 students, what is the position of the middle student from the left?",
+   "answer": "17th",
+   "rule": "The middle of a row of 33 is (33 + 1)/2 = 17, and 33 is odd so one student holds it. 18th would be the middle of a row of 35, 16th would be the middle of a row of 31, 19th would be the middle of a row of 37, not 33. Check: The middle of a row of 33 is (33 + 1)/2 = 17, and 33 is odd so one student holds it.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "In a row of 45 students, what is the position of the middle student from the left?",
+   "answer": "23rd",
+   "rule": "The middle of a row of 45 is (45 + 1)/2 = 23, and 45 is odd so one student holds it. 24th would be the middle of a row of 47, 22nd would be the middle of a row of 43, 25th would be the middle of a row of 49, not 45. Check: The middle of a row of 45 is (45 + 1)/2 = 23, and 45 is odd so one student holds it.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "In a row of 27 students, what is the position of the middle student from the left?",
+   "answer": "14th",
+   "rule": "The middle of a row of 27 is (27 + 1)/2 = 14, and 27 is odd so one student holds it. 15th would be the middle of a row of 29, 13th would be the middle of a row of 25, 16th would be the middle of a row of 31, not 27. Check: The middle of a row of 27 is (27 + 1)/2 = 14, and 27 is odd so one student holds it.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "In a row of 39 students, what is the position of the middle student from the left?",
+   "answer": "20th",
+   "rule": "The middle of a row of 39 is (39 + 1)/2 = 20, and 39 is odd so one student holds it. 21st would be the middle of a row of 41, 19th would be the middle of a row of 37, 22nd would be the middle of a row of 43, not 39. Check: The middle of a row of 39 is (39 + 1)/2 = 20, and 39 is odd so one student holds it.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "In a row, A is at some position from the left and B is 8th from the right. After A and B interchange places, A becomes 16th from the left. How many persons are there in the row?",
+   "answer": "23",
+   "rule": "A now stands where B stood, so the row holds 16 + 8 − 1 = 23 persons. a row of 24 would put B at 17 from the left, a row of 22 would put B at 15 from the left, a row of 25 would put B at 18 from the left, not 16. Check: A now stands where B stood, so the row holds 16 + 8 − 1 = 23 persons.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "In a row, A is at some position from the left and B is 9th from the right. After A and B interchange places, A becomes 18th from the left. How many persons are there in the row?",
+   "answer": "26",
+   "rule": "A now stands where B stood, so the row holds 18 + 9 − 1 = 26 persons. a row of 27 would put B at 19 from the left, a row of 25 would put B at 17 from the left, a row of 28 would put B at 20 from the left, not 18. Check: A now stands where B stood, so the row holds 18 + 9 − 1 = 26 persons.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "In a row, A is at some position from the left and B is 11th from the right. After A and B interchange places, A becomes 15th from the left. How many persons are there in the row?",
+   "answer": "25",
+   "rule": "A now stands where B stood, so the row holds 15 + 11 − 1 = 25 persons. a row of 26 would put B at 16 from the left, a row of 24 would put B at 14 from the left, a row of 27 would put B at 17 from the left, not 15. Check: A now stands where B stood, so the row holds 15 + 11 − 1 = 25 persons.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "In a row, A is at some position from the left and B is 6th from the right. After A and B interchange places, A becomes 20th from the left. How many persons are there in the row?",
+   "answer": "25",
+   "rule": "A now stands where B stood, so the row holds 20 + 6 − 1 = 25 persons. a row of 26 would put B at 21 from the left, a row of 24 would put B at 19 from the left, a row of 27 would put B at 22 from the left, not 20. Check: A now stands where B stood, so the row holds 20 + 6 − 1 = 25 persons.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "In a row, A is at some position from the left and B is 7th from the right. After A and B interchange places, A becomes 22nd from the left. How many persons are there in the row?",
+   "answer": "28",
+   "rule": "A now stands where B stood, so the row holds 22 + 7 − 1 = 28 persons. a row of 29 would put B at 23 from the left, a row of 27 would put B at 21 from the left, a row of 30 would put B at 24 from the left, not 22. Check: A now stands where B stood, so the row holds 22 + 7 − 1 = 28 persons.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "In a row, A is at some position from the left and B is 10th from the right. After A and B interchange places, A becomes 17th from the left. How many persons are there in the row?",
+   "answer": "26",
+   "rule": "A now stands where B stood, so the row holds 17 + 10 − 1 = 26 persons. a row of 27 would put B at 18 from the left, a row of 25 would put B at 16 from the left, a row of 28 would put B at 19 from the left, not 17. Check: A now stands where B stood, so the row holds 17 + 10 − 1 = 26 persons.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "In a row, A is at some position from the left and B is 9th from the right. After A and B interchange places, A becomes 19th from the left. How many persons are there in the row?",
+   "answer": "27",
+   "rule": "A now stands where B stood, so the row holds 19 + 9 − 1 = 27 persons. a row of 28 would put B at 20 from the left, a row of 26 would put B at 18 from the left, a row of 29 would put B at 21 from the left, not 19. Check: A now stands where B stood, so the row holds 19 + 9 − 1 = 27 persons.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "In a row, A is at some position from the left and B is 12th from the right. After A and B interchange places, A becomes 14th from the left. How many persons are there in the row?",
+   "answer": "25",
+   "rule": "A now stands where B stood, so the row holds 14 + 12 − 1 = 25 persons. a row of 26 would put B at 15 from the left, a row of 24 would put B at 13 from the left, a row of 27 would put B at 16 from the left, not 14. Check: A now stands where B stood, so the row holds 14 + 12 − 1 = 25 persons.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Among 5 friends, Hari is richer than Divya; Divya is richer than Ira; Ira is richer than Farid; Farid is richer than Bina. Who is the poorest?",
+   "answer": "Bina",
+   "rule": "The order from the top is Hari > Divya > Ira > Farid > Bina, so poorest is Bina. Divya stands at position 2, Hari stands at position 1, Ira stands at position 3, so only Bina holds the asked place. Check: The order from the top is Hari > Divya > Ira > Farid > Bina, so poorest is Bina.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Among 5 friends, Divya is heavier than Jay; Jay is heavier than Ira; Ira is heavier than Bina; Bina is heavier than Farid. Who is the heaviest?",
+   "answer": "Divya",
+   "rule": "The order from the top is Divya > Jay > Ira > Bina > Farid, so heaviest is Divya. Bina stands at position 4, Farid stands at position 5, Jay stands at position 2, so only Divya holds the asked place. Check: The order from the top is Divya > Jay > Ira > Bina > Farid, so heaviest is Divya.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Among 5 friends, Farid is richer than Divya; Divya is richer than Amit; Amit is richer than Gita; Gita is richer than Bina. Who is the poorest?",
+   "answer": "Bina",
+   "rule": "The order from the top is Farid > Divya > Amit > Gita > Bina, so poorest is Bina. Farid stands at position 1, Amit stands at position 3, Divya stands at position 2, so only Bina holds the asked place. Check: The order from the top is Farid > Divya > Amit > Gita > Bina, so poorest is Bina.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Among 5 friends, Esha is heavier than Bina; Bina is heavier than Hari; Hari is heavier than Jay; Jay is heavier than Amit. Who is at position 4 from the top of this order?",
+   "answer": "Jay",
+   "rule": "The order from the top is Esha > Bina > Hari > Jay > Amit, so position 4 from the top is Jay. Bina stands at position 2, Hari stands at position 3, Esha stands at position 1, so only Jay holds the asked place. Check: The order from the top is Esha > Bina > Hari > Jay > Amit, so position 4 from the top is Jay.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Among 5 friends, Chetan is taller than Jay; Jay is taller than Farid; Farid is taller than Hari; Hari is taller than Bina. Who is the tallest?",
+   "answer": "Chetan",
+   "rule": "The order from the top is Chetan > Jay > Farid > Hari > Bina, so tallest is Chetan. Farid stands at position 3, Jay stands at position 2, Hari stands at position 4, so only Chetan holds the asked place. Check: The order from the top is Chetan > Jay > Farid > Hari > Bina, so tallest is Chetan.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Among 5 friends, Ira is older than Bina; Bina is older than Chetan; Chetan is older than Amit; Amit is older than Farid. Who is the youngest?",
+   "answer": "Farid",
+   "rule": "The order from the top is Ira > Bina > Chetan > Amit > Farid, so youngest is Farid. Bina stands at position 2, Chetan stands at position 3, Amit stands at position 4, so only Farid holds the asked place. Check: The order from the top is Ira > Bina > Chetan > Amit > Farid, so youngest is Farid.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Among 5 friends, Esha is heavier than Chetan; Chetan is heavier than Amit; Amit is heavier than Bina; Bina is heavier than Ira. Who is the heaviest?",
+   "answer": "Esha",
+   "rule": "The order from the top is Esha > Chetan > Amit > Bina > Ira, so heaviest is Esha. Ira stands at position 5, Amit stands at position 3, Bina stands at position 4, so only Esha holds the asked place. Check: The order from the top is Esha > Chetan > Amit > Bina > Ira, so heaviest is Esha.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Among 5 friends, Hari is taller than Gita; Gita is taller than Amit; Amit is taller than Divya; Divya is taller than Chetan. Who is the shortest?",
+   "answer": "Chetan",
+   "rule": "The order from the top is Hari > Gita > Amit > Divya > Chetan, so shortest is Chetan. Amit stands at position 3, Gita stands at position 2, Hari stands at position 1, so only Chetan holds the asked place. Check: The order from the top is Hari > Gita > Amit > Divya > Chetan, so shortest is Chetan.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Among 5 friends, Chetan is richer than Divya; Divya is richer than Gita; Gita is richer than Jay; Jay is richer than Farid. Who is at position 2 from the top of this order?",
+   "answer": "Divya",
+   "rule": "The order from the top is Chetan > Divya > Gita > Jay > Farid, so position 2 from the top is Divya. Farid stands at position 5, Gita stands at position 3, Jay stands at position 4, so only Divya holds the asked place. Check: The order from the top is Chetan > Divya > Gita > Jay > Farid, so position 2 from the top is Divya.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Among 5 friends, Divya is heavier than Jay; Jay is heavier than Bina; Bina is heavier than Amit; Amit is heavier than Hari. Who is the heaviest?",
+   "answer": "Divya",
+   "rule": "The order from the top is Divya > Jay > Bina > Amit > Hari, so heaviest is Divya. Amit stands at position 4, Bina stands at position 3, Hari stands at position 5, so only Divya holds the asked place. Check: The order from the top is Divya > Jay > Bina > Amit > Hari, so heaviest is Divya.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Among 5 friends, Bina is older than Farid; Farid is older than Ira; Ira is older than Gita; Gita is older than Chetan. Who is at position 4 from the top of this order?",
+   "answer": "Gita",
+   "rule": "The order from the top is Bina > Farid > Ira > Gita > Chetan, so position 4 from the top is Gita. Farid stands at position 2, Bina stands at position 1, Chetan stands at position 5, so only Gita holds the asked place. Check: The order from the top is Bina > Farid > Ira > Gita > Chetan, so position 4 from the top is Gita.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Among 5 friends, Chetan is older than Amit; Amit is older than Gita; Gita is older than Jay; Jay is older than Divya. Who is at position 3 from the top of this order?",
+   "answer": "Gita",
+   "rule": "The order from the top is Chetan > Amit > Gita > Jay > Divya, so position 3 from the top is Gita. Divya stands at position 5, Jay stands at position 4, Amit stands at position 2, so only Gita holds the asked place. Check: The order from the top is Chetan > Amit > Gita > Jay > Divya, so position 3 from the top is Gita.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Among 5 friends, Hari is heavier than Divya; Divya is heavier than Farid; Farid is heavier than Bina; Bina is heavier than Esha. Who is at position 2 from the top of this order?",
+   "answer": "Divya",
+   "rule": "The order from the top is Hari > Divya > Farid > Bina > Esha, so position 2 from the top is Divya. Hari stands at position 1, Farid stands at position 3, Bina stands at position 4, so only Divya holds the asked place. Check: The order from the top is Hari > Divya > Farid > Bina > Esha, so position 2 from the top is Divya.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Among 5 friends, Bina is richer than Amit; Amit is richer than Divya; Divya is richer than Esha; Esha is richer than Jay. Who is the richest?",
+   "answer": "Bina",
+   "rule": "The order from the top is Bina > Amit > Divya > Esha > Jay, so richest is Bina. Jay stands at position 5, Esha stands at position 4, Amit stands at position 2, so only Bina holds the asked place. Check: The order from the top is Bina > Amit > Divya > Esha > Jay, so richest is Bina.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "In a test, Hari scored more than Divya; Divya scored more than Gita; Gita scored more than Ira; Ira scored more than Chetan. Who scored the second highest?",
+   "answer": "Divya",
+   "rule": "The order from the top is Hari > Divya > Gita > Ira > Chetan, so second highest is Divya. Ira stands at position 4, Hari stands at position 1, Chetan stands at position 5, so only Divya holds the asked place. Check: The order from the top is Hari > Divya > Gita > Ira > Chetan, so second highest is Divya.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "In a test, Jay scored more than Hari; Hari scored more than Chetan; Chetan scored more than Divya; Divya scored more than Bina. Who scored the highest?",
+   "answer": "Jay",
+   "rule": "The order from the top is Jay > Hari > Chetan > Divya > Bina, so highest is Jay. Chetan stands at position 3, Divya stands at position 4, Hari stands at position 2, so only Jay holds the asked place. Check: The order from the top is Jay > Hari > Chetan > Divya > Bina, so highest is Jay.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "In a test, Farid scored more than Chetan; Chetan scored more than Ira; Ira scored more than Esha; Esha scored more than Amit. Who scored the least?",
+   "answer": "Amit",
+   "rule": "The order from the top is Farid > Chetan > Ira > Esha > Amit, so least is Amit. Chetan stands at position 2, Farid stands at position 1, Ira stands at position 3, so only Amit holds the asked place. Check: The order from the top is Farid > Chetan > Ira > Esha > Amit, so least is Amit.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "In a test, Ira scored more than Gita; Gita scored more than Amit; Amit scored more than Chetan; Chetan scored more than Hari. Who scored the least?",
+   "answer": "Hari",
+   "rule": "The order from the top is Ira > Gita > Amit > Chetan > Hari, so least is Hari. Ira stands at position 1, Amit stands at position 3, Chetan stands at position 4, so only Hari holds the asked place. Check: The order from the top is Ira > Gita > Amit > Chetan > Hari, so least is Hari.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "In a test, Esha scored more than Ira; Ira scored more than Divya; Divya scored more than Amit; Amit scored more than Chetan. Who scored the highest?",
+   "answer": "Esha",
+   "rule": "The order from the top is Esha > Ira > Divya > Amit > Chetan, so highest is Esha. Amit stands at position 4, Ira stands at position 2, Divya stands at position 3, so only Esha holds the asked place. Check: The order from the top is Esha > Ira > Divya > Amit > Chetan, so highest is Esha.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "In a test, Bina scored more than Amit; Amit scored more than Ira; Ira scored more than Gita; Gita scored more than Farid. Who scored the highest?",
+   "answer": "Bina",
+   "rule": "The order from the top is Bina > Amit > Ira > Gita > Farid, so highest is Bina. Ira stands at position 3, Amit stands at position 2, Gita stands at position 4, so only Bina holds the asked place. Check: The order from the top is Bina > Amit > Ira > Gita > Farid, so highest is Bina.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "In a test, Hari scored more than Divya; Divya scored more than Farid; Farid scored more than Esha; Esha scored more than Ira. Who scored the second highest?",
+   "answer": "Divya",
+   "rule": "The order from the top is Hari > Divya > Farid > Esha > Ira, so second highest is Divya. Hari stands at position 1, Farid stands at position 3, Esha stands at position 4, so only Divya holds the asked place. Check: The order from the top is Hari > Divya > Farid > Esha > Ira, so second highest is Divya.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "In a test, Divya scored more than Esha; Esha scored more than Jay; Jay scored more than Gita; Gita scored more than Ira. Who scored the second highest?",
+   "answer": "Esha",
+   "rule": "The order from the top is Divya > Esha > Jay > Gita > Ira, so second highest is Esha. Jay stands at position 3, Divya stands at position 1, Ira stands at position 5, so only Esha holds the asked place. Check: The order from the top is Divya > Esha > Jay > Gita > Ira, so second highest is Esha.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "A person is 7th from the left end and 12th from the right end of a row. What is the minimum number of persons in the row?",
+   "answer": "18",
+   "rule": "The least number of persons is 7 + 12 − 1 = 18, since the person is counted in both ranks. a row of 19 would make the two counts add to 20, a row of 17 would make the two counts add to 18, a row of 20 would make the two counts add to 21, not 19, where the two counts are 7 and 12. Check: The least number of persons is 7 + 12 − 1 = 18, since the person is counted in both ranks.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "A person is 5th from the left end and 9th from the right end of a row. What is the minimum number of persons in the row?",
+   "answer": "13",
+   "rule": "The least number of persons is 5 + 9 − 1 = 13, since the person is counted in both ranks. a row of 14 would make the two counts add to 15, a row of 12 would make the two counts add to 13, a row of 15 would make the two counts add to 16, not 14, where the two counts are 5 and 9. Check: The least number of persons is 5 + 9 − 1 = 13, since the person is counted in both ranks.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "A person is 10th from the left end and 14th from the right end of a row. What is the minimum number of persons in the row?",
+   "answer": "23",
+   "rule": "The least number of persons is 10 + 14 − 1 = 23, since the person is counted in both ranks. a row of 24 would make the two counts add to 25, a row of 22 would make the two counts add to 23, a row of 25 would make the two counts add to 26, not 24, where the two counts are 10 and 14. Check: The least number of persons is 10 + 14 − 1 = 23, since the person is counted in both ranks.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "A person is 8th from the left end and 11th from the right end of a row. What is the minimum number of persons in the row?",
+   "answer": "18",
+   "rule": "The least number of persons is 8 + 11 − 1 = 18, since the person is counted in both ranks. a row of 19 would make the two counts add to 20, a row of 17 would make the two counts add to 18, a row of 20 would make the two counts add to 21, not 19, where the two counts are 8 and 11. Check: The least number of persons is 8 + 11 − 1 = 18, since the person is counted in both ranks.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "A person is 6th from the left end and 15th from the right end of a row. What is the minimum number of persons in the row?",
+   "answer": "20",
+   "rule": "The least number of persons is 6 + 15 − 1 = 20, since the person is counted in both ranks. a row of 21 would make the two counts add to 22, a row of 19 would make the two counts add to 20, a row of 22 would make the two counts add to 23, not 21, where the two counts are 6 and 15. Check: The least number of persons is 6 + 15 − 1 = 20, since the person is counted in both ranks.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Sunil is 8th from the left in a line of 30 persons. What is his position from the right end?",
+   "answer": "23rd",
+   "rule": "From the right his position is 30 − 8 + 1 = 23, because 7 persons stand to his left in a line of 30. 24th from the right would make the line 31 long, 22nd from the right would make the line 29 long, 25th from the right would make the line 32 long, not 30. Check: From the right his position is 30 − 8 + 1 = 23, because 7 persons stand to his left in a line of 30.",
+   "source": {
+    "title": "the position formula this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 22,
+   "before": "option texts were bare numbers with an English copy",
+   "after": "the count carries জন",
+   "why": "LANG.option_0_untranslated"
+  },
+  {
+   "q": 52,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 53,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 54,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 55,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 56,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 57,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 58,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 59,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 60,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 61,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 62,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 63,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 64,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 65,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 66,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 67,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 68,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 69,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 70,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 71,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 72,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  },
+  {
+   "q": 73,
+   "before": "option and stem names were left in Latin script",
+   "after": "names transliterated for the Assamese side",
+   "why": "LANG.option_0_untranslated on every chain row"
+  }
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 23,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Arithmetic rows, so every verdict is by rule and none needs a page."
+}

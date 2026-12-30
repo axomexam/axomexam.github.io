@@ -1,0 +1,47 @@
+{
+ "batch": 1347,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/verbal-reasoning/order-ranking/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 41,
+ "rows_below_35_after": 0,
+ "method": "Every row is worked from its own numbers with the formula it needs: total − rank + 1, the two ranks − 1, the gap between two left positions − 1, the middle of an odd row, the interchange rule, the least number for a person seen from both ends, and the order built from the chain of comparisons. The wrong-choice sentence states the class size, position or gap each rejected number would require.",
+ "key_check": "All eighty keys were recomputed from the row numbers and hold; the chain rows were rebuilt from their four comparisons and the asked place was read off the order (52-73 all hold). No key was changed.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 22,
+  "detail": "Row 22 had bare numbers as Assamese option text and now carries জন. Every chain row (52-73) had its person names left in Latin script on the Assamese side; names are transliterated in stem and options. All 80 explanations rebuilt."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 61,
+  "en_median": 79,
+  "as_min": 52,
+  "as_median": 61
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
+}
