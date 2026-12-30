@@ -1,0 +1,43 @@
+{
+ "batch": 1342,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/statement-course-of-action/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each explanation gives the remedy that meets the cause and the reason the other three fail: too small for the problem, beyond the authority, or a punishment of the victim.",
+ "key_check": "All eighty keys hold. The closing, banning, demolishing and killing remedies are keyed not suitable (7, 23, 53, 75), the remedies that add supply but need a second step are keyed suitable but not sufficient (5, 47), and every other row is a remedy that meets its cause. No stem, key or option needed a repair; option orders were rebalanced from a run of 20 to a run of 1.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "No defect found in the data; the only change beyond explanations was the option rebalance."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 112,
+  "en_median": 173,
+  "as_min": 88,
+  "as_median": 128
+ }
+}
