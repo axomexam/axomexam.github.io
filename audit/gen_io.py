@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/io1-1375.py',)
+FILES = ('audit/io1-1375.py', 'audit/io2-1375.py')
 P = 'data/exams/dhs-dme-technical/general-knowledge/world-gk/international-organizations/question-001.json'
 
 
