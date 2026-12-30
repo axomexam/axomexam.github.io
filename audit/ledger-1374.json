@@ -1,0 +1,79 @@
+{
+ "batch": 1374,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/static-gk/awards-honours/question-001.json"
+ ],
+ "rows": 181,
+ "rows_below_35_before": 112,
+ "rows_below_35_after": 0,
+ "method": "Every key checked against the awarding body and citation the row names: the Nobel statutes and citations 1901-2024, the Indian honours warrant (Bharat Ratna, Padma order, gallantry and bravery awards), the literary, film, music, environment, science and peace prizes, and the state and foreign orders. 0 wrong keys.",
+ "key_check": "181 rows, 0 wrong keys, 0 rows left unread.",
+ "fixes": {
+  "stems": 2,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "option_cells_translated": 0,
+  "detail": "Row 59 now asks for the first Indian citizen to win the Booker, since Rushdie won as a British citizen in 1981; row 158 named the award as the Polar Music Prize, which printed the answer, and now reads the Polar Prize. All 181 explanations rebuilt from their own row."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "all 181 rows used one which-is-why template; all rebuilt."
+  },
+  {
+   "q": "stem leaks answer",
+   "rows": [
+    158
+   ],
+   "note": "crosscheck A."
+  },
+  {
+   "q": "arguable key",
+   "rows": [
+    59
+   ],
+   "note": "citizenship of the first Booker winner."
+  }
+ ],
+ "verified": {
+  "rows": 181,
+  "page_confirmed": 0,
+  "row_only": 181,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 181 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A46 B45 C45 D45, longest run 3",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS 181/181",
+  "digits945": "PASS",
+  "scan_quality": "PASS 181 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "rows": "1-72",
+   "commit": "1a61be8051"
+  },
+  {
+   "stage": 2,
+   "rows": "73-108",
+   "commit": "026dfc1c8a"
+  },
+  {
+   "stage": 3,
+   "rows": "109-181",
+   "commit": "this"
+  }
+ ],
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 181,
+  "generic_clauses_left": 0
+ }
+}
