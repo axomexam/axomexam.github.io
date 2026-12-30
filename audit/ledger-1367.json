@@ -1,0 +1,67 @@
+{
+ "batch": 1367,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/mathematical-operations/question-001.json"
+ ],
+ "rows": 93,
+ "rows_below_35_before": 93,
+ "rows_below_35_after": 0,
+ "method": "Every row recomputed in exact fractions. 51 sign-substitution rows: the printed signs are replaced by their new meanings and the line is then worked with the usual precedence — 8×4−2÷6 with × meaning plus and ÷ meaning minus is 8+4÷2−6 = 4, the stored key. 2 pattern rows: the rule that satisfies both printed examples (difference; product plus 2). 40 hash rows: the printed formula with a and b put in. 0 wrong keys.",
+ "key_check": "93 rows, 0 wrong keys, 0 rows left unread.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Keys stood. 93/93 explanations repeated the answer or ran one short line, and 33 Assamese cells were the English text copied over; all 93 were rebuilt, each naming the trap that produces a wrong option (printed signs kept, left-to-right work, one sign left unchanged, last term dropped, or a different formula for the # rows)."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "all four EXPL codes cleared on all 93 rows."
+  },
+  {
+   "q": "precedence",
+   "rows": [
+    7,
+    14,
+    17,
+    27
+   ],
+   "note": "the substitution is applied first and the new signs then follow the usual precedence; reading the precedence off the printed signs would give a different value, so this was checked row by row against the stored key."
+  },
+  {
+   "q": "distractors",
+   "note": "where a wrong option matches no rule it is said so and the rule's own parts are listed; no mistake was invented."
+  }
+ ],
+ "verified": {
+  "rows": 93,
+  "page_confirmed": 0,
+  "row_only": 93,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 93 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A22 B23 C23 D25, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 93 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 97,
+  "en_median": 109,
+  "as_min": 66,
+  "as_median": 89
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 93,
+  "generic_clauses_left": 0
+ }
+}
