@@ -1,0 +1,1087 @@
+{
+ "batch": 1362,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/alphabet-series/question-001.json",
+ "date": "2026-12-30",
+ "count": 88,
+ "mode": "Every row was read as positions in the alphabet (A = 1) and the rule was fitted to the row's own terms: a constant jump, a jump that grows by a fixed amount, two alternating jumps, or a matching number series. Where more than one rule fitted, all of them were computed and had to agree on the next term; they did in all 88 rows. 0 wrong keys, 0 ambiguous rows. The one midway row is plain arithmetic: (5 + 11)/2 = 8 = H.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Which letter is midway between E and K in the alphabet?",
+   "answer": "H",
+   "rule": "E is 5 and K is 11, so the middle position is (5+11)/2 = 8, i.e. H",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Complete the series: A, D, G, J, M, ?",
+   "answer": "P",
+   "rule": "letter positions 1 4 7 10 13 with jumps +3, +3, +3, +3; the next term continues that rule and is P",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Complete the series: B, F, J, N, R, ?",
+   "answer": "V",
+   "rule": "letter positions 2 6 10 14 18 with jumps +4, +4, +4, +4; the next term continues that rule and is V",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Complete the series: C, H, M, R, W, ?",
+   "answer": "B",
+   "rule": "letter positions 3 8 13 18 23 with jumps +5, +5, +5, +5; the next term continues that rule and is B",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Complete the series: D, J, P, V, B, ?",
+   "answer": "H",
+   "rule": "letter positions 4 10 16 22 2 with jumps +6, +6, +6, +6; the next term continues that rule and is H",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Complete the series: A, F, K, P, U, ?",
+   "answer": "Z",
+   "rule": "letter positions 1 6 11 16 21 with jumps +5, +5, +5, +5; the next term continues that rule and is Z",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Complete the series: E, H, K, N, Q, ?",
+   "answer": "T",
+   "rule": "letter positions 5 8 11 14 17 with jumps +3, +3, +3, +3; the next term continues that rule and is T",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Complete the series: B, H, N, T, Z, ?",
+   "answer": "F",
+   "rule": "letter positions 2 8 14 20 26 with jumps +6, +6, +6, +6; the next term continues that rule and is F",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Complete the series: F, J, N, R, V, ?",
+   "answer": "Z",
+   "rule": "letter positions 6 10 14 18 22 with jumps +4, +4, +4, +4; the next term continues that rule and is Z",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Complete the series: A, H, O, V, C, ?",
+   "answer": "J",
+   "rule": "letter positions 1 8 15 22 3 with jumps +7, +7, +7, +7; the next term continues that rule and is J",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Complete the series: C, G, K, O, S, ?",
+   "answer": "W",
+   "rule": "letter positions 3 7 11 15 19 with jumps +4, +4, +4, +4; the next term continues that rule and is W",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Complete the series: G, L, Q, V, A, ?",
+   "answer": "F",
+   "rule": "letter positions 7 12 17 22 1 with jumps +5, +5, +5, +5; the next term continues that rule and is F",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Complete the series: D, G, J, M, P, ?",
+   "answer": "S",
+   "rule": "letter positions 4 7 10 13 16 with jumps +3, +3, +3, +3; the next term continues that rule and is S",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Complete the series: B, E, H, K, N, ?",
+   "answer": "Q",
+   "rule": "letter positions 2 5 8 11 14 with jumps +3, +3, +3, +3; the next term continues that rule and is Q",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Complete the series: C, F, I, L, O, ?",
+   "answer": "R",
+   "rule": "letter positions 3 6 9 12 15 with jumps +3, +3, +3, +3; the next term continues that rule and is R",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Complete the series: F, I, L, O, R, ?",
+   "answer": "U",
+   "rule": "letter positions 6 9 12 15 18 with jumps +3, +3, +3, +3; the next term continues that rule and is U",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Complete the series: G, J, M, P, S, ?",
+   "answer": "V",
+   "rule": "letter positions 7 10 13 16 19 with jumps +3, +3, +3, +3; the next term continues that rule and is V",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Complete the series: H, K, N, Q, T, ?",
+   "answer": "W",
+   "rule": "letter positions 8 11 14 17 20 with jumps +3, +3, +3, +3; the next term continues that rule and is W",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Complete the series: A, E, I, M, Q, ?",
+   "answer": "U",
+   "rule": "letter positions 1 5 9 13 17 with jumps +4, +4, +4, +4; the next term continues that rule and is U",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Complete the series: D, H, L, P, T, ?",
+   "answer": "X",
+   "rule": "letter positions 4 8 12 16 20 with jumps +4, +4, +4, +4; the next term continues that rule and is X",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Complete the series: E, I, M, Q, U, ?",
+   "answer": "Y",
+   "rule": "letter positions 5 9 13 17 21 with jumps +4, +4, +4, +4; the next term continues that rule and is Y",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Complete the series: G, K, O, S, W, ?",
+   "answer": "A",
+   "rule": "letter positions 7 11 15 19 23 with jumps +4, +4, +4, +4; the next term continues that rule and is A",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Complete the series: H, L, P, T, X, ?",
+   "answer": "B",
+   "rule": "letter positions 8 12 16 20 24 with jumps +4, +4, +4, +4; the next term continues that rule and is B",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Complete the series: Z, X, V, T, R, ?",
+   "answer": "P",
+   "rule": "letter positions 26 24 22 20 18 with jumps -2, -2, -2, -2; the next term continues that rule and is P",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Complete the series: Y, W, U, S, Q, ?",
+   "answer": "O",
+   "rule": "letter positions 25 23 21 19 17 with jumps -2, -2, -2, -2; the next term continues that rule and is O",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Complete the series: X, V, T, R, P, ?",
+   "answer": "N",
+   "rule": "letter positions 24 22 20 18 16 with jumps -2, -2, -2, -2; the next term continues that rule and is N",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Complete the series: W, U, S, Q, O, ?",
+   "answer": "M",
+   "rule": "letter positions 23 21 19 17 15 with jumps -2, -2, -2, -2; the next term continues that rule and is M",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Complete the series: V, T, R, P, N, ?",
+   "answer": "L",
+   "rule": "letter positions 22 20 18 16 14 with jumps -2, -2, -2, -2; the next term continues that rule and is L",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Complete the series: U, S, Q, O, M, ?",
+   "answer": "K",
+   "rule": "letter positions 21 19 17 15 13 with jumps -2, -2, -2, -2; the next term continues that rule and is K",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Complete the series: T, R, P, N, L, ?",
+   "answer": "J",
+   "rule": "letter positions 20 18 16 14 12 with jumps -2, -2, -2, -2; the next term continues that rule and is J",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Complete the series: S, Q, O, M, K, ?",
+   "answer": "I",
+   "rule": "letter positions 19 17 15 13 11 with jumps -2, -2, -2, -2; the next term continues that rule and is I",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Complete the series: A, C, E, G, I, ?",
+   "answer": "K",
+   "rule": "letter positions 1 3 5 7 9 with jumps +2, +2, +2, +2; the next term continues that rule and is K",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Complete the series: B, D, F, H, J, ?",
+   "answer": "L",
+   "rule": "letter positions 2 4 6 8 10 with jumps +2, +2, +2, +2; the next term continues that rule and is L",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Complete the series: C, E, G, I, K, ?",
+   "answer": "M",
+   "rule": "letter positions 3 5 7 9 11 with jumps +2, +2, +2, +2; the next term continues that rule and is M",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Complete the series: D, F, H, J, L, ?",
+   "answer": "N",
+   "rule": "letter positions 4 6 8 10 12 with jumps +2, +2, +2, +2; the next term continues that rule and is N",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Complete the series: E, G, I, K, M, ?",
+   "answer": "O",
+   "rule": "letter positions 5 7 9 11 13 with jumps +2, +2, +2, +2; the next term continues that rule and is O",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Complete the series: F, H, J, L, N, ?",
+   "answer": "P",
+   "rule": "letter positions 6 8 10 12 14 with jumps +2, +2, +2, +2; the next term continues that rule and is P",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Complete the series: G, I, K, M, O, ?",
+   "answer": "Q",
+   "rule": "letter positions 7 9 11 13 15 with jumps +2, +2, +2, +2; the next term continues that rule and is Q",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Complete the series: H, J, L, N, P, ?",
+   "answer": "R",
+   "rule": "letter positions 8 10 12 14 16 with jumps +2, +2, +2, +2; the next term continues that rule and is R",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Complete the series: A, B, D, G, K, ?",
+   "answer": "P",
+   "rule": "letter positions 1 2 4 7 11 with jumps +1, +2, +3, +4; the next term continues that rule and is P",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Complete the series: B, C, E, H, L, ?",
+   "answer": "Q",
+   "rule": "letter positions 2 3 5 8 12 with jumps +1, +2, +3, +4; the next term continues that rule and is Q",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Complete the series: C, D, F, I, M, ?",
+   "answer": "R",
+   "rule": "letter positions 3 4 6 9 13 with jumps +1, +2, +3, +4; the next term continues that rule and is R",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Complete the series: D, E, G, J, N, ?",
+   "answer": "S",
+   "rule": "letter positions 4 5 7 10 14 with jumps +1, +2, +3, +4; the next term continues that rule and is S",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Complete the series: E, F, H, K, O, ?",
+   "answer": "T",
+   "rule": "letter positions 5 6 8 11 15 with jumps +1, +2, +3, +4; the next term continues that rule and is T",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Complete the series: F, G, I, L, P, ?",
+   "answer": "U",
+   "rule": "letter positions 6 7 9 12 16 with jumps +1, +2, +3, +4; the next term continues that rule and is U",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Complete the series: G, H, J, M, Q, ?",
+   "answer": "V",
+   "rule": "letter positions 7 8 10 13 17 with jumps +1, +2, +3, +4; the next term continues that rule and is V",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Complete the series: H, I, K, N, R, ?",
+   "answer": "W",
+   "rule": "letter positions 8 9 11 14 18 with jumps +1, +2, +3, +4; the next term continues that rule and is W",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Complete the series: A, D, C, F, E, ?",
+   "answer": "H",
+   "rule": "letter positions 1 4 3 6 5 with jumps +3, -1, +3, -1; the next term continues that rule and is H",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Complete the series: B, F, D, H, F, ?",
+   "answer": "J",
+   "rule": "letter positions 2 6 4 8 6 with jumps +4, -2, +4, -2; the next term continues that rule and is J",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Complete the series: A, F, D, I, G, ?",
+   "answer": "L",
+   "rule": "letter positions 1 6 4 9 7 with jumps +5, -2, +5, -2; the next term continues that rule and is L",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Complete the series: C, G, F, J, I, ?",
+   "answer": "M",
+   "rule": "letter positions 3 7 6 10 9 with jumps +4, -1, +4, -1; the next term continues that rule and is M",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Complete the series: B, G, D, I, F, ?",
+   "answer": "K",
+   "rule": "letter positions 2 7 4 9 6 with jumps +5, -3, +5, -3; the next term continues that rule and is K",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Complete the series: A, G, E, K, I, ?",
+   "answer": "O",
+   "rule": "letter positions 1 7 5 11 9 with jumps +6, -2, +6, -2; the next term continues that rule and is O",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Complete the series: D, G, F, I, H, ?",
+   "answer": "K",
+   "rule": "letter positions 4 7 6 9 8 with jumps +3, -1, +3, -1; the next term continues that rule and is K",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Complete the series: B, H, E, K, H, ?",
+   "answer": "N",
+   "rule": "letter positions 2 8 5 11 8 with jumps +6, -3, +6, -3; the next term continues that rule and is N",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Complete the series: A1, C3, E5, G7, ?",
+   "answer": "I9",
+   "rule": "letter positions 1 3 5 7 with jumps +2, +2, +2; the next term continues that rule and is I9; numbers 1 3 5 7 step by 2",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Complete the series: A2, C4, E6, G8, ?",
+   "answer": "I10",
+   "rule": "letter positions 1 3 5 7 with jumps +2, +2, +2; the next term continues that rule and is I10; numbers 2 4 6 8 step by 2",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Complete the series: B1, D3, F5, H7, ?",
+   "answer": "J9",
+   "rule": "letter positions 2 4 6 8 with jumps +2, +2, +2; the next term continues that rule and is J9; numbers 1 3 5 7 step by 2",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Complete the series: A5, D8, G11, J14, ?",
+   "answer": "M17",
+   "rule": "letter positions 1 4 7 10 with jumps +3, +3, +3; the next term continues that rule and is M17; numbers 5 8 11 14 step by 3",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Complete the series: B3, E6, H9, K12, ?",
+   "answer": "N15",
+   "rule": "letter positions 2 5 8 11 with jumps +3, +3, +3; the next term continues that rule and is N15; numbers 3 6 9 12 step by 3",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Complete the series: A10, F15, K20, P25, ?",
+   "answer": "U30",
+   "rule": "letter positions 1 6 11 16 with jumps +5, +5, +5; the next term continues that rule and is U30; numbers 10 15 20 25 step by 5",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Complete the series: C2, E4, G6, I8, ?",
+   "answer": "K10",
+   "rule": "letter positions 3 5 7 9 with jumps +2, +2, +2; the next term continues that rule and is K10; numbers 2 4 6 8 step by 2",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Complete the series: A4, E8, I12, M16, ?",
+   "answer": "Q20",
+   "rule": "letter positions 1 5 9 13 with jumps +4, +4, +4; the next term continues that rule and is Q20; numbers 4 8 12 16 step by 4",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Complete the series: B6, D8, F10, H12, ?",
+   "answer": "J14",
+   "rule": "letter positions 2 4 6 8 with jumps +2, +2, +2; the next term continues that rule and is J14; numbers 6 8 10 12 step by 2",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Complete the series: A7, H14, O21, V28, ?",
+   "answer": "C35",
+   "rule": "letter positions 1 8 15 22 with jumps +7, +7, +7; the next term continues that rule and is C35; numbers 7 14 21 28 step by 7",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Complete the series: D1, G4, J7, M10, ?",
+   "answer": "P13",
+   "rule": "letter positions 4 7 10 13 with jumps +3, +3, +3; the next term continues that rule and is P13; numbers 1 4 7 10 step by 3",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Complete the series: A3, G9, M15, S21, ?",
+   "answer": "Y27",
+   "rule": "letter positions 1 7 13 19 with jumps +6, +6, +6; the next term continues that rule and is Y27; numbers 3 9 15 21 step by 6",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Complete the series: A, F, K, P, ?",
+   "answer": "U",
+   "rule": "letter positions 1 6 11 16 with jumps +5, +5, +5; the next term continues that rule and is U",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Complete the series: B, G, L, Q, ?",
+   "answer": "V",
+   "rule": "letter positions 2 7 12 17 with jumps +5, +5, +5; the next term continues that rule and is V",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Complete the series: C, H, M, R, ?",
+   "answer": "W",
+   "rule": "letter positions 3 8 13 18 with jumps +5, +5, +5; the next term continues that rule and is W",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Complete the series: D, I, N, S, ?",
+   "answer": "X",
+   "rule": "letter positions 4 9 14 19 with jumps +5, +5, +5; the next term continues that rule and is X",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Complete the series: E, J, O, T, ?",
+   "answer": "Y",
+   "rule": "letter positions 5 10 15 20 with jumps +5, +5, +5; the next term continues that rule and is Y",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Complete the series: F, K, P, U, ?",
+   "answer": "Z",
+   "rule": "letter positions 6 11 16 21 with jumps +5, +5, +5; the next term continues that rule and is Z",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Complete the series: G, L, Q, V, ?",
+   "answer": "A",
+   "rule": "letter positions 7 12 17 22 with jumps +5, +5, +5; the next term continues that rule and is A",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Complete the series: H, M, R, W, ?",
+   "answer": "B",
+   "rule": "letter positions 8 13 18 23 with jumps +5, +5, +5; the next term continues that rule and is B",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Complete the series: A, G, M, S, ?",
+   "answer": "Y",
+   "rule": "letter positions 1 7 13 19 with jumps +6, +6, +6; the next term continues that rule and is Y",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Complete the series: B, H, N, T, ?",
+   "answer": "Z",
+   "rule": "letter positions 2 8 14 20 with jumps +6, +6, +6; the next term continues that rule and is Z",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Complete the series: C, I, O, U, ?",
+   "answer": "A",
+   "rule": "letter positions 3 9 15 21 with jumps +6, +6, +6; the next term continues that rule and is A",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Complete the series: D, J, P, V, ?",
+   "answer": "B",
+   "rule": "letter positions 4 10 16 22 with jumps +6, +6, +6; the next term continues that rule and is B",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Complete the series: E, K, Q, W, ?",
+   "answer": "C",
+   "rule": "letter positions 5 11 17 23 with jumps +6, +6, +6; the next term continues that rule and is C",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "Complete the series: F, L, R, X, ?",
+   "answer": "D",
+   "rule": "letter positions 6 12 18 24 with jumps +6, +6, +6; the next term continues that rule and is D",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "Complete the series: J, M, P, S, V, ?",
+   "answer": "Y",
+   "rule": "letter positions 10 13 16 19 22 with jumps +3, +3, +3, +3; the next term continues that rule and is Y",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "Complete the series: K, O, S, W, A, ?",
+   "answer": "E",
+   "rule": "letter positions 11 15 19 23 1 with jumps +4, +4, +4, +4; the next term continues that rule and is E",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "Complete the series: I, N, S, X, C, ?",
+   "answer": "H",
+   "rule": "letter positions 9 14 19 24 3 with jumps +5, +5, +5, +5; the next term continues that rule and is H",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "Complete the series: L, N, P, R, T, ?",
+   "answer": "V",
+   "rule": "letter positions 12 14 16 18 20 with jumps +2, +2, +2, +2; the next term continues that rule and is V",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "Complete the series: H, N, T, Z, F, ?",
+   "answer": "L",
+   "rule": "letter positions 8 14 20 26 6 with jumps +6, +6, +6, +6; the next term continues that rule and is L",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 86,
+   "question": "Complete the series: M, P, S, V, Y, ?",
+   "answer": "B",
+   "rule": "letter positions 13 16 19 22 25 with jumps +3, +3, +3, +3; the next term continues that rule and is B",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 87,
+   "question": "Complete the series: N, P, R, T, V, ?",
+   "answer": "X",
+   "rule": "letter positions 14 16 18 20 22 with jumps +2, +2, +2, +2; the next term continues that rule and is X",
+   "source": {
+    "title": "letter positions in the alphabet, counted from A = 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "all 88 were a single sentence naming the step, 87 of them under 35 words. Rebuilt with the positions of every term, the jump list, the arithmetic that lands on the key (including the wrap past Z) and the jump each wrong option would need."
+  }
+ ],
+ "summary": {
+  "scanned": 88,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 88,
+  "unverified_owner": 0,
+  "corrected_rows": 0,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ },
+ "limitation": "A series can always be continued in more ways than one; the audit accepts the simplest rule that fits all the given terms and checks that every simpler rival rule agrees on the next term."
+}

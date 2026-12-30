@@ -1,0 +1,48 @@
+{
+ "batch": 1362,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/alphabet-series/question-001.json"
+ ],
+ "rows": 88,
+ "rows_below_35_before": 88,
+ "rows_below_35_after": 0,
+ "method": "Every row read as positions in the alphabet (A = 1), and the rule fitted to the row's own terms: constant jump, jump growing by a fixed amount, two alternating jumps, or a matching number series. Where more than one rule fitted, every one was computed and all had to agree on the next term — they did in all 88 rows. 0 wrong keys, 0 ambiguous. The midway row is plain arithmetic: (5 + 11)/2 = 8 = H.",
+ "key_check": "88 rows, 0 wrong keys, 0 rows where rival rules disagreed.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Keys stood. All 88 explanations were a single sentence (\"Each letter moves 3 steps forward: M + 3 = P\"), 87 of them under 35 words; rebuilt with the position of every term, the full jump list, the arithmetic that lands on the key (wrap past Z spelled out) and the jump each wrong option would need."
+ },
+ "findings": [],
+ "verified": {
+  "rows": 88,
+  "page_confirmed": 0,
+  "row_only": 88,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 88 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B22 C22 D23, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 88 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 80,
+  "en_median": 109,
+  "as_min": 65,
+  "as_median": 83
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ }
+}
