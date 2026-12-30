@@ -1,0 +1,53 @@
+{
+ "batch": 1363,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/pattern-completion/question-001.json"
+ ],
+ "rows": 90,
+ "rows_below_35_before": 45,
+ "rows_below_35_after": 0,
+ "method": "Every row is a 3x3 grid with one dashed cell, compared as canonical SVG so rotation, fill, shape and the number of circles all count. A rule was accepted only when it holds for every visible cell: one picture per column (63 rows) or one picture per row+column parity (27 rows). The missing cell was read off the accepted rule and exactly one option matched it — the stored key — in 90/90 rows.",
+ "key_check": "90 rows, 0 wrong keys, exactly one matching option per row.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Keys and figures stood. 45 rows already passed the audit; the other 45 had explanations under the word floor, and none of the 90 described the wrong options. All 90 rebuilt from the grid: the picture each column or parity class carries, what the missing cell must hold, and which column or class each wrong option comes from."
+ },
+ "findings": [
+  {
+   "q": "tools",
+   "note": "audit/figlib.py added: canonical cell content for a 3x3 figure, ignoring the inherited stroke of the wrapper but keeping every rotation."
+  }
+ ],
+ "verified": {
+  "rows": 90,
+  "page_confirmed": 0,
+  "row_only": 90,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 90 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A22 B23 C23 D22, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 90 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 150,
+  "en_median": 151,
+  "as_min": 107,
+  "as_median": 127
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 90,
+  "generic_clauses_left": 0
+ }
+}
