@@ -1,0 +1,69 @@
+{
+ "batch": 1371,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/height-distance/question-001.json"
+ ],
+ "rows": 94,
+ "rows_below_35_before": 94,
+ "rows_below_35_after": 0,
+ "method": "Every row recomputed as a right triangle: height = d tan θ, shadow = h cot θ, ladder = L sin θ, the two-position row h = x ÷ (cot α − cot β), two towers (H − h) cot θ, a broken tree H − dist ÷ cos θ, the horizontal distance h cot θ, and two objects on opposite sides h(cot α + cot β). 0 wrong keys.",
+ "key_check": "94 rows, 0 wrong keys after the four stem repairs; 0 rows left unread.",
+ "fixes": {
+  "stems": 4,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "option_cells_translated": 368,
+  "detail": "Four stems contradicted their own key and options and were repaired: rows 20, 50 and 73 printed 45°→60° while the key and every option fit 30°→45°, and row 84 printed a 40 m tower while the key 40√3 fits 30 m. No option, key or order was touched. All 94 explanations were rebuilt: each names the triangle, the ratio used, and the mistake behind each wrong option (sine for tangent, the cotangent added instead of subtracted, a length copied from the stem). 368 option cells carried the English unit m and now read মিটাৰ."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "all 94 rows failed; all four EXPL codes cleared."
+  },
+  {
+   "q": "wrong stems",
+   "rows": [
+    20,
+    50,
+    73,
+    84
+   ],
+   "note": "stem contradicted its own key."
+  },
+  {
+   "q": "answer printed in stem",
+   "rows": 23,
+   "note": "the answer of a 45° row is the given distance, so the option was a copy of the stem text; the given length is now written in metres, which keeps the number visible but stops the option from being a verbatim copy."
+  }
+ ],
+ "verified": {
+  "rows": 94,
+  "page_confirmed": 0,
+  "row_only": 94,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 94 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A24 B24 C23 D23, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 94 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 81,
+  "en_median": 91,
+  "as_min": 65,
+  "as_median": 72
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 94,
+  "generic_clauses_left": 0
+ }
+}
