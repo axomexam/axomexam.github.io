@@ -1,0 +1,53 @@
+{
+ "batch": 1361,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/sitting-arrangement/question-001.json"
+ ],
+ "rows": 88,
+ "rows_below_35_before": 88,
+ "rows_below_35_after": 0,
+ "method": "All 120 arrangements of A-E on five seats were generated and filtered by each row's own clues. \"Two places away from\" was read as a gap of two seats — with that reading every row solves and every key matches, while a gap of three leaves 29 rows with no arrangement at all. 88 rows, 0 wrong keys.",
+ "key_check": "88 rows solved, 0 mismatch, 1 arrangement per row after the pins below.",
+ "fixes": {
+  "stems": 14,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "14 rows were under-determined: 2 to 4 arrangements survived their clues and in 10 of them the question had more than one possible answer. One clue each, in the file's own vocabulary, was added to leave a single row: row 0 \"B sits at the extreme left.\"; row 6 \"A sits at the extreme right.\"; row 15 \"A sits at the extreme left.\"; row 31 \"C sits at the extreme left.\"; row 32 \"A sits at the extreme left.\"; row 38 \"A sits at the extreme left.\"; row 41 \"B sits immediately to the left of C.\"; row 42 \"C sits at the extreme right.\"; row 49 \"A sits at the extreme left.\"; row 57 \"B sits at the extreme left.\"; row 74 \"E sits at the extreme left.\"; row 75 \"B sits at the extreme left.\"; row 78 \"B sits at the extreme right.\"; row 85 \"A sits at the extreme left.\". No question, option or key changed. All 88 explanations were one-line statements of the arrangement; rebuilt with the row, the asked seat, the needed clue and where each wrong option sits."
+ },
+ "findings": [
+  {
+   "q": "stems",
+   "note": "10 rows had no single answer for their question and 4 more had no single arrangement; one added clue each fixed all 14 without touching options or keys."
+  }
+ ],
+ "verified": {
+  "rows": 88,
+  "page_confirmed": 0,
+  "row_only": 88,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 88 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B22 C23 D22, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 88 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 97,
+  "en_median": 99,
+  "as_min": 74,
+  "as_median": 77
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ }
+}
