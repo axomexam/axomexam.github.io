@@ -3,13 +3,13 @@
  "file": "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/statement-conclusions/question-001.json",
  "date": "2026-12-30",
  "count": 80,
- "mode": "Every syllogism was drawn on the Venn diagram of its two premises and only the conclusion that holds in every reading was accepted; the percentage rows were worked from their own figures. Nine keys were restatements of a premise or of a figure already in the stem, which rule A caught, and each of those rows now carries a conclusion that actually follows.",
+ "mode": "Every syllogism is drawn on the diagram of its two premises and only the conclusion that holds in every reading is accepted; the percentage rows are worked from their own figures. The wrong-choice sentence of each row names that row own three rejected options and the reason each of them fails; all eighty are written separately.",
  "confirmed": [
   {
    "q": 0,
    "question": "Statements: Some novels are books. No books are printed matter. Which of the following conclusions follows from the statements?",
    "answer": "Some novels are not printed matter",
-   "rule": "Statements: Some novels are books. No books are printed matter. Which of the following conclusions follows from the statements? Some novels are not printed matter. The novels that are books sit outside printed matter, because no book is printed matter. Some books are not novels, All books are novels and All books are printed matter are the other choices, and each of them goes beyond what the statements allow. Check: Statements: Some novels are books. No books are printed matter. Which of the following conclusions follows from the statements? Some novels are not printed matter. The novels that are books sit outside printed matter, because no book is printed matter.",
+   "rule": "Statements: Some novels are books. No books are printed matter. Which of the following conclusions follows from the statements? Some novels are not printed matter. The novels that are books sit outside printed matter, because no book is printed matter. \"Some books are not novels\" and \"All books are printed matter\" both contradict the second statement, and \"All books are novels\" reverses the first. Check: Statements: Some novels are books. No books are printed matter. Which of the following conclusions follows from the statements? Some novels are not printed matter. The novels that are books sit outside printed matter, because no book is printed matter.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -21,7 +21,7 @@
    "q": 1,
    "question": "Statements: All mangoes are fruits. No fruits are food. Which of the following conclusions follows from the statements?",
    "answer": "No mangoes are food",
-   "rule": "Statements: All mangoes are fruits. No fruits are food. Which of the following conclusions follows from the statements? No mangoes are food. No fruit is food, so the mangoes, which are all fruits, are none of them food. The other choices, Some mangoes are not fruits, All fruits are mangoes and Some mangoes are food, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All mangoes are fruits. No fruits are food. Which of the following conclusions follows from the statements? No mangoes are food. No fruit is food, so the mangoes, which are all fruits, are none of them food.",
+   "rule": "Statements: All mangoes are fruits. No fruits are food. Which of the following conclusions follows from the statements? No mangoes are food. No fruit is food, so the mangoes, which are all fruits, are none of them food. \"Some mangoes are not fruits\" and \"All fruits are mangoes\" reverse the first statement, and \"Some mangoes are food\" contradicts the second. Check: Statements: All mangoes are fruits. No fruits are food. Which of the following conclusions follows from the statements? No mangoes are food. No fruit is food, so the mangoes, which are all fruits, are none of them food.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -33,7 +33,7 @@
    "q": 2,
    "question": "Statement: A team won 12 of the 20 matches it played this season. Conclusions: I. The team won more matches than it lost. II. The team won all its matches.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A team won 12 of the 20 matches it played this season. Conclusions: I. The team won more matches than it lost. II. The team won all its matches. Only conclusion I follows. Twelve wins out of twenty leave eight losses, so the wins are the larger number. Neither conclusion follows, Only conclusion II follows and Both conclusions follow do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statement: A team won 12 of the 20 matches it played this season. Conclusions: I. The team won more matches than it lost. II. The team won all its matches. Only conclusion I follows. Twelve wins out of twenty leave eight losses, so the wins are the larger number.",
+   "rule": "Statement: A team won 12 of the 20 matches it played this season. Conclusions: I. The team won more matches than it lost. II. The team won all its matches. Only conclusion I follows. Twelve wins out of twenty leave eight losses, so the wins are the larger number. \"Only II\" would accept a clean sweep of all twenty matches, which the twelve wins deny; \"Both\" accepts it; \"Neither\" denies that twelve beats eight. Check: Statement: A team won 12 of the 20 matches it played this season. Conclusions: I. The team won more matches than it lost. II. The team won all its matches. Only conclusion I follows. Twelve wins out of twenty leave eight losses, so the wins are the larger number.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -45,7 +45,7 @@
    "q": 3,
    "question": "Statements: No buses are vehicles. No machines are vehicles. Conclusions: I. Some buses are not machines. II. Some vehicles are not machines.",
    "answer": "Only conclusion II follows",
-   "rule": "Statements: No buses are vehicles. No machines are vehicles. Conclusions: I. Some buses are not machines. II. Some vehicles are not machines. Only conclusion II follows. No bus is a vehicle, so every vehicle that exists is something other than a bus. Only conclusion I follows, Neither conclusion follows and Both conclusions follow are the other choices, and each of them goes beyond what the statements allow. Check: Statements: No buses are vehicles. No machines are vehicles. Conclusions: I. Some buses are not machines. II. Some vehicles are not machines. Only conclusion II follows. No bus is a vehicle, so every vehicle that exists is something other than a bus.",
+   "rule": "Statements: No buses are vehicles. No machines are vehicles. Conclusions: I. Some buses are not machines. II. Some vehicles are not machines. Only conclusion II follows. No bus is a vehicle, so every vehicle that exists is something other than a bus. \"Only I\" would say some bus is not a machine, which needs a bus to exist; \"Both\" accepts it; \"Neither\" denies that no vehicle is a machine. Check: Statements: No buses are vehicles. No machines are vehicles. Conclusions: I. Some buses are not machines. II. Some vehicles are not machines. Only conclusion II follows. No bus is a vehicle, so every vehicle that exists is something other than a bus.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -57,7 +57,7 @@
    "q": 4,
    "question": "Statement: A student scored 480 out of 600 marks. Which of the following conclusions follows from the statement?",
    "answer": "The student scored above three-fourths of the total.",
-   "rule": "Statement: A student scored 480 out of 600 marks. Which of the following conclusions follows from the statement? The student scored above three-fourths of the total.. Four hundred eighty of six hundred is eighty per cent, which is above seventy-five. The other choices, The student scored below half of the total., The student failed. and The student scored full marks., fail here because each of them reverses a statement or adds a link that was never given. Check: Statement: A student scored 480 out of 600 marks. Which of the following conclusions follows from the statement? The student scored above three-fourths of the total.. Four hundred eighty of six hundred is eighty per cent, which is above seventy-five.",
+   "rule": "Statement: A student scored 480 out of 600 marks. Which of the following conclusions follows from the statement? The student scored above three-fourths of the total.. Four hundred eighty of six hundred is eighty per cent, which is above seventy-five. \"Below half\" misreads four hundred eighty of six hundred, \"failed\" adds a pass mark the statement never gives, and \"full marks\" contradicts the figure. Check: Statement: A student scored 480 out of 600 marks. Which of the following conclusions follows from the statement? The student scored above three-fourths of the total.. Four hundred eighty of six hundred is eighty per cent, which is above seventy-five.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -69,7 +69,7 @@
    "q": 5,
    "question": "Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some roses are flowers. II. No plants are roses.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some roses are flowers. II. No plants are roses. Only conclusion I follows. Some roses are flowers, and a restatement of a premise always holds. Only conclusion II follows, Neither conclusion follows and Both conclusions follow do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some roses are flowers. II. No plants are roses. Only conclusion I follows. Some roses are flowers, and a restatement of a premise always holds.",
+   "rule": "Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some roses are flowers. II. No plants are roses. Only conclusion I follows. Some roses are flowers, and a restatement of a premise always holds. \"Only II\" would deny that plants are roses although some roses are flowers and all flowers are plants; \"Both\" accepts that denial; \"Neither\" denies the stated premise. Check: Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some roses are flowers. II. No plants are roses. Only conclusion I follows. Some roses are flowers, and a restatement of a premise always holds.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -81,7 +81,7 @@
    "q": 6,
    "question": "Statement: A report says that of 500 accidents studied, 300 happened at night. Conclusions: I. Most of the studied accidents happened at night. II. No accident happens during the day.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A report says that of 500 accidents studied, 300 happened at night. Conclusions: I. Most of the studied accidents happened at night. II. No accident happens during the day. Only conclusion I follows. Three hundred of five hundred is sixty per cent, so most of the studied accidents fell at night. Both conclusions follow, Neither conclusion follows and Only conclusion II follows are the other choices, and each of them goes beyond what the statements allow. Check: Statement: A report says that of 500 accidents studied, 300 happened at night. Conclusions: I. Most of the studied accidents happened at night. II. No accident happens during the day. Only conclusion I follows. Three hundred of five hundred is sixty per cent, so most of the studied accidents fell at night.",
+   "rule": "Statement: A report says that of 500 accidents studied, 300 happened at night. Conclusions: I. Most of the studied accidents happened at night. II. No accident happens during the day. Only conclusion I follows. Three hundred of five hundred is sixty per cent, so most of the studied accidents fell at night. \"Only II\" would claim every studied accident was at night, though two hundred were not; \"Both\" accepts that claim; \"Neither\" denies that three hundred of five hundred is most. Check: Statement: A report says that of 500 accidents studied, 300 happened at night. Conclusions: I. Most of the studied accidents happened at night. II. No accident happens during the day. Only conclusion I follows. Three hundred of five hundred is sixty per cent, so most of the studied accidents fell at night.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -93,7 +93,7 @@
    "q": 7,
    "question": "Statements: All mangoes are fruits. Some food are not fruits. Which of the following conclusions follows from the statements?",
    "answer": "Some fruits are mangoes",
-   "rule": "Statements: All mangoes are fruits. Some food are not fruits. Which of the following conclusions follows from the statements? Some fruits are mangoes. The food that is not fruit cannot be mango, because every mango is a fruit. The other choices, No food are fruits, Some mangoes are not food and Some food are mangoes, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All mangoes are fruits. Some food are not fruits. Which of the following conclusions follows from the statements? Some fruits are mangoes. The food that is not fruit cannot be mango, because every mango is a fruit.",
+   "rule": "Statements: All mangoes are fruits. Some food are not fruits. Which of the following conclusions follows from the statements? Some fruits are mangoes. The food that is not fruit cannot be mango, because every mango is a fruit. \"No food are fruits\" contradicts the second statement, \"some mangoes are not food\" goes beyond it, and \"some food are mangoes\" does not follow from either. Check: Statements: All mangoes are fruits. Some food are not fruits. Which of the following conclusions follows from the statements? Some fruits are mangoes. The food that is not fruit cannot be mango, because every mango is a fruit.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -105,7 +105,7 @@
    "q": 8,
    "question": "Statement: A metro line carries 2 lakh passengers on weekdays and 1 lakh on Sundays. Which of the following conclusions follows from the statement?",
    "answer": "The line carries more passengers on weekdays than on Sundays.",
-   "rule": "Statement: A metro line carries 2 lakh passengers on weekdays and 1 lakh on Sundays. Which of the following conclusions follows from the statement? The line carries more passengers on weekdays than on Sundays.. Two lakh on a weekday against one lakh on Sunday is the plain reading of the two figures. The line carries the same number every day., The line carries no passengers on Sundays. and The line carries more passengers on Sundays. do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statement: A metro line carries 2 lakh passengers on weekdays and 1 lakh on Sundays. Which of the following conclusions follows from the statement? The line carries more passengers on weekdays than on Sundays.. Two lakh on a weekday against one lakh on Sunday is the plain reading of the two figures.",
+   "rule": "Statement: A metro line carries 2 lakh passengers on weekdays and 1 lakh on Sundays. Which of the following conclusions follows from the statement? The line carries more passengers on weekdays than on Sundays.. Two lakh on a weekday against one lakh on Sunday is the plain reading of the two figures. \"The same number every day\" contradicts both figures, \"no passengers on Sunday\" contradicts one lakh, and \"more on Sunday\" reverses the numbers. Check: Statement: A metro line carries 2 lakh passengers on weekdays and 1 lakh on Sundays. Which of the following conclusions follows from the statement? The line carries more passengers on weekdays than on Sundays.. Two lakh on a weekday against one lakh on Sunday is the plain reading of the two figures.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -117,7 +117,7 @@
    "q": 9,
    "question": "Statements: All sparrows are birds. No birds are animals. Which of the following conclusions follows from the statements?",
    "answer": "Some birds are not animals",
-   "rule": "Statements: All sparrows are birds. No birds are animals. Which of the following conclusions follows from the statements? Some birds are not animals. No bird is an animal, so the birds that exist are all outside the animals. Some sparrows are not birds, Some birds are not sparrows and Some animals are sparrows are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All sparrows are birds. No birds are animals. Which of the following conclusions follows from the statements? Some birds are not animals. No bird is an animal, so the birds that exist are all outside the animals.",
+   "rule": "Statements: All sparrows are birds. No birds are animals. Which of the following conclusions follows from the statements? Some birds are not animals. No bird is an animal, so the birds that exist are all outside the animals. \"Some sparrows are not birds\" reverses the first statement, \"some birds are not sparrows\" is not given, and \"some animals are sparrows\" contradicts the second. Check: Statements: All sparrows are birds. No birds are animals. Which of the following conclusions follows from the statements? Some birds are not animals. No bird is an animal, so the birds that exist are all outside the animals.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -129,7 +129,7 @@
    "q": 10,
    "question": "Statements: All engineers are graduates. Some workers are not graduates. Conclusions: I. Some engineers are not graduates. II. No workers are engineers.",
    "answer": "Neither conclusion follows",
-   "rule": "Statements: All engineers are graduates. Some workers are not graduates. Conclusions: I. Some engineers are not graduates. II. No workers are engineers. Neither conclusion follows. Engineers are graduates and the workers who are not graduates are a separate set, so neither conclusion holds. The other choices, Only conclusion I follows, Only conclusion II follows and Both conclusions follow, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All engineers are graduates. Some workers are not graduates. Conclusions: I. Some engineers are not graduates. II. No workers are engineers. Neither conclusion follows. Engineers are graduates and the workers who are not graduates are a separate set, so neither conclusion holds.",
+   "rule": "Statements: All engineers are graduates. Some workers are not graduates. Conclusions: I. Some engineers are not graduates. II. No workers are engineers. Neither conclusion follows. Engineers are graduates and the workers who are not graduates are a separate set, so neither conclusion holds. \"Only I\" would deny that all engineers are graduates; \"Only II\" would make the workers who are not graduates into engineers; \"Both\" accepts both errors. Check: Statements: All engineers are graduates. Some workers are not graduates. Conclusions: I. Some engineers are not graduates. II. No workers are engineers. Neither conclusion follows. Engineers are graduates and the workers who are not graduates are a separate set, so neither conclusion holds.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -141,7 +141,7 @@
    "q": 11,
    "question": "Statements: No novels are books. No printed matter are books. Which of the following conclusions follows from the statements?",
    "answer": "No books are novels",
-   "rule": "Statements: No novels are books. No printed matter are books. Which of the following conclusions follows from the statements? No books are novels. No novel is a book, so no book is a novel. No novels are printed matter, Some novels are not printed matter and Some novels are books do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: No novels are books. No printed matter are books. Which of the following conclusions follows from the statements? No books are novels. No novel is a book, so no book is a novel.",
+   "rule": "Statements: No novels are books. No printed matter are books. Which of the following conclusions follows from the statements? No books are novels. No novel is a book, so no book is a novel. \"No novels are printed matter\" is not given, \"some novels are not printed matter\" needs a link never stated, and \"some novels are books\" contradicts the first. Check: Statements: No novels are books. No printed matter are books. Which of the following conclusions follows from the statements? No books are novels. No novel is a book, so no book is a novel.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -153,7 +153,7 @@
    "q": 12,
    "question": "Statements: Some doctors are graduates. No graduates are citizens. Conclusions: I. Some citizens are not graduates. II. Some graduates are not citizens.",
    "answer": "Both conclusions follow",
-   "rule": "Statements: Some doctors are graduates. No graduates are citizens. Conclusions: I. Some citizens are not graduates. II. Some graduates are not citizens. Both conclusions follow. No graduate is a citizen, so the citizens are non-graduates and the graduates are non-citizens. Only conclusion II follows, Only conclusion I follows and Neither conclusion follows are the other choices, and each of them goes beyond what the statements allow. Check: Statements: Some doctors are graduates. No graduates are citizens. Conclusions: I. Some citizens are not graduates. II. Some graduates are not citizens. Both conclusions follow. No graduate is a citizen, so the citizens are non-graduates and the graduates are non-citizens.",
+   "rule": "Statements: Some doctors are graduates. No graduates are citizens. Conclusions: I. Some citizens are not graduates. II. Some graduates are not citizens. Both conclusions follow. No graduate is a citizen, so the citizens are non-graduates and the graduates are non-citizens. \"Only II\" would drop the citizens, \"Only I\" would drop the graduates, and \"Neither\" denies both halves of one negative statement. Check: Statements: Some doctors are graduates. No graduates are citizens. Conclusions: I. Some citizens are not graduates. II. Some graduates are not citizens. Both conclusions follow. No graduate is a citizen, so the citizens are non-graduates and the graduates are non-citizens.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -165,7 +165,7 @@
    "q": 13,
    "question": "Statements: All buses are vehicles. All vehicles are machines. Which of the following conclusions follows from the statements?",
    "answer": "Some buses are vehicles",
-   "rule": "Statements: All buses are vehicles. All vehicles are machines. Which of the following conclusions follows from the statements? Some buses are vehicles. All buses are vehicles, so some buses are vehicles. The other choices, All vehicles are buses, All machines are vehicles and No vehicles are machines, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All buses are vehicles. All vehicles are machines. Which of the following conclusions follows from the statements? Some buses are vehicles. All buses are vehicles, so some buses are vehicles.",
+   "rule": "Statements: All buses are vehicles. All vehicles are machines. Which of the following conclusions follows from the statements? Some buses are vehicles. All buses are vehicles, so some buses are vehicles. \"All vehicles are buses\" reverses the first, \"all machines are vehicles\" reverses the second, and \"no vehicles are machines\" contradicts it. Check: Statements: All buses are vehicles. All vehicles are machines. Which of the following conclusions follows from the statements? Some buses are vehicles. All buses are vehicles, so some buses are vehicles.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -177,7 +177,7 @@
    "q": 14,
    "question": "Statements: No doctors are graduates. All citizens are graduates. Which of the following conclusions follows from the statements?",
    "answer": "Some citizens are not doctors",
-   "rule": "Statements: No doctors are graduates. All citizens are graduates. Which of the following conclusions follows from the statements? Some citizens are not doctors. Citizens are graduates and no graduate is a doctor, so the citizens are not doctors. Some doctors are graduates, Some citizens are not graduates and All graduates are doctors do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: No doctors are graduates. All citizens are graduates. Which of the following conclusions follows from the statements? Some citizens are not doctors. Citizens are graduates and no graduate is a doctor, so the citizens are not doctors.",
+   "rule": "Statements: No doctors are graduates. All citizens are graduates. Which of the following conclusions follows from the statements? Some citizens are not doctors. Citizens are graduates and no graduate is a doctor, so the citizens are not doctors. \"Some doctors are graduates\" contradicts the first statement, \"some citizens are not graduates\" contradicts the second, and \"all graduates are doctors\" reverses it. Check: Statements: No doctors are graduates. All citizens are graduates. Which of the following conclusions follows from the statements? Some citizens are not doctors. Citizens are graduates and no graduate is a doctor, so the citizens are not doctors.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -189,7 +189,7 @@
    "q": 15,
    "question": "Statements: All engineers are graduates. No graduates are workers. Conclusions: I. Some engineers are not workers. II. All graduates are engineers.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: All engineers are graduates. No graduates are workers. Conclusions: I. Some engineers are not workers. II. All graduates are engineers. Only conclusion I follows. Engineers are graduates and no graduate is a worker, so the engineers are not workers. Only conclusion II follows, Both conclusions follow and Neither conclusion follows are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All engineers are graduates. No graduates are workers. Conclusions: I. Some engineers are not workers. II. All graduates are engineers. Only conclusion I follows. Engineers are graduates and no graduate is a worker, so the engineers are not workers.",
+   "rule": "Statements: All engineers are graduates. No graduates are workers. Conclusions: I. Some engineers are not workers. II. All graduates are engineers. Only conclusion I follows. Engineers are graduates and no graduate is a worker, so the engineers are not workers. \"Only II\" would turn the graduates into engineers, which the first statement forbids; \"Both\" accepts it; \"Neither\" denies that the engineers are not workers. Check: Statements: All engineers are graduates. No graduates are workers. Conclusions: I. Some engineers are not workers. II. All graduates are engineers. Only conclusion I follows. Engineers are graduates and no graduate is a worker, so the engineers are not workers.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -201,7 +201,7 @@
    "q": 16,
    "question": "Statements: No novels are books. Some books are printed matter. Which of the following conclusions follows from the statements?",
    "answer": "Some novels are not books",
-   "rule": "Statements: No novels are books. Some books are printed matter. Which of the following conclusions follows from the statements? Some novels are not books. No novel is a book, so a novel is never a book. The other choices, No printed matter are books, No books are printed matter and All printed matter are novels, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: No novels are books. Some books are printed matter. Which of the following conclusions follows from the statements? Some novels are not books. No novel is a book, so a novel is never a book.",
+   "rule": "Statements: No novels are books. Some books are printed matter. Which of the following conclusions follows from the statements? Some novels are not books. No novel is a book, so a novel is never a book. \"No printed matter are books\" contradicts the second, \"no books are printed matter\" is not given, and \"all printed matter are novels\" reverses both. Check: Statements: No novels are books. Some books are printed matter. Which of the following conclusions follows from the statements? Some novels are not books. No novel is a book, so a novel is never a book.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -213,7 +213,7 @@
    "q": 17,
    "question": "Statements: All novels are books. Some printed matter are books. Conclusions: I. Some novels are books. II. Some novels are printed matter.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: All novels are books. Some printed matter are books. Conclusions: I. Some novels are books. II. Some novels are printed matter. Only conclusion I follows. All novels are books, but the printed matter that is a book need not be a novel. Both conclusions follow, Only conclusion II follows and Neither conclusion follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: All novels are books. Some printed matter are books. Conclusions: I. Some novels are books. II. Some novels are printed matter. Only conclusion I follows. All novels are books, but the printed matter that is a book need not be a novel.",
+   "rule": "Statements: All novels are books. Some printed matter are books. Conclusions: I. Some novels are books. II. Some novels are printed matter. Only conclusion I follows. All novels are books, but the printed matter that is a book need not be a novel. \"Only II\" would make the printed matter into novels, which the statements never link; \"Both\" accepts it; \"Neither\" denies the stated premise. Check: Statements: All novels are books. Some printed matter are books. Conclusions: I. Some novels are books. II. Some novels are printed matter. Only conclusion I follows. All novels are books, but the printed matter that is a book need not be a novel.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -225,7 +225,7 @@
    "q": 18,
    "question": "Statements: All poets are writers. No writers are artists. Which of the following conclusions follows from the statements?",
    "answer": "Some writers are not artists",
-   "rule": "Statements: All poets are writers. No writers are artists. Which of the following conclusions follows from the statements? Some writers are not artists. No writer is an artist, so the writers are all outside the artists. Some artists are poets, Some poets are artists and Some poets are not writers are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All poets are writers. No writers are artists. Which of the following conclusions follows from the statements? Some writers are not artists. No writer is an artist, so the writers are all outside the artists.",
+   "rule": "Statements: All poets are writers. No writers are artists. Which of the following conclusions follows from the statements? Some writers are not artists. No writer is an artist, so the writers are all outside the artists. \"Some artists are poets\" and \"some poets are artists\" contradict that no writer is an artist, and \"some poets are not writers\" reverses the first. Check: Statements: All poets are writers. No writers are artists. Which of the following conclusions follows from the statements? Some writers are not artists. No writer is an artist, so the writers are all outside the artists.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -237,7 +237,7 @@
    "q": 19,
    "question": "Statement: A bank's branch handled 1,200 customers on a day, double the usual number. Conclusions: I. The branch was busier than usual that day. II. The branch handled fewer customers than usual.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A bank's branch handled 1,200 customers on a day, double the usual number. Conclusions: I. The branch was busier than usual that day. II. The branch handled fewer customers than usual. Only conclusion I follows. Twelve hundred against a usual figure of six hundred is a doubled day. The other choices, Neither conclusion follows, Only conclusion II follows and Both conclusions follow, fail here because each of them reverses a statement or adds a link that was never given. Check: Statement: A bank's branch handled 1,200 customers on a day, double the usual number. Conclusions: I. The branch was busier than usual that day. II. The branch handled fewer customers than usual. Only conclusion I follows. Twelve hundred against a usual figure of six hundred is a doubled day.",
+   "rule": "Statement: A bank's branch handled 1,200 customers on a day, double the usual number. Conclusions: I. The branch was busier than usual that day. II. The branch handled fewer customers than usual. Only conclusion I follows. Twelve hundred against a usual figure of six hundred is a doubled day. \"Only II\" would call twelve hundred the usual figure, though the statement doubles it; \"Both\" accepts that; \"Neither\" denies the doubled day. Check: Statement: A bank's branch handled 1,200 customers on a day, double the usual number. Conclusions: I. The branch was busier than usual that day. II. The branch handled fewer customers than usual. Only conclusion I follows. Twelve hundred against a usual figure of six hundred is a doubled day.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -249,7 +249,7 @@
    "q": 20,
    "question": "Statements: All poets are writers. Some artists are not writers. Conclusions: I. All poets are writers. II. No poets are artists.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: All poets are writers. Some artists are not writers. Conclusions: I. All poets are writers. II. No poets are artists. Only conclusion I follows. All poets are writers holds, while the artists outside writing tell nothing about the poets. Neither conclusion follows, Only conclusion II follows and Both conclusions follow do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: All poets are writers. Some artists are not writers. Conclusions: I. All poets are writers. II. No poets are artists. Only conclusion I follows. All poets are writers holds, while the artists outside writing tell nothing about the poets.",
+   "rule": "Statements: All poets are writers. Some artists are not writers. Conclusions: I. All poets are writers. II. No poets are artists. Only conclusion I follows. All poets are writers holds, while the artists outside writing tell nothing about the poets. \"Only II\" would deny that poets are artists, although nothing says so; \"Both\" accepts it; \"Neither\" denies the premise that all poets are writers. Check: Statements: All poets are writers. Some artists are not writers. Conclusions: I. All poets are writers. II. No poets are artists. Only conclusion I follows. All poets are writers holds, while the artists outside writing tell nothing about the poets.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -261,7 +261,7 @@
    "q": 21,
    "question": "Statements: All doctors are graduates. No graduates are citizens. Conclusions: I. No graduates are citizens. II. All doctors are graduates.",
    "answer": "Both conclusions follow",
-   "rule": "Statements: All doctors are graduates. No graduates are citizens. Conclusions: I. No graduates are citizens. II. All doctors are graduates. Both conclusions follow. Both statements are premises, so each of them holds as a conclusion. Only conclusion II follows, Only conclusion I follows and Neither conclusion follows are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All doctors are graduates. No graduates are citizens. Conclusions: I. No graduates are citizens. II. All doctors are graduates. Both conclusions follow. Both statements are premises, so each of them holds as a conclusion.",
+   "rule": "Statements: All doctors are graduates. No graduates are citizens. Conclusions: I. No graduates are citizens. II. All doctors are graduates. Both conclusions follow. Both statements are premises, so each of them holds as a conclusion. \"Only I\" would drop the second premise, \"Only II\" would drop the first, and \"Neither\" denies two statements that are given. Check: Statements: All doctors are graduates. No graduates are citizens. Conclusions: I. No graduates are citizens. II. All doctors are graduates. Both conclusions follow. Both statements are premises, so each of them holds as a conclusion.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -273,7 +273,7 @@
    "q": 22,
    "question": "Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are machines. II. Some vehicles are not machines.",
    "answer": "Only conclusion II follows",
-   "rule": "Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are machines. II. Some vehicles are not machines. Only conclusion II follows. The buses are vehicles and no vehicle is a machine, so no bus is a machine. The other choices, Only conclusion I follows, Both conclusions follow and Neither conclusion follows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are machines. II. Some vehicles are not machines. Only conclusion II follows. The buses are vehicles and no vehicle is a machine, so no bus is a machine.",
+   "rule": "Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are machines. II. Some vehicles are not machines. Only conclusion II follows. The buses are vehicles and no vehicle is a machine, so no bus is a machine. \"Only I\" would put buses among the machines, which no statement allows; \"Both\" accepts it; \"Neither\" denies that no vehicle is a machine. Check: Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are machines. II. Some vehicles are not machines. Only conclusion II follows. The buses are vehicles and no vehicle is a machine, so no bus is a machine.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -285,7 +285,7 @@
    "q": 23,
    "question": "Statements: Some poets are writers. All artists are writers. Conclusions: I. Some artists are writers. II. No writers are poets.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: Some poets are writers. All artists are writers. Conclusions: I. Some artists are writers. II. No writers are poets. Only conclusion I follows. All artists are writers, so some artists are writers, while nothing follows about the poets. Neither conclusion follows, Both conclusions follow and Only conclusion II follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: Some poets are writers. All artists are writers. Conclusions: I. Some artists are writers. II. No writers are poets. Only conclusion I follows. All artists are writers, so some artists are writers, while nothing follows about the poets.",
+   "rule": "Statements: Some poets are writers. All artists are writers. Conclusions: I. Some artists are writers. II. No writers are poets. Only conclusion I follows. All artists are writers, so some artists are writers, while nothing follows about the poets. \"Only II\" would say no writer is a poet, which the first statement contradicts; \"Both\" accepts it; \"Neither\" denies that all artists are writers. Check: Statements: Some poets are writers. All artists are writers. Conclusions: I. Some artists are writers. II. No writers are poets. Only conclusion I follows. All artists are writers, so some artists are writers, while nothing follows about the poets.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -297,7 +297,7 @@
    "q": 24,
    "question": "Statement: A library issued 90 books in a day, of which 54 were fiction. Conclusions: I. Fiction formed the larger share of the books issued. II. No non-fiction book was issued.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A library issued 90 books in a day, of which 54 were fiction. Conclusions: I. Fiction formed the larger share of the books issued. II. No non-fiction book was issued. Only conclusion I follows. Fifty-four of ninety is sixty per cent, so fiction is the larger part. Only conclusion II follows, Neither conclusion follows and Both conclusions follow are the other choices, and each of them goes beyond what the statements allow. Check: Statement: A library issued 90 books in a day, of which 54 were fiction. Conclusions: I. Fiction formed the larger share of the books issued. II. No non-fiction book was issued. Only conclusion I follows. Fifty-four of ninety is sixty per cent, so fiction is the larger part.",
+   "rule": "Statement: A library issued 90 books in a day, of which 54 were fiction. Conclusions: I. Fiction formed the larger share of the books issued. II. No non-fiction book was issued. Only conclusion I follows. Fifty-four of ninety is sixty per cent, so fiction is the larger part. \"Only II\" would claim no fiction was issued, though fifty-four of ninety is fiction; \"Both\" accepts that; \"Neither\" denies that fifty-four is the larger share. Check: Statement: A library issued 90 books in a day, of which 54 were fiction. Conclusions: I. Fiction formed the larger share of the books issued. II. No non-fiction book was issued. Only conclusion I follows. Fifty-four of ninety is sixty per cent, so fiction is the larger part.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -309,7 +309,7 @@
    "q": 25,
    "question": "Statements: All mangoes are fruits. Some food are fruits. Conclusions: I. All mangoes are food. II. Some fruits are food.",
    "answer": "Only conclusion II follows",
-   "rule": "Statements: All mangoes are fruits. Some food are fruits. Conclusions: I. All mangoes are food. II. Some fruits are food. Only conclusion II follows. Some food are fruits, so some fruits are food, while the mangoes need not be that food. The other choices, Both conclusions follow, Only conclusion I follows and Neither conclusion follows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All mangoes are fruits. Some food are fruits. Conclusions: I. All mangoes are food. II. Some fruits are food. Only conclusion II follows. Some food are fruits, so some fruits are food, while the mangoes need not be that food.",
+   "rule": "Statements: All mangoes are fruits. Some food are fruits. Conclusions: I. All mangoes are food. II. Some fruits are food. Only conclusion II follows. Some food are fruits, so some fruits are food, while the mangoes need not be that food. \"Only I\" would make the mangoes food, which the second statement does not give; \"Both\" accepts it; \"Neither\" denies the premise that some food are fruits. Check: Statements: All mangoes are fruits. Some food are fruits. Conclusions: I. All mangoes are food. II. Some fruits are food. Only conclusion II follows. Some food are fruits, so some fruits are food, while the mangoes need not be that food.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -321,7 +321,7 @@
    "q": 26,
    "question": "Statements: Some doctors are graduates. All graduates are citizens. Conclusions: I. All doctors are graduates. II. No doctors are citizens.",
    "answer": "Neither conclusion follows",
-   "rule": "Statements: Some doctors are graduates. All graduates are citizens. Conclusions: I. All doctors are graduates. II. No doctors are citizens. Neither conclusion follows. Some doctors are graduates, so it does not follow that all are, and nothing follows about the citizens. Both conclusions follow, Only conclusion II follows and Only conclusion I follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: Some doctors are graduates. All graduates are citizens. Conclusions: I. All doctors are graduates. II. No doctors are citizens. Neither conclusion follows. Some doctors are graduates, so it does not follow that all are, and nothing follows about the citizens.",
+   "rule": "Statements: Some doctors are graduates. All graduates are citizens. Conclusions: I. All doctors are graduates. II. No doctors are citizens. Neither conclusion follows. Some doctors are graduates, so it does not follow that all are, and nothing follows about the citizens. \"Only I\" would make all doctors graduates from some; \"Only II\" would put doctors outside the citizens although all graduates are citizens; \"Both\" accepts both errors. Check: Statements: Some doctors are graduates. All graduates are citizens. Conclusions: I. All doctors are graduates. II. No doctors are citizens. Neither conclusion follows. Some doctors are graduates, so it does not follow that all are, and nothing follows about the citizens.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -333,7 +333,7 @@
    "q": 27,
    "question": "Statement: In a school of 400 pupils, 320 take the school bus. Conclusions: I. A majority of pupils use the school bus. II. Every pupil uses the school bus.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: In a school of 400 pupils, 320 take the school bus. Conclusions: I. A majority of pupils use the school bus. II. Every pupil uses the school bus. Only conclusion I follows. Three hundred twenty of four hundred is eighty per cent, a clear majority. Both conclusions follow, Only conclusion II follows and Neither conclusion follows are the other choices, and each of them goes beyond what the statements allow. Check: Statement: In a school of 400 pupils, 320 take the school bus. Conclusions: I. A majority of pupils use the school bus. II. Every pupil uses the school bus. Only conclusion I follows. Three hundred twenty of four hundred is eighty per cent, a clear majority.",
+   "rule": "Statement: In a school of 400 pupils, 320 take the school bus. Conclusions: I. A majority of pupils use the school bus. II. Every pupil uses the school bus. Only conclusion I follows. Three hundred twenty of four hundred is eighty per cent, a clear majority. \"Only II\" would say every pupil takes the bus, though eighty do not; \"Both\" accepts it; \"Neither\" denies that three hundred twenty of four hundred is a majority. Check: Statement: In a school of 400 pupils, 320 take the school bus. Conclusions: I. A majority of pupils use the school bus. II. Every pupil uses the school bus. Only conclusion I follows. Three hundred twenty of four hundred is eighty per cent, a clear majority.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -345,7 +345,7 @@
    "q": 28,
    "question": "Statements: All mangoes are fruits. No fruits are food. Conclusions: I. Some food are mangoes. II. No fruits are food.",
    "answer": "Only conclusion II follows",
-   "rule": "Statements: All mangoes are fruits. No fruits are food. Conclusions: I. Some food are mangoes. II. No fruits are food. Only conclusion II follows. No fruit is food and all mangoes are fruits, so no mango is food. The other choices, Only conclusion I follows, Neither conclusion follows and Both conclusions follow, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All mangoes are fruits. No fruits are food. Conclusions: I. Some food are mangoes. II. No fruits are food. Only conclusion II follows. No fruit is food and all mangoes are fruits, so no mango is food.",
+   "rule": "Statements: All mangoes are fruits. No fruits are food. Conclusions: I. Some food are mangoes. II. No fruits are food. Only conclusion II follows. No fruit is food and all mangoes are fruits, so no mango is food. \"Only I\" would make food into mangoes, which the second statement forbids; \"Both\" accepts it; \"Neither\" denies the premise that no fruit is food. Check: Statements: All mangoes are fruits. No fruits are food. Conclusions: I. Some food are mangoes. II. No fruits are food. Only conclusion II follows. No fruit is food and all mangoes are fruits, so no mango is food.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -357,7 +357,7 @@
    "q": 29,
    "question": "Statements: All poets are writers. Some writers are artists. Conclusions: I. All poets are writers. II. Some writers are artists.",
    "answer": "Both conclusions follow",
-   "rule": "Statements: All poets are writers. Some writers are artists. Conclusions: I. All poets are writers. II. Some writers are artists. Both conclusions follow. All poets are writers and some writers are artists, so both statements hold. Only conclusion II follows, Neither conclusion follows and Only conclusion I follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: All poets are writers. Some writers are artists. Conclusions: I. All poets are writers. II. Some writers are artists. Both conclusions follow. All poets are writers and some writers are artists, so both statements hold.",
+   "rule": "Statements: All poets are writers. Some writers are artists. Conclusions: I. All poets are writers. II. Some writers are artists. Both conclusions follow. All poets are writers and some writers are artists, so both statements hold. \"Only I\" would keep the poets but drop the artists among the writers; \"Only II\" would keep the artists but drop the poets; \"Neither\" would deny two statements that the row gives word for word. Check: Statements: All poets are writers. Some writers are artists. Conclusions: I. All poets are writers. II. Some writers are artists. Both conclusions follow. All poets are writers and some writers are artists, so both statements hold.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -369,7 +369,7 @@
    "q": 30,
    "question": "Statements: Some roses are flowers. All plants are flowers. Conclusions: I. Some plants are flowers. II. No plants are roses.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: Some roses are flowers. All plants are flowers. Conclusions: I. Some plants are flowers. II. No plants are roses. Only conclusion I follows. All plants are flowers gives some plants are flowers, while nothing says plants are not roses. Both conclusions follow, Neither conclusion follows and Only conclusion II follows are the other choices, and each of them goes beyond what the statements allow. Check: Statements: Some roses are flowers. All plants are flowers. Conclusions: I. Some plants are flowers. II. No plants are roses. Only conclusion I follows. All plants are flowers gives some plants are flowers, while nothing says plants are not roses.",
+   "rule": "Statements: Some roses are flowers. All plants are flowers. Conclusions: I. Some plants are flowers. II. No plants are roses. Only conclusion I follows. All plants are flowers gives some plants are flowers, while nothing says plants are not roses. \"Only II\" would say plants are not roses although all plants are flowers; \"Both\" accepts it; \"Neither\" denies that some plants are flowers. Check: Statements: Some roses are flowers. All plants are flowers. Conclusions: I. Some plants are flowers. II. No plants are roses. Only conclusion I follows. All plants are flowers gives some plants are flowers, while nothing says plants are not roses.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -381,7 +381,7 @@
    "q": 31,
    "question": "Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are vehicles. II. Some machines are not vehicles.",
    "answer": "Both conclusions follow",
-   "rule": "Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are vehicles. II. Some machines are not vehicles. Both conclusions follow. The buses are vehicles and no vehicle is a machine, so the machines are non-vehicles. The other choices, Only conclusion I follows, Only conclusion II follows and Neither conclusion follows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are vehicles. II. Some machines are not vehicles. Both conclusions follow. The buses are vehicles and no vehicle is a machine, so the machines are non-vehicles.",
+   "rule": "Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are vehicles. II. Some machines are not vehicles. Both conclusions follow. The buses are vehicles and no vehicle is a machine, so the machines are non-vehicles. \"Only I\" would drop the second half, \"Only II\" would drop the first, and \"Neither\" denies that no vehicle is a machine. Check: Statements: Some buses are vehicles. No vehicles are machines. Conclusions: I. Some buses are vehicles. II. Some machines are not vehicles. Both conclusions follow. The buses are vehicles and no vehicle is a machine, so the machines are non-vehicles.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -393,7 +393,7 @@
    "q": 32,
    "question": "Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some vehicles are not buses. II. All buses are machines.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some vehicles are not buses. II. All buses are machines. Only conclusion I follows. Some vehicles are machines and no bus is a vehicle, so those vehicles are not buses. Only conclusion II follows, Both conclusions follow and Neither conclusion follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some vehicles are not buses. II. All buses are machines. Only conclusion I follows. Some vehicles are machines and no bus is a vehicle, so those vehicles are not buses.",
+   "rule": "Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some vehicles are not buses. II. All buses are machines. Only conclusion I follows. Some vehicles are machines and no bus is a vehicle, so those vehicles are not buses. \"Only II\" would make the buses machines, which the second statement forbids; \"Both\" accepts it; \"Neither\" denies that no bus is a vehicle. Check: Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some vehicles are not buses. II. All buses are machines. Only conclusion I follows. Some vehicles are machines and no bus is a vehicle, so those vehicles are not buses.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -405,7 +405,7 @@
    "q": 33,
    "question": "Statement: Of 200 trees planted, 150 survived after a year. Which of the following conclusions follows from the statement?",
    "answer": "More than half of the planted trees survived.",
-   "rule": "Statement: Of 200 trees planted, 150 survived after a year. Which of the following conclusions follows from the statement? More than half of the planted trees survived.. One hundred fifty of two hundred is seventy-five per cent, well above half. All the planted trees survived., Exactly a quarter of the trees survived. and None of the planted trees survived. are the other choices, and each of them goes beyond what the statements allow. Check: Statement: Of 200 trees planted, 150 survived after a year. Which of the following conclusions follows from the statement? More than half of the planted trees survived.. One hundred fifty of two hundred is seventy-five per cent, well above half.",
+   "rule": "Statement: Of 200 trees planted, 150 survived after a year. Which of the following conclusions follows from the statement? More than half of the planted trees survived.. One hundred fifty of two hundred is seventy-five per cent, well above half. \"All survived\" contradicts one hundred fifty of two hundred, \"a quarter\" is fifty, and \"none survived\" contradicts the figure. Check: Statement: Of 200 trees planted, 150 survived after a year. Which of the following conclusions follows from the statement? More than half of the planted trees survived.. One hundred fifty of two hundred is seventy-five per cent, well above half.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -417,7 +417,7 @@
    "q": 34,
    "question": "Statements: No sparrows are birds. Some birds are animals. Which of the following conclusions follows from the statements?",
    "answer": "Some birds are not sparrows",
-   "rule": "Statements: No sparrows are birds. Some birds are animals. Which of the following conclusions follows from the statements? Some birds are not sparrows. Some birds are animals and no sparrow is a bird, so those birds are not sparrows. The other choices, No birds are animals, Some animals are not birds and All animals are sparrows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: No sparrows are birds. Some birds are animals. Which of the following conclusions follows from the statements? Some birds are not sparrows. Some birds are animals and no sparrow is a bird, so those birds are not sparrows.",
+   "rule": "Statements: No sparrows are birds. Some birds are animals. Which of the following conclusions follows from the statements? Some birds are not sparrows. Some birds are animals and no sparrow is a bird, so those birds are not sparrows. \"No birds are animals\" contradicts the second statement, \"some animals are not birds\" is not given, and \"all animals are sparrows\" contradicts that no sparrow is a bird. Check: Statements: No sparrows are birds. Some birds are animals. Which of the following conclusions follows from the statements? Some birds are not sparrows. Some birds are animals and no sparrow is a bird, so those birds are not sparrows.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -429,7 +429,7 @@
    "q": 35,
    "question": "Statement: A college admitted 250 students against a sanctioned strength of 200 seats. Conclusions: I. The college admitted more students than its sanctioned seats. II. The college has more than 300 students in all.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A college admitted 250 students against a sanctioned strength of 200 seats. Conclusions: I. The college admitted more students than its sanctioned seats. II. The college has more than 300 students in all. Only conclusion I follows. Two hundred fifty against two hundred sanctioned seats is an excess of fifty. Only conclusion II follows, Neither conclusion follows and Both conclusions follow do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statement: A college admitted 250 students against a sanctioned strength of 200 seats. Conclusions: I. The college admitted more students than its sanctioned seats. II. The college has more than 300 students in all. Only conclusion I follows. Two hundred fifty against two hundred sanctioned seats is an excess of fifty.",
+   "rule": "Statement: A college admitted 250 students against a sanctioned strength of 200 seats. Conclusions: I. The college admitted more students than its sanctioned seats. II. The college has more than 300 students in all. Only conclusion I follows. Two hundred fifty against two hundred sanctioned seats is an excess of fifty. \"Only II\" would deny the excess of fifty over the sanctioned seats; \"Both\" accepts it; \"Neither\" denies that two hundred fifty is above two hundred. Check: Statement: A college admitted 250 students against a sanctioned strength of 200 seats. Conclusions: I. The college admitted more students than its sanctioned seats. II. The college has more than 300 students in all. Only conclusion I follows. Two hundred fifty against two hundred sanctioned seats is an excess of fifty.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -441,7 +441,7 @@
    "q": 36,
    "question": "Statement: A reservoir is at 70 per cent of its capacity after the monsoon. Conclusions: I. The reservoir is less than full. II. The reservoir is completely dry.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A reservoir is at 70 per cent of its capacity after the monsoon. Conclusions: I. The reservoir is less than full. II. The reservoir is completely dry. Only conclusion I follows. Seventy per cent is short of the full mark, and nothing says the reservoir is full. Only conclusion II follows, Neither conclusion follows and Both conclusions follow are the other choices, and each of them goes beyond what the statements allow. Check: Statement: A reservoir is at 70 per cent of its capacity after the monsoon. Conclusions: I. The reservoir is less than full. II. The reservoir is completely dry. Only conclusion I follows. Seventy per cent is short of the full mark, and nothing says the reservoir is full.",
+   "rule": "Statement: A reservoir is at 70 per cent of its capacity after the monsoon. Conclusions: I. The reservoir is less than full. II. The reservoir is completely dry. Only conclusion I follows. Seventy per cent is short of the full mark, and nothing says the reservoir is full. \"Only II\" would call a reservoir at seventy per cent full; \"Both\" accepts it; \"Neither\" denies that seventy is less than a hundred. Check: Statement: A reservoir is at 70 per cent of its capacity after the monsoon. Conclusions: I. The reservoir is less than full. II. The reservoir is completely dry. Only conclusion I follows. Seventy per cent is short of the full mark, and nothing says the reservoir is full.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -453,7 +453,7 @@
    "q": 37,
    "question": "Statement: A farmer harvested 40 quintals of paddy from a field that yielded 25 quintals last year. Which of the following conclusions follows from the statement?",
    "answer": "The field yielded more paddy than last year.",
-   "rule": "Statement: A farmer harvested 40 quintals of paddy from a field that yielded 25 quintals last year. Which of the following conclusions follows from the statement? The field yielded more paddy than last year.. Forty quintals against twenty-five last year is a rise. The other choices, The field yielded the same as last year., The field yielded less paddy than last year. and The field yielded nothing., fail here because each of them reverses a statement or adds a link that was never given. Check: Statement: A farmer harvested 40 quintals of paddy from a field that yielded 25 quintals last year. Which of the following conclusions follows from the statement? The field yielded more paddy than last year.. Forty quintals against twenty-five last year is a rise.",
+   "rule": "Statement: A farmer harvested 40 quintals of paddy from a field that yielded 25 quintals last year. Which of the following conclusions follows from the statement? The field yielded more paddy than last year.. Forty quintals against twenty-five last year is a rise. \"The same as last year\" ignores twenty-five against forty, \"less\" reverses it, and \"nothing\" contradicts the harvest. Check: Statement: A farmer harvested 40 quintals of paddy from a field that yielded 25 quintals last year. Which of the following conclusions follows from the statement? The field yielded more paddy than last year.. Forty quintals against twenty-five last year is a rise.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -465,7 +465,7 @@
    "q": 38,
    "question": "Statements: Some buses are vehicles. All vehicles are machines. Conclusions: I. Some vehicles are not buses. II. Some machines are vehicles.",
    "answer": "Only conclusion II follows",
-   "rule": "Statements: Some buses are vehicles. All vehicles are machines. Conclusions: I. Some vehicles are not buses. II. Some machines are vehicles. Only conclusion II follows. Some vehicles are not buses does not follow, while some machines are vehicles does. Neither conclusion follows, Only conclusion I follows and Both conclusions follow do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: Some buses are vehicles. All vehicles are machines. Conclusions: I. Some vehicles are not buses. II. Some machines are vehicles. Only conclusion II follows. Some vehicles are not buses does not follow, while some machines are vehicles does.",
+   "rule": "Statements: Some buses are vehicles. All vehicles are machines. Conclusions: I. Some vehicles are not buses. II. Some machines are vehicles. Only conclusion II follows. Some vehicles are not buses does not follow, while some machines are vehicles does. \"Only I\" would put some vehicles outside the buses, which is not given; \"Both\" accepts it; \"Neither\" denies that some machines are vehicles. Check: Statements: Some buses are vehicles. All vehicles are machines. Conclusions: I. Some vehicles are not buses. II. Some machines are vehicles. Only conclusion II follows. Some vehicles are not buses does not follow, while some machines are vehicles does.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -477,7 +477,7 @@
    "q": 39,
    "question": "Statements: No doctors are graduates. All citizens are graduates. Conclusions: I. Some citizens are not doctors. II. All citizens are doctors.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: No doctors are graduates. All citizens are graduates. Conclusions: I. Some citizens are not doctors. II. All citizens are doctors. Only conclusion I follows. Citizens are graduates and no graduate is a doctor, so citizens are not doctors. Neither conclusion follows, Only conclusion II follows and Both conclusions follow are the other choices, and each of them goes beyond what the statements allow. Check: Statements: No doctors are graduates. All citizens are graduates. Conclusions: I. Some citizens are not doctors. II. All citizens are doctors. Only conclusion I follows. Citizens are graduates and no graduate is a doctor, so citizens are not doctors.",
+   "rule": "Statements: No doctors are graduates. All citizens are graduates. Conclusions: I. Some citizens are not doctors. II. All citizens are doctors. Only conclusion I follows. Citizens are graduates and no graduate is a doctor, so citizens are not doctors. \"Only II\" would make citizens doctors although no doctor is a graduate; \"Both\" accepts it; \"Neither\" denies that the citizens are graduates. Check: Statements: No doctors are graduates. All citizens are graduates. Conclusions: I. Some citizens are not doctors. II. All citizens are doctors. Only conclusion I follows. Citizens are graduates and no graduate is a doctor, so citizens are not doctors.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -489,7 +489,7 @@
    "q": 40,
    "question": "Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements?",
    "answer": "Some sparrows are not insects",
-   "rule": "Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements? Some sparrows are not insects. All sparrows are birds and no bird is an insect, so the sparrows are none of them insects. The other choices, Some sparrows are not animals, Some birds are not sparrows and No sparrows are birds, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements? Some sparrows are not insects. All sparrows are birds and no bird is an insect, so the sparrows are none of them insects.",
+   "rule": "Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements? Some sparrows are not insects. All sparrows are birds and no bird is an insect, so the sparrows are none of them insects. \"Some sparrows are not animals\" is about the wrong class, \"some birds are not sparrows\" is not given, and \"no sparrows are birds\" reverses the first. Check: Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements? Some sparrows are not insects. All sparrows are birds and no bird is an insect, so the sparrows are none of them insects.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -501,7 +501,7 @@
    "q": 41,
    "question": "Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some machines are not vehicles. II. Some buses are not machines.",
    "answer": "Neither conclusion follows",
-   "rule": "Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some machines are not vehicles. II. Some buses are not machines. Neither conclusion follows. Some machines are vehicles, and the buses, which are not vehicles, need not be machines. Only conclusion II follows, Both conclusions follow and Only conclusion I follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some machines are not vehicles. II. Some buses are not machines. Neither conclusion follows. Some machines are vehicles, and the buses, which are not vehicles, need not be machines.",
+   "rule": "Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some machines are not vehicles. II. Some buses are not machines. Neither conclusion follows. Some machines are vehicles, and the buses, which are not vehicles, need not be machines. \"Only I\" would put machines outside vehicles although some machines are vehicles; \"Only II\" would make buses machines; \"Both\" accepts both errors. Check: Statements: No buses are vehicles. Some vehicles are machines. Conclusions: I. Some machines are not vehicles. II. Some buses are not machines. Neither conclusion follows. Some machines are vehicles, and the buses, which are not vehicles, need not be machines.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -513,7 +513,7 @@
    "q": 42,
    "question": "Statements: No engineers are graduates. No workers are graduates. Which of the following conclusions follows from the statements?",
    "answer": "Some engineers are not graduates",
-   "rule": "Statements: No engineers are graduates. No workers are graduates. Which of the following conclusions follows from the statements? Some engineers are not graduates. No engineer is a graduate, so the engineers that exist are not graduates. Some graduates are workers, No workers are engineers and No engineers are workers are the other choices, and each of them goes beyond what the statements allow. Check: Statements: No engineers are graduates. No workers are graduates. Which of the following conclusions follows from the statements? Some engineers are not graduates. No engineer is a graduate, so the engineers that exist are not graduates.",
+   "rule": "Statements: No engineers are graduates. No workers are graduates. Which of the following conclusions follows from the statements? Some engineers are not graduates. No engineer is a graduate, so the engineers that exist are not graduates. \"Some graduates are workers\" and \"no workers are engineers\" are not given, and \"no engineers are workers\" needs a link the statements never make. Check: Statements: No engineers are graduates. No workers are graduates. Which of the following conclusions follows from the statements? Some engineers are not graduates. No engineer is a graduate, so the engineers that exist are not graduates.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -525,7 +525,7 @@
    "q": 43,
    "question": "Statements: No engineers are graduates. No workers are graduates. Conclusions: I. No graduates are workers. II. Some workers are not engineers.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: No engineers are graduates. No workers are graduates. Conclusions: I. No graduates are workers. II. Some workers are not engineers. Only conclusion I follows. No worker is a graduate, so no graduate is a worker, while workers may all be engineers. The other choices, Both conclusions follow, Only conclusion II follows and Neither conclusion follows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: No engineers are graduates. No workers are graduates. Conclusions: I. No graduates are workers. II. Some workers are not engineers. Only conclusion I follows. No worker is a graduate, so no graduate is a worker, while workers may all be engineers.",
+   "rule": "Statements: No engineers are graduates. No workers are graduates. Conclusions: I. No graduates are workers. II. Some workers are not engineers. Only conclusion I follows. No worker is a graduate, so no graduate is a worker, while workers may all be engineers. \"Only II\" would say some worker is not an engineer, which no statement gives; \"Both\" accepts it; \"Neither\" denies the converse of no workers being graduates. Check: Statements: No engineers are graduates. No workers are graduates. Conclusions: I. No graduates are workers. II. Some workers are not engineers. Only conclusion I follows. No worker is a graduate, so no graduate is a worker, while workers may all be engineers.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -537,7 +537,7 @@
    "q": 44,
    "question": "Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some plants are flowers. II. Some roses are plants.",
    "answer": "Both conclusions follow",
-   "rule": "Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some plants are flowers. II. Some roses are plants. Both conclusions follow. Some roses are flowers and all flowers are plants, so those roses are plants. Only conclusion I follows, Neither conclusion follows and Only conclusion II follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some plants are flowers. II. Some roses are plants. Both conclusions follow. Some roses are flowers and all flowers are plants, so those roses are plants.",
+   "rule": "Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some plants are flowers. II. Some roses are plants. Both conclusions follow. Some roses are flowers and all flowers are plants, so those roses are plants. \"Only I\" would drop the plants, \"Only II\" would drop the chain from roses to plants, and \"Neither\" denies two conclusions that both hold. Check: Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some plants are flowers. II. Some roses are plants. Both conclusions follow. Some roses are flowers and all flowers are plants, so those roses are plants.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -549,7 +549,7 @@
    "q": 45,
    "question": "Statements: Some engineers are graduates. All workers are graduates. Conclusions: I. Some workers are graduates. II. Some graduates are not engineers.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: Some engineers are graduates. All workers are graduates. Conclusions: I. Some workers are graduates. II. Some graduates are not engineers. Only conclusion I follows. All workers are graduates, while the engineers who are graduates need not be those workers. Both conclusions follow, Only conclusion II follows and Neither conclusion follows are the other choices, and each of them goes beyond what the statements allow. Check: Statements: Some engineers are graduates. All workers are graduates. Conclusions: I. Some workers are graduates. II. Some graduates are not engineers. Only conclusion I follows. All workers are graduates, while the engineers who are graduates need not be those workers.",
+   "rule": "Statements: Some engineers are graduates. All workers are graduates. Conclusions: I. Some workers are graduates. II. Some graduates are not engineers. Only conclusion I follows. All workers are graduates, while the engineers who are graduates need not be those workers. \"Only II\" would say some graduate is not an engineer, which is not given; \"Both\" accepts it; \"Neither\" denies that all workers are graduates. Check: Statements: Some engineers are graduates. All workers are graduates. Conclusions: I. Some workers are graduates. II. Some graduates are not engineers. Only conclusion I follows. All workers are graduates, while the engineers who are graduates need not be those workers.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -561,7 +561,7 @@
    "q": 46,
    "question": "Statements: All doctors are graduates. All graduates are citizens. Conclusions: I. Some citizens are not doctors. II. Some doctors are citizens.",
    "answer": "Only conclusion II follows",
-   "rule": "Statements: All doctors are graduates. All graduates are citizens. Conclusions: I. Some citizens are not doctors. II. Some doctors are citizens. Only conclusion II follows. All doctors are graduates and all graduates are citizens, so doctors are citizens. The other choices, Only conclusion I follows, Neither conclusion follows and Both conclusions follow, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All doctors are graduates. All graduates are citizens. Conclusions: I. Some citizens are not doctors. II. Some doctors are citizens. Only conclusion II follows. All doctors are graduates and all graduates are citizens, so doctors are citizens.",
+   "rule": "Statements: All doctors are graduates. All graduates are citizens. Conclusions: I. Some citizens are not doctors. II. Some doctors are citizens. Only conclusion II follows. All doctors are graduates and all graduates are citizens, so doctors are citizens. \"Only I\" would put citizens outside the doctors, which is not given; \"Both\" accepts it; \"Neither\" denies that doctors, being graduates, are citizens. Check: Statements: All doctors are graduates. All graduates are citizens. Conclusions: I. Some citizens are not doctors. II. Some doctors are citizens. Only conclusion II follows. All doctors are graduates and all graduates are citizens, so doctors are citizens.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -573,7 +573,7 @@
    "q": 47,
    "question": "Statement: A town's population grew from 40,000 to 50,000 in a decade. Which of the following conclusions follows from the statement?",
    "answer": "The town's population increased over the decade.",
-   "rule": "Statement: A town's population grew from 40,000 to 50,000 in a decade. Which of the following conclusions follows from the statement? The town's population increased over the decade.. Fifty thousand against forty thousand is a rise over the decade. The town's population fell., The town's population did not change. and The town's population halved. do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statement: A town's population grew from 40,000 to 50,000 in a decade. Which of the following conclusions follows from the statement? The town's population increased over the decade.. Fifty thousand against forty thousand is a rise over the decade.",
+   "rule": "Statement: A town's population grew from 40,000 to 50,000 in a decade. Which of the following conclusions follows from the statement? The town's population increased over the decade.. Fifty thousand against forty thousand is a rise over the decade. \"Fell\", \"did not change\" and \"halved\" all contradict the rise from forty thousand to fifty thousand. Check: Statement: A town's population grew from 40,000 to 50,000 in a decade. Which of the following conclusions follows from the statement? The town's population increased over the decade.. Fifty thousand against forty thousand is a rise over the decade.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -585,7 +585,7 @@
    "q": 48,
    "question": "Statement: A train that usually carries 800 passengers carried 1,000 on a festival day. Which of the following conclusions follows from the statement?",
    "answer": "It carried more passengers than usual.",
-   "rule": "Statement: A train that usually carries 800 passengers carried 1,000 on a festival day. Which of the following conclusions follows from the statement? It carried more passengers than usual.. A thousand against the usual eight hundred is more than usual. It carried no passengers at all., It carried fewer passengers than usual. and It carried the same number as usual. are the other choices, and each of them goes beyond what the statements allow. Check: Statement: A train that usually carries 800 passengers carried 1,000 on a festival day. Which of the following conclusions follows from the statement? It carried more passengers than usual.. A thousand against the usual eight hundred is more than usual.",
+   "rule": "Statement: A train that usually carries 800 passengers carried 1,000 on a festival day. Which of the following conclusions follows from the statement? It carried more passengers than usual.. A thousand against the usual eight hundred is more than usual. \"No passengers\" contradicts a thousand, \"fewer than usual\" reverses the figures, and \"the same\" ignores the festival day. Check: Statement: A train that usually carries 800 passengers carried 1,000 on a festival day. Which of the following conclusions follows from the statement? It carried more passengers than usual.. A thousand against the usual eight hundred is more than usual.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -597,7 +597,7 @@
    "q": 49,
    "question": "Statements: All mangoes are fruits. All food are fruits. Conclusions: I. Some mangoes are fruits. II. Some food are fruits.",
    "answer": "Both conclusions follow",
-   "rule": "Statements: All mangoes are fruits. All food are fruits. Conclusions: I. Some mangoes are fruits. II. Some food are fruits. Both conclusions follow. Both statements hold as they stand, so each is a conclusion. The other choices, Neither conclusion follows, Only conclusion I follows and Only conclusion II follows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All mangoes are fruits. All food are fruits. Conclusions: I. Some mangoes are fruits. II. Some food are fruits. Both conclusions follow. Both statements hold as they stand, so each is a conclusion.",
+   "rule": "Statements: All mangoes are fruits. All food are fruits. Conclusions: I. Some mangoes are fruits. II. Some food are fruits. Both conclusions follow. Both statements hold as they stand, so each is a conclusion. \"Only I\" would drop the food, \"Only II\" would drop the mangoes, and \"Neither\" denies two premises that are given. Check: Statements: All mangoes are fruits. All food are fruits. Conclusions: I. Some mangoes are fruits. II. Some food are fruits. Both conclusions follow. Both statements hold as they stand, so each is a conclusion.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -609,7 +609,7 @@
    "q": 50,
    "question": "Statement: The city's bus service added 30 new buses this year, taking the fleet to 130. Conclusions: I. The fleet has more than 100 buses now. II. All the new buses are air-conditioned.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: The city's bus service added 30 new buses this year, taking the fleet to 130. Conclusions: I. The fleet has more than 100 buses now. II. All the new buses are air-conditioned. Only conclusion I follows. A fleet of one hundred thirty is above one hundred, while nothing is said of every bus being new. Both conclusions follow, Neither conclusion follows and Only conclusion II follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statement: The city's bus service added 30 new buses this year, taking the fleet to 130. Conclusions: I. The fleet has more than 100 buses now. II. All the new buses are air-conditioned. Only conclusion I follows. A fleet of one hundred thirty is above one hundred, while nothing is said of every bus being new.",
+   "rule": "Statement: The city's bus service added 30 new buses this year, taking the fleet to 130. Conclusions: I. The fleet has more than 100 buses now. II. All the new buses are air-conditioned. Only conclusion I follows. A fleet of one hundred thirty is above one hundred, while nothing is said of every bus being new. \"Only II\" would claim every bus is new, though thirty were added; \"Both\" accepts it; \"Neither\" denies that one hundred thirty is above one hundred. Check: Statement: The city's bus service added 30 new buses this year, taking the fleet to 130. Conclusions: I. The fleet has more than 100 buses now. II. All the new buses are air-conditioned. Only conclusion I follows. A fleet of one hundred thirty is above one hundred, while nothing is said of every bus being new.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -621,7 +621,7 @@
    "q": 51,
    "question": "Statements: All engineers are graduates. Some graduates are workers. Conclusions: I. No graduates are workers. II. No engineers are workers.",
    "answer": "Neither conclusion follows",
-   "rule": "Statements: All engineers are graduates. Some graduates are workers. Conclusions: I. No graduates are workers. II. No engineers are workers. Neither conclusion follows. The graduates who are workers do not touch the engineers, and no engineers are workers is not given. Both conclusions follow, Only conclusion II follows and Only conclusion I follows are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All engineers are graduates. Some graduates are workers. Conclusions: I. No graduates are workers. II. No engineers are workers. Neither conclusion follows. The graduates who are workers do not touch the engineers, and no engineers are workers is not given.",
+   "rule": "Statements: All engineers are graduates. Some graduates are workers. Conclusions: I. No graduates are workers. II. No engineers are workers. Neither conclusion follows. The graduates who are workers do not touch the engineers, and no engineers are workers is not given. \"Only I\" would deny the workers who are graduates; \"Only II\" would make the engineers workers, which no statement gives; \"Both\" accepts both errors. Check: Statements: All engineers are graduates. Some graduates are workers. Conclusions: I. No graduates are workers. II. No engineers are workers. Neither conclusion follows. The graduates who are workers do not touch the engineers, and no engineers are workers is not given.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -633,7 +633,7 @@
    "q": 52,
    "question": "Statements: All engineers are graduates. Some workers are not graduates. Which of the following conclusions follows from the statements?",
    "answer": "Some workers are not engineers",
-   "rule": "Statements: All engineers are graduates. Some workers are not graduates. Which of the following conclusions follows from the statements? Some workers are not engineers. The workers who are not graduates cannot be engineers, because every engineer is a graduate. The other choices, No graduates are engineers, All graduates are workers and All workers are engineers, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All engineers are graduates. Some workers are not graduates. Which of the following conclusions follows from the statements? Some workers are not engineers. The workers who are not graduates cannot be engineers, because every engineer is a graduate.",
+   "rule": "Statements: All engineers are graduates. Some workers are not graduates. Which of the following conclusions follows from the statements? Some workers are not engineers. The workers who are not graduates cannot be engineers, because every engineer is a graduate. \"No graduates are engineers\" and \"all graduates are workers\" are not given, and \"all workers are engineers\" ignores the workers who are not graduates. Check: Statements: All engineers are graduates. Some workers are not graduates. Which of the following conclusions follows from the statements? Some workers are not engineers. The workers who are not graduates cannot be engineers, because every engineer is a graduate.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -645,7 +645,7 @@
    "q": 53,
    "question": "Statements: No doctors are graduates. No citizens are graduates. Conclusions: I. No citizens are graduates. II. Some doctors are not graduates.",
    "answer": "Both conclusions follow",
-   "rule": "Statements: No doctors are graduates. No citizens are graduates. Conclusions: I. No citizens are graduates. II. Some doctors are not graduates. Both conclusions follow. Both statements hold, and the doctors, being outside graduates, are not graduates. Only conclusion II follows, Only conclusion I follows and Neither conclusion follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: No doctors are graduates. No citizens are graduates. Conclusions: I. No citizens are graduates. II. Some doctors are not graduates. Both conclusions follow. Both statements hold, and the doctors, being outside graduates, are not graduates.",
+   "rule": "Statements: No doctors are graduates. No citizens are graduates. Conclusions: I. No citizens are graduates. II. Some doctors are not graduates. Both conclusions follow. Both statements hold, and the doctors, being outside graduates, are not graduates. \"Only I\" would drop the doctors, \"Only II\" would drop the citizens, and \"Neither\" denies two statements that are given. Check: Statements: No doctors are graduates. No citizens are graduates. Conclusions: I. No citizens are graduates. II. Some doctors are not graduates. Both conclusions follow. Both statements hold, and the doctors, being outside graduates, are not graduates.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -657,7 +657,7 @@
    "q": 54,
    "question": "Statements: No poets are writers. No artists are writers. Which of the following conclusions follows from the statements?",
    "answer": "Some artists are not writers",
-   "rule": "Statements: No poets are writers. No artists are writers. Which of the following conclusions follows from the statements? Some artists are not writers. No artist is a writer, so the artists are outside writing. All writers are artists, All poets are artists and Some poets are artists are the other choices, and each of them goes beyond what the statements allow. Check: Statements: No poets are writers. No artists are writers. Which of the following conclusions follows from the statements? Some artists are not writers. No artist is a writer, so the artists are outside writing.",
+   "rule": "Statements: No poets are writers. No artists are writers. Which of the following conclusions follows from the statements? Some artists are not writers. No artist is a writer, so the artists are outside writing. \"All writers are artists\" reverses the first, \"all poets are artists\" reverses both, and \"some poets are artists\" contradicts that no poet is a writer. Check: Statements: No poets are writers. No artists are writers. Which of the following conclusions follows from the statements? Some artists are not writers. No artist is a writer, so the artists are outside writing.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -669,7 +669,7 @@
    "q": 55,
    "question": "Statements: Some novels are books. All printed matter are books. Conclusions: I. Some books are novels. II. Some printed matter are books.",
    "answer": "Both conclusions follow",
-   "rule": "Statements: Some novels are books. All printed matter are books. Conclusions: I. Some books are novels. II. Some printed matter are books. Both conclusions follow. Some novels are books, so some books are novels, and all printed matter are books. The other choices, Only conclusion I follows, Only conclusion II follows and Neither conclusion follows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: Some novels are books. All printed matter are books. Conclusions: I. Some books are novels. II. Some printed matter are books. Both conclusions follow. Some novels are books, so some books are novels, and all printed matter are books.",
+   "rule": "Statements: Some novels are books. All printed matter are books. Conclusions: I. Some books are novels. II. Some printed matter are books. Both conclusions follow. Some novels are books, so some books are novels, and all printed matter are books. \"Only I\" would drop the printed matter, \"Only II\" would drop the novels, and \"Neither\" denies two statements that are given. Check: Statements: Some novels are books. All printed matter are books. Conclusions: I. Some books are novels. II. Some printed matter are books. Both conclusions follow. Some novels are books, so some books are novels, and all printed matter are books.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -681,7 +681,7 @@
    "q": 56,
    "question": "Statements: All doctors are graduates. All graduates are citizens. Which of the following conclusions follows from the statements?",
    "answer": "Some doctors are graduates",
-   "rule": "Statements: All doctors are graduates. All graduates are citizens. Which of the following conclusions follows from the statements? Some doctors are graduates. All doctors are graduates, so some doctors are graduates. No graduates are doctors, No doctors are citizens and No citizens are doctors do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: All doctors are graduates. All graduates are citizens. Which of the following conclusions follows from the statements? Some doctors are graduates. All doctors are graduates, so some doctors are graduates.",
+   "rule": "Statements: All doctors are graduates. All graduates are citizens. Which of the following conclusions follows from the statements? Some doctors are graduates. All doctors are graduates, so some doctors are graduates. \"No graduates are doctors\" reverses the first, \"no doctors are citizens\" contradicts the chain, and \"no citizens are doctors\" contradicts it too. Check: Statements: All doctors are graduates. All graduates are citizens. Which of the following conclusions follows from the statements? Some doctors are graduates. All doctors are graduates, so some doctors are graduates.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -693,7 +693,7 @@
    "q": 57,
    "question": "Statements: All novels are books. Some printed matter are not books. Conclusions: I. Some books are not novels. II. All novels are books.",
    "answer": "Only conclusion II follows",
-   "rule": "Statements: All novels are books. Some printed matter are not books. Conclusions: I. Some books are not novels. II. All novels are books. Only conclusion II follows. All novels are books holds, while the printed matter outside books tells nothing about novels. Neither conclusion follows, Only conclusion I follows and Both conclusions follow are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All novels are books. Some printed matter are not books. Conclusions: I. Some books are not novels. II. All novels are books. Only conclusion II follows. All novels are books holds, while the printed matter outside books tells nothing about novels.",
+   "rule": "Statements: All novels are books. Some printed matter are not books. Conclusions: I. Some books are not novels. II. All novels are books. Only conclusion II follows. All novels are books holds, while the printed matter outside books tells nothing about novels. \"Only I\" would say some book is not a novel, which the printed matter outside books does not give; \"Both\" accepts it; \"Neither\" denies that all novels are books. Check: Statements: All novels are books. Some printed matter are not books. Conclusions: I. Some books are not novels. II. All novels are books. Only conclusion II follows. All novels are books holds, while the printed matter outside books tells nothing about novels.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -705,7 +705,7 @@
    "q": 58,
    "question": "Statements: All poets are writers. No artists are writers. Which of the following conclusions follows from the statements?",
    "answer": "Some poets are not artists",
-   "rule": "Statements: All poets are writers. No artists are writers. Which of the following conclusions follows from the statements? Some poets are not artists. The poets are writers and no artist is a writer, so the poets are not artists. The other choices, All artists are poets, No poets are writers and Some writers are artists, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All poets are writers. No artists are writers. Which of the following conclusions follows from the statements? Some poets are not artists. The poets are writers and no artist is a writer, so the poets are not artists.",
+   "rule": "Statements: All poets are writers. No artists are writers. Which of the following conclusions follows from the statements? Some poets are not artists. The poets are writers and no artist is a writer, so the poets are not artists. \"All artists are poets\" and \"some writers are artists\" both contradict that no artist is a writer, and \"no poets are writers\" reverses the first. Check: Statements: All poets are writers. No artists are writers. Which of the following conclusions follows from the statements? Some poets are not artists. The poets are writers and no artist is a writer, so the poets are not artists.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -717,7 +717,7 @@
    "q": 59,
    "question": "Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements?",
    "answer": "No insects are birds",
-   "rule": "Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements? No insects are birds. No bird is an insect, so no insect is a bird. All sparrows are insects, Some sparrows are not birds and All insects are sparrows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements? No insects are birds. No bird is an insect, so no insect is a bird.",
+   "rule": "Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements? No insects are birds. No bird is an insect, so no insect is a bird. \"All sparrows are insects\" contradicts both statements, \"some sparrows are not birds\" reverses the first, and \"all insects are sparrows\" reverses the second. Check: Statements: All sparrows are birds. No birds are insects. Which of the following conclusions follows from the statements? No insects are birds. No bird is an insect, so no insect is a bird.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -729,7 +729,7 @@
    "q": 60,
    "question": "Statements: All sparrows are birds. Some animals are not birds. Which of the following conclusions follows from the statements?",
    "answer": "Some animals are not sparrows",
-   "rule": "Statements: All sparrows are birds. Some animals are not birds. Which of the following conclusions follows from the statements? Some animals are not sparrows. The animals that are not birds cannot be sparrows, because every sparrow is a bird. No sparrows are animals, All animals are sparrows and Some birds are animals are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All sparrows are birds. Some animals are not birds. Which of the following conclusions follows from the statements? Some animals are not sparrows. The animals that are not birds cannot be sparrows, because every sparrow is a bird.",
+   "rule": "Statements: All sparrows are birds. Some animals are not birds. Which of the following conclusions follows from the statements? Some animals are not sparrows. The animals that are not birds cannot be sparrows, because every sparrow is a bird. \"No sparrows are animals\" is not given, \"all animals are sparrows\" contradicts the animals that are not birds, and \"some birds are animals\" is not stated. Check: Statements: All sparrows are birds. Some animals are not birds. Which of the following conclusions follows from the statements? Some animals are not sparrows. The animals that are not birds cannot be sparrows, because every sparrow is a bird.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -741,7 +741,7 @@
    "q": 61,
    "question": "Statements: All buses are vehicles. Some vehicles are machines. Which of the following conclusions follows from the statements?",
    "answer": "Some buses are vehicles",
-   "rule": "Statements: All buses are vehicles. Some vehicles are machines. Which of the following conclusions follows from the statements? Some buses are vehicles. All buses are vehicles, so some buses are vehicles. The other choices, Some vehicles are not buses, All machines are buses and All vehicles are machines, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All buses are vehicles. Some vehicles are machines. Which of the following conclusions follows from the statements? Some buses are vehicles. All buses are vehicles, so some buses are vehicles.",
+   "rule": "Statements: All buses are vehicles. Some vehicles are machines. Which of the following conclusions follows from the statements? Some buses are vehicles. All buses are vehicles, so some buses are vehicles. \"Some vehicles are not buses\" is not given, \"all machines are buses\" is not given, and \"all vehicles are machines\" reverses the second statement. Check: Statements: All buses are vehicles. Some vehicles are machines. Which of the following conclusions follows from the statements? Some buses are vehicles. All buses are vehicles, so some buses are vehicles.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -753,7 +753,7 @@
    "q": 62,
    "question": "Statement: In a class of 60 students, 45 passed the examination and the rest failed. Conclusions: I. More students passed than failed. II. All students in the class passed.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: In a class of 60 students, 45 passed the examination and the rest failed. Conclusions: I. More students passed than failed. II. All students in the class passed. Only conclusion I follows. Forty-five passed against fifteen who failed is the larger share. Only conclusion II follows, Both conclusions follow and Neither conclusion follows do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statement: In a class of 60 students, 45 passed the examination and the rest failed. Conclusions: I. More students passed than failed. II. All students in the class passed. Only conclusion I follows. Forty-five passed against fifteen who failed is the larger share.",
+   "rule": "Statement: In a class of 60 students, 45 passed the examination and the rest failed. Conclusions: I. More students passed than failed. II. All students in the class passed. Only conclusion I follows. Forty-five passed against fifteen who failed is the larger share. \"Only II\" would say every student failed, though forty-five passed; \"Both\" accepts it; \"Neither\" denies that forty-five beats fifteen. Check: Statement: In a class of 60 students, 45 passed the examination and the rest failed. Conclusions: I. More students passed than failed. II. All students in the class passed. Only conclusion I follows. Forty-five passed against fifteen who failed is the larger share.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -765,7 +765,7 @@
    "q": 63,
    "question": "Statements: All buses are vehicles. All machines are vehicles. Which of the following conclusions follows from the statements?",
    "answer": "Some machines are vehicles",
-   "rule": "Statements: All buses are vehicles. All machines are vehicles. Which of the following conclusions follows from the statements? Some machines are vehicles. All machines are vehicles, so some machines are vehicles. Some machines are buses, Some machines are not buses and All machines are buses are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All buses are vehicles. All machines are vehicles. Which of the following conclusions follows from the statements? Some machines are vehicles. All machines are vehicles, so some machines are vehicles.",
+   "rule": "Statements: All buses are vehicles. All machines are vehicles. Which of the following conclusions follows from the statements? Some machines are vehicles. All machines are vehicles, so some machines are vehicles. \"Some machines are buses\" is not given, \"some machines are not buses\" is not given, and \"all machines are buses\" goes beyond both statements. Check: Statements: All buses are vehicles. All machines are vehicles. Which of the following conclusions follows from the statements? Some machines are vehicles. All machines are vehicles, so some machines are vehicles.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -777,7 +777,7 @@
    "q": 64,
    "question": "Statements: No mangoes are fruits. All food are fruits. Conclusions: I. No food are fruits. II. All fruits are mangoes.",
    "answer": "Neither conclusion follows",
-   "rule": "Statements: No mangoes are fruits. All food are fruits. Conclusions: I. No food are fruits. II. All fruits are mangoes. Neither conclusion follows. All food are fruits contradicts the first statement, and nothing makes fruits mangoes. The other choices, Both conclusions follow, Only conclusion I follows and Only conclusion II follows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: No mangoes are fruits. All food are fruits. Conclusions: I. No food are fruits. II. All fruits are mangoes. Neither conclusion follows. All food are fruits contradicts the first statement, and nothing makes fruits mangoes.",
+   "rule": "Statements: No mangoes are fruits. All food are fruits. Conclusions: I. No food are fruits. II. All fruits are mangoes. Neither conclusion follows. All food are fruits contradicts the first statement, and nothing makes fruits mangoes. \"Only I\" would deny that all food are fruits, which is the second statement; \"Only II\" would make fruits into mangoes; \"Both\" accepts both errors. Check: Statements: No mangoes are fruits. All food are fruits. Conclusions: I. No food are fruits. II. All fruits are mangoes. Neither conclusion follows. All food are fruits contradicts the first statement, and nothing makes fruits mangoes.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -789,7 +789,7 @@
    "q": 65,
    "question": "Statements: All singers are musicians. Some musicians are composers. Which of the following conclusions follows from the statements?",
    "answer": "Some composers are musicians",
-   "rule": "Statements: All singers are musicians. Some musicians are composers. Which of the following conclusions follows from the statements? Some composers are musicians. Some musicians are composers, so some composers are musicians. All musicians are singers, No singers are musicians and Some composers are not musicians do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: All singers are musicians. Some musicians are composers. Which of the following conclusions follows from the statements? Some composers are musicians. Some musicians are composers, so some composers are musicians.",
+   "rule": "Statements: All singers are musicians. Some musicians are composers. Which of the following conclusions follows from the statements? Some composers are musicians. Some musicians are composers, so some composers are musicians. \"All musicians are singers\" reverses the first, \"no singers are musicians\" contradicts it, and \"some composers are not musicians\" contradicts the second. Check: Statements: All singers are musicians. Some musicians are composers. Which of the following conclusions follows from the statements? Some composers are musicians. Some musicians are composers, so some composers are musicians.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -801,7 +801,7 @@
    "q": 66,
    "question": "Statements: No roses are flowers. All plants are flowers. Conclusions: I. Some roses are not flowers. II. All roses are plants.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: No roses are flowers. All plants are flowers. Conclusions: I. Some roses are not flowers. II. All roses are plants. Only conclusion I follows. No rose is a flower holds, so roses are outside flowers, while they need not be plants. Neither conclusion follows, Both conclusions follow and Only conclusion II follows are the other choices, and each of them goes beyond what the statements allow. Check: Statements: No roses are flowers. All plants are flowers. Conclusions: I. Some roses are not flowers. II. All roses are plants. Only conclusion I follows. No rose is a flower holds, so roses are outside flowers, while they need not be plants.",
+   "rule": "Statements: No roses are flowers. All plants are flowers. Conclusions: I. Some roses are not flowers. II. All roses are plants. Only conclusion I follows. No rose is a flower holds, so roses are outside flowers, while they need not be plants. \"Only II\" would make roses plants although no rose is a flower; \"Both\" accepts it; \"Neither\" denies that no rose is a flower. Check: Statements: No roses are flowers. All plants are flowers. Conclusions: I. Some roses are not flowers. II. All roses are plants. Only conclusion I follows. No rose is a flower holds, so roses are outside flowers, while they need not be plants.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -813,7 +813,7 @@
    "q": 67,
    "question": "Statement: A company interviewed 150 candidates and selected 30. Which of the following conclusions follows from the statement?",
    "answer": "Fewer candidates were selected than rejected.",
-   "rule": "Statement: A company interviewed 150 candidates and selected 30. Which of the following conclusions follows from the statement? Fewer candidates were selected than rejected.. Thirty selected against one hundred twenty rejected is the smaller number. The other choices, All candidates were selected., No candidate was selected. and Half the candidates were selected., fail here because each of them reverses a statement or adds a link that was never given. Check: Statement: A company interviewed 150 candidates and selected 30. Which of the following conclusions follows from the statement? Fewer candidates were selected than rejected.. Thirty selected against one hundred twenty rejected is the smaller number.",
+   "rule": "Statement: A company interviewed 150 candidates and selected 30. Which of the following conclusions follows from the statement? Fewer candidates were selected than rejected.. Thirty selected against one hundred twenty rejected is the smaller number. \"All selected\" and \"half selected\" contradict thirty of one hundred fifty, and \"none selected\" contradicts the thirty. Check: Statement: A company interviewed 150 candidates and selected 30. Which of the following conclusions follows from the statement? Fewer candidates were selected than rejected.. Thirty selected against one hundred twenty rejected is the smaller number.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -825,7 +825,7 @@
    "q": 68,
    "question": "Statements: No doctors are graduates. No citizens are graduates. Which of the following conclusions follows from the statements?",
    "answer": "No graduates are doctors",
-   "rule": "Statements: No doctors are graduates. No citizens are graduates. Which of the following conclusions follows from the statements? No graduates are doctors. No doctor is a graduate, so no graduate is a doctor. All citizens are graduates, Some doctors are citizens and No doctors are citizens do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: No doctors are graduates. No citizens are graduates. Which of the following conclusions follows from the statements? No graduates are doctors. No doctor is a graduate, so no graduate is a doctor.",
+   "rule": "Statements: No doctors are graduates. No citizens are graduates. Which of the following conclusions follows from the statements? No graduates are doctors. No doctor is a graduate, so no graduate is a doctor. \"All citizens are graduates\" contradicts the second statement, \"some doctors are citizens\" is not given, and \"no doctors are citizens\" is not given either. Check: Statements: No doctors are graduates. No citizens are graduates. Which of the following conclusions follows from the statements? No graduates are doctors. No doctor is a graduate, so no graduate is a doctor.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -837,7 +837,7 @@
    "q": 69,
    "question": "Statement: A village has 90 households, and 60 of them have piped water. Which of the following conclusions follows from the statement?",
    "answer": "A majority of the households have piped water.",
-   "rule": "Statement: A village has 90 households, and 60 of them have piped water. Which of the following conclusions follows from the statement? A majority of the households have piped water.. Sixty of ninety households is two thirds, a majority. No household has piped water., Every household has piped water. and Exactly one-third of the households have piped water. are the other choices, and each of them goes beyond what the statements allow. Check: Statement: A village has 90 households, and 60 of them have piped water. Which of the following conclusions follows from the statement? A majority of the households have piped water.. Sixty of ninety households is two thirds, a majority.",
+   "rule": "Statement: A village has 90 households, and 60 of them have piped water. Which of the following conclusions follows from the statement? A majority of the households have piped water.. Sixty of ninety households is two thirds, a majority. \"No household\" and \"every household\" contradict sixty of ninety, and \"one-third\" is thirty, not sixty. Check: Statement: A village has 90 households, and 60 of them have piped water. Which of the following conclusions follows from the statement? A majority of the households have piped water.. Sixty of ninety households is two thirds, a majority.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -849,7 +849,7 @@
    "q": 70,
    "question": "Statements: All poets are writers. All writers are artists. Conclusions: I. All poets are artists. II. No poets are writers.",
    "answer": "Only conclusion I follows",
-   "rule": "Statements: All poets are writers. All writers are artists. Conclusions: I. All poets are artists. II. No poets are writers. Only conclusion I follows. All poets are writers and all writers are artists, so all poets are artists. The other choices, Only conclusion II follows, Neither conclusion follows and Both conclusions follow, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All poets are writers. All writers are artists. Conclusions: I. All poets are artists. II. No poets are writers. Only conclusion I follows. All poets are writers and all writers are artists, so all poets are artists.",
+   "rule": "Statements: All poets are writers. All writers are artists. Conclusions: I. All poets are artists. II. No poets are writers. Only conclusion I follows. All poets are writers and all writers are artists, so all poets are artists. \"Only II\" would deny that all poets are writers, which is the first statement; \"Both\" accepts it; \"Neither\" denies that the poets are artists. Check: Statements: All poets are writers. All writers are artists. Conclusions: I. All poets are artists. II. No poets are writers. Only conclusion I follows. All poets are writers and all writers are artists, so all poets are artists.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -861,7 +861,7 @@
    "q": 71,
    "question": "Statements: All roses are flowers. Some plants are not flowers. Which of the following conclusions follows from the statements?",
    "answer": "Some plants are not roses",
-   "rule": "Statements: All roses are flowers. Some plants are not flowers. Which of the following conclusions follows from the statements? Some plants are not roses. The plants that are not flowers cannot be roses, because every rose is a flower. Some roses are not flowers, All plants are flowers and All flowers are plants do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statements: All roses are flowers. Some plants are not flowers. Which of the following conclusions follows from the statements? Some plants are not roses. The plants that are not flowers cannot be roses, because every rose is a flower.",
+   "rule": "Statements: All roses are flowers. Some plants are not flowers. Which of the following conclusions follows from the statements? Some plants are not roses. The plants that are not flowers cannot be roses, because every rose is a flower. \"Some roses are not flowers\" reverses the first, \"all plants are flowers\" contradicts the second, and \"all flowers are plants\" reverses it. Check: Statements: All roses are flowers. Some plants are not flowers. Which of the following conclusions follows from the statements? Some plants are not roses. The plants that are not flowers cannot be roses, because every rose is a flower.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -873,7 +873,7 @@
    "q": 72,
    "question": "Statements: All painters are artists. Some sculptors are artists. Which of the following conclusions follows from the statements?",
    "answer": "Some artists are sculptors",
-   "rule": "Statements: All painters are artists. Some sculptors are artists. Which of the following conclusions follows from the statements? Some artists are sculptors. Some sculptors are artists, so some artists are sculptors. No painters are sculptors, Some artists are not sculptors and Some painters are not sculptors are the other choices, and each of them goes beyond what the statements allow. Check: Statements: All painters are artists. Some sculptors are artists. Which of the following conclusions follows from the statements? Some artists are sculptors. Some sculptors are artists, so some artists are sculptors.",
+   "rule": "Statements: All painters are artists. Some sculptors are artists. Which of the following conclusions follows from the statements? Some artists are sculptors. Some sculptors are artists, so some artists are sculptors. \"No painters are sculptors\" is not given, \"some artists are not sculptors\" is not given, and \"some painters are not sculptors\" is not given. Check: Statements: All painters are artists. Some sculptors are artists. Which of the following conclusions follows from the statements? Some artists are sculptors. Some sculptors are artists, so some artists are sculptors.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -885,7 +885,7 @@
    "q": 73,
    "question": "Statements: All mangoes are fruits. All fruits are food. Which of the following conclusions follows from the statements?",
    "answer": "All mangoes are food",
-   "rule": "Statements: All mangoes are fruits. All fruits are food. Which of the following conclusions follows from the statements? All mangoes are food. All mangoes are fruits and all fruits are food, so all mangoes are food. The other choices, Some food are not mangoes, No fruits are food and No mangoes are food, fail here because each of them reverses a statement or adds a link that was never given. Check: Statements: All mangoes are fruits. All fruits are food. Which of the following conclusions follows from the statements? All mangoes are food. All mangoes are fruits and all fruits are food, so all mangoes are food.",
+   "rule": "Statements: All mangoes are fruits. All fruits are food. Which of the following conclusions follows from the statements? All mangoes are food. All mangoes are fruits and all fruits are food, so all mangoes are food. \"Some food are not mangoes\" is not given, \"no fruits are food\" contradicts the second, and \"no mangoes are food\" contradicts the chain. Check: Statements: All mangoes are fruits. All fruits are food. Which of the following conclusions follows from the statements? All mangoes are food. All mangoes are fruits and all fruits are food, so all mangoes are food.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -897,7 +897,7 @@
    "q": 74,
    "question": "Statement: A firm's profit rose from 5 lakh to 8 lakh rupees in a year. Which of the following conclusions follows from the statement?",
    "answer": "The firm's profit increased over the year.",
-   "rule": "Statement: A firm's profit rose from 5 lakh to 8 lakh rupees in a year. Which of the following conclusions follows from the statement? The firm's profit increased over the year.. Eight lakh against five lakh is a rise over the year. The firm's profit stayed unchanged., The firm made a loss. and The firm's profit halved. do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statement: A firm's profit rose from 5 lakh to 8 lakh rupees in a year. Which of the following conclusions follows from the statement? The firm's profit increased over the year.. Eight lakh against five lakh is a rise over the year.",
+   "rule": "Statement: A firm's profit rose from 5 lakh to 8 lakh rupees in a year. Which of the following conclusions follows from the statement? The firm's profit increased over the year.. Eight lakh against five lakh is a rise over the year. \"Stayed unchanged\", \"made a loss\" and \"halved\" all contradict the rise from five lakh to eight lakh. Check: Statement: A firm's profit rose from 5 lakh to 8 lakh rupees in a year. Which of the following conclusions follows from the statement? The firm's profit increased over the year.. Eight lakh against five lakh is a rise over the year.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -909,7 +909,7 @@
    "q": 75,
    "question": "Statement: A survey of 800 residents found that 640 of them want a new park in the town. Conclusions: I. Most of the surveyed residents want a new park. II. Every resident of the town wants a new park.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A survey of 800 residents found that 640 of them want a new park in the town. Conclusions: I. Most of the surveyed residents want a new park. II. Every resident of the town wants a new park. Only conclusion I follows. Six hundred forty of eight hundred is eighty per cent, most of them. Only conclusion II follows, Both conclusions follow and Neither conclusion follows are the other choices, and each of them goes beyond what the statements allow. Check: Statement: A survey of 800 residents found that 640 of them want a new park in the town. Conclusions: I. Most of the surveyed residents want a new park. II. Every resident of the town wants a new park. Only conclusion I follows. Six hundred forty of eight hundred is eighty per cent, most of them.",
+   "rule": "Statement: A survey of 800 residents found that 640 of them want a new park in the town. Conclusions: I. Most of the surveyed residents want a new park. II. Every resident of the town wants a new park. Only conclusion I follows. Six hundred forty of eight hundred is eighty per cent, most of them. \"Only II\" would say no resident wants the park, though six hundred forty do; \"Both\" accepts it; \"Neither\" denies that six hundred forty of eight hundred is most. Check: Statement: A survey of 800 residents found that 640 of them want a new park in the town. Conclusions: I. Most of the surveyed residents want a new park. II. Every resident of the town wants a new park. Only conclusion I follows. Six hundred forty of eight hundred is eighty per cent, most of them.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -921,7 +921,7 @@
    "q": 76,
    "question": "Statement: A shopkeeper raised the price of rice from 40 rupees to 50 rupees a kilogram. Conclusions: I. The price of rice increased. II. The price of every other item also increased.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A shopkeeper raised the price of rice from 40 rupees to 50 rupees a kilogram. Conclusions: I. The price of rice increased. II. The price of every other item also increased. Only conclusion I follows. Fifty rupees against forty is a rise, while nothing is said of other grains. The other choices, Both conclusions follow, Neither conclusion follows and Only conclusion II follows, fail here because each of them reverses a statement or adds a link that was never given. Check: Statement: A shopkeeper raised the price of rice from 40 rupees to 50 rupees a kilogram. Conclusions: I. The price of rice increased. II. The price of every other item also increased. Only conclusion I follows. Fifty rupees against forty is a rise, while nothing is said of other grains.",
+   "rule": "Statement: A shopkeeper raised the price of rice from 40 rupees to 50 rupees a kilogram. Conclusions: I. The price of rice increased. II. The price of every other item also increased. Only conclusion I follows. Fifty rupees against forty is a rise, while nothing is said of other grains. \"Only II\" would say the price fell, which reverses forty to fifty; \"Both\" accepts it; \"Neither\" denies the rise of ten rupees. Check: Statement: A shopkeeper raised the price of rice from 40 rupees to 50 rupees a kilogram. Conclusions: I. The price of rice increased. II. The price of every other item also increased. Only conclusion I follows. Fifty rupees against forty is a rise, while nothing is said of other grains.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -933,7 +933,7 @@
    "q": 77,
    "question": "Statement: A district received 60 per cent of its normal rainfall this year. Conclusions: I. The district received less rain than normal. II. The district received no rain at all.",
    "answer": "Only conclusion I follows",
-   "rule": "Statement: A district received 60 per cent of its normal rainfall this year. Conclusions: I. The district received less rain than normal. II. The district received no rain at all. Only conclusion I follows. Sixty per cent of the normal is less than normal, and nothing says the district is dry. Neither conclusion follows, Only conclusion II follows and Both conclusions follow do not fit this row, since each of them claims more than the figures or the premises can carry. Check: Statement: A district received 60 per cent of its normal rainfall this year. Conclusions: I. The district received less rain than normal. II. The district received no rain at all. Only conclusion I follows. Sixty per cent of the normal is less than normal, and nothing says the district is dry.",
+   "rule": "Statement: A district received 60 per cent of its normal rainfall this year. Conclusions: I. The district received less rain than normal. II. The district received no rain at all. Only conclusion I follows. Sixty per cent of the normal is less than normal, and nothing says the district is dry. \"Only II\" would say the district had a normal year, though sixty per cent is below normal; \"Both\" accepts it; \"Neither\" denies that sixty is less than a hundred. Check: Statement: A district received 60 per cent of its normal rainfall this year. Conclusions: I. The district received less rain than normal. II. The district received no rain at all. Only conclusion I follows. Sixty per cent of the normal is less than normal, and nothing says the district is dry.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -945,7 +945,7 @@
    "q": 78,
    "question": "Statements: Some poets are writers. All writers are artists. Which of the following conclusions follows from the statements?",
    "answer": "Some artists are writers",
-   "rule": "Statements: Some poets are writers. All writers are artists. Which of the following conclusions follows from the statements? Some artists are writers. All writers are artists, so some artists are writers. No artists are writers, All poets are artists and All poets are writers are the other choices, and each of them goes beyond what the statements allow. Check: Statements: Some poets are writers. All writers are artists. Which of the following conclusions follows from the statements? Some artists are writers. All writers are artists, so some artists are writers.",
+   "rule": "Statements: Some poets are writers. All writers are artists. Which of the following conclusions follows from the statements? Some artists are writers. All writers are artists, so some artists are writers. \"No artists are writers\" contradicts the second, \"all poets are artists\" goes beyond the statements, and \"all poets are writers\" is only the first premise. Check: Statements: Some poets are writers. All writers are artists. Which of the following conclusions follows from the statements? Some artists are writers. All writers are artists, so some artists are writers.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -957,7 +957,7 @@
    "q": 79,
    "question": "Statement: A shop sold 70 of its 100 umbrellas on a rainy day. Which of the following conclusions follows from the statement?",
    "answer": "Most of the umbrellas were sold.",
-   "rule": "Statement: A shop sold 70 of its 100 umbrellas on a rainy day. Which of the following conclusions follows from the statement? Most of the umbrellas were sold.. Seventy of a hundred is most of them. The other choices, Exactly half of the umbrellas were sold., All of the umbrellas were sold. and None of the umbrellas were sold., fail here because each of them reverses a statement or adds a link that was never given. Check: Statement: A shop sold 70 of its 100 umbrellas on a rainy day. Which of the following conclusions follows from the statement? Most of the umbrellas were sold.. Seventy of a hundred is most of them.",
+   "rule": "Statement: A shop sold 70 of its 100 umbrellas on a rainy day. Which of the following conclusions follows from the statement? Most of the umbrellas were sold.. Seventy of a hundred is most of them. \"Exactly half\" is fifty, \"all\" contradicts seventy of a hundred, and \"none\" contradicts the seventy sold. Check: Statement: A shop sold 70 of its 100 umbrellas on a rainy day. Which of the following conclusions follows from the statement? Most of the umbrellas were sold.. Seventy of a hundred is most of them.",
    "source": {
     "title": "the syllogism or the figure this row turns on",
     "url": "",
@@ -1041,5 +1041,9 @@
   "wrong_keys": 0,
   "removed": 0
  },
- "limitation": "The rows rest on syllogism and arithmetic, so every verdict is by rule."
+ "limitation": "The rows rest on syllogism and arithmetic, so every verdict is by rule.",
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
 }

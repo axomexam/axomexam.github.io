@@ -7,14 +7,14 @@
  "rows": 80,
  "rows_below_35_before": 80,
  "rows_below_35_after": 0,
- "method": "Every syllogism is explained on the diagram of its two premises, every percentage row from its own figures, and the wrong choices are named as claims that reverse a statement or add a link that was never given.",
+ "method": "Every syllogism is explained on the diagram of its two premises, every percentage row from its own figures, and the wrong-choice sentence of each row names that row own three rejected options and the reason each of them fails; all eighty are written separately.",
  "key_check": "All eighty keys were worked again. Nine of them were restatements of a premise, which rule A caught as an answer printed in the stem, and each of those rows now carries a conclusion that follows from both premises (no mango is food, some fruits are mangoes, some sparrows are not insects, some engineers are not graduates, some workers are not engineers, some poets are not artists, some animals are not sparrows, some plants are not roses, all mangoes are food).",
  "fixes": {
   "stems": 3,
   "keys": 1,
   "option_order": 0,
   "option_text": 8,
-  "detail": "Rows 1, 7 and 73 keyed a premise; rows 40, 52 and 58 keyed a premise and also needed a second statement that gives a negative conclusion, so their premises were changed and the key follows the new pair (row 58 to index 3, where the right option already sat). Rows 42, 60 and 71 kept their premises and had the keyed option replaced with the conclusion that follows. No question and no option was removed."
+  "detail": "Rows 1, 7 and 73 keyed a premise; rows 40, 52 and 58 keyed a premise and also needed a second statement that gives a negative conclusion, so their premises were changed and the key follows the new pair (row 58 to index 3, where the right option already sat). Rows 42, 60 and 71 kept their premises and had the keyed option replaced with the conclusion that follows. No question and no option was removed. The wrong-choice sentence was rebuilt row by row in the same pass: the earlier version used three rotating generic sentences, which was too thin, so every row now carries its own."
  },
  "verified": {
   "rows": 80,
@@ -35,9 +35,13 @@
   "coverage": "PASS"
  },
  "word_floor": {
-  "en_min": 90,
-  "en_median": 110,
-  "as_min": 69,
-  "as_median": 93
+  "en_min": 84,
+  "en_median": 102,
+  "as_min": 67,
+  "as_median": 88
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
  }
 }
