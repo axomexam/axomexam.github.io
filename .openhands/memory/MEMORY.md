@@ -318,4 +318,7 @@ non-zero when a hard test fires. Do not start a batch without running it.
   into the JSON through audit/render.save. Assamese numerals must be translated with str.maketrans before writing.
 - crosscheck A fires when the stem itself names the answer; repair the stem, never the key.
 - Coverage truth comes from audit/coverage.py --check, not from globbing data/exams.
-- 1373 (indian-history) and 1374 (awards-honours) closed 2026-12-30; 1375 (international-organizations) open at rows 1-24.
+- 1373 (indian-history), 1374 (awards-honours) and 1375 (international-organizations, 327 q) closed 2026-12-30;
+  1375 awaits the owner's push. Batch 1375 lessons are in the daily log: a bank with parallel sections repeats
+  the same fact (34 rows), the Assamese stems can be mistranslations even when the explanations pass, and
+  counts that change (ASEAN 11 since Oct 2025) must be re-read on Wikipedia.
