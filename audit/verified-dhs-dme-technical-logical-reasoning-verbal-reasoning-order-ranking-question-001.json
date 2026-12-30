@@ -1,0 +1,1123 @@
+{
+ "batch": 1364,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/order-ranking/question-001.json",
+ "date": "2026-12-30",
+ "count": 91,
+ "mode": "Nine question shapes (rank from the top/bottom, total from two ranks, people between two left ranks, interchange, position from the right, total with people between, B left/right of A, two rows summed). Each row was recomputed from its own numbers with the standard identity total = left + right - 1, and the result compared with the stored key: 91/91 agree, 0 wrong keys, 0 rows left unparsed.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "In a class of 40, Amit ranks 12th from the top. His rank from the bottom is?",
+   "answer": "29th",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 40 - 12 + 1 = 29",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "In a class of 30 students, Ravi is 12th from the top. What is his rank from the bottom?",
+   "answer": "19th",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 30 - 12 + 1 = 19",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "In a class of 40 students, Ravi is 12th from the top. What is his rank from the bottom?",
+   "answer": "29",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 40 - 12 + 1 = 29",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "In a class of 50 students, Ravi is 18th from the top. What is his rank from the bottom?",
+   "answer": "33",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 50 - 18 + 1 = 33",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "In a class of 35 students, Ravi is 9th from the top. What is his rank from the bottom?",
+   "answer": "27",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 35 - 9 + 1 = 27",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "In a class of 60 students, Ravi is 25th from the top. What is his rank from the bottom?",
+   "answer": "36",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 60 - 25 + 1 = 36",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "In a class of 45 students, Ravi is 31th from the top. What is his rank from the bottom?",
+   "answer": "15",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 45 - 31 + 1 = 15",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "In a class of 72 students, Ravi is 40th from the top. What is his rank from the bottom?",
+   "answer": "33",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 72 - 40 + 1 = 33",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "In a class of 28 students, Ravi is 7th from the top. What is his rank from the bottom?",
+   "answer": "22",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 28 - 7 + 1 = 22",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "In a class of 55 students, Ravi is 22th from the top. What is his rank from the bottom?",
+   "answer": "34",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 55 - 22 + 1 = 34",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "In a class of 64 students, Ravi is 16th from the top. What is his rank from the bottom?",
+   "answer": "49",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 64 - 16 + 1 = 49",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "In a class of 80 students, Ravi is 45th from the top. What is his rank from the bottom?",
+   "answer": "36",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 80 - 45 + 1 = 36",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "In a class of 36 students, Ravi is 20th from the top. What is his rank from the bottom?",
+   "answer": "17",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 36 - 20 + 1 = 17",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "In a class of 48 students, Ravi is 13th from the top. What is his rank from the bottom?",
+   "answer": "36",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 48 - 13 + 1 = 36",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "In a class of 90 students, Ravi is 33th from the top. What is his rank from the bottom?",
+   "answer": "58",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 90 - 33 + 1 = 58",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "In a class of 42 students, Ravi is 27th from the top. What is his rank from the bottom?",
+   "answer": "16",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 42 - 27 + 1 = 16",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "In a class of 75 students, Ravi is 50th from the top. What is his rank from the bottom?",
+   "answer": "26",
+   "rule": "rank from the bottom = total - rank from the top + 1 = 75 - 50 + 1 = 26",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "In a row, Amit is 12th from the left and 15th from the right. How many people are in the row?",
+   "answer": "26",
+   "rule": "total = left rank + right rank - 1 = 12 + 15 - 1 = 26",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "In a row, Amit is 8th from the left and 20th from the right. How many people are in the row?",
+   "answer": "27",
+   "rule": "total = left rank + right rank - 1 = 8 + 20 - 1 = 27",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "In a row, Amit is 18th from the left and 10th from the right. How many people are in the row?",
+   "answer": "27",
+   "rule": "total = left rank + right rank - 1 = 18 + 10 - 1 = 27",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "In a row, Amit is 25th from the left and 6th from the right. How many people are in the row?",
+   "answer": "30",
+   "rule": "total = left rank + right rank - 1 = 25 + 6 - 1 = 30",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "In a row, Amit is 9th from the left and 32th from the right. How many people are in the row?",
+   "answer": "40",
+   "rule": "total = left rank + right rank - 1 = 9 + 32 - 1 = 40",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "In a row, Amit is 14th from the left and 21th from the right. How many people are in the row?",
+   "answer": "34",
+   "rule": "total = left rank + right rank - 1 = 14 + 21 - 1 = 34",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "In a row, Amit is 7th from the left and 44th from the right. How many people are in the row?",
+   "answer": "50",
+   "rule": "total = left rank + right rank - 1 = 7 + 44 - 1 = 50",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "In a row, Amit is 30th from the left and 11th from the right. How many people are in the row?",
+   "answer": "40",
+   "rule": "total = left rank + right rank - 1 = 30 + 11 - 1 = 40",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "In a row, Amit is 16th from the left and 25th from the right. How many people are in the row?",
+   "answer": "40",
+   "rule": "total = left rank + right rank - 1 = 16 + 25 - 1 = 40",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "In a row, Amit is 5th from the left and 36th from the right. How many people are in the row?",
+   "answer": "40",
+   "rule": "total = left rank + right rank - 1 = 5 + 36 - 1 = 40",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "In a row, Amit is 22th from the left and 19th from the right. How many people are in the row?",
+   "answer": "40",
+   "rule": "total = left rank + right rank - 1 = 22 + 19 - 1 = 40",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "In a row, Amit is 11th from the left and 40th from the right. How many people are in the row?",
+   "answer": "50",
+   "rule": "total = left rank + right rank - 1 = 11 + 40 - 1 = 50",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "In a row, A is 7th from the left and B is 12th from the left. How many people are between them?",
+   "answer": "4",
+   "rule": "people between = |7 - 12| - 1 = 4",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "In a row, A is 5th from the left and B is 15th from the left. How many people are between them?",
+   "answer": "9",
+   "rule": "people between = |5 - 15| - 1 = 9",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "In a row, A is 9th from the left and B is 20th from the left. How many people are between them?",
+   "answer": "10",
+   "rule": "people between = |9 - 20| - 1 = 10",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "In a row, A is 3th from the left and B is 11th from the left. How many people are between them?",
+   "answer": "7",
+   "rule": "people between = |3 - 11| - 1 = 7",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "In a row, A is 14th from the left and B is 25th from the left. How many people are between them?",
+   "answer": "10",
+   "rule": "people between = |14 - 25| - 1 = 10",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "In a row, A is 8th from the left and B is 18th from the left. How many people are between them?",
+   "answer": "9",
+   "rule": "people between = |8 - 18| - 1 = 9",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "In a row, A is 6th from the left and B is 22th from the left. How many people are between them?",
+   "answer": "15",
+   "rule": "people between = |6 - 22| - 1 = 15",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "In a row, A is 11th from the left and B is 30th from the left. How many people are between them?",
+   "answer": "18",
+   "rule": "people between = |11 - 30| - 1 = 18",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "In a row, A is 4th from the left and B is 16th from the left. How many people are between them?",
+   "answer": "11",
+   "rule": "people between = |4 - 16| - 1 = 11",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "In a row, A is 17th from the left and B is 28th from the left. How many people are between them?",
+   "answer": "10",
+   "rule": "people between = |17 - 28| - 1 = 10",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "In a row, A is 2th from the left and B is 13th from the left. How many people are between them?",
+   "answer": "10",
+   "rule": "people between = |2 - 13| - 1 = 10",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "In a row, A is 10th from the left and B is 24th from the left. How many people are between them?",
+   "answer": "13",
+   "rule": "people between = |10 - 24| - 1 = 13",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "In a row, A is 8th from the left and B is 12th from the right. After they interchange places, A becomes 14th from the left. How many people are in the row?",
+   "answer": "25",
+   "rule": "after the swap A stands where B stood, so the row has 14 + 12 - 1 = 25",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "In a row, A is 10th from the left and B is 15th from the right. After they interchange places, A becomes 18th from the left. How many people are in the row?",
+   "answer": "32",
+   "rule": "after the swap A stands where B stood, so the row has 18 + 15 - 1 = 32",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "In a row, A is 6th from the left and B is 20th from the right. After they interchange places, A becomes 22th from the left. How many people are in the row?",
+   "answer": "41",
+   "rule": "after the swap A stands where B stood, so the row has 22 + 20 - 1 = 41",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "In a row, A is 12th from the left and B is 9th from the right. After they interchange places, A becomes 16th from the left. How many people are in the row?",
+   "answer": "24",
+   "rule": "after the swap A stands where B stood, so the row has 16 + 9 - 1 = 24",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "In a row, A is 5th from the left and B is 18th from the right. After they interchange places, A becomes 20th from the left. How many people are in the row?",
+   "answer": "37",
+   "rule": "after the swap A stands where B stood, so the row has 20 + 18 - 1 = 37",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "In a row, A is 9th from the left and B is 14th from the right. After they interchange places, A becomes 17th from the left. How many people are in the row?",
+   "answer": "30",
+   "rule": "after the swap A stands where B stood, so the row has 17 + 14 - 1 = 30",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "In a row, A is 11th from the left and B is 10th from the right. After they interchange places, A becomes 19th from the left. How many people are in the row?",
+   "answer": "28",
+   "rule": "after the swap A stands where B stood, so the row has 19 + 10 - 1 = 28",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "In a row, A is 7th from the left and B is 25th from the right. After they interchange places, A becomes 28th from the left. How many people are in the row?",
+   "answer": "52",
+   "rule": "after the swap A stands where B stood, so the row has 28 + 25 - 1 = 52",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "In a row, A is 4th from the left and B is 16th from the right. After they interchange places, A becomes 18th from the left. How many people are in the row?",
+   "answer": "33",
+   "rule": "after the swap A stands where B stood, so the row has 18 + 16 - 1 = 33",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "In a row, A is 13th from the left and B is 12th from the right. After they interchange places, A becomes 21th from the left. How many people are in the row?",
+   "answer": "32",
+   "rule": "after the swap A stands where B stood, so the row has 21 + 12 - 1 = 32",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "In a row of 40 people, A is 15th from the left. What is his position from the right?",
+   "answer": "26",
+   "rule": "position from the right = total - position from the left + 1 = 40 - 15 + 1 = 26",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "In a row of 50 people, A is 22th from the left. What is his position from the right?",
+   "answer": "29",
+   "rule": "position from the right = total - position from the left + 1 = 50 - 22 + 1 = 29",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "In a row of 36 people, A is 9th from the left. What is his position from the right?",
+   "answer": "28",
+   "rule": "position from the right = total - position from the left + 1 = 36 - 9 + 1 = 28",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "In a row of 45 people, A is 30th from the left. What is his position from the right?",
+   "answer": "16",
+   "rule": "position from the right = total - position from the left + 1 = 45 - 30 + 1 = 16",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "In a row of 60 people, A is 41th from the left. What is his position from the right?",
+   "answer": "20",
+   "rule": "position from the right = total - position from the left + 1 = 60 - 41 + 1 = 20",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "In a row of 55 people, A is 17th from the left. What is his position from the right?",
+   "answer": "39",
+   "rule": "position from the right = total - position from the left + 1 = 55 - 17 + 1 = 39",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "In a row of 48 people, A is 24th from the left. What is his position from the right?",
+   "answer": "25",
+   "rule": "position from the right = total - position from the left + 1 = 48 - 24 + 1 = 25",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "In a row of 70 people, A is 35th from the left. What is his position from the right?",
+   "answer": "36",
+   "rule": "position from the right = total - position from the left + 1 = 70 - 35 + 1 = 36",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "In a row of 32 people, A is 8th from the left. What is his position from the right?",
+   "answer": "25",
+   "rule": "position from the right = total - position from the left + 1 = 32 - 8 + 1 = 25",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "In a row of 64 people, A is 50th from the left. What is his position from the right?",
+   "answer": "15",
+   "rule": "position from the right = total - position from the left + 1 = 64 - 50 + 1 = 15",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "In a row of 28 people, A is 13th from the left. What is his position from the right?",
+   "answer": "16",
+   "rule": "position from the right = total - position from the left + 1 = 28 - 13 + 1 = 16",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "In a row of 80 people, A is 27th from the left. What is his position from the right?",
+   "answer": "54",
+   "rule": "position from the right = total - position from the left + 1 = 80 - 27 + 1 = 54",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "In a class of 45 students, Sita is 20th from the bottom. What is her rank from the top?",
+   "answer": "26",
+   "rule": "rank from the top = total - rank from the bottom + 1 = 45 - 20 + 1 = 26",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "In a class of 60 students, Sita is 17th from the bottom. What is her rank from the top?",
+   "answer": "44",
+   "rule": "rank from the top = total - rank from the bottom + 1 = 60 - 17 + 1 = 44",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "In a class of 38 students, Sita is 25th from the bottom. What is her rank from the top?",
+   "answer": "14",
+   "rule": "rank from the top = total - rank from the bottom + 1 = 38 - 25 + 1 = 14",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "In a class of 52 students, Sita is 9th from the bottom. What is her rank from the top?",
+   "answer": "44",
+   "rule": "rank from the top = total - rank from the bottom + 1 = 52 - 9 + 1 = 44",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "In a class of 70 students, Sita is 44th from the bottom. What is her rank from the top?",
+   "answer": "27",
+   "rule": "rank from the top = total - rank from the bottom + 1 = 70 - 44 + 1 = 27",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "In a class of 33 students, Sita is 12th from the bottom. What is her rank from the top?",
+   "answer": "22",
+   "rule": "rank from the top = total - rank from the bottom + 1 = 33 - 12 + 1 = 22",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "In a row, A is 5th from the left and B is 8th from the right, and there are 3 people between them. How many people are in the row?",
+   "answer": "16",
+   "rule": "total = 5 + 8 + 3 (the two ends plus the people in between) = 16",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "In a row, A is 4th from the left and B is 10th from the right, and there are 5 people between them. How many people are in the row?",
+   "answer": "19",
+   "rule": "total = 4 + 10 + 5 (the two ends plus the people in between) = 19",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "In a row, A is 7th from the left and B is 6th from the right, and there are 2 people between them. How many people are in the row?",
+   "answer": "15",
+   "rule": "total = 7 + 6 + 2 (the two ends plus the people in between) = 15",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "In a row, A is 3th from the left and B is 12th from the right, and there are 6 people between them. How many people are in the row?",
+   "answer": "21",
+   "rule": "total = 3 + 12 + 6 (the two ends plus the people in between) = 21",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "In a row, A is 9th from the left and B is 5th from the right, and there are 4 people between them. How many people are in the row?",
+   "answer": "18",
+   "rule": "total = 9 + 5 + 4 (the two ends plus the people in between) = 18",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "In a row, A is 6th from the left and B is 9th from the right, and there are 2 people between them. How many people are in the row?",
+   "answer": "17",
+   "rule": "total = 6 + 9 + 2 (the two ends plus the people in between) = 17",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "In a row of 50 people, A is 18th from the left. B is 5 places to the right of A. What is B's position from the left?",
+   "answer": "23",
+   "rule": "18 + 5 = 23",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "In a row of 60 people, A is 12th from the left. B is 7 places to the right of A. What is B's position from the left?",
+   "answer": "19",
+   "rule": "12 + 7 = 19",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "In a row of 45 people, A is 20th from the left. B is 4 places to the right of A. What is B's position from the left?",
+   "answer": "24",
+   "rule": "20 + 4 = 24",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "In a row of 70 people, A is 25th from the left. B is 10 places to the right of A. What is B's position from the left?",
+   "answer": "35",
+   "rule": "25 + 10 = 35",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "In a row of 40 people, A is 9th from the left. B is 6 places to the right of A. What is B's position from the left?",
+   "answer": "15",
+   "rule": "9 + 6 = 15",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "In a row of 55 people, A is 30th from the left. B is 8 places to the right of A. What is B's position from the left?",
+   "answer": "38",
+   "rule": "30 + 8 = 38",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "In a row of 50 people, A is 25th from the left. B is 6 places to the left of A. What is B's position from the left?",
+   "answer": "19",
+   "rule": "25 - 6 = 19",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "In a row of 48 people, A is 30th from the left. B is 8 places to the left of A. What is B's position from the left?",
+   "answer": "22",
+   "rule": "30 - 8 = 22",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "In a row of 60 people, A is 22th from the left. B is 5 places to the left of A. What is B's position from the left?",
+   "answer": "17",
+   "rule": "22 - 5 = 17",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "In a row of 42 people, A is 18th from the left. B is 7 places to the left of A. What is B's position from the left?",
+   "answer": "11",
+   "rule": "18 - 7 = 11",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "In a row of 64 people, A is 40th from the left. B is 12 places to the left of A. What is B's position from the left?",
+   "answer": "28",
+   "rule": "40 - 12 = 28",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 86,
+   "question": "In a row of 36 people, A is 21th from the left. B is 4 places to the left of A. What is B's position from the left?",
+   "answer": "17",
+   "rule": "21 - 4 = 17",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 87,
+   "question": "In row A of 20 people, X is 8th from the left. In row B of 25 people, Y is 6th from the right. How many people are to the right of X and to the left of Y together?",
+   "answer": "31",
+   "rule": "(20 - 8) + (25 - 6) = 31",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 88,
+   "question": "In row A of 30 people, X is 12th from the left. In row B of 35 people, Y is 15th from the right. How many people are to the right of X and to the left of Y together?",
+   "answer": "38",
+   "rule": "(30 - 12) + (35 - 15) = 38",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 89,
+   "question": "In row A of 24 people, X is 10th from the left. In row B of 28 people, Y is 12th from the right. How many people are to the right of X and to the left of Y together?",
+   "answer": "30",
+   "rule": "(24 - 10) + (28 - 12) = 30",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 90,
+   "question": "In row A of 18 people, X is 5th from the left. In row B of 22 people, Y is 9th from the right. How many people are to the right of X and to the left of Y together?",
+   "answer": "26",
+   "rule": "(18 - 5) + (22 - 9) = 26",
+   "source": {
+    "title": "rank arithmetic: total = left + right - 1, and the reverse rank = total - rank + 1",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "every row failed the audit: the explanation was a bare formula line (90 under the word floor) and no wrong option was discussed. All 91 rebuilt with the subtraction, the +1, and what each wrong choice would have required — a different class size, a different gap, a different rank sum."
+  }
+ ],
+ "summary": {
+  "scanned": 91,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 91,
+  "unverified_owner": 0,
+  "corrected_rows": 0,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 91,
+  "generic_clauses_left": 0
+ },
+ "limitation": "The audit checks the arithmetic of each row, not the English of the stem; the stems themselves were left exactly as they were."
+}

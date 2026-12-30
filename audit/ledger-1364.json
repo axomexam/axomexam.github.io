@@ -1,0 +1,53 @@
+{
+ "batch": 1364,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/order-ranking/question-001.json"
+ ],
+ "rows": 91,
+ "rows_below_35_before": 91,
+ "rows_below_35_after": 0,
+ "method": "Nine question shapes, all solved from the row's own numbers with total = left + right - 1 and reverse rank = total - rank + 1: rank from top/bottom, total from two ranks, people between two left ranks, interchange of places, position from the right, total with people between, B left/right of A, and the two-row sum. 91/91 recomputed answers equal the stored key; 0 unparsed, 0 wrong.",
+ "key_check": "91 rows, 0 wrong keys, 0 rows left unparsed.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Keys stood. Every explanation was a bare formula line and none discussed the wrong options; all 91 rebuilt with the subtraction, the +1, and the class size / gap / rank sum each wrong choice would have needed."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "91/91 rows failed the audit before this batch; all four EXPL codes cleared."
+  }
+ ],
+ "verified": {
+  "rows": 91,
+  "page_confirmed": 0,
+  "row_only": 91,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 91 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B24 C24 D22, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 91 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 78,
+  "en_median": 97,
+  "as_min": 67,
+  "as_median": 72
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 91,
+  "generic_clauses_left": 0
+ }
+}
