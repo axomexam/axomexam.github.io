@@ -1,0 +1,53 @@
+{
+ "batch": 1356,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/visual-memory/question-001.json"
+ ],
+ "rows": 87,
+ "rows_below_35_before": 66,
+ "rows_below_35_after": 0,
+ "method": "Every key recomputed from the drawing itself. Cube nets: face normals propagated over the grid, a net passes only when the six squares take six different faces. Symmetry: each polygon reflected about every candidate axis with the vertex sequence compared. One stroke: segments split at crossings and T-junctions, then odd degree count and piece count. Rotations: each option reuses the given drawing with a rotate/mirror transform, so angle and mirror flag were read off and compared with the angle the stem names.",
+ "key_check": "56 figure rows recomputed with no mismatch: nets 12, symmetry 8, one stroke 16, rotation/identity 20, and each had exactly one valid option which was the stored key. 31 text rows checked by fact (symmetry and rotational order of the named shapes, closed curve, letters with a half-turn, both-axes symmetry, order 4).",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 25,
+  "detail": "25 text rows carried an empty picture field on all four options, which crosscheck read as four identical options; the empty field is gone. Nothing else changed, nothing removed."
+ },
+ "findings": [
+  {
+   "rows": "34 and 77",
+   "note": "the same one-stroke question with the same four figures and the same key; the later explanation says the figures repeat"
+  }
+ ],
+ "verified": {
+  "rows": 87,
+  "page_confirmed": 0,
+  "row_only": 87,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 87 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A19 B24 C22 D22, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 87 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 84,
+  "en_median": 121,
+  "as_min": 55,
+  "as_median": 85
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 87,
+  "generic_clauses_left": 0
+ }
+}

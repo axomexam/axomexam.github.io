@@ -1,0 +1,1082 @@
+{
+ "batch": 1356,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/visual-memory/question-001.json",
+ "date": "2026-12-30",
+ "count": 87,
+ "mode": "Every key was recomputed from the figure itself, not read off the explanation. Cube nets: the six squares of each option were folded by propagating face normals over the grid, and a net passes only when all six faces differ. Symmetry: each polygon was reflected about every candidate axis and the vertex sequence compared, so a line counts only when the outline maps onto itself. One stroke: line segments were split at crossings and T-junctions, then the odd-degree count and the number of connected pieces were taken. Rotations: every option reuses the given drawing with a rotate/mirror transform, so the angle and the mirror flag were read directly and compared with the angle the stem asks for.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "How many lines of symmetry does the equilateral triangle have?",
+   "answer": "3",
+   "rule": "Equilateral triangle has exactly 3 lines of symmetry. It is a regular 3-gon, so each vertex carries one axis, running through it and the midpoint of the opposite side. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Equilateral triangle has exactly 3 lines of symmetry. It is a regular 3-gon, so each vertex carries one axis, running through it and the midpoint of the opposite side. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "How many lines of symmetry does the square have?",
+   "answer": "4",
+   "rule": "Square has exactly 4 lines of symmetry. It is a regular 4-gon, so the two diagonals and the two lines through midpoints of opposite sides all work. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Square has exactly 4 lines of symmetry. It is a regular 4-gon, so the two diagonals and the two lines through midpoints of opposite sides all work. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "How many lines of symmetry does the regular pentagon have?",
+   "answer": "5",
+   "rule": "Regular pentagon has exactly 5 lines of symmetry. It is a regular 5-gon, so every vertex gets one axis, through it and the midpoint of the opposite side. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Regular pentagon has exactly 5 lines of symmetry. It is a regular 5-gon, so every vertex gets one axis, through it and the midpoint of the opposite side. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "How many lines of symmetry does the regular hexagon have?",
+   "answer": "6",
+   "rule": "Regular hexagon has exactly 6 lines of symmetry. It is a regular 6-gon, so three axes join opposite vertices and three join midpoints of opposite sides. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Regular hexagon has exactly 6 lines of symmetry. It is a regular 6-gon, so three axes join opposite vertices and three join midpoints of opposite sides. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "How many lines of symmetry does the rectangle have?",
+   "answer": "2",
+   "rule": "Rectangle has exactly 2 lines of symmetry. The diagonals are not axes because the sides are unequal, so only the two lines through midpoints of opposite sides work. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 3 is the count for an equilateral triangle, not for this one. Check: Rectangle has exactly 2 lines of symmetry. The diagonals are not axes because the sides are unequal, so only the two lines through midpoints of opposite sides work. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 3 is the count for an equilateral triangle, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "How many lines of symmetry does the rhombus have?",
+   "answer": "2",
+   "rule": "Rhombus has exactly 2 lines of symmetry. The two diagonals of a rhombus bisect its angles, so each is an axis, while the lines through side midpoints are not. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 3 is the count for an equilateral triangle, not for this one. Check: Rhombus has exactly 2 lines of symmetry. The two diagonals of a rhombus bisect its angles, so each is an axis, while the lines through side midpoints are not. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 3 is the count for an equilateral triangle, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "How many lines of symmetry does the isosceles trapezium have?",
+   "answer": "1",
+   "rule": "Isosceles trapezium has exactly 1 line of symmetry. The one axis joins the midpoints of the two parallel sides, and the sloping sides reflect into each other across it. 0 is the count for a parallelogram or a scalene triangle, not for this one; 2 is the count for a rectangle or a rhombus, not for this one; 3 is the count for an equilateral triangle, not for this one. Check: Isosceles trapezium has exactly 1 line of symmetry. The one axis joins the midpoints of the two parallel sides, and the sloping sides reflect into each other across it. 0 is the count for a parallelogram or a scalene triangle, not for this one; 2 is the count for a rectangle or a rhombus, not for this one; 3 is the count for an equilateral triangle, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "How many lines of symmetry does the parallelogram have?",
+   "answer": "0",
+   "rule": "Parallelogram has exactly 0 lines of symmetry. No reflection maps a slanted parallelogram onto itself: the diagonals are not axes and the midlines are not either. 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one; 3 is the count for an equilateral triangle, not for this one. Check: Parallelogram has exactly 0 lines of symmetry. No reflection maps a slanted parallelogram onto itself: the diagonals are not axes and the midlines are not either. 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one; 3 is the count for an equilateral triangle, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "How many lines of symmetry does the regular octagon have?",
+   "answer": "8",
+   "rule": "Regular octagon has exactly 8 lines of symmetry. It is a regular 8-gon, so four axes join opposite vertices and four join midpoints of opposite sides. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Regular octagon has exactly 8 lines of symmetry. It is a regular 8-gon, so four axes join opposite vertices and four join midpoints of opposite sides. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "How many lines of symmetry does the regular heptagon have?",
+   "answer": "7",
+   "rule": "Regular heptagon has exactly 7 lines of symmetry. It is a regular 7-gon, so it has one axis per vertex, seven in all. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Regular heptagon has exactly 7 lines of symmetry. It is a regular 7-gon, so it has one axis per vertex, seven in all. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "How many lines of symmetry does the regular nonagon have?",
+   "answer": "9",
+   "rule": "Regular nonagon has exactly 9 lines of symmetry. It is a regular 9-gon, so each of the nine vertices carries one axis. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Regular nonagon has exactly 9 lines of symmetry. It is a regular 9-gon, so each of the nine vertices carries one axis. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "How many lines of symmetry does the regular decagon have?",
+   "answer": "10",
+   "rule": "Regular decagon has exactly 10 lines of symmetry. It is a regular 10-gon, so five axes join opposite vertices and five join midpoints of opposite sides. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Regular decagon has exactly 10 lines of symmetry. It is a regular 10-gon, so five axes join opposite vertices and five join midpoints of opposite sides. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "How many lines of symmetry does the regular dodecagon have?",
+   "answer": "12",
+   "rule": "Regular dodecagon has exactly 12 lines of symmetry. It is a regular 12-gon, so six axes join opposite vertices and six join midpoints of opposite sides. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one. Check: Regular dodecagon has exactly 12 lines of symmetry. It is a regular 12-gon, so six axes join opposite vertices and six join midpoints of opposite sides. 0 is the count for a parallelogram or a scalene triangle, not for this one; 1 is the count for an isosceles trapezium, not for this one; 2 is the count for a rectangle or a rhombus, not for this one.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "What is the order of rotational symmetry of the square?",
+   "answer": "4",
+   "rule": "Square has rotational symmetry of order 4. A quarter turn of 90 degrees brings a square onto itself and no smaller turn does, so the order is 4. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat. Check: Square has rotational symmetry of order 4. A quarter turn of 90 degrees brings a square onto itself and no smaller turn does, so the order is 4. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "What is the order of rotational symmetry of the equilateral triangle?",
+   "answer": "3",
+   "rule": "Equilateral triangle has rotational symmetry of order 3. A third of a turn, 120 degrees, brings it onto itself, so the order is 3. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 4 would need a turn of 90 degrees to repeat. Check: Equilateral triangle has rotational symmetry of order 3. A third of a turn, 120 degrees, brings it onto itself, so the order is 3. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 4 would need a turn of 90 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "What is the order of rotational symmetry of the regular pentagon?",
+   "answer": "5",
+   "rule": "Regular pentagon has rotational symmetry of order 5. A fifth of a turn, 72 degrees, brings it onto itself, so the order is 5. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat. Check: Regular pentagon has rotational symmetry of order 5. A fifth of a turn, 72 degrees, brings it onto itself, so the order is 5. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "What is the order of rotational symmetry of the regular hexagon?",
+   "answer": "6",
+   "rule": "Regular hexagon has rotational symmetry of order 6. A sixth of a turn, 60 degrees, brings it onto itself, so the order is 6. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat. Check: Regular hexagon has rotational symmetry of order 6. A sixth of a turn, 60 degrees, brings it onto itself, so the order is 6. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "What is the order of rotational symmetry of the rectangle?",
+   "answer": "2",
+   "rule": "Rectangle has rotational symmetry of order 2. Only a half turn of 180 degrees brings a non-square rectangle onto itself, so the order is 2. 1 would need a turn of 360 degrees to repeat; 3 would need a turn of 120 degrees to repeat; 4 would need a turn of 90 degrees to repeat. Check: Rectangle has rotational symmetry of order 2. Only a half turn of 180 degrees brings a non-square rectangle onto itself, so the order is 2. 1 would need a turn of 360 degrees to repeat; 3 would need a turn of 120 degrees to repeat; 4 would need a turn of 90 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "What is the order of rotational symmetry of the regular octagon?",
+   "answer": "8",
+   "rule": "Regular octagon has rotational symmetry of order 8. An eighth of a turn, 45 degrees, brings it onto itself, so the order is 8. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat. Check: Regular octagon has rotational symmetry of order 8. An eighth of a turn, 45 degrees, brings it onto itself, so the order is 8. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "What is the order of rotational symmetry of the regular heptagon?",
+   "answer": "7",
+   "rule": "Regular heptagon has rotational symmetry of order 7. A seventh of a turn brings it onto itself, so the order is 7. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat. Check: Regular heptagon has rotational symmetry of order 7. A seventh of a turn brings it onto itself, so the order is 7. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "What is the order of rotational symmetry of the regular decagon?",
+   "answer": "10",
+   "rule": "Regular decagon has rotational symmetry of order 10. A tenth of a turn, 36 degrees, brings it onto itself, so the order is 10. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat. Check: Regular decagon has rotational symmetry of order 10. A tenth of a turn, 36 degrees, brings it onto itself, so the order is 10. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "What is the order of rotational symmetry of the rhombus?",
+   "answer": "2",
+   "rule": "Rhombus has rotational symmetry of order 2. Only a half turn brings a rhombus onto itself, so the order is 2. 1 would need a turn of 360 degrees to repeat; 3 would need a turn of 120 degrees to repeat; 4 would need a turn of 90 degrees to repeat. Check: Rhombus has rotational symmetry of order 2. Only a half turn brings a rhombus onto itself, so the order is 2. 1 would need a turn of 360 degrees to repeat; 3 would need a turn of 120 degrees to repeat; 4 would need a turn of 90 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Which of the following nets will fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 0 lays its six squares at (0,0), (0,1), (1,1), (1,2), (2,1), (3,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 1 puts its squares at (0,0), (1,0), (2,0), (3,0), (4,0), (5,0), which folds two squares onto one face; option 2 puts its squares at (0,0), (0,1), (1,0), (1,1), (2,0), (2,1), which folds two squares onto one face; option 3 puts its squares at (0,0), (1,0), (2,0), (2,1), (3,0), (4,0), which folds two squares onto one face. Check: Option 0 lays its six squares at (0,0), (0,1), (1,1), (1,2), (2,1), (3,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Which of the following nets will fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 0 lays its six squares at (0,1), (1,0), (1,1), (1,2), (1,3), (2,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 1 puts its squares at (0,0), (0,1), (1,0), (1,1), (2,0), (2,1), which folds two squares onto one face; option 2 puts its squares at (0,0), (1,0), (2,0), (2,1), (3,0), (4,0), which folds two squares onto one face; option 3 puts its squares at (0,0), (1,0), (2,0), (2,1), (2,2), (3,2), which folds two squares onto one face. Check: Option 0 lays its six squares at (0,1), (1,0), (1,1), (1,2), (1,3), (2,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Which of the following nets will fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 1 lays its six squares at (0,0), (1,0), (1,1), (2,1), (2,2), (3,2). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,0), (1,0), (2,0), (2,1), (3,0), (4,0), which folds two squares onto one face; option 2 puts its squares at (0,0), (1,0), (2,0), (2,1), (2,2), (3,2), which folds two squares onto one face; option 3 puts its squares at (0,0), (0,1), (0,2), (0,3), (1,3), (2,3), which folds two squares onto one face. Check: Option 1 lays its six squares at (0,0), (1,0), (1,1), (2,1), (2,2), (3,2). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Which of the following nets will fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 2 lays its six squares at (0,0), (0,1), (1,1), (2,1), (3,1), (3,2). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,0), (1,0), (2,0), (2,1), (2,2), (3,2), which folds two squares onto one face; option 1 puts its squares at (0,0), (0,1), (0,2), (0,3), (1,3), (2,3), which folds two squares onto one face; option 3 puts its squares at (0,0), (1,0), (2,0), (3,0), (3,1), (3,2), which folds two squares onto one face. Check: Option 2 lays its six squares at (0,0), (0,1), (1,1), (2,1), (3,1), (3,2). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Which of the following nets will fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 3 lays its six squares at (0,0), (1,0), (2,0), (2,1), (3,1), (4,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,0), (0,1), (0,2), (0,3), (1,3), (2,3), which folds two squares onto one face; option 1 puts its squares at (0,0), (1,0), (2,0), (3,0), (3,1), (3,2), which folds two squares onto one face; option 2 puts its squares at (0,0), (1,0), (2,0), (3,0), (4,0), (5,0), which folds two squares onto one face. Check: Option 3 lays its six squares at (0,0), (1,0), (2,0), (2,1), (3,1), (4,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Which of the following nets will fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 2 lays its six squares at (0,2), (1,0), (1,1), (1,2), (2,1), (3,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,0), (1,0), (2,0), (3,0), (3,1), (3,2), which folds two squares onto one face; option 1 puts its squares at (0,0), (1,0), (2,0), (3,0), (4,0), (5,0), which folds two squares onto one face; option 3 puts its squares at (0,0), (0,1), (1,0), (1,1), (2,0), (2,1), which folds two squares onto one face. Check: Option 2 lays its six squares at (0,2), (1,0), (1,1), (1,2), (2,1), (3,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Which of the following nets will NOT fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 1 lays its six squares at (0,0), (1,0), (2,0), (3,0), (4,0), (5,0). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,0), (0,1), (1,1), (1,2), (2,1), (3,1) and folds cleanly, so it is not the one that fails; option 2 puts its squares at (0,1), (1,0), (1,1), (1,2), (1,3), (2,1) and folds cleanly, so it is not the one that fails; option 3 puts its squares at (0,0), (1,0), (1,1), (2,1), (2,2), (3,2) and folds cleanly, so it is not the one that fails. Check: Option 1 lays its six squares at (0,0), (1,0), (2,0), (3,0), (4,0), (5,0). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Which of the following nets will NOT fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 0 lays its six squares at (0,0), (0,1), (1,0), (1,1), (2,0), (2,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 1 puts its squares at (0,1), (1,0), (1,1), (1,2), (1,3), (2,1) and folds cleanly, so it is not the one that fails; option 2 puts its squares at (0,0), (1,0), (1,1), (2,1), (2,2), (3,2) and folds cleanly, so it is not the one that fails; option 3 puts its squares at (0,0), (0,1), (1,1), (2,1), (3,1), (3,2) and folds cleanly, so it is not the one that fails. Check: Option 0 lays its six squares at (0,0), (0,1), (1,0), (1,1), (2,0), (2,1). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Which of the following nets will NOT fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 3 lays its six squares at (0,0), (1,0), (2,0), (2,1), (3,0), (4,0). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,0), (1,0), (1,1), (2,1), (2,2), (3,2) and folds cleanly, so it is not the one that fails; option 1 puts its squares at (0,0), (0,1), (1,1), (2,1), (3,1), (3,2) and folds cleanly, so it is not the one that fails; option 2 puts its squares at (0,0), (1,0), (2,0), (2,1), (3,1), (4,1) and folds cleanly, so it is not the one that fails. Check: Option 3 lays its six squares at (0,0), (1,0), (2,0), (2,1), (3,0), (4,0). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Which of the following nets will NOT fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 1 lays its six squares at (0,0), (1,0), (2,0), (2,1), (2,2), (3,2). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,0), (0,1), (1,1), (2,1), (3,1), (3,2) and folds cleanly, so it is not the one that fails; option 2 puts its squares at (0,0), (1,0), (2,0), (2,1), (3,1), (4,1) and folds cleanly, so it is not the one that fails; option 3 puts its squares at (0,2), (1,0), (1,1), (1,2), (2,1), (3,1) and folds cleanly, so it is not the one that fails. Check: Option 1 lays its six squares at (0,0), (1,0), (2,0), (2,1), (2,2), (3,2). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Which of the following nets will NOT fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 2 lays its six squares at (0,0), (0,1), (0,2), (0,3), (1,3), (2,3). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,0), (1,0), (2,0), (2,1), (3,1), (4,1) and folds cleanly, so it is not the one that fails; option 1 puts its squares at (0,2), (1,0), (1,1), (1,2), (2,1), (3,1) and folds cleanly, so it is not the one that fails; option 3 puts its squares at (0,0), (0,1), (1,1), (1,2), (2,1), (3,1) and folds cleanly, so it is not the one that fails. Check: Option 2 lays its six squares at (0,0), (0,1), (0,2), (0,3), (1,3), (2,3). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Which of the following nets will NOT fold into a cube?",
+   "answer": "(figure)",
+   "rule": "Option 3 lays its six squares at (0,0), (1,0), (2,0), (3,0), (3,1), (3,2). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap. option 0 puts its squares at (0,2), (1,0), (1,1), (1,2), (2,1), (3,1) and folds cleanly, so it is not the one that fails; option 1 puts its squares at (0,0), (0,1), (1,1), (1,2), (2,1), (3,1) and folds cleanly, so it is not the one that fails; option 2 puts its squares at (0,1), (1,0), (1,1), (1,2), (1,3), (2,1) and folds cleanly, so it is not the one that fails. Check: Option 3 lays its six squares at (0,0), (1,0), (2,0), (3,0), (3,1), (3,2). Folding them up, the six squares land on six different faces, so the net closes into a cube with no overlap.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 0 draws 4 straight lines between (10,10), (10,90), (90,10), (90,90), meeting at 4 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 1 fails with 4 odd points in 1 piece; option 2 fails with 4 odd points in 1 piece; option 3 fails with 4 odd points in 1 piece. Check: Option 0 draws 4 straight lines between (10,10), (10,90), (90,10), (90,90), meeting at 4 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 0 draws 3 straight lines between (12,86), (50,12), (88,86), meeting at 3 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 1 fails with 4 odd points in 1 piece; option 2 fails with 4 odd points in 1 piece; option 3 fails with 4 odd points in 1 piece. Check: Option 0 draws 3 straight lines between (12,86), (50,12), (88,86), meeting at 3 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 1 draws 5 straight lines between (17.7,41.5), (30,79.5), (50,18), (70,79.5), (82.3,41.5), meeting at 5 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 0 fails with 4 odd points in 1 piece; option 2 fails with 4 odd points in 1 piece; option 3 fails with 4 odd points in 1 piece. Check: Option 1 draws 5 straight lines between (17.7,41.5), (30,79.5), (50,18), (70,79.5), (82.3,41.5), meeting at 5 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 2 draws 5 straight lines between (10,10), (10,90), (90,10), (90,90), meeting at 4 points in 1 piece with 2 odd points at (10,10) and (90,90). A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 0 fails with 4 odd points in 1 piece; option 1 fails with 4 odd points in 1 piece; option 3 fails with 4 odd points in 1 piece. Check: Option 2 draws 5 straight lines between (10,10), (10,90), (90,10), (90,90), meeting at 4 points in 1 piece with 2 odd points at (10,10) and (90,90). A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 3 draws 4 straight lines between (12,86), (50,12), (50,86), (88,86), meeting at 4 points in 1 piece with 2 odd points at (50,12) and (50,86). A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 0 fails with 4 odd points in 1 piece; option 1 fails with 4 odd points in 1 piece; option 2 fails with 4 odd points in 1 piece. Check: Option 3 draws 4 straight lines between (12,86), (50,12), (50,86), (88,86), meeting at 4 points in 1 piece with 2 odd points at (50,12) and (50,86). A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 2 draws 5 straight lines between (9,39), (19,92), (50,8), (81,92), (91,39), meeting at 10 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 0 fails with 4 odd points in 1 piece; option 1 fails with 4 odd points in 1 piece; option 3 fails with 4 odd points in 1 piece. Check: Option 2 draws 5 straight lines between (9,39), (19,92), (50,8), (81,92), (91,39), meeting at 10 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 1 draws 7 straight lines between (17.7,41.5), (21,66), (30,79.5), (50,18), (70,79.5), (79,66), (82.3,41.5), meeting at 9 points in 1 piece with 2 odd points at (21,66) and (79,66). A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 0 fails with 4 odd points in 1 piece; option 2 fails with 4 odd points in 1 piece; option 3 fails with 4 odd points in 1 piece. Check: Option 1 draws 7 straight lines between (17.7,41.5), (21,66), (30,79.5), (50,18), (70,79.5), (79,66), (82.3,41.5), meeting at 9 points in 1 piece with 2 odd points at (21,66) and (79,66). A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Which figure canNOT be drawn in one stroke without lifting the pencil?",
+   "answer": "(figure)",
+   "rule": "Option 0 draws 6 straight lines between (10,10), (10,90), (90,10), (90,90), meeting at 5 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil. option 1 also passes with 0 odd points in 1 piece, so it is not the failing one; option 2 also passes with 0 odd points in 1 piece, so it is not the failing one; option 3 also passes with 0 odd points in 1 piece, so it is not the failing one. Check: Option 0 draws 6 straight lines between (10,10), (10,90), (90,10), (90,90), meeting at 5 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Which figure canNOT be drawn in one stroke without lifting the pencil?",
+   "answer": "(figure)",
+   "rule": "Option 3 draws 6 straight lines between (10,10), (10,50), (10,90), (50,10), (50,90), (90,10), (90,50), (90,90), meeting at 9 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil. option 0 also passes with 0 odd points in 1 piece, so it is not the failing one; option 1 also passes with 0 odd points in 1 piece, so it is not the failing one; option 2 also passes with 2 odd points in 1 piece, so it is not the failing one. Check: Option 3 draws 6 straight lines between (10,10), (10,50), (10,90), (50,10), (50,90), (90,10), (90,50), (90,90), meeting at 9 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Which figure canNOT be drawn in one stroke without lifting the pencil?",
+   "answer": "(figure)",
+   "rule": "Option 1 draws 9 straight lines between (20.6,35), (20.6,69), (21,35), (50,18), (50,52), (50,86), (79,35), (79.4,35), meeting at 9 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil. option 0 also passes with 0 odd points in 1 piece, so it is not the failing one; option 2 also passes with 2 odd points in 1 piece, so it is not the failing one; option 3 also passes with 2 odd points in 1 piece, so it is not the failing one. Check: Option 1 draws 9 straight lines between (20.6,35), (20.6,69), (21,35), (50,18), (50,52), (50,86), (79,35), (79.4,35), meeting at 9 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Which figure canNOT be drawn in one stroke without lifting the pencil?",
+   "answer": "(figure)",
+   "rule": "Option 2 draws 5 straight lines between (12,86), (31,49), (50,12), (50,86), (88,86), meeting at 6 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil. option 0 also passes with 2 odd points in 1 piece, so it is not the failing one; option 1 also passes with 2 odd points in 1 piece, so it is not the failing one; option 3 also passes with 0 odd points in 1 piece, so it is not the failing one. Check: Option 2 draws 5 straight lines between (12,86), (31,49), (50,12), (50,86), (88,86), meeting at 6 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Which figure canNOT be drawn in one stroke without lifting the pencil?",
+   "answer": "(figure)",
+   "rule": "Option 3 draws 6 straight lines between (10,10), (10,90), (50,10), (50,90), (90,10), (90,90), meeting at 7 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil. option 0 also passes with 2 odd points in 1 piece, so it is not the failing one; option 1 also passes with 0 odd points in 1 piece, so it is not the failing one; option 2 also passes with 2 odd points in 1 piece, so it is not the failing one. Check: Option 3 draws 6 straight lines between (10,10), (10,90), (50,10), (50,90), (90,10), (90,90), meeting at 7 points in 1 piece with 4 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Which option is the given F-shape turned through 90 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 0 is the given F-shape turned 90 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the F-shape and a different angle would leave it facing elsewhere. option 1 is a mirror image turned 0 degrees; option 2 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 0 is the given F-shape turned 90 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the F-shape and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Which option is the given F-shape turned through 180 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 0 is the given F-shape turned 180 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the F-shape and a different angle would leave it facing elsewhere. option 1 is a mirror image turned 0 degrees; option 2 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 0 is the given F-shape turned 180 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the F-shape and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Which option is the given F-shape turned through 270 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 1 is the given F-shape turned 270 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the F-shape and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 2 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 1 is the given F-shape turned 270 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the F-shape and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Which option is the given flag turned through 90 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 2 is the given flag turned 90 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the flag and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 1 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 2 is the given flag turned 90 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the flag and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Which option is the given flag turned through 180 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 3 is the given flag turned 180 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the flag and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 1 is a mirror image turned 90 degrees; option 2 is a mirror image turned 180 degrees. Check: Option 3 is the given flag turned 180 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the flag and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Which option is the given flag turned through 270 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 2 is the given flag turned 270 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the flag and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 1 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 2 is the given flag turned 270 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the flag and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Which option is the given arrow turned through 90 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 1 is the given arrow turned 90 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the arrow and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 2 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 1 is the given arrow turned 90 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the arrow and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Which option is the given arrow turned through 180 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 0 is the given arrow turned 180 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the arrow and a different angle would leave it facing elsewhere. option 1 is a mirror image turned 0 degrees; option 2 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 0 is the given arrow turned 180 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the arrow and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Which option is the given arrow turned through 270 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 3 is the given arrow turned 270 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the arrow and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 1 is a mirror image turned 90 degrees; option 2 is a mirror image turned 180 degrees. Check: Option 3 is the given arrow turned 270 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the arrow and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Which option is the given T-shape turned through 90 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 1 is the given T-shape turned 90 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the T-shape and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 2 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 1 is the given T-shape turned 90 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the T-shape and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Which option is the given T-shape turned through 180 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 2 is the given T-shape turned 180 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the T-shape and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 1 is a mirror image turned 90 degrees; option 3 is a mirror image turned 180 degrees. Check: Option 2 is the given T-shape turned 180 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the T-shape and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Which option is the given T-shape turned through 270 degrees (a rotation, not a mirror image)?",
+   "answer": "(figure)",
+   "rule": "Option 3 is the given T-shape turned 270 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the T-shape and a different angle would leave it facing elsewhere. option 0 is a mirror image turned 0 degrees; option 1 is a mirror image turned 90 degrees; option 2 is a mirror image turned 180 degrees. Check: Option 3 is the given T-shape turned 270 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the T-shape and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Which option is exactly the same F-shape as the one shown, in the same orientation?",
+   "answer": "(figure)",
+   "rule": "Option 0 is the given F-shape turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the F-shape and a different angle would leave it facing elsewhere. option 1 is the outline turned 90 degrees, not 0; option 2 is the outline turned 180 degrees, not 0; option 3 is a mirror image turned 0 degrees. Check: Option 0 is the given F-shape turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the F-shape and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Which option is exactly the same flag as the one shown, in the same orientation?",
+   "answer": "(figure)",
+   "rule": "Option 0 is the given flag turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the flag and a different angle would leave it facing elsewhere. option 1 is the outline turned 90 degrees, not 0; option 2 is the outline turned 180 degrees, not 0; option 3 is a mirror image turned 0 degrees. Check: Option 0 is the given flag turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the flag and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Which option is exactly the same arrow as the one shown, in the same orientation?",
+   "answer": "(figure)",
+   "rule": "Option 1 is the given arrow turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the arrow and a different angle would leave it facing elsewhere. option 0 is the outline turned 90 degrees, not 0; option 2 is the outline turned 180 degrees, not 0; option 3 is a mirror image turned 0 degrees. Check: Option 1 is the given arrow turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the arrow and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Which option is exactly the same T-shape as the one shown, in the same orientation?",
+   "answer": "(figure)",
+   "rule": "Option 2 is the given T-shape turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the T-shape and a different angle would leave it facing elsewhere. option 0 is the outline turned 90 degrees, not 0; option 1 is the outline turned 180 degrees, not 0; option 3 is a mirror image turned 0 degrees. Check: Option 2 is the given T-shape turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the T-shape and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Which of the following figures has exactly 1 line of symmetry?",
+   "answer": "(figure)",
+   "rule": "Option 3 is isosceles trapezium and it has exactly 1 line of symmetry, which is what the stem asks for; its axis carries every corner onto another corner of the same figure. option 0 is triangle with 3 lines; option 1 is square with 4 lines; option 2 is pentagon with 5 lines. Check: Option 3 is isosceles trapezium and it has exactly 1 line of symmetry, which is what the stem asks for; its axis carries every corner onto another corner of the same figure.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Which of the following figures has exactly 2 lines of symmetry?",
+   "answer": "(figure)",
+   "rule": "Option 2 is rhombus and it has exactly 2 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure. option 0 is triangle with 3 lines; option 1 is square with 4 lines; option 3 is pentagon with 5 lines. Check: Option 2 is rhombus and it has exactly 2 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Which of the following figures has exactly 3 lines of symmetry?",
+   "answer": "(figure)",
+   "rule": "Option 1 is triangle and it has exactly 3 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure. option 0 is square with 4 lines; option 2 is pentagon with 5 lines; option 3 is hexagon with 6 lines. Check: Option 1 is triangle and it has exactly 3 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Which of the following figures has exactly 4 lines of symmetry?",
+   "answer": "(figure)",
+   "rule": "Option 0 is square and it has exactly 4 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure. option 1 is triangle with 3 lines; option 2 is pentagon with 5 lines; option 3 is hexagon with 6 lines. Check: Option 0 is square and it has exactly 4 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Which of the following figures has exactly 5 lines of symmetry?",
+   "answer": "(figure)",
+   "rule": "Option 3 is pentagon and it has exactly 5 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure. option 0 is triangle with 3 lines; option 1 is square with 4 lines; option 2 is hexagon with 6 lines. Check: Option 3 is pentagon and it has exactly 5 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Which of the following figures has exactly 6 lines of symmetry?",
+   "answer": "(figure)",
+   "rule": "Option 1 is hexagon and it has exactly 6 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure. option 0 is triangle with 3 lines; option 2 is square with 4 lines; option 3 is pentagon with 5 lines. Check: Option 1 is hexagon and it has exactly 6 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Which of the following figures has exactly 8 lines of symmetry?",
+   "answer": "(figure)",
+   "rule": "Option 2 is octagon and it has exactly 8 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure. option 0 is triangle with 3 lines; option 1 is square with 4 lines; option 3 is pentagon with 5 lines. Check: Option 2 is octagon and it has exactly 8 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Which of the following figures has exactly 0 lines of symmetry?",
+   "answer": "(figure)",
+   "rule": "Option 3 is scalene quadrilateral and it has exactly 0 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure. option 0 is triangle with 3 lines; option 1 is square with 4 lines; option 2 is pentagon with 5 lines. Check: Option 3 is scalene quadrilateral and it has exactly 0 lines of symmetry, which is what the stem asks for; its axes carry every corner onto another corner of the same figure.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "What is the order of rotational symmetry of the regular nonagon?",
+   "answer": "9",
+   "rule": "Regular nonagon has rotational symmetry of order 9. A ninth of a turn, 40 degrees, brings it onto itself, so the order is 9. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat. Check: Regular nonagon has rotational symmetry of order 9. A ninth of a turn, 40 degrees, brings it onto itself, so the order is 9. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "What is the order of rotational symmetry of the regular dodecagon?",
+   "answer": "12",
+   "rule": "Regular dodecagon has rotational symmetry of order 12. A twelfth of a turn, 30 degrees, brings it onto itself, so the order is 12. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat. Check: Regular dodecagon has rotational symmetry of order 12. A twelfth of a turn, 30 degrees, brings it onto itself, so the order is 12. 1 would need a turn of 360 degrees to repeat; 2 would need a turn of 180 degrees to repeat; 3 would need a turn of 120 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "What is the order of rotational symmetry of the parallelogram?",
+   "answer": "2",
+   "rule": "Parallelogram has rotational symmetry of order 2. Only the half turn brings a parallelogram onto itself, so the order is 2. 1 would need a turn of 360 degrees to repeat; 3 would need a turn of 120 degrees to repeat; 4 would need a turn of 90 degrees to repeat. Check: Parallelogram has rotational symmetry of order 2. Only the half turn brings a parallelogram onto itself, so the order is 2. 1 would need a turn of 360 degrees to repeat; 3 would need a turn of 120 degrees to repeat; 4 would need a turn of 90 degrees to repeat.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Which option is exactly the same triangle as the one shown, in the same orientation?",
+   "answer": "(figure)",
+   "rule": "Option 2 is the given triangle turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the triangle and a different angle would leave it facing elsewhere. option 0 is the outline turned 90 degrees, not 0; option 1 is the outline turned 180 degrees, not 0; option 3 is a mirror image turned 0 degrees. Check: Option 2 is the given triangle turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the triangle and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Which option is exactly the same rhombus as the one shown, in the same orientation?",
+   "answer": "(figure)",
+   "rule": "Option 3 is the given rhombus turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the rhombus and a different angle would leave it facing elsewhere. option 0 is the outline turned 90 degrees, not 0; option 1 is the outline turned 180 degrees, not 0; option 2 is a mirror image turned 0 degrees. Check: Option 3 is the given rhombus turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the rhombus and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Which option is exactly the same pentagon as the one shown, in the same orientation?",
+   "answer": "(figure)",
+   "rule": "Option 2 is the given pentagon turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the pentagon and a different angle would leave it facing elsewhere. option 0 is the outline turned 90 degrees, not 0; option 1 is the outline turned 180 degrees, not 0; option 3 is a mirror image turned 0 degrees. Check: Option 2 is the given pentagon turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the pentagon and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Which option is exactly the same hexagon as the one shown, in the same orientation?",
+   "answer": "(figure)",
+   "rule": "Option 1 is the given hexagon turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the hexagon and a different angle would leave it facing elsewhere. option 0 is the outline turned 90 degrees, not 0; option 2 is the outline turned 180 degrees, not 0; option 3 is a mirror image turned 0 degrees. Check: Option 1 is the given hexagon turned 0 degrees with no mirror flip, which is exactly what the stem asks for; a mirror image would reverse the hexagon and a different angle would leave it facing elsewhere.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 0 draws 4 straight lines between (10,24), (10,76), (90,24), (90,76), meeting at 4 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 1 fails with 4 odd points in 1 piece; option 2 fails with 4 odd points in 1 piece; option 3 fails with 4 odd points in 1 piece. Check: Option 0 draws 4 straight lines between (10,24), (10,76), (90,24), (90,76), meeting at 4 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 3 draws 6 straight lines between (20.6,35), (20.6,69), (50,18), (50,86), (79.4,35), (79.4,69), meeting at 6 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 0 fails with 4 odd points in 1 piece; option 1 fails with 4 odd points in 1 piece; option 2 fails with 4 odd points in 1 piece. Check: Option 3 draws 6 straight lines between (20.6,35), (20.6,69), (50,18), (50,86), (79.4,35), (79.4,69), meeting at 6 points in 1 piece with 0 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Which figure can be drawn in one stroke without lifting the pencil and without retracing a line?",
+   "answer": "(figure)",
+   "rule": "Option 1 draws 5 straight lines between (10,10), (10,90), (50,10), (50,90), (90,10), (90,90), meeting at 6 points in 1 piece with 2 odd points at (50,10) and (50,90). A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil. option 0 fails with 4 odd points in 1 piece; option 2 fails with 4 odd points in 1 piece; option 3 fails with 4 odd points in 1 piece. Check: Option 1 draws 5 straight lines between (10,10), (10,90), (50,10), (50,90), (90,10), (90,90), meeting at 6 points in 1 piece with 2 odd points at (50,10) and (50,90). A single stroke needs one connected drawing with 0 or 2 odd points, so this figure can be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "Which figure canNOT be drawn in one stroke without lifting the pencil?",
+   "answer": "(figure)",
+   "rule": "Option 2 draws 8 straight lines between (10,10), (10,50), (10,90), (50,10), (50,90), (90,10), (90,50), (90,90), meeting at 9 points in 1 piece with 8 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil. option 0 also passes with 0 odd points in 1 piece, so it is not the failing one; option 1 also passes with 0 odd points in 1 piece, so it is not the failing one; option 3 also passes with 0 odd points in 1 piece, so it is not the failing one. Check: Option 2 draws 8 straight lines between (10,10), (10,50), (10,90), (50,10), (50,90), (90,10), (90,50), (90,90), meeting at 9 points in 1 piece with 8 odd points. A single stroke needs one connected drawing with 0 or 2 odd points, so this figure cannot be traced without lifting the pencil.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "Which figure cannot be drawn without lifting pencil or retracing (among simple closed shapes listed)?",
+   "answer": "Two crossed lines like X then a separate circle not joined",
+   "rule": "The two crossed lines and the circle are drawn apart with no line joining them, so one stroke cannot cover both pieces; a circle, a triangle and a square are each one unbroken closed line that a single stroke can follow back to its start. A stroke can only cross a gap by lifting the pencil, which the question forbids. Check: The two crossed lines and the circle are drawn apart with no line joining them, so one stroke cannot cover both pieces; a circle, a triangle and a square are each one unbroken closed line that a single stroke can follow back to its start. A stroke can only cross a gap by lifting the pencil, which the question forbids.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "Which letter looks the same after 180° rotation?",
+   "answer": "H",
+   "rule": "A half turn maps H onto itself because its two uprights and the crossbar sit symmetrically about the centre, so the top and the bottom of the letter trade places exactly; F, L and P all have a part on one side only and fall over under a half turn. A quarter turn would not do it either, so the answer is the one letter built on a centre of symmetry. Check: A half turn maps H onto itself because its two uprights and the crossbar sit symmetrically about the centre, so the top and the bottom of the letter trade places exactly; F, L and P all have a part on one side only and fall over under a half turn. A quarter turn would not do it either, so the answer is the one letter built on a centre of symmetry.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "Which figure is symmetric about both axes among: F, L, P, O?",
+   "answer": "O",
+   "rule": "O is the only one of F, L, P and O that reflects onto itself across both a horizontal and a vertical line through its centre; the other three letters have no such pairing of strokes, because each of them carries a stem on one side and arms on the other. So O is the one figure that stays the same when the page is turned over about either axis. Check: O is the only one of F, L, P and O that reflects onto itself across both a horizontal and a vertical line through its centre; the other three letters have no such pairing of strokes, because each of them carries a stem on one side and arms on the other. So O is the one figure that stays the same when the page is turned over about either axis.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "Which letter has no line of symmetry?",
+   "answer": "F",
+   "rule": "F has no mirror line at all: its upright sits on one side and its two arms point one way, so no reflection maps it onto itself. A has one vertical axis, H has two, one vertical and one horizontal, and O has both as well, so F is the only letter here that no fold can match. Check: F has no mirror line at all: its upright sits on one side and its two arms point one way, so no reflection maps it onto itself. A has one vertical axis, H has two, one vertical and one horizontal, and O has both as well, so F is the only letter here that no fold can match.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "Which of the following is a closed curve?",
+   "answer": "Circle",
+   "rule": "A circle returns to its starting point without any end, so it is a closed curve; a ray starts at one point and runs on for ever, a line segment stops at two ends, and a straight line goes on at both ends, so none of the three closes. That is why the circle is the only closed curve among the four choices. Check: A circle returns to its starting point without any end, so it is a closed curve; a ray starts at one point and runs on for ever, a line segment stops at two ends, and a straight line goes on at both ends, so none of the three closes. That is why the circle is the only closed curve among the four choices.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 86,
+   "question": "If a figure has rotational symmetry of order 4, a square is an example because 90° rotation maps it onto itself. Order 4 means rotation by?",
+   "answer": "90°",
+   "rule": "Order 4 means the figure repeats four times in a full turn, so the matching turn is 360 divided by 4, which is 90 degrees; 180 degrees would repeat it only twice and 45 degrees would repeat it eight times, while 360 degrees is the full turn that every figure repeats at, so it fixes no order. Check: Order 4 means the figure repeats four times in a full turn, so the matching turn is 360 divided by 4, which is 90 degrees; 180 degrees would repeat it only twice and 45 degrees would repeat it eight times, while 360 degrees is the full turn that every figure repeats at, so it fixes no order.",
+   "source": {
+    "title": "the figure this row draws",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": "0-21,70-72",
+   "before": "the four text options of these 25 rows carried an empty picture field",
+   "after": "the empty field is gone, so no two options can be read as the same picture",
+   "why": "crosscheck rule F flagged the four empty drawings as duplicate options"
+  }
+ ],
+ "findings": [
+  {
+   "q": "34 and 77",
+   "note": "both rows ask the same one-stroke question with the same four figures and the same key; nothing was deleted, the later explanation says the figures repeat"
+  }
+ ],
+ "summary": {
+  "scanned": 87,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 87,
+  "unverified_owner": 0,
+  "corrected_rows": 25,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 87,
+  "generic_clauses_left": 0
+ },
+ "limitation": "The figures are drawn to one decimal place, so the symmetry test allows a 0.12 unit slack; the shapes are regular polygons and the slack is far smaller than the gap to any false axis."
+}
