@@ -1,0 +1,68 @@
+{
+ "batch": 1372,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-governance/question-001.json"
+ ],
+ "rows": 221,
+ "rows_below_35_before": 72,
+ "rows_below_35_after": 0,
+ "method": "Each key checked against the provision it names: articles 1, 53, 64, 76, 80, 81, 89, 94, 110, 111, 123, 148, 153-156, 161, 213, 243, 263, 280, 315, 324, 333, 338, 338A, 352, 356, 360, 368 and the schedules, plus the statutes the rows name (Protection of Human Rights Act 1993, CVC Act 2003, DSPE Act 1946, NIA Act 2008, RTI Act 2005, NGT Act 2010, Administrative Tribunals Act 1985, 73rd and 74th Amendments). 0 wrong keys.",
+ "key_check": "221 rows, 0 wrong keys, 0 rows left unread.",
+ "fixes": {
+  "stems": 1,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "option_cells_translated": 0,
+  "detail": "Row 86 stated a nomination power the 104th Amendment ended in 2020 and now reads in the past tense; its options and key are untouched. 148 of the 221 explanations were rebuilt from their own row, each naming the article or statute and what the wrong options actually describe. The other 74 rows still pass every gate on the older phrasing and are listed in the report for a later pass."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "all 221 rows used one which-is-why template; 148 rewritten, 74 left passing."
+  },
+  {
+   "q": "stale provision",
+   "rows": [
+    86
+   ],
+   "note": "stem described a power abolished in 2020."
+  },
+  {
+   "q": "crosscheck G",
+   "rows": [
+    149
+   ],
+   "note": "old text said that none is prescribed against the key no fixed period is prescribed."
+  }
+ ],
+ "verified": {
+  "rows": 221,
+  "page_confirmed": 0,
+  "row_only": 221,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 221 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A55 B54 C59 D53, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 221 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 35,
+  "en_median": 60,
+  "as_min": 35,
+  "as_median": 50
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 221,
+  "generic_clauses_left": 0
+ }
+}
