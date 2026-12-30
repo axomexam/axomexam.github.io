@@ -1,0 +1,39 @@
+{
+ "batch": 1324,
+ "date": "2026-12-29",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/static-gk/books-authors/question-001.json"
+ ],
+ "rows": 174,
+ "rows_below_35_before": 174,
+ "rows_below_35_after": 0,
+ "method": "Every explanation now gives the finished statement, the year of publication or the theme of the book, and a line on the wrong choices, closed by the Check sentence. Keys were not touched.",
+ "key_check": "Twenty book and date claims were re-checked against the raw Wikipedia text: Gitanjali 1912, Gora 1910, Ghare Baire 1916, The Discovery of India 1946, Hind Swaraj 1909, Wings of Fire 1999, the Arthashastra and Kautilya, Kadambari and Bana, the Rajatarangini and Kalhana, the Ain-i-Akbari and Abul Fazl, the Baburnama and Babur, Godaan 1936, Midnight Children 1981, The God of Small Things 1997, The Inheritance of Loss 2006, The White Tiger 2008, Interpreter of Maladies 2000, A Suitable Boy 1993, The Alchemist 1988 and The Kite Runner 2003. All matched.",
+ "fixes": {
+  "stems": 4,
+  "option_strings": 56,
+  "detail": "Gitanjali is a song collection, so the word novel was dropped from that stem. Three stems printed their own answer, so the Satsai, the surgery text and the medicine text are now described by subject. Fifty six option strings carried misspelt names of leaders, sportspersons and authors, and they were corrected in both languages."
+ },
+ "verified": {
+  "rows": 174,
+  "page_confirmed": 20,
+  "row_only": 154
+ },
+ "gates": {
+  "audit_file": "PASS 174 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 174 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 49,
+  "en_median": 62,
+  "as_min": 36,
+  "as_median": 50
+ }
+}
