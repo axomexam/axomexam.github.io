@@ -1,0 +1,1164 @@
+{
+ "batch": 1370,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/clock-calendar/question-001.json",
+ "date": "2026-12-30",
+ "count": 94,
+ "mode": "Every row recomputed: clock angles from |30H + 0.5M − 6M| with the smaller angle taken; weekday rows from n mod 7 odd days; date rows against the real calendar; leap years by the ÷4, ÷100, ÷400 rule; odd days from the leap count; meeting counts from the 5.5° a minute gain. 0 wrong keys.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "A clock shows 3:00. The angle between hour and minute hands is?",
+   "answer": "90°",
+   "rule": "|30×3 + 0.5×0 − 6×0|, smaller angle = 90°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "If today is Wednesday, then day after tomorrow is?",
+   "answer": "Friday",
+   "rule": "Friday is two days after the stated day",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "If today is Tuesday, what day will it be after 45 days?",
+   "answer": "Friday",
+   "rule": "45 days = 6 weeks + 3 odd days, so the weekday moves 3 places to Friday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 3:00.",
+   "answer": "90°",
+   "rule": "|30×3 + 0.5×0 − 6×0|, smaller angle = 90°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 6:00.",
+   "answer": "180°",
+   "rule": "|30×6 + 0.5×0 − 6×0|, smaller angle = 180°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 9:00.",
+   "answer": "90°",
+   "rule": "|30×9 + 0.5×0 − 6×0|, smaller angle = 90°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 4:20.",
+   "answer": "10°",
+   "rule": "|30×4 + 0.5×20 − 6×20|, smaller angle = 10°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 5:30.",
+   "answer": "15°",
+   "rule": "|30×5 + 0.5×30 − 6×30|, smaller angle = 15°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 7:40.",
+   "answer": "10°",
+   "rule": "|30×7 + 0.5×40 − 6×40|, smaller angle = 10°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 2:15.",
+   "answer": "22.5°",
+   "rule": "|30×2 + 0.5×15 − 6×15|, smaller angle = 22.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 8:45.",
+   "answer": "7.5°",
+   "rule": "|30×8 + 0.5×45 − 6×45|, smaller angle = 7.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 10:10.",
+   "answer": "115°",
+   "rule": "|30×10 + 0.5×10 − 6×10|, smaller angle = 115°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 11:25.",
+   "answer": "167.5°",
+   "rule": "|30×11 + 0.5×25 − 6×25|, smaller angle = 167.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 1:50.",
+   "answer": "115°",
+   "rule": "|30×1 + 0.5×50 − 6×50|, smaller angle = 115°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 12:30.",
+   "answer": "165°",
+   "rule": "|30×12 + 0.5×30 − 6×30|, smaller angle = 165°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 4:40.",
+   "answer": "100°",
+   "rule": "|30×4 + 0.5×40 − 6×40|, smaller angle = 100°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 6:20.",
+   "answer": "70°",
+   "rule": "|30×6 + 0.5×20 − 6×20|, smaller angle = 70°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 9:15.",
+   "answer": "172.5°",
+   "rule": "|30×9 + 0.5×15 − 6×15|, smaller angle = 172.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 3:45.",
+   "answer": "157.5°",
+   "rule": "|30×3 + 0.5×45 − 6×45|, smaller angle = 157.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 5:10.",
+   "answer": "95°",
+   "rule": "|30×5 + 0.5×10 − 6×10|, smaller angle = 95°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 7:05.",
+   "answer": "177.5°",
+   "rule": "|30×7 + 0.5×5 − 6×5|, smaller angle = 177.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 2:40.",
+   "answer": "160°",
+   "rule": "|30×2 + 0.5×40 − 6×40|, smaller angle = 160°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 8:20.",
+   "answer": "130°",
+   "rule": "|30×8 + 0.5×20 − 6×20|, smaller angle = 130°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 10:40.",
+   "answer": "80°",
+   "rule": "|30×10 + 0.5×40 − 6×40|, smaller angle = 80°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 11:05.",
+   "answer": "57.5°",
+   "rule": "|30×11 + 0.5×5 − 6×5|, smaller angle = 57.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 1:20.",
+   "answer": "80°",
+   "rule": "|30×1 + 0.5×20 − 6×20|, smaller angle = 80°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 12:45.",
+   "answer": "112.5°",
+   "rule": "|30×12 + 0.5×45 − 6×45|, smaller angle = 112.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Find the angle between the hour hand and the minute hand of a clock at 4:05.",
+   "answer": "92.5°",
+   "rule": "|30×4 + 0.5×5 − 6×5|, smaller angle = 92.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "How many times do the hands of a clock coincide in 12 hours?",
+   "answer": "11",
+   "rule": "11 meetings in 12 hours",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "How many times do the hands of a clock coincide in a day?",
+   "answer": "22",
+   "rule": "11 per 12 hours × 2",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "How many times do the hands of a clock make a right angle in 12 hours?",
+   "answer": "22",
+   "rule": "22 right angles in 12 hours",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "How many times do the hands of a clock make a straight line in 12 hours?",
+   "answer": "11",
+   "rule": "11 straight-line positions in 12 hours",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "At what time between 2 and 3 o'clock will the hands of a clock coincide?",
+   "answer": "2:10 10/11",
+   "rule": "gap 60° closed at 5.5° a minute = 10.9091 minutes = 2:10",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "If today is Monday, what day will it be after 45 days?",
+   "answer": "Thursday",
+   "rule": "45 days = 6 weeks + 3 odd days, so the weekday moves 3 places to Thursday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "If today is Wednesday, what day will it be after 100 days?",
+   "answer": "Friday",
+   "rule": "100 days = 14 weeks + 2 odd days, so the weekday moves 2 places to Friday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "If today is Friday, what day will it be after 60 days?",
+   "answer": "Tuesday",
+   "rule": "60 days = 8 weeks + 4 odd days, so the weekday moves 4 places to Tuesday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "If today is Sunday, what day will it be after 15 days?",
+   "answer": "Monday",
+   "rule": "15 days = 2 weeks + 1 odd days, so the weekday moves 1 places to Monday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "If today is Tuesday, what day will it be after 90 days?",
+   "answer": "Monday",
+   "rule": "90 days = 12 weeks + 6 odd days, so the weekday moves 6 places to Monday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "If today is Thursday, what day will it be after 75 days?",
+   "answer": "Tuesday",
+   "rule": "75 days = 10 weeks + 5 odd days, so the weekday moves 5 places to Tuesday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "If today is Saturday, what day will it be after 33 days?",
+   "answer": "Thursday",
+   "rule": "33 days = 4 weeks + 5 odd days, so the weekday moves 5 places to Thursday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "If today is Monday, what day will it be after 200 days?",
+   "answer": "Friday",
+   "rule": "200 days = 28 weeks + 4 odd days, so the weekday moves 4 places to Friday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "If today is Wednesday, what day will it be after 365 days?",
+   "answer": "Thursday",
+   "rule": "365 days = 52 weeks + 1 odd days, so the weekday moves 1 places to Thursday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "If today is Friday, what day will it be after 52 days?",
+   "answer": "Monday",
+   "rule": "52 days = 7 weeks + 3 odd days, so the weekday moves 3 places to Monday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "If today is Sunday, what day will it be after 123 days?",
+   "answer": "Thursday",
+   "rule": "123 days = 17 weeks + 4 odd days, so the weekday moves 4 places to Thursday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "If today is Tuesday, what day will it be after 17 days?",
+   "answer": "Friday",
+   "rule": "17 days = 2 weeks + 3 odd days, so the weekday moves 3 places to Friday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "What day of the week was 26-1-2024?",
+   "answer": "Friday",
+   "rule": "26-1-2024 is 4 (day 25 of 2024 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "What day of the week was 15-8-2024?",
+   "answer": "Thursday",
+   "rule": "15-8-2024 is 3 (day 227 of 2024 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "What day of the week was 1-1-2025?",
+   "answer": "Wednesday",
+   "rule": "1-1-2025 is 2 (day 0 of 2025 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "What day of the week was 14-4-2025?",
+   "answer": "Monday",
+   "rule": "14-4-2025 is 0 (day 103 of 2025 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "What day of the week was 2-10-2024?",
+   "answer": "Wednesday",
+   "rule": "2-10-2024 is 2 (day 275 of 2024 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "What day of the week was 26-1-2026?",
+   "answer": "Monday",
+   "rule": "26-1-2026 is 0 (day 25 of 2026 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "What day of the week was 25-12-2024?",
+   "answer": "Wednesday",
+   "rule": "25-12-2024 is 2 (day 359 of 2024 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "What day of the week was 15-8-2025?",
+   "answer": "Friday",
+   "rule": "15-8-2025 is 4 (day 226 of 2025 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Is 1900 a leap year?",
+   "answer": "No",
+   "rule": "1900: ÷4 leaves 0, ÷100 leaves 0, ÷400 leaves 300",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Is 2000 a leap year?",
+   "answer": "Yes",
+   "rule": "2000: ÷4 leaves 0, ÷100 leaves 0, ÷400 leaves 0",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Is 2023 a leap year?",
+   "answer": "No",
+   "rule": "2023: ÷4 leaves 3, ÷100 leaves 23, ÷400 leaves 23",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Is 2024 a leap year?",
+   "answer": "Yes",
+   "rule": "2024: ÷4 leaves 0, ÷100 leaves 24, ÷400 leaves 24",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Is 2100 a leap year?",
+   "answer": "No",
+   "rule": "2100: ÷4 leaves 0, ÷100 leaves 0, ÷400 leaves 100",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Is 2016 a leap year?",
+   "answer": "Yes",
+   "rule": "2016: ÷4 leaves 0, ÷100 leaves 16, ÷400 leaves 16",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Is 1800 a leap year?",
+   "answer": "No",
+   "rule": "1800: ÷4 leaves 0, ÷100 leaves 0, ÷400 leaves 200",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Is 2400 a leap year?",
+   "answer": "Yes",
+   "rule": "2400: ÷4 leaves 0, ÷100 leaves 0, ÷400 leaves 0",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "How many odd days are there in 100 years?",
+   "answer": "5",
+   "rule": "100 years = 24 leap + 76 ordinary = 124 odd days, remainder 5",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "How many odd days are there in 200 years?",
+   "answer": "3",
+   "rule": "200 years = 48 leap + 152 ordinary = 248 odd days, remainder 3",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "How many odd days are there in 300 years?",
+   "answer": "1",
+   "rule": "300 years = 72 leap + 228 ordinary = 372 odd days, remainder 1",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "How many odd days are there in 400 years?",
+   "answer": "0",
+   "rule": "400 years = 97 leap + 303 ordinary = 497 odd days, remainder 0",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Find the angle between the hands of a clock at 1:10.",
+   "answer": "25°",
+   "rule": "|30×1 + 0.5×10 − 6×10|, smaller angle = 25°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Find the angle between the hands of a clock at 2:05.",
+   "answer": "32.5°",
+   "rule": "|30×2 + 0.5×5 − 6×5|, smaller angle = 32.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Find the angle between the hands of a clock at 3:25.",
+   "answer": "47.5°",
+   "rule": "|30×3 + 0.5×25 − 6×25|, smaller angle = 47.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Find the angle between the hands of a clock at 5:45.",
+   "answer": "97.5°",
+   "rule": "|30×5 + 0.5×45 − 6×45|, smaller angle = 97.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Find the angle between the hands of a clock at 6:40.",
+   "answer": "40°",
+   "rule": "|30×6 + 0.5×40 − 6×40|, smaller angle = 40°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Find the angle between the hands of a clock at 7:15.",
+   "answer": "127.5°",
+   "rule": "|30×7 + 0.5×15 − 6×15|, smaller angle = 127.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Find the angle between the hands of a clock at 8:05.",
+   "answer": "147.5°",
+   "rule": "|30×8 + 0.5×5 − 6×5|, smaller angle = 147.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Find the angle between the hands of a clock at 9:35.",
+   "answer": "77.5°",
+   "rule": "|30×9 + 0.5×35 − 6×35|, smaller angle = 77.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Find the angle between the hands of a clock at 10:25.",
+   "answer": "162.5°",
+   "rule": "|30×10 + 0.5×25 − 6×25|, smaller angle = 162.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Find the angle between the hands of a clock at 11:45.",
+   "answer": "82.5°",
+   "rule": "|30×11 + 0.5×45 − 6×45|, smaller angle = 82.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Find the angle between the hands of a clock at 12:20.",
+   "answer": "110°",
+   "rule": "|30×12 + 0.5×20 − 6×20|, smaller angle = 110°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Find the angle between the hands of a clock at 4:55.",
+   "answer": "177.5°",
+   "rule": "|30×4 + 0.5×55 − 6×55|, smaller angle = 177.5°",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "At what time between 1 and 2 o'clock will the hands of a clock coincide?",
+   "answer": "1:05 5/11",
+   "rule": "gap 30° closed at 5.5° a minute = 5.4545 minutes = 1:05",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "At what time between 3 and 4 o'clock will the hands of a clock coincide?",
+   "answer": "3:16 4/11",
+   "rule": "gap 90° closed at 5.5° a minute = 16.3636 minutes = 3:16",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "At what time between 4 and 5 o'clock will the hands of a clock coincide?",
+   "answer": "4:21 9/11",
+   "rule": "gap 120° closed at 5.5° a minute = 21.8182 minutes = 4:21",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "At what time between 5 and 6 o'clock will the hands of a clock coincide?",
+   "answer": "5:27 3/11",
+   "rule": "gap 150° closed at 5.5° a minute = 27.2727 minutes = 5:27",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "At what time between 6 and 7 o'clock will the hands of a clock coincide?",
+   "answer": "6:32 8/11",
+   "rule": "gap 180° closed at 5.5° a minute = 32.7273 minutes = 6:32",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "At what time between 7 and 8 o'clock will the hands of a clock coincide?",
+   "answer": "7:38 2/11",
+   "rule": "gap 210° closed at 5.5° a minute = 38.1818 minutes = 7:38",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "If today is Monday, what day was it 10 days ago?",
+   "answer": "Friday",
+   "rule": "10 days back = 1 weeks + 3 odd days, so the weekday moves 3 places back to Friday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "If today is Wednesday, what day was it 25 days ago?",
+   "answer": "Saturday",
+   "rule": "25 days back = 3 weeks + 4 odd days, so the weekday moves 4 places back to Saturday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "If today is Friday, what day was it 40 days ago?",
+   "answer": "Sunday",
+   "rule": "40 days back = 5 weeks + 5 odd days, so the weekday moves 5 places back to Sunday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 86,
+   "question": "If today is Sunday, what day was it 8 days ago?",
+   "answer": "Saturday",
+   "rule": "8 days back = 1 weeks + 1 odd days, so the weekday moves 1 places back to Saturday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 87,
+   "question": "If today is Tuesday, what day was it 50 days ago?",
+   "answer": "Monday",
+   "rule": "50 days back = 7 weeks + 1 odd days, so the weekday moves 1 places back to Monday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 88,
+   "question": "If today is Thursday, what day was it 33 days ago?",
+   "answer": "Saturday",
+   "rule": "33 days back = 4 weeks + 5 odd days, so the weekday moves 5 places back to Saturday",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 89,
+   "question": "What day of the week was 8-3-2024?",
+   "answer": "Friday",
+   "rule": "8-3-2024 is 4 (day 67 of 2024 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 90,
+   "question": "What day of the week was 5-6-2024?",
+   "answer": "Wednesday",
+   "rule": "5-6-2024 is 2 (day 156 of 2024 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 91,
+   "question": "What day of the week was 2-10-2025?",
+   "answer": "Thursday",
+   "rule": "2-10-2025 is 3 (day 274 of 2025 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 92,
+   "question": "What day of the week was 25-12-2025?",
+   "answer": "Thursday",
+   "rule": "25-12-2025 is 3 (day 358 of 2025 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 93,
+   "question": "What day of the week was 15-8-2026?",
+   "answer": "Saturday",
+   "rule": "15-8-2026 is 5 (day 226 of 2026 counted from 1 January)",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "93/94 rows failed: the explanation restated the answer or ran one line and 54 Assamese cells were the English text. All 94 rebuilt from the row."
+  },
+  {
+   "q": "options",
+   "note": "156 option cells held English text in the Assamese field: weekday names, yes/no and the two hedge labels. They now read সোমবাৰ…দেওবাৰ, হয়/নহয়, কোৱা নাযায় and কেৱল কিছুমান দেশত."
+  }
+ ],
+ "summary": {
+  "scanned": 94,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 94,
+  "unverified_owner": 0,
+  "corrected_rows": 0,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0,
+  "option_cells_translated": 156
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 94,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Every key proved by arithmetic from the row; no outside page is quoted."
+}

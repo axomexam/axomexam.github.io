@@ -1,0 +1,68 @@
+{
+ "batch": 1370,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/clock-calendar/question-001.json"
+ ],
+ "rows": 94,
+ "rows_below_35_before": 93,
+ "rows_below_35_after": 0,
+ "method": "Clock angles from |30H + 0.5M − 6M| with the smaller of the angle and its complement; weekday rows from n mod 7 odd days; date rows against the real calendar; leap years by ÷4, ÷100, ÷400; odd days from the leap count (24 leap + 76 ordinary in 100 years = 124, remainder 5); meetings and right angles from the 5.5° a minute gain. 0 wrong keys.",
+ "key_check": "94 rows, 0 wrong keys, 0 rows left unread.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "option_cells_translated": 156,
+  "detail": "Keys stood. 93 of 94 explanations restated the answer or ran one line and 54 Assamese cells were the English text; all 94 rebuilt from the row. 156 option cells held English text in the Assamese field — weekday names, yes/no and two hedge labels — and now read সোমবাৰ…দেওবাৰ, হয়/নহয়, কোৱা নাযায়, কেৱল কিছুমান দেশত."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "all four EXPL codes cleared on all 94 rows; advice count 0."
+  },
+  {
+   "q": "untranslated options",
+   "note": "156 cells across 39 rows, the largest language count of the run so far."
+  },
+  {
+   "q": "meeting counts",
+   "rows": [
+    28,
+    29,
+    30,
+    31
+   ],
+   "note": "11 and 22 are the 5.5°-a-minute counts; 12 and 24 come from counting both ends of the twelfth hour twice."
+  }
+ ],
+ "verified": {
+  "rows": 94,
+  "page_confirmed": 0,
+  "row_only": 94,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 94 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A22 B24 C24 D24, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 94 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 51,
+  "en_median": 79,
+  "as_min": 38,
+  "as_median": 65
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 94,
+  "generic_clauses_left": 0
+ }
+}
