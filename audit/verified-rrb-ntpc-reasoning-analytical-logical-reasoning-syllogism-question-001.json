@@ -1,0 +1,1058 @@
+{
+ "batch": 1345,
+ "file": "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/syllogism/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Each row was drawn as a class diagram and the conclusions read off it: a universal carries its particular, a particular and a negative statement turn round, and a possibility row is tested for consistency instead of necessity. Twelve key texts that only repeated a statement were replaced by a conclusion the diagram gives, and every wrong-choice sentence names that row own three rejected labels.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Statements: All tigers are carnivores. Some carnivores are animals. No animals are living things. Therefore:",
+   "answer": "Some animals are carnivores",
+   "rule": "Some carnivores are animals is the second statement turned round, which a particular statement allows, so it follows. All animals are tigers puts every animal inside tigers, all living things are tigers has no support, and some carnivores are not tigers cannot be forced because every carnivore may be a tiger. Check: Some carnivores are animals is the second statement turned round, which a particular statement allows, so it follows.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Statements: All pens are stationery. Some stationery are objects. No objects are things. Therefore:",
+   "answer": "Some stationery are pens",
+   "rule": "All pens are stationery, and a universal statement carries its particular, so some stationery are pens. All objects are stationery and all stationery are objects reverse the second statement, and all pens are objects is not forced because only some stationery are objects. Check: All pens are stationery, and a universal statement carries its particular, so some stationery are pens.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Statements: All doctors are professionals. All professionals are workers. Which of the following is a possibility (can be true)?",
+   "answer": "Some workers are not professionals",
+   "rule": "Doctors sit inside professionals and professionals inside workers, but workers may hold others, so some workers outside professionals is possible. Some professionals are not workers contradicts the second statement, and the two negative readings deny a link that the statements give outright. Check: Doctors sit inside professionals and professionals inside workers, but workers may hold others, so some workers outside professionals is possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Statements: All roses are flowers. All plants are flowers. Conclusions: I. No flowers are roses  II. No roses are plants",
+   "answer": "Neither conclusion follows",
+   "rule": "Roses and plants each sit inside flowers and nothing links them to each other, so neither negative conclusion can be forced. Both would accept that no rose is a plant, only I would accept that no flower is a rose, and only II would accept the exclusion of roses from plants. Check: Roses and plants each sit inside flowers and nothing links them to each other, so neither negative conclusion can be forced.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Statements: Some mangoes are fruits. All food are fruits. Therefore:",
+   "answer": "Some fruits are food",
+   "rule": "All food sits inside fruits, so some fruits are food, and the mangoes are not needed for that conclusion. Some fruits are not food denies the universal, no food are fruits contradicts it outright, and no mangoes are fruits contradicts the first statement. Check: All food sits inside fruits, so some fruits are food, and the mangoes are not needed for that conclusion.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Statements: All pens are stationery. All stationery are objects. Which of the following is a possibility (can be true)?",
+   "answer": "Some objects are not stationery",
+   "rule": "Pens sit inside stationery inside objects, but objects may hold more, so some objects outside stationery is possible. Some pens are not objects contradicts the chain, some stationery are not objects contradicts the second statement, and no objects are stationery contradicts it outright. Check: Pens sit inside stationery inside objects, but objects may hold more, so some objects outside stationery is possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Statements: No mangoes are fruits. Some fruits are food. Therefore:",
+   "answer": "Some food are not mangoes",
+   "rule": "No mango is a fruit, so the fruits that are food lie outside mangoes, giving some food are not mangoes. Some food are mangoes contradicts the exclusion, all mangoes are food is not given, and no food are mangoes is stronger than the statements allow. Check: No mango is a fruit, so the fruits that are food lie outside mangoes, giving some food are not mangoes.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Statements: No cars are vehicles. Some vehicles are machines. Therefore:",
+   "answer": "Some cars are not vehicles",
+   "rule": "No car is a vehicle, so every car lies outside vehicles and some cars are not vehicles. All machines are cars and all machines are vehicles are not given, and all cars are vehicles contradicts the first statement. Check: No car is a vehicle, so every car lies outside vehicles and some cars are not vehicles.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Statements: All roses are flowers. Some flowers are plants. Therefore:",
+   "answer": "Some flowers are roses",
+   "rule": "All roses are flowers, and a universal statement carries its particular, so some flowers are roses. All roses are plants and all plants are roses put one class inside the other without support, and some plants are not flowers contradicts the second statement. Check: All roses are flowers, and a universal statement carries its particular, so some flowers are roses.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Statements: All mangoes are fruits. All fruits are food. Some food are things. Therefore:",
+   "answer": "Some things are food",
+   "rule": "Mangoes sit inside fruits and food sits inside fruits, so the things that are food are food, giving some things are food. No things are mangoes is not forced, some fruits are things is not given, and no food are mangoes contradicts the first statement. Check: Mangoes sit inside fruits and food sits inside fruits, so the things that are food are food, giving some things are food.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Statements: All cars are vehicles. No vehicles are machines. All machines are things. Therefore:",
+   "answer": "No cars are machines",
+   "rule": "Cars sit inside vehicles and no vehicle is a machine, so no car can be a machine. No vehicles are cars turns the first statement round, all vehicles are machines contradicts the second, and some machines are not things contradicts the third. Check: Cars sit inside vehicles and no vehicle is a machine, so no car can be a machine.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Statements: Some teachers are graduates. All graduates are people. Therefore:",
+   "answer": "Some people are graduates",
+   "rule": "Graduates sit inside people, so some people are graduates. No graduates are teachers and all graduates are teachers deny the first statement, and some people are not graduates is not given. Check: Graduates sit inside people, so some people are graduates.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Statements: Some mangoes are fruits. All fruits are food. Therefore:",
+   "answer": "Some fruits are food",
+   "rule": "Fruits sit inside food, so some fruits are food. Some mangoes are not food and no food are mangoes contradict the chain, and no fruits are food contradicts the second statement. Check: Fruits sit inside food, so some fruits are food.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Statements: All tigers are carnivores. All carnivores are animals. Some animals are living things. Therefore:",
+   "answer": "Some tigers are animals",
+   "rule": "Tigers sit inside carnivores inside animals, so some tigers are animals. No carnivores are living things contradicts the third statement, some tigers are not living things is not given, and some living things are tigers is not forced. Check: Tigers sit inside carnivores inside animals, so some tigers are animals.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Statements: No tigers are carnivores. All animals are carnivores. Which of the following is a possibility (can be true)?",
+   "answer": "All carnivores are animals",
+   "rule": "No tiger is a carnivore while every animal is one, so all carnivores being animals is consistent and therefore possible. All tigers are carnivores contradicts the first statement, and no carnivores are animals and some animals are tigers both break the second. Check: No tiger is a carnivore while every animal is one, so all carnivores being animals is consistent and therefore possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Statements: All teachers are graduates. Some people are not graduates. Conclusions: I. No teachers are people  II. Some people are not graduates",
+   "answer": "Only conclusion II follows",
+   "rule": "Conclusion I is not forced, because a teacher is a graduate and may still be a person, while conclusion II is the second statement itself. Only I would accept the exclusion, both would accept it as well, and neither would deny a statement that is given. Check: Conclusion I is not forced, because a teacher is a graduate and may still be a person, while conclusion II is the second statement itself.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Statements: All roses are flowers. Some flowers are plants. No plants are living things. Therefore:",
+   "answer": "Some plants are not living things",
+   "rule": "No plant is a living thing, so some plants are not living things. Some plants are not flowers and all plants are roses are not given, and some living things are not flowers is not forced. Check: No plant is a living thing, so some plants are not living things.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Statements: Some tigers are carnivores. All animals are carnivores. Conclusions: I. All animals are carnivores  II. Some carnivores are not animals",
+   "answer": "Only conclusion I follows",
+   "rule": "Conclusion I is the second statement itself, and conclusion II cannot be forced because every carnivore may be an animal. Only II would take the unforced exclusion, both would accept it, and neither would deny the statement that is given. Check: Conclusion I is the second statement itself, and conclusion II cannot be forced because every carnivore may be an animal.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Statements: All roses are flowers. All flowers are plants. Which of the following is a possibility (can be true)?",
+   "answer": "Some plants are not flowers",
+   "rule": "Roses and flowers sit inside plants, but plants may hold others, so some plants outside flowers is possible. No roses are flowers and no flowers are plants contradict the statements, and no plants are flowers contradicts the second. Check: Roses and flowers sit inside plants, but plants may hold others, so some plants outside flowers is possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Statements: Some teachers are graduates. No graduates are people. Therefore:",
+   "answer": "Some teachers are not people",
+   "rule": "No graduate is a person, and some teachers are graduates, so those teachers lie outside people. Some people are graduates and all graduates are teachers contradict the first statement, and some teachers are not graduates is not given. Check: No graduate is a person, and some teachers are graduates, so those teachers lie outside people.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Statements: All roses are flowers. All plants are flowers. Therefore:",
+   "answer": "Some flowers are roses",
+   "rule": "Every rose is a flower, so the flower class cannot be empty of roses and some flowers are roses. No plants are roses and no roses are flowers are not given, and no plants are flowers contradicts the second statement. Check: Every rose is a flower, so the flower class cannot be empty of roses and some flowers are roses.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Statements: No cars are vehicles. No machines are vehicles. Conclusions: I. All cars are vehicles  II. Some cars are machines",
+   "answer": "Neither conclusion follows",
+   "rule": "No car is a vehicle and no machine is a vehicle, so neither conclusion has any ground in the statements. Only II would put some cars among machines, both would accept that, and only I would make every car a vehicle. Check: No car is a vehicle and no machine is a vehicle, so neither conclusion has any ground in the statements.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Statements: All dogs are mammals. Some mammals are animals. Conclusions: I. No mammals are dogs  II. All animals are mammals",
+   "answer": "Neither conclusion follows",
+   "rule": "Dogs sit inside mammals and some mammals are animals, but neither statement turns round into the conclusions given. Only I would deny that mammals hold dogs, both would accept that denial, and only II would make every animal a mammal. Check: Dogs sit inside mammals and some mammals are animals, but neither statement turns round into the conclusions given.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Statements: All roses are flowers. No flowers are plants. All plants are living things. Therefore:",
+   "answer": "No roses are plants",
+   "rule": "Plants and flowers are excluded from each other while every plant is a living thing, so no rose, being a flower, can be a plant. No plants are living things contradicts the third statement, no living things are flowers and no living things are plants are not forced by the two exclusions. Check: Plants and flowers are excluded from each other while every plant is a living thing, so no rose, being a flower, can be a plant.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Statements: All cars are vehicles. Some vehicles are machines. Conclusions: I. All vehicles are cars  II. All machines are vehicles",
+   "answer": "Neither conclusion follows",
+   "rule": "Cars sit inside vehicles and some vehicles are machines, but neither statement turns round into the conclusions given. Only I would make every vehicle a car, both would accept that, and only II would make every machine a vehicle. Check: Cars sit inside vehicles and some vehicles are machines, but neither statement turns round into the conclusions given.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Statements: All cars are vehicles. Some vehicles are machines. No machines are things. Therefore:",
+   "answer": "Some machines are vehicles",
+   "rule": "Some vehicles are machines is the second statement turned round, which a particular statement allows, so it follows. All things are machines and all vehicles are cars are not given, and some cars are machines is not forced because the machines may lie outside cars. Check: Some vehicles are machines is the second statement turned round, which a particular statement allows, so it follows.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Statements: Some tigers are carnivores. All carnivores are animals. Which of the following is a possibility (can be true)?",
+   "answer": "Some animals are not tigers",
+   "rule": "Tigers sit inside carnivores inside animals, but animals may hold others, so some animals outside tigers is possible. No animals are carnivores and no carnivores are animals contradict the second statement, and no animals are tigers is too strong for the particular first statement. Check: Tigers sit inside carnivores inside animals, but animals may hold others, so some animals outside tigers is possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Statements: All chairs are furniture. All furniture are wooden. Which of the following is a possibility (can be true)?",
+   "answer": "All wooden things are furniture",
+   "rule": "Chairs sit inside furniture inside wooden things, but wooden things may hold more, so all wooden things being furniture is possible. No wooden things are furniture and no furniture are wooden contradict the statements, and some chairs are not furniture contradicts the first. Check: Chairs sit inside furniture inside wooden things, but wooden things may hold more, so all wooden things being furniture is possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Statements: Some pens are stationery. All stationery are objects. All objects are things. Therefore:",
+   "answer": "Some things are objects",
+   "rule": "Objects sit inside things, so some things are objects by conversion of the universal. No things are stationery and no stationery are things contradict the chain, and all things are stationery is not given. Check: Objects sit inside things, so some things are objects by conversion of the universal.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Statements: All tigers are carnivores. All animals are carnivores. Therefore:",
+   "answer": "Some carnivores are animals",
+   "rule": "All animals are carnivores, and a universal statement carries its particular, so some carnivores are animals. All tigers are animals and some animals are tigers are not given, and some animals are not tigers is not forced because every animal may be a tiger. Check: All animals are carnivores, and a universal statement carries its particular, so some carnivores are animals.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Statements: All teachers are graduates. No graduates are people. Conclusions: I. Some graduates are not teachers  II. No teachers are graduates",
+   "answer": "Neither conclusion follows",
+   "rule": "Conclusion I is not forced, since every graduate may be a teacher, and conclusion II denies the first statement outright. Only II would deny a statement that is given, both would accept that denial, and only I would take an exclusion the statements do not force. Check: Conclusion I is not forced, since every graduate may be a teacher, and conclusion II denies the first statement outright.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Statements: No reptiles are mammals. Some mammals are aquatic. Therefore:",
+   "answer": "Some mammals are not reptiles",
+   "rule": "No reptile is a mammal, so the mammals that are aquatic lie outside reptiles, giving some mammals are not reptiles. All mammals are reptiles contradicts the first statement, and all reptiles are aquatic and all aquatic are reptiles are not given. Check: No reptile is a mammal, so the mammals that are aquatic lie outside reptiles, giving some mammals are not reptiles.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Statements: Some roses are flowers. No flowers are plants. Which of the following is a possibility (can be true)?",
+   "answer": "All plants are roses",
+   "rule": "Some flowers are roses and no flower is a plant, so plants and roses may still be joined through the flowers that are not plants, which makes all plants roses possible. Some flowers are plants and all flowers are plants contradict the second statement, and no flowers are roses contradicts the first. Check: Some flowers are roses and no flower is a plant, so plants and roses may still be joined through the flowers that are not plants, which makes all plants roses possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Statements: Some roses are flowers. All flowers are plants. Which of the following is a possibility (can be true)?",
+   "answer": "All plants are roses",
+   "rule": "Flowers sit inside plants while some roses are flowers, but plants may hold more, so all plants being roses is possible. No flowers are plants and no roses are plants contradict the chain, and no flowers are roses contradicts the first statement. Check: Flowers sit inside plants while some roses are flowers, but plants may hold more, so all plants being roses is possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Statements: Some roses are flowers. All flowers are plants. Therefore:",
+   "answer": "Some flowers are roses",
+   "rule": "Some roses are flowers, and a particular statement turns round, so some flowers are roses. No plants are roses and all plants are roses are not given, and some flowers are not plants contradicts the second statement. Check: Some roses are flowers, and a particular statement turns round, so some flowers are roses.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Statements: All sparrows are birds. No birds are reptiles. All reptiles are cold-blooded. Therefore:",
+   "answer": "Some birds are sparrows",
+   "rule": "All sparrows are birds, and a universal statement carries its particular, so some birds are sparrows. No cold-blooded are reptiles contradicts the third statement, no birds are sparrows reverses the first, and some sparrows are not birds contradicts it. Check: All sparrows are birds, and a universal statement carries its particular, so some birds are sparrows.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Statements: Some cars are vehicles. No vehicles are machines. Which of the following is a possibility (can be true)?",
+   "answer": "All vehicles are cars",
+   "rule": "Some cars are vehicles while no vehicle is a machine, so vehicles may all lie inside cars without touching machines, which makes all vehicles cars possible. All machines are vehicles and some vehicles are machines contradict the second statement, and all cars are machines contradicts the chain. Check: Some cars are vehicles while no vehicle is a machine, so vehicles may all lie inside cars without touching machines, which makes all vehicles cars possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Statements: All dogs are mammals. Some animals are mammals. Therefore:",
+   "answer": "Some mammals are animals",
+   "rule": "Some animals are mammals, and a particular statement turns round, so some mammals are animals. No animals are mammals contradicts the second statement, some mammals are not animals is not forced, and some animals are not dogs is not given. Check: Some animals are mammals, and a particular statement turns round, so some mammals are animals.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Statements: All doctors are professionals. No professionals are workers. Therefore:",
+   "answer": "No doctors are workers",
+   "rule": "Doctors sit inside professionals and no professional is a worker, so no doctor can be a worker. All workers are doctors and all professionals are doctors reverse the first statement, and some doctors are not professionals contradicts it. Check: Doctors sit inside professionals and no professional is a worker, so no doctor can be a worker.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Statements: All dogs are mammals. Some mammals are animals. Therefore:",
+   "answer": "Some mammals are dogs",
+   "rule": "All dogs are mammals, and a universal statement carries its particular, so some mammals are dogs. No dogs are animals is not given, all dogs are animals is not forced, and no mammals are dogs contradicts the first statement. Check: All dogs are mammals, and a universal statement carries its particular, so some mammals are dogs.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Statements: No tigers are carnivores. All animals are carnivores. Conclusions: I. All tigers are animals  II. No tigers are animals",
+   "answer": "Only conclusion II follows",
+   "rule": "No tiger is a carnivore while every animal is one, so no tiger can be an animal, which is conclusion II alone. Only I would make tigers animals, both would accept that, and neither would deny the exclusion that the statements give. Check: No tiger is a carnivore while every animal is one, so no tiger can be an animal, which is conclusion II alone.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Statements: Some doctors are professionals. All professionals are workers. All workers are people. Therefore:",
+   "answer": "Some professionals are workers",
+   "rule": "Professionals sit inside workers, and a universal statement carries its particular, so some professionals are workers. All doctors are professionals is not given because only some doctors are, some workers are not doctors is not forced, and some people are not professionals is not given. Check: Professionals sit inside workers, and a universal statement carries its particular, so some professionals are workers.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Statements: All cars are vehicles. Some machines are vehicles. Therefore:",
+   "answer": "Some cars are vehicles",
+   "rule": "All cars are vehicles, and a universal statement carries its particular, so some vehicles are cars. Some machines are not cars and some vehicles are not cars are not forced, and no cars are vehicles contradicts the first statement. Check: All cars are vehicles, and a universal statement carries its particular, so some vehicles are cars.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Statements: No dogs are mammals. All animals are mammals. Conclusions: I. No animals are mammals  II. Some animals are not dogs",
+   "answer": "Only conclusion II follows",
+   "rule": "Every animal is a mammal while no dog is one, so animals lie outside dogs and some animals are not dogs, which is conclusion II alone. Only I would deny the second statement, both would accept that denial, and neither would give up the conclusion that follows. Check: Every animal is a mammal while no dog is one, so animals lie outside dogs and some animals are not dogs, which is conclusion II alone.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Statements: Some dogs are mammals. All animals are mammals. Conclusions: I. No dogs are mammals  II. All mammals are animals",
+   "answer": "Neither conclusion follows",
+   "rule": "Some dogs are mammals and all animals are mammals, but neither statement turns round into the conclusions given. Only I would deny that some dogs are mammals, both would accept that denial, and only II would make every mammal an animal. Check: Some dogs are mammals and all animals are mammals, but neither statement turns round into the conclusions given.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Statements: Some pens are stationery. No stationery are objects. Therefore:",
+   "answer": "Some pens are not objects",
+   "rule": "Some pens are stationery and no stationery is an object, so those pens lie outside objects. All stationery are pens and all objects are stationery reverse the statements, and some objects are pens contradicts the exclusion. Check: Some pens are stationery and no stationery is an object, so those pens lie outside objects.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Statements: Some teachers are graduates. All people are graduates. Conclusions: I. No graduates are teachers  II. Some graduates are not teachers",
+   "answer": "Neither conclusion follows",
+   "rule": "Some teachers are graduates and all people are graduates, but neither statement turns round into the conclusions given. Only I would deny that teachers are graduates, both would accept that denial, and only II would exclude some graduates from teachers without ground. Check: Some teachers are graduates and all people are graduates, but neither statement turns round into the conclusions given.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Statements: No teachers are graduates. All people are graduates. Which of the following is a possibility (can be true)?",
+   "answer": "Some graduates are not people",
+   "rule": "No teacher is a graduate while every person is one, so graduates may all be people without touching teachers, which makes some graduates outside people possible. Some graduates are teachers and all teachers are graduates contradict the first statement, and no people are graduates contradicts the second. Check: No teacher is a graduate while every person is one, so graduates may all be people without touching teachers, which makes some graduates outside people possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Statements: No teachers are graduates. Some graduates are people. Conclusions: I. No graduates are teachers  II. No graduates are people",
+   "answer": "Only conclusion I follows",
+   "rule": "No teacher is a graduate, and a negative statement turns round, so no graduate is a teacher, which is conclusion I. Only II would exclude graduates from people, both would accept that exclusion, and neither would give up the conclusion that follows. Check: No teacher is a graduate, and a negative statement turns round, so no graduate is a teacher, which is conclusion I.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Statements: All dogs are mammals. No mammals are animals. Which of the following is a possibility (can be true)?",
+   "answer": "Some mammals are not dogs",
+   "rule": "Dogs sit inside mammals while no mammal is an animal, so mammals may hold others besides dogs, which makes some mammals outside dogs possible. All dogs are animals and all animals are mammals contradict the second statement, and no dogs are mammals contradicts the first. Check: Dogs sit inside mammals while no mammal is an animal, so mammals may hold others besides dogs, which makes some mammals outside dogs possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Statements: All mangoes are fruits. All food are fruits. Therefore:",
+   "answer": "Some fruits are mangoes",
+   "rule": "All food sits inside fruits, and a universal statement carries its particular, so some fruits are food. No fruits are mangoes and some food are not mangoes are not given, and all fruits are mangoes contradicts the first statement. Check: All food sits inside fruits, and a universal statement carries its particular, so some fruits are food.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Statements: Some cars are vehicles. All vehicles are machines. Conclusions: I. Some machines are not cars  II. All cars are vehicles",
+   "answer": "Neither conclusion follows",
+   "rule": "Some cars are vehicles and all vehicles are machines, but neither statement turns round into the conclusions given. Only I would exclude some machines from cars without ground, both would accept that exclusion, and only II would make every car a vehicle. Check: Some cars are vehicles and all vehicles are machines, but neither statement turns round into the conclusions given.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Statements: Some tigers are carnivores. All animals are carnivores. Which of the following is a possibility (can be true)?",
+   "answer": "Some tigers are not animals",
+   "rule": "Tigers sit inside carnivores inside animals, but tigers may still lie outside animals, so some tigers outside animals is possible. No tigers are carnivores and no carnivores are tigers contradict the first statement, and some animals are not carnivores contradicts the second. Check: Tigers sit inside carnivores inside animals, but tigers may still lie outside animals, so some tigers outside animals is possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Statements: All pens are stationery. All stationery are objects. Conclusions: I. No objects are stationery  II. Some stationery are not pens",
+   "answer": "Neither conclusion follows",
+   "rule": "Pens sit inside stationery inside objects, so neither negative conclusion can be forced against that chain. Only I would deny that objects hold stationery, both would accept that denial, and only II would exclude some stationery from pens. Check: Pens sit inside stationery inside objects, so neither negative conclusion can be forced against that chain.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Statements: All dogs are mammals. All mammals are animals. Therefore:",
+   "answer": "All dogs are animals",
+   "rule": "Dogs sit inside mammals inside animals, so every dog is an animal. No dogs are animals and no dogs are mammals contradict the chain, and some mammals are not animals contradicts the second statement. Check: Dogs sit inside mammals inside animals, so every dog is an animal.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Statements: Some doctors are professionals. All professionals are workers. Conclusions: I. Some professionals are doctors  II. All professionals are workers",
+   "answer": "Both conclusions follow",
+   "rule": "Conclusion I turns the first particular statement round, which is allowed, and conclusion II is the second statement itself. Neither would deny both, only II would drop the conversion that holds, and only I would drop the statement that is given. Check: Conclusion I turns the first particular statement round, which is allowed, and conclusion II is the second statement itself.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Statements: No doctors are professionals. All workers are professionals. Which of the following is a possibility (can be true)?",
+   "answer": "Some professionals are not workers",
+   "rule": "No doctor is a professional while every worker is one, so professionals may hold others besides workers, which makes some professionals outside workers possible. Some workers are doctors and all workers are professionals contradict the statements, and some workers are not professionals denies the second. Check: No doctor is a professional while every worker is one, so professionals may hold others besides workers, which makes some professionals outside workers possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Statements: All mangoes are fruits. No fruits are food. All food are things. Therefore:",
+   "answer": "Some food are not mangoes",
+   "rule": "No fruit is food, so mangoes, being fruits, are outside food, and the things that are food are therefore not mangoes. Some mangoes are things and all fruits are things are not forced, and all fruits are food contradicts the second statement. Check: No fruit is food, so mangoes, being fruits, are outside food, and the things that are food are therefore not mangoes.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Statements: All tigers are carnivores. All carnivores are animals. All animals are living things. Therefore:",
+   "answer": "Some tigers are living things",
+   "rule": "Tigers sit inside carnivores inside animals inside living things, so some tigers are living things. Some carnivores are not living things contradicts the third statement, no tigers are carnivores contradicts the first, and some living things are not carnivores is not forced. Check: Tigers sit inside carnivores inside animals inside living things, so some tigers are living things.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Statements: All tigers are carnivores. All carnivores are predators. Therefore:",
+   "answer": "Some carnivores are tigers",
+   "rule": "All tigers are carnivores, and a universal statement carries its particular, so some carnivores are tigers. Some predators are not carnivores and no predators are carnivores are not given, and some tigers are not carnivores contradicts the first statement. Check: All tigers are carnivores, and a universal statement carries its particular, so some carnivores are tigers.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Statements: All pens are stationery. Some objects are not stationery. Conclusions: I. All objects are stationery  II. All objects are pens",
+   "answer": "Neither conclusion follows",
+   "rule": "Pens sit inside stationery while some objects are not stationery, so no object can be forced to be a pen or a piece of stationery, and neither conclusion follows. Only I would make every object stationery, both would accept that, and only II would put every object among pens. Check: Pens sit inside stationery while some objects are not stationery, so no object can be forced to be a pen or a piece of stationery, and neither conclusion follows.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Statements: All oaks are trees. All shrubs are trees. Therefore:",
+   "answer": "Some shrubs are trees",
+   "rule": "All shrubs are trees, and a universal statement carries its particular, so some trees are shrubs. Some shrubs are oaks and no shrubs are oaks are not given, and no trees are oaks contradicts the first statement. Check: All shrubs are trees, and a universal statement carries its particular, so some trees are shrubs.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Statements: All mangoes are fruits. Some food are not fruits. Conclusions: I. Some food are not fruits  II. Some fruits are not food",
+   "answer": "Only conclusion I follows",
+   "rule": "Conclusion I is the second statement itself, while conclusion II cannot be forced because every fruit may be food. Neither would drop the statement that is given, only II would take an exclusion the statements do not force, and both would accept that exclusion. Check: Conclusion I is the second statement itself, while conclusion II cannot be forced because every fruit may be food.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Statements: Some students are athletes. All athletes are fit. Therefore:",
+   "answer": "Some athletes are students",
+   "rule": "Athletes sit inside fit people while some students are athletes, so those students are fit and some athletes are students. No fit are students and no students are fit contradict the chain, and some athletes are not students is not forced. Check: Athletes sit inside fit people while some students are athletes, so those students are fit and some athletes are students.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Statements: No dogs are mammals. All animals are mammals. Conclusions: I. Some mammals are dogs  II. Some dogs are not animals",
+   "answer": "Only conclusion II follows",
+   "rule": "No dog is a mammal while every animal is one, so dogs lie outside animals and some dogs are not animals, which is conclusion II alone. Only I would make some mammals dogs, both would accept that, and neither would give up the conclusion that follows. Check: No dog is a mammal while every animal is one, so dogs lie outside animals and some dogs are not animals, which is conclusion II alone.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Statements: All tigers are carnivores. No carnivores are animals. Therefore:",
+   "answer": "No tigers are animals",
+   "rule": "No carnivore is an animal while every tiger is a carnivore, so no tiger can be an animal. Some tigers are not carnivores and no tigers are carnivores contradict the first statement, and all tigers are animals contradicts the second. Check: No carnivore is an animal while every tiger is a carnivore, so no tiger can be an animal.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Statements: Some pens are stationery. All objects are stationery. Therefore:",
+   "answer": "Some stationery are pens",
+   "rule": "Some pens are stationery, and a particular statement turns round, so some stationery are pens. Some objects are not pens is not forced, and no stationery are pens and no pens are objects contradict the statements. Check: Some pens are stationery, and a particular statement turns round, so some stationery are pens.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Statements: All teachers are graduates. No graduates are people. All people are humans. Therefore:",
+   "answer": "Some graduates are teachers",
+   "rule": "Teachers sit inside graduates and no graduate is a person, so teachers are outside people, and some graduates are teachers. All graduates are people contradicts the second statement, no humans are graduates is not given, and some teachers are not graduates contradicts the first. Check: Teachers sit inside graduates and no graduate is a person, so teachers are outside people, and some graduates are teachers.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Statements: All whales are mammals. Some mammals are carnivores. Therefore:",
+   "answer": "Some whales are mammals",
+   "rule": "All whales are mammals, and a universal statement carries its particular, so some mammals are whales. Some carnivores are not whales and some mammals are not carnivores are not forced, and all mammals are whales is not given. Check: All whales are mammals, and a universal statement carries its particular, so some mammals are whales.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Statements: All doctors are professionals. Some workers are not professionals. Conclusions: I. Some workers are doctors  II. Some professionals are workers",
+   "answer": "Neither conclusion follows",
+   "rule": "Doctors sit inside professionals while some workers are not professionals, but nothing turns round into either conclusion. Only I would put some workers among doctors, both would accept that, and only II would make some professionals workers. Check: Doctors sit inside professionals while some workers are not professionals, but nothing turns round into either conclusion.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Statements: No cars are vehicles. No machines are vehicles. Which of the following is a possibility (can be true)?",
+   "answer": "Some machines are cars",
+   "rule": "No car and no machine is a vehicle, but nothing keeps a car out of machines, so some machines being cars is possible. Some machines are vehicles and some vehicles are machines contradict the first statement, and all cars are vehicles contradicts both. Check: No car and no machine is a vehicle, but nothing keeps a car out of machines, so some machines being cars is possible.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Statements: All dogs are mammals. No mammals are animals. Conclusions: I. No dogs are animals  II. All mammals are animals",
+   "answer": "Only conclusion I follows",
+   "rule": "Dogs sit inside mammals while no mammal is an animal, so no dog is an animal, which is conclusion I alone. Only II would make every mammal an animal, both would accept that, and neither would deny the exclusion that follows. Check: Dogs sit inside mammals while no mammal is an animal, so no dog is an animal, which is conclusion I alone.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Statements: No dogs are mammals. All animals are mammals. Conclusions: I. All animals are dogs  II. Some mammals are not dogs",
+   "answer": "Only conclusion II follows",
+   "rule": "No dog is a mammal while every animal is one, so mammals lie outside dogs and some mammals are not dogs, which is conclusion II alone. Only I would make every animal a dog, both would accept that, and neither would give up the conclusion that follows. Check: No dog is a mammal while every animal is one, so mammals lie outside dogs and some mammals are not dogs, which is conclusion II alone.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Statements: All pens are stationery. All stationery are objects. Therefore:",
+   "answer": "Some objects are pens",
+   "rule": "Pens sit inside stationery inside objects, so some objects are pens. No objects are stationery and no stationery are objects contradict the chain, and some stationery are not objects contradicts the second statement. Check: Pens sit inside stationery inside objects, so some objects are pens.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Statements: All cars are vehicles. No vehicles are machines. Conclusions: I. All cars are machines  II. All vehicles are cars",
+   "answer": "Neither conclusion follows",
+   "rule": "Cars sit inside vehicles while no vehicle is a machine, but neither statement turns round into the conclusions given. Only I would put cars among machines, both would accept that, and only II would make every vehicle a car. Check: Cars sit inside vehicles while no vehicle is a machine, but neither statement turns round into the conclusions given.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Statements: All cars are vehicles. Some vehicles are machines. Conclusions: I. Some cars are not vehicles  II. Some machines are not cars",
+   "answer": "Neither conclusion follows",
+   "rule": "Cars sit inside vehicles and some vehicles are machines, yet a vehicle being a machine says nothing about whether cars are vehicles, so neither conclusion follows. Only I would deny that cars are vehicles, both would accept that denial, and only II would exclude some machines from cars without ground. Check: Cars sit inside vehicles and some vehicles are machines, yet a vehicle being a machine says nothing about whether cars are vehicles, so neither conclusion follows.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Statements: Some dogs are mammals. No mammals are animals. Conclusions: I. Some mammals are not dogs  II. No mammals are dogs",
+   "answer": "Neither conclusion follows",
+   "rule": "Some dogs are mammals while no mammal is an animal, so those mammals are not animals, but neither conclusion given is forced. Only I would exclude some mammals from dogs, both would accept that exclusion, and only II would make every mammal a dog. Check: Some dogs are mammals while no mammal is an animal, so those mammals are not animals, but neither conclusion given is forced.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Statements: All mangoes are fruits. Some food are fruits. Conclusions: I. Some fruits are not mangoes  II. Some fruits are mangoes",
+   "answer": "Only conclusion II follows",
+   "rule": "All mangoes are fruits, and a universal statement carries its particular, so some fruits are mangoes, which is conclusion II alone. The first conclusion is not forced because every fruit may be a mango, and the two readings that deny or reverse the link have no ground. Check: All mangoes are fruits, and a universal statement carries its particular, so some fruits are mangoes, which is conclusion II alone.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Statements: All teachers are graduates. No graduates are people. Conclusions: I. No people are graduates  II. Some graduates are not people",
+   "answer": "Both conclusions follow",
+   "rule": "No graduate is a person, and a negative statement turns round, so no person is a graduate, while some graduates are not people since teachers are graduates and not people. Only II would drop the conversion that holds, only I would drop the particular that follows, and neither would deny both. Check: No graduate is a person, and a negative statement turns round, so no person is a graduate, while some graduates are not people since teachers are graduates and not people.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Statements: All pens are stationery. Some objects are stationery. Therefore:",
+   "answer": "Some stationery are pens",
+   "rule": "All pens are stationery, so every pen belongs to stationery and some stationery must be pens, which the objects statement does not touch. All stationery are pens and all objects are pens are not given, and some objects are not pens is not forced. Check: All pens are stationery, so every pen belongs to stationery and some stationery must be pens, which the objects statement does not touch.",
+   "source": {
+    "title": "the class diagram drawn from the two statements",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 8,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 20,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 23,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 38,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 39,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 45,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 50,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 54,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 65,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 66,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 73,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  },
+  {
+   "q": 79,
+   "before": "the key text was one of the statements itself",
+   "after": "a conclusion the diagram gives",
+   "why": "rule A: an answer printed in the stem is not an answer"
+  }
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 12,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Logic rows, so every verdict is by rule and none needs a page."
+}

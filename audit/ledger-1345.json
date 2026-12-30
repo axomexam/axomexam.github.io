@@ -1,0 +1,47 @@
+{
+ "batch": 1345,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/syllogism/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 0,
+ "rows_below_35_after": 0,
+ "method": "Each row is explained from a class diagram of its two statements: a universal carries its particular, a particular and a negative statement turn round, a possibility row is tested for consistency instead of necessity, and a two-conclusion row is decided one conclusion at a time. The wrong-choice sentence names that row own three rejected labels.",
+ "key_check": "All eighty keys hold. Twelve key texts were themselves one of the statements (rows 8, 20, 23, 38, 39, 45, 50, 54, 65, 66, 73, 79), so they were replaced by a conclusion the diagram gives; rule A went from 8 hits to 0.",
+ "fixes": {
+  "stems": 0,
+  "keys": 12,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Twelve keyed option texts rewritten because they only repeated a statement: rows 8, 20, 23, 38, 39, 45, 50, 54, 65, 66, 73, 79. Three advisory codes (60, 75, 77) were cleared by naming the conclusion the row actually decides. All 80 explanations were rebuilt; no question or option was removed."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 41,
+  "en_median": 62,
+  "as_min": 36,
+  "as_median": 51
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
+}
