@@ -19,6 +19,10 @@ def main():
     qs = json.load(open('/tmp/b1318.json', encoding='utf8'))
     for i, q in enumerate(qs):
         fact_en, fact_as = facts1318.ROWS[i]
+        extra = facts1318.EXTRA.get(i)
+        if extra:
+            fact_en = f'{fact_en} {extra[0]}'
+            fact_as = f'{fact_as} {extra[1]}'
         w = [o['en'] for j, o in enumerate(q['options']) if j != q['correct']]
         wa = [o['as'] for j, o in enumerate(q['options']) if j != q['correct']]
         w1, w2, w3 = (w + ['', '', ''])[:3]
