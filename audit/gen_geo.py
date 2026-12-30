@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/geo1-1377.py', 'audit/geo2-1377.py', 'audit/geo3-1377.py', 'audit/geo4-1377.py', 'audit/geo5-1377.py', 'audit/geo6-1377.py')
+FILES = ('audit/geo1-1377.py', 'audit/geo2-1377.py', 'audit/geo3-1377.py', 'audit/geo4-1377.py', 'audit/geo5-1377.py', 'audit/geo6-1377.py', 'audit/geo7-1377.py')
 P = 'data/exams/dhs-dme-technical/general-knowledge/world-gk/world-geography/question-001.json'
 
 
@@ -14,12 +14,14 @@ def load(path):
     return m
 
 
-E, T, S = {}, {}, {}
+E, T, S, N, X = {}, {}, {}, {}, {}
 for f in FILES:
     m = load(f)
     E.update(getattr(m, 'R', {}))
     T.update(getattr(m, 'T', {}))
     S.update(getattr(m, 'S', {}))
+    N.update(getattr(m, 'N', {}))
+    X.update(getattr(m, 'X', {}))
 
 if __name__ == '__main__':
     qs = json.load(open(P, encoding='utf8'))
@@ -30,8 +32,12 @@ if __name__ == '__main__':
             q['q'] = {'en': en, 'as': as_.translate(D)}
             q['options'] = [{'en': a, 'as': b.translate(D)} for a, b in opts]
             q['correct'] = correct
+        if i in N:
+            q['q'] = {'en': N[i][0], 'as': N[i][1].translate(D)}
         if i in E:
             en, as_ = E[i]
+            if i in X:
+                en = en + ' ' + X[i]
             if i in T:
                 as_ = as_ + ' ' + T[i]
             q['explanation'] = {'en': en, 'as': as_.translate(D)}
