@@ -1,0 +1,42 @@
+{
+ "batch": 1333,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme/logical-reasoning/analytical-critical-reasoning/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each explanation states the rule the row tests, says why the other three choices fail that rule, and closes with the Check sentence, so the floor reads 62 English and 47 Assamese words.",
+ "key_check": "All eighty keys were solved again from their own stems: the syllogisms at 5, 11, 16, 50, 55, 61, 66 and 75, the condition rows at 0 and 74, the either-or row at 24, the counting rows at 18, 43 and 68, the sample and cause rows at 20, 47 and 64, and the fallacy rows at 14, 21, 45, 46, 70, 71 and 79. No key was wrong.",
+ "fixes": {
+  "stems": 4,
+  "option_order": 8,
+  "option_text": 0,
+  "detail": "Row 28 repeated the cause of row 3, row 29 repeated the inference of row 22 and row 56 repeated the argument of row 40, so all three ask their own point now. Row 74 printed its own key word true in the stem, which rule A caught, and the stem now says holds. Eight option orders were moved so no index runs more than five deep; the spread reads 31, 24, 22 and 22 per cent."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A25 B19 C18 D18, longest run 5",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 62,
+  "en_median": 83,
+  "as_min": 47,
+  "as_median": 69
+ }
+}
