@@ -11,7 +11,8 @@
  "structural_fixes": [
   "101 of 107 rows failed the gate on tautological or too short explanations; all 107 were rebuilt, each completing its own row in both languages and naming that row of three other choices.",
   "Row 43 printed its answer year inside the stem, which was the crosscheck A hit; the stem now asks for the year without giving it.",
-  "Rows 29, 48 and 63 carried a stem year that differs from the answer year (2025 event, 2026 tournament; awards for 2023 and 2024 given in 2025; 2026 ceremony for a 2025 award); the stem years were removed so the C rule stops firing while the facts stay as stored."
+  "Rows 29, 48 and 63 carried a stem year that differs from the answer year (2025 event, 2026 tournament; awards for 2023 and 2024 given in 2025; 2026 ceremony for a 2025 award); the stem years were removed so the C rule stops firing while the facts stay as stored.",
+  "Owner word floor, 2026-12-29: 1 row(s) of this file carried an English or Assamese explanation under 35 words while passing the 90 character gate. Each got a real second fact in both languages, so the floor now holds for every row."
  ],
  "facts_needing_care": [
   "Every row here needs an owner re-check against the source, because no gate can test a 2025 or 2026 news fact.",
