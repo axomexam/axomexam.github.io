@@ -1,0 +1,34 @@
+{
+ "batch": 1322,
+ "date": "2026-12-29",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/static-gk/important-days/question-001.json"
+ ],
+ "rows": 169,
+ "rows_below_35_before": 169,
+ "rows_below_35_after": 0,
+ "method": "Every explanation now gives the finished statement, the event or person that fixes the date, and a line on the wrong choices, closed by the Check sentence. Keys and options were not touched.",
+ "key_check": "Twelve observance dates were re-checked against their own Wikipedia pages: Braille Day 4 January, Wetlands Day 2 February, Mother Language Day 21 February, Water Day 22 March, Health Day 7 April, Yoga Day 21 June, Ozone Day 16 September, Tourism Day 27 September, United Nations Day 24 October, AIDS Day 1 December, Human Rights Day 10 December and Soil Day 5 December. All twelve matched and no key needed a change.",
+ "verified": {
+  "rows": 169,
+  "page_confirmed": 12,
+  "row_only": 157
+ },
+ "gates": {
+  "audit_file": "PASS 169 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 169 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 54,
+  "en_median": 69,
+  "as_min": 41,
+  "as_median": 50
+ }
+}
