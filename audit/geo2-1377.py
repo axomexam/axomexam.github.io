@@ -4,20 +4,19 @@ T = {}
 S = {}
 
 S[55] = (
- "The capital city of Canada is",
- "কানাডাৰ ৰাজধানী চহৰ",
- [("Toronto", "টৰণ্টো"), ("Vancouver", "ভেনকুভাৰ"),
-  ("Montreal", "মণ্ট্ৰিয়েল"), ("Ottawa", "অটোৱা")],
- 3)
+ "The capital city of Kenya is",
+ "কেনিয়াৰ ৰাজধানী চহৰ",
+ [("Mombasa", "মোম্বাছা"), ("Nairobi", "নাইৰোবি"),
+  ("Kisumu", "কিছুমু"), ("Nakuru", "নাকুৰু")],
+ 1)
 
 R[55] = (
- "Ottawa became the capital of the united province in 1857 and stayed the capital when Canada was formed in 1867, "
- "because it sat safely away from the American border. Toronto is the largest city, Vancouver the Pacific port and "
- "Montreal the largest city of Quebec, so Ottawa is the answer. "
- "Check: the capital city of Canada is Ottawa.",
- "অটোৱা 1857 চনত united province ৰ ৰাজধানী হৈছিল আৰু 1867 চনত কানাডা গঠন হ'লে ৰাজধানী হৈ থাকিল, কাৰণ ই "
- "আমেৰিকান সীমাৰ পৰা নিৰাপদে আঁতৰত আছিল। টৰণ্টো আটাইতকৈ ডাঙৰ চহৰ, ভেনকুভাৰ প্ৰশান্ত উপকূলৰ বন্দৰ আৰু মণ্ট্ৰিয়েল "
- "কুইবেকৰ আটাইতকৈ ডাঙৰ চহৰ, গতিকে অটোৱাই উত্তৰ। পৰীক্ষা: কানাডাৰ ৰাজধানী চহৰ অটোৱা।")
+ "Nairobi became the capital of Kenya at independence in 1963 and also hosts the United Nations Environment "
+ "Programme and UN-Habitat. Mombasa is the main port on the coast, Kisumu stands on Lake Victoria and Nakuru in the "
+ "Rift Valley, so Nairobi is the answer. Check: the capital city of Kenya is Nairobi.",
+ "নাইৰোবি 1963 চনত স্বাধীনতাৰ সময়ত কেনিয়াৰ ৰাজধানী হয় আৰু ৰাষ্ট্ৰসংঘৰ পৰিৱেশ কাৰ্যসূচী আৰু UN-Habitat ৰো "
+ "আয়োজক। মোম্বাছা উপকূলৰ মূল বন্দৰ, কিছুমু ভিক্টোৰিয়া হ্ৰদৰ পাৰত আৰু নাকুৰু খাদ উপত্যকাত, গতিকে নাইৰোবিয়েই "
+ "উত্তৰ। পৰীক্ষা: কেনিয়াৰ ৰাজধানী চহৰ নাইৰোবি।")
 
 R[40] = (
  "The Dead Sea fills the lowest part of the Jordan rift, with Israel and the West Bank on one side and Jordan on the "
