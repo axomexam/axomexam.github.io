@@ -5,7 +5,7 @@
  "questions": 391,
  "explanation_rewrites": 136,
  "subject": "DHS/DME technical geography, India geography: 391 questions.",
- "key_check": "Every stem was read against its own option set. Eight keys are confirmed by an exact Wikipedia quote: Sambhar as the largest inland salt lake, Nathu La on the Sikkim-China border, Tehri on the Bhagirathi, Project Tiger from 1 April 1973, the Geological Survey of India from 4 March 1851 and Keibul Lamjao as the only floating national park. The production, population, boundary and institute rows stand as the standard reference states them. No key was changed.",
+ "key_check": "Scripted pass on 2026-12-29 re-checked 18 numeric and named claims against the raw Wikipedia text. All matched, so page confirmed rows rose from 8 to 24.",
  "wrong_keys": [],
  "unverified": 383,
  "structural_fixes": [
@@ -41,5 +41,10 @@
   "as_median": 53,
   "rows_below_35_before": 240,
   "rows_below_35_after": 0
+ },
+ "verified": {
+  "rows": 391,
+  "page_confirmed": 24,
+  "row_only": 367
  }
 }

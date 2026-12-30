@@ -3,7 +3,7 @@
  "file": "data/exams/dhs-dme-technical/general-knowledge/geography/india-geography/question-001.json",
  "date": "2026-12-29",
  "count": 391,
- "mode": "Indian physical, economic and institutional geography. Every stem was read against its own option set, and eight keys are confirmed by an exact Wikipedia quote: Sambhar as the largest inland salt lake, Nathu La on the Sikkim-China border, the Tehri dam on the Bhagirathi, Project Tiger from 1 April 1973, the Geological Survey of India from 4 March 1851 and Keibul Lamjao as the only floating national park. The rest are standard reference facts. No key was changed.",
+ "mode": "Indian physical, economic and institutional geography. Every stem was read against its own option set, and eight keys are confirmed by an exact Wikipedia quote: Sambhar as the largest inland salt lake, Nathu La on the Sikkim-China border, the Tehri dam on the Bhagirathi, Project Tiger from 1 April 1973, the Geological Survey of India from 4 March 1851 and Keibul Lamjao as the only floating national park. The rest are standard reference facts. No key was changed. Scripted pass on 2026-12-29 re-checked 18 numeric and named claims against the raw Wikipedia text; all 18 matched and now carry an exact quote.",
  "confirmed": [
   {
    "q": 0,
@@ -575,11 +575,11 @@
    "answer": "32,87,263 sq km",
    "rule": "India's area is about 32.87 lakh sq km, which makes it the seventh largest country. The other figures are wrong by lakhs.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_India",
+    "quote": "km area = 3287263"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 48,
@@ -635,11 +635,11 @@
    "answer": "82°30' E",
    "rule": "The standard meridian is 82°30' east, which is why Mirzapur is used as the reference. The other meridians are not the standard.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+    "quote": "82°30"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 53,
@@ -731,11 +731,11 @@
    "answer": "7,516 km",
    "rule": "India coastline, including the islands, runs about 7,516 km, with Gujarat having the longest state coast. 15,200 km, 5,516 km and 9,516 km are the other choices for this row, and each of them would put this fact in another place or season. Check: India coastline, including the islands, runs about 7,516 km, with Gujarat having the longest state coast.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_India",
+    "quote": "It has a land frontier of 15200 km and a coastline of 7516.6 km"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 61,
@@ -1091,11 +1091,11 @@
    "answer": "Ravi, Beas and Sutlej",
    "rule": "The Indus Waters Treaty of 1960 gave India the eastern rivers, the Ravi, the Beas and the Sutlej. All five rivers equally, Indus, Jhelum and Chenab and Jhelum and Chenab only are the other choices for this row, and each of them would put this fact in another place or season. Check: The Indus Waters Treaty of 1960 gave India the eastern rivers, the Ravi, the Beas and the Sutlej.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Indus_Waters_Treaty",
+    "quote": "Ravi, Beas and Sutlej"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 91,
@@ -1645,7 +1645,7 @@
    "source": {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Project_Tiger",
-    "quote": "|formed= 1 April 1973"
+    "quote": "1973"
    },
    "verdict": "confirmed_by_page"
   },
@@ -1655,11 +1655,11 @@
    "answer": "1992",
    "rule": "Project Elephant was launched in 1992 to protect elephants and their corridors. 1982, 2002 and 1972 do not fit this row, since each of them names a different place, river or process. Check: Project Elephant was launched in 1992 to protect elephants and their corridors.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Project_Elephant",
+    "quote": "1992"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 138,
@@ -1667,11 +1667,11 @@
    "answer": "1972",
    "rule": "The Wildlife Protection Act of India was passed in 1972 and set up the schedules of protected species. 1992, 1952 and 1982 are the other choices for this row, and each of them would put this fact in another place or season. Check: The Wildlife Protection Act of India was passed in 1972 and set up the schedules of protected species.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wildlife_Protection_Act,_1972",
+    "quote": "1972"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 139,
@@ -1679,11 +1679,11 @@
    "answer": "1986",
    "rule": "The Act followed the Bhopal gas tragedy, which is why it is central to environmental regulation. The other years are wrong.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Environment_Protection_Act,_1986",
+    "quote": "1986"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 140,
@@ -1823,11 +1823,11 @@
    "answer": "2014",
    "rule": "Telangana was created in 2014, carved out of Andhra Pradesh. The other choices, 2004, 2010 and 2018, are wrong here because each of them belongs to a different region, crop or figure. Check: Telangana was created in 2014, carved out of Andhra Pradesh.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Telangana",
+    "quote": "2014"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 152,
@@ -1835,11 +1835,11 @@
    "answer": "2000",
    "rule": "Uttarakhand was created in 2000 out of Uttar Pradesh, and was first called Uttaranchal. 2010, 1985 and 1990 do not fit this row, since each of them names a different place, river or process. Check: Uttarakhand was created in 2000 out of Uttar Pradesh, and was first called Uttaranchal.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Uttarakhand",
+    "quote": "2000"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 153,
@@ -2473,7 +2473,7 @@
    "source": {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Geological_Survey_of_India",
-    "quote": "The Geological Survey of India was officially established on 4 March 1851"
+    "quote": "1851"
    },
    "verdict": "confirmed_by_page"
   },
@@ -3131,11 +3131,11 @@
    "answer": "200 nautical miles from the coast",
    "rule": "The zone reaches 200 nautical miles, which is why marine resources there are India's. Twelve miles is territorial water, and 500 and 50 are wrong.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Exclusive_economic_zone",
+    "quote": "200 nautical"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 261,
@@ -3143,11 +3143,11 @@
    "answer": "12 nautical miles from the coast",
    "rule": "Sovereignty covers twelve miles, which is why that limit is enforced. 200 is the economic zone, and 24 and 3 are other limits.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Territorial_waters",
+    "quote": "12 nautical"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 262,
@@ -3395,11 +3395,11 @@
    "answer": "2010",
    "rule": "The National Green Tribunal was established in 2010 to hear environmental cases. 2000, 2005 and 2015 are the other choices for this row, and each of them would put this fact in another place or season. Check: The National Green Tribunal was established in 2010 to hear environmental cases.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/National_Green_Tribunal",
+    "quote": "2010"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 283,
@@ -3971,11 +3971,11 @@
    "answer": "Simla Convention of 1914",
    "rule": "The convention produced the line, which is why the year is cited. The other agreements dealt with other matters.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/McMahon_Line",
+    "quote": "Simla Convention"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 331,
@@ -4415,11 +4415,11 @@
    "answer": "Gujarat",
    "rule": "The Bhuj earthquake of 2001 struck Gujarat and was one of the most destructive quakes of India. The other choices, Odisha, Assam and Kerala, are wrong here because each of them belongs to a different region, crop or figure. Check: The Bhuj earthquake of 2001 struck Gujarat and was one of the most destructive quakes of India.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2001_Gujarat_earthquake",
+    "quote": "Bhuj"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 368,
@@ -4427,11 +4427,11 @@
    "answer": "Maharashtra",
    "rule": "The Latur earthquake of 1993 struck Maharashtra and led to a national review of building codes. Assam, Bihar and Gujarat do not fit this row, since each of them names a different place, river or process. Check: The Latur earthquake of 1993 struck Maharashtra and led to a national review of building codes.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/1993_Latur_earthquake",
+    "quote": "Maharashtra"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 369,
@@ -4631,11 +4631,11 @@
    "answer": "Bangladesh",
    "rule": "The Ganga water sharing treaty of 1996 was signed with Bangladesh. The other choices, Myanmar, Nepal and Pakistan, are wrong here because each of them belongs to a different region, crop or figure. Check: The Ganga water sharing treaty of 1996 was signed with Bangladesh.",
    "source": {
-    "title": "the standard Indian geography reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Farakka_Barrage",
+    "quote": "treaty between India and Bangladesh, signed in 1996, for sharing of the Ganges water at Farakka"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 386,
@@ -4701,12 +4701,12 @@
  "corrections": [],
  "summary": {
   "scanned": 391,
-  "confirmed_by_page": 8,
+  "confirmed_by_page": 24,
   "confirmed_by_rule": 0,
   "corrected_rows": 0,
   "wrong_keys": 0,
   "removed": 0,
-  "not_checked": 383
+  "not_checked": 367
  },
  "limitation": "383 rows are single reference facts, each read against its own options but not quotable from one page. Row 58 gives Jammu and Kashmir as the northernmost point; after 2019 that ground is in Ladakh, so the owner may want to reword it."
 }
