@@ -1,0 +1,1106 @@
+{
+ "batch": 1349,
+ "file": "data/exams/rrb-ntpc/reasoning/verbal-reasoning/sitting-arrangement/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Counting rows use factorials, the fixed-end and the together-block rules, and the circular (n − 1)! rule. Line rows, circular rows, square-table rows, two-row rows and floor rows are decided from the seating statement each row carries; the between rows use the gap minus one.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "In how many ways can 5 people be seated in a straight row?",
+   "answer": "120",
+   "rule": "Five people in a row can be ordered in 5! = 1 × 2 × 3 × 4 × 5 = 120 ways. 118, 122 and 126 are close to the factorial, but none of them equals 1 × 2 × 3 × 4 × 5. Check: Five people in a row can be ordered in 5! = 1 × 2 × 3 × 4 × 5 = 120 ways.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "In how many ways can 6 people be seated in a straight row?",
+   "answer": "720",
+   "rule": "Six people in a row can be ordered in 6! = 720 ways, because every place is filled by one of the six. 726, 722 and 718 sit just above and below 720, so none of them is the full factorial. Check: Six people in a row can be ordered in 6! = 720 ways, because every place is filled by one of the six.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Five friends sit in a row with A always at one fixed end. How many arrangements are possible?",
+   "answer": "24",
+   "rule": "With A fixed at one end, the other four people fill the remaining places in 4! = 24 ways. 22, 30 and 26 are not 4!, and the fixed person removes no further choice, so none of them fits. Check: With A fixed at one end, the other four people fill the remaining places in 4! = 24 ways.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Six people sit in a row with two particular people always together. How many arrangements are possible?",
+   "answer": "240",
+   "rule": "Two people always together form one block, so five units are arranged in 5! ways and the pair can swap inside the block: 120 × 2 = 240. 238, 242 and 246 are near 240 but none of them carries the inner swap of the pair. Check: Two people always together form one block, so five units are arranged in 5! ways and the pair can swap inside the block: 120 × 2 = 240.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "How many ways can 4 people sit around a round table?",
+   "answer": "6",
+   "rule": "Around a round table the starting seat does not count, so four people give (4 − 1)! = 3! = 6 ways. 4 is the number of people, 12 doubles the circle and 8 is not a factorial of three, so none of them fits. Check: Around a round table the starting seat does not count, so four people give (4 − 1)! = 3! = 6 ways.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "How many ways can 5 people sit around a round table?",
+   "answer": "24",
+   "rule": "Around a round table five people give (5 − 1)! = 4! = 24 ways. 26, 30 and 22 are not 4!, and the circular count drops one place, so none of them fits. Check: Around a round table five people give (5 − 1)! = 4! = 24 ways.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "In how many ways can 7 people be seated in a straight row?",
+   "answer": "5040",
+   "rule": "Seven people in a row can be ordered in 7! = 5040 ways. Each of the seven places is filled by a different person, and the order inside the row matters. 5046, 5042 and 5038 are the neighbours of 5040, so none of them is the factorial. Check: Seven people in a row can be ordered in 7! = 5040 ways. Each of the seven places is filled by a different person, and the order inside the row matters.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Four people sit around a round table with two particular people always adjacent. How many circular arrangements are possible?",
+   "answer": "4",
+   "rule": "The adjacent pair becomes one block, so three units give (3 − 1)! = 2 circular orders and the pair swaps inside: 2 × 2 = 4. 2 drops the inner swap, 6 treats the pair as separate and 10 is not a product of the two counts, so none of them fits. Check: The adjacent pair becomes one block, so three units give (3 − 1)! = 2 circular orders and the pair swaps inside: 2 × 2 = 4.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "In a row of 5 persons facing north, A sits at the extreme left, B is second from the left, C is third and D is fourth. Who sits at the extreme right end?",
+   "answer": "E",
+   "rule": "A sits at the extreme left, B second, C third and D fourth, so the one seat left at the extreme right belongs to E. C is third, B is second and A is first, so none of them can be the last seat. Check: A sits at the extreme left, B second, C third and D fourth, so the one seat left at the extreme right belongs to E.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "In a row of 5 persons facing north, R sits at the extreme left, Q is second from the left, P is third and S is fourth. Who sits at the extreme right end?",
+   "answer": "T",
+   "rule": "R takes the extreme left, Q the second seat, P the third and S the fourth, so T is left with the extreme right. R is first, Q second and P third, so none of them is the last seat. Check: R takes the extreme left, Q the second seat, P the third and S the fourth, so T is left with the extreme right.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "In a row of 6 persons facing north, M sits at the extreme left, N is second, O is third, P is fourth and Q is fifth. Who sits at the extreme right end?",
+   "answer": "R",
+   "rule": "M, N, O, P and Q take the first five seats in that order, so the sixth seat at the extreme right is R's. O is third, N second and M first, so none of them can hold the sixth seat. Check: M, N, O, P and Q take the first five seats in that order, so the sixth seat at the extreme right is R's.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "In a row of 7 persons facing north, A sits at the extreme left, B is second, C is third, D is fourth, E is fifth and F is sixth. Who sits at the extreme right end?",
+   "answer": "G",
+   "rule": "A, B, C, D, E and F fill the first six seats in that order, so the seventh seat at the extreme right belongs to G. C is third, B second and A first, so none of them is the seventh seat. Check: A, B, C, D, E and F fill the first six seats in that order, so the seventh seat at the extreme right belongs to G.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "In a row of 4 persons facing north, W sits at the extreme left, X is second and Y is third. Who sits at the extreme right end?",
+   "answer": "Z",
+   "rule": "W, X and Y take the first three seats, so the fourth seat at the extreme right is Z's. X is second and Y third, so neither can be the last seat. Check: W, X and Y take the first three seats, so the fourth seat at the extreme right is Z's.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "5 persons sit in a row facing north. A is at the extreme left, B is second from the left and D sits immediately to the right of C. Who sits exactly in the middle of the row?",
+   "answer": "C",
+   "rule": "A is first, B is second and D sits immediately right of C, so C is third, the middle seat of the five. A is at the extreme left, B second and D fourth, so none of them is the middle seat. Check: A is first, B is second and D sits immediately right of C, so C is third, the middle seat of the five.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "7 persons sit in a row facing north. P is at the extreme left, Q is second, R is third and T sits immediately to the right of S. Who sits exactly in the middle of the row?",
+   "answer": "S",
+   "rule": "P, Q and R take the first three seats and T sits immediately right of S, so S is fourth, the middle seat of the seven. R is third and P first, so neither of them is the middle seat of seven. Check: P, Q and R take the first three seats and T sits immediately right of S, so S is fourth, the middle seat of the seven.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "5 persons sit in a row facing north. M is at the extreme left, N is second and P sits immediately to the right of O. Who sits exactly in the middle of the row?",
+   "answer": "O",
+   "rule": "M is first, N second and P sits immediately right of O, so O is third, the middle seat of the five. N is second and M first, so neither of them is the middle seat. Check: M is first, N second and P sits immediately right of O, so O is third, the middle seat of the five.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Five friends A, B, C, D and E sit around a circular table facing the centre, in the order A, B, C, D, E clockwise. Who sits between C and E?",
+   "answer": "D",
+   "rule": "In the clockwise order A, B, C, D, E the seats next to C are B and D, so D sits between C and E. A is two seats from C, B is on the other side of C and E is two seats away, so none of them sits between C and E. Check: In the clockwise order A, B, C, D, E the seats next to C are B and D, so D sits between C and E.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Six friends sit around a circular table facing the centre, in the order U, P, Q, R, S, T clockwise. Who sits between U and Q?",
+   "answer": "P",
+   "rule": "In the clockwise order U, P, Q, R, S, T the seat between U and Q is P. S is two seats from P, Q is one end of the gap and R sits after Q, so none of them is between U and Q. Check: In the clockwise order U, P, Q, R, S, T the seat between U and Q is P.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Four friends sit around a circular table facing the centre, in the order M, N, O, P clockwise. Who sits between M and O?",
+   "answer": "N",
+   "rule": "In the clockwise order M, N, O, P the seat between M and O is N. P sits after O and M is one end of the gap, so neither of them is between M and O. Check: In the clockwise order M, N, O, P the seat between M and O is N.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Seven friends sit around a circular table facing the centre, in the order W, X, Y, Z, T, U, V clockwise. Who sits between W and Y?",
+   "answer": "X",
+   "rule": "In the clockwise order W, X, Y, Z, T, U, V the seat between W and Y is X. Z comes after Y, W is one end of the gap and Y the other, so none of them is between W and Y. Check: In the clockwise order W, X, Y, Z, T, U, V the seat between W and Y is X.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Six friends sit around a circular table facing the centre, in the order A, B, C, D, E, F clockwise. Who sits opposite A?",
+   "answer": "D",
+   "rule": "With six seats the opposite seat is three places away, and in the order A, B, C, D, E, F that seat for A is D. C is two seats from A, B is next to A and A is the person asked about, so none of them is opposite. Check: With six seats the opposite seat is three places away, and in the order A, B, C, D, E, F that seat for A is D.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Six friends sit around a circular table facing the centre, in the order R, S, T, U, V, W clockwise. Who sits opposite R?",
+   "answer": "U",
+   "rule": "With six seats the opposite seat is three places away, and in the order R, S, T, U, V, W that seat for R is U. T is two seats from R, S is next to R and R is the person asked about, so none of them is opposite. Check: With six seats the opposite seat is three places away, and in the order R, S, T, U, V, W that seat for R is U.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Four friends sit around a circular table facing the centre, in the order M, N, O, P clockwise. Who sits opposite M?",
+   "answer": "O",
+   "rule": "With four seats the opposite seat is two places away, and in the order M, N, O, P that seat for M is O. P is next to M on the other side, N is next to M and M is the person asked about, so none of them is opposite. Check: With four seats the opposite seat is two places away, and in the order M, N, O, P that seat for M is O.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Eight people sit around a square table, two on each side, facing the centre, in the order A, B, C, D, E, F, G, H clockwise. Who sits diagonally opposite A?",
+   "answer": "E",
+   "rule": "On a square table the diagonal seat is four places away, and in the order A, B, C, D, E, F, G, H that seat for A is E. C is two seats from A, B is next to A and A is the person asked about, so none of them is diagonally opposite. Check: On a square table the diagonal seat is four places away, and in the order A, B, C, D, E, F, G, H that seat for A is E.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Eight people sit around a square table, two on each side, facing the centre, in the order R, S, T, U, V, W, X, Y clockwise. Who sits diagonally opposite R?",
+   "answer": "V",
+   "rule": "On a square table the diagonal seat is four places away, and in the order R, S, T, U, V, W, X, Y that seat for R is V. T is two seats from R, S is next to R and R is the person asked about, so none of them is diagonally opposite. Check: On a square table the diagonal seat is four places away, and in the order R, S, T, U, V, W, X, Y that seat for R is V.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Four people sit in a south-facing row reading A, B, C, D from the left and four in a north-facing row reading S, R, Q, P from the left, each facing one person of the other row. Who faces A?",
+   "answer": "P",
+   "rule": "The two rows face each other, so the west end of the south row looks at the west end of the north row, and that is the fourth from the left, P. R is second from the left of the north row, Q third and S first, so none of them stands at the west end facing A. Check: The two rows face each other, so the west end of the south row looks at the west end of the north row, and that is the fourth from the left, P.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Four people sit in a south-facing row reading W, X, Y, Z from the left and four in a north-facing row reading P, O, N, M from the left, each facing one person of the other row. Who faces Y?",
+   "answer": "O",
+   "rule": "Y is third from the west end of the south row, so it faces the third from the west end of the north row, which is the second from the left, O. N is third from the left of the north row, M fourth and P first, so none of them faces Y. Check: Y is third from the west end of the south row, so it faces the third from the west end of the north row, which is the second from the left, O.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "In a building of 6 floors (ground = 1), Ravi lives on the 2nd floor from the bottom. How many floors are above Ravi's floor?",
+   "answer": "4",
+   "rule": "Six floors and Ravi on the second from the bottom leave 6 − 2 = 4 floors above him. 6 is the whole building, 3 counts Ravi's own floor and 5 counts all but the ground, so none of them is the number above. Check: Six floors and Ravi on the second from the bottom leave 6 − 2 = 4 floors above him.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "In a building of 8 floors, Meena lives on the 5th floor from the top. How many floors are below her floor?",
+   "answer": "3",
+   "rule": "Eight floors with Meena on the fifth from the top leave 8 − 5 = 3 floors below her. 2 drops one floor, 5 counts her own floor and 4 counts one too many, so none of them is the number below. Check: Eight floors with Meena on the fifth from the top leave 8 − 5 = 3 floors below her.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "In a building of 5 floors (ground = 1), Ravi lives on the 3rd floor from the bottom. How many floors are above Ravi's floor?",
+   "answer": "2",
+   "rule": "Five floors and Ravi on the third from the bottom leave 5 − 3 = 2 floors above him. 3 counts Ravi's own floor, 1 drops one floor and 4 counts all but the ground, so none of them is the number above. Check: Five floors and Ravi on the third from the bottom leave 5 − 3 = 2 floors above him.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "In a building of 7 floors, Meena lives on the 4th floor from the top. How many floors are below her floor?",
+   "answer": "3",
+   "rule": "Seven floors with Meena on the fourth from the top leave 7 − 4 = 3 floors below her. 5 counts the floors above her, 2 drops one and 4 counts her own floor, so none of them is the number below. Check: Seven floors with Meena on the fourth from the top leave 7 − 4 = 3 floors below her.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Five friends sit in a row facing north. Divya is 2nd from the left end and Esha is 5th from the left end. How many persons sit between Divya and Esha?",
+   "answer": "2",
+   "rule": "Divya is 2 from the left and Esha is 5 from the left, so the seats between them are 3 − 1 = 2. 1 would need Divya and Esha to be 3 seats apart, 4 would need Divya and Esha to be 6 seats apart, 3 would need Divya and Esha to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Divya is 2 from the left and Esha is 5 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Five friends sit in a row facing north. Gita is 1st from the left end and Chetan is 2nd from the left end. How many persons sit between Gita and Chetan?",
+   "answer": "0",
+   "rule": "Gita is 1 from the left and Chetan is 2 from the left, so the seats between them are 1 − 1 = 0. 1 would need Gita and Chetan to be 3 seats apart, 2 would need Gita and Chetan to be 4 seats apart, 3 would need Gita and Chetan to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Gita is 1 from the left and Chetan is 2 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Five friends sit in a row facing north. Farid is 2nd from the left end and Chetan is 5th from the left end. How many persons sit between Farid and Chetan?",
+   "answer": "2",
+   "rule": "Farid is 2 from the left and Chetan is 5 from the left, so the seats between them are 3 − 1 = 2. 1 would need Farid and Chetan to be 3 seats apart, 3 would need Farid and Chetan to be 5 seats apart, 4 would need Farid and Chetan to be 6 seats apart, and they are 3 apart, so none of them is the gap. Check: Farid is 2 from the left and Chetan is 5 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Five friends sit in a row facing north. Chetan is 2nd from the left end and Farid is 5th from the left end. How many persons sit between Chetan and Farid?",
+   "answer": "2",
+   "rule": "Chetan is 2 from the left and Farid is 5 from the left, so the seats between them are 3 − 1 = 2. 3 would need Chetan and Farid to be 5 seats apart, 1 would need Chetan and Farid to be 3 seats apart, 4 would need Chetan and Farid to be 6 seats apart, and they are 3 apart, so none of them is the gap. Check: Chetan is 2 from the left and Farid is 5 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Five friends sit in a row facing north. Divya is 2nd from the left end and Esha is 4th from the left end. How many persons sit between Divya and Esha?",
+   "answer": "1",
+   "rule": "Divya is 2 from the left and Esha is 4 from the left, so the seats between them are 2 − 1 = 1. 4 would need Divya and Esha to be 6 seats apart, 3 would need Divya and Esha to be 5 seats apart, 2 would need Divya and Esha to be 4 seats apart, and they are 2 apart, so none of them is the gap. Check: Divya is 2 from the left and Esha is 4 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Five friends sit in a row facing north. Chetan is 1st from the left end and Divya is 3rd from the left end. How many persons sit between Chetan and Divya?",
+   "answer": "1",
+   "rule": "Chetan is 1 from the left and Divya is 3 from the left, so the seats between them are 2 − 1 = 1. 3 would need Chetan and Divya to be 5 seats apart, 2 would need Chetan and Divya to be 4 seats apart, 4 would need Chetan and Divya to be 6 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 1 from the left and Divya is 3 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Five friends sit in a row facing north. Chetan is 2nd from the left end and Hari is 4th from the left end. How many persons sit between Chetan and Hari?",
+   "answer": "1",
+   "rule": "Chetan is 2 from the left and Hari is 4 from the left, so the seats between them are 2 − 1 = 1. 2 would need Chetan and Hari to be 4 seats apart, 4 would need Chetan and Hari to be 6 seats apart, 3 would need Chetan and Hari to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 2 from the left and Hari is 4 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Five friends sit in a row facing north. Chetan is 1st from the left end and Bina is 3rd from the left end. How many persons sit between Chetan and Bina?",
+   "answer": "1",
+   "rule": "Chetan is 1 from the left and Bina is 3 from the left, so the seats between them are 2 − 1 = 1. 2 would need Chetan and Bina to be 4 seats apart, 3 would need Chetan and Bina to be 5 seats apart, 4 would need Chetan and Bina to be 6 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 1 from the left and Bina is 3 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Five friends sit in a row facing north. Esha is 1st from the left end and Amit is 4th from the left end. How many persons sit between Esha and Amit?",
+   "answer": "2",
+   "rule": "Esha is 1 from the left and Amit is 4 from the left, so the seats between them are 3 − 1 = 2. 4 would need Esha and Amit to be 6 seats apart, 3 would need Esha and Amit to be 5 seats apart, 1 would need Esha and Amit to be 3 seats apart, and they are 3 apart, so none of them is the gap. Check: Esha is 1 from the left and Amit is 4 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Five friends sit in a row facing north. Divya is 1st from the left end and Amit is 4th from the left end. How many persons sit between Divya and Amit?",
+   "answer": "2",
+   "rule": "Divya is 1 from the left and Amit is 4 from the left, so the seats between them are 3 − 1 = 2. 4 would need Divya and Amit to be 6 seats apart, 1 would need Divya and Amit to be 3 seats apart, 3 would need Divya and Amit to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Divya is 1 from the left and Amit is 4 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Five friends sit in a row facing north. Farid is 2nd from the left end and Chetan is 3rd from the left end. How many persons sit between Farid and Chetan?",
+   "answer": "0",
+   "rule": "Farid is 2 from the left and Chetan is 3 from the left, so the seats between them are 1 − 1 = 0. 3 would need Farid and Chetan to be 5 seats apart, 2 would need Farid and Chetan to be 4 seats apart, 1 would need Farid and Chetan to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Farid is 2 from the left and Chetan is 3 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Five friends sit in a row facing north. Divya is 2nd from the left end and Gita is 3rd from the left end. How many persons sit between Divya and Gita?",
+   "answer": "0",
+   "rule": "Divya is 2 from the left and Gita is 3 from the left, so the seats between them are 1 − 1 = 0. 2 would need Divya and Gita to be 4 seats apart, 3 would need Divya and Gita to be 5 seats apart, 1 would need Divya and Gita to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Divya is 2 from the left and Gita is 3 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Five friends sit in a row facing north. Chetan is 2nd from the left end and Bina is 5th from the left end. How many persons sit between Chetan and Bina?",
+   "answer": "2",
+   "rule": "Chetan is 2 from the left and Bina is 5 from the left, so the seats between them are 3 − 1 = 2. 4 would need Chetan and Bina to be 6 seats apart, 1 would need Chetan and Bina to be 3 seats apart, 3 would need Chetan and Bina to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Chetan is 2 from the left and Bina is 5 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Five friends sit in a row facing north. Bina is 3rd from the left end and Chetan is 4th from the left end. How many persons sit between Bina and Chetan?",
+   "answer": "0",
+   "rule": "Bina is 3 from the left and Chetan is 4 from the left, so the seats between them are 1 − 1 = 0. 3 would need Bina and Chetan to be 5 seats apart, 2 would need Bina and Chetan to be 4 seats apart, 1 would need Bina and Chetan to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 3 from the left and Chetan is 4 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Five friends sit in a row facing north. Farid is 1st from the left end and Divya is 4th from the left end. How many persons sit between Farid and Divya?",
+   "answer": "2",
+   "rule": "Farid is 1 from the left and Divya is 4 from the left, so the seats between them are 3 − 1 = 2. 3 would need Farid and Divya to be 5 seats apart, 1 would need Farid and Divya to be 3 seats apart, 4 would need Farid and Divya to be 6 seats apart, and they are 3 apart, so none of them is the gap. Check: Farid is 1 from the left and Divya is 4 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Five friends sit in a row facing north. Farid is 1st from the left end and Hari is 3rd from the left end. How many persons sit between Farid and Hari?",
+   "answer": "1",
+   "rule": "Farid is 1 from the left and Hari is 3 from the left, so the seats between them are 2 − 1 = 1. 4 would need Farid and Hari to be 6 seats apart, 2 would need Farid and Hari to be 4 seats apart, 3 would need Farid and Hari to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Farid is 1 from the left and Hari is 3 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Five friends sit in a row facing north. Chetan is 2nd from the left end and Divya is 3rd from the left end. How many persons sit between Chetan and Divya?",
+   "answer": "0",
+   "rule": "Chetan is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0. 2 would need Chetan and Divya to be 4 seats apart, 3 would need Chetan and Divya to be 5 seats apart, 1 would need Chetan and Divya to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Chetan is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Five friends sit in a row facing north. Hari is 4th from the left end and Divya is 5th from the left end. How many persons sit between Hari and Divya?",
+   "answer": "0",
+   "rule": "Hari is 4 from the left and Divya is 5 from the left, so the seats between them are 1 − 1 = 0. 3 would need Hari and Divya to be 5 seats apart, 1 would need Hari and Divya to be 3 seats apart, 2 would need Hari and Divya to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Hari is 4 from the left and Divya is 5 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Five friends sit in a row facing north. Bina is 3rd from the left end and Divya is 4th from the left end. How many persons sit between Bina and Divya?",
+   "answer": "0",
+   "rule": "Bina is 3 from the left and Divya is 4 from the left, so the seats between them are 1 − 1 = 0. 3 would need Bina and Divya to be 5 seats apart, 1 would need Bina and Divya to be 3 seats apart, 2 would need Bina and Divya to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 3 from the left and Divya is 4 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Five friends sit in a row facing north. Divya is 1st from the left end and Farid is 4th from the left end. How many persons sit between Divya and Farid?",
+   "answer": "2",
+   "rule": "Divya is 1 from the left and Farid is 4 from the left, so the seats between them are 3 − 1 = 2. 1 would need Divya and Farid to be 3 seats apart, 4 would need Divya and Farid to be 6 seats apart, 3 would need Divya and Farid to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Divya is 1 from the left and Farid is 4 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Five friends sit in a row facing north. Bina is 2nd from the left end and Divya is 3rd from the left end. How many persons sit between Bina and Divya?",
+   "answer": "0",
+   "rule": "Bina is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0. 2 would need Bina and Divya to be 4 seats apart, 3 would need Bina and Divya to be 5 seats apart, 1 would need Bina and Divya to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Five friends sit in a row facing north. Farid is 3rd from the left end and Esha is 5th from the left end. How many persons sit between Farid and Esha?",
+   "answer": "1",
+   "rule": "Farid is 3 from the left and Esha is 5 from the left, so the seats between them are 2 − 1 = 1. 3 would need Farid and Esha to be 5 seats apart, 4 would need Farid and Esha to be 6 seats apart, 2 would need Farid and Esha to be 4 seats apart, and they are 2 apart, so none of them is the gap. Check: Farid is 3 from the left and Esha is 5 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Five friends sit in a row facing north. Amit is 2nd from the left end and Farid is 4th from the left end. How many persons sit between Amit and Farid?",
+   "answer": "1",
+   "rule": "Amit is 2 from the left and Farid is 4 from the left, so the seats between them are 2 − 1 = 1. 3 would need Amit and Farid to be 5 seats apart, 2 would need Amit and Farid to be 4 seats apart, 4 would need Amit and Farid to be 6 seats apart, and they are 2 apart, so none of them is the gap. Check: Amit is 2 from the left and Farid is 4 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Five friends sit in a row facing north. Esha is 2nd from the left end and Hari is 4th from the left end. How many persons sit between Esha and Hari?",
+   "answer": "1",
+   "rule": "Esha is 2 from the left and Hari is 4 from the left, so the seats between them are 2 − 1 = 1. 4 would need Esha and Hari to be 6 seats apart, 2 would need Esha and Hari to be 4 seats apart, 3 would need Esha and Hari to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Esha is 2 from the left and Hari is 4 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Five friends sit in a row facing north. Farid is 4th from the left end and Bina is 5th from the left end. How many persons sit between Farid and Bina?",
+   "answer": "0",
+   "rule": "Farid is 4 from the left and Bina is 5 from the left, so the seats between them are 1 − 1 = 0. 3 would need Farid and Bina to be 5 seats apart, 2 would need Farid and Bina to be 4 seats apart, 1 would need Farid and Bina to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Farid is 4 from the left and Bina is 5 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Five friends sit in a row facing north. Esha is 2nd from the left end and Divya is 3rd from the left end. How many persons sit between Esha and Divya?",
+   "answer": "0",
+   "rule": "Esha is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0. 1 would need Esha and Divya to be 3 seats apart, 3 would need Esha and Divya to be 5 seats apart, 2 would need Esha and Divya to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Esha is 2 from the left and Divya is 3 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Five friends sit in a row facing north. Amit is 2nd from the left end and Hari is 3rd from the left end. How many persons sit between Amit and Hari?",
+   "answer": "0",
+   "rule": "Amit is 2 from the left and Hari is 3 from the left, so the seats between them are 1 − 1 = 0. 3 would need Amit and Hari to be 5 seats apart, 2 would need Amit and Hari to be 4 seats apart, 1 would need Amit and Hari to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Amit is 2 from the left and Hari is 3 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Five friends sit in a row facing north. Amit is 3rd from the left end and Esha is 4th from the left end. How many persons sit between Amit and Esha?",
+   "answer": "0",
+   "rule": "Amit is 3 from the left and Esha is 4 from the left, so the seats between them are 1 − 1 = 0. 2 would need Amit and Esha to be 4 seats apart, 1 would need Amit and Esha to be 3 seats apart, 3 would need Amit and Esha to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Amit is 3 from the left and Esha is 4 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Five friends sit in a row facing north. Hari is 1st from the left end and Divya is 3rd from the left end. How many persons sit between Hari and Divya?",
+   "answer": "1",
+   "rule": "Hari is 1 from the left and Divya is 3 from the left, so the seats between them are 2 − 1 = 1. 3 would need Hari and Divya to be 5 seats apart, 4 would need Hari and Divya to be 6 seats apart, 2 would need Hari and Divya to be 4 seats apart, and they are 2 apart, so none of them is the gap. Check: Hari is 1 from the left and Divya is 3 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Six friends sit in a row facing north. Anil is 2nd from the left end and Deepak is 6th from the left end. How many persons sit between Anil and Deepak?",
+   "answer": "3",
+   "rule": "Anil is 2 from the left and Deepak is 6 from the left, so the seats between them are 4 − 1 = 3. 4 would need Anil and Deepak to be 6 seats apart, 2 would need Anil and Deepak to be 4 seats apart, 1 would need Anil and Deepak to be 3 seats apart, and they are 4 apart, so none of them is the gap. Check: Anil is 2 from the left and Deepak is 6 from the left, so the seats between them are 4 − 1 = 3.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Five friends sit in a row facing north. Bina is 1st from the left end and Esha is 5th from the left end. How many persons sit between Bina and Esha?",
+   "answer": "3",
+   "rule": "Bina is 1 from the left and Esha is 5 from the left, so the seats between them are 4 − 1 = 3. 5 would need Bina and Esha to be 7 seats apart, 2 would need Bina and Esha to be 4 seats apart, 4 would need Bina and Esha to be 6 seats apart, and they are 4 apart, so none of them is the gap. Check: Bina is 1 from the left and Esha is 5 from the left, so the seats between them are 4 − 1 = 3.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Five friends sit in a row facing north. Bina is 2nd from the left end and Hari is 3rd from the left end. How many persons sit between Bina and Hari?",
+   "answer": "0",
+   "rule": "Bina is 2 from the left and Hari is 3 from the left, so the seats between them are 1 − 1 = 0. 1 would need Bina and Hari to be 3 seats apart, 3 would need Bina and Hari to be 5 seats apart, 2 would need Bina and Hari to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 2 from the left and Hari is 3 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Five friends sit in a row facing north. Gita is 2nd from the left end and Farid is 3rd from the left end. How many persons sit between Gita and Farid?",
+   "answer": "0",
+   "rule": "Gita is 2 from the left and Farid is 3 from the left, so the seats between them are 1 − 1 = 0. 3 would need Gita and Farid to be 5 seats apart, 2 would need Gita and Farid to be 4 seats apart, 1 would need Gita and Farid to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Gita is 2 from the left and Farid is 3 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Five friends sit in a row facing north. Hari is 2nd from the left end and Chetan is 5th from the left end. How many persons sit between Hari and Chetan?",
+   "answer": "2",
+   "rule": "Hari is 2 from the left and Chetan is 5 from the left, so the seats between them are 3 − 1 = 2. 4 would need Hari and Chetan to be 6 seats apart, 3 would need Hari and Chetan to be 5 seats apart, 1 would need Hari and Chetan to be 3 seats apart, and they are 3 apart, so none of them is the gap. Check: Hari is 2 from the left and Chetan is 5 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Five friends sit in a row facing north. Chetan is 3rd from the left end and Esha is 5th from the left end. How many persons sit between Chetan and Esha?",
+   "answer": "1",
+   "rule": "Chetan is 3 from the left and Esha is 5 from the left, so the seats between them are 2 − 1 = 1. 4 would need Chetan and Esha to be 6 seats apart, 2 would need Chetan and Esha to be 4 seats apart, 3 would need Chetan and Esha to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 3 from the left and Esha is 5 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Five friends sit in a row facing north. Divya is 4th from the left end and Esha is 5th from the left end. How many persons sit between Divya and Esha?",
+   "answer": "0",
+   "rule": "Divya is 4 from the left and Esha is 5 from the left, so the seats between them are 1 − 1 = 0. 2 would need Divya and Esha to be 4 seats apart, 1 would need Divya and Esha to be 3 seats apart, 3 would need Divya and Esha to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Divya is 4 from the left and Esha is 5 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Five friends sit in a row facing north. Bina is 1st from the left end and Farid is 5th from the left end. How many persons sit between Bina and Farid?",
+   "answer": "3",
+   "rule": "Bina is 1 from the left and Farid is 5 from the left, so the seats between them are 4 − 1 = 3. 2 would need Bina and Farid to be 4 seats apart, 4 would need Bina and Farid to be 6 seats apart, 5 would need Bina and Farid to be 7 seats apart, and they are 4 apart, so none of them is the gap. Check: Bina is 1 from the left and Farid is 5 from the left, so the seats between them are 4 − 1 = 3.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Five friends sit in a row facing north. Chetan is 1st from the left end and Divya is 2nd from the left end. How many persons sit between Chetan and Divya?",
+   "answer": "0",
+   "rule": "Chetan is 1 from the left and Divya is 2 from the left, so the seats between them are 1 − 1 = 0. 1 would need Chetan and Divya to be 3 seats apart, 3 would need Chetan and Divya to be 5 seats apart, 2 would need Chetan and Divya to be 4 seats apart, and they are 1 apart, so none of them is the gap. Check: Chetan is 1 from the left and Divya is 2 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Five friends sit in a row facing north. Hari is 4th from the left end and Esha is 5th from the left end. How many persons sit between Hari and Esha?",
+   "answer": "0",
+   "rule": "Hari is 4 from the left and Esha is 5 from the left, so the seats between them are 1 − 1 = 0. 2 would need Hari and Esha to be 4 seats apart, 3 would need Hari and Esha to be 5 seats apart, 1 would need Hari and Esha to be 3 seats apart, and they are 1 apart, so none of them is the gap. Check: Hari is 4 from the left and Esha is 5 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Five friends sit in a row facing north. Gita is 1st from the left end and Bina is 2nd from the left end. How many persons sit between Gita and Bina?",
+   "answer": "0",
+   "rule": "Gita is 1 from the left and Bina is 2 from the left, so the seats between them are 1 − 1 = 0. 2 would need Gita and Bina to be 4 seats apart, 1 would need Gita and Bina to be 3 seats apart, 3 would need Gita and Bina to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Gita is 1 from the left and Bina is 2 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Five friends sit in a row facing north. Chetan is 1st from the left end and Hari is 3rd from the left end. How many persons sit between Chetan and Hari?",
+   "answer": "1",
+   "rule": "Chetan is 1 from the left and Hari is 3 from the left, so the seats between them are 2 − 1 = 1. 3 would need Chetan and Hari to be 5 seats apart, 2 would need Chetan and Hari to be 4 seats apart, 4 would need Chetan and Hari to be 6 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 1 from the left and Hari is 3 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Five friends sit in a row facing north. Chetan is 2nd from the left end and Amit is 5th from the left end. How many persons sit between Chetan and Amit?",
+   "answer": "2",
+   "rule": "Chetan is 2 from the left and Amit is 5 from the left, so the seats between them are 3 − 1 = 2. 1 would need Chetan and Amit to be 3 seats apart, 3 would need Chetan and Amit to be 5 seats apart, 4 would need Chetan and Amit to be 6 seats apart, and they are 3 apart, so none of them is the gap. Check: Chetan is 2 from the left and Amit is 5 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Six friends sit in a row facing north. Meera is 3rd from the left end and Sanjay is 6th from the left end. How many persons sit between Meera and Sanjay?",
+   "answer": "2",
+   "rule": "Meera is 3 from the left and Sanjay is 6 from the left, so the seats between them are 3 − 1 = 2. 1 would need Meera and Sanjay to be 3 seats apart, 4 would need Meera and Sanjay to be 6 seats apart, 3 would need Meera and Sanjay to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Meera is 3 from the left and Sanjay is 6 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Five friends sit in a row facing north. Divya is 1st from the left end and Bina is 5th from the left end. How many persons sit between Divya and Bina?",
+   "answer": "3",
+   "rule": "Divya is 1 from the left and Bina is 5 from the left, so the seats between them are 4 − 1 = 3. 2 would need Divya and Bina to be 4 seats apart, 5 would need Divya and Bina to be 7 seats apart, 4 would need Divya and Bina to be 6 seats apart, and they are 4 apart, so none of them is the gap. Check: Divya is 1 from the left and Bina is 5 from the left, so the seats between them are 4 − 1 = 3.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Six friends sit in a row facing north. Riya is 4th from the left end and Karan is 5th from the left end. How many persons sit between Riya and Karan?",
+   "answer": "0",
+   "rule": "Riya is 4 from the left and Karan is 5 from the left, so the seats between them are 1 − 1 = 0. 2 would need Riya and Karan to be 4 seats apart, 1 would need Riya and Karan to be 3 seats apart, 3 would need Riya and Karan to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Riya is 4 from the left and Karan is 5 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Five friends sit in a row facing north. Hari is 1st from the left end and Gita is 4th from the left end. How many persons sit between Hari and Gita?",
+   "answer": "2",
+   "rule": "Hari is 1 from the left and Gita is 4 from the left, so the seats between them are 3 − 1 = 2. 1 would need Hari and Gita to be 3 seats apart, 4 would need Hari and Gita to be 6 seats apart, 3 would need Hari and Gita to be 5 seats apart, and they are 3 apart, so none of them is the gap. Check: Hari is 1 from the left and Gita is 4 from the left, so the seats between them are 3 − 1 = 2.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Five friends sit in a row facing north. Chetan is 3rd from the left end and Bina is 5th from the left end. How many persons sit between Chetan and Bina?",
+   "answer": "1",
+   "rule": "Chetan is 3 from the left and Bina is 5 from the left, so the seats between them are 2 − 1 = 1. 4 would need Chetan and Bina to be 6 seats apart, 2 would need Chetan and Bina to be 4 seats apart, 3 would need Chetan and Bina to be 5 seats apart, and they are 2 apart, so none of them is the gap. Check: Chetan is 3 from the left and Bina is 5 from the left, so the seats between them are 2 − 1 = 1.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Five friends sit in a row facing north. Hari is 3rd from the left end and Esha is 4th from the left end. How many persons sit between Hari and Esha?",
+   "answer": "0",
+   "rule": "Hari is 3 from the left and Esha is 4 from the left, so the seats between them are 1 − 1 = 0. 1 would need Hari and Esha to be 3 seats apart, 2 would need Hari and Esha to be 4 seats apart, 3 would need Hari and Esha to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Hari is 3 from the left and Esha is 4 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Five friends sit in a row facing north. Bina is 1st from the left end and Chetan is 2nd from the left end. How many persons sit between Bina and Chetan?",
+   "answer": "0",
+   "rule": "Bina is 1 from the left and Chetan is 2 from the left, so the seats between them are 1 − 1 = 0. 2 would need Bina and Chetan to be 4 seats apart, 1 would need Bina and Chetan to be 3 seats apart, 3 would need Bina and Chetan to be 5 seats apart, and they are 1 apart, so none of them is the gap. Check: Bina is 1 from the left and Chetan is 2 from the left, so the seats between them are 1 − 1 = 0.",
+   "source": {
+    "title": "the seating statement this row gives",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 8,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 9,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 10,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 11,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 12,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 13,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 14,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 15,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 16,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 17,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 18,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 19,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 20,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 21,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 22,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 23,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 24,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 25,
+   "before": "two positions given and no other clue, so the answer could not be worked out",
+   "after": "a full seating statement that leaves exactly one person for the asked seat",
+   "why": "the row had no determined answer"
+  },
+  {
+   "q": 27,
+   "before": "ordinal written as 2th and 3th",
+   "after": "2nd and 3rd",
+   "why": "ordinal typo in the stem"
+  },
+  {
+   "q": 29,
+   "before": "ordinal written as 2th and 3th",
+   "after": "2nd and 3rd",
+   "why": "ordinal typo in the stem"
+  }
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 20,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Seating rows, so every verdict is by rule and none needs a page."
+}

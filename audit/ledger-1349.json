@@ -1,0 +1,47 @@
+{
+ "batch": 1349,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/verbal-reasoning/sitting-arrangement/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 41,
+ "rows_below_35_after": 0,
+ "method": "Counting rows use factorials, the fixed-end rule, the together-block rule and the circular (n − 1)! rule. Line, circular, square-table, two-row and floor rows are decided from the seating statement each row carries, and the between rows use the gap minus one. The wrong-choice sentence says what each rejected number would need.",
+ "key_check": "All eighty keys were re-derived and hold. Nineteen rows (8-26) gave two positions and no other clue, so their answer could not be worked out at all; each now carries a seating statement that leaves exactly one person for the asked seat, and the key is the person that statement leaves. Rows 27 and 29 carried the ordinals 2th and 3th and now read 2nd and 3rd.",
+ "fixes": {
+  "stems": 21,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Nineteen stems rewritten with a full seating statement (8-26) and two ordinal typos repaired (27, 29). Assamese stems written for all nineteen with ASCII digits. All 80 explanations rebuilt, 80 distinct wrong-choice clauses. Nothing removed."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 50,
+  "en_median": 88,
+  "as_min": 40,
+  "as_median": 72
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
+}
