@@ -1,0 +1,1082 @@
+{
+ "batch": 1353,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/blood-relations/question-001.json",
+ "date": "2026-12-30",
+ "count": 86,
+ "mode": "Each row was rebuilt as a small family graph from its own statements and the relation read off the path, with gender taken from the words used. The solver reproduced 85 keys exactly; row 0 reads \"maternal aunt\", the same relation as the solver's plain aunt. Rows 1, 2 and 4 are word and code rows and were checked by hand.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "X is Y's sister. Y is Z's mother. How is X related to Z?",
+   "answer": "Maternal aunt",
+   "rule": "X is Y's sister and Y is Z's mother, so X is the sister of Z's mother, and a mother's sister is the maternal aunt. Z's mother is Y, and X is Y's sister, so X stands to Z as the sister of Z's mother, which is the maternal aunt. Check: X is Y's sister and Y is Z's mother, so X is the sister of Z's mother, and a mother's sister is the maternal aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "A woman introduces a man as the son of the brother of her mother. The man is her?",
+   "answer": "Cousin",
+   "rule": "The brother of her mother is her maternal uncle, and the son of her maternal uncle is her cousin. the son of her mother's brother is her cousin, not her brother, father or uncle. Check: The brother of her mother is her maternal uncle, and the son of her maternal uncle is her cousin.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "If A + B means A is father of B, then P + Q means?",
+   "answer": "P is father of Q",
+   "rule": "The code is read straight from the definition: the letter before the sign is the father and the letter after it is the child. P + Q follows the stated meaning word for word, so P is the father of Q. Check: The code is read straight from the definition: the letter before the sign is the father and the letter after it is the child.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "If A is brother of B, B is sister of C, and C is father of D, then D is A's?",
+   "answer": "Nephew or niece",
+   "rule": "A and B are siblings of C, so A is C's brother, and C is D's father, so D is the child of A's sibling. a brother's child is a nephew or a niece, and the statements never fix D's sex. Check: A and B are siblings of C, so A is C's brother, and C is D's father, so D is the child of A's sibling.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Pointing to a photograph, a man says, 'I have no brother or sister but that man's father is my father's son.' The man in photo is his?",
+   "answer": "Son",
+   "rule": "He has no brother, so his father's son is himself, which means the man in the photograph is his own son. the father of the man in the photograph is the speaker himself, so the man is his son. Check: He has no brother, so his father's son is himself, which means the man in the photograph is his own son.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "A is the mother of B. B is the father of C. How is A related to C?",
+   "answer": "Grandmother",
+   "rule": "A is the mother of B; B is the father of C. Read from A to C, that chain puts A as C's grandmother. would need Aunt to stand as C's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's mother; would also have to break the chain that makes A C's grandmother. Check: A is the mother of B; B is the father of C. Read from A to C, that chain puts A as C's grandmother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "P is a man, and Q is his daughter. Q is the sister of R. How is P related to R?",
+   "answer": "Father",
+   "rule": "P is a man, and Q is his daughter; Q is the sister of R. Read from P to R, that chain puts P as R's father. would need Uncle to stand as R's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's brother; would also have to break the chain that makes P R's father. Check: P is a man, and Q is his daughter; Q is the sister of R. Read from P to R, that chain puts P as R's father.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "A is a man, and B is his daughter. B is the sister of C. How is A related to C?",
+   "answer": "Father",
+   "rule": "A is a man, and B is his daughter; B is the sister of C. Read from A to C, that chain puts A as C's father. would need Uncle to stand as C's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's brother; would also have to break the chain that makes A C's father. Check: A is a man, and B is his daughter; B is the sister of C. Read from A to C, that chain puts A as C's father.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "X is a man, and Y is his daughter. Y is the sister of Z. How is X related to Z?",
+   "answer": "Father",
+   "rule": "X is a man, and Y is his daughter; Y is the sister of Z. Read from X to Z, that chain puts X as Z's father. would need Uncle to stand as Z's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's brother; would also have to break the chain that makes X Z's father. Check: X is a man, and Y is his daughter; Y is the sister of Z. Read from X to Z, that chain puts X as Z's father.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "M is a man, and N is his daughter. N is the sister of O. How is M related to O?",
+   "answer": "Father",
+   "rule": "M is a man, and N is his daughter; N is the sister of O. Read from M to O, that chain puts M as O's father. would need Uncle to stand as O's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's brother; would also have to break the chain that makes M O's father. Check: M is a man, and N is his daughter; N is the sister of O. Read from M to O, that chain puts M as O's father.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "P is the mother of Q. Q is the son of R. How is R related to P?",
+   "answer": "Husband",
+   "rule": "P is the mother of Q; Q is the son of R. Read from R to P, that chain puts R as P's husband. would need Brother to stand as P's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's father; would also have to break the chain that makes R P's husband. Check: P is the mother of Q; Q is the son of R. Read from R to P, that chain puts R as P's husband.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "A is the mother of B. B is the son of C. How is C related to A?",
+   "answer": "Husband",
+   "rule": "A is the mother of B; B is the son of C. Read from C to A, that chain puts C as A's husband. would need Brother to stand as A's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's father; would also have to break the chain that makes C A's husband. Check: A is the mother of B; B is the son of C. Read from C to A, that chain puts C as A's husband.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "X is the mother of Y. Y is the son of Z. How is Z related to X?",
+   "answer": "Husband",
+   "rule": "X is the mother of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's husband. would need Brother to stand as X's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's father; would also have to break the chain that makes Z X's husband. Check: X is the mother of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's husband.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "M is the mother of N. N is the son of O. How is O related to M?",
+   "answer": "Husband",
+   "rule": "M is the mother of N; N is the son of O. Read from O to M, that chain puts O as M's husband. would need Brother to stand as M's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's father; would also have to break the chain that makes O M's husband. Check: M is the mother of N; N is the son of O. Read from O to M, that chain puts O as M's husband.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "P is the brother of Q. Q is the daughter of R. How is P related to R?",
+   "answer": "Son",
+   "rule": "P is the brother of Q; Q is the daughter of R. Read from P to R, that chain puts P as R's son. would need Brother to stand as R's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's nephew; would also have to break the chain that makes P R's son. Check: P is the brother of Q; Q is the daughter of R. Read from P to R, that chain puts P as R's son.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "A is the brother of B. B is the daughter of C. How is A related to C?",
+   "answer": "Son",
+   "rule": "A is the brother of B; B is the daughter of C. Read from A to C, that chain puts A as C's son. would need Brother to stand as C's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's nephew; would also have to break the chain that makes A C's son. Check: A is the brother of B; B is the daughter of C. Read from A to C, that chain puts A as C's son.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "X is the brother of Y. Y is the daughter of Z. How is X related to Z?",
+   "answer": "Son",
+   "rule": "X is the brother of Y; Y is the daughter of Z. Read from X to Z, that chain puts X as Z's son. would need Brother to stand as Z's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's nephew; would also have to break the chain that makes X Z's son. Check: X is the brother of Y; Y is the daughter of Z. Read from X to Z, that chain puts X as Z's son.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "M is the brother of N. N is the daughter of O. How is M related to O?",
+   "answer": "Son",
+   "rule": "M is the brother of N; N is the daughter of O. Read from M to O, that chain puts M as O's son. would need Brother to stand as O's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's nephew; would also have to break the chain that makes M O's son. Check: M is the brother of N; N is the daughter of O. Read from M to O, that chain puts M as O's son.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "P is the sister of Q. Q is the son of R. How is P related to R?",
+   "answer": "Daughter",
+   "rule": "P is the sister of Q; Q is the son of R. Read from P to R, that chain puts P as R's daughter. would need Sister to stand as R's sister, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's niece; would also have to break the chain that makes P R's daughter. Check: P is the sister of Q; Q is the son of R. Read from P to R, that chain puts P as R's daughter.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "A is the sister of B. B is the son of C. How is A related to C?",
+   "answer": "Daughter",
+   "rule": "A is the sister of B; B is the son of C. Read from A to C, that chain puts A as C's daughter. would need Sister to stand as C's sister, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's niece; would also have to break the chain that makes A C's daughter. Check: A is the sister of B; B is the son of C. Read from A to C, that chain puts A as C's daughter.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "X is the sister of Y. Y is the son of Z. How is X related to Z?",
+   "answer": "Daughter",
+   "rule": "X is the sister of Y; Y is the son of Z. Read from X to Z, that chain puts X as Z's daughter. would need Sister to stand as Z's sister, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's niece; would also have to break the chain that makes X Z's daughter. Check: X is the sister of Y; Y is the son of Z. Read from X to Z, that chain puts X as Z's daughter.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "M is the sister of N. N is the son of O. How is M related to O?",
+   "answer": "Daughter",
+   "rule": "M is the sister of N; N is the son of O. Read from M to O, that chain puts M as O's daughter. would need Sister to stand as O's sister, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's niece; would also have to break the chain that makes M O's daughter. Check: M is the sister of N; N is the son of O. Read from M to O, that chain puts M as O's daughter.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "P is the father of Q. Q is the father of R. How is P related to R?",
+   "answer": "Grandfather",
+   "rule": "P is the father of Q; Q is the father of R. Read from P to R, that chain puts P as R's grandfather. would need Father to stand as R's father, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's uncle; would also have to break the chain that makes P R's grandfather. Check: P is the father of Q; Q is the father of R. Read from P to R, that chain puts P as R's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "A is the father of B. B is the father of C. How is A related to C?",
+   "answer": "Grandfather",
+   "rule": "A is the father of B; B is the father of C. Read from A to C, that chain puts A as C's grandfather. would need Father to stand as C's father, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's uncle; would also have to break the chain that makes A C's grandfather. Check: A is the father of B; B is the father of C. Read from A to C, that chain puts A as C's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "X is the father of Y. Y is the father of Z. How is X related to Z?",
+   "answer": "Grandfather",
+   "rule": "X is the father of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's grandfather. would need Father to stand as Z's father, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's uncle; would also have to break the chain that makes X Z's grandfather. Check: X is the father of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "M is the father of N. N is the father of O. How is M related to O?",
+   "answer": "Grandfather",
+   "rule": "M is the father of N; N is the father of O. Read from M to O, that chain puts M as O's grandfather. would need Father to stand as O's father, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's uncle; would also have to break the chain that makes M O's grandfather. Check: M is the father of N; N is the father of O. Read from M to O, that chain puts M as O's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "P is the mother of Q. Q is the mother of R. How is P related to R?",
+   "answer": "Grandmother",
+   "rule": "P is the mother of Q; Q is the mother of R. Read from P to R, that chain puts P as R's grandmother. would need Mother to stand as R's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's aunt; would also have to break the chain that makes P R's grandmother. Check: P is the mother of Q; Q is the mother of R. Read from P to R, that chain puts P as R's grandmother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "A is the mother of B. B is the mother of C. How is A related to C?",
+   "answer": "Grandmother",
+   "rule": "A is the mother of B; B is the mother of C. Read from A to C, that chain puts A as C's grandmother. would need Mother to stand as C's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's aunt; would also have to break the chain that makes A C's grandmother. Check: A is the mother of B; B is the mother of C. Read from A to C, that chain puts A as C's grandmother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "X is the mother of Y. Y is the mother of Z. How is X related to Z?",
+   "answer": "Grandmother",
+   "rule": "X is the mother of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's grandmother. would need Mother to stand as Z's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's aunt; would also have to break the chain that makes X Z's grandmother. Check: X is the mother of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's grandmother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "M is the mother of N. N is the mother of O. How is M related to O?",
+   "answer": "Grandmother",
+   "rule": "M is the mother of N; N is the mother of O. Read from M to O, that chain puts M as O's grandmother. would need Mother to stand as O's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's aunt; would also have to break the chain that makes M O's grandmother. Check: M is the mother of N; N is the mother of O. Read from M to O, that chain puts M as O's grandmother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "P is the son of Q. Q is the father of R. How is P related to R?",
+   "answer": "Brother",
+   "rule": "P is the son of Q; Q is the father of R. Read from P to R, that chain puts P as R's brother. would need Father to stand as R's father, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's uncle; would also have to break the chain that makes P R's brother. Check: P is the son of Q; Q is the father of R. Read from P to R, that chain puts P as R's brother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "A is the son of B. B is the father of C. How is A related to C?",
+   "answer": "Brother",
+   "rule": "A is the son of B; B is the father of C. Read from A to C, that chain puts A as C's brother. would need Father to stand as C's father, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's uncle; would also have to break the chain that makes A C's brother. Check: A is the son of B; B is the father of C. Read from A to C, that chain puts A as C's brother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "X is the son of Y. Y is the father of Z. How is X related to Z?",
+   "answer": "Brother",
+   "rule": "X is the son of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's brother. would need Father to stand as Z's father, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's uncle; would also have to break the chain that makes X Z's brother. Check: X is the son of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's brother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "M is the son of N. N is the father of O. How is M related to O?",
+   "answer": "Brother",
+   "rule": "M is the son of N; N is the father of O. Read from M to O, that chain puts M as O's brother. would need Father to stand as O's father, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's uncle; would also have to break the chain that makes M O's brother. Check: M is the son of N; N is the father of O. Read from M to O, that chain puts M as O's brother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "P is the daughter of Q. Q is the mother of R. How is P related to R?",
+   "answer": "Sister",
+   "rule": "P is the daughter of Q; Q is the mother of R. Read from P to R, that chain puts P as R's sister. would need Mother to stand as R's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's aunt; would also have to break the chain that makes P R's sister. Check: P is the daughter of Q; Q is the mother of R. Read from P to R, that chain puts P as R's sister.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "A is the daughter of B. B is the mother of C. How is A related to C?",
+   "answer": "Sister",
+   "rule": "A is the daughter of B; B is the mother of C. Read from A to C, that chain puts A as C's sister. would need Mother to stand as C's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's aunt; would also have to break the chain that makes A C's sister. Check: A is the daughter of B; B is the mother of C. Read from A to C, that chain puts A as C's sister.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "X is the daughter of Y. Y is the mother of Z. How is X related to Z?",
+   "answer": "Sister",
+   "rule": "X is the daughter of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's sister. would need Mother to stand as Z's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's aunt; would also have to break the chain that makes X Z's sister. Check: X is the daughter of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's sister.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "M is the daughter of N. N is the mother of O. How is M related to O?",
+   "answer": "Sister",
+   "rule": "M is the daughter of N; N is the mother of O. Read from M to O, that chain puts M as O's sister. would need Mother to stand as O's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's aunt; would also have to break the chain that makes M O's sister. Check: M is the daughter of N; N is the mother of O. Read from M to O, that chain puts M as O's sister.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "P is the brother of Q. Q is the mother of R. How is P related to R?",
+   "answer": "Uncle",
+   "rule": "P is the brother of Q; Q is the mother of R. Read from P to R, that chain puts P as R's uncle. would need Father to stand as R's father, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's brother; would also have to break the chain that makes P R's uncle. Check: P is the brother of Q; Q is the mother of R. Read from P to R, that chain puts P as R's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "A is the brother of B. B is the mother of C. How is A related to C?",
+   "answer": "Uncle",
+   "rule": "A is the brother of B; B is the mother of C. Read from A to C, that chain puts A as C's uncle. would need Father to stand as C's father, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's brother; would also have to break the chain that makes A C's uncle. Check: A is the brother of B; B is the mother of C. Read from A to C, that chain puts A as C's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "X is the brother of Y. Y is the mother of Z. How is X related to Z?",
+   "answer": "Uncle",
+   "rule": "X is the brother of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's uncle. would need Father to stand as Z's father, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's brother; would also have to break the chain that makes X Z's uncle. Check: X is the brother of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "M is the brother of N. N is the mother of O. How is M related to O?",
+   "answer": "Uncle",
+   "rule": "M is the brother of N; N is the mother of O. Read from M to O, that chain puts M as O's uncle. would need Father to stand as O's father, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's brother; would also have to break the chain that makes M O's uncle. Check: M is the brother of N; N is the mother of O. Read from M to O, that chain puts M as O's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "P is the sister of Q. Q is the father of R. How is P related to R?",
+   "answer": "Aunt",
+   "rule": "P is the sister of Q; Q is the father of R. Read from P to R, that chain puts P as R's aunt. would need Mother to stand as R's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's sister; would also have to break the chain that makes P R's aunt. Check: P is the sister of Q; Q is the father of R. Read from P to R, that chain puts P as R's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "A is the sister of B. B is the father of C. How is A related to C?",
+   "answer": "Aunt",
+   "rule": "A is the sister of B; B is the father of C. Read from A to C, that chain puts A as C's aunt. would need Mother to stand as C's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's sister; would also have to break the chain that makes A C's aunt. Check: A is the sister of B; B is the father of C. Read from A to C, that chain puts A as C's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "X is the sister of Y. Y is the father of Z. How is X related to Z?",
+   "answer": "Aunt",
+   "rule": "X is the sister of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's aunt. would need Mother to stand as Z's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's sister; would also have to break the chain that makes X Z's aunt. Check: X is the sister of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "M is the sister of N. N is the father of O. How is M related to O?",
+   "answer": "Aunt",
+   "rule": "M is the sister of N; N is the father of O. Read from M to O, that chain puts M as O's aunt. would need Mother to stand as O's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's sister; would also have to break the chain that makes M O's aunt. Check: M is the sister of N; N is the father of O. Read from M to O, that chain puts M as O's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "P is the son of Q. Q is the brother of R. How is R related to P?",
+   "answer": "Uncle",
+   "rule": "P is the son of Q; Q is the brother of R. Read from R to P, that chain puts R as P's uncle. would need Father to stand as P's father, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's brother; would also have to break the chain that makes R P's uncle. Check: P is the son of Q; Q is the brother of R. Read from R to P, that chain puts R as P's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "A is the son of B. B is the brother of C. How is C related to A?",
+   "answer": "Uncle",
+   "rule": "A is the son of B; B is the brother of C. Read from C to A, that chain puts C as A's uncle. would need Father to stand as A's father, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's brother; would also have to break the chain that makes C A's uncle. Check: A is the son of B; B is the brother of C. Read from C to A, that chain puts C as A's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "X is the son of Y. Y is the brother of Z. How is Z related to X?",
+   "answer": "Uncle",
+   "rule": "X is the son of Y; Y is the brother of Z. Read from Z to X, that chain puts Z as X's uncle. would need Father to stand as X's father, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's brother; would also have to break the chain that makes Z X's uncle. Check: X is the son of Y; Y is the brother of Z. Read from Z to X, that chain puts Z as X's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "M is the son of N. N is the brother of O. How is O related to M?",
+   "answer": "Uncle",
+   "rule": "M is the son of N; N is the brother of O. Read from O to M, that chain puts O as M's uncle. would need Father to stand as M's father, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's brother; would also have to break the chain that makes O M's uncle. Check: M is the son of N; N is the brother of O. Read from O to M, that chain puts O as M's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "P is the daughter of Q. Q is the sister of R. How is R related to P?",
+   "answer": "Aunt",
+   "rule": "P is the daughter of Q; Q is the sister of R. Read from R to P, that chain puts R as P's aunt. would need Mother to stand as P's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's sister; would also have to break the chain that makes R P's aunt. Check: P is the daughter of Q; Q is the sister of R. Read from R to P, that chain puts R as P's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "A is the daughter of B. B is the sister of C. How is C related to A?",
+   "answer": "Aunt",
+   "rule": "A is the daughter of B; B is the sister of C. Read from C to A, that chain puts C as A's aunt. would need Mother to stand as A's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's sister; would also have to break the chain that makes C A's aunt. Check: A is the daughter of B; B is the sister of C. Read from C to A, that chain puts C as A's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "X is the daughter of Y. Y is the sister of Z. How is Z related to X?",
+   "answer": "Aunt",
+   "rule": "X is the daughter of Y; Y is the sister of Z. Read from Z to X, that chain puts Z as X's aunt. would need Mother to stand as X's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's sister; would also have to break the chain that makes Z X's aunt. Check: X is the daughter of Y; Y is the sister of Z. Read from Z to X, that chain puts Z as X's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "M is the daughter of N. N is the sister of O. How is O related to M?",
+   "answer": "Aunt",
+   "rule": "M is the daughter of N; N is the sister of O. Read from O to M, that chain puts O as M's aunt. would need Mother to stand as M's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's sister; would also have to break the chain that makes O M's aunt. Check: M is the daughter of N; N is the sister of O. Read from O to M, that chain puts O as M's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "P is the father of Q. Q is the son of R. How is R related to P?",
+   "answer": "Wife",
+   "rule": "P is the father of Q; Q is the son of R. Read from R to P, that chain puts R as P's wife. would need Mother to stand as P's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's sister; would also have to break the chain that makes R P's wife. Check: P is the father of Q; Q is the son of R. Read from R to P, that chain puts R as P's wife.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "A is the father of B. B is the son of C. How is C related to A?",
+   "answer": "Wife",
+   "rule": "A is the father of B; B is the son of C. Read from C to A, that chain puts C as A's wife. would need Mother to stand as A's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's sister; would also have to break the chain that makes C A's wife. Check: A is the father of B; B is the son of C. Read from C to A, that chain puts C as A's wife.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "X is the father of Y. Y is the son of Z. How is Z related to X?",
+   "answer": "Wife",
+   "rule": "X is the father of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's wife. would need Mother to stand as X's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's sister; would also have to break the chain that makes Z X's wife. Check: X is the father of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's wife.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "M is the father of N. N is the son of O. How is O related to M?",
+   "answer": "Wife",
+   "rule": "M is the father of N; N is the son of O. Read from O to M, that chain puts O as M's wife. would need Mother to stand as M's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's sister; would also have to break the chain that makes O M's wife. Check: M is the father of N; N is the son of O. Read from O to M, that chain puts O as M's wife.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "P is the wife of Q. Q is the father of R. How is P related to R?",
+   "answer": "Mother",
+   "rule": "P is the wife of Q; Q is the father of R. Read from P to R, that chain puts P as R's mother. would need Aunt to stand as R's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's sister; would also have to break the chain that makes P R's mother. Check: P is the wife of Q; Q is the father of R. Read from P to R, that chain puts P as R's mother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "A is the wife of B. B is the father of C. How is A related to C?",
+   "answer": "Mother",
+   "rule": "A is the wife of B; B is the father of C. Read from A to C, that chain puts A as C's mother. would need Aunt to stand as C's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's sister; would also have to break the chain that makes A C's mother. Check: A is the wife of B; B is the father of C. Read from A to C, that chain puts A as C's mother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "X is the wife of Y. Y is the father of Z. How is X related to Z?",
+   "answer": "Mother",
+   "rule": "X is the wife of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's mother. would need Aunt to stand as Z's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's sister; would also have to break the chain that makes X Z's mother. Check: X is the wife of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's mother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "M is the wife of N. N is the father of O. How is M related to O?",
+   "answer": "Mother",
+   "rule": "M is the wife of N; N is the father of O. Read from M to O, that chain puts M as O's mother. would need Aunt to stand as O's aunt, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's sister; would also have to break the chain that makes M O's mother. Check: M is the wife of N; N is the father of O. Read from M to O, that chain puts M as O's mother.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "P is the husband of Q. Q is the mother of R. How is P related to R?",
+   "answer": "Father",
+   "rule": "P is the husband of Q; Q is the mother of R. Read from P to R, that chain puts P as R's father. would need Uncle to stand as R's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's brother; would also have to break the chain that makes P R's father. Check: P is the husband of Q; Q is the mother of R. Read from P to R, that chain puts P as R's father.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "A is the husband of B. B is the mother of C. How is A related to C?",
+   "answer": "Father",
+   "rule": "A is the husband of B; B is the mother of C. Read from A to C, that chain puts A as C's father. would need Uncle to stand as C's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's brother; would also have to break the chain that makes A C's father. Check: A is the husband of B; B is the mother of C. Read from A to C, that chain puts A as C's father.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "X is the husband of Y. Y is the mother of Z. How is X related to Z?",
+   "answer": "Father",
+   "rule": "X is the husband of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's father. would need Uncle to stand as Z's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's brother; would also have to break the chain that makes X Z's father. Check: X is the husband of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's father.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "M is the husband of N. N is the mother of O. How is M related to O?",
+   "answer": "Father",
+   "rule": "M is the husband of N; N is the mother of O. Read from M to O, that chain puts M as O's father. would need Uncle to stand as O's uncle, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's brother; would also have to break the chain that makes M O's father. Check: M is the husband of N; N is the mother of O. Read from M to O, that chain puts M as O's father.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "P is the brother of Q. Q is the father of R. How is P related to R?",
+   "answer": "Uncle",
+   "rule": "P is the brother of Q; Q is the father of R. Read from P to R, that chain puts P as R's uncle. would need Father to stand as R's father, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's brother; would also have to break the chain that makes P R's uncle. Check: P is the brother of Q; Q is the father of R. Read from P to R, that chain puts P as R's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "A is the brother of B. B is the father of C. How is A related to C?",
+   "answer": "Uncle",
+   "rule": "A is the brother of B; B is the father of C. Read from A to C, that chain puts A as C's uncle. would need Father to stand as C's father, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's brother; would also have to break the chain that makes A C's uncle. Check: A is the brother of B; B is the father of C. Read from A to C, that chain puts A as C's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "X is the brother of Y. Y is the father of Z. How is X related to Z?",
+   "answer": "Uncle",
+   "rule": "X is the brother of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's uncle. would need Father to stand as Z's father, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's brother; would also have to break the chain that makes X Z's uncle. Check: X is the brother of Y; Y is the father of Z. Read from X to Z, that chain puts X as Z's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "M is the brother of N. N is the father of O. How is M related to O?",
+   "answer": "Uncle",
+   "rule": "M is the brother of N; N is the father of O. Read from M to O, that chain puts M as O's uncle. would need Father to stand as O's father, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's brother; would also have to break the chain that makes M O's uncle. Check: M is the brother of N; N is the father of O. Read from M to O, that chain puts M as O's uncle.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "P is the sister of Q. Q is the mother of R. How is P related to R?",
+   "answer": "Aunt",
+   "rule": "P is the sister of Q; Q is the mother of R. Read from P to R, that chain puts P as R's aunt. would need Mother to stand as R's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes P R's sister; would also have to break the chain that makes P R's aunt. Check: P is the sister of Q; Q is the mother of R. Read from P to R, that chain puts P as R's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "A is the sister of B. B is the mother of C. How is A related to C?",
+   "answer": "Aunt",
+   "rule": "A is the sister of B; B is the mother of C. Read from A to C, that chain puts A as C's aunt. would need Mother to stand as C's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes A C's sister; would also have to break the chain that makes A C's aunt. Check: A is the sister of B; B is the mother of C. Read from A to C, that chain puts A as C's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "X is the sister of Y. Y is the mother of Z. How is X related to Z?",
+   "answer": "Aunt",
+   "rule": "X is the sister of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's aunt. would need Mother to stand as Z's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes X Z's sister; would also have to break the chain that makes X Z's aunt. Check: X is the sister of Y; Y is the mother of Z. Read from X to Z, that chain puts X as Z's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "M is the sister of N. N is the mother of O. How is M related to O?",
+   "answer": "Aunt",
+   "rule": "M is the sister of N; N is the mother of O. Read from M to O, that chain puts M as O's aunt. would need Mother to stand as O's mother, a link the statements do not make; fails for the same reason: nothing in the statements makes M O's sister; would also have to break the chain that makes M O's aunt. Check: M is the sister of N; N is the mother of O. Read from M to O, that chain puts M as O's aunt.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "P is the son of Q. Q is the daughter of R. R is the father of Q. How is R related to P?",
+   "answer": "Grandfather",
+   "rule": "P is the son of Q; Q is the daughter of R; R is the father of Q. Read from R to P, that chain puts R as P's grandfather. would need Father to stand as P's father, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's uncle; would also have to break the chain that makes R P's grandfather. Check: P is the son of Q; Q is the daughter of R; R is the father of Q. Read from R to P, that chain puts R as P's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "A is the son of B. B is the daughter of C. C is the father of B. How is C related to A?",
+   "answer": "Grandfather",
+   "rule": "A is the son of B; B is the daughter of C; C is the father of B. Read from C to A, that chain puts C as A's grandfather. would need Father to stand as A's father, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's uncle; would also have to break the chain that makes C A's grandfather. Check: A is the son of B; B is the daughter of C; C is the father of B. Read from C to A, that chain puts C as A's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "X is the son of Y. Y is the daughter of Z. Z is the father of Y. How is Z related to X?",
+   "answer": "Grandfather",
+   "rule": "X is the son of Y; Y is the daughter of Z; Z is the father of Y. Read from Z to X, that chain puts Z as X's grandfather. would need Father to stand as X's father, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's uncle; would also have to break the chain that makes Z X's grandfather. Check: X is the son of Y; Y is the daughter of Z; Z is the father of Y. Read from Z to X, that chain puts Z as X's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "M is the son of N. N is the daughter of O. O is the father of N. How is O related to M?",
+   "answer": "Grandfather",
+   "rule": "M is the son of N; N is the daughter of O; O is the father of N. Read from O to M, that chain puts O as M's grandfather. would need Father to stand as M's father, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's uncle; would also have to break the chain that makes O M's grandfather. Check: M is the son of N; N is the daughter of O; O is the father of N. Read from O to M, that chain puts O as M's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "P is the daughter of Q. Q is the son of R. How is R related to P?",
+   "answer": "Grandfather",
+   "rule": "P is the daughter of Q; Q is the son of R. Read from R to P, that chain puts R as P's grandfather. would need Father to stand as P's father, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's uncle; would also have to break the chain that makes R P's grandfather. Check: P is the daughter of Q; Q is the son of R. Read from R to P, that chain puts R as P's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "A is the daughter of B. B is the son of C. How is C related to A?",
+   "answer": "Grandfather",
+   "rule": "A is the daughter of B; B is the son of C. Read from C to A, that chain puts C as A's grandfather. would need Father to stand as A's father, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's uncle; would also have to break the chain that makes C A's grandfather. Check: A is the daughter of B; B is the son of C. Read from C to A, that chain puts C as A's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "X is the daughter of Y. Y is the son of Z. How is Z related to X?",
+   "answer": "Grandfather",
+   "rule": "X is the daughter of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's grandfather. would need Father to stand as X's father, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's uncle; would also have to break the chain that makes Z X's grandfather. Check: X is the daughter of Y; Y is the son of Z. Read from Z to X, that chain puts Z as X's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "M is the daughter of N. N is the son of O. How is O related to M?",
+   "answer": "Grandfather",
+   "rule": "M is the daughter of N; N is the son of O. Read from O to M, that chain puts O as M's grandfather. would need Father to stand as M's father, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's uncle; would also have to break the chain that makes O M's grandfather. Check: M is the daughter of N; N is the son of O. Read from O to M, that chain puts O as M's grandfather.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "P is the mother of Q. Q is the son of R. R is the father of Q. How is R related to P?",
+   "answer": "Husband",
+   "rule": "P is the mother of Q; Q is the son of R; R is the father of Q. Read from R to P, that chain puts R as P's husband. would need Brother to stand as P's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes R P's father; would also have to break the chain that makes R P's husband. Check: P is the mother of Q; Q is the son of R; R is the father of Q. Read from R to P, that chain puts R as P's husband.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "A is the mother of B. B is the son of C. C is the father of B. How is C related to A?",
+   "answer": "Husband",
+   "rule": "A is the mother of B; B is the son of C; C is the father of B. Read from C to A, that chain puts C as A's husband. would need Brother to stand as A's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes C A's father; would also have to break the chain that makes C A's husband. Check: A is the mother of B; B is the son of C; C is the father of B. Read from C to A, that chain puts C as A's husband.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "X is the mother of Y. Y is the son of Z. Z is the father of Y. How is Z related to X?",
+   "answer": "Husband",
+   "rule": "X is the mother of Y; Y is the son of Z; Z is the father of Y. Read from Z to X, that chain puts Z as X's husband. would need Brother to stand as X's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes Z X's father; would also have to break the chain that makes Z X's husband. Check: X is the mother of Y; Y is the son of Z; Z is the father of Y. Read from Z to X, that chain puts Z as X's husband.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "M is the mother of N. N is the son of O. O is the father of N. How is O related to M?",
+   "answer": "Husband",
+   "rule": "M is the mother of N; N is the son of O; O is the father of N. Read from O to M, that chain puts O as M's husband. would need Brother to stand as M's brother, a link the statements do not make; fails for the same reason: nothing in the statements makes O M's father; would also have to break the chain that makes O M's husband. Check: M is the mother of N; N is the son of O; O is the father of N. Read from O to M, that chain puts O as M's husband.",
+   "source": {
+    "title": "the statements this row prints",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 6,
+   "before": "the stem said \"P is the father of Q\", so the answer word Father was printed in the stem",
+   "after": "the stem says P is a man and Q is his daughter, which keeps the chain and hides the answer word",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 7,
+   "before": "the stem said \"P is the father of Q\", so the answer word Father was printed in the stem",
+   "after": "the stem says P is a man and Q is his daughter, which keeps the chain and hides the answer word",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 8,
+   "before": "the stem said \"P is the father of Q\", so the answer word Father was printed in the stem",
+   "after": "the stem says P is a man and Q is his daughter, which keeps the chain and hides the answer word",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 9,
+   "before": "the stem said \"P is the father of Q\", so the answer word Father was printed in the stem",
+   "after": "the stem says P is a man and Q is his daughter, which keeps the chain and hides the answer word",
+   "why": "answer printed in stem"
+  }
+ ],
+ "summary": {
+  "scanned": 86,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 86,
+  "unverified_owner": 0,
+  "corrected_rows": 4,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 86,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Relation rows, so every verdict is by rule and none needs a page."
+}

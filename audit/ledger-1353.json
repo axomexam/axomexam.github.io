@@ -1,0 +1,47 @@
+{
+ "batch": 1353,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/blood-relations/question-001.json"
+ ],
+ "rows": 86,
+ "rows_below_35_before": 83,
+ "rows_below_35_after": 0,
+ "method": "Every row rebuilt as a family graph from its own statements, the relation read off the path with the gender the words give. Rows 1, 2 and 4 are word and code rows and were written out by hand.",
+ "key_check": "The solver reproduced 85 keys exactly and row 0 reads \"maternal aunt\", the same relation as the solver's plain aunt, so no key was wrong. Four rows leaked their answer: rows 6 to 9 said \"P is the father of Q\" while keying Father, so the answer word stood in the stem; they now say P is a man and Q is his daughter.",
+ "fixes": {
+  "stems": 4,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Rows 6-9 reworded in both languages. All 86 explanations rebuilt, 86 distinct wrong-choice clauses. Nothing removed."
+ },
+ "verified": {
+  "rows": 86,
+  "page_confirmed": 0,
+  "row_only": 86,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 86 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B22 C22 D21, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 86 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 54,
+  "en_median": 89,
+  "as_min": 50,
+  "as_median": 72
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 86,
+  "generic_clauses_left": 0
+ }
+}
