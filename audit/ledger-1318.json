@@ -1,0 +1,36 @@
+{
+ "batch": 1318,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-economy/question-001.json",
+ "date": "2026-12-29",
+ "questions": 167,
+ "explanation_rewrites": 167,
+ "subject": "DHS/DME technical India GK, Indian economy: 167 questions.",
+ "key_check": "Every stem was read against its own option set. Five keys are confirmed by an exact Wikipedia quote: the RBI established on 1 April 1935, GST in force from 1 July 2017, the inflation target of 4 per cent with a 2 per cent band, and the six member Monetary Policy Committee chaired by the Governor. The banking, budget, scheme, trade and concept rows stand as the standard reference states them. No key was changed.",
+ "wrong_keys": [],
+ "unverified": 162,
+ "structural_fixes": [
+  "70 of 167 rows failed the gate or the advice pass, including a year conflict on row 0; all 167 explanations were rebuilt from their own row in both languages, naming that row of three other choices.",
+  "The crosscheck rules A, C, E, F and G were clean on this file and stayed clean."
+ ],
+ "facts_needing_care": [
+  "Row 50 gives the United States as the largest trading partner, which holds for the recent years the row covers but changes with the annual data.",
+  "Row 161 places India in the medium to high development group; the UNDP report keeps India in the medium group, so the option wording is loose."
+ ],
+ "gates": {
+  "audit_file": "PASS 167 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A42 B41 C42 D42, run 1",
+  "no_removal": "PASS 167 -> 167, 668 -> 668",
+  "verified_coverage": "PASS 167/167 listed, 5 by page, 162 row only",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 167,
+  "page_confirmed": 5,
+  "rule_confirmed": 0,
+  "explanations_rebuilt": 167,
+  "removed": 0
+ }
+}
